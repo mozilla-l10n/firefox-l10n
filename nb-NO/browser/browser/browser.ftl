@@ -1766,6 +1766,7 @@ onboarding-aw-finish-setup-button =
 
 trustpanel-etp-label-enabled = Utvidet sporingsbeskyttelse er på
 trustpanel-etp-label-disabled = Utvidet sporingsbeskyttelse er av
+trustpanel-etp-label-redesign = Utvidet sporingsbeskyttelse
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
@@ -1776,6 +1777,9 @@ trustpanel-etp-toggle-off =
     .aria-label = Utvidet sporingsbeskyttelse: Av for { $host }
 trustpanel-etp-description-enabled = Hvis noe ser ødelagt ut på dette nettstedet, prøv å slå av beskyttelsen.
 trustpanel-etp-description-disabled = { -brand-product-name } mener at selskaper burde følge deg mindre. Vi blokkerer så mange sporere som mulig når du slår på beskyttelse.
+trustpanel-trackercount-label = Vis blokkerte sporere i adressefeltet
+trustpanel-trackercount-toggle =
+    .aria-label = Vis blokkerte sporere i adressefeltet
 trustpanel-connection-label-secure = Tilkoblingen er sikker
 trustpanel-connection-label-insecure = Tilkoblingen er ikke sikker
 trustpanel-header-enabled = { -brand-product-name } er på vakt
@@ -1785,7 +1789,10 @@ trustpanel-description-enabled-insecure = { -brand-product-name } oppdaget noe m
 trustpanel-header-disabled = Du har slått av beskyttelse
 trustpanel-description-disabled = { -brand-product-name } er deaktivert. Vi foreslår at du skrur på beskyttelsen igjen.
 trustpanel-clear-cookies-button = Fjern infokapsler og nettstedsdata
+trustpanel-delete-site-data-button = Slett nettstedsdata
+trustpanel-fix-site-issue-button = Fiks nettstedsproblem
 trustpanel-privacy-link = Personverninnstillinger
+trustpanel-manage-settings-button = Behandle innstillinger
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
@@ -1793,6 +1800,10 @@ trustpanel-clear-cookies-header =
 trustpanel-clear-cookies-description = Fjerning av infokapsler og nettstedsdata kan logge deg ut av nettsteder og tømme handlekurver.
 trustpanel-clear-cookies-subview-button-clear = Tøm
 trustpanel-clear-cookies-subview-button-cancel = Avbryt
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Slett nettsteddata for { $host }
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =

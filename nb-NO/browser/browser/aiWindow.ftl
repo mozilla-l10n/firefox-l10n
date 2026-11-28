@@ -420,9 +420,9 @@ smartwindow-onboarding-save =
 
 # Accessible name for the Smart Form Fill autocomplete row, read by screen
 # readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
-ai-smart-form-fill-autocomplete-label = Fyll fra kilder
+ai-smart-form-fill-autocomplete-label = Fyll ut fra kilder
 ai-smart-form-fill-autocomplete-loading = Laster
-ai-smart-form-fill-autocomplete-sources-label = Fyll fra kilder
+ai-smart-form-fill-autocomplete-sources-label = Fyll ut fra kilder
 ai-smart-form-fill-autocomplete-choose-tabs = Åpne eller velg sider relatert til dette skjemaet for å få forslag til autofyll
 ai-smart-form-fill-autocomplete-open-tabs = Åpne sider relatert til dette skjemaet for å få forslag til autofyll
 ai-smart-form-fill-close-review-button =
@@ -450,5 +450,7 @@ ai-smart-form-fill-accept-tab-select-button =
     .label = Ferdig
 ai-smart-form-fill-fill-form-button =
     .label = Fyll ut skjema
+ai-smart-form-fill-no-changes-description = Noen felt kan ha endret seg eller allerede vært utfylt. For å prøve på nytt, fjern et felt, merk det og velg deretter «Fyll ut fra kilder».
+ai-smart-form-fill-error-description = Noe gikk galt. For å prøve på nytt, velg et skjemafelt og velg «Fyll ut fra kilder».
 ai-smart-form-fill-try-again-button =
     .label = Prøv igjen
