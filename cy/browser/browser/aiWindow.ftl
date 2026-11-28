@@ -429,3 +429,36 @@ smartwindow-onboarding-save =
 # Accessible name for the Smart Form Fill autocomplete row, read by screen
 # readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
 ai-smart-form-fill-autocomplete-label = Llanw o'r ffynonellau
+ai-smart-form-fill-autocomplete-loading = Yn llwytho
+ai-smart-form-fill-autocomplete-sources-label = Llanw o'r ffynonellau
+ai-smart-form-fill-autocomplete-choose-tabs = Agorwch neu dewis tudalennau sy'n gysylltiedig â'r ffurflen hon i gael awgrymiadau awtolenwi
+ai-smart-form-fill-autocomplete-open-tabs = Agorwch dudalennau sy'n gysylltiedig â'r ffurflen hon i gael awgrymiadau awtolenwi
+ai-smart-form-fill-close-review-button =
+    .label = Cau
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } tab
+        [zero] { $tabs } tab
+        [two] { $tabs } dab
+        [few] { $tabs } thab
+        [many] { $tabs } thab
+       *[other] { $tabs } tab
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Golygu ffynonellau
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Golygu'r ffynonellau
+ai-smart-form-fill-suggested-tabs-heading = Tabiau sy'n cael eu hawgrymu
+ai-smart-form-fill-other-tabs-heading = Tabiau eraill
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Toglo'r dewis tab ar gyfer “{ $tabTitle }”
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Diddymu
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Gorffen
+ai-smart-form-fill-fill-form-button =
+    .label = Llanw ffurflen
