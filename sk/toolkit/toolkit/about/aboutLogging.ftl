@@ -66,6 +66,11 @@ about-logging-preset-gfx-description = Moduly protokolovania na diagnostiku prob
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Moduly protokolovania na diagnostiku problémov špecifických pre Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Metóda vstupu
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Moduly protokolovania na diagnostiku problémov s klávesnicou vrátane editora vstupných metód (IME)
 about-logging-preset-custom-label = Vlastná
 about-logging-preset-custom-description = Moduly protokolovania zvolené manuálne
 # Error handling

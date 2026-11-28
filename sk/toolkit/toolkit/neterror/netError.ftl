@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Server sa nenašiel
 neterror-malformed-uri-page-title = Neplatná URL adresa
 general-body-title = Buďte opatrní. Niečo nie je v poriadku.
 problem-with-this-site-title = Zdá sa, že s touto stránkou je problém
+neterror-http-auth-scheme-disabled-title = Spôsob prihlásenia na túto stránku je zakázaný
 
 ## Error page actions
 

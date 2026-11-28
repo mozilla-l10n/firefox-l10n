@@ -7,6 +7,9 @@ about-translations-title = Preklady { -brand-short-name(case: "gen") }
 # The brief description of the Translations functionality on the page.
 about-translations-description = Okamžité preklady, ktoré rešpektujú vaše súkromie.
 about-translations-learn-more-link = Ďalšie informácie
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = Zavrieť Preklady { -brand-short-name(case: "gen") }
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = Preklad nie je na tomto zariadení k dispozícii

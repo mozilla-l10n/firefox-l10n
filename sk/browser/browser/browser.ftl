@@ -981,6 +981,12 @@ urlbar-result-sports-team-names = { $homeTeam } – { $awayTeam }
 urlbar-result-sports-game-date-with-time = { $date } o { $time }
 urlbar-result-sports-status-live = Hrá sa
 urlbar-result-sports-status-final = Ukončené
+urlbar-result-menu-dont-show-sports = Nezobrazovať návrhy zo sveta športu
+    .accesskey = N
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Návrhy zo sveta športu
 
 ## Strings used for buttons in the urlbar
 

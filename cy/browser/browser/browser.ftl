@@ -948,6 +948,66 @@ urlbar-result-dates-today = { $name } · Heddiw
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Yn gorffen heddiw
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = Peidio dangos awgrymiadau statws hediad
+    .accesskey = h
+urlbar-result-flight-status-status-ontime = Ar amser
+urlbar-result-flight-status-status-inflight = Yn hedfan
+urlbar-result-flight-status-status-arrived = Wedi cyrraedd
+urlbar-result-flight-status-status-cancelled = Wedi'i Ddiddymu
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Wedi'i ohirio tan { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = Mae { $timeLeft } ar ôl
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ( { $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber } , { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = Awgrymiad statws hediad
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } yn erbyn { $awayTeam } , wedi'i ohirio
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } am { $time }
+urlbar-result-sports-status-live = Yn Fyw
+urlbar-result-sports-status-final = Y Ffeinal
+urlbar-result-menu-dont-show-sports = Peidio dangos awgrymiadau chwaraeon
+    .accesskey = a
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Awgrymiadau chwaraeon
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -1080,6 +1140,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Chwilio Diweddar
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Llwybrau byr
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1800,8 +1865,20 @@ trustpanel-clear-cookies-subview-button-clear = Clirio
 trustpanel-clear-cookies-subview-button-cancel = Diddymu
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Dileu data gwefan { $host }
+trustpanel-clear-cookies-description-redesign = Byddwch yn cael eich allgofnodi o wefannau. Efallai bydd yn gwagio troliau siopa.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Diogelu cysylltiadau ar gyfer { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Manylion cysylltu { $host }
+trustpanel-connection-secure = Mae cysylltiad y wefan hon yn ddiogel.
+trustpanel-connection-not-secure = Dyw cysylltiad y wefan hon ddim yn ddiogel.
+trustpanel-connection-not-secure-description = Ceisiwch osgoi rhoi manylion fel cyfrineiriau neu gardiau credyd er mwyn helpu i'w hamddiffyn rhag cael eu dwyn.
 trustpanel-siteinformation-morelink = Rhagor o fanylion y wefan
 trustpanel-blocker-see-all = Gweld y Cyfan
 trustpanel-blocker-see-trackers-button = Gweld tracwyr
@@ -1825,6 +1902,19 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [many] { $count } thraciwr wedi'u rhwystro
        *[other] { $count } traciwr wedi'u rhwystro
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } traciwr wedi'i rwystro ar y wefan hon
+        [zero] { $count } traciwyr wedi'u rhwystro ar y wefan hon
+        [two] { $count } draciwr wedi'i rwystro ar y wefan hon
+        [few] { $count } traciwr wedi'i rwystro ar y wefan hon
+        [many] { $count } traciwr wedi'i rwystro ar y wefan hon
+       *[other] { $count } traciwr wedi'i rwystro ar y wefan hon
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Heb ganfod unrhyw dracwyr ar y wefan hon
+urlbar-trust-icon-tracking-protection-off-tooltip = Mae diogelwch rhag tracio wedi'i ddiffodd ar y wefan hon
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1835,6 +1925,16 @@ trustpanel-tracking-header = Mae { -brand-product-name } wedi caniatáu'r pethau
 trustpanel-tracking-description = Heb dracwyr, efallai na fydd rhai botymau, ffurflenni a meysydd mewngofnodi yn gweithio.
 trustpanel-insecure-section-header = Nid yw eich cysylltiad yn ddiogel
 trustpanel-insecure-description = Nid yw'r data rydych yn ei anfon i'r wefan hon wedi'i amgryptio. Mae modd ei weld, ei ddwyn, neu ei newid.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Gwefan ddim yn gweithio? Rhowch gynnig ar y camau hyn.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Trowch rhain i ffwrdd i weld a yw'n datrys y mater:
+trustpanel-report-broken-site-button = Adrodd am wefan wedi torri
+trustpanel-report-broken-site-description = Mae eich adroddiad yn ein helpu i wella { -brand-short-name } i bawb.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [zero] { $count } Cwcis tracio traws-gwefan
@@ -1979,6 +2079,18 @@ trustpanel-blocker-section-header2 =
         [many] <span data-l10n-name="count">{ $count }</span> Traciwr wedi'u rhwystro ar y wefan hon
        *[other] <span data-l10n-name="count">{ $count }</span> Traciwr wedi'u rhwystro ar y wefan hon
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Preifatrwydd sy'n gweithio i chi
+urlbar-trust-icon-tracker-count-callout-subtitle = Mae { -brand-short-name } yn ei gwneud hi'n anoddach i gwmnïau gadw golwg arnoch chi. Agorwch y darian i weld pa dracwyr rydym wedi'u rhwystro.
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Estyniadau
+trustpanel-site-issue-step-vpn = VPN mewnol
 
 ##  $count (String): the number of trackers blocked.
 
