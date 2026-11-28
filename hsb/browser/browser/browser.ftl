@@ -2021,6 +2021,7 @@ trustpanel-blocker-section-header2 =
 ## Feature callout shown the first time the tracker count appears in the URL bar
 
 urlbar-trust-icon-tracker-count-callout-title = Priwatnosć, kotraž je za was
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } předewzaćam poćežuje, was we wóčku wobchować. Wočińće tarč, zo byšće widźał, kotre přesćěhowaki smy zablokowali.
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
