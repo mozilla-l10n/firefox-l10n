@@ -967,6 +967,12 @@ urlbar-result-sports-team-names = { $homeTeam } נגד { $awayTeam }
 #   $time (string) - Localized time
 urlbar-result-sports-game-date-with-time = ‏{ $date } בשעה { $time }
 urlbar-result-sports-status-live = חי
+urlbar-result-menu-dont-show-sports = לא להציג הצעות לספורט
+    .accesskey = ל
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = הצעות לספורט
 
 ## Strings used for buttons in the urlbar
 
@@ -1100,6 +1106,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = חיפושים אחרונים
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = קיצורי דרך
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1799,8 +1810,20 @@ trustpanel-clear-cookies-subview-button-clear = ניקוי
 trustpanel-clear-cookies-subview-button-cancel = ביטול
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = מחיקת נתוני אתר עבור { $host }
+trustpanel-clear-cookies-description-redesign = יבוצע ניתוק מחשבונות באתרים. ייתכן שזה יגרום לריקון עגלות קניות.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = הגנות חיבור עבור { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = פרטי חיבור עבור { $host }
+trustpanel-connection-secure = החיבור לאתר זה מאובטח.
+trustpanel-connection-not-secure = החיבור לאתר זה אינו מאובטח.
+trustpanel-connection-not-secure-description = כדי להגן על המידע שלך מפני גניבה, יש להימנע מהזנת פרטים כמו ססמאות או כרטיסי אשראי.
 trustpanel-siteinformation-morelink = פרטי אתר נוספים
 trustpanel-blocker-see-all = צפייה בהכל
 trustpanel-blocker-see-trackers-button = הצגת רכיבי מעקב
@@ -1820,6 +1843,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] רכיב מעקב אחד נחסם
        *[other] { $count } רכיבי מעקב נחסמו
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] רכיב מעקב אחד נחסם באתר זה
+       *[other] { $count } רכיבי מעקב נחסמו באתר זה
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = לא נמצאו רכיבי מעקב באתר זה
+urlbar-trust-icon-tracking-protection-off-tooltip = הגנת מעקב כבויה עבור אתר זה
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1830,6 +1862,16 @@ trustpanel-tracking-header = ‏{ -brand-product-name } איפשר את הפרי
 trustpanel-tracking-description = ללא רכיבי מעקב, ייתכן שחלק מהכפתורים, הטפסים ושדות ההתחברות לא יפעלו.
 trustpanel-insecure-section-header = החיבור שלך אינו מאובטח
 trustpanel-insecure-description = הנתונים הנשלחים לאתר זה אינם מוצפנים. גורם מצד שלישי יכול לצפות, לגנוב או לשנות אותו בזמן שהוא מועבר ברשת.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = האתר לא עובד? אפשר לנסות את השלבים הבאים.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = ניתן לנסות לכבות את הפריטים הבאים כדי לראות אם זה יפתור את הבעיה:
+trustpanel-report-broken-site-button = דיווח על אתר שבור
+trustpanel-report-broken-site-description = הדיווח שלך מסייע לנו לשפר את { -brand-short-name } עבור כולם.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] עוגיית מעקב אחת חוצה אתרים
@@ -1914,6 +1956,10 @@ trustpanel-blocker-section-header2 =
         [one] רכיב מעקב <span data-l10n-name="count">אחד</span> נחסם באתר זה
        *[other] <span data-l10n-name="count">{ $count }</span> רכיבי מעקב נחסמו באתר זה
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = פרטיות שעובדת בשבילך
 
 ##  $count (String): the number of trackers blocked.
 

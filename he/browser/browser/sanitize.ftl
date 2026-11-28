@@ -87,7 +87,7 @@ item-cookies-site-data =
     .label = עוגיות ונתוני אתרים
     .accesskey = ע
 # Description for the "Cookies and site data" item, which can be selected for deletion
-item-cookies-site-data-description2 = מנתק אותך מחשבונות באתרים ועשוי לנקות עגלות קניות
+item-cookies-site-data-description2 = מנתק אותך מחשבונות באתרים ועשוי לרוקן עגלות קניות
 item-cookies-site-data-description = עשוי לנתק את החשבון שלך מאתרים או לרוקן את עגלת הקניות שלך
 item-active-logins =
     .label = כניסות פעילות

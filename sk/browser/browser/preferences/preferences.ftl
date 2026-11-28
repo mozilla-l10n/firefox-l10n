@@ -61,8 +61,8 @@ pane-privacy-title3 = Súkromie a bezpečnosť
 pane-privacy-section =
     .heading = Súkromie a bezpečnosť
 pane-sync-title3 = Synchronizácia
-pane-ai-controls-title2 = Nastavenia umelej inteligencie
-    .title = Nastavenia umelej inteligencie
+pane-ai-controls-title2 = Umelá inteligencia
+    .title = Umelá inteligencia
 pane-about-firefox-title = O aplikácii { -brand-short-name }
     .title = { pane-about-firefox-title }
 pane-appearance-title = Vzhľad
@@ -2332,7 +2332,7 @@ preferences-ai-controls-block-confirmation-cancel =
 preferences-ai-controls-block-confirmation-confirm =
     .label = Blokovať
 preferences-ai-controls-header3 =
-    .heading = Nastavenia umelej inteligencie
+    .heading = Umelá inteligencia
 
 ## Privacy and security status card
 

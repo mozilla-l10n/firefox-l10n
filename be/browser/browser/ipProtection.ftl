@@ -280,6 +280,12 @@ ipprotection-come-back-title = Вярніцеся, каб паспрабавац
 ipprotection-message-body-hide-location = Схавайце сваё месцазнаходжанне ў часе аглядання інтэрнэту ў { -brand-product-name } для большай прыватнасці і кантролю.
 ipprotection-connection-status-generic-error-title-1 = Не ўдалося падключыцца да VPN
     .aria-label = Не ўдалося падключыцца да VPN
+ipprotection-connection-status-try-again-button = Паспрабаваць зноў
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn = Працягнуць без VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title = Паўтараем спробу…
+    .aria-label = Паўтараем спробу…
 
 ## IP Protection bandwidth callouts
 

@@ -63,7 +63,7 @@ settings-data-change-password2 =
 
 ## These strings are displayed in a modal when users want to turn on scheduled backups.
 
-turn-on-scheduled-backups-header = Trowch copïo wrth gefn ymlaen
+turn-on-scheduled-backups-header = Troi'r copïo wrth gefn ymlaen
 turn-on-scheduled-backups-description = Bydd { -brand-short-name } yn creu ciplun o'ch data bob 24 awr. Gallwch ei adfer os oes problem neu os cewch ddyfais newydd.
 turn-on-scheduled-backups-support-link = Beth fydd yn cael ei gadw wrth gefn?
 # "Location" refers to the save location or a folder where users want backups stored.
