@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = לאפשר תיבות דו־שיח לבחיר
 policy-AppAutoUpdate = הפעלה או השבתה של עדכון אוטומטי ליישום.
 policy-AppUpdatePin = למנוע מ־{ -brand-short-name } להתעדכן מעבר לגרסה שצוינה.
 policy-AppUpdateURL = הגדרת כתובת מותאמת אישית לעדכון היישום.
+policy-Authentication2 = הגדרת תצורה של אימות משולב עבור אתרים התומכים בו, ואילו סכמות אימות HTTP מושבתות.
 policy-Authentication = הגדרת אימות משולב לאתרים שתומכים בזה.
 policy-AutofillAddressEnabled = הפעלת מילוי אוטומטי עבור כתובות.
 policy-AutofillCreditCardEnabled = הפעלת מילוי אוטומטי עבור אמצעי תשלום.

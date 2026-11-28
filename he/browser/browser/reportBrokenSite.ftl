@@ -6,8 +6,11 @@ report-broken-site-mainview-title = דיווח על אתר שבור
 report-broken-site-panel-header =
     .label = דיווח על אתר שבור
     .title = דיווח על אתר שבור
+report-broken-site-panel-intro-text2 = הדיווח שלך מסייע לנו לשפר את { -brand-product-name } עבור כולם.
 report-broken-site-panel-intro-text = הדיווח שלך מסייע לנו להבין ולתקן בעיות ב־{ -brand-product-name } כדי לשפר אותו עבור כולם.
 report-broken-site-panel-learn-more-link = מידע נוסף
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = כתובת האתר
 report-broken-site-panel-url-label = כתובת של אתר שבור
 report-broken-site-panel-reason-intro-text = מה לא עובד?
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = משהו אחר
 report-broken-site-panel-instructions-other = נא לתאר את הבעיה בפירוט כדי שנוכל לחקור אותה.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = נא לתאר את הבעיה בפירוט (אופציונלי)
 report-broken-site-panel-instructions-other-optional = נא לתאר את הבעיה בפירוט כדי שנוכל לחקור אותה. (אופציונלי)
 report-broken-site-panel-description2 =
     .placeholder = מה קרה? מה ציפית שיקרה? נא לספק צעדים לשחזור הבעיה.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = שלח מידע דרך { $website }
 report-broken-site-panel-send-more-info-button =
     .label = שליחת מידע נוסף
 report-broken-site-panel-button-cancel =
@@ -61,6 +70,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = שליחת רשימה של הפריטים שנחסמו על־ידי הגנת מעקב
 report-broken-site-panel-url-input-label =
     .aria-label = כתובת האתר של הדף המדווח
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = הצגת נתוני אבחון
 report-broken-site-panel-preview-button =
     .label = תצוגה מקדימה של הדיווח
 report-broken-site-panel-preview-header2 =

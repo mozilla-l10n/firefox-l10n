@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = התרגום בתהליך
 translations-panel-settings-button =
     .aria-label = ניהול הגדרות תרגום
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = תרגום עמוד זה
+urlbar-translations-button-intro-2 =
+    .tooltiptext = נסו תרגומים פרטיים ב־{ -brand-shorter-name }
 
 ## Options in the Firefox Translations settings.
 
