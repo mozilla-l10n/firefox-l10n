@@ -7,5 +7,11 @@
 ## sleep or starts the screen saver, or after the user presses the shortcut to
 ## lock windows.
 
+window-lock-private-description-windows = { -brand-short-name }, bilgisayarınız kilitlendiğinde gizli sayfalarınızı saklar.
 window-lock-unlock-button =
     .label = Kilidi aç
+# Shown on the lock screen when the operating system authentication prompt failed with an error.
+window-lock-auth-error =
+    .message = Kimliğiniz doğrulanamadı. Yeniden deneyin.
+# Title of the Windows authentication prompt when unlocking browser windows.
+window-lock-os-auth-dialog-caption = { -brand-full-name }
