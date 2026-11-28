@@ -7,6 +7,9 @@ about-translations-title = תרגומים של { -brand-short-name }
 # The brief description of the Translations functionality on the page.
 about-translations-description = תרגומים מיידיים המכבדים את הפרטיות שלך.
 about-translations-learn-more-link = מידע נוסף
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = סגירת התרגומים של { -brand-short-name }
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = התרגום אינו זמין במכשיר זה

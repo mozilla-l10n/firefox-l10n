@@ -51,3 +51,12 @@ dom-form-validation-step-mismatch-one-value = נא לבחור ערך חוקי. �
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = נא לבחור ערך בין { $minimum } ו־{ $maximum }.
 dom-form-validation-bad-input-number = נא להזין מספר.
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] נא להשתמש בתו אחד לפחות (האורך הנוכחי: { $textLength }).
+       *[other] נא להשתמש ב־{ $minLengthText } תווים לפחות (האורך הנוכחי: { $textLength }).
+    }

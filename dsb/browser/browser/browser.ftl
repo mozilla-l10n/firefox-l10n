@@ -1901,6 +1901,7 @@ trustpanel-site-issue-header =
 # whether one of them causes the problem.
 trustpanel-site-issue-steps-intro = Znjemóžniśo te, aby wiźeł, lěc to problem rozwězujo:
 trustpanel-report-broken-site-button = Wobškóźone sedło k wěsći daś
+trustpanel-report-broken-site-description = Waša rozpšawa nam pomaga, { -brand-short-name } za kuždego pólěpšowaś.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } sedła pśesegajucy slědujucy cookie
@@ -2015,6 +2016,18 @@ trustpanel-blocker-section-header2 =
         [few] <span data-l10n-name="count">{ $count }</span> pśeslědowaki su se blokěrowali na toś tom sedle
        *[other] <span data-l10n-name="count">{ $count }</span> pśeslědowakow jo se blokěrowało na toś tom sedle
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Priwatnosć, kótaraž jo za was
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Rozšyrjenja
+trustpanel-site-issue-step-vpn = Zatwarjony VPN
+trustpanel-site-issue-step-etp = Pólěpšony slědowański šćit
 
 ##  $count (String): the number of trackers blocked.
 

@@ -6,8 +6,11 @@ report-broken-site-mainview-title = Wobškóźone sedło k wěsći daś
 report-broken-site-panel-header =
     .label = Wobškóźone sedło k wěsći daś
     .title = Wobškóźone sedło k wěsći daś
+report-broken-site-panel-intro-text2 = Waša rozpšawa nam pomaga, { -brand-product-name } za kuždego pólěpšowaś.
 report-broken-site-panel-intro-text = Waša rozpšawa nam pomaga, problemy w { -brand-product-name } rozměś a rozwězaś, aby my jen za kuždego pólěpšyli.
 report-broken-site-panel-learn-more-link = Dalšne informacije
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = Sedłowa adresa
 report-broken-site-panel-url-label = URL wobškóźonego sedła
 report-broken-site-panel-reason-intro-text = Co njefunkcioněrujo?
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Něco druge
 report-broken-site-panel-instructions-other = Wopišćo problem nadrobnje, aby nam pomagał, problem pśespytowaś.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Wopišćo problem nadrobnje (na žycenje)
 report-broken-site-panel-instructions-other-optional = Wopišćo problem nadrobnje, aby nam pomagał, problem pśespytowaś. (na žycenje)
 report-broken-site-panel-description2 =
     .placeholder = Co jo se stało? Co ma se staś? Pšosym pódajśo kšace za reprodukciju problema.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Informacije pśez { $website } pósłaś
 report-broken-site-panel-send-more-info-button =
     .label = Dalšne informacije pósłaś
 report-broken-site-panel-button-cancel =
@@ -63,6 +72,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = Lisćinu zapiskow pósłaś, kótarež su se blokěrowali pśez pśeslědowański šćit
 report-broken-site-panel-url-input-label =
     .aria-label = URL boka, kótaryž se k wěsći dawa
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = Diagnostiske daty pokazaś
 report-broken-site-panel-preview-button =
     .label = Pśeglěd rozpšawy pokazaś
 report-broken-site-panel-preview-header2 =

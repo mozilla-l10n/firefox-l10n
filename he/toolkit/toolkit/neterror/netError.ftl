@@ -14,6 +14,7 @@ neterror-dns-not-found-title = השרת לא נמצא
 neterror-malformed-uri-page-title = כתובת לא תקנית
 general-body-title = נא להיזהר. משהו לא נראה תקין.
 problem-with-this-site-title = נראה שיש בעיה באתר הזה
+neterror-http-auth-scheme-disabled-title = שיטת ההתחברות לאתר זה כבויה
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = נא ליצור קשר עם בעלי האתר כ�
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = ‏{ -brand-short-name } לא נותן אמון ב־{ $hostname } מכיוון שהחיבור אינו מאובטח. ניתן לנסות לשנות את כתובת האתר ל־HTTPS.
+neterror-http-auth-scheme-disabled = אם יש לך צורך להתחבר לאתר זה, נא לפנות למנהל המערכת שלך.
 neterror-nss-failure-not-verified = לא ניתן להציג את הדף המבוקש מכיוון שאין אפשרות לאמת את אמינות הנתונים שהתקבלו.
 neterror-nss-failure-contact-website = נא ליצור קשר עם בעלי האתר כדי ליידע אותם על בעיה זו.
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = ‏{ -brand-short-name } לא טען את הדף �
 fp-neterror-blocked-by-policy-intro = הארגון שלך חסם גישה לעמוד או אתר זה.
 fp-neterror-http-auth-disabled-intro = מישהו שמתחזה לאתר יכול לנסות לגנוב דברים כמו שם המשתמש, הססמה או הדוא״ל שלך.
 fp-neterror-http-auth-disabled-secure-connection = אתר זה דורש חיבור מאובטח, ולא ניתן להוסיף חריגה כדי לבקר בו.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = ‏<strong>{ $hostname }</strong> ביקש ממך להתחבר באמצעות שיטה שכובתה בהגדרות החיבור שלך.
 fp-neterror-why-did-this-happen = מדוע זה קרה?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = נראה שאתר זה משתמש בתוכנה ישנה עם בעיות אבטחה ידועות.

@@ -64,6 +64,11 @@ about-logging-preset-gfx-description = מודולי רישום לאבחון בע
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = מודולי רישום לאבחון בעיות הספציפיות ל־Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = שיטת קלט
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = מודולי רישום לאבחון בעיות במקלדת, כולל עורך שיטות קלט (IME)
 about-logging-preset-custom-label = התאמה אישית
 about-logging-preset-custom-description = מודולי רישום שנבחרים בצורה ידנית
 # Error handling

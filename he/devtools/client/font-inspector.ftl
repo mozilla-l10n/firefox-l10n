@@ -30,8 +30,8 @@ font-inspector-line-height-label = גובה שורה
 
 ## Toggle displayed when the list of fonts used is too long to show in full.
 
-font-inspector-show-more = הצגת עוד
-font-inspector-show-less = הצגת פחות
+font-inspector-show-more = להציג יותר
+font-inspector-show-less = להציג פחות
 
 ##
 
