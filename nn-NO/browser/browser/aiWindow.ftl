@@ -383,7 +383,10 @@ smartwindow-onboarding-model-auto = Automatisk
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = Tilrådd
 smartwindow-onboarding-model-gemini-description = Raske svar når du har det travelt.
+smartwindow-onboarding-memories-both = Chattar og surfing
+smartwindow-onboarding-memories-browsing = Berre surfing
 smartwindow-onboarding-memories-chats = Berre chattar
+smartwindow-onboarding-memories-none = Ikkje lær av aktivitet
 smartwindow-onboarding-save =
     .label = Lagre og hald fram
 
@@ -411,6 +414,8 @@ ai-smart-form-fill-cancel-tab-select-button =
     .label = Avbryt
 ai-smart-form-fill-accept-tab-select-button =
     .label = Ferdig
+ai-smart-form-fill-fill-form-button =
+    .label = Fyll ut skjema
 # Used when a field of the form being filled in doesn’t have a name to use as
 # its label.
 ai-smart-form-fill-field-fallback-label =

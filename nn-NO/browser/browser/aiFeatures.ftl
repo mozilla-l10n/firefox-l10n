@@ -32,9 +32,15 @@ ai-window-smart-cursor-in-smart-window =
 smart-window-model-section =
     .description = Vel ein modell basert på det som er viktigast for deg.
     .label = Assistentmodell
+smart-window-model-section-v2 =
+    .description = Modellar er det som driv chattar og handlingar.
+    .label = Modell
 smart-window-model-radio-group =
     .aria-label = Assistentmodell
 smart-window-model-learn-link = Les om modellar
+smart-window-model-auto =
+    .description = { -smart-window-brand-name } vel den beste modellen for oppgåva di
+    .label = Automatisk modell
 
 ## Full name indicates the full version name of the model currently listed along with its publisher
 ##   $shortName (string) - The display name of the model collection

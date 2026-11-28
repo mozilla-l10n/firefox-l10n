@@ -147,6 +147,15 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Rediger bokmerke…
     .tooltiptext = Rediger bokmerke ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = Opne
+    .accesskey = O
+main-context-menu-open-link-new-tab-2 =
+    .label = Opne i ny fane
+    .accesskey = O
+main-context-menu-open-link-split-view-2 =
+    .label = Opne i delt visning
+    .accesskey = O
 main-context-menu-bookmark-link-3 =
     .label = Bokmerk…
     .accesskey = B
@@ -446,6 +455,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = Les meir om DRM…
     .accesskey = D
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Opne i ny { $containerName }-fane
+    .accesskey = n
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =
