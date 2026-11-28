@@ -388,3 +388,17 @@ smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } с�
 smartwindow-onboarding-memories-both = Чаттар және шолу
 smartwindow-onboarding-memories-browsing = Тек шолу
 smartwindow-onboarding-memories-chats = Тек чаттар
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+ai-smart-form-fill-close-review-button =
+    .label = Жабу
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } бет
+       *[other] { $tabs } бет
+    }

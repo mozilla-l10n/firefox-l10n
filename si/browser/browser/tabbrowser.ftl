@@ -90,6 +90,13 @@ tabbrowser-manager-close-tab =
 
 ##
 
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] නව සමූහයකට පටිත්ත දමන්න
+           *[other] නව සමූහයකට පටිති දමන්න
+        }
+    .accesskey = G
 # Variables:
 #  $linkCount (Number): the number of shareable links in the group.
 tab-group-editor-action-copy-links =

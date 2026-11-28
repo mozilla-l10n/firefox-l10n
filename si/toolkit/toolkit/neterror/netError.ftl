@@ -27,6 +27,17 @@ neterror-add-exception-button = සැමවිට මෙම අඩවියෙ�
 neterror-settings-button = ව.නා.ප. සැකසුම් වෙනස් කරන්න
 neterror-view-certificate-link = සහතිකය පෙන්වන්න
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+# .tooltiptext doubles as the button's accessible description, so it explains
+# that results open in a new tab.
+neterror-search-cta-search-button =
+    .label = සොයන්න
+    .tooltiptext = සෙවුම් ප්‍රතිඵල නව පටිත්තක විවෘත කරයි
+    .accesskey = c
+
 ##
 
 neterror-pref-reset = ඔබගේ ජාලයේ ආරක්‍ෂණ සැකසුම් මෙයට හේතු විය හැකි බව පෙනෙයි. ඔබට පෙරනිමි සැකසුම් ප්‍රත්‍යර්පණය කිරීමට වුවමනා ද?

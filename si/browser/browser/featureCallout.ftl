@@ -47,11 +47,19 @@ split-dismiss-button-show-fewer-option =
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option =
     .label = සැකසුම් කළමනාකරණය
+# Accessibility label for dropdown menu button
+split-dismiss-button-default-label =
+    .title = තවත් විකල්ප
 
 ## Bookmarks toolbar callout strings
 
+bookmarks-toolbar-callout-1-secondary-button-label = එපා, ස්තුතියි
+bookmarks-toolbar-callout-2a-primary-button-label = තේරුණා
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2a-secondary-button-label = මෙවලම් තීරුව සඟවන්න
+bookmarks-toolbar-callout-2b-primary-button-label = විවෘතව තබන්න
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = එපා, ස්තුතියි
 
 ## Perplexity callout strings
 
@@ -136,3 +144,7 @@ sidebar-callout-survey-privacy-notice-link = රහස්‍යතා දැන�
 sidebar-callout-survey-dont-use-it = මම භාවිතා නොකරමි
 sidebar-callout-survey-submit = යොමන්න
 splitview-onboarding-callout-cta-1 = දැන් බලන්න
+unified-search-callout-primary-label = ඊළඟ
+unified-search-callout-secondary-label = ඉවතලන්න
+unified-search-engines-callout-title = කෙටිමඟකින් සොයන්න
+unified-search-engines-callout-primary-label = තේරුණා

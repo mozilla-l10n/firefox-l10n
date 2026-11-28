@@ -418,3 +418,47 @@ ai-smart-form-fill-edit-sources-button = עריכת מקורות
 ai-smart-form-fill-edit-sources-title = עריכת מקורות
 ai-smart-form-fill-suggested-tabs-heading = לשוניות מוצעות
 ai-smart-form-fill-other-tabs-heading = לשוניות אחרות
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = החלפת מצב של בחירת לשונית עבור ״{ $tabTitle }״
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = ביטול
+ai-smart-form-fill-accept-tab-select-button =
+    .label = סיום
+ai-smart-form-fill-fill-form-button =
+    .label = מילוי טופס
+ai-smart-form-fill-review-heading = סקירת הצעות
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] מצאנו הצעות עבור שדה אחד. יש לערוך או למחוק כל מה שאינו נכון.
+       *[other] מצאנו הצעות עבור { $count } שדות. יש לערוך או למחוק כל מה שאינו נכון.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = שדה
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = קפיצה לתחתית ההצעות
+    .tooltiptext = קפיצה לתחתית
+ai-smart-form-fill-cancel-review-button =
+    .label = ביטול
+ai-smart-form-fill-finding-suggestions = בתהליך איתור הצעות
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = עצירת איתור הצעות
+ai-smart-form-fill-success-heading = ההצעות נוספו לטופס
+ai-smart-form-fill-success-description = יש לסקור את הטופס ולמלא את השדות הנותרים לפני השליחה.
+ai-smart-form-fill-no-changes-heading = לא נוסף דבר לטופס
+ai-smart-form-fill-no-changes-description = ייתכן שחלק מהשדות השתנו או שכבר מולאו. כדי לנסות שוב יש לנקות שדה, לבחור בו ולאחר מכן לבחור באפשרות מילוי ממקורות.
+ai-smart-form-fill-no-suggestions-heading = לא נמצאו הצעות
+ai-smart-form-fill-no-suggestions-description = לא הצלחנו לקרוא את הטופס הזה או למצוא התאמות טובות במקורות שלך. שימוש במקורות שונים עשוי לעזור.
+ai-smart-form-fill-error-try-again-heading = לא נוספו הצעות לטופס
+ai-smart-form-fill-error-try-again-description = משהו השתבש. נא לנסות להוסיף הצעות שוב.
+ai-smart-form-fill-error-heading = לא נוספו הצעות
+ai-smart-form-fill-error-description = משהו השתבש. כדי לנסות שוב, יש לבחור בשדה בטופס ולבחור באפשרות מילוי ממקורות.
+ai-smart-form-fill-try-again-button =
+    .label = ניסיון חוזר
