@@ -6,8 +6,11 @@ report-broken-site-mainview-title = Nahlásenie nefunkčnej stránky
 report-broken-site-panel-header =
     .label = Nahlásiť nefunkčnú stránku
     .title = Nahlásenie nefunkčnej stránky
+report-broken-site-panel-intro-text2 = Vďaka vášmu hláseniu môžeme { -brand-product-name(case: "acc") } zlepšovať pre všetkých.
 report-broken-site-panel-intro-text = Vaše hlásenie nám pomáha pochopiť a opraviť problémy v prehliadači { -brand-product-name }, aby sme ho zlepšili pre všetkých.
 report-broken-site-panel-learn-more-link = Ďalšie informácie
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = Adresa stránky
 report-broken-site-panel-url-label = Adresa URL nefunkčnej stránky
 report-broken-site-panel-reason-intro-text = Čo nefunguje?
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Niečo iné
 report-broken-site-panel-instructions-other = Podrobne opíšte problém, aby sme ho mohli preskúmať.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Podrobne opíšte problém (voliteľné)
 report-broken-site-panel-instructions-other-optional = Podrobne opíšte problém, aby sme ho mohli preskúmať. (voliteľné)
 report-broken-site-panel-description2 =
     .placeholder = Čo sa stalo? Čo ste očakávali? Uveďte kroky na reprodukciu problému.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Odoslať podrobnosti cez { $website }
 report-broken-site-panel-send-more-info-button =
     .label = Odoslať ďalšie informácie
 report-broken-site-panel-button-cancel =
@@ -63,6 +72,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = Odoslať zoznam položiek blokovaných ochranou sledovania
 report-broken-site-panel-url-input-label =
     .aria-label = Adresa URL nahlasovanej stránky
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = Zobraziť údaje diagnostiky
 report-broken-site-panel-preview-button =
     .label = Ukážka hlásenia
 report-broken-site-panel-preview-header2 =

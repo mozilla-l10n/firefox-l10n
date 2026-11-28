@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Caniatáu deialogau dewis ffeiliau.
 policy-AppAutoUpdate = Galluogi neu analluogi diweddaru rhaglen yn awtomatig.
 policy-AppUpdatePin = Rhwystro { -brand-short-name } rhag cael ei ddiweddaru y tu hwnt i'r fersiwn penodedig.
 policy-AppUpdateURL = Gosod URL diweddaru ap cyfaddas.
+policy-Authentication2 = Ffurfweddwch ddilysiad integredig ar gyfer gwefannau sy'n ei gefnogi, a pha gynlluniau dilysu HTTP sydd wedi'u hanalluogi.
 policy-Authentication = Ffurfweddu dilysu integredig ar gyfer gwefannau sy'n ei gefnogi.
 policy-AutofillAddressEnabled = Galluogi awtolenwi cyfeiriadau.
 policy-AutofillCreditCardEnabled = Galluogi awtolenwi dulliau talu.

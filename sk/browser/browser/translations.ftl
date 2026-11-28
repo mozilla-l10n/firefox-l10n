@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = Práve prebieha preklad
 translations-panel-settings-button =
     .aria-label = Spravovať nastavenia prekladu
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Preložiť túto stránku
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Vyskúšajte súkromné preklady vo { -brand-shorter-name(case: "loc") }
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Preložiť túto stránku?
 translations-panel-translate-button =
     .label = Preložiť
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Okamžité preklady v rozdelenom zobrazení
+    .tooltiptext = Okamžité preklady v rozdelenom zobrazení
 translations-panel-translate-button-loading =
     .label = Čakajte, prosím…
 translations-panel-translate-cancel =

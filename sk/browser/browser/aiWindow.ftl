@@ -456,6 +456,14 @@ ai-smart-form-fill-accept-tab-select-button =
 ai-smart-form-fill-fill-form-button =
     .label = Vyplniť formulár
 ai-smart-form-fill-review-heading = Kontrola návrhov
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Našli sme návrhy pre { $count } položku. Nesprávne návrhy upravte alebo odstráňte.
+        [few] Našli sme návrhy pre { $count } položky. Nesprávne návrhy upravte alebo odstráňte.
+       *[other] Našli sme návrhy pre { $count } položiek. Nesprávne návrhy upravte alebo odstráňte.
+    }
 # Used when a field of the form being filled in doesn’t have a name to use as
 # its label.
 ai-smart-form-fill-field-fallback-label =

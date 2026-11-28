@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Povolí dialógové okná pre výber súboru.
 policy-AppAutoUpdate = Zapne alebo vypne automatické aktualizácie aplikácie.
 policy-AppUpdatePin = Zabráni aktualizácii { -brand-short-name(case: "gen") } nad rámec špecifikovanej verzie.
 policy-AppUpdateURL = Nastaví vlastnú URL adresu pre aktualizáciu aplikácie.
+policy-Authentication2 = Nakonfiguruje integrované overovanie pre webové stránky, ktoré ho podporujú, a ktoré schémy overovania HTTP sú vypnuté.
 policy-Authentication = Nakonfiguruje integrovanú autentifikáciu webových stránok, ktoré ju podporujú.
 policy-AutofillAddressEnabled = Povolí automatické dopĺňanie adries.
 policy-AutofillCreditCardEnabled = Povolí automatické vypĺňanie spôsobov platby.

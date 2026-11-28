@@ -958,7 +958,7 @@ urlbar-result-menu-dont-show-flight-status = Peidio dangos awgrymiadau statws he
 urlbar-result-flight-status-status-ontime = Ar amser
 urlbar-result-flight-status-status-inflight = Yn hedfan
 urlbar-result-flight-status-status-arrived = Wedi cyrraedd
-urlbar-result-flight-status-status-cancelled = Wedi'i Ddiddymu
+urlbar-result-flight-status-status-cancelled = Wedi'i ganslo
 # Example: Delayed until 5:50pm
 # Variables:
 #   $departureEstimatedTime (string) - The estimated departure time.
@@ -2091,6 +2091,7 @@ urlbar-trust-icon-tracker-count-callout-subtitle = Mae { -brand-short-name } yn 
 
 trustpanel-site-issue-step-extensions = Estyniadau
 trustpanel-site-issue-step-vpn = VPN mewnol
+trustpanel-site-issue-step-etp = Diogelwch Uwch Rhag Tracio
 
 ##  $count (String): the number of trackers blocked.
 

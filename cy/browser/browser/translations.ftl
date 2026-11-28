@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = Wrthi'n cyfieithu
 translations-panel-settings-button =
     .aria-label = Rheoli gosodiadau cyfieithu
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Cyfieithu'r dudalen hon
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Rhowch gynnig ar gyfieithiadau preifat yn { -brand-shorter-name } - Beta
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Cyfieithu'r dudalen hon?
 translations-panel-translate-button =
     .label = Cyfieithu
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Cyfieithiadau sydyn yn y golwg hollt
+    .tooltiptext = Cyfieithiadau sydyn yn y golwg hollt
 translations-panel-translate-button-loading =
     .label = Arhoswch…
 translations-panel-translate-cancel =

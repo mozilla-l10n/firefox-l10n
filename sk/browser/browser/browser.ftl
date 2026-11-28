@@ -1833,6 +1833,11 @@ trustpanel-clear-cookies-subview-button-clear = Vymazať
 trustpanel-clear-cookies-subview-button-cancel = Zrušiť
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Odstrániť údaje stránky { $host }
+trustpanel-clear-cookies-description-redesign = Odhlásite sa z webových stránok a obsah nákupných košíkov sa môže vymazať.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Ochrana pripojenia pre { $host }
 # Variables
@@ -1863,6 +1868,16 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [many] { $count } zablokovaných sledovacích prvkov
        *[other] { $count } zablokovaných sledovacích prvkov
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] Na tejto stránke bol zablokovaný { $count } sledovací prvok
+        [few] Na tejto stránke boli zablokované { $count } sledovacie prvky
+       *[other] Na tejto stránke bolo zablokovaných { $count } sledovacích prvkov
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Na tejto stránke sa nenašli žiadne sledovacie prvky
+urlbar-trust-icon-tracking-protection-off-tooltip = Ochrana pred sledovaním je na tejto stránke vypnutá
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1873,6 +1888,16 @@ trustpanel-tracking-header = { -brand-product-name } povolil tieto veci, aby str
 trustpanel-tracking-description = Bez sledovacích prvkov nemusia niektoré tlačidlá, formuláre a prihlasovacie polia fungovať správne.
 trustpanel-insecure-section-header = Vaše pripojenie nie je zabezpečené
 trustpanel-insecure-description = Údaje, ktoré odosielate na túto stránku, nie sú šifrované. Môžu byť zobrazené, ukradnuté alebo zmenené.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Stránka nefunguje? Vyskúšajte tieto kroky.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Postupne vypnite tieto možnosti a overte, či sa problém vyrieši:
+trustpanel-report-broken-site-button = Nahlásiť nefunkčnú stránku
+trustpanel-report-broken-site-description = Vďaka vášmu hláseniu môžeme { -brand-short-name(case: "acc") } zlepšovať pre všetkých.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } sledovací súbor cookie tretích strán
@@ -1987,6 +2012,19 @@ trustpanel-blocker-section-header2 =
         [many] Na tejto stránke je zablokovaných <span data-l10n-name="count">{ $count }</span> sledovacích prvkov
        *[other] Na tejto stránke je zablokovaných <span data-l10n-name="count">{ $count }</span> sledovacích prvkov
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Ochrana súkromia vo vašich službách
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } sťažuje spoločnostiam vaše sledovanie. Otvorte štít a pozrite si, ktoré sledovacie prvky sme zablokovali.
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Rozšírenia
+trustpanel-site-issue-step-vpn = Vstavaná VPN
+trustpanel-site-issue-step-etp = Rozšírená ochrana pred sledovaním
 
 ##  $count (String): the number of trackers blocked.
 

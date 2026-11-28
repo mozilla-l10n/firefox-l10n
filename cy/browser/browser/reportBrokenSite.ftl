@@ -6,8 +6,11 @@ report-broken-site-mainview-title = Adrodd am wefan wedi torri
 report-broken-site-panel-header =
     .label = Adrodd am wefan wedi torri
     .title = Adrodd am wefan wedi torri
+report-broken-site-panel-intro-text2 = Mae eich adroddiad yn ein helpu i wella { -brand-product-name } i bawb.
 report-broken-site-panel-intro-text = Mae'ch adroddiad yn ein helpu i ddeall a thrwsio problemau yn { -brand-product-name } i'w wneud yn well i bawb.
 report-broken-site-panel-learn-more-link = Dysgu rhagor
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = Cyfeiriad gwefan
 report-broken-site-panel-url-label = URL gwefan wedi torri
 report-broken-site-panel-reason-intro-text = Beth sydd ddim yn gweithio?
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Rhywbeth arall
 report-broken-site-panel-instructions-other = Disgrifiwch y broblem yn fanwl i'n helpu ni i ymchwilio i'r mater.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Disgrifiwch y broblem yn fanwl (dewisol)
 report-broken-site-panel-instructions-other-optional = Disgrifiwch y broblem yn fanwl i'n helpu ni i ymchwilio i'r mater. (dewisol)
 report-broken-site-panel-description2 =
     .placeholder = Beth ddigwyddodd? Beth oeddech chi'n disgwyl i ddigwydd? Rhowch ddisgrifiad ar sut i atgynhyrchu'r mater.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Anfon gwybodaeth drwy { $website }
 report-broken-site-panel-send-more-info-button =
     .label = Anfon rhagor o wybodaeth
 report-broken-site-panel-button-cancel =
@@ -65,6 +74,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = Anfonwch restr o eitemau sydd wedi'u rhwystro gan ddiogelwch rhag tracio
 report-broken-site-panel-url-input-label =
     .aria-label = URL y dudalen sy'n cael ei hadrodd
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = Gweld data diagnostig
 report-broken-site-panel-preview-button =
     .label = Adroddiad Rhagolwg
 report-broken-site-panel-preview-header2 =
