@@ -7,6 +7,9 @@ about-translations-title = Pśełožki { -brand-short-name }
 # The brief description of the Translations functionality on the page.
 about-translations-description = Pśełožki ned, kótarež wašu priwatnosć respektěruju.
 about-translations-learn-more-link = Dalšne informacije
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = Pśełožki { -brand-short-name } zacyniś
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = Pśełožk njejo k dispoziciji na toś tom rěźe

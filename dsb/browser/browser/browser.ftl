@@ -939,6 +939,56 @@ urlbar-result-menu-dont-show-flight-status = Naraźenja lětańskego statusa nje
     .accesskey = l
 urlbar-result-flight-status-status-ontime = Pó planje
 urlbar-result-flight-status-status-inflight = Pó droze
+urlbar-result-flight-status-status-arrived = Pśizemjony
+urlbar-result-flight-status-status-cancelled = Anulěrowany
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Do { $departureEstimatedTime } zapózdźony
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = { $timeLeft } wušej
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = Naraźenja lětańskego statusa
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } : { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } w { $time }
+urlbar-result-sports-status-live = Live
+urlbar-result-sports-status-final = Finale
+urlbar-result-menu-dont-show-sports = Sportowe naraźenja njepokazaś
+    .accesskey = o
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Sportowe naraźenja
 
 ## Strings used for buttons in the urlbar
 
@@ -1072,6 +1122,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Nejnowše pytanja
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Zwězanja
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1782,8 +1837,19 @@ trustpanel-clear-cookies-subview-button-clear = Wuprozniś
 trustpanel-clear-cookies-subview-button-cancel = Pśetergnuś
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Sedłowe daty za { $host } wulašowaś
+trustpanel-clear-cookies-description-redesign = Wótzjawijośo se wót sedłow. Pśez to se snaź nakupowańske wózyki wuproznjuju.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Zwiskowy šćit za { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Zwiskowe informacije za { $host }
+trustpanel-connection-secure = Zwisk sedła jo wěsty.
+trustpanel-connection-not-secure = Zwisk sedła njejo wěsty.
 trustpanel-siteinformation-morelink = Dalšne sedłowe informacije
 trustpanel-blocker-see-all = Wšykne pokazaś
 trustpanel-blocker-see-trackers-button = Pśeslědowaki pokazaś
@@ -1805,6 +1871,17 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [few] { $count } pśeslědowaki blokěrowane
        *[other] { $count } pśeslědowakow blokěrowane
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } pśeslědowak jo se blokěrował na toś tom sedle
+        [two] { $count } pśeslědowaka stej se blokěrowałej na toś tom sedle
+        [few] { $count } pśeslědowaki su se blokěrowali na toś tom sedle
+       *[other] { $count } pśeslědowakow jo se blokěrowało na toś tom sedle
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Žedne pśeslědowaki na toś tom boku namakane.
+urlbar-trust-icon-tracking-protection-off-tooltip = Slědowański šćit jo znjemóžnjony za toś to sedło
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1815,6 +1892,15 @@ trustpanel-tracking-header = { -brand-product-name } jo dowólił toś te wěcy,
 trustpanel-tracking-description = Někotare tłocaški, formulary a pśizjawjeńske póla njamógli bźez pśeslědowakow funkcioněrowaś.
 trustpanel-insecure-section-header = Waš zwisk njejo wěsty
 trustpanel-insecure-description = Daty, kótarež na toś to sedło sćelośo, njejsu skoděrowane. Daju se woglědaś, kšadnuś abo změniś.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Sedło njefunkcioněrujo? Wopytajśo toś te kšace.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Znjemóžniśo te, aby wiźeł, lěc to problem rozwězujo:
+trustpanel-report-broken-site-button = Wobškóźone sedło k wěsći daś
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } sedła pśesegajucy slědujucy cookie

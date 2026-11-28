@@ -21,4 +21,4 @@ dom-slow-addon-script-dialog-message =
     תסריט מההרחבה “{ $extensionName }” פועל בדף זה, וגורם ל־{ -brand-short-name } להיות איטי.
     
     יתכן שהתסריט עסוק, או שהפסיק להגיב לחלוטין. באפשרותך לעצור את התסריט כעת, או להמשיך כדי לראות אם הוא יושלם.
-dom-slow-addon-script-dialog-checkbox = מניעת התסריט של ההרחבה מלרוץ בדף זה עד לריענון הבא
+dom-slow-addon-script-dialog-checkbox = למנוע מהתסריט של ההרחבה מלרוץ בדף זה עד לריענון הבא

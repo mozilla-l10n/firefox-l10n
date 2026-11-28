@@ -18,6 +18,7 @@ dom-form-validation-select-missing = נא לבחור פריט מהרשימה.
 dom-form-validation-invalid-email = נא להזין כתובת דוא״ל.
 dom-form-validation-invalid-url = נא להזין כתובת.
 dom-form-validation-invalid-date = נא להכניס תאריך תקין.
+dom-form-validation-invalid-time = נא להכניס שעה תקנית.
 dom-form-validation-invalid-date-time = נא להכניס תאריך ושעה תקינים.
 dom-form-validation-invalid-month = נא להכניס חודש תקין.
 dom-form-validation-invalid-week = נא להכניס שבוע תקין.

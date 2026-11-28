@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Serwer njejo se namakał
 neterror-malformed-uri-page-title = Njepłaśiwy URL
 general-body-title = Buźćo wobglědniwy. Něco njejo w pórěźe.
 problem-with-this-site-title = Zda se, až jo problem z toś tym sedłom
+neterror-http-auth-scheme-disabled-title = Pśizjawjeńska metoda toś togo sedła jo znjemóžnjona
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = Pšosym stajśo se z wobsejźarjami websedła do 
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } { $hostname } njedowěri, dokulaž zwisk njejo wěsty. Wopytajśo URL do HTTPS změniś.
+neterror-http-auth-scheme-disabled = Jolic musyśo se pla toś togo sedła pśizjawiś, stajśo se ze swójim systemowym administratorom do zwiska.
 neterror-nss-failure-not-verified = Bok, kótaryž cośo se woglědaś, njedajo se pokazaś, dokulaž awtentiskosć dostanych datow njedajo se pśeglědaś.
 neterror-nss-failure-contact-website = Pšosym stajśo se z wobsejźarjami websedła do zwiska, aby je wó toś tom problemje informěrował.
 # Variables:
