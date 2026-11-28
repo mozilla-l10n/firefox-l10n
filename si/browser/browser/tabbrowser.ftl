@@ -76,8 +76,14 @@ tabbrowser-customizemode-tab-title = { -brand-short-name } අභිරුචි
 tabbrowser-context-mute-tab =
     .label = පටිත්ත නිහඬ
     .accesskey = M
+tabbrowser-context-mute-tab2 =
+    .label = නිහඬ
+    .accesskey = M
 tabbrowser-context-unmute-tab =
     .label = පටිත්ත නොනිහඬ
+    .accesskey = m
+tabbrowser-context-unmute-tab2 =
+    .label = නොනිහඬ
     .accesskey = m
 
 ## Tab manager menu buttons
