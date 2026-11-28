@@ -462,3 +462,41 @@ ai-smart-form-fill-accept-tab-select-button =
     .label = Gorffen
 ai-smart-form-fill-fill-form-button =
     .label = Llanw ffurflen
+ai-smart-form-fill-review-heading = Adolygu awgrymiadau
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Rydym wedi dod o hyd i awgrymiadau ar gyfer { $count } maes. Golygwch neu ddileu unrhyw beth sydd ddim yw'n gywir.
+        [zero] Rydym wedi dod o hyd i awgrymiadau ar gyfer { $count } maes. Golygwch neu ddileu unrhyw beth sydd ddim yw'n gywir.
+        [two] Rydym wedi dod o hyd i awgrymiadau ar gyfer { $count } maes. Golygwch neu ddileu unrhyw beth sydd ddim yw'n gywir.
+        [few] Rydym wedi dod o hyd i awgrymiadau ar gyfer { $count } maes. Golygwch neu ddileu unrhyw beth sydd ddim yw'n gywir.
+        [many] Rydym wedi dod o hyd i awgrymiadau ar gyfer { $count } maes. Golygwch neu ddileu unrhyw beth sydd ddim yw'n gywir.
+       *[other] Rydym wedi dod o hyd i awgrymiadau ar gyfer { $count } maes. Golygwch neu ddileu unrhyw beth sydd ddim yw'n gywir.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Maes
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Symud i waelod yr awgrymiadau
+    .tooltiptext = Symud i'r gwaelod
+ai-smart-form-fill-cancel-review-button =
+    .label = Diddymu
+ai-smart-form-fill-finding-suggestions = Dod o hyd i awgrymiadau
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Stopio dod o hyd i awgrymiadau
+ai-smart-form-fill-success-heading = Awgrymiadau wedi'u hychwanegu at y ffurflen
+ai-smart-form-fill-success-description = Adolygwch y ffurflen a llanw unrhyw feysydd sy'n weddill cyn ei chyflwyno.
+ai-smart-form-fill-no-changes-heading = Dim wedi'i ychwanegu at y ffurflen
+ai-smart-form-fill-no-changes-description = Mae'n bosibl bod rhai meysydd wedi newid neu wedi'u llenwi'n barod. I geisio eto, cliriwch faes, ei dewis, ac yna dewis Llanw o ffynonellau.
+ai-smart-form-fill-no-suggestions-heading = Heb ganfod awgrymiadau
+ai-smart-form-fill-no-suggestions-description = Doedd dim modd i ni ddarllen y ffurflen hon na dod o hyd i gyfatebiaeth dda yn eich ffynonellau. Gall helpu i defnyddio ffynonellau eraill.
+ai-smart-form-fill-error-try-again-heading = Heb ychwanegu awgrymiadau at y ffurflen
+ai-smart-form-fill-error-try-again-description = Aeth rhywbeth o'i le. Ceisiwch ychwanegu awgrymiadau eto.
+ai-smart-form-fill-error-heading = Heb ychwanegu awgrymiadau
+ai-smart-form-fill-error-description = Aeth rhywbeth o'i le. I geisio eto, dewiswch faes ffurflen a dewiswch Llanw o ffynonellau.
+ai-smart-form-fill-try-again-button =
+    .label = Ceisio eto
