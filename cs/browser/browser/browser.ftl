@@ -2038,6 +2038,20 @@ trustpanel-tracking-header =
 trustpanel-tracking-description = Bez sledovacích prvků nemusí některá tlačítka, formuláře a přihlašovací pole správně fungovat.
 trustpanel-insecure-section-header = Vaše spojení není zabezpečené
 trustpanel-insecure-description = Údaje odesílané na tento server nejsou šifrovány. Mohou být prohlíženy, ukradeny nebo pozměněny.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Stránka nefunguje? Zkuste tyto kroky.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Postupně vypínejte tyto funkce a zjistěte, zda se tím problém vyřeší:
+trustpanel-report-broken-site-button = Nahlásit nefunkční stránku
+trustpanel-report-broken-site-description =
+    { -brand-short-name.case-status ->
+        [with-cases] Vaše hlášení nám pomůže vylepšit { -brand-short-name(case: "acc") } pro všechny.
+       *[no-cases] Vaše hlášení nám pomůže vylepšit aplikaci { -brand-short-name } pro všechny.
+    }
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } sledovací cookie třetí stran
@@ -2152,6 +2166,19 @@ trustpanel-blocker-section-header2 =
         [many] Na této stránce je zablokováno <span data-l10n-name="count">{ $count }</span> sledovacích prvků
        *[other] Na této stránce je zablokováno <span data-l10n-name="count">{ $count }</span> sledovacích prvků
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Ochrana osobních údajů, která vám vyhovuje
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } ztěžuje společnostem vaše sledování. Otevřete štít a podívejte se, které sledovací prvky jsme zablokovali.
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Rozšíření
+trustpanel-site-issue-step-vpn = Vestavěná VPN
+trustpanel-site-issue-step-etp = Rozšířená ochrana proti sledování
 
 ##  $count (String): the number of trackers blocked.
 

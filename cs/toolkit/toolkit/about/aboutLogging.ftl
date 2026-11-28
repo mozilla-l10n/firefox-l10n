@@ -69,6 +69,8 @@ about-logging-preset-windows-description = Moduly protokolu pro diagnostiku prob
 # Input Method refers to the IME.
 # IME is a component of the operating system used to input Asian languages.
 about-logging-preset-ime-label = Metoda zadávání
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Protokolovat moduly pro diagnostiku problémů s klávesnicí, včetně editoru vstupních metod (IME)
 about-logging-preset-custom-label = Vlastní
 about-logging-preset-custom-description = Ručně vybrané moduly protokolů
 # Error handling

@@ -60,6 +60,7 @@ customkeys-nav-toggle-mute = Vypnout/Zapnout zvuk
 customkeys-edit-find-previous = Najít předchozí
 customkeys-edit-find-selection = Použít označený text na vyhledávání
 customkeys-tools-screenshot = Pořídit snímek stránky
+customkeys-tools-lock-windows = Uzamknout anonymní okna
 customkeys-category-navigation-2 =
     .heading = Navigace
 customkeys-caution-message = Tato funkce je experimentální a nemusí fungovat podle očekávání.
