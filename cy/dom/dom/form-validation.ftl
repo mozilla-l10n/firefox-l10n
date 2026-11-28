@@ -51,3 +51,29 @@ dom-form-validation-step-mismatch-one-value = Dewiswch werth dilys. Y gwerthoedd
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = Dewiswch werth rhwng { $minimum } a { $maximum }.
 dom-form-validation-bad-input-number = Rhowch rif.
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long =
+    { $maxLength ->
+        [one] Cwtogwch y testun hwn i { $maxLengthText } nod neu lai (hyd presennol: { $textLength }).
+        [zero] Cwtogwch y testun hwn i { $maxLengthText } nodau neu lai (hyd presennol: { $textLength }).
+        [two] Cwtogwch y testun hwn i { $maxLengthText } nod neu lai (hyd presennol: { $textLength }).
+        [few] Cwtogwch y testun hwn i { $maxLengthText } nod neu lai (hyd presennol: { $textLength }).
+        [many] Cwtogwch y testun hwn i { $maxLengthText } nod neu lai (hyd presennol: { $textLength }).
+       *[other] Cwtogwch y testun hwn i { $maxLengthText } nod neu lai (hyd presennol: { $textLength }).
+    }
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] Defnyddiwch o leiaf { $minLengthText } nod (hyd presennol: { $textLength }).
+        [zero] Defnyddiwch o leiaf { $minLengthText } nodau (hyd presennol: { $textLength }).
+        [two] Defnyddiwch o leiaf { $minLengthText } nod (hyd presennol: { $textLength }).
+        [few] Defnyddiwch o leiaf { $minLengthText } nod (hyd presennol: { $textLength }).
+        [many] Defnyddiwch o leiaf { $minLengthText } nod (hyd presennol: { $textLength }).
+       *[other] Defnyddiwch o leiaf { $minLengthText } nod (hyd presennol: { $textLength }).
+    }

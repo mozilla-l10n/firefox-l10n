@@ -391,3 +391,30 @@ smartwindow-onboarding-default-window =
     .label = להתחיל ב־{ -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = שמירה ויציאה לדרך
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = מילוי ממקורות
+ai-smart-form-fill-autocomplete-loading = בטעינה
+ai-smart-form-fill-autocomplete-sources-label = מילוי ממקורות
+ai-smart-form-fill-autocomplete-choose-tabs = יש לפתוח או לבחור בדפים הקשורים לטופס זה כדי לקבל הצעות למילוי אוטומטי
+ai-smart-form-fill-autocomplete-open-tabs = יש לפתוח דפים הקשורים לטופס זה כדי לקבל הצעות למילוי אוטומטי
+ai-smart-form-fill-close-review-button =
+    .label = סגירה
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] לשונית אחת
+       *[other] { $tabs } לשוניות
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = עריכת מקורות
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = עריכת מקורות
+ai-smart-form-fill-suggested-tabs-heading = לשוניות מוצעות
+ai-smart-form-fill-other-tabs-heading = לשוניות אחרות

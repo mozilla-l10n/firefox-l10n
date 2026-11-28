@@ -66,6 +66,11 @@ about-logging-preset-gfx-description = Modiwlau cofnodi i wneud diagnosis o brob
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Cofnodi modiwlau i wneud diagnosis o faterion sy'n benodol i Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Dull Mewnbwn
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Cofnodi modiwlau i wneud diagnosis o broblemau bysellfwrdd, gan gynnwys Golygydd Dull Mewnbwn (IME)
 about-logging-preset-custom-label = Cyfaddas
 about-logging-preset-custom-description = Modiwlau cofnodion wedi'u dewis â llaw
 # Error handling

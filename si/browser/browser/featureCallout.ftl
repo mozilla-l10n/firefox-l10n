@@ -53,6 +53,21 @@ split-dismiss-button-manage-settings-option =
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2a-secondary-button-label = මෙවලම් තීරුව සඟවන්න
 
+## Perplexity callout strings
+
+perplexity-callout-secondary-label-1 = ඉවතලන්න
+perplexity-callout-secondary-label-2 = තේරුණා
+
+## Startpage callout strings. Startpage (https://www.startpage.com/) is a
+## brand name and should not be translated or transliterated.
+
+start-page-callout-secondary-label = ඉවතලන්න
+
+## Account Adoption Passwords callout strings
+
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = ලියාපදිංචිය
+
 ## Taskbar Tabs callout strings (treatment B copy variants)
 ##
 ## In the subtitles below, a "streamlined window" is a taskbar tab: the site
@@ -62,15 +77,62 @@ bookmarks-toolbar-callout-2a-secondary-button-label = මෙවලම් තී�
 # Button that pins the current site to the taskbar as a taskbar tab
 taskbar-tabs-callout-primary-button-v3 = කාර්ය තීරුවට අමුණන්න
 
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-new-device-primary-label = සමමුහූර්ත කරන්න
+windows-10-eos-sync-dismiss-button-label = ඉවතලන්න
+windows-10-eos-sync-callout-primary-advance-button-label = ඊළඟ
+
+## Tab Groups Onboarding Strings
+## These strings appear in a callout shown to users to introduce tab groups,
+## a feature that lets people organize related tabs into named collections.
+## Translators should feel free to adapt these strings to phrasing that sounds
+## natural in their language rather than translating literally — the goal is
+## an inviting, conversational tone, not a word-for-word match.
+
+# Button label — keep short (ideally under ~15 characters) so it fits in the
+# callout UI. "Start a group" means "create a new tab group."
+tab-groups-2026-onboarding-cta-button = සමූහයක් සාදන්න
+
+## Closed-browser web notifications callout
+## Shown after the browser starts delivering notifications from sites the
+## user has allowed, even while the browser is closed.
+
+# Opens the notification settings.
+closed-browser-notifications-callout-manage-button = කළමනාකරණය
+# Stops notifications from being delivered while the browser is closed.
+closed-browser-notifications-callout-turn-off-button = අක්‍රිය කරන්න
+# Keeps notifications being delivered while the browser is closed.
+closed-browser-notifications-callout-keep-on-button = සක්‍රියව තබන්න
+
+## Sidebar Strings
+
+sidebar-deprecation-cta-button = දැන් බලන්න
+
 ## Sidebar Vertical Tabs Strings
 
 vertical-tabs-callout-1-cta-button = සිරස් පටිති අත්විඳින්න
+vertical-tabs-callout-2-cta-button = දැන් බලන්න
 vertical-tabs-callout-2-title = බොහෝ පටිති විවෘතව තිබෙනවාද? සිරස් පටිති අත්හදා බලන්න.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-cta-button = පටිත්ත අමුණන්න
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-cta-1-button = මෙම පටිත්ත අමුණන්න
+pin-tabs-callout-2-title = ඔබ නිතර ගොඩවදින පටිති අමුණන්න
+pin-tabs-callout-cta-2-button = මෙම පටිත්ත අමුණන්න
 
 ## Sidebar Onboarding Strings
 
+sidebar-customization-callout-callout-button = පැති තීරුව අභිරුචිකරණය
 sidebar-customization-callout-dismiss-button = පැති තීරුව සඟවන්න
 
 ## Sidebar Callout Survey Strings
 
 sidebar-callout-survey-privacy-notice-link = රහස්‍යතා දැන්වීම
+sidebar-callout-survey-dont-use-it = මම භාවිතා නොකරමි
+sidebar-callout-survey-submit = යොමන්න
+splitview-onboarding-callout-cta-1 = දැන් බලන්න

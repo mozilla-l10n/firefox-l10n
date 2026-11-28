@@ -299,3 +299,7 @@ create-backup-screen-3-title = උපස්ථ ගොනු මුරපදය�
 ## These strings appear as a confirmation of which items will or won't be included as part of the selected backup method.
 
 fx-backup-confirmation-screen-easy-setup-item-text-3 = මුරපද සහ ගෙවීම් ඇතුළත් නොවේ
+
+## Welcome Back Onboarding
+
+welcome-back-onboarding-card-label-tabs = සිරස් පටිති සහ සමූහ සමඟ අස්පස් කරන්න

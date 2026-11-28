@@ -27,3 +27,4 @@ smartwindow-assistant-error-request-blocked-header = { -smart-window-brand-name 
 # Variables:
 #   $status (Number) - HTTP status code returned by the inference back-end
 smartwindow-assistant-error-http-header = Грешка на серверот (HTTP { $status }). Обидете се повторно.
+smartwindow-retry-btn = Обиди се повторно

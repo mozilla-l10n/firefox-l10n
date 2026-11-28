@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Heb Ganfod Gweinydd
 neterror-malformed-uri-page-title = URL annilys
 general-body-title = Byddwch yn ofalus. Mae rhywbeth i weld o'i le.
 problem-with-this-site-title = Mae'n ymddangos bod problem gyda'r wefan hon
+neterror-http-auth-scheme-disabled-title = Mae dull mewngofnodi'r wefan hon wedi'i ddiffodd
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = Cysylltwch â pherchnogion y wefan i'w hysbysu o'
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = Nid yw { -brand-short-name } yn ymddiried yn { $hostname } oherwydd nad yw'r cysylltiad yn ddiogel. Ceisiwch newid yr URL i HTTPS.
+neterror-http-auth-scheme-disabled = Os oes angen i chi fewngofnodi i'r wefan hon, cysylltwch â gweinyddwr eich system.
 neterror-nss-failure-not-verified = Nid oes modd dangos y dudalen rydych yn ceisio ei darllen am nad oes modd dilysu'r data rydych wedi ei dderbyn.
 neterror-nss-failure-contact-website = Cysylltwch â pherchnogion y wefan i'w hysbysu o'r anhawster.
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = Nid yw { -brand-short-name } wedi llwytho'r dudale
 fp-neterror-blocked-by-policy-intro = Mae eich sefydliad wedi rhwystro mynediad i'r dudalen neu'r wefan hon.
 fp-neterror-http-auth-disabled-intro = Gallai rhywun sy'n cymryd arno fod ar y wefan geisio dwyn pethau fel eich enw defnyddiwr, cyfrinair neu e-bost.
 fp-neterror-http-auth-disabled-secure-connection = Mae angen cysylltiad diogel ar y wefan hon, a does dim modd i chi ychwanegu eithriad i ymweld â hi.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = Gofynnodd <strong>{ $hostname }</strong> i chi fewngofnodi gan ddefnyddio dull sydd wedi'i ddiffodd yng ngosodiadau eich cysylltiad.
 fp-neterror-why-did-this-happen = Pam digwyddodd hyn?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Mae'n edrych fel bod y wefan hon yn defnyddio hen feddalwedd gyda gwendidau diogelwch hysbys.
