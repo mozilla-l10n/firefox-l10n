@@ -3,6 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## These strings are used as the label and tooltip for the button that mutes
+## and unmutes the mini window's tab. The button only appears while the tab is
+## playing audio, or while it is muted.
+
+mini-window-audio-mute =
+    .label = පටිත්ත නිහඬ
+    .tooltiptext = පටිත්ත නිහඬ
+mini-window-audio-unmute =
+    .label = පටිත්ත නොනිහඬ
+    .tooltiptext = පටිත්ත නොනිහඬ
+
 ## These strings label the buttons on the Screenshots selection overlay while
 ## it is being used to pick the region for a Mini Window.
 

@@ -20,6 +20,34 @@ tabbrowser-close-tabs-button =
            *[other] පටිති { $tabCount } වසන්න
         }
 
+## Tooltips for tab audio control
+## Variables:
+##   $tabCount (Number): The number of tabs that will be affected.
+
+# Variables:
+#   $shortcut (String): The keyboard shortcut for "Mute tab".
+tabbrowser-mute-tab-audio-tooltip =
+    .label =
+        { $tabCount ->
+            [one] පටිත්ත නිහඬ ({ $shortcut })
+           *[other] පටිති { $tabCount } නිහඬ ({ $shortcut })
+        }
+# Variables:
+#   $shortcut (String): The keyboard shortcut for "Unmute tab".
+tabbrowser-unmute-tab-audio-tooltip =
+    .label =
+        { $tabCount ->
+            [one] පටිත්ත නිහඬ ({ $shortcut })
+           *[other] පටිති { $tabCount } නිහඬ ({ $shortcut })
+        }
+
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = පටිත්ත නොනිහඬ
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = පටිත්ත නිහඬ
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -85,12 +113,24 @@ tabbrowser-context-unmute-tab =
 tabbrowser-context-unmute-tab2 =
     .label = නොනිහඬ
     .accesskey = m
+# The accesskey should match the accesskey for tabbrowser-context-mute-tab
+tabbrowser-context-mute-selected-tabs =
+    .label = පටිති නිහඬ
+    .accesskey = M
+# The accesskey should match the accesskey for tabbrowser-context-unmute-tab
+tabbrowser-context-unmute-selected-tabs =
+    .label = පටිති නොනිහඬ
+    .accesskey = m
 
 ## Tab manager menu buttons
 ## Variables:
 ##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
 ##                          used when the group's name is empty.
 
+tabbrowser-manager-mute-tab =
+    .tooltiptext = පටිත්ත නිහඬ
+tabbrowser-manager-unmute-tab =
+    .tooltiptext = පටිත්ත නොනිහඬ
 tabbrowser-manager-close-tab =
     .tooltiptext = පටිත්ත වසන්න
 

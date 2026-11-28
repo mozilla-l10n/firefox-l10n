@@ -17,6 +17,15 @@ sidebar-context-menu-copy-link =
 sidebar-context-menu-enable-vertical-tabs =
     .label = සිරස් පටිති සක්‍රිය කරන්න
 
+## Labels for the open tabs hover preview
+
+# Tooltip for the button that mutes a tab from the Open Tabs hover preview.
+sidebar-opentabs-preview-mute-tab =
+    .title = පටිත්ත නිහඬ
+# Tooltip for the button that unmutes a tab from the Open Tabs hover preview.
+sidebar-opentabs-preview-unmute-tab =
+    .title = පටිත්ත නොනිහඬ
+
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =

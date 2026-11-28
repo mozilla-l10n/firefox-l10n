@@ -388,3 +388,26 @@ smartwindow-onboarding-model-mistral-description = Birden fazla dilde yazışan 
 smartwindow-onboarding-memories-both = Sohbetler ve gezinme
 smartwindow-onboarding-memories-browsing = Yalnızca gezinme
 smartwindow-onboarding-memories-chats = Yalnızca sohbetler
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+ai-smart-form-fill-autocomplete-loading = Yükleniyor
+ai-smart-form-fill-close-review-button =
+    .label = Kapat
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } sekme
+       *[other] { $tabs } sekme
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Kaynakları düzenle
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Kaynakları düzenle
+ai-smart-form-fill-suggested-tabs-heading = Önerilen sekmeler
+ai-smart-form-fill-other-tabs-heading = Diğer sekmeler
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Vazgeç

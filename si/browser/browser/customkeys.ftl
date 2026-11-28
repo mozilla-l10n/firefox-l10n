@@ -6,4 +6,5 @@
 ## Added shortcuts:
 
 customkeys-dev-accessibility = ප්‍රවේශ්‍යතාව
+customkeys-nav-toggle-mute = හඬ නිහඬ/නොනිහඬ කරන්න
 customkeys-tools-screenshot = තිරසේයාවක් ගන්න

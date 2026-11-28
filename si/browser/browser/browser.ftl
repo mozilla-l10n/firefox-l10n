@@ -224,6 +224,12 @@ quickactions-inspector2 = සංවර්ධක මෙවලම් අරින�
 # Opens about:logins
 quickactions-logins2 = මුරපද කළමනාකරණය
 quickactions-cmd-logins = පිවිසුම්, මුරපද
+# Mutes all tabs playing audio
+quickactions-mute = හඬ වාදන පටිති නිහඬ කරන්න
+# List of words that would trigger the "mute tabs" action from the address bar.
+# Replace with idiomatic expressions in your language to silence something or
+# someone.
+quickactions-cmd-mute = නිහඬ කරන්න
 # Opens the print dialog
 quickactions-print2 = මුද්‍රණ පිටුව
 quickactions-cmd-print = මුද්‍රණය
