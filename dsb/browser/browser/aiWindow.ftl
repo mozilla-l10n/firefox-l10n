@@ -457,3 +457,36 @@ ai-smart-form-fill-accept-tab-select-button =
 ai-smart-form-fill-fill-form-button =
     .label = Formular wupołniś
 ai-smart-form-fill-review-heading = Naraźenja pśeglědowaś
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Smy naraźenja za { $count } pólo namakali. Wobźěłajśo abo wulašujśo někake, kótarež njejo korektne.
+        [two] Smy naraźenja za { $count } póli namakali. Wobźěłajśo abo wulašujśo někake, kótarež njejo korektne.
+        [few] Smy naraźenja za { $count } póla namakali. Wobźěłajśo abo wulašujśo někake, kótarež njejo korektne.
+       *[other] Smy naraźenja za { $count } pólow namakali. Wobźěłajśo abo wulašujśo někake, kótarež njejo korektne.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Pólo
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Ku kóńcoju naraźenjow skócyś
+    .tooltiptext = Ku kóńcoju skócyś
+ai-smart-form-fill-cancel-review-button =
+    .label = Pśetergnuś
+ai-smart-form-fill-finding-suggestions = Naraźenja se pytaju
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Pytanje za naraźenjami skóńcyś
+ai-smart-form-fill-success-heading = Naraźenja su se formularoju pśidali
+ai-smart-form-fill-success-description = Pśeglědujśo formular a wupołniśo zbytne póla, nježli až jen wótpósćełaśo.
+ai-smart-form-fill-no-changes-heading = Njejo se nic formularoju pśidało
+ai-smart-form-fill-no-suggestions-heading = Žedne naraźenja namakane
+ai-smart-form-fill-error-try-again-heading = Naraźenja njejsu se formularoju pśidali
+ai-smart-form-fill-error-try-again-description = Něco njejo se raźiło. Wopytajśo znowego, naraźenja pśidaś.
+ai-smart-form-fill-error-heading = Naraźenja njejsu se pśidali
+ai-smart-form-fill-error-description = Něco njejo se raźiło. Wopytajśo hyšći raz, wubjeŕśo formularowe pólo a pón Ze žrědłow zapisaś.
+ai-smart-form-fill-try-again-button =
+    .label = Hyšći raz wopytaś

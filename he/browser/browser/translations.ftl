@@ -62,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = לתרגם את הדף הזה?
 translations-panel-translate-button =
     .label = תרגום
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = תרגומים מיידיים בתצוגה מפוצלת
+    .tooltiptext = תרגומים מיידיים בתצוגה מפוצלת
 translations-panel-translate-button-loading =
     .label = נא להמתין…
 translations-panel-translate-cancel =

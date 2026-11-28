@@ -14,6 +14,9 @@ changes-no-changes-description = שינויים ל־CSS במפקח יופיעו 
 
 ##
 
+# Displayed in place of a stylesheet file name, above changes made to an
+# inline stylesheet (<style> element).
+changes-inline-stylesheet-label = בתוך השורה
 # Displayed in place of a stylesheet file name, above changes made to the
 # style attribute of an element.
 changes-element-style-label = רכיב
@@ -23,7 +26,7 @@ changes-iframe-label = iframe
 changes-copy-all-changes-button = העתקת כל השינויים
 changes-copy-all-changes-button-title = העתקת רשימה של כל שינויי ה־CSS ללוח.
 changes-copy-rule-button = העתקת הכלל
-changes-copy-rule-button-title = העתקת תכני כלל CSS זה ללוח הגזירים.
+changes-copy-rule-button-title = העתקת תכני כלל CSS זה ללוח העריכה.
 
 ## Changes panel context menu
 
@@ -33,6 +36,9 @@ changes-context-menu-copy =
 # Copies the complete contents of the CSS rule.
 changes-context-menu-copy-rule =
     .label = העתקת הכלל
+# Copies the single CSS declaration that was right-clicked.
+changes-context-menu-copy-declaration =
+    .label = העתקת הצהרה
 changes-context-menu-select-all =
     .label = בחירה בהכול
     .accesskey = ב

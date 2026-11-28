@@ -41,6 +41,7 @@ webconsole-stacktrace-anonymous-function = <anonymous>
 ##   $duration (String) - Elapsed time in milliseconds.
 
 webconsole-time-log = { $name }: ‏{ $duration } מ״ש
+webconsole-time-end = { $name }: ‏{ $duration } מ״ש - הטיימר הסתיים
 
 ## Results and errors of other console API calls.
 ## Variables:
@@ -303,3 +304,10 @@ webconsole-input-open-javascript-file-filter = קובצי JavaScript
 # Name used for the main thread of execution of the page in the evaluation
 # context selector.
 webconsole-input-selector-top = עליון
+
+## Labels of groups of similar warnings.
+
+webconsole-group-cookie = אזהרות עוגיות
+# “Content-Security-Policy” is the name of an HTTP header and should not be
+# translated.
+webconsole-group-csp = אזהרות Content-Security-Policy

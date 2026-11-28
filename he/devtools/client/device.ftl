@@ -7,10 +7,10 @@
 ### choose to simulate in Responsive Design Mode (e.g. "ZTE Open C",
 ### "VIA Vixen", "720p HD Television", etc).
 
-device-type-phones = Phones
-device-type-tablets = Tablets
-device-type-laptops = Laptops
-device-type-televisions = TVs
-device-type-consoles = Gaming consoles
-device-type-watches = Watches
-device-type-custom = מותאם אישית
+device-type-phones = טלפונים
+device-type-tablets = טאבלטים
+device-type-laptops = מחשבים ניידים
+device-type-televisions = טלויזיות
+device-type-consoles = קונסולות משחקים
+device-type-watches = שעונים
+device-type-custom = התאמה אישית

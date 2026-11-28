@@ -274,6 +274,10 @@ onboarding-existing-horizontal-tabs-label = තිරස් පටිති ත�
 onboarding-genai-sidebar-title = පැති තීරුවේ AI කතා ක්‍රමලේඛයක් තබා බලන්න
 onboarding-genai-sidebar-primary-button = කතා ක්‍රමලේඛයක් තෝරන්න
 
+## New user onboarding checklist
+
+onboarding-checklist-sign-up = ලියාපදිංචිය හෝ ගිණුමට පිවිසෙන්න
+
 ## Multi Profiles feature onboarding messages
 
 multi-profile-spotlight-cta = පැතිකඩක් සාදන්න

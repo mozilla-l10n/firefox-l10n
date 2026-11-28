@@ -981,3 +981,9 @@ process-hang-addon-learn-more =
 process-hang-stop-button =
     .label = නවතන්න
     .accesskey = S
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+# "account on this site" refers to the (breached) site the user is currently visiting, not a Mozilla Monitor account.
+trustpanel-breachalerts-anonymous-breached-header = මෙම අඩවියේ ගිණුමක් තිබේද?
