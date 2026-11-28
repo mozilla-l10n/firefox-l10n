@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = Nedávné chaty
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Nový panel
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Otevřít v novém okně funkce { -smart-window-brand-name }
+    .accesskey = m
 
 ## Smart Window Toggle Button
 

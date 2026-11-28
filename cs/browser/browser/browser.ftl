@@ -1011,6 +1011,46 @@ urlbar-result-flight-status-status-delayed = Odloženo na { $departureEstimatedT
 # Variables:
 #   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
 urlbar-result-flight-status-time-left = Zbývá { $timeLeft }
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = Návrhy stavu letu
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } – { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } v { $time }
+urlbar-result-sports-status-live = Hraje se
+urlbar-result-sports-status-final = Ukončeno
+urlbar-result-menu-dont-show-sports = Nezobrazovat návrhy ze světa sportu
+    .accesskey = N
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Návrhy ze světa sportu
 
 ## Strings used for buttons in the urlbar
 
@@ -1144,6 +1184,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Nedávno vyhledávané
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Zkratky
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1930,8 +1975,20 @@ trustpanel-clear-cookies-subview-button-clear = Vymazat
 trustpanel-clear-cookies-subview-button-cancel = Zrušit
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Smazat údaje stránek pro { $host }
+trustpanel-clear-cookies-description-redesign = Budete odhlášeni z webů. Obsah nákupních košíků může být vymazán.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Ochrana spojení pro { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Informace o připojení k { $host }
+trustpanel-connection-secure = Připojení k této stránce je zabezpečené.
+trustpanel-connection-not-secure = Připojení k této stránce není zabezpečené.
+trustpanel-connection-not-secure-description = Nezadávejte citlivé údaje, jako jsou hesla nebo údaje o platebních kartách, aby nemohly být odcizeny.
 trustpanel-siteinformation-morelink = Více informací o webu
 trustpanel-blocker-see-all = Zobrazit vše
 trustpanel-blocker-see-trackers-button = Zobrazit sledovací prvky
@@ -1953,6 +2010,16 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [many] { $count } zablokovaných sledovacích prvků
        *[other] { $count } zablokovaných sledovacích prvků
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] Na této stránce byl zablokován { $count } sledovací prvek
+        [few] Na této stránce byly zablokovány { $count } sledovací prvky
+       *[other] Na této stránce bylo zablokováno { $count } sledovacích prvků
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Na této stránce nebyly nalezeny žádné sledovací prvky
+urlbar-trust-icon-tracking-protection-off-tooltip = Ochrana proti sledování je na této stránce vypnutá
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
