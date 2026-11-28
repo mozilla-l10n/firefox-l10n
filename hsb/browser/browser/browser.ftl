@@ -1850,6 +1850,7 @@ trustpanel-connection-info-header =
     .title = Zwiskowe informacije za { $host }
 trustpanel-connection-secure = Zwisk sydła je wěsty.
 trustpanel-connection-not-secure = Zwisk sydła wěsty njeje.
+trustpanel-connection-not-secure-description = Njezapodawajće informacije kaž hesła abo daty kreditnych kartow, zo byšće je před kradnjenjom škitał.
 trustpanel-siteinformation-morelink = Dalše sydłowe informacije
 trustpanel-blocker-see-all = Wšě pokazać
 trustpanel-blocker-see-trackers-button = Přesćěhowaki pokazać
