@@ -97,3 +97,6 @@ smart-window-model-flexible-v2 =
 smart-window-model-personal-v2 =
     .description = Utvikla for personleg tilpassa hjelp på tvers av språk. Fullt namn: { $model } frå { $ownerName }
     .label = { $shortName }: Personleg
+smart-window-model-gemini =
+    .description = Raske svar når du har det travelt. Fullt navn: { $model } frå { $ownerName }
+    .label = { $shortName }

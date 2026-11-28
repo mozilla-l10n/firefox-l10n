@@ -133,6 +133,11 @@ aiwindow-input-model-select-recommended-badge =
     .title = Den tilrådde modellen
 aiwindow-input-model-select-settings-link = Modellinnstillingar
 
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-fast-description = Raske svar når du har det travelt.
+
 ## Firstrun memories onboarding
 
 aiwindow-firstrun-memories-title = Meir nyttige svar, på premissane dine
@@ -377,6 +382,7 @@ smartwindow-onboarding-model-label = Vel KI-modell
 smartwindow-onboarding-model-auto = Automatisk
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = Tilrådd
+smartwindow-onboarding-model-gemini-description = Raske svar når du har det travelt.
 smartwindow-onboarding-memories-chats = Berre chattar
 smartwindow-onboarding-save =
     .label = Lagre og hald fram
