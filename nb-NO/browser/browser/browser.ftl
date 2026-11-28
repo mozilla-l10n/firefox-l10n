@@ -1804,10 +1804,16 @@ trustpanel-clear-cookies-subview-button-cancel = Avbryt
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header-redesign =
     .title = Slett nettsteddata for { $host }
+trustpanel-clear-cookies-description-redesign = Du blir logget ut av nettsteder. Det kan hende at handlekurver tømmes.
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Tilkoblingsbeskyttelse for { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Tilkoblingsinformasjon for { $host }
+trustpanel-connection-secure = Tilkoblingen til dette nettstedet er sikker.
 trustpanel-siteinformation-morelink = Mer informasjon om nettstedet
 trustpanel-blocker-see-all = Vis alle
 # Variables
