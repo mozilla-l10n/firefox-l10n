@@ -417,3 +417,43 @@ smartwindow-onboarding-default-window =
     .label = W { -smart-window-brand-name } startowaś
 smartwindow-onboarding-save =
     .label = Składowaś a gótowy
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Ze žrědłow zapisaś
+ai-smart-form-fill-autocomplete-loading = Zacytujo se
+ai-smart-form-fill-autocomplete-sources-label = Ze žrědłow zapisaś
+ai-smart-form-fill-autocomplete-choose-tabs = Wócyńśo abo wubjeŕśo boki, kótarež se na toś ten formular póśěguju, aby wy naraźenja za awtomatiske wupołnjenje dostał
+ai-smart-form-fill-autocomplete-open-tabs = Wócyńśo boki, kótarež se na toś ten formular póśěguju, aby wy naraźenja za awtomatiske wupołnjenje dostał
+ai-smart-form-fill-close-review-button =
+    .label = Zacyniś
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } rejtarik
+        [two] { $tabs } rejtarika
+        [few] { $tabs } rejtariki
+       *[other] { $tabs } rejtarikow
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Žrědła wobźěłaś
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Žrědła wobźěłaś
+ai-smart-form-fill-suggested-tabs-heading = Naraźone rejtariki
+ai-smart-form-fill-other-tabs-heading = Druge rejtariki
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Wuběrk rejtarikow za „{ $tabTitle }“ pśešaltowaś
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Pśetergnuś
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Dokóńcony
+ai-smart-form-fill-fill-form-button =
+    .label = Formular wupołniś
+ai-smart-form-fill-review-heading = Naraźenja pśeglědowaś

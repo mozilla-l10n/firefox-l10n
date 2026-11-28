@@ -40,6 +40,18 @@ tabbrowser-unmute-tab-audio-tooltip =
             [one] පටිත්ත නිහඬ ({ $shortcut })
            *[other] පටිති { $tabCount } නිහඬ ({ $shortcut })
         }
+tabbrowser-mute-tab-audio-background-tooltip =
+    .label =
+        { $tabCount ->
+            [one] පටිත්ත නිහඬ
+           *[other] පටිති { $tabCount } නිහඬ
+        }
+tabbrowser-unmute-tab-audio-background-tooltip =
+    .label =
+        { $tabCount ->
+            [one] පටිත්ත නොනිහඬ
+           *[other] පටිති { $tabCount } නොනිහඬ
+        }
 
 ## Tooltips for tab audio control
 

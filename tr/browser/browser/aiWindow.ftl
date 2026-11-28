@@ -138,6 +138,7 @@ aiwindow-input-model-select-settings-link = Model ayarları
 
 aiwindow-input-model-select-auto-description = İşinize en uygun modeli { -smart-window-brand-name } seçer
 aiwindow-input-model-select-flexible-description = Farklı görevlere hazır
+aiwindow-input-model-select-personal-description = Birden fazla dilde yazışan ve internette gezinenler için ideal
 
 ## Firstrun memories onboarding
 
@@ -393,7 +394,11 @@ smartwindow-onboarding-memories-chats = Yalnızca sohbetler
 ## Generates values for form fields from one or more sources, which are tabs
 ## selected by the user.
 
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Kaynaklardan doldur
 ai-smart-form-fill-autocomplete-loading = Yükleniyor
+ai-smart-form-fill-autocomplete-sources-label = Kaynaklardan doldur
 ai-smart-form-fill-close-review-button =
     .label = Kapat
 # Variables:
@@ -411,3 +416,32 @@ ai-smart-form-fill-suggested-tabs-heading = Önerilen sekmeler
 ai-smart-form-fill-other-tabs-heading = Diğer sekmeler
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Vazgeç
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Tamam
+ai-smart-form-fill-fill-form-button =
+    .label = Formu doldur
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] { $count } alan için öneriler bulduk. Hatalı olanları düzenleyin veya silin.
+       *[other] { $count } alan için öneriler bulduk. Hatalı olanları düzenleyin veya silin.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Alan
+ai-smart-form-fill-cancel-review-button =
+    .label = Vazgeç
+ai-smart-form-fill-finding-suggestions = Öneriler aranıyor
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Öneri aramayı durdur
+ai-smart-form-fill-success-heading = Öneriler forma eklendi
+ai-smart-form-fill-success-description = Formu göndermeden önce gözden geçirip kalan alanları doldurun.
+ai-smart-form-fill-no-changes-heading = Forma hiçbir şey eklenmedi
+ai-smart-form-fill-no-suggestions-heading = Öneri bulunamadı
+ai-smart-form-fill-error-try-again-description = Bir sorun oluştu. Önerileri yeniden eklemeyi deneyin.
+ai-smart-form-fill-try-again-button =
+    .label = Yeniden dene

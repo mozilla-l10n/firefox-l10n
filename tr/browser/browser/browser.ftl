@@ -1862,6 +1862,7 @@ trustpanel-insecure-description = Bu siteye gönderdiğiniz veriler şifrelenmem
 # Title of the subview opened by trustpanel-fix-site-issue-button.
 trustpanel-site-issue-header =
     .title = Site çalışmıyor mu? Bu adımları deneyin.
+trustpanel-report-broken-site-description = Raporunuz { -brand-short-name } tarayıcısını geliştirmemize yardımcı oluyor.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } siteler arası takip çerezi
