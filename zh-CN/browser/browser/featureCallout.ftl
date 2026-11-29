@@ -191,6 +191,17 @@ tab-groups-2026-onboarding-callout-subtitle = 按任务或主题，将标签页�
 # callout UI. "Start a group" means "create a new tab group."
 tab-groups-2026-onboarding-cta-button = 创建标签页群组
 
+## Closed-browser web notifications callout
+## Shown after the browser starts delivering notifications from sites the
+## user has allowed, even while the browser is closed.
+
+# Opens the notification settings.
+closed-browser-notifications-callout-manage-button = 管理
+# Stops notifications from being delivered while the browser is closed.
+closed-browser-notifications-callout-turn-off-button = 关闭
+# Keeps notifications being delivered while the browser is closed.
+closed-browser-notifications-callout-keep-on-button = 保持开启
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = 在侧栏中显示标签页标题

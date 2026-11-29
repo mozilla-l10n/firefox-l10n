@@ -112,6 +112,11 @@ sidebar-item-session-history = 会话历史
 # Entry in the Session History diagram
 session-history-entry-info-button-title =
     .title = 显示会话历史数据
+# Title (tooltip) for the clickable Session History diagram column headers, which
+# navigate the inspected page to that entry in its session history.
+# Variables:
+#   $index (number) - The session history index that will be navigated to.
+session-history-navigate-button-title = 前往会话历史项目 { $index }
 # Header for the Session History page when session history diagrams are unavailable
 session-history-unavailable = 会话历史图表不可用
 # Text displayed for when the target does not support showing session history diagrams
