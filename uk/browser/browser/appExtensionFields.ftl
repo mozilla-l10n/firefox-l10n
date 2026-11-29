@@ -57,11 +57,25 @@ extension-nova-smoke-name = Дим
 ## who prefer a gradient-free look. These theme names are shown in the about:addons
 ## "Classic themes" section and in the theme add-on cards.
 
+# Name for a neutral light gray theme, the classic pre-Nova Firefox look.
+extension-classic-proton-name = Сіра
 # Name for a blue theme.
 extension-classic-blue-name = Синя
 # Name for a cyan theme.
 extension-classic-cyan-name = Бірюзова
 # Name for a violet theme.
 extension-classic-violet-name = Фіолетова
+# Name for a green theme.
+extension-classic-green-name = Зелена
 # Name for a purple theme.
 extension-classic-purple-name = Пурпуровий
+# Name for a pink theme.
+extension-classic-pink-name = Рожева
+# Name for a yellow theme.
+extension-classic-yellow-name = Жовта
+# Name for a red theme.
+extension-classic-red-name = Червона
+# Name for an orange theme.
+extension-classic-orange-name = Помаранчева
+# Name for a pure black theme, optimized for OLED screens.
+extension-classic-oled-name = Чорна OLED
