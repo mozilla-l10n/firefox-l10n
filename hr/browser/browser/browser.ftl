@@ -894,6 +894,12 @@ urlbar-result-dates-today = { $name } · Danas
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Završava danas
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+urlbar-result-flight-status-status-ontime = Na vrijeme
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.

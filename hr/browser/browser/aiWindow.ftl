@@ -309,3 +309,76 @@ aiwindow-starter-dismiss =
 ## Single-page onboarding
 
 smartwindow-onboarding-memories-label = Odaberi kako { -smart-window-brand-name } saznaje o tebi
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Ispuni iz izvora
+ai-smart-form-fill-autocomplete-loading = Učitavanje
+ai-smart-form-fill-autocomplete-sources-label = Ispuni iz izvora
+ai-smart-form-fill-autocomplete-choose-tabs = Otvori ili odaberi stranice povezane s ovim obrascem za dobivanje prijedloga za automatsko ispunjavanje
+ai-smart-form-fill-autocomplete-open-tabs = Otvori stranice povezane s ovim obrascem za dobivanje prijedloga za automatsko ispunjavanje
+ai-smart-form-fill-close-review-button =
+    .label = Zatvori
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } kartica
+        [few] { $tabs } kartice
+       *[other] { $tabs } kartica
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Uredi izvore
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Uredi izvore
+ai-smart-form-fill-suggested-tabs-heading = Predložene kartice
+ai-smart-form-fill-other-tabs-heading = Druge kartice
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Uključi/isključi odabir kartice za „{ $tabTitle }”
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Odustani
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Gotovo
+ai-smart-form-fill-fill-form-button =
+    .label = Ispuni obrazac
+ai-smart-form-fill-review-heading = Pregledaj prijedloge
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Pronašli smo prijedloge za polje { $count } polje. Uredi ili izbriši sve što nije točno.
+        [few] Pronašli smo prijedloge za polje { $count } polja. Uredi ili izbriši sve što nije točno.
+       *[other] Pronašli smo prijedloge za polje { $count } polja. Uredi ili izbriši sve što nije točno.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Polje
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Skoči na kraj prijedloga
+    .tooltiptext = Skoči na kraj
+ai-smart-form-fill-cancel-review-button =
+    .label = Odustani
+ai-smart-form-fill-finding-suggestions = Pronalaženje prijedloga
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Prestani pronalaziti prijedloge
+ai-smart-form-fill-success-heading = Prijedlozi dodani u obrazac
+ai-smart-form-fill-success-description = Pregledaj obrazac i ispuni preostala polja prije slanja.
+ai-smart-form-fill-no-changes-heading = Ništa nije dodano u obrazac
+ai-smart-form-fill-no-changes-description = Neka su se polja možda promijenila ili su već bila ispunjena. Za ponovni pokušaj izbriši polje, odaberi ga, zatim odaberi „Ispuni iz izvora”.
+ai-smart-form-fill-no-suggestions-heading = Nijedan prijedlog nije pronađen
+ai-smart-form-fill-no-suggestions-description = Nismo mogli pročitati ovaj obrazac niti pronaći dobre rezultate u tvojim izvorima. Korištenje različitih izvora bi moglo pomoći.
+ai-smart-form-fill-error-try-again-heading = Prijedlozi nisu dodani u obrazac
+ai-smart-form-fill-error-try-again-description = Dogodila se greška. Pokušaj ponovo dodati prijedloge.
+ai-smart-form-fill-error-heading = Prijedlozi nisu dodani
+ai-smart-form-fill-error-description = Dogodila se greška. Za ponovni pokušaj odaberi polje obrasca i odaberi „Ispuni iz izvora”.
+ai-smart-form-fill-try-again-button =
+    .label = Pokušaj ponovo

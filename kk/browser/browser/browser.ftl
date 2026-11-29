@@ -1863,6 +1863,7 @@ trustpanel-site-issue-header =
 # whether one of them causes the problem.
 trustpanel-site-issue-steps-intro = Мәселе шешілетінін көру үшін мыналарды сөндіріңіз:
 trustpanel-report-broken-site-button = Сынған сайт туралы хабарлау
+trustpanel-report-broken-site-description = Сіздің есебіңіз бізге { -brand-short-name } өнімін барлығы үшін жақсартуға көмектеседі.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } сайтаралық бақылайтын cookie файлы
@@ -1948,6 +1949,11 @@ trustpanel-blocker-section-header2 =
        *[other] Бұл сайтта <span data-l10n-name="count">{ $count }</span> трекер бұғатталған
     }
 
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Сізге қолайлы жекелік
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } компаниялардың сізді бақылауын қиындатады. Бұғатталған трекерлерді көру үшін қалқанды ашыңыз.
+
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.
@@ -1955,6 +1961,18 @@ trustpanel-blocker-section-header2 =
 trustpanel-site-issue-step-extensions = Кеңейтулер
 trustpanel-site-issue-step-vpn = Кіріктірілген VPN
 trustpanel-site-issue-step-etp = Бақылаудан кеңейтілген қорғаныс
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] { -brand-short-name } бұл сайтта <span data-l10n-name="count">{ $count }</span> трекерді бұғаттады
+       *[other] { -brand-short-name } бұл сайтта <span data-l10n-name="count">{ $count }</span> трекерді бұғаттады
+    }
+trustpanel-blocker-description-redesign = Бұл трекерлердің шолуыңыз туралы ақпарат жинауына бұғаттау қойылды.
+trustpanel-no-trackers-header-redesign = Бұл сайтта трекерлер табылмады
+trustpanel-no-trackers-description-redesign = { -brand-short-name } белгілі трекерлерді тексерді және ешқайсысын таппады.
+trustpanel-etp-off-description-redesign = Қорғанысты іске қосыңыз, сонда { -brand-short-name } белгілі трекерлердің шолуыңыз туралы ақпарат жинауын бұғаттайды.
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
