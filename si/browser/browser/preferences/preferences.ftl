@@ -14,6 +14,9 @@ do-not-track-removal3 =
     .message = ෆයර්ෆොක්ස් තවදුරටත් “ලුහුනොබඳින්න” සංඥාවට සහාය නොදක්වයි.
 non-technical-privacy-heading =
     .label = අතිරේක රැකවරණ
+preferences-privacy-relay-available =
+    .description = ඔබගේ සැබෑ වි-තැපැල් ලිපිනය සඟවා එනලිපි පෙට්ටියට අයාචිත වලින් රැකවරණය සලසයි.
+    .label = { -relay-brand-name } වි-තැපැල් වැසුම් යෝජනා කරන්න
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
