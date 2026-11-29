@@ -424,7 +424,7 @@ ai-smart-form-fill-autocomplete-label = Plenar ab le fontes
 ai-smart-form-fill-autocomplete-loading = Cargante
 ai-smart-form-fill-autocomplete-sources-label = Plenar ab le fontes
 ai-smart-form-fill-autocomplete-choose-tabs = Aperir o eliger paginas correlate a iste formulario pro reciper suggestiones de compilation automatic
-ai-smart-form-fill-autocomplete-open-tabs = Aperir o eliger paginas correlate a iste formulario pro reciper suggestiones de compilation automatic
+ai-smart-form-fill-autocomplete-open-tabs = Aperir paginas correlate a iste formulario pro reciper suggestiones de compilation automatic
 ai-smart-form-fill-close-review-button =
     .label = Clauder
 # Variables:

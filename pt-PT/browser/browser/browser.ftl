@@ -1814,6 +1814,10 @@ trustpanel-clear-cookies-description-redesign = A sessão nos sites será termin
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Proteções da ligação para { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Proteções da ligação para { $host }
 trustpanel-siteinformation-morelink = Mais informação do site
 trustpanel-blocker-see-all = Ver tudo
 trustpanel-blocker-see-trackers-button = Ver rastreadores
