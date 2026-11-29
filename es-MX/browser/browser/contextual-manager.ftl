@@ -68,7 +68,7 @@ contextual-manager-passwords-import-success-heading =
 #   $error (number) - Number of invalid passwords
 contextual-manager-passwords-import-success-message-2 = Nuevo: { $added }, Actualizado: { $modified }, Duplicados: { $no_change }, Errores: { $error }
 contextual-manager-passwords-import-detailed-report = Ver informe detallado
-contextual-manager-passwords-import-success-button = Hecho
+contextual-manager-passwords-import-success-button = Listo
 contextual-manager-passwords-import-error-heading-and-message =
     .heading = Se pudieron importar las contraseñas
     .message = Asegúrate de que tu archivo incluye una columna para sitios web, nombres de usuario y contraseñas.
@@ -77,7 +77,7 @@ contextual-manager-passwords-import-error-button-cancel = Cancelar
 contextual-manager-passwords-import-learn-more = Obtener información sobre la importación de contraseñas
 contextual-manager-passwords-export-success-heading =
     .heading = Contraseñas exportadas
-contextual-manager-passwords-export-success-button = Hecho
+contextual-manager-passwords-export-success-button = Listo
 # Export passwords to file dialog
 contextual-manager-export-passwords-dialog-title = ¿Exportar contraseñas a un archivo?
 # This string recommends to the user that they delete the exported password file that is saved on their local machine.

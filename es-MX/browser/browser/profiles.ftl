@@ -65,7 +65,7 @@ new-profile-page-learn-more = Más información
 new-profile-page-input-placeholder =
     .placeholder = Elige un nombre como “Trabajo” o “Personal”
 new-profile-page-done-button =
-    .label = Terminar de editar
+    .label = Finalizar edición
 # Variables
 #   $profilename (String) - The name of the copied profile.
 copied-profile-page-header-2 = Tu copia de “{ $profilename }” está lista para personalizar

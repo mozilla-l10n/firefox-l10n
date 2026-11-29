@@ -39,6 +39,6 @@ containers-site-dialog =
 
 containers-panel-title = Agregar un nuevo contenedor
 containers-panel-create-button =
-    .label = Hecho
+    .label = Listo
 containers-panel-cancel-button =
     .label = Cancelar

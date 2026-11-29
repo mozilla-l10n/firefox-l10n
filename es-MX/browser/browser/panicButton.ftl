@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 panic-button-open-new-window = Abrir una ventana nueva y sin rastros
-panic-button-undo-warning = Esta acción no podrá deshacerse.
+panic-button-undo-warning = Esta acción no se puede deshacer.
 panic-button-forget-button =
     .label = ¡Olvidar!
 

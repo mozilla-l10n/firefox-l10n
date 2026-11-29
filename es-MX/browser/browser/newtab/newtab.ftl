@@ -1226,7 +1226,7 @@ newtab-sports-widget-cancel = Cancelar
 newtab-sports-widget-back-button =
     .aria-label = Atrás
 newtab-sports-widget-done-button =
-    .label = Hecho
+    .label = Listo
 # Shown in the follow-teams list for a team that has been knocked out of the tournament.
 # Variables:
 #   $teamName (string) - the localized team name (e.g. "Canada").
