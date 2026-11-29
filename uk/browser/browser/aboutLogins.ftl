@@ -23,6 +23,7 @@ about-logins-menu-menuitem-import-from-another-browser = Імпортувати 
 about-logins-menu-menuitem-import-from-a-file = Імпортувати з файлу…
 about-logins-menu-menuitem-export-logins2 = Експортувати паролі…
 about-logins-menu-menuitem-remove-all-logins2 = Вилучити всі паролі…
+about-logins-menu-menuitem-delete-all-logins = Видалити всі паролі…
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] Налаштування
@@ -91,6 +92,7 @@ about-logins-intro-import3 = Виберіть кнопку зі знаком п�
 about-logins-login-item-new-login-title = Додати пароль
 login-item-edit-button = Змінити
 about-logins-login-item-remove-button = Вилучити
+about-logins-login-item-delete-button = Видалити
 login-item-origin-label = Адреса вебсайту
 about-logins-origin-tooltip2 = Введіть повну адресу та переконайтеся, що вона точно збігається з адресою для входу.
 # Variables
@@ -176,9 +178,15 @@ confirmation-dialog-dismiss-button =
     .title = Скасувати
 # Title for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-title = Вилучити пароль?
+# Title for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-title2 = Видалити пароль?
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = Ви не зможете скасувати цю дію.
+# Message for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-message2 = Це призведе до видалення його з { -brand-short-name } на кожному пристрої, який синхронізує ваші паролі. Цю дію неможливо скасувати.
 about-logins-confirm-remove-dialog-confirm-button = Вилучити
+# Confirm button for the modal to delete one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-confirm-button = Видалити
 
 ## Variables
 ##   $count (number) - Number of items
@@ -190,11 +198,27 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [many] Вилучити { $count }
        *[other] Вилучити все
     }
+# Confirm button for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-confirm-button-label =
+    { $count ->
+        [one] Видалити
+        [few] Видалити $count
+        [many] Видалити $count
+       *[other] Видалити всі
+    }
 # Checkbox for modal to confirm the removal of saved passwords
 about-logins-confirm-remove-all-dialog-checkbox-label2 =
     { $count ->
         [1] Так, вилучити пароль
        *[other] Так, вилучити паролі
+    }
+# Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-checkbox-label =
+    { $count ->
+        [one] Так, видалити пароль
+        [few] Так, видалити $count паролі
+        [many] Так, видалити $count паролів
+       *[other] Так, видалити паролі
     }
 # Title for modal to confirm the removal of all saved passwords when user is NOT synced
 about-logins-confirm-remove-all-dialog-title2 =
@@ -216,11 +240,24 @@ about-logins-confirm-remove-all-sync-dialog-title2 =
         [few] Вилучити { $count } паролі на всіх пристроях?
        *[many] Вилучити { $count } паролів на всіх пристроях?
     }
+# Title for modal to confirm the deletion of all saved passwords when user IS SYNCED with per-device sync
+about-logins-confirm-delete-all-sync-dialog-title =
+    { $count ->
+        [one] Видалити { $count } пароль?
+        [few] Видалити { $count } паролі?
+       *[many] Видалити { $count } паролів?
+    }
 # Message for modal to confirm the removal of saved passwords when user IS synced.
 about-logins-confirm-remove-all-sync-dialog-message3 =
     { $count ->
         [1] Ця дія призведе до вилучення паролів, збережених у { -brand-short-name }, на всіх синхронізованих пристроях, а також до вилучення сповіщень про витоки даних. Це незворотна дія.
        *[other] Ця дія призведе до вилучення паролів, збережених у { -brand-short-name }, на всіх синхронізованих пристроях, а також до вилучення сповіщень про витоки даних. Це незворотна дія.
+    }
+# Message for modal to confirm the deletion of saved passwords when user IS synced with per-device sync.
+about-logins-confirm-delete-all-sync-dialog-message =
+    { $count ->
+        [1] Це призведе до видалення його з { -brand-short-name } на кожному пристрої, який синхронізує ваші паролі. Цю дію неможливо скасувати.
+       *[other] Це призведе до видалення їх з { -brand-short-name } на кожному пристрої, який синхронізує ваші паролі. Цю дію неможливо скасувати.
     }
 
 ##

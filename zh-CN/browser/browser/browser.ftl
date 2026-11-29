@@ -886,6 +886,8 @@ urlbar-result-dates-ends-today = { $name } · 今天结束
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-flight-status = 不显示航班状态建议
     .accesskey = n
+urlbar-result-flight-status-status-ontime = 准点
+urlbar-result-flight-status-status-inflight = 飞行中
 urlbar-result-flight-status-status-arrived = 到达
 urlbar-result-flight-status-status-cancelled = 取消
 # Example: Delayed until 5:50pm

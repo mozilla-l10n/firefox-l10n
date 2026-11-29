@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = Жуырдағы чаттар
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Жаңа бет
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Жаңа { -smart-window-brand-name } ішінде ашу
+    .accesskey = Ж
 
 ## Smart Window Toggle Button
 
@@ -139,6 +142,7 @@ aiwindow-input-model-select-settings-link = Модель баптаулары
 aiwindow-input-model-select-auto-description = { -smart-window-brand-name } сіздің тапсырмаңыз үшін ең жақсы модельді таңдайды
 aiwindow-input-model-select-fast-description = Жылдамдық керек кезде ең жақсы нұсқа
 aiwindow-input-model-select-flexible-description = Әртүрлі тапсырмаларға дайын
+aiwindow-input-model-select-personal-description = Бірнеше тілде сөйлесіп, шолу үшін қолайлы
 
 ## Firstrun memories onboarding
 
@@ -380,11 +384,20 @@ aiwindow-starter-dismiss =
 
 ## Single-page onboarding
 
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    Ол жұмысыңызды бітіру үшін сізбен бірге жұмыс істейді.
+    Жоспарлаңыз, салыстырыңыз, зерттеңіз және т.б.
+smartwindow-onboarding-title = Оны өзіңізге ыңғайлаңыз
+smartwindow-onboarding-subtitle = { -smart-window-brand-name } терезесін қалауыңызша баптаңыз. Баптауларда кез келген уақытта өзгерістер енгізіңіз.
 smartwindow-onboarding-model-label = ЖИ моделіңізді таңдаңыз
+smartwindow-onboarding-model-description = Бұл модель { -smart-window-brand-name } ішіндегі чаттар мен әрекеттердің жұмысын қамтамасыз етеді.
 smartwindow-onboarding-model-auto = Автоматты түрде
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = Ұсынылатын
 smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } сіздің тапсырмаңыз үшін ең жақсы модельді таңдайды
+smartwindow-onboarding-model-mistral-description = Бірнеше тілде сөйлесіп, шолу үшін қолайлы
+smartwindow-onboarding-model-gemini-description = Жылдамдық керек кезде ең жақсы нұсқа
 smartwindow-onboarding-memories-both = Чаттар және шолу
 smartwindow-onboarding-memories-browsing = Тек шолу
 smartwindow-onboarding-memories-chats = Тек чаттар
