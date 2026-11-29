@@ -530,6 +530,8 @@ restore-session-startup-suggestion-button = 怎么做
 ## A dialog that suggests websites to add to the Windows taskbar. Each website
 ## is shown in a row with its name, web address and an “Add” button.
 
+taskbar-tabs-spotlight-title = 如打开应用般，打开常用网站
+taskbar-tabs-spotlight-subtitle = 一键在简化窗口中打开常用网站，同时仍享 { -brand-short-name } 全套保护。
 # Button shown in each row of the list of websites. Clicking it adds the
 # website in that row to the Windows taskbar.
 taskbar-tabs-spotlight-add-button = 添加
