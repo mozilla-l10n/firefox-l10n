@@ -1628,8 +1628,8 @@ onboarding-aw-finish-setup-button =
 
 ## The urlbar trust icon & panel
 
-trustpanel-etp-label-enabled = Protección de seguimiento mejorada habilitada
-trustpanel-etp-label-disabled = Protección de seguimiento mejorada deshabilitada
+trustpanel-etp-label-enabled = La protección mejorada contra el rastreo está activada
+trustpanel-etp-label-disabled = La protección mejorada contra el rastreo está desactivada
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =

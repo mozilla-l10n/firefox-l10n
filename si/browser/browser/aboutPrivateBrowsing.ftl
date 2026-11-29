@@ -54,6 +54,7 @@ about-private-browsing-pin-promo-title = සුරකින ලද දත්ත�
 
 ## Strings used in a promotion message for Firefox Relay
 
+about-private-browsing-relay-promo-header = වි-තැපැල් වැසුම් සමඟ අයාචිත තැපැල් වළක්වන්න
 about-private-browsing-relay-promo-link-text = වි-තැපැල් වැසුම් අත්විඳින්න
 
 ## Strings used in a promotion message for cookie banner reduction
