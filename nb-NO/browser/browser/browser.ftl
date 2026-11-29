@@ -1816,6 +1816,7 @@ trustpanel-connection-info-header =
 trustpanel-connection-secure = Tilkoblingen til dette nettstedet er sikker.
 trustpanel-siteinformation-morelink = Mer informasjon om nettstedet
 trustpanel-blocker-see-all = Vis alle
+trustpanel-blocker-see-trackers-button = Se sporere
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
@@ -1832,6 +1833,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } sporer blokkert
        *[other] { $count } sporere blokkert
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } sporer blokkert på dette nettstedet
+       *[other] { $count } sporere blokkert på dette nettstedet
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Ingen sporere funnet på dette nettstedet
+urlbar-trust-icon-tracking-protection-off-tooltip = Sporingsbeskyttelse er slått av for dette nettstedet
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1842,6 +1852,9 @@ trustpanel-tracking-header = { -brand-product-name } tillot dette slik at nettst
 trustpanel-tracking-description = Uten sporere kan det hende at enkelte knapper, skjemaer og innloggingsfelt ikke fungerer.
 trustpanel-insecure-section-header = Tilkoblingen er ikke sikker
 trustpanel-insecure-description = Dataene du sender til dette nettstedet er ikke kryptert. De kan bli sett, stjålet eller endret.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Fungerer ikke nettstedet? Prøv disse stegene.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } sporingsinfokapsel på tvers av nettsteder

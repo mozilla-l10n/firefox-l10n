@@ -457,7 +457,13 @@ ai-smart-form-fill-field-fallback-label =
     .label = Felt
 ai-smart-form-fill-cancel-review-button =
     .label = Avbryt
+ai-smart-form-fill-finding-suggestions = Finner forslag
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Slutt å finne forslag
 ai-smart-form-fill-no-changes-description = Noen felt kan ha endret seg eller allerede vært utfylt. For å prøve på nytt, fjern et felt, merk det og velg deretter «Fyll ut fra kilder».
+ai-smart-form-fill-no-suggestions-heading = Ingen forslag funnet
 ai-smart-form-fill-error-description = Noe gikk galt. For å prøve på nytt, velg et skjemafelt og velg «Fyll ut fra kilder».
 ai-smart-form-fill-try-again-button =
     .label = Prøv igjen
