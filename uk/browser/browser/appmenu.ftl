@@ -86,7 +86,7 @@ appmenuitem-fullscreen =
 ## Firefox Account toolbar button and Sync panel in App menu.
 
 appmenu-remote-tabs-sign-into-sync =
-    .label = Увійти до Синхронізації…
+    .label = Увійти до синхронізації…
 appmenu-remote-tabs-turn-on-sync =
     .label = Увімкнути синхронізацію…
 # This is shown after the tabs list if we can display more tabs by clicking on the button
@@ -122,6 +122,9 @@ fxa-menu-sync-off-data-description = Ваші дані не синхронізу
 # turned off. Turns syncing on by opening sync preferences.
 fxa-menu-sync-status-turn-on-button =
     .label = Увімкнути
+# Shown as a secondary label under "Sync is Off" when the user needs to sign in
+# (again) for sync to work.
+fxa-menu-sync-off-signin-description = Увійдіть до синхронізації
 fxa-menu-manage-sync-settings =
     .label = Керувати налаштуваннями синхронізації
 fxa-menu-add-device =

@@ -51,13 +51,20 @@ fxa-menu-send-tab-to-device-description = Миттєво надсилайте в
 fxa-menu-sign-out =
     .label = Вийти…
 fxa-menu-sync-description = Отримуйте доступ до інтернету будь-де
+# Promo shown in the account menu when the user is signed out and no previously
+# signed-in account is remembered, prompting them to sign in and sync.
+fxa-menu-sign-in-promo-heading = Увійти до синхронізації
+# Shown by the same card, and by the app menu's sign-in row, once the user has
+# signed out - the account they signed out of can no longer be identified, so
+# this copy stands in for the email.
+fxa-menu-signed-out-title = Увійти до синхронізації
 fxa-avatar-sign-in = Увійти
 fxa-avatar-sign-up = Зареєструватись
 fxa-avatar-tooltip =
     .tooltiptext = Увійдіть до свого облікового запису
 sync-setup-verify-continue = Продовжити
 sync-setup-verify-title = Попередження про об'єднання
-sync-setup-verify-heading = Ви дійсно хочете ввійти в синхронізацію?
+sync-setup-verify-heading = Ви дійсно хочете ввійти до синхронізації?
 # The user was previously signed into sync. This dialog confirms to the user
 # that they will be merging the data from the previously signed in into the newly signed in one
 # Variables:
