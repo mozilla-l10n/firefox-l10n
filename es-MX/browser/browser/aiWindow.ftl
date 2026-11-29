@@ -393,9 +393,33 @@ ai-smart-form-fill-autocomplete-tabs-count =
         [one] { $tabs } pestaña
        *[other] { $tabs } pestañas
     }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Editar fuentes
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Editar fuentes
+ai-smart-form-fill-suggested-tabs-heading = Pestañas sugeridas
+ai-smart-form-fill-other-tabs-heading = Otras pestañas
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Cancelar
 ai-smart-form-fill-accept-tab-select-button =
     .label = Listo
 ai-smart-form-fill-fill-form-button =
     .label = Completar formulario
+ai-smart-form-fill-review-heading = Revisar sugerencias
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Campo
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Ir al final de las sugerencias
+    .tooltiptext = Ir al final
+ai-smart-form-fill-cancel-review-button =
+    .label = Cancelar
+ai-smart-form-fill-finding-suggestions = Buscando sugerencias
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Detener la búsqueda de sugerencias
+ai-smart-form-fill-success-heading = Sugerencias agregadas al formulario
+ai-smart-form-fill-success-description = Revisa el formulario y completa los campos restantes antes de enviarlo.
+ai-smart-form-fill-no-changes-heading = No se agregó nada al formulario
