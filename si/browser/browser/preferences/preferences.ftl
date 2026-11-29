@@ -10,6 +10,8 @@ global-privacy-control-description =
     .accesskey = s
 non-technical-privacy-group =
     .label = අඩවි‌ සඳහා පෞද්ගලිකත්ව අභිප්‍රේත
+do-not-track-removal3 =
+    .message = ෆයර්ෆොක්ස් තවදුරටත් “ලුහුනොබඳින්න” සංඥාවට සහාය නොදක්වයි.
 non-technical-privacy-heading =
     .label = අතිරේක රැකවරණ
 # Do not translate.
