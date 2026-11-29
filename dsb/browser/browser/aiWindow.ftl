@@ -485,6 +485,7 @@ ai-smart-form-fill-success-description = Pśeglědujśo formular a wupołniśo z
 ai-smart-form-fill-no-changes-heading = Njejo se nic formularoju pśidało
 ai-smart-form-fill-no-changes-description = Někotare póla su se snaź změnili abo su južo wupołnjone byli. Aby znowego wopytał, wuprozniśo pólo, wubjeŕśo jo a wubjeŕśo pón Ze žrědłow zapisaś.
 ai-smart-form-fill-no-suggestions-heading = Žedne naraźenja namakane
+ai-smart-form-fill-no-suggestions-description = Njejsmy mógli toś ten formular cytaś abo dobre wótpowědniki w žrědłach namakaś. Snaź druge žrědła pomagaju.
 ai-smart-form-fill-error-try-again-heading = Naraźenja njejsu se formularoju pśidali
 ai-smart-form-fill-error-try-again-description = Něco njejo se raźiło. Wopytajśo znowego, naraźenja pśidaś.
 ai-smart-form-fill-error-heading = Naraźenja njejsu se pśidali

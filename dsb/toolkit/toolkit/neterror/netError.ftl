@@ -247,6 +247,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } njejo zacytał toś ten bok,
 fp-neterror-blocked-by-policy-intro = Waša organizacija jo pśistup k toś tomu bokoju abo websedło blokěrowała.
 fp-neterror-http-auth-disabled-intro = Něchten, kótaryž wudawa, až jo sedło, mógał wěcy ako wašo wužywaŕske mě, gronidło abo e-mailowu adresu kšadnuś.
 fp-neterror-http-auth-disabled-secure-connection = Toś to sedło se wěsty zwisk pomina, a njamóžośo wuwześe pśidaś, aby se k njomu  woglědał.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> jo was pšosył, se z metodu pśizjawiś, kótaraž jo we wašych zwiskowych nastajenjach znjemóžnjona.
 fp-neterror-why-did-this-happen = Cogodla jo se to stało?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Zda se, až toś to sedło staru software ze znatymi wěstotnymi problemami wužywa.

@@ -69,6 +69,8 @@ about-logging-preset-windows-description = Protokolowe module za diagnosticěrow
 # Input Method refers to the IME.
 # IME is a component of the operating system used to input Asian languages.
 about-logging-preset-ime-label = Zapodawańska metoda
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Module za diagnosticěrowanje tastaturowych problemow protokolěrowaś, inkluziwnje editor zapódawańskeje metody (IME)
 about-logging-preset-custom-label = Swójski
 about-logging-preset-custom-description = Protokolowe module manuelnje wubrane
 # Error handling

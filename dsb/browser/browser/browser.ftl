@@ -1850,6 +1850,7 @@ trustpanel-connection-info-header =
     .title = Zwiskowe informacije za { $host }
 trustpanel-connection-secure = Zwisk sedła jo wěsty.
 trustpanel-connection-not-secure = Zwisk sedła njejo wěsty.
+trustpanel-connection-not-secure-description = Njezapódawajśo informacije kaž gronidła abo daty kreditowych kórtow, aby je pśed kšadnjenim šćitał.
 trustpanel-siteinformation-morelink = Dalšne sedłowe informacije
 trustpanel-blocker-see-all = Wšykne pokazaś
 trustpanel-blocker-see-trackers-button = Pśeslědowaki pokazaś
@@ -2020,6 +2021,7 @@ trustpanel-blocker-section-header2 =
 ## Feature callout shown the first time the tracker count appears in the URL bar
 
 urlbar-trust-icon-tracker-count-callout-title = Priwatnosć, kótaraž jo za was
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } pśedewześam póśěžujo, was we wócku wobchowaś. Wócyńśo šćit, aby wiźeł, kótare pśeslědowaki smy blokěrowali.
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes

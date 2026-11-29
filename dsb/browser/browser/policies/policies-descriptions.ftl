@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Dialogi za wuběranje datajow dowóliś.
 policy-AppAutoUpdate = Awtomatiske aktualizacije nałoženjow zmóžniś abo znjemóžniś.
 policy-AppUpdatePin = Zajźowaś tomu, až se { -brand-short-name } wušej pódaneje wersije aktualizěrujo.
 policy-AppUpdateURL = Swójski aktualizěrowański URL za nałoženje nastajiś.
+policy-Authentication2 = Konfiguracija integrěrowaneje awtentifikacije za websedła, kótarež ju pódpěraju, a kótare šemy awtentifikacije HTTP su znjemóžnjone.
 policy-Authentication = Integrěrowanu awtentifikaciju za websedła konfigurěrowaś, kótarež ju pódpěraju.
 policy-AutofillAddressEnabled = Awtomatiske wupołnjenje za adrese zmóžniś.
 policy-AutofillCreditCardEnabled = Awtomatiske wupołnjenje za płaśeńske metody zmóžniś.
