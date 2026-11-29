@@ -64,6 +64,15 @@ home-prefs-recent-activity-select =
 home-prefs-weather-header-srd =
     .label = කාලගුණය
 
+## Privacy widget — promotional messages
+##
+## Rotating "promo" secondary messages suggesting another Firefox feature. Each
+## has a body plus a matched "-cta" button label.
+
+newtab-privacy-message-promo-relay-1-cta = වැසුම් ගන්න
+newtab-privacy-message-promo-relay-2-cta = වැසුම් ගන්න
+newtab-privacy-message-promo-relay-3-cta = වැසුම් ගන්න
+
 ## Strings for the Travel widget
 
 # Context menu item linking to more information about the widget.
