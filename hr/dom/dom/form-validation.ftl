@@ -10,13 +10,13 @@
 ## as strings, unless they're only used to select a plural form, and don't use
 ## NUMBER() or DATETIME().
 
-dom-form-validation-value-missing = Ispunite ovo polje.
+dom-form-validation-value-missing = Ispuni ovo polje.
 dom-form-validation-checkbox-missing = Ako želiš nastaviti, označi ovu opciju.
 dom-form-validation-radio-missing = Odaberi jednu od ovih opcija.
 dom-form-validation-file-missing = Odaberi datoteku.
 dom-form-validation-select-missing = Odaberi stavku s popisa.
-dom-form-validation-invalid-email = Upišite adresu e-pošte.
-dom-form-validation-invalid-url = Upišite URL.
+dom-form-validation-invalid-email = Upiši e-mail adresu.
+dom-form-validation-invalid-url = Upiši URL.
 dom-form-validation-invalid-date = Upiši ispravan datum.
 dom-form-validation-invalid-time = Upiši ispravno vrijeme.
 dom-form-validation-invalid-date-time = Upiši ispravan datum i vrijeme.
