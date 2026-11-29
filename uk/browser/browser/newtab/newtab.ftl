@@ -409,7 +409,7 @@ newtab-wallpaper-error-max-file-size = Зображення перевищує �
 newtab-wallpaper-error-upload-file-type = Не вдалося вивантажити ваш файл. Повторіть спробу з файлом зображення.
 newtab-wallpaper-light-red-panda = Червона панда
 newtab-wallpaper-light-mountain = Біла гора
-newtab-wallpaper-light-sky = Небо з фіолетовими та рожевими хмарами
+newtab-wallpaper-light-sky = Небо з пурпуровими та рожевими хмарами
 newtab-wallpaper-light-color = Сині, рожеві та жовті фігури
 newtab-wallpaper-light-landscape = Гірський пейзаж із блакитним туманом
 newtab-wallpaper-light-beach = Пляж з пальмою
@@ -418,7 +418,7 @@ newtab-wallpaper-dark-color = Червоні та сині фігури
 newtab-wallpaper-dark-panda = Червона панда, що ховається в лісі
 newtab-wallpaper-dark-sky = Міський пейзаж з нічним небом
 newtab-wallpaper-dark-mountain = Гірський краєвид
-newtab-wallpaper-dark-city = Фіолетовий міський пейзаж
+newtab-wallpaper-dark-city = Пурпуровий міський пейзаж
 newtab-wallpaper-dark-fox-anniversary = Лисиця на тротуарі біля лісу
 newtab-wallpaper-light-fox-anniversary = Лисиця в трав'янистому полі з туманним гірським ландшафтом
 
@@ -448,13 +448,13 @@ newtab-wallpaper-brown = Коричневий
 newtab-wallpaper-category-title-abstract = Абстракція
 newtab-wallpaper-abstract-green = Зелені форми
 newtab-wallpaper-abstract-blue = Сині форми
-newtab-wallpaper-abstract-purple = Фіолетові форми
+newtab-wallpaper-abstract-purple = Пурпурові форми
 newtab-wallpaper-abstract-orange = Помаранчеві форми
 newtab-wallpaper-gradient-orange = Градієнт помаранчевого і рожевого
 newtab-wallpaper-abstract-blue-purple = Сині та пурпурові форми
 newtab-wallpaper-abstract-white-curves = Білий із заштрихованими кривими
-newtab-wallpaper-abstract-purple-green = Фіолетовий і зелений світловий градієнт
-newtab-wallpaper-abstract-blue-purple-waves = Сині та фіолетові хвилясті форми
+newtab-wallpaper-abstract-purple-green = Пурпуровий і зелений світловий градієнт
+newtab-wallpaper-abstract-blue-purple-waves = Сині та пурпурові хвилясті форми
 newtab-wallpaper-abstract-black-waves = Чорні хвилясті форми
 
 ## Firefox wallpaper descriptions used for screen readers
@@ -486,6 +486,10 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+newtab-wallpaper-firefox-colorful-sky = Хвилі помаранчевого кольору на пурпуровому нічному небі
+newtab-wallpaper-firefox-desert-dark = Лисиця сидить у темно-пурпуровій пустелі
+newtab-wallpaper-firefox-sitting-hill-dark = Лисиця сидить на темно-пурпурових пагорбах
+newtab-wallpaper-firefox-sky-dark = Темно-пурпурові пагорби під нічним небом
 
 ## Firefox
 

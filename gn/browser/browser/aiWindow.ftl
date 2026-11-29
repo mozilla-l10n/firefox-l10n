@@ -391,3 +391,11 @@ smartwindow-onboarding-memories-browsing-description = Eikundaha { -brand-short-
 smartwindow-onboarding-memories-chats-description = Echatea { -smart-window-brand-name } ndive
 smartwindow-onboarding-save =
     .label = Eñongatu ha eku’ejey
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Emyanyhẽ teñoiha guive

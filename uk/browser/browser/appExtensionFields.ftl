@@ -52,3 +52,10 @@ extension-nova-tide-name = Приплив
 extension-nova-ash-name = Попіл
 # Name for a warm gray-beige theme. Refers to the hazy color of smoke.
 extension-nova-smoke-name = Дим
+
+## A selection of official Firefox themes from previous Firefox releases, for users
+## who prefer a gradient-free look. These theme names are shown in the about:addons
+## "Classic themes" section and in the theme add-on cards.
+
+# Name for a purple theme.
+extension-classic-purple-name = Пурпуровий
