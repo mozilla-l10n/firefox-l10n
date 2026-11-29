@@ -107,6 +107,13 @@ neterror-dns-not-found-offline-hint-different-device = 尝试通过其他设备�
 neterror-dns-not-found-offline-hint-modem = 检查调制解调器和路由器。
 neterror-dns-not-found-offline-hint-reconnect = 断开 Wi-Fi 连接后重新连接。
 
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+neterror-loopback-refused-not-running = { $port } 端口上没有服务在接受连接，请确认本地服务器已在运行。
+
 ## TRR-only specific messages
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

@@ -469,6 +469,11 @@ main-context-menu-eme-learn-more =
     .accesskey = D
 # Variables
 #   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Жаңа «{ $containerName }» бетінде ашу
+    .accesskey = т
+# Variables
+#   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =
     .label = Сілтемені жаңа { $containerName } бетінде ашу
     .accesskey = т

@@ -263,4 +263,6 @@ fp-neterror-coop-coep-why-did-this-happen-body = Кейде веб-сайтта�
 fp-learn-more-about-https-connections = HTTPS байланысы туралы біліңіз
 fp-neterror-vpn-error-title = VPN-ге қосылу мүмкін болмады
 fp-neterror-vpn-error-description = Бірнеше минуттан кейін қайталап көріңіз.
+fp-neterror-vpn-error-continue-button = VPN-сіз жалғастыру
+    .accesskey = с
 fp-neterror-denied-port-access = Бұл адрес қолданатын порт әдетте Интернет-сайттарға байланысу үшін қолданылмайды. Сізді қорғау үшін { -brand-short-name } байланысты үзді.
