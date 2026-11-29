@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = 允许显示文件选择对话框。
 policy-AppAutoUpdate = 启用或禁用应用程序自动更新。
 policy-AppUpdatePin = 阻止 { -brand-short-name } 更新超过特定版本。
 policy-AppUpdateURL = 设置自定义的应用程序更新网址。
+policy-Authentication2 = 为支持集成身份验证的网站配置相关设置，并指定要禁用的 HTTP 身份验证方案。
 policy-Authentication = 为支持的网站配置集成身份验证。
 policy-AutofillAddressEnabled = 启用自动填写地址功能。
 policy-AutofillCreditCardEnabled = 启用自动填写付款方式功能。
