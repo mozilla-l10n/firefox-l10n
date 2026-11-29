@@ -7,6 +7,9 @@ about-translations-title = { -brand-short-name } аудармалары
 # The brief description of the Translations functionality on the page.
 about-translations-description = Жекелігіңізді құрметтейтін лезде аудармалар.
 about-translations-learn-more-link = Көбірек білу
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = { -brand-short-name } аудармаларын жабу
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = Бұл құрылғыда аударма қолжетімді емес

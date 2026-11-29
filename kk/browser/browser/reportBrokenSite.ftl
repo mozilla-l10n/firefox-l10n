@@ -35,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Басқа нәрсе
 report-broken-site-panel-instructions-other = Мәселені зерттеуге көмектесу үшін мәселені толықтай сипаттаңыз.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Мәселені толықтай сипаттаңыз (қосымша түрде)
 report-broken-site-panel-instructions-other-optional = Мәселені зерттеуге көмектесу үшін мәселені толықтай сипаттаңыз. (міндетті емес)
 report-broken-site-panel-description2 =
     .placeholder = Не болды? Не болады деп күттіңіз? Мәселені қайталау үшін керек қадамдарды сипаттаңыз.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Ақпаратты { $website } арқылы жіберу
 report-broken-site-panel-send-more-info-button =
     .label = Қосымша ақпарат жіберу
 report-broken-site-panel-button-cancel =
@@ -63,6 +69,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = Бақылаудан қорғаныс блоктаған нәрселер адрестерін жіберу
 report-broken-site-panel-url-input-label =
     .aria-label = Хабарланып жатқан беттің URL адресі
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = Диагностикалық деректерді қарау
 report-broken-site-panel-preview-button =
     .label = Есептемені алдын ала қарау
 report-broken-site-panel-preview-header2 =

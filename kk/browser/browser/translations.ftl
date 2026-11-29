@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = Аудару орындалуда
 translations-panel-settings-button =
     .aria-label = Аударма баптауларын басқару
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Бұл парақты аудару
+urlbar-translations-button-intro-2 =
+    .tooltiptext = { -brand-shorter-name } ішіндегі жекелік аудармаларды қолданып көріңіз
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Бұл парақты аудару керек пе?
 translations-panel-translate-button =
     .label = Аудару
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Бөлінген көріністегі лездік аудармалар
+    .tooltiptext = Бөлінген көріністегі лездік аудармалар
 translations-panel-translate-button-loading =
     .label = Күте тұрыңыз…
 translations-panel-translate-cancel =

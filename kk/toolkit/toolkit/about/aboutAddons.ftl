@@ -267,6 +267,9 @@ colorway-removal-notice-button = Жаңартылған түстер нұсқа�
 # This notice is only visible on Windows.
 forced-colors-theme-notice =
     .message = Сіздің Windows контраст параметрлері { -brand-short-name } темаларының орнына қолданылуда. { -brand-short-name } ішінде темаларды пайдалану үшін бұл баптауларды өшіріңіз.
+# Message-bar notice shown in the about:addons themes list view after users opt in into the Smart Window mode.
+smartwindow-themes-notice =
+    .message = { -smart-window-brand-name } жүйелік баптауларыңызға сәйкес келетін өзінің кірістірілген ашық және қараңғы темаларына ие.
 privacy-policy = Жекелік саясаты
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:

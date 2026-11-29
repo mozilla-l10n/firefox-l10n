@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Dopusti dijaloške okvire za biranje datoteke
 policy-AppAutoUpdate = Aktiviraj ili deaktiviraj automatsko aktualiziranje programa.
 policy-AppUpdatePin = Spriječi { -brand-short-name } da se aktualizira na noviju verziju od navedene.
 policy-AppUpdateURL = Postavi prilagođeni URL za aktualiziranje programa.
+policy-Authentication2 = Konfiguriraj integriranu autentifikaciju za web-stranice koje ju podržavaju i čije su HTTP sheme autentifikacije deaktivirane.
 policy-Authentication = Postavi integriranu provjeru autentičnosti za web-stranice koje to podržavaju.
 policy-AutofillAddressEnabled = Aktiviraj automatsko ispunjavanje za adrese.
 policy-AutofillCreditCardEnabled = Aktiviraj automatsko popunjavanje za načine plaćanja.

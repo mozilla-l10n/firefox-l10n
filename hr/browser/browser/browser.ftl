@@ -1786,10 +1786,18 @@ trustpanel-clear-cookies-subview-button-cancel = Odustani
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header-redesign =
     .title = Izbriši podatke web-stranice za { $host }
+trustpanel-clear-cookies-description-redesign = Bit ćeš odjavljen/a s web-stranice. Možda će isprazniti košarice kupnje.
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Zaštite veze za { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Podaci o vezi za { $host }
+trustpanel-connection-secure = Veza ove web-stranice je sigurna.
+trustpanel-connection-not-secure = Veza ove web-stranice nije sigurna.
+trustpanel-connection-not-secure-description = Za zaštitu od krađe nemoj unositi podatke poput lozinki ili kreditnih kartica.
 trustpanel-siteinformation-morelink = Više informacija o web-stranici
 trustpanel-blocker-see-all = Pogledaj sve
 trustpanel-blocker-see-trackers-button = Pogledaj programe za praćenje
@@ -1810,6 +1818,16 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [few] { $count } blokirana pratitelja
        *[other] { $count } blokiranih pratitelja
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] %1$d program za praćenje je blokiran na ovoj web-stranici
+        [few] %1$d programa za praćenje su blokirana na ovoj web-stranici
+       *[other] %1$d programa za praćenje je blokirano na ovoj web-stranici
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Na ovoj web-stranici nisu pronađeni programi za praćenje
+urlbar-trust-icon-tracking-protection-off-tooltip = Zaštita od praćenja je isključena za ovu web-stranicu
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1820,6 +1838,16 @@ trustpanel-tracking-header = { -brand-product-name } je dopustio sljedeće stvar
 trustpanel-tracking-description = Neki gumbi, obrasci i polja za prijavu možda neće raditi bez programa za praćenje.
 trustpanel-insecure-section-header = Tvoja veza nije sigurna
 trustpanel-insecure-description = Podaci koje šalješ na ovu web-stranicu nisu šifrirani. Mogu se pregledati, ukrasti ili promijeniti.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Web-stranica ne radi? Isprobaj ove korake.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Isključi ove kako bi vidio/vidjela hoće li to riješiti problem:
+trustpanel-report-broken-site-button = Prijavi neispravnu web-stranicu
+trustpanel-report-broken-site-description = Tvoj nam izvještaj pomaže poboljšati { -brand-short-name } za sve.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } međustranični kolačić za praćenje
@@ -1919,6 +1947,19 @@ trustpanel-blocker-section-header2 =
         [few] <span data-l10n-name="count"> { $count } </span> programa za praćenje su blokirana na ovoj web-stranici
        *[other] <span data-l10n-name="count"> { $count } </span> programa za praćenje je blokirano na ovoj web-stranici
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Privatnost koja tebi odgovara
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } otežava tvrtkama da te prate. Otvori štit za prikaz programa za praćenje koje smo blokirali.
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Proširenja
+trustpanel-site-issue-step-vpn = Ugrađeni VPN
+trustpanel-site-issue-step-etp = Poboljšana zaštita od praćenja
 
 ##  $count (String): the number of trackers blocked.
 
