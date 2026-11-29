@@ -751,6 +751,9 @@ support-share-ideas =
 
 ## Firefox newsletter
 
+newsletter-settings-heading =
+    .description = Dostávejte návody, rady a novinky, které vám pomohou co nejlépe využít aplikaci { -brand-product-name }.
+    .label = Zpravodaj { -brand-product-name }
 newsletter-sign-up-link =
     .label = Přihlásit se
 

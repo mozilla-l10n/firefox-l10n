@@ -415,8 +415,16 @@ smartwindow-onboarding-memories-both = Chaty a prohlížení
 smartwindow-onboarding-memories-browsing = Pouze procházení
 smartwindow-onboarding-memories-chats = Pouze chaty
 smartwindow-onboarding-memories-none = Neučit se z aktivity
+smartwindow-onboarding-memories-browsing-description =
+    { -brand-short-name.case-status ->
+        [with-cases] Prohlížení ve { -brand-short-name(case: "loc") }
+       *[no-cases] Prohlížení v aplikaci { -brand-short-name }
+    }
 smartwindow-onboarding-memories-chats-description = Chaty ve funkci { -smart-window-brand-name }
 smartwindow-onboarding-memories-none-description = Budete dostávat méně přizpůsobených návrhů a možná budete muset stejné informace v různých chatech opakovat.
+smartwindow-onboarding-default-window =
+    .description = Použije se při startu { -brand-short-name }, restartu nebo otevírání odkazů z jiných aplikací.
+    .label = Spouštět ve funkci { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Uložit a pokračovat
 
@@ -447,6 +455,10 @@ ai-smart-form-fill-edit-sources-button = Upravit zdroje
 ai-smart-form-fill-edit-sources-title = Úprava zdrojů
 ai-smart-form-fill-suggested-tabs-heading = Navrhované panely
 ai-smart-form-fill-other-tabs-heading = Další panely
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Přepnout výběr panelu „{ $tabTitle }“
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Zrušit
 ai-smart-form-fill-accept-tab-select-button =

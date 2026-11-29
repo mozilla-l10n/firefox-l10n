@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Server nenalezen
 neterror-malformed-uri-page-title = Neplatná adresa URL
 general-body-title = Buďte opatrní. Něco není v pořádku.
 problem-with-this-site-title = Zdá se, že s touto stránkou nastal problém
+neterror-http-auth-scheme-disabled-title = Způsob přihlášení na tuto stránku je zakázaný
 
 ## Error page actions
 
@@ -172,6 +173,7 @@ neterror-unsafe-content-type = Kontaktujte prosím vlastníky webového serveru 
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } nedůvěřuje { $hostname }, protože připojení není zabezpečené. Zkuste změnit adresu URL na HTTPS.
+neterror-http-auth-scheme-disabled = Pokud se k této stránce potřebujete přihlásit, obraťte se na správce systému.
 neterror-nss-failure-not-verified = Požadovanou stránku nelze zobrazit, protože nelze ověřit autenticitu přijatých dat.
 neterror-nss-failure-contact-website = Kontaktujte prosím vlastníky webového serveru a informujte je o tomto problému.
 # Variables:
@@ -287,6 +289,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } nenačetl tuto stránku, pro
 fp-neterror-blocked-by-policy-intro = Přístup k této stránce nebo webovému serveru byl zablokován vaší organizací.
 fp-neterror-http-auth-disabled-intro = Někdo, kdo se vydává za web, by se mohl pokusit ukrást například vaše uživatelské jméno, heslo nebo e-mail.
 fp-neterror-http-auth-disabled-secure-connection = Tato stránka vyžaduje zabezpečené připojení a pro její návštěvu nelze udělit výjimku.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = Server <strong>{ $hostname }</strong> vás požádal o přihlášení pomocí metody, která je v nastavení připojení vypnutá.
 fp-neterror-why-did-this-happen = Proč se to stalo?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Zdá se, že tento server používá starý software se známými bezpečnostními problémy.

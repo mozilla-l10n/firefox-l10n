@@ -254,6 +254,16 @@ ipprotection-locations-subview-promo =
     .heading = Posuňte ochranu na vyšší úroveň pomocí { -mozilla-vpn-brand-name }
     .message = Vyberte si z více než 300 lokalit a zajistěte ochranu všech svých aplikací až na 5 zařízeních.
 ipprotection-locations-subview-promo-button = Získejte { -mozilla-vpn-brand-name(case: "acc") }
+# Variables:
+#   $count (number) - The number of additional VPN locations available after setting Firefox as the default browser
+ipprotection-locations-subview-set-default-promo =
+    .heading = Více umístění. Více ochrany.
+    .message =
+        { $count ->
+            [one] Nastavte { -brand-short-name } jako výchozí a získejte o { $count } lokalitu více. Vaše odkazy se otevírají zde s integrovanou sítí VPN.
+            [few] Nastavte { -brand-short-name } jako výchozí a získejte o { $count } lokality více. Vaše odkazy se otevírají zde s integrovanou sítí VPN.
+           *[other] Nastavte { -brand-short-name } jako výchozí a získejte o { $count } lokalit více. Vaše odkazy se otevírají zde s integrovanou sítí VPN.
+        }
 ipprotection-locations-subview-set-default-promo-button =
     { -brand-short-name.case-status ->
         [with-cases] Otevírat odkazy ve { -brand-short-name(case: "gen") }
