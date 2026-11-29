@@ -1785,6 +1785,7 @@ urlbar-trust-icon-notsecure-label = 不安全
 #  $count (number): the number of trackers blocked.
 urlbar-trust-icon-trackers-blocked-longform-label = 已拦截 { $count } 个跟踪器
 urlbar-trust-icon-no-trackers-found-tooltip = 未在此网站上发现跟踪器
+urlbar-trust-icon-tracking-protection-off-tooltip = 已对此网站关闭跟踪保护
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1795,6 +1796,9 @@ trustpanel-tracking-header = 为使网站正常运作，{ -brand-product-name } 
 trustpanel-tracking-description = 拦截跟踪器可能会使某些按钮、表单、登录信息栏无法正常工作。
 trustpanel-insecure-section-header = 您的连接不安全
 trustpanel-insecure-description = 您发送到此网站的数据未加密，其可被查看、窃取、改动。
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = 网站无法正常使用？请尝试以下步骤。
 trustpanel-list-label-tracking-cookies = { $count } 个跨站跟踪性 Cookie
 trustpanel-list-label-tracking-content = 跟踪性内容
 trustpanel-list-label-fingerprinter = { $count } 个数字指纹跟踪程序
