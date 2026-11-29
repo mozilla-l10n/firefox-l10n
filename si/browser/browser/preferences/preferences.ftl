@@ -255,6 +255,12 @@ preferences-web-appearance-choice-dark2 =
     .title = අඩවියේ පසුබිම් හා අන්තර්ගතය සඳහා අඳුරු පෙනුමක් යොදාගන්න.
 preferences-web-appearance-link =
     .label = දිගු සහ තේමා තුළ { -brand-short-name } තේමා කළමනාකරණය කරන්න
+preferences-contrast-control-off =
+    .label = අක්‍රියයි
+    .accesskey = O
+preferences-contrast-control-custom =
+    .label = අභිරුචි
+    .accesskey = C
 preferences-colors-manage-button2 =
     .label = වර්ණ කළමනාකරණය
     .accesskey = C
@@ -307,6 +313,15 @@ settings-translations-subpage-download-languages-button =
 #   $size (string) - Download size in megabytes, formatted for the locale.
 settings-translations-subpage-download-language-option = { $language } (මෙ.බ. { $size })
     .label = { $language } (මෙ.බ. { $size })
+settings-translations-subpage-no-languages-downloaded =
+    .label = බාගන්නා ලද භාෂා නැත
+settings-translations-subpage-no-languages-added =
+    .label = භාෂාවක් එක් කර නැත
+settings-translations-subpage-download-progress = බාගැනෙමින් පවතී...
+# Variables:
+#   $language (string) - The localized display name of the language.
+#   $size (string) - The download size of the language in megabytes.
+settings-translations-subpage-download-error = බාගැනීමට නොහැකි විය { $language } (මෙ.බ. { $size })
 settings-translations-subpage-download-retry-button =
     .label = නැවත
 # Variables:
