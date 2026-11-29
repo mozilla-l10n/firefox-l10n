@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = Prijevod u tijeku
 translations-panel-settings-button =
     .aria-label = Upravljaj postavkama prijevoda
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Prevedi ovu stranicu
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Isprobaj privatne prijevode u { -brand-shorter-name(case: "loc") }
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Prevesti ovu stranicu?
 translations-panel-translate-button =
     .label = Prevedi
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Trenutni prijevodi u podijeljenom prikazu
+    .tooltiptext = Trenutni prijevodi u podijeljenom prikazu
 translations-panel-translate-button-loading =
     .label = Pričekaj …
 translations-panel-translate-cancel =

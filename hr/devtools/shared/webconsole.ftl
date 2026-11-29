@@ -226,9 +226,11 @@ webconsole-filter-button-requests = Zahtjevi
 # show or hide messages emitted by the browser itself (its privileged “chrome”
 # code), as opposed to web content.
 webconsole-filter-button-chrome = Preglednik
+webconsole-filter-button-chrome-tooltip = Prikaži poruke koje emitira sam preglednik
 # Only displayed in the Browser Console and the Browser Toolbox console, to
 # show or hide messages emitted by web content (websites).
 webconsole-filter-button-content = Sadržaj
+webconsole-filter-button-content-tooltip = Prikaži poruke koje emitira web sadržaj
 
 ## Console Settings menu.
 

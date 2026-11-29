@@ -226,6 +226,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = Pitaj prije zatvaranja više kartica
     .accesskey = P
+ask-on-close-multiple-tabs-pbmode =
+    .label = Pitaj prije zatvaranja više kartica u privatnim prozorima
+    .accesskey = v
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted

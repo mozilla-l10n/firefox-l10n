@@ -23,6 +23,11 @@ webconsole-commands-usage-unblock =
 # Displayed when a string is copied to the clipboard with the copy() command,
 # for example copy({hello: "world"}).
 webconsole-commands-copy-value-to-clipboard = Niz znakova je kopiran u međuspremnik.
+# Displayed when the copy() command can’t stringify an object. “copy” is a
+# function name and should not be translated.
+# Variables:
+#   $error (String) - The original error message.
+webconsole-commands-copy-error = Naredba `copy` nije uspjela, objekt se ne može pretvoriti u niz znakova: { $error }
 # Displayed when the :block command is successful.
 # Variables:
 #   $url (String) - The URL filter.

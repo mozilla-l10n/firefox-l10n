@@ -22,6 +22,7 @@ stub-cleanup-paveover-button = Aktualiziraj
 stub-cleanup-reinstall-button = Instaliraj ponovo
 stub-cleanup-checkbox-label = Očisti i ubrzaj. Vrati se na standardne postavke i izbriši stare dodatke.
 stub-installing-label = Trenutačno se instalira…
+stub-blurb-first2 = Stvoren da te štiti, a ne da te prati
 stub-blurb-second = Brz. Siguran. Automatski blokira programe za praćenje.
 stub-blurb-third = Hvala ti što s nama gradiš bolji web
 stub-blurb-first-devedition = Pripremi se graditi slobodan web
