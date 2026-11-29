@@ -226,6 +226,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = 关闭多个标签页前先询问
     .accesskey = m
+ask-on-close-multiple-tabs-pbmode =
+    .label = 在隐私窗口中关闭多个标签页前先询问
+    .accesskey = v
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
