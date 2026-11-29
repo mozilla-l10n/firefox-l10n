@@ -1601,7 +1601,7 @@ addressbar-restore-dismissed-suggestions-button-2 =
 
 ## Privacy Section - Content Blocking
 
-content-blocking-enhanced-tracking-protection = Protección antirrastreo mejorada
+content-blocking-enhanced-tracking-protection = Protección mejorada contra el rastreo
 content-blocking-section-top-level-description = Los rastreadores te siguen en línea para recopilar información sobre tus hábitos e intereses de navegación. { -brand-short-name } bloquea muchos de estos rastreadores y otros scripts maliciosos.
 content-blocking-learn-more = Más información
 content-blocking-fpi-incompatibility-warning = Estás usando First Party Isolation (FPI), que reemplaza algunas de las configuraciones de cookies de { -brand-short-name }.
@@ -2116,7 +2116,7 @@ preferences-ai-controls-header3 =
 security-privacy-status-ok-header = { -brand-short-name } te está protegiendo
 # This is the header above a section telling the user about problems in their settings
 security-privacy-status-problem-header = { -brand-short-name } recomienda algunas mejoras de seguridad
-security-privacy-status-ok-label = Protección de seguimiento mejorada habilitada
+security-privacy-status-ok-label = La protección mejorada contra el rastreo está activada
 security-privacy-status-problem-label = Hemos encontrado ajustes que afectan a tu protección.
 security-privacy-status-problem-helper-label = Ver problemas
 security-privacy-status-pending-trackers-label = Consultando cuántos rastreadores bloqueó { -brand-short-name } durante el último mes

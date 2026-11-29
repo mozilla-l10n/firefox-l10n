@@ -1633,11 +1633,11 @@ trustpanel-etp-label-disabled = La protección mejorada contra el rastreo está 
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
-    .aria-label = Protección mejorada contra rastreo: Activada para { $host }
+    .aria-label = Protección mejorada contra el rastreo: Activada para { $host }
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-off =
-    .aria-label = Protección mejorada contra rastreo: Desactivada para { $host }
+    .aria-label = Protección mejorada contra el rastreo: Desactivada para { $host }
 trustpanel-etp-description-enabled = Si algo parece que no funciona en este sitio, intenta desactivar las protecciones.
 trustpanel-etp-description-disabled = { -brand-product-name } piensa que las empresas deberían seguirte menos. Bloqueamos tantos rastreadores como podemos cuando se activan las protecciones.
 trustpanel-connection-label-secure = Conexión segura

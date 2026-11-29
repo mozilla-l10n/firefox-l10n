@@ -29,8 +29,8 @@ protection-report-page-summary = { -brand-short-name } puede proteger tu privaci
 # This message shows when at least some protections are turned on, we are more assertive compared to the message above, Firefox is actively protecting you.
 protection-report-page-summary-default = { -brand-short-name } protege tu privacidad tras bambalinas mientras navegas. Este es un resumen personalizado de estas protecciones, incluyendo herramientas para tomar el control de tu vida en línea.
 protection-report-settings-link = Administra tu configuración de privacidad y seguridad
-etp-card-title-always = Protección de rastreo mejorada: siempre activa
-etp-card-title-custom-not-blocking = Protección de rastreo mejorada: desactivada
+etp-card-title-always = Protección mejorada contra el rastreo: Siempre activada
+etp-card-title-custom-not-blocking = Protección mejorada contra el rastreo: DESACTIVADA
 etp-card-content-description = { -brand-short-name } bloquea automáticamente a las compañías que te siguen en secreto por la web.
 protection-report-etp-card-content-custom-not-blocking = Todas las protecciones están desactivadas en este momento. Selecciona qué rastreadores bloquear administrando los ajustes de protección de { -brand-short-name }.
 protection-report-manage-protections = Administrar los ajustes
@@ -169,40 +169,40 @@ monitor-resolve-breaches-link = Resolver filtraciones
 ##   $percentage (Number) - Percentage this type of tracker contributes to the whole graph
 
 bar-tooltip-social =
-    .title = Rastreadores de red social
     .aria-label =
         { $count ->
             [one] { $count } rastreador de red social ({ $percentage } %)
            *[other] { $count } rastreadores de red social ({ $percentage } %)
         }
+    .title = Rastreadores de red social
 bar-tooltip-cookie =
-    .title = Cookies de rastreo multisitio
     .aria-label =
         { $count ->
             [one] { $count } cookie de rastreo multisitio ({ $percentage } %)
            *[other] { $count } cookies de rastreo multisitio ({ $percentage } %)
         }
+    .title = Cookies de rastreo multisitio
 bar-tooltip-tracker =
-    .title = Contenido de rastreo
     .aria-label =
         { $count ->
             [one] { $count } contenido de rastreo ({ $percentage } %)
            *[other] { $count } contenidos de rastreo ({ $percentage } %)
         }
+    .title = Contenido de rastreo
 bar-tooltip-fingerprinter =
-    .title = Huellas dactilares
     .aria-label =
         { $count ->
             [one] { $count } identificador ({ $percentage } %)
            *[other] { $count } identificadores ({ $percentage } %)
         }
+    .title = Huellas dactilares
 bar-tooltip-cryptominer =
-    .title = Criptomineros
     .aria-label =
         { $count ->
             [one] { $count } criptominero ({ $percentage } %)
            *[other] { $count } criptomineros ({ $percentage } %)
         }
+    .title = Criptomineros
 # Privacy Metrics Card
 privacy-metrics-title = Protecciones de privacidad
 # Variables:

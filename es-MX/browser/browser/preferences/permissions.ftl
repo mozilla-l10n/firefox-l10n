@@ -81,8 +81,8 @@ permissions-invalid-uri-label = Introduzca un nombre de servidor válido
 
 permissions-exceptions-etp-window2 =
     .style = { permissions-window2.style }
-    .title = Excepciones de Protección de rastreo mejorada
-permissions-exceptions-manage-etp-desc = Puedes determinar en qué sitios desactivar la Protección de rastreo mejorada. Escribe la dirección exacta del sitio que deseas configurar y luego haz clic en Agregar excepción.
+    .title = Excepciones de la protección mejorada contra el rastreo
+permissions-exceptions-manage-etp-desc = Puedes especificar en qué sitios web se desactiva la protección mejorada contra el rastreo. Escribe la dirección exacta del sitio que deseas administrar y luego haz clic en Agregar excepción.
 
 ## Exceptions - Cookies
 
