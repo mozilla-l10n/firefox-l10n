@@ -7,6 +7,9 @@ about-translations-title = { -brand-short-name } prijevodi
 # The brief description of the Translations functionality on the page.
 about-translations-description = Trenutni prijevodi koji poštuju tvoju privatnost.
 about-translations-learn-more-link = Saznaj više
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = Zatvori { -brand-short-name } prijevode
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = Prevođenje nije dostupno na ovom uređaju

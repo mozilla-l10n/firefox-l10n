@@ -78,5 +78,5 @@ connection-dns-over-https-url-item-default =
     .tooltiptext = Standardny URL za rozpušćowanje DNS pśez HTTPS wužywaś
 connection-dns-over-https-url-custom =
     .label = Swójski
-    .tooltiptext = Zapodajśo preferěrowany URL za rozwězowanje DNS pśez HTTPS
+    .tooltiptext = Zapódajśo preferěrowany URL za rozwězowanje DNS pśez HTTPS
     .accesskey = S

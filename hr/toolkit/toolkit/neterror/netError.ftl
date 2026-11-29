@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Server nije pronađen
 neterror-malformed-uri-page-title = Neispravan URL
 general-body-title = Oprez. Nešto nije u redu.
 problem-with-this-site-title = Čini se da postoji problem s ovom web stranicom
+neterror-http-auth-scheme-disabled-title = Način prijave na ovoj web-stranici je isključena
 
 ## Error page actions
 
@@ -113,6 +114,7 @@ neterror-unsafe-content-type = Kontaktiraj vlasnike web stranice i obavijesti ih
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } ne vjeruje stranici { $hostname } jer veza nije sigurna. Pokušaj promijeniti URL na HTTPS.
+neterror-http-auth-scheme-disabled = Ako se moraš prijaviti na ovu web-stranicu, obrati se administratoru sustava.
 neterror-nss-failure-not-verified = Stranicu koju pokušavaš vidjeti nije moguće prikazati, jer nije moguće provjeriti autentičnost primljenih podataka.
 neterror-nss-failure-contact-website = Kontaktiraj vlasnike web stranice i obavijesti ih o ovom problemu.
 # Variables:
@@ -187,6 +189,9 @@ fp-neterror-net-timeout-intro = Server na <strong>{ $hostname }</strong> treba p
 #   $responsestatus (Number) - HTTP response status code (e.g., 404).
 #   $responsestatustext (String) - HTTP response status text (e.g., "Not Found", always in English).
 fp-neterror-http-error-intro = Server na <strong>{ $hostname }</strong> je poslao grešku: { $responsestatus } { $responsestatustext }
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> te je zamolio da se prijaviš pomoću načina prijave koji je isključen u tvojim postavkama veze.
 fp-neterror-why-did-this-happen = Zašto se ovo dogodilo?
 fp-neterror-offline-what-can-you-do-body = Pokušaj se povezati na jednom drugom uređaju. Provjeri modem ili router. Prekini vezu i ponovo se spoji na Wi-Fi.
 fp-learn-more-about-https-connections = Saznaj više o HTTPS vezama

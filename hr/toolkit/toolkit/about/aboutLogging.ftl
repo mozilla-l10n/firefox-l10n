@@ -62,6 +62,11 @@ about-logging-preset-gfx-description = Moduli zapisnika za dijagnosticiranje gra
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Moduli zapisnika za dijagnosticiranje problema koji su specifični za Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Način unosa
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Moduli za zapisivanje problema s tipkovnicom, uključujući uređivač načina unosa (IME)
 about-logging-preset-custom-label = Prilagođeno
 about-logging-preset-custom-description = Ručno odabrani moduli zapisnika
 # Error handling

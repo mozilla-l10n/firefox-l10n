@@ -51,3 +51,23 @@ dom-form-validation-step-mismatch-one-value = Odaberi ispravnu vrijednost. Najbl
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = Odaberi vrijednost između { $minimum } i { $maximum }.
 dom-form-validation-bad-input-number = Upiši broj.
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long =
+    { $maxLength ->
+        [one] Skrati ovaj tekst na { $maxLengthText } znak ili manje (trenutačni broj znakova: { $textLength }).
+        [few] Skrati ovaj tekst na { $maxLengthText } znaka ili manje (trenutačni broj znakova: { $textLength }).
+       *[other] Skrati ovaj tekst na { $maxLengthText } znakova ili manje (trenutačni broj znakova: { $textLength }).
+    }
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] Koristi barem { $minLengthText } znak (trenutačni broj znakova: { $textLength }).
+        [few] Koristi barem { $minLengthText } znaka (trenutačni broj znakova: { $textLength }).
+       *[other] Koristi barem { $minLengthText } znakova (trenutačni broj znakova: { $textLength }).
+    }

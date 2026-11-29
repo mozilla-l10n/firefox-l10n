@@ -224,7 +224,7 @@ webconsole-filter-button-info = Info
 webconsole-filter-button-debug = Za zmólkami pytaś
 webconsole-filter-button-css = CSS
 # Tooltip of the CSS button when the filter is not enabled.
-webconsole-filter-button-css-inactive-tooltip = Stilowe pśedłogi budu se znowegp za zmólkami analyzěrowaś. Aktualizěrujśo bok, aby zmólki ze stilowych pśedłogow wiźeł, kótarež su se pśez JavaScript změnili.
+webconsole-filter-button-css-inactive-tooltip = Stilowe pśedłogi budu se znowego za zmólkami analyzěrowaś. Aktualizěrujśo bok, aby zmólki ze stilowych pśedłogow wiźeł, kótarež su se pśez JavaScript změnili.
 # Requests made with XMLHttpRequest or fetch().
 webconsole-filter-button-xhr = XHR
 # All network requests, e.g. for images or scripts.
