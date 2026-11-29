@@ -17,6 +17,18 @@ firefox-relay-must-login-to-account = { -relay-brand-name } වි-තැපැ�
 firefox-relay-get-unlimited-masks =
     .label = වැසුම් කළමනාකරණය
     .accesskey = M
+# $count (Number) - The number of free email masks the user has used
+firefox-relay-reuse-masks-header =
+    { $count ->
+       *[other] ඔබ සියලු නොමිලේ වි-තැපැල් වැසුම් { $count } භාවිතා කර ඇත
+    }
+# Description following warning that the user has used all their free email masks.
+# The user is presented a list of recently used masks to select, or they can click a button to see all masks.
+firefox-relay-reuse-masks-description-v2 = ඔබට වැස්මක් යළි භාවිතයට හැකිය හෝ තේරීමට සියල්ල බලන්න.
+firefox-relay-reuse-masks-select-label = මෑත වැස්මක් තෝරන්න
+firefox-relay-see-all-masks =
+    .label = සියලු වැසුම් දකින්න
+    .accesskey = S
 # This is followed, on a new line, by firefox-relay-opt-in-subtitle-1
 firefox-relay-opt-in-title-1 = ඔබගේ වි-තැපෑල රැකගන්න:
 # This is preceded by firefox-relay-opt-in-title-1 (on a different line), which
@@ -24,6 +36,8 @@ firefox-relay-opt-in-title-1 = ඔබගේ වි-තැපෑල රැකග�
 firefox-relay-opt-in-subtitle-1 = { -relay-brand-name } වි-තැපැල් වැස්මක් දමන්න
 firefox-relay-use-mask-title-1 = වි-තැපැල් වැස්මක් දමන්න
 firefox-relay-use-mask-title = { -relay-brand-name } වි-තැපැල් වැස්මක් දමන්න
+# This is followed, on a new line, by firefox-relay-opt-in-subtitle-b
+firefox-relay-opt-in-title-b = නොමිලේ වි-තැපැල් වැස්මක් ගන්න
 firefox-relay-opt-in-confirmation-enable-button =
     .label = වි-තැපැල් වැස්ම දමන්න
     .accesskey = U
@@ -33,3 +47,7 @@ firefox-relay-opt-in-confirmation-disable =
 firefox-relay-opt-in-confirmation-postpone =
     .label = දැන් නොවේ
     .accesskey = N
+
+## The "with-domain" variation of the Relay offer popup
+
+firefox-relay-and-fxa-popup-notification-header-with-domain = නොමිලේ වි-තැපැල් වැස්මක් ගන්න
