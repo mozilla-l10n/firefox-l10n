@@ -908,6 +908,7 @@ urlbar-result-dates-ends-today = { $name } · Opa ko árape
 
 urlbar-result-flight-status-status-ontime = Aravoitépe
 urlbar-result-flight-status-status-inflight = Ovevehápe
+urlbar-result-flight-status-status-cancelled = Hejapyre
 
 ## Strings used for buttons in the urlbar
 
@@ -1829,6 +1830,13 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> Tapykuehoha ojejoko ko tendápe
        *[other] <span data-l10n-name="count">{ $count }</span> Tapykuehohaita ojejoko ko tendápe
     }
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Jepysokue
+trustpanel-site-issue-step-vpn = VPN juajupyre
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
