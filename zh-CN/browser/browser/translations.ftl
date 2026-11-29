@@ -62,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = 要翻译此页面吗？
 translations-panel-translate-button =
     .label = 翻译
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = 分屏打开即时翻译
+    .tooltiptext = 分屏打开即时翻译
 translations-panel-translate-button-loading =
     .label = 请稍候…
 translations-panel-translate-cancel =

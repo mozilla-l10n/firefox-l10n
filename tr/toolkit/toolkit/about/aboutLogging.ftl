@@ -68,6 +68,11 @@ about-logging-preset-gfx-description = Grafik sorunlarını teşhis etmeye yöne
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Microsoft Windows’a özgü sorunları teşhis etmeye yönelik log modülleri
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Giriş yöntemi
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Giriş yöntemi düzenleyici (IME) dahil, klavye sorunlarını teşhis etmeye yönelik log modülleri
 about-logging-preset-custom-label = Özel
 about-logging-preset-custom-description = Log modüllerini kendim seçeceğim
 # Error handling

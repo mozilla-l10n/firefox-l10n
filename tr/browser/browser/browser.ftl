@@ -1862,6 +1862,11 @@ trustpanel-insecure-description = Bu siteye gönderdiğiniz veriler şifrelenmem
 # Title of the subview opened by trustpanel-fix-site-issue-button.
 trustpanel-site-issue-header =
     .title = Site çalışmıyor mu? Bu adımları deneyin.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Sorunun düzelip düzelmediğini görmek için şunları kapatın:
 trustpanel-report-broken-site-button = Bozuk siteyi rapor et
 trustpanel-report-broken-site-description = Raporunuz { -brand-short-name } tarayıcısını geliştirmemize yardımcı oluyor.
 trustpanel-list-label-tracking-cookies =
@@ -1948,6 +1953,11 @@ trustpanel-blocker-section-header2 =
         [one] Bu sitede <span data-l10n-name="count">{ $count }</span> takip kodu engellendi
        *[other] Bu sitede <span data-l10n-name="count">{ $count }</span> takip kodu engellendi
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Size en uygun gizlilik
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } şirketlerin sizi izlemesini zorlaştırır. Engellediğimiz takip kodlarını görmek için kalkanı açın.
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes

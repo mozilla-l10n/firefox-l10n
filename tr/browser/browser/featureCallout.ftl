@@ -199,6 +199,8 @@ tab-groups-2026-onboarding-cta-button = Grup oluştur
 ## user has allowed, even while the browser is closed.
 
 closed-browser-notifications-callout-title = { -brand-short-name } kapalıyken de web bildirimleri alın
+# <a data-l10n-name="learn-more"> is a link to a support article.
+closed-browser-notifications-callout-body = İzin verdiğiniz siteler artık { -brand-short-name } kapalı olsa bile bildirim gönderebilir. <a data-l10n-name="learn-more">Daha fazla bilgi alın</a>
 # Opens the notification settings.
 closed-browser-notifications-callout-manage-button = Yönet
 # Stops notifications from being delivered while the browser is closed.

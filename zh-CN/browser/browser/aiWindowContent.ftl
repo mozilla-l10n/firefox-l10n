@@ -152,6 +152,12 @@ action-log-searching-web-with-exa = 正在使用 <a data-l10n-name="exa-link">Ex
 # should not be translated. The <a> wraps "Exa" as a link to a support
 # article explaining the third-party web search integration.
 action-log-searched-web-with-exa = 已使用 <a data-l10n-name="exa-link">Exa</a> 在网上搜索
+# Shown instead of action-log-searched-web-with-exa when Exa both searched the
+# web and wrote the reply shown to the user, rather than the assistant answering
+# from the search results. Exa is the name of a third-party web search API and a
+# brand name that should not be translated. The <a> wraps "Exa" as a link to a
+# support article explaining the third-party web search integration.
+action-log-searched-and-answered-with-exa = 已由 <a data-l10n-name="exa-link">Exa</a> 搜索并回答
 action-log-checking-memories = 正在检查记忆
 action-log-checked-memories = 已检查记忆
 action-log-searching-settings = 正在搜索设置
@@ -159,6 +165,12 @@ action-log-searched-settings = 已搜索设置
 # Variables
 #   $count (Number) - how many tool steps completed in the turn
 action-log-completed-steps = 已完成 { $count } 个步骤
+# A step in the assistant action log, which lists the model used for the response.
+# Variables
+#   $model (String) - name of the model that answered
+action-log-picked-model = 为任务选用的模型：{ $model }
+# Header of the assistant action log while the assistant picks the model for the response.
+action-log-deciding-model = 正在选择最佳模型
 
 ## Assistant Loader
 

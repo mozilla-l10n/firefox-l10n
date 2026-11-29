@@ -7,6 +7,9 @@ about-translations-title = { -brand-short-name } 翻译
 # The brief description of the Translations functionality on the page.
 about-translations-description = 尊重隐私的即时翻译。
 about-translations-learn-more-link = 详细了解
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = 关闭 { -brand-short-name } 翻译
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = 此设备无法使用翻译
