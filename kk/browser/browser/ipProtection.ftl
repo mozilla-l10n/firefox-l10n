@@ -187,6 +187,9 @@ ipprotection-button-turn-vpn-off-1 = Сөндіру
 
 ## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
 
+# Variables
+#   $endDate (date) - The date the promotion ends, formatted as month and day (e.g. "January 31")
+ipprotection-unlimited-bandwidth-promo = { DATETIME($endDate, day: "numeric", month: "long") } дейін шектеусіз өткізу жолағы
 ipprotection-unlimited-bandwidth-upgraded = Шексіз өткізу қабілеті
 
 ## Location controls
@@ -215,6 +218,15 @@ ipprotection-locations-subview-promo =
     .heading = { -mozilla-vpn-brand-name } арқылы қорғанысты одан әрі арттырыңыз
     .message = 300-ден астам орналасуды таңдаңыз және барлық қолданбаларыңызды қорғаңыз - 5 құрылғыға дейін.
 ipprotection-locations-subview-promo-button = { -mozilla-vpn-brand-name } алу
+# Variables:
+#   $count (number) - The number of additional VPN locations available after setting Firefox as the default browser
+ipprotection-locations-subview-set-default-promo =
+    .heading = Көбірек орындар. Көбірек қорғау.
+    .message =
+        { $count ->
+           *[other] { -brand-short-name } өнімін үнсіз келісім бойынша етіп орнатыңыз және тағы { $count } орынға қол жеткізіңіз. Сілтемелеріңіз VPN кірістірілген осы жерде ашылады.
+        }
+ipprotection-locations-subview-set-default-promo-button = Сілтемелерді { -brand-short-name } арқылы ашу
 
 ## VPN paused state
 
@@ -251,6 +263,14 @@ ipprotection-message-bandwidth-warning =
 ipprotection-message-bandwidth-warning-mb =
     .heading = VPN лимитіне жақындадыңыз
     .message = Бұл айда қалған { $maxUsage } ГБ ішінен сізде { $usageLeft } МБ қалды.
+# Variables
+#   $additionalLocationsCount (number) - The number of additional VPN locations now available
+ipprotection-message-default-browser-confirmation =
+    .heading =
+        { $additionalLocationsCount ->
+           *[other] Сізде тағы { $additionalLocationsCount } VPN орны бар
+        }
+    .message = { -brand-short-name } өнімін үнсіз келісім бойынша таңдағаныңыз үшін рақмет. Шолуға болатын қосымша орындарды қостық.
 ipprotection-message-continuous-onboarding-intro = Орналасқан жеріңізді жасыру және шолуыңызға қосымша шифрлеуді қосу үшін VPN іске қосыңыз.
 ipprotection-message-continuous-onboarding-autostart = { -brand-short-name } браузерін әр ашқан сайын қосымша қорғаныс қабатын қамтамасыз ету үшін <a data-l10n-name="setting-link">VPN-ді автоматты түрде іске қосылатындай етіп баптаңыз</a>.
 ipprotection-message-continuous-onboarding-site-settings = { -brand-short-name } қай веб-сайттар үшін VPN қолдануды таңдағаныңызды есте сақтайды. Бұл тізімді кез келген уақытта <a data-l10n-name="setting-link">баптаулар</a> бөлімінде өзгерте аласыз.
@@ -261,6 +281,12 @@ ipprotection-come-back-title = Кірістірілген VPN-ді қолдан�
 ipprotection-message-body-hide-location = Көбірек жекелік пен басқару үшін { -brand-product-name } ішінде шолу кезінде орналасуыңызды жасырыңыз.
 ipprotection-connection-status-generic-error-title-1 = VPN-ге қосылу мүмкін болмады
     .aria-label = VPN-ге қосылу мүмкін болмады
+ipprotection-connection-status-try-again-button = Қайтадан көру
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn = VPN-сіз жалғастыру
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title = Қайта әрекет жасалуда…
+    .aria-label = Қайта әрекет жасалуда…
 
 ## IP Protection bandwidth callouts
 

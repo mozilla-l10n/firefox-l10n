@@ -898,7 +898,61 @@ urlbar-result-dates-ends-today = { $name } · Završava danas
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
 
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = Ne prikazuj prijedloge stanja leta
+    .accesskey = n
 urlbar-result-flight-status-status-ontime = Na vrijeme
+urlbar-result-flight-status-status-inflight = U letu
+urlbar-result-flight-status-status-arrived = Sletio
+urlbar-result-flight-status-status-cancelled = Otkazano
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Kasni do { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = Preostalo je { $timeLeft }
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = Prijedlozi stanja leta
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } protiv { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } u { $time }
+urlbar-result-sports-status-live = Aktualno
+urlbar-result-sports-status-final = Konačno
+urlbar-result-menu-dont-show-sports = Ne prikazuj sportske prijedloge
+    .accesskey = N
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Sportski prijedlozi
 
 ## Strings used for buttons in the urlbar
 
@@ -1032,6 +1086,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Nedavne pretrage
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Prečaci
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1723,6 +1782,10 @@ trustpanel-clear-cookies-header =
 trustpanel-clear-cookies-description = Uklanjanje kolačića i podataka web-stranice će te možda odjaviti s web-stranice i isprazniti košaricu.
 trustpanel-clear-cookies-subview-button-clear = Izbriši
 trustpanel-clear-cookies-subview-button-cancel = Odustani
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Izbriši podatke web-stranice za { $host }
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =

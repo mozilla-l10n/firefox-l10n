@@ -6,8 +6,11 @@ report-broken-site-mainview-title = Сынған сайт туралы хаба�
 report-broken-site-panel-header =
     .label = Сынған сайт туралы хабарлау
     .title = Сынған сайт туралы хабарлау
+report-broken-site-panel-intro-text2 = Сіздің есебіңіз бізге { -brand-product-name } өнімін барлығы үшін жақсартуға көмектеседі.
 report-broken-site-panel-intro-text = Есептеме жіберу { -brand-product-name } ішіндегі мәселелерді түсінуге және оны барлығы үшін жақсартуға көмектеседі.
 report-broken-site-panel-learn-more-link = Көбірек білу
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = Сайт адресі
 report-broken-site-panel-url-label = Сынған сайттың URL адресі
 report-broken-site-panel-reason-intro-text = Не жұмыс істемейді?
 report-broken-site-panel-reason-load-moz-box-button =

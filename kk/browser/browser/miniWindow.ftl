@@ -11,6 +11,11 @@ mini-window-close-button =
 mini-window-restore-button =
     .label = Бетті кері қою
     .tooltiptext = Бетті кері қою
+# Button appearing in a Mini Window that was opened from a link on a webpage.
+# Clicking the button will move the Mini Window tab to the window it was opened from.
+mini-window-link-restore-button =
+    .label = Бетті терезеге жылжыту
+    .tooltiptext = Бетті терезеге жылжыту
 
 ## These strings are used as the label and tooltip for the button that mutes
 ## and unmutes the mini window's tab. The button only appears while the tab is
@@ -61,6 +66,17 @@ move-to-mini-window =
            *[other] Мини терезелерге жылжыту
         }
     .accesskey = М
+# Moves full tabs to Mini Windows, one window per tab.
+# Appears as an option for the context menu "Move to"
+# Variables
+#  $tabCount (Number): The number of tabs that will be moved.
+move-to-mini-window-alt =
+    .label =
+        { $tabCount ->
+            [1] Мини терезе
+           *[other] Мини терезелер
+        }
+    .accesskey = и
 
 ## These strings label the Screenshots overlay while it is being used to pick
 ## what to move into a Mini Window.
@@ -72,5 +88,9 @@ mini-window-overlay-instructions = Мини терезеге жылжыту үш
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
 mini-window-panel-header = Мини терезеге нені жылжыту керектігін таңдаңыз
+# Selection for what to move to a Mini Window
+mini-window-panel-part-of-page = Беттің бөлігі
+# Selection for what to move to a Mini Window
+mini-window-panel-full-page = Толық бет
 mini-window-panel-move-selection = Таңдауды жылжыту
 mini-window-panel-move-full-tab = Бетті толығымен жылжыту

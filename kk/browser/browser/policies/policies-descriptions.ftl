@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Файлды таңдау сұхбат тер
 policy-AppAutoUpdate = Қолданбаны автожаңартуды іске қосу немесе сөндіру.
 policy-AppUpdatePin = { -brand-short-name } көрсетілген нұсқадан әрі қарай жаңартылуға тыйым салу.
 policy-AppUpdateURL = Қолданбаны жаңартудың таңдауыңызша URL-ын орнату.
+policy-Authentication2 = Оны қолдайтын веб-сайттар үшін кірістірілген аутентификацияны және қандай HTTP аутентификация сұлбалары сөндірілгенін баптау.
 policy-Authentication = Құрамдас аутентификациясын қолдайтын веб-сайттары үшін оны баптау.
 policy-AutofillAddressEnabled = Адрестер үшін автотолтыруды іске қосу.
 policy-AutofillCreditCardEnabled = Төлем әдістері үшін автотолтыруды іске қосу.

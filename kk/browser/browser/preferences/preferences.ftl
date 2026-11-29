@@ -17,6 +17,12 @@ non-technical-privacy-heading =
 preferences-privacy-relay-available =
     .description = Пошта жәшігін спамнан қорғау үшін нақты электрондық пошта адресіңізді жасырады.
     .label = { -relay-brand-name } эл. пошта маскаларын ұсыну
+preferences-window-lock-macos =
+    .description = Компьютеріңіз құлыпталғаннан, ұйқы режиміне өткеннен немесе экран сақтағышы қосылғаннан кейін { -brand-short-name } құрылғы паролін немесе кіру кілтін сұрайды.
+    .label = Жеке терезелерді автоматты түрде құлыптау
+preferences-window-lock-windows =
+    .description = Компьютеріңіз құлыпталғаннан кейін { -brand-short-name } құрылғы паролін немесе кіру кілтін сұрайды.
+    .label = Жеке терезелерді автоматты түрде құлыптау
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -220,6 +226,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = Бірнеше бетті жабу бұрын сұрау
     .accesskey = ш
+ask-on-close-multiple-tabs-pbmode =
+    .label = Жеке терезелерде бірнеше бетті жабу алдында сұрау
+    .accesskey = ы
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -652,6 +661,9 @@ support-share-ideas =
 
 ## Firefox newsletter
 
+newsletter-settings-heading =
+    .description = { -brand-product-name } тәжірибеңіз сіз үшін барынша тиімді болуы үшін нұсқаулықтарды, кеңестерді және жаңалықтарды алыңыз.
+    .label = { -brand-product-name } ақпараттық бюллетені
 newsletter-sign-up-link =
     .label = Тіркелу
 

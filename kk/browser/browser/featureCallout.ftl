@@ -198,6 +198,9 @@ tab-groups-2026-onboarding-cta-button = Топты жасау
 ## Shown after the browser starts delivering notifications from sites the
 ## user has allowed, even while the browser is closed.
 
+closed-browser-notifications-callout-title = { -brand-short-name } жабық кезінде веб-хабарландыруларды алу
+# <a data-l10n-name="learn-more"> is a link to a support article.
+closed-browser-notifications-callout-body = Сіз рұқсат берген сайттар енді { -brand-short-name } жабық болса да хабарландырулар жібере алады. <a data-l10n-name="learn-more">Көбірек білу</a>
 # Opens the notification settings.
 closed-browser-notifications-callout-manage-button = Басқару
 # Stops notifications from being delivered while the browser is closed.
