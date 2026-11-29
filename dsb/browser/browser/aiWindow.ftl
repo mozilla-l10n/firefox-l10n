@@ -483,6 +483,7 @@ ai-smart-form-fill-stop-finding-suggestions =
 ai-smart-form-fill-success-heading = Naraźenja su se formularoju pśidali
 ai-smart-form-fill-success-description = Pśeglědujśo formular a wupołniśo zbytne póla, nježli až jen wótpósćełaśo.
 ai-smart-form-fill-no-changes-heading = Njejo se nic formularoju pśidało
+ai-smart-form-fill-no-changes-description = Někotare póla su se snaź změnili abo su južo wupołnjone byli. Aby znowego wopytał, wuprozniśo pólo, wubjeŕśo jo a wubjeŕśo pón Ze žrědłow zapisaś.
 ai-smart-form-fill-no-suggestions-heading = Žedne naraźenja namakane
 ai-smart-form-fill-error-try-again-heading = Naraźenja njejsu se formularoju pśidali
 ai-smart-form-fill-error-try-again-description = Něco njejo se raźiło. Wopytajśo znowego, naraźenja pśidaś.
