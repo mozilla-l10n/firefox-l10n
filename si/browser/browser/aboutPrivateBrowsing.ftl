@@ -52,6 +52,10 @@ about-private-browsing-pin-promo-link-text =
     }
 about-private-browsing-pin-promo-title = සුරකින ලද දත්තකඩ හෝ ඉතිහාස නැත. ඔබගේ වැඩතලය හරහා කිසිවෙකු නොබලන ලෙස පිරික්සන්න.
 
+## Strings used in a promotion message for Firefox Relay
+
+about-private-browsing-relay-promo-link-text = වි-තැපැල් වැසුම් අත්විඳින්න
+
 ## Strings used in a promotion message for cookie banner reduction
 
 about-private-browsing-cookie-banners-promo-body = අපි දැන් බොහෝ දත්තකඩ පතාක ස්වයංක්‍රියව ප්‍රතික්‍ෂේප කරන්නෙමු, එවිට ඔබව අවම ලුහුබැඳීමකට පමණක් ලක්වන අතර අවධානය වෙනතකට නොයවා පිරික්සීමට හැකිය.
