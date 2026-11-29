@@ -132,6 +132,9 @@ extension-controlling-websites-content-blocking-all-trackers = Questa impostazio
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config = Le impostazioni di { -brand-short-name } relative alla connessione a Internet sono attualmente gestite da <img data-l10n-name="icon"/> <strong>{ $name }</strong>.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh = Le impostazioni relative a DNS su HTTPS sono attualmente gestite da <img data-l10n-name="icon"/> <strong>{ $name }</strong>.
 # This string is shown after the user disables an extension to notify the user
 # how to enable an extension that they disabled.
 #
