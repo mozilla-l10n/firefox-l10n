@@ -14,6 +14,7 @@ neterror-dns-not-found-title = 找不到服务器
 neterror-malformed-uri-page-title = 无效网址
 general-body-title = 当心，似乎有异常情况。
 problem-with-this-site-title = 此网站似乎存在问题
+neterror-http-auth-scheme-disabled-title = 此网站的登录方式已关闭
 
 ## Error page actions
 
@@ -41,8 +42,30 @@ neterror-search-cta-title = 无法连接此网站
 neterror-search-cta-intro2 = 无法连接到 <strong>{ $hostname }</strong> 的服务器。
 # Heading above the list of recovery hints on the search CTA error page.
 neterror-search-cta-things-to-try = 请尝试以下步骤：
+neterror-search-cta-hint-check-address = 检查网址是否正确
 # Shown when no Search button is offered, so no specific query can be named.
 neterror-search-cta-hint-search = 在网上搜索来查找此网站
+# Shown when the Search button is offered, naming the exact query it will run.
+# $query (String) - The search query derived from the address that failed to
+# load, beginning with the site's name, for example "example best hiking
+# boots". The query and the quotation marks around it are emphasized.
+neterror-search-cta-hint-search-query = 在网上搜索 <strong>“{ $query }”</strong>
+# .tooltiptext doubles as the button's accessible description, so it explains
+# that results open in a new tab.
+neterror-search-cta-search-button =
+    .label = 搜索
+    .tooltiptext = 新建标签页打开搜索结果
+    .accesskey = c
+neterror-search-cta-reload-button =
+    .label = 重新加载
+    .accesskey = R
+# Shown in place of the Search button when the user clicks it but connectivity
+# has dropped since the page loaded, so the search cannot be performed.
+neterror-search-cta-offline = 您似乎已离线。请重新连接，然后重试。
+# $error (String) - The error code, for example "dnsNotFound".
+neterror-search-cta-error-code = 错误代码：{ $error }
+# The search CTA's own "Learn more" link text (no trailing ellipsis).
+neterror-search-cta-learn-more = 详细了解
 
 ##
 
@@ -125,6 +148,7 @@ neterror-unsafe-content-type = 建议向此网站的管理员反馈这个问题�
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } 无法信任 { $hostname }，因为连接不安全。请尝试将网址更改为 HTTPS 协议。
+neterror-http-auth-scheme-disabled = 如需登录此网站，请联系系统管理员。
 neterror-nss-failure-not-verified = 由于不能验证所收到的数据是否可信，无法显示您想要查看的页面。
 neterror-nss-failure-contact-website = 建议向此网站的管理员反馈这个问题。
 # Variables:
@@ -223,4 +247,6 @@ fp-neterror-coop-coep-why-did-this-happen-body = 有时网站会为自身设置�
 fp-learn-more-about-https-connections = 了解 HTTPS 连接
 fp-neterror-vpn-error-title = 无法连接到 VPN
 fp-neterror-vpn-error-description = 请在几分钟后重试。
+fp-neterror-vpn-error-continue-button = 不使用 VPN 继续
+    .accesskey = C
 fp-neterror-denied-port-access = 此网址使用了一个通常用于网络浏览以外目的的端口。出于安全原因，{ -brand-short-name } 取消了该请求。

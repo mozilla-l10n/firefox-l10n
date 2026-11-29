@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Сервер табылмады
 neterror-malformed-uri-page-title = Жарамсыз URL
 general-body-title = Сақ болыңыз. Бірдеңе дұрыс емес сияқты.
 problem-with-this-site-title = Бұл сайтта мәселе бар сияқты
+neterror-http-auth-scheme-disabled-title = Бұл сайттың кіру әдісі сөндірілген
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = Веб сайт иелеріне осы мәсе�
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } бағдарламасы { $hostname } сайтына сенбейді, себебі байланыс қауіпсіз емес. URL адресін HTTPS-ке өзгертіп көріңіз.
+neterror-http-auth-scheme-disabled = Егер осы сайтқа кіру қажет болса, жүйелік әкімшіңізге хабарласыңыз.
 neterror-nss-failure-not-verified = Сіз сұраған парақ көрсетілмейді, өйткені алынған мәліметтерді тексеру мүмкін емес.
 neterror-nss-failure-contact-website = Сайттың иесімен осы мәселе жөнінде хабарласыңыз.
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } бұл бетті жүкте
 fp-neterror-blocked-by-policy-intro = Сіздің ұйымыңыз бұл бет немесе веб-сайтқа қол жеткізуді бұғаттаған.
 fp-neterror-http-auth-disabled-intro = Сайттың атын жамылған біреулер сіздің пайдаланушы атыңызды, пароліңізді немесе электрондық поштаңызды ұрлауға әрекеттенуі мүмкін.
 fp-neterror-http-auth-disabled-secure-connection = Бұл сайт қауіпсіз қосылымды талап етеді, және оған кіру үшін сіз ерекше жағдай қоса алмайсыз.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> сайты сіздің қосылым баптауларыңызда сөндірілген әдісті пайдаланып кіруді сұрады.
 fp-neterror-why-did-this-happen = Бұл неліктен орын алды?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Бұл сайтта қауіпсіздік ақаулары белгілі ескі бағдарламалық қамтама қолданылып жатқан сияқты.

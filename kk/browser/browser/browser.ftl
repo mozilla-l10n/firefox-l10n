@@ -911,6 +911,18 @@ urlbar-result-dates-today = { $name } · Бүгін
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Бүгін аяқталады
 
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+urlbar-result-sports-status-live = Тікелей эфир
+urlbar-result-sports-status-final = Финал
+urlbar-result-menu-dont-show-sports = Спорттық ұсыныстарды көрсетпеу
+    .accesskey = п
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Спорттық ұсыныстар
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -1043,6 +1055,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Жуырдағы іздеулер
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Жарлықтар
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1212,6 +1229,7 @@ qrcode-save-button =
     .label = Сақтау
 qrcode-window-title = QR коды
 qrcode-dialog-title = QR коды
+qrcode-dialog-title-download-mobile = Мобильді { -brand-product-name } жүктеп алу
 qrcode-image =
     .aria-label = QR коды
 qrcode-close-button =
@@ -1700,6 +1718,7 @@ onboarding-aw-finish-setup-button =
 
 trustpanel-etp-label-enabled = Бақылаудан кеңейтілген қорғаныс іске қосулы
 trustpanel-etp-label-disabled = Бақылаудан кеңейтілген қорғаныс сөндірулі
+trustpanel-etp-label-redesign = Бақылаудан кеңейтілген қорғаныс
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
@@ -1710,6 +1729,9 @@ trustpanel-etp-toggle-off =
     .aria-label = Бақылаудан кеңейтілген қорғаныс: { $host } үшін сөндірілген
 trustpanel-etp-description-enabled = Бұл сайтта бірдеңе бұзылған болып көрінсе, қорғанысты сөндіріп көріңіз.
 trustpanel-etp-description-disabled = { -brand-product-name } компаниялар сізді азырақ бақылауы керек деп есептейді. Қорғанысты іске қосқанда, біз мүмкіндігінше көп трекерлерді бұғаттаймыз.
+trustpanel-trackercount-label = Адрес жолағында бұғатталған трекерлерді көрсету
+trustpanel-trackercount-toggle =
+    .aria-label = Адрес жолағында бұғатталған трекерлерді көрсету
 trustpanel-connection-label-secure = Байланыс қауіпсіз
 trustpanel-connection-label-insecure = Байланыс қауіпсіз емес
 trustpanel-header-enabled = { -brand-product-name } сақшылықта
@@ -1719,7 +1741,10 @@ trustpanel-description-enabled-insecure = { -brand-product-name } күдікті
 trustpanel-header-disabled = Сіз қорғаныстарды сөндірдіңіз
 trustpanel-description-disabled = { -brand-product-name } жұмыстан тыс. Біз қорғаныстарды қайта іске қосуды ұсынамыз.
 trustpanel-clear-cookies-button = Cookies файлдары және сайт деректерін тазарту
+trustpanel-delete-site-data-button = Сайт деректерін өшіру
+trustpanel-fix-site-issue-button = Сайт мәселесін түзету
 trustpanel-privacy-link = Жекелік баптаулары
+trustpanel-manage-settings-button = Баптауларды басқару
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
@@ -1729,10 +1754,23 @@ trustpanel-clear-cookies-subview-button-clear = Тазарту
 trustpanel-clear-cookies-subview-button-cancel = Бас тарту
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = { $host } үшін сайт деректерін өшіру
+trustpanel-clear-cookies-description-redesign = Сіз сайттардан шығарыласыз. Бұл себеттерді тазартуы мүмкін.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = { $host } үшін байланыс қорғаныстары
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = { $host } үшін қосылым туралы ақпарат
+trustpanel-connection-secure = Бұл сайттың қосылымы қауіпсіз.
+trustpanel-connection-not-secure = Бұл сайттың қосылымы қауіпсіз емес.
+trustpanel-connection-not-secure-description = Парольдер немесе несие карталары сияқты ақпараттың ұрлануынан қорғау үшін оларды енгізбеңіз.
 trustpanel-siteinformation-morelink = Сайт туралы қосымша ақпарат
 trustpanel-blocker-see-all = Барлығын қарау
+trustpanel-blocker-see-trackers-button = Трекерлерді көру
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
@@ -1749,6 +1787,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } трекер блокталды
        *[other] { $count } трекер блокталды
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] Бұл сайтта { $count } трекер бұғатталды
+       *[other] Бұл сайтта { $count } трекер бұғатталды
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Бұл сайтта трекерлер табылмады
+urlbar-trust-icon-tracking-protection-off-tooltip = Бұл сайт үшін бақылаудан қорғау сөндірулі
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1759,6 +1806,15 @@ trustpanel-tracking-header = { -brand-product-name } сайттардың жұм
 trustpanel-tracking-description = Трекерлерсіз кейбір батырмалар, формалар және кіру өрістері жұмыс істемеуі мүмкін.
 trustpanel-insecure-section-header = Сіздің байланысыңыз қауіпсіз емес
 trustpanel-insecure-description = Бұл сайтқа жіберіп жатқан деректер шифрленбеген. Оны көруге, ұрлауға немесе өзгертуге болады.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Сайт жұмыс істемей тұр ма? Мына қадамдарды орындап көріңіз.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Мәселе шешілетінін көру үшін мыналарды сөндіріңіз:
+trustpanel-report-broken-site-button = Сынған сайт туралы хабарлау
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } сайтаралық бақылайтын cookie файлы

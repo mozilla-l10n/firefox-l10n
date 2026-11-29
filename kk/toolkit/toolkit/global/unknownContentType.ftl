@@ -35,6 +35,9 @@ unknowncontenttype-choose-handler =
 unknowncontenttype-save-file =
     .label = Файлды сақтау
     .accesskey = с
+# Label of the accept button, used when saving the file is the only option.
+unknowncontenttype-accept-save-file =
+    .label = Файлды сақтау
 unknowncontenttype-remember-choice =
     .label = Файлдардың осы түрі үшін автоматты түрде осыны орындау.
     .accesskey = а
