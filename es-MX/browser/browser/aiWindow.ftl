@@ -121,10 +121,22 @@ aiwindow-input-model-select-button-label-fast = Rápido
 aiwindow-input-model-select-button-label-allpurpose = Flexible
 aiwindow-input-model-select-button-label-personal = Individualizado
 aiwindow-input-model-select-button-label-custom = Personalizado
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Automático
 aiwindow-input-model-select-default-badge =
     .label = Predeterminado
     .title = El modelo utilizado por defecto
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Recomendado
+    .title = El modelo recomendado
 aiwindow-input-model-select-settings-link = Ajustes del modelo
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } selecciona el modelo más adecuado para tu tarea
 
 ## Firstrun memories onboarding
 
@@ -364,6 +376,10 @@ aiwindow-starter-dismiss =
     .aria-label = Descartar { $text }
     .title = Descartar { $text }
 
+## Single-page onboarding
+
+smartwindow-onboarding-model-auto = Automático
+
 ## Smart Form Fill
 ## Generates values for form fields from one or more sources, which are tabs
 ## selected by the user.
@@ -377,3 +393,9 @@ ai-smart-form-fill-autocomplete-tabs-count =
         [one] { $tabs } pestaña
        *[other] { $tabs } pestañas
     }
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Cancelar
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Listo
+ai-smart-form-fill-fill-form-button =
+    .label = Completar formulario
