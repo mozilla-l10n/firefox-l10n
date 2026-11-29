@@ -605,7 +605,7 @@ smartwindow-sidebar-auto-open-callout-accept = Evet, kapalı kalsın
 smartwindow-sidebar-auto-open-callout-dismiss = Hayır
 smartwindow-sidebar-auto-open-callout-accepted-title = Asistan kapalı kalacaktır
 smartwindow-sidebar-auto-open-callout-accepted-subtitle = İstediğiniz sayfada “Sor”a tıklayarak asistanı kullanabilirsiniz. Bu ayarı dilediğiniz zaman <a data-l10n-name="settings">Ayarlar</a>’dan değiştirebilirsiniz.
-smartwindow-sidebar-auto-open-callout-rejected-title = Anladım
+smartwindow-sidebar-auto-open-callout-rejected-title = Anlaşıldı
 smartwindow-sidebar-auto-open-callout-rejected-subtitle = Fikrinizi değiştirirseniz varsayılan seçeneği istediğiniz zaman <a data-l10n-name="settings">Ayarlar</a>’dan değiştirebilirsiniz.
 
 ## Theme Picker screen strings

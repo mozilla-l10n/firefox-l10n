@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = Son sohbetler
 smartwindow-fullpage-heading = { -smart-window-brand-name(form: "uppercase-singular") }
 smartwindow-document-title = Yeni sekme
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Yeni { -smart-window-brand-name }de aç
+    .accesskey = ı
 
 ## Smart Window Toggle Button
 
@@ -381,10 +384,14 @@ aiwindow-starter-dismiss =
 
 ## Single-page onboarding
 
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    İşlerinizi halletmek için sizinle birlikte çalışır.
+    Planlayın, karşılaştırın, keşfedin ve çok daha fazlasını yapın.
 smartwindow-onboarding-title = Size özel hale getirelim
 smartwindow-onboarding-subtitle = { -smart-window-brand-name(form: "uppercase-singular") }yi tercihlerinize göre ayarlayın. Ayarları dilediğiniz zaman değiştirebilirsiniz.
 smartwindow-onboarding-model-label = Yapay zekâ modelinizi seçin
-smartwindow-onboarding-model-description = Mmodel, { -smart-window-brand-name }deki sohbet ve eylemlerinizin altyapısını oluşturur.
+smartwindow-onboarding-model-description = Model, { -smart-window-brand-name }deki sohbet ve eylemlerinizin altyapısını oluşturur.
 smartwindow-onboarding-model-auto = Otomatik
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = Önerilen
