@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Servidor não encontrado
 neterror-malformed-uri-page-title = URL inválido
 general-body-title = Tenha cuidado. Algo não parece bem.
 problem-with-this-site-title = Parece que existe um problema com este site
+neterror-http-auth-scheme-disabled-title = O método de início de sessão deste site está desativado
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = Por favor, contacte os proprietários do site par
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = O { -brand-short-name } não confia em { $hostname } porque a ligação não é segura. Tente alterar o URL para HTTPS.
+neterror-http-auth-scheme-disabled = Se precisa de iniciar sessão neste site, contacte o seu administrador de sistema.
 neterror-nss-failure-not-verified = A página que está a tentar ver não pode ser mostrada porque não foi possível verificar a autenticidade dos dados recebidos.
 neterror-nss-failure-contact-website = Por favor, contacte os proprietários do site para os informar deste problema.
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = O { -brand-short-name } não carregou esta página
 fp-neterror-blocked-by-policy-intro = A sua organização bloqueou o acesso a esta página ou site.
 fp-neterror-http-auth-disabled-intro = Alguém que se esteja a fazer passar pelo site pode tentar roubar coisas como o seu nome de utilizador, palavra-passe ou e-mail.
 fp-neterror-http-auth-disabled-secure-connection = Este site requer uma ligação segura e não pode adicionar uma exceção para o visitar.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> pediu-lhe para iniciar sessão usando um método que foi desativado nas definições da sua ligação.
 fp-neterror-why-did-this-happen = Por que motivo isto aconteceu?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Parece que este site utiliza software desatualizado com vulnerabilidades de segurança já identificadas.

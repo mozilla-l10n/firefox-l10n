@@ -69,6 +69,8 @@ about-logging-preset-windows-description = Módulos de registo para diagnosticar
 # Input Method refers to the IME.
 # IME is a component of the operating system used to input Asian languages.
 about-logging-preset-ime-label = Método de Introdução
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Registar módulos para diagnosticar problemas do teclado, incluindo o Editor de Métodos de Introdução (IME)
 about-logging-preset-custom-label = Personalizar
 about-logging-preset-custom-description = Módulos de registo selecionados manualmente
 # Error handling

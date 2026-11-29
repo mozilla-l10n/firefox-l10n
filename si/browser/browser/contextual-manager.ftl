@@ -112,3 +112,10 @@ contextual-manager-copy-icon =
 contextual-manager-hide-password-button =
     .aria-label = මුරපදය සඟවන්න
     .title = මුරපදය සඟවන්න
+
+## When the user has no saved passwords, we display the following messages to inform the user they can save
+## their passwords safely and securely in Firefox:
+
+# This string informs that we (Firefox) store all passwords securely and will notify them of any breaches and alerts their
+# passwords may be involved in.
+contextual-manager-passwords-no-passwords-message = සියලුම මුරපද සංකේතිතයි. අපි උල්ලංඝන ගැන විමසිල්ලෙන් සිටින අතර ඔබට බලපා ඇත්නම් අඟවන්නෙමු.
