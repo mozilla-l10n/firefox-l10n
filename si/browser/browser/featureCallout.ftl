@@ -14,7 +14,7 @@ callout-primary-complete-button-label = තේරුණා!
 callout-firefox-view-tab-pickup-title = පටිති ඇහිඳීම සමඟ උපාංග අතර පනින්න
 callout-firefox-view-tab-pickup-subtitle = ඔබගේ දුරකථනයෙන් විවෘත පටිති ඉක්මනින් ලබාගෙන රිසි පරිදි ඒවා මෙහි විවෘත කරන්න.
 callout-firefox-view-recently-closed-title = ඔබ වසා දැමූ පටිති වෙත සැණකින් ආපසු යන්න
-callout-firefox-view-recently-closed-subtitle = ඔබ වසා දැමූ පටිති සියල්ල මායාවක් මෙන් මෙහි දිස්වනු ඇත. අහම්බයෙන් අඩවි වැසී යාම පිළිබඳව තවදුරටත් කරදර නොවන්න.
+callout-firefox-view-recently-closed-subtitle = ඔබ වසා දැමූ පටිති සියල්ල මායාවක් මෙන් මෙහි දිස්වනු ඇත. අහම්බයෙන් අඩවි වැසී යාම පිළිබඳ තවදුරටත් කරදර නොවන්න.
 
 ## Continuous Onboarding - Firefox View: Tab pick up
 

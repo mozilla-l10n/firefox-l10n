@@ -86,7 +86,7 @@ permissions-exceptions-manage-etp-desc = දියුණු කළ ලුහු�
 permissions-exceptions-cookie-window2 =
     .style = { permissions-window2.style }
     .title = හැරදැමීම් - දත්තකඩ හා අඩවි දත්ත
-permissions-exceptions-cookie-desc = දත්තකඩ හා අඩවි දත්ත භාවිතා කිරීමට සැමවිට ඉඩ දෙන හෝ නොදෙන අඩවි ඔබට නිශ්චිතව දැක්වීමට හැකිය. කළමනාකරණය කිරීමට අවශ්‍ය අඩවිවල නිවැරදි ලිපිනය ලිවීමෙන් පසු අවහිර හෝ  වාරය සඳහා ඉඩ දෙන්න ඔබන්න.
+permissions-exceptions-cookie-desc = දත්තකඩ හා අඩවි දත්ත භාවිතා කිරීමට සැමවිට ඉඩ දෙන හෝ නොදෙන අඩවි ඔබට නිශ්චිතව දැක්වීමට හැකිය. කළමනාකරණයට අවශ්‍ය අඩවිවල නිවැරදි ලිපිනය ලිවීමෙන් පසු අවහිර හෝ  වාරය සඳහා ඉඩ දෙන්න ඔබන්න.
 
 ## Exceptions - HTTPS-Only Mode
 

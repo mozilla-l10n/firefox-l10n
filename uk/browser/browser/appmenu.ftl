@@ -15,6 +15,7 @@ appmenuitem-banner-update-unsupported =
     .label = Не вдається оновити – несумісна система
 appmenuitem-banner-update-restart =
     .label = Доступне оновлення – перезапустити
+appmenu-nova-update-title = Перезапустити { -brand-short-name } для оновлення
 appmenu-nova-update-description = Ваші вкладки знову відкриються.
 appmenu-nova-fxa-sign-in = Увійти
 appmenu-nova-switch-device-promo =
@@ -115,6 +116,9 @@ appmenuitem-fxa-sign-in = Увійти в { -brand-product-name }
 appmenuitem-fxa-manage-account = Керувати обліковим записом
 fxa-menu-sync-status-on = Синхронізацію увімкнено
 fxa-menu-sync-status-off = Синхронізацію вимкнено
+# Shown in place of "Sync is Off" on the sync status button when the user has
+# never signed in. Sync is a verb, short for synchronize.
+fxa-menu-sync-your-data = Синхронізуйте свої дані
 # Shown as a secondary label under "Sync is Off" when the user is signed in but
 # sync is turned off.
 fxa-menu-sync-off-data-description = Ваші дані не синхронізуються
@@ -122,13 +126,20 @@ fxa-menu-sync-off-data-description = Ваші дані не синхронізу
 # turned off. Turns syncing on by opening sync preferences.
 fxa-menu-sync-status-turn-on-button =
     .label = Увімкнути
+fxa-menu-sync-status-turn-on-button-aria-label = Увімкнути
 # Shown as a secondary label under "Sync is Off" when the user needs to sign in
 # (again) for sync to work.
 fxa-menu-sync-off-signin-description = Увійдіть до синхронізації
+# Sync is a verb, short for synchronize.
+# Variables:
+#   $deviceName (String): The name of the local device.
+fxa-menu-sync-device-now = Синхронізувати { $deviceName }
 fxa-menu-manage-sync-settings =
     .label = Керувати налаштуваннями синхронізації
 fxa-menu-add-device =
     .label = Додати пристрій
+fxa-menu-manage-devices =
+    .label = Керувати пристроями
 fxa-menu-device-missing =
     .label = Не бачите свій пристрій?
 # Mozilla account menu item when selected opens a panel with all devices synced to the user's account
@@ -149,6 +160,14 @@ appmenu-fxa-last-sync = Востаннє синхронізовано { $time }
     .label = Востаннє синхронізовано { $time }
 appmenu-fxa-sync-and-save-data2 = Синхронізувати й зберегти дані
 appmenu-fxa-signed-in-label = Увійти
+# Sign-in promo shown in the app menu when signed out and no menu message or
+# update banner is present, prompting the user to sign in and sync. The user can
+# dismiss it, after which the compact sign-in row is shown in its place.
+appmenu-fxa-sign-in-promo-heading2 = Синхронізуйте свої дані всюди
+appmenu-fxa-sign-in-promo-link = Увійти
+appmenu-fxa-sign-in-promo-dismiss-button =
+    .aria-label = Закрити пропозицію входу
+    .title = Відхилити
 appmenu-fxa-setup-sync =
     .label = Увімкнути синхронізацію…
 appmenu-fxa-setup-sync-new = Увімкнути
@@ -225,6 +244,9 @@ profiler-popup-presets-ml-label =
 profiler-popup-presets-networking-description = Задані параметри для виявлення мережевих помилок у { -brand-shorter-name }.
 profiler-popup-presets-networking-label =
     .label = Мережа
+profiler-popup-presets-networking-with-logs-description = Заданий параметр для дослідження помилок мережі в { -brand-shorter-name }, зокрема мережевих журналів. Ці журнали можуть містити вразливу інформацію, як-от URL-адреси, які ви відвідуєте.
+profiler-popup-presets-networking-with-logs-label =
+    .label = Мережа і журнали
 profiler-popup-presets-power-description = Задані параметри з низьким споживанням ресурсів для виявлення помилок використання потужності { -brand-shorter-name }.
 # "Power" is used in the sense of energy (electricity used by the computer).
 profiler-popup-presets-power-label =
@@ -266,7 +288,15 @@ appmenu-sync-promo-signin-cta = Увійти
 appmenu-sync-promo-turnonsync =
     .heading = Синхронізуйте свої вкладки та історію
 appmenu-sync-promo-turnonsync-cta = Увімкнути синхронізацію
+# This refers to getting tabs from your mobile device via sync
+appmenu-sync-promo-connectdevice =
+    .heading = Отримати вкладки з мобільного пристрою
 appmenu-sync-promo-connectdevice-cta = Під'єднати пристрій
+appmenu-bookmarks-sync-promo-turnonsync =
+    .heading = Ваші закладки завжди з вами
+# This refers to having your bookmarks available on your mobile device via sync
+appmenu-bookmarks-sync-promo-connectdevice =
+    .heading = Візьміть свої закладки з собою
 
 ## Help panel
 
@@ -332,14 +362,21 @@ appmenuitem-report-broken-site =
 ## Panel for privacy and security products
 
 appmenuitem-sign-in-account = Увійдіть до свого облікового запису
+appmenuitem-monitor-title2 = Захистіться від крадіжки особистих даних
+appmenuitem-monitor-description2 = Отримуйте сповіщення про витоки даних
+# Shown in place of appmenuitem-monitor-title2 when the user has signed up for Monitor.
+appmenuitem-monitor-title-signed-in = Сповіщення про витоки даних { -monitor-brand-short-name }
 appmenuitem-monitor-title = { -monitor-brand-short-name }
 appmenuitem-monitor-description = Отримуйте сповіщення про витоки даних
 appmenuitem-relay-title = { -relay-brand-short-name }
+appmenuitem-relay-title2 = Приватність вашої електронної пошти
+appmenuitem-relay-description2 = Запобігання спаму у вашій поштовій скриньці
 # Shown in place of appmenuitem-relay-title2 when the user has signed up for Relay.
 appmenuitem-relay-title-signed-in = Переглянути маски е-пошти
 appmenuitem-relay-description = Маскуйте свою справжню електронну адресу та телефон
 appmenuitem-services-relay-description = Відкрити панель масок електронної пошти
 appmenuitem-vpn-title2 = Приховайте своє розташування з { -mozilla-vpn-brand-name }
+appmenuitem-vpn-description5 = Отримайте додатковий захист на всіх пристроях
 # Shown in place of appmenuitem-vpn-title2 when the user has signed up for VPN.
 appmenuitem-vpn-title-signed-in1 = Завантажити { -mozilla-vpn-brand-name }
 appmenuitem-vpn-title = { -mozilla-vpn-brand-name }
@@ -369,8 +406,11 @@ appmenu-edit-profile =
     .aria-label = Редагувати профіль
 appmenu-edit-this-profile =
     .label = Редагувати цей профіль
+appmenu-profile-current-in-use = Поточний профіль використовується
 fxa-menu-create-profile-subpanel =
     .title = Створити новий профіль
+fxa-menu-create-profile-heading = Перейдіть на вищий рівень перегляду, створивши новий профіль
+fxa-menu-create-profile-description = Зберігайте закладки, паролі та історію окремо для роботи та особистого перегляду.
 fxa-menu-create-profile-confirm =
     .label = Створити новий профіль
 fxa-menu-create-profile-learn-more =
@@ -380,10 +420,22 @@ appmenu-profiles-2 =
 appmenu-profiles-header = Профілі
 appmenu-all-profiles =
     .label = Усі профілі
+appmenu-secure-sync-header = Безпечна синхронізація
 # Panel shown when clicking a synced device in the Mozilla account menu.
 # The .title attribute sets the panel header text.
 fxa-menu-device-recent-tabs-panel =
     .title = Недавні вкладки
+# Button at the bottom of the per-device recent tabs subpanel.
+# Variables:
+#   $tabCount (Number): Total number of synced tabs on the device.
+fxa-menu-device-view-all-synced-tabs =
+    .label =
+        { $tabCount ->
+            [one] Переглянути { $tabCount } синхронізовану вкладку
+            [few] Переглянути { $tabCount } синхронізовані вкладки
+            [many] Переглянути { $tabCount } синхронізованих вкладок
+           *[other] Переглянути всі синхронізовані вкладки
+        }
 # Button in the recent tabs sub-panel that sends the current page to the synced device.
 fxa-menu-device-send-current-page =
     .label = Надіслати поточну сторінку на цей пристрій
