@@ -51,3 +51,13 @@ dom-form-validation-step-mismatch-one-value = 请选择一个有效的值。最�
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = 请选择 { $minimum } 到 { $maximum } 之间的值。
 dom-form-validation-bad-input-number = 请输入一组数字。
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long = 请将此文本缩短至 { $maxLengthText } 个字符以内（当前长度：{ $textLength } 个字符）。
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short = 请至少输入 { $minLengthText } 个字符（当前长度：{ $textLength }）。

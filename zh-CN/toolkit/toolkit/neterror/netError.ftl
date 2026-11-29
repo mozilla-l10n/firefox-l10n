@@ -35,9 +35,14 @@ neterror-view-certificate-link = 查看证书
 ## browser.netError.searchCTA.enabled is true. Offers a one-click web search
 ## derived from the address that failed to resolve.
 
+neterror-search-cta-title = 无法连接此网站
 # $hostname (String) - The host of the address that failed to load, including
 # any subdomains, for example "docs.example.com". The host is emphasized.
 neterror-search-cta-intro2 = 无法连接到 <strong>{ $hostname }</strong> 的服务器。
+# Heading above the list of recovery hints on the search CTA error page.
+neterror-search-cta-things-to-try = 请尝试以下步骤：
+# Shown when no Search button is offered, so no specific query can be named.
+neterror-search-cta-hint-search = 在网上搜索来查找此网站
 
 ##
 

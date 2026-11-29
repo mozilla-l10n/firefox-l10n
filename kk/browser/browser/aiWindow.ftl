@@ -405,11 +405,26 @@ smartwindow-onboarding-memories-browsing = Тек шолу
 smartwindow-onboarding-memories-chats = Тек чаттар
 smartwindow-onboarding-memories-none = Әрекеттерден үйренбеу
 smartwindow-onboarding-memories-both-description = { -smart-window-brand-name } ішіндегі чаттар, { -brand-short-name } бойынша шолу
+smartwindow-onboarding-memories-browsing-description = { -brand-short-name } бойынша шолу
+smartwindow-onboarding-memories-chats-description = { -smart-window-brand-name } чаттары
+smartwindow-onboarding-memories-none-description = Сіз арнайы бейімделген ұсыныстарды азырақ көресіз және чаттарда мәліметтерді қайталау қажет болуы мүмкін.
+smartwindow-onboarding-default-window =
+    .description = Оны { -brand-short-name } іске қосылғанда, қайта іске қосылғанда немесе басқа қолданбалардан сілтемелерді ашқанда пайдаланыңыз.
+    .label = { -smart-window-brand-name } ішінде бастау
+smartwindow-onboarding-save =
+    .label = Сақтау және өту
 
 ## Smart Form Fill
 ## Generates values for form fields from one or more sources, which are tabs
 ## selected by the user.
 
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Дереккөздерден толтыру
+ai-smart-form-fill-autocomplete-loading = Жүктелу
+ai-smart-form-fill-autocomplete-sources-label = Дереккөздерден толтыру
+ai-smart-form-fill-autocomplete-choose-tabs = Автотолтыру ұсыныстарын алу үшін осы формаға қатысты беттерді ашыңыз немесе таңдаңыз
+ai-smart-form-fill-autocomplete-open-tabs = Автотолтыру ұсыныстарын алу үшін осы формаға қатысты беттерді ашыңыз
 ai-smart-form-fill-close-review-button =
     .label = Жабу
 # Variables:
@@ -419,3 +434,44 @@ ai-smart-form-fill-autocomplete-tabs-count =
         [one] { $tabs } бет
        *[other] { $tabs } бет
     }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Дереккөздерді түзету
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Дереккөздерді түзету
+ai-smart-form-fill-suggested-tabs-heading = Ұсынылған беттер
+ai-smart-form-fill-other-tabs-heading = Басқа беттер
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = «{ $tabTitle }» үшін бет таңдауын ауыстыру
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Бас тарту
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Дайын
+ai-smart-form-fill-fill-form-button =
+    .label = Форманы толтыру
+ai-smart-form-fill-review-heading = Ұсыныстарды тексеру
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] { $count } өріс үшін ұсыныстар табылды. Дұрыс емес кез келген нәрсені түзетіңіз немесе өшіріңіз.
+       *[other] { $count } өріс үшін ұсыныстар табылды. Дұрыс емес кез келген нәрсені түзетіңіз немесе өшіріңіз.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Өріс
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Ұсыныстардың төменгі жағына өту
+    .tooltiptext = Чаттың төменгі жағына өту
+ai-smart-form-fill-cancel-review-button =
+    .label = Бас тарту
+ai-smart-form-fill-finding-suggestions = Ұсыныстар ізделуде
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Ұсыныстарды іздеуді тоқтату
+ai-smart-form-fill-success-heading = Ұсыныстар формаға қосылды
+ai-smart-form-fill-success-description = Жіберу алдында форманы тексеріп, қалған өрістерді толтырыңыз.
+ai-smart-form-fill-no-changes-heading = Формаға ештеңе қосылмады

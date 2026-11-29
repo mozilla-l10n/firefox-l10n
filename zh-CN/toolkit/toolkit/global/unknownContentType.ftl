@@ -35,6 +35,9 @@ unknowncontenttype-choose-handler =
 unknowncontenttype-save-file =
     .label = 保存文件
     .accesskey = S
+# Label of the accept button, used when saving the file is the only option.
+unknowncontenttype-accept-save-file =
+    .label = 保存文件
 unknowncontenttype-remember-choice =
     .label = 以后自动采用相同的动作处理此类文件。
     .accesskey = a
