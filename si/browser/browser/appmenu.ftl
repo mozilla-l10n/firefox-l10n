@@ -312,7 +312,7 @@ appmenuitem-monitor-description = දත්ත උල්ලංඝන ඇඟව�
 appmenuitem-relay-title = { -relay-brand-short-name }
 # Shown in place of appmenuitem-relay-title2 when the user has signed up for Relay.
 appmenuitem-relay-title-signed-in = වි-තැපැල් වැසුම් දකින්න
-appmenuitem-relay-description = සැබෑ වි-තැපෑලට හා දුරකථනයට වැස්මක් දමන්න
+appmenuitem-relay-description = සැබෑ වි-තැපෑල හා දුරකථනය වසන් කරන්න
 appmenuitem-services-relay-description = වි-තැපැල් වැසුම් උපකරණ පුවරුව බලන්න
 # Shown in place of appmenuitem-vpn-title2 when the user has signed up for VPN.
 appmenuitem-vpn-title-signed-in1 = { -mozilla-vpn-brand-name } බාගන්න
