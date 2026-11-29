@@ -1807,6 +1807,11 @@ trustpanel-clear-cookies-subview-button-clear = Limpar
 trustpanel-clear-cookies-subview-button-cancel = Cancelar
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Apagar dados de sites para { $host }
+trustpanel-clear-cookies-description-redesign = A sessão nos sites será terminada. Os carrinhos de compras poderão ser esvaziados.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Proteções da ligação para { $host }
 trustpanel-siteinformation-morelink = Mais informação do site
