@@ -30,6 +30,7 @@ protection-report-settings-link = පෞද්ගලිකත්‍ව හා �
 etp-card-title-always = දියුණුකළ ලුහුබැඳීමේ රැකවරණය: සැමවිට සක්‍රියයි
 etp-card-title-custom-not-blocking = දියුණුකළ ලුහුබැඳීමේ රැකවරණය: අක්‍රියයි
 etp-card-content-description = { -brand-short-name } මගින් අන්තර්ජාලය පුරා ඔබව රහසින් ලුහුබඳින සමාගම් ස්වයංක්‍රියව නවත්වයි.
+protection-report-etp-card-content-custom-not-blocking = සියලු රැකවරණ අක්‍රියයි. ඔබගේ { -brand-short-name } රැකවරණ සැකසුම් කළමනාකරණයෙන් අවහිර කළ යුතු ලුහුබැඳීම් තෝරන්න.
 protection-report-manage-protections = සැකසුම් කළමනාකරණය
 # This string is used to label the X axis of a graph. Other days of the week are generated via Intl.DateTimeFormat,
 # capitalization for this string should match the output for your locale.

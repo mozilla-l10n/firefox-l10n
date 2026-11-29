@@ -69,6 +69,8 @@ about-logging-preset-windows-description = Beleženje modulov za diagnosticiranj
 # Input Method refers to the IME.
 # IME is a component of the operating system used to input Asian languages.
 about-logging-preset-ime-label = Način vnosa
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Moduli za diagnozo težav s tipkovnico, vključno z urejevalnikom metode vnosa (IME)
 about-logging-preset-custom-label = Po meri
 about-logging-preset-custom-description = Beleženje modulov po lastni izbiri
 # Error handling

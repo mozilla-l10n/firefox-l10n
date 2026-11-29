@@ -335,7 +335,7 @@ spellcheck-download-dictionaries =
 
 files-and-applications-title = ගොනු සහ යෙදුම්
 download-save-files-header =
-    .label = වෙත ගොනු සුරකින්න
+    .label = මෙතැනට ගොනු සුරකින්න
 download-save-where-3 =
     .aria-label = වෙත ගොනු සුරකින්න
 applications-header = යෙදුම්

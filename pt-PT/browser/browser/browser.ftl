@@ -1818,6 +1818,9 @@ trustpanel-site-information-header =
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-connection-info-header =
     .title = Proteções da ligação para { $host }
+trustpanel-connection-secure = A ligação deste site é segura.
+trustpanel-connection-not-secure = A ligação deste site não é segura.
+trustpanel-connection-not-secure-description = Evite introduzir dados como palavras-passe ou números de cartões de crédito, para impedir que sejam roubados.
 trustpanel-siteinformation-morelink = Mais informação do site
 trustpanel-blocker-see-all = Ver tudo
 trustpanel-blocker-see-trackers-button = Ver rastreadores
@@ -1837,6 +1840,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } rastreador bloqueado
        *[other] { $count } rastreadores bloqueados
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } rastreador bloqueado neste site
+       *[other] { $count } rastreadores bloqueados neste site
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Não foram encontrados rastreadores neste site
+urlbar-trust-icon-tracking-protection-off-tooltip = A proteção contra monitorização está desativada para este site
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1847,6 +1859,16 @@ trustpanel-tracking-header = O { -brand-product-name } permitiu estas coisas, e 
 trustpanel-tracking-description = Sem rastreadores, alguns botões, formulários e campos de autenticação podem não funcionar.
 trustpanel-insecure-section-header = A sua ligação não é segura
 trustpanel-insecure-description = Os dados que está a enviar para este site não estão encriptados. Podem ser visualizados, roubados ou alterados.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = O site não funciona? Tente estes passos.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Desative estas definições para ver se corrige o problema:
+trustpanel-report-broken-site-button = Reportar site com problemas
+trustpanel-report-broken-site-description = O seu relatório ajuda-nos a melhorar o { -brand-short-name } para todos.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } cookie de monitorização entre sites
