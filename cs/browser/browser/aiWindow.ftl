@@ -403,6 +403,7 @@ smartwindow-onboarding-welcome-subtitle =
 smartwindow-onboarding-title = Přizpůsobte si ho podle sebe
 smartwindow-onboarding-subtitle = Přizpůsobte si funkci { -smart-window-brand-name } podle svých představ. Nastavení můžete kdykoli změnit.
 smartwindow-onboarding-model-label = Vyberte si model umělé inteligence
+smartwindow-onboarding-model-description = Model zabezpečuje chaty a akce ve funkci { -smart-window-brand-name }.
 smartwindow-onboarding-model-auto = Automaticky
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = Doporučené
@@ -415,6 +416,11 @@ smartwindow-onboarding-memories-both = Chaty a prohlížení
 smartwindow-onboarding-memories-browsing = Pouze procházení
 smartwindow-onboarding-memories-chats = Pouze chaty
 smartwindow-onboarding-memories-none = Neučit se z aktivity
+smartwindow-onboarding-memories-both-description =
+    { -brand-short-name.case-status ->
+        [with-cases] Chaty ve funkci { -smart-window-brand-name }, prohlížení ve { -brand-short-name(case: "gen") }
+       *[no-cases] Chaty ve funkci { -smart-window-brand-name }, prohlížení v aplikaci { -brand-short-name }
+    }
 smartwindow-onboarding-memories-browsing-description =
     { -brand-short-name.case-status ->
         [with-cases] Prohlížení ve { -brand-short-name(case: "loc") }
@@ -466,6 +472,14 @@ ai-smart-form-fill-accept-tab-select-button =
 ai-smart-form-fill-fill-form-button =
     .label = Vyplnit formulář
 ai-smart-form-fill-review-heading = Zkontrolovat návrhy
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Našli jsme návrhy pro { $count } pole. Upravte nebo smažte cokoliv, co není v pořádku.
+        [few] Našli jsme návrhy pro { $count } pole. Upravte nebo smažte cokoliv, co není v pořádku.
+       *[other] Našli jsme návrhy pro { $count } polí. Upravte nebo smažte cokoliv, co není v pořádku.
+    }
 # Used when a field of the form being filled in doesn’t have a name to use as
 # its label.
 ai-smart-form-fill-field-fallback-label =

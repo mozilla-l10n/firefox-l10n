@@ -450,6 +450,13 @@ ai-smart-form-fill-accept-tab-select-button =
     .label = Ferdig
 ai-smart-form-fill-fill-form-button =
     .label = Fyll ut skjema
+ai-smart-form-fill-review-heading = Gjennomgå forslag
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Felt
+ai-smart-form-fill-cancel-review-button =
+    .label = Avbryt
 ai-smart-form-fill-no-changes-description = Noen felt kan ha endret seg eller allerede vært utfylt. For å prøve på nytt, fjern et felt, merk det og velg deretter «Fyll ut fra kilder».
 ai-smart-form-fill-error-description = Noe gikk galt. For å prøve på nytt, velg et skjemafelt og velg «Fyll ut fra kilder».
 ai-smart-form-fill-try-again-button =
