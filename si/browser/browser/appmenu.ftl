@@ -258,6 +258,11 @@ appmenu-help-header =
 appmenu-about =
     .label = { -brand-shorter-name } පිළිබඳව
     .accesskey = A
+# This menu item opens the referral page, where the user can invite others to
+# use the browser. "Share" here means recommending or referring the browser
+appmenu-referrals2 =
+    .label = { -brand-product-name } බෙදාගන්න
+    .accesskey = r
 appmenu-get-help =
     .label = උදව් ගන්න
     .accesskey = h
