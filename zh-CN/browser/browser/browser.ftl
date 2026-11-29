@@ -1799,6 +1799,13 @@ trustpanel-insecure-description = 您发送到此网站的数据未加密，其�
 # Title of the subview opened by trustpanel-fix-site-issue-button.
 trustpanel-site-issue-header =
     .title = 网站无法正常使用？请尝试以下步骤。
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = 请关闭以下功能，看看能否解决问题：
+trustpanel-report-broken-site-button = 反馈网站问题
+trustpanel-report-broken-site-description = 您的反馈可帮助我们为全体用户改进 { -brand-short-name }。
 trustpanel-list-label-tracking-cookies = { $count } 个跨站跟踪性 Cookie
 trustpanel-list-label-tracking-content = 跟踪性内容
 trustpanel-list-label-fingerprinter = { $count } 个数字指纹跟踪程序
@@ -1823,6 +1830,14 @@ trustpanel-breachalerts-anonymous-breached-description = { -brand-product-name }
 trustpanel-breachalerts-anonymous-breached-button-dismiss = 知道了
 trustpanel-breachalerts-anonymous-breached-button-check-monitor = 开始免费扫描
 trustpanel-blocker-section-header2 = 已在此网站上拦截 <span data-l10n-name="count">{ $count }</span> 个跟踪器
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = 扩展
+trustpanel-site-issue-step-vpn = 内置 VPN
+trustpanel-site-issue-step-etp = 增强型跟踪保护
 
 ##  $count (String): the number of trackers blocked.
 
