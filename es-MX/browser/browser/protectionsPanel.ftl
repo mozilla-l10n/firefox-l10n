@@ -17,9 +17,9 @@ protections-popup-footer-protection-label-standard = Estándar
 
 # The text a screen reader speaks when focused on the info button.
 protections-panel-etp-more-info =
-    .aria-label = Más información sobre la protección antirrastreo mejorada
-protections-panel-etp-on-header = La protección antirrastreo mejorada está ACTIVADA en este sitio
-protections-panel-etp-off-header = La protección antirrastreo mejorada está DESACTIVADA en este sitio
+    .aria-label = Más información sobre la protección mejorada contra el rastreo
+protections-panel-etp-on-header = La protección mejorada contra el rastreo está ACTIVADA para este sitio
+protections-panel-etp-off-header = La protección mejorada contra el rastreo está DESACTIVADA para este sitio
 
 ## Text for the toggles shown when ETP is enabled/disabled for a given site.
 ## .description is transferred into a separate paragraph by the moz-toggle
@@ -27,13 +27,13 @@ protections-panel-etp-off-header = La protección antirrastreo mejorada está DE
 ##   $host (String): the hostname of the site that is being displayed.
 
 protections-panel-etp-toggle-on =
-    .aria-label = Protección de rastreo mejorada: Activada para { $host }
+    .aria-label = Protección mejorada contra el rastreo: Activada para { $host }
     .description = Activada para este sitio
-    .label = Protección de rastreo mejorada
+    .label = Protección mejorada contra el rastreo
 protections-panel-etp-toggle-off =
-    .aria-label = Protección de rastreo mejorada: Desactivada para { $host }
+    .aria-label = Protección mejorada contra el rastreo: Desactivada para { $host }
     .description = Desactivada para este sitio
-    .label = Protección de rastreo mejorada
+    .label = Protección mejorada contra el rastreo
 
 ## The "Allowed" header also includes a "Why?" link that, when hovered, shows
 ## a tooltip explaining why these items were not blocked in the page.
