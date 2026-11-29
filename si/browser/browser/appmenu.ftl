@@ -274,6 +274,9 @@ appmenu-help-share-ideas =
     .accesskey = S
 appmenu-help-switch-device =
     .label = නව උපාංගයකට මාරු වීම
+# Menu header for combination of "Help" menu and report broken site
+appmenu-help-and-report-header =
+    .title = උදව් හා වාර්තා
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.
