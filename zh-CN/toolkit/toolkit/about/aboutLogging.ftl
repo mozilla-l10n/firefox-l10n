@@ -57,6 +57,8 @@ about-logging-preset-web-compat-label = Web Compat
 about-logging-preset-web-compat-description = 用于诊断 Web 兼容性问题的日志模块
 about-logging-preset-navigation = 导航
 about-logging-preset-navigation-description = 用于诊断导航和会话历史问题的日志模块
+about-logging-preset-vpn-label = VPN
+about-logging-preset-vpn-description = 用于诊断 IP 保护（VPN）问题的日志模块
 about-logging-preset-webgpu-label = WebGPU
 about-logging-preset-webgpu-description = 用于诊断 WebGPU 问题的日志模块
 about-logging-preset-gfx-label = 图形
@@ -64,6 +66,11 @@ about-logging-preset-gfx-description = 用于诊断图形问题的日志模块
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = 用于诊断 Microsoft Windows 特有问题的日志模块
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = 输入法
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = 用于诊断键盘（包括输入法）问题的日志模块
 about-logging-preset-custom-label = 自定义
 about-logging-preset-custom-description = 手动选择的日志模块
 # Error handling
