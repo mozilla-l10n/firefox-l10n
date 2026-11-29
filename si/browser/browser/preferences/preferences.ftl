@@ -285,6 +285,23 @@ fx-translate-web-pages = { -translations-brand-name }
 translate-exceptions =
     .label = හැරදැමීම්...
     .accesskey = x
+settings-translations-subpage-language-select-option =
+    .label = භාෂාවක් එක් කරන්න
+settings-translations-subpage-language-add-button =
+    .aria-label = භාෂාවක් එක් කරන්න
+    .title = භාෂාවක් එක් කරන්න
+settings-translations-subpage-download-languages-header =
+    .label = භාෂා බාගන්න
+settings-translations-subpage-download-languages-select-option =
+    .label = භාෂාව තෝරන්න
+settings-translations-subpage-download-languages-button =
+    .aria-label = භාෂාව බාගන්න
+    .title = භාෂාව බාගන්න
+# Variables:
+#   $language (string) - Localized name of the language to download.
+#   $size (string) - Download size in megabytes, formatted for the locale.
+settings-translations-subpage-download-language-option = { $language } (මෙ.බ. { $size })
+    .label = { $language } (මෙ.බ. { $size })
 settings-translations-subpage-download-retry-button =
     .label = නැවත
 # Variables:
