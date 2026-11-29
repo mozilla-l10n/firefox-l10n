@@ -195,6 +195,9 @@ tab-groups-2026-onboarding-cta-button = 创建标签页群组
 ## Shown after the browser starts delivering notifications from sites the
 ## user has allowed, even while the browser is closed.
 
+closed-browser-notifications-callout-title = { -brand-short-name } 关闭时，也能接收网站通知
+# <a data-l10n-name="learn-more"> is a link to a support article.
+closed-browser-notifications-callout-body = 即使 { -brand-short-name } 未打开，您允许的网站也能发送通知。<a data-l10n-name="learn-more">详细了解</a>
 # Opens the notification settings.
 closed-browser-notifications-callout-manage-button = 管理
 # Stops notifications from being delivered while the browser is closed.

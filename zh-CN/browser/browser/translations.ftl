@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = 正在翻译
 translations-panel-settings-button =
     .aria-label = 管理翻译设置
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = 翻译此页面
+urlbar-translations-button-intro-2 =
+    .tooltiptext = 试试 { -brand-shorter-name } 注重隐私的翻译功能
 
 ## Options in the Firefox Translations settings.
 
