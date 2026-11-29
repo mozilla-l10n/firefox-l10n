@@ -265,7 +265,7 @@ about-webrtc-jitter-label = Jitter { $jitter }
 # ICE candidates arriving after the remote answer arrives are considered trickled
 # (an attribute of an ICE candidate). These are highlighted in the ICE stats
 # table with light blue background.
-about-webrtc-trickle-caption-msg = Потік кандидатів (після відповіді) підсвічено блакитним
+about-webrtc-trickle-caption-msg = Потік кандидатів (після відповіді) підсвічено синім
 
 ## "SDP" is an abbreviation for Session Description Protocol, an IETF standard.
 ## See http://wikipedia.org/wiki/Session_Description_Protocol

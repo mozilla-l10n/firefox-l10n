@@ -57,8 +57,10 @@ extension-nova-smoke-name = Дим
 ## who prefer a gradient-free look. These theme names are shown in the about:addons
 ## "Classic themes" section and in the theme add-on cards.
 
+# Name for a blue theme.
+extension-classic-blue-name = Синя
 # Name for a cyan theme.
-extension-classic-cyan-name = Бірюзовий
+extension-classic-cyan-name = Бірюзова
 # Name for a violet theme.
 extension-classic-violet-name = Фіолетова
 # Name for a purple theme.

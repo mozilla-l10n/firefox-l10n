@@ -42,7 +42,7 @@ user-context-manage-containers2-panel-item = Керувати контейнер
 ## Container colors, shown as selectable swatches in the container creation/edit dialog.
 
 user-context-color-blue =
-    .label = Блакитний
+    .label = Синій
 user-context-color-cyan =
     .label = Бірюзова
 user-context-color-green =
