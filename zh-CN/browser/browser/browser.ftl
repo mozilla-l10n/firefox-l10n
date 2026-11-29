@@ -1755,8 +1755,20 @@ trustpanel-clear-cookies-subview-button-clear = 清除
 trustpanel-clear-cookies-subview-button-cancel = 取消
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = 删除 { $host } 的网站数据
+trustpanel-clear-cookies-description-redesign = 将退出网站登录，并可能清空购物车。
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = 连接保护：{ $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = 连接信息：{ $host }
+trustpanel-connection-secure = 网站连接安全。
+trustpanel-connection-not-secure = 网站连接不安全。
+trustpanel-connection-not-secure-description = 避免输入密码或信用卡等信息，以免被窃取。
 trustpanel-siteinformation-morelink = 更多网站信息
 trustpanel-blocker-see-all = 查看全部
 trustpanel-blocker-see-trackers-button = 查看跟踪器
@@ -1772,6 +1784,7 @@ urlbar-trust-icon-notsecure-label = 不安全
 # Variables
 #  $count (number): the number of trackers blocked.
 urlbar-trust-icon-trackers-blocked-longform-label = 已拦截 { $count } 个跟踪器
+urlbar-trust-icon-no-trackers-found-tooltip = 未在此网站上发现跟踪器
 
 ## Variables
 ##  $count (String): the number of trackers blocked.

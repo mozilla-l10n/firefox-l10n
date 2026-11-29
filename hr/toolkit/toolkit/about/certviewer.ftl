@@ -40,7 +40,7 @@ certificate-viewer-location = Mjesto
 certificate-viewer-log-name = Ime zapisa
 # Log is a noun meaning a record of events.
 certificate-viewer-logid = ID zapisnika
-certificate-viewer-method = Metoda
+certificate-viewer-method = Način
 certificate-viewer-modulus = Modul
 certificate-viewer-name = Ime
 certificate-viewer-not-after = Ne nakon

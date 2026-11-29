@@ -182,6 +182,11 @@ fp-neterror-offline-body-title = Čini se da postoji problem s tvojom internetsk
 fp-neterror-connection-intro = { -brand-short-name } ne može uspostaviti vezu sa serverom { $hostname }.
 fp-neterror-offline-intro = { -brand-short-name } se ne može povezati sa serverom na <strong>{ $hostname }</strong>
 fp-neterror-net-timeout-intro = Server na <strong>{ $hostname }</strong> treba predugo da odgovori.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+#   $responsestatus (Number) - HTTP response status code (e.g., 404).
+#   $responsestatustext (String) - HTTP response status text (e.g., "Not Found", always in English).
+fp-neterror-http-error-intro = Server na <strong>{ $hostname }</strong> je poslao grešku: { $responsestatus } { $responsestatustext }
 fp-neterror-why-did-this-happen = Zašto se ovo dogodilo?
 fp-neterror-offline-what-can-you-do-body = Pokušaj se povezati na jednom drugom uređaju. Provjeri modem ili router. Prekini vezu i ponovo se spoji na Wi-Fi.
 fp-learn-more-about-https-connections = Saznaj više o HTTPS vezama
