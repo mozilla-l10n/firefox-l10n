@@ -902,6 +902,13 @@ urlbar-result-dates-today = { $name } · Ko ára
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Opa ko árape
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+urlbar-result-flight-status-status-ontime = Aravoitépe
+urlbar-result-flight-status-status-inflight = Ovevehápe
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.

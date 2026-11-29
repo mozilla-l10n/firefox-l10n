@@ -399,3 +399,32 @@ smartwindow-onboarding-save =
 # Accessible name for the Smart Form Fill autocomplete row, read by screen
 # readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
 ai-smart-form-fill-autocomplete-label = Emyanyhẽ teñoiha guive
+ai-smart-form-fill-autocomplete-loading = Henyhẽhína
+ai-smart-form-fill-autocomplete-sources-label = Emyanyhẽ teñoiha guive
+ai-smart-form-fill-close-review-button =
+    .label = Emboty
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } tendayke
+       *[other] { $tabs } tendaykeita
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Embosako’i teñoiha
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Embosako’i teñoiha
+ai-smart-form-fill-suggested-tabs-heading = Tendayke je’epyre
+ai-smart-form-fill-other-tabs-heading = Ambue tendayke
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Eheja
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Japopyre
+ai-smart-form-fill-fill-form-button =
+    .label = Ehai myanyhẽha
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Ñuguasu
+ai-smart-form-fill-cancel-review-button =
+    .label = Eheja
