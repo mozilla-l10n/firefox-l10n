@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Dovoli pogovorna okna za izbiro datotek.
 policy-AppAutoUpdate = Omogoči ali onemogoči samodejne posodobitve programa.
 policy-AppUpdatePin = { -brand-short-name(sklon: "dajalnik") } prepreči posodobitev prek določene različice.
 policy-AppUpdateURL = Nastavi poljuben URL za posodobitve programa.
+policy-Authentication2 = Nastavite integrirano overjanje za spletna mesta, ki ga podpirajo, ter določite, katere sheme overjanja HTTP so onemogočene.
 policy-Authentication = Nastavi integrirano overjanje za spletna mesta, ki ga podpirajo.
 policy-AutofillAddressEnabled = Omogoči samodejno izpolnjevanje naslovov.
 policy-AutofillCreditCardEnabled = Omogoči samodejno izpolnjevanje plačilnih sredstev.
