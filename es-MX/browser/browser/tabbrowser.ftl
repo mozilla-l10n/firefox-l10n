@@ -325,7 +325,7 @@ tab-group-editor-action-ungroup =
 tab-group-editor-action-delete =
     .label = Eliminar grupo
 tab-group-editor-done =
-    .label = Hecho
+    .label = Listo
     .accessKey = D
 # Share is a verb here. Meaning to "Share" the "tab group"
 tab-group-editor-action-share-group =
