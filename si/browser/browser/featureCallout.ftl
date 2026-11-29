@@ -57,6 +57,8 @@ bookmarks-toolbar-callout-1-secondary-button-label = එපා, ස්තුත�
 bookmarks-toolbar-callout-2a-primary-button-label = තේරුණා
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2a-secondary-button-label = මෙවලම් තීරුව සඟවන්න
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = පොත්යොමු මෙවලම් තීරුව විවෘතව තබනවාද?
 bookmarks-toolbar-callout-2b-primary-button-label = විවෘතව තබන්න
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2b-secondary-button-label = එපා, ස්තුතියි

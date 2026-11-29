@@ -9,16 +9,73 @@ menu-view-genai-chat =
 
 sidebar-vertical-tabs =
     .label = සිරස් පටිති
+sidebar-customize-extensions-header2 = දිගු
+sidebar-customize-firefox-tools-header2 =
+    .label = මෙවලම්
 
 ## Labels for sidebar context menu items
 
+sidebar-context-menu-manage-extension =
+    .label = දිගුව කළමනාකරණය
+sidebar-context-menu-report-extension =
+    .label = දිගුව වාර්තා කරන්න
+sidebar-context-menu-open-in-tab =
+    .label = නව පටිත්තකින් අරින්න
+sidebar-context-menu-open-in-container-tab =
+    .label = නව පටිති අඩංගුවකින් අරින්න
+sidebar-context-menu-open-in-window =
+    .label = නව කවුළුවකින් අරින්න
+sidebar-context-menu-open-in-private-window =
+    .label = නව පෞද්. කවුළුවකින් අරින්න
+sidebar-context-menu-bookmark-tab =
+    .label = පටිත්තට පොත්යොමුවක්…
 sidebar-context-menu-copy-link =
     .label = සබැඳියේ පිටපතක්
+sidebar-context-menu-hide-sidebar =
+    .label = පැති තීරුව සඟවන්න
 sidebar-context-menu-enable-vertical-tabs =
     .label = සිරස් පටිති සක්‍රිය කරන්න
 
+## Labels for sidebar history context menu items
+
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete =
+    .label = මකන්න
+
+## Labels for sidebar bookmarks context menu items
+
+sidebar-bookmarks-context-menu-edit-bookmark =
+    .label = පොත්යොමුව සංස්කරණය…
+sidebar-bookmarks-context-menu-delete-bookmark =
+    .label = පොත්යොමුව මකන්න
+sidebar-bookmarks-context-menu-delete-separator =
+    .label = මකන්න
+
+## Labels for sidebar open tabs context menu items
+
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab =
+    .label = පටිත්ත වසන්න
+
+## Labels for the open tabs panel options menu
+
+# Heading in the Open Tabs panel options menu for the group of
+# tab sorting options, which appear directly beneath this heading.
+sidebar-opentabs-sort-by-heading =
+    .label = වර්ගනය
+
 ## Labels for the open tabs hover preview
 
+# Heading at the top of the preview shown when hovering the Open Tabs button
+# in the sidebar. "Recent tabs" refers to the tabs that were active most
+# recently, not to tabs that were recently opened.
+sidebar-opentabs-preview-heading = මෑත පටිති
+# Tooltip for the button that closes a tab from the Open Tabs hover preview.
+# Variables:
+#   $tabTitle (String) - Title of tab being closed
+sidebar-opentabs-preview-close-tab =
+    .title = { $tabTitle } වසන්න
 # Tooltip for the button that mutes a tab from the Open Tabs hover preview.
 sidebar-opentabs-preview-mute-tab =
     .title = පටිත්ත නිහඬ
@@ -30,6 +87,13 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = AI කතා ක්‍රමලේඛය
+
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = පොත්යොමු අරින්න ({ $shortcut })
 
 ## Context for closing synced tabs when hovering over the items
 

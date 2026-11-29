@@ -12,6 +12,7 @@ firefoxview-page-label =
     .label = { -firefoxview-brand-name }
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 firefoxview-just-now-timestamp = මේ දැන්
+firefoxview-syncedtabs-signin-primarybutton-2 = පිවිසෙන්න
 firefoxview-syncedtabs-adddevice-header-2 = ඕනෑම තැනකින් පටිති ඇහිඳින්න
 firefoxview-syncedtabs-adddevice-primarybutton = දුරකථනයට { -brand-product-name } දාගන්න
 firefoxview-tabpickup-synctabs-primarybutton = විවෘත පටිති සමමුහුර්තය
@@ -105,9 +106,15 @@ firefoxview-search-text-box-recentbrowsing =
 # Placeholder for the input field to search in history ("search" is a verb).
 firefoxview-search-text-box-history =
     .placeholder = සෙවුම් ඉතිහාසය
+# Placeholder for the input field to search in bookmarks ("search" is a verb).
+firefoxview-search-text-box-bookmarks =
+    .placeholder = පොත්යොමු සොයන්න
 # Placeholder for the input field to search in recently closed tabs ("search" is a verb).
 firefoxview-search-text-box-recentlyclosed =
     .placeholder = මෑත දී වසා දැමූ පටිති සොයන්න
+# Placeholder for the input field to search in tabs from other devices ("search" is a verb).
+firefoxview-search-text-box-tabs =
+    .placeholder = පටිති සොයන්න
 # Placeholder for the input field to search in open tabs ("search" is a verb).
 firefoxview-search-text-box-opentabs =
     .placeholder = විවෘත පටිති සොයන්න
