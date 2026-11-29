@@ -137,6 +137,7 @@ aiwindow-input-model-select-settings-link = Model ayarları
 ## Auto model is offered.
 
 aiwindow-input-model-select-auto-description = İşinize en uygun modeli { -smart-window-brand-name } seçer
+aiwindow-input-model-select-fast-description = Zamanınız kısıtlıysa hızlı cevaplar almak için ideal
 aiwindow-input-model-select-flexible-description = Farklı görevlere hazır
 aiwindow-input-model-select-personal-description = Birden fazla dilde yazışan ve internette gezinenler için ideal
 
@@ -380,15 +381,31 @@ aiwindow-starter-dismiss =
 
 ## Single-page onboarding
 
+smartwindow-onboarding-title = Size özel hale getirelim
+smartwindow-onboarding-subtitle = { -smart-window-brand-name(form: "uppercase-singular") }yi tercihlerinize göre ayarlayın. Ayarları dilediğiniz zaman değiştirebilirsiniz.
 smartwindow-onboarding-model-label = Yapay zekâ modelinizi seçin
+smartwindow-onboarding-model-description = Mmodel, { -smart-window-brand-name }deki sohbet ve eylemlerinizin altyapısını oluşturur.
 smartwindow-onboarding-model-auto = Otomatik
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = Önerilen
 smartwindow-onboarding-model-auto-description = İşinize en uygun modeli { -smart-window-brand-name } seçer
 smartwindow-onboarding-model-mistral-description = Birden fazla dilde yazışan ve internette gezinenler için ideal
+smartwindow-onboarding-model-gemini-description = Zamanınız kısıtlıysa hızlı cevaplar almak için ideal
+smartwindow-onboarding-memories-label = { -smart-window-brand-name(form: "uppercase-singular") }nin sizin hakkınızda nasıl bilgi toplayacağını seçin
+smartwindow-onboarding-memories-description = { -smart-window-brand-name }, anılar oluşturmak için sohbetlerinizden, gezindiğiniz sayfalardan veya her ikisinden bilgi toplayabilir. Zamanla deneyiminizi kişiselleştirmek için bu anıları kullanır.
 smartwindow-onboarding-memories-both = Sohbetler ve gezinme
 smartwindow-onboarding-memories-browsing = Yalnızca gezinme
 smartwindow-onboarding-memories-chats = Yalnızca sohbetler
+smartwindow-onboarding-memories-none = Etkinliklerimden bilgi toplama
+smartwindow-onboarding-memories-both-description = { -smart-window-brand-name(form: "uppercase-singular") } sohbetleri, { -brand-short-name } gezintileri
+smartwindow-onboarding-memories-browsing-description = { -brand-short-name } gezintileri
+smartwindow-onboarding-memories-chats-description = { -smart-window-brand-name(form: "uppercase-singular") } sohbetleri
+smartwindow-onboarding-memories-none-description = Daha az kişiselleştirilmiş öneri görürsünüz ve farklı sohbetlerde bazı bilgileri yeniden paylaşmanız gerekebilir.
+smartwindow-onboarding-default-window =
+    .description = { -brand-short-name } açıldığında, yeniden başlatıldığında ve diğer uygulamalardaki bağlantıları açtığında akıllı pencereyi kullan.
+    .label = { -smart-window-brand-name(form: "uppercase-singular") }de başla
+smartwindow-onboarding-save =
+    .label = Kaydet ve devam et
 
 ## Smart Form Fill
 ## Generates values for form fields from one or more sources, which are tabs
