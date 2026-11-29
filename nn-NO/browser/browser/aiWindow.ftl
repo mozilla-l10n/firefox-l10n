@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = Nylege chattar
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Ny fane
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Opne i nytt { -smart-window-brand-name }
+    .accesskey = p
 
 ## Smart Window Toggle Button
 
@@ -136,7 +139,10 @@ aiwindow-input-model-select-settings-link = Modellinnstillingar
 ## Descriptions shown under each model in the smartbar model select when the
 ## Auto model is offered.
 
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } vel den beste modellen for oppgåva di
 aiwindow-input-model-select-fast-description = Raske svar når du har det travelt.
+aiwindow-input-model-select-flexible-description = Klar for mange ulike oppgåver.
+aiwindow-input-model-select-personal-description = Bra om du chattar og surfar på fleire språk
 
 ## Firstrun memories onboarding
 
@@ -394,7 +400,11 @@ smartwindow-onboarding-save =
 ## Generates values for form fields from one or more sources, which are tabs
 ## selected by the user.
 
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Fyll ut frå kjelder
 ai-smart-form-fill-autocomplete-loading = Lastar
+ai-smart-form-fill-autocomplete-sources-label = Fyll ut frå kjelder
 ai-smart-form-fill-close-review-button =
     .label = Lat att
 # Variables:
