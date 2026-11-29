@@ -23,7 +23,7 @@ graph-week-summary-private-window = මෙම සතියේදී { -brand-sho
 protection-report-webpage-title = රැකවරණ උපකරණ පුවරුව
 protection-report-page-content-title = රැකවරණ උපකරණ පුවරුව
 # This message shows when all privacy protections are turned off, which is why we use the word "can", Firefox is able to protect your privacy, but it is currently not.
-protection-report-page-summary = ඔබ පිරික්සන අතරතුර { -brand-short-name } සඳහා පසුබිමින් ඔබගේ පෞද්ගලිකත්‍වය ආරක්‍ෂා කළ හැකිය. මෙය ඔබගේ මාර්ගගත ආරක්‍ෂාව පාලනය කිරීමට මෙවලම් මෙන්ම, එම රැකවරණ පුද්ගලීකරණය කළ සාරාංශයකි.
+protection-report-page-summary = ඔබ පිරික්සන අතරතුර { -brand-short-name } පසුබිමින් ඔබගේ පෞද්ගලිකත්‍වය රකිනු ඇත. මෙය ඔබගේ මාර්ගගත ආරක්‍ෂාව පාලනයට මෙවලම් සමඟ එම රැකවරණ පුද්ගලීකරණය කළ සාරාංශයකි.
 # This message shows when at least some protections are turned on, we are more assertive compared to the message above, Firefox is actively protecting you.
 protection-report-page-summary-default = ඔබ පිරික්සන අතරතුර { -brand-short-name } සඳහා පසුබිමින් ඔබගේ පෞද්ගලිකත්‍වය ආරක්‍ෂා කළ හැකිය. මෙය ඔබගේ මාර්ගගත ආරක්‍ෂාව පාලනය කිරීමට මෙවලම් මෙන්ම, එම රැකවරණ පුද්ගලීකරණය කළ සාරාංශයකි.
 protection-report-settings-link = පෞද්ගලිකත්‍ව හා ආරක්‍ෂණ සැකසුම් කළමනාකරණය

@@ -930,6 +930,31 @@ urlbar-result-dates-today = { $name } · danes
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · do danes
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = Ne prikazuj predlogov o stanju letov
+    .accesskey = N
+urlbar-result-flight-status-status-ontime = Pravočasno
+urlbar-result-flight-status-status-inflight = V zraku
+urlbar-result-flight-status-status-arrived = Prispel
+urlbar-result-flight-status-status-cancelled = Odpovedano
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Zamuda do { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = Še { $timeLeft }
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.

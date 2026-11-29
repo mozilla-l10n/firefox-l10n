@@ -74,7 +74,7 @@ about-logins-list-section-week = පසුගිය දවස් 7
 
 ## Introduction screen
 
-about-logins-login-intro-heading-message = ඔබගේ මුරපද ආරක්ෂිත තැනක සුරකින්න
+about-logins-login-intro-heading-message = ඔබගේ මුරපද ආරක්‍ෂිත තැනක සුරකින්න
 login-intro-description2 = ඔබ { -brand-product-name } වෙත සුරකින සියලුම මුරපද සංකේතිතයි. තවද, අපි උල්ලංඝන ගැන විමසිල්ලෙන් සිටින අතර ඔබට බලපා ඇත්නම් අඟවන්නෙමු. <a data-l10n-name="breach-alert-link">තව දැනගන්න</a>
 login-intro-instructions-fxa2 = පිවිසුම් සුරැකි උපාංගයෙන් ඔබගේ ගිණුමට පිවිසෙන්න හෝ සාදන්න.
 login-intro-instructions-fxa-settings = සැකසුම් > සමමුහුර්තය > සමමුහුර්තය සක්‍රිය කරන්න... වෙත ගොස් පිවිසුම් හා මුරපද කොටුව තෝරන්න.
