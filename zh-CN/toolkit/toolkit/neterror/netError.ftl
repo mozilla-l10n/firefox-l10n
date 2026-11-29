@@ -113,6 +113,8 @@ neterror-dns-not-found-offline-hint-reconnect = 断开 Wi-Fi 连接后重新连�
 ##   $port (String) - The port number the connection was refused on.
 
 neterror-loopback-refused-not-running = { $port } 端口上没有服务在接受连接，请确认本地服务器已在运行。
+# "it" is the local server that the user is trying to reach.
+neterror-loopback-refused-wrong-port = 如果已在运行，请确认它使用了 { $port } 端口。
 
 ## TRR-only specific messages
 ## Variables:
@@ -241,6 +243,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } 未加载此页面，因为�
 fp-neterror-blocked-by-policy-intro = 您的组织已屏蔽此页面或网站。
 fp-neterror-http-auth-disabled-intro = 若有人冒充此网站，其可试图窃取您的用户名、密码、邮箱地址等信息。
 fp-neterror-http-auth-disabled-secure-connection = 此网站需要安全连接，且无法添加例外以访问。
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> 要求使用已在您的连接设置中关闭的方式来登录。
 fp-neterror-why-did-this-happen = 为什么会出现此情况？
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = 此网站似乎正在使用已知存在安全问题的旧版软件。
