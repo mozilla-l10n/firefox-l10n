@@ -1264,7 +1264,7 @@ newtab-section-unfollow-button = Отписаться
 # Variables:
 #   $topic (string) - Topic that the user is following and can unfollow
 newtab-section-unfollow-button-label =
-    .aria-label = Подписка: Отписаться от: { $topic }
+    .aria-label = В подписках – отписаться от: { $topic }
 # A modal may appear next to the Follow button, directing users to try out the feature
 newtab-section-follow-highlight-title = Настройте вашу ленту новостей
 newtab-section-follow-highlight-subtitle = Подпишитесь на свои интересы, чтобы увидеть больше того, что вам нравится.
