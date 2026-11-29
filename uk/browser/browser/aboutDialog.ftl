@@ -38,9 +38,9 @@ settings-update-no-updates-found =
 aboutdialog-update-checking-failed = Не вдалося перевірити наявність оновлень.
 settings-update-checking-failed =
     .label = Не вдалося перевірити наявність оновлень.
-update-otherInstanceHandlingUpdates = Оновлення { -brand-short-name } проводиться іншим процесом
+update-otherInstanceHandlingUpdates = { -brand-short-name } оновлюється іншим екземпляром
 settings-update-other-instance-handling-updates =
-    .label = Оновлення { -brand-short-name } проводиться іншим процесом
+    .label = { -brand-short-name } оновлюється іншим екземпляром
 
 ## Variables:
 ##   $displayUrl (String): URL to page with download instructions. Example: www.mozilla.org/firefox/nightly/

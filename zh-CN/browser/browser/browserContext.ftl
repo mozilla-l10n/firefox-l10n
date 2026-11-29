@@ -147,6 +147,27 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = 编辑书签…
     .tooltiptext = 编辑书签（{ $shortcut }）
+main-context-menu-open-link-2 =
+    .label = 打开
+    .accesskey = O
+main-context-menu-open-link-new-tab-2 =
+    .label = 新建标签页打开
+    .accesskey = T
+main-context-menu-open-link-split-view-2 =
+    .label = 分屏打开
+    .accesskey = M
+main-context-menu-open-link-container-tab-2 =
+    .label = 新建身份标签页打开
+    .accesskey = w
+main-context-menu-open-link-new-window-2 =
+    .label = 新建窗口打开
+    .accesskey = d
+main-context-menu-open-link-new-private-window-2 =
+    .label = 新建隐私窗口打开
+    .accesskey = P
+main-context-menu-bookmark-link-3 =
+    .label = 添加书签…
+    .accesskey = B
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -373,6 +394,9 @@ main-context-menu-add-engine =
 main-context-menu-turn-on-actions-menu =
     .label = 打开操作菜单
     .accesskey = A
+main-context-menu-link-send-to-your-devices =
+    .label = 发送到设备
+    .accesskey = n
 main-context-menu-link-send-to-device =
     .label = 发送链接到设备
     .accesskey = D
@@ -440,6 +464,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = 详细了解数字版权管理（DRM）…
     .accesskey = D
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = 新建“{ $containerName }”标签页打开
+    .accesskey = T
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =

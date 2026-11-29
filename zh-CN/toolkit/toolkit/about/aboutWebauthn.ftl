@@ -18,6 +18,8 @@ about-webauthn-pin-section-title = PIN 管理
 about-webauthn-credential-management-section-title = 管理凭据
 about-webauthn-pin-required-section-title = 需输入 PIN
 about-webauthn-confirm-deletion-section-title = 确认删除
+# Section showing a log of the messages exchanged with a security token (CTAP protocol).
+about-webauthn-logging-section-title = 日志
 # Registered biometric features for authentication. Mostly, but not exclusively, fingerprints.
 about-webauthn-bio-enrollment-section-title = 生物特征注册
 
@@ -31,6 +33,7 @@ about-webauthn-text-non-ctap2-device = 无法管理选项，因为您的安全�
 about-webauthn-text-not-available = 无法在此平台上使用。
 about-webauthn-bio-enrollment-list-subsection-title = 注册信息：
 about-webauthn-add-bio-enrollment-section-title = 添加新注册信息
+about-webauthn-logging-warning = 日志中可能包含用户名、账户标识符、网址等个人信息，分享前请检查。
 
 ## Results label
 
@@ -74,6 +77,12 @@ about-webauthn-add-bio-enrollment-button = 添加注册信息
 about-webauthn-cancel-button = 取消
 about-webauthn-send-pin-button = 确定
 about-webauthn-delete-button = 删除
+# Starts recording the log of messages exchanged with a security token.
+about-webauthn-start-button = 开始
+# Stops recording the log of messages exchanged with a security token.
+about-webauthn-stop-button = 停止
+# Clears the log of messages exchanged with a security token.
+about-webauthn-clear-button = 清除
 about-webauthn-start-enrollment-button = 开始注册
 about-webauthn-update-button = 更新
 

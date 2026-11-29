@@ -931,7 +931,7 @@ urlbar-result-sports-team-names = { $homeTeam } 对 { $awayTeam }
 #   $time (string) - Localized time
 urlbar-result-sports-game-date-with-time = { $date } { $time }
 urlbar-result-sports-status-live = 进行中
-urlbar-result-sports-status-final = 决赛
+urlbar-result-sports-status-final = 比赛结束
 urlbar-result-menu-dont-show-sports = 不显示体育建议
     .accesskey = n
 # This accessibility label is read by screen readers when an item in the row is
@@ -1770,7 +1770,7 @@ trustpanel-connection-info-header =
     .title = 连接信息：{ $host }
 trustpanel-connection-secure = 网站连接安全。
 trustpanel-connection-not-secure = 网站连接不安全。
-trustpanel-connection-not-secure-description = 避免输入密码或信用卡等信息，以免被窃取。
+trustpanel-connection-not-secure-description = 请避免输入密码或信用卡等信息，以免被窃取。
 trustpanel-siteinformation-morelink = 更多网站信息
 trustpanel-blocker-see-all = 查看全部
 trustpanel-blocker-see-trackers-button = 查看跟踪器
@@ -1786,6 +1786,9 @@ urlbar-trust-icon-notsecure-label = 不安全
 # Variables
 #  $count (number): the number of trackers blocked.
 urlbar-trust-icon-trackers-blocked-longform-label = 已拦截 { $count } 个跟踪器
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip = 已在此网站上拦截 { $count } 个跟踪器
 urlbar-trust-icon-no-trackers-found-tooltip = 未在此网站上发现跟踪器
 urlbar-trust-icon-tracking-protection-off-tooltip = 已对此网站关闭跟踪保护
 

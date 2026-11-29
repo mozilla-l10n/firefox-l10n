@@ -398,9 +398,13 @@ smartwindow-onboarding-model-recommended = Ұсынылатын
 smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } сіздің тапсырмаңыз үшін ең жақсы модельді таңдайды
 smartwindow-onboarding-model-mistral-description = Бірнеше тілде сөйлесіп, шолу үшін қолайлы
 smartwindow-onboarding-model-gemini-description = Жылдамдық керек кезде ең жақсы нұсқа
+smartwindow-onboarding-memories-label = { -smart-window-brand-name } сіз туралы неден үйренетінін таңдаңыз
+smartwindow-onboarding-memories-description = { -smart-window-brand-name } жадыны жасау үшін чаттардан, шолудан немесе екеуінен де үйрене алады. Ол уақыт өте келе тәжірибеңізді жекелендіру үшін оларды пайдаланады.
 smartwindow-onboarding-memories-both = Чаттар және шолу
 smartwindow-onboarding-memories-browsing = Тек шолу
 smartwindow-onboarding-memories-chats = Тек чаттар
+smartwindow-onboarding-memories-none = Әрекеттерден үйренбеу
+smartwindow-onboarding-memories-both-description = { -smart-window-brand-name } ішіндегі чаттар, { -brand-short-name } бойынша шолу
 
 ## Smart Form Fill
 ## Generates values for form fields from one or more sources, which are tabs
