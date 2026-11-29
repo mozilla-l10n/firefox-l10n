@@ -934,7 +934,7 @@ forms-breach-alerts =
     .accesskey = b
 forms-breach-alerts-learn-more-link = තව දැනගන්න
 preferences-relay-integration-checkbox2 =
-    .label = ඔබගේ වි-තැපැල් ලිපිනය රැක ගැනීමට { -relay-brand-name } වි-තැපැල් වැස්ම යෝජනා කරන්න
+    .label = ඔබගේ වි-තැපැල් ලිපිනය රැක ගැනීමට { -relay-brand-name } වි-තැපැල් වැසුම් යෝජනා කරන්න
     .accesskey = r
 relay-integration-learn-more-link = තව දැනගන්න
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
