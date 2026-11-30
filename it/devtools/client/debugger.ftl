@@ -43,10 +43,17 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Includi righe
     .accesskey = I
+debugger-editor-add-watch-expression =
+    .label = Aggiungi espressione di controllo
+    .accesskey = c
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Visualizza nell’albero
+    .accesskey = b
 debugger-ignore-source =
     .label = Ignora sorgenti
     .accesskey = o
@@ -56,9 +63,25 @@ debugger-unignore-source =
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Chiudi scheda
+    .accesskey = h
+debugger-tab-close-others =
+    .label = Chiudi altre schede
+    .accesskey = a
+debugger-tab-close-to-end =
+    .label = Chiudi schede a destra
+    .accesskey = d
+debugger-tab-close-all =
+    .label = Chiudi tutte le schede
+    .accesskey = u
 debugger-tab-unignore-source =
     .label = Includi sorgenti
     .accesskey = o
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Formatta codice
+    .accesskey = F
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
