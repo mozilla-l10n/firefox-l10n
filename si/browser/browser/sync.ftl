@@ -31,11 +31,11 @@ fxa-menu-sync-description = ඕනෑම තැනකින් වියමන�
 fxa-menu-manage-account-subtitle = ගිණුම කළමනාකරණය
 # Promo shown in the account menu when the user is signed out and no previously
 # signed-in account is remembered, prompting them to sign in and sync.
-fxa-menu-sign-in-promo-heading = සමමුහූර්තයට පිවිසෙන්න
+fxa-menu-sign-in-promo-heading = සමමුහුර්තයට පිවිසෙන්න
 # Shown by the same card, and by the app menu's sign-in row, once the user has
 # signed out - the account they signed out of can no longer be identified, so
 # this copy stands in for the email.
-fxa-menu-signed-out-title = සමමුහූර්තයට පිවිසෙන්න
+fxa-menu-signed-out-title = සමමුහුර්තයට පිවිසෙන්න
 fxa-avatar-tooltip =
     .tooltiptext = ඔබගේ ගිණුමට පිවිසෙන්න
 

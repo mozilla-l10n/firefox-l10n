@@ -21,6 +21,10 @@ webconsole-learn-more = තව දැනගන්න
 
 # Used for JavaScript functions without a name.
 webconsole-stacktrace-anonymous-function = <නිර්නාමික>
+# Indicates that a stack frame has an async parent.
+# Variables:
+#   $cause (String) - The cause of the async call (e.g. "setTimeout handler").
+webconsole-stacktrace-async-stack = (Async: { $cause })
 
 ## Results of console.timeLog() and console.timeEnd().
 ## Variables:

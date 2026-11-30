@@ -218,6 +218,16 @@ ipprotection-locations-subview-promo =
     .heading = Ta beskyttelsen videre med { -mozilla-vpn-brand-name }
     .message = Velg mellom over 300 steder og beskytt alle appene dine på opptil 5 enheter.
 ipprotection-locations-subview-promo-button = Få { -mozilla-vpn-brand-name }
+# Variables:
+#   $count (number) - The number of additional VPN locations available after setting Firefox as the default browser
+ipprotection-locations-subview-set-default-promo =
+    .heading = Flere plasseringer. Mer beskyttelse.
+    .message =
+        { $count ->
+            [one] Gjør { -brand-short-name } til standardnettleser og få { $count } ekstra plassering. Lenkene dine åpnes her, der VPN er innebygd.
+           *[other] Gjør { -brand-short-name } til standardnettleser og få { $count } ekstra plasseringer. Lenkene dine åpnes her, der VPN er innebygd.
+        }
+ipprotection-locations-subview-set-default-promo-button = Åpne lenker med { -brand-short-name }
 
 ## VPN paused state
 
@@ -254,6 +264,15 @@ ipprotection-message-bandwidth-warning =
 ipprotection-message-bandwidth-warning-mb =
     .heading = Du nærmer deg VPN-grensen din
     .message = Du har { $usageLeft } MB av { $maxUsage } GB igjen denne måneden.
+# Variables
+#   $additionalLocationsCount (number) - The number of additional VPN locations now available
+ipprotection-message-default-browser-confirmation =
+    .heading =
+        { $additionalLocationsCount ->
+            [one] Du har fått { $additionalLocationsCount } ekstra VPN-plassering
+           *[other] Du har fått { $additionalLocationsCount } ekstra VPN-plasseringer
+        }
+    .message = Takk for at du valgte { -brand-short-name } som standardnettleser. Vi har lagt til flere plasseringer du kan surfe fra.
 ipprotection-message-continuous-onboarding-intro = Slå på VPN for å skjule plasseringen din og legge til ekstra kryptering i nettlesingen din.
 ipprotection-message-continuous-onboarding-autostart = <a data-l10n-name="setting-link">Sett VPN til å slå seg på</a> hver gang du åpner { -brand-short-name } for et ekstra lag med beskyttelse.
 ipprotection-message-continuous-onboarding-site-settings = { -brand-short-name } husker hvilke nettsteder du har satt til å bruke VPN. Oppdater disse i <a data-l10n-name="setting-link">innstillinger</a> når som helst.
@@ -264,6 +283,12 @@ ipprotection-come-back-title = Kom tilbake for å prøve innebygd VPN
 ipprotection-message-body-hide-location = Skjul plasseringen din når du surfer med { -brand-product-name } for mer personvern og kontroll.
 ipprotection-connection-status-generic-error-title-1 = Kunne ikke koble til VPN
     .aria-label = Kunne ikke koble til VPN
+ipprotection-connection-status-try-again-button = Prøv igjen
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn = Fortsett uten VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title = Prøver igjen…
+    .aria-label = Prøver igjen…
 
 ## IP Protection bandwidth callouts
 

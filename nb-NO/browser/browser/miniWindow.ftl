@@ -11,6 +11,11 @@ mini-window-close-button =
 mini-window-restore-button =
     .label = Flytt tilbake fanen
     .tooltiptext = Flytt tilbake fanen
+# Button appearing in a Mini Window that was opened from a link on a webpage.
+# Clicking the button will move the Mini Window tab to the window it was opened from.
+mini-window-link-restore-button =
+    .label = Flytt fane til vindu
+    .tooltiptext = Flytt fane til vindu
 
 ## These strings are used as the label and tooltip for the button that mutes
 ## and unmutes the mini window's tab. The button only appears while the tab is
@@ -61,6 +66,17 @@ move-to-mini-window =
            *[other] Flytt til minivinduer
         }
     .accesskey = F
+# Moves full tabs to Mini Windows, one window per tab.
+# Appears as an option for the context menu "Move to"
+# Variables
+#  $tabCount (Number): The number of tabs that will be moved.
+move-to-mini-window-alt =
+    .label =
+        { $tabCount ->
+            [1] Minivindu
+           *[other] Minivinduer
+        }
+    .accesskey = M
 
 ## These strings label the Screenshots overlay while it is being used to pick
 ## what to move into a Mini Window.
@@ -72,5 +88,9 @@ mini-window-overlay-instructions = Dra eller klikk for å velge et område du vi
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
 mini-window-panel-header = Velg hva som skal flyttes til et minivindu
+# Selection for what to move to a Mini Window
+mini-window-panel-part-of-page = Del av siden
+# Selection for what to move to a Mini Window
+mini-window-panel-full-page = Hele siden
 mini-window-panel-move-selection = Flytt markeringen
 mini-window-panel-move-full-tab = Flytt hele fanen

@@ -23,7 +23,7 @@ font-inspector-custom-instance-name = Własne
 ## Labels for the font editor controls
 
 font-inspector-font-size-label = Rozmiar
-font-inspector-font-weight-label = Waga i grubość
+font-inspector-font-weight-label = Grubość
 font-inspector-font-italic-label = Kursywa
 font-inspector-letter-spacing-label = Odstępy
 font-inspector-line-height-label = Wysokość linii

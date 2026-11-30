@@ -749,7 +749,7 @@ containers-remove-button2 =
 ## Account and sync
 
 sync-group-label =
-    .label = සමමුහූර්තය
+    .label = සමමුහුර්තය
 account-group-label2 =
     .label = ගිණුම
 account-disabled-group =
