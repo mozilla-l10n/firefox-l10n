@@ -962,14 +962,14 @@ urlbar-result-sports-team-names = { $homeTeam } contre { $awayTeam }
 #   $date (string) - Localized date string, e.g., "Today", "Oct 31"
 #   $time (string) - Localized time
 urlbar-result-sports-game-date-with-time = { $date } à { $time }
-urlbar-result-sports-status-live = Visible
+urlbar-result-sports-status-live = En direct
 urlbar-result-sports-status-final = Finale
-urlbar-result-menu-dont-show-sports = Ne pas afficher les suggestions de sports
+urlbar-result-menu-dont-show-sports = Ne pas afficher les suggestions sportives
     .accesskey = N
 # This accessibility label is read by screen readers when an item in the row is
 # selected.
 urlbar-result-aria-group-sports =
-    .aria-label = Suggestions de sports
+    .aria-label = Suggestions sportives
 
 ## Strings used for buttons in the urlbar
 
@@ -1811,7 +1811,7 @@ trustpanel-site-information-header =
 trustpanel-connection-info-header =
     .title = Informations de connexion pour { $host }
 trustpanel-connection-secure = La connexion à ce site est sécurisée.
-trustpanel-connection-not-secure = La connexion de ce site n’est pas sécurisée.
+trustpanel-connection-not-secure = La connexion à ce site n’est pas sécurisée.
 trustpanel-connection-not-secure-description = Évitez de saisir des informations telles que des mots de passe ou des informations sur les cartes bancaires pour vous protéger contre le vol.
 trustpanel-siteinformation-morelink = Plus d’informations sur le site
 trustpanel-blocker-see-all = Tout afficher
