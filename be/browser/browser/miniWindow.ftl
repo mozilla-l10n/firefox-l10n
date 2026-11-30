@@ -11,6 +11,11 @@ mini-window-close-button =
 mini-window-restore-button =
     .label = Вярнуць картку назад
     .tooltiptext = Вярнуць картку назад
+# Button appearing in a Mini Window that was opened from a link on a webpage.
+# Clicking the button will move the Mini Window tab to the window it was opened from.
+mini-window-link-restore-button =
+    .label = Перанесці картку ў акно
+    .tooltiptext = Перанесці картку ў акно
 
 ## These strings are used as the label and tooltip for the button that mutes
 ## and unmutes the mini window's tab. The button only appears while the tab is
@@ -63,6 +68,19 @@ move-to-mini-window =
            *[many] Перайсці ў міні-вокны
         }
     .accesskey = П
+# Moves full tabs to Mini Windows, one window per tab.
+# Appears as an option for the context menu "Move to"
+# Variables
+#  $tabCount (Number): The number of tabs that will be moved.
+move-to-mini-window-alt =
+    .label =
+        { $tabCount ->
+            [1] Міні-акно
+            [one] Міні-вокны
+            [few] Міні-вокны
+           *[many] Міні-вокны
+        }
+    .accesskey = М
 
 ## These strings label the Screenshots overlay while it is being used to pick
 ## what to move into a Mini Window.

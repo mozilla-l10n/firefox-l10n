@@ -20,7 +20,7 @@ storage-table-type-localstorage-hint = Apskati un labo vietējo krātuvi ar saim
 storage-table-type-sessionstorage-hint = Apskati un labo sesijas krātuvi ar saimniekdatora atlasīšanu! <a data-l10n-name="learn-more-link">Uzzināt vairāk</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
 # https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
-storage-table-type-indexeddb-hint = Skatiet un dzēsiet IndexedDB ierakstus, atlasot datubāzi. <a data-l10n-name="learn-more-link">Uzziniet vairāk</a>
+storage-table-type-indexeddb-hint = Apskati un izdzēs IndexedDB ierakstus datubāzes ar datubāzes atlasīšanu. <a data-l10n-name="learn-more-link">Uzzināt vairāk</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
 # https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = Skatiet un dzēsiet kešatmiņas krātuves ierakstus, atlasot krātuvi. <a data-l10n-name="learn-more-link">Uzziniet vairāk</a>

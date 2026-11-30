@@ -1991,6 +1991,28 @@ trustpanel-blocker-section-header2 =
 ## Feature callout shown the first time the tracker count appears in the URL bar
 
 urlbar-trust-icon-tracker-count-callout-title = Прыватнасць, якая працуе для вас
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } абцяжарвае кампаніям сачэнне за вамі. Адкрыйце шчыт, каб убачыць, якія трэкеры мы заблакавалі.
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Пашырэнні
+trustpanel-site-issue-step-vpn = Убудаваны VPN
+trustpanel-site-issue-step-etp = Узмоцненая ахова ад сачэння
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] { -brand-short-name } заблакаваў <span data-l10n-name="count">{ $count }</span> трэкер на гэтым сайце
+        [few] { -brand-short-name } заблакаваў <span data-l10n-name="count">{ $count }</span> трэкеры на гэтым сайце
+       *[many] { -brand-short-name } заблакаваў <span data-l10n-name="count">{ $count }</span> трэкераў на гэтым сайце
+    }
+trustpanel-blocker-description-redesign = Гэтым трэкерам быў заблакаваны збор інфармацыі пра ваша агляданне.
+trustpanel-no-trackers-header-redesign = На гэтым сайце трэкеры не знойдзены
+trustpanel-no-trackers-description-redesign = { -brand-short-name } пашукаў вядомыя трэкеры і не знайшоў ніводнага.
+trustpanel-etp-off-description-redesign = Уключыце ахову, і { -brand-short-name } заблакуе вядомыя трэкеры ад збору інфармацыі пра ваша агляданне.
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

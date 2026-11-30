@@ -35,6 +35,9 @@ unknowncontenttype-choose-handler =
 unknowncontenttype-save-file =
     .label = Захаваць файл
     .accesskey = З
+# Label of the accept button, used when saving the file is the only option.
+unknowncontenttype-accept-save-file =
+    .label = Захаваць файл
 unknowncontenttype-remember-choice =
     .label = Рабіць гэта аўтаматычна для падобных файлаў з гэтага часу.
     .accesskey = с
