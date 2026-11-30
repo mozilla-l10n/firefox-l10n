@@ -23,6 +23,8 @@ neterror-override-exception-button = අවදානම පිළිගෙන �
 neterror-pref-reset-button = පෙරනිමි සැකසුම් ප්‍රත්‍යර්පණය
 neterror-return-to-previous-page-button = ආපසු යන්න
 neterror-return-to-previous-page-recommended-button = ආපසු යන්න (නිර්දේශිතයි)
+neterror-try-again-button-2 = නැවත
+    .accesskey = T
 neterror-add-exception-button = සැමවිට මෙම අඩවියෙහි ඉදිරියට යන්න
 neterror-settings-button = ව.නා.ප. සැකසුම් වෙනස් කරන්න
 neterror-view-certificate-link = සහතිකය පෙන්වන්න
@@ -56,6 +58,7 @@ neterror-dns-not-found-hint-header = <strong>ඔබ නිවැරදි ලි
 neterror-dns-not-found-hint-try-again = පසුව උත්සාහ කරන්න
 neterror-dns-not-found-hint-check-network = ජාලයේ සම්බන්ධතාව පරීක්‍ෂා කරන්න
 neterror-dns-not-found-hint-firewall = { -brand-short-name } සඳහා වියමන වෙත ප්‍රවේශ වීමට අවසර තිබේදැයි බලන්න (උදා. ඔබ සම්බන්ධ නමුත් ගිනිපවුරක් පිටුපස නම්)
+neterror-dns-not-found-offline-hint-header = <strong>ඔබට කළ හැකි දේ</strong>
 
 ## TRR-only specific messages
 ## Variables:
@@ -110,7 +113,7 @@ neterror-clock-skew-error = ඔබගේ පරිගණකය { DATETIME($now, 
 neterror-network-protocol-error-intro = ජාල කෙටුම්පතෙහි දෝෂයක් අනාවරණය වූ නිසා ඔබ දැකීමට උත්සාහ කරන පිටුව පෙන්වීමට නොහැකිය.
 neterror-network-protocol-error-contact-website = දේශීය සේවාවක් නම් මෙම ගැටලුව පිළිබඳව අඩවියෙහි හිමිකරුවන්ට දන්වන්න.
 certerror-expired-cert-second-para = පෙනෙන අන්දමට { -brand-short-name } ආරක්‍ෂිතව සම්බන්ධ වීම වළක්වන්නේ අඩවියෙහි සහතිකය කල් ඉකුත් වී තිබෙන නිසා විය හැකිය. මෙම අඩවියට ඔබ ගොඩවදින්නේ නම් ප්‍රහාරකයින්ට ඔබගේ මුරපද, වි-තැපැල් හෝ ණයපත් විස්තර වැනි තොරතුරු සොරකම් කිරීමට හැකිය.
-certerror-what-can-you-do-about-it-title = ඔබට ඒ ගැන කුමක් කළ හැකිද?
+certerror-what-can-you-do-about-it-title = ඔබට කළ හැකි දේ
 certerror-unknown-issuer-what-can-you-do-about-it-website = මෙය බොහෝ දුරට වියමන අඩවියෙහි ගැටලුවක් වන බැවින් ඔබට එය විසඳීමට නොහැකිය.
 certerror-unknown-issuer-what-can-you-do-about-it-contact-admin = ඔබ සංස්ථානික ජාලයක සිටියි නම් හෝ ප්‍රති-වෛරස මෘදුකාංග භාවිතා කරන්නේ නම්, සහායක් ලබා ගැනීමට හැකිදැයි බලන්න. දේශීය සේවාවක් නම් අඩවියෙහි පරිපාලකයාට දැනුම් දීමට හැකිය.
 certerror-bad-cert-domain-what-can-you-do-about-it = මෙය බොහෝ දුරට වියමන අඩවියෙහි ගැටලුවක් වන බැවින් ඔබට එය විසඳීමට නොහැකිය. දේශීය සේවාවක් නම් අඩවියෙහි පරිපාලකයාට දැනුම් දීමට හැකිය.
@@ -120,7 +123,7 @@ certerror-mitm-what-can-you-do-about-it-corporate = සංස්ථානික 
 certerror-mitm-what-can-you-do-about-it-attack = <b>{ $mitm }</b> පිළිබඳව ඔබට හුරුපුරුදු නැතිනම්, මෙය ප්‍රහාරයක් විය හැකිය. මෙම අඩවියට නොයා සිටින්න.
 # Variables:
 # $mitm (String) - The name of the software intercepting communications between you and the website (or “man in the middle”)
-certerror-mitm-what-can-you-do-about-it-attack-sts = <b>{ $mitm }</b> පිළිබඳව ඔබට හුරුපුරුදු නැතිනම්, මෙය ප්‍රහාරයක් විය හැකිය. මෙම අඩවියට යාම සඳහා ඔබට කළ හැකි දෙයක් නැත.
+certerror-mitm-what-can-you-do-about-it-attack-sts = <b>{ $mitm }</b> පිළිබඳව ඔබට හුරුපුරුදු නැතිනම් මෙය ප්‍රහාරයක් විය හැකිය. අඩවියට යාමට ඔබට කළ හැකි දෙයක් නැත.
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

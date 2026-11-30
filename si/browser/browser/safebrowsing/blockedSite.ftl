@@ -10,6 +10,12 @@ safeb-palm-advisory-desc = උපදේශනය <a data-l10n-name='advisory_pro
 safeb-palm-accept-label = ආපසු යන්න
 safeb-palm-see-details-label = විස්තර බලන්න
 
+## Variables:
+##  $addonName (string) - the name of the harmful add-on
+##  $sitename (string) - Domain name for the blocked page
+
+safeb-blocked-addon-page-error-desc3-override = <strong>ඔබට කළ හැකි දේ</strong>
+
 ## Alert shown when reporting a site as not deceptive fails
 
 safeb-report-false-deceptive-error-title = මෙය කූට අඩවියක් නොවේ
