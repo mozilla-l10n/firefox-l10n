@@ -7,6 +7,9 @@ about-translations-title = { -brand-short-name } ਅਨੁਵਾਦ
 # The brief description of the Translations functionality on the page.
 about-translations-description = ਤੁਹਾਡੀ ਪਰਦੇਦਾਰੀ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖਦੇ ਹੋਏ ਫ਼ੌਰੀ ਅਨੁਵਾਦ
 about-translations-learn-more-link = ਹੋਰ ਜਾਣੋ
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = { -brand-short-name } ਅਨੁਵਾਦਾਂ ਨੂੰ ਬੰਦ ਕਰੋ
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਅਨੁਵਾਦ ਮੌਜੂਦ ਨਹੀਂ ਹੈ

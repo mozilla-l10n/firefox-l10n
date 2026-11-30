@@ -14,6 +14,7 @@ neterror-dns-not-found-title = ਸਰਵਰ ਨਹੀਂ ਲੱਭਿਆ
 neterror-malformed-uri-page-title = ਅਢੁੱਕਵਾਂ URL
 general-body-title = ਧਿਆਨ ਰੱਖੋ। ਕੁਝ ਸਹੀ ਨਹੀਂ ਜਾਪਦਾ ਹੈ।
 problem-with-this-site-title = ਇਸ ਸਾਈਟ ਨਾਲ ਸਮੱਸਿਆ ਜਾਪਦੀ ਹੈ
+neterror-http-auth-scheme-disabled-title = ਇਸ ਸਾਈਟ ਦਾ ਸਾਈਨ-ਇਨ ਢੰਗ ਬੰਦ ਕੀਤਾ ਹੈ
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = ਇਹ ਸਮੱਸਿਆ ਬਾਰੇ ਜਾਣ�
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } { $hostname } ਉੱਤੇ ਭਰੋਸਾ ਨਹੀਂ ਕਰਦਾ ਹੈ, ਕਿਉਂਕਿ ਕਨੈਕਸ਼ਨ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਹੈ। URL ਨੂੰ HTTPS ਵਿੱਚ ਬਦਲ ਕੇ ਅਜ਼ਮਾਓ।
+neterror-http-auth-scheme-disabled = ਜੇ ਤੁਹਾਨੂੰ ਇਸ ਸਾਈਟ ਲਈ ਸਾਈਨ-ਇਨ ਕਰਨ ਦੀ ਲੋੜ ਹੈ ਤਾਂ ਆਪਣੇ ਸਿਸਟਮ ਪਰਸ਼ਾਸ਼ਕ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।
 neterror-nss-failure-not-verified = ਸਫ਼ਾ, ਜੋ ਤੁਸੀਂ ਵੇਖਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰ ਰਹੋ ਹੋ, ਵੇਖਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਹੈ, ਕਿਉਂਕਿ ਮਿਲੇ ਡਾਟੇ ਦੀ ਪਰਮਾਣਕਿਤਾ ਨੂੰ ਜਾਂਚਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।
 neterror-nss-failure-contact-website = ਇਹ ਸਮੱਸਿਆ ਬਾਰੇ ਜਾਣਕਾਰੀ ਵੈੱਬ ਸਾਈਟ ਦੇ ਮਾਲਕ ਨੂੰ ਦੇਣ ਲਈ ਸੰਪਰਕ ਕਰੋ।
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } ਇਸ ਸਫ਼ੇ ਨੂੰ �
 fp-neterror-blocked-by-policy-intro = ਤੁਹਾਡੇ ਸੰਗਠਨ ਨੇ ਇਸ ਸਫ਼ੇ ਜਾਂ ਵੈੱਬਸਾਈਟ ਲਈ ਪਹੁੰਚ ਉੱਤੇ ਪਾਬੰਦੀ ਲਗਾਈ ਹੈ।
 fp-neterror-http-auth-disabled-intro = ਕੋਈ ਸਾਈਟ ਦਾ ਝਾਂਸਾ ਦੇ ਕੇ ਤੁਹਾਡੇ ਵਰਤੋਂਕਾਰ-ਨਾਂ, ਪਾਸਵਰਡ ਜਾਂ ਈਮੇਲ ਵਰਗੀਆਂ ਚੀਜ਼ਾਂ ਨੂੰ ਚੋਰੀ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦਾ ਹੋ ਸਕਦਾ ਹੈ।
 fp-neterror-http-auth-disabled-secure-connection = ਇਸ ਸਾਈਟ ਲਈ ਇੱਕ ਸੁਰੱਖਿਅਤ ਕਨੈਕਸ਼ਨ ਚਾਹੀਦਾ ਹੈ ਅਤੇ ਇਸ ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ ਤੁਸੀਂ ਛੋਟ ਜੋੜ ਨਹੀਂ ਸਕਦੇ ਹੋ।
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> ਨੇ ਤੁਹਾਨੂੰ ਉਸ ਢੰਗ ਨਾਲ ਸਾਈਨ-ਇਨ ਕਰਨ ਲਈ ਕਿਹਾ ਹੈ, ਜੋ ਕਿ ਤੁਹਾਡੀਆਂ ਕਨੈਕਸ਼ਨ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਬੰਦ ਕੀਤਾ ਹੋਇਆ ਹੈ।
 fp-neterror-why-did-this-happen = ਇਹ ਕਿਓ ਵਾਪਰਿਆ ਸੀ?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = ਇੰਝ ਜਾਪਦਾ ਹੈ ਕਿ ਇਹ ਸਾਈਟ ਸੁਰੱਖਿਆ ਮਸਲਿਆਂ ਵਾਲੇ ਪੁਰਾਣੇ ਸਾਫਟਵੇਅਰ ਨੂੰ ਵਰਤ ਰਹੀ ਹੈ।

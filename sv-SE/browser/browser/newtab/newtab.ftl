@@ -117,7 +117,7 @@ home-restore-defaults-srd =
 home-mode-choice-default-fx-srd =
     .label = { -firefox-home-brand-name } (Standard)
 home-mode-choice-custom-srd =
-    .label = Anpassade webbadresser...
+    .label = Anpassade webbadresser…
 home-mode-choice-blank-srd =
     .label = Tom sida
 home-prefs-shortcuts-header-srd =
@@ -1478,7 +1478,7 @@ newtab-widget-section-maximize =
     .title = Expandera widgetar
 newtab-widget-section-minimize =
     .aria-label = Komprimera alla widgetar till kompakt storlek
-    .title = Minimera widgets
+    .title = Minimera widgetar
 # Shown on the widgets section header button while the section is
 # auto-minimized to its title row, to open the section back up.
 newtab-widget-section-show-widgets =

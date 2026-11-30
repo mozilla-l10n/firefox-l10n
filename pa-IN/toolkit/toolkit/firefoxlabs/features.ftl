@@ -69,3 +69,6 @@ experimental-features-tab-notes =
 experimental-features-tab-context-menu =
     .label = ਸਟਰੀਮ-ਲਾਈਨ ਕੀਤੇ ਟੈਬ ਮੇਨੂ
 experimental-features-tab-context-menu-description = ਜਦੋਂ ਤੁਸੀ ਕਿਸੇ ਟੈਬ ਉੱਤੇ ਸੱਜਾ ਬਟਨ ਦਬਾਓ ਤਾਂ ਸੌਖਾ ਜਿਹਾ ਪ੍ਰਸੰਗ ਮੇਨੂ ਵੇਖੋ। ਇਸ ਨੂੰ ਆਮ ਕੀਤੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਕਾਰਵਾਈਆਂ ਨੂੰ ਸੌਖਾ ਲੱਭਣ ਲਈ ਬਣਾਇਆ ਹੈ। <a data-l10n-name="connect">ਸੁਝਾਅ ਸਾਂਝੇ ਕਰੋ</a>
+# Resource Monitor
+experimental-features-resource-monitor =
+    .label = ਸਰੋਤ ਨਿਗਰਾਨ

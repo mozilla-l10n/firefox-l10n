@@ -63,7 +63,7 @@ cfr-doorhanger-extension-total-users =
 
 cfr-doorhanger-bookmark-fxa-header = Synkronisera dina bokmärken överallt.
 cfr-doorhanger-bookmark-fxa-body-2 = Fantastiskt fynd! Bli inte utan detta bokmärke på dina mobila enheter. Kom igång med ett konto.
-cfr-doorhanger-bookmark-fxa-link-text = Synkronisera bokmärken nu...
+cfr-doorhanger-bookmark-fxa-link-text = Synkronisera bokmärken nu…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Stäng knapp
     .title = Stäng
@@ -525,7 +525,7 @@ refresh-profile-infobar-button = Återställ { -brand-short-name }…
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
-restore-session-startup-suggestion-message = <strong>Öppna tidigare flikar?</strong>Du kan återställa din tidigare session från programmenyn i { -brand-short-name } <img data-l10n-name="icon"/>, under Historik.
+restore-session-startup-suggestion-message = <strong>Öppna tidigare flikar?</strong> Du kan återställa din tidigare session från programmenyn i { -brand-short-name } <img data-l10n-name="icon"/>, under Historik.
 restore-session-startup-suggestion-button = Visa mig hur
 
 ## Taskbar Tabs Spotlight

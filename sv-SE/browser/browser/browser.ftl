@@ -24,7 +24,7 @@ popups-infobar-dont-show-message2 =
     .label = Visa inte det här meddelandet när popup-fönster eller omdirigeringar från tredje part blockeras
     .accesskey = V
 edit-popup-settings2 =
-    .label = Hantera popup-inställningar och omdirigeringsinställningar för tredje part...
+    .label = Hantera popup-inställningar och omdirigeringsinställningar för tredje part…
     .accesskey = H
 # Variables
 #   $count (number) - The number of blocked trackers on this page. Please leave the mention of blocked trackers out when there are none.
@@ -55,7 +55,7 @@ menu-share-mac-picker-single =
 # single URL. "Messages" and "Mail" are names of macOS apps, so they should
 # match the macOS translation of those names where possible.
 menu-share-mac-picker-multiple =
-    .label = Meddelanden, Mail och mer...
+    .label = Meddelanden, e-post och mer…
     .accesskey = M
 # Share entry in the addressbar context menu. Opens the macOS share picker
 # directly, hence the ellipsis.
@@ -963,7 +963,7 @@ urlbar-result-sports-team-names = { $homeTeam } mot { $awayTeam }
 #   $time (string) - Localized time
 urlbar-result-sports-game-date-with-time = { $date } kl. { $time }
 urlbar-result-sports-status-live = Pågår nu
-urlbar-result-sports-status-final = Final
+urlbar-result-sports-status-final = Slutresultat
 urlbar-result-menu-dont-show-sports = Visa inte sportförslag
     .accesskey = s
 # This accessibility label is read by screen readers when an item in the row is
@@ -1514,7 +1514,7 @@ pinned-tabs-drop-indicator = Släpp flik här för att fästa
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
-restore-session-startup-suggestion-message = <strong>Öppna tidigare flikar?</strong>Du kan återställa din tidigare session från programmenyn i { -brand-short-name } <img data-l10n-name="icon"/>, under Historik.
+restore-session-startup-suggestion-message = <strong>Öppna tidigare flikar?</strong> Du kan återställa din tidigare session från programmenyn i { -brand-short-name } <img data-l10n-name="icon"/>, under Historik.
 restore-session-startup-suggestion-button = Visa mig hur
 
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy

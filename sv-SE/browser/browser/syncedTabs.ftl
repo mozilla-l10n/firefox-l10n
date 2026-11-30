@@ -2,7 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-synced-tabs-sidebar-title = Synkade Flikar
+synced-tabs-sidebar-title = Synkade flikar
 synced-tabs-sidebar-noclients-subtitle = Vill du se dina flikar från andra enheter här?
 synced-tabs-sidebar-intro = Se en lista med flikar från dina andra enheter.
 synced-tabs-sidebar-unverified = Ditt konto behöver verifieras.

@@ -89,7 +89,7 @@ ai-window-delete-all-memories-button =
 ai-window-delete-all-memories-title = Ta bort alla minnen?
 # “Learn from…” refers to two different options in settings that start with "Learn from"
 # (ai-window-learn-from-chat-activity and ai-window-learn-from-browsing-activity)
-ai-window-delete-all-memories-message = Befintliga minnen raderas. Om du inte vill skapa några nya minnen, avmarkera alternativen för "Lär dig av..." i inställningarna för { -smart-window-brand-name }.
+ai-window-delete-all-memories-message = Befintliga minnen raderas. Om du inte vill skapa några nya minnen, avmarkera alternativen för "Lär dig av…" i inställningarna för { -smart-window-brand-name }.
 ai-window-delete-all-memories-confirm = Ta bort
 ai-window-delete-all-memories-cancel = Avbryt
 # Variables:

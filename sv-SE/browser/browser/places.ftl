@@ -78,8 +78,8 @@ places-edit-generic =
     .label = Redigera…
     .accesskey = R
 places-edit-folder2 =
-    .label = Redigera mapp...
-    .accesskey = i
+    .label = Redigera mapp…
+    .accesskey = R
 # Variables
 #   $count (number) - Number of folders to delete
 places-delete-folder =

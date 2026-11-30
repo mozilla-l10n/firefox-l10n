@@ -141,7 +141,7 @@ smart-window-default-tab-group-label = Flikgrupp
 #   $label (string) - The label of the tab group
 smart-window-grouped-tabs-summary =
     { $count ->
-        [one] Skapade gruppen "{ $label }" och la till{ $count } flik.
+        [one] Skapade gruppen "{ $label }" och la till { $count } flik.
        *[other] Skapade gruppen "{ $label }" och lade till { $count } flikar.
     }
 smart-window-grouped-tabs-row-label = Grupperade flikar
