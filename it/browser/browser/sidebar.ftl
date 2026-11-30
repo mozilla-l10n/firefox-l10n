@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Gestisci estensione
 sidebar-context-menu-report-extension =
     .label = Segnala estensione
+sidebar-context-menu-open-in-tab2 =
+    .label = Apri in nuova scheda
+    .accesskey = h
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Apri in nuova scheda contenitore
+    .accesskey = o
+sidebar-context-menu-open-in-window2 =
+    .label = Apri in nuova finestra
+    .accesskey = f
+sidebar-context-menu-open-in-private-window2 =
+    .label = Apri in nuova finestra anonima
+    .accesskey = n
+sidebar-context-menu-forget-site2 =
+    .label = Elimina tutti i dati per il sito web…
+    .accesskey = E
+sidebar-context-menu-bookmark-tab2 =
+    .label = Aggiungi scheda ai segnalibri…
+    .accesskey = s
+sidebar-context-menu-copy-link2 =
+    .label = Copia link
+    .accesskey = a
 sidebar-context-menu-open-in-tab =
     .label = Apri in nuova scheda
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Elimina
+sidebar-history-context-menu-delete-page-3 =
+    .label = Elimina pagina dalla cronologia
+    .accesskey = E
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Aggiungi pagina ai segnalibri…
+    .accesskey = A
+sidebar-history-context-menu-delete-pages2 =
+    .label = Elimina pagine dalla cronologia
+    .accesskey = E
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Elimina
+    .accesskey = E
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Elimina segnalibri
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Elimina
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Modifica segnalibro…
+    .accesskey = M
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Elimina segnalibri
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Elimina
+    .accesskey = E
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Chiudi scheda
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Chiudi scheda
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Ordina per
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Ordine delle schede
+    .accesskey = O
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Attività recente
+    .accesskey = A
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Ordine delle schede
