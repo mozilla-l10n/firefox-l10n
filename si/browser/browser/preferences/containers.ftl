@@ -14,3 +14,19 @@ containers-dialog2 =
 containers-dialog =
     .buttonlabelaccept = අහවරයි
     .buttonaccesskeyaccept = D
+
+## Dialog that binds a website to a container.
+
+containers-site-label =
+    .label = අඩවිය
+    .placeholder = නිදසුන.ලංකා
+containers-site-dialog =
+    .buttonlabelaccept = සුරකින්න
+    .buttonaccesskeyaccept = S
+
+## Container creation panel, anchored to the URL bar.
+
+containers-panel-create-button =
+    .label = අහවරයි
+containers-panel-cancel-button =
+    .label = අවලංගු

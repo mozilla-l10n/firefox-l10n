@@ -21,6 +21,7 @@ autofill-manage-edit-button = සංස්කරණය…
 
 address-capture-save-doorhanger-header = ලිපිනය සුරකින්නද?
 address-capture-save-doorhanger-description = { -brand-short-name } වෙත තොරතුරු සුරකින්න එවිට ඉක්මනින් ආකෘතිපත්‍ර පිරවීමට හැකිය.
+address-capture-edit-doorhanger-header = ලිපිනය සංස්කරණය
 address-capture-save-button =
     .label = සුරකින්න
     .accessKey = S
@@ -33,11 +34,21 @@ address-capture-cancel-button =
 address-capture-update-button =
     .label = යාවත්කාල
     .accessKey = U
+address-capture-manage-address-button =
+    .label = ලිපින සැකසුම්
+address-capture-learn-more-button =
+    .label = තව දැනගන්න
+address-capture-open-menu-button =
+    .aria-label = වට්ටෝරුව අරින්න
+address-capture-edit-address-link = ලිපිනය සංස්කරණය
+    .aria-label = ලිපිනය සංස්කරණය
 # The dialog title for creating addresses in browser preferences.
 autofill-add-address-title = ලිපිනය යොදන්න
 # The dialog title for editing addresses in browser preferences.
 autofill-edit-address-title = ලිපිනය සංස්කරණය
+autofill-address-name = නම
 autofill-address-organization = සංවිධානය
+autofill-address-street-address = වීදියේ ලිපිනය
 autofill-address-street = වීදියේ ලිපිනය
 # Used in Iran (IR), Mexico (MX) as sublocality (civil entity below a locality, e.g. within a city).
 autofill-address-neighborhood = අවට ප්‍රදේශය
@@ -83,12 +94,15 @@ autofill-address-eircode = Eirකේතය
 ##
 
 autofill-address-country = රට හෝ කලාපය
+autofill-address-country-only = රට
 autofill-address-tel = දුරකථනය
 autofill-address-email = වි-තැපෑල
 autofill-cancel-button = අවලංගු කරන්න
 autofill-save-button = සුරකින්න
 autofill-country-warning-message = ආකෘති ස්වයං පිරවුම දැනට තිබෙන්නේ ඇතැම් රටවල් සඳහා පමණයි.
 autofill-message-tooltip = ස්වයං පිරවීම පිළිබඳ පණිවිඩය බලන්න
+# The dialog title for creating credit cards in browser preferences.
+autofill-add-card-title = පත එක් කරන්න
 autofill-card-number-2 =
     .label = ණයපත් අංකය
 autofill-card-number = ණයපත් අංකය
