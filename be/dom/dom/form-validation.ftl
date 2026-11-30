@@ -51,3 +51,23 @@ dom-form-validation-step-mismatch-one-value = Увядзіце, калі лас�
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = Калі ласка, абярыце значэнне паміж { $minimum } і { $maximum }.
 dom-form-validation-bad-input-number = Увядзіце, калі ласка, лік.
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long =
+    { $maxLength ->
+        [one] Калі ласка, скараціце гэты тэкст да { $maxLengthText } знакаў ці менш (даўжыня зараз: { $textLength }).
+        [few] Калі ласка, скараціце гэты тэкст да { $maxLengthText } знакаў ці менш (даўжыня зараз: { $textLength }).
+       *[many] Калі ласка, скараціце гэты тэкст да { $maxLengthText } знакаў ці менш (даўжыня зараз: { $textLength }).
+    }
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] Калі ласка, выкарыстоўвайце не менш за { $minLengthText } знак (даўжыня зараз: { $textLength }).
+        [few] Калі ласка, выкарыстоўвайце не менш за { $minLengthText } знакі (даўжыня зараз: { $textLength }).
+       *[many] Калі ласка, выкарыстоўвайце не менш за { $minLengthText } знакаў (даўжыня зараз: { $textLength }).
+    }
