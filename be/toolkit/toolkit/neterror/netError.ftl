@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Сервер не знойдзены
 neterror-malformed-uri-page-title = Несапраўдны URL
 general-body-title = Будзьце асцярожныя. Нешта выглядае не так.
 problem-with-this-site-title = Здаецца, з гэтым сайтам ёсць праблема
+neterror-http-auth-scheme-disabled-title = Спосаб уваходу на гэты сайт адключаны
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = Паведамце, калі ласка, улад
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } не давярае { $hostname }, таму што злучэнне не бяспечнае. Паспрабуйце змяніць URL на HTTPS.
+neterror-http-auth-scheme-disabled = Калі вам трэба ўвайсці на гэты сайт, звярніцеся да сістэмнага адміністратара.
 neterror-nss-failure-not-verified = Старонка, якую вы спрабуеце адкрыць, не можа быць паказана, бо сапраўднасць атрыманых звестак нельга пацвердзіць.
 neterror-nss-failure-contact-website = Калі ласка, паведаміце ўладальніку сайта пра гэтую праблему.
 # Variables:
