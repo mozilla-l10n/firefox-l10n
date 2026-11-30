@@ -277,6 +277,22 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Non disattivare
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Eliminare il contenitore { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } chiuderà la scheda aperta in questo contenitore ed eliminerà i relativi cookie e dati dei siti. Verrai disconnesso dai siti che stavi utilizzando nel contenitore.
+       *[other] { -brand-short-name } chiuderà le { $tabCount } schede aperte in questo contenitore ed eliminerà i relativi cookie e dati dei siti. Verrai disconnesso dai siti che stavi utilizzando nel contenitore.
+    }
+containers-delete-alert-msg = { -brand-short-name } eliminerà i cookie e i dati dei siti di questo contenitore. Verrà effettuata la disconnessione dai siti che stavi utilizzando al suo interno.
+containers-delete-alert-ok-button = Elimina
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = La cronologia di navigazione di questo contenitore verrà conservata anche al di fuori dei contenitori, a meno che non si scelga di eliminarla.
 containers-remove-alert-title = Rimuovere questo contenitore?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
