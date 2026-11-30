@@ -5,6 +5,16 @@
 # The non-variable portion of this MUST match the translation of
 # "private-browsing-shortcut-title" in installer/custom.ftl
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } පෞද්. පිරික්සුම
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } —  පෞද්. පිරික්සුම
+       *[other] { -brand-full-name }  පෞද්. පිරික්සුම
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = පෞද්ගලික පිරික්සුම
 urlbar-identity-button =
     .aria-label = අඩවියේ තොරතුරු පෙන්වන්න
 
@@ -883,6 +893,12 @@ data-reporting-notification-button =
     .accesskey = C
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = පෞද්. පිරික්සුම
+# Tooltip for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-tooltip =
+    .tooltiptext = පෞද්ගලික පිරික්සුම
+# Tooltip for the private browsing indicator button that opens the info panel.
+private-browsing-indicator-button =
+    .tooltiptext = පෞද්ගලික පිරික්සුම් තොරතුරු
 
 ## Unified extensions (toolbar) button
 

@@ -63,10 +63,12 @@ about-private-browsing-cookie-banners-promo-body = අපි දැන් බො
 
 ## Strings for the info section of about:privatebrowsing
 
+about-private-browsing-felt-privacy-v1-info-body = සියලුම පෞද්ගලික කවුළු වැසූ විට, { -brand-short-name } ඔබගේ දත්තකඩ, ඉතිහාසය සහ අඩවිවල දත්ත මකයි.
 about-private-browsing-felt-privacy-v1-info-link = මාගේ ක්‍රියාකාරකම් තවමත් දකින අය කවුරුන්ද?
 
 ## Strings for the Nova redesign of about:privatebrowsing
 
+about-private-browsing-nova-info-body = සියලුම පෞද්ගලික කවුළු වැසීමෙන් ඔබගේ දත්තකඩ, ඉතිහාසය සහ අඩවිවල දත්ත මැකී යයි.
 about-private-browsing-nova-info-link = මාගේ ක්‍රියාකාරකම් තවමත් දකින අය කවුරුන්ද?
 # "You're off the record" is an English idiom meant to communicate that you
 # are not being recorded. If there is not a comparable phrase in the locale,

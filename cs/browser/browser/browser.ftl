@@ -2182,6 +2182,12 @@ trustpanel-site-issue-step-etp = Rozšířená ochrana proti sledování
 
 ##  $count (String): the number of trackers blocked.
 
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] { -brand-short-name } zablokoval na této stránce <span data-l10n-name="count">{ $count }</span> sledovací prvek
+        [few] { -brand-short-name } zablokoval na této stránce <span data-l10n-name="count">{ $count }</span> sledovací prvky
+       *[other] { -brand-short-name } zablokoval na této stránce <span data-l10n-name="count">{ $count }</span> sledovacích prvků
+    }
 trustpanel-blocker-description-redesign = Těmto sledovacím prvkům bylo zabráněno ve shromažďování informací o vašem prohlížení.
 trustpanel-no-trackers-header-redesign = Na této stránce nebyly nalezeny žádné sledovací prvky
 trustpanel-no-trackers-description-redesign = { -brand-short-name } vyhledal známé sledovací prvky, ale žádné nenašel.
