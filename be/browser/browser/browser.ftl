@@ -922,6 +922,14 @@ urlbar-result-dates-today = { $name } · Сёння
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Канчаецца сёння
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = Не паказваць прапановы статусу рэйса
+    .accesskey = т
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.

@@ -147,6 +147,30 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Рэдагаваць закладку…
     .tooltiptext = Змяніць закладку ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = Адкрыць
+    .accesskey = д
+main-context-menu-open-link-new-tab-2 =
+    .label = Адкрыць у новай картцы
+    .accesskey = А
+main-context-menu-open-link-split-view-2 =
+    .label = Адкрыць у падзеленым выглядзе
+    .accesskey = ь
+main-context-menu-open-link-container-tab-2 =
+    .label = Адкрыць у новай картцы ў кантэйнеры
+    .accesskey = ц
+main-context-menu-open-link-new-window-2 =
+    .label = Адкрыць у новым акне
+    .accesskey = в
+main-context-menu-open-link-mini-window =
+    .label = Адкрыць у міні-акне
+    .accesskey = ь
+main-context-menu-open-link-new-private-window-2 =
+    .label = Адкрыць у новым прыватным акне
+    .accesskey = п
+main-context-menu-bookmark-link-3 =
+    .label = Зрабіць закладку…
+    .accesskey = і
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -373,6 +397,9 @@ main-context-menu-add-engine =
 main-context-menu-turn-on-actions-menu =
     .label = Уключыць меню дзеянняў
     .accesskey = У
+main-context-menu-link-send-to-your-devices =
+    .label = Даслаць на вашы прылады
+    .accesskey = Д
 main-context-menu-link-send-to-device =
     .label = Даслаць спасылку на прыладу
     .accesskey = п
@@ -440,6 +467,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = Даведацца больш пра DRM…
     .accesskey = D
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Адкрыць у новай картцы ў { $containerName }
+    .accesskey = к
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =
