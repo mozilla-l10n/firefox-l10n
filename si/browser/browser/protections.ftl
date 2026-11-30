@@ -51,7 +51,7 @@ mobile-app-links = <a data-l10n-name="android-mobile-inline-link">ඇන්ඩ�
 lockwise-title = නැවත මුරපද අමතක නොකරන්න
 passwords-title-logged-in = ඔබගේ මුරපද කළමනාකරණය
 passwords-header-content = { -brand-product-name } ඔබගේ මුරපද අතිරික්සුවේ ආරක්‍ෂිතව ගබඩා කරයි.
-lockwise-header-content-logged-in = සියළු උපාංග වෙත ඔබගේ මුරපද ආරක්‍ෂිතව ගබඩා කර සමමුහූර්ත කරන්න.
+lockwise-header-content-logged-in = සියළු උපාංග වෙත ඔබගේ මුරපද ආරක්‍ෂිතව ගබඩා කර සමමුහුර්ත කරන්න.
 protection-report-passwords-save-passwords-button = මුරපද සුරකින්න
     .title = මුරපද සුරකින්න
 protection-report-passwords-manage-passwords-button = මුරපද කළමනාකරණය

@@ -1952,6 +1952,7 @@ trustpanel-blocker-section-header2 =
 ## Feature callout shown the first time the tracker count appears in the URL bar
 
 urlbar-trust-icon-tracker-count-callout-title = Personvern på dine premisser
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } gjør det vanskeligere for selskaper å spore deg. Åpne skjoldet for å se hvilke sporere vi har blokkert.
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
@@ -1960,6 +1961,18 @@ urlbar-trust-icon-tracker-count-callout-title = Personvern på dine premisser
 trustpanel-site-issue-step-extensions = Utvidelser
 trustpanel-site-issue-step-vpn = Innebygd VPN
 trustpanel-site-issue-step-etp = Utvidet sporingsbeskyttelse
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] { -brand-short-name } blokkerte <span data-l10n-name="count">{ $count }</span> sporer på dette nettstedet
+       *[other] { -brand-short-name } blokkerte <span data-l10n-name="count">{ $count }</span> sporere på dette nettstedet
+    }
+trustpanel-blocker-description-redesign = Disse sporerne ble hindret i å samle inn informasjon om din surfing.
+trustpanel-no-trackers-header-redesign = Ingen sporere funnet på dette nettstedet
+trustpanel-no-trackers-description-redesign = { -brand-short-name } så etter kjente sporere og fant ingen.
+trustpanel-etp-off-description-redesign = Slå på beskyttelsen, så vil { -brand-short-name } hindre kjente sporere i å samle inn informasjon om din surfing.
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

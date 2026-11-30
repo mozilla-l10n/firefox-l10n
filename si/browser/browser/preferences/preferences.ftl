@@ -52,7 +52,7 @@ pane-privacy-title3 = පෞද්ගලිකත්‍වය හා ආරක�
     .title = පෞද්ගලිකත්‍වය හා ආරක්‍ෂාව
 pane-privacy-section =
     .heading = පෞද්ගලිකත්‍වය හා ආරක්‍ෂාව
-pane-sync-title3 = සමමුහූර්තය
+pane-sync-title3 = සමමුහුර්තය
 pane-ai-controls-title2 = AI පාලන
     .title = AI පාලන
 pane-about-firefox-title = { -brand-short-name } පිළිබඳ
@@ -764,9 +764,9 @@ pane-account-sync-title2 = ගිණුම හා සමමුහුර්තය
 ## more discrete ("signed in" no longer means "and sync is connected").
 
 sync-signedout-caption = වියමන ඔබ සමඟ ගෙනයන්න
-sync-signedout-description2 = ඔබගේ සියළුම උපාංග වලට ඔබගේ පොත්යොමු, ඉතිහාසය, පටිති, මුරපද, එක්කහු සහ සැකසුම් සමමුහූර්ත කරන්න.
+sync-signedout-description2 = ඔබගේ සියළුම උපාංග වලට ඔබගේ පොත්යොමු, ඉතිහාසය, පටිති, මුරපද, එක්කහු සහ සැකසුම් සමමුහුර්ත කරන්න.
 sync-signedout-account-signin3 =
-    .label = සමමුහූර්තයට පිවිසෙන්න…
+    .label = සමමුහුර්තයට පිවිසෙන්න…
     .accesskey = i
 sync-signedout-account-signin-4 =
     .label = සමමුහුර්තයට ඔබගේ ගිණුමට පිවිසෙන්න
@@ -782,7 +782,7 @@ sync-signedout-account-short =
 #
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
-sync-mobile-promo = ඔබගේ ජංගම උපාංගය සමඟ සමමුහූර්තයට <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">ඇන්ඩ්‍රොයිඩ්</a> හෝ <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">අයිඕඑස්</a> සඳහා ෆයර්ෆොක්ස් බාගන්න.
+sync-mobile-promo = ඔබගේ ජංගම උපාංගය සමඟ සමමුහුර්තයට <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">ඇන්ඩ්‍රොයිඩ්</a> හෝ <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">අයිඕඑස්</a> සඳහා ෆයර්ෆොක්ස් බාගන්න.
 
 ## Firefox account - Signed in
 
@@ -828,30 +828,32 @@ sync-sign-in =
 
 ## Sync section - enabling or disabling sync.
 
-prefs-syncing-on = සමමුහූර්තය: සක්‍රියයි
-prefs-syncing-off = සමමුහූර්තය: අක්‍රියයි
+prefs-syncing-on = සමමුහුර්තය: සක්‍රියයි
+prefs-syncing-on-2 =
+    .label = සමමුහුර්තය සක්‍රියයි
+prefs-syncing-off = සමමුහුර්තය: අක්‍රියයි
 prefs-sync-turn-on-syncing =
     .label = සමමුහුර්තය සක්‍රිය කරන්න...
     .accesskey = s
 prefs-sync-turn-on-syncing-2 =
     .label = සමමුහුර්තය සක්‍රිය කරන්න
     .accesskey = s
-prefs-sync-offer-setup-label2 = ඔබගේ සියළුම උපාංග වලට ඔබගේ පොත්යොමු, ඉතිහාසය, පටිති, මුරපද, එක්කහු සහ සැකසුම් සමමුහූර්ත කරන්න.
+prefs-sync-offer-setup-label2 = ඔබගේ සියළුම උපාංග වලට ඔබගේ පොත්යොමු, ඉතිහාසය, පටිති, මුරපද, එක්කහු සහ සැකසුම් සමමුහුර්ත කරන්න.
 prefs-sync-now-button =
-    .label = සමමුහූර්ත කරන්න
+    .label = සමමුහුර්ත කරන්න
     .accesskey = N
 prefs-sync-now-button-2 =
-    .label = සමමුහූර්ත කරන්න
+    .label = සමමුහුර්ත කරන්න
     .accesskey = N
 prefs-syncing-button =
-    .label = සමමුහූර්ත වෙමින්
+    .label = සමමුහුර්ත වෙමින්
 prefs-syncing-button-2 =
-    .label = සමමුහූර්ත වෙමින්
-    .title = සමමුහූර්ත කරන්න
+    .label = සමමුහුර්ත වෙමින්
+    .title = සමමුහුර්ත කරන්න
 
 ## The list of things currently syncing.
 
-sync-syncing-across-devices-heading = ඔබගේ සම්බන්ධිත උපාංග සියල්ල අතර මෙම අථක සමමුහූර්ත වේ:
+sync-syncing-across-devices-heading = ඔබගේ සම්බන්ධිත උපාංග සියල්ල අතර මෙම අථක සමමුහුර්ත වේ:
 sync-currently-syncing-bookmarks = පොත්යොමු
 sync-currently-syncing-history = ඉතිහාසය
 sync-currently-syncing-tabs = පටිති අරිින්න
@@ -861,7 +863,7 @@ sync-currently-syncing-payment-methods = ගෙවීම් ක්‍රම
 sync-currently-syncing-addons = එක්කහු
 sync-currently-syncing-settings = සැකසුම්
 sync-manage-options =
-    .label = සමමුහූර්තය කළමනාකරණය…
+    .label = සමමුහුර්තය කළමනාකරණය…
     .accesskey = M
 
 ## The "Choose what to sync" dialog.

@@ -286,11 +286,15 @@ multi-profile-callout-cta = පැතිකඩක් සාදන්න
 
 ## Desktop to Mobile Adoption feature callout strings
 
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = දුරකථනයට { -brand-product-name } බාගැනීම සඳහා QR කේතය සුපිරික්සන්න. ස්ථාපනයෙන් පසු, ඔබගේ මුරපද, පොත්යොමු සහ තවත් දේ වෙත ප්‍රවේශයට “දුරකථනයට සමමුහුර්තය” තෝරන්න.
+sync-to-mobile-button-label = දුරකථනයට සමමුහුර්තය
 desktop-to-mobile-qr-code-alt =
     .aria-label = දුරකථනයට { -brand-product-name } බාගැනීමට QR කේතය
 
 ## Fx Backup onboarding: Create Backup spotlight
 
+create-backup-screen-1-sync-label = { -brand-product-name } සමඟ සමමුහුර්තය
 # Preceded by a red X indicating that these are not included in the "Easy setup" backup
 create-backup-screen-2-easy-list-2 = මුරපද සහ ගෙවීම් ඇතුළත් නොවේ
 # Preceded by a green check mark indicating that these are included in the "All data" backup

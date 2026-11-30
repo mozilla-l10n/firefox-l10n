@@ -2,16 +2,16 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-synced-tabs-sidebar-title = සමමුහූර්ත පටිති
+synced-tabs-sidebar-title = සමමුහුර්ත පටිති
 synced-tabs-sidebar-noclients-subtitle = ඔබගේ අනෙකුත් උපාංගවල පටිති බැලීමට වුවමනාද?
 synced-tabs-sidebar-intro = ඔබගේ අනෙකුත් උපාංගවල පටිති ලේඛනය බලන්න.
 synced-tabs-sidebar-unverified = ඔබගේ ගිණුම සත්‍යාපනය කළ යුතුයි.
 synced-tabs-sidebar-notabs = විවෘත පටිති නැත.
-synced-tabs-sidebar-open-settings = සමමුහූර්ත සැකසුම් අරින්න
+synced-tabs-sidebar-open-settings = සමමුහුර්ත සැකසුම් අරින්න
 synced-tabs-sidebar-tabsnotsyncing = වෙනත් උපාංගයකින් පටිති බැලීමට පටිති සමමුහුර්තය සක්‍රිය කරන්න.
 synced-tabs-sidebar-connect-another-device = අන් උපාංගයක් සබඳින්න
 synced-tabs-sidebar-search =
-    .placeholder = සමමුහූර්ත පටිති සොයන්න
+    .placeholder = සමමුහුර්ත පටිති සොයන්න
 
 ## Displayed in the Synced Tabs sidebar's context menu when right-clicking tabs
 ## and/or devices in the list. The "Open" strings below should be translated
@@ -55,7 +55,7 @@ synced-tabs-context-manage-devices =
     .label = උපාංග කළමනාකරණය...
     .accesskey = D
 synced-tabs-context-sync-now =
-    .label = සමමුහූර්ත කරන්න
+    .label = සමමුහුර්ත කරන්න
     .accesskey = S
-synced-tabs-fxa-sign-in = සමමුහූර්තයට පිවිසෙන්න
+synced-tabs-fxa-sign-in = සමමුහුර්තයට පිවිසෙන්න
 synced-tabs-turn-on-sync = සමමුහුර්තය සක්‍රිය කරන්න

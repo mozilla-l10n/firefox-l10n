@@ -17,7 +17,7 @@ dom-edit-context-character-bounds-warning = EditContext.updateCharacterBounds() 
 # Do not translate "entryTypes".
 # Variables:
 #   $entryTypes (String) - Comma-separated list of the entry types that were ignored.
-dom-performance-observer-unsupported-entry-types = Ignorowanie nieobsługiwanych własności „entryType”: { $entryTypes }.
+dom-performance-observer-unsupported-entry-types = Ignorowanie nieobsługiwanych własności „entryTypes”: { $entryTypes }.
 # Do not translate "entryTypes".
 dom-performance-observer-no-valid-entry-types = Brak prawidłowych wartości „entryTypes”, przerywanie rejestracji.
 # Variables:
