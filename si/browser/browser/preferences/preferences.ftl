@@ -1066,6 +1066,8 @@ passports-delete-passport-button-label =
 passports-edit-passport-button-label =
     .aria-label = සංස්කරණය
 passports-delete-passport-prompt-title = මෙම ගමන් බලපත්‍රය මකන්නද?
+passports-delete-passport-prompt-confirm-button = මකන්න
+passports-delete-passport-prompt-cancel-button = අවලංගු
 pane-passwords-autofill-title2 = මුරපද හා ස්වයං පිරවුම
     .title = මුරපද හා ස්වයං පිරවුම
 preferences-passwords-autofill-header =
@@ -1170,9 +1172,18 @@ sitedata-option-block-all-cross-site-cookies =
     .label = සියළු හරස් අඩවි දත්තකඩ (අඩවි කැඩීමට හේතු වේ)
 sitedata-option-block-all =
     .label = සමස්ත දත්තකඩ (අඩවි කැඩීමට හේතු වේ)
+sitedata-clear2 =
+    .label = පිරික්සුම් දත්ත මකන්න
+    .accesskey = l
+sitedata-settings2 =
+    .label = පිරික්සුම් දත්ත කළමනාකරණය
+    .accesskey = M
 sitedata-cookies-exceptions =
     .label = හැරදැමීම් කළමනාකරණය...
     .accesskey = x
+sitedata-settings3 =
+    .label = නිශ්චිත අඩවිවල දත්ත මකන්න
+    .accesskey = s
 cookies-site-data-group =
     .label = දත්තකඩ හා අඩවි දත්ත
 
@@ -1208,6 +1219,12 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-quickactions-option =
     .label = ඉක්මන් ක්‍රියාමාර්ග
     .accesskey = Q
+addressbar-locbar-showrecentsearches-option-2 =
+    .label = මෑත සෙවුම්
+    .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option-2 =
+    .label = නැගීඑන සෙවුම් යෝජනා
+    .accesskey = t
 
 ## Privacy Section - Content Blocking
 
@@ -1306,18 +1323,35 @@ permissions-camera2 =
     .label = රූගතය
 permissions-microphone2 =
     .label = ශබ්දවාහිනිය
+# Privacy permission for sound output devices.
+permissions-speaker2 =
+    .label = විකාශකය
 permissions-notification2 =
     .label = දැනුම්දීම්
 permissions-data-section =
     .heading = අවසර හා දත්ත
 pane-permissions-data-title2 = අවසර හා දත්ත
     .title = අවසර හා දත්ත
+notifications-section-header =
+    .heading = දැනුම්දීම්
 notifications-filter =
     .placeholder = අඩවි සොයන්න
+# Heading of the website column in the list of websites and their notification
+# state, shown when the list has rows.
+notifications-list-header =
+    .label = අඩවිය
+# Heading of the list of websites when it has no rows, because no website has a
+# stored notification decision or a search matches no website.
+notifications-list-header-empty =
+    .label = අඩවි
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
 notifications-state-always = සැමවිට
+# Read-only state shown on each row of the website notifications list, in the
+# column headed "Allow notifications". "Allow" is used where notifications
+# cannot be delivered while Firefox is closed.
+notifications-state-allow = ඉඩ දෙන්න
 
 ## Privacy Section - Data Collection
 
