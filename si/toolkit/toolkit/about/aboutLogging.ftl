@@ -25,6 +25,14 @@ about-logging-preset-custom-label = අභිරුචි
 # Error handling
 about-logging-error = දෝෂය:
 
+## The upload interface is shown only with the preference toolkit.aboutLogging.uploadProfileToCloud
+## set to true. It is false by default, except on Android.
+
+about-logging-save-button = සුරකින්න
+# Variables:
+#   $path (string) - The path where the profile can be found.
+about-logging-saved = { $path } වෙත සුරැකිණි
+
 ## Uploaded Profiles section
 
 about-logging-uploaded-profiles-title = උඩුගත කළ පැතිකඩ

@@ -26,6 +26,7 @@ autofill-options-link = ආකෘති ස්වයං පිරවුම් �
 # If Sync is enabled and credit card sync is available,
 # this checkbox is displayed on the doorhanger shown when saving credit card.
 credit-card-doorhanger-credit-cards-sync-checkbox = මාගේ උපාංග අතර සියලුම සුරැකි පත් සමමුහුර්ත කරන්න
+credit-card-save-doorhanger-header = මෙම පත ආරක්‍ෂිතව සුරකින්නද?
 credit-card-capture-never-save-button =
     .label = කිසිවිටක පත් සුරකින්න එපා
     .accessKey = N

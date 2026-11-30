@@ -208,8 +208,18 @@ pdfjs-editor-free-text-color-input = වර්ණය
 pdfjs-editor-free-text-size-input = තරම
 pdfjs-editor-ink-color-input = වර්ණය
 pdfjs-editor-ink-thickness-input = ඝණකම
+# Used on the button to use an already saved signature.
+# Variables:
+#   $description (String) - a string describing/labeling the signature.
+pdfjs-editor-add-saved-signature-button =
+    .title = සුරැකි අත්සන: { $description }
 
 ## Alt-text dialog
 
 pdfjs-editor-alt-text-dialog-label = විකල්පයක් තෝරන්න
 pdfjs-editor-alt-text-mark-decorative-description = මෙය දාර හෝ දිය සලකුණු වැනි අලංකාර රූප සඳහා භාවිතා වේ.
+pdfjs-editor-alt-text-save-button = සුරකින්න
+
+## Controls
+
+pdfjs-editor-add-signature-save-checkbox = අත්සන සුරකින්න

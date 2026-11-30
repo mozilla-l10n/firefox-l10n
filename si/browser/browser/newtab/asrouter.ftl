@@ -248,6 +248,14 @@ fxa-menu-message-mobile-primary-text = ඔබගේ දුරකථනයට ප
 
 windows-10-eos-feature-toast-title = මෙහි සිරස් පටිති සහ පටිති සමූහ ඇත!
 
+## Firefox launch options spotlight
+##
+## Shown as a spotlight prompt on browser close or launch, offering
+## launch-on-login, taskbar pinning, and session restore.
+
+# Primary button on the browser-launch prompt
+launch-options-spotlight-primary-button-launch = සුරකින්න සහ ඉදිරියට
+
 ## Refresh Firefox infobar
 ##
 ## Shown at startup when the profile has not been used in over 60 days, or when

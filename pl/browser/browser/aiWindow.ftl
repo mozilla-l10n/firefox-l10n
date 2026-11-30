@@ -158,11 +158,11 @@ aiwindow-firstrun-memories-choose-label = Wybierz, z czego { -smart-window-bran
 aiwindow-firstrun-memories-checkbox-chats = Rozmowy w { -smart-window-brand-name(capitalization: "lower-singular", case: "loc") }
 aiwindow-firstrun-memories-checkbox-browsing = Przeglądanie Internetu w całym { -brand-product-name(case: "loc") }
 aiwindow-firstrun-memories-update-settings = W każdej chwili można to zmienić w ustawieniach.
-aiwindow-firstrun-memories-no-create = { -smart-window-brand-name(capitalization: "upper-singular", case: "nom") } nie będzie tworzyć zapamiętanych treści. W każdej chwili można to zmienić w ustawieniach.
+aiwindow-firstrun-memories-no-create = Od teraz { -smart-window-brand-name(capitalization: "lower-singular", case: "nom") } nie będzie tworzyć zapamiętanych treści. W każdej chwili można to zmienić w ustawieniach.
 
 ## Firstrun set as default onboarding
 
-aiwindow-firstrun-default-title = Korzystaj z { -smart-window-brand-name(capitalization: "lower-singular", case: "gen") } przez cały czas
+aiwindow-firstrun-default-title = Ustaw { -smart-window-brand-name(capitalization: "lower-singular", case: "acc") } jako domyślne
 aiwindow-firstrun-default-subtitle = Przeglądaj, wyszukuj i pytaj w jednym miejscu. Nadal możesz otwierać prywatne i klasyczne okna, kiedy tylko chcesz.
 aiwindow-firstrun-default-checkbox-label = Zawsze otwieraj { -brand-product-name(case: "acc") } w { -smart-window-brand-name(capitalization: "lower-singular", case: "loc") }
 aiwindow-firstrun-default-checkbox-description = W każdej chwili można to zmienić w ustawieniach
@@ -326,7 +326,7 @@ smart-window-default-promo-additional-button = Nie teraz
 
 aiwindow-feedback-modal-title = Podziel się opinią
 aiwindow-feedback-what-worked-well = Co się sprawdziło? Prosimy nie podawać danych osobowych.
-aiwindow-feedback-choose-any = Wybierz rodzaj
+aiwindow-feedback-choose-any = Wybierz pasujące odpowiedzi
 aiwindow-feedback-add-details = Dodaj więcej informacji, jeśli chcesz. Prosimy nie podawać danych osobowych.
 aiwindow-feedback-disclaimer = Przesłanie opinii i treści tej rozmowy pomoże { -brand-shorter-name(case: "dat") } ulepszyć { -smart-window-brand-name(capitalization: "lower-singular", case: "acc") }. Pozostałe rozmowy pozostaną prywatne. <a data-l10n-name="learn-more">Więcej informacji</a>
 aiwindow-feedback-submit = Prześlij

@@ -163,3 +163,9 @@ tab-group-editor-action-copy-links =
             [1] සමූහයෙහි සබැඳියේ පිටපතක්
            *[other] සමූහයෙහි සබැඳි { $linkCount } පිටපතක්
         }
+
+## Tab Notes
+
+tab-note-editor-button-save =
+    .label = සුරකින්න
+    .accesskey = S

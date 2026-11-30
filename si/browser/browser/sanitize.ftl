@@ -107,6 +107,8 @@ sanitize-button-ok =
     .label = දැන් මකන්න
 sanitize-button-ok2 =
     .label = මකන්න
+sanitize-button-ok-on-shutdown =
+    .label = වෙනස්කම් සුරකින්න
 # The label for the default button between the user clicking it and the window
 # closing.  Indicates the items are being cleared.
 sanitize-button-clearing =

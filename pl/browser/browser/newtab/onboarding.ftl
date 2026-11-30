@@ -589,7 +589,7 @@ smartwindow-existing-user-fx-tou-go-back = Wstecz
 
 ## Smart Window about:welcome screen
 
-smartwindow-onboarding-title = Korzystaj z { -smart-window-brand-name(capitalization: "lower-singular", case: "gen") } przez cały czas
+smartwindow-onboarding-title = Ustaw { -smart-window-brand-name(capitalization: "lower-singular", case: "acc") } jako domyślne
 smartwindow-onboarding-subtitle = Streszczaj, porównuj i zadawaj pytania, nie tracąc ani chwili.
 smartwindow-onboarding-primary-button = Kontynuuj
 # Kit is referring to the Firefox mascot

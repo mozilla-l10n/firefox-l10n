@@ -19,6 +19,7 @@ autofill-manage-edit-button = සංස්කරණය…
 ## autofill feature. For more information on the address structure (e.g. levels),
 ## see also https://developers.google.com/maps/documentation/javascript/geocoding
 
+address-capture-save-doorhanger-header = ලිපිනය සුරකින්නද?
 address-capture-save-doorhanger-description = { -brand-short-name } වෙත තොරතුරු සුරකින්න එවිට ඉක්මනින් ආකෘතිපත්‍ර පිරවීමට හැකිය.
 address-capture-save-button =
     .label = සුරකින්න
@@ -101,3 +102,12 @@ autofill-card-expires-month = කල් ඉකු. මාසය
 autofill-card-expires-year = කල් ඉකු. වසර
 autofill-card-billing-address = ලදුපත් ලිපිනය
 autofill-card-network = පතෙහි වර්ගය
+
+## The passport capture doorhanger
+
+# Header of the doorhanger shown when Firefox offers to save a passport.
+passport-capture-save-doorhanger-header = ගමන් බලපත්‍රය සුරකින්නද?
+passport-capture-save-doorhanger-description = { -brand-short-name } වෙත තොරතුරු සුරකින්න එවිට ඉක්මනින් ආකෘතිපත්‍ර පිරවීමට හැකිය.
+passport-capture-save-button =
+    .label = සුරකින්න
+    .accessKey = S

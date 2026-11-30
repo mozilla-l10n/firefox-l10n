@@ -318,6 +318,10 @@ newtab-weather-menu-learn-more = තව දැනගන්න
 newtab-weather-error-not-available = කාලගුණ දත්ත දැනට නොතිබේ.
 newtab-weather-opt-in-choose-location = ස්ථානය තෝරන්න
 
+## Topic Selection Modal
+
+newtab-topic-selection-save-button = සුරකින්න
+
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
 ## e.g. Blocked the politics section of stories.
