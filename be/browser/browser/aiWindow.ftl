@@ -429,3 +429,56 @@ ai-smart-form-fill-autocomplete-choose-tabs = Адкрыйце або выбер
 ai-smart-form-fill-autocomplete-open-tabs = Адкрыйце старонкі, звязаныя з гэтай формай, каб атрымаць прапановы аўтазапаўнення
 ai-smart-form-fill-close-review-button =
     .label = Закрыць
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } картка
+        [few] { $tabs } карткі
+       *[many] { $tabs } картак
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Змяніць крыніцы
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Змяніць крыніцы
+ai-smart-form-fill-suggested-tabs-heading = Прапанаваныя карткі
+ai-smart-form-fill-other-tabs-heading = Іншыя карткі
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Пераключыць выбар картак для «{ $tabTitle }»
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Скасаваць
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Гатова
+ai-smart-form-fill-fill-form-button =
+    .label = Запоўніць форму
+ai-smart-form-fill-review-heading = Праглядзець прапановы
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Мы знайшлі прапановы для { $count } поля. Змяніце або выдаліце ўсё, што няправільна.
+        [few] Мы знайшлі прапановы для { $count } палёў. Змяніце або выдаліце ўсё, што няправільна.
+       *[many] Мы знайшлі прапановы для { $count } палёў. Змяніце або выдаліце ўсё, што няправільна.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Поле
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Перайсці ў канец прапаноў
+    .tooltiptext = Перайсці ў канец
+ai-smart-form-fill-cancel-review-button =
+    .label = Скасаваць
+ai-smart-form-fill-finding-suggestions = Пошук прапаноў
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Спыніць пошук прапаноў
+ai-smart-form-fill-success-heading = Прапановы даданы ў форму
+ai-smart-form-fill-success-description = Праверце форму і запоўніце астатнія палі перад адпраўкай.
+ai-smart-form-fill-no-changes-heading = У форму нічога не дададзена
+ai-smart-form-fill-no-changes-description = Некаторыя палі маглі змяніцца або ўжо быць запоўнены. Каб паспрабаваць яшчэ раз, ачысціце поле, вылучыце яго і абярыце «Запоўніць з крыніц».
+ai-smart-form-fill-no-suggestions-heading = Прапановы не знойдзены
+ai-smart-form-fill-no-suggestions-description = Нам не ўдалося прачытаць гэту форму або знайсці добрыя супадзенні ў вашых крыніцах. Магчыма, дапаможа выкарыстанне іншых крыніц.
