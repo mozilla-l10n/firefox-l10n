@@ -58,7 +58,7 @@ neterror-dns-not-found-hint-header = <strong>ඔබ නිවැරදි ලි
 neterror-dns-not-found-hint-try-again = පසුව උත්සාහ කරන්න
 neterror-dns-not-found-hint-check-network = ජාලයේ සම්බන්ධතාව පරීක්‍ෂා කරන්න
 neterror-dns-not-found-hint-firewall = { -brand-short-name } සඳහා වියමන වෙත ප්‍රවේශ වීමට අවසර තිබේදැයි බලන්න (උදා. ඔබ සම්බන්ධ නමුත් ගිනිපවුරක් පිටුපස නම්)
-neterror-dns-not-found-offline-hint-header = <strong>ඔබට කළ හැකි දේ</strong>
+neterror-dns-not-found-offline-hint-header = <strong>ඔබට මේ ගැන කුමක් කළ හැකිද?</strong>
 
 ## TRR-only specific messages
 ## Variables:
@@ -113,7 +113,7 @@ neterror-clock-skew-error = ඔබගේ පරිගණකය { DATETIME($now, 
 neterror-network-protocol-error-intro = ජාල කෙටුම්පතෙහි දෝෂයක් අනාවරණය වූ නිසා ඔබ දැකීමට උත්සාහ කරන පිටුව පෙන්වීමට නොහැකිය.
 neterror-network-protocol-error-contact-website = දේශීය සේවාවක් නම් මෙම ගැටලුව පිළිබඳව අඩවියෙහි හිමිකරුවන්ට දන්වන්න.
 certerror-expired-cert-second-para = පෙනෙන අන්දමට { -brand-short-name } ආරක්‍ෂිතව සම්බන්ධ වීම වළක්වන්නේ අඩවියෙහි සහතිකය කල් ඉකුත් වී තිබෙන නිසා විය හැකිය. මෙම අඩවියට ඔබ ගොඩවදින්නේ නම් ප්‍රහාරකයින්ට ඔබගේ මුරපද, වි-තැපැල් හෝ ණයපත් විස්තර වැනි තොරතුරු සොරකම් කිරීමට හැකිය.
-certerror-what-can-you-do-about-it-title = ඔබට කළ හැකි දේ
+certerror-what-can-you-do-about-it-title = ඔබට මේ ගැන කුමක් කළ හැකිද?
 certerror-unknown-issuer-what-can-you-do-about-it-website = මෙය බොහෝ දුරට වියමන අඩවියෙහි ගැටලුවක් වන බැවින් ඔබට එය විසඳීමට නොහැකිය.
 certerror-unknown-issuer-what-can-you-do-about-it-contact-admin = ඔබ සංස්ථානික ජාලයක සිටියි නම් හෝ ප්‍රති-වෛරස මෘදුකාංග භාවිතා කරන්නේ නම්, සහායක් ලබා ගැනීමට හැකිදැයි බලන්න. දේශීය සේවාවක් නම් අඩවියෙහි පරිපාලකයාට දැනුම් දීමට හැකිය.
 certerror-bad-cert-domain-what-can-you-do-about-it = මෙය බොහෝ දුරට වියමන අඩවියෙහි ගැටලුවක් වන බැවින් ඔබට එය විසඳීමට නොහැකිය. දේශීය සේවාවක් නම් අඩවියෙහි පරිපාලකයාට දැනුම් දීමට හැකිය.

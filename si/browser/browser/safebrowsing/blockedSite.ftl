@@ -14,7 +14,7 @@ safeb-palm-see-details-label = විස්තර බලන්න
 ##  $addonName (string) - the name of the harmful add-on
 ##  $sitename (string) - Domain name for the blocked page
 
-safeb-blocked-addon-page-error-desc3-override = <strong>ඔබට කළ හැකි දේ</strong>
+safeb-blocked-addon-page-error-desc3-override = <strong>ඔබට මේ ගැන කුමක් කළ හැකිද?</strong>
 
 ## Alert shown when reporting a site as not deceptive fails
 
