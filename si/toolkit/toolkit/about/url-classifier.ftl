@@ -33,6 +33,7 @@ url-classifier-cache-show-entries = නිවේශිත පෙන්වන්�
 url-classifier-cache-entries = නිහිත නිවේශිත
 url-classifier-cache-prefix = පෙරනම
 url-classifier-cache-ncache-expiry = සෘණ නිහිතය ඉකුත් වීම
+url-classifier-content-classifier-pbm = පෞද්. පිරික්සුම
 url-classifier-debug-title = නිදොස්කරණය
 url-classifier-debug-module-btn = සටහන් ඒකක සකසන්න
 url-classifier-debug-file-btn = සටහන් ගොනුව සකසන්න

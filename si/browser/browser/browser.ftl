@@ -5,6 +5,8 @@
 # The non-variable portion of this MUST match the translation of
 # "private-browsing-shortcut-title" in installer/custom.ftl
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } පෞද්. පිරික්සුම
+# This MUST match the translation of "brief-app-desc" in installer/custom.ftl
+browser-shortcut-description = වේගයෙන් සහ පෞද්ගලිකව පිරික්සන්න
 # Note: only on macOS do we use a `-` separator between the brand name and the
 # "Private Browsing" suffix.
 browser-main-private-window-title =
@@ -134,6 +136,9 @@ urlbar-star-add-bookmark =
 urlbar-menuitem-paste-and-go =
     .label = අලවන්න හා යන්න
     .accesskey = G
+urlbar-menuitem-paste-and-search =
+    .label = අලවා සොයන්න
+    .accesskey = S
 
 ## Searchbar context menu
 
@@ -871,6 +876,9 @@ tabs-toolbar =
     .aria-label = පිරික්සුම් පටිති
 tabs-toolbar-new-tab =
     .label = නව පටිත්ත
+tabs-toolbar-list-all-tabs-2 =
+    .label = පටිති සොයන්න හා කළමනාකරණය
+    .tooltiptext = පටිති සොයන්න හා කළමනාකරණය
 tabs-toolbar-list-all-tabs =
     .label = සියළු පටිති ලේඛනය
     .tooltiptext = සියළු පටිති ලේඛනය

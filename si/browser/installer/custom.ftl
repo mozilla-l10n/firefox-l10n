@@ -17,6 +17,7 @@
 ##   $MinSupportedCPU (String) - The CPU feature required to run the application (e.g. SSE2).
 
 reg-app-desc = { $BrandShortName } ආරක්‍ෂිත, පහසු වියමන පිරික්සුම් අවකාශයක් ලබා දෙයි. හුරුපුරුදු පරිශ්‍රීලක අතුරුමුහුණතක්, මාර්ගගත අනන්‍යතා රැකවරණය ඇතුළුව වැඩිදියුණු කළ ආරක්‍ෂණ විශේෂාංග සහ අනුකලිත සෙවුම් ඔබට වියමනෙන් උපරිම ප්‍රයෝජන ලබා ගැනීමට ඉඩ සලසයි.
+brief-app-desc = වේගයෙන් සහ පෞද්ගලිකව පිරික්සන්න
 # The non-variable portion of this MUST match the translation of
 # "private-browsing-shortcut-text-2" in browser.ftl
 private-browsing-shortcut-title = { $BrandShortName } පෞද්. පිරික්සුම
