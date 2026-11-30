@@ -2,6 +2,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = කවුළු සහ උපාංග හරහා මෑත පිරික්සුම් දකින්න
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
@@ -12,6 +15,7 @@ firefoxview-page-label =
     .label = { -firefoxview-brand-name }
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 firefoxview-just-now-timestamp = මේ දැන්
+firefoxview-syncedtabs-signin-header-2 = ඔබගේ සියලුම උපාංගවල { -brand-product-name }
 firefoxview-syncedtabs-signin-primarybutton-2 = පිවිසෙන්න
 firefoxview-syncedtabs-adddevice-header-2 = ඕනෑම තැනකින් පටිති ඇහිඳින්න
 firefoxview-syncedtabs-adddevice-primarybutton = දුරකථනයට { -brand-product-name } දාගන්න
@@ -39,6 +43,7 @@ firefoxview-tabpickup-password-locked-description = ඔබගේ පටිති
 firefoxview-tabpickup-password-locked-link = තව දැනගන්න
 firefoxview-tabpickup-password-locked-primarybutton = ප්‍රාථමික මුරපදය යොදන්න
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">තව දැනගන්න</a>
+firefoxview-tabpickup-password-locked-header-2 = ඔබගේ ප්‍රාථමික මුරපදයෙන් පටිති අගුළු හරින්න
 firefoxview-tabpickup-signed-out-header = යළි සබැඳීමට පිවිසෙන්න
 firefoxview-tabpickup-signed-out-description2 = නැවත සම්බන්ධ වී පටිති ඇහිඳ ගැනීමට ඔබගේ ගිණුමට පිවිසෙන්න.
 firefoxview-tabpickup-signed-out-primarybutton = පිවිසෙන්න
@@ -59,6 +64,9 @@ firefoxview-overview-nav = මෑත පිරික්සුම්
     .title = මෑත පිරික්සුම්
 firefoxview-overview-header = මෑත පිරික්සුම්
     .title = මෑත පිරික්සුම්
+toolbar-button-firefox-view-3 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = උපාංග හරහා පටිති හා පිරික්සුම් ඉතිහාසය
 
 ## History in this context refers to browser history
 
