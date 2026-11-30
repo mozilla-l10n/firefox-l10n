@@ -302,6 +302,9 @@ forced-colors-theme-notice =
             [with-cases] Nastavení kontrastu ve Windows přepisuje motivy vzhledu { -brand-short-name(case: "gen") }. Pokud chcete používat motivy ve { -brand-short-name(case: "loc") }, vypněte tato nastavení.
            *[no-cases] Nastavení kontrastu ve Windows přepisuje motivy vzhledu aplikace { -brand-short-name }. Pokud chcete používat motivy v aplikaci { -brand-short-name }, vypněte tato nastavení.
         }
+# Message-bar notice shown in the about:addons themes list view after users opt in into the Smart Window mode.
+smartwindow-themes-notice =
+    .message = Funkce { -smart-window-brand-name } nabízí vlastní vestavěný světlý a tmavý motiv, který se přizpůsobí nastavení vašeho systému.
 privacy-policy = Zásady ochrany osobních údajů
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:

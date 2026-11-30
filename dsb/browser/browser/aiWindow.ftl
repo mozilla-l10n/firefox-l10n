@@ -416,7 +416,7 @@ smartwindow-onboarding-default-window =
     .description = Wužywajśo to, gaž { -brand-short-name } startujo, znowego startujo abo wótkaze z drugich nałoženjow wócynja.
     .label = W { -smart-window-brand-name } startowaś
 smartwindow-onboarding-save =
-    .label = Składowaś a gótowy
+    .label = Składowaś a dalej
 
 ## Smart Form Fill
 ## Generates values for form fields from one or more sources, which are tabs

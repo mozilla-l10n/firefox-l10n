@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = Ідзе пераклад
 translations-panel-settings-button =
     .aria-label = Кіраваць наладамі перакладу
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Перакласці гэту старонку
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Паспрабуйце прыватныя пераклады ў { -brand-shorter-name }
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Перакласці старонку?
 translations-panel-translate-button =
     .label = Перакласці
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Імгненныя пераклады ў падзеленым выглядзе
+    .tooltiptext = Імгненныя пераклады ў падзеленым выглядзе
 translations-panel-translate-button-loading =
     .label = Пачакайце, калі ласка…
 translations-panel-translate-cancel =

@@ -61,3 +61,13 @@ dom-form-validation-text-too-long =
         [few] Zkraťte prosím tento text na { $maxLengthText } znaky nebo méně (aktuální délka: { $textLength }).
        *[other] Zkraťte prosím tento text na { $maxLengthText } znaků nebo méně (aktuální délka: { $textLength }).
     }
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] Zadejte alespoň { $minLengthText } znak (aktuální délka: { $textLength }).
+        [few] Zadejte alespoň { $minLengthText } znaky (aktuální délka: { $textLength }).
+       *[other] Zadejte alespoň { $minLengthText } znaků (aktuální délka: { $textLength }).
+    }

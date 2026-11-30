@@ -199,6 +199,14 @@ tab-groups-2026-onboarding-cta-button = Стварыць групу
 ## user has allowed, even while the browser is closed.
 
 closed-browser-notifications-callout-title = Атрымлівайце сеціўныя абвесткі з закрытым { -brand-short-name }
+# <a data-l10n-name="learn-more"> is a link to a support article.
+closed-browser-notifications-callout-body = Сайты, якім вы дазваляеце, цяпер могуць адпраўляць абвесткі, нават калі { -brand-short-name } закрыты. <a data-l10n-name="learn-more">Даведацца больш</a>
+# Opens the notification settings.
+closed-browser-notifications-callout-manage-button = Кіраваць
+# Stops notifications from being delivered while the browser is closed.
+closed-browser-notifications-callout-turn-off-button = Адключыць
+# Keeps notifications being delivered while the browser is closed.
+closed-browser-notifications-callout-keep-on-button = Трымаць уключаным
 
 ## Sidebar Strings
 

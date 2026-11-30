@@ -128,4 +128,5 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = <b>{ $mitm }</b> පිළ�
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
 
+fp-neterror-connection-intro = { -brand-short-name } මගින් ආරක්‍ෂිත සම්බන්‍ධතාවක් සෑදීමට නොහැකි වූ සේවාදායකය { $hostname } වේ.
 fp-neterror-denied-port-access = මෙම ලිපිනය වියමන පිරික්සීමට සාමාන්‍යයෙන් භාවිතා නොකරන තොටක් භාවිතා කරයි. ඔබගේ ආරක්‍ෂාව සඳහා { -brand-short-name } එම ඉල්ලීම අවලංගු කරන ලදි.
