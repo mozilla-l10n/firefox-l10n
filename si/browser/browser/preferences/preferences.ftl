@@ -854,6 +854,7 @@ prefs-syncing-button-2 =
 ## The list of things currently syncing.
 
 sync-syncing-across-devices-heading = ඔබගේ සම්බන්ධිත උපාංග සියල්ල අතර මෙම අථක සමමුහුර්ත වේ:
+sync-syncing-across-devices-heading-2 = උපාංග අතර සමමුහුර්ත දත්ත
 sync-currently-syncing-bookmarks = පොත්යොමු
 sync-currently-syncing-history = ඉතිහාසය
 sync-currently-syncing-tabs = පටිති අරිින්න

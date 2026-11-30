@@ -4,7 +4,7 @@
 
 toolbar-button-firefox-view-2 =
     .label = { -firefoxview-brand-name }
-    .tooltiptext = කවුළු සහ උපාංග හරහා මෑත පිරික්සුම් දකින්න
+    .tooltiptext = කවුළු සහ උපාංග අතර මෑත පිරික්සුම් දකින්න
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
@@ -66,7 +66,7 @@ firefoxview-overview-header = මෑත පිරික්සුම්
     .title = මෑත පිරික්සුම්
 toolbar-button-firefox-view-3 =
     .label = { -firefoxview-brand-name }
-    .tooltiptext = උපාංග හරහා පටිති හා පිරික්සුම් ඉතිහාසය
+    .tooltiptext = උපාංග අතර පටිති හා පිරික්සුම් ඉතිහාසය
 
 ## History in this context refers to browser history
 
