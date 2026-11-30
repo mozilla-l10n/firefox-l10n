@@ -108,6 +108,7 @@ printui-print-progress-indicator = 印刷中...
 printui-print-progress-indicator-saving = 保存中...
 
 ## Paper sizes that may be supported by the Save to PDF destination:
+## (^m^) /widget/nsPrinterListBase.cpp (Bug 1659781)
 
 printui-paper-a5 = A5
 printui-paper-a4 = A4

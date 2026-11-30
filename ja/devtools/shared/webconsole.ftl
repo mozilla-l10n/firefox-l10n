@@ -28,7 +28,7 @@ webconsole-console-api-disabled = ウェブコンソールのログ記録 API (c
 webconsole-xhr-indicator = XHR
 # Link displayed after some messages (e.g. security related messages), pointing
 # to documentation.
-webconsole-learn-more = 詳細
+webconsole-learn-more = 詳細情報
 
 ## Stack traces, for example the result of console.trace().
 
@@ -94,7 +94,7 @@ webconsole-selfxss-message = 重大な警告: 自分で理解していないも�
 # isn’t pretty printed, and original variable mapping is disabled.
 # `Show original variables` should match the checkbox label in the Scopes panel
 # of the debugger.
-webconsole-evaluation-notification-no-original-variable-mapping = デバッガーでの元のソースの変数名マッピングは無効化されています。有効にするにはデバッガーのスコープパネルで `元の変数を表示する` のチェックボックスをクリックしてください。
+webconsole-evaluation-notification-no-original-variable-mapping = デバッガーでの元のソースの変数名マッピングは無効化されています。有効にするにはデバッガーのスコープパネルで [元の変数を表示する] のチェックボックスをクリックしてください。
 # Tooltip of the arrow used to expand or collapse the details of a message
 # (e.g. the stack trace of console.error()).
 webconsole-message-toggle-details = メッセージの詳細を表示または隠します。
@@ -209,7 +209,7 @@ webconsole-filter-button-requests = 要求
 # show or hide messages emitted by the browser itself (its privileged “chrome”
 # code), as opposed to web content.
 webconsole-filter-button-chrome = ブラウザー
-webconsole-filter-button-chrome-tooltip = ブラウザー自身からから発信されたメッセージを表示します
+webconsole-filter-button-chrome-tooltip = ブラウザー自身から発信されたメッセージを表示します
 # Only displayed in the Browser Console and the Browser Toolbox console, to
 # show or hide messages emitted by web content (websites).
 webconsole-filter-button-content = コンテンツ
