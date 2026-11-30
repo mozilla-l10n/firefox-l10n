@@ -105,7 +105,7 @@ neterror-dns-not-found-hint-firewall-2 = Ellenőrizze, hogy a { -brand-short-nam
 neterror-dns-not-found-offline-hint-header = <strong>Mit tehet ez ellen?</strong>
 neterror-dns-not-found-offline-hint-different-device = Próbáljon meg csatlakozni egy másik eszközön.
 neterror-dns-not-found-offline-hint-modem = Ellenőrizze a modemet vagy a routert.
-neterror-dns-not-found-offline-hint-reconnect = Bontsa a kapcsolatot, majd kapcsolódjon újra a Wi–Fi-hez.
+neterror-dns-not-found-offline-hint-reconnect = Bontsa a kapcsolatot, majd kapcsolódjon újra a Wi-Fi-hez.
 
 ## Hints shown, as one list of steps, when a connection to this computer
 ## (localhost) is refused.

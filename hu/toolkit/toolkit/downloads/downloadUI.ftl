@@ -58,8 +58,8 @@ download-ui-confirm-quit-title =
 download-ui-confirm-quit-message = A { -brand-short-name } újranyitáskor megpróbálja folytatni a letöltéseket, de a folyamat megszakadhat.
 download-ui-confirm-quit-button =
     { PLATFORM() ->
-        [windows] Kilép a { -brand-short-name }ból?
-       *[other] Kilép a { -brand-short-name }ból
+        [windows] Kilépés a { -brand-short-name }ból
+       *[other] Kilépés a { -brand-short-name }ból
     }
 download-ui-confirm-offline-title =
     { $downloadsCount ->

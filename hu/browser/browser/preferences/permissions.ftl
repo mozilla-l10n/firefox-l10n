@@ -185,7 +185,7 @@ permissions-site-xr-disable-desc = Ez megakadályozza, hogy a fent fel nem sorol
 permissions-site-app-links-window =
     .style = { permissions-window2.style }
     .title = Beállítások – Alkalmazáshivatkozások blokkolt webhelyei
-permissions-site-app-links-desc = Ezeknél a webhelyeknél blokkolva van, hogy alkalmazáshivatkozások – például az e-mailek (mailto:), megnyitását kérjék. Távolítson el egy webhelyet, hogy újra rákérdezzen.
+permissions-site-app-links-desc = Ezeknél a webhelyeknél blokkolva van, hogy alkalmazáshivatkozások – például az e-mailek (mailto:) – megnyitását kérjék. Távolítson el egy webhelyet, hogy újra rákérdezzen.
 
 ## Site Permissions - Camera
 
@@ -211,7 +211,7 @@ permissions-site-localhost-disable-desc = Ez megakadályozza, hogy a fent fel ne
 
 permissions-site-local-network-window =
     .style = { permissions-window2.style }
-    .title = Beállítások –Helyi hálózati eszközök
+    .title = Beállítások – Helyi hálózati eszközök
 permissions-site-local-network-desc = Ezek a webhelyek alkalmazásokhoz és szolgáltatásokhoz kértek hozzáférést a Wi-Fi-jéhez vagy helyi hálózatához csatlakoztatott eszközökön. Kiválaszthatja, hogy engedélyezi vagy letiltja ezt a webhelyek számára.
 permissions-site-local-network-disable-label =
     .label = A helyi hálózatra csatlakozó eszközök alkalmazásainak és szolgáltatásainak elérésére vonatkozó új kérések blokkolása.

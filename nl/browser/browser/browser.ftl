@@ -961,6 +961,13 @@ urlbar-result-sports-team-names = { $homeTeam } – { $awayTeam }
 #   $time (string) - Localized time
 urlbar-result-sports-game-date-with-time = { $date } om { $time }
 urlbar-result-sports-status-live = Live
+urlbar-result-sports-status-final = Finale
+urlbar-result-menu-dont-show-sports = Geen sportsuggesties tonen
+    .accesskey = G
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Sportsuggesties
 
 ## Strings used for buttons in the urlbar
 
@@ -1094,6 +1101,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Recente zoekopdrachten
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Snelkoppelingen
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1905,6 +1917,14 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> tracker geblokkeerd op deze website
        *[other] <span data-l10n-name="count">{ $count }</span> trackers geblokkeerd op deze website
     }
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Extensies
+trustpanel-site-issue-step-vpn = Ingebouwde VPN
+trustpanel-site-issue-step-etp = Verbeterde bescherming tegen volgen
 
 ##  $count (String): the number of trackers blocked.
 

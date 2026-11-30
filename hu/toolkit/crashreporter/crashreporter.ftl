@@ -10,7 +10,7 @@ crashreporter-information = Ez az alkalmazás egy összeomlás után fut le, hog
 crashreporter-error = A { -brand-short-name } problémába ütközött és összeomlott. Sajnos a hibajelentő nem tudta elküldeni a jelentést az összeomlásról.
 crashreporter-error-details-header = Részletek:
 crashreporter-no-run-message = Ez az alkalmazás egy összeomlás után fut le, hogy értesítse a problémáról az alkalmazás fejlesztőjét. Közvetlenül nem futtatható.
-crashreporter-button-details = Részletek...
+crashreporter-button-details = Részletek…
 crashreporter-loading-details = Betöltés…
 crashreporter-view-report-title = A bejelentés tartalma
 crashreporter-comment-prompt = Megjegyzés hozzáadása (a megjegyzések nyilvánosságra kerülnek)
@@ -20,7 +20,7 @@ crashreporter-checkbox-send-report = Értesítse a { -vendor-short-name(ending: 
 crashreporter-checkbox-include-url = Írja bele a meglátogatott oldal címét.
 crashreporter-submit-status = Az összeomlás-bejelentés a kilépés vagy újraindítás előtt lesz elküldve.
 crashreporter-submit-waiting-hardware-tests = Hardver- és konfigurációs problémák keresése…
-crashreporter-submit-in-progress = Bejelentés elküldése...
+crashreporter-submit-in-progress = Bejelentés elküldése…
 crashreporter-submit-success = A bejelentés sikeresen el lett küldve!
 crashreporter-submit-failure = A bejelentés elküldésekor hiba lépett fel.
 crashreporter-resubmit-status = A korábban sikertelenül elküldött bejelentések újraküldése...
@@ -32,9 +32,6 @@ crashreporter-button-close = Bezárás
 crashreporter-crash-identifier = Összeomlás-azonosító: { $id }
 # $url (String) - the url which the user can use to view the submitted crash report
 crashreporter-crash-details = Az összeomlás részletei itt tekinthetők meg: { $url }.
-
-# Error strings
-
 # $path (String) - the file path
 crashreporter-error-opening-file = A fájl megnyitása sikertelen ({ $path })
 # $path (String) - the file path

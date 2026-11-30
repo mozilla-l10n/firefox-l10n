@@ -268,7 +268,7 @@ ipprotection-message-default-browser-confirmation =
             [one] Jo hawwe { $additionalLocationsCount } ekstra VPN-lokaasje
            *[other] Jo hawwe { $additionalLocationsCount } ekstra VPN-lokaasjes
         }
-    .message = Tanke dat jo { -brand-short-name } o standertbrowser makke hawwe. Wy hawwe mear lokaasjes tafoege dêr’t jo trochhinne blêdzje kinne.
+    .message = Tank dat jo { -brand-short-name } ta jo standertbrowser makke hawwe. Wy hawwe mear lokaasjes tafoege dêr’t jo trochhinne blêdzje kinne.
 ipprotection-message-continuous-onboarding-intro = Skeakelje VPN yn om jo lokaasje te ferstopjen en ekstra fersifering oan jo navigaasje ta te foegjen.
 ipprotection-message-continuous-onboarding-autostart = <a data-l10n-name="setting-link">Stel VPN yn om</a> hieltyd as jo { -brand-short-name } iepenje yn te skeakeljen foar in ekstra beskermingslaach.
 ipprotection-message-continuous-onboarding-site-settings = { -brand-short-name } ûnthâldt hokker websites jo ynsteld hawwe foar it gebrûk fan VPN. Wurkje dizze op elk winske momint by yn de <a data-l10n-name="setting-link">ynstellingen</a>.

@@ -1560,7 +1560,7 @@ content-analysis-indicator-tooltip =
 content-analysis-panel-title2 = Adatvesztés megelőzése
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text-styled2 = Az Ön szervezete <b>{ $agentName }</b>segítségével szabályozza az érzékeny adatok megosztását. <a data-l10n-name="info"> Tudjon meg többet </a>
+content-analysis-panel-text-styled2 = Az Ön szervezete <b>{ $agentName }</b> segítségével szabályozza az érzékeny adatok megosztását. <a data-l10n-name="info">Tudjon meg többet</a>
 content-analysis-panel-title = Adatbiztonság
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected

@@ -85,7 +85,7 @@ un-refresh-page-title = Yn stee dêrfan { $BrandShortName } opfrisse?
 un-refresh-page-explanation =
     As jo problemen mei { $BrandShortName } ûnderfine, dan kin opfrisse helpe.
     
-    Hjirtroch wurde de standetdynstellingen weromset en add-ons fuortsmiten. Meitsje in farske start foar optimale prestaasjes.
+    Hjirtroch wurde de standertynstellingen weromset en add-ons fuortsmiten. Meitsje in farske start foar optimale prestaasjes.
 un-refresh-learn-more = Mear ynfo
     .accesskey = M
 un-refresh-button = { $BrandShortName } ferfarskje
@@ -94,7 +94,7 @@ banner-check-existing = Besteande ynstallaasje kontrolearje…
 status-install-app = { $BrandShortName } ynstallearje…
 status-uninstall-main = { $BrandShortName } de-ynstallearje…
 status-cleanup = In bytsje hûshimmelje…
-un-survey-checkbox-label = Fertel Mozilla wêrom jo { $BrandShortName } deynstallearre hawwe
+un-survey-checkbox-label = Fertel Mozilla wêrom jo { $BrandShortName } de-ynstallearre hawwe
 # This string should fit in one line (approximately 65 characters).
 options-summary = Kies it type ynstallaasje dat jo wolle en klik dêrnei op Folgjende.
 # This string should fit in one line (approximately 65 characters).

@@ -49,7 +49,7 @@ download-ui-confirm-quit-title =
             }
        *[other]
             { $downloadsCount ->
-                [1] 1 download stoppen en  { -brand-short-name } afsluiten?
+                [1] 1 download stoppen en { -brand-short-name } afsluiten?
                *[other] { $downloadsCount } downloads stoppen en { -brand-short-name } afsluiten?
             }
     }

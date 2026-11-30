@@ -553,7 +553,7 @@ onboarding-refresh-tou-pin =
     }
 onboarding-refresh-tou-default-unchecked = Tartsa meg a beépített védelmet minden böngészés során
 onboarding-refresh-tou-pin-unchecked = Tartsa egy kattintásnyira az egyetlen jelentős független böngészőt
-onboarding-refresh-terms-of-use-with-links = A folytatással elfogadja a <a data-l10n-name="terms_of_use">{ -brand-product-name } felhasználási feltételeit</a> és az <a data-l10n-name="privacy_notice">Adatvédelmi nyilatkozatunkat </a>. A böngésző fejlesztése érdekében a { -brand-product-name } diagnosztikai és használati adatokat küld a { -vendor-short-name } részére.
+onboarding-refresh-terms-of-use-with-links = A folytatással elfogadja a <a data-l10n-name="terms_of_use">{ -brand-product-name } felhasználási feltételeit</a> és az <a data-l10n-name="privacy_notice">Adatvédelmi nyilatkozatunkat</a>. A böngésző fejlesztése érdekében a { -brand-product-name } diagnosztikai és használati adatokat küld a { -vendor-short-name } részére.
 onboarding-refresh-data-collection-link = Adatgyűjtési beállítások módosítása
 onboarding-refresh-primary-button = Folytatás
 onboarding-refresh-fro-import-header = Importálja adatait

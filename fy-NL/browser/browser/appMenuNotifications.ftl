@@ -72,6 +72,6 @@ appmenu-tab-hide-controlled =
 ##   $addonName (String): name of the extension.
 
 appmenu-new-tab-controlled-message = In útwreiding, <img data-l10n-name="addon-icon"/> { $addonName }, hat de side dy’t jo sjogge by it iepenjen fan in nij ljepblêd wizige.
-appmenu-homepage-controlled-message = In útwreiding, <img data-l10n-name="addon-icon"/> { $addonName }, hat de side dy’t jo sjogge by it iepenjen fan jo startside en nij finsters wizige.
+appmenu-homepage-controlled-message = In útwreiding, <img data-l10n-name="addon-icon"/> { $addonName }, hat de side dy’t jo sjogge by it iepenjen fan jo startside en nije finsters wizige.
 # The <img data-l10n-name="all-tabs-icon"/> element is the icon of the all tabs button.
 appmenu-tab-hide-controlled-message = In útwreiding, <img data-l10n-name="addon-icon"/> { $addonName }, ferstoppet inkelde fan jo ljepblêden. Jo kinne noch hieltyd al jo ljepblêden benaderje fan <img data-l10n-name="all-tabs-icon"/> ôf.

@@ -59,7 +59,7 @@ nsis-file-error =
     
     { $FilePath }
     
-    Klik Ofbrekke om de ynstallaasje te stoppen,
+    Klik Ofbrekke om de ynstallaasje te stopjen,
     Probearje it noch in kear opnij, of
     Negearje om dit bestân oer te slaan.
 nsis-file-error-no-ignore =

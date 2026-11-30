@@ -49,7 +49,7 @@ fonts-langgroup-korean =
     .label = Koreai
 # Translate "Latin" as the name of Latin (Roman) script, not as the name of the Latin language.
 fonts-langgroup-latin =
-    .label = latin
+    .label = Latin
 fonts-langgroup-malayalam =
     .label = Malajálam
 fonts-langgroup-math =

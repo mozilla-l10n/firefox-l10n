@@ -1350,7 +1350,7 @@ captive-portal-show-login-page-button =
 
 keyword-uri-fixup-message = Woenen jo eins nei { $hostName }?
 keyword-uri-fixup-go-to-button =
-    .label = Ja, bring mt nei { $hostName }
+    .label = Ja, bring my nei { $hostName }
     .accesskey = J
 
 ## Password save/update panel

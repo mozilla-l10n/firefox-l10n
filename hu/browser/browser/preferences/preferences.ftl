@@ -1992,7 +1992,7 @@ settings-redesign-promo-dismiss-button =
 privacy-segmentation-section-header = Új funkciók, amelyek még jobbá teszik a böngészést
 privacy-segmentation-section-description = Amikor olyan funkciókat kínálunk, amelyek az Ön adatait használja, akkor a személyesebb élmény biztosítására használjuk fel:
 privacy-segmentation-radio-off =
-    .label = A{ -brand-product-name } javaslatainak használata
+    .label = A { -brand-product-name } javaslatainak használata
 privacy-segmentation-radio-on =
     .label = Részletes információk megjelenítése
 # The search keyword isn't shown to users but is used to find relevant settings in about:preferences.
