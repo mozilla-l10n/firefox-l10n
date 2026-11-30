@@ -528,6 +528,7 @@ onboarding-refresh-gratitude-title = { -brand-short-name } 为您护航
 
 # "has your back" is an idiom suggesting support and protection
 onboarding-refresh-splash-screen-title = 现在起，{ -brand-product-name } 为您护航
+onboarding-refresh-hero-text = 不问行迹，一心护航。
 onboarding-refresh-tou-default = 用 { -brand-short-name } 打开所有链接
 onboarding-refresh-tou-pin =
     { PLATFORM() ->
@@ -622,6 +623,7 @@ welcome-back-onboarding-card-tilebutton-label = 试试看
 hnt-card-import-header = 只需片刻，即可完成 { -brand-short-name } 设置
 hnt-card-import-body = 从其他浏览器导入书签、密码等数据。
 hnt-card-import-primary-button = 导入数据
+hnt-card-default-body = { -brand-product-name } 是唯一不问行迹、一心护航的主流浏览器。
 hnt-card-default-primary-button = 用 { -brand-short-name } 打开链接
 hnt-card-pin-header = 一键打开 { -brand-short-name }
 hnt-card-pin-body =

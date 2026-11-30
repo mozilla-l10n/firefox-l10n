@@ -34,6 +34,8 @@ font-inspector-show-less = ਘੱਟ ਦਿਖਾਓ
 font-inspector-all-fonts-on-page-header = ਪੇਜ ਤੇ ਸਾਰੇ ਫੋਂਟ
 # Label for the list of fonts used on the selected element.
 font-inspector-fonts-used-label = ਫੋਂਟ ਵਰਤੇ ਗਏ
+# Placeholder for the input used to type custom text to preview fonts with.
+font-inspector-preview-text-placeholder = ਫ਼ੌਂਟ ਝਲਕ ਲਿਖਤ
 
 ## Labels for font metadata, displayed in the "All Fonts on Page" section.
 

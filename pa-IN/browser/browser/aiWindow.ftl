@@ -423,6 +423,8 @@ smartwindow-onboarding-save =
 ai-smart-form-fill-autocomplete-label = ਸਰੋਤ ਤੋਂ ਭਰੋ
 ai-smart-form-fill-autocomplete-loading = ਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ
 ai-smart-form-fill-autocomplete-sources-label = ਸਰੋਤ ਤੋਂ ਭਰੋ
+ai-smart-form-fill-autocomplete-choose-tabs = ਆਪੇ ਭਰਨ ਵਾਲੇ ਸੁਝਾਅ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਇਸ ਫਾਰਮ ਨਾਲ ਸੰਬੰਧ ਸਫ਼ਿਆਂ ਨੂੰ ਖੋਲ੍ਹੋ ਜਾਂ ਚੁਣੋ।
+ai-smart-form-fill-autocomplete-open-tabs = ਆਪੇ ਭਰਨ ਵਾਲੇ ਸੁਝਾਅ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਇਸ ਫਾਰਮ ਨਾਲ ਸੰਬੰਧ ਸਫ਼ਿਆਂ ਨੂੰ ਖੋਲ੍ਹੋ।
 ai-smart-form-fill-close-review-button =
     .label = ਬੰਦ ਕਰੋ
 # Variables:
@@ -434,7 +436,37 @@ ai-smart-form-fill-autocomplete-tabs-count =
     }
 # Button in the autocomplete row that opens the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-button = ਸਰੋਤਾਂ ਨੂੰ ਸੋਧੋ
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = ਸਰੋਤਾਂ ਨੂੰ ਸੋਧੋ
+ai-smart-form-fill-suggested-tabs-heading = ਸੁਝਾਅ ਦਿੱਤੀਆਂ ਟੈਬਾਂ
+ai-smart-form-fill-other-tabs-heading = ਹੋਰ ਟੈਬਾਂ
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = “{ $tabTitle }” ਲਈ ਟੈਬ ਚੋਣ ਨੂੰ ਬਦਲੋ
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = ਰੱਦ ਕਰੋ
+ai-smart-form-fill-accept-tab-select-button =
+    .label = ਮੁਕੰਮਲ
+ai-smart-form-fill-fill-form-button =
+    .label = ਫਾਰਮ ਭਰੋ
+ai-smart-form-fill-review-heading = ਸੁਝਾਆਵਾਂ ਦੀ ਪੜਤਾਲ
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = ਖੇਤਰ
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = ਸੁਝਾਆਵਾਂ ਦੇ ਸਭ ਤੋਂ ਹੇਠਾਂ ਜਾਓ
+    .tooltiptext = ਹੇਠਾਂ ਜਾਓ
 ai-smart-form-fill-cancel-review-button =
     .label = ਰੱਦ ਕਰੋ
+ai-smart-form-fill-finding-suggestions = ਸੁਝਾਅ ਲੱਭੇ ਜਾ ਰਹੇ ਹਨ
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = ਸੁਝਾਅ ਲੱਭਣੇ ਰੋਕੋ
+ai-smart-form-fill-success-heading = ਸੁਝਾਅ  ਫਾਰਮ ਵਿੱਚ ਜੋੜੇ ਗਏ
+ai-smart-form-fill-no-changes-heading = ਕੁਝ ਵੀ ਫਾਰਮ ਵਿੱਚ ਜੋੜਿਆ ਨਹੀਂ ਗਿਆ
+ai-smart-form-fill-error-heading = ਸੁਝਾਅ ਜੋੜੇ ਨਹੀਂ ਗਏ ਸਨ
 ai-smart-form-fill-try-again-button =
     .label = ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ
