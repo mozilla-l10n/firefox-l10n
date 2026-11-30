@@ -51,7 +51,7 @@ crashreporter-checkbox-send-report =
     }
 crashreporter-checkbox-include-url = Zahrnout i adresu stránky, na níž došlo k pádu.
 crashreporter-submit-status = Vaše hlášení o pádu bude odesláno před ukončením či restartem aplikace
-crashreporter-submit-waiting-hardware-tests = Probíhá kontrola problémů s hardwarem a konfigurací...
+crashreporter-submit-waiting-hardware-tests = Probíhá kontrola problémů s hardwarem a konfigurací…
 crashreporter-submit-in-progress = Odesílání hlášení o pádu…
 crashreporter-submit-success = Hlášení o pádu bylo úspěšně odesláno.
 crashreporter-submit-failure = Pří odesílání hlášení o pádu nastala chyba.
@@ -72,9 +72,6 @@ crashreporter-button-close = Zavřít
 crashreporter-crash-identifier = ID pádu: { $id }
 # $url (String) - the url which the user can use to view the submitted crash report
 crashreporter-crash-details = Detaily tohoto pádu si lze prohlédnout na stránce { $url }.
-
-# Error strings
-
 # $path (String) - the file path
 crashreporter-error-opening-file = Nepodařilo se otevřít soubor ({ $path })
 # $path (String) - the file path

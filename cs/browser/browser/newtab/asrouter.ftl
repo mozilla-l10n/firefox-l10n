@@ -351,8 +351,8 @@ launch-on-login-infobar-reject-button = Nyní ne
 
 launch-on-login-infobar-final-message =
     { -brand-short-name.case-status ->
-        [with-cases] <strong>Otevřít { -brand-short-name(case: "acc") } při každém spuštění počítače?</strong> Chcete-li spravovat předvolby pro spouštění, vyhledejte v nastavení položku "spuštění".
-       *[no-cases] <strong>Otevřít aplikaci { -brand-short-name } při každém spuštění počítače?</strong> Chcete-li spravovat předvolby pro spouštění, vyhledejte v nastavení položku "spuštění".
+        [with-cases] <strong>Otevřít { -brand-short-name(case: "acc") } při každém spuštění počítače?</strong> Chcete-li spravovat předvolby pro spouštění, vyhledejte v nastavení položku „spuštění“.
+       *[no-cases] <strong>Otevřít aplikaci { -brand-short-name } při každém spuštění počítače?</strong> Chcete-li spravovat předvolby pro spouštění, vyhledejte v nastavení položku „spuštění“.
     }
 launch-on-login-infobar-final-reject-button = Ne, děkuji
     .accesskey = N
@@ -594,7 +594,7 @@ windows-10-eos-feature-toast-dismiss-button = Zavřít
 
 ## Windows 10 EoS Global Infobar
 
-windows-10-eos-global-infobar-title = <strong>Společnost Microsoft již neposkytuje podporu pro systém Windows 10.</strong>Zálohujte si svá data a připravte si { -brand-product-name } na přechod na Windows 11.
+windows-10-eos-global-infobar-title = <strong>Společnost Microsoft již neposkytuje podporu pro systém Windows 10.</strong> Zálohujte si svá data a připravte si { -brand-product-name } na přechod na Windows 11.
 windows-10-eos-global-infobar-primary-button = Zapnout zálohování
     .accesskey = Z
 windows-10-eos-global-infobar-learn-more-link = Zjistit více

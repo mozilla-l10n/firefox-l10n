@@ -128,7 +128,7 @@ sync-account-already-signed-in-header = Tento účet je přihlášen k jinému p
 sync-account-in-use-description-merge = Účet { $acctEmail } je přihlášen k profilu “{ $otherProfile }” na tomto počítači. Synchronizací profilu ”{ $currentProfile }” budou trvale spojena data z obou profilů, jako jsou hesla nebo záložky.
 # Variables:
 #   $profileName (String) - Name of the profile to switch to
-sync-button-switch-profile = Přepnout na profil “{ $profileName }“
+sync-button-switch-profile = Přepnout na profil „{ $profileName }“
 sync-button-create-profile = Vytvořit nový profil
 sync-button-sync-and-merge = Synchronizovat a sloučit údaje
 # Variables:

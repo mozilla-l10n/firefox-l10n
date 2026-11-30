@@ -44,7 +44,7 @@ styleeditor-stylesheet-all-filtered = Nebyly nalezeny žádná odpovídající k
 styleeditor-stylesheet-rule-count =
     { $ruleCount ->
         [one] { $ruleCount } pravidlo.
-        [few] { $ruleCount } pravidla..
+        [few] { $ruleCount } pravidla.
        *[other] { $ruleCount } pravidel.
     }
 # Title for the pretty print button in the editor footer.

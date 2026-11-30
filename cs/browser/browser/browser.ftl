@@ -878,7 +878,7 @@ urlbar-result-explanation-last-visited-weeks =
 #   $monthsAgo (number) - The number of months ago
 urlbar-result-explanation-last-visited-months =
     { $monthsAgo ->
-        [one] Naposledy navštívena před { $monthsAgo }měsícem
+        [one] Naposledy navštívena před { $monthsAgo } měsícem
         [few] Naposledy navštívena před { $monthsAgo } měsíci
         [many] Naposledy navštívena před { $monthsAgo } měsíci
        *[other] Naposledy navštívena před { $monthsAgo } měsíci
@@ -1885,7 +1885,7 @@ popup-show-popup-menuitem =
 # Variables:
 #   $redirectURI (String): the URI for the redirect
 popup-trigger-redirect-menuitem =
-    .label = Zobrazit “{ $redirectURI }”
+    .label = Zobrazit „{ $redirectURI }“
 
 ## File-picker crash notification ("FilePickerCrashed.sys.mjs")
 

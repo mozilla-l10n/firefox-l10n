@@ -49,7 +49,7 @@ neterror-search-cta-hint-search = Proveďte vyhledávání na webu
 # $query (String) - The search query derived from the address that failed to
 # load, beginning with the site's name, for example "example best hiking
 # boots". The query and the quotation marks around it are emphasized.
-neterror-search-cta-hint-search-query = Vyhledejte na webu <strong>„{ $query }"</strong>
+neterror-search-cta-hint-search-query = Vyhledejte na webu <strong>„{ $query }“</strong>
 # .tooltiptext doubles as the button's accessible description, so it explains
 # that results open in a new tab.
 neterror-search-cta-search-button =

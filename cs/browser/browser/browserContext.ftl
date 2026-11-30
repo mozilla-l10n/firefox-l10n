@@ -345,7 +345,7 @@ main-context-menu-video-save-as =
     .label = Uložit video jako…
     .accesskey = l
 main-context-menu-audio-save-as =
-    .label = Uložit audio jako……
+    .label = Uložit audio jako…
     .accesskey = l
 main-context-menu-video-take-snapshot =
     .label = Pořídit snímek…
@@ -467,6 +467,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = Zjistit více o DRM…
     .accesskey = D
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Otevřít v novém panelu kontejneru { $containerName }
+    .accesskey = k
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =

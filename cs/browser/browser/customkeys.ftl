@@ -109,7 +109,7 @@ customkeys-conflict-confirm-button-cancel = Zrušit
 customkeys-conflict-unusable-title = Klávesu není možné použít
 # Variables
 # $conflict (string) - The title of the conflicting shortcut.
-customkeys-conflict-unusable-body = Tato klávesa je již použita pro akci “{ $conflict }” a není možné ji použít.
+customkeys-conflict-unusable-body = Tato klávesa je již použita pro akci „{ $conflict }“ a není možné ji použít.
 customkeys-reset-all-confirm-title = Obnovit výchozí hodnoty?
 customkeys-reset-all-confirm-body = Všechny vlastní klávesové zkratky, které jste vytvořili, budou odstraněny.
 customkeys-reset-all-confirm-button-confirm = Obnovit výchozí

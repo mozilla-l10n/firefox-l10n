@@ -62,9 +62,9 @@ download-ui-confirm-quit-button =
 download-ui-confirm-offline-title =
     { $downloadsCount ->
         [1] Zastavit stahování a přejít do režimu offline?
-        [one] Zastavit { $downloadsCount } stahování  a přejít do režimu offline?
-        [few] Zastavit { $downloadsCount } stahování  a přejít do režimu offline?
-       *[other] Zastavit { $downloadsCount } stahování  a přejít do režimu offline?
+        [one] Zastavit { $downloadsCount } stahování a přejít do režimu offline?
+        [few] Zastavit { $downloadsCount } stahování a přejít do režimu offline?
+       *[other] Zastavit { $downloadsCount } stahování a přejít do režimu offline?
     }
 download-ui-confirm-offline-message = { -brand-short-name } se pokusí pokračovat ve stahování, až budete znovu online, ale dosavadní průběh může být ztracen.
 download-ui-confirm-offline-button = Přejít do offline režimu

@@ -187,10 +187,10 @@ smart-window-opened-tabs-summary-single =
 #   $label (string) - The label of the tab group
 smart-window-opened-tabs-summary-group =
     { $count ->
-        [one] Byla vytvořena skupina “{ $label }” a otevřen { $count } panel.
-        [few] Byla vytvořena skupina “{ $label }” a otevřeny { $count } panely.
-        [many] Byla vytvořena skupina “{ $label }” a otevřeno { $count } panelů.
-       *[other] Byla vytvořena skupina “{ $label }” a otevřeno { $count } panelů.
+        [one] Byla vytvořena skupina „{ $label }“ a otevřen { $count } panel.
+        [few] Byla vytvořena skupina „{ $label }“ a otevřeny { $count } panely.
+        [many] Byla vytvořena skupina „{ $label }“ a otevřeno { $count } panelů.
+       *[other] Byla vytvořena skupina „{ $label }“ a otevřeno { $count } panelů.
     }
 smart-window-opened-tabs-row-label = Otevřené panely
 # Action result labels for switching to a single already-open tab

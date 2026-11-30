@@ -253,7 +253,7 @@ backup-file-how-to-restore-header = Jak obnovit:
 # The ☰ character is intended as a visual icon representing the Firefox
 # application menu.
 backup-file-moz-browser-restore-step-1 = Otevřete nabídku aplikace ☰ a přejděte do Nastavení > Synchronizace
-backup-file-moz-browser-restore-step-2-1 = Klepněte na “Obnovit data” a vyberte tento soubor
+backup-file-moz-browser-restore-step-2-1 = Klepněte na „Obnovit data“ a vyberte tento soubor
 backup-file-moz-browser-restore-step-3 = Na vyžádání aplikaci { -brand-short-name } restartujte
 backup-file-other-browser-restore-step-1 = Stáhnout a nainstalovat { -brand-short-name }
 backup-file-download-moz-browser-button = Stáhnout
