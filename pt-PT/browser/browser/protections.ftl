@@ -134,7 +134,7 @@ info-exposed-passwords-resolved =
        *[other] Palavras-passe expostas em violações de dados não resolvidas
     }
 monitor-no-breaches-title = Boas notícias!
-monitor-no-breaches-description = Você não tem violações de dados conhecidas. Se isto se alterar, nós iremos avisá-lo.
+monitor-no-breaches-description = Não tem violações de dados conhecidas. Se isto se alterar, nós iremos avisá-lo.
 monitor-view-report-link = Ver relatório
     .title = Resolver violações de dados no { -monitor-brand-short-name }
 monitor-breaches-unresolved-title = Resolver as suas violações de dados

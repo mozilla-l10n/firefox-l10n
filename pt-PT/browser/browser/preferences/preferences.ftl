@@ -361,7 +361,7 @@ preferences-zoom-text-only =
     .label = Ampliar apenas o texto
     .accesskey = t
 preferences-text-zoom-override-warning2 =
-    .message = Se “Aplicar zoom apenas em texto” estiver ativado e o zoom predefinido não for de 100%, alguns sites poderão não mostrar os conteúdos corretamente.
+    .message = Se “Ampliar apenas o texto” estiver ativado e o zoom predefinido não for de 100%, alguns sites poderão não mostrar os conteúdos corretamente.
 language-header = Idioma
 choose-language-description = Escolha o seu idioma preferencial para apresentar as páginas
 website-language-heading =
@@ -1049,7 +1049,7 @@ containers-new-tab-check2 =
     .label = Selecionar um contentor para cada novo separador
     .accesskey = S
 containers-settings-button2 =
-    .title = Configurações
+    .title = Definições
 containers-remove-button3 =
     .title = Apagar
 containers-sites-card-header =
@@ -2265,7 +2265,7 @@ related-settings-tabs-browsing-link =
 
 ## AI controls page
 
-preferences-ai-controls-description = Você tem sempre uma escolha no { -brand-short-name }, incluindo se pretende utilizar as funcionalidades melhoradas com a IA. Brevemente terá mais controlos.
+preferences-ai-controls-description = Tem sempre uma escolha no { -brand-short-name }, incluindo se pretende utilizar as funcionalidades melhoradas com a IA. Brevemente terá mais controlos.
 preferences-ai-controls-block-ai-label = Bloquear melhorias de IA
 preferences-ai-controls-block-ai =
     .label = { preferences-ai-controls-block-ai-label }

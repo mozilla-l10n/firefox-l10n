@@ -1627,7 +1627,7 @@ fire-button-panel-choose-description = Se não quiser apagar tudo, escolha apena
 # Opens the "Delete browsing data" dialog, where the user picks
 # which kinds of data to delete. The trailing ellipsis marks that a dialog
 # follows rather than the action happening immediately.
-fire-button-panel-choose-link = Escolher...
+fire-button-panel-choose-link = Escolher…
 fire-button-panel-cancel-button =
     .label = Cancelar
     .accesskey = C

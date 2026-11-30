@@ -145,8 +145,8 @@ main-context-menu-edit-bookmark-2 =
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
 main-context-menu-edit-bookmark-with-shortcut-2 =
-    .aria-label = Editar marcador…
-    .tooltiptext = Editar marcador…({ $shortcut })
+    .aria-label = Editar Marcador…
+    .tooltiptext = Editar Marcador…({ $shortcut })
 main-context-menu-open-link-2 =
     .label = Abrir
     .accesskey = A

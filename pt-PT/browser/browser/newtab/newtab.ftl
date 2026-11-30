@@ -577,7 +577,7 @@ newtab-solitaire-menu-learn-more = Saber mais
 # button that opens its menu.
 newtab-custom-widget-wrexhamafc =
     .label = Wrexham AFC
-    .menu-label = Abrir menu do  Wrexham AFC
+    .menu-label = Abrir menu do Wrexham AFC
     .title = Wrexham AFC
 # Menu item opening a submenu that switches what the widget shows. “View” is a
 # noun here, as in “the view the widget shows”.
