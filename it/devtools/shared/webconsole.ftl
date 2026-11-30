@@ -94,7 +94,7 @@ webconsole-warning-group-message-count =
 webconsole-selfxss-ok-string = consenti incolla
 # Variables:
 #   $okString (String) - The text to type, from webconsole-selfxss-ok-string.
-webconsole-selfxss-message = Attenzione alle truffe: non incollare codice di cui non si comprende il significato. Questo potrebbe consentire a malintenzionati di prendere il controllo del computer. Digitare “{ $okString }” di seguito (non serve premere invio) per attivare la funzione incolla.
+webconsole-selfxss-message = Attenzione alle truffe: non incollare codice di cui non si comprende il significato. Questo potrebbe consentire a malintenzionati di rubare la tua identità o prendere il controllo del computer. Digitare “{ $okString }” di seguito (non serve premere invio) per attivare la funzione incolla.
 
 ##
 
@@ -202,8 +202,8 @@ webconsole-filtered-messages-by-text =
 #   $count (Number) - Number of hidden messages.
 webconsole-filtered-messages-by-text-tooltip =
     { $count ->
-        [one] { $count } elemento nascosto dai filtri
-       *[other] { $count } elementi nascosti dai filtri
+        [one] { $count } elemento nascosto dal filtro di testo
+       *[other] { $count } elementi nascosti dal filtro di testo
     }
 webconsole-close-split-console-button-tooltip = Chiudi console divisa (ESC)
 
