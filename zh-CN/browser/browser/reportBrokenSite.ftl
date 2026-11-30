@@ -6,8 +6,11 @@ report-broken-site-mainview-title = 反馈网站问题
 report-broken-site-panel-header =
     .label = 反馈网站问题
     .title = 反馈网站问题
+report-broken-site-panel-intro-text2 = 您的反馈可帮助我们为全体用户改进 { -brand-product-name }。
 report-broken-site-panel-intro-text = 您的反馈可帮助我们了解并修复 { -brand-product-name } 中的问题，从而为全体用户改进使用体验。
 report-broken-site-panel-learn-more-link = 详细了解
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = 网站地址
 report-broken-site-panel-url-label = 问题网站的网址
 report-broken-site-panel-reason-intro-text = 哪一方面不正常？
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = 其他
 report-broken-site-panel-instructions-other = 请详细描述问题，帮助我们开展调查。
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = 详细描述问题（选填）
 report-broken-site-panel-instructions-other-optional = 请详细描述问题，帮助我们开展调查。（选填）
 report-broken-site-panel-description2 =
     .placeholder = 请描述出现的问题，说明期望的效果，并提供重现问题的步骤。
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = 通过 { $website } 发送信息
 report-broken-site-panel-send-more-info-button =
     .label = 发送更多信息
 report-broken-site-panel-button-cancel =
@@ -57,6 +66,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = 发送被跟踪保护拦截的项目的列表
 report-broken-site-panel-url-input-label =
     .aria-label = 要举报的页面的网址
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = 查看诊断数据
 report-broken-site-panel-preview-button =
     .label = 预览报告
 report-broken-site-panel-preview-header2 =

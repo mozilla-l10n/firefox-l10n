@@ -644,4 +644,7 @@ hnt-card-taskbar-tabs-primary-button = 将网站添加到任务栏
 hnt-card-extensions-header = 使用扩展，让 { -brand-short-name } 如狐添翼
 hnt-card-extensions-body = 使用广受欢迎的扩展，打造个性化浏览体验。
 hnt-card-extensions-primary-button = 探索
+# "Do your thing" is an idiom meaning to do what you are interested in or skilled at,
+# rather than simply doing what everyone else does.
+hnt-card-last-card-header-start = 一切就绪，请随心而行。
 hnt-card-last-card-header-end = 跟踪保护已开启。

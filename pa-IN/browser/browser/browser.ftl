@@ -917,15 +917,35 @@ urlbar-result-dates-ends-today = { $name } · ਅੱਜ ਖਤਮ ਹੋਣਾ �
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
 
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = ਫਲਾਈਟ ਦੀ ਸਥਿਤੀ ਬਾਰੇ ਸੁਝਾਅ ਨਾ ਵੇਖਾਓ
+    .accesskey = n
 urlbar-result-flight-status-status-ontime = ਸਮੇਂ ਸਿਰ
 urlbar-result-flight-status-status-inflight = ਹਵਾ ਵਿੱਚ
 urlbar-result-flight-status-status-arrived = ਪਹੁੰਚੀ
 urlbar-result-flight-status-status-cancelled = ਰੱਦ ਹੋਈ
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = { $departureEstimatedTime } ਤੱਕ ਦੇਰੀ ਨਾਲ
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = { $timeLeft } ਬਾਕੀ
 # Example: Los Angeles (LAX)
 # Variables:
 #   $city (string) - The city of the airport.
 #   $code (string) - The code of the airport.
 urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = ਫਲਾਈਟ ਸਥਿਤੀ ਲਈ ਸੁਝਾਅ
 
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
@@ -946,6 +966,12 @@ urlbar-result-sports-team-names = { $homeTeam } ਬਨਾਮ { $awayTeam }
 urlbar-result-sports-game-date-with-time = { $date } ਨੂੰ { $time } ਵਜੇ
 urlbar-result-sports-status-live = ਲਾਈਵ
 urlbar-result-sports-status-final = ਫਾਈਨਲ
+urlbar-result-menu-dont-show-sports = ਖੇਡਾਂ ਲਈ ਸੁਝਾਅ ਨਾ ਵੇਖਾਓ
+    .accesskey = n
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = ਖੇਡਾਂ ਲਈ ਸੁਝਾਅ
 
 ## Strings used for buttons in the urlbar
 
@@ -1778,8 +1804,20 @@ trustpanel-clear-cookies-subview-button-clear = ਮਿਟਾਓ
 trustpanel-clear-cookies-subview-button-cancel = ਰੱਦ ਕਰੋ
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = { $host } ਲਈ ਸਾਈਟ ਡਾਟੇ ਨੂੰ ਹਟਾਓ
+trustpanel-clear-cookies-description-redesign = ਤੁਸੀਂ ਸਾਈਟਾਂ ਤੋਂ ਲਾਗ-ਆਉਟ ਹੋ ਜਾਉਂਗੇ। ਖਰੀਦਦਾਰੀ ਕਾਰਟ ਖਾਲੀ ਹੋ ਸਕਦੇ ਹਨ।
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = { $host } ਲਈ ਕਨੈਕਸ਼ਨ ਸੁਰੱਖਿਆਵਾਂ
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = { $host } ਲਈ ਕਨੈਕਸ਼ਨ ਜਾਣਕਾਰੀ
+trustpanel-connection-secure = ਇਹ ਸਾਈਟ ਦਾ ਕਨੈਕਸ਼ਨ ਸੁਰੱਖਿਅਤ ਹੈ।
+trustpanel-connection-not-secure = ਇਹ ਸਾਈਟ ਦਾ ਕਨੈਕਸ਼ਨ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਹੈ।
+trustpanel-connection-not-secure-description = ਪਾਸਵਰਡਾਂ ਜਾਂ ਕਰੈਡਿਟ-ਕਾਰਡ ਆਦਿ ਨੂੰ ਚੋਰੀ ਹੋਣ ਤੋਂ ਬਚਾਉਣ ਲਈ ਉਹਨਾਂ ਨੂੰ ਭਰਨ ਤੋਂ ਪਰਹੇਜ਼ ਕਰੋ।
 trustpanel-siteinformation-morelink = ਸਾਈਟ ਦੇ ਬਾਰੇ ਹੋਰ ਜਾਣਕਾਰੀ
 trustpanel-blocker-see-all = ਸਾਰੇ ਵੇਖੋ
 trustpanel-blocker-see-trackers-button = ਟਰੈਕਰਾਂ ਨੂੰ ਵੇਖੋ
@@ -1799,6 +1837,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } ਟਰੈਕਰ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾਈ
        *[other] { $count } ਟਰੈਕਰਾਂ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾਈ
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] ਇਸ ਸਾਈਟ ਲਈ { $count } ਟਰੈਕਰ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾਈ
+       *[other] ਇਸ ਸਾਈਟ ਲਈ { $count } ਟਰੈਕਰਾਂ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾਈ
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = ਇਸ ਸਾਈਟ ਉੱਤੇ ਕੋਈ ਟਰੈਕਰ ਨਹੀਂ ਲੱਭੇ
+urlbar-trust-icon-tracking-protection-off-tooltip = ਇਸ ਸਾਈਟ ਲਈ ਟਰੈਕਿੰਗ ਸੁਰੱਖਿਆ ਬੰਦ ਹੈ
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1809,7 +1856,16 @@ trustpanel-tracking-header = { -brand-product-name } ਨੇ ਸਾਈਟਾਂ �
 trustpanel-tracking-description = ਕੁਝ ਟਰੈਕਰਾਂ ਬਿਨਾਂ, ਕੁਝ ਬਟਨ, ਫਾਰਮ ਅਤੇ ਲਾਗਇਨ ਖੇਤਰ ਕੰਮ ਨਹੀਂ ਕਰ ਸਕਦੇ ਹਨ।
 trustpanel-insecure-section-header = ਤੁਹਾਡਾ ਕਨੈਕਸ਼ਨ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਹੈ
 trustpanel-insecure-description = ਇਸ ਸਾਈਟ ਉੱਤੇ ਤੁਹਾਡੇ ਵਲੋਂ ਭੇਜਿਆ ਜਾ ਰਿਹਾ ਡਾਟਾ ਇੰਕ੍ਰਿਪਟ ਨਹੀਂ ਕੀਤਾ ਹੈ। ਇਸ ਨੂੰ ਵੇਖਿਆ, ਚੋਰੀ ਕੀਤਾ ਜਾਂ ਬਦਲਿਆ ਜਾ ਸਕਦਾ ਹੈ।
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = ਸਾਈਟ ਕੰਮ ਨਹੀਂ ਕਰ ਰਹੀ ਹੈ? ਇਹ ਅਜ਼ਮਾ ਕੇ ਵੇਖੋ।
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = ਇਹ ਬੰਦ ਕਰਕੇ ਵੇਖੋ ਕਿ ਕੀ ਮਸਲਾ ਠੀਕ ਹੁੰਦਾ ਹੈ:
 trustpanel-report-broken-site-button = ਖ਼ਰਾਬ ਸਾਈਟ ਬਾਰੇ ਇਤਲਾਹ ਦਿਓ
+trustpanel-report-broken-site-description = ਤੁਹਾਡੀ ਇਤਲਾਹ ਸਾਨੂੰ ਹਰ ਕਿਸੇ ਲਈ { -brand-short-name } ਵਧੀਆ ਬਣਾਉਣ ਲਈ ਮਦਦ ਕਰਦੀ ਹੈ।
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } ਅੰਤਰ-ਸਾਈਟ ਟਰੈਕਿੰਗ ਕੂਕੀ
@@ -1898,6 +1954,7 @@ trustpanel-blocker-section-header2 =
 ## Feature callout shown the first time the tracker count appears in the URL bar
 
 urlbar-trust-icon-tracker-count-callout-title = ਪਰਦੇਦਾਰੀ, ਉਹ ਜੋ ਤੁਹਾਡੇ ਲਈ ਕੰਮ ਕਰਦੀ ਹੈ
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } ਕੰਪਨੀਆਂ ਲਈ ਤੁਹਾਡੀ ਟੋਹ ਲੈਣ ਨੂੰ ਹੋਰ ਔਖਾ ਬਣਾਉਂਦਾ ਹੈ। ਸ਼ੀਲਡ ਨੂੰ ਖੋਲ੍ਹ ਕੇ ਵੇਖੋ ਕਿ ਅਸੀਂ ਕਿਹੜੇ ਟਰੈਕਰਾਂ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾਈ ਹੈ।
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes

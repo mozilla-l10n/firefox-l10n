@@ -6,6 +6,7 @@ report-broken-site-mainview-title = ਖ਼ਰਾਬ ਸਾਈਟ ਬਾਰੇ �
 report-broken-site-panel-header =
     .label = ਖ਼ਰਾਬ ਸਾਈਟ ਬਾਰੇ ਰਿਪੋਰਟ ਕਰੋ
     .title = ਖ਼ਰਾਬ ਸਾਈਟ ਬਾਰੇ ਰਿਪੋਰਟ ਕਰੋ
+report-broken-site-panel-intro-text2 = ਤੁਹਾਡੀ ਇਤਲਾਹ ਸਾਨੂੰ ਹਰ ਕਿਸੇ ਲਈ { -brand-product-name } ਵਧੀਆ ਬਣਾਉਣ ਲਈ ਮਦਦ ਕਰਦੀ ਹੈ।
 report-broken-site-panel-intro-text = ਤੁਹਾਡੀ ਰਿਪੋਰਟ { -brand-product-name } ਵਿੱਚ ਮਸਲਿਆਂ ਨੂੰ ਸਮਝਣ ਅਤੇ ਹੋਰ ਜਾਣਿਆਂ ਲਈ ਠੀਕ ਕਰਨ ਲਈ ਸਾਡੀ ਮਦਦ ਕਰਦੀ ਹੈ।
 report-broken-site-panel-learn-more-link = ਹੋਰ ਜਾਣੋ
 # Label above the address of the page being reported.
@@ -34,6 +35,8 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = ਕੁਝ ਹੋਰ
 report-broken-site-panel-instructions-other = ਮਸਲੇ ਬਾਰੇ ਜਾਂਚ ਕਰਨ ਲਈ ਸਾਡੀ ਮਦਦ ਵਾਸਤੇ ਵੇਰਵੇ ਸਮੇਤ ਸਮੱਸਿਆ ਦੀ ਜਾਣਕਾਰੀ ਦਿਓ। (ਚੋਣਵਾਂ)
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = ਸਮੱਸਿਆ ਬਾਰੇ ਵੇਰਵੇ ਸਮੇਂ ਜਾਣਕਾਰੀ ਦਿਓ (ਚੋਣਵਾਂ)
 report-broken-site-panel-instructions-other-optional = ਮਸਲੇ ਬਾਰੇ ਜਾਂਚ ਕਰਨ ਲਈ ਸਾਡੀ ਮਦਦ ਵਾਸਤੇ ਵੇਰਵੇ ਸਮੇਤ ਸਮੱਸਿਆ ਦੀ ਜਾਣਕਾਰੀ ਦਿਓ। (ਚੋਣਵਾਂ)
 report-broken-site-panel-description2 =
     .placeholder = ਕੀ ਹੋਇਆ ਹੈ? ਤੁਸੀ ਕੀ ਹੋਣ ਦੀ ਆਸ ਕਰ ਰਹੇ ਸੀ? ਮਸਲਾ ਮੁੜ ਤਿਆਰ ਕਰਨ ਲਈ ਪੜਾਅ ਦਿਓ।
