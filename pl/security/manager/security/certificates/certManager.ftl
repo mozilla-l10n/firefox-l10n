@@ -97,7 +97,7 @@ pkcs12-decode-err = Dekodowanie pliku się nie powiodło. Plik nie jest w forma
 pkcs12-unknown-err-restore = Nie udało się przywrócić pliku PKCS #12 z nieznanych powodów.
 pkcs12-unknown-err-backup = Nie udało się utworzyć pliku kopii zapasowej PKCS #12 z nieznanych powodów.
 pkcs12-unknown-err = Operacja PKCS #12 się nie powiodła z nieznanych powodów.
-pkcs12-info-no-smartcard-backup = Zachowanie kopii certyfikatu zapisanego w urządzeniu zabezpieczającym, jak np. inteligentna karta, jest niemożliwe.
+pkcs12-info-no-smartcard-backup = Zachowanie kopii certyfikatu zapisanego w urządzeniu zabezpieczającym, jak np. karta inteligentna, jest niemożliwe.
 pkcs12-dup-data = To urządzenie zabezpieczające ma już certyfikat oraz klucz prywatny.
 
 ## PKCS#12 file dialogs

@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Tillat dialogvindu for valg av filer.
 policy-AppAutoUpdate = Slå på eller slå av automatisk programoppdateringer.
 policy-AppUpdatePin = Forhindre at { -brand-short-name } oppdateres utover den angitte versjonen.
 policy-AppUpdateURL = Angi tilpasset programoppdateringsadresse.
+policy-Authentication2 = Konfigurer integrert autentisering for nettsteder som støtter det, og hvilke HTTP-autentiseringsmetoder som er deaktivert.
 policy-Authentication = Konfigurer integrert godkjenning for nettsteder som støtter det.
 policy-AutofillAddressEnabled = Aktiver autofyll for adresser.
 policy-AutofillCreditCardEnabled = Aktiver autofyll for betalingsmåter.

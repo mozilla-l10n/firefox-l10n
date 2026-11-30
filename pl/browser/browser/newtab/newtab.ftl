@@ -851,7 +851,7 @@ newtab-carousel-play =
 ## This message and suggested action link are shown in each section of UI that fails to render.
 
 newtab-error-fallback-info = Coś się nie powiodło podczas wczytywania tej treści
-newtab-error-fallback-refresh-link = Odśwież stronę, aby spróbować ponownie
+newtab-error-fallback-refresh-link = Odśwież stronę, aby spróbować ponownie.
 
 ## New Tab Appearance (browser theme picker)
 
@@ -1710,8 +1710,8 @@ newtab-sports-widget-group-i = Grupa I
 newtab-sports-widget-group-j = Grupa J
 newtab-sports-widget-group-k = Grupa K
 newtab-sports-widget-group-l = Grupa L
-newtab-sports-widget-round-32 = Pierwsza runda
-newtab-sports-widget-round-16 = Druga runda
+newtab-sports-widget-round-32 = 1/16 finału
+newtab-sports-widget-round-16 = 1/8 finału
 newtab-sports-widget-quarter-finals = Ćwierćfinały
 # The "LIVE" string is meant to be uppercase in English, but other languages and locales may vary in how they handle this.
 newtab-sports-widget-live = Na żywo

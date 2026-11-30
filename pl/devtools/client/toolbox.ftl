@@ -49,7 +49,7 @@ toolbox-always-on-top-disabled2 = Włącz wyświetlanie zawsze na wierzchu
 
 # Variables:
 #   $url (String): The local mode URL
-toolbox-local-mode-notice = Ten dokument można także wczytać z „{ $url }” za pomocą „trybu lokalnego” narzędzi dla programistów, który można włączyć w panelu ustawień.
+toolbox-local-mode-notice = Ten dokument można także wczytać z „{ $url }” za pomocą funkcji „Tryb lokalny” narzędzi dla programistów, którą można włączyć w panelu ustawień.
 toolbox-local-mode-notice-add-to-settings-button = Dodaj do ustawień
 toolbox-local-mode-notice-try-it-button = Wypróbuj
 toolbox-local-mode-notice-navigate-to-existing-mapping = Przejdź do istniejącego mapowania
