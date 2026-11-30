@@ -52,7 +52,7 @@ mui-untext-welcome-info-title = Καλώς ορίσατε στον βοηθό α
 mui-untext-welcome-info-text =
     Αυτός ο βοηθός θα σας καθοδηγήσει στην αφαίρεση του { $BrandFullNameDA }.
     
-    Πριν ξεκινήσετε, βεβαιωθείτε ότι δεν εκτελείται το { $BrandFullNameDA } .
+    Πριν ξεκινήσετε, βεβαιωθείτε ότι δεν εκτελείται το { $BrandFullNameDA }.
     
     { $ClickInstructions }
 mui-untext-confirm-title = Αφαίρεση του { $BrandFullNameDA }

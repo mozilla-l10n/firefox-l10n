@@ -13,7 +13,7 @@ third-party-message-no-duration = Δεν έχει καταγραφεί
 third-party-detail-version = Έκδοση αρχείου
 third-party-detail-vendor = Πληροφορίες κατασκευαστή
 third-party-detail-occurrences = Επαναλήψεις
-    .title = Αριθμός φορτώσεων αυτού του προσθέτου.
+    .title = Αριθμός φορτώσεων αυτής της μονάδας.
 third-party-detail-duration = Μέσος χρόνος αποκλεισμού (ms)
     .title = Χρονικό διάστημα αποκλεισμού εφαρμογής από το πρόσθετο.
 third-party-detail-app = Εφαρμογή
@@ -26,7 +26,9 @@ third-party-tag-ime = IME
 third-party-tag-shellex = Επέκταση κελύφους
     .title = Αυτός ο τύπος προσθέτου φορτώνεται όταν ανοίγετε τον διάλογο συστήματος για αρχεία.
 third-party-tag-background = Παρασκήνιο
-    .title = Αυτό το πρόσθετο δεν απέκλεισε την εφαρμογή επειδή φορτώθηκε στο παρασκήνιο.
+    .title =
+        Αυτή η μονάδα δεν απέκλεισε την εφαρμογή επειδή
+        φορτώθηκε στο παρασκήνιο.
 third-party-icon-unsigned =
     .alt = Αυτή η μονάδα δεν έχει υπογραφτεί
     .title = Αυτή η μονάδα δεν έχει υπογραφτεί

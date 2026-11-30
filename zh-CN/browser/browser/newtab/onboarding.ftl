@@ -613,11 +613,13 @@ welcome-back-onboarding-pill-label-tabs = 整理标签页
 welcome-back-onboarding-pill-label-vpn = 内置 VPN
 welcome-back-onboarding-pill-label-pdf = PDF 工具
 welcome-back-onboarding-card-label-tabs = 使用垂直标签页和群组，让标签页井井有条
+welcome-back-onboarding-card-label-vpn = 使用内置 VPN 保持隐匿
 welcome-back-onboarding-card-label-pdf = 编辑 PDF，添加高亮、签名
 welcome-back-onboarding-card-tilebutton-label = 试试看
 
 ## New Tab Onboarding cards
 
+hnt-card-import-header = 只需片刻，即可完成 { -brand-short-name } 设置
 hnt-card-import-body = 从其他浏览器导入书签、密码等数据。
 hnt-card-import-primary-button = 导入数据
 hnt-card-default-primary-button = 用 { -brand-short-name } 打开链接
@@ -627,6 +629,7 @@ hnt-card-pin-body =
         [macos] 从程序坞快速开始浏览，享受全程护航。
        *[other] 从任务栏快速开始浏览，享受全程护航。
     }
+hnt-card-mobile-header = 手机同享内置保护
 hnt-card-mobile-body = 下载移动版 { -brand-product-name }，随时随地享受额外隐私保护。
 hnt-card-mobile-primary-button2 = 下载移动版 { -brand-product-name }
 hnt-card-mobile-primary-button = 下载移动版 { -brand-product-name }。

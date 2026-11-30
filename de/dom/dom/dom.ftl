@@ -13,7 +13,7 @@ dom-parser-speculation-failed = Mit document.write() wurde ein nicht balancierte
 # Do not translate "EditContext.updateCharacterBounds()" and "characterboundsupdate".
 # Variables:
 #   $url (String) - URL of the documentation page for EditContext.updateCharacterBounds().
-dom-edit-context-character-bounds-warning = EditContext.updateCharacterBounds() wurde nicht synchron im characterboundsupdate-Ereignis-Listener aufgerufen. Die IME-Schnittstelle kann für einige Benutzer unerwartet wechseln. Weitere Informationen: { $url }
+dom-edit-context-character-bounds-warning = EditContext.updateCharacterBounds() wurde nicht synchron im characterboundsupdate-Ereignis-Listener aufgerufen. Die IME-Schnittstelle kann sich für einige Benutzer unerwartet verschieben. Weitere Informationen: { $url }
 # Do not translate "entryTypes".
 # Variables:
 #   $entryTypes (String) - Comma-separated list of the entry types that were ignored.

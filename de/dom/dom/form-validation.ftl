@@ -50,7 +50,7 @@ dom-form-validation-step-mismatch-one-value = Bitte wählen Sie einen gültigen 
 #   $minimum (String) - The earliest time allowed in the field.
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = Bitte wählen Sie einen Wert zwischen { $minimum } und { $maximum }.
-dom-form-validation-bad-input-number = Bitte geben Sie eine Nummer ein.
+dom-form-validation-bad-input-number = Bitte geben Sie eine Zahl ein.
 # Variables:
 #   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
 #   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.

@@ -926,6 +926,10 @@ urlbar-result-flight-status-status-cancelled = Ακυρώθηκε
 # Variables:
 #   $departureEstimatedTime (string) - The estimated departure time.
 urlbar-result-flight-status-status-delayed = Καθυστέρηση έως τις { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = Υπολειπόμενος χρόνος: { $timeLeft }
 # Example: Los Angeles (LAX)
 # Variables:
 #   $city (string) - The city of the airport.

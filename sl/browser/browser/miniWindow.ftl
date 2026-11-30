@@ -69,7 +69,7 @@ move-to-mini-window =
 ## what to move into a Mini Window.
 
 mini-window-overlay-header = Izberite del strani, ki ga želite ohraniti vidnega
-mini-window-overlay-instructions = Povlecite ali kliknite, da izberete območje, ki ga želite premakniti v Mini okno. To bo med brskanjem ostalo v ospredju.
+mini-window-overlay-instructions = Povlecite ali kliknite, da izberete območje, ki ga želite premakniti v mini okno. To bo med brskanjem ostalo v ospredju.
 
 ## These strings label the panel that asks what the user wants to move into a
 ## Mini Window, shown alongside the Screenshots selection overlay.

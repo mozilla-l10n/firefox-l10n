@@ -199,7 +199,7 @@ media-codec-support-hw-encoding = Κωδικοποίηση υλικού
 media-codec-support-codec-name = Όνομα κωδικοποιητή
 media-codec-support-supported = Υποστηρίζεται
 media-codec-support-unsupported = Δεν υποστηρίζεται
-media-codec-support-error = Οι πληροφορίες υποστήριξης κωδικοποίησης δεν είναι διαθέσιμες. Δοκιμάστε ξανά μετά την αναπαραγωγή ενός αρχείου πολυμέσων.
+media-codec-support-error = Δεν διατίθενται πληροφορίες υποστήριξης κωδικοποιητή. Δοκιμάστε ξανά μετά την αναπαραγωγή ενός αρχείου πολυμέσων.
 media-codec-support-lack-of-extension = Εγκατάσταση επέκτασης
 
 ## Media Content Decryption Modules (CDM)
@@ -362,7 +362,7 @@ support-user-namespaces-unavailable = { $status } — Αυτή η λειτουρ
 can-sandbox-content = Sandboxing διεργασίας περιεχομένου
 can-sandbox-media = Sandboxing αρθρώματος πολυμέσων
 content-sandbox-level = Επίπεδο sandbox διεργασίας περιεχομένου
-effective-content-sandbox-level = Αποτελεσματικό επίπεδο επεξεργασίας περιεχομένου sandbox
+effective-content-sandbox-level = Αποτελεσματικό επίπεδο sandbox διεργασίας περιεχομένου
 content-win32k-lockdown-state = Κατάσταση κλειδώματος Win32k για διεργασία περιεχομένου
 support-sandbox-gpu-level = Επίπεδο sandbox διεργασίας GPU
 sandbox-proc-type-content = περιεχόμενο

@@ -106,7 +106,7 @@ about-telemetry-telemetry-ping-type-all = όλα
 # button label to copy the histogram
 about-telemetry-histogram-copy = Αντιγραφή
 # these strings are used in the “Slow SQL Statements” section
-about-telemetry-slow-sql-main = Εντολές αργής SQL στο κύριο νήμα
+about-telemetry-slow-sql-main = Αργές εντολές SQL στο κύριο νήμα
 about-telemetry-slow-sql-other = Εντολές αργής SQL στα νήματα βοήθειας
 about-telemetry-slow-sql-hits = Συμβάντα
 about-telemetry-slow-sql-average = Μέσος χρόνος (ms)
