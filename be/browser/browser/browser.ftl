@@ -1835,8 +1835,12 @@ trustpanel-site-information-header =
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-connection-info-header =
     .title = Інфармацыя пра злучэнне з { $host }
+trustpanel-connection-secure = Злучэнне з гэтым сайтам бяспечнае.
+trustpanel-connection-not-secure = Злучэнне з гэтым сайтам не бяспечнае.
+trustpanel-connection-not-secure-description = Пазбягайце ўводу такой інфармацыі, як паролі ці нумары крэдытных карт, каб абараніць іх ад крадзяжу.
 trustpanel-siteinformation-morelink = Больш інфармацыі пра сайт
 trustpanel-blocker-see-all = Глядзець усё
+trustpanel-blocker-see-trackers-button = Паглядзець трэкеры
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
@@ -1854,6 +1858,16 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [few] { $count } трэкеры заблакавана
        *[many] { $count } трэкераў заблакавана
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] На гэтым сайце заблакаваны { $count } трэкер
+        [few] На гэтым сайце заблакавана { $count } трэкеры
+       *[many] На гэтым сайце заблакавана { $count } трэкераў
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = На гэтым сайце трэкеры не знойдзены
+urlbar-trust-icon-tracking-protection-off-tooltip = Ахова ад сачэння выключана на гэтым сайце
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1864,6 +1878,16 @@ trustpanel-tracking-header = { -brand-product-name } дазволіў насту
 trustpanel-tracking-description = Без трэкераў некаторыя кнопкі, формы і палі ўваходу могуць не працаваць.
 trustpanel-insecure-section-header = Ваша злучэнне не бяспечнае
 trustpanel-insecure-description = Дадзеныя, якія вы адпраўляеце на гэты сайт, не зашыфраваныя. Іх могуць паглядзець, украсці або змяніць.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Сайт не працуе? Паспрабуйце наступныя дзеянні.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Адключыце, каб паглядзець, ці вырашыць гэта праблему:
+trustpanel-report-broken-site-button = Паведаміць пра пашкоджаны сайт
+trustpanel-report-broken-site-description = Ваша справаздача дапамагае нам палепшыць { -brand-short-name } для ўсіх.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } міжсайтавы кукі сачэння
@@ -1963,6 +1987,10 @@ trustpanel-blocker-section-header2 =
         [few] <span data-l10n-name="count">{ $count }</span> трэкеры заблакаваны на гэтым сайце
        *[many] <span data-l10n-name="count">{ $count }</span> трэкераў заблакавана на гэтым сайце
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Прыватнасць, якая працуе для вас
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
