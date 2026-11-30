@@ -929,6 +929,58 @@ urlbar-result-dates-ends-today = { $name } · Канчаецца сёння
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-flight-status = Не паказваць прапановы статусу рэйса
     .accesskey = т
+urlbar-result-flight-status-status-ontime = Своечасова
+urlbar-result-flight-status-status-inflight = У палёце
+urlbar-result-flight-status-status-arrived = Прыбыў
+urlbar-result-flight-status-status-cancelled = Адменены
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Затрыманы да { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = Засталося { $timeLeft }
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = Прапановы па статусе рэйса
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } супраць { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } у { $time }
+urlbar-result-sports-status-live = Жывы эфір
+urlbar-result-sports-status-final = Фінал
+urlbar-result-menu-dont-show-sports = Не паказваць спартыўныя прапановы
+    .accesskey = т
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Прапановы па відах спорту
 
 ## Strings used for buttons in the urlbar
 
@@ -1062,6 +1114,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Нядаўнія пошукі
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Цэтлікі
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1231,6 +1288,7 @@ qrcode-save-button =
     .label = Захаваць
 qrcode-window-title = QR-код
 qrcode-dialog-title = QR-код
+qrcode-dialog-title-download-mobile = Сцягнуць { -brand-product-name } для мабільных прылад
 qrcode-image =
     .aria-label = QR-код
 qrcode-close-button =
@@ -1730,6 +1788,7 @@ onboarding-aw-finish-setup-button =
 
 trustpanel-etp-label-enabled = Узмоцненая ахова ад сачэння ўключана
 trustpanel-etp-label-disabled = Узмоцненая ахова ад сачэння выключана
+trustpanel-etp-label-redesign = Узмоцненая ахова ад сачэння
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
@@ -1752,7 +1811,10 @@ trustpanel-description-enabled-insecure = { -brand-product-name } заўважы
 trustpanel-header-disabled = Вы адключылі ахову
 trustpanel-description-disabled = { -brand-product-name } не на варце. Прапануем зноў уключыць ахову.
 trustpanel-clear-cookies-button = Выдаліць кукі і дадзеныя сайтаў
+trustpanel-delete-site-data-button = Выдаліць звесткі сайтаў
+trustpanel-fix-site-issue-button = Выправіць праблему з сайтам
 trustpanel-privacy-link = Налады прыватнасці
+trustpanel-manage-settings-button = Кіраваць наладамі
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
@@ -1762,8 +1824,17 @@ trustpanel-clear-cookies-subview-button-clear = Ачысціць
 trustpanel-clear-cookies-subview-button-cancel = Адмена
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Выдаліць звесткі сайта { $host }
+trustpanel-clear-cookies-description-redesign = Вы выйдзеце з сайтаў. Гэта можа ачысціць кошыкі.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Ахова злучэння з { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Інфармацыя пра злучэнне з { $host }
 trustpanel-siteinformation-morelink = Больш інфармацыі пра сайт
 trustpanel-blocker-see-all = Глядзець усё
 # Variables
