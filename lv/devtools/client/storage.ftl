@@ -23,7 +23,7 @@ storage-table-type-sessionstorage-hint = Apskati un labo sesijas krātuvi ar sai
 storage-table-type-indexeddb-hint = Apskati un izdzēs IndexedDB ierakstus datubāzes ar datubāzes atlasīšanu. <a data-l10n-name="learn-more-link">Uzzināt vairāk</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
 # https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
-storage-table-type-cache-hint = Skatiet un dzēsiet kešatmiņas krātuves ierakstus, atlasot krātuvi. <a data-l10n-name="learn-more-link">Uzziniet vairāk</a>
+storage-table-type-cache-hint = Apskati un izdzēs kešatmiņas krātuves ierakstus ar krātuves atlasīšanu. <a data-l10n-name="learn-more-link">Uzzini vairāk</a>
 # Hint shown when the extension storage type is selected. Clicking the link will open
 # https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = Apskati un labo paplašinājumu krātuvi ar saimniekdatora atlasīšanu! <a data-l10n-name="learn-more-link">Uzzināt vairāk</a>
@@ -80,7 +80,7 @@ storage-table-headers-extension-storage-area = Krātuves apgabals
 ## Labels for Storage type groups present in the Storage Tree, like cookies, local storage etc.
 
 storage-tree-labels-cookies = Sīkdatnes
-storage-tree-labels-local-storage = Local Storage
+storage-tree-labels-local-storage = Vietējā krātuve
 storage-tree-labels-session-storage = Sesijas krātuve
 storage-tree-labels-indexed-db = Indexed DB
 storage-tree-labels-cache = Kešatmiņa

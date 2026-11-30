@@ -25,7 +25,7 @@ options-select-dev-tools-theme-label = Motīvi
 ## Inspector section
 
 # The heading
-options-context-inspector = Inspektors
+options-context-inspector = Izpētītājs
 # The label for the checkbox option to show user agent styles
 options-show-user-agent-styles-label = Rādīt pārlūka stilus
 options-show-user-agent-styles-tooltip =
@@ -108,7 +108,7 @@ options-reopen-toolbox-message = (nepieciešama rīku komplekta atkārtota atvē
 ## Style Editor section
 
 # The heading
-options-styleeditor-label = Stila redaktors
+options-styleeditor-label = Stila labotājs
 # The label for the checkbox that toggles autocompletion of css in the Style Editor
 options-stylesheet-autocompletion-label = Automātiski pabeigt CSS
 options-stylesheet-autocompletion-tooltip =

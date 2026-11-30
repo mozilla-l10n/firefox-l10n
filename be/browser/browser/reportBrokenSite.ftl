@@ -6,8 +6,11 @@ report-broken-site-mainview-title = Паведаміць пра пашкоджа
 report-broken-site-panel-header =
     .label = Паведаміць пра пашкоджаны сайт
     .title = Паведаміць аб зламаным сайце
+report-broken-site-panel-intro-text2 = Ваша справаздача дапамагае нам палепшыць { -brand-product-name } для ўсіх.
 report-broken-site-panel-intro-text = Ваша справаздача дапамагае нам зразумець і выправіць праблемы ў { -brand-product-name }, каб зрабіць яго лепшым для ўсіх.
 report-broken-site-panel-learn-more-link = Падрабязней
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = Адрас сайта
 report-broken-site-panel-url-label = URL-адрас няспраўнага сайта
 report-broken-site-panel-reason-intro-text = Што не працуе?
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Нешта іншае
 report-broken-site-panel-instructions-other = Падрабязна апішыце праблему, каб дапамагчы нам разабрацца.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Падрабязна апішыце праблему (неабавязкова)
 report-broken-site-panel-instructions-other-optional = Падрабязна апішыце праблему, каб дапамагчы нам разабрацца. (неабавязкова)
 report-broken-site-panel-description2 =
     .placeholder = Што здарылася? Чаго вы чакалі? Калі ласка, пакажыце крокі для ўзнаўлення праблемы.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Адправіць інфармацыю праз { $website }
 report-broken-site-panel-send-more-info-button =
     .label = Адправіць больш інфармацыі
 report-broken-site-panel-button-cancel =
@@ -62,6 +71,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = Адправіць спіс элементаў, заблакаваных аховай ад сачэння
 report-broken-site-panel-url-input-label =
     .aria-label = URL-адрас старонкі, пра якую паведамляецца
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = Паглядзець дыягнастычныя звесткі
 report-broken-site-panel-preview-button =
     .label = Перадпаказ справаздачы
 report-broken-site-panel-preview-header2 =

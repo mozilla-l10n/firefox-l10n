@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = Нядаўнія чаты
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Новая картка
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Адкрыць у новым { -smart-window-brand-name }
+    .accesskey = ы
 
 ## Smart Window Toggle Button
 
@@ -412,3 +415,17 @@ smartwindow-onboarding-default-window =
     .label = Запускаць у { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Захаваць і ісці
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Запаўняць з крыніц
+ai-smart-form-fill-autocomplete-loading = Загрузка
+ai-smart-form-fill-autocomplete-sources-label = Запаўняць з крыніц
+ai-smart-form-fill-autocomplete-choose-tabs = Адкрыйце або выберыце старонкі, звязаныя з гэтай формай, каб атрымаць прапановы аўтазапаўнення
+ai-smart-form-fill-autocomplete-open-tabs = Адкрыйце старонкі, звязаныя з гэтай формай, каб атрымаць прапановы аўтазапаўнення
+ai-smart-form-fill-close-review-button =
+    .label = Закрыць

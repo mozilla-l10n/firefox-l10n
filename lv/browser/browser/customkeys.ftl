@@ -29,13 +29,13 @@ customkeys-view-add-split-view = Pievienot sadalīto skatu
 # Separate is a verb
 customkeys-view-separate-split-view = Atsevišķs sadalītais skats
 customkeys-dev-tools = Tīmekļa izstrādātāju rīki
-customkeys-dev-inspector = DOM un stila inspektors
+customkeys-dev-inspector = DOM un stila izpētītājs
 customkeys-dev-webconsole = Tīmekļa konsole
 customkeys-dev-debugger = JavaScript atkļūdotājs
 customkeys-dev-network = Tīkla monitors
-customkeys-dev-style = Stila redaktors
+customkeys-dev-style = Stila labotājs
 customkeys-dev-performance = Veiktspēja
-customkeys-dev-storage = Krātuves inspektors
+customkeys-dev-storage = Krātuves izpētītājs
 customkeys-dev-dom = DOM
 customkeys-dev-accessibility = Piekļūstamība
 customkeys-dev-profiler-toggle = Veiktspējas profilētāja palaišana/apturēšana

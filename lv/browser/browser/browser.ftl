@@ -384,7 +384,7 @@ quickactions-help = { -brand-product-name } palīdzība
 quickactions-cmd-help = palīdzība, atbalsts
 # Opens the devtools web inspector
 quickactions-inspector2 = Atvērt izstrādātāju rīkus
-quickactions-cmd-inspector2 = inspektors, pārraugs, izstrādātāju rīki
+quickactions-cmd-inspector2 = Izpētītājs, pārraugs, izstrādātāju rīki
 # Opens the devtools eyedropper to pick a color from the page
 quickactions-colorpicker = Izvēlieties krāsu
 quickactions-cmd-colorpicker = krāsu atlasītājs, pipete, krāsas izvēle
@@ -971,7 +971,7 @@ urlbar-result-sports-team-names = { $homeTeam } pret { $awayTeam }
 #   $time (string) - Localized time
 urlbar-result-sports-game-date-with-time = { $date } { $time }
 urlbar-result-sports-status-live = Tiešraide
-urlbar-result-sports-status-final = Galīgs
+urlbar-result-sports-status-final = Galīgais
 urlbar-result-menu-dont-show-sports = Nerādīt sporta ieteikumus
     .accesskey = N
 # This accessibility label is read by screen readers when an item in the row is
