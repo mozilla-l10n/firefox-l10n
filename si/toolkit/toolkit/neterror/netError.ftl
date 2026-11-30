@@ -123,7 +123,7 @@ certerror-mitm-what-can-you-do-about-it-corporate = සංස්ථානික 
 certerror-mitm-what-can-you-do-about-it-attack = <b>{ $mitm }</b> පිළිබඳව ඔබට හුරුපුරුදු නැතිනම්, මෙය ප්‍රහාරයක් විය හැකිය. මෙම අඩවියට නොයා සිටින්න.
 # Variables:
 # $mitm (String) - The name of the software intercepting communications between you and the website (or “man in the middle”)
-certerror-mitm-what-can-you-do-about-it-attack-sts = <b>{ $mitm }</b> පිළිබඳව ඔබට හුරුපුරුදු නැතිනම් මෙය ප්‍රහාරයක් විය හැකිය. අඩවියට යාමට ඔබට කළ හැකි දෙයක් නැත.
+certerror-mitm-what-can-you-do-about-it-attack-sts = <b>{ $mitm }</b> පිළිබඳව ඔබට හුරුපුරුදු නැතිනම් මෙය ප්‍රහාරයක් විය හැකිය. මෙම අඩවියට යාමට ඔබට කළ හැකි දෙයක් නැත.
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

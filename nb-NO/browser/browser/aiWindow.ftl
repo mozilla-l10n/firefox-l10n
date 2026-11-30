@@ -451,10 +451,20 @@ ai-smart-form-fill-accept-tab-select-button =
 ai-smart-form-fill-fill-form-button =
     .label = Fyll ut skjema
 ai-smart-form-fill-review-heading = Gjennomgå forslag
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Vi fant forslag for { $count } felt. Rediger eller slett det som ikke er riktig.
+       *[other] Vi fant forslag for { $count } felt. Rediger eller slett det som ikke er riktig.
+    }
 # Used when a field of the form being filled in doesn’t have a name to use as
 # its label.
 ai-smart-form-fill-field-fallback-label =
     .label = Felt
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Hopp til slutten av forslagene
+    .tooltiptext = Hopp til slutten
 ai-smart-form-fill-cancel-review-button =
     .label = Avbryt
 ai-smart-form-fill-finding-suggestions = Finner forslag
@@ -462,6 +472,9 @@ ai-smart-form-fill-finding-suggestions = Finner forslag
 # only.
 ai-smart-form-fill-stop-finding-suggestions =
     .aria-label = Slutt å finne forslag
+ai-smart-form-fill-success-heading = Forslag lagt til i skjemaet
+ai-smart-form-fill-success-description = Se gjennom skjemaet og fyll ut eventuelle gjenværende felt før du sender det inn.
+ai-smart-form-fill-no-changes-heading = Ingenting lagt til skjemaet
 ai-smart-form-fill-no-changes-description = Noen felt kan ha endret seg eller allerede vært utfylt. For å prøve på nytt, fjern et felt, merk det og velg deretter «Fyll ut fra kilder».
 ai-smart-form-fill-no-suggestions-heading = Ingen forslag funnet
 ai-smart-form-fill-error-description = Noe gikk galt. For å prøve på nytt, velg et skjemafelt og velg «Fyll ut fra kilder».

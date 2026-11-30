@@ -115,11 +115,11 @@ legacy-extensions =
     .value = Vēsturiskie papildinājumi
 legacy-extensions-description = Šie paplašinājumi neatbilst pašreizējiem { -brand-short-name } standartiem, tāpēc tie tika deaktivizēti. <label data-l10n-name="legacy-learn-more">Uzzināt vairāk par papildinājumu izmaiņām</label>
 private-browsing-description2 =
-    { -brand-short-name } maina paplašinājumu darbību privātajā pārlūkošanā. Visi jaunie paplašinājumi, ko pievienosiet
-    { -brand-short-name }, pēc noklusējuma netiks palaisti privātajā pārlūkošanā. Ja vien to neatļausiet iestatījumos,
-    paplašinājums nedarbosies privātās pārlūkošanas laikā un tam nebūs piekļuves jūsu tiešsaistes aktivitātēm
-    tur. Mēs esam veikuši šīs izmaiņas, lai jūsu privātā pārlūkošana būtu privāta.
-    <label data-l10n-name="private-browsing-learn-more">Uzziniet, kā pārvaldīt paplašinājumu iestatījumus</label>
+    { -brand-short-name } maina, kā paplašinājumi darbojas privātajā pārlūkošanā. Visi jaunie paplašinājumi, ko pievienosi
+    { -brand-short-name }, pēc noklusējuma netiks palaisti privātos logos. Ja vien to neatļausi iestatījumos,
+    paplašinājums nedarbosies privātajā pārlūkošanā un tam nebūs piekļuves tiešsaistes darbībām
+    tur. Mēs esam veikuši šīs izmaiņas, lai privātā pārlūkošana uzturētu privātu.
+    <label data-l10n-name="private-browsing-learn-more">Uzzināt, kā pārvaldīt paplašinājumu iestatījumus</label>
 aboutaddons-sidebar =
     .heading = Papildinājumi
 addon-category-discover = Ieteikumi

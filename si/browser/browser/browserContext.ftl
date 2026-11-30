@@ -153,6 +153,15 @@ main-context-menu-open-link-2 =
 main-context-menu-open-link-new-tab-2 =
     .label = නව පටිත්තකින් අරින්න
     .accesskey = T
+main-context-menu-open-link-new-window-2 =
+    .label = නව කවුළුවකින් අරින්න
+    .accesskey = d
+main-context-menu-open-link-mini-window =
+    .label = නව කුඩා කවුළුවකින් අරින්න
+    .accesskey = M
+main-context-menu-open-link-new-private-window-2 =
+    .label = නව පෞද්. කවුළුවකින් අරින්න
+    .accesskey = P
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -205,6 +214,9 @@ main-context-menu-copy-phone =
 main-context-menu-copy-link-simple =
     .label = සබැඳියේ පිටපතක්
     .accesskey = L
+main-context-menu-preview-link =
+    .label = සබැඳියේ පෙරදසුන
+    .accesskey = J
 # "Copy Clean Link" means that Firefox will remove things from the link you
 # copied, like items that identify you for advertising purposes, and other items
 # sites add into URLs to help them deliver a certain browsing experience.
@@ -312,6 +324,11 @@ main-context-menu-image-info =
 main-context-menu-image-desc =
     .label = සවිස්තරය පෙන්වන්න
     .accesskey = D
+# Variables
+#   $engine (String) - Name of the search engine that will perform the search.
+main-context-menu-visual-search-2 =
+    .label = { $engine } සමඟ රූපය සොයන්න
+    .accesskey = e
 main-context-menu-video-save-as =
     .label = මෙලෙස දෘශ්‍යකය සුරකින්න
     .accesskey = v
@@ -336,6 +353,11 @@ main-context-menu-send-to-mobile-2 =
 main-context-menu-send-to-mobile-sign-in = පටිති යැවීමට පිවිසෙන්න
 main-context-menu-send-to-mobile-sign-in-from-link = සබැඳියක් යැවීමට පිවිසෙන්න
 main-context-menu-send-to-mobile-sign-in-from-page = පිටුවක් යැවීමට පිවිසෙන්න
+main-context-menu-send-to-mobile-enable-sync-from-link = සබැඳියක් යැවීමට සමමුහුර්තය සක්‍රිය කරන්න
+main-context-menu-send-to-mobile-enable-sync-from-page = පිටුවක් යැවීමට සමමුහුර්තය සක්‍රිය කරන්න
+main-context-menu-send-to-mobile-connect-phone3 = පටිති යැවීමට උපාංගයක් සම්බන්‍ධ කරන්න
+main-context-menu-send-to-mobile-connect-phone-from-link = සබැඳියක් යැවීමට උපාංගයක් සම්බන්‍ධ කරන්න
+main-context-menu-send-to-mobile-connect-phone-from-page = පිටුවක් යැවීමට උපාංගයක් සම්බන්‍ධ කරන්න
 
 ##
 
@@ -434,3 +456,18 @@ main-context-menu-reveal-password =
 main-context-menu-new-feature-badge = නව
 # The label of a badge shown in menu items to call out features that are in beta.
 main-context-menu-beta-feature-badge = බීටා
+main-context-menu-pdfjs-copy-page2 =
+    .label = පිටුවේ පිටපතක්
+    .accesskey = o
+main-context-menu-pdfjs-cut-page2 =
+    .label = පිටුව කපන්න
+    .accesskey = g
+main-context-menu-pdfjs-delete-page2 =
+    .label = පිටුව මකන්න
+    .accesskey = l
+main-context-menu-pdfjs-copy-page =
+    .label = පිටුවේ පිටපතක්
+main-context-menu-pdfjs-cut-page =
+    .label = පිටුව කපන්න
+main-context-menu-pdfjs-delete-page =
+    .label = පිටුව මකන්න

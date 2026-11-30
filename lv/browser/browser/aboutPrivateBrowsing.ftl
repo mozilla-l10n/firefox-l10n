@@ -17,7 +17,7 @@ about-private-browsing-handoff-no-engine =
 #  $engine (String): the name of the user's default search engine
 about-private-browsing-handoff-text = Meklē ar { $engine } vai ievadi adresi
 about-private-browsing-handoff-text-no-engine = Meklē vai ievadi adresi
-about-private-browsing-not-private = Šobrīd jūs neesat privātajā logā.
+about-private-browsing-not-private = Šobrīd neesi privātā logā.
 about-private-browsing-hide-activity = Slēpiet savas darbības un atrašanās vietu visur, kur pārlūkojat
 about-private-browsing-get-privacy = Iegūstiet privātuma aizsardzību visur, kur pārlūkojat
 about-private-browsing-hide-activity-1 = Paslēp pārlūkošanas darbības un atrašanās vietu ar { -mozilla-vpn-brand-name }! Ar vienu klikšķi tiek izveidots drošs savienojums, pat publiskos Wi-Fi tīklos.

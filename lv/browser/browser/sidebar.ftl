@@ -147,7 +147,7 @@ sidebar-history-context-menu-delete =
 sidebar-bookmarks-context-menu-edit-bookmark =
     .label = Labot grāmatzīmi…
 sidebar-bookmarks-context-menu-delete-bookmark =
-    .label = Dzēst grāmatzīmi
+    .label = Izdzēst grāmatzīmi
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Dzēst
 

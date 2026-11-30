@@ -32,7 +32,7 @@ synced-tabs-context-open-in-window =
     .label = Atvērt jaunā logā
     .accesskey = n
 synced-tabs-context-open-in-private-window =
-    .label = Atvērt jaunā privātajā logā
+    .label = Atvērt jaunā privātā logā
     .accesskey = p
 
 ##

@@ -28,7 +28,7 @@ fxviewtabrow-forget-about-this-site = Aizmirst par šo vietni…
     .accesskey = A
 fxviewtabrow-open-in-window = Atvērt jaunā logā
     .accesskey = n
-fxviewtabrow-open-in-private-window = Atvērt jaunā privātajā logā
+fxviewtabrow-open-in-private-window = Atvērt jaunā privātā logā
     .accesskey = p
 # “Bookmark” is a verb, as in "Bookmark this page" (add to bookmarks).
 fxviewtabrow-add-bookmark = Saglabāt grāmatzīmēs…

@@ -601,3 +601,19 @@ onboarding-theme-picker-button-label = 保存并继续
 # cards. String means `Highlights of a feature` (feature is a noun).
 onboarding-carousel-nav =
     .aria-label = 亮点功能
+
+## Welcome Back Onboarding
+
+welcome-back-onboarding-primary-button-label = 开始浏览
+welcome-back-onboarding-secondary-button-label = 了解更多新功能
+# Pill label for features that allow you to tidy up your tabs
+welcome-back-onboarding-pill-label-tabs = 整理标签页
+welcome-back-onboarding-pill-label-vpn = 内置 VPN
+welcome-back-onboarding-pill-label-pdf = PDF 工具
+
+## New Tab Onboarding cards
+
+hnt-card-import-body = 从其他浏览器导入书签、密码等数据。
+hnt-card-import-primary-button = 导入数据
+hnt-card-default-primary-button = 用 { -brand-short-name } 打开链接
+hnt-card-pin-header = 一键打开 { -brand-short-name }

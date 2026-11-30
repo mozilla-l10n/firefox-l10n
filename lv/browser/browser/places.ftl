@@ -24,7 +24,7 @@ places-open-in-private-window2 =
     .label = Atvērt jaunā privātā logā
     .accesskey = p
 places-open-in-private-window =
-    .label = Atvērt jaunā privātajā logā
+    .label = Atvērt jaunā privātā logā
     .accesskey = p
 places-empty-bookmarks-folder =
     .label = (Tukšs)
@@ -117,12 +117,12 @@ places-show-in-folder =
 places-delete-bookmark =
     .label =
         { $count ->
-            [1] Dzēst grāmatzīmi
-            [zero] Dzēst grāmatzīmes
-            [one] Dzēst grāmatzīmes
-           *[other] Dzēst grāmatzīmes
+            [1] Izdzēst grāmatzīmi
+            [zero] Izdzēst grāmatzīmes
+            [one] Izdzēst grāmatzīmes
+           *[other] Izdzēst grāmatzīmes
         }
-    .accesskey = D
+    .accesskey = I
 # Variables:
 #   $count (number) - The number of bookmarks being added.
 places-create-bookmark =

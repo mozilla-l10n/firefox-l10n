@@ -683,9 +683,9 @@ urlbar-result-bookmark-keyword-search = { $domain }: { $searchTerms }
 # "Search", and we would like to avoid strings like "Search MSN Search".
 # Variables
 #  $engine (String): the name of a search engine
-urlbar-result-action-search-in-private-w-engine = Meklēt ar { $engine } privātajā logā
+urlbar-result-action-search-in-private-w-engine = Meklēt ar { $engine } privātā logā
 # Used when the private browsing engine is the same as the default engine.
-urlbar-result-action-search-in-private = Meklēt privātajā logā
+urlbar-result-action-search-in-private = Meklēt privātā logā
 # The "with" format was chosen because the search engine name can end with
 # "Search", and we would like to avoid strings like "Search MSN Search".
 # Variables
@@ -1445,10 +1445,10 @@ menu-share-copy-links =
     .label =
         { $count ->
             [zero] Kopēt { $count } saites
-            [one] Kopēt saiti
+            [one] Kopēt { $count } saiti
            *[other] Kopēt { $count } saites
         }
-    .accesskey = L
+    .accesskey = s
 menu-share-windows2 =
     .label = Vairāk iespēju
     .accesskey = V
