@@ -20,6 +20,10 @@ a11y-action-collapse = Comprimi
 a11y-action-expand = Espandi
 a11y-action-activate = Attiva
 a11y-action-cycle = Ripeti
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = Fai clic su elemento predecessore
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
