@@ -9,3 +9,7 @@
 
 # Title of the Windows authentication prompt when unlocking browser windows.
 window-lock-os-auth-dialog-caption = { -brand-full-name }
+# This message is shown in the macOS authentication prompt when unlocking Private Windows.
+# On macOS, only provide the reason that account verification is needed. Do not put a complete sentence here
+# (the system adds “Firefox is trying to…” before it).
+window-lock-private-os-auth-dialog-message-macosx = lås opp dine private vinduer

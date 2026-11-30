@@ -605,6 +605,7 @@ onboarding-carousel-nav =
 
 ## Welcome Back Onboarding
 
+welcome-back-onboarding-title = 全新功能，带来更多可能
 welcome-back-onboarding-primary-button-label = 开始浏览
 welcome-back-onboarding-secondary-button-label = 了解更多新功能
 # Pill label for features that allow you to tidy up your tabs

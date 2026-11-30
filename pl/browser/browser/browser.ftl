@@ -1561,7 +1561,7 @@ private-browsing-indicator-button =
 private-browsing-info-panel-title = Okno w trybie prywatnym
 # Body copy shown in the private browsing info panel. The learn-more link text
 # is embedded in the sentence.
-private-browsing-info-panel-description = Tryb prywatny pomaga ukryć Twoje działania w Internecie przed innymi użytkownikami tego urządzenia, ale nie daje niewidzialności w sieci. <a data-l10n-name="learn-more">Kto może zobaczyć co robię?</a>
+private-browsing-info-panel-description = Tryb prywatny pomaga ukryć Twoje działania w Internecie przed innymi użytkownikami tego urządzenia, ale nie daje niewidzialności w sieci. <a data-l10n-name="learn-more">Kto może zobaczyć, co robię?</a>
 # Tooltip for the indicator shown in the window titlebar when content analysis is active.
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected

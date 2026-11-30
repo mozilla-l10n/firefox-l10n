@@ -429,9 +429,13 @@ ai-smart-form-fill-accept-tab-select-button =
     .label = Japopyre
 ai-smart-form-fill-fill-form-button =
     .label = Ehai myanyhẽha
+ai-smart-form-fill-review-heading = Ehechajey ñemoñe’ẽ
 # Used when a field of the form being filled in doesn’t have a name to use as
 # its label.
 ai-smart-form-fill-field-fallback-label =
     .label = Ñuguasu
 ai-smart-form-fill-cancel-review-button =
     .label = Eheja
+ai-smart-form-fill-finding-suggestions = Ehekahína ñemoñe’ẽ
+ai-smart-form-fill-try-again-button =
+    .label = Eha’ã jey

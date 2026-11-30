@@ -162,6 +162,12 @@ main-context-menu-open-link-container-tab-2 =
 main-context-menu-open-link-new-window-2 =
     .label = Eike Ovetã Pyahúpe
     .accesskey = d
+main-context-menu-open-link-mini-window =
+    .label = Embojuruja ovetã’ípe
+    .accesskey = M
+main-context-menu-open-link-new-private-window-2 =
+    .label = Eike Ovetã Ñemigua Pyahúpe
+    .accesskey = P
 main-context-menu-bookmark-link-3 =
     .label = Techaukaha…
     .accesskey = B
@@ -391,6 +397,9 @@ main-context-menu-add-engine =
 main-context-menu-turn-on-actions-menu =
     .label = Emyandy poravorã jeku’egua
     .accesskey = A
+main-context-menu-link-send-to-your-devices =
+    .label = Emondo ne mba’e’okaitápe
+    .accesskey = E
 main-context-menu-link-send-to-device =
     .label = Emondo Juajuha Mba’e’okápe
     .accesskey = n
@@ -458,6 +467,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = Eikuaave DRM rehe...
     .accesskey = D
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Embojuruja { $containerName } rendayke pyahúpe
+    .accesskey = T
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =
