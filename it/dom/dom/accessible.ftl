@@ -22,9 +22,22 @@ a11y-action-click = Fai clic
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = principale
+a11y-landmark-navigation = navigazione
+a11y-landmark-search = ricerca
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = Contenuto HTML
+# The role description for a tab button.
+a11y-role-tab = scheda
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = termine
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = definizione
+a11y-role-alert = avviso
+a11y-role-alert-dialog = finestra di avviso
 
 ## Values reported to accessibility clients.
 
