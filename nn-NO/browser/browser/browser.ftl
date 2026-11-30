@@ -922,6 +922,20 @@ urlbar-result-flight-status-status-cancelled = Kansellert
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
 
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } mot { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } kl. { $time }
 urlbar-result-sports-status-live = Direkte
 urlbar-result-sports-status-final = Finale
 
@@ -1752,6 +1766,10 @@ trustpanel-clear-cookies-header =
 trustpanel-clear-cookies-description = Fjerning av infokapslar og nettstad-data kan logge deg ut av nettstadar og tøme handlekorger.
 trustpanel-clear-cookies-subview-button-clear = Tøm
 trustpanel-clear-cookies-subview-button-cancel = Avbryt
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Slett nettstad-data for { $host }
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
