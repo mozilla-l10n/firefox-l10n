@@ -11,3 +11,9 @@ ipprotection-locations-subview =
 ## IP Protection Settings
 
 ip-protection-site-rules-empty = ඔබ සකසන නීති මෙහි දිස්වනු ඇත.
+
+## IP Protection dialogs
+
+ip-protection-edit-site-rule-dialog =
+    .buttonlabelaccept = සුරකින්න
+    .buttonaccesskeyaccept = S

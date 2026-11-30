@@ -141,3 +141,8 @@ aiwindow-feedback-reason-other = වෙනත්
 ## They should also be concise and direct, but not at the expense of losing meaning.
 
 aiwindow-starter-browsing-compare = පටිති සසඳන්න
+
+## Single-page onboarding
+
+smartwindow-onboarding-save =
+    .label = සුරකින්න හා යන්න

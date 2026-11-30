@@ -171,6 +171,7 @@ migration-wizard-progress-icon-in-progress =
 migration-wizard-progress-icon-completed =
     .aria-label = සම්පූර්ණයි
 migration-safari-password-import-header = සෆාරි වෙතින් මුරපද ආයාත කරන්න
+migration-safari-password-import-post-sequoia-step3 = ගොනුව සුරකින්න
 migration-safari-password-import-steps-header = සෆාරි මුරපද ආයාත කිරීමට:
 migration-safari-password-import-step1 = සෆාරි හි, "සෆාරි" වට්ටෝරුව විවෘත කර අභිප්‍රේත > මුරපද වෙත යන්න
 migration-safari-password-import-step2 = <img data-l10n-name="safari-icon-3dots"/> බොත්තම තෝරා “සියළු මුරපද නිර්යාත කරන්න” තෝරන්න

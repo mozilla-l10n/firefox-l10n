@@ -24,6 +24,10 @@ restore-from-backup-file-choose-button =
 restore-from-backup-type-add =
     .label = දත්ත තබාගෙන නව පැතිකඩක් සාදන්න
 
+## These strings are displayed in a modal when users want to enable encryption or change the password for an existing backup.
+
+enable-backup-encryption-confirm-button = සුරකින්න
+
 ## These strings are inserted into the generated single-file backup archive.
 ## The single-file backup archive is a specially-crafted, static HTML file
 ## that is placed within a user specified directory (the Documents folder by

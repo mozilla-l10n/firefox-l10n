@@ -82,7 +82,11 @@ contextual-manager-passwords-remove-all-confirm-button =
 #   $url (string) - The url associated with the existing login
 contextual-manager-passwords-password-already-exists-error-heading =
     .heading = { $url } සඳහා මුරපදයක් සහ පරිශීලක නාමයක් දැනටමත් පවතී
+contextual-manager-passwords-update-password-success-heading =
+    .heading = මුරපදය සුරැකිණි
 contextual-manager-passwords-update-password-success-button = අහවරයි
+contextual-manager-passwords-update-username-success-heading-3 =
+    .heading = පරිශීලක නාමය සුරැකිණි
 contextual-manager-passwords-delete-password-success-button = අහවරයි
 # This message is displayed to make sure that a user wants to delete an existing login.
 contextual-manager-passwords-remove-login-card-title = මුරපදය ඉවත් කරන්නද?

@@ -235,6 +235,7 @@ quickactions-print2 = මුද්‍රණ පිටුව
 quickactions-cmd-print = මුද්‍රණය
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = PDF ලෙස පිටුව සුරකින්න
+quickactions-cmd-savepdf2 = pdf, පිටුව සුරකින්න
 # Opens a new private browsing window
 quickactions-private2 = නව පෞද්. කවුළුව
 quickactions-cmd-private = පෞද්. පිරික්සුම
@@ -279,6 +280,9 @@ bookmark-panel-remove =
 bookmark-panel-show-editor-checkbox =
     .label = සුරකින විට සංස්කරකය පෙන්වන්න
     .accesskey = S
+bookmark-panel-save-button2 =
+    .label = සුරකින්න
+    .accesskey = a
 bookmark-panel-save-button =
     .label = සුරකින්න
 # Width of the bookmark panel.
@@ -677,6 +681,8 @@ qrcode-copy-success =
     .message = QR කේතය පසුරුපුවරුවට පිටපත් විය
 qrcode-copy-error =
     .message = QR කේතය පිටපත් කිරීමට අසමත් විය
+qrcode-save-button =
+    .label = සුරකින්න
 qrcode-window-title = QR කේතය
 qrcode-dialog-title = QR කේතය
 qrcode-dialog-title-download-mobile = දුරකථනයට { -brand-product-name } බාගන්න.
