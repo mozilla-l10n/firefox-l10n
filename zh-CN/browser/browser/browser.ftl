@@ -1800,7 +1800,7 @@ trustpanel-blocked-header = { -brand-product-name } 为您拦截了以下项目�
 trustpanel-tracking-header = 为使网站正常运作，{ -brand-product-name } 已允许以下项目：
 trustpanel-tracking-description = 拦截跟踪器可能会使某些按钮、表单、登录信息栏无法正常工作。
 trustpanel-insecure-section-header = 您的连接不安全
-trustpanel-insecure-description = 您发送到此网站的数据未加密，其可被查看、窃取、改动。
+trustpanel-insecure-description = 您发送到此网站的数据未经加密，可被查看、窃取、改动。
 # Title of the subview opened by trustpanel-fix-site-issue-button.
 trustpanel-site-issue-header =
     .title = 网站无法正常使用？请尝试以下步骤。
