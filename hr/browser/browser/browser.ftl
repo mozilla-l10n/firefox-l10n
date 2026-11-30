@@ -1822,9 +1822,9 @@ urlbar-trust-icon-trackers-blocked-longform-label =
 #   $count (Number) - Number of trackers blocked on the current site.
 urlbar-trust-icon-trackers-blocked-tooltip =
     { $count ->
-        [one] %1$d program za praćenje je blokiran na ovoj web-stranici
-        [few] %1$d programa za praćenje su blokirana na ovoj web-stranici
-       *[other] %1$d programa za praćenje je blokirano na ovoj web-stranici
+        [one] { $count } program za praćenje je blokiran na ovoj web-stranici
+        [few] { $count } programa za praćenje su blokirana na ovoj web-stranici
+       *[other] { $count } programa za praćenje je blokirano na ovoj web-stranici
     }
 urlbar-trust-icon-no-trackers-found-tooltip = Na ovoj web-stranici nisu pronađeni programi za praćenje
 urlbar-trust-icon-tracking-protection-off-tooltip = Zaštita od praćenja je isključena za ovu web-stranicu

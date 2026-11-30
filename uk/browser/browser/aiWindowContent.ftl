@@ -227,7 +227,7 @@ action-log-searched-web-with-exa = Виконано пошук в інтерне
 # from the search results. Exa is the name of a third-party web search API and a
 # brand name that should not be translated. The <a> wraps "Exa" as a link to a
 # support article explaining the third-party web search integration.
-action-log-searched-and-answered-with-exa = Виконано пошук і надано відповідь за допомогою <a data-l10n-name=«exa-link»>Exa</a>
+action-log-searched-and-answered-with-exa = Виконано пошук і надано відповідь за допомогою <a data-l10n-name="exa-link">Exa</a>
 action-log-checking-memories = Перевірка пам'яті
 action-log-checked-memories = Перевірено пам'ять
 action-log-searching-settings = Пошук налаштувань
