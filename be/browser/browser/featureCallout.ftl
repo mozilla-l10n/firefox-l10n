@@ -194,6 +194,12 @@ tab-groups-2026-onboarding-callout-subtitle = Групуйце карткі па
 # callout UI. "Start a group" means "create a new tab group."
 tab-groups-2026-onboarding-cta-button = Стварыць групу
 
+## Closed-browser web notifications callout
+## Shown after the browser starts delivering notifications from sites the
+## user has allowed, even while the browser is closed.
+
+closed-browser-notifications-callout-title = Атрымлівайце сеціўныя абвесткі з закрытым { -brand-short-name }
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Паказваць назвы картак у бакавой панэлі

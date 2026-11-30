@@ -247,6 +247,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } не загрузіў гэт
 fp-neterror-blocked-by-policy-intro = Ваша ўстанова заблакавала доступ да гэтай старонкі ці сайта.
 fp-neterror-http-auth-disabled-intro = Нехта, выдаючы сябе за сайт, можа паспрабаваць скрасці такія рэчы, як ваша імя карыстальніка, пароль або адрас электроннай пошты.
 fp-neterror-http-auth-disabled-secure-connection = Гэты сайт патрабуе бяспечнага падключэння, і вы не можаце дадаць выключэнне для яго наведвання.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> папрасіў вас увайсці спосабам, які быў выключаны ў наладах падключэння.
 fp-neterror-why-did-this-happen = Чаму гэта здарылася?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Здаецца, гэты сайт выкарыстоўвае старое праграмнае забеспячэнне з вядомымі праблемамі бяспекі.

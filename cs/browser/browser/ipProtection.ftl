@@ -305,6 +305,16 @@ ipprotection-message-bandwidth-warning =
 ipprotection-message-bandwidth-warning-mb =
     .heading = Blížíte se k limitu pro VPN
     .message = Tento měsíc vám zbývá { $usageLeft } MB z { $maxUsage } GB.
+# Variables
+#   $additionalLocationsCount (number) - The number of additional VPN locations now available
+ipprotection-message-default-browser-confirmation =
+    .heading =
+        { $additionalLocationsCount ->
+            [one] Přibyla vám { $additionalLocationsCount } další lokalita pro VPN
+            [few] Přibyly vám { $additionalLocationsCount } další lokality pro VPN
+           *[other] Přibylo vám { $additionalLocationsCount } dalších lokalit pro VPN
+        }
+    .message = Děkujeme, že jste aplikaci { -brand-short-name } nastavili jako výchozí. Přidali jsme další lokality, ze kterých můžete prohlížet.
 ipprotection-message-continuous-onboarding-intro = Zapněte VPN pro skrytí vaší polohy a pro dodatečné šifrování vašeho procházení.
 ipprotection-message-continuous-onboarding-autostart =
     { -brand-short-name.case-status ->

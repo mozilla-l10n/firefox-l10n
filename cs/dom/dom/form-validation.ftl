@@ -51,3 +51,13 @@ dom-form-validation-step-mismatch-one-value = Zvolte prosím platnou hodnotu. Ne
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = Vyberte prosím hodnotu mezi { $minimum } a { $maximum }.
 dom-form-validation-bad-input-number = Zadejte prosím platné číslo.
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long =
+    { $maxLength ->
+        [one] Zkraťte prosím tento text na { $maxLengthText } znak nebo méně (aktuální délka: { $textLength }).
+        [few] Zkraťte prosím tento text na { $maxLengthText } znaky nebo méně (aktuální délka: { $textLength }).
+       *[other] Zkraťte prosím tento text na { $maxLengthText } znaků nebo méně (aktuální délka: { $textLength }).
+    }
