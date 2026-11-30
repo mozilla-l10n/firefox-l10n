@@ -61,6 +61,13 @@ about-private-browsing-relay-promo-link-text = වි-තැපැල් වැ�
 
 about-private-browsing-cookie-banners-promo-body = අපි දැන් බොහෝ දත්තකඩ පතාක ස්වයංක්‍රියව ප්‍රතික්‍ෂේප කරන්නෙමු, එවිට ඔබව අවම ලුහුබැඳීමකට පමණක් ලක්වන අතර අවධානය වෙනතකට නොයවා පිරික්සීමට හැකිය.
 
+## Strings for the Nova redesign of about:privatebrowsing
+
+# "You're off the record" is an English idiom meant to communicate that you
+# are not being recorded. If there is not a comparable phrase in the locale,
+# fall back to "Your browsing will be deleted"
+about-private-browsing-nova-info-header = ඔබව ලෙහෙසියෙන් හෙළි නොවේ
+
 ## Strings for the Private Window basics spotlight
 
 about-private-browsing-spotlight-basics-learn-more = තව දැනගන්න

@@ -169,7 +169,7 @@ firefoxview-choose-browser-button = අතිරික්සුව තෝරන�
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
 # “Off the record” is an English phrase journalists use when a conversation will not be recorded or reported on. It’s meant to convey that users’ history activity will not be recorded or shown.
-firefoxview-dont-remember-history-empty-header-3 = ඔබව හෙළිවීම අවමයි
+firefoxview-dont-remember-history-empty-header-3 = ඔබව ලෙහෙසියෙන් හෙළි නොවේ
 
 ##
 

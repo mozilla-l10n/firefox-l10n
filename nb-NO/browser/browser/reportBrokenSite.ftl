@@ -43,7 +43,7 @@ report-broken-site-panel-description2 =
 # Opens a website in a new tab to send more details about the problem.
 # $website (String) - The name of the website, for example "webcompat.com".
 report-broken-site-panel-send-info-website-button =
-    .label = Send informasjon via { $nettsted }
+    .label = Send informasjon via { $website }
 report-broken-site-panel-send-more-info-button =
     .label = Send mer informasjon
 report-broken-site-panel-button-cancel =
