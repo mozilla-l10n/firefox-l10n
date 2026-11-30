@@ -18,6 +18,8 @@ about-webauthn-pin-section-title = PIN-kodebehandling
 about-webauthn-credential-management-section-title = Behandle innloggingsdetaljer
 about-webauthn-pin-required-section-title = PIN-kode kreves
 about-webauthn-confirm-deletion-section-title = Bekreft sletting
+# Section showing a log of the messages exchanged with a security token (CTAP protocol).
+about-webauthn-logging-section-title = Logging
 # Registered biometric features for authentication. Mostly, but not exclusively, fingerprints.
 about-webauthn-bio-enrollment-section-title = Biometriske registreringer
 
@@ -31,6 +33,9 @@ about-webauthn-text-non-ctap2-device = Kan ikke behandle alternativer fordi sikk
 about-webauthn-text-not-available = Ikke tilgjengelig på denne plattformen.
 about-webauthn-bio-enrollment-list-subsection-title = Registreringer
 about-webauthn-add-bio-enrollment-section-title = Legg til ny registrering
+about-webauthn-logging-warning = Loggen kan inneholde personlig informasjon, som brukernavn, konto-IDer og nettstedsadresser. Se gjennom den før du deler den.
+# CTAP (Client to Authenticator Protocol) and WebAuthn are protocol names and should not be translated.
+about-webauthn-logging-scope-note = Dette logger bare forespørsler til den innebygde CTAP-implementeringen i { -brand-short-name }. Det logger ikke forespørsler til plattformens WebAuthn-API-er eller nettleserutvidelser.
 
 ## Results label
 

@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Serveren ikke funnet
 neterror-malformed-uri-page-title = Ugyldig nettadresse
 general-body-title = Vær forsiktig. Noe ser ikke riktig ut.
 problem-with-this-site-title = Det ser ut til at det er et problem med dette nettstedet
+neterror-http-auth-scheme-disabled-title = Innloggingsmetoden for dette nettstedet er slått av
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = Kontakt nettsideeierne og informer dem om dette p
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } stoler ikke på { $hostname } fordi tilkoblingen ikke er sikker. Prøv å endre URL-en til HTTPS.
+neterror-http-auth-scheme-disabled = Hvis du trenger å logge inn på dette nettstedet, kontakt systemadministratoren din.
 neterror-nss-failure-not-verified = Siden du forsøker åpne kan ikke vises fordi det ikke kunne bekreftes at overført data er autentisk.
 neterror-nss-failure-contact-website = Kontakt nettstedseieren og informer om problemet.
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } lastet ikke inn denne siden 
 fp-neterror-blocked-by-policy-intro = Organisasjonen din har blokkert tilgang til denne nettsiden eller nettstedet.
 fp-neterror-http-auth-disabled-intro = Noen som utgir seg for å være nettstedet kan prøve å stjele ting som brukernavn, passord eller e-postadresse.
 fp-neterror-http-auth-disabled-secure-connection = Dette nettstedet krever en sikker tilkobling, og du kan ikke legge til et unntak for å besøke det.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> ba deg om å logge inn med en metode som er deaktivert i tilkoblingsinnstillingene dine.
 fp-neterror-why-did-this-happen = Hvorfor skjedde dette?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Det ser ut som dette nettstedet bruker gammel programvare med kjente sikkerhetsproblemer.
@@ -258,4 +263,6 @@ fp-neterror-coop-coep-why-did-this-happen-body = Noen ganger setter nettsteder o
 fp-learn-more-about-https-connections = Les om HTTPS-tilkoblinger
 fp-neterror-vpn-error-title = Kunne ikke koble til VPN
 fp-neterror-vpn-error-description = Prøv igjen om noen minutter.
+fp-neterror-vpn-error-continue-button = Fortsett uten VPN
+    .accesskey = F
 fp-neterror-denied-port-access = Denne adressen bruker en nettverksport som vanligvis brukes til andre formål enn webben. { -brand-short-name } har avbrutt forespørselen for å beskytte personvernet ditt.

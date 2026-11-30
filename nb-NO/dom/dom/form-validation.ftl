@@ -51,3 +51,21 @@ dom-form-validation-step-mismatch-one-value = Velg en gyldig verdi. Den nærmest
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = Velg en verdi mellom { $minimum } og { $maximum }.
 dom-form-validation-bad-input-number = Skriv inn et tall.
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long =
+    { $maxLength ->
+        [one] Forkort denne teksten til { $maxLengthText } tegn eller mindre (nåværende lengde: { $textLength }).
+       *[other] Forkort denne teksten til { $maxLengthText } tegn eller mindre (nåværende lengde: { $textLength }).
+    }
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] Bruk minst { $minLengthText } tegn (nåværende lengde: { $textLength }).
+       *[other] Bruk minst { $minLengthText } tegn (nåværende lengde: { $textLength }).
+    }

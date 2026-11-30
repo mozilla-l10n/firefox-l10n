@@ -272,6 +272,9 @@ colorway-removal-notice-button = Få oppdaterte fargesammensettingstemaer
 # This notice is only visible on Windows.
 forced-colors-theme-notice =
     .message = Kontrastinnstillingene i Windows overstyrer temaene i { -brand-short-name }. Slå av disse innstillingene for å bruke temaer i { -brand-short-name }.
+# Message-bar notice shown in the about:addons themes list view after users opt in into the Smart Window mode.
+smartwindow-themes-notice =
+    .message = { -smart-window-brand-name } har sine egne innebygde lyse og mørke temaer som følger systeminnstillingene dine.
 privacy-policy = Personvernpraksis
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:

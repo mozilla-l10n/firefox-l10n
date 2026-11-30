@@ -66,6 +66,11 @@ about-logging-preset-gfx-description = Loggmoduler for å diagnostisere grafikkp
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Loggmoduler for å diagnostisere problemer som er spesifikke for Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Inndatametode
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Logg moduler for å diagnostisere tastaturproblemer, inkludert inndatametoderedigering (IME)
 about-logging-preset-custom-label = Tilpasset
 about-logging-preset-custom-description = Loggmoduler valgt manuelt
 # Error handling

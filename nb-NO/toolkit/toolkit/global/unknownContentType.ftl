@@ -35,6 +35,9 @@ unknowncontenttype-choose-handler =
 unknowncontenttype-save-file =
     .label = Lagre fil
     .accesskey = L
+# Label of the accept button, used when saving the file is the only option.
+unknowncontenttype-accept-save-file =
+    .label = Lagre fil
 unknowncontenttype-remember-choice =
     .label = Gjør dette automatisk fra nå av.
     .accesskey = d
