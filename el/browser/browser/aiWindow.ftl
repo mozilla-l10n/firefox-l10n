@@ -440,6 +440,10 @@ ai-smart-form-fill-edit-sources-button = Επεξεργασία πηγών
 ai-smart-form-fill-edit-sources-title = Επεξεργασία πηγών
 ai-smart-form-fill-suggested-tabs-heading = Προτεινόμενες καρτέλες
 ai-smart-form-fill-other-tabs-heading = Άλλες καρτέλες
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Εναλλαγή επιλογής καρτέλας για το «{ $tabTitle }»
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Ακύρωση
 ai-smart-form-fill-accept-tab-select-button =
@@ -447,6 +451,13 @@ ai-smart-form-fill-accept-tab-select-button =
 ai-smart-form-fill-fill-form-button =
     .label = Συμπλήρωση φόρμας
 ai-smart-form-fill-review-heading = Έλεγχος προτάσεων
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Βρέθηκαν προτάσεις για { $count } πεδίο. Επεξεργαστείτε ή διαγράψτε ό,τι δεν είναι σωστό.
+       *[other] Βρέθηκαν προτάσεις για { $count } πεδία. Επεξεργαστείτε ή διαγράψτε ό,τι δεν είναι σωστό.
+    }
 # Used when a field of the form being filled in doesn’t have a name to use as
 # its label.
 ai-smart-form-fill-field-fallback-label =
@@ -462,6 +473,7 @@ ai-smart-form-fill-finding-suggestions = Εύρεση προτάσεων
 ai-smart-form-fill-stop-finding-suggestions =
     .aria-label = Διακοπή εύρεσης προτάσεων
 ai-smart-form-fill-success-heading = Προστέθηκαν προτάσεις στη φόρμα
+ai-smart-form-fill-success-description = Ελέγξτε τη φόρμα και συμπληρώστε τυχόν πεδία που απομένουν πριν από την υποβολή.
 ai-smart-form-fill-no-changes-heading = Δεν προστέθηκε τίποτα στη φόρμα
 ai-smart-form-fill-no-changes-description = Ορισμένα πεδία ενδέχεται να έχουν αλλάξει ή να έχουν ήδη συμπληρωθεί. Για να δοκιμάσετε ξανά, εκκαθαρίστε ένα πεδίο, επιλέξτε το και, έπειτα, επιλέξτε «Συμπλήρωση από πηγές».
 ai-smart-form-fill-no-suggestions-heading = Δεν βρέθηκαν προτάσεις
