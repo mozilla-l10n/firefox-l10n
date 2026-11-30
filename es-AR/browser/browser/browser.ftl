@@ -1099,6 +1099,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Búsquedas recientes
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Accesos directos
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1793,8 +1798,20 @@ trustpanel-clear-cookies-subview-button-clear = Limpiar
 trustpanel-clear-cookies-subview-button-cancel = Cancelar
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Borrar datos del sitio para { $host }
+trustpanel-clear-cookies-description-redesign = Se cerrará la sesión en los sitios. Puede pasar que se borren los carritos de compras.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Protecciones de conexión para { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Información de conexión para { $host }
+trustpanel-connection-secure = La conexión con este sitio es segura.
+trustpanel-connection-not-secure = La conexión con este sitio no es segura.
+trustpanel-connection-not-secure-description = Evite ingresar información como contraseñas o tarjetas de crédito para ayudar a protegerlas contra el robo.
 trustpanel-siteinformation-morelink = Más información del sitio
 trustpanel-blocker-see-all = Ver todo
 trustpanel-blocker-see-trackers-button = Ver rastreadores
@@ -1814,6 +1831,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } rastreador bloqueado
        *[other] { $count } rastreadores bloqueados
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } rastreador bloqueado en este sitio
+       *[other] { $count } rastreadores bloqueados en este sitio
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = No se encontraron rastreadores en este sitio
+urlbar-trust-icon-tracking-protection-off-tooltip = La protección de rastreo está deshabilitada para este sitio
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1824,6 +1850,16 @@ trustpanel-tracking-header = { -brand-product-name } permitió estas cosas para 
 trustpanel-tracking-description = Sin rastreadores, algunos botones, formularios y campos de inicio de sesión podrían no funcionar.
 trustpanel-insecure-section-header = La conexión no es segura
 trustpanel-insecure-description = Los datos enviados a este sitio no están cifrados. Podrían ser vistos, robados o alterados.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = ¿El sitio no funciona? Pruebe estos pasos.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Desactive estos para ver si se soluciona el problema:
+trustpanel-report-broken-site-button = Informar sitio roto
+trustpanel-report-broken-site-description = El informe nos ayuda a mejorar { -brand-short-name } para todos.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } cookie de rastreo entre sitios
@@ -1908,6 +1944,18 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> rastreador bloqueado en este sitio
        *[other] <span data-l10n-name="count">{ $count }</span> rastreadores bloqueados en este sitio
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Privacidad que funciona para usted
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Extensiones
+trustpanel-site-issue-step-vpn = VPN integrada
+trustpanel-site-issue-step-etp = Protección de rastreo aumentada
 
 ##  $count (String): the number of trackers blocked.
 
