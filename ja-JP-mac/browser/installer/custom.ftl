@@ -65,20 +65,19 @@ warn-manually-close-app-refresh =
 warn-write-access =
     インストールディレクトリーへの書き込み権限がありません。
     
-    “OK” をクリックして別のディレクトリーを選択してください。
+    { "“" }OK” をクリックして別のディレクトリーを選択してください。
 warn-disk-space =
     この場所にインストールするには十分なディスク容量がありません。
     
-    “OK” をクリックして別の場所を選択してください。
+    { "“" }OK” をクリックして別の場所を選択してください。
 warn-min-supported-osver-msg = 申し訳ありませんが、{ $BrandShortName } をインストールできませんでした。このバージョンの { $BrandShortName } を使用するには { $MinSupportedVer } またはそれ以降のバージョンが必要です。OK ボタンを押して追加情報をご確認ください。
 warn-min-supported-cpu-msg = 申し訳ありませんが、{ $BrandShortName } をインストールできませんでした。このバージョンの { $BrandShortName } を使用するには { $MinSupportedCPU } に対応した CPU が必要です。OK ボタンを押して追加情報をご確認ください。
 warn-min-supported-osver-cpu-msg = 申し訳ありませんが、{ $BrandShortName } をインストールできませんでした。このバージョンの { $BrandShortName } を使用するには { $MinSupportedVer } またはそれ以降のバージョンと { $MinSupportedCPU } に対応した CPU が必要です。OK ボタンを押して追加情報をご確認ください。
 warn-restart-required-uninstall = 前回の { $BrandShortName } のアンインストールを完了させるためにコンピューターを再起動させる必要があります。今すぐ再起動しますか？
 warn-restart-required-upgrade = 前回の { $BrandShortName } の更新を完了させるためにコンピューターを再起動させる必要があります。今すぐ再起動しますか？
 error-create-directory-prefix = ディレクトリーを作成できませんでした:
-error-create-directory-suffix =
-    “キャンセル” をクリックしてインストールを中止するか、
-    “再試行” をクリックして再度試してください。
+error-create-directory-suffix = “キャンセル” をクリックしてインストールを中止するか、
+    { "“" }再試行” をクリックして再度試してください。
 un-confirm-page-title = { $BrandFullName } のアンインストール
 un-confirm-uninstalled-from = 次の場所の { $BrandShortName } をアンインストールします:
 un-refresh-page-title = 代わりに { $BrandShortName } をリフレッシュしますか？

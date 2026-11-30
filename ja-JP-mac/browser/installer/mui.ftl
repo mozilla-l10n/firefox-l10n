@@ -19,7 +19,7 @@ mui-text-welcome-info-title = { $BrandFullNameDA } のセットアップ
 mui-text-welcome-info-text =
     このアシスタントでは { $BrandFullNameDA }  のインストールをご案内します。
     
-    セットアップを開始する前にすべてのプログラムを終了させることをお勧めします。そうすることでコンピューターを再起動することなく関連するシステムファイルを更新できます。
+    セットアップを開始する前にすべてのアプリケーションを終了させることをお勧めします。そうすることでコンピューターを再起動することなく関連するシステムファイルを更新できます。
     
     { $ClickInstructions }
 mui-text-components-title = コンポーネントの選択
@@ -40,7 +40,7 @@ mui-text-finish-info-title = { $BrandFullNameDA } のセットアップを完了
 mui-text-finish-info-text =
     コンピューターに { $BrandFullNameDA } がインストールされました。
     
-    “完了” をクリックするとセットアップを終了します。
+    { "“" }完了” をクリックするとセットアップを終了します。
 mui-text-finish-info-reboot = { $BrandFullNameDA } のインストールを完了するにはコンピューターを再起動する必要があります。今すぐ再起動しますか？
 mui-text-finish-rebootnow = 今すぐ再起動する
 mui-text-finish-rebootlater = 後で再起動する
@@ -67,6 +67,6 @@ mui-untext-finish-info-title = { $BrandFullNameDA } のアンインストール�
 mui-untext-finish-info-text =
     コンピューターから { $BrandFullNameDA } が削除されました。
     
-    “完了” をクリックすると終了します。
+    { "“" }完了” をクリックすると終了します。
 mui-untext-finish-info-reboot = { $BrandFullNameDA } のアンインストールを完了するにはコンピューターを再起動する必要があります。今すぐ再起動しますか？
 mui-untext-abortwarning = 本当に { $BrandFullName } のアンインストールを終了しますか？
