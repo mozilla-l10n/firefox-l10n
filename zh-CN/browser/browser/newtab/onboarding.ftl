@@ -546,8 +546,16 @@ onboarding-refresh-fro-import-body = 您的个人数据始终属于您。{ -bran
 onboarding-refresh-fro-skip-button = 跳过
 onboarding-refresh-fro-theme-header = 打造个性外观
 onboarding-refresh-tab-layout-header = 试试不同的标签页布局
+onboarding-refresh-fro-tab-layout-title = 选择新的标签页布局
 onboarding-refresh-tab-layout-top = 顶部
 onboarding-refresh-tab-layout-side = 侧边
+onboarding-refresh-tab-layout-minimal = 极简
+# Tooltip displayed on hover for minimal tabs image
+onboarding-minimal-tabs-tooltip =
+    .title = 浏览器窗口将标签页以小图标形式排列在最小化侧栏中，并显示于屏幕侧边。
+# Description for minimal tabs image
+onboarding-minimal-tabs-description =
+    .aria-description = 浏览器窗口将标签页以小图标形式排列在最小化侧栏中，并显示于屏幕侧边。
 
 ## Smart window switcher callout
 
@@ -586,3 +594,10 @@ smartwindow-sidebar-auto-open-callout-rejected-subtitle = 如果您改变了主�
 onboarding-theme-picker-title = 选取主题
 onboarding-theme-picker-subtitle = 为 { -brand-short-name } 添一抹色彩。
 onboarding-theme-picker-button-label = 保存并继续
+
+## Carousel navigation
+
+# Default accessible name for the row of pills used to move between carousel
+# cards. String means `Highlights of a feature` (feature is a noun).
+onboarding-carousel-nav =
+    .aria-label = 亮点功能
