@@ -39,7 +39,7 @@ report-broken-site-panel-instructions-other = Szczegółowo opisz problem, aby p
 report-broken-site-panel-instructions-optional = Szczegółowo opisz problem (opcjonalne)
 report-broken-site-panel-instructions-other-optional = Szczegółowo opisz problem, aby pomóc nam go zbadać (opcjonalne).
 report-broken-site-panel-description2 =
-    .placeholder = Co się stało? Co powinno się było stać? Powiedz nam, jak możemy powtórzyć problem.
+    .placeholder = Co się stało? Co powinno się stać? Powiedz nam, jak możemy powtórzyć problem.
 # Opens a website in a new tab to send more details about the problem.
 # $website (String) - The name of the website, for example "webcompat.com".
 report-broken-site-panel-send-info-website-button =

@@ -1095,7 +1095,7 @@ newtab-wallpaper-blue-flowers = Zbliżenie na kwitnące niebieskie kwiatki
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = Zdjęcie: <a data-l10n-name="name-link">{ $author_string }</a> z witryny <a data-l10n-name="webpage-link">{ $webpage_string }</a>
-newtab-wallpaper-feature-highlight-header = Wypróbuj odrobiny koloru
+newtab-wallpaper-feature-highlight-header = Wypróbuj odrobinę koloru
 newtab-wallpaper-feature-highlight-content = Nadaj nowej karcie świeży wygląd dzięki tapetom.
 newtab-wallpaper-feature-highlight-button = OK
 # Tooltip for dismiss button

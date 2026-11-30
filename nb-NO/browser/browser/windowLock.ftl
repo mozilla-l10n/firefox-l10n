@@ -7,6 +7,14 @@
 ## sleep or starts the screen saver, or after the user presses the shortcut to
 ## lock windows.
 
+window-lock-private-title = Private vinduer er låst
+window-lock-private-description-macos = { -brand-short-name } skjuler dine private sider når datamaskinen låser seg, går i dvale eller starter skjermspareren.
+window-lock-private-description-windows = { -brand-short-name } skjuler dine private sider når datamaskinen låses.
+window-lock-unlock-button =
+    .label = Lås opp
+# Shown on the lock screen when the operating system authentication prompt failed with an error.
+window-lock-auth-error =
+    .message = Kunne ikke bekrefte identiteten din. Prøv på nytt.
 # Title of the Windows authentication prompt when unlocking browser windows.
 window-lock-os-auth-dialog-caption = { -brand-full-name }
 # This message is shown in the macOS authentication prompt when unlocking Private Windows.

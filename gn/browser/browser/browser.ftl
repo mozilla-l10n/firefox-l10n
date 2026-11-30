@@ -944,6 +944,10 @@ urlbar-result-sports-team-names = { $homeTeam } vs { $awayTeam }
 urlbar-result-sports-game-date-with-time = { $date } { $time }-pe
 urlbar-result-sports-status-live = Oikovahína
 urlbar-result-sports-status-final = Paha
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Ñemoñe’ẽ ñembosarairã
 
 ## Strings used for buttons in the urlbar
 
@@ -1077,6 +1081,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Ojeheka ramóva
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Jeike pya’eha
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1246,6 +1255,7 @@ qrcode-save-button =
     .label = Ñongatu
 qrcode-window-title = QR ayvu
 qrcode-dialog-title = QR ayvu
+qrcode-dialog-title-download-mobile = Emboguejy { -brand-product-name } ne pumbyrýpe
 qrcode-image =
     .aria-label = QR ayvu
 qrcode-close-button =
@@ -1732,6 +1742,8 @@ trustpanel-etp-toggle-off =
 trustpanel-etp-description-enabled = Oĩrõ ndoikoporãiva ko tendápe g̃uarã, eñeha’ã eipe’a umi ñemo’ãha.
 trustpanel-etp-description-disabled = { -brand-product-name } orovia umi empresa ombyatyva’erã sa’ive mba’ekuaarã poruhára rehegua. Emyandývo tapykuehoha, rojoko heta mba’e nde rapykuehokuaáva.
 trustpanel-trackercount-label = Ehechauka tapykuehoha jokopyre kundaharendápe
+trustpanel-trackercount-toggle =
+    .aria-label = Ehechauka tapykuehoha jokopyre kundaharendápe
 trustpanel-connection-label-secure = Eike tekorosãme
 trustpanel-connection-label-insecure = Eike tekorosã’ỹme
 trustpanel-header-enabled = { -brand-product-name } oma’ẽmeme
@@ -1741,7 +1753,10 @@ trustpanel-description-enabled-insecure = { -brand-product-name } ohecha ivaikua
 trustpanel-header-disabled = Emboguéma umi ñemo’ãha
 trustpanel-description-disabled = { -brand-product-name } ndoikoihína ko’ag̃aite. Emyandy jey opaite ñemo’ãha.
 trustpanel-clear-cookies-button = Emboguete kookie ha mba’ekuaarã tendágui
+trustpanel-delete-site-data-button = Embogue tenda mba’ekuaarã
+trustpanel-fix-site-issue-button = Emyatyrõ tenda apañuái
 trustpanel-privacy-link = Ñemigua ñemboheko
+trustpanel-manage-settings-button = Eñangareko ñembohekóre
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
@@ -1755,6 +1770,7 @@ trustpanel-site-information-header =
     .title = Tapykuehoha jeikerã { $host }-pe g̃uarã
 trustpanel-siteinformation-morelink = Maranduve tenda rehegua
 trustpanel-blocker-see-all = Hechapa
+trustpanel-blocker-see-trackers-button = Ehecha tapykuehoha
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
@@ -1771,6 +1787,7 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } tapykuehoha jokopyre
        *[other] { $count } tapykuehohaita jokopyre
     }
+urlbar-trust-icon-tracking-protection-off-tooltip = Tapykuehoha ñemo’ã ndoikovéima ko tendápe g̃uarã
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1781,6 +1798,7 @@ trustpanel-tracking-header = { -brand-product-name } omoneĩ ko’ã mba’e ten
 trustpanel-tracking-description = Tapykueho’ỹre, heta votõ, myanyhẽha ha jeikeha renda ikatu ndoikoporãi.
 trustpanel-insecure-section-header = Nde jeike nahekorosãihína
 trustpanel-insecure-description = Umi mba’ekuaarã emondóva ko tendápe ndaipapapýi. Ikatu ojehecha, oñemonda térã oñemoambue.
+trustpanel-report-broken-site-button = Emombe’u tenda vai
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } Kookie rapykuehoha tenda pa’ũgua

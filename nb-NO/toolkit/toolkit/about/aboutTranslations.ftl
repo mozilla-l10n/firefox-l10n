@@ -7,6 +7,9 @@ about-translations-title = { -brand-short-name } oversettelser
 # The brief description of the Translations functionality on the page.
 about-translations-description = Øyeblikkelige oversettelser som respekterer personvernet ditt.
 about-translations-learn-more-link = Les mer
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = Lukk { -brand-short-name } oversettelser
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = Oversettelse er ikke tilgjengelig på denne enheten
