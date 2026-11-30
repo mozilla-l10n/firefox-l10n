@@ -535,6 +535,7 @@ onboarding-refresh-tou-pin =
        *[other] 将 { -brand-short-name } 添加到任务栏
     }
 onboarding-refresh-tou-default-unchecked = 每次浏览，都享内置保护
+onboarding-refresh-tou-pin-unchecked = 让唯一的主流独立浏览器触手可及
 onboarding-refresh-terms-of-use-with-links = 继续使用即表示您同意 <a data-l10n-name="terms_of_use">{ -brand-product-name } 使用条款</a>和我们的<a data-l10n-name="privacy_notice">隐私声明</a>。为帮助改进浏览器，{ -brand-product-name } 会向 { -vendor-short-name } 发送诊断和交互数据。
 onboarding-refresh-data-collection-link = 管理数据收集设置
 onboarding-refresh-primary-button = 继续

@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = Chatea pyahu
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Tendayke pyahu
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Embojuruja { -smart-window-brand-name } pyahúpe
+    .accesskey = S
 
 ## Smart Window Toggle Button
 
@@ -137,6 +140,7 @@ aiwindow-input-model-select-settings-link = Techarã ñemboheko
 ## Auto model is offered.
 
 aiwindow-input-model-select-auto-description = { -smart-window-brand-name } eiporavo iporãvéva tembiaporãme g̃uarã
+aiwindow-input-model-select-fast-description = Ñembohovái pya’e tekotevẽtarõ pya’eve
 aiwindow-input-model-select-flexible-description = Oĩma apopyrãitápe g̃uarã
 aiwindow-input-model-select-personal-description = Iporãvéta echatea ha eikundaháramo heta ñe’ẽme
 
@@ -382,6 +386,9 @@ smartwindow-onboarding-model-label = Eiporavo nde IA
 smartwindow-onboarding-model-auto = Jehegui
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = Jeroviaha
+smartwindow-onboarding-model-mistral-description = Iporã echatea ha eikundaháramo heta ñe’ẽme
+smartwindow-onboarding-model-gemini-description = Ñembohovái pya’e tekotevẽtarõ pya’eve
+smartwindow-onboarding-memories-label = Eiporavo mba’éichapa { -smart-window-brand-name } oikuaa ndehegui
 smartwindow-onboarding-memories-both = Jechatea ha ñeikundaha
 smartwindow-onboarding-memories-browsing = Ñeikundaha añoite
 smartwindow-onboarding-memories-chats = Chatea añoite

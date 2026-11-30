@@ -17,6 +17,12 @@ non-technical-privacy-heading =
 preferences-privacy-relay-available =
     .description = Skjuler den virkelige e-postadressen din for å beskytte innboksen mot uønsket e-post (spam).
     .label = Foreslå e-postalias fra { -relay-brand-name }
+preferences-window-lock-macos =
+    .description = { -brand-short-name } vil be om enhetens passord eller passnøkkel etter at datamaskinen låses, går i hvilemodus eller starter skjermspareren.
+    .label = Lås private vinduer automatisk
+preferences-window-lock-windows =
+    .description = { -brand-short-name } vil be om enhetens passord eller passnøkkel etter at datamaskinen låses.
+    .label = Lås private vinduer automatisk
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -219,6 +225,9 @@ open-external-link-next-to-active-tab =
     .label = Åpne lenker fra apper ved siden av den aktive fanen din
 ask-on-close-multiple-tabs =
     .label = Spør før lukking av flere faner
+    .accesskey = p
+ask-on-close-multiple-tabs-pbmode =
+    .label = Spør før lukking av flere faner i private vinduer
     .accesskey = p
 # This string is used for the confirm before quitting preference.
 # Variables:
@@ -649,6 +658,14 @@ support-get-help =
     .label = Få hjelp
 support-share-ideas =
     .label = Del ideer og tilbakemeldinger
+
+## Firefox newsletter
+
+newsletter-settings-heading =
+    .description = Få veiledninger, råd og nyheter for å få mest mulig ut av { -brand-product-name }.
+    .label = Nyhetsbrev fra { -brand-product-name }
+newsletter-sign-up-link =
+    .label = Registrer deg
 
 ## General Section - Performance
 
@@ -1510,6 +1527,26 @@ preferences-passwords-autofill-header =
 #   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
 payment-moz-box-item =
     .description = { $expDate }
+    .label = { $cardNumber }
+# Used in place of payment-moz-box-item when a security code is saved alongside
+# the card. Only the presence of a saved security code is ever shown, never the
+# code itself.
+# Variables:
+#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
+#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
+#   $securityCode (string) - The name of the card's security code, which depends
+#     on the card network (for example: CVV)
+payment-moz-box-item-with-security-code-3 =
+    .description = { $expDate } | { $securityCode } lagret
+    .label = { $cardNumber }
+# Used in place of payment-moz-box-item-with-security-code-3 for a card that has
+# a saved security code but no expiry date to show alongside it.
+# Variables:
+#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
+#   $securityCode (string) - The name of the card's security code, which depends
+#     on the card network (for example: CVV)
+payment-moz-box-item-security-code-only-3 =
+    .description = { $securityCode } lagret
     .label = { $cardNumber }
 # Used in place of payment-moz-box-item when a security code is saved alongside
 # the card. Only the presence of a saved security code is ever shown, never the

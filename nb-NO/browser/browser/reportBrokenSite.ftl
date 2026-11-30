@@ -6,8 +6,11 @@ report-broken-site-mainview-title = Rapporter problem med et nettsted
 report-broken-site-panel-header =
     .label = Rapporter problem med et nettsted
     .title = Rapporter problem med et nettsted
+report-broken-site-panel-intro-text2 = Rapporten din hjelper oss med å forbedre { -brand-product-name } for alle.
 report-broken-site-panel-intro-text = Rapporten din hjelper oss med å forstå og fikse problemer i { -brand-product-name } for å gjøre det bedre for alle.
 report-broken-site-panel-learn-more-link = Les mer
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = Nettstedadresse
 report-broken-site-panel-url-label = Nettadresse til nettstedet som ikke fungerer
 report-broken-site-panel-reason-intro-text = Hva fungerer ikke?
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Noe annet
 report-broken-site-panel-instructions-other = Beskriv problemet i detalj for å hjelpe oss med å undersøke saken.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Beskriv problemet i detalj (valgfritt)
 report-broken-site-panel-instructions-other-optional = Beskriv problemet i detalj for å hjelpe oss med å undersøke saken. (valgfritt)
 report-broken-site-panel-description2 =
     .placeholder = Hva skjedde? Hva forventet du skulle skje? Oppgi fremgangsmåten for å gjenskape problemet.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Send informasjon via { $nettsted }
 report-broken-site-panel-send-more-info-button =
     .label = Send mer informasjon
 report-broken-site-panel-button-cancel =
