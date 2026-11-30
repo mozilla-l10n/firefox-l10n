@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Riapri schede chiuse
         }
     .accesskey = a
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Attiva schede verticali
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Disattiva schede verticali
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Personalizza barra laterale
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Attiva schede verticali
 toolbar-context-turn-off-vertical-tabs =
