@@ -38,6 +38,7 @@ firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-passwo
 firefoxview-tabpickup-signed-out-header = යළි සබැඳීමට පිවිසෙන්න
 firefoxview-tabpickup-signed-out-description2 = නැවත සම්බන්ධ වී පටිති ඇහිඳ ගැනීමට ඔබගේ ගිණුමට පිවිසෙන්න.
 firefoxview-tabpickup-signed-out-primarybutton = පිවිසෙන්න
+firefoxview-tabpickup-signed-out-header-2 = ඔබගේ පටිති දැකීමට පිවිසෙන්න
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
