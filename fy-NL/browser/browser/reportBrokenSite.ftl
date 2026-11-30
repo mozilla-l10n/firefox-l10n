@@ -8,6 +8,8 @@ report-broken-site-panel-header =
     .title = Net-wurkjende website melde
 report-broken-site-panel-intro-text = Jo rapport helpt ús problemen yn { -brand-product-name } te begripen en op te lossen, om it foar elkenien te ferbetterjen.
 report-broken-site-panel-learn-more-link = Mear ynfo
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = Websiteadres
 report-broken-site-panel-url-label = URL fan net-wurkjende website
 report-broken-site-panel-reason-intro-text = Wat wurket net?
 report-broken-site-panel-reason-load-moz-box-button =
@@ -61,6 +63,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = List mei troch beskerming tsjin folgjen blokkearre items ferstjoere
 report-broken-site-panel-url-input-label =
     .aria-label = URL fan side dy’t rapportearre wurdt
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = Diagnostyske gegevens besjen
 report-broken-site-panel-preview-button =
     .label = Foarbyld fan rapport
 report-broken-site-panel-preview-header2 =

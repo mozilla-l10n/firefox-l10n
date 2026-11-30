@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = Oersetting wurdt útfierd
 translations-panel-settings-button =
     .aria-label = Oersetynstellingen beheare
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Dizze side oersette
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Probearje privee-oersettingen yn { -brand-shorter-name }
 
 ## Options in the Firefox Translations settings.
 

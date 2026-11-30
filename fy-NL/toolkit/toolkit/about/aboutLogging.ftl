@@ -66,6 +66,9 @@ about-logging-preset-gfx-description = Logboekmodulen om grafyske problemen te d
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Lochboekmodulen om problemen te diagnostisearjen dy’t spesifyk binne foar Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Ynfiermetoade
 about-logging-preset-custom-label = Oanpast
 about-logging-preset-custom-description = Logboekmodulen hânmjittich selektearre
 # Error handling

@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Bestânsseleksjedialoochfinsters tastean.
 policy-AppAutoUpdate = Automatyske applikaasjefernijing yn- of útskeakelje.
 policy-AppUpdatePin = Foarkomme dat { -brand-short-name } fernijd wurdt foarby de opjûne ferzje.
 policy-AppUpdateURL = Oanpaste app-fernijings-URL ynstelle.
+policy-Authentication2 = Yntegrearre autentikaasje konfigurearje foar websites dy’t dit stypje, en hokker HTTP-autentikaasjeskema’s útskeakele binne.
 policy-Authentication = Yntegrearre autentikaasje konfigurearje foar websites dy’t dit stypje.
 policy-AutofillAddressEnabled = Automatysk ynfolje foar adressen ynskeakelje.
 policy-AutofillCreditCardEnabled = Automatysk ynfolje foar betellingsmetoaden ynskeakelje.
