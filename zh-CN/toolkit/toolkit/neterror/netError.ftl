@@ -185,7 +185,7 @@ neterror-inadequate-security-code = 错误代码：NS_ERROR_NET_INADEQUATE_SECUR
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 # $now (Date) - The current datetime, to be formatted as a date
-neterror-clock-skew-error = 您计算机上的时间是 { DATETIME($now, dateStyle: "medium") }，{ -brand-short-name } 无法在这个设定的时间下进行安全连接。要访问 <b>{ $hostname }</b>，请在您的系统设置中确认当前的日期、时间、时区设置是否正确，然后重新加载 <b>{ $hostname }</b>。
+neterror-clock-skew-error = 您计算机上的时间是{ DATETIME($now, dateStyle: "medium") }，{ -brand-short-name } 无法在这个设定的时间下进行安全连接。要访问 <b>{ $hostname }</b>，请在您的系统设置中确认当前的日期、时间、时区设置是否正确，然后重新加载 <b>{ $hostname }</b>。
 neterror-network-protocol-error-intro = 您尝试查看的页面无法显示，因为检测到了网络协议中的错误。
 neterror-network-protocol-error-contact-website = 建议向此网站的管理员反馈这个问题。
 certerror-expired-cert-second-para = 可能是网站的证书已过期，致使 { -brand-short-name } 无法安全地连接。若您继续访问该网站，攻击者可能会尝试窃取您的密码、电子邮件或信用卡等信息。
