@@ -500,7 +500,7 @@ details-notification-hard-blocked-extension =
     .message = Mae'r estyniad hwn wedi'i rwystro am fynd yn groes i bolisïau Mozilla ac mae wedi'i analluogi.
 details-notification-hard-blocked-other =
     .message = Mae'r ychwanegyn hwn wedi'i rwystro am fynd yn groes i bolisïau Mozilla ac mae wedi'i analluogi.
-details-notification-blocked-link2 = Gweld Manylion
+details-notification-blocked-link2 = Gweld y Manylion
 details-notification-soft-blocked-extension-disabled2 =
     .message = Mae'r estyniad hwn wedi'i gyfyngu ac mae wedi'i analluogi. Gallwch ei alluogi, ond gall hyn fod yn beryglus.
 details-notification-soft-blocked-extension-enabled2 =
@@ -509,7 +509,7 @@ details-notification-soft-blocked-other-disabled2 =
     .message = Mae'r ychwanegyn hwn wedi'i gyfyngu ac mae wedi'i analluogi. Gallwch ei alluogi, ond gall hyn fod yn beryglus.
 details-notification-soft-blocked-other-enabled2 =
     .message = Mae'r estyniad hwn wedi'i gyfyngu. Gall fod yn beryglus ei ddefnyddio.
-details-notification-softblocked-link2 = Gweld Manylion
+details-notification-softblocked-link2 = Gweld y Manylion
 details-notification-gmp-pending2 =
     .message = Bydd { $name } yn cael ei osod yn fuan.
 

@@ -30,8 +30,8 @@ graph-total-tracker-summary =
 graph-private-window = Mae { -brand-short-name } yn parhau i rwystro tracwyr mewn Ffenestri Preifat, ond nid yw'n cadw cofnod o'r hyn gafodd ei rwystro.
 # Weekly summary of the graph when the graph is empty in Private Mode
 graph-week-summary-private-window = Tracwyr rhwystrodd { -brand-short-name } yr wythnos hon
-protection-report-webpage-title = Diogeleddau Bwrdd Gwaith
-protection-report-page-content-title = Diogeleddau Bwrdd Gwaith
+protection-report-webpage-title = Diogeledd y Bwrdd Gwaith
+protection-report-page-content-title = Diogeledd y Bwrdd Gwaith
 # This message shows when all privacy protections are turned off, which is why we use the word "can", Firefox is able to protect your privacy, but it is currently not.
 protection-report-page-summary = Gall { -brand-short-name } ddiogelu eich preifatrwydd y tu ôl i'r llenni wrth i chi bori. Mae hwn yn grynodeb wedi'i bersonoli o'r diogelwch hynny, gan gynnwys offer i reoli eich diogelwch ar-lein.
 # This message shows when at least some protections are turned on, we are more assertive compared to the message above, Firefox is actively protecting you.
@@ -66,9 +66,9 @@ mobile-app-links = Porwr { -brand-product-name } ar gyfer <a data-l10n-name="and
 lockwise-title = Peidiwch byth ag anghofio cyfrinair eto
 passwords-title-logged-in = Rheoli'ch cyfrineiriau
 passwords-header-content = Mae { -brand-product-name } yn cadw'ch cyfrineiriau yn ddiogel yn eich porwr.
-lockwise-header-content-logged-in = Cadwch a chydweddwch eich cyfrineiriau'n ddiogel i'ch holl ddyfeisiau.
-protection-report-passwords-save-passwords-button = Cadw Cyfrineiriau
-    .title = Cadw Cyfrineiriau
+lockwise-header-content-logged-in = Cadwch a chydweddu eich cyfrineiriau'n ddiogel i'ch holl ddyfeisiau.
+protection-report-passwords-save-passwords-button = Cadw cyfrineiriau
+    .title = Cadw cyfrineiriau
 protection-report-passwords-manage-passwords-button = Rheoli cyfrineiriau
     .title = Rheoli cyfrineiriau
 # Variables:

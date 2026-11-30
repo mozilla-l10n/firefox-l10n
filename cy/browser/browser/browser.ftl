@@ -1701,7 +1701,7 @@ firefox-relay-offer-legal-notice-1 = Drwy gofrestru a chreu e-bost enwarall, ryd
 popup-notification-addon-install-unsigned =
     .value = (Heb eu gwirio)
 popup-notification-xpinstall-prompt-learn-more = Rhagor am osod ategion yn ddiogel
-popup-notification-xpinstall-prompt-block-url = Gweld manylion
+popup-notification-xpinstall-prompt-block-url = Gweld y manylion
 # Note: Access key is set to p to match "private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox2 =
     .label = Caniatáu i estyniad redeg mewn ffenestri preifat

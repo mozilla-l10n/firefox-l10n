@@ -16,7 +16,7 @@ safeb-blocked-addon-page-short-desc = Mae { -brand-short-name } wedi rhwystro'r 
 #   $advisoryname (string) - Name of the advisory entity
 safeb-palm-advisory-desc = Cyngor yn cael ei ddarparu gan <a data-l10n-name='advisory_provider'>{ $advisoryname }</a>.
 safeb-palm-accept-label = Mynd nôl
-safeb-palm-see-details-label = Gweld manylion
+safeb-palm-see-details-label = Gweld y manylion
 
 ## Variables
 ##  $sitename (string) - Domain name for the blocked page
