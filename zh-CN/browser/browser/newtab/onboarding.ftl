@@ -390,6 +390,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = 在地址栏中�
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = 随时可从“列出所有标签页”菜单重新打开标签页群组。
 tab-groups-onboarding-dismiss = 确定
+# "here" refers to the application menu button
+tab-groups-onboarding-auto-saved-title = 标签页群组会自动保存，可在此处找到。
 
 ## Multi Profiles feature onboarding messages
 
@@ -532,9 +534,14 @@ onboarding-refresh-tou-pin =
         [macos] 将 { -brand-short-name } 保留在程序坞
        *[other] 将 { -brand-short-name } 添加到任务栏
     }
+onboarding-refresh-tou-default-unchecked = 每次浏览，都享内置保护
+onboarding-refresh-terms-of-use-with-links = 继续使用即表示您同意 <a data-l10n-name="terms_of_use">{ -brand-product-name } 使用条款</a>和我们的<a data-l10n-name="privacy_notice">隐私声明</a>。为帮助改进浏览器，{ -brand-product-name } 会向 { -vendor-short-name } 发送诊断和交互数据。
 onboarding-refresh-data-collection-link = 管理数据收集设置
 onboarding-refresh-primary-button = 继续
 onboarding-refresh-fro-import-header = 导入您的数据
+# "It" in "It stays yours" means the browsing data the user is importing (bookmarks, passwords, history).
+# Refers to personal data, indicating that ownership of imported data remains with the user.
+onboarding-refresh-fro-import-subtitle = 数据始终由您掌控。{ -brand-product-name } 绝不会出售个人数据。
 onboarding-refresh-fro-import-body = 您的个人数据始终属于您。{ -brand-product-name } 绝不会将其出售。
 onboarding-refresh-fro-skip-button = 跳过
 onboarding-refresh-fro-theme-header = 打造个性外观

@@ -147,6 +147,12 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = පොත්යොමුව සංස්කරණය…
     .tooltiptext = පොත්යොමුව සංස්කරණය ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = අරින්න
+    .accesskey = O
+main-context-menu-open-link-new-tab-2 =
+    .label = නව පටිත්තකින් අරින්න
+    .accesskey = T
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
