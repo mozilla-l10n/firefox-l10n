@@ -413,3 +413,44 @@ smartwindow-onboarding-default-window =
     .label = Starten in { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Opslaan en doorgaan
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+ai-smart-form-fill-autocomplete-loading = Laden
+ai-smart-form-fill-close-review-button =
+    .label = Sluiten
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } tabblad
+       *[other] { $tabs } tabbladen
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Bronnen bewerken
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Bronnen bewerken
+ai-smart-form-fill-suggested-tabs-heading = Voorgestelde tabbladen
+ai-smart-form-fill-other-tabs-heading = Overige tabbladen
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Annuleren
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Gereed
+ai-smart-form-fill-fill-form-button =
+    .label = Formulier invullen
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Veld
+ai-smart-form-fill-cancel-review-button =
+    .label = Annuleren
+ai-smart-form-fill-finding-suggestions = Suggesties zoeken
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Zoeken naar suggesties stoppen
+ai-smart-form-fill-no-suggestions-heading = Geen suggesties gevonden
+ai-smart-form-fill-try-again-button =
+    .label = Opnieuw proberen

@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Bestandsselectiedialoogvensters toestaan.
 policy-AppAutoUpdate = Automatische applicatie-update in- of uitschakelen.
 policy-AppUpdatePin = Voorkomen dat { -brand-short-name } wordt geüpdatet voorbij de opgegeven versie.
 policy-AppUpdateURL = Aangepaste app-update-URL instellen.
+policy-Authentication2 = Geïntegreerde authenticatie configureren voor websites die dit ondersteunen, en welke HTTP-authenticatieschema’s zijn uitgeschakeld.
 policy-Authentication = Geïntegreerde authenticatie configureren voor websites die dit ondersteunen.
 policy-AutofillAddressEnabled = Automatisch invullen voor adressen inschakelen.
 policy-AutofillCreditCardEnabled = Automatisch invullen voor betalingsmethoden inschakelen.

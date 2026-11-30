@@ -227,7 +227,7 @@ mr2022-onboarding-import-primary-button-label-no-attribution = Importeren uit vo
 ## MR2022 Multistage Mobile Download screen strings
 
 mr2022-onboarding-mobile-download-cta-text = Scan de QR-code om { -brand-product-name } voor mobiel te downloaden of <a data-l10n-name="download-label">stuur uzelf een downloadkoppeling.</a>
-mr2022-onboarding-no-mobile-download-cta-text = Scan de QR-code om { -brand-product-name } voor mobiel te downloaden
+mr2022-onboarding-no-mobile-download-cta-text = Scan de QR-code om { -brand-product-name } voor mobiel te downloaden.
 
 ## MR2022 Upgrade Dialog screens
 ## Pin private window screen shown only for users who don't have Firefox private pinned
@@ -434,7 +434,7 @@ desktop-to-mobile-qr-code-alt =
 
 create-backup-screen-1-title =
     Upgraden naar Windows 11?
-    Laten we een reservekopie van uw { -brand-product-name }-gegevens maken
+    Laten we een reservekopie van uw { -brand-product-name }-gegevens maken.
 create-backup-screen-1-subtitle = Bescherm automatisch uw wachtwoorden, bladwijzers en meer in 1–2 minuten.
 create-backup-screen-1-flair = Aanbevolen
 create-backup-learn-more-link = <a data-l10n-name="learn-more-label">Meer info</a>

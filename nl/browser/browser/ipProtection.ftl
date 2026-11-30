@@ -216,7 +216,7 @@ ipprotection-locations-unavailable-label-1 = Niet beschikbaar
 ipprotection-locations-unavailable-label = Niet beschikbaar
 ipprotection-locations-subview-promo =
     .heading = Breng bescherming verder met { -mozilla-vpn-brand-name }
-    .message = Kies uit meer dan 300 locaties en bescherm al uw apps op maximaal vijf apparaten
+    .message = Kies uit meer dan 300 locaties en bescherm al uw apps op maximaal vijf apparaten.
 ipprotection-locations-subview-promo-button = { -mozilla-vpn-brand-name } downloaden
 # Variables:
 #   $count (number) - The number of additional VPN locations available after setting Firefox as the default browser

@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = Vertaling wordt uitgevoerd
 translations-panel-settings-button =
     .aria-label = Vertaalinstellingen beheren
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Deze pagina vertalen
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Probeer privévertalingen in { -brand-shorter-name }
 
 ## Options in the Firefox Translations settings.
 
