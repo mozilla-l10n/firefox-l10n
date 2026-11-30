@@ -13,6 +13,10 @@ jump-list-task-new-tab =
 jump-list-task-new-window =
     .label = Apri nuova finestra
     .description = Apri una nuova finestra del browser.
+jump-list-task-new-private-window =
+    .label = Nuova finestra anonima
+    .description = Apri una nuova finestra in modalità Navigazione anonima
 
 ## Header of the Jump List section with the most visited websites.
 
+jump-list-frequent = Frequenti
