@@ -2,12 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-# DO NOT ADD THINGS OTHER THAN ERROR MESSAGES HERE.
-# This file gets parsed into a JS dictionary of all known error message ids in
-# gen_aboutneterror_codes.py . If we end up needing fluent attributes or
-# refactoring them in some way, the script will need updating.
-
 psmerr-ssl-disabled = Nie można nawiązać bezpiecznego połączenia, ponieważ obsługa protokołu SSL została wyłączona.
 psmerr-ssl2-disabled = Nie można nawiązać bezpiecznego połączenia, ponieważ witryna używa niebezpiecznej, przestarzałej wersji protokołu SSL.
 # This is a multi-line message.
@@ -327,7 +321,7 @@ mozilla-pkix-error-signature-algorithm-mismatch = Algorytm podpisu w polu algor
 mozilla-pkix-error-ocsp-response-for-cert-missing = Odpowiedź OCSP nie zawiera stanu dla weryfikowanego certyfikatu.
 mozilla-pkix-error-validity-too-long = Certyfikat przedstawiony przez serwer ma zbyt odległy termin ważności.
 mozilla-pkix-error-required-tls-feature-missing = Brak wymaganej funkcji TLS.
-mozilla-pkix-error-invalid-integer-encoding = Serwer przedstawił certyfikat zawierający nieprawidłowe kodowanie liczb. Typowe przyczyny to ujemne numery seryjne, ujemne moduły RSA i niepotrzebne już kodowania.
+mozilla-pkix-error-invalid-integer-encoding = Serwer przedstawił certyfikat zawierający nieprawidłowe kodowanie liczby całkowitej. Typowe przyczyny to ujemne numery seryjne, ujemne moduły RSA i kodowania dłuższe niż to konieczne.
 mozilla-pkix-error-empty-issuer-name = Serwer przedstawił certyfikat zawierający pustą nazwę DN wystawcy.
 mozilla-pkix-error-additional-policy-constraint-failed = Warunki dodatkowych zasad ograniczeń nie zostały spełnione podczas sprawdzania certyfikatu.
 mozilla-pkix-error-self-signed-cert = Certyfikat nie jest zaufany, ponieważ jest samopodpisany.

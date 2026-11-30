@@ -20,7 +20,7 @@ dom-manifest-start-url-should-be-same-origin = The start URL must be same origin
 #   $property (String) - The name of the invalid property, e.g. "start_url".
 #   $expectedType (String) - The expected type of the property value, e.g. "string".
 # Example: "Expected the manifest’s start_url member to be a string."
-dom-manifest-invalid-type = Expected the { $objectName }'s { $property } member to be a { $expectedType }.
+dom-manifest-invalid-type = Expected the { $objectName }’s { $property } member to be a { $expectedType }.
 # Variables:
 #   $property (String) - The name of the property whose value is invalid, e.g. "theme_color".
 #   $value (String) - The invalid value of the property.

@@ -74,7 +74,6 @@ move-to-mini-window-alt =
     .label =
         { $tabCount ->
             [1] Mini-fenêtre
-            [one] Mini-fenêtres
            *[other] Mini-fenêtres
         }
     .accesskey = M

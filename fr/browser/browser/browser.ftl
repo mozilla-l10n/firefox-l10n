@@ -1809,7 +1809,7 @@ trustpanel-site-information-header =
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-connection-info-header =
-    .title = Informations de connexion pour { $host }
+    .title = Détails de la connexion à { $host }
 trustpanel-connection-secure = La connexion à ce site est sécurisée.
 trustpanel-connection-not-secure = La connexion à ce site n’est pas sécurisée.
 trustpanel-connection-not-secure-description = Évitez de saisir des informations telles que des mots de passe ou des informations sur les cartes bancaires pour vous protéger contre le vol.
@@ -1839,7 +1839,7 @@ urlbar-trust-icon-trackers-blocked-tooltip =
         [one] { $count } traqueur bloqué sur ce site
        *[other] { $count } traqueurs bloqués sur ce site
     }
-urlbar-trust-icon-no-trackers-found-tooltip = Aucun traqueur trouvé sur ce site
+urlbar-trust-icon-no-trackers-found-tooltip = Aucun traqueur détecté sur ce site
 urlbar-trust-icon-tracking-protection-off-tooltip = La protection contre le pistage est désactivée pour ce site
 
 ## Variables
@@ -1853,12 +1853,12 @@ trustpanel-insecure-section-header = La connexion n’est pas sécurisée
 trustpanel-insecure-description = Les données que vous envoyez vers ce site ne sont pas chiffrées. Elles peuvent être consultées, dérobées ou modifiées.
 # Title of the subview opened by trustpanel-fix-site-issue-button.
 trustpanel-site-issue-header =
-    .title = Le site ne fonctionne pas ? Essayez ces étapes.
+    .title = Le site ne fonctionne pas ? Essayez ces solutions.
 # Shown when the user reports that the current site isn’t working. It
 # introduces a bulleted list of features (trustpanel-site-issue-step-*) that
 # can break sites: turning them off one at a time helps the user find out
 # whether one of them causes the problem.
-trustpanel-site-issue-steps-intro = Désactivez-les pour voir si le problème est résolu :
+trustpanel-site-issue-steps-intro = Désactivez ces fonctionnalités pour voir si cela résout le problème :
 trustpanel-report-broken-site-button = Signaler des problèmes avec ce site
 trustpanel-report-broken-site-description = Votre rapport nous aide à améliorer { -brand-short-name } pour tout le monde.
 trustpanel-list-label-tracking-cookies =

@@ -390,7 +390,7 @@ ip-protection-site-rule-intro = Enter a site, then select its VPN status.
 # "ex:" is short for "example".
 ip-protection-site-rule-website-field =
     .label = Web site
-    .placeholder = e.g.: acme.com
+    .placeholder = e.g. acme.com
 # VPN status refers to a state of 'always on' or 'always off' applied to a site
 ip-protection-site-rule-status-field =
     .label = VPN status
