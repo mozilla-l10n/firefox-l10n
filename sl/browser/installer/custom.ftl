@@ -16,7 +16,7 @@
 ##   $MinSupportedVer (String) - The minimum supported version of Windows (e.g. Microsoft Windows 10).
 ##   $MinSupportedCPU (String) - The CPU feature required to run the application (e.g. SSE2).
 
-reg-app-desc = { $BrandShortName } prinaša varno, enostavno brskanje po spletu. Znan uporabniški vmesnik, okrepljene varnostne možnosti - vključno z zaščito pred spletno krajo identitete - in vgrajeno iskanje vam omogočajo, da odnesete kar največ od svetovnega spleta.
+reg-app-desc = { $BrandShortName } prinaša varno, enostavno brskanje po spletu. Znan uporabniški vmesnik, okrepljene varnostne možnosti – vključno z zaščito pred spletno krajo identitete – in vgrajeno iskanje vam omogočajo, da odnesete kar največ od svetovnega spleta.
 brief-app-desc = Hitro in zasebno brskanje
 # The non-variable portion of this MUST match the translation of
 # "private-browsing-shortcut-text-2" in browser.ftl
@@ -72,9 +72,9 @@ warn-disk-space =
     Kliknite gumb V redu in izberite drugo mesto.
 warn-min-supported-osver-msg = Žal { $BrandShortName }a ni mogoče namestiti. Ta različica { $BrandShortName }a zahteva { $MinSupportedVer } ali novejšo. Za več informacij kliknite V redu.
 warn-min-supported-cpu-msg = Žal { $BrandShortName }a ni mogoče namestiti. Ta različica { $BrandShortName }a zahteva procesor s podporo za { $MinSupportedCPU }. Za več informacij kliknite V redu.
-warn-min-supported-osver-cpu-msg = Oprostite, { $BrandShortName } je nemogoče namestiti. Ta različica { $BrandShortName } zahteva različico { $MinSupportedVer } ali novejšo in procesor s podporo { $MinSupportedCPU }. Za več informacij kliknite gumb V redu.
+warn-min-supported-osver-cpu-msg = Oprostite, { $BrandShortName } je nemogoče namestiti. Ta različica { $BrandShortName }a zahteva različico { $MinSupportedVer } ali novejšo in procesor s podporo { $MinSupportedCPU }. Za več informacij kliknite gumb V redu.
 warn-restart-required-uninstall = Za dokončanje predhodnega odstranjevanja programa { $BrandShortName } morate ponovno zagnati vaš računalnik. Ga želite ponovno zagnati zdaj?
-warn-restart-required-upgrade = Da dokončate predhodno nadgradnjo programa { $BrandShortName },  morate svoj računalnik ponovno zagnati. Ga želite ponovno zagnati zdaj?
+warn-restart-required-upgrade = Da dokončate predhodno nadgradnjo programa { $BrandShortName }, morate svoj računalnik ponovno zagnati. Ga želite ponovno zagnati zdaj?
 error-create-directory-prefix = Napaka pri ustvarjanju mape:
 error-create-directory-suffix =
     Kliknite Prekliči za ustavitev namestitve ali
@@ -90,10 +90,10 @@ un-refresh-learn-more = Več o tem
     .accesskey = V
 un-refresh-button = Osveži { $BrandShortName }
     .accesskey = O
-banner-check-existing = Preverjanje obstoječe namestitve ...
-status-install-app = Nameščanje programa { $BrandShortName } ...
-status-uninstall-main = Odstranjevanje programa { $BrandShortName } ...
-status-cleanup = Čiščenje in urejanje ...
+banner-check-existing = Preverjanje obstoječe namestitve …
+status-install-app = Nameščanje programa { $BrandShortName } …
+status-uninstall-main = Odstranjevanje programa { $BrandShortName } …
+status-cleanup = Čiščenje in urejanje …
 un-survey-checkbox-label = Povejte Mozilli, zakaj ste odstranili { $BrandShortName }
 # This string should fit in one line (approximately 65 characters).
 options-summary = Izberite vrsto namestitve in kliknite gumb Naprej.

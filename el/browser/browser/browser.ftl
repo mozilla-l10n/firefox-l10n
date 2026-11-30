@@ -1804,6 +1804,7 @@ trustpanel-clear-cookies-subview-button-cancel = Ακύρωση
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header-redesign =
     .title = Διαγραφή δεδομένων ιστοτόπου για το { $host }
+trustpanel-clear-cookies-description-redesign = Θα αποσυνδεθείτε από τους ιστοτόπους. Ενδέχεται να διαγραφούν εκκρεμή καλάθια αγορών.
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
@@ -1814,6 +1815,7 @@ trustpanel-connection-info-header =
     .title = Πληροφορίες σύνδεσης για το { $host }
 trustpanel-connection-secure = Η σύνδεση αυτού του ιστοτόπου είναι ασφαλής.
 trustpanel-connection-not-secure = Η σύνδεση αυτού του ιστοτόπου δεν είναι ασφαλής.
+trustpanel-connection-not-secure-description = Αποφύγετε την εισαγωγή πληροφοριών, όπως κωδικών πρόσβασης ή πιστωτικών κάρτες, για να προστατευτείτε από υποκλοπές.
 trustpanel-siteinformation-morelink = Περισσότερες πληροφορίες ιστοτόπου
 trustpanel-blocker-see-all = Προβολή όλων
 trustpanel-blocker-see-trackers-button = Προβολή ιχνηλατών
@@ -1855,6 +1857,11 @@ trustpanel-insecure-description = Τα δεδομένα που στέλνετε 
 # Title of the subview opened by trustpanel-fix-site-issue-button.
 trustpanel-site-issue-header =
     .title = Δεν λειτουργεί ο ιστότοπος; Δοκιμάστε αυτά τα βήματα.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Απενεργοποιήστε αυτές τις λειτουργίες μία-μία για να δείτε αν θα λυθεί το πρόβλημα:
 trustpanel-report-broken-site-button = Αναφορά προβληματικού ιστοτόπου
 trustpanel-report-broken-site-description = Η αναφορά σας μάς βοηθά να βελτιώσουμε το { -brand-short-name } για όλους.
 trustpanel-list-label-tracking-cookies =
@@ -1945,6 +1952,7 @@ trustpanel-blocker-section-header2 =
 ## Feature callout shown the first time the tracker count appears in the URL bar
 
 urlbar-trust-icon-tracker-count-callout-title = Προστασία απορρήτου στα μέτρα σας
+urlbar-trust-icon-tracker-count-callout-subtitle = Το { -brand-short-name } καθιστά πιο δύσκολη την καταγραφή σας από εταιρείες. Ανοίξτε την ασπίδα για να δείτε ποιοι ιχνηλάτες αποκλείστηκαν.
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
@@ -1956,7 +1964,15 @@ trustpanel-site-issue-step-etp = Ενισχυμένη προστασία από 
 
 ##  $count (String): the number of trackers blocked.
 
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] Το { -brand-short-name } απέκλεισε <span data-l10n-name="count">{ $count }</span> ιχνηλάτη σε αυτόν τον ιστότοπο
+       *[other] Το { -brand-short-name } απέκλεισε <span data-l10n-name="count">{ $count }</span> ιχνηλάτες σε αυτόν τον ιστότοπο
+    }
+trustpanel-blocker-description-redesign = Αποκλείστηκε η συλλογή πληροφοριών για την περιήγησή σας από αυτούς τους ιχνηλάτες.
 trustpanel-no-trackers-header-redesign = Δεν βρέθηκαν ιχνηλάτες σε αυτόν τον ιστότοπο
+trustpanel-no-trackers-description-redesign = Το { -brand-short-name } έκανε έλεγχο για γνωστούς ιχνηλάτες, αλλά δεν βρήκε κανέναν.
+trustpanel-etp-off-description-redesign = Ενεργοποιήστε την προστασία και το { -brand-short-name } θα αποκλείσει τη συλλογή πληροφοριών για την περιήγησή σας από γνωστούς ιχνηλάτες.
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

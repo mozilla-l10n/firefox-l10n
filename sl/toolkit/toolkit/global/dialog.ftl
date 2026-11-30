@@ -28,5 +28,5 @@ dialog-button-dont-save =
     .label = Ne shrani
     .accesskey = h
 dialog-button-revert =
-    .label = Obrni
+    .label = Povrni
     .accesskey = O

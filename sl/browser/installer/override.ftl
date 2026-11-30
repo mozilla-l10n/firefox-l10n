@@ -36,7 +36,7 @@ nsis-uninstall-btn = Odstrani
 nsis-cancel-btn = Prekliči
 nsis-close-btn = Zapri
     .accesskey = Z
-nsis-browse-btn = Prebrskaj ...
+nsis-browse-btn = Prebrskaj …
     .accesskey = b
 nsis-show-details-btn = Pokaži podrobnosti
     .accesskey = p
@@ -67,7 +67,7 @@ nsis-file-error-no-ignore =
     
     { $FilePath }
     
-    Kliknite gumb Poskusi ponovno, če  želite znova poskusiti, ali pa
+    Kliknite gumb Poskusi ponovno, če želite znova poskusiti, ali pa
     gumb Prekliči za izhod iz namestitve.
 nsis-cant-write = Ni mogoče pisati:{ " " }
 nsis-copy-failed = Kopiranje neuspešno

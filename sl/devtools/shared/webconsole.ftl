@@ -98,7 +98,7 @@ webconsole-warning-group-message-count =
 webconsole-selfxss-ok-string = dovoli lepljenje
 # Variables:
 #   $okString (String) - The text to type, from webconsole-selfxss-ok-string.
-webconsole-selfxss-message = Opozorilo: bodite previdni pri lepljenju vsebine, ki je ne razumete. To lahko napadalcem omogoča krajo vaše identitete ali prevzem nadzora nad vašim računalnikom. Vnesite '{ $okString }' spodaj (ni potrebno pritisniti tipke Enter), da omogočite lepljenje.
+webconsole-selfxss-message = Opozorilo pred prevaro: bodite previdni pri lepljenju vsebine, ki je ne razumete. To lahko napadalcem omogoča krajo vaše identitete ali prevzem nadzora nad vašim računalnikom. Vnesite '{ $okString }' spodaj (ni potrebno pritisniti tipke Enter), da omogočite lepljenje.
 
 ##
 
@@ -326,8 +326,8 @@ webconsole-editor-toolbar-prev-expression-button-tooltip = Prejšnji izraz
 webconsole-editor-toolbar-next-expression-button-tooltip = Naslednji izraz
 # The reverse search mimics the bash-like reverse search of command history,
 # searching commands from the last item backwards.
-webconsole-editor-toolbar-open-reverse-search-tooltip = Odpri zgodovino obratnega iskanja ({ $shortcut })
-webconsole-editor-toolbar-close-reverse-search-tooltip = Zapri zgodovino obratnega iskanja ({ $shortcut })
+webconsole-editor-toolbar-open-reverse-search-tooltip = Odpri obratno iskanje po zgodovini ({ $shortcut })
+webconsole-editor-toolbar-close-reverse-search-tooltip = Zapri obratno iskanje po zgodovini ({ $shortcut })
 webconsole-editor-toolbar-close-button-tooltip = Preklopi nazaj na način v vrstici ({ $shortcut })
 
 ## Console input.

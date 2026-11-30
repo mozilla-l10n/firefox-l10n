@@ -116,7 +116,7 @@ tab-context-close-duplicate-tabs =
     .accesskey = v
 # The following string is displayed on a menuitem "Close Multiple", this closes all duplicate tabs of the selected tab in the tabstrip.
 tab-context-close-duplicate-tabs-alt =
-    .label = Podvoji zavihke
+    .label = Podvojene zavihke
     .accesskey = P
 tab-context-close-duplicate-tabs2 =
     .label = Zapri dvojnike tega zavihka

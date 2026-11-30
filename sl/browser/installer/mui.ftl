@@ -55,7 +55,7 @@ mui-untext-welcome-info-text =
     Pred začetkom odstranitve se prepričajte, da je { $BrandFullNameDA } zaprt.
     
     { $ClickInstructions }
-mui-untext-confirm-title = Odstranjevanje { $BrandFullNameDA }
+mui-untext-confirm-title = Odstranjevanje programa { $BrandFullNameDA }
 mui-untext-confirm-subtitle = { $BrandFullNameDA } boste odstranili s svojega računalnika.
 mui-untext-uninstalling-title = Odstranjevanje poteka
 mui-untext-uninstalling-subtitle = Prosimo, počakajte, medtem ko se { $BrandFullNameDA } odstranjuje.
