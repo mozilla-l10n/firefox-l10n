@@ -6,5 +6,29 @@
 ### Preview strings for the custom browser-icon feature (Bug 2049877), which
 ### will show these strings in about:settings.
 
+
+## Strings for the "Browser icon" sub-page (Windows only), opened from the
+## "Change browser icon" button in the Appearance settings. The sub-page lets
+## people choose which icon appears on the taskbar, desktop, and Start Menu.
+
+appearance-browser-icon-subpage-title =
+    .heading = තවත් නිරූපක
+
+## Icons are organized into two groups: "Standard" and "Bonus". The icons in
+## the "Bonus" group only become available when the user has set the browser
+## as the default and pinned its launcher to the taskbar.
+
+appearance-browser-icon-basic-group =
+    .label = සම්මත
+
+##
+
+appearance-browser-icon-set-default-button =
+    .label = පෙරනිමියට සකසන්න
 appearance-browser-icon-pin-button =
     .label = කාර්ය තීරුවට අමුණන්න
+
+## Icon names
+
+appearance-browser-icon-default =
+    .label = පෙරනිමි

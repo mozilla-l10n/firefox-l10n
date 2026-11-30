@@ -4,6 +4,13 @@
 
 containers-window-close =
     .key = w
+containers-icon-label2 =
+    .label = නිරූපකය
+containers-color-label2 =
+    .label = වර්ණය
+containers-dialog2 =
+    .buttonlabelaccept = සුරකින්න
+    .buttonaccesskeyaccept = S
 containers-dialog =
     .buttonlabelaccept = අහවරයි
     .buttonaccesskeyaccept = D
