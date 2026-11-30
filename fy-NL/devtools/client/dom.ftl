@@ -8,4 +8,4 @@
 # Placeholder for the search box in the DOM panel toolbar.
 dom-panel-filter-placeholder = DOM-paniel filterje
 # Tooltip for the button that refreshes the DOM panel.
-dom-panel-refresh-button-title = Vernieuwen
+dom-panel-refresh-button-title = Fernije

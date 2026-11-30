@@ -334,7 +334,7 @@ webconsole-input-open-editor-button-tooltip = Többsoros szerkesztési módba v�
 # Displayed the first time the multi-line editor mode is used, until dismissed.
 # Variables:
 #   $runShortcut (String) - Shortcut to run the expression (e.g. Ctrl+Enter).
-webconsole-input-editor-onboarding = Lépkedjen gyorsabban a kódban az új többsoros szerkesztőmóddal. Új sorok hozzáadásához használja a <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> ,a futtatáshoz pedig a <span data-l10n-name="run-shortcut">{ $runShortcut }</span> billentyűkombinációt.
+webconsole-input-editor-onboarding = Dolgozzon gyorsabban a kódján az új többsoros szerkesztőmóddal. Új sorok hozzáadásához használja a <span data-l10n-name="enter-key">{ webconsole-enter-key }</span>, a futtatáshoz pedig a <span data-l10n-name="run-shortcut">{ $runShortcut }</span> billentyűkombinációt.
 webconsole-input-editor-onboarding-dismiss = Megértettem!
 # Name of the Enter key, used in the editor onboarding and in the tooltip of
 # the “Run” button.

@@ -912,6 +912,33 @@ urlbar-result-dates-today = { $name } · Hjoed
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Einiget hjoed
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+urlbar-result-flight-status-status-ontime = Op tiid
+urlbar-result-flight-status-status-inflight = Underweis
+urlbar-result-flight-status-status-arrived = Arrivearre
+urlbar-result-flight-status-status-cancelled = Annulearre
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Fertrage oant { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = Noch { $timeLeft }
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.

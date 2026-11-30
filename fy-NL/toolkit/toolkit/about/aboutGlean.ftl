@@ -126,8 +126,7 @@ about-glean-about-data-list-item-about-telemetry =
     Besjoch om troch de fia legacy-telemetry sammele gegevens te blêdzjen
     <a data-l10n-name="about-telemetry-link">about:telemetry</a>.
 about-glean-about-data-list-item-debug-ping-viewer =
-    Besjoch om troch debuglabels te blêdzjen, folsleine pings te besjen, in live-barrensstream te besjen of statistyk-
-    fisualisaasjes te besjen de
+    Besjoch om troch debuglabels te blêdzjen, folsleine pings te besjen, in live-barrensstream te besjen of statistykfisualisaasjes te besjen de
     <a data-l10n-name="glean-debug-ping-viewer">{ glean-debug-ping-viewer-brand-name }</a>.
 about-glean-about-data-list-item-firefox-profiler =
     Brûk foar it opnimmen fan in prestaasjeprofyl en it besjen fan alle opnommen statistiken de

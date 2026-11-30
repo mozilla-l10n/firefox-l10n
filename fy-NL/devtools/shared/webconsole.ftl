@@ -37,7 +37,7 @@ webconsole-stacktrace-anonymous-function = <anonym>
 # Indicates that a stack frame has an async parent.
 # Variables:
 #   $cause (String) - The cause of the async call (e.g. "setTimeout handler").
-webconsole-stacktrace-async-stack = (Asyng: { $cause })
+webconsole-stacktrace-async-stack = (Async: { $cause })
 
 ## Results of console.timeLog() and console.timeEnd().
 ## Variables:
@@ -102,7 +102,7 @@ webconsole-selfxss-message = Scam-warskôging: pas op mei it plakken fan saken d
 # isn’t pretty printed, and original variable mapping is disabled.
 # `Show original variables` should match the checkbox label in the Scopes panel
 # of the debugger.
-webconsole-evaluation-notification-no-original-variable-mapping = Oarspronklike tawizing fan fariabelenammen yn de debugger útskeakele is. Evaluaasjeresultaten binn mooglik net sekuer. Klik op it oanfinkfjild ‘Oarspronklike fariabelen toane’ yn it debugger-scopepaniel om it yn te skeakeljen.
+webconsole-evaluation-notification-no-original-variable-mapping = Oarspronklike tawizing fan fariabelenammen yn de debugger is útskeakele. Evaluaasjeresultaten binne mooglik net sekuer. Klik op it oanfinkfjild ‘Oarspronklike fariabelen toane’ yn it debugger-scopepaniel om it yn te skeakeljen.
 # Tooltip of the arrow used to expand or collapse the details of a message
 # (e.g. the stack trace of console.error()).
 webconsole-message-toggle-details = Berjochtdetails toane/ferstopje.
@@ -216,7 +216,7 @@ webconsole-filter-button-info = Ynfo
 webconsole-filter-button-debug = Debugge
 webconsole-filter-button-css = CSS
 # Tooltip of the CSS button when the filter is not enabled.
-webconsole-filter-button-css-inactive-tooltip = Stylblêden wurde opnij ferwurke om te kontrolearjen op flaters. Ferfarskje de side om ek flaters te sjen fan stylblêden dy’t wizige binne fan Javascript út te sjen.
+webconsole-filter-button-css-inactive-tooltip = Stylblêden wurde opnij ferwurke om te kontrolearjen op flaters. Ferfarskje de side om ek flaters te sjen fan stylblêden dy’t wizige binne fan Javascript út.
 # Requests made with XMLHttpRequest or fetch().
 webconsole-filter-button-xhr = XHR
 # All network requests, e.g. for images or scripts.
@@ -276,7 +276,7 @@ webconsole-reverse-search-close-button-tooltip = Slute ({ $shortcut })
 webconsole-reverse-search-results =
     { $total ->
         [one] 1 resultaat
-       *[other] { $index } of { $total } resultaten
+       *[other] { $index } fan { $total } resultaten
     }
 webconsole-reverse-search-no-result = Gjin resultaten
 webconsole-reverse-search-previous-button-tooltip = Foarige resultaat ({ $shortcut })
@@ -334,7 +334,7 @@ webconsole-input-open-editor-button-tooltip = Oerskeakelje nei mearrigelige bewu
 # Displayed the first time the multi-line editor mode is used, until dismissed.
 # Variables:
 #   $runShortcut (String) - Shortcut to run the expression (e.g. Ctrl+Enter).
-webconsole-input-editor-onboarding = Fier jo koade flugger út mei de nije mearrigelige bewurking. Brûk <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> om nije rigels ta te foegjen en <span data-l10n-name="run-shortcut">{ $runShortcut }</span> om út te fieren.
+webconsole-input-editor-onboarding = Wurkje flugger oan jo koade mei de nije mearrigelige bewurking. Brûk <span data-l10n-name="enter-key">{ webconsole-enter-key }</span> om nije rigels ta te foegjen en <span data-l10n-name="run-shortcut">{ $runShortcut }</span> om út te fieren.
 webconsole-input-editor-onboarding-dismiss = Begrepen!
 # Name of the Enter key, used in the editor onboarding and in the tooltip of
 # the “Run” button.

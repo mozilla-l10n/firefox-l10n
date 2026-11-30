@@ -416,4 +416,4 @@ about-logins-import-report-error =
 
 ## Logins import report page
 
-about-logins-import-report-page-title = Gearfettend rapport ymportearje
+about-logins-import-report-page-title = Gearfettend ymportrapport

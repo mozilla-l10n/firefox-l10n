@@ -72,7 +72,7 @@ fxa-menu-signed-out-message-unverified = Beállítás befejezése
 # signed out - the account they signed out of can no longer be identified, so
 # this copy stands in for the email.
 fxa-menu-signed-out-title = Jelentkezzen be a Syncbe
-fxa-menu-signed-out-description = Ön kijelentkezett.
+fxa-menu-signed-out-description = Ön kijelentkezett
 fxa-avatar-sign-in = Bejelentkezés
 fxa-avatar-sign-up = Regisztráció
 fxa-avatar-tooltip =

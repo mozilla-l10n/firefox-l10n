@@ -171,7 +171,7 @@ restart-button-label = Opnij starte
 
 audio-backend = Audio-backend
 max-audio-channels = Maks kanalen
-sample-rate = Oanrekommandearre samplefrekwinsje
+sample-rate = Samplefrekwinsje fan foarkar
 roundtrip-latency = Retoerlatinsje (standertdeviaasje)
 media-title = Media
 media-output-devices-title = Utfierapparaten

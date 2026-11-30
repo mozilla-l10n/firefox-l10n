@@ -413,3 +413,40 @@ smartwindow-onboarding-default-window =
     .label = Starte yn { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Bewarje en trochgean
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+ai-smart-form-fill-autocomplete-loading = Lade
+ai-smart-form-fill-close-review-button =
+    .label = Slute
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } ljepblêd
+       *[other] { $tabs } ljepblêden
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Boarnen bewurkje
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Boarnen bewurkje
+ai-smart-form-fill-suggested-tabs-heading = Foarstelde ljepblêden
+ai-smart-form-fill-other-tabs-heading = Oare ljeplêden
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Annulearje
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Dien
+ai-smart-form-fill-fill-form-button =
+    .label = Formulier ynfolje
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Fjild
+ai-smart-form-fill-cancel-review-button =
+    .label = Annulearje
+ai-smart-form-fill-finding-suggestions = Suggestjes sykje
+ai-smart-form-fill-no-suggestions-heading = Gjin suggestjes fûn
+ai-smart-form-fill-try-again-button =
+    .label = Opnij probearje
