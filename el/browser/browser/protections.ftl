@@ -169,40 +169,40 @@ monitor-resolve-breaches-link = Επίλυση παραβιάσεων
 ##   $percentage (Number) - Percentage this type of tracker contributes to the whole graph
 
 bar-tooltip-social =
-    .title = Ιχνηλάτες κοινωνικών δικτύων
     .aria-label =
         { $count ->
             [one] { $count } ιχνηλάτης κοινωνικών δικτύων ({ $percentage }%)
-           *[other] { $count } ιχνηλάτες κοινωνικών δικτύων { $percentage }%)
+           *[other] { $count } ιχνηλάτες κοινωνικών δικτύων ({ $percentage }%)
         }
+    .title = Ιχνηλάτες κοινωνικών δικτύων
 bar-tooltip-cookie =
-    .title = Cookie καταγραφής μεταξύ ιστοτόπων
     .aria-label =
         { $count ->
             [one] { $count } cookie καταγραφής μεταξύ ιστοτόπων ({ $percentage }%)
            *[other] { $count } cookie καταγραφής μεταξύ ιστοτόπων ({ $percentage }%)
         }
+    .title = Cookie καταγραφής μεταξύ ιστοτόπων
 bar-tooltip-tracker =
-    .title = Περιεχόμενο καταγραφής
     .aria-label =
         { $count ->
             [one] { $count } περιεχόμενο καταγραφής ({ $percentage }%)
            *[other] { $count } περιεχόμενα καταγραφής ({ $percentage }%)
         }
+    .title = Περιεχόμενο καταγραφής
 bar-tooltip-fingerprinter =
-    .title = Fingerprinter
     .aria-label =
         { $count ->
             [one] { $count } fingerprinter ({ $percentage }%)
            *[other] { $count } fingerprinter ({ $percentage }%)
         }
+    .title = Fingerprinter
 bar-tooltip-cryptominer =
-    .title = Cryptominer
     .aria-label =
         { $count ->
             [one] { $count } cryptominer ({ $percentage }%)
            *[other] { $count } cryptominer ({ $percentage }%)
         }
+    .title = Cryptominer
 # Privacy Metrics Card
 privacy-metrics-title = Προστασία απορρήτου
 # Variables:

@@ -19,7 +19,7 @@
 # messages from all processes, not just the parent process.
 browserconsole-multiprocess-title = Browser-Konsole für mehrere Prozesse
 # Used when the pref is set to "parent-process".
-browserconsole-parent-process-title = Browser-Konsole für übergeordneten Prozesses
+browserconsole-parent-process-title = Browser-Konsole für den übergeordneten Prozess
 
 ##
 
@@ -203,7 +203,7 @@ webconsole-filtered-messages-by-text =
 webconsole-filtered-messages-by-text-tooltip =
     { $count ->
         [one] { $count } Eintrag durch Textfilter ausgeblendet
-       *[other] { $count } Einträge durch Filter ausgeblendet
+       *[other] { $count } Einträge durch Textfilter ausgeblendet
     }
 webconsole-close-split-console-button-tooltip = Zusätzliche Konsole schließen (Esc)
 
@@ -233,7 +233,7 @@ webconsole-filter-button-content-tooltip = Nachrichten von Web-Inhalten anzeigen
 
 ## Console Settings menu.
 
-webconsole-settings-button-tooltip = Konsole-Einstellungen
+webconsole-settings-button-tooltip = Konsolen-Einstellungen
 webconsole-settings-timestamps =
     .label = Zeitstempel anzeigen
     .title = Falls aktiviert, wird für alle Ein- und Ausgaben in der Web-Konsole ein Zeitstempel angezeigt.
@@ -323,7 +323,7 @@ webconsole-editor-toolbar-next-expression-button-tooltip = Nächster Ausdruck
 # searching commands from the last item backwards.
 webconsole-editor-toolbar-open-reverse-search-tooltip = Öffnen der Chronik-Rückwärtssuche ({ $shortcut })
 webconsole-editor-toolbar-close-reverse-search-tooltip = Schließen der Chronik-Rückwärtssuche ({ $shortcut })
-webconsole-editor-toolbar-close-button-tooltip = Zu Einzeilenmodus zurück wechseln ({ $shortcut })
+webconsole-editor-toolbar-close-button-tooltip = Zum Einzeilenmodus zurückwechseln ({ $shortcut })
 
 ## Console input.
 

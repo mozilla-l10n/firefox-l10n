@@ -23,4 +23,4 @@ dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() sollte 
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
-dom-deprecated-mathml-mo-explicit-accent = Das Setzen des Akzent-Attributs für mo-Elemente sollte nicht mehr verwendet werden. Stattdessen das "{ $attribute }"-Attribut auf "{ $element }" verwenden.
+dom-deprecated-mathml-mo-explicit-accent = Das Setzen des accent-Attributs für mo-Elemente sollte nicht mehr verwendet werden. Stattdessen das "{ $attribute }"-Attribut auf "{ $element }" verwenden.

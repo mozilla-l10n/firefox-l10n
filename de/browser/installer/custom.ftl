@@ -78,7 +78,7 @@ warn-restart-required-upgrade = Der Computer muss neu gestartet werden, um ein v
 error-create-directory-prefix = Fehler beim Erstellen des Ordners:
 error-create-directory-suffix =
     Klicken Sie auf Abbrechen, um die Installation zu stoppen oder
-    wiederholen, um es erneut zu versuchen.
+    auf Wiederholen, um es erneut zu versuchen.
 un-confirm-page-title = { $BrandFullName } deinstallieren
 un-confirm-uninstalled-from = { $BrandShortName } wird von folgendem Ort deinstalliert:
 un-refresh-page-title = Stattdessen { $BrandShortName } bereinigen?

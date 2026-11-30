@@ -20,7 +20,7 @@ unknowncontenttype-open-with =
     .label = Άνοιγμα με
     .accesskey = ν
 unknowncontenttype-other =
-    .label = Άλλο...
+    .label = Άλλο…
 unknowncontenttype-choose-handler =
     .label =
         { PLATFORM() ->

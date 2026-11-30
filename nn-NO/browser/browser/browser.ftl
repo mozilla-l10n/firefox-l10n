@@ -918,6 +918,20 @@ urlbar-result-dates-ends-today = { $name } · Sluttar i dag
 urlbar-result-flight-status-status-ontime = I rute
 urlbar-result-flight-status-status-inflight = I lufta
 urlbar-result-flight-status-status-cancelled = Kansellert
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = Flystatusforslag
 
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
@@ -938,6 +952,12 @@ urlbar-result-sports-team-names = { $homeTeam } mot { $awayTeam }
 urlbar-result-sports-game-date-with-time = { $date } kl. { $time }
 urlbar-result-sports-status-live = Direkte
 urlbar-result-sports-status-final = Finale
+urlbar-result-menu-dont-show-sports = Ikkje vis sportsforslag
+    .accesskey = k
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Sportsforslag
 
 ## Strings used for buttons in the urlbar
 
@@ -1757,6 +1777,8 @@ trustpanel-description-enabled-insecure = { -brand-product-name } oppdaga noko m
 trustpanel-header-disabled = Du har slått av vern
 trustpanel-description-disabled = { -brand-product-name } er deaktivert. Vi føreslår at du skrur på vernet igjen.
 trustpanel-clear-cookies-button = Slett infokapslar og nettstad-data
+trustpanel-delete-site-data-button = Slett nettstad-data
+trustpanel-fix-site-issue-button = Fiks nettstadproblem
 trustpanel-privacy-link = Personverninnstillingar
 trustpanel-manage-settings-button = Handsam innstillingar
 # Variables
