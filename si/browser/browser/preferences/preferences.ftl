@@ -240,6 +240,9 @@ browser-layout-vertical-tabs2 =
     .description = පැති තීරුවේ පටිති ඇත
     .label = සිරස් පටිති
     .title = පැති තීරුවේ පටිති ඇත
+browser-layout-show-sidebar2 =
+    .description = ඔබගේ ප්‍රධාන දැක්ම හැර නොයා පොත්යොමු, දුරකථනයේ පටිති, කෘතිම බුද්ධි කතා ක්‍රමලේඛ සහ තවත් දේ වෙත ඉක්මනින් ප්‍රවේශ වන්න.
+    .label = පැතිතීරුව පෙන්වන්න
 
 ## General Section - Language & Appearance
 
@@ -253,6 +256,8 @@ preferences-web-appearance-choice-light2 =
 preferences-web-appearance-choice-dark2 =
     .label = අඳුරු
     .title = අඩවියේ පසුබිම් හා අන්තර්ගතය සඳහා අඳුරු පෙනුමක් යොදාගන්න.
+web-appearance-group =
+    .aria-label = අඩවියේ පෙනුම
 preferences-web-appearance-link =
     .label = දිගු සහ තේමා තුළ { -brand-short-name } තේමා කළමනාකරණය කරන්න
 preferences-contrast-control-off =
@@ -281,6 +286,18 @@ preferences-zoom-text-only =
     .accesskey = t
 language-header = භාෂාව
 choose-language-description = පිටු පෙන්වීම සඳහා ඔබ කැමති භාෂාවක් තෝරන්න
+# The pattern used to generate strings presented to the user in the
+# website languages selection list.
+#
+# Example:
+#   Icelandic
+#   Spanish (Chile)
+#
+# Variables:
+#   $locale (String) - A name of the locale (for example: "Icelandic", "Spanish (Chile)")
+website-remove-language-button =
+    .aria-label = { $locale } ඉවත් කරන්න
+    .title = { $locale } ඉවත් කරන්න
 choose-button =
     .label = තෝරන්න…
     .accesskey = o
@@ -296,6 +313,8 @@ fx-translate-web-pages = { -translations-brand-name }
 translate-exceptions =
     .label = හැරදැමීම්...
     .accesskey = x
+settings-translations-subpage-automatic-translation-header =
+    .label = ස්වයංක්‍රිය පරිවර්තනය
 settings-translations-subpage-never-translate-header =
     .label = මෙම භාෂා කිසිවිටෙක පරිවර්තනය නොකරන්න
 settings-translations-subpage-language-select-option =
@@ -970,6 +989,9 @@ forms-additional-protections-header =
 forms-primary-pw-use =
     .label = ප්‍රාථමික මුරපදයක් යොදා ගන්න
     .accesskey = U
+# Label for button to disable primary password.
+forms-primary-pw-turn-off =
+    .label = අක්‍රිය කරන්න
 # This operation requires the user to authenticate with the operating system (device sign-in)
 forms-os-reauth =
     .label = මුරපද පිරවීම සහ කළමනාකරණයට උපාංගයේ පිවිසුම වුවමනාය
@@ -1015,12 +1037,19 @@ autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
 ## Privacy section - Autofill
 
+# Security codes are the CVV/CVC card codes
+autofill-payment-methods-save-security-codes-checkbox =
+    .label = ආරක්‍ෂණ කේත සුරකින්න
+    .accesskey = c
 payments-delete-payment-prompt-confirm-button = මකන්න
 payments-delete-payment-prompt-cancel-button = අවලංගු
 payments-delete-payment-button-label =
     .aria-label = මකන්න
 payments-edit-payment-button-label =
     .aria-label = සංස්කරණය
+autofill-addresses-checkbox-message =
+    .label = ලිපින සුරැකීම හා ස්වයං පිරවීම
+    .accesskey = S
 addresses-list-header =
     .label = ලිපින
 addreses-delete-address-button-label =
