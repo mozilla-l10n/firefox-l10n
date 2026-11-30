@@ -66,6 +66,9 @@ about-logging-preset-gfx-description = Модулі журнала для дыя
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Модулі журнала для дыягностыкі праблем, характэрных для Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Метад уводу
 # IME is a component of the operating system used to input Asian languages.
 about-logging-preset-ime-description = Модулі журналаў для дыягностыкі праблем з клавіятурай, у тым ліку з рэдактарам метадаў уводу (IME)
 about-logging-preset-custom-label = Уласная

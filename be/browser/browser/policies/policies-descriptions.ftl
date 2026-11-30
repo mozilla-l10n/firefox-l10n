@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Дазволіць дыялогавыя во�
 policy-AppAutoUpdate = Уключыць або выключыць аўтаматычнае абнаўленне праграмы.
 policy-AppUpdatePin = Не дазваляць { -brand-short-name } абнаўляцца за межы ўказанай версіі.
 policy-AppUpdateURL = Задаць свой URL-адрас для абнаўлення праграмы.
+policy-Authentication2 = Наладзіць інтэграваную аўтэнтыфікацыю для сайтаў, якія яе падтрымліваюць, і якія схемы HTTP-аўтэнтыфікацыі выключаны.
 policy-Authentication = Наладзіць інтэграваную аўтарызацыю для сайтаў, якія яе падтрымліваюць.
 policy-AutofillAddressEnabled = Уключыць аўтазапаўненне для адрасоў.
 policy-AutofillCreditCardEnabled = Уключыць аўтазапаўненне для спосабаў аплаты.

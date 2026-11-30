@@ -155,7 +155,7 @@ neterror-proxy-resolve-failure-settings = Pārliecinies, ka starpniekservera ies
 neterror-proxy-resolve-failure-connection = Jāpārliecinās, ka datora tīkla savienojums ir darba kārtībā.
 neterror-proxy-resolve-failure-firewall = Ja dators vai tīkls tiek aizsargāts ar ugunsmūri vai starpniekserveri, jāpārliecinās, ka { -brand-short-name } ir atļauts piekļūt tīmeklim.
 neterror-proxy-connect-failure-settings = Pārliecinies, ka starpniekservera iestatījumi ir pareizi!
-neterror-proxy-connect-failure-contact-admin = Sazinieties ar savu tīkla administratoru, lai pārliecinātos, ka starpniekserveris strādā korekti.
+neterror-proxy-connect-failure-contact-admin = Jāsazināš ar tīkla pārvaldītāju, lai pārliecinātos, ka starpniekserveris darbojas.
 neterror-content-encoding-error = Lūgums sazināties ar tīmekļvietnes īpašniekiem, lai ziņotu par šo sarežģījumu.
 neterror-unsafe-content-type = Lūgums sazināties ar tīmekļvietnes īpašniekiem, lai ziņotu par šo sarežģījumu.
 # Variables:
