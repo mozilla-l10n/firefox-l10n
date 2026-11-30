@@ -676,7 +676,7 @@ performance-limit-content-process-blocked-desc = 仅在多进程 { -brand-short-
 # Variables:
 #   $num (number) - Default value of the `dom.ipc.processCount` pref.
 performance-default-content-process-count =
-    .label = { $num } (默认)
+    .label = { $num }（默认）
 performance-group =
     .label = 性能
 performance-use-recommended-settings-checkbox-2 =

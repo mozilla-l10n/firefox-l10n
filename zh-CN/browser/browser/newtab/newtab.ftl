@@ -1686,7 +1686,7 @@ newtab-sports-widget-world-cup-champions = 2026 年世界杯冠军
 #   $date (Date) - The match start time
 newtab-sports-widget-match-time = { DATETIME($date, hour: "2-digit", minute: "2-digit") }
 newtab-sports-widget-match-full-time = 全场
-newtab-sports-widget-match-halftime = 中场
+newtab-sports-widget-match-halftime = 中场休息
 newtab-sports-widget-match-extra-time = 加时赛
 newtab-sports-widget-match-penalties = 点球决胜
 # Separator shown between two teams in a placeholder match row when no upcoming
