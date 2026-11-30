@@ -35,7 +35,7 @@ webconsole-commands-blocked-url = Os pedidos para endereços contendo “{ $url 
 # Displayed when the :unblock command is successful.
 # Variables:
 #   $url (String) - The URL filter.
-webconsole-commands-unblocked-url = Filtro de bloqueio "{ $url }" removido
+webconsole-commands-unblocked-url = Filtro de bloqueio “{ $url }” removido
 # Displayed when no filter is passed to the :block or :unblock commands.
 webconsole-commands-block-arg-missing = Não foi especificado nenhum filtro
 

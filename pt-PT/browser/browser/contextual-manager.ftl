@@ -15,6 +15,7 @@ contextual-manager-more-options-popup =
 
 contextual-manager-passwords-command-create = Adicionar palavra-passe
 contextual-manager-passwords-command-import-from-browser = Importar de outro navegador…
+contextual-manager-passwords-command-import = Importar de um ficheiro…
 contextual-manager-passwords-command-export = Exportar palavras-passe
 contextual-manager-passwords-command-remove-all = Remover todas as palavras-passe
 contextual-manager-passwords-command-delete-all = Apagar todas as palavras-passe

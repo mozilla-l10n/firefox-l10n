@@ -94,7 +94,7 @@ webconsole-warning-group-message-count =
 webconsole-selfxss-ok-string = permitir colagem
 # Variables:
 #   $okString (String) - The text to type, from webconsole-selfxss-ok-string.
-webconsole-selfxss-message = Aviso de fraude: tenha cuidado ao colar coisas que não entende. Isto poderia permitir o roubo de identidade ou tomar o controlo do seu computador. Por favor digite ‘{ $okString }‘ abaixo (não é necessário pressionar enter) para permitir a colagem.
+webconsole-selfxss-message = Aviso de fraude: tenha cuidado ao colar coisas que não entende. Isto poderia permitir o roubo de identidade ou tomar o controlo do seu computador. Por favor digite ‘{ $okString }’ abaixo (não é necessário pressionar enter) para permitir a colagem.
 
 ##
 
