@@ -16,12 +16,24 @@ a11y-action-open = Apri
 a11y-action-close = Chiudi
 a11y-action-switch = Aziona
 a11y-action-click = Fai clic
+a11y-action-collapse = Comprimi
+a11y-action-expand = Espandi
+a11y-action-activate = Attiva
+a11y-action-cycle = Ripeti
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = complementare
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] contenuto
+       *[other] informazioni sul contenuto
+    }
+a11y-landmark-region = regione
 a11y-landmark-main = principale
 a11y-landmark-navigation = navigazione
 a11y-landmark-search = ricerca
@@ -30,14 +42,42 @@ a11y-landmark-search = ricerca
 
 # The role description for the web content area.
 a11y-role-html-content = Contenuto HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = applicazione
 # The role description for a tab button.
 a11y-role-tab = scheda
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = termine
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definizione
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = campo di ricerca testo
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = campo data
 a11y-role-alert = avviso
 a11y-role-alert-dialog = finestra di avviso
+a11y-role-dialog = finestra di dialogo
+a11y-role-article = articolo
+a11y-role-document = documento
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = figura
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = titolo
+a11y-role-log = registro
+a11y-role-marquee = testo scorrevole
+a11y-role-math = matematica
+a11y-role-note = nota
+a11y-role-status = stato applicazione
+a11y-role-timer = timer
+a11y-role-tooltip = suggerimento
+a11y-role-separator = separatore
+a11y-role-tab-panel = pannello schede
+# The role description for the HTML mark element.
+a11y-role-highlight = evidenziato
+# The role description for the HTML details element.
+a11y-role-details = dettagli
+# The role description for the HTML summary element.
+a11y-role-summary = sommario
 
 ## Values reported to accessibility clients.
 
