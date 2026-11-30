@@ -1804,7 +1804,7 @@ content-blocking-warning-title-2 = Dažas vietnes var nedarboties ar stingru aiz
 content-blocking-warning-title-custom = Dažas vietnes var nedarboties ar pielāgotu aizsardzību pret izsekošanu
 # “Fix site issues” references the string content-blocking-exceptions-subheader
 content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } iesaka izmantot iestatījumus “Novērst vietnes nepilnības”, lai samazinātu bojātu vietnes iespēju un satura apjomu. Ja vietne šķiet bojāta, tajā jāmēģina izslēgt aizsardzība pret izsekošanu, lai ielādētu visu saturu.
-content-blocking-warning-learn-how = Uzziniet kā
+content-blocking-warning-learn-how = Uzzini, kā
 content-blocking-baseline-exceptions-3 =
     .description = Palīdz ielādēt vietnes un iespējas ar tikai būtisku daļu, kas var saturēt izsekotājus, atļaušanu. Nosedz vairumu izplatīto nebūšanu.
     .label = Novērst būtiskas vietņu nepilnības (ieteicams)

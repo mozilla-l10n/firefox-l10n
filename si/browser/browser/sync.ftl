@@ -13,8 +13,8 @@ fxa-signout-dialog2-checkbox = මෙම උපාංගයෙන් දත්�
 fxa-menu-sync-settings =
     .label = සමමුහූර්ත සැකසුම්
 fxa-menu-turn-on-sync =
-    .value = සමමුහූර්තය සක්‍රිය කරන්න
-fxa-menu-turn-on-sync-default = සමමුහූර්තය සක්‍රිය කරන්න
+    .value = සමමුහුර්තය සක්‍රිය කරන්න
+fxa-menu-turn-on-sync-default = සමමුහුර්තය සක්‍රිය කරන්න
 fxa-menu-connect-another-device =
     .label = අන් උපාංගයක් සබඳින්න...
 # This is shown dynamically within "Send tab to device" in fxa menu.

@@ -248,7 +248,7 @@ onboarding-easy-setup-security-and-privacy-title = ඔබට ආරක්‍ෂ�
 onboarding-easy-setup-security-and-privacy-subtitle = අපගේ ලාභ නොලබන පිටුබලයක් සහිත අතිරික්සුව අන්තර්ජාලය පුරා ඔබව රහසින් ලුහුබඳින සමාගම් නවත්වයි.
 # Mobile download screen
 onboarding-mobile-download-security-and-privacy-title = ඔබ උපාංග අතර පනින විට සංකේතිතව සිටින්න
-onboarding-mobile-download-security-and-privacy-subtitle = ඔබ සමමුහූර්ත විට, { -brand-short-name } ඔබගේ මුරපද, පොත්යොමු සහ අනෙකුත් දෑ සංකේතනය කරයි. තවද ඔබගේ වෙනත් උපාංග වලින් පටිති ඇහිඳීමට හැකිය.
+onboarding-mobile-download-security-and-privacy-subtitle = ඔබ සමමුහුර්ත විට, { -brand-short-name } ඔබගේ මුරපද, පොත්යොමු සහ අනෙකුත් දේ සංකේතනය කරයි. තවද ඔබගේ වෙනත් උපාංග වලින් පටිති ඇහිඳීමට හැකිය.
 # Gratitude screen
 onboarding-gratitude-security-and-privacy-title = { -brand-short-name } ඔබ සමඟයි
 onboarding-gratitude-security-and-privacy-subtitle = මොසිල්ලා පදනම මගින් පිටුබලය ලබන { -brand-short-name } භාවිතා කිරීමට තුති. ඔබගේ සහාය ඇතිව සැවොම සඳහා ප්‍රවේශ්‍ය සහ ආරක්‍ෂිත අන්තර්ජාලයක් ගොඩනගමින් සිටින්නෙමු.
@@ -286,8 +286,6 @@ multi-profile-callout-cta = පැතිකඩක් සාදන්න
 
 ## Desktop to Mobile Adoption feature callout strings
 
-# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
-desktop-to-mobile-subtitle = දුරකථනයට { -brand-product-name } බාගැනීම සඳහා QR කේතය සුපිරික්සන්න. ස්ථාපනයෙන් පසු, ඔබගේ මුරපද, පොත්යොමු සහ තවත් දේ වෙත ප්‍රවේශයට “දුරකථනයට සමමුහූර්තය” තෝරන්න.
 desktop-to-mobile-qr-code-alt =
     .aria-label = දුරකථනයට { -brand-product-name } බාගැනීමට QR කේතය
 

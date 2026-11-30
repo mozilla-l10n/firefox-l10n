@@ -22,7 +22,7 @@ callout-firefox-view-recently-closed-subtitle = ඔබ වසා දැමූ �
 # access to the same browsing experience when moving from one browser to another.
 # Alternative: ”Improve your browsing experience with tab pickup”
 continuous-onboarding-firefox-view-tab-pickup-title = පටිති ඇහිඳීම සමඟින් කඩිසරව පිරික්සන්න
-continuous-onboarding-firefox-view-tab-pickup-subtitle = ඕනෑම උපාංගයකින් ඔබගේ විවෘත පටිති වෙත ප්‍රවේශ වන්න. තවද පොත්යොමු, මුරපද සහ තවත් දෑ සමමුහූර්ත කරන්න.
+continuous-onboarding-firefox-view-tab-pickup-subtitle = ඕනෑම උපාංගයකින් ඔබගේ විවෘත පටිති වෙත ප්‍රවේශ වන්න. තවද පොත්යොමු, මුරපද සහ තවත් දෑ සමමුහුර්ත කරන්න.
 continuous-onboarding-firefox-view-tab-pickup-primary-button-label = පටන් ගන්න
 
 ## PDF.js Feature Tour Strings
@@ -89,7 +89,7 @@ taskbar-tabs-callout-primary-button-v3 = කාර්ය තීරුවට අ�
 
 ## Windows 10 EoS Sync messages group 1 callouts
 
-windows-10-eos-sync-new-device-primary-label = සමමුහූර්ත කරන්න
+windows-10-eos-sync-new-device-primary-label = සමමුහුර්ත කරන්න
 windows-10-eos-sync-dismiss-button-label = ඉවතලන්න
 windows-10-eos-sync-callout-primary-advance-button-label = ඊළඟ
 

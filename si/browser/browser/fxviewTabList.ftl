@@ -72,4 +72,4 @@ fxviewtabrow-unmute-tab-button-no-context =
     .title = පටිත්ත නොනිහඬ
 fxviewtabrow-send-to-mobile-connect-device = පටිති යැවීමට උපාංගයක් සම්බන්‍ධ කරන්න
 fxviewtabrow-send-to-mobile-sign-in = පටිති යැවීමට පිවිසෙන්න
-fxviewtabrow-send-to-mobile-turn-on-sync = සමමුහූර්තය සක්‍රිය කර පටිති යවන්න
+fxviewtabrow-send-to-mobile-turn-on-sync = සමමුහුර්තය සක්‍රිය කර පටිති යවන්න

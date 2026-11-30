@@ -617,3 +617,11 @@ hnt-card-import-body = 从其他浏览器导入书签、密码等数据。
 hnt-card-import-primary-button = 导入数据
 hnt-card-default-primary-button = 用 { -brand-short-name } 打开链接
 hnt-card-pin-header = 一键打开 { -brand-short-name }
+hnt-card-pin-body =
+    { PLATFORM() ->
+        [macos] 从程序坞快速开始浏览，享受全程护航。
+       *[other] 从任务栏快速开始浏览，享受全程护航。
+    }
+hnt-card-mobile-body = 下载移动版 { -brand-product-name }，随时随地享受额外隐私保护。
+hnt-card-wallpaper-body = 换上喜爱的背景，让这一页亲切如家。
+hnt-card-wallpaper-primary-button = 开始定制

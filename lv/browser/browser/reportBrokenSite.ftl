@@ -8,7 +8,7 @@ report-broken-site-panel-header =
     .title = Ziņot par salauztu vietni
 report-broken-site-panel-intro-text2 = Tavs ziņojums palīdz mums uzlabot { -brand-product-name } ikvienam.
 report-broken-site-panel-intro-text = Jūsu ziņojums palīdz mums izprast un novērst problēmas pakalpojumā { -brand-product-name }, lai tas būtu labāks ikvienam.
-report-broken-site-panel-learn-more-link = Uzziniet vairāk
+report-broken-site-panel-learn-more-link = Uzzināt vairāk
 # Label above the address of the page being reported.
 report-broken-site-panel-site-address-label = Vietnes adrese
 report-broken-site-panel-url-label = Bojātas vietnes URL

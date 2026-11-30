@@ -1888,7 +1888,7 @@ newtab-nova-customization-callout-primary-button =
 
 # Context menu item: toggle the clock card off.
 newtab-clock-widget-menu-hide = Slēpt pulksteni
-newtab-clock-widget-menu-learn-more = Uzziniet vairāk
+newtab-clock-widget-menu-learn-more = Uzzināt vairāk
 newtab-clock-widget-menu-edit = Labot pulksteņus
 newtab-clock-widget-menu-switch-to-12h = Pārslēgties uz 12 stundu formātu
 newtab-clock-widget-menu-switch-to-24h = Pārslēgties uz 24 stundu formātu

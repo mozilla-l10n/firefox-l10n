@@ -110,7 +110,7 @@ appmenu-remote-tabs-connectdevice =
     .label = අන් උපාංගයක් සබඳින්න
 appmenu-remote-tabs-welcome = ඔබගේ අනෙකුත් උපාංගවල පටිති ලේඛනයක් බලන්න.
 appmenu-remote-tabs-unverified = ඔබගේ ගිණුම සත්‍යාපනය කළ යුතුයි.
-appmenuitem-fxa-toolbar-sync-now2 = සමමුහූර්ත කරන්න
+appmenuitem-fxa-toolbar-sync-now2 = සමමුහුර්ත කරන්න
 appmenuitem-fxa-sign-in = { -brand-product-name } වෙත පිවිසෙන්න
 appmenuitem-fxa-manage-account = ගිණුම කළමනාකරණය
 fxa-menu-sync-status-on = සමමුහුර්තය සක්‍රියයි
@@ -157,7 +157,7 @@ appmenu-account-header = ගිණුම
 # 3 hours ago, etc.)
 appmenu-fxa-last-sync = අවසාන සමමුහුර්තය { $time }
     .label = අවසාන සමමුහුර්තය { $time }
-appmenu-fxa-sync-and-save-data2 = සමමුහූර්ත කර සුරකින්න
+appmenu-fxa-sync-and-save-data2 = සමමුහුර්ත කර සුරකින්න
 appmenu-fxa-signed-in-label = පිවිසෙන්න
 # Sign-in promo shown in the app menu when signed out and no menu message or
 # update banner is present, prompting the user to sign in and sync. The user can
@@ -251,7 +251,7 @@ appmenu-search-history =
 appmenu-sync-promo-signin-cta = පිවිසෙන්න
 appmenu-sync-promo-turnonsync =
     .heading = ඔබගේ පටිකි සහ ඉතිහාසය සමමුහුර්ත කරන්න
-appmenu-sync-promo-turnonsync-cta = සමමුහූර්තය සක්‍රිය කරන්න
+appmenu-sync-promo-turnonsync-cta = සමමුහුර්තය සක්‍රිය කරන්න
 
 ## Help panel
 

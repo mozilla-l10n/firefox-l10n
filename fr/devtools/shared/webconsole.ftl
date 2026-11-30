@@ -345,7 +345,7 @@ webconsole-input-open-javascript-file = Ouvrir un fichier JavaScript
 webconsole-input-open-javascript-file-filter = Fichiers JavaScript
 # Name used for the main thread of execution of the page in the evaluation
 # context selector.
-webconsole-input-selector-top = En haut
+webconsole-input-selector-top = Principal
 webconsole-input-selector-tooltip = Sélectionner le contexte d’évaluation
 
 ## Labels of groups of similar warnings.

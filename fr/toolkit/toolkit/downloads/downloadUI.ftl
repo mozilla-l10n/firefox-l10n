@@ -49,7 +49,7 @@ download-ui-confirm-quit-message = { -brand-short-name } tentera de reprendre le
 download-ui-confirm-quit-button = Quitter { -brand-short-name }
 download-ui-confirm-offline-title =
     { $downloadsCount ->
-        [1] Arrêter 1 téléchargement et le passer hors connexion ?
+        [1] Arrêter 1 téléchargement et passer hors connexion ?
        *[other] Arrêter { $downloadsCount } téléchargements et passer hors connexion ?
     }
 download-ui-confirm-offline-message = { -brand-short-name } tentera de reprendre les téléchargements une fois la connexion rétablie, mais leur progression risque d’être perdue.

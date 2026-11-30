@@ -1814,6 +1814,8 @@ trustpanel-site-information-header =
 trustpanel-connection-info-header =
     .title = Tilkoblingsinformasjon for { $host }
 trustpanel-connection-secure = Tilkoblingen til dette nettstedet er sikker.
+trustpanel-connection-not-secure = Tilkoblingen til dette nettstedet er ikke sikker.
+trustpanel-connection-not-secure-description = Unngå å skrive inn opplysninger som passord eller kredittkortinformasjon for å redusere risikoen for at de blir stjålet.
 trustpanel-siteinformation-morelink = Mer informasjon om nettstedet
 trustpanel-blocker-see-all = Vis alle
 trustpanel-blocker-see-trackers-button = Se sporere
@@ -1855,6 +1857,13 @@ trustpanel-insecure-description = Dataene du sender til dette nettstedet er ikke
 # Title of the subview opened by trustpanel-fix-site-issue-button.
 trustpanel-site-issue-header =
     .title = Fungerer ikke nettstedet? Prøv disse stegene.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Slå av disse for å se om det løser problemet:
+trustpanel-report-broken-site-button = Rapporter problem med et nettsted
+trustpanel-report-broken-site-description = Rapporten din hjelper oss med å forbedre { -brand-short-name } for alle.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } sporingsinfokapsel på tvers av nettsteder
@@ -1939,6 +1948,18 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> sporer blokkert på dette nettstedet
        *[other] <span data-l10n-name="count">{ $count }</span> sporere blokkert på dette nettstedet
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Personvern på dine premisser
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Utvidelser
+trustpanel-site-issue-step-vpn = Innebygd VPN
+trustpanel-site-issue-step-etp = Utvidet sporingsbeskyttelse
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

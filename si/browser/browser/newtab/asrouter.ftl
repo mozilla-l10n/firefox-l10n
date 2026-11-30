@@ -61,8 +61,8 @@ cfr-doorhanger-extension-total-users =
 
 ## Mozilla Account messages
 
-cfr-doorhanger-bookmark-fxa-header = පොත්යොමු ඕනෑම තැනකට සමමුහූර්ත කරන්න.
-cfr-doorhanger-bookmark-fxa-link-text = පොත්යොමු දැන් සමමුහූර්ත කරන්න…
+cfr-doorhanger-bookmark-fxa-header = පොත්යොමු ඕනෑම තැනකට සමමුහුර්ත කරන්න.
+cfr-doorhanger-bookmark-fxa-link-text = පොත්යොමු දැන් සමමුහුර්ත කරන්න…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = බොත්තම වසන්න
     .title = වසන්න
