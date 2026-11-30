@@ -384,6 +384,7 @@ aiwindow-starter-dismiss =
 
 ## Single-page onboarding
 
+smartwindow-onboarding-title = La oss tilpasse han for deg
 smartwindow-onboarding-model-label = Vel KI-modell
 smartwindow-onboarding-model-auto = Automatisk
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.

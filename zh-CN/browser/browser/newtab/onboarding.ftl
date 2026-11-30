@@ -601,7 +601,7 @@ onboarding-theme-picker-button-label = 保存并继续
 # Default accessible name for the row of pills used to move between carousel
 # cards. String means `Highlights of a feature` (feature is a noun).
 onboarding-carousel-nav =
-    .aria-label = 亮点功能
+    .aria-label = 功能亮点
 
 ## Welcome Back Onboarding
 
@@ -612,6 +612,9 @@ welcome-back-onboarding-secondary-button-label = 了解更多新功能
 welcome-back-onboarding-pill-label-tabs = 整理标签页
 welcome-back-onboarding-pill-label-vpn = 内置 VPN
 welcome-back-onboarding-pill-label-pdf = PDF 工具
+welcome-back-onboarding-card-label-tabs = 使用垂直标签页和群组，让标签页井井有条
+welcome-back-onboarding-card-label-pdf = 编辑 PDF，添加高亮、签名
+welcome-back-onboarding-card-tilebutton-label = 试试看
 
 ## New Tab Onboarding cards
 
@@ -625,10 +628,15 @@ hnt-card-pin-body =
        *[other] 从任务栏快速开始浏览，享受全程护航。
     }
 hnt-card-mobile-body = 下载移动版 { -brand-product-name }，随时随地享受额外隐私保护。
+hnt-card-mobile-primary-button2 = 下载移动版 { -brand-product-name }
+hnt-card-mobile-primary-button = 下载移动版 { -brand-product-name }。
+hnt-card-wallpaper-header = 选择新壁纸
 hnt-card-wallpaper-body = 换上喜爱的背景，让这一页亲切如家。
 hnt-card-wallpaper-primary-button = 开始定制
 hnt-card-taskbar-tabs-header = 将常用网址添加到 Windows 任务栏
 hnt-card-taskbar-tabs-body = 如打开应用般打开常用网站，同时仍享 { -brand-product-name } 全套保护。
 hnt-card-taskbar-tabs-primary-button = 将网站添加到任务栏
+hnt-card-extensions-header = 使用扩展，让 { -brand-short-name } 如狐添翼
 hnt-card-extensions-body = 使用广受欢迎的扩展，打造个性化浏览体验。
 hnt-card-extensions-primary-button = 探索
+hnt-card-last-card-header-end = 跟踪保护已开启。
