@@ -13,7 +13,7 @@ process-type-privilegedabout = Privilegierad About
 # process used to run privileged mozilla pages,
 # such as accounts.firefox.com
 process-type-privilegedmozilla = Privilegierat Mozilla-innehåll
-process-type-extension = Utökning
+process-type-extension = Tillägg
 # process used to open file:// URLs
 process-type-file = Lokal fil
 # process used to instantiate new child processes

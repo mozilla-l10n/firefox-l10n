@@ -412,7 +412,7 @@ smartwindow-onboarding-default-window =
     .description = Να χρησιμοποιείται κατά την εκκίνηση και την επανεκκίνηση του { -brand-short-name } ή όταν ανοίγετε συνδέσμους από άλλες εφαρμογές.
     .label = Έναρξη στο { -smart-window-brand-name }
 smartwindow-onboarding-save =
-    .label = Αποθήκευση και μετάβαση
+    .label = Αποθήκευση και συνέχεια
 
 ## Smart Form Fill
 ## Generates values for form fields from one or more sources, which are tabs

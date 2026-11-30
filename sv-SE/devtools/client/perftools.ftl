@@ -156,7 +156,7 @@ perftools-onboarding-close-button =
 ## Profiler presets
 
 perftools-presets-web-developer-label = Webbutvecklare
-perftools-presets-web-developer-description = Rekommenderad förinställning för de flesta webbappfelsökningar, med lite pålägg.
+perftools-presets-web-developer-description = Rekommenderad förinställning för de flesta webbappfelsökningar, med låg omkostnad.
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = Rekommenderad förinställning för profilering av { -brand-shorter-name }.
 perftools-presets-graphics-label = Grafik

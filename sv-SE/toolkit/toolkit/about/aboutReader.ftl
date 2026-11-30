@@ -2,7 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-about-reader-loading = Laddar...
+about-reader-loading = Laddar…
 about-reader-load-error = Det gick inte att läsa in artikeln från sidan
 about-reader-color-light-theme = Ljust
     .title = Ljust tema

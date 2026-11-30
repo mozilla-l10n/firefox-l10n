@@ -56,7 +56,7 @@ about-debugging-sidebar-item-connect-button-connection-timeout = Anslutningen av
 # Text displayed in sidebar items for remote devices where a compatible browser (eg
 # Firefox) has not been detected yet. Typically, Android phones connected via USB with
 # USB debugging enabled, but where Firefox is not started.
-about-debugging-sidebar-runtime-item-waiting-for-browser = Väntar på webbläsare...
+about-debugging-sidebar-runtime-item-waiting-for-browser = Väntar på webbläsare…
 # Text displayed in sidebar items for remote devices that have been disconnected from the
 # computer.
 about-debugging-sidebar-runtime-item-unplugged = Frånkopplad

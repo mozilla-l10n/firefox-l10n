@@ -279,7 +279,7 @@ webconsole-reverse-search-results =
        *[other] träff { $index } av { $total }
     }
 webconsole-reverse-search-no-result = Ingen träff
-webconsole-reverse-search-previous-button-tooltip = Föregående träff({ $shortcut })
+webconsole-reverse-search-previous-button-tooltip = Föregående träff ({ $shortcut })
 webconsole-reverse-search-next-button-tooltip = Nästa träff ({ $shortcut })
 
 ## Dialog displayed when the user tries to autocomplete a property with a

@@ -64,7 +64,7 @@ manifest-item-presentation = Orientering
 # Header for the Icon section of Manifest inspection displayed in the application panel.
 manifest-item-icons = Ikoner
 # Text displayed while we are loading the manifest file
-manifest-loading = Laddar manifest...
+manifest-loading = Laddar manifest…
 # Text displayed when the manifest has been successfully loaded
 manifest-loaded-ok = Manifest laddat.
 # Text displayed as a caption when there has been an error while trying to
