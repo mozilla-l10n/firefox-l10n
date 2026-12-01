@@ -147,6 +147,30 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Përpunoni Faqerojtës…
     .tooltiptext = Përpunoni faqerojtës ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = Hape
+    .accesskey = H
+main-context-menu-open-link-new-tab-2 =
+    .label = Hape në Skedë të Re
+    .accesskey = H
+main-context-menu-open-link-split-view-2 =
+    .label = Hape në Pamje Krah Për Krah
+    .accesskey = H
+main-context-menu-open-link-container-tab-2 =
+    .label = Hape në Skedë të Re Kontejneri
+    .accesskey = H
+main-context-menu-open-link-new-window-2 =
+    .label = Hape në Dritare të Re
+    .accesskey = H
+main-context-menu-open-link-mini-window =
+    .label = Hape në Minidritare
+    .accesskey = M
+main-context-menu-open-link-new-private-window-2 =
+    .label = Hape në Dritare të Re Private
+    .accesskey = H
+main-context-menu-bookmark-link-3 =
+    .label = Faqeruajeni…
+    .accesskey = F
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -373,6 +397,9 @@ main-context-menu-add-engine =
 main-context-menu-turn-on-actions-menu =
     .label = Aktivizo Menu Veprimesh
     .accesskey = A
+main-context-menu-link-send-to-your-devices =
+    .label = Dërgojeni te Pajisjet Tuaja
+    .accesskey = o
 main-context-menu-link-send-to-device =
     .label = Dërgoje Lidhjen te Pajisja
     .accesskey = P
@@ -440,6 +467,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = Mësoni më tepër rreth DRM-s…
     .accesskey = D
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Hape në Skedë të Re { $containerName }
+    .accesskey = S
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =
