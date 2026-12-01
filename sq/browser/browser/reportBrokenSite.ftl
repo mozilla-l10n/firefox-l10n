@@ -6,6 +6,7 @@ report-broken-site-mainview-title = Njoftoni për sajt të dëmtuar
 report-broken-site-panel-header =
     .label = Njoftoni për sajt të dëmtuar
     .title = Njoftoni për sajt të dëmtuar
+report-broken-site-panel-intro-text2 = Njoftimi juaj na ndihmon të përmirësojmë { -brand-product-name }-in për këdo.
 report-broken-site-panel-intro-text = Raporti juaj na ndihmon të kuptojmë dhe ndreqim probleme në { -brand-product-name }, për ta bërë më të mirë për këdo.
 report-broken-site-panel-learn-more-link = Mësoni më tepër
 # Label above the address of the page being reported.

@@ -27,6 +27,8 @@ translations-panel-settings-button =
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button3 =
     .tooltiptext = Përkthejeni këtë faqe
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Provoni përkthime private në { -brand-shorter-name }
 
 ## Options in the Firefox Translations settings.
 
@@ -60,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Të përkthehet kjo faqe?
 translations-panel-translate-button =
     .label = Përktheje
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Përkthime të atypëratyshme, në pamje të ndarë
+    .tooltiptext = Përkthime të atypëratyshme, në pamje të ndarë
 translations-panel-translate-button-loading =
     .label = Ju lutemi, prisni…
 translations-panel-translate-cancel =
@@ -77,6 +83,14 @@ translations-panel-error-dismiss-button =
     .label = E mora vesh
 translations-panel-error-change-button =
     .label = Ndërroni gjuhën burim
+# If your language requires declining the language name, a possible solution
+# is to adapt the structure of the phrase, or use a support noun, e.g.
+# `Sorry, we don't support translations from this language yet: { $language }
+#
+# Variables:
+#   $language (string) - The language of the document.
+translations-panel-error-unsupported-hint-known-2 = Na ndjeni, s’mbulojmë ende përkthime nga { $language }.
+translations-panel-error-unsupported-hint-unknown-2 = Na ndjeni, s’mbulojmë ende përkthime nga kjo gjuhë.
 
 ## The default translation view contains two language dropdowns.
 ## Each label is followed, on a new line, by a dropdown list of language names.
@@ -102,6 +116,10 @@ translations-panel-choose-language =
     .label = Zgjidhni një gjuhë
 translations-panel-restore-button =
     .label = Shfaq origjinalin
+# The label for the target-language dropdown in the revisit view. This may need
+# to be translated differently from translations-panel-to-label to convey that
+# selecting a language will translate the page again.
+translations-panel-revisit-to-label = Përktheje në
 
 ## Firefox Translations language management in about:preferences.
 
@@ -210,6 +228,16 @@ select-translations-panel-init-failure-message =
 # Text displayed when the translation fails to complete.
 select-translations-panel-translation-failure-message =
     .message = Pati një problem me përkthimin. Ju lutemi, riprovoni.
+# If your language requires declining the language name, a possible solution
+# is to adapt the structure of the phrase, or use a support noun, e.g.
+# `Sorry, we don't support translations from { $language } yet.
+#
+# Variables:
+#   $language (string) - The language of the document.
+select-translations-panel-unsupported-language-message-known-2 =
+    .message = Na ndjeni, s’mbulojmë ende përkthime nga { $language }.
+select-translations-panel-unsupported-language-message-unknown-2 =
+    .message = Na ndjeni, s’mbulojmë ende përkthime nga kjo gjuhë.
 # Text displayed on the menuitem that opens the Translation Settings page.
 select-translations-panel-open-translations-settings-menuitem =
     .label = Rregullime përkthimi

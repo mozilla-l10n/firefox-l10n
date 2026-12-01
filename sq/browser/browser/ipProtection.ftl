@@ -260,6 +260,15 @@ ipprotection-message-bandwidth-warning =
 ipprotection-message-bandwidth-warning-mb =
     .heading = Po i afroheni kufirit tuaj VPN
     .message = Ju mbeten { $usageLeft } MB nga { $maxUsage } GB këtë muaj.
+# Variables
+#   $additionalLocationsCount (number) - The number of additional VPN locations now available
+ipprotection-message-default-browser-confirmation =
+    .heading =
+        { $additionalLocationsCount ->
+            [one] Morët edhe { $additionalLocationsCount } vendndodhje VPN-je
+           *[other] Morët edhe { $additionalLocationsCount } vendndodhje VPN-je
+        }
+    .message = Faleminderit që e bëni { -brand-short-name }-in parazgjedhjen tuaj. Kemi shtuar më tepër vendndodhje prej të cilave mund të shfletoni.
 ipprotection-message-continuous-onboarding-intro = Që të fshihni vendndodhjen tuaj dhe të shtoni në shfletimin tuaj fshehtëzim shtesë, hapni VPN-në.
 ipprotection-message-continuous-onboarding-autostart = <a data-l10n-name="setting-link">Ujdiseni VPN-në të aktivizohet</a> sa herë që hapni { -brand-short-name }-in, për një shtresë shtesë mbrojtjeje.
 ipprotection-message-continuous-onboarding-site-settings = { -brand-short-name }-i do të mbajë mend me cilët sajte keni vendosur të përdoret VPN. Përditësojeni këtë kurdo te <a data-l10n-name="setting-link">rregullimet</a>.
@@ -270,6 +279,12 @@ ipprotection-come-back-title = Rikthehuni dhe provoni VPN-në e brendshe
 ipprotection-message-body-hide-location = Fshihni vendndodhjen tuaj kur shfletoni me { -brand-product-name }-in, për më tepër privatësi dhe kontroll.
 ipprotection-connection-status-generic-error-title-1 = S’u lidh dot me VPN-në
     .aria-label = S’u lidh dot me VPN-në
+ipprotection-connection-status-try-again-button = Riprovoni
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn = Vazhdo pa VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title = Po riprovohet…
+    .aria-label = Po riprovohet…
 
 ## IP Protection bandwidth callouts
 
