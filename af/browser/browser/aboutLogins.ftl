@@ -78,6 +78,9 @@ about-logins-list-section-week = Afgelope 7 dae
 ## Introduction screen
 
 about-logins-login-intro-heading-message = Bewaar jou wagwoorde op 'n veilige plek
+login-intro-description2 = Alle wagwoorde wat jy in { -brand-product-name } stoor, word geënkripteer. Ons hou ook 'n oog op datalekke en waarsku jou indien jou inligting daardeur geraak word. <a data-l10n-name="breach-alert-link">Vind meer uit</a>
+login-intro-instructions-fxa2 = Skep of meld aan by jou rekening op die toestel waar jou aanmeldings gestoor is.
+login-intro-instructions-fxa-settings = Gaan na Instellings > Sinkroniseer > Skakel sinkronisering aan… Merk die blokkie Aanmeldings en wagwoorde.
 
 ##
 ## Variables:
