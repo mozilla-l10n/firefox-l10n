@@ -77,3 +77,5 @@ extension-classic-yellow-name = Gul
 extension-classic-red-name = Rød
 # Name for an orange theme.
 extension-classic-orange-name = Orange
+# Name for a pure black theme, optimized for OLED screens.
+extension-classic-oled-name = OLED-sort

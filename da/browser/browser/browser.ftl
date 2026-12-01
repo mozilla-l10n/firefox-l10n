@@ -909,6 +909,13 @@ urlbar-result-dates-today = { $name } · I dag
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Slutter i dag
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+urlbar-result-flight-status-status-ontime = Til tiden
+urlbar-result-flight-status-status-inflight = Under flyvning
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -1842,6 +1849,24 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> sporings-mekanisme blokeret på dette websted
        *[other] <span data-l10n-name="count">{ $count }</span> sporings-mekanismer blokeret på dette websted
     }
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-etp = Udvidet beskyttelse mod sporing
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] { -brand-short-name } blokerede <span data-l10n-name="count">{ $count }</span> sporings-mekanisme på dette websted
+       *[other] { -brand-short-name } blokerede <span data-l10n-name="count">{ $count }</span> sporings-mekanismer på dette websted
+    }
+trustpanel-blocker-description-redesign = Disse sporings-mekanismer blev blokeret fra at indsamle oplysninger om din browsing.
+trustpanel-no-trackers-header-redesign = Ingen sporings-mekanismer blev fundet på dette websted
+trustpanel-no-trackers-description-redesign = { -brand-short-name } søgte efter kendte sporings-mekanismer og fandt ingen.
+trustpanel-etp-off-description-redesign = Slå beskyttelse til, så blokerer { -brand-short-name } kendte sporings-mekanismer fra at indsamle oplysninger om din browsing.
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

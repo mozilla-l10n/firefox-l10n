@@ -170,6 +170,12 @@ action-log-completed-steps =
         [one] Gennemførte 1 trin
        *[other] Gennemførte { $count } trin
     }
+# A step in the assistant action log, which lists the model used for the response.
+# Variables
+#   $model (String) - name of the model that answered
+action-log-picked-model = Valgt model til opgave: { $model }
+# Header of the assistant action log while the assistant picks the model for the response.
+action-log-deciding-model = Vælger den bedste model
 
 ## Assistant Loader
 

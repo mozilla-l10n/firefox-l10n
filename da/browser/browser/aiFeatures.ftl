@@ -12,6 +12,9 @@ ai-window-personalize-header =
     .heading = { -smart-window-brand-name }
 ai-window-default-section =
     .label = Standardindstillinger
+ai-window-is-default-window =
+    .description = Åbn { -smart-window-brand-name } når { -brand-short-name } starter, genstarter, eller åbner links fra andre apps
+    .label = Brug { -smart-window-brand-name } som standard
 smart-window-model-learn-link = Læs mere om modeller
 smart-window-model-auto =
     .description = { -smart-window-brand-name } vælger den bedste model til din opgave
@@ -22,8 +25,20 @@ smart-window-model-auto =
 ##   $model (string) - The name of the AI model
 ##   $ownerName (String) - The name of owner of the AI model
 
+smart-window-model-custom =
+    .label = Brugerdefineret: Brug din egen LLM
+smart-window-model-custom-name =
+    .label = Modelnavn
+    .placeholder = Eksempel: glm4
+smart-window-model-custom-token =
+    .label = API-nøgle eller godkendelses-token, hvis påkrævet
+smart-window-model-custom-info =
+    .message = Når du bruger en brugerdefineret model, fungerer { -smart-window-brand-name } muligvis ikke som forventet.
+smart-window-model-custom-more-link = Mere om brugerdefinerede modeller
 smart-window-model-custom-save =
     .label = Gem
+ai-window-delete-all-memories-button =
+    .label = Slet alle
 ai-window-delete-all-memories-confirm = Slet
 ai-window-delete-all-memories-cancel = Annuller
 smart-window-model-mistral =

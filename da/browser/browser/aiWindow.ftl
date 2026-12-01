@@ -23,9 +23,15 @@ menu-history-chats-recent =
     .label = Seneste chats
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Nyt faneblad
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Åbn i nyt { -smart-window-brand-name }
+    .accesskey = S
 
 ## Smart Window Toggle Button
 
+ai-window-toggleview-switch-classic =
+    .label = Klassisk vindue
+    .value = Klassisk vindue
 ai-window-toggleview-switch-ai =
     .label = { -smart-window-brand-name }
     .value = { -smart-window-brand-name }
@@ -34,10 +40,12 @@ ai-window-toggleview-switch-private =
 ai-window-toggleview-open-private =
     .label = Åbn nyt privat vindue
 ai-window-toggleview-status-label-active = { -smart-window-brand-name }
+ai-window-toggleview-status-label-inactive = Klassisk vindue
 
 ## Input CTA
 
 aiwindow-input-cta-submit-label-chat = Spørg
+aiwindow-input-cta-submit-label-navigate = Skift
 aiwindow-input-cta-submit-label-search = Søg
 aiwindow-input-cta-submit-label-stop = Stop
 aiwindow-input-cta-menu-label-chat = Spørg
@@ -84,9 +92,24 @@ aiwindow-input-model-select-button-label-fast = Hurtig
 aiwindow-input-model-select-button-label-allpurpose = Fleksibel
 aiwindow-input-model-select-button-label-personal = Personlig
 aiwindow-input-model-select-button-label-custom = Tilpasset
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Automatisk
 aiwindow-input-model-select-default-badge =
     .label = Standard
     .title = Den valgte standardmodel
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Anbefalet
+    .title = Den anbefalede model
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } vælger den bedste model til din opgave
+aiwindow-input-model-select-fast-description = Hurtige svar, når du har travlt
+aiwindow-input-model-select-flexible-description = Klar til en række forskellige opgaver
+aiwindow-input-model-select-personal-description = Godt, hvis du chatter og browser på flere sprog
 
 ## Firstrun set as default onboarding
 
@@ -172,6 +195,12 @@ firefoxview-search-chat-results-count =
 
 ## Natural Language Interactions
 
+smart-window-confirm-select-all =
+    .aria-label = Vælg alle
+    .label = Vælg alle
+smart-window-confirm-deselect-all =
+    .aria-label = Fravælg alle
+    .label = Fravælg alle
 smart-window-confirm-close-tab = Luk
 # Variables
 #   $count (number) - Number of tabs to close
@@ -228,3 +257,33 @@ smartwindow-onboarding-default-window =
     .label = Start i { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Gem og fortsæt
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+ai-smart-form-fill-autocomplete-loading = Indlæser
+ai-smart-form-fill-close-review-button =
+    .label = Luk
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } faneblad
+       *[other] { $tabs } faneblade
+    }
+ai-smart-form-fill-suggested-tabs-heading = Foreslåede faneblade
+ai-smart-form-fill-other-tabs-heading = Andre faneblade
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Annuller
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Færdig
+ai-smart-form-fill-review-heading = Gennemgå forslag
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Felt
+ai-smart-form-fill-cancel-review-button =
+    .label = Annuller
+ai-smart-form-fill-try-again-button =
+    .label = Prøv igen

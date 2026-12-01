@@ -147,6 +147,30 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Rediger bogmærke…
     .tooltiptext = Rediger bogmærke ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = Åbn
+    .accesskey = Å
+main-context-menu-open-link-new-tab-2 =
+    .label = Åbn i nyt faneblad
+    .accesskey = f
+main-context-menu-open-link-split-view-2 =
+    .label = Åbn i opdelt visning
+    .accesskey = d
+main-context-menu-open-link-container-tab-2 =
+    .label = Åbn i nyt kontekst-faneblad
+    .accesskey = o
+main-context-menu-open-link-new-window-2 =
+    .label = Åbn i et nyt vindue
+    .accesskey = v
+main-context-menu-open-link-mini-window =
+    .label = Åbn i minivindue
+    .accesskey = m
+main-context-menu-open-link-new-private-window-2 =
+    .label = Åbn i nyt privat vindue
+    .accesskey = p
+main-context-menu-bookmark-link-3 =
+    .label = Gem bogmærke…
+    .accesskey = b
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -369,6 +393,9 @@ main-context-menu-manage-passwords =
 main-context-menu-add-engine =
     .label = Tilføj søgetjeneste
     .accesskey = j
+main-context-menu-link-send-to-your-devices =
+    .label = Send til dine enheder
+    .accesskey = h
 main-context-menu-link-send-to-device =
     .label = Send link til enhed
     .accesskey = h
@@ -436,6 +463,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = Læs mere om DRM…
     .accesskey = æ
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Åbn i et nyt { $containerName }-faneblad
+    .accesskey = y
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =
