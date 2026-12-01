@@ -60,6 +60,7 @@ customkeys-nav-toggle-mute = Heshto/Çheshto Audion
 customkeys-edit-find-previous = Gjej të Mëparshmin
 customkeys-edit-find-selection = Për Gjetje përdor Përzgjedhjen
 customkeys-tools-screenshot = Bëni një Foto Ekrani
+customkeys-tools-lock-windows = Kyç Dritare Private
 customkeys-category-navigation-2 =
     .heading = Lëvizje
 customkeys-caution-message = Kjo veçori është eksperimentale dhe mund të mos punojë siç pritet.

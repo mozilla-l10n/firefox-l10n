@@ -87,6 +87,8 @@ nav-stop-shortcut =
     .key = .
 ai-chatbot-sidebar-shortcut =
     .key = X
+open-tabs-sidebar-shortcut2 =
+    .key = U
 toggle-sidebar-shortcut =
     .key = Z
 history-show-all-shortcut =
@@ -160,6 +162,8 @@ bidi-switch-direction-shortcut =
     .key = X
 private-browsing-shortcut =
     .key = P
+window-lock-shortcut =
+    .key = L
 search-tabs-shortcut =
     .key = A
 
