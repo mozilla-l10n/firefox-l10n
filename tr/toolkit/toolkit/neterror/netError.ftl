@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Sunucu bulunamadı
 neterror-malformed-uri-page-title = Geçersiz URL
 general-body-title = Dikkatli olun. Doğru görünmeyen bir şeyler var.
 problem-with-this-site-title = Bu siteyle ilgili bir sorun var
+neterror-http-auth-scheme-disabled-title = Bu sitenin giriş yöntemi devre dışı
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = Sitenin sahibiyle iletişime geçerek bu sorunu b
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = Bağlantı güvenli olmadığı için { -brand-short-name } { $hostname } sitesine güvenmiyor. URL’yi HTTPS olarak değiştirmeyi deneyin.
+neterror-http-auth-scheme-disabled = Bu sitede oturum açmanız gerekiyorsa sistem yöneticinize başvurun.
 neterror-nss-failure-not-verified = Görüntülemeye çalıştığınız sayfa, alınan verilerin yetkinliği doğrulanamadığı için gösterilemiyor.
 neterror-nss-failure-contact-website = Sitenin sahibiyle iletişime geçerek bu sorunu bildirmeyi deneyebilirsiniz.
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = Bu sayfanın güvenlik yapılandırması bir önce
 fp-neterror-blocked-by-policy-intro = Kurumunuz bu sayfaya veya web sitesine erişimi engellemiş.
 fp-neterror-http-auth-disabled-intro = Birisi bu siteyi taklit ederek kullanıcı adınız, parolanız veya e-postanız gibi bilgileri çalmaya çalışabilir.
 fp-neterror-http-auth-disabled-secure-connection = Bu site güvenli bir bağlantı gerektiriyor ve siteyi ziyaret etmek için istisna ekleyemezsiniz.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong>, bağlantı ayarlarınızda devre dışı bırakılmış bir yöntemle giriş yapmanızı istedi.
 fp-neterror-why-did-this-happen = Neden böyle bir şey oldu?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Bu site, bilinen güvenlik sorunları olan eski bir yazılım kullanıyor.

@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = Վերջին զրույցները
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Նոր ներդիր
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Բացել նոր { -smart-window-brand-name }-ում
+    .accesskey = Բ
 
 ## Smart Window Toggle Button
 
@@ -44,6 +47,9 @@ ai-window-toggleview-open-private =
     .label = Բացել նոր գաղտնի պատուհան
 ai-window-toggleview-status-label-active = { -smart-window-brand-name }
 ai-window-toggleview-status-label-inactive = Դասական պատուհան
+toolbar-switcher-customizable-label-v2 =
+    .label = { -smart-window-brand-name } փոխարկիչ
+    .tooltiptext = Փոխարկում Խելացի և Դասական պատուհանների միջև
 
 ## Input CTA
 
@@ -118,10 +124,25 @@ aiwindow-input-model-select-button-label-fast = Արագ
 aiwindow-input-model-select-button-label-allpurpose = Ճկուն
 aiwindow-input-model-select-button-label-personal = Անձնական
 aiwindow-input-model-select-button-label-custom = Հարմարեցված
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Ինքնա
 aiwindow-input-model-select-default-badge =
     .label = Սկզբնադիր
     .title = Ընտրված սկզբնադիր մոդլեը
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Խորհուրդ է տրվում՝
+    .title = Առաջարկվող մոդելը
 aiwindow-input-model-select-settings-link = Մոդելի կարգավորումներ
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name }-ը ընտրում է ձեր առաջադրանքի համար լավագույն մոդելը
+aiwindow-input-model-select-fast-description = Արագ պատասխաններ, երբ արագ եք շարժվում
+aiwindow-input-model-select-flexible-description = Պատրաստ է բազմազան առաջադրանքների
+aiwindow-input-model-select-personal-description = Լավ է, եթե զրուցում եք և զննում եք մի քանի լեզուներով
 
 ## Firstrun memories onboarding
 
@@ -135,10 +156,15 @@ aiwindow-firstrun-memories-privacy-title = Գաղտնի՝ ըստ նախագծի
 aiwindow-firstrun-memories-privacy-body = Հիշողությունները պահվում են այս սարքում: Ջնջեք կամ անջատեք ցանկացած պահի:
 aiwindow-firstrun-memories-choose-label = Ընտրեք, թե ինչից է սովորում { -smart-window-brand-name }-ը
 aiwindow-firstrun-memories-checkbox-chats = Զրույցներ { -smart-window-brand-name }-ում
+aiwindow-firstrun-memories-checkbox-browsing = Դիտարկում { -brand-product-name } միջև
 aiwindow-firstrun-memories-update-settings = Թարմացրեք կարգավորումներում ցանկացած ժամանակ։
+aiwindow-firstrun-memories-no-create = Հասկացա։ { -smart-window-brand-name }-ը հիշողություններ չի ստեղծի։ Թարմացրեք կարգավորումներում ցանկացած պահի։
 
 ## Firstrun set as default onboarding
 
+aiwindow-firstrun-default-title = Դարձրեք { -smart-window-brand-name }-ը ձեր սիրելի վայրը
+aiwindow-firstrun-default-subtitle = Դիտեք, որոնեք և հարցրեք մեկ տեղում: Դուք դեռ կարող եք բացել Գաղտնի և Դասական պատուհաններըը, երբ ցանկանաք:
+aiwindow-firstrun-default-checkbox-label = Միշտ բացել { -brand-product-name }-ը { -smart-window-brand-name }-ում
 aiwindow-firstrun-default-checkbox-description = Անջատեք կարգավորումները ցանկացած ժամանակ
 
 ## Ask Toolbar Button
@@ -358,9 +384,103 @@ aiwindow-starter-dismiss =
 
 ## Single-page onboarding
 
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    Այն աշխատում է ձեզ հետ միասին՝ գործերը կատարելու համար։
+    Պլանավորեք, համեմատեք, ուսումնասիրեք և այլն։
+smartwindow-onboarding-title = Եկեք այն դարձնենք ձերը
+smartwindow-onboarding-subtitle = Կարգավորեք { -smart-window-brand-name }-ը ձեր հայեցողությամբ։ Փոփոխություններ կատարեք ցանկացած պահի կարգավորումներում։
+smartwindow-onboarding-model-label = Ընտրեք ձեր արհեստական բանականության մոդելը
+smartwindow-onboarding-model-description = Մոդելը թույլ է տալիս իրականացնել զրույցներ և գործողություններ { -smart-window-brand-name }-ում։
+smartwindow-onboarding-model-auto = Ինքնա
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = Առաջարկվող
+smartwindow-onboarding-model-auto-description = { -smart-window-brand-name }-ը ընտրում է ձեր առաջադրանքի համար լավագույն մոդելը
+smartwindow-onboarding-model-mistral-description = Լավ է, եթե զրուցում և դիտարկում եք եք մի քանի լեզուներով
+smartwindow-onboarding-model-gemini-description = Արագ պատասխաններ, երբ արագ եք շարժվում
+smartwindow-onboarding-memories-label = Ընտրեք, թե ինչպես { -smart-window-brand-name }-ը իմանա ձեր մասին
+smartwindow-onboarding-memories-description = { -smart-window-brand-name }-ը կարող է սովորել զրույցներից, դիտարկիչից կամ երկուսից էլ՝ հիշողություններ ստեղծելու համար։ Այն դրանք օգտագործում է ժամանակի ընթացքում ձեր փորձը անհատականացնելու համար։
 smartwindow-onboarding-memories-both = Զրույցներ և դիտարկում
 smartwindow-onboarding-memories-browsing = Միայն դտարկում
 smartwindow-onboarding-memories-chats = Միայն զրույցներ
 smartwindow-onboarding-memories-none = Մի՛ սովորեք գործունեությունից
+smartwindow-onboarding-memories-both-description = Զրույցներ { -smart-window-brand-name }-ում, դիտարկում { -brand-short-name }-ում
+smartwindow-onboarding-memories-browsing-description = Դիտարկում { -brand-short-name } միջև
+smartwindow-onboarding-memories-chats-description = Զրույցներ { -smart-window-brand-name }-ում
+smartwindow-onboarding-memories-none-description = Դուք կտեսնեք ավելի քիչ անհատականացված առաջարկներ և կարող է անհրաժեշտ լինել կրկնել մանրամասները զրույցների ընթացքում։
+smartwindow-onboarding-default-window =
+    .description = Օգտագործեք այն, երբ { -brand-short-name }-ը մեկնարկում է, վերամեկնարկվում է կամ հղումներ է բացում այլ հավելվածներից
+    .label = Սկսել { -smart-window-brand-name }-ից
 smartwindow-onboarding-save =
-    .label = Պահպանել և գնալ
+    .label = Պահպանել և առաջ
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Լրացրեք աղբյուրներից
+ai-smart-form-fill-autocomplete-loading = Բեռնում
+ai-smart-form-fill-autocomplete-sources-label = Լրացրեք աղբյուրներից
+ai-smart-form-fill-autocomplete-choose-tabs = Բացեք կամ ընտրեք այս ձևին առնչվող էջեր՝ ավտոմատ լրացման առաջարկներ ստանալու համար
+ai-smart-form-fill-autocomplete-open-tabs = Բացեք այս ձևին վերաբերող էջերը՝ ավտոմատ լրացման առաջարկներ ստանալու համար
+ai-smart-form-fill-close-review-button =
+    .label = Փակել
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } ներդիր
+       *[other] { $tabs } ներդիր
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Խմբագրել աղբյուրները
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Խմբագրել աղբյուրները
+ai-smart-form-fill-suggested-tabs-heading = Առաջարկվող ներդիրներ
+ai-smart-form-fill-other-tabs-heading = Այլ ներդիրներ
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Միացնել/անջատել «{ $tabTitle }»-ի համար ներդիրի ընտրությունը
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Չեղարկել
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Պատրաստ է
+ai-smart-form-fill-fill-form-button =
+    .label = Լրացրեք ձևը
+ai-smart-form-fill-review-heading = Վերանայեք առաջարկները
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Մենք գտանք առաջարկներ { $count } դաշտի համար։ Խմբագրեք կամ ջնջեք սխալը։
+       *[other] Մենք գտանք առաջարկներ { $count } դաշտերի համար։ Խմբագրեք կամ ջնջեք սխալը։
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Դաշտ
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Անցնել առաջարկների ներքևի մասը
+    .tooltiptext = Անցնել ներքև
+ai-smart-form-fill-cancel-review-button =
+    .label = Չեղարկել
+ai-smart-form-fill-finding-suggestions = Առաջարկների որոնում
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Դադարեցրեք առաջարկներ գտնելը
+ai-smart-form-fill-success-heading = Առաջարկություններ ավելացվեցին ձևին
+ai-smart-form-fill-success-description = Վերանայեք ձևաթուղթը և լրացրեք մնացած դաշտերը նախքան ուղարկելը։
+ai-smart-form-fill-no-changes-heading = Ձևին ոչինչ չի ավելացվել
+ai-smart-form-fill-no-changes-description = Հնարավոր է՝ որոշ դաշտեր փոխված լինեն կամ արդեն լրացված լինեն։ Կրկին փորձելու համար մաքրեք դաշտը, ընտրեք այն, ապա ընտրեք «Լրացնել աղբյուրներից»։
+ai-smart-form-fill-no-suggestions-heading = Առաջարկներ չեն գտնվել
+ai-smart-form-fill-no-suggestions-description = Մենք չկարողացանք կարդալ այս ձևը կամ գտնել համապատասխան համընկնումներ ձեր աղբյուրներում: Տարբեր աղբյուրների օգտագործումը կարող է օգնել:
+ai-smart-form-fill-error-try-again-heading = Առաջարկները չեն ավելացվել ձևին
+ai-smart-form-fill-error-try-again-description = Ինչ-որ բան սխալ է գնացել։ Փորձեք կրկին առաջարկներ ավելացնել։
+ai-smart-form-fill-error-heading = Առաջարկները չեն ավելացվել
+ai-smart-form-fill-error-description = Ինչ-որ բան սխալ է գնացել։ Կրկին փորձելու համար ընտրեք ձևի դաշտ և ընտրեք «Լրացնել աղբյուրներից»։
+ai-smart-form-fill-try-again-button =
+    .label = Կրկին փորձել

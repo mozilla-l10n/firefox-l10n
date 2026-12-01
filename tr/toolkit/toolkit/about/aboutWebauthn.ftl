@@ -18,6 +18,8 @@ about-webauthn-pin-section-title = PIN yönetimi
 about-webauthn-credential-management-section-title = Kimlik bilgilerini yönetme
 about-webauthn-pin-required-section-title = PIN gerekli
 about-webauthn-confirm-deletion-section-title = Silme işlemini onayla
+# Section showing a log of the messages exchanged with a security token (CTAP protocol).
+about-webauthn-logging-section-title = Log kaydı
 # Registered biometric features for authentication. Mostly, but not exclusively, fingerprints.
 about-webauthn-bio-enrollment-section-title = Biyometrik kayıtlar
 
@@ -31,6 +33,9 @@ about-webauthn-text-non-ctap2-device = Güvenlik cihazınız CTAP2’yi destekle
 about-webauthn-text-not-available = Bu platformda kullanılamıyor.
 about-webauthn-bio-enrollment-list-subsection-title = Kayıtlar:
 about-webauthn-add-bio-enrollment-section-title = Yeni kayıt ekle
+about-webauthn-logging-warning = Log; kullanıcı adları, hesap kimlikleri ve web sitesi adresleri gibi kişisel bilgiler içerebilir. Paylaşmadan önce gözden geçirin.
+# CTAP (Client to Authenticator Protocol) and WebAuthn are protocol names and should not be translated.
+about-webauthn-logging-scope-note = Bu özellik yalnızca { -brand-short-name } uygulamasının yerel CTAP uygulamasına gönderilen istekleri kaydeder. Platform WebAuthn API’lerine ve tarayıcı uzantılarına gönderilen istekleri kaydetmez.
 
 ## Results label
 

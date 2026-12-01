@@ -103,3 +103,6 @@ smart-window-model-flexible-v2 =
 smart-window-model-personal-v2 =
     .description = Farklı dillerde kişiselleştirilmiş yardım için tasarlandı. Tam ad: { $ownerName } { $model }
     .label = { $shortName }: Kişisel
+smart-window-model-gemini =
+    .description = Vaktiniz kısıtlıysa hızlı cevaplar verir. Tam adı: { $model }, { $ownerName }
+    .label = { $shortName }

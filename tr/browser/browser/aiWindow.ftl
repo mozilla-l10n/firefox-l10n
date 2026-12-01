@@ -423,6 +423,8 @@ smartwindow-onboarding-save =
 ai-smart-form-fill-autocomplete-label = Kaynaklardan doldur
 ai-smart-form-fill-autocomplete-loading = Yükleniyor
 ai-smart-form-fill-autocomplete-sources-label = Kaynaklardan doldur
+ai-smart-form-fill-autocomplete-choose-tabs = Otomatik doldurma önerilerini almak için bu formla ilgili sayfaları açın veya seçin
+ai-smart-form-fill-autocomplete-open-tabs = Otomatik doldurma önerilerini almak için bu formla ilgili sayfaları açın
 ai-smart-form-fill-close-review-button =
     .label = Kapat
 # Variables:
@@ -444,6 +446,7 @@ ai-smart-form-fill-accept-tab-select-button =
     .label = Tamam
 ai-smart-form-fill-fill-form-button =
     .label = Formu doldur
+ai-smart-form-fill-review-heading = Önerileri gözden geçirin
 # Variables:
 #   $count (number) - The number of generated form field suggestions
 ai-smart-form-fill-review-description =
@@ -455,6 +458,9 @@ ai-smart-form-fill-review-description =
 # its label.
 ai-smart-form-fill-field-fallback-label =
     .label = Alan
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Önerilerin sonuna git
+    .tooltiptext = En sona git
 ai-smart-form-fill-cancel-review-button =
     .label = Vazgeç
 ai-smart-form-fill-finding-suggestions = Öneriler aranıyor
@@ -465,7 +471,12 @@ ai-smart-form-fill-stop-finding-suggestions =
 ai-smart-form-fill-success-heading = Öneriler forma eklendi
 ai-smart-form-fill-success-description = Formu göndermeden önce gözden geçirip kalan alanları doldurun.
 ai-smart-form-fill-no-changes-heading = Forma hiçbir şey eklenmedi
+ai-smart-form-fill-no-changes-description = Bazı alanlar değişmiş veya önceden doldurulmuş olabilir. Yeniden denemek için boşalttığınız bir alanı seçin, ardından “Kaynaklardan doldur”u seçin.
 ai-smart-form-fill-no-suggestions-heading = Öneri bulunamadı
+ai-smart-form-fill-no-suggestions-description = Bu formu okuyamadık veya kaynaklarınızda uygun eşleşmeler bulamadık. Farklı kaynaklar kullanmak işe yarayabilir.
+ai-smart-form-fill-error-try-again-heading = Öneriler forma eklenemedi
 ai-smart-form-fill-error-try-again-description = Bir sorun oluştu. Önerileri yeniden eklemeyi deneyin.
+ai-smart-form-fill-error-heading = Öneriler eklenemedi
+ai-smart-form-fill-error-description = Bir sorun oluştu. Yeniden denemek için bir form alanı seçip “Kaynaklardan doldur”u seçin.
 ai-smart-form-fill-try-again-button =
     .label = Yeniden dene
