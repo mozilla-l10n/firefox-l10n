@@ -49,6 +49,7 @@ about-logging-preset-media-playback-label = Luajtje media
 about-logging-preset-media-playback-description = Module regjistrimi për diagnostikim problemesh luajtjeje media (jo probleme me konferencë video)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Module regjistrimi për diagnostikim problemesh thirrjesh WebRTC
+about-logging-preset-webcodecs-label = WebCodecs
 about-logging-preset-webcodecs-description = Module regjistri për të diagnostikuar probleme me shkodues dhe kodues WebCodecs audio/video, si dhe shkodues figurash
 about-logging-preset-ml-label = Nxënie Nga Makinat
 about-logging-preset-ml-description = Module regjistrimi për diagnostikim problemesh me të nxënët nga makina
@@ -65,6 +66,8 @@ about-logging-preset-gfx-description = Module regjistrimi për diagnostikim prob
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Module regjistrimi për diagnostikim problemesh specifike të Microsoft Windows-it
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Regjistro module për diagnostikim çështjesh tastiere, përfshi Input Method Editor (IME)
 about-logging-preset-custom-label = Vetjake
 about-logging-preset-custom-description = Module regjistrimi të përzgjedhur dorazi
 # Error handling

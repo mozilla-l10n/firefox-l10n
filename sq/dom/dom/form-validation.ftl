@@ -51,3 +51,21 @@ dom-form-validation-step-mismatch-one-value = Ju lutemi, përzgjidhni një vler�
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = Ju lutemi, përzgjidhni një vlerë mes { $minimum } dhe { $maximum }.
 dom-form-validation-bad-input-number = Ju lutemi, jepni një numër.
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long =
+    { $maxLength ->
+        [one] Ju lutemi, shkurtojeni këtë tekst si e shumta { $maxLengthText } shenjë, ose më pak (gjatësia e tanishme: { $textLength }).
+       *[other] Ju lutemi, shkurtojeni këtë tekst si e shumta { $maxLengthText } shenja, ose më pak (gjatësi e tanishme: { $textLength }).
+    }
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] Ju lutemi, përdorni të paktën { $minLengthText } shenjë (gjatësia e tanishme: { $textLength }).
+       *[other] Ju lutemi, përdorni të paktën { $minLengthText } shenja (gjatësia e tanishme: { $textLength }).
+    }

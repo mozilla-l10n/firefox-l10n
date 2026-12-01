@@ -12,8 +12,13 @@ about-networking-dns-trr-url = URL DoH
 about-networking-dns-trr-mode = Mënyra DoH
 about-networking-dns-suffix = Prapashtesë DNS
 about-networking-websockets = Socket-e Web
+about-networking-alt-svc = Alt-Svc
 about-networking-alt-svc-origin = Origjinë
+about-networking-alt-svc-alternate = Alternativ
+about-networking-alt-svc-alpn = ALPN
+about-networking-alt-svc-validated = E vleftësuar
 about-networking-alt-svc-ttl = TTL
+about-networking-alt-svc-origin-attributes-suffix = Kyç Izolimi
 about-networking-ssl-tokens = Token-ë TLS
 # $count (Number) - Number of cached TLS resumption tokens
 about-networking-ssl-tokens-summary-count =
@@ -35,6 +40,13 @@ about-networking-ssl-tokens-summary-compression = { $decompressedLength } → { 
 # $capacity (Number) - Total cache capacity, in kilobytes
 # $percent (Number) - Percentage of the cache capacity currently in use
 about-networking-ssl-tokens-summary-capacity = { $used } / { $capacity } KB ({ $percent }%)
+# Certificates are stored inside every cached token, so the same certificate is
+# held many times over.
+# $references (Number) - Total number of stored certificate copies
+# $totalBytes (Number) - Uncompressed size of all stored copies, in bytes
+# $distinct (Number) - Number of unique certificates across all tokens
+# $distinctBytes (Number) - Uncompressed size of the unique certificates, in bytes
+about-networking-ssl-tokens-summary-certs = Dëshmi të depozituara: { $references } ({ $totalBytes } B), të dallueshëm: { $distinct } ({ $distinctBytes } B)
 about-networking-ssl-tokens-tokens-column = Token-ë
 about-networking-ssl-tokens-expires = Skadon më
 about-networking-ssl-tokens-certificate = Dëshmi

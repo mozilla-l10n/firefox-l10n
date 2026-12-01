@@ -7,6 +7,9 @@ about-translations-title = Përkthime { -brand-short-name }
 # The brief description of the Translations functionality on the page.
 about-translations-description = Përkthime të menjëhershme që respektojnë privatësinë tuaj.
 about-translations-learn-more-link = Mësoni më tepër
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = Mbylli përkthimet { -brand-short-name }
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = Përkthimi s’është i mundshëm në këtë pajisje

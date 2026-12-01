@@ -125,6 +125,7 @@ place-database-stats-size-perc = Madhësi (%)
 place-database-stats-efficiency-perc = Efikasitet (%)
 place-database-integrity = Integritet
 place-database-verify-integrity = Verifikoni Integritetin
+place-database-last-integrity-corruption-date = Datë e Dëmtimit të Fundit të Integritetit
 a11y-title = Përdorim nga persona me aftësi të kufizuara
 a11y-activated = E aktivizuar
 a11y-force-disabled = Parandalo Përdorim Nga Persona Me Aftësi të Kufizuara
