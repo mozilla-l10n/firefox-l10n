@@ -311,4 +311,4 @@ fp-neterror-vpn-error-title = Nepodařilo se připojit k VPN
 fp-neterror-vpn-error-description = Zkuste to znovu za několik minut.
 fp-neterror-vpn-error-continue-button = Pokračovat bez VPN
     .accesskey = V
-fp-neterror-denied-port-access = Tato adresa obsahuje číslo portu, které se obvykle používá k jiným účelům než je prohlížení webových stránek. Z bezpečnostních důvodů byl tento požadavek zrušen.
+fp-neterror-denied-port-access = Tato adresa využívá síťový port, který se obvykle používá k jiným účelům než k prohlížení webových stránek. Společnost { -brand-short-name } zrušila tento požadavek v zájmu vaší ochrany.
