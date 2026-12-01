@@ -35,6 +35,10 @@ report-broken-site-panel-instructions-other = Beskriv problemet i detalj for å 
 report-broken-site-panel-instructions-other-optional = Beskriv problemet i detalj for å hjelpe oss med å undersøkje saka. (valfritt)
 report-broken-site-panel-description2 =
     .placeholder = Kva skjedde? Kva forventa du skulle skje? Oppgi framgangsmåten for å attskape problemet.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Send informasjon via { $website }
 report-broken-site-panel-send-more-info-button =
     .label = Send meir informasjon
 report-broken-site-panel-button-cancel =
@@ -60,6 +64,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = Send liste over element som er blokkerte av sporingsvern
 report-broken-site-panel-url-input-label =
     .aria-label = Nettadressa til sida som blir rapportert
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = Vis diagnostiske data
 report-broken-site-panel-preview-button =
     .label = Førehandsvis rapport
 report-broken-site-panel-preview-header2 =

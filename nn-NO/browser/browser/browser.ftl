@@ -915,6 +915,9 @@ urlbar-result-dates-ends-today = { $name } · Sluttar i dag
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
 
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = Ikkje vis flystatusforslag
+    .accesskey = k
 urlbar-result-flight-status-status-ontime = I rute
 urlbar-result-flight-status-status-inflight = I lufta
 urlbar-result-flight-status-status-cancelled = Kansellert

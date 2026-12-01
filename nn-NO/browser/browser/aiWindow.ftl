@@ -394,6 +394,7 @@ smartwindow-onboarding-memories-both = Chattar og surfing
 smartwindow-onboarding-memories-browsing = Berre surfing
 smartwindow-onboarding-memories-chats = Berre chattar
 smartwindow-onboarding-memories-none = Ikkje lær av aktivitet
+smartwindow-onboarding-memories-chats-description = Chattar i { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Lagre og hald fram
 
@@ -439,5 +440,6 @@ ai-smart-form-fill-finding-suggestions = Finn forslag
 ai-smart-form-fill-stop-finding-suggestions =
     .aria-label = Slutt å finne forslag
 ai-smart-form-fill-success-heading = Forslag lagt til i skjemaet
+ai-smart-form-fill-no-suggestions-heading = Fann ingen forslag
 ai-smart-form-fill-try-again-button =
     .label = Prøv igjen
