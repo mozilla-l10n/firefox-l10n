@@ -1898,7 +1898,15 @@ trustpanel-site-issue-step-etp = Mbrojtje e Thelluar Nga Gjurmimi
 
 ##  $count (String): the number of trackers blocked.
 
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] { -brand-short-name } bllokoi <span data-l10n-name="count">{ $count }</span> gjurmues në këtë sajt
+       *[other] { -brand-short-name } bllokoi <span data-l10n-name="count">{ $count }</span> gjurmues në këtë sajt
+    }
+trustpanel-blocker-description-redesign = Këtyre gjurmuesve iu bllokua grumbullimi i informacioneve rreth shfletimit tuaj.
 trustpanel-no-trackers-header-redesign = S’u gjetën gjurmues në këtë sajt
+trustpanel-no-trackers-description-redesign = { -brand-short-name }-i kontrolloi për gjurmues të ditur dhe s’gjeti gjë.
+trustpanel-etp-off-description-redesign = Aktivizoni mbrojtjen dhe { -brand-short-name }-i do të bllokojë gjurmues të ditur që të mos mbledhin informacion rreth shfletimit tuaj.
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

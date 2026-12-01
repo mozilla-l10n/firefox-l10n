@@ -194,6 +194,20 @@ tab-groups-2026-onboarding-callout-subtitle = Grupojini skedat tuaja sipas punë
 # callout UI. "Start a group" means "create a new tab group."
 tab-groups-2026-onboarding-cta-button = Nisni një grup
 
+## Closed-browser web notifications callout
+## Shown after the browser starts delivering notifications from sites the
+## user has allowed, even while the browser is closed.
+
+closed-browser-notifications-callout-title = Merrni njoftime web me { -brand-short-name }-in të mbyllur
+# <a data-l10n-name="learn-more"> is a link to a support article.
+closed-browser-notifications-callout-body = Sajtet të cilët lejoni mund të dërgojnë tani njoftime edhe nëse { -brand-short-name }-i është i mbyllur. <a data-l10n-name="learn-more">Mësoni më tepër</a>
+# Opens the notification settings.
+closed-browser-notifications-callout-manage-button = Administrojini
+# Stops notifications from being delivered while the browser is closed.
+closed-browser-notifications-callout-turn-off-button = Çaktivizoje
+# Keeps notifications being delivered while the browser is closed.
+closed-browser-notifications-callout-keep-on-button = Vazhdo
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Shfaq te anështylla tituj skedash
