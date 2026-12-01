@@ -47,6 +47,10 @@ toolbox-always-on-top-disabled2 = Aktivizo “Përherë në krye”
 ## These two labels are shown when navigating to a file:// URL while having DevTools opened,
 ## in order to suggest enabling the Local Mode and load them from https instead.
 
+# Variables:
+#   $url (String): The local mode URL
+toolbox-local-mode-notice = Ky dokument mund të ngarkohet edhe që nga “{ $url }” duke përdorur “Mënyrën Vendore” të Mjeteve të Zhvilluesit, e cila mund të aktivizohet te paneli i rregullimeve.
 toolbox-local-mode-notice-add-to-settings-button = Shtoje te rregullimet
 toolbox-local-mode-notice-try-it-button = Provojeni
+toolbox-local-mode-notice-navigate-to-existing-mapping = Kalo te përshoqërimi ekzistues
 toolbox-local-mode-notice-always-hide = Mos ma shfaq më këtë

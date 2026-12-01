@@ -51,3 +51,12 @@ dom-form-validation-step-mismatch-one-value = Selecteer een geldige waarde. De d
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = Selecteer een waarde tussen { $minimum } en { $maximum }.
 dom-form-validation-bad-input-number = Voer een getal in.
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] Gebruik minstens { $minLengthText } teken (huidige lengte: { $textLength }).
+       *[other] Gebruik minstens { $minLengthText } tekens (huidige lengte: { $textLength }).
+    }

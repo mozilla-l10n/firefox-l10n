@@ -414,7 +414,7 @@ smartwindow-onboarding-default-window =
     .description = Korzystaj z niego, gdy { -brand-short-name } się włącza, uruchamia ponownie lub otwiera odnośnik z innej aplikacji.
     .label = Uruchamiaj w { -smart-window-brand-name(capitalization: "lower-singular", case: "loc") }
 smartwindow-onboarding-save =
-    .label = Zachowaj
+    .label = Zachowaj i kontynuuj
 
 ## Smart Form Fill
 ## Generates values for form fields from one or more sources, which are tabs

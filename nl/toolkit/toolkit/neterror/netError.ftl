@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Server niet gevonden
 neterror-malformed-uri-page-title = Ongeldige URL
 general-body-title = Wees voorzichtig. Er is iets niet in orde.
 problem-with-this-site-title = Het lijkt erop dat er een probleem met deze website is
+neterror-http-auth-scheme-disabled-title = De aanmeldmethode van deze website is uitgeschakeld
 
 ## Error page actions
 
