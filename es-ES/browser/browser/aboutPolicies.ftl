@@ -24,4 +24,4 @@ policy-value = Valor de la política
 policy-errors = Errores de la política
 # Shown under the name of a policy in the Active list when at least one of the
 # operations of that policy failed to apply. The Errors tab has the details.
-policy-not-fully-applied = No se ha aplicado completamente
+policy-not-fully-applied = Aplicada parcialmente

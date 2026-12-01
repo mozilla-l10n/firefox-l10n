@@ -199,8 +199,8 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
 about-logins-confirm-delete-all-dialog-confirm-button-label =
     { $count ->
         [1] Eliminar
-        [one] Eliminar
-       *[other] Eliminar todas
+        [one] Eliminar todo
+       *[other] Eliminar todo
     }
 # Checkbox for modal to confirm the removal of saved passwords
 about-logins-confirm-remove-all-dialog-checkbox-label2 =
@@ -238,7 +238,7 @@ about-logins-confirm-remove-all-sync-dialog-title2 =
 # Title for modal to confirm the deletion of all saved passwords when user IS SYNCED with per-device sync
 about-logins-confirm-delete-all-sync-dialog-title =
     { $count ->
-        [one] ¿Eliminar { $count } contraseña?
+        [one] ¿Eliminar { $count } contraseñas?
        *[other] ¿Eliminar { $count } contraseñas?
     }
 # Message for modal to confirm the removal of saved passwords when user IS synced.
