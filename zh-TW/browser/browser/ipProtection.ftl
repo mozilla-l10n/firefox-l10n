@@ -84,7 +84,7 @@ ipprotection-summer-promo-offramp-default-browser-incentive-description = 將 { 
 # Mozilla VPN upsell summer promo offramp message
 # "Level up" refers to enhancing VPN functionality from the Firefox built-in VPN
 ipprotection-summer-promo-offramp-subscription-upsell-title = 讓 { -mozilla-vpn-brand-name } 升級
-ipprotection-summer-promo-offramp-subscription-upsell-description = 於 8 月 31 起享有無限流量，還有能在最多 5 台裝置透過超過 300 個位置連線，讓您上網更難被追蹤。
+ipprotection-summer-promo-offramp-subscription-upsell-description = 8 月 31 日後仍可繼續享有無限流量，還有能在最多 5 台裝置透過超過 300 個位置連線，讓您上網更難被追蹤。
 ipprotection-summer-promo-offramp-open-vpn-primary-button = 開啟 VPN
 ipprotection-summer-promo-offramp-set-to-default-primary-button = 設為預設瀏覽器
 ipprotection-summer-promo-offramp-get-subscription-button = 獲得 { -mozilla-vpn-brand-name }
@@ -265,7 +265,7 @@ ipprotection-message-bandwidth-warning-mb =
 ipprotection-message-default-browser-confirmation =
     .heading =
         { $additionalLocationsCount ->
-           *[other] 您已獲得 { $additionalLocationsCount } 個 VPN 連線位置
+           *[other] 您已額外獲得 { $additionalLocationsCount } 個 VPN 連線位置
         }
     .message = 感謝您將 { -brand-short-name } 設為預設瀏覽器，我們已加入更多位置，讓您可從該處上網。
 ipprotection-message-continuous-onboarding-intro = 開啟 VPN 即可隱藏您的所在位置，並在上網時多加一層加密保護。

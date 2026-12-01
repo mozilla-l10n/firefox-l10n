@@ -966,6 +966,10 @@ urlbar-result-sports-status-live = En vivo
 urlbar-result-sports-status-final = Final
 urlbar-result-menu-dont-show-sports = No mostrar sugerencias de deportes
     .accesskey = N
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Sugerencias de deportes
 
 ## Strings used for buttons in the urlbar
 
@@ -1948,6 +1952,7 @@ trustpanel-blocker-section-header2 =
 ## Feature callout shown the first time the tracker count appears in the URL bar
 
 urlbar-trust-icon-tracker-count-callout-title = Privacidad que funciona para usted
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } hace que a las empresas les resulte más difícil vigilarlo. Abra el escudo para ver qué rastreadores bloqueamos.
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes

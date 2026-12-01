@@ -48,8 +48,8 @@ ai-window-toggleview-open-private =
 ai-window-toggleview-status-label-active = { -smart-window-brand-name }
 ai-window-toggleview-status-label-inactive = 傳統視窗
 toolbar-switcher-customizable-label-v2 =
-    .label = { -smart-window-brand-name } 切換器
-    .tooltiptext = 切換智慧視窗與經典視窗
+    .label = { -smart-window-brand-name }切換器
+    .tooltiptext = 切換智慧視窗與傳統視窗
 
 ## Input CTA
 
@@ -382,7 +382,7 @@ smartwindow-onboarding-welcome-subtitle =
     規劃、比較、探索，還能做得更多。
 smartwindow-onboarding-title = 打造專屬您的體驗
 smartwindow-onboarding-subtitle = 依照您的喜好設定 { -smart-window-brand-name }。您隨時都能到設定再作調整。
-smartwindow-onboarding-model-label = 挑選你的 AI 模型
+smartwindow-onboarding-model-label = 挑選您的 AI 模型
 smartwindow-onboarding-model-description = 模型是 { -smart-window-brand-name } 聊天與動作功能的核心。
 smartwindow-onboarding-model-auto = 自動
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.

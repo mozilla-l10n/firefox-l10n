@@ -263,7 +263,7 @@ tab-context-add-tab-to-group =
     .label =
         { $tabCount ->
             [1] 加入群組
-           *[other] 將 { $tabCount } 的分頁加入至群組
+           *[other] 將 { $tabCount } 個分頁加入至群組
         }
     .accesskey = G
 tab-context-move-tab-to-group =

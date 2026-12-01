@@ -658,6 +658,9 @@ support-share-ideas =
 
 ## Firefox newsletter
 
+newsletter-settings-heading =
+    .description = Reciba tutoriales, consejos y noticias para que la experiencia con { -brand-product-name } sea la mejor.
+    .label = Boletín de { -brand-product-name }
 newsletter-sign-up-link =
     .label = Registrarse
 

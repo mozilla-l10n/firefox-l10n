@@ -177,7 +177,7 @@ action-log-deciding-model = 選擇最適合的模型
 # Shown while the assistant analyzes search results that it loaded into the
 # current tab on the user’s behalf. Communicates both that the tab’s content
 # changed and that the assistant is reviewing the results before responding.
-smartwindow-search-loader-text = 已於此視窗載入搜尋結果。分析中…
+smartwindow-search-loader-text = 已於此分頁載入搜尋結果。分析中…
 
 ## Citations
 

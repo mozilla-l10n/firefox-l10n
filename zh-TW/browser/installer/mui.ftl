@@ -19,7 +19,7 @@ mui-text-welcome-info-title = 歡迎使用 { $BrandFullNameDA } 安裝精靈
 mui-text-welcome-info-text =
     本精靈會引導您一步步安裝 { $BrandFullNameDA }。
     
-    安裝前建議您關閉其他的常駐程式，為了更新相關的系統檔案可能必須重新啟動電腦。
+    安裝前建議您關閉其他的常駐程式，如此一來，更新相關系統檔案時就不必重新啟動電腦。
     
     { $ClickInstructions }
 mui-text-components-title = 選擇元件
