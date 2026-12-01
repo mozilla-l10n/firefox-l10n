@@ -71,7 +71,7 @@ aiwindow-jump-to-bottom =
 
 smartwindow-nl-retry-tool-button =
     .label = 重試
-smartwindow-nl-retry-message = 若您還是想要關閉分頁起來，請選擇<strong>重試</strong>並從開啟的卡片中選擇要關閉的分頁。
+smartwindow-nl-retry-message = 若您還是想要關閉分頁，請選擇<strong>重試</strong>並從開啟的卡片中選擇要關閉的分頁。
 smartwindow-nl-retry-group-tabs-message = 若您還是想要將分頁群組起來，請選擇<strong>重試</strong>並從開啟的卡片中選擇要將哪些分頁組成一組。
 smartwindow-nl-thinking = 正在尋找符合的分頁…
 smartwindow-loading-assistant-response =
