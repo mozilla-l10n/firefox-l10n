@@ -17,6 +17,12 @@ non-technical-privacy-heading =
 preferences-privacy-relay-available =
     .description = Fsheh adresën tuaj të njëmendtë email, që të mbrohet posta juaj nga mesazh të padëshiruar.
     .label = Sugjero maskë { -relay-brand-name } email-i
+preferences-window-lock-macos =
+    .description = { -brand-short-name }-i do t’ju kërkojë fjalëkalimin e pajisjes, ose kyçkalimin, pasi të kyçet kompjuteri juaj, apo kalon në dremitje, ose nis ekrankursyesin.
+    .label = Kyçe automatikisht Dritaren Private
+preferences-window-lock-windows =
+    .description = { -brand-short-name }-i do t’ju kërkojë fjalëkalimin, ose kyçkalimin e pajisjes, pasi të kyçet kompjuteri.
+    .label = Kyçe Automatikisht Dritaren Private
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -220,6 +226,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = Pyet, para se të mbyllen disa skeda njëherësh
     .accesskey = d
+ask-on-close-multiple-tabs-pbmode =
+    .label = Pyet para se të mbyllen skeda të shumta në dritare private
+    .accesskey = v
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -1016,6 +1025,9 @@ search-section =
 
 containers-section-header2 =
     .heading = Rregullime kontejneri
+containers-card-header2 =
+    .description = Veçojini “cookies” sipas kontejneri, që të mund të përdorni llogari të ndryshme në të njëjtin sajt dhe të kufizoni gjurmimin nga sajti në sajt.
+    .label = Kontejner
 containers-add-button2 =
     .label = Shto kontejner të ri
     .accesskey = t
@@ -1038,6 +1050,9 @@ containers-settings-button2 =
     .title = Rregullime
 containers-remove-button3 =
     .title = Fshije
+containers-sites-card-header =
+    .description = Zgjidhni një kontejner për një sajt dhe { -brand-short-name }-i do ta përdorë sa herë që hapet sajti.
+    .label = Kontejner specifikë sajtesh
 containers-sites-add-button =
     .label = Shtoni sajt
     .accesskey = S
@@ -1061,6 +1076,8 @@ account-disabled-group =
     .label = Llogari
 account-sync-section =
     .heading = Llogari dhe njëkohësim
+pane-account-sync-title2 = Llogari dhe njëkohësim
+    .title = Llogari dhe njëkohësim
 
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").

@@ -57,3 +57,17 @@ about-logins-login-list-alerts-option = Waarskuwings
 about-logins-list-section-today = Vandag
 about-logins-list-section-yesterday = Gister
 about-logins-list-section-week = Afgelope 7 dae
+
+## Introduction screen
+
+about-logins-login-intro-heading-message = Bewaar jou wagwoorde op 'n veilige plek
+
+##
+## Variables:
+##  $count (number) - The number of affected elements
+
+about-logins-import-dialog-error-cancel = Kanselleer
+#
+# Variables:
+#  $number (number) - The number of the row
+about-logins-import-report-row-index = Ry { $nommer }
