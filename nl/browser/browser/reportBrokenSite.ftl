@@ -6,6 +6,7 @@ report-broken-site-mainview-title = Niet-werkende website melden
 report-broken-site-panel-header =
     .label = Niet-werkende website melden
     .title = Niet-werkende website melden
+report-broken-site-panel-intro-text2 = Uw melding helpt ons { -brand-product-name } voor iedereen te verbeteren.
 report-broken-site-panel-intro-text = Uw rapport helpt ons problemen in { -brand-product-name } te begrijpen en op te lossen, om het voor iedereen beter te maken.
 report-broken-site-panel-learn-more-link = Meer info
 # Label above the address of the page being reported.

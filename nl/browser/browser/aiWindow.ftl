@@ -418,7 +418,13 @@ smartwindow-onboarding-save =
 ## Generates values for form fields from one or more sources, which are tabs
 ## selected by the user.
 
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Invullen vanuit bronnen
 ai-smart-form-fill-autocomplete-loading = Laden
+ai-smart-form-fill-autocomplete-sources-label = Invullen vanuit bronnen
+ai-smart-form-fill-autocomplete-choose-tabs = Aan dit formulier gerelateerde pagina’s openen of kiezen om suggesties voor automatisch invullen te ontvangen
+ai-smart-form-fill-autocomplete-open-tabs = Aan dit formulier gerelateerde pagina’s openen om suggesties voor automatisch invullen te ontvangen
 ai-smart-form-fill-close-review-button =
     .label = Sluiten
 # Variables:
@@ -434,16 +440,31 @@ ai-smart-form-fill-edit-sources-button = Bronnen bewerken
 ai-smart-form-fill-edit-sources-title = Bronnen bewerken
 ai-smart-form-fill-suggested-tabs-heading = Voorgestelde tabbladen
 ai-smart-form-fill-other-tabs-heading = Overige tabbladen
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Tabbladselectie in-/uitschakelen voor ‘{ $tabTitle }’
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Annuleren
 ai-smart-form-fill-accept-tab-select-button =
     .label = Gereed
 ai-smart-form-fill-fill-form-button =
     .label = Formulier invullen
+ai-smart-form-fill-review-heading = Suggesties beoordelen
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] We hebben suggesties voor { $count } veld gevonden. Bewerk of verwijder iets wat niet juist is.
+       *[other] We hebben suggesties voor { $count } velden gevonden. Bewerk of verwijder iets wat niet juist is.
+    }
 # Used when a field of the form being filled in doesn’t have a name to use as
 # its label.
 ai-smart-form-fill-field-fallback-label =
     .label = Veld
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Naar de onderkant van suggesties springen
+    .tooltiptext = Naar de onderkant springen
 ai-smart-form-fill-cancel-review-button =
     .label = Annuleren
 ai-smart-form-fill-finding-suggestions = Suggesties zoeken
@@ -451,6 +472,15 @@ ai-smart-form-fill-finding-suggestions = Suggesties zoeken
 # only.
 ai-smart-form-fill-stop-finding-suggestions =
     .aria-label = Zoeken naar suggesties stoppen
+ai-smart-form-fill-success-heading = Suggesties aan formulier toegevoegd
+ai-smart-form-fill-success-description = Bekijk het formulier en vul eventuele resterende velden in voordat u het indient.
+ai-smart-form-fill-no-changes-heading = Niets aan het formulier toegevoegd
+ai-smart-form-fill-no-changes-description = Sommige velden kunnen zijn gewijzigd of waren al ingevuld. Om het opnieuw te proberen, wist u een veld, selecteert u het en kiest u vervolgens Invullen vanuit bronnen.
 ai-smart-form-fill-no-suggestions-heading = Geen suggesties gevonden
+ai-smart-form-fill-no-suggestions-description = We kunnen dit formulier niet lezen of goede overeenkomsten in uw bronnen vinden. Verschillende bronnen gebruiken kan helpen.
+ai-smart-form-fill-error-try-again-heading = Er zijn geen suggesties aan het formulier toegevoegd
+ai-smart-form-fill-error-try-again-description = Er is iets misgegaan. Probeer opnieuw suggesties toe te voegen.
+ai-smart-form-fill-error-heading = Er zijn geen suggesties toegevoegd
+ai-smart-form-fill-error-description = Er is iets misgegaan. Selecteer een formulierveld en kies Invullen vanuit bronnen om het opnieuw te proberen.
 ai-smart-form-fill-try-again-button =
     .label = Opnieuw proberen

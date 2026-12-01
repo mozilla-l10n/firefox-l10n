@@ -916,6 +916,9 @@ urlbar-result-dates-ends-today = { $name } · Eindigt vandaag
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
 
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = Geen vluchtstatussuggesties tonen
+    .accesskey = n
 urlbar-result-flight-status-status-ontime = Op tijd
 urlbar-result-flight-status-status-inflight = Onderweg
 urlbar-result-flight-status-status-arrived = Gearriveerd
@@ -1802,8 +1805,20 @@ trustpanel-clear-cookies-subview-button-clear = Wissen
 trustpanel-clear-cookies-subview-button-cancel = Annuleren
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Websitegegevens voor { $host } verwijderen
+trustpanel-clear-cookies-description-redesign = U wordt bij websites afgemeld. Dit kan winkelwagentjes wissen.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Verbindingsbescherming voor { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Verbindingsgegevens voor { $host }
+trustpanel-connection-secure = De verbinding van deze website is beveiligd.
+trustpanel-connection-not-secure = De verbinding van deze website is niet beveiligd.
+trustpanel-connection-not-secure-description = Vermijd het invoeren van gegevens zoals wachtwoorden of creditcards om ze tegen diefstal te beschermen.
 trustpanel-siteinformation-morelink = Meer website-informatie
 trustpanel-blocker-see-all = Alles bekijken
 trustpanel-blocker-see-trackers-button = Trackers bekijken
@@ -1823,6 +1838,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } tracker geblokkeerd
        *[other] { $count } trackers geblokkeerd
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } tracker op deze website geblokkeerd
+       *[other] { $count } trackers op deze website geblokkeerd
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Geen trackers op deze website gevonden
+urlbar-trust-icon-tracking-protection-off-tooltip = Bescherming tegen volgen is uit voor deze website
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1833,6 +1857,16 @@ trustpanel-tracking-header = { -brand-product-name } staat het volgende toe, zod
 trustpanel-tracking-description = Zonder trackers werken sommige knoppen, formulieren en aanmeldvelden mogelijk niet.
 trustpanel-insecure-section-header = Uw verbinding is niet beveiligd
 trustpanel-insecure-description = De gegevens die u naar deze website verzendt, zijn niet versleuteld. Ze kunnen worden bekeken, gestolen of gewijzigd.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Werkt de website niet? Probeer deze stappen.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Schakel deze uit om te zien of het probleem hiermee is opgelost:
+trustpanel-report-broken-site-button = Niet-werkende website melden
+trustpanel-report-broken-site-description = Uw melding helpt ons { -brand-short-name } voor iedereen te verbeteren.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } cross-site-trackingcookie
@@ -1917,6 +1951,11 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> tracker geblokkeerd op deze website
        *[other] <span data-l10n-name="count">{ $count }</span> trackers geblokkeerd op deze website
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Privacy die voor u werkt
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } maakt het moeilijker voor bedrijven om u in de gaten te houden. Open het schild om te zien welke trackers we hebben geblokkeerd.
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes

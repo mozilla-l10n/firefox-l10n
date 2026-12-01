@@ -22,6 +22,7 @@ stub-cleanup-paveover-button = Bijwerken
 stub-cleanup-reinstall-button = Opnieuw installeren
 stub-cleanup-checkbox-label = Ruim op en versnel uw browser. Ga terug naar uw standaardinstellingen en verwijder oude add-ons.
 stub-installing-label = Nu installeren…
+stub-blurb-first2 = Gebouwd om u te beschermen, niet om u te volgen
 stub-blurb-second = Snel. Veilig. Blokkeert trackers automatisch.
 stub-blurb-third = Bedankt dat u samen met ons een beter web bouwt
 stub-blurb-first-devedition = Maak u klaar om te bouwen voor het open web
