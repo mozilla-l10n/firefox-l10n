@@ -32,16 +32,31 @@ xpinstall-prompt-install =
     .label = Gaan voort met installering
     .accesskey = G
 site-permission-install-first-prompt-midi-header = Hierdie webwerf versoek toegang tot jou MIDI-toestelle (Musical Instrument Digital Interface). Toegang tot hierdie toestelle kan verleen word deur 'n byvoeging te installeer.
+site-permission-install-first-prompt-midi-message = Daar is geen waarborg dat hierdie toegang veilig is nie. Gaan slegs voort as jy hierdie webwerf vertrou.
+site-permission-install-first-prompt-serial-header = Hierdie webwerf versoek toegang tot jou seriële toestelle. Toegang tot hierdie toestelle kan deur die installering van 'n byvoeging moontlik gemaak word.
+site-permission-install-first-prompt-serial-message = Daar is geen waarborg dat hierdie toegang veilig is nie. Gaan slegs voort as jy hierdie webwerf vertrou.
 xpinstall-disabled = Sagteware-installering is tans gedeaktiveer. Kliek Aktiveer en probeer weer.
 xpinstall-disabled-button =
     .label = Aktiveer
     .accesskey = k
+# This message is shown when the installation of an add-on is blocked by enterprise policy.
+# Variables:
+#   $addonName (String): the name of the add-on.
+#   $addonId (String): the ID of add-on.
+addon-installation-blocked-by-policy = { $addonName } ({ $addonId }) word deur jou organisasie geblokkeer.
+# This message is shown when the installation of add-ons from a domain is blocked by enterprise policy.
+addon-install-domain-blocked-by-policy = Jou organisasie het verhoed dat hierdie webwerf jou vra om sagteware op jou rekenaar te installeer.
+addon-install-full-screen-blocked = Die installering van byvoegings word nie toegelaat terwyl volskermmodus aktief is of voordat volskermmodus geaktiveer word nie.
 # Variables:
 #   $addonName (String): the localized name of the sideloaded add-on.
 webext-perms-sideload-menu-item = { $addonName } is by { -brand-short-name } gevoeg
 # Variables:
 #   $addonName (String): the localized name of the extension which has been updated.
 webext-perms-update-menu-item = { $addonName } benodig nuwe toestemming
+# This message is shown when one or more extensions have been imported from a
+# different browser into Firefox, and the user needs to complete the import to
+# start these extensions. This message is shown in the appmenu.
+webext-imported-addons = Voltooi die installering van uitbreidings wat na { -brand-short-name } ingevoer is.
 
 ## Add-on removal warning
 
@@ -49,7 +64,9 @@ webext-perms-update-menu-item = { $addonName } benodig nuwe toestemming
 #  $name (String): The name of the add-on that will be removed.
 addon-removal-title = Verwyder { $name }?
 addon-removal-button = Verwyder
-addon-removal-abuse-report-checkbox = Rapporteer hierdie uitbreiding aan { -vendor-short-name }
+addon-removal-abuse-report-checkbox = Rapporteer hierdie byvoeging by { -vendor-short-name }.
+# "it" refers to the local AI model that is paired to the AI feature
+addon-mlmodel-removal-body = As jy funksies of byvoegings gebruik wat van hierdie model afhanklik is, sal dit weer bygevoeg word.
 # Variables:
 #   $addonCount (Number): the number of add-ons being downloaded
 addon-downloading-and-verifying =
