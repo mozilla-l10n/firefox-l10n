@@ -15,6 +15,9 @@ menu-view-open-tabs =
     .label = Åbne faneblade
 sidebar-options-menu-button =
     .title = Åbn menu
+# Accessible label for the splitter used to resize the sidebar.
+sidebar-resize-splitter =
+    .aria-label = Skift størrelse på sidepanel
 
 ## Labels for sidebar history panel
 

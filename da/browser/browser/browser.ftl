@@ -915,6 +915,52 @@ urlbar-result-dates-ends-today = { $name } · Slutter i dag
 
 urlbar-result-flight-status-status-ontime = Til tiden
 urlbar-result-flight-status-status-inflight = Under flyvning
+urlbar-result-flight-status-status-arrived = Ankommet
+urlbar-result-flight-status-status-cancelled = Aflyst
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Forsinket til { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = { $timeLeft } tilbage
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } mod { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } kl. { $time }
+urlbar-result-sports-status-live = Live
+urlbar-result-sports-status-final = Færdig
+urlbar-result-menu-dont-show-sports = Vis ikke sportsforslag
+    .accesskey = V
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Sportsforslag
 
 ## Strings used for buttons in the urlbar
 
@@ -1048,6 +1094,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Seneste søgninger
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Genveje
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1217,6 +1268,7 @@ qrcode-save-button =
     .label = Gem
 qrcode-window-title = QR-kode
 qrcode-dialog-title = QR-kode
+qrcode-dialog-title-download-mobile = Hent { -brand-product-name } til mobil
 qrcode-image =
     .aria-label = QR-kode
 qrcode-close-button =
@@ -1706,6 +1758,7 @@ onboarding-aw-finish-setup-button =
 
 trustpanel-etp-label-enabled = Udvidet beskyttelse mod sporing er slået til
 trustpanel-etp-label-disabled = Udvidet beskyttelse mod sporing er slået fra
+trustpanel-etp-label-redesign = Udvidet beskyttelse mod sporing
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
@@ -1716,6 +1769,9 @@ trustpanel-etp-toggle-off =
     .aria-label = Udvidet beskyttelse mod sporing: slået fra for { $host }
 trustpanel-etp-description-enabled = Hvis noget på webstedet ikke ser ud til at virke som det skal, så prøv at slå beskyttelse fra.
 trustpanel-etp-description-disabled = { -brand-product-name } mener, at virksomheder bør overvåge dig mindre. Vi blokerer så mange sporings-mekanismer som muligt, når du aktiverer beskyttelse.
+trustpanel-trackercount-label = Vis antal blokerede sporings-mekanismer i adressefeltet
+trustpanel-trackercount-toggle =
+    .aria-label = Vis antal blokerede sporings-mekanismer i adressefeltet
 trustpanel-connection-label-secure = Forbindelsen er sikker
 trustpanel-connection-label-insecure = Forbindelsen er ikke sikker
 trustpanel-header-enabled = { -brand-product-name } beskytter dig
@@ -1725,7 +1781,10 @@ trustpanel-description-enabled-insecure = { -brand-product-name } bemærkede nog
 trustpanel-header-disabled = Du har slået beskyttelse fra
 trustpanel-description-disabled = { -brand-product-name } er ikke aktiveret. Vi foreslår, at du slår beskyttelse til igen.
 trustpanel-clear-cookies-button = Ryd cookies og websteds-data
+trustpanel-delete-site-data-button = Slet webstedsdata
+trustpanel-fix-site-issue-button = Løs problem med websted
 trustpanel-privacy-link = Indstillinger for beskyttelse af dit privatliv
+trustpanel-manage-settings-button = Håndter indstillinger
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
@@ -1735,10 +1794,23 @@ trustpanel-clear-cookies-subview-button-clear = Ryd
 trustpanel-clear-cookies-subview-button-cancel = Annuller
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Slet webstedsdata for { $host }
+trustpanel-clear-cookies-description-redesign = Du vil blive logget ud af websteder. indkøbskurve kan blive ryddet.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Forbindelses-sikkerhed for { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Oplysninger om forbindelsen for { $host }
+trustpanel-connection-secure = Forbindelsen til dette websted er sikker.
+trustpanel-connection-not-secure = Forbindelsen til dette websted er ikke sikker.
+trustpanel-connection-not-secure-description = Undgå at indtaste oplysninger som adgangskoder eller betalingskort for at beskytte dem mod at blive stjålet.
 trustpanel-siteinformation-morelink = Mere information om webstedet
 trustpanel-blocker-see-all = Vis alle
+trustpanel-blocker-see-trackers-button = Vis sporings-mekanismer
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
@@ -1755,6 +1827,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } forsøg på sporing blokeret
        *[other] { $count } forsøg på sporing blokeret
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } sporings-mekanisme blokeret på dette websted
+       *[other] { $count } sporings-mekanismer blokeret på dette websted
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Ingen sporings-mekanismer fundet på dette websted
+urlbar-trust-icon-tracking-protection-off-tooltip = Beskyttelse mod sporing er slået fra for dette websted
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1765,6 +1846,8 @@ trustpanel-tracking-header = { -brand-product-name } tillod disse ting, så webs
 trustpanel-tracking-description = Uden sporings-mekanismer fungerer nogle knapper, formularer og loginfelter muligvis ikke.
 trustpanel-insecure-section-header = Din forbindelse er ikke sikker
 trustpanel-insecure-description = De data, du sender til dette websted, er ikke krypteret. De kan ses, stjæles eller ændres.
+trustpanel-report-broken-site-button = Rapporter problem med websted
+trustpanel-report-broken-site-description = Din rapport hjælper os med at forbedre { -brand-short-name } for alle.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } sporings-cookie på tværs af websteder
@@ -1850,10 +1933,16 @@ trustpanel-blocker-section-header2 =
        *[other] <span data-l10n-name="count">{ $count }</span> sporings-mekanismer blokeret på dette websted
     }
 
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Beskyttelse af dit privatliv - på dine præmisser
+
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.
 
+trustpanel-site-issue-step-extensions = Udvidelser
+trustpanel-site-issue-step-vpn = Indbygget VPN
 trustpanel-site-issue-step-etp = Udvidet beskyttelse mod sporing
 
 ##  $count (String): the number of trackers blocked.

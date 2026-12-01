@@ -32,6 +32,15 @@ permissions-button-off-temporarily =
     .accesskey = m
 permissions-site-name =
     .label = Websted
+# Header of the column showing the container (also known as container tab or
+# contextual identity, e.g. "Personal" or "Work") a website permission
+# applies to. The column is only shown if any permission is set in any container.
+permissions-container =
+    .label = Kontekst
+# Tooltip of the container column for a permission set in a container that has
+# since been removed or can't be identified anymore.
+permissions-container-unknown =
+    .tooltiptext = Ukendt kontekst
 permissions-status =
     .label = Status
 permissions-remove =
@@ -165,6 +174,15 @@ permissions-site-xr-desc = De følgende websteder har anmodet om adgang til dine
 permissions-site-xr-disable-label =
     .label = Bloker nye anmodninger om adgang til dine virtual reality-enheder
 permissions-site-xr-disable-desc = Dette vil forhindre websteder, der ikke er angivet ovenfor, i at anmode om adgang til dine virtual reality-enheder. At blokere anmodninger om adgang til dine virtual reality-enheder kan muligvis forhindre nogle websteder i at fungere optimalt.
+
+## Site Permissions - App Links
+## App links are links that a website can ask to open for you, like email
+## (mailto:) links. Sites in this list are blocked from asking.
+
+permissions-site-app-links-window =
+    .style = { permissions-window2.style }
+    .title = Indstillinger - Blokerede websteder for app-links
+permissions-site-app-links-desc = Disse websteder er blokeret fra at spørge om at åbne app-links, fx mail (mailto:). Fjern et websted for at tillade det at spørge igen.
 
 ## Site Permissions - Camera
 

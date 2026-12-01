@@ -15,10 +15,13 @@ unified-extensions-discover-extensions =
     .label = Opdag udvidelser
 unified-extensions-empty-reason-private-browsing-not-allowed = Du har installeret udvidelser, der ikke er aktiverede i private vinduer
 unified-extensions-empty-reason-extension-not-enabled = Du har udvidelser installeret, men ikke aktiveret
+# In this headline, "go a long way", means that even a small number of extensions can have a big impact.
+unified-extensions-empty-reason-zero-extensions-onboarding2 = Et par udvidelser rækker langt
 # In this headline, “Level up” means to enhance your browsing experience.
 unified-extensions-empty-reason-zero-extensions-onboarding = Få en bedre oplevelse med udvidelser
 unified-extensions-empty-content-explain-enable2 = Vælg "{ unified-extensions-manage-extensions.label }" for at aktivere dem i indstillingerne.
 unified-extensions-empty-content-explain-manage2 = Vælg "{ unified-extensions-manage-extensions.label }" for at håndtere dem i indstillingerne.
+unified-extensions-empty-content-explain-extensions-onboarding2 = Vi har anbefalinger, der kan hjælpe dig med at forbedre fokus, dit privatliv og meget mere.
 unified-extensions-empty-content-explain-extensions-onboarding = Tilpas, hvordan { -brand-short-name } ser ud og fungerer - og forbedrer din sikkerhed og beskyttelsen af dit privatliv.
 
 ## An extension in the main list

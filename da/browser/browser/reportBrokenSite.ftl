@@ -6,8 +6,11 @@ report-broken-site-mainview-title = Rapporter problem med websted
 report-broken-site-panel-header =
     .label = Rapporter problem med websted
     .title = Rapporter problem med websted
+report-broken-site-panel-intro-text2 = Din rapport hjælper os med at forbedre { -brand-product-name } for alle.
 report-broken-site-panel-intro-text = Din rapport hjælper os med at forstå og løse problemer i { -brand-product-name } for at gøre programmet bedre for alle.
 report-broken-site-panel-learn-more-link = Læs mere
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = Webadresse
 report-broken-site-panel-url-label = URL til websted med problem
 report-broken-site-panel-reason-intro-text = Hvad virker ikke?
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Andet
 report-broken-site-panel-instructions-other = Beskriv problemet i detaljer for at hjælpe os med at undersøge det.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Beskriv problemet i detaljer (valgfrit)
 report-broken-site-panel-instructions-other-optional = Beskriv problemet i detaljer for at hjælpe os med at undersøge det. (valgfrit)
 report-broken-site-panel-description2 =
     .placeholder = Hvad skete der? Hvad forventede du ville ske? Angiv trin til at genskabe problemet.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Send information via { $website }
 report-broken-site-panel-send-more-info-button =
     .label = Send flere oplysninger
 report-broken-site-panel-button-cancel =
@@ -61,6 +70,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = Send liste med elementer, der er blokeret af beskyttelse mod sporing
 report-broken-site-panel-url-input-label =
     .aria-label = URL til websted, der rapporteres
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = Vis diagnosticeringsdata
 report-broken-site-panel-preview-button =
     .label = Forhåndsvis rapport
 report-broken-site-panel-preview-header2 =

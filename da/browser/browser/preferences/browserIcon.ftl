@@ -6,6 +6,14 @@
 ### Preview strings for the custom browser-icon feature (Bug 2049877), which
 ### will show these strings in about:settings.
 
+# Entry in the Appearance pane (Windows only) that opens the browser-icon
+# subpage. The browser icon is the icon shown on the desktop, taskbar, and
+# Start Menu.
+appearance-browser-icon-entry-group =
+    .description = Vælg et brugerdefineret ikon til din proceslinje, dit skrivebord og din startmenu.
+    .label = Browser-ikon
+appearance-browser-icon-button =
+    .label = Skift browser-ikon
 
 ## Strings for the "Browser icon" sub-page (Windows only), opened from the
 ## "Change browser icon" button in the Appearance settings. The sub-page lets
@@ -27,6 +35,15 @@ appearance-browser-icon-bonus-group2 =
 
 ##
 
+# “Bonus” means “additional” in this context
+appearance-browser-icon-requirement =
+    .message = Færdiggør og lås op for bonus-ræveikoner for at personliggøre { -brand-short-name }.
+# Shown in place of appearance-browser-icon-requirement once the bonus icons are
+# unlocked (the browser is both the default and pinned to the taskbar).
+appearance-browser-icon-unlocked =
+    .message = Du har låst op for alle bonusikonerne!
+appearance-browser-icon-set-default-button =
+    .label = Brug som standard
 appearance-browser-icon-pin-button =
     .label = Fastgør til proceslinjen
 

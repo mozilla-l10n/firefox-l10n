@@ -218,6 +218,15 @@ ipprotection-message-bandwidth-warning =
 ipprotection-message-bandwidth-warning-mb =
     .heading = Du er tæt på din grænse for VPN
     .message = Du har { $usageLeft } MB af { $maxUsage } GB tilbage denne måned.
+# Variables
+#   $additionalLocationsCount (number) - The number of additional VPN locations now available
+ipprotection-message-default-browser-confirmation =
+    .heading =
+        { $additionalLocationsCount ->
+            [one] Du har fået yderligere { $additionalLocationsCount } VPN-placering
+           *[other] Du har fået yderligere { $additionalLocationsCount } VPN-placeringer
+        }
+    .message = Tak fordi du har gjort { -brand-short-name } til din standardbrowser. Vi har tilføjet flere placeringer, du kan browse.
 ipprotection-message-continuous-onboarding-intro = Slå VPN til for at skjule dine placering, og tilføj ekstra kryptering til din browsing.
 ipprotection-message-continuous-onboarding-autostart = <a data-l10n-name="setting-link">Indstil VPN til at være aktiveret</a>, hver gang du åbner { -brand-short-name } for at tilføje et ekstra lag af beskyttelse.
 ipprotection-message-continuous-onboarding-site-settings = { -brand-short-name } husker, hvilke websteder du har indstillet til at bruge VPN. Du kan opdatere listen med websteder i <a data-l10n-name="setting-link">indstillingerne</a>.
@@ -226,6 +235,12 @@ confirmation-hint-ipprotection-navigated-to-included-site = VPN er slået til fo
 ipprotection-open-button = Åbn { -brand-product-name }
 ipprotection-connection-status-generic-error-title-1 = Kunne ikke oprette forbindelse til VPN
     .aria-label = Kunne ikke oprette forbindelse til VPN
+ipprotection-connection-status-try-again-button = Prøv igen
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn = Fortsæt uden VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title = Prøver igen…
+    .aria-label = Prøver igen…
 
 ## IP Protection bandwidth callouts
 

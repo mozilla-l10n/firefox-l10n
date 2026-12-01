@@ -213,6 +213,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = Spørg, når jeg lukker flere faneblade
     .accesskey = f
+ask-on-close-multiple-tabs-pbmode =
+    .label = Spørg før lukning af flere faneblade i private vinduer
+    .accesskey = S
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -1453,6 +1456,26 @@ payment-moz-box-item =
     .label = { $cardNumber }
 # Used in place of payment-moz-box-item when a security code is saved alongside
 # the card. Only the presence of a saved security code is ever shown, never the
+# code itself.
+# Variables:
+#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
+#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
+#   $securityCode (string) - The name of the card's security code, which depends
+#     on the card network (for example: CVV)
+payment-moz-box-item-with-security-code-3 =
+    .description = { $expDate } | { $securityCode } gemt
+    .label = { $cardNumber }
+# Used in place of payment-moz-box-item-with-security-code-3 for a card that has
+# a saved security code but no expiry date to show alongside it.
+# Variables:
+#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
+#   $securityCode (string) - The name of the card's security code, which depends
+#     on the card network (for example: CVV)
+payment-moz-box-item-security-code-only-3 =
+    .description = { $securityCode } gemt
+    .label = { $cardNumber }
+# Used in place of payment-moz-box-item when a security code is saved alongside
+# the card. Only the presence of a saved security code is ever shown, never the
 # code itself: "•••" stands for the hidden code, so keep it as is rather than
 # translating it into words.
 # Variables:
@@ -1577,6 +1600,10 @@ sitedata-heading =
 sitedata-settings3 =
     .label = Ryd data for bestemte websteder
     .accesskey = y
+sitedata-cookies-exceptions3 =
+    .description = Vælg, hvordan bestemte websteder håndterer cookies og webstedsdata.
+    .label = Håndter undtagelser
+    .accesskey = å
 cookies-site-data-group =
     .label = Cookies og websteds-data
 
@@ -1773,6 +1800,11 @@ permissions-addon-install-warning3 =
 permissions-addon-exceptions2 =
     .label = Vælg hvilke websteder, som kan installere udvidelser
     .accesskey = u
+# App links are links that a website can ask to open for you, like email
+# (mailto:) links.
+permissions-allow-app-links =
+    .label = Tillad websteder at spørge om at åbne app-links.
+    .accesskey = T
 # Opens the list of sites that are blocked from asking to open app links.
 permissions-app-links-manage-button =
     .label = Håndter blokerede websteder
@@ -1794,6 +1826,9 @@ permissions-speaker2 =
     .label = Højtaler
 permissions-notification2 =
     .label = Beskeder
+permissions-header3 =
+    .description = Håndter, hvad websteder der kan tilgå, kontrollere eller udløse.
+    .label = Tilladelser
 permissions-data-section =
     .heading = Tilladelser og data
 pane-permissions-data-title2 = Tilladelser og data
@@ -2209,6 +2244,9 @@ preferences-etp-reload-tabs-hint-button =
     .label = Genindlæs alle faneblade
 preferences-etp-rfp-warning-message =
     .message = Du bruger Resist Fingerprinting (RFP), der erstatter nogle af indstillingerne for beskyttelse mod fingerprinting i { -brand-short-name }. Dette kan medføre, at nogen websteder ikke fungerer korrekt.
+preferences-etp-manage-exceptions-button =
+    .description = Håndter websteder, hvor Udvidet beskyttelse mod sporing er deaktiveret.
+    .label = Håndter undtagelser
 preferences-etp-customize-header =
     .heading = Tilpas beskyttelse mod sporing
 preferences-etp-reset-standard-button =
