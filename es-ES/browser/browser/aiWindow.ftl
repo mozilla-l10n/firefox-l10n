@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = Chats recientes
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Nueva pestaña
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Abrir en nueva { -smart-window-brand-name }
+    .accesskey = S
 
 ## Smart Window Toggle Button
 
@@ -410,3 +413,37 @@ smartwindow-onboarding-default-window =
     .label = Empezar en { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Guardar y continuar
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Rellenar a partir de fuentes
+ai-smart-form-fill-autocomplete-loading = Cargando
+ai-smart-form-fill-autocomplete-sources-label = Rellenar a partir de fuentes
+ai-smart-form-fill-autocomplete-choose-tabs = Abra o seleccione páginas relacionadas con este formulario para obtener sugerencias de autocompletado
+ai-smart-form-fill-autocomplete-open-tabs = Abra páginas relacionadas con este formulario para obtener sugerencias de autocompletado
+ai-smart-form-fill-close-review-button =
+    .label = Cerrar
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } pestaña
+       *[other] { $tabs } pestañas
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Modificar fuentes
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Modificar fuentes
+ai-smart-form-fill-suggested-tabs-heading = Pestañas sugeridas
+ai-smart-form-fill-other-tabs-heading = Otras pestañas
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Cancelar
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Listo
+ai-smart-form-fill-fill-form-button =
+    .label = Rellenar formulario
+ai-smart-form-fill-review-heading = Revisar sugerencias
