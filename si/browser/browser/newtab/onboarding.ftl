@@ -306,6 +306,14 @@ create-backup-screen-3-title = උපස්ථ ගොනු මුරපදය�
 
 fx-backup-confirmation-screen-easy-setup-item-text-3 = මුරපද සහ ගෙවීම් ඇතුළත් නොවේ
 
+## Restored from Backup spotlight
+
+restored-from-backup-success-with-checklist-primary-button = සුරකින්න සහ ඉදිරියට
+
+## Theme Picker screen strings
+
+onboarding-theme-picker-button-label = සුරකින්න සහ ඉදිරියට
+
 ## Welcome Back Onboarding
 
 welcome-back-onboarding-card-label-tabs = සිරස් පටිති සහ සමූහ සමඟ අස්පස් කරන්න

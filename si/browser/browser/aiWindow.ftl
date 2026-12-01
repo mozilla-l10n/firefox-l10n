@@ -41,17 +41,23 @@ smartbar-mentions-list-recent-tabs-label = මෑත පටිති
 
 ## Website Chip
 
+aiwindow-website-chip-history-deleted = ඉතිහාසය මැකිණි
 aiwindow-website-chip-remove-button =
     .aria-label = ඉවත් කරන්න
 
 ## Firstrun onboarding
 
+# Recommended represents the chat brand and model we recommend for users. Only affects European users.
+aiwindow-firstrun-model-recommended = නිර්දේශිතයි
+aiwindow-firstrun-button = දැන් යමු
 aiwindow-firstrun-back-button = ආපසු
 aiwindow-firstrun-next-button = ඊළඟ
 
 ## These are labels describing model types in the smartbar model select.
 
 aiwindow-input-model-select-button-label-custom = අභිරුචි
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = ස්වයං
 
 ## Ask Toolbar Button
 
@@ -145,4 +151,4 @@ aiwindow-starter-browsing-compare = පටිති සසඳන්න
 ## Single-page onboarding
 
 smartwindow-onboarding-save =
-    .label = සුරකින්න හා යන්න
+    .label = සුරකින්න සහ ඉදිරියට
