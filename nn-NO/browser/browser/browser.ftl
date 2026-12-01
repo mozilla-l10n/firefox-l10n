@@ -951,7 +951,7 @@ urlbar-result-sports-team-names = { $homeTeam } mot { $awayTeam }
 #   $time (string) - Localized time
 urlbar-result-sports-game-date-with-time = { $date } kl. { $time }
 urlbar-result-sports-status-live = Direkte
-urlbar-result-sports-status-final = Finale
+urlbar-result-sports-status-final = Fulltid
 urlbar-result-menu-dont-show-sports = Ikkje vis sportsforslag
     .accesskey = k
 # This accessibility label is read by screen readers when an item in the row is
