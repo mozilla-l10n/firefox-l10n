@@ -266,7 +266,7 @@ firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numer
 ## Message displayed in Firefox View when the user has no chat data
 
 firefoxview-chats-empty-header = Vuelva a sus chats
-firefoxview-chats-empty-description = Cuando use { -smart-window-brand-name }, sus chats se guardarán aquí.
+firefoxview-chats-empty-description = Cuando use { -smart-window-brand-name(plural-form: "true") }, sus chats se guardarán aquí.
 
 ## Count displayed in fxview chat search results
 
@@ -281,7 +281,7 @@ firefoxview-search-chat-results-count =
 item-history-downloads-and-chat =
     .label = Historial de navegación, descargas y chats
     .accesskey = H
-item-history-downloads-and-chat-description = Borra el historial de sitios, descargas y chats
+item-history-downloads-and-chat-description = Borrar historial del sitio, descargas y chat.
 
 ## Natural Language Interactions
 
@@ -293,7 +293,7 @@ smart-window-confirm-deselect-all =
     .label = Deseleccionar todo
 smart-window-close-confirm =
     .aria-label = Cancelar solicitud y cerrar
-    .tooltiptext = Cancelar solicitud y cerrar
+    .tooltiptext = Cancela la solicitud y cierra la ventana
 smart-window-confirm-close-tab = Cerrar
 # Variables
 #   $count (number) - Number of tabs to close
@@ -308,7 +308,7 @@ smart-window-confirm-close-tabs =
 # Shown after the Smart Window closes the user’s current tab in response to a
 # natural language prompt action, anchored to the toolbar menu button.
 smartwindow-close-tab-callout-title = Pestaña cerrada
-smartwindow-close-tab-callout-subtitle = Vuelva a abrir pestañas desde el historial cuando quiera.
+smartwindow-close-tab-callout-subtitle = Puede reabrir pestañas desde el historial cuando quiera.
 
 ## Smart Window new tab promo
 
