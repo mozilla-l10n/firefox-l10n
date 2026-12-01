@@ -306,6 +306,10 @@ create-backup-screen-3-title = උපස්ථ ගොනු මුරපදය�
 
 fx-backup-confirmation-screen-easy-setup-item-text-3 = මුරපද සහ ගෙවීම් ඇතුළත් නොවේ
 
+## Restore from Backup Flow about:welcome screens
+
+restore-from-backup-secondary-top-button = උපස්ථයකින් ප්‍රත්‍යර්පණය
+
 ## Restored from Backup spotlight
 
 restored-from-backup-success-with-checklist-primary-button = සුරකින්න සහ ඉදිරියට
