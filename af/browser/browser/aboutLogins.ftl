@@ -122,6 +122,79 @@ login-item-cancel-button = Kanselleer
 login-item-timeline-point-date = { DATETIME($datetime, day: "numeric", month: "short", year: "numeric") }
 login-item-timeline-action-created = Geskep
 login-item-timeline-action-updated = Bygewerk
+login-item-timeline-action-used = Gebruik
+
+## OS Authentication dialog
+
+about-logins-os-auth-dialog-caption = { -brand-full-name }
+
+## The macOS strings are preceded by the operating system with "Firefox is trying to "
+## and includes subtitle of "Enter password for the user "xxx" to allow this." These
+## notes are only valid for English. Please test in your respected locale.
+
+# The macOS strings are preceded by the operating system with "Firefox is trying to ".
+# This message can be seen when attempting to disable osauth in about:preferences.
+about-logins-os-auth-dialog-message =
+    { PLATFORM() ->
+        [macos] verander wagwoordinstellings
+       *[other] { -brand-short-name } probeer die instellings vir wagwoorde verander. Gebruik jou toestel se aanmeldmetode om dit toe te laat.
+    }
+# This message can be seen when attempting to edit a login in about:logins on Windows.
+about-logins-edit-login-os-auth-dialog-message2-win = Voer jou Windows-aanmeldbesonderhede in om jou wagwoord te wysig. Dit help om jou rekeninge se veiligheid te beskerm.
+
+## Primary Password notification
+
+master-password-reload-button =
+    .label = Meld aan
+    .accesskey = M
+
+## Dialogs
+
+confirmation-dialog-cancel-button = Kanselleer
+confirmation-dialog-dismiss-button =
+    .title = Kanselleer
+# Title for modal to confirm the removal of one saved password
+about-logins-confirm-delete-dialog-title = Verwyder wagwoord?
+# Message for modal to confirm the removal of one saved password
+about-logins-confirm-delete-dialog-message = Jy kan nie hierdie aksie ongedaan maak nie.
+about-logins-confirm-remove-dialog-confirm-button = Verwyder
+
+## Variables
+##   $count (number) - Number of items
+
+about-logins-confirm-remove-all-dialog-confirm-button-label =
+    { $count ->
+        [1] Verwyder
+        [one] Verwyder
+       *[other] Verwyder almal
+    }
+# Checkbox for modal to confirm the removal of saved passwords
+about-logins-confirm-remove-all-dialog-checkbox-label2 =
+    { $count ->
+        [1] Ja, verwyder wagwoord
+        [one] Ja, verwyder wagwoord
+       *[other] Ja, verwyder wagwoorde
+    }
+# Title for modal to confirm the removal of all saved passwords when user is NOT synced
+about-logins-confirm-remove-all-dialog-title2 =
+    { $count ->
+        [one] Verwyder { $count } wagwoord?
+       *[other] Verwyder al { $count } wagwoorde?
+    }
+
+## Breach Alert notification
+
+# Variables:
+#   $hostname (String) - The hostname of the website associated with the login, e.g. "example.com"
+about-logins-breach-alert-link = Gaan na { $hostname }
+
+## Vulnerable Password notification
+
+about-logins-vulnerable-alert-title = Kwesbare wagwoord
+# Variables:
+#   $hostname (String) - The hostname of the website associated with the login, e.g. "example.com"
+about-logins-vulnerable-alert-link = Gaan na { $hostname }
+about-logins-vulnerable-alert-learn-more-link = Vind meer uit
 
 ##
 ## Variables:

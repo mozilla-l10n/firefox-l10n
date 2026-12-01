@@ -5,6 +5,7 @@
 crashed-restore-tab-button = Herstel dié oortjie
 crashed-restore-all-button = Herstel alle oortjies wat omgeval het
 crashed-header = Gits! Daar val die oortjie om.
+crashed-offer-help = Ons kan help!
 crashed-request-help = Is u bereid om ons te help?
 crashed-request-help-message = Omvalverslae help ons om probleme te diagnoseer en { -brand-short-name } beter te maak.
 crashed-request-report-title = Rapporteer dié oortjie
