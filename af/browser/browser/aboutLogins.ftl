@@ -180,6 +180,8 @@ about-logins-confirm-delete-dialog-title = Verwyder wagwoord?
 about-logins-confirm-delete-dialog-title2 = Skrap wagwoord?
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = Jy kan nie hierdie aksie ongedaan maak nie.
+# Message for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-message2 = Dit verwyder die wagwoord uit { -brand-short-name } op elke toestel wat jou wagwoorde sinkroniseer. Jy kan dit nie ongedaan maak nie.
 about-logins-confirm-remove-dialog-confirm-button = Verwyder
 # Confirm button for the modal to delete one saved password when per-device sync is enabled
 about-logins-confirm-delete-dialog-confirm-button = Skrap
@@ -206,6 +208,13 @@ about-logins-confirm-remove-all-dialog-checkbox-label2 =
         [1] Ja, verwyder wagwoord
         [one] Ja, verwyder wagwoord
        *[other] Ja, verwyder wagwoorde
+    }
+# Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-checkbox-label =
+    { $count ->
+        [1] Ja, skrap wagwoord
+        [one] Ja, skrap wagwoord
+       *[other] Ja, skrap wagwoorde
     }
 # Title for modal to confirm the removal of all saved passwords when user is NOT synced
 about-logins-confirm-remove-all-dialog-title2 =

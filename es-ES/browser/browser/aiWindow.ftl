@@ -111,7 +111,7 @@ aiwindow-firstrun-model-recommended = Recomendado
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-personal-label-v2 = Personal: { $shortName }
 aiwindow-firstrun-model-personal-body-v2 = Diseñado para ofrecer ayuda personalizada en varios idiomas
-aiwindow-firstrun-button = Vamos
+aiwindow-firstrun-button = ¡Vamos!
 aiwindow-firstrun-back-button = Atrás
 aiwindow-firstrun-next-button = Siguiente
 
@@ -125,7 +125,7 @@ aiwindow-input-model-select-button-label-custom = Personalizado
 aiwindow-input-model-select-button-label-auto = Automático
 aiwindow-input-model-select-default-badge =
     .label = Predeterminado
-    .title = El modelo predeterminado seleccionado
+    .title = El modelo seleccionado por defecto
 # Badge next to the Auto model in the smartbar model select, shown when Auto
 # isn't the default model.
 aiwindow-input-model-select-recommended-badge =
@@ -143,18 +143,18 @@ aiwindow-input-model-select-personal-description = Adecuado si chatea y navega e
 
 ## Firstrun memories onboarding
 
-aiwindow-firstrun-memories-title = Respuestas más útiles, a su manera
-aiwindow-firstrun-memories-subtitle = { -smart-window-brand-name } puede aprender de sus chats, de su navegación o de ambos para crear recuerdos. Con el tiempo, hacen que las respuestas sean más útiles.
-aiwindow-firstrun-memories-conversation-title = Continúe la conversación
-aiwindow-firstrun-memories-conversation-body = Aprender de los chats significa que tendrá que repetirse menos.
+aiwindow-firstrun-memories-title = Respuestas más útiles, a su medida
+aiwindow-firstrun-memories-subtitle = { -smart-window-brand-name } puede aprender de sus chats y de su navegación para crear recuerdos. Con el tiempo, genera respuestas más útiles.
+aiwindow-firstrun-memories-conversation-title = Mantenga la continuidad en cada conversación
+aiwindow-firstrun-memories-conversation-body = El aprendizaje a partir de los chats significa tener que repetirse menos.
 aiwindow-firstrun-memories-relevance-title = Respuestas más relevantes
-aiwindow-firstrun-memories-relevance-body = Aprender de la navegación ofrece a { -smart-window-brand-name } una visión más completa.
-aiwindow-firstrun-memories-privacy-title = Privado por diseño
+aiwindow-firstrun-memories-relevance-body = El aprendizaje a partir de la navegación le otorga a su { -smart-window-brand-name } una visión más completa.
+aiwindow-firstrun-memories-privacy-title = Diseñado para la privacidad
 aiwindow-firstrun-memories-privacy-body = Los recuerdos se almacenan en este dispositivo. Puede eliminarlos o desactivarlos cuando quiera.
-aiwindow-firstrun-memories-choose-label = Elija de qué aprende { -smart-window-brand-name }
+aiwindow-firstrun-memories-choose-label = Elija qué recursos utilizará { -smart-window-brand-name } para el aprendizaje
 aiwindow-firstrun-memories-checkbox-chats = Chats en { -smart-window-brand-name }
 aiwindow-firstrun-memories-checkbox-browsing = Navegación en { -brand-product-name }
-aiwindow-firstrun-memories-update-settings = Cámbielo en los ajustes cuando quiera.
+aiwindow-firstrun-memories-update-settings = Puede cambiar su elección en los ajustes cuando quiera.
 aiwindow-firstrun-memories-no-create = Entendido. { -smart-window-brand-name } no creará recuerdos. Cámbielo en los ajustes cuando quiera.
 
 ## Firstrun set as default onboarding

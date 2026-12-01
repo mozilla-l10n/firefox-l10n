@@ -28,7 +28,7 @@ ipprotection-feature-introduction-title-1 = Isprobaj ugrađeni VPN { -brand-prod
 ipprotection-feature-introduction-link-text-2 = Koristi naš novi <a data-l10n-name="learn-more-vpn">ugrađeni VPN</a> za skrivanje tvoje lokacije i za zaštitu tvojih podataka.
 ipprotection-feature-introduction-title-privacy = Dodaj još jedan sloj privatnosti
 ipprotection-feature-introduction-title-privacy-1 = Dodaj još jedan sloj privatnosti s ugrađenom VPN mrežom
-ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">VPN ugrađen u { -brand-product-name }</a> štiti tvoje pregledavanje. Odaberi jednu od nekoliko lokacija da sakriješ otkud pregledavaš.
+ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">Ugrađeni VPN { -brand-product-name(case: "gen") }</a> štiti tvoje pregledavanje. Odaberi i zadrži jednu od nekoliko lokacija gdje pregledavaš privatnije.
 # Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = Sakrij svoju lokaciju za <a data-l10n-name="learn-more-vpn">dodatnu privatnost</a> tijekom pregledavanja. Uključi ili isključi VPN za određene web-stranice.
 ipprotection-feature-introduction-text-summer-promo-1 = Uključi VPN za osiguravanje veće privatnosti prilikom pregledavanja. <a data-l10n-name="summer-promo-link">Dobij neograničenu propusnost</a> i više lokacija za pregledavanje. Vrijedi do 31. kolovoza.
@@ -51,6 +51,10 @@ ipprotection-feature-introduction-button-secondary-remove-1 =
     .label = Ukloni VPN iz alatne trake
 ipprotection-feature-introduction-button-open-vpn = Otvori VPN
 ipprotection-feature-introduction-button-get-started = Započni
+
+## Callout shown when the user opens a private browsing window
+
+ipprotection-feature-introduction-title-private-browsing = Maksimiraj privatnost s ugrađenom VPN mrežom { -brand-product-name(case: "gen") }
 
 ## Summer promo offramp callout buttons
 
@@ -223,8 +227,8 @@ ip-protection-description-1 =
     .label = Ugrađeni VPN
 ip-protection-learn-more = Saznaj više
 ip-protection-not-opted-in-4 =
-    .heading = Isprobaj VPN ugrađen u { -brand-short-name }
-    .message = Pregledavaj uz dodatnu zaštitu sakrivanjem svoje lokacije.
+    .heading = Isprobaj ugrađeni VPN { -brand-short-name(case: "gen") }
+    .message = Pregledavaj uz dodatnu zaštitu skrivanjem tvoje lokacije.
 ip-protection-not-opted-in-button = Započni
 # Variables:
 #   $count (number) - The number of sites saved as VPN exclusions.
