@@ -280,8 +280,8 @@ crashes-time-days =
 pending-reports =
     { $reports ->
         [one] Všetky hlásenia o zlyhaní (vrátane { $reports } čakajúceho hlásenia za dané obdobie)
-        [few] Všetky hlásenia  o zlyhaní (vrátane { $reports } čakajúcich hlásení za dané obdobie)
-       *[other] Všetky hlásenia  o zlyhaní (vrátane { $reports } čakajúcich hlásení za dané obdobie)
+        [few] Všetky hlásenia o zlyhaní (vrátane { $reports } čakajúcich hlásení za dané obdobie)
+       *[other] Všetky hlásenia o zlyhaní (vrátane { $reports } čakajúcich hlásení za dané obdobie)
     }
 raw-data-copied = Údaje boli skopírované do schránky
 text-copied = Text bol skopírovaný do schránky

@@ -43,7 +43,7 @@ download-cert-window2 =
 download-cert-message = Vyžaduje sa dôverovať novej certifikačnej autorite.
 # Variables:
 #   $caName (string) - The name of the Certificate Authority
-download-cert-trust-header = Chcete dôverovať “{ $caName }” pre nasledujúce účely:
+download-cert-trust-header = Chcete dôverovať “{ $caName }” pre nasledujúce účely?
 # Used as $caName in download-cert-trust-header when the Certificate Authority has no name
 download-cert-unnamed-ca = Certifikačná autorita (bez názvu)
 download-cert-trust-ssl =
@@ -53,7 +53,7 @@ download-cert-trust-email =
 download-cert-message-desc = Predtým, než sa rozhodnete dôverovať tejto CA pre akýkoľvek účel, mali by ste preskúmať jej certifikát, politiku a procedúry (ak sú k dispozícii).
 download-cert-view-cert =
     .label = Zobraziť
-download-cert-view-text = Preskúmať certifikát certifikačnej agentúry
+download-cert-view-text = Preskúmať certifikát certifikačnej autority
 
 ## Client Authentication Ask dialog
 

@@ -1625,7 +1625,7 @@ newtab-widget-timer-menu-hide = Skryť časovač
 # Heading shown inside the Timer widget after a focus session ends.
 newtab-widget-timer-celebration-heading-focus = Dobrá práca
 # Heading shown inside the Timer widget after a break session ends.
-newtab-widget-timer-celebration-heading-break = Tvoja prestávka sa skončila
+newtab-widget-timer-celebration-heading-break = Vaša prestávka sa skončila
 # Message shown inside the Timer widget after a focus session ends.
 newtab-widget-timer-celebration-message-focus = Potrebujete si oddýchnuť?
 # Message shown inside the Timer widget after a break session ends.

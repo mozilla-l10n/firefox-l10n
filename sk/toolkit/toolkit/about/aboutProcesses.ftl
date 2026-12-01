@@ -11,7 +11,7 @@ about-processes-column-action =
 ## Search
 
 about-processes-shutdown-process =
-    .title = Zavrieť karty a zrušiť proces
+    .title = Uvoľniť karty a ukončiť proces
 about-processes-kill-process =
     .title = Ukončiť proces
 about-processes-shutdown-tab =
@@ -235,7 +235,7 @@ about-processes-cpu = { NUMBER($percent, maximumSignificantDigits: 2, style: "pe
 about-processes-cpu-user-and-kernel-not-ready = (prebieha meranie)
 # Special case: process or thread is almost idle (using less than 0.1% of a CPU core).
 # This case only occurs on Windows where the precision of the CPU times is low.
-about-processes-cpu-almost-idle = < 0.1%
+about-processes-cpu-almost-idle = < 0,1 %
     .title = Celkový čas CPU: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }
 # Special case: process or thread is currently idle.
 about-processes-cpu-fully-idle = nečinný

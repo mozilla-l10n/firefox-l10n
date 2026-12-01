@@ -433,7 +433,7 @@ addon-badge-recommended4 =
 
 ##
 
-available-updates-heading = K dispozícii je aktualizácia
+available-updates-heading = Dostupné aktualizácie
 recent-updates-heading = Naposledy aktualizované
 release-notes-loading = Načítava sa…
 release-notes-error = Pri načítaní poznámok k vydaniu sa vyskytla chyba.

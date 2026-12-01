@@ -275,7 +275,7 @@ downloads-state-blocked-parental-controls = Blokované rodičovskou kontrolou
 
 downloads-blocked-malware = Tento súbor obsahuje vírus alebo škodlivý softvér.
 downloads-blocked-potentially-unwanted = Tento súbor môže poškodiť váš počítač.
-downloads-blocked-potentially-insecure = Súbor nebol stiahnutý - predstavuje možné bezpečnostné riziko.
+downloads-blocked-potentially-insecure = Súbor nebol stiahnutý – predstavuje možné bezpečnostné riziko.
 downloads-blocked-uncommon = Tento súbor nie je bežne sťahovaný.
 downloads-blocked-by-content-analysis = Tento súbor bol zablokovaný vašou organizáciou.
 downloads-warned-by-content-analysis = Toto sťahovanie môže byť nebezpečné a vyžaduje potvrdenie.

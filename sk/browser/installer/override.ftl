@@ -59,8 +59,8 @@ nsis-file-error =
     
     { $FilePath }
     
-    Inštaláciu ukončíte kliknutím na tlačidlo Prerušiť
-    , alebo ju zopakujete kliknutím na tlačidlo Znova.
+    Inštaláciu ukončíte kliknutím na tlačidlo Prerušiť,
+    alebo ju zopakujete kliknutím na tlačidlo Znova.
     Ak chcete vynechať tento súbor, kliknite na tlačidlo Ignorovať.
 nsis-file-error-no-ignore =
     Chyba otvárania súboru pre zápis:

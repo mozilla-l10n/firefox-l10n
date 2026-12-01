@@ -96,7 +96,7 @@ webconsole-warning-group-message-count =
 webconsole-selfxss-ok-string = povoliť vkladanie
 # Variables:
 #   $okString (String) - The text to type, from webconsole-selfxss-ok-string.
-webconsole-selfxss-message = Upozornenie: dávajte si pozor, ak vkladáte veci, ktorým nerozumiete. Útočníci by takto mohli získať vašu identitu alebo prevziať kontrolu nad počítačom. Aby ste povolili vkladanie textu, zadajte text '{ $okString }' nižšie (nie je potrebné stláčať enter).
+webconsole-selfxss-message = Upozornenie na podvod: dávajte si pozor, ak vkladáte veci, ktorým nerozumiete. Útočníci by takto mohli získať vašu identitu alebo prevziať kontrolu nad počítačom. Aby ste povolili vkladanie textu, zadajte text “{ $okString }” nižšie (nie je potrebné stláčať enter).
 
 ##
 
