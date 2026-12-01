@@ -155,13 +155,13 @@ aiwindow-firstrun-memories-choose-label = Elija qué recursos utilizará { -smar
 aiwindow-firstrun-memories-checkbox-chats = Chats en { -smart-window-brand-name }
 aiwindow-firstrun-memories-checkbox-browsing = Navegación en { -brand-product-name }
 aiwindow-firstrun-memories-update-settings = Puede cambiar su elección en los ajustes cuando quiera.
-aiwindow-firstrun-memories-no-create = Entendido. { -smart-window-brand-name } no creará recuerdos. Cámbielo en los ajustes cuando quiera.
+aiwindow-firstrun-memories-no-create = Entendido. { -smart-window-brand-name } no creará recuerdos. Cámbielo en ajustes en cualquier momento.
 
 ## Firstrun set as default onboarding
 
 aiwindow-firstrun-default-title = Convierta { -smart-window-brand-name } en su ventana habitual
 aiwindow-firstrun-default-subtitle = Navegue, busque y pregunte en un solo lugar. Podrá seguir abriendo ventanas privadas y clásicas cuando quiera.
-aiwindow-firstrun-default-checkbox-label = Abrir siempre { -brand-product-name } en { -smart-window-brand-name }
+aiwindow-firstrun-default-checkbox-label = Abrir { -brand-product-name } siempre en { -smart-window-brand-name }
 aiwindow-firstrun-default-checkbox-description = Cambie en los ajustes cuando quiera
 
 ## Ask Toolbar Button
@@ -173,16 +173,16 @@ smartwindow-ask-button =
 
 aiwindow-memories-on =
     .aria-label = Recuerdos activados
-    .tooltiptext = Usar recuerdos en las respuestas cuando sea útil
+    .tooltiptext = Cuando sea útil, se utilizarán los recuerdos al responder
 aiwindow-memories-off =
     .aria-label = Recuerdos desactivados
-    .tooltiptext = No usar recuerdos en las respuestas
+    .tooltiptext = No se usarán los recuerdos al responder
 
 ## New Chat Button
 
 aiwindow-new-chat =
     .aria-label = Nuevo chat
-    .tooltiptext = Nuevo chat
+    .tooltiptext = Nueva conversación
 
 ## Close Sidebar Button
 
@@ -198,7 +198,7 @@ aiwindow-close-sidebar =
 aiwindow-history-menu =
     .aria-label = Más opciones
     .tooltiptext = Más opciones
-aiwindow-history-menu-chat-history = Historial de chats
+aiwindow-history-menu-chat-history = Historial de chat
 aiwindow-history-menu-back =
     .aria-label = Atrás
     .tooltiptext = Atrás
@@ -211,7 +211,7 @@ aiwindow-history-menu-settings = Ajustes de { -smart-window-brand-name }
 aiwindow-fullpage-new-chat =
     .label = Nuevo chat
 aiwindow-fullpage-chat-history =
-    .label = Historial de chats
+    .label = Historial de chat
 # "More" is the label for a button that opens a menu of additional Smart Window
 # options (currently Smart Window settings) — i.e. "more actions/options", not
 # more content or more chat history.
@@ -221,7 +221,7 @@ aiwindow-fullpage-more =
 
 ## Sign out dialog
 
-fxa-signout-dialog-body-aiwindow = Los datos sincronizados permanecerán en su cuenta. Las { -smart-window-brand-name(plural-form: "true") } abiertas cambiarán a ventanas clásicas.
+fxa-signout-dialog-body-aiwindow = Los datos sincronizados permanecerán en su cuenta. Las { -smart-window-brand-name(plural-form: "true") } abiertas se transformarán en Ventanas clásicas.
 
 ## Smart Window Toggle Button (in-page)
 
