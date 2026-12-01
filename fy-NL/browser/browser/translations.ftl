@@ -62,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Dizze side oersette?
 translations-panel-translate-button =
     .label = Oersette
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Direkte oersettingen yn splitste werjefte
+    .tooltiptext = Direkte oersettingen yn splitste werjefte
 translations-panel-translate-button-loading =
     .label = Ien momint…
 translations-panel-translate-cancel =

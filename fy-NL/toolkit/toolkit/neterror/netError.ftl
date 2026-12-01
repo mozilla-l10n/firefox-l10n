@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Server net fûn
 neterror-malformed-uri-page-title = Unjildige URL
 general-body-title = Wês foarsichtich. Eatwat sjocht der net goed út.
 problem-with-this-site-title = It liket derop dat der in probleem mei dizze website is
+neterror-http-auth-scheme-disabled-title = De oanmeldmetoade fan dizze website is útskeakele
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = Nim kontakt op mei de website-eigeners om se oer 
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } fertrout { $hostname } net, omdat de ferbining net befeilige is. Probearje de URL nei HTTPS te wizigjen.
+neterror-http-auth-scheme-disabled = Nim kontakt op mei jo systeembehearder as jo jo by dizze website oanmelde moatte.
 neterror-nss-failure-not-verified = De side dy’t jo besjen wolle kin net toand wurde, omdat de echtheid fan de ûntfongen gegevens net ferifiearre wurde kin.
 neterror-nss-failure-contact-website = Nim kontakt op mei de website-eigeners om se oer dit probleem te ynformearjen.
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } hat dizze side net laden omd
 fp-neterror-blocked-by-policy-intro = Jo organisaasje hat tagong ta dizze side of website blokkearre.
 fp-neterror-http-auth-disabled-intro = Immen dy’t him foardocht as de website kin probearje dingen lykas jo brûkersnamme, wachtwurd of e-mailadres te stellen.
 fp-neterror-http-auth-disabled-secure-connection = Dizze website fereasket in feilige ferbining, en jo kinne gjin útsûndering tafoegje om it te besykjen.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> hat jo frege jo oan te melden fia in metoade dy’t yn jo ferbiningsynstellingen útskeakele is.
 fp-neterror-why-did-this-happen = Wêrom barde dit?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = It liket derop dat dizze website âlde software mei bekende befeiligingsproblemen brûkt.

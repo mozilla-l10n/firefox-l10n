@@ -6,6 +6,7 @@ report-broken-site-mainview-title = Net-wurkjende website melde
 report-broken-site-panel-header =
     .label = Net-wurkjende website melde
     .title = Net-wurkjende website melde
+report-broken-site-panel-intro-text2 = Jo melding helpt ús om { -brand-product-name } foar elkenien te ferbetterjen.
 report-broken-site-panel-intro-text = Jo rapport helpt ús problemen yn { -brand-product-name } te begripen en op te lossen, om it foar elkenien te ferbetterjen.
 report-broken-site-panel-learn-more-link = Mear ynfo
 # Label above the address of the page being reported.
@@ -34,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Wat oars
 report-broken-site-panel-instructions-other = Beskriuw it probleem yn detail om ús te helpen it te ûndersykjen.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Beskriuw it probleem yn detail (opsjoneel)
 report-broken-site-panel-instructions-other-optional = Beskriuw it probleem yn detail om ús te helpen it te ûndersykjen. (opsjoneel)
 report-broken-site-panel-description2 =
     .placeholder = Wat is der bard? Wat ferwachte jo dat der barre soe? Jou stappen om it probleem te reprodusearjen.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Ynfo ferstjoere fia { $website }
 report-broken-site-panel-send-more-info-button =
     .label = Mear ynformaasje ferstjoere
 report-broken-site-panel-button-cancel =

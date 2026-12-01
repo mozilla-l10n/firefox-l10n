@@ -1952,6 +1952,11 @@ trustpanel-blocker-section-header2 =
        *[other] <span data-l10n-name="count">{ $count }</span> trackers blokkearre op dizze website
     }
 
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Privacy dy’t foar jo wurket
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } makket it dreger foar bedriuwen om jo yn de gaten te hâlden. Iepenje it skyld om te sjen hokker trackers wy blokkearre hawwe.
+
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.

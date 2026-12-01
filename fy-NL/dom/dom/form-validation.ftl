@@ -51,3 +51,21 @@ dom-form-validation-step-mismatch-one-value = Selektearje in jildige wearde. De 
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = Selektearje in wearde tusken { $minimum } en { $maximum }.
 dom-form-validation-bad-input-number = Fier in getal yn.
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long =
+    { $maxLength ->
+        [one] Koartsje dizze tekst yn oant { $maxLengthText } teken (aktuele lingte: { $textLength }).
+       *[other] Koartsje dizze tekst yn oant { $maxLengthText } tekens of minder (aktuele lingte: { $textLength }).
+    }
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] Brûk op syn minst { $minLengthText } teken (aktuele lingte: { $textLength }).
+       *[other] Brûk op syn minst { $minLengthText } tekens (aktuele lingte: { $textLength }).
+    }

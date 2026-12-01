@@ -69,6 +69,8 @@ about-logging-preset-windows-description = Lochboekmodulen om problemen te diagn
 # Input Method refers to the IME.
 # IME is a component of the operating system used to input Asian languages.
 about-logging-preset-ime-label = Ynfiermetoade
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Lochboekmodulen om toetseboerdproblemen te diagnostisearjen, wêrûnder Input Method Editor (IME)
 about-logging-preset-custom-label = Oanpast
 about-logging-preset-custom-description = Logboekmodulen hânmjittich selektearre
 # Error handling
