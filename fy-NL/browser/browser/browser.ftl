@@ -916,6 +916,9 @@ urlbar-result-dates-ends-today = { $name } · Einiget hjoed
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
 
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = Gjin flechtstatussuggestjes toane
+    .accesskey = n
 urlbar-result-flight-status-status-ontime = Op tiid
 urlbar-result-flight-status-status-inflight = Underweis
 urlbar-result-flight-status-status-arrived = Arrivearre
@@ -1802,8 +1805,20 @@ trustpanel-clear-cookies-subview-button-clear = Wiskje
 trustpanel-clear-cookies-subview-button-cancel = Annulearje
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Websitegegevens foar { $host } fuortsmite
+trustpanel-clear-cookies-description-redesign = Jo wurde by websites ôfmeld. Dit kin winkelweinen wiskje.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Ferbiningsbeskerming foar { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Ferbiningsgegevens foar { $host }
+trustpanel-connection-secure = De ferbining fan dizze website is befeilige.
+trustpanel-connection-not-secure = De ferbining fan dizze website is net befeilige.
+trustpanel-connection-not-secure-description = Foarkom it ynfieren fan gegevens lykas wachtwurden of creditkaarten om se te beskermjen tsjin stellerij.
 trustpanel-siteinformation-morelink = Mear website-ynformaasje
 trustpanel-blocker-see-all = Alles besjen
 trustpanel-blocker-see-trackers-button = Trackers besjen
@@ -1823,6 +1838,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } tracker blokkearre
        *[other] { $count } trackers blokkearre
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } tracker op dizze website blokkearre
+       *[other] { $count } trackers op dizze website blokkearre
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Gjin trackers op dizze website fûn
+urlbar-trust-icon-tracking-protection-off-tooltip = Beskerming tsjin folgjen is út foar dizze website
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1833,6 +1857,16 @@ trustpanel-tracking-header = { -brand-product-name } stiet it folgjende ta, sada
 trustpanel-tracking-description = Sûnder trackers wurkje guon knoppen, formulieren en oanmeldfjilden mooglik net.
 trustpanel-insecure-section-header = Jo ferbining is net befeilige
 trustpanel-insecure-description = De gegevens dy’t jo nei dizze side ferstjoere, binne net fersifere. Se kinne besjoen, stellen of wizige wurde.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Wurket de website net? Probearje dizze stappen.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Skeakelje dizze út om te sjen oft it dit probleem oplost:
+trustpanel-report-broken-site-button = Net-wurkjende website melde
+trustpanel-report-broken-site-description = Jo melding helpt ús om { -brand-short-name } foar elkenien te ferbetterjen.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } cross-site-trackingcookie
