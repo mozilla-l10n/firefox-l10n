@@ -33,6 +33,8 @@ about-logins-menu-menuitem-help = Hulp
 
 ## Login List
 
+login-list =
+    .aria-label = Aanmeldings wat by die soeknavraag pas
 # Variables
 #   $count (number) - Number of logins
 login-list-count2 =
@@ -54,6 +56,21 @@ login-list-name-reverse-option = Naam (Z-A)
 login-list-username-option = Gebruikersnaam (A-Z)
 login-list-username-reverse-option = Gebruikersnaam (Z-A)
 about-logins-login-list-alerts-option = Waarskuwings
+login-list-last-changed-option = Laas gewysig
+login-list-last-used-option = Laas gebruik
+login-list-intro-title2 = Geen wagwoorde gestoor nie
+login-list-intro-description = Wanneer jy 'n wagwoord in { -brand-product-name } stoor, sal dit hier verskyn.
+about-logins-login-list-empty-search-title2 = Geen wagwoorde gevind nie
+about-logins-login-list-empty-search-description = Daar is geen resultate wat ooreenstem met u soektog nie.
+login-list-item-title-new-login2 = Voeg wagwoord by
+login-list-item-subtitle-missing-username = (geen gebruikernaam)
+about-logins-list-item-breach-icon =
+    .title = Gekompromitteerde webwerf
+about-logins-list-item-vulnerable-password-icon =
+    .title = Kwesbare wagwoord
+about-logins-list-section-breach = Gekompromitteerde webwerf
+about-logins-list-section-vulnerable = Kwesbare wagwoorde
+about-logins-list-section-nothing = Geen waarskuwing
 about-logins-list-section-today = Vandag
 about-logins-list-section-yesterday = Gister
 about-logins-list-section-week = Afgelope 7 dae
