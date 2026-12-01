@@ -29,7 +29,7 @@ theme-picker-default =
     .label = Rhagosodiad
 # Name for a warm yellow-gold theme. Refers to the color of sunlight.
 theme-picker-sun =
-    .label = Sul
+    .label = Heulog
 # Name for a warm orange theme. Refers to a small burst of fire.
 theme-picker-spark =
     .label = Sbarc
