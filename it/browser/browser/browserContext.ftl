@@ -55,6 +55,15 @@ navbar-tooltip-forward-3 =
     .value = Vai avanti di una pagina ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Avanti
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Vai avanti di una pagina
+    .aria-label = Avanti
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Vai avanti di una pagina
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -381,6 +390,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Connetti un dispositi
 main-context-menu-use-saved-password =
     .label = Utilizza password salvata
     .accesskey = U
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Utilizza un alias di posta elettronica { -relay-brand-short-name }
     .accesskey = e
