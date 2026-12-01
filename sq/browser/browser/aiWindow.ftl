@@ -410,3 +410,52 @@ smartwindow-onboarding-default-window =
     .label = Fillo në { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Ruaje dhe vazhdo
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Plotësoji nga burimet
+ai-smart-form-fill-autocomplete-loading = Po ngarkohet
+ai-smart-form-fill-autocomplete-sources-label = Plotësoji nga burimet
+ai-smart-form-fill-autocomplete-choose-tabs = Që të merrni sugjerime vetëplotësimi, hapni, ose zgjidhni faqe të lidhura me këtë formular
+ai-smart-form-fill-autocomplete-open-tabs = Që të merrni sugjerime vetëplotësimi, hapni faqe të lidhura me këtë formular
+ai-smart-form-fill-close-review-button =
+    .label = Mbylle
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } skedë
+       *[other] { $tabs } skeda
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Përpunoni burime
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Përpunoni burime
+ai-smart-form-fill-suggested-tabs-heading = Skeda të sugjeruara
+ai-smart-form-fill-other-tabs-heading = Skeda të tjera
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Anuloje
+ai-smart-form-fill-accept-tab-select-button =
+    .label = U bë
+ai-smart-form-fill-fill-form-button =
+    .label = Plotësoje formularin
+ai-smart-form-fill-review-heading = Shqyrtoni sugjerime
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Fushë
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Hidhu te fundi i sugjerimeev
+    .tooltiptext = Kaloni te fundi
+ai-smart-form-fill-cancel-review-button =
+    .label = Anuloje
+ai-smart-form-fill-finding-suggestions = Po gjenden sugjerime
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Resht së gjeturi sugjerime
+ai-smart-form-fill-success-heading = Sugjerimet u shtuan te formulari

@@ -228,6 +228,7 @@ newtab-privacy-message-promo-monitor-2-cta = Saznaj više
 newtab-privacy-message-promo-signin-1-cta = Prijavi se
 newtab-privacy-message-promo-vpn-1-cta = Otvori VPN
 newtab-privacy-message-promo-vpn-2-cta = Otvori VPN
+newtab-privacy-message-promo-vpn-3 = Uključi ugrađenu VPN mrežu za štićenje tvoje lokacije.
 newtab-privacy-message-promo-vpn-3-cta = Otvori VPN
 newtab-privacy-message-promo-private-window-1-cta = Otvori privatni prozor
 newtab-privacy-message-promo-relay-1-cta = Nabavi maske

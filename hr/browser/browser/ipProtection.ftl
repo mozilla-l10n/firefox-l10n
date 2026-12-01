@@ -29,9 +29,13 @@ ipprotection-feature-introduction-link-text-2 = Koristi naš novi <a data-l10n-n
 ipprotection-feature-introduction-title-privacy = Dodaj još jedan sloj privatnosti
 ipprotection-feature-introduction-title-privacy-1 = Dodaj još jedan sloj privatnosti s ugrađenom VPN mrežom
 ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">VPN ugrađen u { -brand-product-name }</a> štiti tvoje pregledavanje. Odaberi jednu od nekoliko lokacija da sakriješ otkud pregledavaš.
+# Used for multiple discovery callouts after release of the site inclusions feature
+ipprotection-feature-introduction-description-inclusions = Sakrij svoju lokaciju za <a data-l10n-name="learn-more-vpn">dodatnu privatnost</a> tijekom pregledavanja. Uključi ili isključi VPN za određene web-stranice.
 ipprotection-feature-introduction-title-summer-promo = Imaš planove za putovanje? Ponesi privatnost sa sobom.
 ipprotection-feature-introduction-link-text-private-browsing-2 = Koristi naš novi <a data-l10n-name="learn-more-vpn">ugrađeni VPN</a> za skrivanje tvoje lokacije i za zaštitu tvojih podataka, čak i kada se nalaziš u privatnom prozoru.
 ipprotection-feature-introduction-description-private-browsing = Pretraži s dodatnom zaštitom, skrivanjem svoje lokacije čak i kada si u privatnom prozoru.
+# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
+ipprotection-feature-introduction-description-private-browsing-3 = Sakrij svoju lokaciju dok pregledavaš. Postavi pravila za uključivanje VPN mreže kada želiš <a data-l10n-name="learn-more-vpn">dodatnu privatnost</a> ili pregledavanje na temelju lokacije te za isključivanje kada ne želiš.
 ipprotection-feature-introduction-title-captive-portal = Na javnom si WiFi-u? Isprobaj VPN ugrađen u { -brand-product-name }.
 ipprotection-feature-introduction-description-captive-portal = Pretraži s dodatnom zaštitom, skrivanjem svoje lokacije čak i na javnoj Wi-Fi mreži.
 ipprotection-feature-introduction-button-primary = Dalje
@@ -92,6 +96,7 @@ ipprotection-holiday-promo-secondary-button = Odbaci
 # Also used for the callout shown in private browsing
 unauthenticated-vpn-title = Isprobaj ugrađeni VPN { -brand-product-name(case: "gen") }
 unauthenticated-hide-location-message-3 = <a data-l10n-name="learn-more-vpn">Sakrij svoju lokaciju</a> tijekom pregledavanja u { -brand-product-name(case: "dat") }.
+unauthenticated-private-location-message = Pomaže <a data-l10n-name="learn-more-vpn">održavati tvoju lokaciju privatnom</a> u { -brand-product-name(case: "loc") }.
 unauthenticated-get-started = Započni
 unauthenticated-terms-of-service-privacy-notice = Ukoliko nastaviš, slažeš se s <a data-l10n-name="vpn-terms-of-service">Uvjetima pružanja usluge</a> i <a data-l10n-name="vpn-privacy-notice">Politikom privatnosti</a>.
 site-exclusion-toggle-enabled-1 =

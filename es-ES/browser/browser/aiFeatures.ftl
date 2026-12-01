@@ -39,7 +39,7 @@ smart-window-model-radio-group =
     .aria-label = Modelo del asistente
 smart-window-model-learn-link = Saber más sobre modelos
 smart-window-model-auto =
-    .description = { -smart-window-brand-name } elige el mejor modelo para su tarea
+    .description = { -smart-window-brand-name } elige el modelo idóneo para su tarea.
     .label = Modelo automático
 
 ## Full name indicates the full version name of the model currently listed along with its publisher
@@ -67,7 +67,7 @@ ai-window-memories-section =
     .description = { -brand-short-name } puede aprender de su actividad para crear recuerdos. Se usan para ayudar a personalizar respuestas y se almacenan localmente en este dispositivo.
     .label = Recuerdos
 ai-window-memories-section-v2 =
-    .description = { -brand-short-name } puede aprender de su actividad para crear recuerdos. Se usan para ayudar a personalizar su experiencia y se almacenan localmente en su dispositivo.
+    .description = { -brand-short-name } puede aprender de su actividad para crear recuerdos. Se usan para personalizar su experiencia y se guardan localmente en su dispositivo.
     .label = Recuerdos
 ai-window-learn-from-chat-activity =
     .label = Aprender de los chats en { -smart-window-brand-name }
@@ -110,7 +110,7 @@ smart-window-model-qwen =
     .description = Preparado para una gran variedad de tareas. Nombre completo: { $model } de { $ownerName }
     .label = { $shortName }
 smart-window-model-mistral =
-    .description = Adecuado si chatea y navega en varios idiomas. Nombre completo: { $model } de { $ownerName }
+    .description = Ideal para chatear y navegar en varios idiomas. Nombre completo: { $model } de { $ownerName }
     .label = { $shortName }
 smart-window-model-gemini =
     .description = Respuestas rápidas cuando tiene prisa. Nombre completo: { $model } de { $ownerName }
