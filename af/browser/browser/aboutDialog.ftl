@@ -66,9 +66,10 @@ aboutdialog-submit-feedback = Gee terugvoer
 community-exp = <label data-l10n-name="community-exp-mozillaLink">{ -vendor-short-name }</label> is 'n <label data-l10n-name="community-exp-creditsLink">wêreldwye gemeenskap</label> wat saamwerk om die Web oop, publiek en toeganklik vir almal te hou.
 community-2 = { -brand-short-name } word ontwerp deur <label data-l10n-name="community-mozillaLink">{ -vendor-short-name }</label>, 'n <label data-l10n-name="community-creditsLink">wêreldwye gemeenskap</label> wat saamwerk om die Web oop, publiek en toeganklik vir almal te hou.
 helpus = Lus om te help? <label data-l10n-name="helpus-donateLink">Maak 'n donasie</label> of <label data-l10n-name="helpus-getInvolvedLink">raak betrokke!</label>
-bottomLinks-license = Lisensiëringinligting
+helpus-referrals2 = Wil jy help? <label data-l10n-name="helpus-donateLink">Maak 'n skenking</label>, <label data-l10n-name="helpus-shareFirefoxLink">deel { -brand-product-name }</label> of <label data-l10n-name="helpus-getInvolvedLink">raak betrokke!</label>
+bottomLinks-license = Lisensie-inligting
 bottom-links-terms = Gebruiksvoorwaardes
-bottom-links-privacy = Privaatheidkennisgewing
+bottom-links-privacy = Privaatheidskennisgewing
 # Example of resulting string: 66.0.1 (64-bit)
 # Variables:
 #   $version (String): version of Firefox, e.g. 66.0.1
