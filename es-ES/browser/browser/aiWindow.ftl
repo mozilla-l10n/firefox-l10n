@@ -45,8 +45,8 @@ ai-window-toggleview-open-private =
 ai-window-toggleview-status-label-active = { -smart-window-brand-name }
 ai-window-toggleview-status-label-inactive = Ventana clásica
 toolbar-switcher-customizable-label-v2 =
-    .label = Selector de { -smart-window-brand-name }
-    .tooltiptext = Cambiar entre ventanas inteligentes y clásicas
+    .label = Conmutador { -smart-window-brand-name }
+    .tooltiptext = Cambia entre ventanas clásicas e inteligentes.
 
 ## Input CTA
 
@@ -71,13 +71,13 @@ aiwindow-input-cta-stop-button =
 smartbar-placeholder =
     .placeholder = Pregunte, busque o escriba una URL
 smartbar-placeholder-hint-1 = Use @ para mencionar pestañas recientes…
-smartbar-placeholder-hint-2 = Pregunte lo que quiera…
+smartbar-placeholder-hint-2 = Pregunte sobre cualquier tema…
 smartbar-placeholder-hint-3 = Introduzca una dirección web…
 smartbar-placeholder-hint-4 = Buscar en la web…
 
 ## Mentions
 
-smartbar-mention-typing-placeholder = Etiquetar una pestaña o un sitio
+smartbar-mention-typing-placeholder = Etiquetar una pestaña o sitio web
 smartbar-mentions-list-no-results-label = No se han encontrado resultados
 smartbar-mentions-list-tab-groups-label = Grupos recientes
 smartbar-mentions-list-recent-tabs-label = Pestañas recientes
@@ -85,12 +85,12 @@ smartbar-mentions-list-recent-tabs-label = Pestañas recientes
 ## Context mentions menu toggle button
 
 smartbar-context-menu-button =
-    .aria-label = Añadir una pestaña o un sitio
-    .tooltiptext = Añadir una pestaña o un sitio
+    .aria-label = Añadir una pestaña o sitio web
+    .tooltiptext = Añadir una pestaña o sitio web
 
 ## Website Chip
 
-aiwindow-website-chip-placeholder = Etiquetar una pestaña o un sitio
+aiwindow-website-chip-placeholder = Etiquetar una pestaña o sitio web
 aiwindow-website-chip-history-deleted = Historial eliminado
 aiwindow-website-chip-remove-button =
     .aria-label = Eliminar
@@ -99,13 +99,13 @@ aiwindow-website-chip-remove-button =
 
 aiwindow-firstrun-title = Bienvenido a { -smart-window-brand-name }
 aiwindow-firstrun-model-title-v2 = Elija un modelo para empezar
-aiwindow-firstrun-model-subtitle-v2 = Cada modelo puede ayudarle a resumir, comparar y explorar sus pestañas. Cambie cuando quiera.
+aiwindow-firstrun-model-subtitle-v2 = Cada modelo puede ayudarle a resumir, comparar y explorar en todas sus pestañas. Puede cambiar de modelo cuando quiera.
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-fast-label-v2 = Rápido: { $shortName }
 aiwindow-firstrun-model-fast-body-v2 = Ideal para respuestas rápidas cuando tiene prisa
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-flexible-label = Flexible: { $shortName }
-aiwindow-firstrun-model-flexible-body = Preparado para una gran variedad de tareas
+aiwindow-firstrun-model-flexible-body = Preparado para una amplia variedad de tareas
 # Recommended represents the chat brand and model we recommend for users. Only affects European users.
 aiwindow-firstrun-model-recommended = Recomendado
 # $shortName (string) - The short name of the model version

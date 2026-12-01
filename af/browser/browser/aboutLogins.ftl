@@ -90,6 +90,7 @@ about-logins-intro-import3 = Kies die plustekenknoppie hier bo om nou 'n wagwoor
 about-logins-login-item-new-login-title = Voeg wagwoord by
 login-item-edit-button = Wysig
 about-logins-login-item-remove-button = Verwyder
+about-logins-login-item-delete-button = Skrap
 login-item-origin-label = Webwerfadres
 about-logins-origin-tooltip2 = Voer die volledige adres in en maak seker dat dit presies ooreenstem met waar jy aanmeld.
 # Variables
@@ -110,6 +111,7 @@ login-item-password-conceal-checkbox =
     .aria-label = Versteek wagwoord
 login-item-copy-password-button-text = Kopieer
 login-item-copied-password-button-text = Gekopieer!
+about-logins-login-item-save-changes-button = Stoor
 login-item-save-new-button = Stoor
 login-item-cancel-button = Kanselleer
 
@@ -174,9 +176,13 @@ confirmation-dialog-dismiss-button =
     .title = Kanselleer
 # Title for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-title = Verwyder wagwoord?
+# Title for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-title2 = Skrap wagwoord?
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = Jy kan nie hierdie aksie ongedaan maak nie.
 about-logins-confirm-remove-dialog-confirm-button = Verwyder
+# Confirm button for the modal to delete one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-confirm-button = Skrap
 
 ## Variables
 ##   $count (number) - Number of items
@@ -186,6 +192,13 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [1] Verwyder
         [one] Verwyder
        *[other] Verwyder almal
+    }
+# Confirm button for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-confirm-button-label =
+    { $count ->
+        [1] Skrap
+        [one] Skrap
+       *[other] Skrap alles
     }
 # Checkbox for modal to confirm the removal of saved passwords
 about-logins-confirm-remove-all-dialog-checkbox-label2 =

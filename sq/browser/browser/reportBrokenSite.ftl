@@ -8,6 +8,8 @@ report-broken-site-panel-header =
     .title = Njoftoni për sajt të dëmtuar
 report-broken-site-panel-intro-text = Raporti juaj na ndihmon të kuptojmë dhe ndreqim probleme në { -brand-product-name }, për ta bërë më të mirë për këdo.
 report-broken-site-panel-learn-more-link = Mësoni më tepër
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = Adresë sajti
 report-broken-site-panel-url-label = URL e sajtit të dëmtuar
 report-broken-site-panel-reason-intro-text = Ç’nuk funksionon?
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,9 +34,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Diçka tjetër
 report-broken-site-panel-instructions-other = Që të na ndihmoni ta hetojmë, përshkruajeni problemin në hollësi.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Përshkruajeni problemin hollësisht (në daçi)
 report-broken-site-panel-instructions-other-optional = Që të na ndihmoni ta hetojmë, përshkruajeni problemin në hollësi. (në daçi)
 report-broken-site-panel-description2 =
     .placeholder = Ç’ndodhi? Ç’prisnit të ndodhte? Ju lutemi, jepni hapat si të riprodhohet problemi.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Dërgoni hollësi përmes { $website }
 report-broken-site-panel-send-more-info-button =
     .label = Dërgoni më tepër hollësi
 report-broken-site-panel-button-cancel =
@@ -61,6 +69,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = Dërgo listë objektesh të bllokuar nga mbrojtja nga gjurmimet
 report-broken-site-panel-url-input-label =
     .aria-label = URL-ja e faqes për të cilën po njoftohet
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = Shihni të dhëna diagnostikimi
 report-broken-site-panel-preview-button =
     .label = Bëni paraparje të raportimit
 report-broken-site-panel-preview-header2 =

@@ -24,6 +24,9 @@ urlbar-translations-button-loading =
     .tooltiptext = Përkthim në kryerje e sipër
 translations-panel-settings-button =
     .aria-label = Administroni rregullime përkthimi
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Përkthejeni këtë faqe
 
 ## Options in the Firefox Translations settings.
 

@@ -46,7 +46,7 @@ ai-window-toggleview-status-label-active = { -smart-window-brand-name }
 ai-window-toggleview-status-label-inactive = Ventana clásica
 toolbar-switcher-customizable-label-v2 =
     .label = Interruptor de { -smart-window-brand-name }
-    .tooltiptext = Cambiar entre Windows inteligente y Windows clásico
+    .tooltiptext = Alterna entre Ventanas clásicas y Ventanas inteligentes
 
 ## Input CTA
 

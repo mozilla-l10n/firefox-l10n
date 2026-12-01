@@ -127,6 +127,12 @@ webext-site-perms-description-gated-perms-midi =
     To su obično priključni uređaji poput sintesajzera zvuka, ali mogu biti i ugrađeni u vaše računalo.
     
     Web stranicama obično nije dopušten pristup MIDI uređajima. Nepravilna uporaba može uzrokovati štetu ili ugroziti sigurnost.
+webext-site-perms-description-gated-perms-webserial =
+    To su uređaji poput mikrokontrolera, 3D pisača i drugih uređaja koji se povezuju putem USB-a, serijskih priključaka ili Bluetootha.
+    
+    Moći ćeš odabrati kojim uređajima web-stranica može pristupiti.
+    
+    Web-stranicama obično nije dopušten pristup serijskim uređajima. Nepravilna upotreba može prouzročiti štetu ili ugroziti sigurnost.
 
 ## Headers used in the webextension permissions dialog.
 ## Note: This string will be used as raw markup. Avoid characters like <, >, &
