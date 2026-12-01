@@ -128,6 +128,16 @@ place-database-verify-integrity = Verifikoni Integritetin
 a11y-title = Përdorim nga persona me aftësi të kufizuara
 a11y-activated = E aktivizuar
 a11y-force-disabled = Parandalo Përdorim Nga Persona Me Aftësi të Kufizuara
+pdfjs-title = Parës PDF-sh
+# PDF.js is the name of the project, leave it unchanged.
+pdfjs-version = Version PDF.js-i
+pdfjs-enabled = E aktivizuar
+# The annotation editor is the set of PDF editing tools (draw, add image, add
+# text, signature).
+pdfjs-enabled-annotation-editor = Përpunuesi i Shënimeve Në Faqe u Aktivizua
+# XFA (XML Form Architecture) refers to Adobe’s technology for forms.
+pdfjs-enabled-xfa = Formularë XFA të Aktivizuar
+pdfjs-open-attachments-inline = Bashkëngjitjet PDF Hapi Brendazi
 library-version-title = Versione Librarish
 copy-text-to-clipboard-label = Kopjoje tekstin te e papastra
 copy-raw-data-to-clipboard-label = Kopjo te e papastra të dhëna të papërpunuara
@@ -188,6 +198,7 @@ media-codec-support-lack-of-extension = Instalo zgjerimin
 ## https://w3c.github.io/encrypted-media/
 
 media-content-decryption-modules-title = Informacion Modulesh Shfshehtëzimi Lënde
+media-key-system-name = Emër Sistemi Kyçesh
 media-video-robustness = Fortësi Videoje
 media-audio-robustness = Fortësi Audioje
 media-cdm-capabilities = Aftësi
