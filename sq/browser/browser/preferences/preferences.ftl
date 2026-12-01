@@ -1163,6 +1163,10 @@ prefs-syncing-off = Njëkohësim: OFF
 prefs-syncing-off-2 =
     .description = Që të keni faqerojtësit tuaj, fjalëkalimet, historikun, etj në cilëndo pajisje, aktivizoni njëkohësimin.
     .label = Njëkohësimi është OFF
+# This string is shown when the user's device has per-device syncing enabled but sync is disabled on the device.
+prefs-syncing-off-3 =
+    .description = Aktivizoni njëkohësimin që të merrni në këtë pajisje faqerojtësit tuaj, fjalëkalimet, historikun, etj.
+    .label = Njëkohësimi ështës OFF
 prefs-sync-turn-on-syncing =
     .label = Aktivizoni njëkohësimin…
     .accesskey = A
@@ -1181,11 +1185,21 @@ prefs-syncing-button =
 prefs-syncing-button-2 =
     .label = Po njëkohësohet…
     .title = Njëkohësoji Tani
+# "Your sync choices" refers to the choices a user makes on what types of data they want to sync
+sync-cwts-migration-notification =
+    .message = Zgjedhjet tuaja për njëkohësim tani zbatohen vetëm mbi këtë pajisje.
 
 ## The list of things currently syncing.
 
 sync-syncing-across-devices-heading = Po bëni njëkohësim të këtyre objekteve në krejt pajisjet tuaja të lidhura:
 sync-syncing-across-devices-heading-2 = Të dhënat u njëkohësuan mes pajisjesh
+sync-syncing-across-devices-heading-3 = Të dhëna që njëkohësohen në këtë pajisje
+sync-syncing-across-devices-empty-state2 =
+    .description = S’po njëkohësoni gjë… ende. Filloni të njëkohësoni, që të merrni krejt të dhënat tuaja në krejt pajisjet tuaja.
+    .label = Administroni të dhëna të njëkohësuara
+sync-syncing-across-devices-empty-state3 =
+    .description = S’po njëkohësoni gjë… ende. Zgjidhni ç’të njëkohësohet në këtë pajisje.
+    .label = Administroni të dhëna të njëkohësuara
 sync-currently-syncing-bookmarks = Faqerojtës
 sync-currently-syncing-history = Historik
 sync-currently-syncing-tabs = Skeda të hapura
@@ -1211,6 +1225,11 @@ sync-engine-bookmarks =
 sync-engine-history =
     .label = Historik
     .accesskey = H
+# This string is a modified noun (i.e. tabs that are open)
+sync-engine-tabs2 =
+    .label = Skeda të hapura
+    .tooltiptext = Skeda të hapura nga pajisje tuajat të tjera
+    .accesskey = S
 sync-engine-tabs =
     .label = Skeda të hapura
     .tooltiptext = Një listë e çka të hapur në krejt pajisjet e njëkohësuara
@@ -1219,6 +1238,22 @@ sync-engine-passwords =
     .label = Fjalëkalime
     .tooltiptext = Fjalëkalime që keni ruajtur
     .accesskey = F
+sync-engine-addresses2 =
+    .label = Adresa
+    .tooltiptext = Adresa që keni ruajtur në { -brand-short-name }
+    .accesskey = e
+sync-engine-payment-methods3 =
+    .label = Metoda pagesash
+    .tooltiptext = Metoda pagesash që keni ruajtur
+    .accesskey = g
+sync-engine-addons2 =
+    .label = Shtesa
+    .tooltiptext = Zgjerim dhe tema që keni shtuar në { -brand-short-name } për desktop
+    .accesskey = A
+sync-engine-settings2 =
+    .label = Rregullime
+    .tooltiptext = Rregullime { -brand-short-name }-i, kur ka vend
+    .accesskey = R
 sync-engine-addresses =
     .label = Adresa
     .tooltiptext = Adresa postare që keni ruajtur (vetëm për desktop)
@@ -1242,6 +1277,13 @@ sync-choose-what-to-sync-dialog4 =
     .buttonaccesskeyextra2 = K
     .style = min-width: 36em;
     .title = Administroni ç’njëkohësohet në krejt pajisjet tuaja të lidhura
+sync-choose-what-to-sync-dialog5 =
+    .buttonlabelaccept = Ruaji
+    .buttonlabelextra2 = Shkëputuni…
+    .buttonaccesskeyaccept = S
+    .buttonaccesskeyextra2 = k
+    .style = min-width: 36em;
+    .title = Administroni ç’njëkohësohet në këtë pajisje
 
 ## The device name controls.
 
@@ -1329,6 +1371,7 @@ forms-primary-pw-use-2 =
     .accesskey = P
 forms-primary-pw-set =
     .label = Caktoni fjalëkalim parësor
+forms-primary-pw-on-2 = Fjalëkalimi parësor është <strong>ON</strong>
 forms-primary-pw-on =
     .label = Fjalëkalimi parësor është ON
 forms-primary-pw-change-2 =
@@ -1362,6 +1405,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Mësoni më tepër
 forms-windows-sso-desc = Administroni llogari që nga rregullimet e pajisjes tuaj
 windows-passkey-settings-label = Administroni kyçkalime te rregullime sistemi
+privacy-panel-settings-header =
+    .description = Merrni ndihmë në mbrojtjen e informacioneve tuaja në internet në { -brand-short-name }.
+    .label = Rregullime paneli privatësie
 # By “breach message” we mean the UI messaging shown when Firefox detects that a
 # site the user has interacted with has been involved in a known data breach
 privacy-panel-breach-alerts =
@@ -1402,6 +1448,10 @@ autofill-payment-methods-manage-payments-button =
 autofill-reauth-payment-methods-checkbox-2 =
     .label = Që të vetëplotësohen hollësi dhe të administrohen metoda pagesash, kërko bërje doemos hyrjeje në pajisje,
     .accesskey = k
+# Security codes are the CVV/CVC card codes
+autofill-payment-methods-save-security-codes-checkbox =
+    .label = Ruaji kodet e sigurisë
+    .accesskey = R
 autofill-payment-methods-add-button = Shtoni metodë të re pagesash
 payments-list-header =
     .label = Metoda pagesash
@@ -1438,6 +1488,8 @@ addresses-no-addresses-stored-message =
     .label = S’u shtuan adresa
 personal-info-group =
     .label = Hollësi personale
+autofill-personal-info-checkbox-message =
+    .label = Ruaj dhe vetëplotëso hollësi personale
 autofill-personal-info-manage-button =
     .label = Administroni hollësi personale
 passports-list-header =
@@ -1909,6 +1961,9 @@ notifications-no-results-message =
 
 backup-multi-profile-warning-message =
     .message = Që të garantohet se ky ndryshim përfshihet në kopjeruajtjet tuaja, hapni çdo profil dhe zgjidhni “Kopjeruaje tani” te Rregullimet.
+nimbus-rollouts =
+    .description = Ndryshimet do të zbatohen së largëti.
+    .label = Lejojeni { -brand-short-name }-in të përmirësojë veçori, funksionim dhe qëndrueshmëri nga një përditësim në tjetrin
 addon-recommendations3 =
     .description = Merrni rekomandime zgjerimesh, për të përmirësuar funksionimin e shfletimit tuaj.
     .label = Lejo rekomandime të personalizuara rreth zgjerimesh
@@ -1919,6 +1974,10 @@ collection-backlogged-crash-reports2 =
     .label = Dërgo vetvetiu njoftime vithisjesh
     .accesskey = v
 collection-backlogged-crash-reports-description = Kjo e ndihmon { -vendor-short-name }-n të diagnostikojë dhe ndreqë probleme me shfletuesin. Raportet mund të përfshijnë të dhëna personale, ose rezervat.
+# Promotional message displayed in the Settings panes to inform users of the new redesign
+settings-redesign-promo =
+    .heading = Të njëjtat rregullimet, pamje e re!
+    .message = E risistemuan këtë faqe, që të jetë më e lehtë të shihet dhe eksplorohet. Rregullimet tuaja personale s’kanë ndryshuar dhe gjithçka është ende këtu. Ndihmëz: përdorni kërkimin për t’u hedhur drejt te çka ju duhet.
 settings-redesign-promo-dismiss-button =
     .label = E mora vesh
 privacy-segmentation-section-header = Veçori të reja që thellojnë shfletimin tuaj
@@ -2144,6 +2203,9 @@ preferences-doh-header2 =
 
 preferences-connection-header =
     .heading = Siguri lidhjesh dhe software-i
+preferences-connection-link-section =
+    .description = Shihni se si mbeten të siguruara lidhjet, si bllokohet “software” i dëmshëm dhe se si verifikohen sajtet.
+    .label = Siguri lidhjesh dhe software-i
 preferences-connection-link-button =
     .label = Rregullime të mëtejshme
 
