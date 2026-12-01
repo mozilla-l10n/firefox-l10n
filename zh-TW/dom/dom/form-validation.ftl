@@ -25,7 +25,7 @@ dom-form-validation-invalid-week = 請輸入有效的週數。
 dom-form-validation-pattern-mismatch = 請依照所要求的格式輸入。
 # Variables:
 #   $title (String) - The value of the title attribute of the field, possibly truncated.
-dom-form-validation-pattern-mismatch-with-title = 請依照所要求的格式輸入: { $title }。
+dom-form-validation-pattern-mismatch-with-title = 請依照所要求的格式輸入：{ $title }。
 # Variables:
 #   $maximum (String) - The maximum value allowed in the field, a number.
 dom-form-validation-number-range-overflow = 請選擇小於或等於 { $maximum } 的值。

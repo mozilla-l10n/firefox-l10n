@@ -6,6 +6,7 @@ report-broken-site-mainview-title = Informar sitio roto
 report-broken-site-panel-header =
     .label = Informar sitio rotor
     .title = Informar sitio roto
+report-broken-site-panel-intro-text2 = El informe nos ayuda a mejorar { -brand-product-name } para todos.
 report-broken-site-panel-intro-text = Su informe nos ayuda a comprender y solucionar problemas en { -brand-product-name } para que sea mejor para todos.
 report-broken-site-panel-learn-more-link = Conocer más
 # Label above the address of the page being reported.

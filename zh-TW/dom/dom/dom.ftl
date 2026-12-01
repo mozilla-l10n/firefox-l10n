@@ -9,7 +9,7 @@ dom-get-element-by-id-empty-param = 傳給 getElementById() 的是空字串。
 dom-document-write-ignored = 一個異步讀取的外部程式碼所呼叫的 document.write() 被忽略。
 # Variables:
 #   $url (String) - URL of a page with more information about speculative parsing.
-dom-parser-speculation-failed = 一個使用 document.write() 寫成的不平衡樹造成網路資料被重新剖析。若需更多資訊，請參考: { $url }
+dom-parser-speculation-failed = 一個使用 document.write() 寫成的不平衡樹造成網路資料被重新剖析。若需更多資訊，請參考：{ $url }
 # Do not translate "EditContext.updateCharacterBounds()" and "characterboundsupdate".
 # Variables:
 #   $url (String) - URL of the documentation page for EditContext.updateCharacterBounds().

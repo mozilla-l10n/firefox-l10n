@@ -281,7 +281,7 @@ webconsole-confirm-dialog-getter-close-button-tooltip = 關閉（{ $shortcut }�
 # Label for the list of HTML elements matching the selector of a CSS warning.
 # Variables:
 #   $selector (String) - The CSS selector.
-webconsole-css-warning-elements = 符合選擇器的元素: { $selector }
+webconsole-css-warning-elements = 符合選擇器的元素：{ $selector }
 
 ## Displayed when the console fails to render a message.
 

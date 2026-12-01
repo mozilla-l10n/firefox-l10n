@@ -720,6 +720,10 @@ settings-keyboard-shortcuts-group =
     .label = Atajos de teclado
 settings-keyboard-shortcuts-customkeys-link =
     .label = Personalizar atajos de teclado
+# Link that takes the user to the Search category of settings, where the
+# address bar options live.
+settings-keyboard-shortcuts-addressbar-link =
+    .label = Personalizar la configuración de la barra de direcciones en Búsqueda
 settings-media-group =
     .label = Medios
 browsing-picture-in-picture-toggle-enabled-2 =
