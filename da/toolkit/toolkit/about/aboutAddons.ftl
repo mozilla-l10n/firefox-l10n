@@ -588,6 +588,9 @@ find-more-themes-promo-open-amo-button = Udforsk temaer
 ## Promo shown in about:addons extensions list view when no extension is yet installed
 ## and Project Nova is enabled.
 
+list-empty-get-extensions-promo =
+    .heading = Et par udvidelser rækker langt
+    .message = Vi har anbefalinger, der kan hjælpe dig med at forbedre fokus, dit privatliv og meget mere.
 list-empty-get-extensions-promo-button = Find din første udvidelse
 
 ## Themes Mode segmented control shown at the top of the about:addons themes list view

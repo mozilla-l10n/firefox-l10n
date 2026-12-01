@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Serveren blev ikke fundet
 neterror-malformed-uri-page-title = Ugyldig URL
 general-body-title = Vær forsigtig. Noget ser ikke rigtigt ud.
 problem-with-this-site-title = Det ser ud til, at der er et problem med dette websted
+neterror-http-auth-scheme-disabled-title = Dette websteds loginmetode er slået fra
 
 ## Error page actions
 
@@ -141,6 +142,7 @@ neterror-file-not-found-moved = Undersøg om filen er blevet flyttet, omdøbt el
 # Variables:
 #   $path (String) - Path of the local file that could not be found.
 neterror-file-not-found-intro = { -brand-short-name } kan ikke finde filen på <strong>{ $path }</strong>. Enten findes den ikke, eller også er stien forkert.
+neterror-file-not-found-what-can-you-do = Hvis du har indtastet adressen manuelt, skal du kontrollere for fejl i brugen af store bogstaver eller slåfejl i filnavnet eller stien. Hvis du fulgte et gemt bogmærke eller link, kan filen være blevet flyttet, omdøbt eller slettet, siden den blev gemt. Prøv at finde den ved hjælp af din filhåndtering eller en nylig søgning.
 neterror-access-denied = Den kan være blevet slettet, flyttet, eller tilladelserne for filen kan forhindre adgang.
 neterror-unknown-protocol = Du er måske nødt til at installere andet software for at åbne denne adresse.
 neterror-redirect-loop = Dette problem kan nogle gange skyldes, at cookies er slået fra, eller modtagelse af cookies er blevet nægtet.
@@ -159,6 +161,7 @@ neterror-unsafe-content-type = Kontakt ejerne af webstedet omkring dette problem
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } stoler ikke på { $hostname }, fordi forbindelsen ikke er sikker. Prøv at ændre URL'en til HTTPS.
+neterror-http-auth-scheme-disabled = Hvis du har brug for at logge ind på dette websted, skal du kontakte din systemadministrator.
 neterror-nss-failure-not-verified = Siden kunne ikke vises, da autenticiteten af de modtagne data ikke kunne bekræftes.
 neterror-nss-failure-contact-website = Kontakt ejerne af webstedet omkring dette problem.
 # Variables:
@@ -236,10 +239,17 @@ fp-neterror-net-timeout-intro = Serveren <strong>{ $hostname }</strong> er for l
 #   $responsestatus (Number) - HTTP response status code (e.g., 404).
 #   $responsestatustext (String) - HTTP response status text (e.g., "Not Found", always in English).
 fp-neterror-http-error-intro = Serveren <strong>{ $hostname }</strong> sendte en fejl tilbage: { $responsestatus } { $responsestatustext }
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-invalid-header-value-intro = <strong>{ $hostname }</strong> returnerede en header med tomme tegn, hvilket ikke er tilladt ifølge standarderne for websikkerhed.
+fp-neterror-content-encoding-intro = Siden kan ikke vises da den bruger en ugyldig eller ikke understøttet form for komprimering.
 fp-neterror-coop-coep-intro = { -brand-short-name } indlæste ikke denne side, fordi det ser ud til, at sikkerhedskonfigurationen ikke matcher den forrige side.
 fp-neterror-blocked-by-policy-intro = Din organisation har blokeret adgangen til siden eller webstedet.
 fp-neterror-http-auth-disabled-intro = Nogen som udgiver sig for at være webstedet kan forsøge at stjæle ting som dit brugernavn, adgangskoder eller mails.
 fp-neterror-http-auth-disabled-secure-connection = Dette websted kræver en sikker forbindelse, og du kan ikke tilføje en undtagelse for at besøge det.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> bad dig om at logge ind med en metode, der er blevet slået fra i dine forbindelsesindstillinger.
 fp-neterror-why-did-this-happen = Hvorfor skete dette?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Det ser ud til, at webstedet bruger gammel software med kendte sikkerhedsproblemer.
@@ -253,4 +263,6 @@ fp-neterror-coop-coep-why-did-this-happen-body = Nogle gange sætter websteder b
 fp-learn-more-about-https-connections = Lær om HTTPS-forbindelser
 fp-neterror-vpn-error-title = Kunne ikke oprette forbindelse til VPN
 fp-neterror-vpn-error-description = Prøv igen om et par minutter.
+fp-neterror-vpn-error-continue-button = Fortsæt uden VPN
+    .accesskey = F
 fp-neterror-denied-port-access = Denne adresse benytter en netværksport, som normalt anvendes til andre formål end webbrowsing. { -brand-short-name } har, for din sikkerheds skyld, annulleret forespørgslen.

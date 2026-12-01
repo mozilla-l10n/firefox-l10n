@@ -35,6 +35,9 @@ unknowncontenttype-choose-handler =
 unknowncontenttype-save-file =
     .label = Gem fil
     .accesskey = G
+# Label of the accept button, used when saving the file is the only option.
+unknowncontenttype-accept-save-file =
+    .label = Gem fil
 unknowncontenttype-remember-choice =
     .label = Gør dette automatisk med filer som denne fremover.
     .accesskey = a

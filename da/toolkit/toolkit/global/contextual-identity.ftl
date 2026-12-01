@@ -99,3 +99,5 @@ user-context-icon-circle =
     .label = Prik
 user-context-icon-fence =
     .label = Hegn
+user-context-icon-robot =
+    .label = Robot

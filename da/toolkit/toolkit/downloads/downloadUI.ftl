@@ -53,6 +53,7 @@ download-ui-confirm-quit-title =
                *[other] Stop { $downloadsCount } filhentninger og afslut { -brand-short-name }?
             }
     }
+download-ui-confirm-quit-message = { -brand-short-name } vil forsøge at genoptage hentning af filer, når programmet genåbner, men fremskridt kan gå tabt.
 download-ui-confirm-quit-button =
     { PLATFORM() ->
         [windows] Afslut { -brand-short-name }
@@ -63,6 +64,7 @@ download-ui-confirm-offline-title =
         [1] Stop 1 filhentning og gå offline?
        *[other] Stop { $downloadsCount } filhentninger og gå offline?
     }
+download-ui-confirm-offline-message = { -brand-short-name } vil forsøge at genoptage hentning af filer, når du er online igen, men fremskridt kan gå tabt.
 download-ui-confirm-offline-button = Gå offline
 download-ui-confirm-private-browsing-title =
     { $downloadsCount ->
