@@ -8,3 +8,6 @@ restart-required-intro2 = { -brand-short-name } moet 'n opdatering voltooi. Herb
 window-restoration-info2 = Ons sal alle vensters en oortjies weer oopmaak, behalwe privaat vensters.
 restart-required-why-now-question = Waarom nou?
 restart-required-why-now-answer = Dit kan gebeur wanneer 'n ander { -brand-short-name }-profiel of -instansie bygewerk word, of wanneer 'n opdatering nie kan wag tot jou volgende herbegin nie.
+restart-required-more-details-heading = Meer besonderhede
+restart-required-multiple-instances-question = Waarom kan dit gebeur wanneer verskeie profiele of { -brand-short-name }-instansies gebruik word?
+restart-required-multiple-instances-answer = Indien een profiel of instansie opgedateer word terwyl 'n ander een nog oop is, kan die oop instansie op 'n ouer weergawe agterbly. Deur Firefox te herbegin, verseker jy dat alles dieselfde weergawe gebruik.
