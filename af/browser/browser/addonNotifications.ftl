@@ -8,9 +8,12 @@ xpinstall-prompt = { -brand-short-name } het hierdie werf daarvan verhoed om u t
 ##   $host (String): The hostname of the site the add-on is being installed from.
 
 xpinstall-prompt-header = Laat { $host } toe om 'n byvoeging te installeer?
+xpinstall-prompt-message = Jy probeer 'n byvoeging vanaf { $host } installeer. Maak seker dat jy hierdie webwerf vertrou voordat jy voortgaan.
 
 ##
 
+xpinstall-prompt-header-unknown = Laat 'n onbekende webwerf toe om 'n byvoeging te installeer?
+xpinstall-prompt-message-unknown = Jy probeer 'n byvoeging vanaf 'n onbekende webwerf installeer. Maak seker dat jy hierdie webwerf vertrou voordat jy voortgaan.
 xpinstall-prompt-dont-allow =
     .label = Moenie toelaat nie
     .accesskey = M
@@ -26,8 +29,9 @@ xpinstall-prompt-never-allow-and-report =
 # Be sure you do not choose an accesskey that is used elsewhere in the active context (e.g. main menu bar, submenu of the warning popup button)
 # See https://website-archive.mozilla.org/www.mozilla.org/access/access/keyboard/ for details
 xpinstall-prompt-install =
-    .label = Gaan voort na installasie
+    .label = Gaan voort met installering
     .accesskey = G
+site-permission-install-first-prompt-midi-header = Hierdie webwerf versoek toegang tot jou MIDI-toestelle (Musical Instrument Digital Interface). Toegang tot hierdie toestelle kan verleen word deur 'n byvoeging te installeer.
 xpinstall-disabled = Sagteware-installering is tans gedeaktiveer. Kliek Aktiveer en probeer weer.
 xpinstall-disabled-button =
     .label = Aktiveer
@@ -45,6 +49,7 @@ webext-perms-update-menu-item = { $addonName } benodig nuwe toestemming
 #  $name (String): The name of the add-on that will be removed.
 addon-removal-title = Verwyder { $name }?
 addon-removal-button = Verwyder
+addon-removal-abuse-report-checkbox = Rapporteer hierdie uitbreiding aan { -vendor-short-name }
 # Variables:
 #   $addonCount (Number): the number of add-ons being downloaded
 addon-downloading-and-verifying =
