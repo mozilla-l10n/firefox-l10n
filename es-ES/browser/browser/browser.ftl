@@ -1840,7 +1840,7 @@ trustpanel-cryptominer-not-blocking-tab-header =
 trustpanel-cryptominer-tab-list-header = Estos sitios están tratando de minar criptomonedas:
 # "account on this site" refers to the (breached) site the user is currently visiting, not a Mozilla Monitor account.
 trustpanel-breachalerts-anonymous-breached-header = ¿Tiene una cuenta en este sitio?
-trustpanel-breachalerts-anonymous-breached-description = { -brand-product-name } encontró que este sitio sufrió una filtración de datos en los últimos 12 meses. Averigüe si usted se vio afectado.
+trustpanel-breachalerts-anonymous-breached-description = { -brand-product-name } detectó una filtración de datos en este sitio en los últimos 12 meses. Averigüe si se ha visto afectado.
 trustpanel-breachalerts-anonymous-breached-button-dismiss = Descartar
 trustpanel-breachalerts-anonymous-breached-button-check-monitor = Iniciar escaneo gratuito
 trustpanel-blocker-section-header2 =

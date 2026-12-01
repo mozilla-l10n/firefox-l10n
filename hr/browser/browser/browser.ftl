@@ -117,6 +117,8 @@ urlbar-result-menu-tip-get-help2 = Dobij pomoć
     .accesskey = D
 urlbar-result-menu-dismiss-suggestion2 = Odbaci ovaj prijedlog
     .accesskey = O
+urlbar-result-menu-remove-top-site = Ukloni ovu najpopularniju stranicu
+    .accesskey = U
 urlbar-result-menu-manage-firefox-suggest2 = Upravljaj { -firefox-suggest-brand-name }om
     .accesskey = U
 # Some urlbar suggestions show the user's approximate location as automatically

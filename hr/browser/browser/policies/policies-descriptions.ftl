@@ -113,6 +113,7 @@ policy-OfferToSaveLogins = Prisili postavku tako da { -brand-short-name } smije 
 policy-OfferToSaveLoginsDefault = Postavi standardnu vrijednost kako bi { -brand-short-name } ponudio da pamti spremljene prijave i lozinke. Prihvaćaju se vrijednosti za točno i netočno.
 policy-OverrideFirstRunPage = Poništi postavke početne stranice. Postavi ovo pravilo na prazno, ako želiš deaktivirati stranicu prvog pokretanja.
 policy-OverridePostUpdatePage = Poništi stranicu „Što je novo” nakon aktualiziranja. Postavi ovo pravilo na prazno, ako želiš deaktivirati stranicu nakon aktualiziranja.
+policy-PasswordManagerEnabled2 = Aktiviraj ili deaktiviraj spremanje lozinki u upravljaču lozinki. Ako je deaktivirano su lozinke (about:logins) su također blokirane.
 policy-PasswordManagerEnabled = Aktiviraj spremanje lozinki u upravljaču lozinki.
 policy-PasswordManagerExceptions = Spriječi { -brand-short-name } da sprema lozinke za određene web-stranice.
 # Post-quantum refers to cryptography that is safe from attacks by quantum

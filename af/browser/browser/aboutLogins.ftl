@@ -223,6 +223,14 @@ about-logins-confirm-remove-all-dialog-title2 =
        *[other] Verwyder al { $count } wagwoorde?
     }
 
+##
+
+about-logins-confirm-export-dialog-confirm-button2 = Gaan voort met uitvoer
+about-logins-alert-import-message = Bekyk die volledige invoeroorsig.
+confirm-discard-changes-dialog-title = Gooi ongestoorde veranderinge weg?
+confirm-discard-changes-dialog-message = Alle ongestoorde veranderinge sal verlore gaan.
+confirm-discard-changes-dialog-confirm-button = Gooi weg
+
 ## Breach Alert notification
 
 # Variables:
@@ -244,6 +252,25 @@ about-logins-vulnerable-alert-learn-more-link = Vind meer uit
 # Variables:
 #   $loginTitle (String) - The title of the website associated with the login.
 about-logins-error-message-duplicate-login-with-link = Daar bestaan reeds 'n inskrywing vir { $loginTitle } met daardie gebruikernaam. <a data-l10n-name="duplicate-link">Gaan na bestaande inskrywing?</a>
+
+## Login Export Dialog
+
+# The default file name shown in the file picker when exporting saved logins.
+# This must end in .csv
+about-logins-export-file-picker-default-filename2 = wagwoorde.csv
+about-logins-export-file-picker-export-button = Uitvoer
+# A description for the .csv file format that may be shown as the file type
+# filter by the operating system.
+about-logins-export-file-picker-csv-filter-title =
+    { PLATFORM() ->
+        [macos] CSV-dokument
+       *[other] CSV-lêer
+    }
+
+## Login Import Dialog
+
+# Title of the file picker dialog
+about-logins-import-file-picker-title2 = Voer wagwoorde in na { -brand-short-name }
 
 ##
 ## Variables:

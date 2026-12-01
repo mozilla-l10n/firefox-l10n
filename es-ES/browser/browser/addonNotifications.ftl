@@ -106,8 +106,8 @@ addon-confirm-install-some-unsigned-message = Cuidado: este sitio quiere instala
 
 addon-install-error-network-failure = El complemento no ha podido ser descargado por un error con la conexión.
 addon-install-error-incorrect-hash = Este complemento no ha podido ser instalado porque no concuerda con el complemento { -brand-short-name } esperado.
-addon-install-error-corrupt-file = El complemento descargado desde este sitio no ha podido ser instalado porque parece que está dañado.
-addon-install-error-file-access = { $addonName } no ha podido ser instalado porque { -brand-short-name } no puede modificar el archivo necesario.
+addon-install-error-corrupt-file = No se ha podido instalar el complemento descargado de este sitio porque parece estar corrupto.
+addon-install-error-file-access = No se ha podido instalar { $addonName } porque { -brand-short-name } no puede modificar el archivo necesario.
 addon-install-error-not-signed = { -brand-short-name } ha evitado que este sitio instale un complemento no verificado.
 addon-install-error-invalid-domain = El complemento { $addonName } no se puede instalar desde esta dirección.
 addon-install-error-no-addon-name-file-access = No se ha podido instalar el complemento porque { -brand-short-name } no puede modificar el archivo necesario.
