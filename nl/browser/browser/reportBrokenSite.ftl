@@ -35,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Iets anders
 report-broken-site-panel-instructions-other = Beschrijf het probleem in detail, zodat we het kunnen onderzoeken.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Beschrijf het probleem in detail (optioneel)
 report-broken-site-panel-instructions-other-optional = Beschrijf het probleem in detail, zodat we het kunnen onderzoeken. (optioneel)
 report-broken-site-panel-description2 =
     .placeholder = Wat is er gebeurd? Wat verwachtte u dat er zou gebeuren? Geef stappen om het probleem te reproduceren.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Info verzenden via { $website }
 report-broken-site-panel-send-more-info-button =
     .label = Meer informatie verzenden
 report-broken-site-panel-button-cancel =

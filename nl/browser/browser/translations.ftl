@@ -62,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Deze pagina vertalen?
 translations-panel-translate-button =
     .label = Vertalen
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Directe vertalingen in gesplitste weergave
+    .tooltiptext = Directe vertalingen in gesplitste weergave
 translations-panel-translate-button-loading =
     .label = Even geduld…
 translations-panel-translate-cancel =

@@ -15,6 +15,11 @@ extension-firefox-compact-dark-description = Temë me skemë ngjyrash të errët
 extension-firefox-alpenglow-name = Firefox Alpenglow
 extension-firefox-alpenglow-description = Përdorni për butonat, menutë dhe dritaret një pamje plot ngjyra.
 
+## Theme names shown in the Firefox Themes picker in about:addons and theme add-on card,
+## and new default-theme description for the theme add-on card.
+
+extension-default-theme-description2 = Një gri-vjollcë familjare, e ekuilibruar, për një pamje klasike { -brand-product-name }-i.
+
 ## Theme labels
 ## These are short, evocative names for color themes in Firefox. Each name
 ## suggests a color through nature or fire imagery rather than naming the color
@@ -31,6 +36,8 @@ extension-nova-sun-name = Diell
 extension-nova-spark-name = Xixë
 # Name for a red-orange theme. Refers to the color of fire.
 extension-nova-flame-name = Flakë
+# Name for a bright pink theme. Refers to a burst of light or fire.
+extension-nova-flare-name = Inkandeshencë
 # Name for a soft purple theme. Refers to the lavender flower.
 extension-nova-lavender-name = Livandë
 # Name for a medium purple theme. Refers to the sky just after sunset.
@@ -70,3 +77,5 @@ extension-classic-yellow-name = E verdhë
 extension-classic-red-name = E kuqe
 # Name for an orange theme.
 extension-classic-orange-name = Portokalli
+# Name for a pure black theme, optimized for OLED screens.
+extension-classic-oled-name = E zezë OLED

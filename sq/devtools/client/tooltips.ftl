@@ -31,6 +31,7 @@ inactive-css-first-letter-pseudo-element-not-supported = <strong>{ $property }</
 inactive-css-placeholder-pseudo-element-not-supported = <strong>{ $property }</strong> nuk mbulohet në ::placeholder pseudo-elements.
 inactive-css-property-because-of-display = <strong>{ $property }</strong> s’ka efekt mbi këtë element, ngaqë ka shfaqje të <strong>{ $display }</strong>.
 inactive-css-not-block = <strong>{ $property }</strong> s’ka efekt mbi këtë element, ngaqë ka vend vetëm për elementë në nivel blloku.
+inactive-css-not-block-container = <strong>{ $property }</strong> s’ka efekt mbi këtë element, ngaqë ka vend vetëm për elementë kontejneri blloku.
 inactive-css-property-is-impossible-to-override-in-visited = Është e pamundur të anashkalohet <strong>{ $property }</strong>, për shkak të kufizimit <strong>:visited</strong>.
 inactive-css-position-property-on-unpositioned-box = <strong>{ $property }</strong> s’ka efekt mbi këtë element, ngaqë s’është element i pozicionuar.
 inactive-css-only-replaced-elements = <strong>{ $property }</strong> s’ka efekt mbi këtë element, ngaqë mund të aplikohet vetëm te elementë të zëvendësuar.
@@ -55,6 +56,7 @@ inactive-css-text-wrap-balance-lines-exceeded =
     }
 inactive-css-text-wrap-balance-fragmented = <strong>{ $property }</strong> s’ka efekt mbi këtë element, ngaqë lënda e tij është e fragmentuar, d.m.th., është e shpërndarë nëpër një numër shtyllash ose faqesh.
 inactive-css-no-width-height = <strong>{ $property }</strong> s’ka efekt mbi këtë element, ngaqë s’mund të caktohen gjerësia dhe lartësia për të.
+inactive-css-no-principal-box = <strong>{ $property }</strong> s’ka efekt mbi këtë element, ngaqë s’krijon një kuti kryesore.
 
 ## In the Rule View when a CSS property cannot be successfully applied we display
 ## an icon. When this icon is hovered this message is displayed to explain how
