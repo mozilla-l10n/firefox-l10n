@@ -54,7 +54,7 @@ policy-DisableDefaultBrowserAgent2 = Запрещает агенту брауз�
 policy-DisableDefaultBrowserAgent = Не позволяет агенту браузера по умолчанию предпринимать какие-либо действия. Применимо только к Windows; на других платформах агента нет.
 policy-DisableDeveloperTools = Блокирует доступ к инструментам разработчика.
 policy-DisableEncryptedClientHello = Отключает использование функции TLS Encrypted Client Hello (ECH).
-policy-DisableFeedbackCommands = Отключает команды отправки отзывов в меню Справка («Отправить отзыв...» и «Сообщить о поддельном сайте...»).
+policy-DisableFeedbackCommands = Отключает команды отправки отзывов в меню Справка («Отправить отзыв…» и «Сообщить о поддельном сайте…»).
 # This string is in the process of being deprecated in favor of policy-DisableAccounts.
 policy-DisableFirefoxAccounts1 = Отключает службы на основе аккаунтов, включая синхронизацию.
 # Firefox Screenshots is the name of the feature, and should not be translated.
@@ -108,7 +108,7 @@ policy-HttpAllowlist = Источники, которые не будут обн
 policy-HttpsOnlyMode = Разрешает включить режим «Только HTTPS».
 policy-InstallAddonsPermission = Разрешает некоторым веб-сайтам устанавливать дополнения.
 policy-IPProtectionAvailable = Запрещает пользователям использовать встроенный VPN.
-policy-LegacyProfiles = Отключает функцию для принудительного создания отдельного профиля для каждой установки
+policy-LegacyProfiles = Отключает функцию для принудительного создания отдельного профиля для каждой установки.
 
 ## Do not translate "SameSite", it's the name of a cookie attribute.
 

@@ -45,7 +45,7 @@ webconsole-stacktrace-async-stack = (Асинхронный: { $cause })
 ##   $duration (String) - Elapsed time in milliseconds.
 
 webconsole-time-log = { $name }: { $duration }мс
-webconsole-time-end = { $name }: { $duration }мс - таймер закончился
+webconsole-time-end = { $name }: { $duration }мс — таймер закончился
 
 ## Results and errors of other console API calls.
 ## Variables:

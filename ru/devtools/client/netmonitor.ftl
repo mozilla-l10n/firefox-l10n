@@ -11,7 +11,7 @@ network-menu-summary-tooltip-perf =
 network-menu-summary-tooltip-domcontentloaded =
     .title = Время, когда произошло событие “DOMContentLoaded”
 network-menu-summary-tooltip-load =
-    .title = Время, когда произошло событие “load”
+    .title = Время, когда произошло событие «load»
 # This label is displayed in the network table footer providing the
 # number of requests
 # Variables:

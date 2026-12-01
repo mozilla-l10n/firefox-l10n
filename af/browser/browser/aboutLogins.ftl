@@ -81,6 +81,47 @@ about-logins-login-intro-heading-message = Bewaar jou wagwoorde op 'n veilige pl
 login-intro-description2 = Alle wagwoorde wat jy in { -brand-product-name } stoor, word geënkripteer. Ons hou ook 'n oog op datalekke en waarsku jou indien jou inligting daardeur geraak word. <a data-l10n-name="breach-alert-link">Vind meer uit</a>
 login-intro-instructions-fxa2 = Skep of meld aan by jou rekening op die toestel waar jou aanmeldings gestoor is.
 login-intro-instructions-fxa-settings = Gaan na Instellings > Sinkroniseer > Skakel sinkronisering aan… Merk die blokkie Aanmeldings en wagwoorde.
+login-intro-instructions-fxa-passwords-help = Besoek <a data-l10n-name="passwords-help-link">wagwoordondersteuning</a> vir meer hulp.
+about-logins-intro-import3 = Kies die plustekenknoppie hier bo om nou 'n wagwoord by te voeg. Jy kan ook <a data-l10n-name="import-browser-link">wagwoorde uit 'n ander webblaaier invoer</a> of <a data-l10n-name="import-file-link">uit 'n lêer invoer</a>.
+
+## Login
+
+# Header for adding a password
+about-logins-login-item-new-login-title = Voeg wagwoord by
+login-item-edit-button = Wysig
+about-logins-login-item-remove-button = Verwyder
+login-item-origin-label = Webwerfadres
+about-logins-origin-tooltip2 = Voer die volledige adres in en maak seker dat dit presies ooreenstem met waar jy aanmeld.
+# Variables
+#   $webTitle (String) - Website title of the password being changed.
+about-logins-edit-password-tooltip = Maak seker dat jy jou huidige wagwoord vir hierdie webwerf stoor. As jy die wagwoord hier verander, verander dit nie by { $webTitle } nie.
+about-logins-add-password-tooltip = Maak seker dat jy jou huidige wagwoord vir hierdie webwerf stoor.
+login-item-origin =
+    .placeholder = https://www.voorbeeld.com
+login-item-username-label = Gebruikernaam
+about-logins-login-item-username =
+    .placeholder = (geen gebruikernaam)
+login-item-copy-username-button-text = Kopieer
+login-item-copied-username-button-text = Gekopieer!
+login-item-password-label = Wagwoord
+login-item-password-reveal-checkbox =
+    .aria-label = Wys wagwoord
+login-item-password-conceal-checkbox =
+    .aria-label = Versteek wagwoord
+login-item-copy-password-button-text = Kopieer
+login-item-copied-password-button-text = Gekopieer!
+login-item-save-new-button = Stoor
+login-item-cancel-button = Kanselleer
+
+## The date is displayed in a timeline showing the password evolution.
+## A label is displayed under the date to describe the type of change.
+## (e.g. updated, created, etc.)
+
+# Variables
+#   $datetime (date) - Event date
+login-item-timeline-point-date = { DATETIME($datetime, day: "numeric", month: "short", year: "numeric") }
+login-item-timeline-action-created = Geskep
+login-item-timeline-action-updated = Bygewerk
 
 ##
 ## Variables:

@@ -132,7 +132,7 @@ place-database-last-integrity-corruption-date = Последняя дата на
 a11y-title = Поддержка доступности
 a11y-activated = Активирована
 a11y-force-disabled = Отключение поддержки доступности
-a11y-handler-used = Используемый обработчик Доступности
+a11y-handler-used = Используемый обработчик доступности
 a11y-instantiator = Исполняемый файл поддержки доступности
 pdfjs-title = Средство просмотра PDF
 # PDF.js is the name of the project, leave it unchanged.

@@ -180,45 +180,45 @@ monitor-resolve-breaches-link = Разобраться с утечками
 ##   $percentage (Number) - Percentage this type of tracker contributes to the whole graph
 
 bar-tooltip-social =
-    .title = Трекеры социальных сетей
     .aria-label =
         { $count ->
             [one] { $count } трекер социальных сетей ({ $percentage }%)
             [few] { $count } трекера социальных сетей ({ $percentage }%)
            *[many] { $count } трекеров социальных сетей ({ $percentage }%)
         }
+    .title = Трекеры социальных сетей
 bar-tooltip-cookie =
-    .title = Межсайтовые отслеживающие куки
     .aria-label =
         { $count ->
             [one] { $count } межсайтовая отслеживающая кука ({ $percentage }%)
             [few] { $count } межсайтовых отслеживающих куки ({ $percentage }%)
            *[many] { $count } межсайтовых отслеживающих куков ({ $percentage }%)
         }
+    .title = Межсайтовые отслеживающие куки
 bar-tooltip-tracker =
-    .title = Отслеживающее содержимое
     .aria-label =
         { $count ->
             [one] { $count } отслеживающее содержимое ({ $percentage }%)
             [few] { $count } отслеживающих содержимых ({ $percentage }%)
            *[many] { $count } отслеживающих содержимых ({ $percentage }%)
         }
+    .title = Отслеживающее содержимое
 bar-tooltip-fingerprinter =
-    .title = Сборщики цифровых отпечатков
     .aria-label =
         { $count ->
             [one] { $count } сборщик цифровых отпечатков ({ $percentage }%)
             [few] { $count } сборщика цифровых отпечатков ({ $percentage }%)
            *[many] { $count } сборщиков цифровых отпечатков ({ $percentage }%)
         }
+    .title = Сборщики цифровых отпечатков
 bar-tooltip-cryptominer =
-    .title = Криптомайнеры
     .aria-label =
         { $count ->
             [one] { $count } криптомайнер ({ $percentage }%)
             [few] { $count } криптомайнера ({ $percentage }%)
            *[many] { $count } криптомайнеров ({ $percentage }%)
         }
+    .title = Криптомайнеры
 # Privacy Metrics Card
 privacy-metrics-title = Защита приватности
 # Variables:
@@ -276,9 +276,9 @@ protections-vpn-title-subscribed = VPN: Вы подписаны
 #   $count (number): Number of devices
 protections-vpn-header-content-subscribed =
     { $count ->
-        [one] Использование { -mozilla-vpn-brand-name } шифрует весь ваш трафик и скрывает ваше местоположение на { $count } устройстве. Получите максимум от своей подписки — добавьте её из <a data-l10n-name="playstore-link">google Play Store</a> или <a data-l10n-name="appstore-link">Apple App Store </a>.
-        [few] Использование { -mozilla-vpn-brand-name } шифрует весь ваш трафик и скрывает ваше местоположение на { $count } устройствах. Получите максимум от своей подписки — добавьте её из <a data-l10n-name="playstore-link">google Play Store</a> или <a data-l10n-name="appstore-link">Apple App Store </a>.
-       *[many] Использование { -mozilla-vpn-brand-name } шифрует весь ваш трафик и скрывает ваше местоположение на { $count } устройствах. Получите максимум от своей подписки — добавьте её из <a data-l10n-name="playstore-link">google Play Store</a> или <a data-l10n-name="appstore-link">Apple App Store </a>.
+        [one] Использование { -mozilla-vpn-brand-name } шифрует весь ваш трафик и скрывает ваше местоположение на { $count } устройстве. Получите максимум от своей подписки — добавьте её из <a data-l10n-name="playstore-link">Google Play Store</a> или <a data-l10n-name="appstore-link">Apple App Store</a>.
+        [few] Использование { -mozilla-vpn-brand-name } шифрует весь ваш трафик и скрывает ваше местоположение на { $count } устройствах. Получите максимум от своей подписки — добавьте её из <a data-l10n-name="playstore-link">Google Play Store</a> или <a data-l10n-name="appstore-link">Apple App Store</a>.
+       *[many] Использование { -mozilla-vpn-brand-name } шифрует весь ваш трафик и скрывает ваше местоположение на { $count } устройствах. Получите максимум от своей подписки — добавьте её из <a data-l10n-name="playstore-link">Google Play Store</a> или <a data-l10n-name="appstore-link">Apple App Store</a>.
     }
 protections-vpn-banner-header = Защита, выходящая за пределы браузера
 protections-vpn-banner-content = Попробуйте { -mozilla-vpn-brand-name } без риска и узнайте, почему, по словам TechRadar, «его скорость, простота и низкая ежемесячная цена привлекают к нему внимание».

@@ -458,7 +458,7 @@ ai-smart-form-fill-review-heading = Просмотр предложений
 #   $count (number) - The number of generated form field suggestions
 ai-smart-form-fill-review-description =
     { $count ->
-        [one] Нашли предложения для { $count } поля . Отредактируйте или удалите всё, что не так.
+        [one] Нашли предложения для { $count } поля. Отредактируйте или удалите всё, что не так.
         [few] Нашли предложения для { $count } полей. Отредактируйте или удалите всё, что не так.
        *[many] Нашли предложения для { $count } полей. Отредактируйте или удалите всё, что не так.
     }
@@ -485,6 +485,6 @@ ai-smart-form-fill-no-suggestions-description = Мы не смогли проч�
 ai-smart-form-fill-error-try-again-heading = Предложения в форму не были добавлены
 ai-smart-form-fill-error-try-again-description = Что-то пошло не так. Попробуйте добавить предложения снова.
 ai-smart-form-fill-error-heading = Предложения не добавлены
-ai-smart-form-fill-error-description = Что-то пошло не так. Чтобы попробовать снова, выберите поле формы и выберите Заполнять из источников.
+ai-smart-form-fill-error-description = Что-то пошло не так. Чтобы попробовать снова, выберите поле формы и выберите «Заполнять из источников».
 ai-smart-form-fill-try-again-button =
     .label = Попробовать снова

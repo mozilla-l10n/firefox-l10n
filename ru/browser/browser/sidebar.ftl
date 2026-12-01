@@ -24,9 +24,9 @@ sidebar-resize-splitter =
 # Variables:
 #   $date (string) - Date to be formatted based on locale
 sidebar-history-date-today =
-    .heading = Сегодня - { DATETIME($date, dateStyle: "full") }
+    .heading = Сегодня — { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-yesterday =
-    .heading = Вчера - { DATETIME($date, dateStyle: "full") }
+    .heading = Вчера — { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =

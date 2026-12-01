@@ -83,8 +83,8 @@ neterror-sslkeylogging-warning =
 
 neterror-generic-error = { -brand-short-name } не может загрузить эту страницу по неопределённой причине.
 neterror-load-error-try-again = Возможно, сайт временно недоступен или перегружен запросами. Подождите некоторое время и попробуйте снова.
-neterror-load-error-connection = Если вы не можете загрузить ни одну страницу – проверьте настройки соединения с Интернетом.
-neterror-load-error-firewall = Если ваш компьютер или сеть защищены межсетевым экраном или прокси-сервером – убедитесь, что { -brand-short-name } разрешён выход в Интернет.
+neterror-load-error-connection = Если вы не можете загрузить ни одну страницу — проверьте настройки соединения с Интернетом.
+neterror-load-error-firewall = Если ваш компьютер или сеть защищены межсетевым экраном или прокси-сервером — убедитесь, что { -brand-short-name } разрешён выход в Интернет.
 # This warning is only shown on macOS Sequoia and later (see bug 1929377)
 neterror-load-osx-permission = Если вы пытаетесь загрузить страницу из локальной сети, проверьте, что { -brand-short-name } были предоставлены разрешения Локальной сети в настройках «Приватность и защита» macOS.
 neterror-http-error-page = Проверьте, правильно ли вы ввели адрес веб-сайта.
@@ -153,7 +153,7 @@ neterror-not-cached-try-again = Нажмите «Попробовать снов
 neterror-net-offline = Нажмите «Попробовать снова», чтобы подключиться к сети и перезагрузить страницу.
 neterror-proxy-resolve-failure-settings = Проверьте правильность установленных настроек прокси-сервера.
 neterror-proxy-resolve-failure-connection = Проверьте работу соединения вашего компьютера с сетью.
-neterror-proxy-resolve-failure-firewall = Если ваш компьютер или сеть защищены межсетевым экраном или прокси-сервером – убедитесь, что { -brand-short-name } разрешён выход в Интернет.
+neterror-proxy-resolve-failure-firewall = Если ваш компьютер или сеть защищены межсетевым экраном или прокси-сервером — убедитесь, что { -brand-short-name } разрешён выход в Интернет.
 neterror-proxy-connect-failure-settings = Проверьте настройки прокси-сервера и убедитесь, что они верны.
 neterror-proxy-connect-failure-contact-admin = Свяжитесь с вашим системным администратором и убедитесь, что прокси-сервер работает.
 neterror-content-encoding-error = Пожалуйста, свяжитесь с владельцами веб-сайта и сообщите им об этой проблеме.

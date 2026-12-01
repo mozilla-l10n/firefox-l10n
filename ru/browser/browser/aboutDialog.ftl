@@ -63,10 +63,10 @@ aboutdialog-channel-description = Сейчас вы находитесь на к
 warningDesc-version = { -brand-short-name } является пробным и может быть нестабилен.
 aboutdialog-help-user = Справка { -brand-product-name }
 aboutdialog-submit-feedback = Отправить отзыв
-community-exp = <label data-l10n-name="community-exp-mozillaLink">{ -vendor-short-name }</label> является <label data-l10n-name="community-exp-creditsLink">глобальным сообществом</label>, работающим над тем, чтобы Интернет оставался открытым  и общедоступным для всех и каждого.
+community-exp = <label data-l10n-name="community-exp-mozillaLink">{ -vendor-short-name }</label> является <label data-l10n-name="community-exp-creditsLink">глобальным сообществом</label>, работающим над тем, чтобы Интернет оставался открытым и общедоступным для всех и каждого.
 community-2 = { -brand-short-name } создан <label data-l10n-name="community-mozillaLink">{ -vendor-short-name }</label> — <label data-l10n-name="community-creditsLink">глобальным сообществом</label>, работающим над тем, чтобы Интернет оставался открытым и общедоступным для всех и каждого.
 helpus = Хотите помочь? <label data-l10n-name="helpus-donateLink">Сделайте пожертвование</label> или <label data-l10n-name="helpus-getInvolvedLink">присоединяйтесь!</label>
-helpus-referrals2 = Хотите помочь? <label data-l10n-name="helpus-donateLink">Сделайте пожертвование</label>, <label data-l10n-name="helpus-shareFirefoxLink">Поделитесь { -brand-product-name }</label>, или <label data-l10n-name="helpus-getInvolvedLink">присоединяйтесь!</label>
+helpus-referrals2 = Хотите помочь? <label data-l10n-name="helpus-donateLink">Сделайте пожертвование</label>, <label data-l10n-name="helpus-shareFirefoxLink">Поделитесь { -brand-product-name }</label> или <label data-l10n-name="helpus-getInvolvedLink">присоединяйтесь!</label>
 bottomLinks-license = Сведения о лицензии
 bottom-links-terms = Условия использования
 bottom-links-privacy = Уведомление о конфиденциальности
