@@ -52,3 +52,7 @@ styleeditor-pretty-print-button =
 # Title for the pretty print button in the editor footer, when it's disabled
 styleeditor-pretty-print-button-disabled =
     .title = Mund të shtypen vetëm kartela CSS shtypjeje të hijshme
+# Title for the pretty print button in the editor footer, when it's disabled because
+# the stylesheet is read-only
+styleeditor-pretty-print-button-disabled-read-only =
+    .title = S’bëhet dot formatim kodi për fletëstil vetëm-lexim.

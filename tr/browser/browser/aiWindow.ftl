@@ -140,9 +140,9 @@ aiwindow-input-model-select-settings-link = Model ayarları
 ## Auto model is offered.
 
 aiwindow-input-model-select-auto-description = İşinize en uygun modeli { -smart-window-brand-name } seçer
-aiwindow-input-model-select-fast-description = Zamanınız kısıtlıysa hızlı cevaplar almak için ideal
+aiwindow-input-model-select-fast-description = Zamanınız kısıtlı olduğunda hızlı cevaplar verir
 aiwindow-input-model-select-flexible-description = Farklı görevlere hazır
-aiwindow-input-model-select-personal-description = Birden fazla dilde yazışan ve internette gezinenler için ideal
+aiwindow-input-model-select-personal-description = Farklı dillerde yazışan ve web’de gezinenler için
 
 ## Firstrun memories onboarding
 
@@ -396,8 +396,8 @@ smartwindow-onboarding-model-auto = Otomatik
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = Önerilen
 smartwindow-onboarding-model-auto-description = İşinize en uygun modeli { -smart-window-brand-name } seçer
-smartwindow-onboarding-model-mistral-description = Birden fazla dilde yazışan ve internette gezinenler için ideal
-smartwindow-onboarding-model-gemini-description = Zamanınız kısıtlıysa hızlı cevaplar almak için ideal
+smartwindow-onboarding-model-mistral-description = Farklı dillerde yazışan ve web’de gezinenler için
+smartwindow-onboarding-model-gemini-description = Zamanınız kısıtlı olduğunda hızlı cevaplar verir
 smartwindow-onboarding-memories-label = { -smart-window-brand-name(form: "uppercase-singular") }nin sizin hakkınızda nasıl bilgi toplayacağını seçin
 smartwindow-onboarding-memories-description = { -smart-window-brand-name }, anılar oluşturmak için sohbetlerinizden, gezindiğiniz sayfalardan veya her ikisinden bilgi toplayabilir. Zamanla deneyiminizi kişiselleştirmek için bu anıları kullanır.
 smartwindow-onboarding-memories-both = Sohbetler ve gezinme
@@ -440,6 +440,10 @@ ai-smart-form-fill-edit-sources-button = Kaynakları düzenle
 ai-smart-form-fill-edit-sources-title = Kaynakları düzenle
 ai-smart-form-fill-suggested-tabs-heading = Önerilen sekmeler
 ai-smart-form-fill-other-tabs-heading = Diğer sekmeler
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = “{ $tabTitle }” sekmesinin seçimini değiştir
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Vazgeç
 ai-smart-form-fill-accept-tab-select-button =

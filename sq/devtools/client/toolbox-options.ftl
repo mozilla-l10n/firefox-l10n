@@ -166,6 +166,8 @@ options-local-mode-choose-folder-picker-title = Zgjidhni dosje mënyre vendore p
 # Error shown when the folder is invalid
 # (can easily be triggered when using about:config and changing underlying mappings prefs)
 options-local-mode-folder-invalid = Kjo dosje s’ekziston, ose është e pavlefshme.
+options-local-mode-toggle =
+    .title = Aktivizo/Çaktivizo këtë përshoqërim vendor
 options-local-mode-toggle-enable = Aktivizoje
 options-local-mode-toggle-disable = Çaktivizoje
 options-local-mode-navigate-to =
