@@ -595,6 +595,11 @@ onboarding-refresh-ai-killswitch-block-notice = I controlli dell’IA non influi
 onboarding-refresh-ai-killswitch-block-notice-link = Scopri di più
 onboarding-refresh-primary-button-save-start = Salva e inizia a navigare
 
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Scegli il modello IA da usare nella barra laterale
+onboarding-refresh-dont-use-model-choice = Non usare l’IA nella barra laterale di { -brand-short-name }
+
 ## Smart window switcher callout
 
 smartwindow-switcher-callout = Puoi cambiare tra le finestre smart e classiche in qualsiasi momento.

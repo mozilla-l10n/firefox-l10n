@@ -61,6 +61,14 @@ customkeys-edit-find-previous = Trova precedente
 customkeys-edit-find-selection = Usa il testo selezionato per la ricerca
 customkeys-tools-screenshot = Cattura schermata
 customkeys-tools-lock-windows = Blocca finestre anonime
+customkeys-category-split-view =
+    .heading = Schermo diviso
+customkeys-split-view-add-split-view = Aggiungi schermo diviso
+# Separate is a verb
+customkeys-split-view-separate-split-view = Separa schermo diviso
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Inverti schede in schermo diviso
+customkeys-split-view-close-tabs-split-view = Chiudi schede in schermo diviso
 customkeys-category-navigation-2 =
     .heading = Navigazione
 customkeys-caution-message = Questa funzione è sperimentale e potrebbe non funzionare come previsto.

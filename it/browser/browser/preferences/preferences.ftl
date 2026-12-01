@@ -293,6 +293,15 @@ containers-delete-alert-ok-button = Elimina
 # Shown after the message of the dialog shown before deleting a container, when
 # the container has browsing history.
 containers-delete-alert-history-kept = La cronologia di navigazione di questo contenitore verrà conservata anche al di fuori dei contenitori, a meno che non si scelga di eliminarla.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Elimina anche la cronologia di navigazione di questo contenitore ({ $pageCount } pagina)
+       *[other] Elimina anche la cronologia di navigazione di questo contenitore ({ $pageCount } pagine)
+    }
 containers-remove-alert-title = Rimuovere questo contenitore?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
