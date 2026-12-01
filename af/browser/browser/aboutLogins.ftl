@@ -35,6 +35,21 @@ about-logins-menu-menuitem-help = Hulp
 
 login-list =
     .aria-label = Aanmeldings wat by die soeknavraag pas
+# Variables
+#   $count (number) - Number of logins
+login-list-count2 =
+    { $count ->
+        [one] { $count } wagwoord
+       *[other] { $count } wagwoorde
+    }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count2 =
+    { $total ->
+        [one] { $count } van { $total } wagwoord
+       *[other] { $count } van { $total } wagwoorde
+    }
 login-list-sort-label-text = Sorteer volgens:
 login-list-name-option = Naam (A-Z)
 login-list-name-reverse-option = Naam (Z-A)

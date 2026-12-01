@@ -74,8 +74,8 @@ account-multiple-tabs-arriving-from-single-device =
     }
 account-multiple-tabs-arriving-from-multiple-devices =
     { $tabCount ->
-        [one] { $tabCount } pestaña ha llegado desde sus dispositivos conectados
-       *[other] { $tabCount } pestañas han llegado desde sus dispositivos conectados
+        [one] Ha llegado { $tabCount } pestaña desde sus dispositivos conectados
+       *[other] Han llegado { $tabCount } pestañas desde sus dispositivos conectados
     }
 # This version is used when we don't know any device names.
 account-multiple-tabs-arriving-from-unknown-device =

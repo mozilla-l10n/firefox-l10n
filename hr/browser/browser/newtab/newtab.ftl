@@ -1793,8 +1793,8 @@ newtab-clock-widget-search-location-input =
 # (e.g., "Home", "Office", or "School") to make it easier to recognize.
 # Not to be translated as a legal name, username, or alias used for identity verification.
 newtab-clock-widget-input-nickname =
-    .aria-label = Nadimak (neobavezno)
-    .label = Nadimak (neobavezno)
+    .aria-label = Nadimak (0pcionalno)
+    .label = Nadimak (opcionalno)
     .placeholder = Dodaj nadimak
 # "Add new clock" is an icon-only button in the widget toolbar — the
 # attributes are consumed as tooltip/screen-reader label only. The button

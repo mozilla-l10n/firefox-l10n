@@ -161,7 +161,7 @@ aiwindow-firstrun-memories-no-create = Entendido. { -smart-window-brand-name } n
 
 aiwindow-firstrun-default-title = Convierta { -smart-window-brand-name } en su ventana habitual
 aiwindow-firstrun-default-subtitle = Navegue, busque y pregunte en un solo lugar. Podrá seguir abriendo ventanas privadas y clásicas cuando quiera.
-aiwindow-firstrun-default-checkbox-label = Abrir { -brand-product-name } siempre en { -smart-window-brand-name }
+aiwindow-firstrun-default-checkbox-label = Abrir { -brand-product-name } siempre en modo { -smart-window-brand-name }
 aiwindow-firstrun-default-checkbox-description = Cambie en los ajustes cuando quiera
 
 ## Ask Toolbar Button
@@ -312,18 +312,18 @@ smartwindow-close-tab-callout-subtitle = Puede reabrir pestañas desde el histor
 
 ## Smart Window new tab promo
 
-smart-window-default-promo-heading = ¿Establecer { -smart-window-brand-name } como predeterminada?
-smart-window-default-promo-message = { -brand-short-name } se abrirá siempre en { -smart-window-brand-name }.
-smart-window-default-promo-primary-button = Establecer como predeterminada
+smart-window-default-promo-heading = ¿Navegar por defecto usando { -smart-window-brand-name(plural-form: "true") }?
+smart-window-default-promo-message = { -brand-short-name } se abrirá siempre en modo { -smart-window-brand-name }.
+smart-window-default-promo-primary-button = Establecer como predeterminado
 smart-window-default-promo-additional-button = Ahora no
 
 ## Feedback modal
 
 aiwindow-feedback-modal-title = Compartir opinión
-aiwindow-feedback-what-worked-well = ¿Qué ha funcionado bien? No incluya información personal.
+aiwindow-feedback-what-worked-well = ¿Qué funcionó bien? Por favor, no incluya información personal.
 aiwindow-feedback-choose-any = Elija todas las que correspondan
-aiwindow-feedback-add-details = Añada detalles si lo desea. No incluya información personal.
-aiwindow-feedback-disclaimer = Al enviarlo, se comparten su opinión y este chat para ayudar a { -brand-shorter-name } a mejorar { -smart-window-brand-name }. Sus otros chats siguen siendo privados. <a data-l10n-name="learn-more">Saber más</a>
+aiwindow-feedback-add-details = Si lo desea, añada más detalles. Por favor, no incluya información personal.
+aiwindow-feedback-disclaimer = Al enviar, compartirá sus opiniones y esta conversación para ayudar a { -brand-shorter-name } a mejorar la funcionalidad { -smart-window-brand-name }. El resto de sus chats permanecen privados. <a data-l10n-name="learn-more">Saber más</a>
 aiwindow-feedback-submit = Enviar
 aiwindow-feedback-cancel = Cancelar
 aiwindow-feedback-reason-incorrect-or-misleading = Incorrecto o engañoso
@@ -331,7 +331,7 @@ aiwindow-feedback-reason-doesnt-address-my-request = No responde a mi solicitud
 aiwindow-feedback-reason-lacks-personalization = Falta personalización o contexto
 aiwindow-feedback-reason-performance-or-usability = Problema de rendimiento o usabilidad
 aiwindow-feedback-reason-harmful-or-offensive = Dañino u ofensivo
-aiwindow-feedback-reason-other = Otro
+aiwindow-feedback-reason-other = Otro motivo
 aiwindow-feedback-preview-report = Ver detalles del chat
 aiwindow-feedback-preview-report-with-page = Ver detalles del chat y de la página
 aiwindow-feedback-include-page-content = Compartir las páginas mencionadas en este chat

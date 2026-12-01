@@ -137,7 +137,7 @@ urlbar-result-menu-dont-show-weather-suggestions3 = Ne prikazuj prijedloge za vr
 # administrative division (e.g., a province, prefecture, or state).
 urlbar-result-menu-report-inaccurate-location2 = Prijavi netočnu lokaciju
 urlbar-result-menu-show-less-frequently2 = Prikaži rjeđe
-urlbar-result-menu-dont-show-weather-suggestions2 = Ne prikazuj prijedloge za vremensku prognozu
+urlbar-result-menu-dont-show-weather-suggestions2 = Ne prikazuj prijedloge vremenske prognoze
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -946,7 +946,7 @@ urlbar-result-sports-team-names = { $homeTeam } protiv { $awayTeam }
 #   $time (string) - Localized time
 urlbar-result-sports-game-date-with-time = { $date } u { $time }
 urlbar-result-sports-status-live = Aktualno
-urlbar-result-sports-status-final = Konačno
+urlbar-result-sports-status-final = Konačni rezultat
 urlbar-result-menu-dont-show-sports = Ne prikazuj sportske prijedloge
     .accesskey = N
 # This accessibility label is read by screen readers when an item in the row is

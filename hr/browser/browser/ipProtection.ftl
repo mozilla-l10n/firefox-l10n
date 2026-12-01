@@ -90,6 +90,7 @@ ipprotection-location-selection-callout-secondary-button = Odbaci
 ## VPN for Android promo callout
 
 ipprotection-android-promo-callout-title = Ponesi ugrađeni VPN sa sobom na Android
+ipprotection-android-promo-callout-description = Skeniraj QR kod i nabavi { -brand-product-name } za Android i uključili ugrađeni VPN za veću privatnost na putu. Uskoro će biti dostupno i za iOS.
 ipprotection-android-promo-callout-primary-button = Razumijem
 
 ## Feature discovery callout message advertising a feature where the user can turn on the VPN for specific sites only
@@ -227,6 +228,10 @@ ipprotection-connection-error-continue-without-vpn = Nastavi bez VPN-a
 # Shown in place of the error title while the VPN tries to connect again
 ipprotection-connection-status-trying-again-title = Ponovni pokušaj …
     .aria-label = Ponovni pokušaj …
+
+## IP Protection bandwidth callouts
+
+ipprotection-bandwidth-upgrade-title = Sviđa ti se ugrađeni VPN. Dobij još veću zaštitu izvan { -brand-product-name(case: "gen") } pomoću { -mozilla-vpn-brand-name }.
 
 ## IP Protection Settings
 
