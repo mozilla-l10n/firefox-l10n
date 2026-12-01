@@ -1812,6 +1812,7 @@ trustpanel-connection-info-header =
     .title = Hollësi lidhjeje për { $host }
 trustpanel-connection-secure = Lidhja e këtij sajti është e siguruar.
 trustpanel-connection-not-secure = Lidhja e këtij sajti s’është e siguruar.
+trustpanel-connection-not-secure-description = Shmangni dhënie hollësish të tilla si fjalëkalime, ose karta krediti, që të ndihmoni të mbrohen ato nga vjedhje.
 trustpanel-siteinformation-morelink = Më tepër hollësi sajti
 trustpanel-blocker-see-all = Shihini Krejt
 trustpanel-blocker-see-trackers-button = Shihni gjurmues
@@ -1831,6 +1832,13 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] U bllokua { $count } gjurmues
        *[other] U bllokuan { $count } gjurmues
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } gjurmues i bllokuar në këtë sajt
+       *[other] { $count } gjurmues të bllokuar në këtë sajt
+    }
 urlbar-trust-icon-no-trackers-found-tooltip = S’u gjetën gjurmues në këtë sajt
 urlbar-trust-icon-tracking-protection-off-tooltip = Mbrojtja nga gjurmimet është e çaktivizuar për këtë sajt
 
@@ -1843,7 +1851,16 @@ trustpanel-tracking-header = { -brand-product-name }-i lejoi këto gjëra, që k
 trustpanel-tracking-description = Pa gjurmues, disa butona, formularë dhe fusha në kredenciale hyrjesh mund të mos funksionojnë.
 trustpanel-insecure-section-header = Lidhja juaj s’është e sigurt
 trustpanel-insecure-description = Të dhënat që po dërgoni te ky sajt s’janë të fshehtëzuara. Mund të shihen, vidhen, ose ndryshohen.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = S’funksionon sajti? Provoni këto hapa.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Çaktivizojini këto, për të parë nëse kjo e zgjidh problemin:
 trustpanel-report-broken-site-button = Njoftoni për sajt të dëmtuar
+trustpanel-report-broken-site-description = Njoftimi juaj na ndihmon ta përmirësojmë { -brand-short-name }-in për këdo.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } “Cookie” gjurmimi nga sajte në sajte
