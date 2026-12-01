@@ -27,6 +27,7 @@ ipprotection-feature-introduction-title = Predstavljanje VPN-a, sada izravno u t
 ipprotection-feature-introduction-title-1 = Isprobaj ugrađeni VPN { -brand-product-name(case: "gen") }
 ipprotection-feature-introduction-link-text-2 = Koristi naš novi <a data-l10n-name="learn-more-vpn">ugrađeni VPN</a> za skrivanje tvoje lokacije i za zaštitu tvojih podataka.
 ipprotection-feature-introduction-title-privacy = Dodaj još jedan sloj privatnosti
+ipprotection-feature-introduction-title-privacy-1 = Dodaj još jedan sloj privatnosti s ugrađenom VPN mrežom
 ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">VPN ugrađen u { -brand-product-name }</a> štiti tvoje pregledavanje. Odaberi jednu od nekoliko lokacija da sakriješ otkud pregledavaš.
 ipprotection-feature-introduction-title-summer-promo = Imaš planove za putovanje? Ponesi privatnost sa sobom.
 ipprotection-feature-introduction-link-text-private-browsing-2 = Koristi naš novi <a data-l10n-name="learn-more-vpn">ugrađeni VPN</a> za skrivanje tvoje lokacije i za zaštitu tvojih podataka, čak i kada se nalaziš u privatnom prozoru.

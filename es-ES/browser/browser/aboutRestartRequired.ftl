@@ -16,6 +16,10 @@ restart-required-single-instance-answer = Puede que sea necesario reiniciar { -b
 restart-required-single-instance-answer-2 = Esto puede ocurrir si el sistema operativo actualiza { -brand-short-name }, o durante sesiones largas de navegación. { -brand-short-name } se reinicia para permanecer seguro y continuar funcionando correctamente.
 restart-required-unsaved-work-question = ¿Podría perder el trabajo no guardado?
 restart-required-unsaved-work-answer = Es posible, y sabemos que es frustrante. { -brand-short-name } reabrirá sus pestañas, pero puede que ciertos elementos dentro de los sitios web no se restauren (por ejemplo, textos insertados en formularios). Las ventanas privadas no se reabrirán para proteger su privacidad.
+restart-required-fix-question = ¡Esto es muy molesto! ¿Está { -brand-short-name } trabajando en una solución?
+# Note: normally we would link to the bug here, but if the user sees this message,
+# then they cannot visit a link without a restart.
+restart-required-fix-answer = Sí, sabemos que es un inconveniente y estamos trabajando en una solución que lo evite. Puede seguir el progreso en el error 2072739 de Bugzilla.
 restart-button-label2 = Reiniciar
 # Expands the "More details" section below the buttons.
 restart-required-see-more-button = Ver más
