@@ -393,17 +393,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Barre laterali
     .tooltiptext = Espandi la barra laterale
-    .label = Barre laterali
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Barre laterali
     .tooltiptext = Comprimi la barra laterale
-    .label = Barre laterali
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Barre laterali
     .tooltiptext = Mostra la barra laterale
-    .label = Barre laterali
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Nascondi la barra laterale
     .label = Barre laterali
+    .tooltiptext = Nascondi la barra laterale
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.
