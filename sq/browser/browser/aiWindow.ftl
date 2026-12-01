@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = Fjalosje Së Fundi
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Skedë e Re
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Hape në { -smart-window-brand-name } të Re
+    .accesskey = M
 
 ## Smart Window Toggle Button
 
@@ -444,6 +447,13 @@ ai-smart-form-fill-accept-tab-select-button =
 ai-smart-form-fill-fill-form-button =
     .label = Plotësoje formularin
 ai-smart-form-fill-review-heading = Shqyrtoni sugjerime
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Gjetën sugjerime për { $count } fushë. Përpunoni, ose fshini çfarëdo gjëje që s’është e saktë.
+       *[other] Gjetën sugjerime për { $count } fusha. Përpunoni, ose fshini çfarëdo gjëje që s’është e saktë.
+    }
 # Used when a field of the form being filled in doesn’t have a name to use as
 # its label.
 ai-smart-form-fill-field-fallback-label =
@@ -461,7 +471,10 @@ ai-smart-form-fill-stop-finding-suggestions =
 ai-smart-form-fill-success-heading = Sugjerimet u shtuan te formulari
 ai-smart-form-fill-success-description = Shqyrtoni formularin dhe plotësoni çfarëdo fushash të mbetura, para se ta parashtroni.
 ai-smart-form-fill-no-changes-heading = S’u shtua gjë te formulari
+ai-smart-form-fill-no-changes-description = Disa fusha mund të kenë ndryshuar, ose qenë plotësuar tashmë. Që të riprovohet, spastrojeni një fushë, përzgjidheni dhe mandej zgjidhni “Plotësoje nga burime”.
 ai-smart-form-fill-no-suggestions-heading = S’u gjetën sugjerime
+ai-smart-form-fill-no-suggestions-description = S’e lexuam dot këtë formular, apo të gjenim përkime të mira te burimet tuaja. Mund të ndihmojë përdorimi i burimeve të tjera.
+ai-smart-form-fill-error-try-again-heading = Sugjerimet s’u shtuan te formulari
 ai-smart-form-fill-error-heading = Sugjerimet s’u shtuan
 ai-smart-form-fill-try-again-button =
     .label = Riprovoni

@@ -14,6 +14,7 @@ neterror-dns-not-found-title = S’u Gjet Shërbyes
 neterror-malformed-uri-page-title = URL e pavlefshme
 general-body-title = Hapni sytë. Diçka s’duket siç duhet.
 problem-with-this-site-title = Duket se ka një problem me këtë sajt
+neterror-http-auth-scheme-disabled-title = Metoda e hyrjeve në llogari e këtij sajti është e çaktvizuar
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = Ju lutemi, lidhuni me të zotët e sajtit, për t
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name }-i s’i zë besë { $hostname }, ngaqë lidhja s’është e siguruar. Provoni të ndryshoni URL-në si HTTPS.
+neterror-http-auth-scheme-disabled = Nëse ju duhet të bëni hyrje në llogari në këtë sajt, lidhuni me përgjegjësin e sistemit tuaj.
 neterror-nss-failure-not-verified = Faqja që po provoni të shihni, s’shfaqet dot, ngaqë mirëfilltësia e të dhënave të marra s’u vërtetua dot.
 neterror-nss-failure-contact-website = Ju lutemi, lidhuni me të zotët e sajtit, për t’u bërë të ditur këtë problem.
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name }-i s’e ngarkoi këtë faqe,
 fp-neterror-blocked-by-policy-intro = Enti juaj e ka bllokuar hyrjen në këtë faqe apo sajt.
 fp-neterror-http-auth-disabled-intro = Dikush që hiqet se është sajti mund të provonte të vidhte gjëra të tilla si emrin juaj i përdoruesit, fjalëkalimin, ose email-in.
 fp-neterror-http-auth-disabled-secure-connection = Ky sajt lyp një lidhje të siguruar dhe s’mund të shtoni një përjashtim, për ta vizituar.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> ju kërkoi të bëni hyrje në llogari duke përdorur një metodë që është çaktivizuar te rregullimet tuaja për lidhjen.
 fp-neterror-why-did-this-happen = Pse ndodhi kjo?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Duket se ky sajt përdor “software” të vjetër, me probleme të ditura sigurie.
@@ -258,4 +263,6 @@ fp-neterror-coop-coep-why-did-this-happen-body = Ndonjëherë, sajtet ujdisin mb
 fp-learn-more-about-https-connections = Mësoni rreth lidhjesh HTTPS
 fp-neterror-vpn-error-title = S’u lidh dot me VPN-në
 fp-neterror-vpn-error-description = Riprovoni pas pak minutash.
+fp-neterror-vpn-error-continue-button = Vazhdo pa VPN
+    .accesskey = V
 fp-neterror-denied-port-access = Kjo adresë përdor një portë rrjeti e cila, zakonisht, përdoret për qëllime të ndryshme nga shfletimi Web. Për mbrojtjen tuaj, { -brand-short-name }-i e ka hedhur tej kërkesën.

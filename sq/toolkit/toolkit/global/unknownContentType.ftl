@@ -35,6 +35,9 @@ unknowncontenttype-choose-handler =
 unknowncontenttype-save-file =
     .label = Ruaje Kartelën
     .accesskey = r
+# Label of the accept button, used when saving the file is the only option.
+unknowncontenttype-accept-save-file =
+    .label = Ruaje Kartelën
 unknowncontenttype-remember-choice =
     .label = Tani e tutje, për kartela si kjo, bëje këtë vetvetiu.
     .accesskey = T

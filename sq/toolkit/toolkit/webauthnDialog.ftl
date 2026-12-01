@@ -68,3 +68,13 @@ webauthn-allow = Lejoje
     .accesskey = L
 webauthn-block = Bllokoje
     .accesskey = B
+webauthn-continue = Vazhdo
+    .accesskey = V
+# Variables:
+#   $origin (String): the domain of the site making the request
+#   $rpId (String): the related domain the passkey is associated with
+webauthn-related-origin-create-header = { $origin } dëshiron të krijojë një kyçkalim për { $rpId }.
+# Variables:
+#   $origin (String): the domain of the site making the request
+#   $rpId (String): the related domain the passkey is associated with
+webauthn-related-origin-use-header = { $origin } dëshiron të përdorë një kyçkalim për { $rpId }.

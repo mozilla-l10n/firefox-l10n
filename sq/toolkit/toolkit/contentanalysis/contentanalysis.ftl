@@ -23,6 +23,9 @@ contentanalysis-slow-agent-dialog-body-file-and-more =
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
 contentanalysis-slow-agent-dialog-body-clipboard = { $agent } po shqyrton ç’ngjitët kundrejt rregullave të entit tuaj për të dhënat. Kjo mund të dojë një çast.
+# Variables:
+#   $agent - The name of the DLP agent doing the analysis
+contentanalysis-slow-agent-dialog-body-clipboard-copy = { $agent } po shqyrton ç’kopjuat, me bazë rregulla të dhënash të entit tuaj. Kjo mund të dojë një çast.
 # Note that this is shown when the user drag and drops text into the browser.
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
@@ -30,7 +33,12 @@ contentanalysis-slow-agent-dialog-body-dropped-text = { $agent } po shqyrton tek
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
 contentanalysis-slow-agent-dialog-body-print = { $agent } po shqyrton ç’shtypët në kundërshtim me rregulla të dhënash të entit tuaj. Kjo mund të dojë një çast.
+# Written to the system clipboard in place of content that the user was not
+# permitted to copy, so that pasting produces this notice rather than silently
+# producing whatever was on the clipboard beforehand.
+contentanalysis-clipboard-copy-blocked-replacement = Kopjimi i kësaj lënde është i kufizuar nga enti juaj.
 contentanalysis-operationtype-clipboard = e papastër
+contentanalysis-operationtype-clipboard-copy = lëndë e kopjuar
 contentanalysis-operationtype-dropped-text = tekst i sjellë
 contentanalysis-operationtype-print = shtypje
 #   $filename - The filename associated with the request, such as "aFile.txt"
@@ -68,6 +76,7 @@ contentanalysis-invalid-agent-signature-message-content = S’u arrit të verifi
 contentanalysis-error-message-upload-file = Ngarkimi i “{ $filename }” s’u lejua.
 contentanalysis-error-message-dropped-text = “Merrni dhe vëreni” s’u lejua.
 contentanalysis-error-message-clipboard = Ngjitja s’u lejua.
+contentanalysis-error-message-clipboard-copy = Kopjimi s’u pranua.
 contentanalysis-error-message-print = Shtypja s’u lejua.
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
