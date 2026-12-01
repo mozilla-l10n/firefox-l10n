@@ -141,9 +141,28 @@ about-logins-os-auth-dialog-message =
     }
 # This message can be seen when attempting to edit a login in about:logins on Windows.
 about-logins-edit-login-os-auth-dialog-message2-win = Voer jou Windows-aanmeldbesonderhede in om jou wagwoord te wysig. Dit help om jou rekeninge se veiligheid te beskerm.
+# This message can be seen when attempting to edit a login in about:logins
+# On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
+about-logins-edit-login-os-auth-dialog-message2-macosx = wysig die gestoorde wagwoord
+# This message can be seen when attempting to reveal a password in about:logins on Windows.
+about-logins-reveal-password-os-auth-dialog-message-win = Om jou wagwoord te sien, voer jou Windows-aanmeldbesonderhede in. Dit help om jou rekeninge se veiligheid te beskerm.
+# This message can be seen when attempting to reveal a password in about:logins
+# On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
+about-logins-reveal-password-os-auth-dialog-message-macosx = ontbloot die gestoorde wagwoord
+# This message can be seen when attempting to copy a password in about:logins on Windows.
+about-logins-copy-password-os-auth-dialog-message-win = Om jou wagwoord te kopieer, voer jou Windows-aanmeldbesonderhede in. Dit help om die sekuriteit van jou rekeninge te beskerm.
+# This message can be seen when attempting to copy a password in about:logins
+# On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
+about-logins-copy-password-os-auth-dialog-message-macosx = kopieer die gestoorde wagwoord
+# This message can be seen when attempting to export a password in about:logins on Windows.
+about-logins-export-password-os-auth-dialog-message2-win = Om jou wagwoorde uit te voer, voer jou Windows-aanmeldbesonderhede in. Dit help om die sekuriteit van jou rekeninge te beskerm.
+# This message can be seen when attempting to export a password in about:logins
+# On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
+about-logins-export-password-os-auth-dialog-message2-macosx = voer gestoorde wagwoorde uit
 
 ## Primary Password notification
 
+about-logins-primary-password-notification-message = Voer asseblief u primêre wagwoord in om gestoorde aanmeldings en wagwoorde te sien
 master-password-reload-button =
     .label = Meld aan
     .accesskey = M
@@ -195,6 +214,14 @@ about-logins-vulnerable-alert-title = Kwesbare wagwoord
 #   $hostname (String) - The hostname of the website associated with the login, e.g. "example.com"
 about-logins-vulnerable-alert-link = Gaan na { $hostname }
 about-logins-vulnerable-alert-learn-more-link = Vind meer uit
+
+## Error Messages
+
+# This is an error message that appears when a user attempts to save
+# a new login that is identical to an existing saved login.
+# Variables:
+#   $loginTitle (String) - The title of the website associated with the login.
+about-logins-error-message-duplicate-login-with-link = Daar bestaan reeds 'n inskrywing vir { $loginTitle } met daardie gebruikernaam. <a data-l10n-name="duplicate-link">Gaan na bestaande inskrywing?</a>
 
 ##
 ## Variables:

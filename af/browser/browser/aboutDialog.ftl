@@ -38,7 +38,7 @@ settings-update-no-updates-found =
 aboutdialog-update-checking-failed = Kon nie vir bywerkings kyk nie.
 settings-update-checking-failed =
     .label = Kon nie vir bywerkings kyk nie.
-update-otherInstanceHandlingUpdates = { -brand-short-name } word tans bygewerk deur 'n ander programkopie
+update-otherInstanceHandlingUpdates = { -brand-short-name } word tans deur 'n ander programinstansie bygewerk.
 settings-update-other-instance-handling-updates =
     .label = { -brand-short-name } word tans bygewerk deur 'n ander programkopie
 

@@ -161,6 +161,15 @@ urlbar-result-bookmark-keyword-search = { $domain }: { $searchTerms }
 urlbar-result-action-search-w-engine = Soek met { $engine }
 urlbar-result-action-switch-tab = Verwissel na oortjie
 urlbar-result-action-visit = Besoek
+# This explanation is used when the last-visited date is a small number of days
+# in the past.
+# Variables:
+#   $daysAgo (number) - The number of days ago
+urlbar-result-explanation-last-visited-days =
+    { $daysAgo ->
+        [one] Jou laaste besoek was { $daysAgo } dag gelede.
+       *[other] Jou laaste besoek was { $daysAgo } dae gelede.
+    }
 
 ## Reader View toolbar buttons
 
