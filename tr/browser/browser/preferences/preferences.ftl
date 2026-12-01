@@ -1866,7 +1866,7 @@ permissions-block-popups2 =
 # "popup" is a misspelling that is more popular than the correct spelling of
 # "pop-up" so it's included as a search keyword, not displayed in the UI.
 permissions-block-popups-exceptions-button4 =
-    .description = Açılır pencere açabilecek ve üçüncü taraf  yönlendirmeleri kullanabilecek siteleri ekleyin.
+    .description = Açılır pencere açabilecek ve üçüncü taraf yönlendirmeleri kullanabilecek siteleri ekleyin.
     .label = İstisnaları yönet
     .searchkeywords = popups
     .accesskey = s

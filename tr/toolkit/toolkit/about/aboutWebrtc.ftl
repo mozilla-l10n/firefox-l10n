@@ -10,7 +10,7 @@
 about-webrtc-document-title = WebRTC iç bilgileri
 # "about:webrtc" is a internal browser URL and should not be
 # translated. This string is used as a title for a file save dialog box.
-about-webrtc-save-page-dialog-title = about:webrtc'yi farklı kaydet
+about-webrtc-save-page-dialog-title = about:webrtc’yi farklı kaydet
 
 ## These labels are for a disclosure which contains the information for closed PeerConnection sections
 

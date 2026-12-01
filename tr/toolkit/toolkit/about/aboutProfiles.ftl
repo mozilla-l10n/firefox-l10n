@@ -57,7 +57,7 @@ profiles-delete-profile-failed-title = Hata
 profiles-delete-profile-failed-message = Bu profili silmeye çalışırken bir hata oluştu.
 profiles-opendir =
     { PLATFORM() ->
-        [macos] Finder'da göster
+        [macos] Finder’da göster
         [windows] Klasörü aç
        *[other] Dizini aç
     }

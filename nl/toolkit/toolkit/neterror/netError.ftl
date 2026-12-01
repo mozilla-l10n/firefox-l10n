@@ -161,6 +161,7 @@ neterror-unsafe-content-type = Neem contact op met de website-eigenaars om ze ov
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } vertrouwt { $hostname } niet, omdat de verbinding niet is beveiligd. Probeer de URL naar HTTPS te wijzigen.
+neterror-http-auth-scheme-disabled = Neem contact op met uw systeembeheerder als u zich bij deze website moet aanmelden.
 neterror-nss-failure-not-verified = De pagina die u wilt bekijken kan niet worden weergegeven, omdat de echtheid van de ontvangen gegevens niet kon worden geverifieerd.
 neterror-nss-failure-contact-website = Neem contact op met de website-eigenaars om ze over dit probleem te informeren.
 # Variables:
@@ -246,6 +247,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } heeft deze pagina niet gelad
 fp-neterror-blocked-by-policy-intro = Uw organisatie heeft toegang tot deze pagina of website geblokkeerd.
 fp-neterror-http-auth-disabled-intro = Iemand die zich voordoet als de website kan dingen zoals uw gebruikersnaam, wachtwoord of e-mailadres proberen te stelen.
 fp-neterror-http-auth-disabled-secure-connection = Deze website vereist een beveiligde verbinding, en u kunt geen uitzondering toevoegen om deze te bezoeken.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> heeft u gevraagd zich aan te melden via een methode die in uw verbindingsinstellingen is uitgeschakeld.
 fp-neterror-why-did-this-happen = Waarom is dit gebeurd?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Het lijkt erop dat deze website oude software met bekende beveiligingsproblemen gebruikt.

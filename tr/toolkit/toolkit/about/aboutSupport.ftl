@@ -87,7 +87,7 @@ app-basics-pointing-devices = İşaretleme aygıtları
 app-basics-data-size = { $value } { $unit }
 show-dir-label =
     { PLATFORM() ->
-        [macos] Finder'da göster
+        [macos] Finder’da göster
         [windows] Klasörü aç
        *[other] Dizini aç
     }

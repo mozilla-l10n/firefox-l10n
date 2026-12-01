@@ -205,7 +205,7 @@ menu-view-full-screen =
 
 # This should match reader-view-enter-button in browser.ftl
 menu-view-enter-readerview =
-    .label = Okuyucu Görünümü'ne geç
+    .label = Okuyucu görünümüne geç
     .accesskey = O
 # This should match reader-view-close-button in browser.ftl
 menu-view-close-readerview =

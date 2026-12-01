@@ -23,7 +23,7 @@ dom-performance-observer-no-valid-entry-types = Geçerli entryTypes yok. Kayıtt
 # Variables:
 #   $tagName (String) - Tag name of the element that starts the loop.
 #   $id (String) - ID of the element.
-dom-svg-reference-loop = { $tagName } SVG'si (“{ $id }” kimliğine sahip) bir başvuru döngüsüne sahip.
+dom-svg-reference-loop = { $tagName } SVG’si (“{ $id }” kimliğine sahip) bir başvuru döngüsüne sahip.
 # Variables:
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.

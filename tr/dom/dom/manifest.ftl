@@ -7,7 +7,7 @@
 ## Manifest. "id", "scope", "start_url" and "src" are manifest member names
 ## and should not be translated.
 
-dom-manifest-id-is-invalid = id elemanı geçerli bir URL'ye işaret etmiyor.
+dom-manifest-id-is-invalid = id elemanı geçerli bir URL’ye işaret etmiyor.
 dom-manifest-id-not-same-origin = id elemanı start_url elemanıyla aynı kökene sahip olmalıdır.
 dom-manifest-should-be-object = Manifest bir nesne olmalıdır.
 dom-manifest-scope-url-invalid = Kapsam URL’si geçersiz.

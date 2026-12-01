@@ -532,11 +532,11 @@ identity-cert-exception-overridden = Bu site için güvenlik istisnası ekledini
 identity-remove-cert-exception =
     .label = İstisnayı sil
     .accesskey = s
-identity-description-insecure = Bu siteye bağlantınız size özel değil. Gönderdiğiniz bilgiler (parolalar, mesajlar, kredi kartı bilgileri vb.) başkaları tarafından görülebilir.
+identity-description-insecure = Bu siteye bağlantınız gizli değil. Gönderdiğiniz bilgiler (parolalar, iletiler, kredi kartı bilgileri vb.) başkaları tarafından görülebilir.
 identity-description-weak-cipher-intro = Bu siteye bağlantınız zayıf bir şifreleme kullanıyor ve gizli değil.
-identity-description-weak-cipher-risk = Başkaları bilgilerinizi görebilir veya web sitesinin davranışını değiştirebilir.
+identity-description-weak-cipher-risk = Başkaları bilgilerinizi görebilir veya sitenin davranışını değiştirebilir.
 identity-description-active-blocked2 = { -brand-short-name } bu sayfanın güvenli olmayan kısımlarını engelledi.
-identity-description-passive-loaded = Bağlantınız size özel değil ve bu siteyle paylaştığınız bilgiler başkaları tarafından görülebilir.
+identity-description-passive-loaded = Bağlantınız gizli değil ve bu siteyle paylaştığınız bilgiler başkaları tarafından görülebilir.
 identity-description-passive-loaded-insecure2 = Bu sitede güvenli olmayan içerikler (resimler vb.) var.
 identity-description-passive-loaded-mixed2 = { -brand-short-name } bazı içerikleri engellemiş olmasına rağmen bu sayfada hâlâ güvenli olmayan içerikler (örn. resimler) var.
 identity-description-active-loaded = Bu web sitesinde güvenli olmayan içerikler var (örn. betikler) ve siteye olan bağlantınız gizli değil.
@@ -1132,7 +1132,7 @@ urlbar-trending-dismissal-acknowledgment = Geri bildiriminiz için teşekkür ed
 
 # This should match menu-view-enter-readerview in menubar.ftl
 reader-view-enter-button =
-    .aria-label = Okuyucu Görünümü'ne geç
+    .aria-label = Okuyucu görünümüne geç
 # This should match menu-view-close-readerview in menubar.ftl
 reader-view-close-button =
     .aria-label = Okuyucu görünümünü kapat
