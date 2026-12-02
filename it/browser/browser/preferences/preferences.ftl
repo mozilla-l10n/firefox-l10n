@@ -166,6 +166,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = Questa imp
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = Le impostazioni di { -brand-short-name } relative alla connessione a Internet sono attualmente gestite da <strong>{ $name }</strong>.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = Le impostazioni relative a DNS su HTTPS sono attualmente gestite da <strong>{ $name }</strong>.
 
 ## Preferences UI Search Results
 
