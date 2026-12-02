@@ -103,13 +103,18 @@ ipprotection-android-promo-callout-primary-button = OK
 # Here 'browse on' means continue browsing
 ipprotection-site-inclusions-callout-title-existing-users = Configura reglas para la VPN integrada, y continúa navegando
 ipprotection-site-inclusions-callout-title-lapsed-users = Prueba la VPN integrada, y actívala sitio por sitio
+ipprotection-site-inclusions-callout-description-1 = Puedes activar la VPN en sitios donde quieras mayor privacidad o una experiencia basada en otra ubicación, y desactivarla donde no la necesites.
+ipprotection-site-inclusions-callout-description-lapsed-users = Configura reglas para activar la VPN en sitios donde quieras mayor privacidad o una experiencia basada en otra ubicación, y desactivarla donde no la necesites.
+ipprotection-site-inclusions-callout-primary-button = Configurar reglas
 ipprotection-site-inclusions-callout-secondary-button-existing-users = Ahora no
 ipprotection-site-inclusions-callout-secondary-button-lapsed-users = No ahora
 
 ## Holiday Promotion Callout
 
+ipprotection-holiday-promo-description = La VPN integrada hace que tu navegación sea más privada y más difícil de rastrear.
 ipprotection-holiday-promo-primary-button = Abrir VPN
 ipprotection-holiday-promo-secondary-button = No ahora
+ipprotection-holiday-promo-title-1 = Disfruta de VPN ilimitada hasta el 31 de enero
 
 ## Panel
 

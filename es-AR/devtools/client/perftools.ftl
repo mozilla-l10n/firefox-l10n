@@ -9,7 +9,7 @@
 
 perftools-intro-title = Ajustes del perfilador
 perftools-intro-description =
-    Las grabaciones inician el perfiler.firefox.com en una nueva pestaña. Todos los datos están almacenados
+    Las grabaciones abre profiler.firefox.com en una nueva pestaña. Todos los datos están almacenados
     localmente, pero puede elegir subirla para compartirla.
 
 ## All of the headings for the various sections.
