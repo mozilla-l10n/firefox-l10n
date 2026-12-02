@@ -1072,7 +1072,7 @@ urlbar-view-context-menu-search-in-tab = Pesquisar em nova aba
     .accesskey = v
 urlbar-view-context-menu-search-in-container-tab = Pesquisar em nova aba contêiner
     .accesskey = i
-urlbar-view-context-menu-search-in-window = Pesquisar em  nova janela
+urlbar-view-context-menu-search-in-window = Pesquisar em nova janela
     .accesskey = n
 urlbar-view-context-menu-search-in-private-window = Pesquisar em nova janela privativa
     .accesskey = p
@@ -1198,7 +1198,7 @@ bookmarks-tools-sidebar-visibility =
 bookmarks-tools-toolbar-visibility-menuitem =
     .label =
         { $isVisible ->
-            [true] Ocultar Barra de Favoritos
+            [true] Ocultar barra de favoritos
            *[other] Ver barra de favoritos
         }
 bookmarks-tools-toolbar-visibility-panel =
