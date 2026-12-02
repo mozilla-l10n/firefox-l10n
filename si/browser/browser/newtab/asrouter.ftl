@@ -271,6 +271,7 @@ fxa-menu-message-close-button =
 fxa-menu-message-sign-up-button = ලියාපදිංචිය
 fxa-menu-message-sign-in-button = පිවිසෙන්න
 fxa-menu-message-sync-button = සමමුහුර්තය අරඹන්න
+fxa-menu-message-backup-sync-secondary-text = සමමුහුර්තයෙන් ඔබගේ දත්ත බොහොමයක් උපස්ථ වන නිසා { -brand-short-name } භාවිතා කරන ඕනෑම තැනකින් ප්‍රවේශ විය හැකිය.
 fxa-menu-message-mobile-primary-text = ඔබගේ දුරකථනයට පටිති යවන්න
 
 ## Multi-CTA Fox Doodle Spotlight

@@ -361,3 +361,9 @@ onboarding-theme-picker-button-label = සුරකින්න සහ ඉදි
 
 welcome-back-onboarding-primary-button-label = පිරික්සුම අරඹන්න
 welcome-back-onboarding-card-label-tabs = සිරස් පටිති සහ සමූහ සමඟ අස්පස් කරන්න
+welcome-back-onboarding-card-tilebutton-label = අත්විඳින්න
+
+## New Tab Onboarding cards
+
+hnt-card-mobile-primary-button2 = දුරකථන සඳහා { -brand-product-name } ගන්න
+hnt-card-mobile-primary-button = දුරකථන සඳහා { -brand-product-name } ගන්න
