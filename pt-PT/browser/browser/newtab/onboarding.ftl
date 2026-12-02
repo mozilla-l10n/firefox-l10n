@@ -635,7 +635,7 @@ welcome-back-onboarding-card-tilebutton-label = Experimentar
 ## New Tab Onboarding cards
 
 hnt-card-import-header = Configure o seu { -brand-short-name } em segundos
-hnt-card-import-body = Traga os seus marcadores, palavras-passe, e muito mais de outro navegador.
+hnt-card-import-body = Traga os seus marcadores, palavras-passe e muito mais de outro navegador.
 hnt-card-import-primary-button = Importe os seus dados
 hnt-card-default-body = O { -brand-product-name } é o único navegador de grande dimensão concebido para o proteger, não para o monitorizar.
 hnt-card-default-primary-button = Abrir ligações com o { -brand-short-name }

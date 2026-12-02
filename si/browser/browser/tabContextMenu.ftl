@@ -5,6 +5,9 @@
 reload-tab =
     .label = පටිත්ත යළි පූරණය
     .accesskey = R
+reload-tab2 =
+    .label = යළි පූරණය
+    .accesskey = R
 select-all-tabs =
     .label = පටිති සියල්ල තෝරන්න
     .accesskey = S

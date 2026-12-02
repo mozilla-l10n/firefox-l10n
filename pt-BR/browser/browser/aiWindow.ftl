@@ -413,3 +413,28 @@ smartwindow-onboarding-default-window =
     .label = Iniciar em { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Salvar e continuar
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Preencher a partir das origens
+ai-smart-form-fill-autocomplete-loading = Carregando
+ai-smart-form-fill-autocomplete-sources-label = Preencher a partir das origens
+ai-smart-form-fill-autocomplete-choose-tabs = Abrir ou escolher páginas relacionadas a este formulário para obter sugestões de preenchimento automático
+ai-smart-form-fill-autocomplete-open-tabs = Abrir páginas relacionadas a este formulário para obter sugestões de preenchimento automático
+ai-smart-form-fill-close-review-button =
+    .label = Fechar
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } aba
+       *[other] { $tabs } abas
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Mudar origens
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Mudar origens
