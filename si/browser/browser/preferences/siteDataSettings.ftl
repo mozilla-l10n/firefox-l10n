@@ -47,6 +47,7 @@ site-data-removing-dialog =
     .buttonlabelaccept = ඉවත් කරන්න
     .title = { site-data-removing-header }
 site-data-removing-header = දත්තකඩ හා අඩවි දත්ත ඉවත් වෙමින්
+site-data-removing-desc = දත්තකඩ සහ අඩවි දත්ත ඉවත් කිරීමෙන් ඔබව වියමන අඩවි වලින් නික්මවිය හැකිය. ඔබට වෙනස්කම් යෙදීමට වුවමනාද?
 site-data-removing-table = පහත වියමන අඩවිවල දත්තකඩ සහ අඩවි දත්ත ඉවත් කෙරේ
 
 ## Clear all site data prompt
