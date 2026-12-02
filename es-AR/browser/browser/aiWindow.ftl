@@ -390,6 +390,7 @@ smartwindow-onboarding-welcome-subtitle =
     Planifique, compare, explore y mucho más.
 smartwindow-onboarding-subtitle = Configure { -smart-window-brand-name } a su gusto. Puede hacer cambios cuando quiera desde los ajustes.
 smartwindow-onboarding-model-label = Elija su modelo de IA
+smartwindow-onboarding-model-description = El modelo hace funcionar chats y acciones en { -smart-window-brand-name }.
 smartwindow-onboarding-model-auto = Automático
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = Recomendado

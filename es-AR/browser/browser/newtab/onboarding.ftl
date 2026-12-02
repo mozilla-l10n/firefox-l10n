@@ -654,4 +654,7 @@ hnt-card-taskbar-tabs-primary-button = Agregar sitios a la barra de tareas
 hnt-card-extensions-header = Potencie { -brand-short-name } con extensiones
 hnt-card-extensions-body = Personalice la navegación con nuestras extensiones favoritas.
 hnt-card-extensions-primary-button = Explorar
+# "Do your thing" is an idiom meaning to do what you are interested in or skilled at,
+# rather than simply doing what everyone else does.
+hnt-card-last-card-header-start = Todo listo. Vamos a lo interesante.
 hnt-card-last-card-header-end = La protección contra rastreo está activada.
