@@ -926,6 +926,50 @@ urlbar-result-flight-status-status-cancelled = Cancelado
 # Variables:
 #   $departureEstimatedTime (string) - The estimated departure time.
 urlbar-result-flight-status-status-delayed = Atrasado até { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = Falta { $timeLeft }
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = Sugestões de status de voos
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } contra { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } às { $time }
+urlbar-result-sports-status-live = Ao vivo
+urlbar-result-sports-status-final = Final
+urlbar-result-menu-dont-show-sports = Não mostrar sugestões de esportes
+    .accesskey = N
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Sugestões de esportes
 
 ## Strings used for buttons in the urlbar
 
@@ -1059,6 +1103,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Pesquisas recentes
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Atalhos
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1753,8 +1802,20 @@ trustpanel-clear-cookies-subview-button-clear = Limpar
 trustpanel-clear-cookies-subview-button-cancel = Cancelar
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Excluir dados do site { $host }
+trustpanel-clear-cookies-description-redesign = A sessão de acesso em sites é encerrada. Carrinhos de compras podem ser esvaziados.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Proteções de conexão de { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Informações de conexão de { $host }
+trustpanel-connection-secure = A conexão deste site é segura.
+trustpanel-connection-not-secure = A conexão deste site não é segura.
+trustpanel-connection-not-secure-description = Evite inserir informações como senhas ou cartões de crédito para ajudar a proteger de ser roubadas.
 trustpanel-siteinformation-morelink = Mais informações do site
 trustpanel-blocker-see-all = Ver tudo
 trustpanel-blocker-see-trackers-button = Ver rastreadores
@@ -1774,6 +1835,13 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [zero] Nenhum rastreador bloqueado
         [one] { $count } rastreador bloqueado
        *[other] { $count } rastreadores bloqueados
+    }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } rastreador bloqueado neste site
+       *[other] { $count } rastreadores bloqueados neste site
     }
 
 ## Variables

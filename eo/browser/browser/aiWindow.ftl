@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = Ĵusaj konversacioj
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Nova langeto
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Malfermi en nova { -smart-window-brand-name }
+    .accesskey = n
 
 ## Smart Window Toggle Button
 
@@ -121,10 +124,25 @@ aiwindow-input-model-select-button-label-fast = Rapida
 aiwindow-input-model-select-button-label-allpurpose = Adaptebla
 aiwindow-input-model-select-button-label-personal = Persona
 aiwindow-input-model-select-button-label-custom = Personecigita
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Aŭtomate
 aiwindow-input-model-select-default-badge =
     .label = Normo
     .title = La elektita norma modelo
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Rekomendita
+    .title = La rekomendita modelo
 aiwindow-input-model-select-settings-link = Agordoj de modelo
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } elektas la plej bonan modelon por via tasko
+aiwindow-input-model-select-fast-description = Rapidaj respondoj, kiam vi havas malmultan tempon
+aiwindow-input-model-select-flexible-description = Preta por pluraj taskoj
+aiwindow-input-model-select-personal-description = Bona, se vi retbabilas kaj retumas en pluraj lingvoj
 
 ## Firstrun memories onboarding
 
@@ -363,3 +381,14 @@ aiwindow-starter-scroll-end =
 aiwindow-starter-dismiss =
     .aria-label = Ignori { $text }
     .title = Ignori { $text }
+
+## Single-page onboarding
+
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    Ĝi helpe akompanas vin por plenumi aferojn.
+    Planoj, komparoj, esploroj kaj pli.
+smartwindow-onboarding-title = Ni personecigu ĝin
+smartwindow-onboarding-subtitle = Agordu { -smart-window-brand-name } tiel kiel vi volas. Ŝanĝu aferojn iam ajn en la agordoj.
+smartwindow-onboarding-model-label = Elektu vian modelon de AI
+smartwindow-onboarding-model-description = La modelo funkciigas dialogojn kaj agojn en { -smart-window-brand-name }.
