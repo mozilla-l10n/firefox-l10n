@@ -192,6 +192,12 @@ about-logins-confirm-delete-all-dialog-confirm-button-label =
         [1] Xóa bỏ
        *[other] Xóa bỏ tất cả
     }
+# Checkbox for modal to confirm the removal of saved passwords
+about-logins-confirm-remove-all-dialog-checkbox-label2 =
+    { $count ->
+        [1] Đúng, xóa mật khẩu
+       *[other] Đúng, xóa các mật khẩu
+    }
 # Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
 about-logins-confirm-delete-all-dialog-checkbox-label =
     { $count ->

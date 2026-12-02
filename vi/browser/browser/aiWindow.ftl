@@ -410,18 +410,35 @@ smartwindow-onboarding-save =
 ## Generates values for form fields from one or more sources, which are tabs
 ## selected by the user.
 
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Điền từ nguồn
 ai-smart-form-fill-autocomplete-loading = Đang tải
+ai-smart-form-fill-autocomplete-sources-label = Điền từ nguồn
+ai-smart-form-fill-autocomplete-choose-tabs = Mở hoặc chọn các trang liên quan đến biểu mẫu này để nhận đề xuất tự động điền
+ai-smart-form-fill-autocomplete-open-tabs = Mở các trang liên quan đến biểu mẫu này để nhận đề xuất tự động điền
 ai-smart-form-fill-close-review-button =
     .label = Đóng
 # Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count = { $tabs } thẻ
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Chỉnh sửa nguồn
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Chỉnh sửa nguồn
 ai-smart-form-fill-suggested-tabs-heading = Thẻ được đề xuất
 ai-smart-form-fill-other-tabs-heading = Các thẻ khác
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Chọn/không chọn thẻ “{ $tabTitle }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Huỷ bỏ
 ai-smart-form-fill-accept-tab-select-button =
     .label = Xong
+ai-smart-form-fill-fill-form-button =
+    .label = Điền biểu mẫu
+ai-smart-form-fill-review-heading = Xem lại đề xuất
 # Variables:
 #   $count (number) - The number of generated form field suggestions
 ai-smart-form-fill-review-description = Chúng tôi đã tìm thấy các đề xuất cho { $count } trường. Hãy chỉnh sửa hoặc xoá những mục chưa chính xác.
@@ -429,3 +446,25 @@ ai-smart-form-fill-review-description = Chúng tôi đã tìm thấy các đề 
 # its label.
 ai-smart-form-fill-field-fallback-label =
     .label = Trường
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Chuyển đến cuối danh sách đề xuất
+    .tooltiptext = Chuyển đến cuối
+ai-smart-form-fill-cancel-review-button =
+    .label = Huỷ bỏ
+ai-smart-form-fill-finding-suggestions = Đang tìm kiếm đề xuất
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Dừng tìm kiếm đề xuất
+ai-smart-form-fill-success-heading = Các đề xuất đã được thêm vào biểu mẫu
+ai-smart-form-fill-success-description = Xem lại biểu mẫu và điền đầy đủ các trường còn thiếu trước khi gửi.
+ai-smart-form-fill-no-changes-heading = Chưa có gì được thêm vào biểu mẫu
+ai-smart-form-fill-no-changes-description = Một số trường có thể đã thay đổi hoặc đã được điền sẵn. Để thử lại, hãy xoá nội dung của một trường, chọn trường đó, rồi chọn Điền từ nguồn.
+ai-smart-form-fill-no-suggestions-heading = Không tìm thấy đề xuất nào
+ai-smart-form-fill-no-suggestions-description = Chúng tôi không thể đọc được biểu mẫu này hoặc tìm thấy thông tin phù hợp trong nguồn của bạn. Sử dụng các nguồn khác có thể hữu ích.
+ai-smart-form-fill-error-try-again-heading = Các đề xuất không được thêm vào biểu mẫu
+ai-smart-form-fill-error-try-again-description = Đã xảy ra lỗi. Vui lòng thử thêm đề xuất lại.
+ai-smart-form-fill-error-heading = Không thể thêm nội dung đề xuất
+ai-smart-form-fill-error-description = Đã xảy ra lỗi. Để thử lại, hãy chọn một trường trong biểu mẫu và chọn Điền từ nguồn.
+ai-smart-form-fill-try-again-button =
+    .label = Thử lại

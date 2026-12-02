@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Không tìm thấy máy chủ
 neterror-malformed-uri-page-title = URL không hợp lệ
 general-body-title = Hãy cẩn thận. Có điều gì đó không ổn.
 problem-with-this-site-title = Có vẻ như có vấn đề với trang web này
+neterror-http-auth-scheme-disabled-title = Phương thức đăng nhập của trang web này đã bị tắt
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = Vui lòng liên hệ với chủ trang web để 
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } không tin tưởng { $hostname } Vì kết nối không an toàn. Hãy thử thay đổi URL thành HTTPS.
+neterror-http-auth-scheme-disabled = Nếu bạn cần đăng nhập vào trang web này, vui lòng liên hệ với quản trị viên hệ thống của bạn.
 neterror-nss-failure-not-verified = Không thể hiển thị trang bạn muốn xem vì không thể kiểm tra tính xác thực của dữ liệu nhận được.
 neterror-nss-failure-contact-website = Vui lòng liên hệ chủ trang web để báo với họ vấn đề này.
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } không tải trang này vì 
 fp-neterror-blocked-by-policy-intro = Tổ chức của bạn đã chặn quyền truy cập vào trang web này.
 fp-neterror-http-auth-disabled-intro = Ai đó giả vờ là trang web có thể cố gắng đánh cắp những thứ như tên người dùng, mật khẩu hoặc email của bạn.
 fp-neterror-http-auth-disabled-secure-connection = Trang web này yêu cầu kết nối bảo mật và bạn không thể thêm ngoại lệ để truy cập.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> yêu cầu bạn đăng nhập bằng phương thức đã bị tắt trong cài đặt kết nối của bạn.
 fp-neterror-why-did-this-happen = Tại sao điều này xảy ra?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Có vẻ như trang web này đang sử dụng phần mềm cũ có vấn đề bảo mật đã biết.
@@ -258,4 +263,6 @@ fp-neterror-coop-coep-why-did-this-happen-body = Đôi khi các trang web thiế
 fp-learn-more-about-https-connections = Tìm hiểu về kết nối HTTPS
 fp-neterror-vpn-error-title = Không thể kết nối tới VPN
 fp-neterror-vpn-error-description = Hãy thử lại sau vài phút.
+fp-neterror-vpn-error-continue-button = Tiếp tục mà không dùng VPN
+    .accesskey = C
 fp-neterror-denied-port-access = Địa chỉ này dùng một cổng mạng vốn thường được dùng cho mục đích khác chứ không phải duyệt Web. { -brand-short-name } đã hủy bỏ yêu cầu này để bảo vệ bạn.

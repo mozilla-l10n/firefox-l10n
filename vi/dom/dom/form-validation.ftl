@@ -51,3 +51,13 @@ dom-form-validation-step-mismatch-one-value = Vui lòng chọn một giá trị 
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = Vui lòng chọn giá trị trong khoảng từ { $minimum } đến { $maximum }.
 dom-form-validation-bad-input-number = Vui lòng nhập số.
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long = Vui lòng rút ngắn đoạn văn bản này xuống còn { $maxLengthText } ký tự hoặc ít hơn (độ dài hiện tại: { $textLength }).
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short = Vui lòng sử dụng ít nhất { $minLengthText } ký tự (độ dài hiện tại: { $textLength }).
