@@ -56,6 +56,8 @@ sidebar-context-menu-bookmark-tab =
     .label = Apondre als marcapaginas…
 sidebar-context-menu-copy-link =
     .label = Copiar lo ligam
+sidebar-context-menu-hide-sidebar =
+    .label = Amagar la barra laterala
 sidebar-context-menu-enable-vertical-tabs =
     .label = Activar los onglets verticals
 sidebar-context-menu-customize-sidebar =
@@ -64,6 +66,8 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Tampar l’onglet sus { $deviceName }
+sidebar-context-menu-unpin-extension =
+    .label = Tirar de la barra laterala
 
 ## Labels for sidebar menu items.
 

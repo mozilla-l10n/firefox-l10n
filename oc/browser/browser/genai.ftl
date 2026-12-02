@@ -28,6 +28,8 @@ genai-menu-open-generic =
     .label = Dobrir lo robòt de conversa d’IA
 genai-menu-remove-generic =
     .label = Tirar lo robòt de convèrsa d’IA
+genai-menu-remove-sidebar =
+    .label = Tirar de la barra laterala
 # $provider (string) - name of the AI chat provider
 genai-shortcut-button =
     .aria-label = Demandar a { $provider }

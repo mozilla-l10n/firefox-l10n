@@ -62,6 +62,10 @@ split-dismiss-button-manage-settings-option =
 windows-10-eos-sync-split-dismiss-button-show-fewer-option =
     .label = Mostrar mens de recomandacions
 
+## Sidebar Strings
+
+sidebar-button-callout-title = Mostrar lo títol dels onglets dins la barra laterala
+
 ## Sidebar Vertical Tabs Strings
 
 vertical-tabs-callout-1-subtitle = Ensajatz nòstra novèla disposicion d'ongletas verticalas per percórrer rapidament vòstra lista d'onglets. Los primièrs testaires rapòrtan qu’aquesta disposicion los ajuda a se sentir mai organizats. Cambiatz quand volètz.
@@ -71,6 +75,7 @@ vertical-tabs-callout-2-title = Gardatz fòrça onglets dobèrts ? Ensajatz los
 ## Sidebar Onboarding Strings
 
 sidebar-customization-callout-callout-button = Personalizar la barra laterala
+sidebar-customization-callout-dismiss-button = Amagar la barra laterala
 sidebar-customization-callout-2-subtitle = Ajustatz e suprimissètz d'aisinas. Plaçatz vòstres onglets dins la barra laterala. Ensajatz un agent de conversacion IA. La personalizacion de vòstra barra laterala depend de vos.
 
 ## Sidebar Callout Survey Strings

@@ -5,6 +5,12 @@
 
 ## Added shortcuts:
 
+customkeys-sidebar-toggle = Afichar/amagar lo barra laterala
 customkeys-view-add-split-view = Apondre a la vista dividida
 # Separate is a verb
 customkeys-view-separate-split-view = Separar la vista dividida
+
+## Sidebar
+
+customkeys-sidebar =
+    .aria-label = Barra laterala

@@ -12,6 +12,7 @@ neterror-blocked-by-policy-page-title = Pagina blocada
 neterror-captive-portal-page-title = Se connectar al ret
 neterror-dns-not-found-title = Impossible de trobar lo servidor
 neterror-malformed-uri-page-title = URL invalida
+problem-with-this-site-title = Sembla que i a un problèma amb aqueste site
 
 ## Error page actions
 
@@ -50,6 +51,8 @@ neterror-generic-error = { -brand-short-name } pòt pas cargar aquesta pagina.
 neterror-load-error-try-again = Benlèu que lo site es temporàriament indisponible o subrecargat. Tornatz ensajar pus tard ;
 neterror-load-error-connection = Se capitatz pas de navegar sus cap de site, verificatz la connexion a la ret de vòstre ordenador ;
 neterror-load-error-firewall = Se vòstre ordenador o vòstra ret es protegida per un parafuòc o un proxy, asseguratz-vos que { -brand-short-name } a l'autorizacion d'accedir al Web.
+neterror-http-error-page = Verificatz qu’avètz escrich corrèctament l’adreça del site web.
+neterror-http-empty-response = Verificatz qu’avètz escrich corrèctament l’adreça del site web e tornatz ensajar d’aquí un moment.
 neterror-captive-portal = Cal dobrir la pagina de connexion a aqueste ret per accedir a Internet.
 # Variables:
 # $hostAndPath (String) - a suggested site (e.g. "www.example.com") that the user may have meant instead.

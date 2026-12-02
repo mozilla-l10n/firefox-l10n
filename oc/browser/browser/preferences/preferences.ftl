@@ -192,6 +192,9 @@ browser-layout-vertical-tabs2 =
     .description = Onglets sul costat, dins la barra laterala
     .label = Onglets verticals
     .title = Onglets sul costat, dins la barra laterala
+browser-layout-show-sidebar2 =
+    .description = Accedissètz rapidament als marcapaginas, als onglets del vòstre telefòn, als chatbots d’IA e a encara mai, sens quitar la vista principala.
+    .label = Mostrar la barra laterala
 
 ## General Section - Language & Appearance
 
