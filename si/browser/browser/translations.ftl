@@ -24,6 +24,9 @@ urlbar-translations-button-loading =
     .tooltiptext = පරිවර්තනය වෙමින් පවතී
 translations-panel-settings-button =
     .aria-label = පරිවර්තන සැකසුම් කළමනාකරණය
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = පිටුව පරිවර්තනය කරන්න
 
 ## Options in the Firefox Translations settings.
 
@@ -146,8 +149,23 @@ translations-settings-remove-all-sites-button =
 translations-settings-close-dialog =
     .buttonlabelaccept = වසන්න
     .buttonaccesskeyaccept = C
+# Text displayed in the right-click context menu for translating
+# selected text to a yet-to-be-determined language.
+main-context-menu-translate-selection =
+    .label = තේරීම පරිවර්තනය…
+    .accesskey = n
+# Text displayed in the right-click context menu for translating
+# selected text to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-selection-to-language =
+    .label = තේරීම { $language } පරිවර්තනය කරන්න
+    .accesskey = n
 select-translations-panel-cancel-button =
     .label = අවලංගු
+select-translations-panel-translate-full-page-button =
+    .label = පූර්ණ පිටුව පරිවර්තනය කරන්න
 select-translations-panel-translate-button =
     .label = පරිවර්තනය
 select-translations-panel-try-again-button =
