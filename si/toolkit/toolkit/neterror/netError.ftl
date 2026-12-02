@@ -58,7 +58,7 @@ neterror-captive-portal = අන්තර්ජාලයට ප්‍රවේ�
 neterror-dns-not-found-with-suggestion = ඔබ අදහස් කළේ <a data-l10n-name="website">{ $hostAndPath }</a> වෙත යාමටද?
 neterror-dns-not-found-hint-header = <strong>ඔබ නිවැරදි ලිපිනය ඇතුල් කළේ නම්:</strong>
 neterror-dns-not-found-hint-try-again = පසුව උත්සාහ කරන්න
-neterror-dns-not-found-hint-check-network = ජාලයේ සම්බන්ධතාව පරීක්‍ෂා කරන්න
+neterror-dns-not-found-hint-check-network = ඔබගේ අන්තර්ජාල සම්බන්‍ධතාව පරීක්‍ෂා කරන්න.
 neterror-dns-not-found-hint-firewall = { -brand-short-name } සඳහා අන්තර්ජාල ප්‍රවේශයට අවසර තිබේදැයි බලන්න. (ඔබ සම්බන්‍ධිත නමුත් ගිනිපවුරක් පිටුපස විය හැකිය).
 neterror-dns-not-found-hint-check-network-2 = ඔබගේ අන්තර්ජාල සම්බන්‍ධතාව පරීක්‍ෂා කරන්න.
 neterror-dns-not-found-hint-firewall-2 = { -brand-short-name } සඳහා අන්තර්ජාල ප්‍රවේශයට අවසර තිබේදැයි බලන්න. (ඔබ සම්බන්‍ධිත නමුත් ගිනිපවුරක් පිටුපස විය හැකිය).
