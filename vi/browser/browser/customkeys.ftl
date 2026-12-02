@@ -58,6 +58,7 @@ customkeys-nav-select-tab-8 = Đi đến thẻ 8
 customkeys-nav-select-last-tab = Đi đến thẻ cuối cùng
 customkeys-nav-toggle-mute = Tắt/bật tiếng âm thanh
 customkeys-edit-find-previous = Tìm trước đó
+customkeys-edit-find-selection = Sử dụng phần đã chọn để tìm kiếm
 customkeys-tools-screenshot = Chụp ảnh màn hình
 customkeys-tools-lock-windows = Khoá cửa sổ riêng tư
 customkeys-category-navigation-2 =
