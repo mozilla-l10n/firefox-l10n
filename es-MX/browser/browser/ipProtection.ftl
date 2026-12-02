@@ -308,6 +308,11 @@ ip-protection-learn-more = Más información
 ip-protection-not-opted-in-4 =
     .heading = Prueba la VPN integrada de { -brand-short-name }
     .message = Navega con mayor protección ocultando tu ubicación.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ip-protection-not-opted-in-inclusions-enabled =
+    .heading = ¿Listo para probarla?
+    .message = Recibe { $maxUsage } GB gratis cada mes y elige qué sitios usan la VPN.
 ip-protection-not-opted-in-button = Comenzar
 # Variables:
 #   $count (number) - The number of sites saved as VPN exclusions.
@@ -318,10 +323,37 @@ ip-protection-site-exceptions-all-sites-button =
            *[other] { $count } sitios web
         }
     .label = Administrar los ajustes del sitio web
+ip-protection-site-rules-header-1 =
+    .heading = Configurar reglas de VPN
+ip-protection-site-rules-button-1 =
+    .description = Configura reglas para los sitios que requieren mayor privacidad o en los que la VPN debe estar desactivada.
+    .label = Configurar reglas de VPN
+ip-protection-site-rules-list-section-1 =
+    .description = Configura reglas para que la VPN se active y desactive automáticamente.
+    .label = Reglas para sitios web
+ip-protection-site-rules-add-button =
+    .label = Configurar regla
+ip-protection-site-rules-delete-all-button =
+    .label = Borrar todas las reglas
+ip-protection-site-rules-empty = Las reglas que configures aparecerán aquí.
+# Shown on a website whose rule turns the VPN on for it
+ip-protection-site-rules-rule-included = VPN siempre activada
+# Shown on a website whose rule turns the VPN off for it
+ip-protection-site-rules-rule-excluded = VPN siempre desactivada
+# Variables:
+#   $website (string) - The website the rule applies to, e.g. https://example.com
+ip-protection-site-rules-edit-button =
+    .aria-label = Editar la regla para { $website }
+    .title = Editar
+# Variables:
+#   $website (string) - The website the rule applies to, e.g. https://example.com
+ip-protection-site-rules-delete-button =
+    .aria-label = Borrar la regla para { $website }
+    .title = Borrar
 ip-protection-autostart =
     .label = Activar VPN automáticamente
 ip-protection-autostart-checkbox =
-    .label = Cuando abro { -brand-short-name }
+    .label = Cuando visito { -brand-short-name }
 ip-protection-autostart-private-checkbox =
     .label = En ventanas privadas
 ip-protection-vpn-upgrade-link =
@@ -336,12 +368,39 @@ ip-protection-vpn-upgrade-link-1 =
 ip-protection-exceptions-dialog-window =
     .title = Administrar los ajustes del sitio web
 ip-protection-exclusions-desc = Usa una VPN para todos los sitios web excepto los de esta lista. Agrega un sitio web aquí o abre la VPN.
+ip-protection-site-rule-window =
+    .title = Configurar regla
+ip-protection-edit-site-rule-window =
+    .title = Editar regla
+ip-protection-site-rule-dialog =
+    .buttonlabelaccept = Establecer
+    .buttonaccesskeyaccept = S
 ip-protection-edit-site-rule-dialog =
     .buttonlabelaccept = Guardar
     .buttonaccesskeyaccept = S
 # VPN status refers to a state of 'always on' or 'always off' applied to a site
+ip-protection-site-rule-intro = Ingresa un sitio y selecciona un estado VPN asociado (activada o desactivada).
+# "ex:" is short for "example".
+ip-protection-site-rule-website-field =
+    .label = Sitio web
+    .placeholder = Ejemplo: acme.com
+# VPN status refers to a state of 'always on' or 'always off' applied to a site
 ip-protection-site-rule-status-field =
     .label = Estado de la VPN
+ip-protection-site-rule-status-on =
+    .label = Siempre activada
+ip-protection-site-rule-status-off =
+    .label = Siempre desactivada
+# Shown below the website field when what was typed is not a website address.
+ip-protection-site-rule-invalid-error = Ingresa una dirección web válida.
+# Shown below the website field when the typed website already has a rule.
+ip-protection-site-rule-duplicate-error = Ya existe una regla para este sitio web.
+# Shown at the top of the dialog when the rule could not be saved.
+ip-protection-site-rule-save-error =
+    .message = No se pudo crear la regla. Inténtalo de nuevo.
+# Variables:
+#   $website (string) - The website the rule applies to, e.g. https://example.com
+ip-protection-delete-site-rule-message = ¿Borrar regla para { $website }?
 ip-protection-delete-site-rule-cancel =
     .label = Cancelar
 ip-protection-delete-site-rule-confirm =
