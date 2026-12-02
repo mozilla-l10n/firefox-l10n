@@ -438,3 +438,38 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Mudar origens
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Mudar origens
+ai-smart-form-fill-suggested-tabs-heading = Abas sugeridas
+ai-smart-form-fill-other-tabs-heading = Outras abas
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Inverter seleção da aba “{ $tabTitle }”
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Cancelar
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Pronto
+ai-smart-form-fill-fill-form-button =
+    .label = Preencher formulário
+ai-smart-form-fill-review-heading = Revisar sugestões
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Encontramos sugestões para { $count } campo. Edite ou exclua o que não estiver correto.
+       *[other] Encontramos sugestões para { $count } campos. Edite ou exclua o que não estiver correto.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Campo
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Ir para o final das sugestões
+    .tooltiptext = Ir para o final
+ai-smart-form-fill-cancel-review-button =
+    .label = Cancelar
+ai-smart-form-fill-finding-suggestions = Buscando sugestões
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Interromper a busca de sugestões
+ai-smart-form-fill-success-heading = Sugestões adicionadas ao formulário
