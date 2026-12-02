@@ -50,6 +50,8 @@ neterror-generic-error = යම් හේතුවක් මත { -brand-short-n
 neterror-load-error-try-again = අඩවිය තාවකාලිකව නොතිබේ හෝ ඉතා කාර්ය බහුලයි. මොහොතකින් නැවත බලන්න.
 neterror-load-error-connection = කිසිදු පිටුවක් පූරණය නොවේ නම්, පරිගණකයේ ජාල සම්බන්ධතාව පරීක්‍ෂා කරන්න.
 neterror-load-error-firewall = පරිගණකය හෝ ජාලය ගිනිපවුරකින් හෝ ප්‍රතියුක්තයකින් ආරක්‍ෂා කර ඇත්නම්, { -brand-short-name } සඳහා වියමන වෙත ප්‍රවේශ වීමට අවසර තිබේදැයි බලන්න
+neterror-http-error-page = ඔබ වියමන අඩවියේ ලිපිනය නිවැරදිව ලියා ඇත්දැයි බලන්න.
+neterror-http-empty-response = ඔබ වියමන අඩවියේ ලිපිනය නිවැරදිව ලියා ඇත්දැයි බලන්න සහ මඳ වේලාවකින් නැවත උත්සාහ කරන්න.
 neterror-captive-portal = අන්තර්ජාලයට ප්‍රවේශ වීමට පෙර මෙම ජාලයට පිවිසීමට වුවමනාය.
 # Variables:
 # $hostAndPath (String) - a suggested site (e.g. "www.example.com") that the user may have meant instead.
