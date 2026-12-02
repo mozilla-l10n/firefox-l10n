@@ -66,6 +66,17 @@ move-to-mini-window =
            *[other] Movi al fenestretoj
         }
     .accesskey = M
+# Moves full tabs to Mini Windows, one window per tab.
+# Appears as an option for the context menu "Move to"
+# Variables
+#  $tabCount (Number): The number of tabs that will be moved.
+move-to-mini-window-alt =
+    .label =
+        { $tabCount ->
+            [1] Fenestreto
+           *[other] Fenestretoj
+        }
+    .accesskey = F
 
 ## These strings label the Screenshots overlay while it is being used to pick
 ## what to move into a Mini Window.
@@ -77,5 +88,9 @@ mini-window-overlay-instructions = Trenu aŭ alklaku por elekti regionon kiu est
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
 mini-window-panel-header = Elektu kion movi al fenestreto
+# Selection for what to move to a Mini Window
+mini-window-panel-part-of-page = Parto de paĝo
+# Selection for what to move to a Mini Window
+mini-window-panel-full-page = Tuta paĝo
 mini-window-panel-move-selection = Movi elektaĵon
 mini-window-panel-move-full-tab = Movi tutan langeton

@@ -406,6 +406,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Retrovu viajn fer
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = Remalfermi iam ajn viajn grupojn de langetoj en la menuo Listigi ĉiujn langetojn
 tab-groups-onboarding-dismiss = Akcepti
+# "here" refers to the application menu button
+tab-groups-onboarding-auto-saved-title = La grupoj de langetoj estas aŭtomate konservitaj. Retrovu ilin ĉi tie.
 
 ## Multi Profiles feature onboarding messages
 
@@ -634,6 +636,10 @@ welcome-back-onboarding-card-tilebutton-label = Provi
 
 ## New Tab Onboarding cards
 
+hnt-card-import-header = Agordu vian { -brand-short-name } en sekundoj.
+hnt-card-import-body = Kunportu viajn legosignojn, pasvortojn kaj pli da aferoj el alia retumilo.
+hnt-card-import-primary-button = Importi viajn datumojn
+hnt-card-default-body = { -brand-product-name } estas la ununura ĉefa retumilo kreita por protekti vin, ne spuri vin.
 hnt-card-default-primary-button = Malfermi ligilojn per { -brand-short-name }
 hnt-card-pin-header = Tenu { -brand-short-name } je alklako
 hnt-card-pin-body =

@@ -192,6 +192,9 @@ newtab-privacy-empty-state = { -brand-short-name } aŭtomate blokas spurilojn, k
 # Here we are referring to the number of trackers blocked, which increases as the user browses.
 # An alternative can be "See a running total here"
 newtab-privacy-empty-state-tally = Tie ĉi videblas ĝisdatigita nombro.
+# Shorter empty-state copy for the small card, shown as two separate lines.
+newtab-privacy-empty-state-small-title = Malpli da spuriloj, pli rapida retumo.
+newtab-privacy-empty-state-small-message = Retumu por komenci bloki.
 
 ## Privacy widget — Enhanced Tracking Protection off state
 
@@ -563,6 +566,34 @@ newtab-solitaire-widget-open-menu-button =
     .title = Malfermi soliteran menuon
 # Context menu item linking to more information about the widget.
 newtab-solitaire-menu-learn-more = Pli da informo
+
+## Strings for the Wrexham AFC widget. Wrexham AFC is a football club from
+## Wrexham, Wales. For now, the widget is only expected to be shown in Welsh
+## and British English. “Wrexham AFC” is the club’s name. Use the name the
+## club is known by in your language, if it has one: in Welsh, “CPD Wrecsam”.
+
+# The widget's name. .title is its heading and accessible name, .label its
+# Customize panel toggle, and .menu-label the screen reader label of the
+# button that opens its menu.
+newtab-custom-widget-wrexhamafc =
+    .label = Wrexham AFC
+    .menu-label = Malfermi menuon de Wrexham AFC
+    .title = Wrexham AFC
+# Menu item opening a submenu that switches what the widget shows. “View” is a
+# noun here, as in “the view the widget shows”.
+newtab-widget-wrexhamafc-menu-view = Vidi
+
+## Options in the View submenu, each switching the widget to a different view.
+## These are football terms: “Matches” shows the club’s latest or next match,
+## with its score once it has started; “Table” shows the league table, the
+## standings of the teams in the club’s league; and “Fixtures” lists the club’s
+## upcoming scheduled matches.
+
+newtab-widget-wrexhamafc-view-matches = Ludoj
+newtab-widget-wrexhamafc-view-table = Tabelo
+newtab-widget-wrexhamafc-view-fixtures = Kalendaro
+# Menu item opening the New Tab customize panel, where wallpapers are chosen.
+newtab-widget-wrexhamafc-menu-wallpapers = Ekranfonoj
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
@@ -1321,6 +1352,12 @@ newtab-report-ads-reason-inappropriate =
     .label = Tio estas neadekvata
 newtab-report-ads-reason-seen-it-too-many-times =
     .label = Mi vidis tion tro multe da fojoj
+newtab-report-ads-reason-scam =
+    .label = Trompo aŭ retfalsaĵo
+newtab-report-ads-reason-misleading =
+    .label = Malveraj aŭ misgvidaj informoj
+newtab-report-ads-reason-offensive =
+    .label = Ofenda kaj neadekvata
 newtab-report-content-wrong-category =
     .label = Malĝusta kategorio
 newtab-report-content-outdated =
@@ -1423,6 +1460,12 @@ newtab-widget-menu-move-left = Maldekstren
 # Submenu item under "Move"; moves the widget one position to the right.
 # RTL locales should translate this as "Left".
 newtab-widget-menu-move-right = Dekstren
+# Submenu item under "Move"; pins the widget to Home, the New Tab space the
+# page opens on.
+newtab-widget-menu-move-to-home = Eka paĝo
+# Submenu item under "Move"; moves the widget from Home back to the Widgets
+# space, the New Tab space that holds every widget not pinned to Home.
+newtab-widget-menu-move-to-widgets = Komponantoj
 newtab-widget-size-small = Eta
 newtab-widget-size-medium = Mezgranda
 newtab-widget-size-large = Granda
@@ -1459,6 +1502,10 @@ newtab-widget-section-show-more =
 # allowing users to collapse it back to one row.
 newtab-widget-section-show-less =
     .label = Montri malpli da komponantoj
+# Shown in place of a widget's content when the widget could not be loaded.
+# The widget's name is shown and read out separately, just before this message,
+# so this message names no widget.
+newtab-widget-error-not-available = Komponanto nedisponebla. Kontrolu denove poste.
 newtab-widget-lists-name-default = Listo de taskoj
 
 ## Strings introduced by the Nova redesign of the Timer widget
@@ -1844,6 +1891,21 @@ newtab-clock-widget-search-back-button =
 newtab-clock-widget-search-location-input2 =
     .aria-label = Serĉi urbon
     .placeholder = Serĉi urbon
+# "Nickname (optional)" refers to a custom, user-defined label for a saved location
+# (e.g., "Home", "Office", or "School") to make it easier to recognize.
+# Not to be translated as a legal name, username, or alias used for identity verification.
+# The description counts down as the user types.
+# Variables:
+#   $count (number) - How many more characters the nickname can have.
+newtab-clock-widget-input-nickname2 =
+    .aria-label = Kromnomo (nedeviga)
+    .description =
+        { $count ->
+            [one] restas { $count } signo
+           *[other] restas { $count } signoj
+        }
+    .label = Kromnomo (nedeviga)
+    .placeholder = Aldoni kromnomon
 newtab-clock-widget-search-location-input =
     .aria-label = Serĉi urbon
     .label = Loko
