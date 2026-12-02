@@ -142,7 +142,7 @@ aiwindow-input-model-select-settings-link = Agordoj de modelo
 aiwindow-input-model-select-auto-description = { -smart-window-brand-name } elektas la plej bonan modelon por via tasko
 aiwindow-input-model-select-fast-description = Rapidaj respondoj, kiam vi havas malmultan tempon
 aiwindow-input-model-select-flexible-description = Preta por pluraj taskoj
-aiwindow-input-model-select-personal-description = Bona, se vi retbabilas kaj retumas en pluraj lingvoj
+aiwindow-input-model-select-personal-description = Bona, se vi dialogas kaj retumas en pluraj lingvoj
 
 ## Firstrun memories onboarding
 
@@ -392,3 +392,35 @@ smartwindow-onboarding-title = Ni personecigu ĝin
 smartwindow-onboarding-subtitle = Agordu { -smart-window-brand-name } tiel kiel vi volas. Ŝanĝu aferojn iam ajn en la agordoj.
 smartwindow-onboarding-model-label = Elektu vian modelon de AI
 smartwindow-onboarding-model-description = La modelo funkciigas dialogojn kaj agojn en { -smart-window-brand-name }.
+smartwindow-onboarding-model-auto = Aŭtomate
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = Rekomenditaj
+smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } elektas la plej bonan modelon por via tasko
+smartwindow-onboarding-model-mistral-description = Bona, se vi dialogas kaj retumas en pluraj lingvoj
+smartwindow-onboarding-model-gemini-description = Rapidaj respondoj, kiam vi havas malmultan tempon
+smartwindow-onboarding-memories-label = Elektu kiel { -smart-window-brand-name } lernos aferojn pri vi
+smartwindow-onboarding-memories-description = { -smart-window-brand-name } povas lerni el viaj konversacioj, retumo aŭ ambaŭ por krei memoraĵojn. Pere de ili via sperto iĝas pli kaj pli persona.
+smartwindow-onboarding-memories-both = Dialogoj kaj retumo
+smartwindow-onboarding-memories-browsing = Nur retumo
+smartwindow-onboarding-memories-chats = Nur dialogoj
+smartwindow-onboarding-memories-none = Ne lernu el mia agado
+smartwindow-onboarding-memories-both-description = Dialogoj en { -smart-window-brand-name }, retumo per { -brand-short-name }
+smartwindow-onboarding-memories-browsing-description = Retumo per { -brand-short-name }
+smartwindow-onboarding-memories-chats-description = Dialogoj en { -smart-window-brand-name }
+smartwindow-onboarding-memories-none-description = Vi vidos malpli da personecigitaj sugestoj kaj vi eble devos ripeti detalojn en apartaj dialogoj.
+smartwindow-onboarding-default-window =
+    .description = Uzi ĝin kiam { -brand-short-name } startas, restartas aŭ malfermas ligilojn el aliaj programoj.
+    .label = Komenci en { -smart-window-brand-name }
+smartwindow-onboarding-save =
+    .label = Konservi kaj daŭrigi
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Plenigi surbaze de fontoj
+ai-smart-form-fill-autocomplete-loading = Ŝargado
+ai-smart-form-fill-autocomplete-sources-label = Plenigi surbaze de fontoj
+ai-smart-form-fill-autocomplete-choose-tabs = Por ricevi sugestojn pri aŭtomata plenigo, malfermu aŭ elektu paĝojn, kiuj rilatas tiun ĉi formularon

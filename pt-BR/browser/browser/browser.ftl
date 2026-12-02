@@ -1843,6 +1843,8 @@ urlbar-trust-icon-trackers-blocked-tooltip =
         [one] { $count } rastreador bloqueado neste site
        *[other] { $count } rastreadores bloqueados neste site
     }
+urlbar-trust-icon-no-trackers-found-tooltip = Nenhum rastreador encontrado neste site
+urlbar-trust-icon-tracking-protection-off-tooltip = A proteção contra rastreamento está desativada neste site
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1853,6 +1855,16 @@ trustpanel-tracking-header = O { -brand-product-name } permite o seguinte para n
 trustpanel-tracking-description = Sem rastreadores, alguns botões, formulários e campos de acesso a contas podem não funcionar.
 trustpanel-insecure-section-header = Sua conexão não é segura
 trustpanel-insecure-description = Os dados que você envia para este site não são criptografados. Podem ser vistos, roubados ou alterados.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = O site não está funcionando? Tente estas etapas.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Desative o seguinte para ver se resolve o problema:
+trustpanel-report-broken-site-button = Relatar site com problemas
+trustpanel-report-broken-site-description = Seu relato nos ajuda a melhorar o { -brand-short-name } para todos.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } cookie de rastreamento entre sites
@@ -1937,6 +1949,10 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> rastreador bloqueado neste site
        *[other] <span data-l10n-name="count">{ $count }</span> rastreadores bloqueados neste site
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Privacidade que funciona para você
 
 ##  $count (String): the number of trackers blocked.
 
