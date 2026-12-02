@@ -61,6 +61,7 @@ neterror-dns-not-found-hint-try-again = පසුව උත්සාහ කර�
 neterror-dns-not-found-hint-check-network = ජාලයේ සම්බන්ධතාව පරීක්‍ෂා කරන්න
 neterror-dns-not-found-hint-firewall = { -brand-short-name } සඳහා වියමන වෙත ප්‍රවේශ වීමට අවසර තිබේදැයි බලන්න (උදා. ඔබ සම්බන්ධ නමුත් ගිනිපවුරක් පිටුපස නම්)
 neterror-dns-not-found-hint-check-network-2 = ඔබගේ අන්තර්ජාල සම්බන්‍ධතාව පරීක්‍ෂා කරන්න.
+neterror-dns-not-found-hint-firewall-2 = { -brand-short-name } සඳහා අන්තර්ජාල ප්‍රවේශයට අවසර තිබේදැයි බලන්න. (ඔබ සම්බන්‍ධිත නමුත් ගිනිපවුරක් පිටුපස විය හැකිය).
 neterror-dns-not-found-offline-hint-header = <strong>මේ ගැන ඔබට කුමක් කළ හැකිද?</strong>
 
 ## TRR-only specific messages
