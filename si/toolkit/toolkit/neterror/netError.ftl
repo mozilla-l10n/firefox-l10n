@@ -39,6 +39,13 @@ neterror-search-cta-search-button =
     .label = සොයන්න
     .tooltiptext = සෙවුම් ප්‍රතිඵල නව පටිත්තක විවෘත කරයි
     .accesskey = c
+neterror-search-cta-reload-button =
+    .label = යළි පූරණය
+    .accesskey = R
+# $error (String) - The error code, for example "dnsNotFound".
+neterror-search-cta-error-code = දෝෂයේ කේතය: { $error }
+# The search CTA's own "Learn more" link text (no trailing ellipsis).
+neterror-search-cta-learn-more = තව දැනගන්න
 
 ##
 
@@ -128,6 +135,10 @@ certerror-mitm-what-can-you-do-about-it-attack = <b>{ $mitm }</b> පිළි�
 # Variables:
 # $mitm (String) - The name of the software intercepting communications between you and the website (or “man in the middle”)
 certerror-mitm-what-can-you-do-about-it-attack-sts = <b>{ $mitm }</b> පිළිබඳව ඔබට හුරුපුරුදු නැතිනම් මෙය ප්‍රහාරයක් විය හැකිය. මෙම අඩවියට යාමට ඔබට කළ හැකි දෙයක් නැත.
+# Variables:
+#   $responsestatus (string) - HTTP response status code (e.g., 500).
+#   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
+neterror-response-status-code = දෝෂයේ කේතය: { $responstatus } { $responstatustext }
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
@@ -135,4 +146,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = <b>{ $mitm }</b> පිළ�
 fp-neterror-connection-intro = මෙහි සේවාදායකයට ආරක්‍ෂිත සම්බන්‍ධතාවක් සෑදීමට නොහැකිය. වසම: { $hostname }
 fp-neterror-offline-intro = මෙහි සේවාදායකයට සම්බන්‍ධ වීමට නොහැකිය. වසම: <strong>{ $hostname }</strong>
 fp-neterror-offline-intro-2 = මෙහි සේවාදායකයට සම්බන්‍ධ වීමට නොහැකිය. වසම: <strong>{ $hostname }</strong>
+fp-learn-more-about-https-connections = HTTPS සම්බන්‍ධතා ගැන දැනගන්න
+fp-neterror-vpn-error-title = VPN වෙත සබැඳීමට නොහැකි විය
+fp-neterror-vpn-error-description = විනාඩි කිහිපයකින් උත්සාහ කරන්න
+fp-neterror-vpn-error-continue-button = VPN තොරව ඉදිරියට යන්න
+    .accesskey = C
 fp-neterror-denied-port-access = මෙම ලිපිනය වියමන පිරික්සීමට සාමාන්‍යයෙන් භාවිතා නොකරන තොටක් භාවිතා කරයි. ඔබගේ ආරක්‍ෂාව සඳහා { -brand-short-name } එම ඉල්ලීම අවලංගු කරන ලදි.

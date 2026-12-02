@@ -209,6 +209,13 @@ pdfjs-editor-ink-button-label = අඳින්න
 pdfjs-editor-stamp-button =
     .title = රූප සංස්කරණය හෝ එක් කරන්න
 pdfjs-editor-stamp-button-label = රූප සංස්කරණය හෝ එක් කරන්න
+pdfjs-editor-highlight-button =
+    .title = උද්දීපනය
+pdfjs-editor-highlight-button-label = උද්දීපනය
+pdfjs-highlight-floating-button1 =
+    .aria-label = උද්දීපනය
+    .title = උද්දීපනය
+pdfjs-highlight-floating-button-label = උද්දීපනය
 pdfjs-comment-floating-button =
     .aria-label = අදහස
     .title = අදහස
@@ -217,6 +224,9 @@ pdfjs-editor-comment-button =
     .aria-label = අදහස
     .title = අදහස
 pdfjs-editor-comment-button-label = අදහස
+pdfjs-editor-signature-button =
+    .title = අත්සන එක් කරන්න
+pdfjs-editor-signature-button-label = අත්සන එක් කරන්න
 
 ## Default editor aria labels
 
@@ -349,3 +359,11 @@ pdfjs-views-manager-paste-button-label = අලවන්න
 pdfjs-new-badge-content = නව
 pdfjs-toggle-views-manager-button1 =
     .title = පිටු කළමනාකරණය
+
+## Editor toolbar
+
+pdfjs-editor-add-signature-edit-button-label = සවිස්තරය සංස්කරණය
+
+## Edit signature description dialog
+
+pdfjs-editor-edit-signature-dialog-title = සවිස්තරය සංස්කරණය
