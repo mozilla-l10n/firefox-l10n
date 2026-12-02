@@ -118,7 +118,7 @@ restart-later = Riavvia in seguito
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = Questa impostazione è attualmente gestita da <img data-l10n-name="icon"/> <strong>{ $name }</strong>.
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
@@ -132,9 +132,6 @@ extension-controlling-websites-content-blocking-all-trackers = Questa impostazio
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config = Le impostazioni di { -brand-short-name } relative alla connessione a Internet sono attualmente gestite da <img data-l10n-name="icon"/> <strong>{ $name }</strong>.
-# This string is shown to notify the user that their DNS over HTTPS settings
-# are being controlled by an extension.
-extension-controlling-doh = Le impostazioni relative a DNS su HTTPS sono attualmente gestite da <img data-l10n-name="icon"/> <strong>{ $name }</strong>.
 # This string is shown after the user disables an extension to notify the user
 # how to enable an extension that they disabled.
 #
@@ -800,9 +797,6 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Navigazione
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Accessibilità
 preferences-default-zoom-select =
@@ -917,9 +911,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Estensione ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Pagina iniziale personalizzata
 home-custom-homepage-subpage =
     .heading = Pagina iniziale personalizzata
@@ -935,9 +926,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Siti che hai salvato oppure visitato
 home-prefs-shortcuts-by-option-sponsored =
     .label = Scorciatoie sponsorizzate
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Storie consigliate
 home-prefs-recommended-by-description-generic = Contenuti eccezionali curati dalla famiglia di prodotti { -brand-product-name }
@@ -1202,11 +1190,6 @@ sync-signedin-login-failure = Accedi per riattivare la connessione con { $email 
 sync-signedin-login-failure2 =
     .description = Accedi di nuovo per riconnetterti e iniziare a sincronizzare i tuoi dati.
     .label = Sei disconnesso da { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1476,9 +1459,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Ulteriori informazioni
 forms-windows-sso-desc = Gestisci account nelle impostazioni del dispositivo
 windows-passkey-settings-label = Gestisci passkey nelle impostazioni di sistema
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Ottieni assistenza per proteggere le tue informazioni online in { -brand-short-name }.
     .label = Impostazioni pannello privacy
@@ -1861,9 +1841,6 @@ content-blocking-fingerprinters = Fingerprinter
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Fingerprinter conosciuti e sospetti
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = La Protezione totale per i cookie isola i cookie del sito in cui ti trovi. In questo modo non è possibile utilizzarli per seguirti da un sito all’altro.
 content-blocking-etp-standard-tcp-rollout-learn-more = Ulteriori informazioni
