@@ -68,8 +68,8 @@ policy-DisablePrimaryPasswordCreation = Se for true, não pode ser criada uma se
 policy-DisablePasswordReveal2 = Não permitir que senhas sejam reveladas em contas salvas ou campos de senha.
 policy-DisablePrivateBrowsing = Desativar a navegação privativa.
 policy-DisableProfileImport = Desativar o comando do menu para importar dados de outro navegador.
-policy-DisableProfileRefresh2 = Desativar o botão "Restaurar o { -brand-short-name }" na página de informações para solução de problemas (about:support) e em support.mozilla.org, bem como o aviso que oferece restaurar o { -brand-short-name } quando não tiver sido usado por um tempo.
-policy-DisableProfileRefresh = Desativar o botão "Restaurar o { -brand-short-name }" na página about:support.
+policy-DisableProfileRefresh2 = Desativar o botão “Restaurar o { -brand-short-name }” na página de informações para solução de problemas (about:support) e em support.mozilla.org, bem como o aviso que oferece restaurar o { -brand-short-name } quando não tiver sido usado por um tempo.
+policy-DisableProfileRefresh = Desativar o botão “Restaurar o { -brand-short-name }” na página about:support.
 policy-DisableRemoteImprovements = Impedir que o { -brand-short-name } aplique alterações relativas a desempenho, estabilidade e funcionalidade de uma atualizações para outra.
 policy-DisableRemoteSettingsAndAcceptSecurityConsequences = Desativar configurações remotas.
 policy-DisableSafeMode2 = Desativar reiniciar no modo de solução de problemas (modo de segurança).
@@ -93,15 +93,15 @@ policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Desativar avisos 
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
-policy-Extensions = Instalar, desinstalar e bloquear extensões. A opção “Instalar” recebe URLs ou caminhos como parâmetros. As opções “Desinstalar” e "Bloqueado" usam IDs de extensões.
+policy-Extensions = Instalar, desinstalar e bloquear extensões. A opção “Instalar” recebe URLs ou caminhos como parâmetros. As opções “Desinstalar” e “Bloqueado” usam IDs de extensões.
 policy-ExtensionSettings = Gerenciar todos os aspectos da instalação de extensões.
 policy-ExtensionUpdate = Ativar ou desativar atualizações automáticas de extensões.
 policy-FirefoxHome2 = Configurar a { -firefox-home-brand-name }.
 policy-FirefoxSuggest = Configurar o { -firefox-suggest-brand-name }.
-policy-GenerativeAI = Configurar recursos de IA generativa
+policy-GenerativeAI = Configurar recursos de IA generativa.
 policy-GoToIntranetSiteForSingleWordEntryInAddressBar = Forçar navegação direta em site da intranet em vez de pesquisar ao digitar uma única palavra na barra de endereços.
 policy-Handlers = Configurar manipuladores de aplicativos padrão.
-policy-HardwareAcceleration = Caso definido como "false", desativar a aceleração de hardware.
+policy-HardwareAcceleration = Caso definido como “false”, desativar a aceleração de hardware.
 # “lock” means that the user won’t be able to change this setting
 policy-Homepage = Definir a página inicial e, opcionalmente, impedir que seja alterada.
 policy-HttpAllowlist = Origens que não mudam para HTTPS.
@@ -126,7 +126,7 @@ policy-PrintingEnabled = Ativar ou desativar impressão.
 policy-NetworkPrediction = Ativar ou desativar predição de rede (carregamento antecipado de DNS).
 policy-NewTabPage = Ativar ou desativar a página de nova aba.
 policy-NoDefaultBookmarks = Desativar a criação de favoritos predefinidos empacotados com o { -brand-short-name }, além dos favoritos inteligente (mais visitados e etiquetas recentes). Nota: esta diretiva só é efetiva se usada antes da primeira execução do perfil.
-policy-OfferToSaveLogins = Impor as configurações para permitir que o { -brand-short-name } ofereça memorizar contas de acesso e senhas salvas. Tanto "true" como "false" são valores aceitos.
+policy-OfferToSaveLogins = Impor as configurações para permitir que o { -brand-short-name } ofereça memorizar contas de acesso e senhas salvas. Tanto “true” como “false” são valores aceitos.
 policy-OfferToSaveLoginsDefault = Definir o valor padrão para permitir que o { -brand-short-name } ofereça memorizar contas e senhas salvas. Ambos os valores true e false são aceitos.
 policy-OverrideFirstRunPage = Substituir a página de primeira execução. Defina esta diretiva como vazia se quiser desativar a página de primeira execução.
 policy-OverridePostUpdatePage = Substituir a página “Novidades” exibida após uma atualização. Defina esta diretiva como vazia se quiser desativar a exibição de uma página após atualizações.

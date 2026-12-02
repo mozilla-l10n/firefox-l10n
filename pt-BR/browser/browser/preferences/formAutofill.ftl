@@ -130,7 +130,7 @@ autofill-card-security-code-optional-2 =
     .label = { $securityCode } (opcional)
 autofill-card-name-on-card = Nome no cartão
 autofill-card-expires-month = Mês de Expiração
-autofill-card-expires-year = Ano de Expiração
+autofill-card-expires-year = Ano de expiração
 autofill-card-billing-address = Endereço de cobrança
 autofill-card-network = Tipo de cartão
 # This string is never actually displayed, but is used to make it easier to
