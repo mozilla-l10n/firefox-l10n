@@ -420,9 +420,9 @@ smartwindow-onboarding-save =
 
 # Accessible name for the Smart Form Fill autocomplete row, read by screen
 # readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
-ai-smart-form-fill-autocomplete-label = Preencher a partir das origens
+ai-smart-form-fill-autocomplete-label = Preencher a partir de origens
 ai-smart-form-fill-autocomplete-loading = Carregando
-ai-smart-form-fill-autocomplete-sources-label = Preencher a partir das origens
+ai-smart-form-fill-autocomplete-sources-label = Preencher a partir de origens
 ai-smart-form-fill-autocomplete-choose-tabs = Abrir ou escolher páginas relacionadas a este formulário para obter sugestões de preenchimento automático
 ai-smart-form-fill-autocomplete-open-tabs = Abrir páginas relacionadas a este formulário para obter sugestões de preenchimento automático
 ai-smart-form-fill-close-review-button =
@@ -473,3 +473,7 @@ ai-smart-form-fill-finding-suggestions = Buscando sugestões
 ai-smart-form-fill-stop-finding-suggestions =
     .aria-label = Interromper a busca de sugestões
 ai-smart-form-fill-success-heading = Sugestões adicionadas ao formulário
+ai-smart-form-fill-success-description = Revise o formulário e preencha os campos que faltam antes de enviar.
+ai-smart-form-fill-no-changes-heading = Nada adicionado ao formulário
+ai-smart-form-fill-no-changes-description = Alguns campos podem ter sido alterados ou já estavam preenchidos. Para tentar novamente, limpe um campo, selecione-o e escolha a opção Preencher a partir de origens.
+ai-smart-form-fill-no-suggestions-heading = Nenhuma sugestão encontrada

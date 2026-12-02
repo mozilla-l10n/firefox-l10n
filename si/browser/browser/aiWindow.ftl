@@ -152,3 +152,10 @@ aiwindow-starter-browsing-compare = පටිති සසඳන්න
 
 smartwindow-onboarding-save =
     .label = සුරකින්න සහ ඉදිරියට
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+ai-smart-form-fill-try-again-button =
+    .label = නැවත

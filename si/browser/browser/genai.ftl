@@ -108,6 +108,8 @@ genai-onboarding-lechat-tooltip =
 
 ## Link previews
 
+# Text for the retry link when generation fails
+link-preview-generation-retry = නැවත
 # $provider (string) - name of the AI chatbot provider
 highlight-to-search-settings-ask-provider =
     .label = { $provider } වෙතින් අසන්න

@@ -8,6 +8,10 @@
 ipprotection-locations-subview =
     .title = ස්ථානය තෝරන්න
 
+## Messages and errors
+
+ipprotection-connection-status-try-again-button = නැවත
+
 ## IP Protection Settings
 
 ip-protection-site-rules-empty = ඔබ සකසන නීති මෙහි දිස්වනු ඇත.
@@ -17,3 +21,9 @@ ip-protection-site-rules-empty = ඔබ සකසන නීති මෙහි �
 ip-protection-edit-site-rule-dialog =
     .buttonlabelaccept = සුරකින්න
     .buttonaccesskeyaccept = S
+ip-protection-delete-site-rule-retry =
+    .label = නැවත
+
+## IP Protection alerts
+
+vpn-error-alert-body = පසුව උත්සාහ කරන්න
