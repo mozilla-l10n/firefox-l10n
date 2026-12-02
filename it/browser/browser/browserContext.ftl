@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Trascina verso il basso per visualizzare la cronologia
            *[other] Tasto destro o trascina verso il basso per visualizzare la cronologia
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Copia selezione
+    .accesskey = C
 
 ## Back
 

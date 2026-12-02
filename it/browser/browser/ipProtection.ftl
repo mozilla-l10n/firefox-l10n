@@ -152,6 +152,12 @@ site-rules-status-heading = Regola personalizzata
 site-rules-description-exclusion = La VPN è disattivata per questo sito
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = La VPN è attiva per questo sito
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = La VPN è attiva per altri siti
+    .aria-label = La VPN è attiva per altri siti
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = La VPN è disattivata per altri siti
+    .aria-label = La VPN è disattivata per altri siti
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
