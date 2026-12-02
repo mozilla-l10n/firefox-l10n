@@ -247,6 +247,9 @@ fp-neterror-coop-coep-intro = O { -brand-short-name } não carregou esta página
 fp-neterror-blocked-by-policy-intro = Sua organização bloqueou o acesso a esta página ou site.
 fp-neterror-http-auth-disabled-intro = Alguém fingindo ser o site pode tentar roubar informações como seu nome de usuário, senha ou email.
 fp-neterror-http-auth-disabled-secure-connection = Este site requer uma conexão segura, você não pode adicionar uma exceção para acessar.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> pediu para você entrar na conta usando um método desativado nas suas configurações de conexão.
 fp-neterror-why-did-this-happen = Por que isso aconteceu?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Parece que este site está usando um software antigo com problemas de segurança conhecidos.
