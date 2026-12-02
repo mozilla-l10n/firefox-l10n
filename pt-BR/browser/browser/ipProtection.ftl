@@ -93,7 +93,7 @@ ipprotection-summer-promo-offramp-dismiss-secondary-button = Descartar
 ## Site settings callout
 
 ipprotection-site-settings-callout-title = Escolha onde usar VPN
-ipprotection-site-settings-callout-subtitle = Desative a VPN em um site específico, isso será lembrado na próxima vez que você visitar.
+ipprotection-site-settings-callout-subtitle = Desative a VPN em um site específico e isso será lembrado na próxima vez que você visitar.
 ipprotection-site-settings-callout-button = Entendi
 
 ## Location selection callout
@@ -243,8 +243,8 @@ ipprotection-connection-status-generic-error-try-again = Tente novamente mais ta
 ipprotection-connection-status-network-error-title-1 = Verifique sua conexão com a internet
     .aria-label = Verifique sua conexão com a internet
 ipprotection-connection-status-network-error-description = Conecte-se à internet, depois tente ativar a VPN.
-ipprotection-connection-status-blocked-error-title-1 = A VPN não está disponível.
-    .aria-label = A VPN não está disponível.
+ipprotection-connection-status-blocked-error-title-1 = A VPN não está disponível
+    .aria-label = A VPN não está disponível
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
 ipprotection-connection-status-blocked-error-description-1 = Leis e restrições locais limitam onde você pode usar VPN. <a data-l10n-name="learn-more-link">Saiba mais</a>
 ipprotection-connection-status-blocked-error-description = A legislação local nos impede de fornecer o serviço de VPN nesta região. <a data-l10n-name="learn-more-link">Saiba mais</a>

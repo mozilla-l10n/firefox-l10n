@@ -814,7 +814,7 @@ newtab-empty-section-topstories-generic = Você já viu tudo. Volte mais tarde p
 newtab-discovery-empty-section-topstories-header = Você está em dia!
 newtab-discovery-empty-section-topstories-content = Volte mais tarde para ver mais histórias.
 newtab-discovery-empty-section-topstories-try-again-button = Tentar novamente
-newtab-discovery-empty-section-topstories-loading = Carregando...
+newtab-discovery-empty-section-topstories-loading = Carregando…
 # Headline and body shown when stories fail to load, for example when offline or the server can’t be reached.
 newtab-discovery-empty-section-topstories-unavailable-header = Histórias não estão disponíveis no momento
 newtab-discovery-empty-section-topstories-unavailable-body = Verifique a conexão ou tente novamente mais tarde.
@@ -1076,7 +1076,7 @@ newtab-wallpaper-category-title-photographs = Fotos
 newtab-wallpaper-beach-at-sunrise = Praia ao ao nascer do sol
 newtab-wallpaper-beach-at-sunset = Praia ao pôr do sol
 newtab-wallpaper-storm-sky = Céu de tempestade
-newtab-wallpaper-sky-with-pink-clouds = Céu com nuvens cor-de-rosa.
+newtab-wallpaper-sky-with-pink-clouds = Céu com nuvens cor-de-rosa
 newtab-wallpaper-red-panda-yawns-in-a-tree = Panda vermelho boceja em uma árvore
 newtab-wallpaper-white-mountains = Montanhas brancas
 newtab-wallpaper-hot-air-balloons = Cores variadas de balões de ar quente durante o dia
