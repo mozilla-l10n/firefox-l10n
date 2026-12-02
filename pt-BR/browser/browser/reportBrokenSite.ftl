@@ -6,8 +6,11 @@ report-broken-site-mainview-title = Relatar site com problemas
 report-broken-site-panel-header =
     .label = Relatar site com problemas
     .title = Relatar site com problemas
+report-broken-site-panel-intro-text2 = Seu relato nos ajuda a melhorar o { -brand-product-name } para todos.
 report-broken-site-panel-intro-text = Seu relato nos ajuda a entender e corrigir problemas no { -brand-product-name } para torná-lo melhor para todos.
 report-broken-site-panel-learn-more-link = Saiba mais
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = Endereço do site
 report-broken-site-panel-url-label = URL do site com problemas
 report-broken-site-panel-reason-intro-text = O que não está funcionando?
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Outra coisa
 report-broken-site-panel-instructions-other = Descreva detalhadamente para nos ajudar a investigar o problema.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Descreva o problema em detalhes (opcional)
 report-broken-site-panel-instructions-other-optional = Descreva detalhadamente para nos ajudar a investigar o problema. (opcional)
 report-broken-site-panel-description2 =
     .placeholder = O que aconteceu? O que você esperava que acontecesse? Informe as etapas para reproduzir o problema.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Enviar informações via { $website }
 report-broken-site-panel-send-more-info-button =
     .label = Envie mais informações
 report-broken-site-panel-button-cancel =
@@ -60,6 +69,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = Enviar lista de itens bloqueados pela proteção contra rastreamento
 report-broken-site-panel-url-input-label =
     .aria-label = URL da página sendo relatada
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = Ver dados de diagnóstico
 report-broken-site-panel-preview-button =
     .label = Ver relatório
 report-broken-site-panel-preview-header2 =

@@ -66,6 +66,17 @@ move-to-mini-window =
            *[other] Mover para mini janelas
         }
     .accesskey = M
+# Moves full tabs to Mini Windows, one window per tab.
+# Appears as an option for the context menu "Move to"
+# Variables
+#  $tabCount (Number): The number of tabs that will be moved.
+move-to-mini-window-alt =
+    .label =
+        { $tabCount ->
+            [1] Mini janela
+           *[other] Mini janelas
+        }
+    .accesskey = M
 
 ## These strings label the Screenshots overlay while it is being used to pick
 ## what to move into a Mini Window.

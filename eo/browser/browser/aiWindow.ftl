@@ -424,3 +424,23 @@ ai-smart-form-fill-autocomplete-label = Plenigi surbaze de fontoj
 ai-smart-form-fill-autocomplete-loading = Ŝargado
 ai-smart-form-fill-autocomplete-sources-label = Plenigi surbaze de fontoj
 ai-smart-form-fill-autocomplete-choose-tabs = Por ricevi sugestojn pri aŭtomata plenigo, malfermu aŭ elektu paĝojn, kiuj rilatas tiun ĉi formularon
+ai-smart-form-fill-autocomplete-open-tabs = Por ricevi sugestojn pri aŭtomata plenigo, malfermu paĝojn, kiuj rilatas tiun ĉi formularon
+ai-smart-form-fill-close-review-button =
+    .label = Fermi
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } langeto
+       *[other] { $tabs } langetoj
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Modifi fontojn
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Modifi fontojn
+ai-smart-form-fill-suggested-tabs-heading = Sugestitaj langetoj
+ai-smart-form-fill-other-tabs-heading = Aliaj langetoj
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Aktivigi aŭ malaktivigi la elekton de la langeto “{ $tabTitle }”

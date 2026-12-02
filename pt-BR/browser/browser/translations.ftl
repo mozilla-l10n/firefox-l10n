@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = Tradução em andamento
 translations-panel-settings-button =
     .aria-label = Gerenciar configurações de tradução
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Traduzir esta página
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Experimente o sistema de tradução do { -brand-shorter-name } que respeita sua privacidade
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Traduzir esta página?
 translations-panel-translate-button =
     .label = Traduzir
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Tradução instantânea em exibição dividida
+    .tooltiptext = Tradução instantânea em exibição dividida
 translations-panel-translate-button-loading =
     .label = Aguarde…
 translations-panel-translate-cancel =

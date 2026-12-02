@@ -1953,6 +1953,15 @@ trustpanel-blocker-section-header2 =
 ## Feature callout shown the first time the tracker count appears in the URL bar
 
 urlbar-trust-icon-tracker-count-callout-title = Privacidade que funciona para você
+urlbar-trust-icon-tracker-count-callout-subtitle = O { -brand-short-name } dificulta para as empresas monitorar sua atividade. Abra o escudo para ver quais rastreadores foram bloqueados.
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Extensões
+trustpanel-site-issue-step-vpn = VPN integrada
+trustpanel-site-issue-step-etp = Proteção aprimorada contra rastreamento
 
 ##  $count (String): the number of trackers blocked.
 

@@ -74,8 +74,8 @@ connection-proxy-socks-remote-dns =
 # Variables:
 #   $name (String) - Display name or URL for the DNS over HTTPS provider
 connection-dns-over-https-url-item-default =
-    .label = { $name } (Predefinição)
-    .tooltiptext = Utilize o endereço predefinido para resolver DNS sobre HTTPS
+    .label = { $name } (predefinição)
+    .tooltiptext = Utilize o endereço predefinido para resolver DNS sob HTTPS
 connection-dns-over-https-url-custom =
     .label = Personalizar
     .tooltiptext = Introduza o endereço que pretende utilizar para resolver DNS sobre HTTPS

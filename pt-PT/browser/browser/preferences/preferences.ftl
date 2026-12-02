@@ -662,7 +662,7 @@ support-share-ideas =
 ## Firefox newsletter
 
 newsletter-settings-heading =
-    .description = Receba tutoriais, dicas, e notícias para fazer com que a sua experiência com o { -brand-product-name } seja a melhor para si.
+    .description = Receba tutoriais, dicas e notícias para fazer com que a sua experiência com o { -brand-product-name } seja a melhor para si.
     .label = { -brand-product-name } newsletter
 newsletter-sign-up-link =
     .label = Registar
@@ -1376,7 +1376,7 @@ forms-primary-pw-use-2 =
     .accesskey = U
 forms-primary-pw-set =
     .label = Definir palavra-passe principal
-forms-primary-pw-on-2 = A palavra-passe primária está <strong>ATIVADA</strong>
+forms-primary-pw-on-2 = A palavra-passe principal está <strong>ATIVADA</strong>
 forms-primary-pw-on =
     .label = A palavra-passe principal está ATIVADA
 forms-primary-pw-change-2 =

@@ -147,6 +147,9 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Modifi legosignon…
     .tooltiptext = Modifi legosignon ({ $shortcut })
+main-context-menu-bookmark-link-3 =
+    .label = Aldoni legosignon…
+    .accesskey = A
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -373,6 +376,9 @@ main-context-menu-add-engine =
 main-context-menu-turn-on-actions-menu =
     .label = Ŝalti la menuon de agoj
     .accesskey = a
+main-context-menu-link-send-to-your-devices =
+    .label = Sendi al viaj aparatoj
+    .accesskey = S
 main-context-menu-link-send-to-device =
     .label = Sendi ligilon al aparato
     .accesskey = a
@@ -440,6 +446,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = Pli da informo pri DRM…
     .accesskey = i
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Malfermi en nova langeto { $containerName }
+    .accesskey = l
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =
