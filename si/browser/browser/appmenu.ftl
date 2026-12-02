@@ -162,7 +162,7 @@ appmenu-fxa-signed-in-label = පිවිසෙන්න
 # Sign-in promo shown in the app menu when signed out and no menu message or
 # update banner is present, prompting the user to sign in and sync. The user can
 # dismiss it, after which the compact sign-in row is shown in its place.
-appmenu-fxa-sign-in-promo-heading2 = ඔබගේ දත්ත සැමතැන සමමුහුර්තයට
+appmenu-fxa-sign-in-promo-heading2 = දත්ත සැමතැන සමමුහුර්තයට
 appmenu-fxa-sign-in-promo-link = පිවිසෙන්න
 appmenu-fxa-setup-sync =
     .label = සමමුහුර්තය සක්‍රිය කරන්න...
