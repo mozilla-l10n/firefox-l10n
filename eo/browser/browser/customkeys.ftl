@@ -60,6 +60,7 @@ customkeys-nav-toggle-mute = Silentigi/Malsilentigi
 customkeys-edit-find-previous = Serĉi antaŭan
 customkeys-edit-find-selection = Serĉi elektaĵon
 customkeys-tools-screenshot = Fari ekrankopion
+customkeys-tools-lock-windows = Bloki privatajn fenestrojn
 customkeys-category-navigation-2 =
     .heading = Esplorado
 customkeys-caution-message = Tiu ĉi trajto estas eksperimenta kaj ĝi povus ne funkcii kiel oni atendas.

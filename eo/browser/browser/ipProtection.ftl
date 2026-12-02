@@ -185,6 +185,13 @@ ipprotection-connection-status-connecting-1 = Konektiĝo al VPN…
 # Button to turn off the VPN
 ipprotection-button-turn-vpn-off-1 = Malŝalti
 
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
+# Variables
+#   $endDate (date) - The date the promotion ends, formatted as month and day (e.g. "January 31")
+ipprotection-unlimited-bandwidth-promo = Senlima datumtrafiko ĝis { DATETIME($endDate, day: "numeric", month: "long") }
+ipprotection-unlimited-bandwidth-upgraded = Senlima datumtrafiko
+
 ## Location controls
 
 # The button displays the selected VPN location.
@@ -211,6 +218,16 @@ ipprotection-locations-subview-promo =
     .heading = Protektu vin iom pli per { -mozilla-vpn-brand-name }
     .message = Elektu inter 300+ lokoj kaj protektu ĉiujn viajn apojn en maksimume 5 aparatoj.
 ipprotection-locations-subview-promo-button = Elŝuti { -mozilla-vpn-brand-name }
+# Variables:
+#   $count (number) - The number of additional VPN locations available after setting Firefox as the default browser
+ipprotection-locations-subview-set-default-promo =
+    .heading = Pli da lokoj. Pli da protekto.
+    .message =
+        { $count ->
+            [one] Igu { -brand-short-name } via ĉefa retumilo kaj ricevu { $count } plian lokon. Viaj ligiloj malfermiĝos tie ĉi, kie la integrita VPN funkcias.
+           *[other] Igu { -brand-short-name } via ĉefa retumilo kaj ricevu { $count } pliajn lokojn. Viaj ligiloj malfermiĝos tie ĉi, kie la integrita VPN funkcias.
+        }
+ipprotection-locations-subview-set-default-promo-button = Malfermi ligilojn per { -brand-short-name }
 
 ## VPN paused state
 
@@ -247,6 +264,15 @@ ipprotection-message-bandwidth-warning =
 ipprotection-message-bandwidth-warning-mb =
     .heading = Vi alproksimiĝas al via limo en VPN
     .message = Restas al vi { $usageLeft } MB el { $maxUsage } GB por tiu ĉi monato.
+# Variables
+#   $additionalLocationsCount (number) - The number of additional VPN locations now available
+ipprotection-message-default-browser-confirmation =
+    .heading =
+        { $additionalLocationsCount ->
+            [one] Vi havas { $additionalLocationsCount } plian lokon VPN
+           *[other] Vi havas { $additionalLocationsCount } pliajn lokojn VPN
+        }
+    .message = Dankon pro via ŝanĝo de { -brand-short-name } al ĉefa retumilo. Ni aldonis pli da lokoj, el kiuj vi povas retumi.
 ipprotection-message-continuous-onboarding-intro = Ŝaltu VPN por kaŝi vian pozicion kaj aldoni kroman tavolon de ĉifrado al via retumo.
 ipprotection-message-continuous-onboarding-autostart = <a data-l10n-name="setting-link">Aŭtomate ŝaltu VPN</a> ĉiufoje kiam vi malfermas { -brand-short-name } por havi aldonan tavolon de protekto.
 ipprotection-message-continuous-onboarding-site-settings = { -brand-short-name } memoros la retejojn kiujn vi agordis por viziti pere de VPN. Vi povas modifi ilin iam ajn en <a data-l10n-name="setting-link">agordoj</a>.
@@ -257,6 +283,12 @@ ipprotection-come-back-title = Revenu provi la integritan VPN
 ipprotection-message-body-hide-location = Kaŝu vian pozicion kiam dum vi retumas per { -brand-product-name } por havi pli da privateco kaj rego.
 ipprotection-connection-status-generic-error-title-1 = Ne eblis konektiĝi al la VPN
     .aria-label = Ne eblis konektiĝi al la VPN
+ipprotection-connection-status-try-again-button = Provi denove
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn = Daŭrigi sen VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title = Nova klopodo…
+    .aria-label = Nova klopodo…
 
 ## IP Protection bandwidth callouts
 

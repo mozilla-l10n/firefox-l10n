@@ -104,10 +104,13 @@ genai-shortcut-button =
     .aria-label = Demandi al { $provider }
 genai-menu-new-badge = Nova
 genai-menu-summarize-page = Resumi paĝon
+genai-menu-summarize-with-ai = Resumi per AI
 genai-input-ask-smart-window =
     .placeholder = Demandi…
 genai-input-ask-generic =
     .placeholder = Demandi al dialoganto A.I. …
+genai-input-ask-ai =
+    .placeholder = Demandi al AI…
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Demandi al { $provider }…
