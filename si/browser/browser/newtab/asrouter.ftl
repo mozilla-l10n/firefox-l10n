@@ -66,6 +66,7 @@ cfr-doorhanger-bookmark-fxa-link-text = පොත්යොමු දැන් �
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = බොත්තම වසන්න
     .title = වසන්න
+fxa-adoption-primary-button-label = ලියාපදිංචිය
 
 ## What's New toolbar button and panel
 
@@ -181,6 +182,11 @@ fox-doodle-pin-secondary = දැන් නොවේ
 set-default-pdf-handler-headline = <strong>ඔබගේ පීඩීඑෆ් දැන් { -brand-short-name } හි විවෘත වේ.</strong>සෘජුව අතිරික්සුවෙන් ආකෘතිපත්‍ සංස්කරණයට හෝ අත්සන් තැබීමට හැකිය. වෙනස් කිරීමට, සැකසුම් තුළ "පීඩීඑෆ්" සොයාගන්න.
 set-default-pdf-handler-primary = තේරුණා
 
+## PDF Annotations strings
+
+annotations-make-default-pdf-primary-cta-label = පෙරනිමි කරන්න
+annotations-make-default-pdf-next-label = ඊළඟ
+
 ## FxA sync CFR
 
 fxa-sync-cfr-header = අනාගතයේදී අළුත් උපාංගයක්?
@@ -195,6 +201,7 @@ fxa-sync-cfr-secondary = පසුව මතක් කරන්න
 device-migration-fxa-spotlight-heavy-user-primary-button = පටන් ගන්න
 device-migration-fxa-spotlight-older-device-primary-button = ගිණුමක් සාදන්න
 device-migration-fxa-spotlight-getting-new-device-header-2 = අනාගතයේදී අළුත් උපාංගයක්?
+device-migration-fxa-spotlight-sync-primary-button = පටන් ගන්න
 
 ## Set as Default PDF Reader Infobar
 
@@ -219,12 +226,24 @@ launch-on-login-infobar-final-message = <strong>ඔබගේ පරිගණක�
 launch-on-login-infobar-final-reject-button = එපා, ස්තුතියි
     .accesskey = N
 
+## Launch on login "show and tell" infobar notification
+##
+## Shown after Firefox has automatically launched at Windows sign-in (an
+## experiment enabled launch-on-login for the user), informing them that this
+## happened and letting them keep it on or turn it off.
+
+launch-on-login-autostart-infobar-keep-button = සක්‍රියව තබන්න
+    .accesskey = K
+launch-on-login-autostart-infobar-turn-off-button = අක්‍රිය කරන්න
+    .accesskey = T
+
 ## Launch on login spotlight
 ##
 ## Shown as a spotlight message when the user closes the browser, offering to set
 ## { -brand-short-name } to launch when the computer starts up.
 
 launch-on-login-spotlight-pin-taskbar-checkbox = කාර්ය තීරුවට අමුණන්න
+launch-on-login-spotlight-primary-button = සුරකින්න සහ { -brand-short-name } වසන්න
 
 ## Tail Fox Set Default Spotlight
 
@@ -236,25 +255,102 @@ tail-fox-spotlight-secondary-button = දැන් නොවේ
 root-certificate-succession-infobar-primary-button =
     .label = යාවත්කාල කරන්න
     .accesskey = U
+root-certificate-succession-infobar-secondary-button =
+    .label = පසුව
+    .accesskey = L
+
+## Root Certificate Succession Windows Background Notification
+
+root-certificate-windows-background-notification-learn-more-button = තව දැනගන්න
 
 ## FxA Menu Message variants
 
 fxa-menu-message-close-button =
     .aria-label = වසන්න
     .title = වසන්න
+fxa-menu-message-sign-up-button = ලියාපදිංචිය
+fxa-menu-message-sign-in-button = පිවිසෙන්න
+fxa-menu-message-sync-button = සමමුහුර්තය අරඹන්න
 fxa-menu-message-mobile-primary-text = ඔබගේ දුරකථනයට පටිති යවන්න
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = සාදරයෙන් පිළිගනිමු
+multi-cta-fox-doodle-start-browsing-primary-button-label = පිරික්සුම අරඹන්න
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-primary-label = පටන් ගන්න
+windows-10-eos-sync-toast-secondary-label = පසුව මතක් කරන්න
+
+## Windows 10 EoS sync messages group 2 feature callouts
+
+windows-10-eos-challenger-pin-primary-button = { -brand-shorter-name } අමුණන්න
+windows-10-eos-sync-callout-next-button = ඊළඟ
+windows-10-eos-sync-callout-get-started-button = පටන් ගන්න
 
 ## Windows 10 EoS Sync messages group 2 toast notification
 
 windows-10-eos-feature-toast-title = මෙහි සිරස් පටිති සහ පටිති සමූහ ඇත!
+windows-10-eos-feature-toast-dismiss-button = ඉවතලන්න
+
+## Windows 10 EoS Global Infobar
+
+windows-10-eos-global-infobar-learn-more-link = තව දැනගන්න
+    .accessKey = L
+
+## ETP (Enhanced Tracking Protection) Strict exceptions infobar
+##
+## These strings are displayed in an infobar notification that appears when
+## Enhanced Tracking Protection's Strict mode is causing website functionality
+## issues. The infobar offers users the option to apply automatic exceptions
+## to fix common site breakage by unblocking essential elements.
+
+etp-strict-exceptions-infobar-learn-more = තව දැනගන්න
+etp-strict-exceptions-infobar-not-now = දැන් නොවේ
+    .accesskey = N
+
+## 'Set to default' messaging displayed within the App menu
+
+set-default-menu-message-primary-button-short-variant = { -brand-short-name } පෙරනිමි කරන්න
+
+## Firefox Relay 50 Masks Announcement
+
+relay-50-masks-announcement-primary-button = { -relay-brand-name } වෙත යන්න
+    .accesskey = G
+relay-50-masks-announcement-secondary-button = ඉවතලන්න
+    .accesskey = D
+
+## Nova Early Access Infobar
+
+nova-early-access-share-feedback-link = ප්‍රතිපෝෂණ බෙදාගන්න
+    .accesskey = S
+nova-early-access-infobar-primary-button = තේරුණා
+    .accesskey = G
 
 ## Firefox launch options spotlight
 ##
 ## Shown as a spotlight prompt on browser close or launch, offering
 ## launch-on-login, taskbar pinning, and session restore.
 
+launch-options-spotlight-checkbox-pin-to-taskbar = ඔබගේ කාර්ය තීරුවට අමුණන්න
+# Primary button on the browser-close prompt
+launch-options-spotlight-primary-button-close = සුරකින්න සහ { -brand-short-name } වසන්න
 # Primary button on the browser-launch prompt
 launch-options-spotlight-primary-button-launch = සුරකින්න සහ ඉදිරියට
+
+## Lapsed-user Windows toast notification for the Nova Fall 2026 campaign
+##
+## These strings will be displayed by the Windows operating system in a
+## native toast shown by the background task to users who have Firefox
+## installed but haven't opened it recently. The message itself is hosted
+## off-train on Remote Settings via Nimbus; the strings are landed here so
+## localization can begin.
+##
+## The button labels are fitted into narrow fixed-width buttons by
+## Windows and therefore must be as narrow as possible.
+
+lapsed-user-toast-dismiss-button = ඉවතලන්න
 
 ## Refresh Firefox infobar
 ##
@@ -272,3 +368,13 @@ refresh-profile-infobar-button = { -brand-short-name } නැවුම් කර
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
 restore-session-startup-suggestion-message = <strong>කලින් පටිත්ත අරින්නද?</strong> ඉතිහාසය යටතේ, { -brand-short-name } යෙදුමේ <img data-l10n-name="icon"/> වට්ටෝරුව හරහා ඔබගේ කලින් වාරය ප්‍රත්‍යර්පණයට හැකිය.
 restore-session-startup-suggestion-button = කෙසේදැයි පෙන්වන්න
+
+## Taskbar Tabs Spotlight
+##
+## A dialog that suggests websites to add to the Windows taskbar. Each website
+## is shown in a row with its name, web address and an “Add” button.
+
+# Button shown in each row of the list of websites. Clicking it adds the
+# website in that row to the Windows taskbar.
+taskbar-tabs-spotlight-add-button = එකතු
+taskbar-tabs-spotlight-done-button = අහවරයි
