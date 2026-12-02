@@ -20,16 +20,16 @@ certmgr-people = Bạn có các tập tin chứng thực để nhận biết nh�
 certmgr-server = Các mục này xác định các ngoại lệ lỗi chứng chỉ máy chủ
 certmgr-ca = Bạn có những tập tin chứng thực để nhận biết các nhà thẩm định chứng thực này
 certmgr-edit-ca-cert2 =
-    .title = Chỉnh thiết lập độ tin cậy chứng chỉ CA
     .style = min-width: 48em;
+    .title = Chỉnh thiết lập độ tin cậy chứng chỉ CA
 certmgr-edit-cert-edit-trust = Chỉnh thiết lập tin cậy:
 certmgr-edit-cert-trust-ssl =
     .label = Chứng chỉ này có thể nhận diện trang web.
 certmgr-edit-cert-trust-email =
     .label = Chứng chỉ này có thể nhận diện người dùng email.
 certmgr-delete-cert2 =
-    .title = Xóa chứng nhận
     .style = min-width: 48em; min-height: 24em;
+    .title = Xóa chứng nhận
 certmgr-cert-host =
     .label = Máy chủ
 certmgr-cert-name =
@@ -116,7 +116,7 @@ import-email-cert-prompt = Chọn Tập Tin chứa chứng chỉ Email của ai 
 
 # Variables:
 #   $certName: the name of certificate
-edit-trust-ca = Chứng chỉ "{ $certName }" đại diện cho một nhà thẩm định chứng chỉ.
+edit-trust-ca = Chứng chỉ “{ $certName }” đại diện cho một nhà thẩm định chứng chỉ.
 
 ## For Deleting Certificates
 

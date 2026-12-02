@@ -52,7 +52,7 @@ webauthn-pin-auth-blocked-prompt = Xác minh người dùng không thành công 
 webauthn-pin-not-set-prompt = Xác minh người dùng thất bại trên { $hostname }. Bạn có thể cần đặt mã PIN trên thiết bị của mình.
 # Variables:
 #  $hostname (String): the origin (website) for which user verification failed.
-webauthn-uv-blocked-prompt = Xác minh người dùng không thành công trên  { $hostname }. Đã có quá nhiều lần thử không thành công và phương pháp xác minh người dùng tích hợp đã bị chặn.
+webauthn-uv-blocked-prompt = Xác minh người dùng không thành công trên { $hostname }. Đã có quá nhiều lần thử không thành công và phương pháp xác minh người dùng tích hợp đã bị chặn.
 webauthn-already-registered-prompt = Thiết bị này đã được đăng ký. Hãy thử một thiết bị khác.
 webauthn-cancel = Hủy bỏ
     .accesskey = c

@@ -16,4 +16,4 @@ btp-warning-tracker-classified =
 # cookies, storage and caches. Do not translate "bounce tracker".
 # Variables:
 #   $siteHost (string): The host portion of the site which has been purged.
-btp-warning-tracker-purged = Trạng thái của  “{ $siteHost }” gần đây đã bị xóa vì nó được phát hiện như một bounce tracker.
+btp-warning-tracker-purged = Trạng thái của “{ $siteHost }” gần đây đã bị xóa vì nó được phát hiện như một bounce tracker.

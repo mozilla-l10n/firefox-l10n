@@ -6,8 +6,8 @@
 ## Strings used for device manager
 
 devmgr-window =
-    .title = Quản lí thiết bị
     .style = min-width: 67em; min-height: 32em;
+    .title = Quản lí thiết bị
 devmgr-devlist =
     .label = Mô-đun và thiết bị bảo mật
 devmgr-header-details =
@@ -94,7 +94,7 @@ load-module-help-empty-module-name =
     .value = Tên mô-đun không thể để trống.
 # Do not translate 'Root Certs'
 load-module-help-root-certs-module-name =
-    .value = ‘Root Certs' được dành riêng và không thể được sử dụng làm tên mô-đun.
+    .value = ‘Root Certs’ được dành riêng và không thể được sử dụng làm tên mô-đun.
 add-module-failure = Không thể thêm module
 del-module-warning = Bạn có chắc muốn xóa module bảo mật này không?
 del-module-error = Không thể xóa module

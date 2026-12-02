@@ -98,7 +98,7 @@ client-auth-cert-remember-temporarily =
 ## Set password (p12) dialog
 
 set-password-window =
-    .title = Chọn một Mật khẩu Sao lưu Chứng chỉ
+    .title = Chọn một mật khẩu sao lưu chứng chỉ
 set-password-message = Mật khẩu sao lưu chứng chỉ mà bạn đặt ở đây bảo vệ tập tin sao lưu mà bạn sẽ tạo. Bạn phải đặt mật khẩu để tiến hành sao lưu.
 set-password-backup-pw =
     .value = Mật khẩu sao lưu chứng chỉ:

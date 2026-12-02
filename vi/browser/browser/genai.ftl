@@ -93,7 +93,7 @@ genai-more-actions-copy =
     .label = Sao chép
 # The span is a right-pointing chevron that separates the steps of the path to
 # the setting, in place of a ">" character.
-genai-more-actions-all-off-notice = Bạn sẽ không thấy menu này khi chọn văn bản. Hãy vào Cài đặt <span data-l10n-name="chevron"></span> > Thẻ và duyệt web để hiển thị lại.
+genai-more-actions-all-off-notice = Bạn sẽ không thấy menu này khi chọn văn bản. Hãy vào Cài đặt <span data-l10n-name="chevron"></span> Thẻ và duyệt web để hiển thị lại.
 genai-more-actions-manage-settings =
     .label = Quản lý cài đặt
 genai-selection-callout-title = Chọn văn bản để chọn hành động

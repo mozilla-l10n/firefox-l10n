@@ -260,7 +260,7 @@ launch-on-login-infobar-final-reject-button = Không phải bây giờ
 
 # "settings" refers to the Firefox settings (about:preferences), where
 # launch-on-login can be toggled, not the Windows system settings.
-launch-on-login-autostart-infobar-message = { -brand-short-name }  bây giờ sẽ tự động khởi động khi bạn đăng nhập vào Windows. Bạn luôn có thể thay đổi điều này sau trong phần cài đặt.
+launch-on-login-autostart-infobar-message = { -brand-short-name } bây giờ sẽ tự động khởi động khi bạn đăng nhập vào Windows. Bạn luôn có thể thay đổi điều này sau trong phần cài đặt.
 launch-on-login-autostart-infobar-keep-button = Giữ bật
     .accesskey = K
 launch-on-login-autostart-infobar-turn-off-button = Tắt nó

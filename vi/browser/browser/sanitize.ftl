@@ -87,7 +87,7 @@ item-cookies-site-data =
     .label = Cookie và dữ liệu trang
     .accesskey = e
 # Description for the "Cookies and site data" item, which can be selected for deletion
-item-cookies-site-data-description2 = Đăng xuất bạn khỏi trang web và có thể xoá giỏ hàng.
+item-cookies-site-data-description2 = Đăng xuất bạn khỏi trang web và có thể xoá giỏ hàng
 item-cookies-site-data-description = Có thể đăng xuất bạn khỏi các trang web hoặc bị làm trống giỏ hàng
 item-active-logins =
     .label = Đăng nhập đang hoạt động

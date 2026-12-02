@@ -227,7 +227,7 @@ ask-on-close-multiple-tabs =
     .label = Hỏi trước khi đóng nhiều thẻ
     .accesskey = m
 ask-on-close-multiple-tabs-pbmode =
-    .label = Hỏi ​​trước khi đóng nhiều thẻ trong cửa sổ ẩn danh
+    .label = Hỏi trước khi đóng nhiều thẻ trong cửa sổ riêng tư
     .accesskey = v
 # This string is used for the confirm before quitting preference.
 # Variables:

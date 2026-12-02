@@ -132,7 +132,7 @@ tabbrowser-confirm-caretbrowsing-checkbox = Không hiện lại hộp thoại n�
 
 tabbrowser-confirm-close-all-duplicate-tabs-title = Đóng các thẻ trùng?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
-    Chúng tôi sẽ đóng các thẻ trùng lặp trong cửa sổ này.Thẻ hoạt động
+    Chúng tôi sẽ đóng các thẻ trùng lặp trong cửa sổ này. Thẻ hoạt động
     gần nhất sẽ vẫn mở.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Đóng thẻ
 

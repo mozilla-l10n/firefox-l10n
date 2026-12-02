@@ -10,7 +10,7 @@ about-logins-login-filter2 =
 create-login-button =
     .title = Thêm mật khẩu
 fxaccounts-sign-in-text = Nhận mật khẩu của bạn trên các thiết bị khác của bạn
-fxaccounts-sign-in-sync-button = Đăng nhập vào đồng bộ hóa
+fxaccounts-sign-in-sync-button = Đăng nhập để đồng bộ hóa
 fxaccounts-avatar-button =
     .title = Quản lý tài khoản
 
@@ -191,12 +191,6 @@ about-logins-confirm-delete-all-dialog-confirm-button-label =
     { $count ->
         [1] Xóa bỏ
        *[other] Xóa bỏ tất cả
-    }
-# Checkbox for modal to confirm the removal of saved passwords
-about-logins-confirm-remove-all-dialog-checkbox-label2 =
-    { $count ->
-        [1] Đúng, xóa mật khẩu
-       *[other] Đúng, xóa mật khẩu
     }
 # Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
 about-logins-confirm-delete-all-dialog-checkbox-label =
