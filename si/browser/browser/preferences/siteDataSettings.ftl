@@ -48,6 +48,9 @@ site-data-removing-dialog =
     .title = { site-data-removing-header }
 site-data-removing-header = දත්තකඩ හා අඩවි දත්ත ඉවත් වෙමින්
 site-data-removing-desc = දත්තකඩ සහ අඩවි දත්ත ඉවත් කිරීමෙන් ඔබව වියමන අඩවි වලින් නික්මවිය හැකිය. ඔබට වෙනස්කම් යෙදීමට වුවමනාද?
+# Variables:
+#   $baseDomain (String) - The single domain for which data is being removed
+site-data-removing-single-desc = දත්තකඩ සහ අඩවි දත්ත ඉවත් කිරීමෙන් ඔබව වියමන අඩවි වලින් නික්මවිය හැකිය. <strong>{ $baseDomain }</strong> අඩවියේ දත්ත සහ දත්තකඩ ඉවත් කිරීමට වුවමනාද?
 site-data-removing-table = පහත වියමන අඩවිවල දත්තකඩ සහ අඩවි දත්ත ඉවත් කෙරේ
 
 ## Clear all site data prompt
