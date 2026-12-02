@@ -444,3 +444,9 @@ ai-smart-form-fill-other-tabs-heading = Aliaj langetoj
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Aktivigi aŭ malaktivigi la elekton de la langeto “{ $tabTitle }”
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Nuligi
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Farita
+ai-smart-form-fill-fill-form-button =
+    .label = Plenigi formularon

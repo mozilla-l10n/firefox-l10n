@@ -35,6 +35,9 @@ unknowncontenttype-choose-handler =
 unknowncontenttype-save-file =
     .label = Konservi dosieron
     .accesskey = k
+# Label of the accept button, used when saving the file is the only option.
+unknowncontenttype-accept-save-file =
+    .label = Konservi dosieron
 unknowncontenttype-remember-choice =
     .label = Ekde nun aŭtomate fari tion kun ĉi tiaj dosieroj.
     .accesskey = a

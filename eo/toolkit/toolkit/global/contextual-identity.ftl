@@ -99,3 +99,5 @@ user-context-icon-circle =
     .label = Punkto
 user-context-icon-fence =
     .label = Ĉirkaŭbarilo
+user-context-icon-robot =
+    .label = Roboto

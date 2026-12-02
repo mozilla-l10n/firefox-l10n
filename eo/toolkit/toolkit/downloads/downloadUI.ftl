@@ -53,11 +53,28 @@ download-ui-confirm-quit-title =
                *[other] Ĉu haltigi { $downloadsCount } elŝutojn kaj fini { -brand-short-name }?
             }
     }
-download-ui-confirm-quit-message = { -brand-short-name } klopodos rekomenci elŝutojn kiam ĝi restartos, sed la progreso povus perdiĝi.
+download-ui-confirm-quit-message = { -brand-short-name } klopodos daŭrigi elŝutojn kiam ĝi restartos, sed la progreso povus perdiĝi.
 download-ui-confirm-quit-button =
     { PLATFORM() ->
         [windows] Fini { -brand-short-name }
        *[other] Fini { -brand-short-name }
+    }
+download-ui-confirm-offline-title =
+    { $downloadsCount ->
+        [1] Ĉu haltigi elŝuton kaj iri al malkonektita reĝimo?
+       *[other] Ĉu haltigi { $downloadsCount } elŝutojn kaj iri al malkonektita reĝimo?
+    }
+download-ui-confirm-offline-message = { -brand-short-name } klopodos daŭrigi elŝutojn kiam ĝi vi rekonektiĝos, sed la progreso povus perdiĝi.
+download-ui-confirm-offline-button = Iri al malkonektita reĝimo
+download-ui-confirm-private-browsing-title =
+    { $downloadsCount ->
+        [1] Ĉu haltigi elŝuton kaj fermi tiun ĉi privatan fenestron?
+       *[other] Ĉu haltigi { $downloadsCount } elŝutojn kaj fermi tiun ĉi privatan fenestron?
+    }
+download-ui-confirm-private-browsing-message =
+    { $downloadsCount ->
+        [1] Vi ne povos daŭrigi tiun ĉi elŝuton.
+       *[other] Vi ne povos daŭrigi tiujn ĉi elŝutojn.
     }
 download-ui-confirm-private-browsing-button = Fermi fenestron
 

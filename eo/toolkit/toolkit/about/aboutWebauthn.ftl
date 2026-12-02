@@ -31,6 +31,8 @@ about-webauthn-text-non-ctap2-device = Ne eblis administri elekteblojn ĉar via 
 about-webauthn-text-not-available = Ne disponebla en tiu ĉi platformo.
 about-webauthn-bio-enrollment-list-subsection-title = Aliĝoj:
 about-webauthn-add-bio-enrollment-section-title = Aldoni novan aliĝon
+# CTAP (Client to Authenticator Protocol) and WebAuthn are protocol names and should not be translated.
+about-webauthn-logging-scope-note = Tio ĉi nur registras petoj de CTAP faritaj de la propra funkcio de { -brand-short-name }. Ĝi ne registros petojn por API de la platformo WebAuthn nek retumilajn etendaĵojn.
 
 ## Results label
 
@@ -75,6 +77,12 @@ about-webauthn-add-bio-enrollment-button = Aldoni aliĝon
 about-webauthn-cancel-button = Nuligi
 about-webauthn-send-pin-button = Akcepti
 about-webauthn-delete-button = Forigi
+# Starts recording the log of messages exchanged with a security token.
+about-webauthn-start-button = Komenci
+# Stops recording the log of messages exchanged with a security token.
+about-webauthn-stop-button = Haltigi
+# Clears the log of messages exchanged with a security token.
+about-webauthn-clear-button = Viŝi
 about-webauthn-start-enrollment-button = Komenci aliĝon
 about-webauthn-update-button = Ĝisdatigi
 

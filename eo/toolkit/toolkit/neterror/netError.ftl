@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Servilo ne trovita
 neterror-malformed-uri-page-title = Nevalida retadreso
 general-body-title = Estu singarda. Io ne ĝustas.
 problem-with-this-site-title = Ŝajne estas problemo kun tiu ĉi retejo
+neterror-http-auth-scheme-disabled-title = La metodo de tiu retejo por komenci seancon estas malŝaltita
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = Bonvolu kontakti la retejajn posedantojn por rapo
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } ne fidas { $hostname } ĉar la konekto ne estas sekura. Provu ŝanĝi la retadreson al HTTPS.
+neterror-http-auth-scheme-disabled = Se vi bezonas komenci seancon en tiu ĉi retejo kontaktu vian sisteman administranton.
 neterror-nss-failure-not-verified = La paĝo, kiun vi klopodas vidi, ne povas esti montrita ĉar la aŭtentikeco de la ricevitaj datumoj ne povis esti kontrolita.
 neterror-nss-failure-contact-website = Bonvolu kontakti la posedantojn de la retejo por raporti al ili tiun ĉi problemon.
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } ne ŝargis tiun ĉi paĝon �
 fp-neterror-blocked-by-policy-intro = Via organizo blokis la aliron al tiu ĉi paĝo aŭ al tiu ĉi retejo.
 fp-neterror-http-auth-disabled-intro = Iu, kiu pretendas esti la retejo, povus klopodi ŝteli aferojn, kiel vian nomon de uzanto, pasvorton aŭ retpoŝtan adreson.
 fp-neterror-http-auth-disabled-secure-connection = Tiu ĉi retejo postulas sekuran konekton kaj pro tio vi ne povas aldoni escepton por viziti ĝin.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> petas al vi komenci seancon per metodo, kiu estis malŝaltita en viaj agordoj pri konekto.
 fp-neterror-why-did-this-happen = Kial okazis tio ĉi?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Tiu retejo ŝajne uzas malnovan programaron kun konataj sekurecaj problemoj.
@@ -258,4 +263,6 @@ fp-neterror-coop-coep-why-did-this-happen-body = Kelkefoje retejoj agordas prote
 fp-learn-more-about-https-connections = Pli da informo pri konektoj HTTPS
 fp-neterror-vpn-error-title = Ne eblis konektiĝi al la VPN
 fp-neterror-vpn-error-description = Provu denove post kelkaj minutoj.
+fp-neterror-vpn-error-continue-button = Daŭrigi sen VPN
+    .accesskey = D
 fp-neterror-denied-port-access = Tiu ĉi adreso uzas retan pordon kiu normale estas uzata por aliaj celoj kaj ne por retumo. { -brand-short-name } nuligis la peton por protekti vin.

@@ -95,3 +95,7 @@ experimental-features-tab-notes-description = Notoj de langetoj estas eksperimen
 experimental-features-tab-context-menu =
     .label = Simpligita menuo de langeto
 experimental-features-tab-context-menu-description = Montri pli simplan kuntekstan menuon kiam vi dekstre alklakas langeton. Tio estis pensita por simpligi la trovon de la plej oftaj agoj. <a data-l10n-name="connect">Sendi komentojn</a>
+# Resource Monitor
+experimental-features-resource-monitor =
+    .label = Rimeda kontrolilo
+experimental-features-resource-monitor-description = Vidu en la flanka strio la taksata uzo de memoro kaj procezilo kaj malŝargu langetojn, kiujn vi ne uzas, por liberigi rimedojn. <a data-l10n-name="connect">Sendi komentojn</a>
