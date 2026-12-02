@@ -257,7 +257,7 @@ header-back-button =
 # Notice to make user aware that the recommendations are personalized.
 discopane-notice-recommendations2 =
     .message =
-        Algumas dessas recomendações são personalizadas. Elas são feitas com base 
+        Algumas dessas recomendações são personalizadas. Elas são feitas com base
         em outras extensões que você instalou, preferências de perfil e estatísticas de uso.
 discopane-notice-learn-more = Saiba mais
 # Notice for the colorway theme removal

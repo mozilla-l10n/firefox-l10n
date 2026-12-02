@@ -4,7 +4,7 @@
 
 # Variables:
 #   $directive (String): the name of a CSP directive, such as "script-src".
-csp-error-missing-directive = Falta uma diretiva '{ $directive }' obrigatória
+csp-error-missing-directive = Falta uma diretiva ‘{ $directive }’ obrigatória
 # Variables:
 #   $directive (String): the name of a CSP directive, such as "script-src".
 #   $keyword (String): the name of a CSP keyword, usually 'unsafe-inline'.

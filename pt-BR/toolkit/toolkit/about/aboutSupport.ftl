@@ -133,7 +133,7 @@ a11y-title = Acessibilidade
 a11y-activated = Ativado
 a11y-force-disabled = Bloquear acessibilidade
 a11y-handler-used = Manipulador de acessibilidade usado
-a11y-instantiator = Instanciador de Acessibilidade
+a11y-instantiator = Instanciador de acessibilidade
 pdfjs-title = Visor de PDF
 # PDF.js is the name of the project, leave it unchanged.
 pdfjs-version = Versão do PDF.js
@@ -166,8 +166,8 @@ restart-button-label = Reiniciar
 
 ## Media titles
 
-audio-backend = Infraestrutura de Áudio
-max-audio-channels = Máximo de Canais
+audio-backend = Infraestrutura de áudio
+max-audio-channels = Máximo de canais
 sample-rate = Taxa de amostragem preferida
 roundtrip-latency = Latência de ida e volta (desvio padrão)
 media-title = Mídia
