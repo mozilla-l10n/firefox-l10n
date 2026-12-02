@@ -8,7 +8,7 @@ webconsole-commands-usage-block =
     
     Bắt đầu chặn các yêu cầu mạng
     
-      Nó chỉ chấp nhận một tham số URLSTRING, một chuỗi không trích dẫn sẽ được sử dụng để chặn tất cả các yêu cầu có URL bao gồm chuỗi này.
+      Nó chỉ chấp nhận một tham số URL_STRING, một chuỗi không trích dẫn sẽ được sử dụng để chặn tất cả các yêu cầu có URL bao gồm chuỗi này.
       Sử dụng :unblock hoặc thanh lề request blocking trong Giám sát mạng để hoàn tác việc này.
 # Usage string for :unblock command
 webconsole-commands-usage-unblock =
