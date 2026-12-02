@@ -450,3 +450,37 @@ ai-smart-form-fill-accept-tab-select-button =
     .label = Farita
 ai-smart-form-fill-fill-form-button =
     .label = Plenigi formularon
+ai-smart-form-fill-review-heading = Kontroli sugestojn
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Ni trovis sugestojn por { $count } kampo. Modifu aŭ forigu tion, kio ne ĝustas.
+       *[other] Ni trovis sugestojn por { $count } kampoj. Modifu aŭ forigu tion, kio ne ĝustas.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Kampo
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Salti al la fino de la sugestoj
+    .tooltiptext = Salti al la fino
+ai-smart-form-fill-cancel-review-button =
+    .label = Nuligi
+ai-smart-form-fill-finding-suggestions = Sugestoj serĉataj
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Haltigi la serĉon de sugestoj
+ai-smart-form-fill-success-heading = Sugestoj aldonitaj al la formularo
+ai-smart-form-fill-success-description = Kontrolu la formularon kaj plenigu la malplenajn kampojn antaŭ ol sendi.
+ai-smart-form-fill-no-changes-heading = Nenio aldonita al la formularo
+ai-smart-form-fill-no-changes-description = Kelkaj kampoj povus esti ŝanĝitaj aŭ ili jam estis plenigitaj. Por provi la plenigon denove alklaku kampon, elektu ĝin kaj poste elektu Plenigi surbaze de fontoj.
+ai-smart-form-fill-no-suggestions-heading = Neniu sugesto trovita
+ai-smart-form-fill-no-suggestions-description = Ni ne povis legi tiun ĉi formularon aŭ trovi bonajn kongruojn en viaj fontoj. Uzo de aliaj fontoj povus helpi.
+ai-smart-form-fill-error-try-again-heading = Sugestoj ne aldonitaj al la formularo
+ai-smart-form-fill-error-try-again-description = Io misfunkciis. Bonvolu denove provi aldoni sugestojn.
+ai-smart-form-fill-error-heading = Sugestoj ne aldonitaj
+ai-smart-form-fill-error-description = Io misfunkciis. Por denove provi elektu formularan kampon kaj Plenigi surbaze de fontoj.
+ai-smart-form-fill-try-again-button =
+    .label = Provi denove

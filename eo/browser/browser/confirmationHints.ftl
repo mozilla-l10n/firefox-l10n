@@ -24,6 +24,8 @@ confirmation-hint-firefox-relay-mask-created = Nova masko kreita!
 confirmation-hint-firefox-relay-mask-reused = Jama masko reuzita!
 confirmation-hint-screenshot-copied = Ekrankopio kopiita!
 confirmation-hint-tab-group-saved = Grupo de langetoj konservita
+# Shown after the tab groups button is removed from the toolbar. Points to the app menu where tab groups can still be found.
+confirmation-hint-tab-group-button-removed = Serĉi grupojn de langetoj en tiu ĉi menuo
 # Variables:
 #   $tabCount (Number): The number of duplicate tabs closed, at least 1.
 confirmation-hint-duplicate-tabs-closed =

@@ -18,6 +18,7 @@ contextual-manager-passwords-command-import-from-browser = Importi el alia retum
 contextual-manager-passwords-command-import = Importi el dosiero …
 contextual-manager-passwords-command-export = Eksporti pasvortojn…
 contextual-manager-passwords-command-remove-all = Forviŝi ĉiujn pasvortojn
+contextual-manager-passwords-command-delete-all = Forigi ĉiujn pasvortojn
 contextual-manager-passwords-command-options = Elektebloj
 contextual-manager-passwords-command-help = Helpo
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
@@ -103,6 +104,13 @@ contextual-manager-passwords-remove-all-title =
         [1] Ĉu forigi pasvorton?
        *[other] Remove all { $total } passwords?
     }
+# Confirm the deletion of all saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-title =
+    { $total ->
+        [one] Ĉu forigi { $total } pasvorton?
+       *[other] Ĉu forigi { $total } pasvortojn?
+    }
 # Checkbox label to confirm the removal of saved passwords
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-confirm =
@@ -118,6 +126,14 @@ contextual-manager-passwords-remove-all-confirm-button =
         [one] Forigi
        *[other] Forigi ĉiujn
     }
+# Button label to confirm deletion of saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-confirm-button =
+    { $total ->
+        [1] Forigi
+        [one] Forigi ĉion
+       *[other] Forigi ĉion
+    }
 # Message to confirm the removal of all saved passwords when user DOES NOT HAVE SYNC
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-message =
@@ -131,6 +147,14 @@ contextual-manager-passwords-remove-all-message-sync =
     { $total ->
         [1] Tio ĉi forigos la pasvorton konservita en { -brand-short-name } en ĉiuj viaj spegulitaj aparatoj kaj forigos eventualajn datumfuĝajn atentigojn. Tiu ĉi ago ne estas malfarebla.
        *[other] Tio ĉi forigos la pasvortojn konservitaj en { -brand-short-name } en ĉiuj viaj spegulitaj aparatoj kaj forigos eventualajn datumfuĝajn atentigojn. Tiu ĉi ago ne estas malfarebla.
+    }
+# Message for modal to confirm the deletion of all saved passwords when user HAS SYNC with per-device sync
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-message-sync =
+    { $total ->
+        [1] Tio ĉi forigas ĝin el { -brand-short-name } en ĉiu aparato, kiu spegulas viajn pasvortojn. La ago ne malfareblas.
+        [one] Tio ĉi forigas ilin el { -brand-short-name } en ĉiu aparato, kiu spegulas viajn pasvortojn. La ago ne malfareblas.
+       *[other] Tio ĉi forigas ilin el { -brand-short-name } en ĉiu aparato, kiu spegulas viajn pasvortojn. La ago ne malfareblas.
     }
 contextual-manager-passwords-origin-label = Retejo
 # The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
@@ -174,12 +198,16 @@ contextual-manager-passwords-radiobutton-all = Ĉiuj ({ $total })
 contextual-manager-passwords-radiobutton-alerts = Avertoj ({ $total })
 # This message is displayed to make sure that a user wants to delete an existing login.
 contextual-manager-passwords-remove-login-card-title = Ĉu forigi pasvorton?
+# This message is displayed to make sure that a user wants to delete an existing login when per-device sync is enabled.
+contextual-manager-passwords-delete-login-card-title = Ĉu forigi pasvorton?
 # This message warns the user that deleting a login is permanent.
 contextual-manager-passwords-remove-login-card-message = Vi ne povas malfari tion ĉi.
 # This message gives the user an option to go back to the edit login form.
 contextual-manager-passwords-remove-login-card-back-message = Malantaŭen
 # This message confirms that the user wants to remove an existing login.
 contextual-manager-passwords-remove-login-card-remove-button = Forigi
+# This message confirms that the user wants to delete an existing login when per-device sync is enabled.
+contextual-manager-passwords-delete-login-card-delete-button = Forigi
 # This message gives the user the option to cancel their attempt to remove a login.
 contextual-manager-passwords-remove-login-card-cancel-button = Nuligi
 contextual-manager-passwords-alert-card =
@@ -210,6 +238,9 @@ contextual-manager-passwords-create-label =
 contextual-manager-passwords-update-label =
     .label = Pasvorto ĝisdatigita
 contextual-manager-passwords-remove-label =
+    .title = Forigi pasvorton
+# Tooltip for the delete button in the edit password form when per-device sync is enabled
+contextual-manager-passwords-delete-label =
     .title = Forigi pasvorton
 contextual-manager-passwords-origin-field =
     .label = Adreso de retejo
