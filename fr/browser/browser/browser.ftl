@@ -916,7 +916,7 @@ urlbar-result-dates-ends-today = { $name } · Se termine aujourd’hui
 ## and the status like delayed, etc.
 
 # This string is shown in the result menu.
-urlbar-result-menu-dont-show-flight-status = Ne pas afficher les suggestions d’état de diffusion
+urlbar-result-menu-dont-show-flight-status = Ne plus afficher les suggestions d’état des vols
     .accesskey = N
 urlbar-result-flight-status-status-ontime = À l’heure
 urlbar-result-flight-status-status-inflight = En vol
@@ -943,7 +943,7 @@ urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $a
 # This accessibility label is read by screen readers when an item in the row is
 # selected.
 urlbar-result-aria-group-flight-status =
-    .aria-label = Suggestions d'état de vol
+    .aria-label = Suggestions d’état des vols
 
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
@@ -1801,7 +1801,7 @@ trustpanel-clear-cookies-subview-button-cancel = Annuler
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header-redesign =
     .title = Supprimer les données du site pour { $host }
-trustpanel-clear-cookies-description-redesign = Vous serez déconnecté·e des sites. Cela peut vider les paniers d’achats.
+trustpanel-clear-cookies-description-redesign = Vous serez déconnecté·e des sites. Vos paniers risquent d’être vidés.
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
