@@ -252,6 +252,7 @@ onboarding-mobile-download-security-and-privacy-subtitle = ඔබ සමමු�
 # Gratitude screen
 onboarding-gratitude-security-and-privacy-title = { -brand-short-name } ඔබ සමඟයි
 onboarding-gratitude-security-and-privacy-subtitle = මොසිල්ලා පදනම මගින් පිටුබලය ලබන { -brand-short-name } භාවිතා කිරීමට තුති. ඔබගේ සහාය ඇතිව සැවොම සඳහා ප්‍රවේශ්‍ය සහ ආරක්‍ෂිත අන්තර්ජාලයක් ගොඩනගමින් සිටින්නෙමු.
+onboarding-sign-up-secondary-button = පිරික්සුම අරඹන්න
 
 ## New user time and familiarity survey strings
 
@@ -277,6 +278,12 @@ onboarding-genai-sidebar-primary-button = කතා ක්‍රමලේඛය�
 ## New user onboarding checklist
 
 onboarding-checklist-sign-up = ලියාපදිංචිය හෝ ගිණුමට පිවිසෙන්න
+onboarding-checklist-minimize =
+    .label = හකුලන්න
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-dismiss = හරි
 
 ## Multi Profiles feature onboarding messages
 
@@ -288,15 +295,22 @@ multi-profile-callout-cta = පැතිකඩක් සාදන්න
 
 # The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
 desktop-to-mobile-subtitle = දුරකථනයට { -brand-product-name } බාගැනීම සඳහා QR කේතය සුපිරික්සන්න. ස්ථාපනයෙන් පසු, ඔබගේ මුරපද, පොත්යොමු සහ තවත් දේ වෙත ප්‍රවේශයට “දුරකථනයට සමමුහුර්තය” තෝරන්න.
+dismiss-button-label = ඉවතලන්න
 sync-to-mobile-button-label = දුරකථනයට සමමුහුර්තය
 desktop-to-mobile-qr-code-alt =
     .aria-label = දුරකථනයට { -brand-product-name } බාගැනීමට QR කේතය
 
 ## Fx Backup onboarding: Create Backup spotlight
 
+create-backup-screen-1-flair = නිර්දේශිතයි
+create-backup-learn-more-link = <a data-l10n-name="learn-more-label">තව දැනගන්න</a>
 create-backup-screen-1-sync-label = { -brand-product-name } සමඟ සමමුහුර්තය
+create-backup-select-tile-button-label = තෝරන්න
+create-backup-back-button-label = ආපසු
 # Preceded by a red X indicating that these are not included in the "Easy setup" backup
 create-backup-screen-2-easy-list-2 = මුරපද සහ ගෙවීම් ඇතුළත් නොවේ
+# Label for the "All data" backup option
+create-backup-screen-2-all-label = සියලු දත්ත
 # Preceded by a green check mark indicating that these are included in the "All data" backup
 create-backup-screen-2-all-list-2 = මුරපද සහ ගෙවීම් ඇතුළත් වේ
 # Title for a screen asking users to create a password that will encrypt the backup
@@ -313,6 +327,31 @@ restore-from-backup-secondary-top-button = උපස්ථයකින් ප්
 ## Restored from Backup spotlight
 
 restored-from-backup-success-with-checklist-primary-button = සුරකින්න සහ ඉදිරියට
+restored-from-backup-success-no-checklist-primary-button = ඉදිරියට
+restored-from-backup-error-primary-button = වසන්න
+
+## Onboarding Personalization Screen
+## A screen shown to users during the onboarding process that asks them two qualifying questions about their use of the browser
+
+onboarding-personalization-motivation-other-option = වෙනත්
+
+## First Run Onboarding refresh strings
+
+onboarding-refresh-primary-button = ඉදිරියට
+
+## Smart Window ToU modal
+
+smartwindow-existing-user-fx-tou-accept = පිළිගන්න
+smartwindow-existing-user-fx-tou-go-back = ආපසු යන්න
+
+## Smart Window about:welcome screen
+
+smartwindow-onboarding-primary-button = ඉදිරියට
+
+## Smart Window Sidebar Auto-Open Pref
+
+smartwindow-sidebar-auto-open-callout-dismiss = එපා, ස්තුතියි
+smartwindow-sidebar-auto-open-callout-rejected-title = තේරුණා
 
 ## Theme Picker screen strings
 
@@ -320,4 +359,5 @@ onboarding-theme-picker-button-label = සුරකින්න සහ ඉදි
 
 ## Welcome Back Onboarding
 
+welcome-back-onboarding-primary-button-label = පිරික්සුම අරඹන්න
 welcome-back-onboarding-card-label-tabs = සිරස් පටිති සහ සමූහ සමඟ අස්පස් කරන්න
