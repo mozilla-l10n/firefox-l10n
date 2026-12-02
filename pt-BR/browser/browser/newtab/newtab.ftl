@@ -1342,7 +1342,7 @@ newtab-download-mobile-highlight-image =
 
 ## Strings for shortcuts highlight
 
-newtab-shortcuts-highlight-title = Seus preferidos na ponta dos dedos.
+newtab-shortcuts-highlight-title = Seus preferidos na ponta dos dedos
 newtab-shortcuts-highlight-subtitle = Adicione um atalho para manter seus sites preferidos a um clique de distância.
 
 ## Strings for reporting issues with ads and content
@@ -1355,7 +1355,7 @@ newtab-report-ads-reason-not-interested =
 newtab-report-ads-reason-inappropriate =
     .label = É inapropriado
 newtab-report-ads-reason-seen-it-too-many-times =
-    .label = Já vi isso demais.
+    .label = Já vi isso vezes demais
 newtab-report-ads-reason-scam =
     .label = Golpe ou fraude
 newtab-report-ads-reason-misleading =

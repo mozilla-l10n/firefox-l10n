@@ -60,7 +60,7 @@ policy-DisableFirefoxAccounts1 = Desativar serviços baseados em conta, inclusiv
 # Firefox Screenshots is the name of the feature, and should not be translated.
 policy-DisableFirefoxScreenshots = Desativar o recurso de captura de tela do Firefox.
 policy-DisableFirefoxStudies = Impedir que o { -brand-short-name } execute estudos.
-policy-DisableForgetButton = Impedir acesso ao botão "Esquecer".
+policy-DisableForgetButton = Impedir acesso ao botão “Esquecer”.
 policy-DisableFormHistory = Não memorizar o histórico de pesquisas e formulários.
 policy-DisableLaunchOnLogin = Impedir que o { -brand-short-name } seja iniciado automaticamente quando o usuário entrar na conta.
 policy-DisableMacOSUserPolicies = Ignorar diretivas definidas nas preferências do usuário e nos perfis de configuração de escopo do usuário no macOS.

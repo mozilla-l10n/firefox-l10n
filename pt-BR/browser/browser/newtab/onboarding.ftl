@@ -395,7 +395,7 @@ onboarding-checklist-remove-2 = Remover lista de tarefas
 
 ## Tab Groups feature onboarding strings
 
-tab-groups-onboarding-feature-callout-title = Experimente grupos de abas para reduzir a desordem e aumentar a concentração.
+tab-groups-onboarding-feature-callout-title = Experimente grupos de abas para reduzir a desordem e aumentar a concentração
 tab-groups-onboarding-feature-callout-subtitle = Organize-se arrastando uma aba sobre outra para criar seu primeiro grupo.
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-create-group-title-3 = Encontre seus grupos de abas quando quiser no menu de listar todas as abas.
@@ -603,7 +603,7 @@ smartwindow-sidebar-auto-open-callout-body = Você ainda pode abrir sempre que p
 smartwindow-sidebar-auto-open-callout-accept = Sim, manter fechado
 smartwindow-sidebar-auto-open-callout-dismiss = Não, obrigado
 smartwindow-sidebar-auto-open-callout-accepted-title = O assistente permanecerá fechado
-smartwindow-sidebar-auto-open-callout-accepted-subtitle = Use ˝Fazer uma pergunta˝ para abrir em qualquer página. Mude isso quando quiser nas <a data-l10n-name="settings">configurações</a>.
+smartwindow-sidebar-auto-open-callout-accepted-subtitle = Use “Fazer uma pergunta” para abrir em qualquer página. Mude isso quando quiser nas <a data-l10n-name="settings">configurações</a>.
 smartwindow-sidebar-auto-open-callout-rejected-title = Certo
 smartwindow-sidebar-auto-open-callout-rejected-subtitle = Se mudar de ideia, pode mudar o padrão nas <a data-l10n-name="settings">configurações</a> quando quiser.
 
