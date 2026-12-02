@@ -48,7 +48,7 @@ neterror-pref-reset = ඔබගේ ජාලයේ ආරක්‍ෂණ සැ�
 
 neterror-generic-error = යම් හේතුවක් මත { -brand-short-name } මෙම පිටුව පූරණය නොකරයි.
 neterror-load-error-try-again = අඩවිය තාවකාලිකව නොතිබේ හෝ ඉතා කාර්ය බහුලයි. මොහොතකින් නැවත බලන්න.
-neterror-load-error-connection = කිසිදු පිටුවක් පූරණය නොවේ නම්, පරිගණකයේ ජාල සම්බන්ධතාව පරීක්‍ෂා කරන්න.
+neterror-load-error-connection = කිසිදු පිටුවක් පූරණය නොවේ නම්, පරිගණකයේ ජාල සම්බන්‍ධතාව පරීක්‍ෂා කරන්න.
 neterror-load-error-firewall = පරිගණකය හෝ ජාලය ගිනිපවුරකින් හෝ ප්‍රතියුක්තයකින් ආරක්‍ෂා කර ඇත්නම්, { -brand-short-name } සඳහා වියමන වෙත ප්‍රවේශ වීමට අවසර තිබේදැයි බලන්න
 neterror-http-error-page = ඔබ වියමන අඩවියේ ලිපිනය නිවැරදිව ලියා ඇත්දැයි බලන්න.
 neterror-http-empty-response = ඔබ වියමන අඩවියේ ලිපිනය නිවැරදිව ලියා ඇත්දැයි බලන්න සහ මඳ වේලාවකින් නැවත උත්සාහ කරන්න.
@@ -60,6 +60,7 @@ neterror-dns-not-found-hint-header = <strong>ඔබ නිවැරදි ලි
 neterror-dns-not-found-hint-try-again = පසුව උත්සාහ කරන්න
 neterror-dns-not-found-hint-check-network = ජාලයේ සම්බන්ධතාව පරීක්‍ෂා කරන්න
 neterror-dns-not-found-hint-firewall = { -brand-short-name } සඳහා වියමන වෙත ප්‍රවේශ වීමට අවසර තිබේදැයි බලන්න (උදා. ඔබ සම්බන්ධ නමුත් ගිනිපවුරක් පිටුපස නම්)
+neterror-dns-not-found-hint-check-network-2 = ඔබගේ අන්තර්ජාල සම්බන්‍ධතාව පරීක්‍ෂා කරන්න.
 neterror-dns-not-found-offline-hint-header = <strong>මේ ගැන ඔබට කුමක් කළ හැකිද?</strong>
 
 ## TRR-only specific messages
@@ -81,7 +82,7 @@ neterror-not-cached-intro = ඉල්ලූ ලේඛනය { -brand-short-name 
 neterror-not-cached-sensitive = ආරක්‍ෂණ ක්‍රමවේදයක් ලෙස, { -brand-short-name } සංවේදී දත්ත සහිත ලේඛන ස්වයංක්‍රියව නැවත ඉල්ලන්නේ නැත.
 neterror-not-cached-try-again = අඩවියෙන් ලේඛනය යළි ඉල්ලීමට නැවත උත්සාහ කරන්න මත ඔබන්න.
 neterror-proxy-resolve-failure-settings = ප්‍රතියුක්ත සැකසුම් නිවැරදි දැයි තහවුරු කර ගන්න.
-neterror-proxy-resolve-failure-connection = පරිගණකයට සක්‍රිය ජාල සම්බන්ධතාවයක් තිබේදැයි තහවුරු කර ගන්න.
+neterror-proxy-resolve-failure-connection = පරිගණකයට සක්‍රිය ජාල සම්බන්‍ධතාවක් තිබේදැයි තහවුරු කර ගන්න.
 neterror-proxy-resolve-failure-firewall = පරිගණකය හෝ ජාලය ගිනිපවුරකින් හෝ ප්‍රතියුක්තයකින් ආරක්‍ෂා කර ඇත්නම්, { -brand-short-name } සඳහා වියමන වෙත ප්‍රවේශ වීමට අවසර තිබේදැයි බලන්න.
 neterror-proxy-connect-failure-settings = ප්‍රතියුක්ත සැකසුම් නිවැරදි දැයි තහවුරු කර ගන්න.
 neterror-proxy-connect-failure-contact-admin = ප්‍රතියුක්ත සේවාදායකය වැඩ කරන බව තහවුරු කර ගැනීමට ජාලයේ පරිපාලක අමතන්න.
