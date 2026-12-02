@@ -642,3 +642,17 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Profitu integritan protekton en via telefono
 hnt-card-mobile-body = Elŝutu { -brand-product-name } por poŝaparatoj kaj estu pli privata ĉie.
 hnt-card-mobile-primary-button2 = Elŝutu { -brand-product-name } por poŝaparatoj
+hnt-card-mobile-primary-button = Elŝutu { -brand-product-name } por poŝaparatoj.
+hnt-card-wallpaper-header = Elektu novan ekranfonon
+hnt-card-wallpaper-body = Personecigu tiun ĉi fenestro per ŝatata ekranfono.
+hnt-card-wallpaper-primary-button = Komenci personecigi
+hnt-card-taskbar-tabs-header = Alpinglu viajn plej ŝatatajn retejojn al via taska ilaro de Windows
+hnt-card-taskbar-tabs-body = Malfermu viajn plej vizititajn retejojn kvazaŭ ili estus programoj, kun ĉiuj protektoj de { -brand-product-name }.
+hnt-card-taskbar-tabs-primary-button = Aldoni retejojn al la taska ilaro
+hnt-card-extensions-header = Plibonigu { -brand-short-name } per etendaĵoj
+hnt-card-extensions-body = Personecigu vian retumon per niaj plej ŝatataj etendaĵoj.
+hnt-card-extensions-primary-button = Esplori
+# "Do your thing" is an idiom meaning to do what you are interested in or skilled at,
+# rather than simply doing what everyone else does.
+hnt-card-last-card-header-start = Ĉio pretas. Ek al viaj aferoj.
+hnt-card-last-card-header-end = La protekto kontraŭ spurado estas ŝaltita.

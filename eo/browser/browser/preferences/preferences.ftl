@@ -17,6 +17,12 @@ non-technical-privacy-heading =
 preferences-privacy-relay-available =
     .description = Tio kaŝas vian veran retpoŝtan adreson por protekti vian enirkeston kontraŭ trudmesaĝoj.
     .label = Sugesti retpoŝtajn maskojn de { -relay-brand-name }
+preferences-window-lock-macos =
+    .description = { -brand-short-name } petos la pasvorton aŭ pasŝlosilo de via aparato se la komputilo estas blokita, eniras dorman reĝimon aŭ komencas la ekranŝparilon.
+    .label = Aŭtomate bloki privatajn fenestrojn
+preferences-window-lock-windows =
+    .description = { -brand-short-name } petos la pasvorton aŭ pasŝlosilo de via aparato se la komputilo estas blokita.
+    .label = Aŭtomate bloki privatajn fenestrojn
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -219,6 +225,9 @@ open-external-link-next-to-active-tab =
     .label = Malfermi ligilojn de apoj apud via aktiva langeto
 ask-on-close-multiple-tabs =
     .label = Demandi antaŭ ol fermi plurajn langetojn
+    .accesskey = D
+ask-on-close-multiple-tabs-pbmode =
+    .label = Demandi antaŭ ol fermi plurajn langetojn en privataj fenestroj
     .accesskey = D
 # This string is used for the confirm before quitting preference.
 # Variables:
@@ -1181,6 +1190,9 @@ prefs-syncing-button =
 prefs-syncing-button-2 =
     .label = Spegulado...
     .title = Speguli nun
+# "Your sync choices" refers to the choices a user makes on what types of data they want to sync
+sync-cwts-migration-notification =
+    .message = Viaj elektoj pri spegulado aplikeblas nur al tiu ĉi aparato.
 
 ## The list of things currently syncing.
 

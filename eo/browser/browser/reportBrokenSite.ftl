@@ -6,8 +6,11 @@ report-broken-site-mainview-title = Raporti ne bone funkciantan retejon
 report-broken-site-panel-header =
     .label = Raporti ne bone funkciantan retejon
     .title = Raporti ne bone funkciantan retejon
+report-broken-site-panel-intro-text2 = Via raporto helpas nin plibonigi { -brand-product-name }por ĉiuj.
 report-broken-site-panel-intro-text = Via raporto helpos nin kompreni kaj solvi problemojn en { -brand-product-name } kaj igi ĝin pli bona por ĉiuj.
 report-broken-site-panel-learn-more-link = Pli da informo
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = Adreson de retejo
 report-broken-site-panel-url-label = Retadreso de misfunkcianta retejo
 report-broken-site-panel-reason-intro-text = Kio ne funkcias?
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,6 +35,8 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Io alia
 report-broken-site-panel-instructions-other = Detale priskribu la problemon por helpi nin esplori ĝin.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Detale priskribu la problemon (nedevige)
 report-broken-site-panel-instructions-other-optional = Detale priskribu la problemon por helpi nin esplori ĝin. (nedevige)
 report-broken-site-panel-description2 =
     .placeholder = Kio okazis? Kion estus devinta okazi? Bonvolu klarigi kiel rekrei la problemon.

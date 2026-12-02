@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Permesi dialogojn por elekti dosierojn.
 policy-AppAutoUpdate = Aktivigi aŭ malaktivigi aŭtomatan ĝisdatigon de programoj.
 policy-AppUpdatePin = Malpermesi al { -brand-short-name } ĝisdatiĝi preter la specifita versio.
 policy-AppUpdateURL = Difini personecigitan ĝisdatigan ligilon por programo.
+policy-Authentication2 = Agordi integritan aŭtentigon por retejoj kiuj subtenas tion kaj decidu kiujn aŭtentiga skemoj estos malaktivaj.
 policy-Authentication = Agordi internan aŭtentikigon por retejoj, kiuj subtenas ĝin.
 policy-AutofillAddressEnabled = Aktivigi aŭtomatan plenigon de adresoj.
 policy-AutofillCreditCardEnabled = Aktivigi aŭtomatan plenigon de pagmetodoj.

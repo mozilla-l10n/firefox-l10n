@@ -138,14 +138,11 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = <b>{ $mitm }</b> පිළ�
 # Variables:
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
-neterror-response-status-code = දෝෂයේ කේතය: { $responstatus } { $responstatustext }
+neterror-response-status-code = දෝෂයේ කේතය: { $responsestatus } { $responsestatustext }
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
 
-fp-neterror-connection-intro = මෙහි සේවාදායකයට ආරක්‍ෂිත සම්බන්‍ධතාවක් සෑදීමට නොහැකිය. වසම: { $hostname }
-fp-neterror-offline-intro = මෙහි සේවාදායකයට සම්බන්‍ධ වීමට නොහැකිය. වසම: <strong>{ $hostname }</strong>
-fp-neterror-offline-intro-2 = මෙහි සේවාදායකයට සම්බන්‍ධ වීමට නොහැකිය. වසම: <strong>{ $hostname }</strong>
 fp-learn-more-about-https-connections = HTTPS සම්බන්‍ධතා ගැන දැනගන්න
 fp-neterror-vpn-error-title = VPN වෙත සබැඳීමට නොහැකි විය
 fp-neterror-vpn-error-description = විනාඩි කිහිපයකින් උත්සාහ කරන්න
