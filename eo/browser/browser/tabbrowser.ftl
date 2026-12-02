@@ -36,6 +36,11 @@ tab-splitview-splitter =
     .aria-label = Ŝanĝi grandon de la langetoj en apartigita vido
 tab-devtools-splitter =
     .aria-label = Ŝanĝi la grandon de la panelo pri la iloj por programistoj
+# Used for the "Add to Group" submenu when opened on a split view.
+# The split view's two tabs are added to the group together.
+tab-context-add-split-view-to-group =
+    .label = Aldoni langetojn al grupo
+    .accesskey = A
 
 ## Tooltips for tab audio control
 ## Variables:
@@ -278,6 +283,13 @@ tab-context-move-tab-to-new-group =
            *[other] Aldoni langetojn al nova grupo
         }
     .accesskey = g
+tab-context-add-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Aldoni al grupo
+           *[other] Aldoni { $tabCount } langetojn al grupo
+        }
+    .accesskey = g
 tab-context-move-tab-to-group =
     .label =
         { $tabCount ->
@@ -447,6 +459,10 @@ tab-context-open-in-split-view =
 tab-context-separate-split-view =
     .label = Fini la apartigitan vidon
     .accesskey = F
+# Separate the two split view tabs and display the tabs and their contents as normal
+tab-context-separate-split-view-alt =
+    .label = Apartigi langetojn
+    .accesskey = A
 # Reverse the order of the two tabs in the split view
 tab-context-reverse-split-view =
     .label = Inversigi langetojn

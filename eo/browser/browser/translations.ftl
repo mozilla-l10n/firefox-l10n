@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = Traduko okazas
 translations-panel-settings-button =
     .aria-label = Administri agordojn de traduko
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Traduki tiun ĉi paĝon
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Provu privatajn tradukojn en { -brand-shorter-name }
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Ĉu traduki tiun ĉi paĝon?
 translations-panel-translate-button =
     .label = Traduki
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Tujaj tradukoj en apartigita vido
+    .tooltiptext = Tujaj tradukoj en apartigita vido
 translations-panel-translate-button-loading =
     .label = Bonvolu atendi…
 translations-panel-translate-cancel =

@@ -40,6 +40,10 @@ report-broken-site-panel-instructions-optional = Detale priskribu la problemon (
 report-broken-site-panel-instructions-other-optional = Detale priskribu la problemon por helpi nin esplori ĝin. (nedevige)
 report-broken-site-panel-description2 =
     .placeholder = Kio okazis? Kion estus devinta okazi? Bonvolu klarigi kiel rekrei la problemon.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Sendi informon per { $website }
 report-broken-site-panel-send-more-info-button =
     .label = Sendi pli da informoj
 report-broken-site-panel-button-cancel =
@@ -66,6 +70,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = Sendi liston de elementoj blokitaj de la protekto kontraŭ spurado
 report-broken-site-panel-url-input-label =
     .aria-label = Retadreso de la raportata paĝo
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = Montri diagnozajn datumojn
 report-broken-site-panel-preview-button =
     .label = Antaŭvidi raporton
 report-broken-site-panel-preview-header2 =

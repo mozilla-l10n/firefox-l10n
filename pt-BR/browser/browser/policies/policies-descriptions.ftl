@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Permitir diálogos de seleção de arquivos.
 policy-AppAutoUpdate = Ativar ou desativar atualizações automáticas da aplicação.
 policy-AppUpdatePin = Evitar que o { -brand-short-name } seja atualizado além da versão especificada.
 policy-AppUpdateURL = Definir URL personalizada de atualização de aplicativo.
+policy-Authentication2 = Configurar autenticação integrada em sites que oferecem suporte e quais esquemas de autenticação HTTP ficam desativados.
 policy-Authentication = Configurar autenticação integrada para sites que a suportam.
 policy-AutofillAddressEnabled = Ativar preenchimento automático de endereços.
 policy-AutofillCreditCardEnabled = Ativar preenchimento automático de métodos de pagamento.
