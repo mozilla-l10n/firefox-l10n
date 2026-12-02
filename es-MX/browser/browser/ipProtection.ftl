@@ -27,13 +27,18 @@ ipprotection-feature-introduction-title = Presentamos VPN, ahora directamente en
 ipprotection-feature-introduction-title-1 = Prueba la VPN integrada de { -brand-product-name }
 ipprotection-feature-introduction-link-text-2 = Utilizar nuestra nueva <a data-l10n-name="learn-more-vpn">VPN integrada</a> para ocultar tu ubicación y proteger tus datos.
 ipprotection-feature-introduction-title-privacy = Agrega otra capa de privacidad
+ipprotection-feature-introduction-title-privacy-1 = Refuerza tu privacidad con la VPN integrada
 ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">La VPN integrada de { -brand-product-name }</a> ayuda a proteger tu navegación. Elige entre varias ubicaciones para mantener una mayor privacidad al navegar.
 ipprotection-feature-introduction-link-text-privacy-3 = Obtén <a data-l10n-name="learn-more-vpn">mayor privacidad</a> eligiendo entre múltiples ubicaciones para ocultar el lugar donde navegas.
+# Used for multiple discovery callouts after release of the site inclusions feature
+ipprotection-feature-introduction-description-inclusions = Oculta tu ubicación para <a data-l10n-name="learn-more-vpn">mayor privacidad</a> mientras navegas. Configura la VPN para que se active o desactive automáticamente según el sitio que visitas.
 ipprotection-feature-introduction-text-summer-promo-1 = Actívala para mayor privacidad al navegar. <a data-l10n-name="summer-promo-link">Obtén ancho de banda ilimitado</a> y más opciones de ubicación virtual para navegar. Disponible hasta el 31 de agosto.
 ipprotection-feature-introduction-title-summer-promo = ¿Tienes planes de viaje? Viaja con privacidad.
 ipprotection-feature-introduction-description-summer-promo = No te quedes atrás. La VPN integrada de { -brand-product-name } te da más ubicaciones virtuales y ancho de banda ilimitado hasta el 31 de agosto.
 ipprotection-feature-introduction-link-text-private-browsing-2 = Utiliza nuestra nueva <a data-l10n-name="learn-more-vpn">VPN integrada</a> para ocultar tu ubicación y proteger tus datos, incluso si estás en una ventana privada.
 ipprotection-feature-introduction-description-private-browsing = Navega con protección extra ocultando tu ubicación, incluso cuando estés en una ventana privada.
+# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
+ipprotection-feature-introduction-description-private-browsing-3 = Oculta mejor tu ubicación mientras navegas. Configura reglas para activar automáticamente la VPN en sitios donde quieras <a data-l10n-name="learn-more-vpn">mayor privacidad</a> o una experiencia basada en otra ubicación, y desactivarla donde no la necesites.
 ipprotection-feature-introduction-title-captive-portal = ¿Estás en una red Wi-Fi pública? Prueba la VPN integrada de { -brand-product-name }.
 ipprotection-feature-introduction-description-captive-portal = Navega con protección extra ocultando tu ubicación, incluso en redes Wi-Fi públicas.
 # Used for discovery callouts for both captive portal login and private browsing
@@ -50,6 +55,10 @@ ipprotection-feature-introduction-button-secondary-remove-1 =
     .label = Quitar VPN de la barra de herramientas
 ipprotection-feature-introduction-button-open-vpn = Abrir VPN
 ipprotection-feature-introduction-button-get-started = Comenzar
+
+## Callout shown when the user opens a private browsing window
+
+ipprotection-feature-introduction-title-private-browsing = Refuerza tu privacidad con la VPN integrada de { -brand-product-name }
 
 ## Summer promo offramp callout buttons
 
@@ -75,7 +84,9 @@ ipprotection-summer-promo-offramp-default-browser-incentive-description = Establ
 # Mozilla VPN upsell summer promo offramp message
 # "Level up" refers to enhancing VPN functionality from the Firefox built-in VPN
 ipprotection-summer-promo-offramp-subscription-upsell-title = Lleva tu protección al siguiente nivel con { -mozilla-vpn-brand-name }
+ipprotection-summer-promo-offramp-subscription-upsell-description = Conserva el ancho de banda ilimitado después del 31 de agosto, con más de 300 ubicaciones en 5 dispositivos para dificultar el rastreo de tu navegación.
 ipprotection-summer-promo-offramp-open-vpn-primary-button = Abrir VPN
+ipprotection-summer-promo-offramp-set-to-default-primary-button = Establecer como predeterminado
 ipprotection-summer-promo-offramp-get-subscription-button = Obtener { -mozilla-vpn-brand-name }
 ipprotection-summer-promo-offramp-dismiss-secondary-button = No ahora
 
@@ -408,6 +419,12 @@ ip-protection-delete-site-rule-confirm =
 ip-protection-delete-all-site-rules-message = ¿Eliminar todas las reglas del sitio web?
 ip-protection-delete-all-site-rules-confirm =
     .label = Borrar todas las reglas
+# Shown in place of the delete confirmation when deleting a rule fails.
+ip-protection-delete-site-rule-error = No se pudo borrar la regla
+# Shown in place of the delete confirmation when deleting all rules fails.
+ip-protection-delete-all-site-rules-error = No se pudieron borrar las reglas
+ip-protection-delete-site-rule-retry =
+    .label = Intentar de nuevo
 
 ## IP Protection Bandwidth
 
@@ -472,5 +489,7 @@ vpn-error-page-keep-browsing = Seguir navegando en esta sesión
 vpn-error-page-new-session = Inicia una nueva sesión
 vpn-paused-alert-close-tabs-button = Cerrar todas las pestañas
 vpn-paused-alert-continue-wo-vpn-button = Continuar sin VPN
+vpn-error-alert-title-1 = La VPN y las reglas asociadas no están funcionando en este momento.
+vpn-error-alert-body-1 = Intenta desactivar y reactivar la VPN para solucionar el problema.
 vpn-error-alert-title = La VPN no está funcionando en este momento.
 vpn-error-alert-body = Intentar de nuevo más tarde.
