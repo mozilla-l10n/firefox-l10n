@@ -420,11 +420,11 @@ smartwindow-onboarding-save =
 
 # Accessible name for the Smart Form Fill autocomplete row, read by screen
 # readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
-ai-smart-form-fill-autocomplete-label = Remplir à partir des sources
+ai-smart-form-fill-autocomplete-label = Renseigner à partir des sources
 ai-smart-form-fill-autocomplete-loading = Chargement…
-ai-smart-form-fill-autocomplete-sources-label = Remplir à partir des sources
-ai-smart-form-fill-autocomplete-choose-tabs = Ouvrez ou choisissez des pages en rapport avec ce formulaire pour obtenir des suggestions de remplissage automatique
-ai-smart-form-fill-autocomplete-open-tabs = Ouvrez les pages en lien avec ce formulaire pour obtenir des suggestions de remplissage automatique
+ai-smart-form-fill-autocomplete-sources-label = Renseigner à partir des sources
+ai-smart-form-fill-autocomplete-choose-tabs = Ouvrez ou sélectionnez des pages en rapport avec ce formulaire pour obtenir des suggestions de remplissage automatique
+ai-smart-form-fill-autocomplete-open-tabs = Ouvrez des pages en rapport avec ce formulaire pour obtenir des suggestions de remplissage automatique
 ai-smart-form-fill-close-review-button =
     .label = Fermer
 # Variables:
@@ -450,33 +450,33 @@ ai-smart-form-fill-accept-tab-select-button =
     .label = Terminé
 ai-smart-form-fill-fill-form-button =
     .label = Remplir le formulaire
-ai-smart-form-fill-review-heading = Suggestions de revue
+ai-smart-form-fill-review-heading = Vérifier les suggestions
 # Variables:
 #   $count (number) - The number of generated form field suggestions
 ai-smart-form-fill-review-description =
     { $count ->
-        [one] Nous avons trouvé des suggestions pour le champ { $count }. Modifiez ou supprimez tout ce qui n’est pas correct.
-       *[other] Nous avons trouvé des suggestions pour les champs { $count }. Modifiez ou supprimez tout ce qui n’est pas correct.
+        [one] Nous avons généré des suggestions pour { $count } champ. Modifiez ou supprimez celles qui ne conviennent pas.
+       *[other] Nous avons généré des suggestions pour { $count } champs. Modifiez ou supprimez celles qui ne conviennent pas.
     }
 # Used when a field of the form being filled in doesn’t have a name to use as
 # its label.
 ai-smart-form-fill-field-fallback-label =
-    .label = du champ
+    .label = Champ
 ai-smart-form-fill-jump-to-bottom =
-    .aria-label = Aller au bas des suggestions
+    .aria-label = Accéder à la fin des suggestions
     .tooltiptext = Aller en bas
 ai-smart-form-fill-cancel-review-button =
     .label = Annuler
-ai-smart-form-fill-finding-suggestions = Trouver des suggestions
+ai-smart-form-fill-finding-suggestions = Recherche de suggestions
 # Accessible name for the button showing a “stop” icon, read by screen readers
 # only.
 ai-smart-form-fill-stop-finding-suggestions =
-    .aria-label = Ne plus trouver de suggestions
-ai-smart-form-fill-success-heading = Suggestions ajoutées au formulaire
-ai-smart-form-fill-success-description = Lisez le formulaire et remplissez les éventuels champs restants avant de l’envoyer.
-ai-smart-form-fill-no-changes-heading = Rien n’a été ajouté au formulaire
-ai-smart-form-fill-no-changes-description = Certains champs ont peut-être changé ou étaient déjà remplis. Pour essayer à nouveau, videz un champ, sélectionnez-le, puis choisissez Remplir à partir des sources.
-ai-smart-form-fill-no-suggestions-heading = Aucune suggestion trouvée
+    .aria-label = Arrêter la recherche de suggestions
+ai-smart-form-fill-success-heading = Suggestions insérées dans le formulaire
+ai-smart-form-fill-success-description = Vérifiez le formulaire et complétez les éventuels champs restants avant de l’envoyer.
+ai-smart-form-fill-no-changes-heading = Aucun élément ajouté au formulaire
+ai-smart-form-fill-no-changes-description = Certains champs ont peut-être changé ou étaient déjà remplis. Pour essayer à nouveau, videz un champ, sélectionnez-le, puis choisissez Renseigner à partir des sources.
+ai-smart-form-fill-no-suggestions-heading = Aucune suggestion disponible
 ai-smart-form-fill-no-suggestions-description = Nous n’avons pas pu lire ce formulaire ou trouver de bonnes correspondances dans vos sources. L’utilisation de différentes sources peut aider.
 ai-smart-form-fill-error-try-again-heading = Les suggestions n’ont pas été ajoutées au formulaire
 ai-smart-form-fill-error-try-again-description = Quelque chose s'est mal passé. Essayez à nouveau d’ajouter des suggestions.

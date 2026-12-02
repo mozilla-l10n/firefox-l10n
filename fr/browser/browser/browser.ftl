@@ -929,7 +929,7 @@ urlbar-result-flight-status-status-delayed = Retardé à { $departureEstimatedTi
 # Example: 30 min left
 # Variables:
 #   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
-urlbar-result-flight-status-time-left = { $timeLeft } restant
+urlbar-result-flight-status-time-left = Temps restant : { $timeLeft }
 # Example: Los Angeles (LAX)
 # Variables:
 #   $city (string) - The city of the airport.
