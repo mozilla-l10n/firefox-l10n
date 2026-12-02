@@ -1225,6 +1225,9 @@ addressbar-locbar-showrecentsearches-option-2 =
 addressbar-locbar-showtrendingsuggestions-option-2 =
     .label = නැගීඑන සෙවුම් යෝජනා
     .accesskey = t
+addressbar-dismissed-suggestions-label-2 =
+    .description = අනුග්‍රහකයින් සහ { -brand-short-name } වෙතින් ඉවතලන ලද යෝජනා ප්‍රත්‍යර්පණය කරන්න.
+    .label = ඉවතලූ යෝජනා
 
 ## Privacy Section - Content Blocking
 
