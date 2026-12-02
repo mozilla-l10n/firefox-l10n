@@ -126,7 +126,7 @@ item-formdata-prefs =
     .label = Informação de formulário guardada
     .accesskey = o
 # Description for the "Saved form info" item, which can be selected for deletion
-item-formdata-description2 = Nomes, e-mails, e dados introduzidos em formulários
+item-formdata-description2 = Nomes, e-mails e dados introduzidos em formulários
 # Description for the "Site settings" item, which can be selected for deletion
 item-site-prefs-description2 = Permissões e preferências dos sites
 item-formdata-description = Limpa coisas como nomes, e-mails e outros itens que introduz nos formulários

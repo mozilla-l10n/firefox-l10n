@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Servidor não encontrado
 neterror-malformed-uri-page-title = URL inválida
 general-body-title = Tenha cuidado. Algo não parece estar certo.
 problem-with-this-site-title = Parece que há um problema neste site
+neterror-http-auth-scheme-disabled-title = O método de acesso a contas deste site está desativado
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = Entre em contato com os responsáveis pelo site p
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = O { -brand-short-name } não considera { $hostname } confiável porque a conexão não é segura. Experimente mudar o início do endereço para HTTPS.
+neterror-http-auth-scheme-disabled = Se precisar entrar na conta neste site, entre em contato com o administrador do sistema.
 neterror-nss-failure-not-verified = A página que você está tentando ver não pode ser exibida porque a autenticidade dos dados recebidos não pôde ser comprovada.
 neterror-nss-failure-contact-website = Entre em contato com os responsáveis pelo site para informar este problema.
 # Variables:

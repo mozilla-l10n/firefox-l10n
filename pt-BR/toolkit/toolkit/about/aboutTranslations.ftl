@@ -7,6 +7,9 @@ about-translations-title = Tradução no { -brand-short-name }
 # The brief description of the Translations functionality on the page.
 about-translations-description = Tradução instantânea que respeita sua privacidade.
 about-translations-learn-more-link = Saiba mais
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = Fechar tradução do { -brand-short-name }
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = O recurso de tradução não está disponível neste dispositivo

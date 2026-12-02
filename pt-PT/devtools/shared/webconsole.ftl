@@ -251,7 +251,7 @@ webconsole-settings-instant-evaluation =
     .title = Se ativar esta opção, a entrada será avaliada imediatamente à medida que a introduz
 # Only displayed in the Browser Console and the Browser Toolbox console.
 browserconsole-settings-network-monitoring =
-    .label = Ativar Monitorização de Rede
+    .label = Ativar monitorização de rede
     .title = Ative isto para começar a ouvir pedidos de rede
 
 ##

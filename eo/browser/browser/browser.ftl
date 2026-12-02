@@ -1811,8 +1811,16 @@ trustpanel-clear-cookies-description-redesign = Viaj seancoj estos finitaj. Tio 
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Konektaj protektoj por { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Informoj pri la konekto kun { $host }
+trustpanel-connection-secure = La konekto kun tiu ĉi retejo estas sekura.
+trustpanel-connection-not-secure = La konekto kun tiu ĉi retejo ne estas sekura.
+trustpanel-connection-not-secure-description = Evitu tajpi informojn, kiel pasvortojn aŭ kreditkarojn, por protekti ilin kontraŭ ŝtelo.
 trustpanel-siteinformation-morelink = Pli da informo pri la retejo
 trustpanel-blocker-see-all = Vidi ĉiujn
+trustpanel-blocker-see-trackers-button = Montri spurilojn
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
@@ -1829,6 +1837,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } spurilo blokita
        *[other] { $count } spuriloj blokitaj
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } spurilo blokita en tiu ĉi retejo
+       *[other] { $count } spuriloj blokitaj en tiu ĉi retejo
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Neniu spurilo trovita en tiu ĉi retejo
+urlbar-trust-icon-tracking-protection-off-tooltip = La protekto kontraŭ spurado estas malŝaltita por tiu ĉi retejo
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1839,6 +1856,16 @@ trustpanel-tracking-header = { -brand-product-name } permesis tion ĉi por eviti
 trustpanel-tracking-description = Sen spuriloj, kelkaj butonoj, formularoj kaj kampoj por komenci seancon povus ne funkcii.
 trustpanel-insecure-section-header = Via konekto ne estas sekura
 trustpanel-insecure-description = La datumoj senditaj al tiu ĉi retejo ne estas ĉifritaj. Oni povus vidi, ŝteli aŭ modifi ilin.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Ĉu la retejo ne funkcias? Provu tiujn ĉi solvojn.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Malŝaltu tiujn ĉi aferojn, por vidi ĉu tio solvas la problemon:
+trustpanel-report-broken-site-button = Raporti ne bone funkciantan retejon
+trustpanel-report-broken-site-description = Via raporto helpas nin plibonigi { -brand-short-name } por ĉiuj.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } interreteja spurila kuketo
@@ -1923,6 +1950,31 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> spurilo blokita en tiu ĉi retejo
        *[other] <span data-l10n-name="count">{ $count }</span> spuriloj blokitaj en tiu ĉi retejo
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Privateco, kiuj funkcias por vi
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } malfacilas al entreprenoj la taskon spuri vin. Malfermu la ŝildon por vidi kiujn spurilojn ni blokis.
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Etendaĵoj
+trustpanel-site-issue-step-vpn = Integrita VPN
+trustpanel-site-issue-step-etp = Plibonigita protekto kontraŭ spurado
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] { -brand-short-name } blokis <span data-l10n-name="count">{ $count }</span> spurilon en tiu ĉi retejo
+       *[other] { -brand-short-name } blokis <span data-l10n-name="count">{ $count }</span> spurilojn en tiu ĉi retejo
+    }
+trustpanel-blocker-description-redesign = Tiuj ĉi spuriloj estis blokitaj kaj do ne povis kolekti informojn pri via retumo.
+trustpanel-no-trackers-header-redesign = Neniu spurilo trovita en tiu ĉi retejo
+trustpanel-no-trackers-description-redesign = { -brand-short-name } kontrolis ĉu estis konataj spuriloj, sed trovis neniun.
+trustpanel-etp-off-description-redesign = Ŝaltu la protektojn kaj { -brand-short-name } blokos konatajn spurilojn, tiel ke ili ne povos kolekti informojn pri via retumo.
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

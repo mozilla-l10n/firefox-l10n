@@ -631,3 +631,14 @@ welcome-back-onboarding-card-label-tabs = Organizado per vertikalaj langetoj kaj
 welcome-back-onboarding-card-label-vpn = Restu kaŝita per la integrita VPN
 welcome-back-onboarding-card-label-pdf = Elstarigu, subskribu kaj prilaboru dosierojn PDF
 welcome-back-onboarding-card-tilebutton-label = Provi
+
+## New Tab Onboarding cards
+
+hnt-card-pin-body =
+    { PLATFORM() ->
+        [macos] Reiru al la protektita retumo el via Dock.
+       *[other] Reiru al la protektita retumo el via taska ilaro.
+    }
+hnt-card-mobile-header = Profitu integritan protekton en via telefono
+hnt-card-mobile-body = Elŝutu { -brand-product-name } por poŝaparatoj kaj estu pli privata ĉie.
+hnt-card-mobile-primary-button2 = Elŝutu { -brand-product-name } por poŝaparatoj
