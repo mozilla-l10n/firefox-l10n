@@ -18,6 +18,8 @@ about-webauthn-pin-section-title = Administrilo de PIN
 about-webauthn-credential-management-section-title = Administri legitimilojn
 about-webauthn-pin-required-section-title = PIN postulata
 about-webauthn-confirm-deletion-section-title = Konfirmi forigon
+# Section showing a log of the messages exchanged with a security token (CTAP protocol).
+about-webauthn-logging-section-title = Registrado
 # Registered biometric features for authentication. Mostly, but not exclusively, fingerprints.
 about-webauthn-bio-enrollment-section-title = Aliĝitaj biometriaĵoj
 
@@ -31,6 +33,7 @@ about-webauthn-text-non-ctap2-device = Ne eblis administri elekteblojn ĉar via 
 about-webauthn-text-not-available = Ne disponebla en tiu ĉi platformo.
 about-webauthn-bio-enrollment-list-subsection-title = Aliĝoj:
 about-webauthn-add-bio-enrollment-section-title = Aldoni novan aliĝon
+about-webauthn-logging-warning = La registro povas enhavi personajn informojn, kiel nomojn de uzanto, identigilojn de kontoj kaj retejajn adresojn. Kontrolu antaŭ dividi.
 # CTAP (Client to Authenticator Protocol) and WebAuthn are protocol names and should not be translated.
 about-webauthn-logging-scope-note = Tio ĉi nur registras petoj de CTAP faritaj de la propra funkcio de { -brand-short-name }. Ĝi ne registros petojn por API de la platformo WebAuthn nek retumilajn etendaĵojn.
 

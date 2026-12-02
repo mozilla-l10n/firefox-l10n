@@ -7,6 +7,9 @@ about-translations-title = Tradukoj de { -brand-short-name }
 # The brief description of the Translations functionality on the page.
 about-translations-description = Tujaj tradukoj, kiuj respektas vian privatecon.
 about-translations-learn-more-link = Pli da informo
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = Fermi la tradukojn de { -brand-short-name }
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = Tradukado ne haveblas en tiu ĉi aparato

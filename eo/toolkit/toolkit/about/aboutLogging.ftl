@@ -66,6 +66,11 @@ about-logging-preset-gfx-description = Registraj moduloj por diagnozi grafikajn 
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Registraj moduloj por diagnozi problemojn specifajn de Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Eniga metodo
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Registraj moduloj por diagnozi problemojn kun klavaro, kiuj inkluzivas la redaktilon de enigaj metodoj (IME)
 about-logging-preset-custom-label = Personecigita
 about-logging-preset-custom-description = Permane elekitaj registraj moduloj
 # Error handling

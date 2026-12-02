@@ -18,6 +18,30 @@ about-processes-shutdown-tab =
     .title = Fermi langeton
 about-processes-unload-tab =
     .title = Malŝargi langeton
+about-processes-reload-tab =
+    .title = Reŝargi langeton
+about-processes-select-all-tabs =
+    .title = Elekti ĉiujn langetojn
+# A site is the set of open tabs on one domain, e.g. example.com and its
+# subdomains.
+about-processes-expand-site =
+    .title = Malfaldi la langetojn de tiu ĉi retejo
+# See about-processes-expand-site for what a site is.
+about-processes-collapse-site =
+    .title = Faldi la langetojn de tiu ĉi retejo
+# See about-processes-expand-site for what a site is.
+# Variables:
+#   $site (String) The site’s name, e.g. example.com.
+about-processes-unload-site =
+    .title = Malŝargi langetojn el { $site }
+# Variables:
+#   $site (String) The site’s name, e.g. example.com.
+about-processes-reload-site =
+    .title = Reŝargi langetojn el { $site }
+about-processes-expand-all-sites =
+    .title = Malfaldi ĉion
+about-processes-collapse-all-sites =
+    .title = Faldi ĉion
 # Profiler icons
 # Variables:
 #    $duration (Number) The time in seconds during which the profiler will be running.
@@ -28,6 +52,15 @@ about-processes-profile-process =
             [one] Rulanalizi ĉiujn fadenojn de tiu ĉi procezo dum { $duration } sekundo
            *[other] Rulanalizi ĉiujn fadenojn de tiu ĉi procezo dum { $duration } sekundoj
         }
+# Search field above the tab list, filtering tabs by title or site. The
+# placeholder is shown inside the empty field.
+about-processes-search-tabs =
+    .aria-label = Serĉi langetojn
+    .placeholder = Serĉi langetojn
+# Shown in place of the tab list when a search matches no open tabs.
+# Variables:
+#   $query (String) The search text the user typed, unmodified.
+about-processes-search-no-results = Neniu langeto kongruas kun “{ $query }”
 
 ## Column headers
 
@@ -127,6 +160,35 @@ about-processes-tab-count =
         [one] { $count } langeto
        *[other] { $count } langetoj
     }
+# Selected-tab count shown in the groupby=tab view's bulk-action bar.
+# Variables:
+#   $count (Number) The number of selected tabs. Always ≥ 1.
+about-processes-bulk-selected-count =
+    { $count ->
+        [one] { $count } langeto elektita
+       *[other] { $count } langetoj elektitaj
+    }
+# Shown next to a site’s label in a group header row.
+# Variables:
+#   $count (Number) The number of tabs in the site group.
+about-processes-site-tab-count =
+    { $count ->
+        [one] ({ $count } langeto)
+       *[other] ({ $count } langetoj)
+    }
+# Bulk-action bar icon button: clears the selection without acting on it.
+about-processes-bulk-cancel-selection =
+    .title = Nuligi elektaĵon
+# Bulk-action bar button: unloads every selected tab's content without
+# closing the tabs (see about-processes-unload-tab for the per-row version).
+about-processes-bulk-unload-tabs =
+    .label = Malŝargi
+# Bulk-action bar button: reloads every selected tab.
+about-processes-bulk-reload-tabs =
+    .label = Reŝargi
+# Bulk-action bar button: closes every selected tab.
+about-processes-bulk-close-tabs =
+    .label = Fermi
 # Single subframe
 # Variables:
 #   $url (String) The full url of this subframe.
@@ -174,6 +236,12 @@ about-processes-cpu-fully-idle = senokupa
     .title = Tuta tempo de CPU: { NUMBER($total, maximumFractionDigits: 0) }{ NUMBER($total, maximumFractionDigits: 0) }{ $unit }
 # Special case: a tab is currently idle.
 about-processes-tab-cpu-fully-idle = senokupa
+# A tab’s share of total CPU capacity across all cores, shown to two decimal places.
+# Variables:
+#    $percent (Number) Always >= 0, and never above 1.
+about-processes-tab-cpu2 = { NUMBER($percent, maximumFractionDigits: 2, minimumFractionDigits: 2, style: "percent") }
+# Special case: a positive tab-view CPU share below its two-decimal display precision.
+about-processes-tab-cpu-almost-idle2 = < 0.01%
 
 ## Displaying Memory (total and delta)
 ## Variables:
@@ -191,6 +259,8 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
     .title = Evoluo: { $deltaSign }{ NUMBER($delta, maximumFractionDigits: 0) }{ $deltaUnit }
 # Special case: no change.
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
+# A tab’s memory of a gigabyte or more, shown to one decimal place.
+about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
 
 ## Duration units
 
