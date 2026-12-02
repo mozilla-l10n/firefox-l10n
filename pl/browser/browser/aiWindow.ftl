@@ -446,7 +446,7 @@ ai-smart-form-fill-other-tabs-heading = Pozostałe karty
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
-    .aria-label = Przełącz wybór kart dla „{ $tabTitle }”
+    .aria-label = Przełącz wybór karty „{ $tabTitle }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Anuluj
 ai-smart-form-fill-accept-tab-select-button =
