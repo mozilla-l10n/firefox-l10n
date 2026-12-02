@@ -1287,7 +1287,7 @@ sync-choose-what-to-sync-dialog5 =
     .buttonlabelextra2 = Se déconnecter…
     .buttonaccesskeyaccept = E
     .buttonaccesskeyextra2 = D
-    .style = min-width: 37em;
+    .style = min-width: 39em;
     .title = Gérer les éléments synchronisés sur cet appareil
 
 ## The device name controls.
