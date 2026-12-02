@@ -67,8 +67,8 @@ nsis-file-error-no-ignore =
     
     { $FilePath }
     
-    Clique em "Tentar novamente", ou
-    em "Cancelar" para parar a instalação.
+    Clique em “Tentar novamente”, ou
+    em “Cancelar” para parar a instalação.
 nsis-cant-write = Não é possível escrever:{ " " }
 nsis-copy-failed = Falha na cópia
 nsis-copy-to = Copiar para{ " " }

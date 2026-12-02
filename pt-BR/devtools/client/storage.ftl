@@ -35,7 +35,7 @@ storage-variable-view-search-box =
     .placeholder = Filtrar valores
 # Add Item button title
 storage-add-button =
-    .title = Adicionar Item
+    .title = Adicionar item
 storage-delete-all-button =
     .title = Excluir tudo
 # Refresh button title
@@ -57,7 +57,7 @@ storage-context-menu-delete =
     .label = Excluir “{ $itemName }”
 # Context menu action to add an item
 storage-context-menu-add-item =
-    .label = Adicionar Item
+    .label = Adicionar item
 # Context menu action to delete all storage items from a given host
 # Variables:
 #   $host (String) - Host for which we want to delete the items

@@ -32,8 +32,8 @@ inactive-css-not-flex-item = <strong>{ $property }</strong> não tem efeito nest
 inactive-css-not-flex-container = <strong>{ $property }</strong> não tem efeito neste elemento, pois não é um flex container.
 inactive-css-not-inline-or-tablecell = <strong>{ $property }</strong> não tem efeito neste elemento, pois não é um elemento inline nem de table-cell.
 inactive-css-first-line-pseudo-element-not-supported = Não há suporte para <strong>{ $property }</strong> em pseudo-elementos ::first-line.
-inactive-css-first-letter-pseudo-element-not-supported = Não há suporte para<strong>{ $property }</strong> em pseudo-elementos ::first-letter.
-inactive-css-placeholder-pseudo-element-not-supported = Não há suporte para<strong>{ $property }</strong> em pseudo-elementos ::placeholder.
+inactive-css-first-letter-pseudo-element-not-supported = Não há suporte para <strong>{ $property }</strong> em pseudo-elementos ::first-letter.
+inactive-css-placeholder-pseudo-element-not-supported = Não há suporte para <strong>{ $property }</strong> em pseudo-elementos ::placeholder.
 inactive-css-property-because-of-display = <strong>{ $property }</strong> não tem efeito neste elemento, pois tem um display de <strong>{ $display }</strong>.
 inactive-css-not-display-block-on-floated-2 = O valor de <strong>display</strong> foi alterado pelo mecanismo para <strong>{ $display }</strong> porque o elemento é <strong>floated</strong>.
 inactive-css-only-non-grid-or-flex-item = <strong>{ $property }</strong> não tem efeito porque não pode ser usado em itens de grid ou flex.
@@ -56,7 +56,7 @@ inactive-css-border-image = <strong>{ $property }</strong> não tem efeito sobre
 inactive-css-resize = <strong>{ $property }</strong> não tem efeito sobre este elemento, pois só pode ser aplicado a elementos com valor de overflow diferente de 'visible' e em determinados elementos substituídos, como alguns textarea.
 inactive-css-ruby-element = <strong>{ $property }</strong> não tem efeito sobre este elemento, pois é um elemento ruby. Seu tamanho é determinado pelo tamanho da fonte do texto ruby.
 inactive-css-highlight-pseudo-elements-not-supported = Não há suporte para <strong>{ $property }</strong> em pseudo-elementos de destaque.
-inactive-css-cue-pseudo-element-not-supported = Não há suporte para<strong>{ $property }</strong> em pseudo-elementos ::cue.
+inactive-css-cue-pseudo-element-not-supported = Não há suporte para <strong>{ $property }</strong> em pseudo-elementos ::cue.
 inactive-css-at-position-try-not-supported = Não há suporte para <strong>{ $property }</strong> em regras <strong>@position-try</strong>.
 # Variables:
 #   $lineCount (integer) - The number of lines the element has.

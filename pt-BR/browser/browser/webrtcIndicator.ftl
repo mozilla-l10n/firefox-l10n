@@ -141,7 +141,7 @@ webrtc-allow-share-screen-with-file = Permitir que este arquivo local veja sua t
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
 webrtc-allow-share-speaker-with-file = Permitir que este arquivo local use outras saídas de áudio?
-webrtc-allow-share-camera-and-microphone-with-file = Permitir que este arquivo local use sua câmera e  microfone?
+webrtc-allow-share-camera-and-microphone-with-file = Permitir que este arquivo local use sua câmera e microfone?
 webrtc-allow-share-camera-and-audio-capture-with-file = Permitir que este arquivo local use sua câmera e ouça áudio desta aba?
 webrtc-allow-share-screen-and-microphone-with-file = Permitir que este arquivo local use seu microfone e veja sua tela?
 webrtc-allow-share-screen-and-audio-capture-with-file = Permitir que este arquivo local ouça áudio desta aba e veja sua tela?
