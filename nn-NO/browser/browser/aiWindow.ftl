@@ -384,6 +384,10 @@ aiwindow-starter-dismiss =
 
 ## Single-page onboarding
 
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    Den samarbeider med deg for å få ting gjort.
+    Planlegg, samanlikn, utforsk og mykje meir.
 smartwindow-onboarding-title = La oss tilpasse han for deg
 smartwindow-onboarding-model-label = Vel KI-modell
 smartwindow-onboarding-model-auto = Automatisk
