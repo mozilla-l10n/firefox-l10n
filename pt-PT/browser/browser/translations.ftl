@@ -125,7 +125,7 @@ translations-panel-revisit-to-label = Traduzir para
 
 translations-manage-header = Traduções
 translations-manage-settings-button =
-    .label = Definições...
+    .label = Definições…
     .accesskey = D
 translations-manage-intro-2 = Defina as preferências de tradução e o seu idioma do site e controle os idiomas transferidos para a tradução off-line.
 translations-manage-download-description = Transferir idiomas para a tradução offline.
