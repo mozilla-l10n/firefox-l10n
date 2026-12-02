@@ -94,10 +94,15 @@ ipprotection-location-selection-callout-secondary-button = No ahora
 
 ## VPN for Android promo callout
 
-ipprotection-android-promo-callout-primary-button = Entendido
+ipprotection-android-promo-callout-title = Lleva la VPN integrada a donde vayas con Android
+ipprotection-android-promo-callout-description = Escanea el código QR para descargar { -brand-product-name } para Android, y activa la VPN integrada para mayor privacidad cuando navegas fuera de casa. Próximamente disponible para iOS.
+ipprotection-android-promo-callout-primary-button = OK
 
 ## Feature discovery callout message advertising a feature where the user can turn on the VPN for specific sites only
 
+# Here 'browse on' means continue browsing
+ipprotection-site-inclusions-callout-title-existing-users = Configura reglas para la VPN integrada, y continúa navegando
+ipprotection-site-inclusions-callout-title-lapsed-users = Prueba la VPN integrada, y actívala sitio por sitio
 ipprotection-site-inclusions-callout-secondary-button-existing-users = Ahora no
 ipprotection-site-inclusions-callout-secondary-button-lapsed-users = No ahora
 
