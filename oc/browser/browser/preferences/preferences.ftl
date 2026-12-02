@@ -803,6 +803,7 @@ autofill-payment-methods-add-button = Metòdes de pagament novèls
 addresses-list-header =
     .label = Adreças
 autofill-addresses-add-button = Apondre una adreça novèla
+autofill-passports-add-button = Apondre un senhal novèl
 
 ## Privacy Section - History
 

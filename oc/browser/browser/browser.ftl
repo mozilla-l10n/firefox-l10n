@@ -236,6 +236,8 @@ quickactions-downloads2 = Mostrar los telecargaments
 quickactions-cmd-downloads = telecargaments
 # Opens about:addons page in the extensions section
 quickactions-extensions = Gerir las extensions
+# Opens SUMO home page
+quickactions-help = Ajuda de { -brand-product-name }
 # Opens the devtools web inspector
 quickactions-inspector2 = Dobrir las aisinas de desvolopament
 # Opens about:logins

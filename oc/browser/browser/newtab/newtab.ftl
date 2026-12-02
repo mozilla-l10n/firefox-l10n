@@ -163,6 +163,7 @@ newtab-menu-content-tooltip =
 ## Context Menu: These strings are displayed in a context menu and are meant as a call to action for a given page.
 
 newtab-menu-edit-topsites = Modificar
+newtab-menu-add-topsite = Apondre un acorchi novèl
 newtab-menu-open-new-window = Dobrir lo ligam dins una fenèstra novèla
 newtab-menu-open-new-private-window = Dobrir lo ligam dins una fenèstra privada
 newtab-menu-dismiss = Tirar
@@ -435,6 +436,12 @@ newtab-activation-window-message-customization-focus-message = Causissètz un fo
 
 ## Strings for the Clock widget
 
+# "Add new clock" is an icon-only button in the widget toolbar — the
+# attributes are consumed as tooltip/screen-reader label only. The button
+# never renders visible text.
+newtab-clock-widget-button-add =
+    .aria-label = Apondre un relòtge novèl
+    .title = Apondre un relòtge novèl
 # Curated World Clock city names. The value is the city name shown on the
 # clock; translate to your locale's usual spelling for the city.
 newtab-clock-city-us-new-york = Nòva York
