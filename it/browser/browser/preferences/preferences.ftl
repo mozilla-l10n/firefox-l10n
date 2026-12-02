@@ -797,6 +797,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Navigazione
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Accessibilità
 preferences-default-zoom-select =
@@ -911,6 +914,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Estensione ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Pagina iniziale personalizzata
 home-custom-homepage-subpage =
     .heading = Pagina iniziale personalizzata
@@ -926,6 +932,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Siti che hai salvato oppure visitato
 home-prefs-shortcuts-by-option-sponsored =
     .label = Scorciatoie sponsorizzate
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Storie consigliate
 home-prefs-recommended-by-description-generic = Contenuti eccezionali curati dalla famiglia di prodotti { -brand-product-name }
@@ -1190,6 +1199,11 @@ sync-signedin-login-failure = Accedi per riattivare la connessione con { $email 
 sync-signedin-login-failure2 =
     .description = Accedi di nuovo per riconnetterti e iniziare a sincronizzare i tuoi dati.
     .label = Sei disconnesso da { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1459,6 +1473,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Ulteriori informazioni
 forms-windows-sso-desc = Gestisci account nelle impostazioni del dispositivo
 windows-passkey-settings-label = Gestisci passkey nelle impostazioni di sistema
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Ottieni assistenza per proteggere le tue informazioni online in { -brand-short-name }.
     .label = Impostazioni pannello privacy
@@ -1596,28 +1613,6 @@ payment-moz-box-item-with-security-code-3 =
 #     on the card network (for example: CVV)
 payment-moz-box-item-security-code-only-3 =
     .description = { $securityCode } salvato
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself: "•••" stands for the hidden code, so keep it as is rather than
-# translating it into words.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-with-security-code-2 =
-    .description = { $expDate } | { $securityCode } •••
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item-with-security-code-2 for a card that has
-# a saved security code but no expiry date to show alongside it. "•••" stands for
-# the hidden code.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-security-code-only-2 =
-    .description = { $securityCode } •••
     .label = { $cardNumber }
 addresses-group =
     .label = Indirizzi e altri dati
@@ -1841,6 +1836,9 @@ content-blocking-fingerprinters = Fingerprinter
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Fingerprinter conosciuti e sospetti
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = La Protezione totale per i cookie isola i cookie del sito in cui ti trovi. In questo modo non è possibile utilizzarli per seguirti da un sito all’altro.
 content-blocking-etp-standard-tcp-rollout-learn-more = Ulteriori informazioni
