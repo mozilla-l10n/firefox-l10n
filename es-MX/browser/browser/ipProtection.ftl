@@ -207,6 +207,16 @@ ipprotection-locations-subview-promo =
     .heading = Lleva tu protección más allá con { -mozilla-vpn-brand-name }
     .message = Elige entre más de 300 ubicaciones y protege todas tus apps hasta en 5 dispositivos.
 ipprotection-locations-subview-promo-button = Obtén { -mozilla-vpn-brand-name }
+# Variables:
+#   $count (number) - The number of additional VPN locations available after setting Firefox as the default browser
+ipprotection-locations-subview-set-default-promo =
+    .heading = Más ubicaciones, mayor protección.
+    .message =
+        { $count ->
+            [one] Establece { -brand-short-name } como navegador predeterminado y obtén { $count } ubicación VPN adicional. Así, todos tus vínculos se abrirán aquí, con la VPN integrada.
+           *[other] Establece { -brand-short-name } como navegador predeterminado y obtén { $count } ubicaciones VPN adicionales. Así, todos tus vínculos se abrirán aquí, con la VPN integrada.
+        }
+ipprotection-locations-subview-set-default-promo-button = Abrir vínculos con { -brand-short-name }
 
 ## VPN paused state
 
@@ -243,15 +253,31 @@ ipprotection-message-bandwidth-warning =
 ipprotection-message-bandwidth-warning-mb =
     .heading = Acercándose el límite de tu VPN
     .message = Te quedan { $usageLeft } GB de { $maxUsage } GB este mes.
+# Variables
+#   $additionalLocationsCount (number) - The number of additional VPN locations now available
+ipprotection-message-default-browser-confirmation =
+    .heading =
+        { $additionalLocationsCount ->
+            [one] Ahora tienes { $additionalLocationsCount } ubicación VPN adicional
+           *[other] Ahora tienes { $additionalLocationsCount } ubicaciones VPN adicionales
+        }
+    .message = Gracias por usar siempre { -brand-short-name }. Hemos ampliado tu lista de ubicaciones desde las que puedes navegar.
 ipprotection-message-continuous-onboarding-intro = Activa la VPN para ocultar tu ubicación y agregar cifrado adicional a tu navegación.
 ipprotection-message-continuous-onboarding-autostart = <a data-l10n-name="setting-link">Configura la VPN para que se active</a> cada vez que abras { -brand-short-name } y así tener una capa extra de protección.
 ipprotection-message-continuous-onboarding-site-settings = { -brand-short-name } recordará qué sitios web has configurado para usar la VPN. Puedes actualizar estos <a data-l10n-name="setting-link">ajustes</a> en cualquier momento.
 confirmation-hint-ipprotection-navigated-to-excluded-site = La VPN está desactivada para este sitio
+confirmation-hint-ipprotection-navigated-to-included-site = La VPN está activada para este sitio
 ipprotection-open-button = Abrir { -brand-product-name }
 ipprotection-come-back-title = Regresa para probar la VPN integrada
 ipprotection-message-body-hide-location = Oculta tu ubicación real cuando navegas en { -brand-product-name } para tener mayor control y privacidad.
 ipprotection-connection-status-generic-error-title-1 = No se pudo conectar a la VPN
     .aria-label = No se pudo conectar a la VPN
+ipprotection-connection-status-try-again-button = Reintentar
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn = Continuar sin VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title = Reintentando conectar…
+    .aria-label = Reintentando conectar…
 
 ## IP Protection bandwidth callouts
 
