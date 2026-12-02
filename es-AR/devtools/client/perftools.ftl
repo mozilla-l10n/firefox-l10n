@@ -30,9 +30,9 @@ perftools-description-intro =
     Las grabaciones inician <a> el profiler.firefox.com </a> en una nueva pestaña. Todos los datos se almacenan
     localmente, pero puede optar por cargarlo para compartirlo.
 perftools-description-local-build =
-    Si está perfilando una compilación que hecha por usted mismo en esta
+    Si está perfilando una compilación que fue hecha por usted mismo en esta
     máquina, agregue el objdir de la misma a la lista de abajo para que
-    pueda utilizarse para buscar información del símbolo.
+    pueda utilizarse para buscar información de símbolos.
 perftools-pick-local-build-directory = Seleccionar directorio de compilación
 
 ## The controls for the interval at which the profiler samples the code.

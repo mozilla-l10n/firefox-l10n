@@ -123,6 +123,7 @@ unauthenticated-vpn-title = Prueba la VPN integrada de { -brand-product-name }
 unauthenticated-hide-location-message-3 = <a data-l10n-name="learn-more-vpn">Oculta tu ubicación</a> mientras navegas en { -brand-product-name }.
 unauthenticated-private-location-message = Ayuda <a data-l10n-name="learn-more-vpn">a mantener tu ubicación privada</a> en { -brand-product-name }.
 unauthenticated-choose-location-message-1 = Elige entre varias ubicaciones o deja que { -brand-product-name } seleccione la más rápida.
+unauthenticated-site-rules-message = Elige qué sitios usan la VPN y cuáles no.
 unauthenticated-get-started = Comenzar
 unauthenticated-terms-of-service-privacy-notice = Al continuar, aceptas los <a data-l10n-name="vpn-terms-of-service">Términos de servicio</a> y el <a data-l10n-name="vpn-privacy-notice">Aviso de privacidad</a>.
 site-exclusion-toggle-enabled-1 =
@@ -132,6 +133,20 @@ site-exclusion-toggle-disabled-1 =
     .aria-label = La VPN está desactivada para este sitio
     .label = Utiliza VPN para este sitio
 site-exclusion-toggle-description = ¿El sitio no funciona? Intenta desactivar la VPN.
+# Manages rules for VPN to turn on or off automatically for certain websites
+site-rules-manage-rules-link-text = Configurar reglas de VPN
+# Heading for user defined rules on VPN usage for particular websites
+site-rules-status-heading = Regla configurada
+# Used in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-description-exclusion = VPN desactivada para este sitio
+# Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-description-inclusion = VPN activada para este sitio
+# Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
+# Variables
+#   $website (string) - The host of the current website (e.g. "example.com")
+site-rules-inclusion-prompt =
+    .heading = ¿Activar siempre la VPN al visitar { $website }
+    .message = Puedes ajustar tus reglas de VPN en cualquier momento en la sección ajustes.
 ipprotection-settings-link =
     .label = Ajustes
 
@@ -143,17 +158,28 @@ ipprotection-button-turn-vpn-off = Desactivar VPN
 # a page from an excluded site.
 ipprotection-button-turn-vpn-off-excluded-site = Desactivar la VPN en todas partes
 # Button to turn on the VPN
+ipprotection-button-turn-vpn-on-1 = Activar
+# Button to turn on the VPN
 ipprotection-button-turn-vpn-on = Activar VPN
 # Button while VPN is connecting
-ipprotection-button-connecting = Encendiendo…
+ipprotection-button-connecting = Activando…
 ipprotection-connection-status-connected-1 = VPN activada
     .aria-label = VPN activada
-ipprotection-connection-status-disconnected-1 = La VPN está desactivada
-    .aria-label = La VPN está desactivada
-ipprotection-connection-status-excluded-1 = La VPN está desactivada para este sitio
-    .aria-label = La VPN está desactivada para este sitio
+ipprotection-connection-status-disconnected-1 = VPN desactivada
+    .aria-label = VPN desactivada
+ipprotection-connection-status-excluded-1 = VPN desactivada para este sitio
+    .aria-label = VPN desactivada para este sitio
 ipprotection-connection-status-connecting-1 = La VPN se está conectando…
     .aria-label = La VPN se está conectando…
+# Button to turn off the VPN
+ipprotection-button-turn-vpn-off-1 = Desactivar
+
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
+# Variables
+#   $endDate (date) - The date the promotion ends, formatted as month and day (e.g. "January 31")
+ipprotection-unlimited-bandwidth-promo = Ancho de banda ilimitado hasta { DATETIME($endDate, day: "numeric", month: "long") }
+ipprotection-unlimited-bandwidth-upgraded = Ancho de banda ilimitado
 
 ## Location controls
 
