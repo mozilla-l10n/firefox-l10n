@@ -634,6 +634,8 @@ welcome-back-onboarding-card-tilebutton-label = Provi
 
 ## New Tab Onboarding cards
 
+hnt-card-default-primary-button = Malfermi ligilojn per { -brand-short-name }
+hnt-card-pin-header = Tenu { -brand-short-name } je alklako
 hnt-card-pin-body =
     { PLATFORM() ->
         [macos] Reiru al la protektita retumo el via Dock.

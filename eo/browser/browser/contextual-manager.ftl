@@ -355,6 +355,13 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [1] Jes, forigi pasvorton
        *[other] Yes, remove passwords
     }
+# Checkbox label to confirm the deletion of saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-passwords-checkbox =
+    { $total ->
+        [1] Jes, forigi pasvorton
+       *[other] Jes, forigi pasvortojn
+    }
 # This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
 contextual-manager-primary-password-reauth-header = Tajpu vian ĉefan pasvorton por vidi konservitajn pasvortojn.
 # This string informs the user their primary password is used to authenticate and access their passwords
