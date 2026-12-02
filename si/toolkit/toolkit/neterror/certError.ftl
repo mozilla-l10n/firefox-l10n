@@ -83,4 +83,4 @@ certerror-mitm-title = { -brand-short-name } ආරක්‍ෂිතව මෙ�
 
 ## Felt Privacy V1 Strings
 
-fp-certerror-what-can-you-do = ඔබට මේ ගැන කුමක් කළ හැකිද?
+fp-certerror-what-can-you-do = මේ ගැන ඔබට කුමක් කළ හැකිද?
