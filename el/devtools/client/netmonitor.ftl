@@ -39,3 +39,52 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Ολοκλήρωση: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Συνολικός χρόνος που απαιτείται για τη φόρτωση όλων των αιτημάτων
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Αντιγραφή τιμής
+    .accesskey = Α
+network-request-list-copy-url =
+    .label = Αντιγραφή URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Αντιγραφή παραμέτρων URL
+    .accesskey = Π
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Αντιγραφή δεδομένων { $method }
+    .accesskey = δ
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Αντιγραφή ως cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Αντιγραφή ως cURL (Windows)
+    .accesskey = W
+network-request-list-copy-as-curl-posix =
+    .label = Αντιγραφή ως cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Αντιγραφή ως PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Αντιγραφή ως «Λήψη»
+    .accesskey = Λ
+network-request-list-copy-request-headers =
+    .label = Αντιγραφή κεφαλίδων αιτήματος
+    .accesskey = Τ
+network-request-list-copy-response-headers =
+    .label = Αντιγραφή κεφαλίδων απόκρισης
+    .accesskey = Π
+network-request-list-copy-response =
+    .label = Αντιγραφή απάντησης
+    .accesskey = Α
+network-request-list-copy-image-as-data-uri =
+    .label = Αντιγραφή εικόνας ως URI δεδομένων
+    .accesskey = Ε
