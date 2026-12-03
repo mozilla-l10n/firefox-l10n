@@ -61,6 +61,83 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = Copïo Data { $method }
     .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Copïo fel cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Copïo fel cURL (Windows)
+    .accesskey = W
+network-request-list-copy-as-curl-posix =
+    .label = Copïo fel cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Copïo fel PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Copïo fel Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Copïo'r Penynnau Gofyn
+    .accesskey = P
+network-request-list-copy-response-headers =
+    .label = Copïo Penynnau Ymateb
+    .accesskey = P
+network-request-list-copy-response =
+    .label = Copïo'r Ymateb
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Copïo Delwedd fel Data URI
+    .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = Copïo Popeth fel HAR
+    .accesskey = O
+network-request-list-save-as-har =
+    .label = Cadw Fel HAR
+    .accesskey = H
+network-request-list-save-all-as-har =
+    .label = Cadw Popeth fel HAR
+    .accesskey = H
 network-request-list-save-response-as =
     .label = Cadw Ymateb Fel
     .accesskey = f
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Ail anfon
+    .accesskey = a
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Golygu ac Ail anfon
+    .accesskey = G
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = Rhwystro URL
+    .accesskey = R
+network-request-list-unblock-url =
+    .label = Dad-rwystro URL
+    .accesskey = D
+network-request-list-set-override =
+    .label = Gosod Diystyru Rhwydwaith
+    .accesskey = D
+network-request-list-remove-override =
+    .label = Dileu Diystyru Rhwydwaith
+    .accesskey = D
+network-request-list-open-in-new-tab =
+    .label = Agor mewn Tab Newydd
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = Agor yn y Dadfygiwr
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = Agor yn y Golygydd Arddull
+    .accesskey = A
+network-request-list-start-performance-analysis =
+    .label = Cychwyn Dadansoddi Perfformiad…
+    .accesskey = A
+network-request-list-use-as-fetch-in-console =
+    .label = Defnyddio fel Fetch i=yn y Consol
+    .accesskey = F
