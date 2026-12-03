@@ -479,6 +479,25 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = បង្អួច​ឯកជន​ថ្មី
+    .tooltiptext = បើក​បង្អួច​ការ​រុករក​ឯកជន​ថ្មី
+toolbar-button-history-without-shortcut =
+    .label = ប្រវត្តិ
+    .tooltiptext = បង្ហាញ​ប្រវត្តិ​របស់​អ្នក
+toolbar-button-find-without-shortcut =
+    .label = រក
+    .tooltiptext = ស្វែងរក​ក្នុង​ទំព័រ​នេះ
+toolbar-button-developer-without-shortcut =
+    .label = អ្នក​អភិវឌ្ឍន៍
+    .tooltiptext = បើក​ឧបករណ៍​អ្នក​អភិវឌ្ឍន៍​តំបន់​បណ្ដាញ
+toolbar-button-zoom-out-without-shortcut =
+    .label = បង្រួម
+    .tooltiptext = បង្រួម
+toolbar-button-zoom-reset-without-shortcut-tooltip = កំណត់​កម្រិត​ពង្រីក​ឡើង​វិញ
+toolbar-button-zoom-in-without-shortcut =
+    .label = ពង្រីក
+    .tooltiptext = ពង្រីក
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
