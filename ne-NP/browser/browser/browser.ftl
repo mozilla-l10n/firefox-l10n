@@ -125,6 +125,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = यो पृष्ठ बुकमार्क गर्नुहोस् ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = यो बुकमार्क सम्पादन गर्नुहोस्
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = यो पृष्ठ बुकमार्क गर्नुहोस्
 
 ## URLbar context menu
 
@@ -787,7 +794,7 @@ toolbar-button-save-page-without-shortcut =
     .tooltiptext = यस पृष्ठ लाई सङ्ग्रह गर्नुहोस्
 toolbar-button-open-file-without-shortcut =
     .label = फाइल खोल्नुहोस्
-    .tooltiptext =  फाइल खोल्नुहोस्
+    .tooltiptext = फाइल खोल्नुहोस्
 toolbar-button-new-private-window-without-shortcut =
     .label = नयाँ निजी सञ्झ्याल
     .tooltiptext = एउटा नयाँ निजी ब्राउजिङ्ग सञ्झ्याल खोल्नुहोस्
