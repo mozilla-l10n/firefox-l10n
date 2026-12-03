@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Avaa uudelleen suljetut välilehdet
         }
     .accesskey = d
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Ota pystysuuntaiset välilehdet käyttöön
+    .accesskey = O
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Poista pystysuuntaiset välilehdet käytöstä
+    .accesskey = P
+toolbar-context-customize-sidebar2 =
+    .label = Mukauta sivupalkkia
+    .accesskey = M
 toolbar-context-turn-on-vertical-tabs =
     .label = Ota pystysuuntaiset välilehdet käyttöön
 toolbar-context-turn-off-vertical-tabs =
