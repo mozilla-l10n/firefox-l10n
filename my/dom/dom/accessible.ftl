@@ -14,9 +14,15 @@
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
 a11y-landmark-main = အဓိက
+a11y-landmark-navigation = လမ်းညွှန်
+a11y-landmark-search = ရှာရန်
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = အသုံးပြုပရိုဂရမ်
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = စာသား ရှာဖွေရန် နေရာ
 a11y-role-alert = အချက်ပေး
 a11y-role-alert-dialog = အချက်ပေး
 a11y-role-article = ဆောင်းပါး
