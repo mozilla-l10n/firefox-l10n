@@ -29,6 +29,26 @@ a11y-role-tab = ներդիրը
 a11y-role-term = տերմինը
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = որոշիչը
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = որոնել տեքստի դաշտում
+a11y-role-alert = տագնապ
+a11y-role-alert-dialog = զգուշացման երկխոսություն
+a11y-role-dialog = երկխոսություն
+a11y-role-article = հոդված
+a11y-role-document = փաստաթուղթ
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = պատկեր
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = վերնագիր
+a11y-role-log = գրքույկ
+a11y-role-marquee = վազող տող
+a11y-role-math = մաթ
+a11y-role-note = նշում
+a11y-role-status = հավելվածի կարգավիճակ
+a11y-role-timer = ժամաչափ
+a11y-role-tooltip = գործիքահուշ
+a11y-role-separator = բաժանիչ
+a11y-role-tab-panel = ներդիրի վահանակ
 
 ## Values reported to accessibility clients.
 
