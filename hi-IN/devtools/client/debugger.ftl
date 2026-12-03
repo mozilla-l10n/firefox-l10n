@@ -128,6 +128,12 @@ debugger-download-file =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = सब समेटें
+    .accesskey = c
+debugger-source-tree-expand-all =
+    .label = सभी का विस्तार करें
+    .accesskey = e
 debugger-source-tree-set-directory-root =
     .label = निर्देशिका रूट सेट करें
     .accesskey = r
