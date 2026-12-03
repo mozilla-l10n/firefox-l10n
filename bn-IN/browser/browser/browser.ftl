@@ -427,6 +427,19 @@ toolbar-button-paste =
     .label = পেস্ট করুন
     .tooltiptext = পেস্ট করুন ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = পেজ সংরক্ষণ করুন
+    .tooltiptext = পেজ সংরক্ষণ করুন
+toolbar-button-open-file-without-shortcut =
+    .label = ফাইল খুলুন
+    .tooltiptext = ফাইল খুলুন
+toolbar-button-new-private-window-without-shortcut =
+    .label = নতুন ব্যক্তিগত উইন্ডো
+    .tooltiptext = নতুন ব্যক্তিগত উইন্ডো খুলুন
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -528,6 +541,11 @@ navbar-downloads =
 navbar-print =
     .label = প্রিন্ট করুন
     .tooltiptext = এই পৃষ্ঠা প্রিন্ট করুন… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = প্রিন্ট করুন
+    .tooltiptext = এই পৃষ্ঠা প্রিন্ট করুন…
 navbar-home =
     .label = হোম
     .tooltiptext = { -brand-short-name } হোম পেজ
