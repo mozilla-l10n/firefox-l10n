@@ -574,6 +574,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Cửa sổ trình duyệt hiển thị các thẻ dưới dạng các biểu tượng nhỏ dọc theo cạnh màn hình, trong một thanh lề thu gọn.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = Bạn luôn có quyền lựa chọn sử dụng AI
+onboarding-refresh-ai-killswitch-use-label = Sử dụng tính năng AI của { -brand-short-name }
+onboarding-refresh-ai-killswitch-use-body = Tính năng dịch thuật tích hợp, hỗ trợ sắp xếp các thẻ và nhiều hơn nữa.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Tính năng dịch thuật tích hợp, hỗ trợ sắp xếp các thẻ và nhiều hơn nữa.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Tính năng dịch thuật tích hợp, hỗ trợ sắp xếp các thẻ và nhiều hơn nữa.
+onboarding-refresh-ai-killswitch-block-label = Chặn các tính năng AI của { -brand-short-name }
+onboarding-refresh-ai-killswitch-block-body = Ẩn các tính năng AI và cửa sổ bật lên giới thiệu chúng.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Ẩn các tính năng AI và cửa sổ bật lên giới thiệu chúng.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Ẩn các tính năng AI và cửa sổ bật lên giới thiệu chúng.
+onboarding-refresh-ai-killswitch-block-notice = Kiểm soát trí tuệ nhân tạo (AI) không ảnh hưởng đến kết quả tìm kiếm của Google hoặc các tính năng AI trên các trang web bạn truy cập.
+onboarding-refresh-ai-killswitch-block-notice-link = Xem thêm chi tiết
+onboarding-refresh-primary-button-save-start = Lưu và bắt đầu duyệt
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Chọn một mô hình AI cho thanh lề của bạn
+onboarding-refresh-dont-use-model-choice = Không sử dụng AI trong thanh lề { -brand-short-name }
 
 ## Smart window switcher callout
 

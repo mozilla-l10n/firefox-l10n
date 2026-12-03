@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> kiểm soát cách { -brand-short-name } kết nối với Internet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> kiểm soát cài đặt DNS qua HTTPS của bạn.
 
 ## Preferences UI Search Results
 
@@ -287,6 +290,23 @@ containers-disable-alert-ok-button = Đóng { $tabCount } thẻ trong ngăn ch�
 ##
 
 containers-disable-alert-cancel-button = Tiếp tục bật
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Xoá ngăn chứa { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs = { -brand-short-name } sẽ đóng { $tabCount } thẻ đang mở trong ngăn chứa này và xoá cookie cũng như dữ liệu trang web. Bạn sẽ bị đăng xuất khỏi các trang web bạn đang sử dụng ở đó.
+containers-delete-alert-msg = { -brand-short-name } sẽ xoá cookie và dữ liệu trang web của ngăn chứa này. Bạn sẽ bị đăng xuất khỏi các trang web mà bạn đã sử dụng ở đó.
+containers-delete-alert-ok-button = Xoá
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Lịch sử duyệt web từ ngăn chứa này sẽ được lưu trữ bên ngoài các ngăn chứa khác trừ khi bạn chọn xoá nó.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox = Đồng thời xoá lịch sử duyệt web khỏi ngăn chứa này ({ $pageCount } trang)
 containers-remove-alert-title = Xóa ngăn chứa này?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
