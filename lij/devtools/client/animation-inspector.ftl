@@ -11,6 +11,19 @@
 ## timeline. Durations are formatted with animation-inspector-time-seconds
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
+# Variables:
+#   $delay (String) - The delay of the animation.
+animation-inspector-tooltip-delay = Ritardo: { $delay }
+# Variables:
+#   $endDelay (String) - The end delay of the animation.
+animation-inspector-tooltip-end-delay = Fine ritardo: { $endDelay }
+# Variables:
+#   $rate (Number) - The playback rate of the animation (e.g. 2).
+animation-inspector-tooltip-playback-rate = Velocitæ de riproduçion: { $rate }
+# Variables:
+#   $count (Number|String) - The number of times the animation is set to
+#   repeat, or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-count = Ripetiçion: { $count }
 # The easing that applies to a whole iteration of the animation, as opposed to
 # the easing that applies between keyframes.
 # Variables:
@@ -29,6 +42,12 @@ animation-inspector-tooltip-direction = Direçion: { $direction }
 
 ##
 
+# Displayed in the tooltip when hovering over an animation in the timeline.
+# Variables:
+#   $iterationStart (Number) - The original iteration start value (e.g. 0.5).
+#   $time (String) - The time of the iteration start, formatted with
+#   animation-inspector-time-seconds (e.g. 0.5s), or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-start = Iniçio interaçion: { $iterationStart } ({ $time }s)
 
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
@@ -49,6 +68,9 @@ animation-inspector-script-animation-unnamed = Animaçion do Script
 
 ##
 
+# Displayed instead of a duration or a number of repeats when the value is
+# infinite.
+animation-inspector-infinity = ∞
 # Duration in seconds, displayed in the tooltip of an animation.
 # Variables:
 #   $time (Number) - The duration in seconds (e.g. 1.5).
