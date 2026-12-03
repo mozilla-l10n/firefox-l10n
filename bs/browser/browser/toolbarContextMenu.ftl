@@ -31,6 +31,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Otvori zatvorene tabove
         }
     .accesskey = z
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Uključi vertikalne tabove
+    .accesskey = U
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Isključite vertikalne tabove
+    .accesskey = s
+toolbar-context-customize-sidebar2 =
+    .label = Prilagodi bočnu traku
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Uključi vertikalne tabove
 toolbar-context-turn-off-vertical-tabs =
