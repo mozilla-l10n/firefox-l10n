@@ -41,6 +41,10 @@ a11y-landmark-region = リージョン
 a11y-landmark-main = メイン
 a11y-landmark-navigation = ナビゲーション
 a11y-landmark-search = 検索
+# The role description for a section footer.
+a11y-role-section-footer = セクションのフッター
+# The role description for a section header.
+a11y-role-section-header = セクションのヘッダー
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
@@ -85,3 +89,8 @@ a11y-role-summary = 要約
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = 赤 { $red }%、緑 { $green }%、青 { $blue }%
