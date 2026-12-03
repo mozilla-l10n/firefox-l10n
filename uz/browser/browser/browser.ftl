@@ -101,6 +101,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Sahifani xatcho‘pga qo‘shish ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Ushbu xatcho‘pni tahrirlash
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Sahifani xatcho‘pga qo‘shish
 
 ## URLbar context menu
 
@@ -696,7 +703,7 @@ navbar-print =
 # removed, for example in about:keyboard.
 navbar-print-without-shortcut =
     .label = Chop qilish
-    .tooltiptext =  sahifasini chop qilish
+    .tooltiptext = sahifasini chop qilish
 navbar-home =
     .label = Uy
     .tooltiptext = { -brand-short-name } bosh sahifasi
