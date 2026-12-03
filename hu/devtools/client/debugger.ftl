@@ -92,6 +92,9 @@ debugger-editor-enable-breakpoint =
 debugger-editor-disable-breakpoint =
     .label = Töréspont letiltása
     .accesskey = l
+debugger-editor-remove-breakpoints-on-line =
+    .label = Töréspontok eltávolítása a sorban
+    .accesskey = l
 debugger-editor-enable-breakpoints-on-line =
     .label = Töréspontok engedélyezése a sorban
     .accesskey = L
@@ -125,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Sorok figyelembe vétele
     .accesskey = v
+debugger-editor-jump-to-generated-location =
+    .label = Ugrás a(z) generált helyére
+    .accesskey = U
+debugger-editor-jump-to-original-location =
+    .label = Ugrás a(z) eredeti helyére
+    .accesskey = U
 debugger-editor-add-watch-expression =
     .label = Figyelőkifejezés hozzáadása
     .accesskey = F
@@ -153,12 +162,19 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Forrás URI másolása
     .accesskey = F
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Megjelenítés fában
+    .accesskey = f
 debugger-ignore-source =
     .label = A forrás figyelmen kívül hagyása
     .accesskey = k
 debugger-unignore-source =
     .label = A forrás figyelembe vétele
     .accesskey = v
+debugger-download-file =
+    .label = Fájl letöltése
+    .accesskey = F
 
 ## Context menu of a source tab.
 
@@ -171,9 +187,16 @@ debugger-tab-close-others =
 debugger-tab-close-to-end =
     .label = Jobbra lévő lapok bezárása
     .accesskey = J
+debugger-tab-close-all =
+    .label = Összes lap bezárása
+    .accesskey = e
 debugger-tab-unignore-source =
     .label = A forrás figyelembe vétele
     .accesskey = k
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Forrás csinosítása
+    .accesskey = n
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
