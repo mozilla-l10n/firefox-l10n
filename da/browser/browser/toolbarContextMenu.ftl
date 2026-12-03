@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Åbn lukkede faneblade igen
         }
     .accesskey = d
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Slå lodrette faneblade til
+    .accesskey = S
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Slå lodrette fanebade fra
+    .accesskey = S
+toolbar-context-customize-sidebar2 =
+    .label = Tilpas sidepanel
+    .accesskey = T
 toolbar-context-turn-on-vertical-tabs =
     .label = Slå lodrette faneblade til
 toolbar-context-turn-off-vertical-tabs =
