@@ -47,6 +47,10 @@ a11y-role-note = not
 a11y-role-status = uygulama durumu
 # The role description for the HTML mark element.
 a11y-role-highlight = vurgula
+# The role description for the HTML details element.
+a11y-role-details = ayrıntılar
+# The role description for the HTML summary element.
+a11y-role-summary = özet
 
 ## Values reported to accessibility clients.
 
