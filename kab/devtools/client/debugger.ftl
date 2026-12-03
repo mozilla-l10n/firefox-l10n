@@ -107,6 +107,12 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-jump-to-generated-location =
+    .label = Ddu ar wadig Ittwasurew
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Ddu ar wadig Aneẓli
+    .accesskey = m
 debugger-editor-evaluate-in-console =
     .label = Kemmel deg Kunsul
     .accesskey = K
