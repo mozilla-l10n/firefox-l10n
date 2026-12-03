@@ -1487,6 +1487,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Imprimir
     .tooltiptext = Imprimir esta página… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Imprimir
+    .tooltiptext = Imprimir esta página…
 navbar-home =
     .label = Página inicial
     .tooltiptext = Página inicial do { -brand-short-name }
