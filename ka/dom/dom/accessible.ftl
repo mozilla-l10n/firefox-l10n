@@ -41,6 +41,10 @@ a11y-landmark-region = მხარე
 a11y-landmark-main = ძირითადი
 a11y-landmark-navigation = გადაადგილება
 a11y-landmark-search = ძიება
+# The role description for a section footer.
+a11y-role-section-footer = განყოფილების ბოლოსართი
+# The role description for a section header.
+a11y-role-section-header = განყოფილების თავსართი
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
