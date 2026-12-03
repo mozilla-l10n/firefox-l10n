@@ -151,6 +151,12 @@ site-rules-status-heading = הכלל שלך
 site-rules-description-exclusion = ה־VPN כבוי עבור אתר זה
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = ה־VPN פעיל עבור אתר זה
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = ה־VPN פועל עבור אתרים אחרים
+    .aria-label = ה־VPN פועל עבור אתרים אחרים
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = ה־VPN כבוי עבור אתרים אחרים
+    .aria-label = ה־VPN כבוי עבור אתרים אחרים
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")

@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>�
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>‏{ $name }</strong> שולטת באופן החיבור של { -brand-short-name } לאינטרנט.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>‏{ $name }</strong> שולטת בהגדרות שלך ל־DNS על גבי HTTPS.
 
 ## Preferences UI Search Results
 
@@ -295,6 +298,19 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = להשאיר מופעל
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = למחוק את המגירה { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] ‏{ -brand-short-name } יסגור את הלשונית הפתוחה במגירה זו וימחק את העוגיות ונתוני האתר שלו. יבוצע ניתוק מאתרים שבהם השתמשת שם.
+       *[other] ‏{ -brand-short-name } יסגור את { $tabCount } הלשוניות הפתוחות במגירה זו וימחק את העוגיות ונתוני האתרים שלהן. יבוצע ניתוק מאתרים שבהם השתמשת שם.
+    }
+containers-delete-alert-msg = ‏{ -brand-short-name } ינקה את העוגיות ונתוני האתרים של מגירה זו. יבוצע ניתוק מאתרים שבהם השתמשת שם.
+containers-delete-alert-ok-button = מחיקה
 containers-remove-alert-title = האם להסיר מגירה זו?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

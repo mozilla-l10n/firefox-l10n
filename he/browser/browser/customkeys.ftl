@@ -61,6 +61,14 @@ customkeys-edit-find-previous = מצא את הקודם
 customkeys-edit-find-selection = שימוש בטקסט המסומן לחיפוש
 customkeys-tools-screenshot = צילום מסך
 customkeys-tools-lock-windows = נעילת חלונות פרטיים
+customkeys-category-split-view =
+    .heading = תצוגה מפוצלת
+customkeys-split-view-add-split-view = הוספת תצוגה מפוצלת
+# Separate is a verb
+customkeys-split-view-separate-split-view = הפרדת התצוגה המפוצלת
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = שינוי סדר הלשוניות בתצוגה המפוצלת
+customkeys-split-view-close-tabs-split-view = סגירת הלשוניות בתצוגה המפוצלת
 customkeys-category-navigation-2 =
     .heading = ניווט
 customkeys-caution-message = תכונה זו היא ניסיונית וייתכן שלא תפעל כצפוי.

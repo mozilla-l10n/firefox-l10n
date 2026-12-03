@@ -560,6 +560,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = חלון דפדפן המציג לשוניות כסמלים קטנים שנמצאים בצד המסך, בסרגל צד ממוזער.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = בינה מלאכותית היא תמיד הבחירה שלך
+onboarding-refresh-ai-killswitch-use-label = שימוש בתכונות הבינה המלאכותית של { -brand-short-name }
+onboarding-refresh-ai-killswitch-use-body = תרגומים מובנים, עזרה בארגון לשוניות ועוד.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = תרגומים מובנים, עזרה בארגון לשוניות ועוד.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = תרגומים מובנים, עזרה בארגון לשוניות ועוד.
+onboarding-refresh-ai-killswitch-block-label = חסימת תכונות הבינה המלאכותית של { -brand-short-name }
+onboarding-refresh-ai-killswitch-block-body = מסתיר תכונות בינה מלאכותית וחלונות קופצים המקדמים אותן.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = מסתיר תכונות בינה מלאכותית וחלונות קופצים המקדמים אותן.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = מסתיר תכונות בינה מלאכותית וחלונות קופצים המקדמים אותן.
+onboarding-refresh-ai-killswitch-block-notice = בקרות בינה מלאכותית אינן משפיעות על תוצאות החיפוש של Google או על תכונות בינה מלאכותית באתרים שבהם מבקרים.
+onboarding-refresh-ai-killswitch-block-notice-link = קבלת פרטים נוספים
+onboarding-refresh-primary-button-save-start = שמירה והתחלת הגלישה
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = בחירת מודל להפעלת בינה מלאכותית בסרגל הצד שלך
+onboarding-refresh-dont-use-model-choice = לא להשתמש בבינה מלאכותית בסרגל הצד של { -brand-short-name }
 
 ## Smart window switcher callout
 

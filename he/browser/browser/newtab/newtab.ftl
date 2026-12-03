@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } רכיבי מעקב נחסמו. עוד צעד משמעותי לשמירה על הפרטיות שלך.
     }
 newtab-privacy-message-milestone-total-cta = הצגת הגנות
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = פחות רכיבי מעקב פירושם יותר פרטיות.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (למעלה מ־100 רכיבי מעקב שנחסמו היום.) פחות רכיבי מעקב פירושם יותר פרטיות.
 newtab-privacy-message-daily-cap-cta = הצגת הגנות
@@ -1361,6 +1364,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = דורש תשלום או מינוי
 newtab-report-content-requires-payment-subscription-learn-more = מידע נוסף
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = דיווח
 newtab-report-cancel = ביטול
 newtab-report-submit = שליחה
 newtab-toast-thanks-for-reporting =
