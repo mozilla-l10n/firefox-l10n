@@ -56,9 +56,24 @@ debugger-breakpoint-edit-condition =
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-add-log-point =
+    .label = લૉગ ઉમેરો
+    .accesskey = l
+debugger-edit-log-point =
+    .label = લોગમા ફેરફાર કરો
+    .accesskey = t
+debugger-remove-log-point =
+    .label = લોગ દૂર કરો
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-condition =
+    .label = શરત ઉમેરો
+    .accesskey = C
+debugger-editor-edit-condition =
+    .label = શરતમાં ફેરફાર કરો
+    .accesskey = C
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -70,6 +85,15 @@ debugger-breakpoint-edit-condition =
 debugger-editor-copy-to-clipboard =
     .label = ક્લિપબોર્ડ પર કૉપિ કરો
     .accesskey = C
+debugger-editor-jump-to-generated-location =
+    .label = બનાવેલ સ્થાન પર જાઓ
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = મૂળ સ્થાન પર જાઓ
+    .accesskey = m
+debugger-editor-add-watch-expression =
+    .label = જોવાની અભિવ્યક્તિને ઉમેરો
+    .accesskey = e
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -77,6 +101,12 @@ debugger-editor-copy-to-clipboard =
 debugger-copy-source =
     .label = સ્રોત લખાણની નકલ કરો
     .accesskey = y
+debugger-copy-source-uri =
+    .label = URI સ્રોત નકલ કરો
+    .accesskey = s
+debugger-download-file =
+    .label = ફાઈલ ડાઉનલોડ
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -88,6 +118,18 @@ debugger-copy-source =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = તમામ સંકુચિત કરો
+    .accesskey = c
+debugger-source-tree-expand-all =
+    .label = બધાને વિસ્તારો
+    .accesskey = e
+debugger-source-tree-set-directory-root =
+    .label = ડિરેક્ટરી મૂળ સેટ કરો
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = ડિરેક્ટરી મૂળ દૂર કરો
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
