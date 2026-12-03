@@ -1304,6 +1304,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Lưu trang
+    .tooltiptext = Lưu trang này
+toolbar-button-open-file-without-shortcut =
+    .label = Mở tập tin
+    .tooltiptext = Mở một tập tin
+toolbar-button-new-private-window-without-shortcut =
+    .label = Cửa sổ riêng tư mới
+    .tooltiptext = Mở một cửa sổ duyệt web riêng tư mới
+toolbar-button-history-without-shortcut =
+    .label = Lịch sử
+    .tooltiptext = Hiển thị lịch sử của bạn
+toolbar-button-find-without-shortcut =
+    .label = Tìm
+    .tooltiptext = Tìm trong trang này
+toolbar-button-developer-without-shortcut =
+    .label = Nhà phát triển
+    .tooltiptext = Mở công cụ nhà phát triển Web
+toolbar-button-zoom-out-without-shortcut =
+    .label = Thu nhỏ
+    .tooltiptext = Thu nhỏ
+toolbar-button-zoom-reset-without-shortcut-tooltip = Đặt lại mức độ thu phóng
+toolbar-button-zoom-in-without-shortcut =
+    .label = Phóng to
+    .tooltiptext = Phóng to
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
