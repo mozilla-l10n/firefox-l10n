@@ -101,3 +101,7 @@ experimental-features-tab-context-menu-description = Vide un menu contextual plu
 experimental-features-resource-monitor =
     .label = Monitor de ressources
 experimental-features-resource-monitor-description = Vide le uso estimate de memoria e CPU pro tu schedas aperte justo in le barra lateral, e discarga le schedas que tu non usa pro liberar ressources. <a data-l10n-name="connect">Condivide tu commentario</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Stabilir ‘Copiar ligamine nette’ como le option de copia predefinite
+experimental-features-copy-clean-link-description = Automaticamente depurar disordine e traciatores ab tu ligamines dum tu los copia, rendente predefinite le functionalitate Copiar ligamine nette.

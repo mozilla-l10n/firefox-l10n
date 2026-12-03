@@ -127,6 +127,9 @@ about-webauthn-auth-option-null = Non supportate
 
 about-webauthn-auth-info-vendor-prototype-config-commands = Commandos de configuration del prototypo pro le venditor
 about-webauthn-auth-info-attestation-formats = Formatos de attestation
+about-webauthn-auth-info-uv-count-since-last-pin-entry = Numero de verificationes del usator desde le ultime entrata de PIN
+# Whether the authenticator requires the user to touch it for several seconds before it can be reset.
+about-webauthn-auth-info-long-touch-for-reset = Toccar longemente pro reinitialisar
 about-webauthn-auth-info-remaining-discoverable-credentials = Credentiales detectabile restante
 about-webauthn-auth-info-certifications = Certificationes
 about-webauthn-auth-info-uv-modality = Modalitate de verification de usator
