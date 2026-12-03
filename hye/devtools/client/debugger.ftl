@@ -99,6 +99,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-continue-to-here =
     .label = Շարունակել մինչ այստեղ
     .accesskey = H
+debugger-editor-ignore-line =
+    .label = Անտեսել գիծը
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Չեղարկել գծի անտեսումը
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -110,6 +116,12 @@ debugger-editor-continue-to-here =
 debugger-editor-copy-to-clipboard =
     .label = Պատճէնել գզրոցում
     .accesskey = C
+debugger-editor-ignore-lines =
+    .label = Անտեսել գծերը
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Չեղարկել գծերի անտեսումը
+    .accesskey = u
 debugger-editor-jump-to-generated-location =
     .label = Անցնել ստեղծուած նշուած տեղը
     .accesskey = m
