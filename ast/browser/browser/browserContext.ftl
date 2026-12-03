@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Dir p'atrás una páxina ({ $shortcut })
 toolbar-button-back-3 =
     .label = Atrás
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Dir p'atrás una páxina
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -103,6 +107,9 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = Volver cargar
+
+## Account toolbar Button
+
 
 ## Save Page
 
@@ -259,6 +266,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = Usar una contraseña guardada
     .accesskey = U
+
+##
+
 main-context-menu-suggest-strong-password =
     .label = Suxerir una contraseña segura…
     .accesskey = S
