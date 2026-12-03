@@ -62,9 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Nikoli ne ustavljaj tukaj
     .accesskey = N
+debugger-add-log-point =
+    .label = Dodaj dnevnik
+    .accesskey = d
+debugger-edit-log-point =
+    .label = Uredi dnevnik
+    .accesskey = e
+debugger-remove-log-point =
+    .label = Odstrani dnevnik
+    .accesskey = t
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Dodaj prekinitveno točko
+    .accesskey = n
+debugger-editor-remove-breakpoint =
+    .label = Odstrani prekinitveno točko
+    .accesskey = n
+debugger-editor-add-condition =
+    .label = Dodaj pogoj
+    .accesskey = p
+debugger-editor-edit-condition =
+    .label = Uredi pogoj
+    .accesskey = p
+debugger-editor-enable-breakpoint =
+    .label = Omogoči prekinitveno točko
+    .accesskey = O
+debugger-editor-disable-breakpoint =
+    .label = Onemogoči prekinitveno točko
+    .accesskey = O
 debugger-editor-remove-breakpoints-on-line =
     .label = Odstrani prekinitvene točke v vrstici
     .accesskey = t
@@ -74,6 +101,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Onemogoči prekinitvene točke v vrstici
     .accesskey = i
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Nadaljuj do sem
+    .accesskey = S
 debugger-editor-ignore-line =
     .label = Prezri vrstico
     .accesskey = z
@@ -97,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Ne prezri vrstic
     .accesskey = N
+debugger-editor-jump-to-generated-location =
+    .label = Skoči na mesto ustvarjeno
+    .accesskey = S
+debugger-editor-jump-to-original-location =
+    .label = Skoči na mesto izvirno
+    .accesskey = S
 debugger-editor-add-watch-expression =
     .label = Dodaj izraz za spremljanje
     .accesskey = i
@@ -135,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Ne prezri vira
     .accesskey = N
+debugger-download-file =
+    .label = Prenesi datoteko
+    .accesskey = P
 
 ## Context menu of a source tab.
 
