@@ -12,6 +12,12 @@
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
 # Variables:
+#   $duration (String) - The duration of the animation.
+animation-inspector-tooltip-duration = Aga: { $duration }
+# Variables:
+#   $delay (String) - The delay of the animation.
+animation-inspector-tooltip-delay = Moill: { $delay }
+# Variables:
 #   $endDelay (String) - The end delay of the animation.
 animation-inspector-tooltip-end-delay = Moill deiridh: { $endDelay }
 # Variables:
