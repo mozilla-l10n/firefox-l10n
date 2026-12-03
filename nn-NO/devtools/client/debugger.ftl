@@ -62,12 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Never pause here
     .accesskey = N
+debugger-add-log-point =
+    .label = Legg til logg
+    .accesskey = l
+debugger-edit-log-point =
+    .label = Rediger logg
+    .accesskey = E
 debugger-remove-log-point =
     .label = Fjern logg
     .accesskey = F
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Add Breakpoint
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Remove Breakpoint
+    .accesskey = B
+debugger-editor-add-condition =
+    .label = Legg til vilkår
+    .accesskey = v
+debugger-editor-edit-condition =
+    .label = Rediger vilkår
+    .accesskey = v
+debugger-editor-enable-breakpoint =
+    .label = Enable Breakpoint
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Disable Breakpoint
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = Remove breakpoints on line
     .accesskey = R
@@ -77,6 +101,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Disable breakpoints on line
     .accesskey = K
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Continue To Here
+    .accesskey = H
 debugger-editor-ignore-line =
     .label = Ignore line
     .accesskey = l
@@ -100,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Unignore lines
     .accesskey = u
+debugger-editor-jump-to-generated-location =
+    .label = Jump to generated location
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Jump to original location
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = Add watch expression
     .accesskey = e
@@ -132,6 +166,15 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Reveal in Tree
     .accesskey = r
+debugger-ignore-source =
+    .label = Ignore source
+    .accesskey = I
+debugger-unignore-source =
+    .label = Unignore source
+    .accesskey = U
+debugger-download-file =
+    .label = Download file
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -147,6 +190,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Close all tabs
     .accesskey = a
+debugger-tab-unignore-source =
+    .label = Unignore source
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = Pretty Print Source
