@@ -62,9 +62,30 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Ніколи не зупиняти тут
     .accesskey = Н
+debugger-add-log-point =
+    .label = Додати журналювання
+    .accesskey = ж
+debugger-edit-log-point =
+    .label = Змінити журналювання
+    .accesskey = З
+debugger-remove-log-point =
+    .label = Вилучити журналювання
+    .accesskey = ч
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Додати точку зупинки
+    .accesskey = е
+debugger-editor-remove-breakpoint =
+    .label = Вилучити точку зупинки
+    .accesskey = е
+debugger-editor-add-condition =
+    .label = Додати умову
+    .accesskey = о
+debugger-editor-edit-condition =
+    .label = Змінити умову
+    .accesskey = о
 debugger-editor-enable-breakpoint =
     .label = Увімкнути точку зупинки
     .accesskey = м
@@ -107,6 +128,15 @@ debugger-editor-unignore-lines =
 debugger-editor-add-watch-expression =
     .label = Додати вираз для відстеження
     .accesskey = ж
+debugger-editor-evaluate-in-console =
+    .label = Оцінити в консолі
+    .accesskey = О
+debugger-editor-show-inline-preview =
+    .label = Показати вбудований попередній перегляд
+    .accesskey = П
+debugger-editor-hide-inline-preview =
+    .label = Сховати вбудований попередній перегляд
+    .accesskey = С
 debugger-editor-wrap-lines =
     .label = Переносити рядки
     .accesskey = П
@@ -117,6 +147,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Копіювати вихідний текст
+    .accesskey = К
 debugger-copy-source-uri =
     .label = Копіювати URI-адресу джерела
     .accesskey = К
@@ -162,6 +195,18 @@ debugger-source-tree-add-override =
 debugger-source-tree-remove-override =
     .label = Видалити перевизначення скрипту
     .accesskey = и
+debugger-source-tree-collapse-all =
+    .label = Згорнути все
+    .accesskey = З
+debugger-source-tree-expand-all =
+    .label = Розгорнути все
+    .accesskey = Р
+debugger-source-tree-set-directory-root =
+    .label = Встановити кореневий каталог
+    .accesskey = к
+debugger-source-tree-remove-directory-root =
+    .label = Вилучити кореневий каталог
+    .accesskey = В
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
