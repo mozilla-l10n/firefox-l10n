@@ -55,6 +55,15 @@ navbar-tooltip-forward-3 =
     .value = Shkoni para një faqe ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Përpara
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Shkoni para një faqe
+    .aria-label = Përpara
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Shkoni para një faqe
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -381,6 +390,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Lidhni një Pajisje, 
 main-context-menu-use-saved-password =
     .label = Përdorim Fjalëkalimin e Ruajtur
     .accesskey = F
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Përdor Maskë { -relay-brand-short-name } Email-i
     .accesskey = E

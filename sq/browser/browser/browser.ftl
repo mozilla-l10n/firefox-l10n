@@ -249,6 +249,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Faqeruani këtë faqe ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Përpunoni këtë faqerojtës
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Faqeruani këtë faqe
 urlbar-split-view-button =
     .aria-label = Pamje krah për krah
     .tooltiptext = Pamje krah për krah
@@ -1137,6 +1144,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Hap Picture-in-Picture ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Mbylle Picture-in-Picture ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Hap Picture-in-Picture
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Mbylle Picture-in-Picture
 picture-in-picture-panel-header = Picture-in-Picture
 picture-in-picture-panel-headline = Ky sajt nuk rekomandon përdorim të “Picture-in-Picture”
 picture-in-picture-panel-body = Videot mund të mos shfaqen, ngaqë zhvilluesi i pat menduar me Picture-in-Picture të aktivizuar.
