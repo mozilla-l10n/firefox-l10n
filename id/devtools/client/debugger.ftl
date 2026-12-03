@@ -89,6 +89,12 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Nonaktifkan breakpoint pada baris
     .accesskey = N
+debugger-editor-ignore-line =
+    .label = Abaikan baris
+    .accesskey = A
+debugger-editor-unignore-line =
+    .label = Jangan abaikan baris
+    .accesskey = J
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -100,6 +106,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-copy-to-clipboard =
     .label = Salin ke papan klip
     .accesskey = S
+debugger-editor-ignore-lines =
+    .label = Abaikan baris
+    .accesskey = A
+debugger-editor-unignore-lines =
+    .label = Jangan abaikan baris
+    .accesskey = J
 debugger-editor-evaluate-in-console =
     .label = Evaluasi dalam konsol
     .accesskey = E
