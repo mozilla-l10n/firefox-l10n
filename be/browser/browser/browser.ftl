@@ -1347,6 +1347,9 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-open-file-without-shortcut =
+    .label = Адкрыць файл
+    .tooltiptext = Адкрыць файл
 toolbar-button-new-private-window-without-shortcut =
     .label = Новае прыватнае акно
     .tooltiptext = Адкрыць новае акно для прыватнага аглядання
