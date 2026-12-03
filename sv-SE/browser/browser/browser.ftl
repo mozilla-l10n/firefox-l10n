@@ -1336,6 +1336,9 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = Nytt privat fönster
+    .tooltiptext = Öppna ett nytt privat fönster
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
@@ -1487,6 +1490,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Skriv ut
     .tooltiptext = Skriv ut denna sida… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Skriv ut
+    .tooltiptext = Skriv ut denna sida…
 navbar-home =
     .label = Startsida
     .tooltiptext = { -brand-short-name } Hemsida
