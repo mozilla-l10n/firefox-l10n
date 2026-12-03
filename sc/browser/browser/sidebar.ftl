@@ -75,6 +75,24 @@ sidebar-context-menu-manage-extension =
     .label = Gesti s’estensione
 sidebar-context-menu-report-extension =
     .label = Sinnala s’estensione
+sidebar-context-menu-open-in-tab2 =
+    .label = Aberi in un’ischeda noa
+    .accesskey = i
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Aberi in un’ischeda de cuntenutu noa
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Aberi in una ventana noa
+    .accesskey = v
+sidebar-context-menu-open-in-private-window2 =
+    .label = Aberi in una ventana privada noa
+    .accesskey = p
+sidebar-context-menu-bookmark-tab2 =
+    .label = Agiunghe s’ischeda a is sinnalibros…
+    .accesskey = s
+sidebar-context-menu-copy-link2 =
+    .label = Còpia su ligòngiu
+    .accesskey = C
 sidebar-context-menu-open-in-tab =
     .label = Aberi in un’ischeda noa
 sidebar-context-menu-open-in-container-tab =
@@ -95,6 +113,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Personaliza sa barra laterale
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Serra s’ischeda in { $deviceName }
+    .accesskey = S
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Serra s’ischeda in { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -110,11 +133,23 @@ sidebar-history-context-menu-bookmark-page =
     .label = Agiunghe a is sinnalibros…
 sidebar-history-context-menu-delete-pages =
     .label = Cantzella pàginas dae sa cronologia
+sidebar-history-context-menu-delete-page-3 =
+    .label = Cantzella sa pàgina dae sa cronologia
+    .accesskey = z
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Agiunghe a is sinnalibros…
+    .accesskey = S
+sidebar-history-context-menu-delete-pages2 =
+    .label = Cantzella pàginas dae sa cronologia
+    .accesskey = z
 
 ## Labels for sidebar bookmarks context menu items
 
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Cantzella
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Cantzella
+    .accesskey = C
 
 ## Labels for sidebar open tabs context menu items
 
@@ -122,6 +157,14 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Serra s’ischeda
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Serra s’ischeda
+    .accesskey = S
+
+## Labels for the open tabs panel options menu
+
 
 ## Labels for the open tabs hover preview
 
