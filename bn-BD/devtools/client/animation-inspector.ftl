@@ -29,6 +29,11 @@ animation-inspector-tooltip-playback-rate = প্লেব্যাক রে�
 #   $count (Number|String) - The number of times the animation is set to
 #   repeat, or animation-inspector-infinity.
 animation-inspector-tooltip-iteration-count = পুনরাবৃত্তি: { $count }
+# The easing that applies to a whole iteration of the animation, as opposed to
+# the easing that applies between keyframes.
+# Variables:
+#   $easing (String) - A CSS easing function (e.g. steps(2)).
+animation-inspector-tooltip-overall-easing = সামগ্রিক ইয়াজিং: { $easing }
 # Variables:
 #   $timingFunction (String) - The animation-timing-function of a CSS
 #   Animation (e.g. linear).
