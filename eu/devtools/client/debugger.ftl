@@ -166,6 +166,12 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Agerrarazi zuhaitzean
     .accesskey = r
+debugger-ignore-source =
+    .label = Ezikusi iturburua
+    .accesskey = z
+debugger-unignore-source =
+    .label = Ez ezikusi iturburua
+    .accesskey = z
 debugger-download-file =
     .label = Deskargatu fitxategia
     .accesskey = d
@@ -184,6 +190,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Itxi fitxa guztiak
     .accesskey = f
+debugger-tab-unignore-source =
+    .label = Ez ezikusi iturburua
+    .accesskey = z
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = Txukundu iturburuaren formatua
@@ -196,6 +205,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Gehitu scriptaren baliogabetzea
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Kendu scriptaren baliogabetzea
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Tolestu denak
     .accesskey = T
