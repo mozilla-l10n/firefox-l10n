@@ -29,6 +29,21 @@ a11y-role-tab = kanji
 a11y-role-term = kalima
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = bayrandiyan
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = ceeci hantum faari
+a11y-role-alert = yaamar
+a11y-role-alert-dialog = yaamar willandiyan
+a11y-role-article = hantum
+a11y-role-document = takadda
+a11y-role-log = zaaritiira
+a11y-role-marquee = tenda
+a11y-role-math = kabu
+a11y-role-note = laasaabay
+a11y-role-status = porogaram assariya
+a11y-role-timer = waatidiikaw
+a11y-role-tooltip = goyjinay yaamar
+a11y-role-separator = fayari
+a11y-role-tab-panel = kanji feddi
 
 ## Values reported to accessibility clients.
 
