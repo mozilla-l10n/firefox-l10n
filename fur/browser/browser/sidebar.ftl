@@ -134,6 +134,15 @@ sidebar-history-context-menu-bookmark-page =
     .label = Zonte pagjine tai segnelibris…
 sidebar-history-context-menu-delete-pages =
     .label = Elimine pagjinis de cronologjie
+sidebar-history-context-menu-delete-page-3 =
+    .label = Elimine pagjine de cronologjie
+    .accesskey = E
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Zonte pagjine tai segnelibris…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Elimine pagjinis de cronologjie
+    .accesskey = E
 
 ## Labels for sidebar bookmarks context menu items
 
