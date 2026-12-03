@@ -19,6 +19,10 @@ restart-required-fix-question = এটা সত্যিই খুব বির
 # Note: normally we would link to the bug here, but if the user sees this message,
 # then they cannot visit a link without a restart.
 restart-required-fix-answer = হ্যাঁ। আমরা জানি, এটি আপনার কাজে বিঘ্ন ঘটায়। তাই যাতে এমনটি আর না ঘটে, সে জন্য আমরা সমাধান নিয়ে কাজ করছি। Bugzilla-এর বাগ 2072739-এ আমাদের অগ্রগতি সম্পর্কে জানতে পারবেন।
+# Expands the "More details" section below the buttons.
+restart-required-see-more-button = আরও দেখুন
+# Collapses the "More details" section below the buttons.
+restart-required-see-less-button = কম দেখুন
 restart-required-heading = { -brand-short-name } ব্যবহার করতে পুনরায় চালু করুন
 restart-required-intro = পটভূমিতে { -brand-short-name }-এর জন্য একটি হালনাগাদ শুরু হয়েছে। হালনাগাদ শেষ করতে আপনাকে ব্রাউজার পুনরাম্ভ করতে হবে।
 window-restoration-info = আপনার উইন্ডো ও ট্যাবগুলি দ্রুত পুনরুদ্ধার করা হবে, কিন্তু ব্যক্তিগতগুলি করা হবে না।
