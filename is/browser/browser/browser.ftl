@@ -1175,6 +1175,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Vista síðu
+    .tooltiptext = Vista þessa síðu
+toolbar-button-open-file-without-shortcut =
+    .label = Opna skrá
+    .tooltiptext = Opna skrá
+toolbar-button-new-private-window-without-shortcut =
+    .label = Nýr huliðsgluggi
+    .tooltiptext = Opna nýjan glugga í huliðsstillingu
+toolbar-button-history-without-shortcut =
+    .label = Ferill
+    .tooltiptext = Sýna feril
+toolbar-button-find-without-shortcut =
+    .label = Leita
+    .tooltiptext = Leita í þessari síðu
+toolbar-button-developer-without-shortcut =
+    .label = Forritari
+    .tooltiptext = Opna tækjatól vefforritara
+toolbar-button-zoom-out-without-shortcut =
+    .label = Minnka aðdrátt
+    .tooltiptext = Minnka aðdrátt
+toolbar-button-zoom-reset-without-shortcut-tooltip = Endurstilla aðdrátt
+toolbar-button-zoom-in-without-shortcut =
+    .label = Auka aðdrátt
+    .tooltiptext = Auka aðdrátt
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
