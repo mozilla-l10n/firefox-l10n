@@ -41,6 +41,10 @@ animation-inspector-running-on-compositor = ਇਹ ਐਨੀਮੇਸ਼ਨ ਕ�
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
+animation-inspector-css-animation-name = { $name } — CSS ਐਨੀਮੇਸ਼ਨ
+animation-inspector-css-transition-name = { $name } — CSS ਟਰਾਂਜ਼ੀਸ਼ਨ
+animation-inspector-script-animation-name = { $name } — ਸਕਰਿਪਟ ਐਨੀਮੇਸ਼ਨ
+animation-inspector-script-animation-unnamed = ਸਕਰਿਪਟ ਐਨੀਮੇਸ਼ਨ
 
 ##
 
@@ -54,6 +58,7 @@ animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }s
 ##   $time (Number) - The time at the graduation.
 
 animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }s
+animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }ms
 
 ##
 
@@ -62,6 +67,14 @@ animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1,
 # Variables:
 #   $rate (Number) - The playback rate multiplier.
 animation-inspector-playback-rate = { $rate }×
+# Displayed in the header of the list of animated properties, as a progress
+# indicator for the animation.
+# Variables:
+#   $percentage (Number) - A percentage (e.g. 50).
+animation-inspector-percentage = { $percentage }%
 
 ## Tooltips for the buttons in the timeline toolbar.
 
+animation-inspector-resume-button-title = ਐਨੀਮੇਸ਼ਨਾਂ ਨੂੰ ਚਲਾਓ
+animation-inspector-pause-button-title = ਐਨੀਮੇਸ਼ਨਾਂ ਨੂੰ ਠਹਿਰਾਓ
+animation-inspector-rewind-button-title = ਐਨੀਮੇਸ਼ਨਾਂ ਨੂੰ ਪਿੱਛੇ ਕਰੋ
