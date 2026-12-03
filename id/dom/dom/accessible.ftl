@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Loncat
+a11y-action-press = Tekan
+a11y-action-check = Tandai
+a11y-action-uncheck = Hapus Tanda
+a11y-action-select = Pilih
+a11y-action-open = Buka
+a11y-action-close = Tutup
+a11y-action-switch = Ganti
+a11y-action-click = Klik
+a11y-action-collapse = Ciutkan
+a11y-action-expand = Bentangkan
+a11y-action-activate = Aktifkan
+a11y-action-cycle = Putar
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
