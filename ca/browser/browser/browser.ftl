@@ -1281,6 +1281,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = ­Desa la pàgina
+    .tooltiptext = Desa aquesta pàgina
+toolbar-button-open-file-without-shortcut =
+    .label = Obre un fitxer
+    .tooltiptext = Obre un fitxer
 toolbar-button-new-private-window-without-shortcut =
     .label = Finestra privada nova
     .tooltiptext = Obre una finestra de navegació privada nova
