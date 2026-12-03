@@ -19,6 +19,29 @@ animation-inspector-no-animation =
 # Variables:
 #   $duration (String) - The duration of the animation.
 animation-inspector-tooltip-duration = משך זמן: { $duration }
+# Variables:
+#   $delay (String) - The delay of the animation.
+animation-inspector-tooltip-delay = Delay: { $delay }
+# Variables:
+#   $endDelay (String) - The end delay of the animation.
+animation-inspector-tooltip-end-delay = השהיית סיום: { $endDelay }
+# Variables:
+#   $rate (Number) - The playback rate of the animation (e.g. 2).
+animation-inspector-tooltip-playback-rate = מהירות ניגון: { $rate }
+# Variables:
+#   $count (Number|String) - The number of times the animation is set to
+#   repeat, or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-count = Repeats: { $count }
+# Variables:
+#   $timingFunction (String) - The animation-timing-function of a CSS
+#   Animation (e.g. linear).
+animation-inspector-tooltip-timing-function = פונקציית תזמון של הנפשה: { $timingFunction }
+# Variables:
+#   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
+animation-inspector-tooltip-fill = מילוי: { $fill }
+# Variables:
+#   $direction (String) - The CSS direction of the animation (e.g. alternate).
+animation-inspector-tooltip-direction = כיוון: { $direction }
 
 ##
 
@@ -47,11 +70,19 @@ animation-inspector-script-animation-unnamed = הנפשת תסריט
 
 ##
 
+# Displayed instead of a duration or a number of repeats when the value is
+# infinite.
+animation-inspector-infinity = ∞
+# Duration in seconds, displayed in the tooltip of an animation.
+# Variables:
+#   $time (Number) - The duration in seconds (e.g. 1.5).
+animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }s
 
 ## Labels displayed next to each graduation of the timeline.
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
+animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }s
 animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") } מ״ש
 
 ##
