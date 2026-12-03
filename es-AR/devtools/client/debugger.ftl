@@ -160,6 +160,12 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Mostrar en árbol
     .accesskey = r
+debugger-ignore-source =
+    .label = Ignorar fuente
+    .accesskey = I
+debugger-unignore-source =
+    .label = Dejar de ignorar fuente
+    .accesskey = U
 
 ## Context menu of a source tab.
 
@@ -175,6 +181,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Cerrar todas las pestañas
     .accesskey = a
+debugger-tab-unignore-source =
+    .label = Dejar de ignorar fuente
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = Imprimir código fuente mejorado
