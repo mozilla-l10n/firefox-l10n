@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Retroceder unha páxina ({ $shortcut })
 toolbar-button-back-3 =
     .label = Atrás
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Retroceder unha páxina
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -331,6 +335,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = Usar contrasinal gardado
     .accesskey = c
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Usar máscara de correo electrónico de { -relay-brand-short-name }
     .accesskey = m
