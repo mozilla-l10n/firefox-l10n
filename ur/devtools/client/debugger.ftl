@@ -156,6 +156,12 @@ debugger-tab-close-all =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = تمام غائب کریں
+    .accesskey = c
+debugger-source-tree-expand-all =
+    .label = تمام وسیع کریں
+    .accesskey = e
 debugger-source-tree-remove-directory-root =
     .label = ڈائریکٹری کی جڑ کو ہٹا دیں
     .accesskey = R
