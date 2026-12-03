@@ -901,6 +901,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Fosgail an dealbh ann an dealbh ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Fùin an dealbh ann an dealbh ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Fosgail an dealbh ann an dealbh
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Fùin an dealbh ann an dealbh
 picture-in-picture-panel-header = Dealbh am broinn deilbh
 picture-in-picture-panel-headline = Cha mhol an làrach-lìn seo dhut dealbh am broinn deilbh
 picture-in-picture-panel-body = Dh’fhaoidte nach tèid videothan a thaisbeanadh mar a bhiodh dùil aig an luchd-leasachaidh fhad ’s a bhios gleus dealbh am broinn deilbh an comas.
