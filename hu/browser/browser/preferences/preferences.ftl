@@ -151,6 +151,18 @@ extension-controlling-homepage = A(z) { $name } vezérli a kezdőlap néhány be
 ## Variables:
 ##   $name (string) - Name of the extension
 
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = A(z) <strong>{ $name }</strong> vezérli ezt a beállítást.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = A(z) <strong>{ $name }</strong> kiegészítőhöz szükségesek a konténerlapok.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = A(z) <strong>{ $name }</strong> vezérli ezt a beállítást.
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config-noicon = A(z) <strong>{ $name }</strong> vezérli, hogy a { -brand-short-name } hogyan kapcsolódik az internethez.
 
 ## Preferences UI Search Results
 
