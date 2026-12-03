@@ -103,6 +103,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = 모두 접기
+    .accesskey = c
+debugger-source-tree-expand-all =
+    .label = 모두 펼치기
+    .accesskey = e
 debugger-source-tree-set-directory-root =
     .label = 디렉터리 루트 설정
     .accesskey = r
