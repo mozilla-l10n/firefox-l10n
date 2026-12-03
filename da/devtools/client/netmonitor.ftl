@@ -39,3 +39,22 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Færdig: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Total tid krævet for at indlæse alle requests
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-as-fetch =
+    .label = Kopier som Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Kopier request-headers
+    .accesskey = q
+network-request-list-copy-response-headers =
+    .label = Kopier response-headers
+    .accesskey = h
+network-request-list-copy-response =
+    .label = Kopier response
+    .accesskey = r
+network-request-list-copy-image-as-data-uri =
+    .label = Kopier billede som en data-URI
+    .accesskey = b
