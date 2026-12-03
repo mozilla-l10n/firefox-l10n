@@ -113,6 +113,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = העתקה ללוח העריכה
+    .accesskey = ע
 debugger-editor-add-watch-expression =
     .label = הוספת ביטוי מעקב
     .accesskey = ב
