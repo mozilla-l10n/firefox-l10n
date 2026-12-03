@@ -58,6 +58,22 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = Копировать данные { $method }
     .accesskey = ь
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Копировать как cURL
+    .accesskey = в
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Копировать как cURL (Windows)
+    .accesskey = в
+network-request-list-copy-as-curl-posix =
+    .label = Копировать как cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Копировать как PowerShell
+    .accesskey = S
 network-request-list-copy-as-fetch =
     .label = Копировать как Fetch
     .accesskey = а
@@ -73,6 +89,9 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Копировать изображение как URI данных
     .accesskey = ж
+network-request-list-save-response-as =
+    .label = Сохранить ответ как
+    .accesskey = м
 network-request-list-set-override =
     .label = Установить переопределение сети
     .accesskey = O
