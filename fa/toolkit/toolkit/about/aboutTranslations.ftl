@@ -7,6 +7,9 @@ about-translations-title = ترجمه‌های { -brand-short-name }
 # The brief description of the Translations functionality on the page.
 about-translations-description = ترجمهٔ آنی با احترام به حریم خصوصی شما.
 about-translations-learn-more-link = بیشتر بدانید
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = بستن ترجمه‌های { -brand-short-name }
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = ترجمه روی این دستگاه در دسترس نیست

@@ -14,6 +14,7 @@ neterror-dns-not-found-title = سرور پیدا نشد
 neterror-malformed-uri-page-title = نشانی نامعتبر است
 general-body-title = مراقب باشید؛ یک جای کار درست نیست.
 problem-with-this-site-title = به نظر می‌رسد این سایت دچار مشکل شده است
+neterror-http-auth-scheme-disabled-title = روش ورود این وبگاه خاموش است
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = لطفاً با مدیران وب‌سایت تم
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = ‏{ -brand-short-name } به { $hostname } اعتماد ندارد زیرا این اتصال امن نیست. تغییر نشانی URL به HTTPS را امتحان کنید.
+neterror-http-auth-scheme-disabled = اگر باید به این وبگاه وارد شوید، با مدیر سیستم خود تماس بگیرید.
 neterror-nss-failure-not-verified = صفحه‌ای که مایل به مشاهدهٔ آن هستید قابل نمایش نیست، زیرا اصالت داده‌های دریافتی تأیید نشد.
 neterror-nss-failure-contact-website = لطفاً با صاحبان این وب‌سایت تماس بگیرید و آن‌ها را در جریان این مشکل قرار دهید.
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = ‏{ -brand-short-name } این صفحه را با
 fp-neterror-blocked-by-policy-intro = سازمان شما دسترسی به این صفحه یا وب‌سایت را مسدود کرده است.
 fp-neterror-http-auth-disabled-intro = شخصی که تظاهر می‌کند این سایت است ممکن است تلاش کند مواردی مانند نام کاربری، گذرواژه یا ایمیل شما را سرقت کند.
 fp-neterror-http-auth-disabled-secure-connection = این وب‌سایت نیاز به اتصالی امن دارد و شما نمی‌توانید استثنایی برای بازدید از آن اضافه کنید.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = ‏<strong>{ $hostname }</strong> از شما خواست با روشی وارد شوید که در تنظیمات اتصال شما خاموش شده است.
 fp-neterror-why-did-this-happen = چرا این اتفاق افتاد؟
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = به نظر می‌رسد این سایت از نرم‌افزارهای قدیمی با مشکلات امنیتی شناخته‌شده استفاده می‌کند.

@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = بهره‌وری
 experimental-features-group-newtab-widgets =
     .label = ابزارک‌ها در { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = حریم خصوصی
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = انتخاب پس‌زمینه یا رنگ دلخواه برای برگهٔ جدید
@@ -99,3 +101,7 @@ experimental-features-tab-context-menu-description = با کلیک راست رو
 experimental-features-resource-monitor =
     .label = پایشگر منابع
 experimental-features-resource-monitor-description = مصرف تخمینی حافظه و CPU زبانه‌های باز خود را مستقیم در نوار کناری ببینید و زبانه‌هایی را که استفاده نمی‌کنید تخلیه کنید تا منابع آزاد شوند. <a data-l10n-name="connect">ارسال بازخورد</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = تنظیم «رونوشت پیوند پاک‌شده» به‌عنوان گزینهٔ پیش‌گزیدهٔ رونوشت
+experimental-features-copy-clean-link-description = هنگام رونوشت گرفتن از پیوندها، بی‌نظمی‌ها و ردیاب‌ها به‌طور خودکار از آن‌ها پاک می‌شوند و «رونوشت پیوند پاک‌شده» رونوشت پیش‌گزیده می‌شود.

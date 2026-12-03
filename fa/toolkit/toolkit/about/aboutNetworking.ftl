@@ -148,6 +148,88 @@ about-networking-ssl-tokens-protocol-not-decoded = رمزگشایی نشده
 ## Table of the certificates stored for the TLS tokens, each once.
 
 about-networking-ssl-tokens-certs-heading = گواهی‌ها
+about-networking-ssl-tokens-cert-subject = موضوع
+about-networking-ssl-tokens-cert-issuer = صادرکننده
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = معتبر تا
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = ارجاع‌ها
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = حجم
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } بایت
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = ژتون‌ها
+about-networking-ssl-tokens-summary-compression-term = فشرده‌شده
+# $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
+# $compressedLength (Number) - Total compressed size in bytes across all tokens
+about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } ← { $compressedLength } بایت
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-summary-compression-saved = { $saved }٪ صرفه‌جویی
+about-networking-ssl-tokens-summary-certs-term = گواهی‌ها
+# Each certificate is stored once, however many tokens use it.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by the stored certificates, in bytes
+about-networking-ssl-tokens-summary-certs-stored = { $count } ذخیره‌شده ({ $bytes } بایت)
+# $references (Number) - Number of times tokens use a stored certificate
+about-networking-ssl-tokens-summary-certs-references =
+    { $references ->
+        [one] { $references } ارجاع
+       *[other] { $references } ارجاع
+    }
+about-networking-ssl-tokens-summary-capacity-term = حافظهٔ نهان
+# $used (Number) - Cache size currently in use, in kilobytes
+# $capacity (Number) - Total cache capacity, in kilobytes
+about-networking-ssl-tokens-summary-capacity-used = { $used } / { $capacity } کیلوبایت
+# $percent (Number) - Percentage of the cache capacity currently in use
+about-networking-ssl-tokens-summary-capacity-percent = { $percent }٪ استفاده‌شده
+
+## Legend and tooltips of the cache capacity bar. Each certificate is stored
+## once, however many tokens use it, so the tokens' cache space excludes their
+## certificates. In the legend, "@" joins a number of items and the cache space
+## they take.
+
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-protocol = { $protocol }: { $count } @ { $size } کیلوبایت
+# $count (Number) - Number of unexpired tokens of any other or no protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-other = ژتون‌های دیگر: { $count } @ { $size } کیلوبایت
+# $count (Number) - Number of stored certificates
+# $size (Number) - Cache space taken by the stored certificates, in kilobytes
+about-networking-ssl-tokens-capacity-certs = گواهی‌ها: { $count } @ { $size } کیلوبایت
+# $count (Number) - Number of expired tokens
+# $size (Number) - Cache space taken by expired tokens, in kilobytes
+about-networking-ssl-tokens-capacity-expired = منقضی‌شده: { $count } @ { $size } کیلوبایت
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of one protocol.
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-protocol-details =
+    .title = ژتون‌های { $protocol } منقضی‌نشده: { $count }، { $bytes } بایت ({ $percent }٪ از ظرفیت)
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of any other or no protocol.
+# $count (Number) - Number of those unexpired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-other-details =
+    .title = دیگر ژتون‌های منقضی‌نشده: { $count }، { $bytes } بایت ({ $percent }٪ از ظرفیت)
+# Tooltip on the cache capacity bar's certificates segment.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by those certificates, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-certs-details =
+    .title = گواهی‌ها: { $count }، { $bytes } بایت ({ $percent }٪ از ظرفیت)
+# Tooltip on the cache capacity bar's expired tokens segment.
+# $count (Number) - Number of expired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-expired-details =
+    .title = ژتون‌های منقضی‌شده: { $count }، { $bytes } بایت ({ $percent }٪ از ظرفیت)
 
 ## Link is intended as "network link"
 
