@@ -39,3 +39,64 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Finît: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Timp totâl necessari par cjariâ dutis lis richiestis
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Copie valôr
+    .accesskey = C
+network-request-list-copy-url =
+    .label = Copie URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Copie i parametris dal URL
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Copie i dâts di { $method }
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Copie come cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Copie come cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Copie come cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Copie come PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Copie come richieste Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Copie lis intestazions de richieste
+    .accesskey = h
+network-request-list-copy-response-headers =
+    .label = Copie lis intestazions de rispueste
+    .accesskey = s
+network-request-list-copy-response =
+    .label = Copie la rispueste
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Copie la imagjin come URI di dâts
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = Salve rispueste come
+    .accesskey = v
+network-request-list-set-override =
+    .label = Definìs sostituzion rêt
+    .accesskey = z
+network-request-list-remove-override =
+    .label = Gjave sostituzion rêt
+    .accesskey = z
+network-request-list-use-as-fetch-in-console =
+    .label = Dopre come richieste Fetch te console
+    .accesskey = F
