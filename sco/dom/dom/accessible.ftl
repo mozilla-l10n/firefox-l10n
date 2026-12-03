@@ -13,9 +13,44 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = main
+a11y-landmark-navigation = navigation
+a11y-landmark-search = sairch
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML Content
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = application
+# The role description for a tab button.
+a11y-role-tab = tab
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = term
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = definition
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = airt-oot text field
+a11y-role-alert = alert
+a11y-role-alert-dialog = alert dialogue
+a11y-role-dialog = dialogue
+a11y-role-article = airticle
+a11y-role-document = document
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = feegur
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = heidin
+a11y-role-log = log
+a11y-role-marquee = marquee
+a11y-role-math = math
+a11y-role-note = note
+a11y-role-status = application status
+a11y-role-timer = timer
+a11y-role-tooltip = tooltip
+a11y-role-separator = sinderer
+a11y-role-tab-panel = tab panel
+# The role description for the HTML mark element.
+a11y-role-highlight = highlicht
 # The role description for the HTML details element.
 a11y-role-details = details
 # The role description for the HTML summary element.
