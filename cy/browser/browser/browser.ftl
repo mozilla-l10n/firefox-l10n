@@ -1373,9 +1373,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Cadw Tudalen
+    .tooltiptext = Cadw'r dudalen hon
+toolbar-button-open-file-without-shortcut =
+    .label = Agor Ffeil
+    .tooltiptext = Agor ffeil
 toolbar-button-new-private-window-without-shortcut =
     .label = Ffenestr breifat newydd
     .tooltiptext = Agor ffenestr pori preifat newydd
+toolbar-button-history-without-shortcut =
+    .label = Hanes
+    .tooltiptext = Dangos eich hanes
+toolbar-button-find-without-shortcut =
+    .label = Canfod
+    .tooltiptext = Canfod ar y dudalen
+toolbar-button-developer-without-shortcut =
+    .label = Datblygwr
+    .tooltiptext = Agor offer datblygwyr Gwe
+toolbar-button-zoom-out-without-shortcut =
+    .label = Lleihau
+    .tooltiptext = Lleihau
+toolbar-button-zoom-reset-without-shortcut-tooltip = Ailosod lefel chwyddo
+toolbar-button-zoom-in-without-shortcut =
+    .label = Cynyddu
+    .tooltiptext = Cynyddu
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
