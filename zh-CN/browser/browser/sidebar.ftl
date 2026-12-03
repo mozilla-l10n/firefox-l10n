@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = 管理扩展
 sidebar-context-menu-report-extension =
     .label = 举报扩展
+sidebar-context-menu-open-in-tab2 =
+    .label = 新建标签页打开
+    .accesskey = w
+sidebar-context-menu-open-in-container-tab2 =
+    .label = 新建身份标签页打开
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = 新建窗口打开
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = 新建隐私窗口打开
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = 清除网站的所有数据…
+    .accesskey = f
+sidebar-context-menu-bookmark-tab2 =
+    .label = 为标签页添加书签…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = 复制链接
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = 新建标签页打开
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = 删除
+sidebar-history-context-menu-delete-page-3 =
+    .label = 从历史记录中删除页面
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = 为页面添加书签…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = 从历史记录中删除页面
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = 删除
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = 删除书签
 sidebar-bookmarks-context-menu-delete-separator =
     .label = 删除
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = 编辑书签…
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = 删除书签
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = 删除
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = 关闭标签页
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = 关闭标签页
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = 排序方式
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = 标签页顺序
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = 上次使用时间
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = 标签页顺序
