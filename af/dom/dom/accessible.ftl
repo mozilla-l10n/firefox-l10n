@@ -13,6 +13,7 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = hoof
 a11y-landmark-navigation = navigasie
 a11y-landmark-search = soek
 
@@ -26,6 +27,8 @@ a11y-role-tab = oortjie
 a11y-role-term = term
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definisie
+a11y-role-document = dokument
+a11y-role-separator = skeier
 
 ## Values reported to accessibility clients.
 
