@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Administrar extensión
 sidebar-context-menu-report-extension =
     .label = Informar sobre la extensión
+sidebar-context-menu-open-in-tab2 =
+    .label = Abrir en una nueva pestaña
+    .accesskey = t
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Abrir en nueva pestaña contenedora
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Abrir en una ventana nueva
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = Abrir en una nueva ventana privada
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Eliminar todos los datos del sitio web…
+    .accesskey = E
+sidebar-context-menu-bookmark-tab2 =
+    .label = Añadir pestaña a marcadores…
+    .accesskey = m
+sidebar-context-menu-copy-link2 =
+    .label = Copiar enlace
+    .accesskey = l
 sidebar-context-menu-open-in-tab =
     .label = Abrir en una nueva pestaña
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Personalizar barra lateral
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Cerrar pestaña en { $deviceName }
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Cerrar pestaña en { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Eliminar
+sidebar-history-context-menu-delete-page-3 =
+    .label = Eliminar página del historial
+    .accesskey = E
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Añadir página a marcadores…
+    .accesskey = m
+sidebar-history-context-menu-delete-pages2 =
+    .label = Eliminar páginas del historial
+    .accesskey = E
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Eliminar
+    .accesskey = l
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Eliminar marcador
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Eliminar
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Editar marcador…
+    .accesskey = i
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Eliminar marcador
+    .accesskey = d
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Eliminar
+    .accesskey = l
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Cerrar pestaña
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Cerrar pestaña
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Ordenar por
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Orden de las pestañas
+    .accesskey = O
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Activas recientemente
+    .accesskey = A
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Orden de las pestañas
