@@ -39,3 +39,35 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = સમાપ્ત: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = બધા વિનંતીઓ લોડ કરવા માટે જરૂરી કુલ સમય
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = URL ની નકલ
+    .accesskey = C
+network-request-list-copy-url-params =
+    .label = URL પરિમાણો નકલ કરો
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method } ડેટા નકલ કરો
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL તરીકે નકલ કરો
+    .accesskey = C
+network-request-list-copy-request-headers =
+    .label = વિનંતી શીર્ષક નકલ કરો
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = પ્રતિભાવ શીર્ષક નકલ કરો
+    .accesskey = n
+network-request-list-copy-response =
+    .label = પ્રતિક્રિયા નકલ કરો
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = માહિતી URI તરીકે ઇમેજની નકલ કરો
+    .accesskey = I
