@@ -71,6 +71,18 @@ sidebar-context-menu-manage-extension =
     .label = Xestionar a extensión
 sidebar-context-menu-report-extension =
     .label = Denunciar a extensión
+sidebar-context-menu-open-in-tab2 =
+    .label = Abrir nunha nova pestana
+    .accesskey = A
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Abrir nunha nova pestana contedora
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Abrir nunha nova xanela
+    .accesskey = n
+sidebar-context-menu-open-in-private-window2 =
+    .label = Abrir nunha nova xanela privada
+    .accesskey = p
 sidebar-context-menu-open-in-tab =
     .label = Abrir nunha nova pestana
 sidebar-context-menu-open-in-container-tab =
@@ -108,6 +120,18 @@ sidebar-history-context-menu-bookmark-page =
     .label = Engadir aos favoritos…
 sidebar-history-context-menu-delete-pages =
     .label = Eliminar páxinas do historial
+
+## Labels for sidebar bookmarks context menu items
+
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -167,6 +191,9 @@ sidebar-menu-cpm-header =
     .heading = Contrasinais
 sidebar-panel-header-close-button =
     .tooltiptext = Pechar
+
+## Labels for sidebar bookmarks panel folder names.
+
 
 ## Titles for sidebar menu panels.
 
