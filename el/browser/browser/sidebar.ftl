@@ -101,6 +101,24 @@ sidebar-context-menu-manage-extension =
     .label = Διαχείριση επέκτασης
 sidebar-context-menu-report-extension =
     .label = Αναφορά επέκτασης
+sidebar-context-menu-open-in-tab2 =
+    .label = Άνοιγμα σε νέα καρτέλα
+    .accesskey = μ
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Άνοιγμα σε νέα θεματική καρτέλα
+    .accesskey = ι
+sidebar-context-menu-open-in-window2 =
+    .label = Άνοιγμα σε νέο παράθυρο
+    .accesskey = ν
+sidebar-context-menu-open-in-private-window2 =
+    .label = Άνοιγμα σε νέο ιδιωτικό παράθυρο
+    .accesskey = μ
+sidebar-context-menu-forget-site2 =
+    .label = Διαγραφή όλων των δεδομένων για τον ιστότοπο…
+    .accesskey = Δ
+sidebar-context-menu-bookmark-tab2 =
+    .label = Προσθήκη σελιδοδείκτη…
+    .accesskey = θ
 sidebar-context-menu-copy-link2 =
     .label = Αντιγραφή συνδέσμου
     .accesskey = σ
@@ -149,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Διαγραφή
+sidebar-history-context-menu-delete-page-3 =
+    .label = Διαγραφή σελίδας από το ιστορικό
+    .accesskey = Δ
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Προσθήκη σελιδοδείκτη…
+    .accesskey = Π
+sidebar-history-context-menu-delete-pages2 =
+    .label = Διαγραφή σελίδων από το ιστορικό
+    .accesskey = Δ
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Διαγραφή
+    .accesskey = Δ
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -158,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Διαγραφή σελιδοδείκτη
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Διαγραφή
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Επεξεργασία σελιδοδείκτη…
+    .accesskey = ξ
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Διαγραφή σελιδοδείκτη
+    .accesskey = Δ
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Διαγραφή
+    .accesskey = Δ
 
 ## Labels for sidebar open tabs context menu items
 
@@ -165,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Κλείσιμο καρτέλας
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Κλείσιμο καρτέλας
+    .accesskey = Κ
 
 ## Labels for the open tabs panel options menu
 
@@ -172,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Ταξινόμηση κατά
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Ταξινόμηση καρτελών
+    .accesskey = Τ
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Πρόσφατα ενεργές
+    .accesskey = Π
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Ταξινόμηση καρτελών
