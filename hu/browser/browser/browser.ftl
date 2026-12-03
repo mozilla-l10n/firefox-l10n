@@ -1337,9 +1337,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Oldal mentése
+    .tooltiptext = Oldal mentése
+toolbar-button-open-file-without-shortcut =
+    .label = Fájl megnyitása
+    .tooltiptext = Fájl megnyitása
 toolbar-button-new-private-window-without-shortcut =
     .label = Új privát ablak
     .tooltiptext = Új privát ablak megnyitása
+toolbar-button-history-without-shortcut =
+    .label = Előzmények
+    .tooltiptext = Előzmények megjelenítése
+toolbar-button-find-without-shortcut =
+    .label = Keresés
+    .tooltiptext = Keresés ezen az oldalon
+toolbar-button-developer-without-shortcut =
+    .label = Fejlesztő
+    .tooltiptext = Webfejlesztői eszközök
+toolbar-button-zoom-out-without-shortcut =
+    .label = Kicsinyítés
+    .tooltiptext = Kicsinyítés
+toolbar-button-zoom-reset-without-shortcut-tooltip = Nagyítási szint visszaállítása
+toolbar-button-zoom-in-without-shortcut =
+    .label = Nagyítás
+    .tooltiptext = Nagyítás
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
