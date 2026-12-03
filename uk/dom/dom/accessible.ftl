@@ -74,6 +74,10 @@ a11y-role-separator = розділювач
 a11y-role-tab-panel = панель вкладок
 # The role description for the HTML mark element.
 a11y-role-highlight = підсвітити
+# The role description for the HTML details element.
+a11y-role-details = подробиці
+# The role description for the HTML summary element.
+a11y-role-summary = звіт
 
 ## Values reported to accessibility clients.
 
