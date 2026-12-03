@@ -55,6 +55,15 @@ navbar-tooltip-forward-3 =
     .value = Leathanach amháin ar aghaidh ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Ar Aghaidh
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Leathanach amháin ar aghaidh
+    .aria-label = Ar Aghaidh
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Leathanach amháin ar aghaidh
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -232,6 +241,9 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Seol an Fhuaim trí Ríomhphost…
     .accesskey = a
+
+##
+
 
 ##
 
