@@ -62,9 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Nikdy zde nepřerušovat
     .accesskey = N
+debugger-add-log-point =
+    .label = Přidat protokol
+    .accesskey = l
+debugger-edit-log-point =
+    .label = Upravit protokol
+    .accesskey = U
+debugger-remove-log-point =
+    .label = Odebrat protokol
+    .accesskey = O
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Přidat zarážku
+    .accesskey = z
+debugger-editor-remove-breakpoint =
+    .label = Odebrat zarážku
+    .accesskey = z
+debugger-editor-add-condition =
+    .label = Přidat podmínku
+    .accesskey = p
+debugger-editor-edit-condition =
+    .label = Upravit podmínku
+    .accesskey = p
+debugger-editor-enable-breakpoint =
+    .label = Povolit zarážku
+    .accesskey = Z
+debugger-editor-disable-breakpoint =
+    .label = Zakázat zarážku
+    .accesskey = Z
 debugger-editor-remove-breakpoints-on-line =
     .label = Odebrat zarážku na řádku
     .accesskey = O
@@ -74,6 +101,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Zakázat zarážky na řádku
     .accesskey = Z
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Pokračovat až sem
+    .accesskey = v
 debugger-editor-ignore-line =
     .label = Ignorovat řádek
     .accesskey = l
@@ -97,6 +128,9 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Neignorovat řádky
     .accesskey = n
+debugger-editor-add-watch-expression =
+    .label = Přidat sledovaný výraz
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Vyhodnotit v konzoli
     .accesskey = V
@@ -116,9 +150,38 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Zkopírovat zdrojovou URI
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Ukázat ve stromu
+    .accesskey = r
+debugger-ignore-source =
+    .label = Ignorovat zdroj
+    .accesskey = I
+debugger-unignore-source =
+    .label = Neignorovat zdroj
+    .accesskey = N
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Zavřít panel
+    .accesskey = Z
+debugger-tab-close-others =
+    .label = Zavřít ostatní
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Zavřít panely vpravo
+    .accesskey = p
+debugger-tab-close-all =
+    .label = Zavřít všechny panely
+    .accesskey = a
+debugger-tab-unignore-source =
+    .label = Neignorovat zdroj
+    .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Zformátovat kód
+    .accesskey = f
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -127,6 +190,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Přidat přepsání skriptu
+    .accesskey = a
+debugger-source-tree-remove-override =
+    .label = Odebrat přepsání skriptu
+    .accesskey = d
 debugger-source-tree-collapse-all =
     .label = Sbalit vše
     .accesskey = S
