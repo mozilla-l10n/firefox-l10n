@@ -62,6 +62,9 @@ debugger-add-log-point =
 debugger-edit-log-point =
     .label = Breyta dagbók
     .accesskey = E
+debugger-remove-log-point =
+    .label = Fjarlægja dagbók
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -104,6 +107,15 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-jump-to-generated-location =
+    .label = Jump to generated location
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Jump to original location
+    .accesskey = m
+debugger-editor-add-watch-expression =
+    .label = Add watch expression
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Evaluate in console
     .accesskey = E
@@ -117,9 +129,32 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Copy source URI
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Reveal in Tree
+    .accesskey = r
+debugger-download-file =
+    .label = Sækja skrá
+    .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Close tab
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Close others
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Close tabs to the right
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Close all tabs
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Pretty Print Source
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
