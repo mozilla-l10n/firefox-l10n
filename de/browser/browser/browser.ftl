@@ -63,6 +63,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Teilen …
     .accesskey = T
+
+##
+
 urlbar-identity-button =
     .aria-label = Seiteninformationen anzeigen
 
@@ -143,14 +146,6 @@ urlbar-result-menu-show-less-frequently3 = Seltener anzeigen
     .accesskey = S
 urlbar-result-menu-dont-show-weather-suggestions3 = Keine Wettervorschläge anzeigen
     .accesskey = K
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Ungenauen Standort melden
-urlbar-result-menu-show-less-frequently2 = Seltener anzeigen
-urlbar-result-menu-dont-show-weather-suggestions2 = Keine Wettervorschläge anzeigen
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -777,6 +772,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Gesponsert
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Fragen
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -853,8 +853,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Diese Vorschläge nicht anzeigen
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Marktvorschläge nicht anzeigen
     .accesskey = M
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Marktvorschläge nicht anzeigen
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Diese Vorschläge nicht anzeigen
 # This string is shown in the result menu.
@@ -1118,9 +1116,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = Beliebte Suchanfragen nicht anzeigen
     .accesskey = B
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Beliebte Suchanfragen nicht anzeigen
-    .accesskey = n
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Beliebte Suchanfragen nicht anzeigen
     .accesskey = n
@@ -1339,6 +1334,10 @@ toolbar-button-paste =
     .label = Einfügen
     .tooltiptext = Einfügen ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1472,6 +1471,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1486,6 +1488,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Drucken
     .tooltiptext = Diese Seite drucken… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Drucken
+    .tooltiptext = Diese Seite drucken…
 navbar-home =
     .label = Startseite
     .tooltiptext = { -brand-short-name }-Startseite
@@ -1731,6 +1738,13 @@ file-picker-crashed-open = Der Windows-Dateidialog ist abgestürzt. Es konnte ke
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Der Windows-Dateidialog ist abgestürzt. Die Datei wird unter { $path } gespeichert.
 file-picker-crashed-save-nowhere = Der Windows-Dateidialog ist abgestürzt. Es konnte kein Standardordner gefunden werden; die Datei wird nicht gespeichert.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = In Ordner anzeigen
     .accessKey = O
@@ -1826,6 +1840,9 @@ trustpanel-blocker-see-trackers-button = Tracker anzeigen
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Verfolgungsschutz für { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
