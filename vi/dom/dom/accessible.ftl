@@ -17,6 +17,14 @@ a11y-landmark-main = chính
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = Nội dung HTML
+# The role description for a tab button.
+a11y-role-tab = thẻ
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = thuật ngữ
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = định nghĩa
 
 ## Values reported to accessibility clients.
 
