@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Отиване
+a11y-action-press = Натискане
+a11y-action-check = Отмятане
+a11y-action-uncheck = Изчистване
+a11y-action-select = Избиране
+a11y-action-open = Отваряне
+a11y-action-close = Затваряне
+a11y-action-switch = Превключване
+a11y-action-click = Щракване
+a11y-action-collapse = Сгъване
+a11y-action-expand = Разгъване
+a11y-action-activate = Включване
+a11y-action-cycle = Цикъл
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
@@ -19,6 +32,12 @@ a11y-action-click-ancestor = Щракване върху наследник
 
 a11y-landmark-banner = банер
 a11y-landmark-complementary = допълнително
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] съдържание
+       *[other] информация за съдържанието
+    }
+a11y-landmark-region = регион
 a11y-landmark-main = основна област
 a11y-landmark-navigation = навигация
 a11y-landmark-search = търсене
