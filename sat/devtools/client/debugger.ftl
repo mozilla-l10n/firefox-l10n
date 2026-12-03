@@ -74,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = ᱨᱟᱹᱯᱩᱫᱴᱩᱰᱟᱹᱜ ᱥᱮᱞᱮᱫ ᱢᱮ
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = ᱠᱮᱪᱮᱛ ᱴᱩᱰᱟᱹᱜ ᱥᱟᱦᱟᱭ ᱢᱮ
+    .accesskey = B
 debugger-editor-add-condition =
     .label = ᱦᱟᱞᱚᱛ ᱥᱮᱞᱮᱫ ᱢᱮ
     .accesskey = c
@@ -113,6 +119,9 @@ debugger-editor-unignore-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = ᱨᱮᱴᱚᱯ ᱵᱚᱰᱨᱮ ᱨᱮ ᱱᱚᱠᱚᱞᱮᱱᱟ!
+    .accesskey = C
 debugger-editor-ignore-lines =
     .label = ᱞᱟᱹᱭᱤᱱᱠᱚ ᱮᱨᱮᱲᱜᱤᱰᱤᱢᱮ
     .accesskey = g
@@ -147,6 +156,12 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = ᱥᱨᱚᱛ ᱚᱞ ᱱᱚᱠᱚᱞ ᱢᱮ
+    .accesskey = y
+debugger-copy-source-uri =
+    .label = ᱥᱨᱚᱛ URI ᱱᱚᱠᱚᱞ ᱢᱮ
+    .accesskey = s
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = ᱫᱟᱨᱮᱛᱷᱚᱠ ᱨᱮ ᱫᱮᱠᱷᱟᱣ ᱢᱮ
@@ -196,7 +211,46 @@ debugger-source-tree-add-override =
 debugger-source-tree-remove-override =
     .label = ᱥᱠᱨᱤᱯᱴ ᱚᱣᱚᱨᱨᱟᱭᱤᱰ ᱚᱪᱚᱜᱽ ᱢᱮ
     .accesskey = o
+debugger-source-tree-collapse-all =
+    .label = ᱡᱷᱚᱛᱚ ᱥᱟᱢᱴᱟᱣ ᱢᱮ
+    .accesskey = c
+debugger-source-tree-expand-all =
+    .label = ᱡᱷᱚᱛᱚ ᱯᱟᱥᱱᱟᱣ ᱢᱮ
+    .accesskey = e
+debugger-source-tree-set-directory-root =
+    .label = ᱢᱩᱞ ᱰᱟᱭᱨᱮᱠᱴᱚᱨᱤ ᱥᱮᱴ ᱢᱮ
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = ᱢᱩᱞ ᱰᱟᱭᱨᱮᱠᱴᱚᱨᱤ ᱚᱪᱚᱜᱽ ᱢᱮ
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = ᱮᱨᱮᱲ ᱜᱤᱰᱤ
+    .accesskey = I
+debugger-source-tree-ignore-in-group =
+    .label = ᱱᱚᱶᱟ ᱫᱳᱞ ᱨᱮ ᱨᱮᱫᱽᱠᱚ ᱮᱨᱮᱲ ᱜᱤᱰᱤ ᱢᱮ
+    .accesskey = i
+debugger-source-tree-unignore-in-group =
+    .label = ᱱᱚᱶᱟ ᱫᱳᱞ ᱨᱮ ᱨᱮᱫᱽ ᱠᱚ ᱟᱞᱚ ᱮᱨᱮᱲ ᱜᱤᱰᱤ ᱟ
+    .accesskey = u
+debugger-source-tree-ignore-outside-group =
+    .label = ᱱᱚᱶᱟ ᱫᱳᱞ ᱠᱷᱚᱱ ᱨᱮᱫᱽᱠᱚ ᱮᱨᱮᱲᱜᱤᱰᱤ ᱢᱮ
+    .accesskey = o
+debugger-source-tree-unignore-outside-group =
+    .label = ᱱᱚᱶᱟ ᱫᱳᱞ ᱠᱷᱚᱱ ᱨᱮᱫᱽᱠᱚ ᱟᱞᱚᱢ  ᱮᱨᱮᱲᱜᱤᱰᱤ ᱟ
+    .accesskey = o
+debugger-source-tree-ignore-in-directory =
+    .label = ᱱᱚᱶᱟ ᱰᱟᱭᱨᱮᱠᱴᱚᱨᱤ ᱠᱷᱚᱱ ᱨᱮᱫᱽᱠᱚ ᱮᱨᱮᱲᱜᱤᱰᱤ ᱟ
+    .accesskey = i
+debugger-source-tree-unignore-in-directory =
+    .label = ᱱᱚᱶᱟ ᱰᱟᱭᱨᱮᱠᱴᱚᱨᱤ ᱠᱷᱚᱱ ᱨᱮᱫᱽᱠᱚ ᱟᱞᱚ ᱮᱨᱮᱲᱜᱤᱰᱤ ᱟ
+    .accesskey = u
+debugger-source-tree-ignore-outside-directory =
+    .label = ᱱᱚᱶᱟ ᱰᱟᱭᱨᱮᱠᱴᱚᱨᱤ ᱠᱷᱚᱱ ᱵᱟᱦᱨᱮ ᱨᱮᱫᱽᱠᱚ ᱮᱨᱮᱲᱜᱤᱰᱤ ᱟ
+    .accesskey = o
+debugger-source-tree-unignore-outside-directory =
+    .label = ᱱᱚᱶᱟ ᱰᱟᱭᱨᱮᱠᱴᱚᱨᱤ ᱠᱷᱚᱱ ᱵᱟᱦᱨᱮ ᱨᱮᱫᱽᱠᱚ ᱟᱞᱚ ᱮᱨᱮᱲᱜᱤᱰᱤ ᱟ
+    .accesskey = o
