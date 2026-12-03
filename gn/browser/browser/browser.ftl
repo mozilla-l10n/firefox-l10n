@@ -903,10 +903,17 @@ urlbar-result-dates-ends-today = { $name } · Opa ko árape
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
 
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = Ani ehechauka ñemoñe’ẽ ovevehápe
+    .accesskey = n
 urlbar-result-flight-status-status-ontime = Aravoitépe
 urlbar-result-flight-status-status-inflight = Ovevehápe
 urlbar-result-flight-status-status-arrived = Og̃uahẽ
 urlbar-result-flight-status-status-cancelled = Hejapyre
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Ojejoko { $departureEstimatedTime } peve
 # Example: 30 min left
 # Variables:
 #   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
@@ -921,6 +928,10 @@ urlbar-result-flight-status-airport = { $city } ({ $code })
 #   $flightNumber (string) - The flight number.
 #   $airlineName (string) - The airline name.
 urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = Ñemoñe’ẽ ovevehápe
 
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
@@ -941,6 +952,8 @@ urlbar-result-sports-team-names = { $homeTeam } vs { $awayTeam }
 urlbar-result-sports-game-date-with-time = { $date } { $time }-pe
 urlbar-result-sports-status-live = Oikovahína
 urlbar-result-sports-status-final = Paha
+urlbar-result-menu-dont-show-sports = Ani ehechauka ñemoñe’ẽ ñembosaraigua
+    .accesskey = n
 # This accessibility label is read by screen readers when an item in the row is
 # selected.
 urlbar-result-aria-group-sports =
@@ -1766,6 +1779,7 @@ onboarding-aw-finish-setup-button =
 
 trustpanel-etp-label-enabled = Tapykueho mo’ãha iporãvéva hendýma
 trustpanel-etp-label-disabled = Tapykueho mo’ãha iporãvéva ojejoko
+trustpanel-etp-label-redesign = Tapykueho mo’ãha iporãvéva
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
@@ -1801,8 +1815,17 @@ trustpanel-clear-cookies-subview-button-clear = Mopotĩ
 trustpanel-clear-cookies-subview-button-cancel = Heja
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Embogue tenda mba’ekuaarã { $host }-pe g̃uarã
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Tapykuehoha jeikerã { $host }-pe g̃uarã
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Marandu jeikerã { $host }-pe g̃uarã
+trustpanel-connection-secure = Jeikerã ko tendagua hekorosã.
 trustpanel-siteinformation-morelink = Maranduve tenda rehegua
 trustpanel-blocker-see-all = Hechapa
 trustpanel-blocker-see-trackers-button = Ehecha tapykuehoha

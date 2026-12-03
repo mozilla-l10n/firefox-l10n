@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Продуктивность
 experimental-features-group-newtab-widgets =
     .label = Виджеты на { -firefox-home-brand-name(case: "prepositional") }
+experimental-features-group-privacy =
+    .label = Приватность
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Выберите собственные обои или цвет для Новой вкладки
@@ -99,3 +101,7 @@ experimental-features-tab-context-menu-description = При щелчке пра�
 experimental-features-resource-monitor =
     .label = Монитор ресурсов
 experimental-features-resource-monitor-description = Смотрите примерное использование памяти и процессора открытыми вкладками прямо в боковой панели и выгружайте неиспользуемые вкладки, чтобы освободить ресурсы. <a data-l10n-name="connect">Поделитесь отзывом</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Установите «Копировать чистую ссылку» как параметр копирования по умолчанию
+experimental-features-copy-clean-link-description = Автоматически очищайте ваши ссылки от лишнего и трекеров по мере их копирования, сделав функцию «Копирование очищенной ссылки» функцией копирования по умолчанию.
