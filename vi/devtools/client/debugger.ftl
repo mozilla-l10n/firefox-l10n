@@ -105,6 +105,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-continue-to-here =
     .label = Tiếp tục từ đây
     .accesskey = H
+debugger-editor-ignore-line =
+    .label = Bỏ qua hàng
+    .accesskey = g
+debugger-editor-unignore-line =
+    .label = Không bỏ qua hàng
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -116,6 +122,12 @@ debugger-editor-continue-to-here =
 debugger-editor-copy-to-clipboard =
     .label = Sao chép vào bộ nhớ tạm
     .accesskey = C
+debugger-editor-ignore-lines =
+    .label = Bỏ qua hàng
+    .accesskey = g
+debugger-editor-unignore-lines =
+    .label = Không bỏ qua hàng
+    .accesskey = n
 debugger-editor-add-watch-expression =
     .label = Thêm biến để theo dõi
     .accesskey = e
