@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Mở lại các thẻ đã đóng
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Bật thẻ dọc
+    .accesskey = V
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Tắt thẻ dọc
+    .accesskey = V
+toolbar-context-customize-sidebar2 =
+    .label = Tùy biến thanh lề
+    .accesskey = d
 toolbar-context-turn-on-vertical-tabs =
     .label = Bật thẻ dọc
 toolbar-context-turn-off-vertical-tabs =
