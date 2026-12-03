@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Pull down to show history
            *[other] Right-click or pull down to show history
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Copy Selection
+    .accesskey = C
 
 ## Back
 
