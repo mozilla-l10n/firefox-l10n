@@ -6,11 +6,19 @@
 ### These strings are used in the Animation Inspector, a panel accessible in
 ### the Inspector sidebar.
 
+# Displayed in the panel when there are no animations to display (e.g. when the
+# selected node is not an element, or is not animated).
+animation-inspector-no-animation =
+    Mövcud element üçün animasiya tapılmadı.
+    Səhifədən başqa bir element seçin.
 
 ## Lines of the tooltip displayed when hovering over an animation in the
 ## timeline. Durations are formatted with animation-inspector-time-seconds
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
+# Variables:
+#   $duration (String) - The duration of the animation.
+animation-inspector-tooltip-duration = Vaxt: { $duration }
 # Variables:
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = Gecikmə: { $delay }
@@ -40,6 +48,10 @@ animation-inspector-some-properties-on-compositor = Bəzi animasiya xassələri 
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
+animation-inspector-css-animation-name = { $name } - CSS animasiyası
+animation-inspector-css-transition-name = { $name } - CSS keçişi
+animation-inspector-script-animation-name = { $name } - Skript Animasiyası
+animation-inspector-script-animation-unnamed = Skript Animasiyası
 
 ##
 
@@ -56,6 +68,7 @@ animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) } s
 ##   $time (Number) - The time at the graduation.
 
 animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") } san
+animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }ms
 
 ##
 
@@ -72,3 +85,6 @@ animation-inspector-percentage = { $percentage }%
 
 ## Tooltips for the buttons in the timeline toolbar.
 
+animation-inspector-resume-button-title = Animasiyalara davam elə
+animation-inspector-pause-button-title = Animasiyalara fasilə ver
+animation-inspector-rewind-button-title = Animasiyaları başa al
