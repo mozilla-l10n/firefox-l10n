@@ -62,6 +62,9 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = ไม่ต้องพักที่นี่
     .accesskey = ไ
+debugger-remove-log-point =
+    .label = เอารายการบันทึกออก
+    .accesskey = อ
 
 ## Context menu of the editor gutter, for the clicked line.
 
