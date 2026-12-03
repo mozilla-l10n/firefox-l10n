@@ -122,6 +122,9 @@ debugger-editor-evaluate-in-console =
 debugger-copy-source =
     .label = Copier la source
     .accesskey = C
+debugger-copy-source-uri =
+    .label = Copier l’URI de la source
+    .accesskey = U
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = Afficher dans l’arbre
@@ -150,6 +153,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-set-directory-root =
+    .label = Définir comme répertoire racine
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Supprimer le répertoire racine
+    .accesskey = S
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
