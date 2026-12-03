@@ -43,6 +43,19 @@ network-menu-summary-tooltip-finish =
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-url =
+    .label = URL অনুলিপি করুন
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL-এর প্যারামিটার অনুলিপি করুন
+    .accesskey = P
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = সম্পাদনা ও পুনঃপ্রেরণ
+    .accesskey = E
+network-request-list-open-in-new-tab =
+    .label = নতুন ট্যাবে খুলুন
+    .accesskey = T
 network-request-list-open-in-debugger =
     .label = ডিবাগারে খুলুন
     .accesskey = D
