@@ -14,6 +14,42 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Eliminar
+    .accesskey = R
+debugger-breakpoint-remove-all =
+    .label = Borrar totz
+    .accesskey = B
+debugger-breakpoint-remove-others =
+    .label = Eliminar atros
+    .accesskey = t
+debugger-breakpoint-enable =
+    .label = Activar
+    .accesskey = i
+debugger-breakpoint-enable-all =
+    .label = Activar totz
+    .accesskey = v
+debugger-breakpoint-enable-others =
+    .label = Activar atros
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = Desactivar
+    .accesskey = D
+debugger-breakpoint-disable-all =
+    .label = Desactivar totz
+    .accesskey = z
+debugger-breakpoint-disable-others =
+    .label = Desactivar atros
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = Borrar condición
+    .accesskey = c
+debugger-breakpoint-add-condition =
+    .label = Anyader condición
+    .accesskey = y
+debugger-breakpoint-edit-condition =
+    .label = Editar condición
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
@@ -56,10 +92,16 @@ debugger-editor-jump-to-original-location =
 debugger-editor-add-watch-expression =
     .label = Anyader una expresión de cosiro
     .accesskey = e
+debugger-editor-evaluate-in-console =
+    .label = Evaluar en a consola
+    .accesskey = E
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Copiar l'URI d'a fuent
+    .accesskey = u
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = Revelar en arbol
@@ -91,6 +133,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-set-directory-root =
+    .label = Defininir la radiz d'o directorio
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Borrar lo directorio radiz
+    .accesskey = B
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
