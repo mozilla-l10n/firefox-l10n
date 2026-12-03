@@ -29,6 +29,8 @@ a11y-role-timer = 타이머
 a11y-role-tooltip = 툴팁
 a11y-role-separator = 구분자
 a11y-role-tab-panel = 탭패널
+# The role description for the HTML mark element.
+a11y-role-highlight = 하이라이트
 
 ## Values reported to accessibility clients.
 
