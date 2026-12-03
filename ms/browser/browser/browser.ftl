@@ -809,6 +809,28 @@ toolbar-button-paste =
 toolbar-button-save-page-without-shortcut =
     .label = Simpan Halaman
     .tooltiptext = Simpan halaman ini
+toolbar-button-open-file-without-shortcut =
+    .label = Buka Fail
+    .tooltiptext = Buka fail
+toolbar-button-new-private-window-without-shortcut =
+    .label = Tetingkap Peribadi Baru
+    .tooltiptext = Buka tetingkap Pelayaran Peribadi baharu
+toolbar-button-history-without-shortcut =
+    .label = Sejarah
+    .tooltiptext = Papar sejarah anda
+toolbar-button-find-without-shortcut =
+    .label = Cari
+    .tooltiptext = Cari dalam halaman ini
+toolbar-button-developer-without-shortcut =
+    .label = Pembangun
+    .tooltiptext = Buka alatan pembangun Web
+toolbar-button-zoom-out-without-shortcut =
+    .label = Zum ke luar
+    .tooltiptext = Zum ke luar
+toolbar-button-zoom-reset-without-shortcut-tooltip = Set semula paras zum
+toolbar-button-zoom-in-without-shortcut =
+    .label = Zum ke dalam
+    .tooltiptext = Zum ke dalam
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
@@ -911,6 +933,11 @@ navbar-downloads =
 navbar-print =
     .label = Cetak
     .tooltiptext = Cetak laman ini… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Cetak
+    .tooltiptext = Cetak laman ini…
 navbar-home =
     .label = Laman
     .tooltiptext = Laman { -brand-short-name }
