@@ -116,6 +116,12 @@ debugger-editor-continue-to-here =
 debugger-editor-evaluate-in-console =
     .label = I-evaluate sa console
     .accesskey = v
+debugger-editor-show-inline-preview =
+    .label = Ipakita ang inline preview
+    .accesskey = p
+debugger-editor-hide-inline-preview =
+    .label = Itago ang inline preview
+    .accesskey = p
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
