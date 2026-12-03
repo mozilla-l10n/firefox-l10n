@@ -559,6 +559,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = مسل کھولیں
     .tooltiptext = مسل کھولیں
+toolbar-button-new-private-window-without-shortcut =
+    .label = نیا نجی ونڈوں
+    .tooltiptext = نیا زاتی براؤزنگ ونڈوں کھولیں
+toolbar-button-history-without-shortcut =
+    .label = سابقات
+    .tooltiptext = سابقات دکھائیں
+toolbar-button-find-without-shortcut =
+    .label = ڈھونڈیں
+    .tooltiptext = اس صفحے میں ڈھونڈیں
+toolbar-button-developer-without-shortcut =
+    .label = تخلیق کار
+    .tooltiptext = ویب تعامیر ٹول
+toolbar-button-zoom-out-without-shortcut =
+    .label = باہر زوم کریں
+    .tooltiptext = باہر زوم کریں
+toolbar-button-zoom-reset-without-shortcut-tooltip = زوم سطح پھر سیٹ کردہ
+toolbar-button-zoom-in-without-shortcut =
+    .label = اندر زوم کریں
+    .tooltiptext = اندر زوم کریں
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
