@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Eiti
+a11y-action-press = Paspausti
+a11y-action-check = Žymėti
+a11y-action-uncheck = Naikinti žymėjimą
+a11y-action-select = Išrinkti
+a11y-action-open = Atverti
+a11y-action-close = Užverti
+a11y-action-switch = Perjungti
+a11y-action-click = Spustelėti
+a11y-action-collapse = Suskleisti
+a11y-action-expand = Išskleisti
+a11y-action-activate = Aktyvinti
+a11y-action-cycle = Keisti būseną
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
