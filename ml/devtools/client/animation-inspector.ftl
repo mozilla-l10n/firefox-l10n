@@ -6,11 +6,19 @@
 ### These strings are used in the Animation Inspector, a panel accessible in
 ### the Inspector sidebar.
 
+# Displayed in the panel when there are no animations to display (e.g. when the
+# selected node is not an element, or is not animated).
+animation-inspector-no-animation =
+    നിലവിലെ ഘടകത്തിന് ആനിമേഷനുകളൊന്നും കണ്ടെത്താനായില്ല.
+    പേജിൽ നിന്നും മറ്റൊരു ഘടകം തിരഞ്ഞെടുക്കുക.
 
 ## Lines of the tooltip displayed when hovering over an animation in the
 ## timeline. Durations are formatted with animation-inspector-time-seconds
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
+# Variables:
+#   $duration (String) - The duration of the animation.
+animation-inspector-tooltip-duration = ദൈര്‍ഘ്യം: { $duration }
 # Variables:
 #   $rate (Number) - The playback rate of the animation (e.g. 2).
 animation-inspector-tooltip-playback-rate = പ്ലേബാക്ക് നിരക്ക്: { $rate }
