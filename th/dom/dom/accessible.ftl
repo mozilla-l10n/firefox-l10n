@@ -29,6 +29,11 @@ a11y-role-tab = แท็บ
 a11y-role-term = คำ
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = คำนิยาม
+a11y-role-alert = การแจ้งเตือน
+a11y-role-alert-dialog = กล่องโต้ตอบการแจ้งเตือน
+a11y-role-dialog = กล่องโต้ตอบ
+a11y-role-article = บทความ
+a11y-role-document = เอกสาร
 
 ## Values reported to accessibility clients.
 
