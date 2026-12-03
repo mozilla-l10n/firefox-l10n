@@ -39,3 +39,50 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Slutfört: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Total tid för att ladda alla förfrågningar
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Kopiera som cURL
+    .accesskey = K
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Kopiera som cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Kopiera som cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Kopiera som PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Kopiera som Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Kopiera rubriker för begäran
+    .accesskey = b
+network-request-list-copy-response-headers =
+    .label = Kopiera svarets rubriker
+    .accesskey = s
+network-request-list-copy-response =
+    .label = Kopiera svar
+    .accesskey = v
+network-request-list-copy-image-as-data-uri =
+    .label = Kopiera bild som data-URI
+    .accesskey = U
+network-request-list-save-response-as =
+    .label = Spara svar som
+    .accesskey = s
+network-request-list-set-override =
+    .label = Ställ in åsidosättande av nätverk
+    .accesskey = e
+network-request-list-remove-override =
+    .label = Ta bort åsidosättande av nätverk
+    .accesskey = e
+network-request-list-use-as-fetch-in-console =
+    .label = Använd som Fetch i konsolen
+    .accesskey = F
