@@ -1270,6 +1270,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Tallenna sivu
+    .tooltiptext = Tallenna avoin sivu
+toolbar-button-open-file-without-shortcut =
+    .label = Avaa tiedosto
+    .tooltiptext = Avaa tiedosto
+toolbar-button-new-private-window-without-shortcut =
+    .label = Uusi yksityinen ikkuna
+    .tooltiptext = Avaa yksityinen selaaminen -ikkuna
+toolbar-button-history-without-shortcut =
+    .label = Sivuhistoria
+    .tooltiptext = Näytä sivuhistoria
+toolbar-button-find-without-shortcut =
+    .label = Etsi
+    .tooltiptext = Etsi sivulta
+toolbar-button-developer-without-shortcut =
+    .label = Web-työkalut
+    .tooltiptext = Avaa web-työkalut englanninkielisiä
+toolbar-button-zoom-out-without-shortcut =
+    .label = Loitonna
+    .tooltiptext = Loitonna
+toolbar-button-zoom-reset-without-shortcut-tooltip = Palauta oletuslähennystaso
+toolbar-button-zoom-in-without-shortcut =
+    .label = Lähennä
+    .tooltiptext = Lähennä
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
