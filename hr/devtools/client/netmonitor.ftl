@@ -40,3 +40,52 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Završeno: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Ukupno vrijeme potrebno za učitavanje svih zahtjeva
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Kopiraj vrijednost
+    .accesskey = K
+network-request-list-copy-url =
+    .label = Kopiraj URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Kopiraj parametre URL-a
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Kopiraj { $method } podatke
+    .accesskey = d
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Kopiraj kao cURL
+    .accesskey = K
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Kopiraj kao cURL (Windows)
+    .accesskey = K
+network-request-list-copy-as-curl-posix =
+    .label = Kopiraj kao cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Kopiraj kao PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Kopiraj kao Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Kopiraj zaglavlja zahtjeva
+    .accesskey = z
+network-request-list-copy-response-headers =
+    .label = Kopiraj zaglavlja odgovora
+    .accesskey = o
+network-request-list-copy-response =
+    .label = Kopiraj odgovor
+    .accesskey = r
+network-request-list-copy-image-as-data-uri =
+    .label = Kopiraj sliku kao podatkovni URI
+    .accesskey = I
