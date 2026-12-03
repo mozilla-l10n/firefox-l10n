@@ -95,6 +95,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Копиране в клипборда
+    .accesskey = к
 debugger-editor-jump-to-generated-location =
     .label = Към генерираното местоположение
     .accesskey = м
@@ -161,3 +164,18 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Пренебрегване
+    .accesskey = П
+debugger-source-tree-unignore-in-group =
+    .label = Премахнете игнорирането на файловете в тази група
+    .accesskey = П
+debugger-source-tree-unignore-outside-group =
+    .label = Без пренебрегване на файловете извън групата
+    .accesskey = Б
+debugger-source-tree-unignore-in-directory =
+    .label = Без пренебрегване на файловете в папката
+    .accesskey = Б
+debugger-source-tree-unignore-outside-directory =
+    .label = Без пренебрегване на файловете извън папката
+    .accesskey = Б
