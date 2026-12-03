@@ -91,6 +91,9 @@ debugger-editor-unignore-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Kopierad till urklipp
+    .accesskey = K
 debugger-editor-ignore-lines =
     .label = Ignorera rader
     .accesskey = i
@@ -109,10 +112,22 @@ debugger-editor-show-inline-preview =
 debugger-editor-hide-inline-preview =
     .label = Dölj inline-förhandsvisning
     .accesskey = D
+debugger-editor-wrap-lines =
+    .label = Radbryt linjer
+    .accesskey = R
+debugger-editor-unwrap-lines =
+    .label = Radbryt inte linjer
+    .accesskey = R
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Kopiera källtext
+    .accesskey = e
+debugger-copy-source-uri =
+    .label = Kopiera käll-URI
+    .accesskey = U
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = Visa i träd
@@ -144,6 +159,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Lägg till åsidosättande av skript
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Ta bort åsidosättande av skript
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Fäll ihop alla
     .accesskey = F
