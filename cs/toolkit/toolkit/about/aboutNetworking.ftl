@@ -55,6 +55,13 @@ about-networking-ssl-tokens-partition-key = Klíč oddílu
 about-networking-ssl-tokens-tokens-column = Tokeny
 about-networking-ssl-tokens-expires = Platnost do
 about-networking-ssl-tokens-certificate = Certifikát
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } token
+        [few] { $count } tokeny
+       *[other] { $count } tokenů
+    }
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -117,6 +124,19 @@ about-networking-networkid = ID sítě
 about-networking-networkid-id = ID sítě
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Tato stránka byla přesunuta do <a data-l10n-name="about-logging-url">about:logging</a>.
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = Token
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Protokol
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Komprese
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = Certifikáty
 
 ## Link is intended as "network link"
 
