@@ -135,6 +135,15 @@ extension-controlled-enable-2 = За да активирате отново то
 # are being controlled by an extension.
 extension-controlling-homepage = { $name } управлява някои от настройките на началната ви страница.
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+
 ## Preferences UI Search Results
 
 search-results-header = Резултати
@@ -648,6 +657,9 @@ support-get-help =
 support-share-ideas =
     .label = Споделяне на идеи и обратна връзка
 
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = Научете повече
@@ -729,6 +741,9 @@ browsing-cfr-features =
     .accesskey = ф
 browsing-group =
     .label = Разглеждане
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Достъпност
 preferences-default-zoom-select =
@@ -825,6 +840,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Разширение ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Персонализирана начална страница
 home-custom-homepage-subpage =
     .heading = Персонализирана начална страница
@@ -840,6 +858,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Страници за преглед по-късно
 home-prefs-shortcuts-by-option-sponsored =
     .label = Спонсорирани препратки
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Препоръчани истории
 home-prefs-recommended-by-description-generic = Изключително съдържание, подбрано от семейството на { -brand-product-name }
@@ -1090,6 +1111,11 @@ sync-signedin-login-failure = Моля, впишете се, за да се св
 sync-signedin-login-failure2 =
     .description = Влезте отново, за да синхронизирате данните си.
     .label = Излизали сте от { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1335,6 +1361,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Научете повече
 forms-windows-sso-desc = Управление на профили в настройките на устройството
 windows-passkey-settings-label = Управление на ключовете за достъп в системните настройки
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Получете помощ за защитата на вашата информация онлайн в { -brand-short-name }.
     .label = Настройки на панела за поверителност
@@ -1458,28 +1487,6 @@ payment-moz-box-item-with-security-code-3 =
 #     on the card network (for example: CVV)
 payment-moz-box-item-security-code-only-3 =
     .description = { $securityCode } записан
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself: "•••" stands for the hidden code, so keep it as is rather than
-# translating it into words.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-with-security-code-2 =
-    .description = { $expDate } | { $securityCode } •••
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item-with-security-code-2 for a card that has
-# a saved security code but no expiry date to show alongside it. "•••" stands for
-# the hidden code.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-security-code-only-2 =
-    .description = { $securityCode } •••
     .label = { $cardNumber }
 addresses-group =
     .label = Адреси и други
@@ -1703,6 +1710,9 @@ content-blocking-fingerprinters = Снемане на цифров отпеча�
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Познати и подозрителни скриптове, които събират данни
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Цялостната защита изолира бисквитките само до страницата която посещавате, така че  проследяващите скриптове да не могат ви следват в други сайтове.
 content-blocking-etp-standard-tcp-rollout-learn-more = Научете повече
