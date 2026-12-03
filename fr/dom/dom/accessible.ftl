@@ -49,6 +49,8 @@ a11y-role-timer = minuteur
 a11y-role-tooltip = infobulle
 a11y-role-separator = separator
 a11y-role-tab-panel = panneau à onglets
+# The role description for the HTML mark element.
+a11y-role-highlight = mise en surbrillance
 # The role description for the HTML details element.
 a11y-role-details = détails
 # The role description for the HTML summary element.
