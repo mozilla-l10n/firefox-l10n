@@ -66,6 +66,10 @@ a11y-role-separator = erotin
 a11y-role-tab-panel = välilehtipaneeli
 # The role description for the HTML mark element.
 a11y-role-highlight = korostus
+# The role description for the HTML details element.
+a11y-role-details = lisätiedot
+# The role description for the HTML summary element.
+a11y-role-summary = yhteenveto
 
 ## Values reported to accessibility clients.
 
