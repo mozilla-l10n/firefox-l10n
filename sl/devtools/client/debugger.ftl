@@ -14,15 +14,66 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Odstrani
+    .accesskey = D
+debugger-breakpoint-remove-all =
+    .label = Odstrani vse
+    .accesskey = v
+debugger-breakpoint-remove-others =
+    .label = Odstrani ostale
+    .accesskey = r
+debugger-breakpoint-enable =
+    .label = Omogoči
+    .accesskey = O
+debugger-breakpoint-enable-all =
+    .label = Omogoči vse
+    .accesskey = m
+debugger-breakpoint-enable-others =
+    .label = Omogoči ostale
+    .accesskey = s
+debugger-breakpoint-disable =
+    .label = Onemogoči
+    .accesskey = N
+debugger-breakpoint-disable-all =
+    .label = Onemogoči vse
+    .accesskey = g
+debugger-breakpoint-disable-others =
+    .label = Onemogoči ostale
+    .accesskey = t
+debugger-breakpoint-remove-condition =
+    .label = Odstrani pogoj
+    .accesskey = p
+debugger-breakpoint-add-condition =
+    .label = Dodaj pogoj
+    .accesskey = j
+debugger-breakpoint-edit-condition =
+    .label = Uredi pogoj
+    .accesskey = e
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Ustavi tukaj
+    .accesskey = U
+debugger-never-pause-here =
+    .label = Nikoli ne ustavljaj tukaj
+    .accesskey = N
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-remove-breakpoints-on-line =
+    .label = Odstrani prekinitvene točke v vrstici
+    .accesskey = t
+debugger-editor-enable-breakpoints-on-line =
+    .label = Omogoči prekinitvene točke v vrstici
+    .accesskey = g
+debugger-editor-disable-breakpoints-on-line =
+    .label = Onemogoči prekinitvene točke v vrstici
+    .accesskey = i
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
