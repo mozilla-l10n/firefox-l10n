@@ -249,6 +249,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Δημιουργία σελιδοδείκτη για αυτήν τη σελίδα ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Επεξεργασία σελιδοδείκτη
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Δημιουργία σελιδοδείκτη για αυτήν τη σελίδα
 urlbar-split-view-button =
     .aria-label = Διαχωρισμός προβολής
     .tooltiptext = Διαχωρισμός προβολής
@@ -1139,6 +1146,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Άνοιγμα λειτουργίας «Εικόνα εντός εικόνας» ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Κλείσιμο λειτουργίας «Εικόνα εντός εικόνας» ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Άνοιγμα λειτουργίας «Εικόνα εντός εικόνας»
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Κλείσιμο λειτουργίας «Εικόνα εντός εικόνας»
 picture-in-picture-panel-header = Εικόνα εντός εικόνας
 picture-in-picture-panel-headline = Αυτός ο ιστότοπος δεν συνιστά τη λειτουργία «Εικόνα εντός εικόνας»
 picture-in-picture-panel-body = Τα βίντεο ενδέχεται να μην προβάλλονται όπως θα ήθελε ο προγραμματιστής όταν είναι ενεργοποιημένη η λειτουργία «Εικόνα εντός εικόνας».
