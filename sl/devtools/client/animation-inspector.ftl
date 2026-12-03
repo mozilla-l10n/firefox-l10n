@@ -72,6 +72,11 @@ animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigit
 # Variables:
 #   $rate (Number) - The playback rate multiplier.
 animation-inspector-playback-rate = { $rate }x
+# Displayed in the header of the list of animated properties, as a progress
+# indicator for the animation.
+# Variables:
+#   $percentage (Number) - A percentage (e.g. 50).
+animation-inspector-percentage = { $percentage } %
 
 ## Tooltips for the buttons in the timeline toolbar.
 
