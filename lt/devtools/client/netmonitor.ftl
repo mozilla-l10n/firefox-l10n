@@ -83,6 +83,40 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Kopijuoti paveikslo turinį kaip Data-URI
     .accesskey = p
+network-request-list-copy-all-as-har =
+    .label = Kopijuoti viską kaip HAR
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = Įrašyti viską kaip HAR
+    .accesskey = H
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Nusiųsti iš naujo
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Keisti ir siųsti iš naujo
+    .accesskey = e
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = Blokuoti URL
+    .accesskey = B
+network-request-list-unblock-url =
+    .label = Atblokuoti URL
+    .accesskey = A
+network-request-list-open-in-new-tab =
+    .label = Atverti naujoje kortelėje
+    .accesskey = k
+network-request-list-open-in-debugger =
+    .label = Atverti derintuvėje
+    .accesskey = d
+network-request-list-open-in-style-editor =
+    .label = Atverti stilių rengyklėje
+    .accesskey = s
+network-request-list-start-performance-analysis =
+    .label = Pradėti našumo analizę…
+    .accesskey = n
 network-request-list-use-as-fetch-in-console =
     .label = Naudoti pulte kaip „fetch
     .accesskey = f
