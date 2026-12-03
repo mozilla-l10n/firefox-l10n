@@ -39,3 +39,64 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = ختم: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = تمام درخواستاں کوں لوڈ کرݨ کیتے درکار کل وقت
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = قدر نقل کرو
+    .accesskey = C
+network-request-list-copy-url =
+    .label = URL نقل کرو
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL پیرامیٹرز نقل کرو
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method } ڈیٹا نقل کرو
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = بطور cURL نقل کرو
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = بطور cURL نقل کرو (ونڈوز)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = بطور cURL نقل کرو (POSIX)
+    .accesskey = X
+network-request-list-copy-as-powershell =
+    .label = بطور PowerShell نقل کرو
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = بازیافت دے طور تے کاپی کرو
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = ہیڈرز درخواست کاپی کرو
+    .accesskey = q
+network-request-list-copy-response-headers =
+    .label = ہیڈرز جوابی عمل کاپی کرو
+    .accesskey = n
+network-request-list-copy-response =
+    .label = جوابی عمل نقل کرو
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = بطور Data URI تصویر نقل کرو
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = جواب محفوظ کرو بطور
+    .accesskey = v
+network-request-list-set-override =
+    .label = نیٹ ورک تجاوز سیٹ کرو
+    .accesskey = O
+network-request-list-remove-override =
+    .label = نیٹ ورک تجاوز ہٹاؤ
+    .accesskey = m
+network-request-list-use-as-fetch-in-console =
+    .label = کنسول وِچ بازیافت دے طور تے استعمال کرو
+    .accesskey = F
