@@ -74,6 +74,12 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Deaktiver breakpoints på linje
     .accesskey = D
+debugger-editor-ignore-line =
+    .label = Ignorer linje
+    .accesskey = I
+debugger-editor-unignore-line =
+    .label = Ignorer ikke linje længere
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,6 +88,18 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Kopier til udklipsholderen
+    .accesskey = K
+debugger-editor-ignore-lines =
+    .label = Ignorer linjer
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Ignorer ikke linjer
+    .accesskey = g
+debugger-editor-add-watch-expression =
+    .label = Tilføj udtryk, der skal overvåges
+    .accesskey = o
 debugger-editor-evaluate-in-console =
     .label = Evaluer i konsol
     .accesskey = E
@@ -91,6 +109,12 @@ debugger-editor-show-inline-preview =
 debugger-editor-hide-inline-preview =
     .label = Skjul inline-forhåndsvisning
     .accesskey = S
+debugger-editor-wrap-lines =
+    .label = Ombryd linjer
+    .accesskey = O
+debugger-editor-unwrap-lines =
+    .label = Ombryd ikke linjer
+    .accesskey = O
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -105,6 +129,12 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Vis i træ
     .accesskey = V
+debugger-ignore-source =
+    .label = Ignorer kilde
+    .accesskey = I
+debugger-unignore-source =
+    .label = Stop med at ignorere kilde
+    .accesskey = S
 
 ## Context menu of a source tab.
 
@@ -120,6 +150,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Luk alle faneblade
     .accesskey = a
+debugger-tab-unignore-source =
+    .label = Stop med at ignorere kilde
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = Pretty Print-kilde
@@ -132,6 +165,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Tilføj tilsidesættelse af script
+    .accesskey = t
+debugger-source-tree-remove-override =
+    .label = Fjern tilsidesættelse af script
+    .accesskey = t
 debugger-source-tree-collapse-all =
     .label = Sammenfold alle
     .accesskey = S
