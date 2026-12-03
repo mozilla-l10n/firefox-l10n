@@ -67,6 +67,11 @@ animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigit
 
 ##
 
+# Label of the items in the dropdown used to change the playback rate of the
+# animations (1× being the default, 2× being twice as fast).
+# Variables:
+#   $rate (Number) - The playback rate multiplier.
+animation-inspector-playback-rate = ×{ $rate }
 
 ## Tooltips for the buttons in the timeline toolbar.
 
