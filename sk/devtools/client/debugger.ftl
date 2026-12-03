@@ -46,10 +46,25 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Zrušiť ignorovanie riadkov
     .accesskey = u
+debugger-editor-evaluate-in-console =
+    .label = Vyhodnotiť v konzole
+    .accesskey = V
+debugger-editor-wrap-lines =
+    .label = Zalomiť riadky
+    .accesskey = Z
+debugger-editor-unwrap-lines =
+    .label = Zrušiť zalomenie riadkov
+    .accesskey = Z
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Kopírovať zdrojový text
+    .accesskey = p
+debugger-copy-source-uri =
+    .label = Kopírovať URI zdroja
+    .accesskey = r
 
 ## Context menu of a source tab.
 
@@ -61,6 +76,18 @@ debugger-editor-unignore-lines =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Zbaliť všetko
+    .accesskey = Z
+debugger-source-tree-expand-all =
+    .label = Rozbaliť všetko
+    .accesskey = R
+debugger-source-tree-set-directory-root =
+    .label = Nastaviť ako koreňový adresár
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Odstrániť koreňový adresár
+    .accesskey = O
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
