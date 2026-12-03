@@ -131,6 +131,12 @@ debugger-source-tree-collapse-all =
 debugger-source-tree-expand-all =
     .label = Semɣeṛ akk
     .accesskey = S
+debugger-source-tree-set-directory-root =
+    .label = Sbadu aẓar n ukaram
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Kkes aẓar n ukaram
+    .accesskey = K
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
