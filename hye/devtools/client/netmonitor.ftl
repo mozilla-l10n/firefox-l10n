@@ -39,3 +39,49 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Աւարտ՝ { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Բոլոր հայցերի բեռնման համար անհրաժէշտ ընդհանուր ժամանակ
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = Պատճենել URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Պատճենել URL-ի ցուցիչները
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Պատճենել { $method } տուեալ
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Պատճենել որպէս cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Պատճենել որպէս cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Պատճենել որպէս cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-fetch =
+    .label = Պատճենել որպէս դուրսբերում
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Պատճենել Հարցման էջագլուխը
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = Պատճենել Արձագանքման էջագլուխը
+    .accesskey = s
+network-request-list-copy-response =
+    .label = Պատճենել պատասխանը
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Պատճենել նկարի տուեալի URI-ն
+    .accesskey = I
+network-request-list-use-as-fetch-in-console =
+    .label = Աւգտագործել որպէս դուրսբերում վահանակում
+    .accesskey = F
