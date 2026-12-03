@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Rozšěrjenje rjadować
 sidebar-context-menu-report-extension =
     .label = Rozšěrjenje zdźělić
+sidebar-context-menu-open-in-tab2 =
+    .label = W nowym rajtarku wočinić
+    .accesskey = n
+sidebar-context-menu-open-in-container-tab2 =
+    .label = W nowym kontejnerowym rajtarku wočinić
+    .accesskey = k
+sidebar-context-menu-open-in-window2 =
+    .label = W nowym woknje wočinić
+    .accesskey = o
+sidebar-context-menu-open-in-private-window2 =
+    .label = W nowym priwatnym woknje wočinić
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Wšě daty za websydło zhašeć…
+    .accesskey = W
+sidebar-context-menu-bookmark-tab2 =
+    .label = Rajtark jako zapołožku składować …
+    .accesskey = R
+sidebar-context-menu-copy-link2 =
+    .label = Wotkaz kopěrować
+    .accesskey = k
 sidebar-context-menu-open-in-tab =
     .label = W nowym rajtarku wočinić
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Zhašeć
+sidebar-history-context-menu-delete-page-3 =
+    .label = Stronu z historije zhašeć
+    .accesskey = S
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Stronu jako zapołožku składować …
+    .accesskey = S
+sidebar-history-context-menu-delete-pages2 =
+    .label = Strony z historije zhašeć
+    .accesskey = S
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Zhašeć
+    .accesskey = Z
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Zapołožku zhašeć
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Zhašeć
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Zapołožku wobdźěłać…
+    .accesskey = b
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Zapołožku zhašeć
+    .accesskey = Z
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Zhašeć
+    .accesskey = Z
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Rajtark začinić
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Rajtark začinić
+    .accesskey = R
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Sortěrować po
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Porjad rajtarkow
+    .accesskey = P
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Njedawno aktiwny
+    .accesskey = N
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Porjad rajtarkow
