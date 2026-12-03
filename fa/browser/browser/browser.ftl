@@ -1083,6 +1083,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = باز کردن تصویر در تصویر ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = بستن تصویر در تصویر ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = باز کردن تصویر در تصویر
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = بستن تصویر در تصویر
 picture-in-picture-panel-header = تصویر در تصویر
 picture-in-picture-panel-headline = این وبگاه حالت تصویر در تصویر را پیشنهاد نمی‌کند
 picture-in-picture-panel-body = در زمان فعال بودن حالت تصویر در تصویر، ممکن است ویدیوها به شکلی که طراح در نظر داشته پخش نشوند.
