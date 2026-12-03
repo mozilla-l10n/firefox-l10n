@@ -14,12 +14,54 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Remove
+    .accesskey = R
+debugger-breakpoint-remove-all =
+    .label = Remove all
+    .accesskey = a
+debugger-breakpoint-remove-others =
+    .label = Remove others
+    .accesskey = h
+debugger-breakpoint-enable =
+    .label = Enable
+    .accesskey = E
+debugger-breakpoint-enable-all =
+    .label = Enable all
+    .accesskey = b
+debugger-breakpoint-enable-others =
+    .label = Enable others
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = Disable
+    .accesskey = D
+debugger-breakpoint-disable-all =
+    .label = Disable all
+    .accesskey = k
+debugger-breakpoint-disable-others =
+    .label = Disable others
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = Remove condition
+    .accesskey = c
+debugger-breakpoint-add-condition =
+    .label = Add condition
+    .accesskey = c
+debugger-breakpoint-edit-condition =
+    .label = Edit condition
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Pause here
+    .accesskey = P
+debugger-never-pause-here =
+    .label = Never pause here
+    .accesskey = p
 debugger-add-log-point =
     .label = Add log
     .accesskey = l
@@ -50,6 +92,15 @@ debugger-editor-enable-breakpoint =
 debugger-editor-disable-breakpoint =
     .label = Disable breakpoint
     .accesskey = D
+debugger-editor-remove-breakpoints-on-line =
+    .label = Remove breakpoints on line
+    .accesskey = X
+debugger-editor-enable-breakpoints-on-line =
+    .label = Enable breakpoints on line
+    .accesskey = o
+debugger-editor-disable-breakpoints-on-line =
+    .label = Disable breakpoints on line
+    .accesskey = K
 # Resume execution until it reaches the line.
 debugger-editor-continue-to-here =
     .label = Continue to here
@@ -77,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Unignore lines
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = Jump to generated location
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Jump to original location
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = Add watch expression
     .accesskey = e
@@ -115,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Unignore source
     .accesskey = U
+debugger-download-file =
+    .label = Download file
+    .accesskey = D
 
 ## Context menu of a source tab.
 
