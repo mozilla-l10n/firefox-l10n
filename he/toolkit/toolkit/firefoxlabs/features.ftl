@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = פרודקטיביות
 experimental-features-group-newtab-widgets =
     .label = ווידג’טים ב{ -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = פרטיות
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = בחירת טפט או צבע מותאם אישית עבור הלשונית החדשה
@@ -99,3 +101,6 @@ experimental-features-tab-context-menu-description = קבלת תפריט הקש�
 experimental-features-resource-monitor =
     .label = מנטר המשאבים
 experimental-features-resource-monitor-description = הצגת השימוש המשוער בזיכרון ובמעבד עבור הלשוניות הפתוחות שלך ישירות בסרגל הצד, וביטול טעינת לשוניות שאינן בשימוש כדי לפנות משאבים. <a data-l10n-name="connect">שיתוף משוב</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = הגדרת ״העתקת קישור נקי״ כאפשרות ההעתקה ברירת המחדל

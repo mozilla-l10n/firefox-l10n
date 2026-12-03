@@ -125,6 +125,9 @@ about-webauthn-auth-option-null = לא נתמך
 ## Info fields correspond to the CTAP2 authenticatorGetInfo field member name and definitions found in https://fidoalliance.org/specs/fido-v2.1-ps-20210615/fido-client-to-authenticator-protocol-v2.1-ps-20210615.html#authenticatorGetInfo
 
 about-webauthn-auth-info-vendor-prototype-config-commands = פקודות תצורה של אב טיפוס של ספק
+about-webauthn-auth-info-uv-count-since-last-pin-entry = ספירת אימות משתמשים מאז הזנת ה־PIN האחרונה
+# Whether the authenticator requires the user to touch it for several seconds before it can be reset.
+about-webauthn-auth-info-long-touch-for-reset = נגיעה ארוכה לאיפוס
 about-webauthn-auth-info-certifications = הסמכות
 about-webauthn-auth-info-firmware-version = גרסת קושחה
 about-webauthn-auth-info-min-pin-length = אורך PIN מינימלי

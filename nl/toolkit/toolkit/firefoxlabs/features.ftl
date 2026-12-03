@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Productiviteit
 experimental-features-group-newtab-widgets =
     .label = Widgets op { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Privacy
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Kies een aangepaste achtergrond of kleur voor de Nieuw-tabbladpagina
