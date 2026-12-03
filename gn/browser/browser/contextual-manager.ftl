@@ -109,8 +109,8 @@ contextual-manager-passwords-remove-all-title =
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-all-title =
     { $total ->
-        [one] Embogue { $count } ñe’ẽñemi?
-       *[other] Embogue { $count } ñe’ẽñemieta?
+        [one] Embogue { $total } ñe’ẽñemi?
+       *[other] Embogue { $total } ñe’ẽñemieta?
     }
 # Checkbox label to confirm the removal of saved passwords
 #   $total (number) - Total number of passwords

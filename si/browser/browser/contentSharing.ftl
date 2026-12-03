@@ -26,3 +26,6 @@ content-sharing-modal-link-copied =
 content-sharing-modal-sign-in-2 =
     .label = සමමුහුර්තයට පිවිසෙන්න
 content-sharing-modal-title-signed-in = ඔබගේ සබැඳි බෙදා ගැනීමට සූදානම්
+content-sharing-modal-generic-error-2 =
+    .heading = යමක් වැරදී ඇත.
+    .message = මෙවර ඔබගේ හවුල් පිටුව සෑදීමට නොහැකි විය. පසුව උත්සාහ කරන්න.

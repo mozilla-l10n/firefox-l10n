@@ -75,10 +75,10 @@ move-to-mini-window-alt =
     .label =
         { $tabCount ->
             [1] Ovetã michĩva
-            [one] Ovetãita michĩva
-           *[other] M
+            [one] Ovetã michĩva
+           *[other] Ovetãita michĩva
         }
-    .accesskey = { "" }
+    .accesskey = m
 
 ## These strings label the Screenshots overlay while it is being used to pick
 ## what to move into a Mini Window.
