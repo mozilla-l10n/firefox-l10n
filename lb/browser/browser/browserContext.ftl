@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = Eng Säit zréckgoen ({ $shortcut })
 toolbar-button-back-3 =
     .label = Zréck
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Eng Säit zréckgoen
+    .aria-label = Zréck
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Eng Säit zréckgoen
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
