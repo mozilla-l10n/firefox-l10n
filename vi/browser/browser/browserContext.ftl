@@ -55,6 +55,15 @@ navbar-tooltip-forward-3 =
     .value = Tiến đến một trang ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Tiếc tục
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Tiến đến một trang
+    .aria-label = Tiếc tục
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Tiến đến một trang
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -381,6 +390,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Kết nối với thi
 main-context-menu-use-saved-password =
     .label = Sử dụng mật khẩu đã lưu
     .accesskey = o
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Sử dụng email ẩn danh { -relay-brand-short-name }
     .accesskey = E
