@@ -13,11 +13,24 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = komplementær
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] innhold
+       *[other] innholdsinformasjon
+    }
+a11y-landmark-region = region
+a11y-landmark-main = hoved
+a11y-landmark-navigation = navigasjon
+a11y-landmark-search = søk
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML-innhold
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = program
 # The role description for a tab button.
 a11y-role-tab = tab
 # The role description for a term in a definition list (HTML dt element).
@@ -26,11 +39,32 @@ a11y-role-term = begrep
 a11y-role-definition = definisjon
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = søketekstfelt
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = datofelt
 a11y-role-alert = varsel
 a11y-role-alert-dialog = varslingsdialog
 a11y-role-dialog = dialog
 a11y-role-article = artikkel
 a11y-role-document = dokument
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = figur
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = overskrift
+a11y-role-log = logg
+a11y-role-marquee = marquee
+a11y-role-math = matematikk
+a11y-role-note = merknad
+a11y-role-status = applikasjonsstatus
+a11y-role-timer = timer
+a11y-role-tooltip = verktøytips
+a11y-role-separator = skillelinje
+a11y-role-tab-panel = fanepanel
+# The role description for the HTML mark element.
+a11y-role-highlight = markere
+# The role description for the HTML details element.
+a11y-role-details = detaljer
+# The role description for the HTML summary element.
+a11y-role-summary = sammendrag
 
 ## Values reported to accessibility clients.
 
