@@ -18,6 +18,19 @@
 
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = keresés szövegmező
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = ábra
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = címsor
+a11y-role-log = napló
+a11y-role-marquee = fényújság
+a11y-role-math = képlet
+a11y-role-note = megjegyzés
+a11y-role-status = alkalmazásállapot
+a11y-role-timer = időzítő
+a11y-role-tooltip = buboréksúgó
+a11y-role-separator = elválasztó
+a11y-role-tab-panel = lappanel
 
 ## Values reported to accessibility clients.
 
