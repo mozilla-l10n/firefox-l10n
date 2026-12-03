@@ -85,6 +85,9 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = 复制到剪贴板
+    .accesskey = C
 debugger-editor-evaluate-in-console =
     .label = 在控制台中求值
     .accesskey = v
@@ -94,6 +97,12 @@ debugger-editor-show-inline-preview =
 debugger-editor-hide-inline-preview =
     .label = 隐藏内联预览
     .accesskey = p
+debugger-editor-wrap-lines =
+    .label = 自动换行
+    .accesskey = W
+debugger-editor-unwrap-lines =
+    .label = 不自动换行
+    .accesskey = w
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -151,3 +160,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = 忽略
+    .accesskey = I
+debugger-source-tree-ignore-in-group =
+    .label = 忽略此组中的文件
+    .accesskey = i
+debugger-source-tree-unignore-in-group =
+    .label = 取消忽略此组中的文件
+    .accesskey = u
+debugger-source-tree-ignore-outside-group =
+    .label = 忽略此组以外的文件
+    .accesskey = o
+debugger-source-tree-unignore-outside-group =
+    .label = 取消忽略此组以外的文件
+    .accesskey = o
+debugger-source-tree-ignore-in-directory =
+    .label = 忽略此目录中的文件
+    .accesskey = i
+debugger-source-tree-unignore-in-directory =
+    .label = 取消忽略此目录中的文件
+    .accesskey = u
+debugger-source-tree-ignore-outside-directory =
+    .label = 忽略此目录以外的文件
+    .accesskey = o
+debugger-source-tree-unignore-outside-directory =
+    .label = 取消忽略此目录以外的文件
+    .accesskey = o
