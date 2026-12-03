@@ -16,7 +16,10 @@ a11y-action-open = খুলুন
 a11y-action-close = বন্ধ
 a11y-action-switch = পরিবর্তন
 a11y-action-click = ক্লিক
+a11y-action-collapse = সংকোচন
 a11y-action-expand = প্রসারণ
+a11y-action-activate = সক্রিয় করুন
+a11y-action-cycle = পুনরাবৃত্ত
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -29,14 +32,24 @@ a11y-landmark-search = অনুসন্ধান করুন
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML কন্টেন্ট
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = অ্যাপ্লিকেশন
+# The role description for a tab button.
+a11y-role-tab = ট্যাব
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = শর্ত
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = সংজ্ঞা
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = টেক্সট ফিল্ড খুঁজুন
 a11y-role-alert = সতর্কবার্তা
 a11y-role-alert-dialog = সতর্ক ডায়ালগ
 a11y-role-article = নিবন্ধ
 a11y-role-document = নথি
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = আকৃতি
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
 a11y-role-heading = শিরোনাম
 a11y-role-log = লগ
