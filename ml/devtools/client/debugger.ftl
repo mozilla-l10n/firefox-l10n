@@ -59,6 +59,10 @@ debugger-breakpoint-edit-condition =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = ഇവിടെ തുടരുക
+    .accesskey = H
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -71,6 +75,9 @@ debugger-breakpoint-edit-condition =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = ഉറവിട വാചകം പകൎത്തുക
+    .accesskey = y
 debugger-copy-source-uri =
     .label = ഉറവിട URI പകര്‍ത്തുക
     .accesskey = u
@@ -89,6 +96,10 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = എല്ലാ ടാബുകളും അടയ്ക്കുക
     .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = ഉറവിടം നല്ല പരിയിൽ അച്ചടിക്കുക
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -97,6 +108,15 @@ debugger-tab-close-all =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = എല്ലാം ചെറുതാക്കുക
+    .accesskey = എ
+debugger-source-tree-expand-all =
+    .label = എല്ലാം വലുതാക്കുക
+    .accesskey = എ
+debugger-source-tree-set-directory-root =
+    .label = അടിസ്ഥാനനിർദ്ദേശകം വയ്ക്കുക
+    .accesskey = r
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
