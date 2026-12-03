@@ -426,6 +426,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Saifeni Saqla
+    .tooltiptext = Bu saifeni saqla
+toolbar-button-open-file-without-shortcut =
+    .label = Dosye Aç
+    .tooltiptext = Bir dosye aç
 toolbar-button-new-private-window-without-shortcut =
     .label = Yañı Hususiy Pencere
     .tooltiptext = Yañı bir Hususiy Kezinüv penceresini aç
