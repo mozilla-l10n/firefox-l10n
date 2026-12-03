@@ -1451,6 +1451,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = 인쇄
     .tooltiptext = 이 페이지 인쇄… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = 인쇄
+    .tooltiptext = 이 페이지 인쇄…
 navbar-home =
     .label = 홈
     .tooltiptext = { -brand-short-name } 홈 페이지
