@@ -113,6 +113,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Sao chép vào bộ nhớ tạm
+    .accesskey = C
 debugger-editor-add-watch-expression =
     .label = Thêm biến để theo dõi
     .accesskey = e
@@ -125,6 +128,12 @@ debugger-editor-show-inline-preview =
 debugger-editor-hide-inline-preview =
     .label = Ẩn bản xem trước nội tuyến
     .accesskey = p
+debugger-editor-wrap-lines =
+    .label = Ngắt dòng
+    .accesskey = W
+debugger-editor-unwrap-lines =
+    .label = Bỏ ngắt dòng
+    .accesskey = w
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
