@@ -1353,6 +1353,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Uložiť stránku
+    .tooltiptext = Umožní uložiť túto stránku
+toolbar-button-open-file-without-shortcut =
+    .label = Otvoriť súbor
+    .tooltiptext = Otvorí súbor
+toolbar-button-new-private-window-without-shortcut =
+    .label = Nové súkromné okno
+    .tooltiptext = Otvorí nové súkromné okno
+toolbar-button-history-without-shortcut =
+    .label = História
+    .tooltiptext = Zobrazí vašu históriu
+toolbar-button-find-without-shortcut =
+    .label = Hľadať
+    .tooltiptext = Umožní vyhľadávať na tejto stránke
+toolbar-button-developer-without-shortcut =
+    .label = Vývojár
+    .tooltiptext = Otvorí vývojárske nástroje webového vývojára
+toolbar-button-zoom-out-without-shortcut =
+    .label = Oddialiť
+    .tooltiptext = Oddialiť
+toolbar-button-zoom-reset-without-shortcut-tooltip = Vynulovať úroveň priblíženia
+toolbar-button-zoom-in-without-shortcut =
+    .label = Priblížiť
+    .tooltiptext = Priblížiť
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
