@@ -82,6 +82,9 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-evaluate-in-console =
+    .label = Taksi en konzolo
+    .accesskey = T
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -89,6 +92,9 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-copy-source =
     .label = Kopii fontan tekston
     .accesskey = K
+debugger-copy-source-uri =
+    .label = Kopii fontan URI
+    .accesskey = U
 
 ## Context menu of a source tab.
 
@@ -106,6 +112,12 @@ debugger-source-tree-collapse-all =
 debugger-source-tree-expand-all =
     .label = Malfaldi ĉion
     .accesskey = M
+debugger-source-tree-set-directory-root =
+    .label = Elekti radikan dosierujon
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Forigi radikan dosierujon
+    .accesskey = F
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
