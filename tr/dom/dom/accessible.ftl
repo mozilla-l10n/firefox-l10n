@@ -41,6 +41,10 @@ a11y-landmark-region = bölge
 a11y-landmark-main = ana
 a11y-landmark-navigation = gezinti
 a11y-landmark-search = arama
+# The role description for a section footer.
+a11y-role-section-footer = bölüm alt bilgisi
+# The role description for a section header.
+a11y-role-section-header = bölüm üst bilgisi
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
@@ -72,6 +76,10 @@ a11y-role-marquee = kayan yazı
 a11y-role-math = matematik
 a11y-role-note = not
 a11y-role-status = uygulama durumu
+a11y-role-timer = sayaç
+a11y-role-tooltip = ipucu
+a11y-role-separator = ayraç
+a11y-role-tab-panel = sekme paneli
 # The role description for the HTML mark element.
 a11y-role-highlight = vurgula
 # The role description for the HTML details element.
