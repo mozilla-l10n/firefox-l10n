@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Personnaliser le panneau latéral
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Fermer l’onglet sur { $deviceName }
+    .accesskey = F
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Fermer l’onglet sur { $deviceName }
 sidebar-context-menu-remove-extension2 =
