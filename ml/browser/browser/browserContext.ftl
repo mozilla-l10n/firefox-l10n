@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = ഒരു താള്‍ പുറകോട്ട്‌ പോകുക ({ $shortcut })
 toolbar-button-back-3 =
     .label = പുറകോട്ട്‌
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = ഒരു താള്‍ പുറകോട്ട്‌ പോകുക
+    .aria-label = പുറകോട്ട്‌
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +60,15 @@ navbar-tooltip-forward-3 =
     .value = ഒരു താള്‍ മുന്നോട്ട്‌ പോകുക ({ $shortcut })
 toolbar-button-forward-3 =
     .label = മുമ്പോട്ട്
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = ഒരു താള്‍ മുന്നോട്ട്‌ പോകുക
+    .aria-label = മുമ്പോട്ട്
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = ഒരു താള്‍ മുന്നോട്ട്‌ പോകുക
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -340,6 +354,9 @@ main-context-menu-send-to-mobile-enable-sync-from-page = താൾ അയയ്�
 main-context-menu-use-saved-password =
     .label = കരുതിവച്ച ഒളിവാക്കിനെ ഉപയോഗിക്കുക
     .accesskey = ഉ
+
+##
+
 main-context-menu-use-relay-mask =
     .label = { -relay-brand-short-name }-ന്റെ ഇ-തപാൽ പൊയ്മുഖം ഉപയോഗിക്കുക
     .accesskey = ഉ

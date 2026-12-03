@@ -182,3 +182,18 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = അണിവക്കങ്ങൾ
     .tooltiptext = അണിവക്കം ഒളിപ്പിക്കുക ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = അണിവക്കം വലുതാക്കുക
+    .label = അണിവക്കങ്ങൾ
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = അണിവക്കം ചുരുക്കുക
+    .label = അണിവക്കങ്ങൾ
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = അണിവക്കം കാണിക്കുക
+    .label = അണിവക്കങ്ങൾ
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = അണിവക്കം ഒളിപ്പിക്കുക
+    .label = അണിവക്കങ്ങൾ
