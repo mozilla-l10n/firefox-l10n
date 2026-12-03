@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = ਇਕਸਟੈਨਸ਼ਨ ਦਾ ਇੰਤਜ਼ਾਮ
 sidebar-context-menu-report-extension =
     .label = ਇਕਸਟੈਨਸ਼ਨ ਬਾਰੇ ਰਿਪੋਰਟ ਕਰੋ
+sidebar-context-menu-open-in-tab2 =
+    .label = ਨਵੀਂ ਟੈਬ 'ਚ ਖੋਲ੍ਹੋ
+    .accesskey = w
+sidebar-context-menu-open-in-container-tab2 =
+    .label = ਨਵੇਂ ਕਨਟੇਨਰ ਵਿੱਚ ਖੋਲ੍ਹੋ
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = ਨਵੀਂ ਵਿੰਡੋ ਵਿੱਚ ਖੋਲ੍ਹੋ
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = ਨਵੀਂ ਪ੍ਰਾਈਵੇਟ ਵਿੰਡੋ ਵਿੱਚ ਖੋਲ੍ਹੋ
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = …ਵੈੱਬਸਾਈਟ ਲਈ ਸਾਰੇ ਡਾਟੇ ਨੂੰ ਮਿਟਾਓ
+    .accesskey = f
+sidebar-context-menu-bookmark-tab2 =
+    .label = …ਟੈਬ ਨੂੰ ਬੁੱਕਮਾਰਕ ਕਰੋ
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = ਲਿੰਕ ਨੂੰ ਕਾਪੀ ਕਰੋ
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = ਨਵੀਂ ਟੈਬ 'ਚ ਖੋਲ੍ਹੋ
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = ਹਟਾਓ
+sidebar-history-context-menu-delete-page-3 =
+    .label = ਅਤੀਤ ਤੋਂ ਸਫ਼ੇ ਨੂੰ ਮਿਟਾਓ
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = …ਸਫ਼ੇ ਨੂੰ ਬੁੱਕਮਾਰਕ ਕਰੋ
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = ਅਤੀਤ ਵਿੱਚੋਂ ਸਫ਼ਿਆਂ ਨੂੰ ਹਟਾਓ
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = ਹਟਾਓ
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = ਬੁੱਕਮਾਰਕ ਨੂੰ ਹਟਾਓ
 sidebar-bookmarks-context-menu-delete-separator =
     .label = ਹਟਾਓ
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = …ਬੁੱਕਮਾਰਕ ਨੂੰ ਸੋਧੋ
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = ਬੁੱਕਮਾਰਕ ਨੂੰ ਹਟਾਓ
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = ਹਟਾਓ
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = ਟੈਬ ਨੂੰ ਬੰਦ ਕਰੋ
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = ਟੈਬ ਨੂੰ ਬੰਦ ਕਰੋ
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = ਲੜੀਬੱਧ
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = ਟੈਬ ਕ੍ਰਮ
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = ਸੱਜਰੇ ਸਰਗਰਮ
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = ਟੈਬ ਕ੍ਰਮ
