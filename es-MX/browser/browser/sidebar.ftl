@@ -168,6 +168,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Eliminar marcador
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Eliminar
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Editar marcador…
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Eliminar marcador
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Eliminar
+    .accesskey = l
 
 ## Labels for sidebar open tabs context menu items
 
@@ -175,6 +184,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Cerrar pestaña
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Cerrar pestaña
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
