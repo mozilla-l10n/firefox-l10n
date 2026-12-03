@@ -101,6 +101,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Désactiver les points d’arrêt de la ligne
     .accesskey = D
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Poursuivre à cet endroit
+    .accesskey = P
 debugger-editor-ignore-line =
     .label = Ignorer la ligne
     .accesskey = I
