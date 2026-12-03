@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Personalizar painel lateral
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Fechar aba em { $deviceName }
+    .accesskey = F
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Fechar aba em { $deviceName }
 sidebar-context-menu-remove-extension2 =
