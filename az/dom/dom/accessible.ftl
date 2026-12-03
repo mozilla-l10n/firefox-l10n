@@ -27,6 +27,21 @@ a11y-role-alert = xəbərdarlıq
 a11y-role-alert-dialog = xəbərdarlıq pəncərəsi
 a11y-role-article = məqalə
 a11y-role-document = sənəd
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = fiqur
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = başlıq
+a11y-role-log = hesabat
+a11y-role-marquee = diyirlənən sətir
+a11y-role-math = riyaziyyat
+a11y-role-note = qeyd
+a11y-role-status = tətbiqetmə durumu
+a11y-role-timer = vaxtölçən
+a11y-role-tooltip = ipucu
+a11y-role-separator = ayırıcı
+a11y-role-tab-panel = vərəq paneli
+# The role description for the HTML mark element.
+a11y-role-highlight = vurğulama
 
 ## Values reported to accessibility clients.
 
