@@ -7,12 +7,33 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Neidio
+a11y-action-press = Pwyso
+a11y-action-check = Gwiro
+a11y-action-uncheck = Dad-dicio
+a11y-action-select = Dewis
+a11y-action-open = Agor
+a11y-action-close = Cau
+a11y-action-switch = Newid
+a11y-action-click = Clicio
+a11y-action-collapse = Lleihau
+a11y-action-expand = Ehangu
+a11y-action-activate = Gweithredu
+a11y-action-cycle = Cylchdroi
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = baner
+a11y-landmark-complementary = cyflenwol
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] cynnwys
+       *[other] manylion y cynnwys
+    }
+a11y-landmark-region = ardal
 a11y-landmark-main = prif
 a11y-landmark-navigation = llywio
 a11y-landmark-search = chwilio
@@ -31,6 +52,8 @@ a11y-role-term = term
 a11y-role-definition = diffiniad
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = chwilio'r maes testun
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = maes dyddiad
 a11y-role-alert = rhybudd
 a11y-role-alert-dialog = deialog rhybudd
 a11y-role-dialog = deialog
@@ -49,6 +72,12 @@ a11y-role-timer = amserydd
 a11y-role-tooltip = cyngor
 a11y-role-separator = ymwahanydd
 a11y-role-tab-panel = panel tab
+# The role description for the HTML mark element.
+a11y-role-highlight = amlygu
+# The role description for the HTML details element.
+a11y-role-details = manylion
+# The role description for the HTML summary element.
+a11y-role-summary = crynodeb
 
 ## Values reported to accessibility clients.
 
