@@ -137,6 +137,15 @@ extension-controlled-enable-2 = Per tornar a activar aquesta extensió, aneu a <
 # are being controlled by an extension.
 extension-controlling-homepage = { $name } controla alguns dels paràmetres de la pàgina d'inici.
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+
 ## Preferences UI Search Results
 
 search-results-header = Resultats de la cerca
@@ -736,6 +745,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Navegació
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Accessibilitat
 preferences-default-zoom-select =
@@ -850,6 +862,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Extensió ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Pàgina d'inici personalitzada
 home-custom-homepage-subpage =
     .heading = Pàgina d'inici personalitzada
@@ -865,6 +880,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Llocs que deseu o visiteu
 home-prefs-shortcuts-by-option-sponsored =
     .label = Dreceres patrocinades
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Articles recomanats
 home-prefs-recommended-by-description-generic = Contingut excepcional seleccionat per la família del { -brand-product-name }
@@ -1129,6 +1147,11 @@ sync-signedin-login-failure = Inicieu la sessió per tornar-vos a connectar { $e
 sync-signedin-login-failure2 =
     .description = Torneu a iniciar la sessió per connectar-vos i començar a sincronitzar les vostres dades.
     .label = La sessió de { $email } és tancada
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1398,6 +1421,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Més informació
 forms-windows-sso-desc = Gestioneu els comptes en els paràmetres del dispositiu
 windows-passkey-settings-label = Gestiona les claus d'accés en els paràmetres del sistema
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Obteniu ajuda per protegir la vostra informació en línia a { -brand-short-name }.
     .label = Configuració del panell de privacitat
@@ -1515,28 +1541,6 @@ preferences-passwords-autofill-header =
 #   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
 payment-moz-box-item =
     .description = { $expDate }
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself: "•••" stands for the hidden code, so keep it as is rather than
-# translating it into words.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-with-security-code-2 =
-    .description = { $expDate } | { $securityCode } •••
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item-with-security-code-2 for a card that has
-# a saved security code but no expiry date to show alongside it. "•••" stands for
-# the hidden code.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-security-code-only-2 =
-    .description = { $securityCode } •••
     .label = { $cardNumber }
 addresses-group =
     .label = Adreces i altra informació
@@ -1760,6 +1764,9 @@ content-blocking-fingerprinters = Generadors d'empremtes digitals
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Generadors d'empremtes digitals coneguts i sospitosos
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = La protecció total de galetes aïlla les galetes del lloc on us trobeu, de manera que els elements de seguiment no les poden utilitzar per a seguir-vos d'un lloc a l'altre.
 content-blocking-etp-standard-tcp-rollout-learn-more = Més informació
