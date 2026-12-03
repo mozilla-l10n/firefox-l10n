@@ -128,12 +128,30 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = ไม่เพิกเฉยบรรทัด
     .accesskey = ม
+debugger-editor-jump-to-generated-location =
+    .label = กระโดดไปยังตำแหน่ง ที่สร้างขึ้น
+    .accesskey = ก
+debugger-editor-jump-to-original-location =
+    .label = กระโดดไปยังตำแหน่ง ต้นฉบับ
+    .accesskey = ก
 debugger-editor-add-watch-expression =
     .label = เพิ่มการดูนิพจน์
     .accesskey = พ
 debugger-editor-evaluate-in-console =
     .label = ประเมินในคอนโซล
     .accesskey = ป
+debugger-editor-show-inline-preview =
+    .label = แสดงตัวอย่างแบบอินไลน์
+    .accesskey = แ
+debugger-editor-hide-inline-preview =
+    .label = ซ่อนตัวอย่างแบบอินไลน์
+    .accesskey = ซ
+debugger-editor-wrap-lines =
+    .label = ตัดบรรทัด
+    .accesskey = ต
+debugger-editor-unwrap-lines =
+    .label = เลิกตัดบรรทัด
+    .accesskey = เ
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -154,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = เลิกเพิกเฉยต้นฉบับ
     .accesskey = ล
+debugger-download-file =
+    .label = ดาวน์โหลดไฟล์
+    .accesskey = ด
 
 ## Context menu of a source tab.
 
