@@ -120,6 +120,9 @@ extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> þa
 # This string is shown to notify the user that their content blocking "All Detected Trackers"
 # preferences are being controlled by an extension.
 extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> stýrir þessari stillingu.
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> stýrir hvernig { -brand-short-name } tengist við internetið.
 
 ## Preferences UI Search Results
 
