@@ -62,9 +62,24 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Jangan pernah jeda di sini
     .accesskey = J
+debugger-add-log-point =
+    .label = Tambahkan log
+    .accesskey = l
+debugger-edit-log-point =
+    .label = Edit log
+    .accesskey = E
+debugger-remove-log-point =
+    .label = Hapus log
+    .accesskey = H
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-condition =
+    .label = Tambah kondisi
+    .accesskey = k
+debugger-editor-edit-condition =
+    .label = Edit kondisi
+    .accesskey = k
 debugger-editor-remove-breakpoints-on-line =
     .label = Hapus breakpoint pada baris
     .accesskey = H
@@ -82,10 +97,25 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-show-inline-preview =
+    .label = Tampilkan pratinjau sebaris
+    .accesskey = T
+debugger-editor-hide-inline-preview =
+    .label = Sembunyikan pratinjau sebaris
+    .accesskey = S
+debugger-editor-wrap-lines =
+    .label = Lipat baris
+    .accesskey = L
+debugger-editor-unwrap-lines =
+    .label = Jangan lipat baris
+    .accesskey = J
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-download-file =
+    .label = Unduh berkas
+    .accesskey = u
 
 ## Context menu of a source tab.
 
