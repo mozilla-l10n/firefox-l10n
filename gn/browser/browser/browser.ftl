@@ -1826,6 +1826,7 @@ trustpanel-site-information-header =
 trustpanel-connection-info-header =
     .title = Marandu jeikerã { $host }-pe g̃uarã
 trustpanel-connection-secure = Jeikerã ko tendagua hekorosã.
+trustpanel-connection-not-secure = Jeikerã ko tendagua nahekorosãi.
 trustpanel-siteinformation-morelink = Maranduve tenda rehegua
 trustpanel-blocker-see-all = Hechapa
 trustpanel-blocker-see-trackers-button = Ehecha tapykuehoha
@@ -1845,6 +1846,14 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } tapykuehoha jokopyre
        *[other] { $count } tapykuehohaita jokopyre
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } rapykuehoha jokopyre ko tendápe
+       *[other] { $count } rapykuehohaita jokopyre ko tendápe
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Ndojejuhúi tapykuehohaita ko tendápe
 urlbar-trust-icon-tracking-protection-off-tooltip = Tapykuehoha ñemo’ã ndoikovéima ko tendápe g̃uarã
 
 ## Variables

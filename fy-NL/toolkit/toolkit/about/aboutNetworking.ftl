@@ -168,7 +168,7 @@ about-networking-ssl-tokens-summary-compression-term = Komprimearre
 # $compressedLength (Number) - Total compressed size in bytes across all tokens
 about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
 # $saved (Number) - Percentage of space saved by compression
-about-networking-ssl-tokens-summary-compression-saved = { $besparre }% besparre
+about-networking-ssl-tokens-summary-compression-saved = { $saved }% besparre
 about-networking-ssl-tokens-summary-certs-term = Sertifikaten
 # Each certificate is stored once, however many tokens use it.
 # $count (Number) - Number of stored certificates
