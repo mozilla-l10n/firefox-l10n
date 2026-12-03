@@ -31,6 +31,19 @@ a11y-role-alert-dialog = hälytysikkuna
 a11y-role-dialog = ikkuna
 a11y-role-article = artikkeli
 a11y-role-document = dokumentti
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = kuva
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = otsikko
+a11y-role-log = loki
+a11y-role-marquee = rullaava tekstikenttä
+a11y-role-math = matemaatiikka
+a11y-role-note = muistiinpano
+a11y-role-status = ohjelman tila
+a11y-role-timer = ajastin
+a11y-role-tooltip = työkaluvihje
+a11y-role-separator = erotin
+a11y-role-tab-panel = välilehtipaneeli
 
 ## Values reported to accessibility clients.
 
