@@ -104,6 +104,11 @@ sidebar-context-menu-customize-sidebar =
     .label = ปรับแต่งแถบข้าง
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = ปิดแท็บบน { $deviceName }
+    .accesskey = ป
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = ปิดแท็บบน { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -119,6 +124,15 @@ sidebar-history-context-menu-bookmark-page =
     .label = เพิ่มที่คั่นหน้าสำหรับหน้า…
 sidebar-history-context-menu-delete-pages =
     .label = ลบหน้าออกจากประวัติ
+sidebar-history-context-menu-delete-page-3 =
+    .label = ลบหน้าจากประวัติ
+    .accesskey = ล
+sidebar-history-context-menu-bookmark-page2 =
+    .label = เพิ่มที่คั่นหน้าสำหรับหน้า…
+    .accesskey = ท
+sidebar-history-context-menu-delete-pages2 =
+    .label = ลบหน้าออกจากประวัติ
+    .accesskey = ล
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -128,6 +142,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = ลบที่คั่นหน้า
 sidebar-bookmarks-context-menu-delete-separator =
     .label = ลบ
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
