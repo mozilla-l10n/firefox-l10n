@@ -49,6 +49,8 @@ a11y-role-timer = timer
 a11y-role-tooltip = tooltip
 a11y-role-separator = separator
 a11y-role-tab-panel = tab panel
+# The role description for the HTML mark element.
+a11y-role-highlight = highlight
 
 ## Values reported to accessibility clients.
 
