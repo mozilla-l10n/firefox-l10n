@@ -39,3 +39,33 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = संपवा: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = सर्व विनंत्या लोड करण्यासाठी लागणारा वेळ
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = URL ची प्रत करा
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL प्रमापके कॉपी करा
+    .accesskey = P
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL म्हणून प्रत बनवा
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = cURL म्हणून प्रत बनवा (POSIX)
+    .accesskey = X
+network-request-list-copy-request-headers =
+    .label = विनंती शीर्षकांची प्रत बनवा
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = रेस्पाँस शीर्षकांची प्रत बनवा
+    .accesskey = n
+network-request-list-copy-response =
+    .label = प्रतिसादाची प्रत बनवा
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = प्रतिमातील डाटाचे URI म्हणून प्रत बनवा
+    .accesskey = I
