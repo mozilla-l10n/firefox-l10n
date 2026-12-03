@@ -62,6 +62,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Share…
     .accesskey = h
+
+##
+
 urlbar-identity-button =
     .aria-label = View site information
 
@@ -142,14 +145,6 @@ urlbar-result-menu-show-less-frequently3 = Show less frequently
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = Don’t show weather suggestions
     .accesskey = n
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Report inaccurate location
-urlbar-result-menu-show-less-frequently2 = Show less frequently
-urlbar-result-menu-dont-show-weather-suggestions2 = Don’t show weather suggestions
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -776,6 +771,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsored
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Ask
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -852,8 +852,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Don’t show these suggestions
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Don’t show market suggestions
     .accesskey = n
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Don’t show market suggestions
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Don’t show these suggestions
 # This string is shown in the result menu.
@@ -910,6 +908,15 @@ urlbar-result-dates-today = { $name } · Today
 # Variables:
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Ends today
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
 
 ## Strings used for buttons in the urlbar
 
@@ -1051,9 +1058,6 @@ urlbar-group-trending =
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = Don’t show trending searches
     .accesskey = n
-# The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Don’t show trending searches
-    .accesskey = D
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Don’t show trending searches
@@ -1272,6 +1276,10 @@ toolbar-button-paste =
     .label = Paste
     .tooltiptext = Paste ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1405,6 +1413,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1419,6 +1430,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Print
     .tooltiptext = Print this page… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Print
+    .tooltiptext = Print this page…
 navbar-home =
     .label = Home
     .tooltiptext = { -brand-short-name } Home Page
@@ -1662,6 +1678,13 @@ file-picker-crashed-open = The Windows file-dialog has crashed. No file or folde
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = The Windows file-dialog has crashed. The file will be saved to { $path }.
 file-picker-crashed-save-nowhere = The Windows file-dialog has crashed. No default folder could be found; the file will not be saved.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Show in Folder
     .accessKey = F
@@ -1740,6 +1763,9 @@ trustpanel-blocker-see-all = See All
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Tracking protections for { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1846,6 +1872,17 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> Tracker blocked on this site
        *[other] <span data-l10n-name="count">{ $count }</span> Trackers blocked on this site
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
