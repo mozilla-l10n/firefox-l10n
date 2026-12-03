@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Springen
+a11y-action-press = Drücken
+a11y-action-check = Anwählen
+a11y-action-uncheck = Abwählen
+a11y-action-select = Auswählen
+a11y-action-open = Öffnen
+a11y-action-close = Schließen
+a11y-action-switch = Umschalten
+a11y-action-click = Klicken
+a11y-action-collapse = Einklappen
+a11y-action-expand = Ausklappen
+a11y-action-activate = Aktivieren
+a11y-action-cycle = Wechseln
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
