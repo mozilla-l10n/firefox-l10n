@@ -24,6 +24,15 @@ network-menu-summary-tooltip-requests-count =
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-value =
+    .label = Copia el valor
+    .accesskey = C
+network-request-list-copy-url =
+    .label = Copia l'URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Copia els paràmetres de l'URL
+    .accesskey = P
 # Variables:
 #   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
 network-request-list-copy-request-data =
