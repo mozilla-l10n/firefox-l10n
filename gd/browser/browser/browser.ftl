@@ -1081,6 +1081,25 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = Uinneag phrìobhaideach ùr
+    .tooltiptext = Fosgail uinneag brabhsaidh phrìobhaideach ùr
+toolbar-button-history-without-shortcut =
+    .label = Eachdraidh
+    .tooltiptext = Seall an eachdraidh agad
+toolbar-button-find-without-shortcut =
+    .label = Lorg
+    .tooltiptext = Lorg air an duilleag seo
+toolbar-button-developer-without-shortcut =
+    .label = Leasaichear
+    .tooltiptext = Fosgail innealan luchd-leasachaidh
+toolbar-button-zoom-out-without-shortcut =
+    .label = Sùm a-mach
+    .tooltiptext = Sùm a-mach
+toolbar-button-zoom-reset-without-shortcut-tooltip = Ath-shuidhich ìre an t-sùim
+toolbar-button-zoom-in-without-shortcut =
+    .label = Sùm a-steach
+    .tooltiptext = Sùm a-steach
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
