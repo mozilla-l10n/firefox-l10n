@@ -51,6 +51,10 @@ a11y-role-separator = separator
 a11y-role-tab-panel = tab panel
 # The role description for the HTML mark element.
 a11y-role-highlight = highlight
+# The role description for the HTML details element.
+a11y-role-details = mga detalye
+# The role description for the HTML summary element.
+a11y-role-summary = buod
 
 ## Values reported to accessibility clients.
 
