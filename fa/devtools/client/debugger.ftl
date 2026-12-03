@@ -119,6 +119,9 @@ debugger-editor-unignore-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = کپی در کلیپ‌بورد
+    .accesskey = C
 debugger-editor-ignore-lines =
     .label = نادیده گرفتن خطوط
     .accesskey = i
@@ -153,6 +156,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = کپی متن سورس
+    .accesskey = y
 debugger-copy-source-uri =
     .label = کپی URI سورس
     .accesskey = u
