@@ -154,6 +154,15 @@ extension-controlling-homepage = { $name } 會控制您的部分首頁設定。
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving-noicon = 此設定受 <strong>{ $name }</strong> 控制。
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = 使用 <strong>{ $name }</strong> 必須開啟容器分頁功能。
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = 此設定受 <strong>{ $name }</strong> 控制。
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> 會控制 { -brand-short-name } 連線到網際網路的方式。
 
 ## Preferences UI Search Results
 
