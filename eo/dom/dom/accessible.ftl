@@ -35,6 +35,19 @@ a11y-role-alert-dialog = dialogo de alarmo
 a11y-role-dialog = dialogo
 a11y-role-article = artikolo
 a11y-role-document = dokumento
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = figuro
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = titolo
+a11y-role-log = registro
+a11y-role-marquee = lumŝildo
+a11y-role-math = matematiko
+a11y-role-note = noto
+a11y-role-status = stato de programo
+a11y-role-timer = tempumilo
+a11y-role-tooltip = krominformo
+a11y-role-separator = apartigilo
+a11y-role-tab-panel = langeta panelo
 # The role description for the HTML mark element.
 a11y-role-highlight = elstarigo
 
