@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Öppna stängda flikar igen
         }
     .accesskey = p
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Aktivera vertikala flikar
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Stäng av vertikala flikar
+    .accesskey = S
+toolbar-context-customize-sidebar2 =
+    .label = Anpassa sidofält
+    .accesskey = A
 toolbar-context-turn-on-vertical-tabs =
     .label = Aktivera vertikala flikar
 toolbar-context-turn-off-vertical-tabs =
