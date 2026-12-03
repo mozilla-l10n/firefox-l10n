@@ -13,13 +13,20 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = главно
+a11y-landmark-navigation = навигација
+a11y-landmark-search = потражи
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML садржај
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = апликација
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = текст поље за претрагу
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = поље за датум
 a11y-role-alert = упозорење
 a11y-role-alert-dialog = дијалог упозорења
 a11y-role-dialog = дијалог
