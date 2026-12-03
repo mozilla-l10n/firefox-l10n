@@ -311,6 +311,9 @@ containers-delete-alert-msg-with-tabs =
     }
 containers-delete-alert-msg = ‏{ -brand-short-name } ינקה את העוגיות ונתוני האתרים של מגירה זו. יבוצע ניתוק מאתרים שבהם השתמשת שם.
 containers-delete-alert-ok-button = מחיקה
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = היסטוריית הגלישה ממגירה זו תישמר מחוץ למגירות אלא אם תיבחר האפשרות למחוק אותה
 containers-remove-alert-title = האם להסיר מגירה זו?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

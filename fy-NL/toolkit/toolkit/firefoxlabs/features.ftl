@@ -101,3 +101,7 @@ experimental-features-tab-context-menu-description = Sjoch in ienfâldiger konte
 experimental-features-resource-monitor =
     .label = Boarnemonitor
 experimental-features-resource-monitor-description = Besjoch it skatte ûnthâld- en CPU-gebrûk foar jo iepen ljepblêden daliks yn de sydbalke, en ûntlaad ljepblêden dy’t jo net brûke om boarnen frij te meitsjen. <a data-l10n-name="connect">Kommentaar diele</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = ‘Skjinne keppeling kopiearje’ as de standertkopiearopsje ynstelle
+experimental-features-copy-clean-link-description = Smyt automatysk oertallige rommel en trackers út keppelingen fuort as jo se kopiearje, sadat Skjinne keppeling kopiearje de standertkopiearopsje wurdt.
