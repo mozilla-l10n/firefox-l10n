@@ -181,6 +181,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Agregar anulación de secuencia de comandos
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Eliminar anulación de secuencia de comandos
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Contraer todo
     .accesskey = C
