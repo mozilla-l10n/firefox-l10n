@@ -1227,6 +1227,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Zobrazit video jako obraz v obraze ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Zavřít obraz v obraze ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Zobrazit video jako obraz v obraze
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Zavřít obraz v obraze
 picture-in-picture-panel-header = Obraz v obraze
 picture-in-picture-panel-headline = Tato webová stránka nedoporučuje režim Obraz v obraze
 picture-in-picture-panel-body = Pokud je zapnutý režim Obraz v obraze, videa se nemusí zobrazovat tak, jak vývojář zamýšlel.
