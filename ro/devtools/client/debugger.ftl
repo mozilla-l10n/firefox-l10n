@@ -62,9 +62,30 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Nu pune niciodată în pauză aici
     .accesskey = N
+debugger-add-log-point =
+    .label = Adaugă un jurnal
+    .accesskey = l
+debugger-edit-log-point =
+    .label = Editează jurnalul
+    .accesskey = E
+debugger-remove-log-point =
+    .label = Elimină jurnalul
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-condition =
+    .label = Adaugă o condiție
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = Editează condiția
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = Activează punctul de întrerupere
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Dezactivează punctul de întrerupere
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = Elimină punctele de întrerupere pe rând
     .accesskey = X
@@ -74,6 +95,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Dezactivează punctele de întrerupere pe rând
     .accesskey = K
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Continuă până aici
+    .accesskey = H
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,9 +107,18 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Copiază în clipboard
+    .accesskey = C
 debugger-editor-evaluate-in-console =
     .label = Evaluează în consolă
     .accesskey = E
+debugger-editor-wrap-lines =
+    .label = Încadrează rândurile
+    .accesskey = Î
+debugger-editor-unwrap-lines =
+    .label = Nu mai încadra rândurile
+    .accesskey = N
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -95,9 +129,32 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Copiază URI-ul sursei
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Înfățișează în arbore
+    .accesskey = r
+debugger-download-file =
+    .label = Descarcă fișierul
+    .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Închide fila
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Închide celelalte file
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Închide filele de la dreapta
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Închide toate filele
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Reformatează sursa
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
