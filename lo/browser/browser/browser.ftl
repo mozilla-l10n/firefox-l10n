@@ -182,6 +182,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = ບຸກມາກຫນ້ານີ້ ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = ແກ້ໄຂບຸກມາກນີ້
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = ບຸກມາກຫນ້ານີ້
 
 ## URLbar context menu
 
@@ -783,6 +790,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = ເປີດຮູບໃນຮູບ ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = ປິດຮູບໃນຮູບ ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = ເປີດຮູບໃນຮູບ
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = ປິດຮູບໃນຮູບ
 picture-in-picture-panel-header = ຮູບພາບໃນຮູບ
 picture-in-picture-panel-headline = ເວັບໄຊທ໌ນີ້ບໍ່ແນະນໍາຮູບພາບໃນຮູບພາບ
 picture-in-picture-panel-body = ວິ​ດີ​ໂອ​ອາດ​ຈະ​ບໍ່​ສະ​ແດງ​ໃຫ້​ເຫັນ​ຕາມ​ທີ່​ຜູ້​ພັດ​ທະ​ນາ​ຕັ້ງ​ໃຈ​ໃນ​ຂະ​ນະ​ທີ່​ຮູບ​ພາບ​ໃນ​ຮູບ​ພາບ​ໄດ້​ຖືກ​ເປີດ​ໃຊ້​ງານ​.
