@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Rozšyrjenje zastojaś
 sidebar-context-menu-report-extension =
     .label = Rozšyrjenje k wěsći daś
+sidebar-context-menu-open-in-tab2 =
+    .label = W nowem rejtariku wócyniś
+    .accesskey = n
+sidebar-context-menu-open-in-container-tab2 =
+    .label = W nowem kontejnerowem rejtariku wócyniś
+    .accesskey = k
+sidebar-context-menu-open-in-window2 =
+    .label = W nowem woknje wócyniś
+    .accesskey = o
+sidebar-context-menu-open-in-private-window2 =
+    .label = W nowem priwatnem woknje wócyniś
+    .accesskey = r
+sidebar-context-menu-forget-site2 =
+    .label = Wšykne daty za websedło lašowaś…
+    .accesskey = W
+sidebar-context-menu-bookmark-tab2 =
+    .label = Rejtarik ako cytańske znamje składowaś …
+    .accesskey = R
+sidebar-context-menu-copy-link2 =
+    .label = Wótkaz kopěrowaś
+    .accesskey = z
 sidebar-context-menu-open-in-tab =
     .label = W nowem rejtariku wócyniś
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Lašowaś
+sidebar-history-context-menu-delete-page-3 =
+    .label = Bok z historije lašowaś
+    .accesskey = B
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Bok ako cytańske znamje składowaś …
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Boki z historije lašowaś
+    .accesskey = B
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Lašowaś
+    .accesskey = L
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Cytańske znamje lašowaś
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Lašowaś
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Cytańske znamje wobźěłaś…
+    .accesskey = b
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Cytańske znamje lašowaś
+    .accesskey = l
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Lašowaś
+    .accesskey = L
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Rejtarik zacyniś
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Rejtarik zacyniś
+    .accesskey = R
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Sortěrowaś pó
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Pórěd rejtarikow
+    .accesskey = P
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Njedawno aktiwny
+    .accesskey = N
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Pórěd rejtarikow
