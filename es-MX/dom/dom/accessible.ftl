@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Saltar
+a11y-action-press = Pulsar
+a11y-action-check = Marcar
+a11y-action-uncheck = Desmarcar
+a11y-action-select = Seleccionar
+a11y-action-open = Abrir
+a11y-action-close = Cerrar
+a11y-action-switch = Pasar a
+a11y-action-click = Clic
+a11y-action-collapse = Contraer
+a11y-action-expand = Expandir
+a11y-action-activate = Activar
+a11y-action-cycle = Avanzar
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -14,11 +27,15 @@
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
 a11y-landmark-main = principal
+a11y-landmark-navigation = navegación
+a11y-landmark-search = buscar
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = Contenido HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = aplicación
 # The role description for a tab button.
 a11y-role-tab = pestaña
 # The role description for a term in a definition list (HTML dt element).
@@ -27,6 +44,8 @@ a11y-role-term = término
 a11y-role-definition = definición
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = buscar campo de texto
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = campo de fecha
 a11y-role-alert = alerta
 a11y-role-alert-dialog = alerta de diálogo
 a11y-role-dialog = diálogo
@@ -45,6 +64,12 @@ a11y-role-timer = temporizador
 a11y-role-tooltip = consejo
 a11y-role-separator = separador
 a11y-role-tab-panel = panel de pestaña
+# The role description for the HTML mark element.
+a11y-role-highlight = resaltar
+# The role description for the HTML details element.
+a11y-role-details = detalles
+# The role description for the HTML summary element.
+a11y-role-summary = resumen
 
 ## Values reported to accessibility clients.
 
