@@ -29,6 +29,14 @@ a11y-action-cycle = Zivirîn
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = Naveroka HTML
+# The role description for a tab button.
+a11y-role-tab = hilpekîn
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = term
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = pênase
 
 ## Values reported to accessibility clients.
 
