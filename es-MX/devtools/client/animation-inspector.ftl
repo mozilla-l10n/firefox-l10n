@@ -29,6 +29,16 @@ animation-inspector-tooltip-iteration-count = Repeticiones: { $count }
 # Variables:
 #   $easing (String) - A CSS easing function (e.g. steps(2)).
 animation-inspector-tooltip-overall-easing = Facilitación general: { $easing }
+# Variables:
+#   $timingFunction (String) - The animation-timing-function of a CSS
+#   Animation (e.g. linear).
+animation-inspector-tooltip-timing-function = Función de temporización de animación: { $timingFunction }
+# Variables:
+#   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
+animation-inspector-tooltip-fill = Relleno: { $fill }
+# Variables:
+#   $direction (String) - The CSS direction of the animation (e.g. alternate).
+animation-inspector-tooltip-direction = Dirección: { $direction }
 
 ##
 
@@ -43,20 +53,32 @@ animation-inspector-tooltip-iteration-start = Inicio de iteración: { $iteration
 ## the compositor thread.
 
 animation-inspector-running-on-compositor = Esta animación se ejecuta en el hilo compositor
+animation-inspector-all-properties-on-compositor = Todas las propiedades de animación están optimizadas
+animation-inspector-some-properties-on-compositor = Algunas propiedades de animación están optimizadas
 
 ## Names of animations, displayed in the timeline and in the header of the
 ## animation details.
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
+animation-inspector-css-animation-name = { $name } - Animación CSS
+animation-inspector-css-transition-name = { $name } - Transición CSS
+animation-inspector-script-animation-name = { $name } - Guión de animación
+animation-inspector-script-animation-unnamed = Guión de animación
 
 ##
 
+# Duration in seconds, displayed in the tooltip of an animation.
+# Variables:
+#   $time (Number) - The duration in seconds (e.g. 1.5).
+animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }s
 
 ## Labels displayed next to each graduation of the timeline.
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
+animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }s
+animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }ms
 
 ##
 
@@ -68,3 +90,6 @@ animation-inspector-playback-rate = { $rate }×
 
 ## Tooltips for the buttons in the timeline toolbar.
 
+animation-inspector-resume-button-title = Reanudar las animaciones
+animation-inspector-pause-button-title = Pausar las animaciones
+animation-inspector-rewind-button-title = Rebobinar las animaciones
