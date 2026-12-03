@@ -436,6 +436,9 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = ফাইল খুলুন
     .tooltiptext = একটি ফাইল খুলুন
+toolbar-button-new-private-window-without-shortcut =
+    .label = নতুন ব্যক্তিগত উইন্ডো
+    .tooltiptext = একটি নতুন ব্যক্তিগত ব্রাউজিং উইন্ডো খুলুন
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
