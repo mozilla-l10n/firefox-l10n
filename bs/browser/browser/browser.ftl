@@ -189,6 +189,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Zabilježi ovu stranicu ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Uredi ovu zabilješku
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Zabilježi ovu stranicu
 
 ## URLbar context menu
 
@@ -821,6 +828,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Otvori Slika-u-slici ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Zatvori Slika-u-slici ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Otvori Slika-u-slici
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Zatvori Slika-u-slici
 picture-in-picture-panel-header = Slika-u-slici
 picture-in-picture-panel-headline = Ova web stranica ne preporučuje sliku-u-slici
 picture-in-picture-panel-body = Videozapisi se možda neće prikazati kako je programer zamislio dok je slika-u-slici omogućena.
