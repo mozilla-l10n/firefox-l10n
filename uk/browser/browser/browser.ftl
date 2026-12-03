@@ -226,6 +226,8 @@ urlbar-star-add-bookmark =
 # about:keyboard.
 urlbar-star-edit-bookmark-without-shortcut =
     .tooltiptext = Редагувати цю закладку
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Додати сторінку до закладок
 urlbar-split-view-button =
     .aria-label = Розділений екран
     .tooltiptext = Розділений екран
