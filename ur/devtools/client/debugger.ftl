@@ -110,6 +110,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = تختہ تراشہ پر نقل کریں
+    .accesskey = C
 debugger-editor-jump-to-generated-location =
     .label = تخلیق کردہ محل وقوع پر جست لگائیں
     .accesskey = m
