@@ -792,6 +792,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = ගොනුව අරින්න
     .tooltiptext = ගොනුව අරින්න
+toolbar-button-new-private-window-without-shortcut =
+    .label = නව පෞද්ගලික කවුළුව
+    .tooltiptext = නව පෞද්. පිරික්සුම් කවුළුවක් අරින්න
+toolbar-button-history-without-shortcut =
+    .label = ඉතිහාසය
+    .tooltiptext = ඔබගේ ඉතිහාසය පෙන්වන්න
+toolbar-button-find-without-shortcut =
+    .label = සොයන්න
+    .tooltiptext = පිටුව තුළ සොයන්න
+toolbar-button-developer-without-shortcut =
+    .label = සංවර්ධක
+    .tooltiptext = වියමන සංවර්ධක මෙවලම් අරින්න
+toolbar-button-zoom-out-without-shortcut =
+    .label = කුඩාලනය
+    .tooltiptext = කුඩාලනය
+toolbar-button-zoom-reset-without-shortcut-tooltip = විශාලනය යළි සකසන්න
+toolbar-button-zoom-in-without-shortcut =
+    .label = විශාලනය
+    .tooltiptext = විශාලනය
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
