@@ -1327,6 +1327,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Gem side
+    .tooltiptext = Gem denne side
+toolbar-button-open-file-without-shortcut =
+    .label = Åbn fil
+    .tooltiptext = Åbn en fil
+toolbar-button-new-private-window-without-shortcut =
+    .label = Nyt privat vindue
+    .tooltiptext = Åbn et nyt vindue til privat browsing
+toolbar-button-history-without-shortcut =
+    .label = Historik
+    .tooltiptext = Vis din historik
+toolbar-button-find-without-shortcut =
+    .label = Find
+    .tooltiptext = Find på denne side
+toolbar-button-developer-without-shortcut =
+    .label = Webudvikler
+    .tooltiptext = Åbn Webudviklerværktøj
+toolbar-button-zoom-out-without-shortcut =
+    .label = Zoom ud
+    .tooltiptext = Zoom ud
+toolbar-button-zoom-reset-without-shortcut-tooltip = Nulstil zoom-niveau
+toolbar-button-zoom-in-without-shortcut =
+    .label = Zoom ind
+    .tooltiptext = Zoom ind
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
