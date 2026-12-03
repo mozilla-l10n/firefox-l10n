@@ -14,15 +14,66 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Borrar
+    .accesskey = R
+debugger-breakpoint-remove-all =
+    .label = Borrar todo
+    .accesskey = a
+debugger-breakpoint-remove-others =
+    .label = Borrar otros
+    .accesskey = h
+debugger-breakpoint-enable =
+    .label = Habilitar
+    .accesskey = E
+debugger-breakpoint-enable-all =
+    .label = Habilitar todo
+    .accesskey = b
+debugger-breakpoint-enable-others =
+    .label = Habilitar otros
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = Deshabilitar
+    .accesskey = D
+debugger-breakpoint-disable-all =
+    .label = Deshabilitar todo
+    .accesskey = k
+debugger-breakpoint-disable-others =
+    .label = Deshabilitar otros
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = Borrar condición
+    .accesskey = c
+debugger-breakpoint-add-condition =
+    .label = Agregar condición
+    .accesskey = A
+debugger-breakpoint-edit-condition =
+    .label = Editar condición
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Pausar aquí
+    .accesskey = P
+debugger-never-pause-here =
+    .label = Nunca pausar aquí
+    .accesskey = N
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-remove-breakpoints-on-line =
+    .label = Eliminar los puntos de ruptura en la línea
+    .accesskey = X
+debugger-editor-enable-breakpoints-on-line =
+    .label = Activar los puntos de ruptura en la línea
+    .accesskey = L
+debugger-editor-disable-breakpoints-on-line =
+    .label = Desactivar los puntos de ruptura en la línea
+    .accesskey = K
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
