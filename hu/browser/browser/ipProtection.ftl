@@ -152,6 +152,12 @@ site-rules-status-heading = Saját szabály
 site-rules-description-exclusion = A VPN ki van kapcsolva ezen a webhelyen
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = A VPN be van kapcsolva ezen a webhelyen
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = A VPN be van kapcsolva más webhelyeken
+    .aria-label = A VPN be van kapcsolva más webhelyeken
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = A VPN ki van kapcsolva más webhelyeken
+    .aria-label = A VPN ki van kapcsolva más webhelyeken
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")

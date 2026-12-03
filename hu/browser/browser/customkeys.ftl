@@ -61,6 +61,14 @@ customkeys-edit-find-previous = Előző keresése
 customkeys-edit-find-selection = Kijelölés használata a kereséshez
 customkeys-tools-screenshot = Képernyőkép készítése
 customkeys-tools-lock-windows = Privát ablak zárolása
+customkeys-category-split-view =
+    .heading = Osztott nézet
+customkeys-split-view-add-split-view = Osztott nézet hozzáadása
+# Separate is a verb
+customkeys-split-view-separate-split-view = Külön osztott nézet
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Osztott nézet lapjainak felcserélése
+customkeys-split-view-close-tabs-split-view = Az osztott nézet lapjainak bezárása
 customkeys-category-navigation-2 =
     .heading = Navigáció
 customkeys-caution-message = Ez egy kísérleti funkció, és lehet, hogy nem a várt módon működik.

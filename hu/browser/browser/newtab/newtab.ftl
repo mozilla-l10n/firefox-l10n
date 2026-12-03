@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } nyomkövető blokkolva. Ez komoly előrelépés az adatvédelem irányába, az Ön feltételei szerint.
     }
 newtab-privacy-message-milestone-total-cta = Védelmek megtekintése
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = A kevesebb nyomkövető nagyobb adatvédelmet jelent.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Ma már 100+ nyomkövető blokkolva.) Kevesebb nyomkövető több adatvédelmet jelent.
 newtab-privacy-message-daily-cap-cta = Védelmek megtekintése
@@ -1369,6 +1372,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Fizetést vagy előfizetést igényel
 newtab-report-content-requires-payment-subscription-learn-more = További tudnivalók
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Jelentés
 newtab-report-cancel = Mégse
 newtab-report-submit = Elküldés
 newtab-toast-thanks-for-reporting =

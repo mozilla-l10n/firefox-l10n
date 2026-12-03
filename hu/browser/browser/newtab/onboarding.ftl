@@ -574,6 +574,12 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Böngészőablak, amelyben a lapok kis ikonokként jelennek meg a képernyő szélén, egy összecsukott oldalsávon.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = Az MI használatáról mindig Ön dönt
+onboarding-refresh-ai-killswitch-use-label = A { -brand-short-name } MI-funkcióinak használata
+onboarding-refresh-ai-killswitch-use-body = Beépített fordítás, segítség a lapok rendszerezéséhez és még sok más.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Beépített fordítás, segítség a lapok rendszerezéséhez és még sok más.
 
 ## Smart window switcher callout
 

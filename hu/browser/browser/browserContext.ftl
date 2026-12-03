@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Lehúzás az előzményekhez
            *[other] Jobb kattintás vagy lehúzás az előzményekhez
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Kijelölés másolása
+    .accesskey = m
 
 ## Back
 

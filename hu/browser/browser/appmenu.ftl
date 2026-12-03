@@ -232,6 +232,8 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Javasolt előbeállítás a { -brand-shorter-name } profilozásához.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-label =
+    .label = Teljesítményteszt
 profiler-popup-presets-graphics-description = Előbeállítás a { -brand-shorter-name } grafikai hibáinak kivizsgálásához.
 profiler-popup-presets-graphics-label =
     .label = Grafika
@@ -324,6 +326,9 @@ appmenu-help-switch-device =
 # Menu header for combination of "Help" menu and report broken site
 appmenu-help-and-report-header =
     .title = Súgó és jelentés
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = Súgó
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.
