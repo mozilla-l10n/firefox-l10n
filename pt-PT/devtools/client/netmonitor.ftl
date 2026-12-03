@@ -39,3 +39,34 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Concluído: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Tempo total necessário para carregar todos os pedidos
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-as-fetch =
+    .label = Copiar como Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Copiar cabeçalhos do pedido
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = Copiar cabeçalhos de resposta
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Copiar resposta
+    .accesskey = r
+network-request-list-copy-image-as-data-uri =
+    .label = Copiar imagem como dados URI
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = Guardar resposta como
+    .accesskey = u
+network-request-list-set-override =
+    .label = Definir sobreposição de rede
+    .accesskey = b
+network-request-list-remove-override =
+    .label = Remover sobreposição de rede
+    .accesskey = b
+network-request-list-use-as-fetch-in-console =
+    .label = Utilizar como Fetch na consola
+    .accesskey = F
