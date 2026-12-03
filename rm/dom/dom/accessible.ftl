@@ -31,6 +31,11 @@ a11y-role-term = term
 a11y-role-definition = definiziun
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = champ da text per tschertgar
+a11y-role-alert = avertiment
+a11y-role-alert-dialog = dialog d'avertiment
+a11y-role-dialog = dialog
+a11y-role-article = artitgel
+a11y-role-document = document
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
 a11y-role-figure = illustraziun
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
