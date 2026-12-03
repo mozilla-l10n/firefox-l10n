@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Customize Sidebar
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Close tab on { $deviceName }
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Close tab on { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +146,15 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Delete
+sidebar-history-context-menu-delete-page-3 =
+    .label = Delete Page from History
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Bookmark Page…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Delete Pages from History
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
