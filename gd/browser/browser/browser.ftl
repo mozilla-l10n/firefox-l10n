@@ -24,6 +24,9 @@ popups-infobar-dont-show-message2 =
 edit-popup-settings2 =
     .label = Stiùirich roghainnean phriob-uinneagan is ath-stiùireadh le treas-phàrtaidhean…
     .accesskey = S
+
+##
+
 urlbar-identity-button =
     .aria-label = Seall fiosrachadh na làraich-lìn
 
@@ -100,14 +103,6 @@ urlbar-result-menu-show-less-frequently3 = Na seall cho tric
     .accesskey = N
 urlbar-result-menu-dont-show-weather-suggestions3 = Na seall aimsir a mholamaid
     .accesskey = N
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Dèan aithris air ionad a tha ceàrr
-urlbar-result-menu-show-less-frequently2 = Na seall cho tric
-urlbar-result-menu-dont-show-weather-suggestions2 = Na seall aimsir a mholamaid
 urlbar-result-menu-learn-more =
     .label = Barrachd fiosrachaidh
     .accesskey = B
@@ -508,6 +503,9 @@ sharing-warning-proceed-to-tab =
 sharing-warning-disable-for-session =
     .label = Cuir dìon a’ cho-roinnidh à comas rè an t-seisein seo
 
+## WebSerial "select a port" popup
+
+
 ## URL Bar
 
 # This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
@@ -686,6 +684,11 @@ urlbar-result-weather-provider-sponsored = { $provider } · Sponsairichte
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Faighnich
 
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
+
 ## These strings are used for Realtime suggestions in the urlbar.
 ## Market refers to stocks, indexes, and funds.
 
@@ -702,8 +705,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Na seall na molaidhean seo
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Na seall molaidhean na margaide
     .accesskey = N
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Na seall molaidhean na margaide
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Na seall na molaidhean seo
 # This string is shown in the result menu.
@@ -767,6 +768,15 @@ urlbar-result-dates-today = { $name } · An-diugh
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Thig e gu crìoch an-diugh
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -828,6 +838,9 @@ urlbar-result-action-switch-to-tabgroup = Leum gu { $group }
 #  $group (String): the name of the tab group to re-open
 urlbar-result-action-open-saved-tabgroup = Fosgail { $group }
 
+## Used in the menu of a urlbar result.
+
+
 ## Labels shown above groups of urlbar results
 
 # A label shown above the "Firefox Suggest" (bookmarks/history) group in the
@@ -855,9 +868,6 @@ urlbar-group-trending =
     .label = A’ treandadh air { $engine }
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = Na seall luirg a tha a’ treandadh
-    .accesskey = N
-# The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Na seall luirg a tha a’ treandadh
     .accesskey = N
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
@@ -1068,6 +1078,10 @@ toolbar-button-paste =
     .label = Cuir ann
     .tooltiptext = Cuir ann ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1184,6 +1198,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1198,6 +1215,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Clò-bhuail
     .tooltiptext = Clò-bhuail an duilleag seo… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Clò-bhuail
+    .tooltiptext = Clò-bhuail an duilleag seo…
 navbar-home =
     .label = Dhachaigh
     .tooltiptext = Duilleag-dhachaigh { -brand-short-name }
@@ -1230,6 +1252,13 @@ restore-session-startup-suggestion-button = Seall dhomh mar a nì mi seo
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
 
 filepicker-blocked-infobar = Bhac am buidheann agad cothrom air faidhlichean ionadail air a’ choimpiutair seo
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -1294,6 +1323,10 @@ reset-pbm-panel-cancel-button =
     .label = Sguir dheth
     .accesskey = S
 reset-pbm-panel-complete = Chaidh dàta an t-seisein phrìobhaidich a sguabadh às
+
+## Fire button. Clears the whole browsing session, then closes every window and
+## opens a new one.
+
 
 ## Autorefresh blocker
 
@@ -1399,6 +1432,13 @@ file-picker-crashed-open = Thuislich  còmhradh faidhle Windows. Cha b’ urrain
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Thuislich còmhradh faidhle Windows. Thèid am faidhle a shàbhaladh an-seo: { $path }.
 file-picker-crashed-save-nowhere = Thuislich còmhradh faidhle Windows. Cha d’fhuair sinn lorg air pasgan bunaiteach; cha tèid am faidhle a shàbhaladh.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Seall sa phasgan
     .accessKey = S
@@ -1474,6 +1514,9 @@ trustpanel-blocker-see-all = Seall na h-uile
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Dìon o thracadh airson { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1597,3 +1640,17 @@ trustpanel-blocker-section-header2 =
         [few] Chaidh <span data-l10n-name="count">{ $count }</span> tracaichean a bhacadh air an làrach seo
        *[other] Chaidh <span data-l10n-name="count">{ $count }</span> tracaiche a bhacadh air an làrach seo
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+
