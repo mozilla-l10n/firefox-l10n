@@ -1396,6 +1396,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Друкувати
     .tooltiptext = Друкувати цю сторінку… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Друкувати
+    .tooltiptext = Друкувати цю сторінку…
 navbar-home =
     .label = Домівка
     .tooltiptext = Домівка { -brand-short-name }
