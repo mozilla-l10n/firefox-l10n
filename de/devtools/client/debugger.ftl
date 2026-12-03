@@ -62,9 +62,30 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Hier nie pausieren
     .accesskey = H
+debugger-add-log-point =
+    .label = Protokollpunkt hinzufügen
+    .accesskey = P
+debugger-edit-log-point =
+    .label = Protokollpunkt bearbeiten
+    .accesskey = o
+debugger-remove-log-point =
+    .label = Protokollpunkt entfernen
+    .accesskey = u
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-condition =
+    .label = Bedingung hinzufügen
+    .accesskey = B
+debugger-editor-edit-condition =
+    .label = Bedingung bearbeiten
+    .accesskey = B
+debugger-editor-enable-breakpoint =
+    .label = Haltepunkt aktivieren
+    .accesskey = d
+debugger-editor-disable-breakpoint =
+    .label = Haltepunkt deaktivieren
+    .accesskey = d
 debugger-editor-remove-breakpoints-on-line =
     .label = Haltepunkte für Zeile entfernen
     .accesskey = n
@@ -74,6 +95,16 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Haltepunkte für Zeile deaktivieren
     .accesskey = k
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Bis hierhin fortsetzen
+    .accesskey = z
+debugger-editor-ignore-line =
+    .label = Zeile ignorieren
+    .accesskey = g
+debugger-editor-unignore-line =
+    .label = Ignorierung der Zeile beenden
+    .accesskey = g
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,6 +113,15 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = In Zwischenablage kopieren
+    .accesskey = w
+debugger-editor-ignore-lines =
+    .label = Zeilen ignorieren
+    .accesskey = g
+debugger-editor-unignore-lines =
+    .label = Ignorierung der Zeilen beenden
+    .accesskey = g
 debugger-editor-evaluate-in-console =
     .label = Evaluieren in Konsole
     .accesskey = E
@@ -89,12 +129,35 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Quelltext kopieren
+    .accesskey = K
 debugger-copy-source-uri =
     .label = Quelladresse kopieren
     .accesskey = Q
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = In Baum anzeigen
+    .accesskey = B
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Tab schließen
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Andere Tabs schließen
+    .accesskey = n
+debugger-tab-close-to-end =
+    .label = Rechte Tabs schließen
+    .accesskey = R
+debugger-tab-close-all =
+    .label = Alle Tabs schließen
+    .accesskey = A
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Quelltext einheitlich formatieren
+    .accesskey = Q
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -103,6 +166,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Skriptüberschreibung hinzufügen
+    .accesskey = ü
+debugger-source-tree-remove-override =
+    .label = Skriptüberschreibung entfernen
+    .accesskey = ü
 debugger-source-tree-collapse-all =
     .label = Alle einklappen
     .accesskey = A
@@ -119,3 +188,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignorieren
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Dateien in dieser Gruppe ignorieren
+    .accesskey = D
+debugger-source-tree-unignore-in-group =
+    .label = Ignorierung von Dateien in dieser Gruppe beenden
+    .accesskey = n
+debugger-source-tree-ignore-outside-group =
+    .label = Dateien außerhalb dieser Gruppe ignorieren
+    .accesskey = D
+debugger-source-tree-unignore-outside-group =
+    .label = Ignorieren von Dateien außerhalb dieser Gruppe beenden
+    .accesskey = n
+debugger-source-tree-ignore-in-directory =
+    .label = Dateien in diesem Verzeichnis ignorieren
+    .accesskey = D
+debugger-source-tree-unignore-in-directory =
+    .label = Ignorieren von Dateien in diesem Verzeichnis beenden
+    .accesskey = n
+debugger-source-tree-ignore-outside-directory =
+    .label = Dateien außerhalb dieses Verzeichnisses ignorieren
+    .accesskey = D
+debugger-source-tree-unignore-outside-directory =
+    .label = Ignorierung von Dateien außerhalb dieses Verzeichnisses beenden
+    .accesskey = n
