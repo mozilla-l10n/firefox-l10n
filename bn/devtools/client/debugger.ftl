@@ -113,6 +113,15 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-jump-to-generated-location =
+    .label = উৎপাদিত অবস্থানে যাও
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = আসল অবস্থানে যাও
+    .accesskey = m
+debugger-editor-add-watch-expression =
+    .label = পর্যবেক্ষণ অভিব্যাক্তি যোগ করুন
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = কনসোলে নির্ণয় করুন
     .accesskey = v
@@ -132,12 +141,32 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = উৎস URI অনুলিপি
     .accesskey = s
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = বৃক্ষ আকারে প্রকাশ করুন
+    .accesskey = r
 debugger-download-file =
     .label = ফাইল ডাউনলোড করুন
     .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = ট্যাব বন্ধ করুন
+    .accesskey = c
+debugger-tab-close-others =
+    .label = অন্যগুলো বন্ধ করুন
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = ডানের ট্যাব বন্ধ করুন
+    .accesskey = e
+debugger-tab-close-all =
+    .label = সব ট্যাব বন্ধ করুন
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = উত্স চমত্কারভাবে মুদ্রণ
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
