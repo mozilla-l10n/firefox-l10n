@@ -101,6 +101,21 @@ sidebar-context-menu-manage-extension =
     .label = Administri etendaĵon
 sidebar-context-menu-report-extension =
     .label = Denunci etendaĵon
+sidebar-context-menu-open-in-window2 =
+    .label = Malfermi en nova fenestro
+    .accesskey = f
+sidebar-context-menu-open-in-private-window2 =
+    .label = Malfermi en nova privata fenestro
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Viŝi ĉiujn datumojn por retejo…
+    .accesskey = V
+sidebar-context-menu-bookmark-tab2 =
+    .label = Aldoni langeton al legosignoj…
+    .accesskey = l
+sidebar-context-menu-copy-link2 =
+    .label = Kopii ligilon
+    .accesskey = l
 sidebar-context-menu-open-in-tab =
     .label = Malfermi en nova langeto
 sidebar-context-menu-open-in-container-tab =
@@ -121,6 +136,11 @@ sidebar-context-menu-enable-vertical-tabs =
     .label = Ŝalti vertikalajn langetojn
 sidebar-context-menu-customize-sidebar =
     .label = Personecigi la flankan strion
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Fermi langeton en { $deviceName }
+    .accesskey = F
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
