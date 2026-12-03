@@ -46,3 +46,31 @@ network-request-list-copy-response-headers =
 network-request-list-copy-image-as-data-uri =
     .label = Copiar la imaxe como URI de datos
     .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = Copiar too como HAR
+    .accesskey = o
+network-request-list-save-all-as-har =
+    .label = Guardar too como HAR
+    .accesskey = H
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Volver unviar
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Editar y volver unviar
+    .accesskey = E
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = Bloquiar la URL
+    .accesskey = B
+network-request-list-unblock-url =
+    .label = Desbloquiar la URL
+    .accesskey = D
+network-request-list-open-in-new-tab =
+    .label = Abrir nuna llingüeta nueva
+    .accesskey = l
+network-request-list-open-in-debugger =
+    .label = Abrir en Depurador
+    .accesskey = D
