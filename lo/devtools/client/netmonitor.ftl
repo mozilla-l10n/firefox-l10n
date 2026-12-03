@@ -29,3 +29,40 @@ network-menu-summary-transferred = ໂອນ { $formattedContentSize } / { $form
 network-menu-summary-finish = ສຳເລັດ: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = ເວລາທັງໝົດທີ່ຕ້ອງການເພື່ອໂຫຼດການຮ້ອງຂໍທັງໝົດ
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = ສຳເນົາຄ່າ
+    .accesskey = C
+network-request-list-copy-url =
+    .label = ສຳເນົາ URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = ສຳເນົາ parameter URL
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = ສຳເນົາຂໍ້ມູນ { $method }
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = ສຳເນົາເປັນ cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = ສຳເນົາເປັນ cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = ສຳເນົາເປັນ cURL (POSIX)
+    .accesskey = X
+network-request-list-copy-as-powershell =
+    .label = ສຳເນົາເປັນ PowerShell
+    .accesskey = S
+network-request-list-copy-response =
+    .label = ສຳເນົາການຕອບສະໜອງ
+    .accesskey = R
