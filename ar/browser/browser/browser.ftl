@@ -1033,6 +1033,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = فتح فديو معترِض ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = أغلِق فديو معترِض ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = فتح فديو معترِض
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = أغلِق فديو معترِض
 picture-in-picture-panel-header = فديو معترِض
 picture-in-picture-panel-headline = لا يوصي موقع الويب هذا باستخدام ميزة "فديو معترِض".
 picture-in-picture-panel-body = قد لا يُعرض مقاطع الفيديو بالشكل الذي أراده المطور أثناء تمكين ميزة الفديو المعترِض.
