@@ -32,6 +32,15 @@ permissions-button-off-temporarily =
     .accesskey = T
 permissions-site-name =
     .label = Ñanduti renda
+# Header of the column showing the container (also known as container tab or
+# contextual identity, e.g. "Personal" or "Work") a website permission
+# applies to. The column is only shown if any permission is set in any container.
+permissions-container =
+    .label = Mba’eryru
+# Tooltip of the container column for a permission set in a container that has
+# since been removed or can't be identified anymore.
+permissions-container-unknown =
+    .tooltiptext = Mba’eryru ojekuaa’ỹva
 permissions-status =
     .label = Tekotee
 permissions-remove =
@@ -141,6 +150,9 @@ permissions-site-notification-desc = Ko’ã ñanduti renda omba’ejerure ne mo
 permissions-site-notification-disable-label =
     .label = Momarandu mba’ejerure pyahu rehegua jejoko
 permissions-site-notification-disable-desc = Kóva omboykéta umi ñanduti renda noĩriva omba’ejeruréva ñemoneĩ oike hag̃ua nerendaite apytépe. Ejokóramo ñemomarandu ikatu ombyai ambue ñanduti renda.
+# Shown only where notifications can be delivered while the browser is closed.
+permissions-site-notification-closed-delivery-label =
+    .label = Emoneĩ ñanduti rogue momarandu’i { -brand-short-name } oñemboty vove
 
 ## Site Permissions - Location
 
@@ -161,6 +173,14 @@ permissions-site-xr-desc = Ko’ã ñanduti renda omba’ejerure ikatúpa oike n
 permissions-site-xr-disable-label =
     .label = Ejoko mba’ejerure jeikeha pyahu ne ñanduti añetegua mba’e’okápe
 permissions-site-xr-disable-desc = Kóva omboykéta umi ñanduti renda noĩriva tysýi yvate gotyoguápe ojerurévo ñemoneĩ oike hag̃ua ne rendaitépe. Ejokóramo ne ñanduti añetegua mba’e’okápe jeike ikatu ombyai ambue ñanduti rendápe.
+
+## Site Permissions - App Links
+## App links are links that a website can ask to open for you, like email
+## (mailto:) links. Sites in this list are blocked from asking.
+
+permissions-site-app-links-window =
+    .style = { permissions-window2.style }
+    .title = Ñemboheko – Tenda jokopyre tembiporu’i juajuhápe g̃uarã
 
 ## Site Permissions - Camera
 

@@ -575,6 +575,14 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Wokno wobhladowaka, kotrež rajtarki jako małe symbole podłu wobrazowki pokazuje, w miniměrowanej bóčnicy.
+onboarding-refresh-ai-killswitch-use-label = Funkcije KI { -brand-short-name } wužiwać
+onboarding-refresh-ai-killswitch-block-label = Funkcije KI { -brand-short-name } blokować
+onboarding-refresh-ai-killswitch-block-notice-link = Dalše podrobnosće dóstać
+onboarding-refresh-primary-button-save-start = Składować a přehladowanje započeć
+
+## Model choice screen
+
+onboarding-refresh-dont-use-model-choice = KI w bóčnicy { -brand-short-name } njewužiwać
 
 ## Smart window switcher callout
 

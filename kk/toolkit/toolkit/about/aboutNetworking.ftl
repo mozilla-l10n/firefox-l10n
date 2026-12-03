@@ -112,6 +112,22 @@ about-networking-networkid-id = Желі идентификаторы
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Бұл бет <a data-l10n-name="about-logging-url">about:logging</a> ішіне жылжытылды.
 
+## Headers of the per-row table listing each token.
+
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Хаттама
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Сығу
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Ешнәрсе
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Белгісіз
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = Декодталмаған
+
 ## Link is intended as "network link"
 
 about-networking-networkid-is-up = Байланыс орнатылды

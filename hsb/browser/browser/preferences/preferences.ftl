@@ -299,6 +299,11 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Zmóžnjene wostajić
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Kontejner { $name } zhašeć?
+containers-delete-alert-ok-button = Zhašeć
 containers-remove-alert-title = Tutón kontejner wotstronić?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

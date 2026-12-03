@@ -283,6 +283,7 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Emyandy memete
+containers-delete-alert-ok-button = Mboguete
 containers-remove-alert-title = ¿Eipe’a ko guerekoha?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1889,6 +1890,10 @@ notifications-state-allow = Emoneĩ
 # column headed "Allow notifications", for websites blocked from sending
 # notifications.
 notifications-state-never = Araka’eve
+# Shown as a row under the list header when no website has a stored
+# notification decision.
+notifications-empty-message =
+    .label = Noñembojuajúi marandu’i ñanduti rogue rehegua.
 
 ## Privacy Section - Data Collection
 

@@ -55,6 +55,14 @@ about-networking-ssl-tokens-partition-key = Particiski kluč
 about-networking-ssl-tokens-tokens-column = Tokeny
 about-networking-ssl-tokens-expires = Płaćiwy do
 about-networking-ssl-tokens-certificate = Certifikat
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } token
+        [two] { $count } tokenaj
+        [few] { $count } tokeny
+       *[other] { $count } tokenow
+    }
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
