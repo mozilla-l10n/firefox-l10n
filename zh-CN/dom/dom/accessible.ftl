@@ -20,6 +20,10 @@ a11y-action-collapse = 折叠
 a11y-action-expand = 展开
 a11y-action-activate = 激活
 a11y-action-cycle = 转换
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = 点击祖先元素
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -81,3 +85,8 @@ a11y-role-summary = 摘要
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% 红色 { $green }% 绿色 { $blue }% 蓝色
