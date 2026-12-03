@@ -1314,6 +1314,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Kuatiarogue ñongatu
+    .tooltiptext = Ko kuatiarogue ñongatu
+toolbar-button-open-file-without-shortcut =
+    .label = Marandurendápe jeike
+    .tooltiptext = Marandurendápe jeike
+toolbar-button-new-private-window-without-shortcut =
+    .label = Ovetã ñemi pyahu
+    .tooltiptext = Ovetã pyahu kundaha ñemíme jeike
+toolbar-button-history-without-shortcut =
+    .label = Tembiasakue
+    .tooltiptext = Tembiasakue jehechauka
+toolbar-button-find-without-shortcut =
+    .label = Eheka
+    .tooltiptext = Ejuhu ko kuatiaroguépe
+toolbar-button-developer-without-shortcut =
+    .label = Mboguatahára
+    .tooltiptext = Ñandutípe jeike tembiporu mboguatahápe
+toolbar-button-zoom-out-without-shortcut =
+    .label = Momichĩ
+    .tooltiptext = Momichĩ
+toolbar-button-zoom-reset-without-shortcut-tooltip = Mbotuichakue  moñepyrũjey
+toolbar-button-zoom-in-without-shortcut =
+    .label = Mbotuicha
+    .tooltiptext = Mbotuicha
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
