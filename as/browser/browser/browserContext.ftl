@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = এখন পৃষ্ঠা পিছুৱাই যাওক ({ $shortcut })
 toolbar-button-back-3 =
     .label = পিছলৈ
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = এখন পৃষ্ঠা পিছুৱাই যাওক
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -103,6 +107,9 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = ৰিল'ড কৰক
+
+## Account toolbar Button
+
 
 ## Save Page
 
@@ -316,6 +323,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = সাঁচি থোৱা পাছৱাৰ্ড ব্যৱহাৰ কৰক
     .accesskey = ৱ
+
+##
+
 main-context-menu-use-relay-mask =
     .label = { -relay-brand-short-name }-ৰ ইমেইল মাস্ক ব্যৱহাৰ কৰক
     .accesskey = E
