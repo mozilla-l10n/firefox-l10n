@@ -61,6 +61,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-set-directory-root =
+    .label = Ορισμός ριζικού καταλόγου
+    .accesskey = ρ
+debugger-source-tree-remove-directory-root =
+    .label = Διαγραφή ριζικού καταλόγου
+    .accesskey = Δ
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
