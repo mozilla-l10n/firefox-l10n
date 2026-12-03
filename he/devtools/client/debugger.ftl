@@ -113,8 +113,17 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-add-watch-expression =
+    .label = הוספת ביטוי מעקב
+    .accesskey = ב
 debugger-editor-evaluate-in-console =
     .label = ביצוע הערכה במסוף
+    .accesskey = ב
+debugger-editor-wrap-lines =
+    .label = גלישת שורות
+    .accesskey = ג
+debugger-editor-unwrap-lines =
+    .label = ביטול גלישת שורות
     .accesskey = ב
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
@@ -173,3 +182,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = התעלמות
+    .accesskey = ה
+debugger-source-tree-ignore-in-group =
+    .label = התעלמות מקבצים בקבוצה זו
+    .accesskey = ה
+debugger-source-tree-unignore-in-group =
+    .label = ביטול התעלמות מקבצים בקבוצה זו
+    .accesskey = ב
+debugger-source-tree-ignore-outside-group =
+    .label = התעלמות מקבצים מחוץ לקבוצה זו
+    .accesskey = ה
+debugger-source-tree-unignore-outside-group =
+    .label = ביטול התעלמות מקבצים מחוץ לקבוצה זו
+    .accesskey = ב
+debugger-source-tree-ignore-in-directory =
+    .label = התעלמות מקבצים בספרייה זו
+    .accesskey = ה
+debugger-source-tree-unignore-in-directory =
+    .label = ביטול התעלמות מקבצים בספרייה זו
+    .accesskey = ב
+debugger-source-tree-ignore-outside-directory =
+    .label = התעלמות מקבצים מחוץ לספרייה זו
+    .accesskey = ה
+debugger-source-tree-unignore-outside-directory =
+    .label = ביטול התעלמות מקבצים מחוץ לספרייה זו
+    .accesskey = ב
