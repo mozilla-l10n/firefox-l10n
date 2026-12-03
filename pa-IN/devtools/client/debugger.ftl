@@ -59,9 +59,30 @@ debugger-breakpoint-edit-condition =
 debugger-pause-here =
     .label = ਇੱਥੇ ਰੁਕੋ
     .accesskey = P
+debugger-add-log-point =
+    .label = ਲਾਗ ਜੋੜੋ
+    .accesskey = l
+debugger-edit-log-point =
+    .label = ਲਾਗ ਨੂੰ ਸੋਧੋ
+    .accesskey = t
+debugger-remove-log-point =
+    .label = ਲਾਗ ਨੂੰ ਹਟਾਓ
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-condition =
+    .label = ਸ਼ਰਤ ਜੋੜੋ
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = ਸ਼ਰਤ ਸੋਧੋ
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = Enable Breakpoint
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Disable Breakpoint
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = ਲਾਈਨ ਉੱਤੇ ਬਰੇਕ-ਪੁਆਇੰਟ ਹਟਾਓ
     .accesskey = X
@@ -71,6 +92,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = ਲਾਈਨ ਉੱਤੇ ਬਰੇਕ-ਪੁਆਇੰਟ ਅਸਮਰੱਥ ਕਰੋ
     .accesskey = K
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = ਇੱਥੋਂ ਜਾਰੀ ਰੱਖੋ
+    .accesskey = H
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -79,13 +104,33 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-ignore-lines =
+    .label = ਲਾਈਨਾਂ ਨੂੰ ਅਣਡਿੱਠਾ ਕਰੋ
+    .accesskey = g
+debugger-editor-wrap-lines =
+    .label = ਲਾਈਨਾਂ ਨੂੰ ਸਮੇਟੋ
+    .accesskey = W
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Reveal in Tree
+    .accesskey = r
+debugger-download-file =
+    .label = ਫਾਈਲ ਡਾਊਨਲੋਡ ਕਰੋ
+    .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close-all =
+    .label = ਸਾਰੀਆਂ ਟੈਬਾਂ ਬੰਦ ਕਰੋ
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Pretty Print Source
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
