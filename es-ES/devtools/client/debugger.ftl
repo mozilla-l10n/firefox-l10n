@@ -52,6 +52,18 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Contraer todo
+    .accesskey = C
+debugger-source-tree-expand-all =
+    .label = Expandir todo
+    .accesskey = E
+debugger-source-tree-set-directory-root =
+    .label = Establecer raíz del directorio
+    .accesskey = E
+debugger-source-tree-remove-directory-root =
+    .label = Eliminar raíz del directorio
+    .accesskey = E
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
