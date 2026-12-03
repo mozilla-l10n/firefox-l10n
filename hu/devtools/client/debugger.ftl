@@ -29,6 +29,9 @@ debugger-breakpoint-disable =
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-remove-log-point =
+    .label = Napló eltávolítása
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -40,13 +43,37 @@ debugger-breakpoint-disable =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-evaluate-in-console =
+    .label = Kiértékelés a konzolban
+    .accesskey = K
+debugger-editor-show-inline-preview =
+    .label = Soron belüli előnézet megjelenítése
+    .accesskey = S
+debugger-editor-hide-inline-preview =
+    .label = Soron belüli előnézet elrejtése
+    .accesskey = S
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Forrásszöveg másolása
+    .accesskey = M
+debugger-copy-source-uri =
+    .label = Forrás URI másolása
+    .accesskey = F
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Lap bezárása
+    .accesskey = b
+debugger-tab-close-others =
+    .label = Többi bezárása
+    .accesskey = T
+debugger-tab-close-to-end =
+    .label = Jobbra lévő lapok bezárása
+    .accesskey = J
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -55,6 +82,12 @@ debugger-breakpoint-disable =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Összes összecsukása
+    .accesskey = Ö
+debugger-source-tree-expand-all =
+    .label = Összes kinyitása
+    .accesskey = Ö
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
