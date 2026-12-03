@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Gå tilbake en side ({ $shortcut })
 toolbar-button-back-3 =
     .label = Tilbake
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Gå tilbake en side
+    .aria-label = Tilbake
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +60,15 @@ navbar-tooltip-forward-3 =
     .value = Gå frem en side ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Frem
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Gå frem en side
+    .aria-label = Frem
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Gå frem en side
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -381,6 +395,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Koble til en enhet fo
 main-context-menu-use-saved-password =
     .label = Bruk lagret passord
     .accesskey = B
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Bruk { -relay-brand-short-name } e-postalias
     .accesskey = e
