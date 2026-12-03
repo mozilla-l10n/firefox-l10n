@@ -29,6 +29,8 @@ a11y-role-tab = टैब
 a11y-role-term = शब्द
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = परिभाषा
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = पाठ क्षेत्र खोजू
 a11y-role-alert = सावधान
 a11y-role-alert-dialog = चेतावनी संवाद
 a11y-role-article = आलेख
