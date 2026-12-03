@@ -47,6 +47,9 @@ debugger-breakpoint-remove-condition =
 debugger-breakpoint-add-condition =
     .label = Pievienot nosacījumu
     .accesskey = P
+debugger-breakpoint-edit-condition =
+    .label = Labot nosacījumu
+    .accesskey = e
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
@@ -71,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Pievienot pārtraukuma punktu
+    .accesskey = P
+debugger-editor-remove-breakpoint =
+    .label = Noņemt pārtraukuma punktu
+    .accesskey = P
 debugger-editor-add-condition =
     .label = Pievienot nosacījumu
     .accesskey = n
@@ -83,6 +92,15 @@ debugger-editor-enable-breakpoint =
 debugger-editor-disable-breakpoint =
     .label = Deaktivizēt pārtraukuma punktu
     .accesskey = D
+debugger-editor-remove-breakpoints-on-line =
+    .label = Noņemt pārtraukuma punktus rindā
+    .accesskey = X
+debugger-editor-enable-breakpoints-on-line =
+    .label = Aktivizēt pārtraukuma punktus rindā
+    .accesskey = R
+debugger-editor-disable-breakpoints-on-line =
+    .label = Deaktivizēt pārtraukuma punktus rindā
+    .accesskey = K
 # Resume execution until it reaches the line.
 debugger-editor-continue-to-here =
     .label = Turpināt līdz šejienei
@@ -110,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Neignorēt rindas
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = Pārlēkt uz veidotais vietu
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Pārlēkt uz sākotnējais vietu
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = Pievienot uzraugāmo izteiksmi
     .accesskey = e
@@ -142,6 +166,15 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Atklāt kokā
     .accesskey = t
+debugger-ignore-source =
+    .label = Ignorēt pirmkoda avotu
+    .accesskey = I
+debugger-unignore-source =
+    .label = Neignorēt pirmkoda avotu
+    .accesskey = N
+debugger-download-file =
+    .label = Lejupielādēt datni
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -157,6 +190,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Aizvērt visas cilnes
     .accesskey = n
+debugger-tab-unignore-source =
+    .label = Neignorēt pirmkoda avotu
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = Uzskaistināt kodu
@@ -191,9 +227,21 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Neņemt vērā
+    .accesskey = N
+debugger-source-tree-ignore-in-group =
+    .label = Neņemt vērā šīs kopas datnes
+    .accesskey = N
+debugger-source-tree-unignore-in-group =
+    .label = Atcelt šīs kopas datņu neņemšanu vērā
+    .accesskey = A
 debugger-source-tree-ignore-outside-group =
     .label = Ignorēt datnes ārpus šīs grupas
     .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Atsaukt datņu neņemšanu vērā ārpus šīs kopas
+    .accesskey = A
 debugger-source-tree-ignore-in-directory =
     .label = Ignorēt datnes šajā direktorijā
     .accesskey = n
