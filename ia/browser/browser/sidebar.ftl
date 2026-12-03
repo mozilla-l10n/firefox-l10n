@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Gerer extension
 sidebar-context-menu-report-extension =
     .label = Signalar extension
+sidebar-context-menu-open-in-tab2 =
+    .label = Aperir in un nove scheda
+    .accesskey = v
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Aperir in nove scheda contentor
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Aperir in un nove fenestra
+    .accesskey = n
+sidebar-context-menu-open-in-private-window2 =
+    .label = Aperir in un nove fenestra private
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Vacuar tote le datos pro le sito web…
+    .accesskey = V
+sidebar-context-menu-bookmark-tab2 =
+    .label = Adder le scheda al marcapaginas
+    .accesskey = A
+sidebar-context-menu-copy-link2 =
+    .label = Copiar ligamine
+    .accesskey = l
 sidebar-context-menu-open-in-tab =
     .label = Aperir in un nove scheda
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Deler
+sidebar-history-context-menu-delete-page-3 =
+    .label = Deler pagina de chronologia
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Adder pagina al marcapaginas…
+    .accesskey = A
+sidebar-history-context-menu-delete-pages2 =
+    .label = Deler paginas del chronologia
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Deler
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Deler marcapagina
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Deler
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Modificar marcapagina…
+    .accesskey = i
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Deler marcapagina
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Deler
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Clauder le scheda
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Clauder le scheda
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Ordinar per
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Ordine del schedas
+    .accesskey = O
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Recentemente active
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Ordine del schedas
