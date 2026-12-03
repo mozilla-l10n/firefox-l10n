@@ -29,6 +29,15 @@ a11y-role-tab = tab
 a11y-role-term = istilah
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definisi
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = bidang teks pencarian
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = bidang tanggal
+a11y-role-alert = peringatan
+a11y-role-alert-dialog = dialog peringatan
+a11y-role-dialog = dialog
+a11y-role-article = artikel
+a11y-role-document = dokumen
 # The role description for the HTML mark element.
 a11y-role-highlight = sorot
 
