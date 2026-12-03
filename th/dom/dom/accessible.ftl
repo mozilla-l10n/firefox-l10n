@@ -7,12 +7,33 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = กระโดด
+a11y-action-press = กด
+a11y-action-check = กาเครื่องหมาย
+a11y-action-uncheck = ยกเลิกการกาเครื่องหมาย
+a11y-action-select = เลือก
+a11y-action-open = เปิด
+a11y-action-close = ปิด
+a11y-action-switch = สลับ
+a11y-action-click = คลิก
+a11y-action-collapse = ยุบ
+a11y-action-expand = ขยาย
+a11y-action-activate = เปิดใช้งาน
+a11y-action-cycle = รอบ
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = ป้าย
+a11y-landmark-complementary = เพิ่มเติม
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] เนื้อหา
+       *[other] ข้อมูลเนื้อหา
+    }
+a11y-landmark-region = ขอบเขต
 a11y-landmark-main = ส่วนหลัก
 a11y-landmark-navigation = การนำทาง
 a11y-landmark-search = ค้นหา
@@ -31,6 +52,8 @@ a11y-role-term = คำ
 a11y-role-definition = คำนิยาม
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = ช่องข้อความการค้นหา
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = ช่องวันที่
 a11y-role-alert = การแจ้งเตือน
 a11y-role-alert-dialog = กล่องโต้ตอบการแจ้งเตือน
 a11y-role-dialog = กล่องโต้ตอบ
