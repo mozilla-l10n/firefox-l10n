@@ -74,6 +74,12 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = 行のブレークポイントを無効化
     .accesskey = K
+debugger-editor-ignore-line =
+    .label = 行を無視
+    .accesskey = g
+debugger-editor-unignore-line =
+    .label = 行を無視しない
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,22 +88,60 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = クリップボードにコピー
+    .accesskey = C
+debugger-editor-ignore-lines =
+    .label = 行を無視
+    .accesskey = g
+debugger-editor-unignore-lines =
+    .label = 行を無視しない
+    .accesskey = n
 debugger-editor-add-watch-expression =
     .label = 監視式を追加
     .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = コンソール内で評価します
     .accesskey = v
+debugger-editor-wrap-lines =
+    .label = 行を折り返す
+    .accesskey = W
+debugger-editor-unwrap-lines =
+    .label = 行の折り返しを戻す
+    .accesskey = w
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = ソースのテキストをコピー
+    .accesskey = y
 debugger-copy-source-uri =
     .label = ソース URI をコピー
     .accesskey = s
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = ツリー表示
+    .accesskey = r
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = タブを閉じる
+    .accesskey = c
+debugger-tab-close-others =
+    .label = 他のタブを閉じる
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = 右側のタブを閉じる
+    .accesskey = e
+debugger-tab-close-all =
+    .label = すべてのタブを閉じる
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = ソースコードを整形
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -112,7 +156,40 @@ debugger-source-tree-add-override =
 debugger-source-tree-remove-override =
     .label = スクリプトオーバーライドを削除
     .accesskey = o
+debugger-source-tree-collapse-all =
+    .label = すべて閉じる
+    .accesskey = c
+debugger-source-tree-expand-all =
+    .label = すべて展開
+    .accesskey = e
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = 無視
+    .accesskey = I
+debugger-source-tree-ignore-in-group =
+    .label = このグループのファイルを無視
+    .accesskey = i
+debugger-source-tree-unignore-in-group =
+    .label = このグループのファイルを無視しない
+    .accesskey = u
+debugger-source-tree-ignore-outside-group =
+    .label = このグループ以外のファイルを無視
+    .accesskey = o
+debugger-source-tree-unignore-outside-group =
+    .label = このグループ以外のファイルを無視しない
+    .accesskey = o
+debugger-source-tree-ignore-in-directory =
+    .label = このディレクトリーのファイルを無視
+    .accesskey = i
+debugger-source-tree-unignore-in-directory =
+    .label = このディレクトリーのファイルを無視しない
+    .accesskey = u
+debugger-source-tree-ignore-outside-directory =
+    .label = このディレクトリー以外のファイルを無視
+    .accesskey = o
+debugger-source-tree-unignore-outside-directory =
+    .label = このディレクトリー以外のファイルを無視しない
+    .accesskey = o
