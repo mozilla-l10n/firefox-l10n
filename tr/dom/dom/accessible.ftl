@@ -36,6 +36,17 @@ a11y-role-alert-dialog = uyarı penceresi
 a11y-role-dialog = iletişim kutusu
 a11y-role-article = makale
 a11y-role-document = belge
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = şekil
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = başlık
+a11y-role-log = günlük
+a11y-role-marquee = kayan yazı
+a11y-role-math = matematik
+a11y-role-note = not
+a11y-role-status = uygulama durumu
+# The role description for the HTML mark element.
+a11y-role-highlight = vurgula
 
 ## Values reported to accessibility clients.
 
