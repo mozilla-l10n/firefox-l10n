@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Geschlossene Tabs wieder öffnen
         }
     .accesskey = G
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Vertikale Tabs aktivieren
+    .accesskey = V
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Vertikale Tabs deaktivieren
+    .accesskey = V
+toolbar-context-customize-sidebar2 =
+    .label = Sidebar anpassen
+    .accesskey = S
 toolbar-context-turn-on-vertical-tabs =
     .label = Vertikale Tabs aktivieren
 toolbar-context-turn-off-vertical-tabs =
