@@ -151,6 +151,9 @@ extension-controlling-homepage = { $name } kontrolliert einige Ihrer Startseiten
 ## Variables:
 ##   $name (string) - Name of the extension
 
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> kontrolliert, wie sich { -brand-short-name } mit dem Internet verbindet.
 
 ## Preferences UI Search Results
 
