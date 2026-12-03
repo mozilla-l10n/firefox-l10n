@@ -59,6 +59,10 @@ debugger-breakpoint-edit-condition =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Buraya davam elə
+    .accesskey = H
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -67,10 +71,19 @@ debugger-breakpoint-edit-condition =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Buferə köçür
+    .accesskey = C
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Mənbə URI-sini köçür
+    .accesskey = u
+debugger-download-file =
+    .label = Faylı endir
+    .accesskey = d
 
 ## Context menu of a source tab.
 
