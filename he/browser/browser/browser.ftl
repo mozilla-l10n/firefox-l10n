@@ -1340,6 +1340,9 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = חלון פרטי חדש
+    .tooltiptext = פתיחת חלון גלישה פרטית חדש
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
@@ -1491,6 +1494,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = הדפסה
     .tooltiptext = הדפסת דף זה… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = הדפסה
+    .tooltiptext = הדפסת דף זה…
 navbar-home =
     .label = דף הבית
     .tooltiptext = דף הבית של { -brand-short-name }
