@@ -104,3 +104,4 @@ experimental-features-resource-monitor-description = Bekijk het geschatte geheug
 # Copy Clean Link
 experimental-features-copy-clean-link =
     .label = ‘Schone koppeling kopiëren’ als de standaardkopieeroptie instellen
+experimental-features-copy-clean-link-description = Verwijder automatisch overbodige rommel en trackers uit koppelingen wanneer u ze kopieert, zodat Schone koppeling kopiëren de standaardkopieeroptie wordt.
