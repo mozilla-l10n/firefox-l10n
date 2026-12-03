@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Ien side tebek gean ({ $shortcut })
 toolbar-button-back-3 =
     .label = Tebek
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Ien side tebek gean
+    .aria-label = Tebek
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -59,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Ien side foarút gean ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Foarút
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Ien side foarút gean
+    .aria-label = Foarút
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Ien side foarút gean
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
