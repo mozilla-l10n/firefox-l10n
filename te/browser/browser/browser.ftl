@@ -902,6 +902,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = ముద్రించు
     .tooltiptext = ఈ పేజీని ముద్రించు… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = ముద్రించు
+    .tooltiptext = ఈ పేజీని ముద్రించు…
 navbar-home =
     .label = ముంగిలి
     .tooltiptext = { -brand-short-name } ముంగిలి పేజీ
