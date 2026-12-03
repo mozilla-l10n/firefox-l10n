@@ -1139,6 +1139,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Суреттегі суретті ашу ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Суреттегі суретті жабу ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Суреттегі суретті ашу
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Суреттегі суретті жабу
 picture-in-picture-panel-header = Суреттегі сурет
 picture-in-picture-panel-headline = Бұл веб-сайт "Суреттегі сурет" функциясын қолдануға ұсынбайды
 picture-in-picture-panel-body = "Суреттегі сурет" режимі іске қосулы кезінде суреттер әзірлеуші ойлағандай көрсетілмеуі мүмкін.
