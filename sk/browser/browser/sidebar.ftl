@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Spravovať rozšírenie
 sidebar-context-menu-report-extension =
     .label = Nahlásiť rozšírenie
+sidebar-context-menu-open-in-tab2 =
+    .label = Otvoriť na novej karte
+    .accesskey = n
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Otvoriť na novej karte v kontajneri
+    .accesskey = k
+sidebar-context-menu-open-in-window2 =
+    .label = Otvoriť v novom okne
+    .accesskey = t
+sidebar-context-menu-open-in-private-window2 =
+    .label = Otvoriť v novom súkromnom okne
+    .accesskey = s
+sidebar-context-menu-forget-site2 =
+    .label = Vymazať všetky údaje pre webovú stránku…
+    .accesskey = V
+sidebar-context-menu-bookmark-tab2 =
+    .label = Pridať kartu medzi záložky…
+    .accesskey = r
+sidebar-context-menu-copy-link2 =
+    .label = Kopírovať odkaz
+    .accesskey = a
 sidebar-context-menu-open-in-tab =
     .label = Otvoriť na novej karte
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Odstrániť
+sidebar-history-context-menu-delete-page-3 =
+    .label = Odstrániť stránku z histórie
+    .accesskey = d
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Pridať stránku medzi záložky…
+    .accesskey = r
+sidebar-history-context-menu-delete-pages2 =
+    .label = Odstrániť stránky z histórie
+    .accesskey = d
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Odstrániť
+    .accesskey = O
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Odstrániť záložku
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Odstrániť
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Upraviť záložku…
+    .accesskey = l
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Odstrániť záložku
+    .accesskey = d
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Odstrániť
+    .accesskey = O
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Zavrieť kartu
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Zavrieť kartu
+    .accesskey = Z
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Usporiadať podľa
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Poradie kariet
+    .accesskey = P
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Nedávno aktívne
+    .accesskey = N
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Poradie kariet
