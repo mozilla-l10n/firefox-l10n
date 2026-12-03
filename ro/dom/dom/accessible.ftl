@@ -51,6 +51,12 @@ a11y-role-timer = cronometru
 a11y-role-tooltip = indiciu
 a11y-role-separator = separator
 a11y-role-tab-panel = panou filă
+# The role description for the HTML mark element.
+a11y-role-highlight = evidențiere
+# The role description for the HTML details element.
+a11y-role-details = detalii
+# The role description for the HTML summary element.
+a11y-role-summary = rezumat
 
 ## Values reported to accessibility clients.
 
