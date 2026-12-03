@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Upravljanje razširitve
 sidebar-context-menu-report-extension =
     .label = Prijavi razširitev
+sidebar-context-menu-open-in-tab2 =
+    .label = Odpri v novem zavihku
+    .accesskey = z
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Odpri v novem zavihku vsebnika
+    .accesskey = v
+sidebar-context-menu-open-in-window2 =
+    .label = Odpri v novem oknu
+    .accesskey = o
+sidebar-context-menu-open-in-private-window2 =
+    .label = Odpri v novem zasebnem oknu
+    .accesskey = a
+sidebar-context-menu-forget-site2 =
+    .label = Počisti vse podatke spletnega mesta …
+    .accesskey = P
+sidebar-context-menu-bookmark-tab2 =
+    .label = Dodaj zavihek med zaznamke …
+    .accesskey = z
+sidebar-context-menu-copy-link2 =
+    .label = Kopiraj povezavo
+    .accesskey = i
 sidebar-context-menu-open-in-tab =
     .label = Odpri v novem zavihku
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Prilagodi stransko vrstico
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Zapri zavihek na napravi { $deviceName }
+    .accesskey = Z
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Zapri zavihek na napravi { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Izbriši
+sidebar-history-context-menu-delete-page-3 =
+    .label = Izbriši stran iz zgodovine
+    .accesskey = b
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Dodaj stran med zaznamke …
+    .accesskey = Z
+sidebar-history-context-menu-delete-pages2 =
+    .label = Izbriši strani iz zgodovine
+    .accesskey = b
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Izbriši
+    .accesskey = B
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Izbriši zaznamek
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Izbriši
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Uredi zaznamek …
+    .accesskey = U
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Izbriši zaznamek
+    .accesskey = b
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Izbriši
+    .accesskey = B
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Zapri zavihek
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Zapri zavihek
+    .accesskey = Z
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Razvrsti po
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Vrstnem redu zavihkov
+    .accesskey = V
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Času zadnje uporabe
+    .accesskey = Č
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Vrstnem redu zavihkov
