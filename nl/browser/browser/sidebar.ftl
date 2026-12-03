@@ -389,6 +389,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Zijbalken
     .tooltiptext = Zijbalk verbergen ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Zijbalk uitvouwen
+    .label = Zijbalken
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Zijbalk samenvouwen
+    .label = Zijbalken
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Zijbalk tonen
+    .label = Zijbalken
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Zijbalk verbergen
+    .label = Zijbalken
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.
