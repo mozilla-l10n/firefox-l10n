@@ -18,6 +18,13 @@
 
 # The role description for the web content area.
 a11y-role-html-content = HTML садржај
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = текст поље за претрагу
+a11y-role-alert = упозорење
+a11y-role-alert-dialog = дијалог упозорења
+a11y-role-dialog = дијалог
+a11y-role-article = чланак
+a11y-role-document = документ
 
 ## Values reported to accessibility clients.
 
