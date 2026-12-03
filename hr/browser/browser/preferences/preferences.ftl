@@ -151,6 +151,12 @@ extension-controlling-homepage = { $name } upravlja nekim tvojim postavkama poč
 ## Variables:
 ##   $name (string) - Name of the extension
 
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = <strong>{ $name }</strong> kontrolira ovu postavku.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> zahtijeva kontejnerske kartice.
 
 ## Preferences UI Search Results
 
