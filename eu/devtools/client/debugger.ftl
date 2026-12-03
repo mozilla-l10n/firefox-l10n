@@ -105,6 +105,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-continue-to-here =
     .label = Jarraitu hona
     .accesskey = h
+debugger-editor-ignore-line =
+    .label = Ezikusi lerroa
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Ikusi lerroa
+    .accesskey = k
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -113,6 +119,24 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Kopiatu arbelean
+    .accesskey = K
+debugger-editor-ignore-lines =
+    .label = Ezikusi lerroak
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Ikusi lerroak
+    .accesskey = u
+debugger-editor-jump-to-generated-location =
+    .label = Jauzi sortutakoa kokapenera
+    .accesskey = k
+debugger-editor-jump-to-original-location =
+    .label = Jauzi jatorrizkoa kokapenera
+    .accesskey = k
+debugger-editor-add-watch-expression =
+    .label = Gehitu behaketa-adierazpena
+    .accesskey = a
 debugger-editor-evaluate-in-console =
     .label = Ebaluatu kontsolan
     .accesskey = E
@@ -122,19 +146,48 @@ debugger-editor-show-inline-preview =
 debugger-editor-hide-inline-preview =
     .label = Ezkutatu barneko aurrebista
     .accesskey = E
+debugger-editor-wrap-lines =
+    .label = Doitu lerroak
+    .accesskey = D
+debugger-editor-unwrap-lines =
+    .label = Ez doitu lerroak
+    .accesskey = E
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Kopiatu iturburu-testua
+    .accesskey = i
 debugger-copy-source-uri =
     .label = Kopiatu iturburuaren URIa
     .accesskey = K
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Agerrarazi zuhaitzean
+    .accesskey = r
 debugger-download-file =
     .label = Deskargatu fitxategia
     .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Itxi fitxa
+    .accesskey = x
+debugger-tab-close-others =
+    .label = Itxi besteak
+    .accesskey = b
+debugger-tab-close-to-end =
+    .label = Itxi eskuinera dauden fitxak
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Itxi fitxa guztiak
+    .accesskey = f
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Txukundu iturburuaren formatua
+    .accesskey = T
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -159,3 +212,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ezikusi
+    .accesskey = E
+debugger-source-tree-ignore-in-group =
+    .label = Ezikusi talde honetako fitxategiak
+    .accesskey = E
+debugger-source-tree-unignore-in-group =
+    .label = Ez ezikusi talde honetako fitxategiak
+    .accesskey = E
+debugger-source-tree-ignore-outside-group =
+    .label = Ezikusi talde honetatik kanpoko fitxategiak
+    .accesskey = E
+debugger-source-tree-unignore-outside-group =
+    .label = Ez ezikusi talde honetatik kanpoko fitxategiak
+    .accesskey = E
+debugger-source-tree-ignore-in-directory =
+    .label = Ezikusi karpeta honetako fitxategiak
+    .accesskey = E
+debugger-source-tree-unignore-in-directory =
+    .label = Ez ezikusi karpeta honetako fitxategiak
+    .accesskey = E
+debugger-source-tree-ignore-outside-directory =
+    .label = Ezikusi karpeta honetatik kanpoko fitxategiak
+    .accesskey = E
+debugger-source-tree-unignore-outside-directory =
+    .label = Ez ezikusi karpeta honetatik kanpoko fitxategiak
+    .accesskey = E
