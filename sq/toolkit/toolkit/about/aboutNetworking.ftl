@@ -50,6 +50,12 @@ about-networking-ssl-tokens-summary-certs = Dëshmi të depozituara: { $referenc
 about-networking-ssl-tokens-tokens-column = Token-ë
 about-networking-ssl-tokens-expires = Skadon më
 about-networking-ssl-tokens-certificate = Dëshmi
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } token
+       *[other] { $count } tokene
+    }
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -107,6 +113,46 @@ about-networking-networkid = ID Rrjeti
 about-networking-networkid-id = ID Rrjeti
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Kjo faqe është kaluar te <a data-l10n-name="about-logging-url">about:logging</a>.
+
+## Headers of the per-row table listing each token.
+
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Protokoll
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Ngjeshje
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Asnjë
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = I panjohur
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = Jo i shkoduar
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = Dëshmi
+about-networking-ssl-tokens-cert-subject = Subjekt
+about-networking-ssl-tokens-cert-issuer = Lëshues
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = Jo Pas
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Referenca
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Madhësi
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = Token-ë
+about-networking-ssl-tokens-summary-compression-term = I ngjeshu
+# $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
+# $compressedLength (Number) - Total compressed size in bytes across all tokens
+about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
+about-networking-ssl-tokens-summary-certs-term = Dëshmi
 
 ## Link is intended as "network link"
 

@@ -572,6 +572,11 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Një dritare shfletuesi që shfaq skeda si ikona të vockla përgjatë anës së ekranit, në një anështyllë të minimizuar.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = IA-ja është përherë zgjedhje e juaja
+onboarding-refresh-ai-killswitch-use-label = Përdorni veçori IA të { -brand-short-name }-it
+onboarding-refresh-ai-killswitch-block-notice-link = Merrni më tepër hollësi
+onboarding-refresh-primary-button-save-start = Ruajeni dhe filloni shfletimin
 
 ## Smart window switcher callout
 

@@ -295,6 +295,7 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Mbaji të aktivizuara
+containers-delete-alert-ok-button = Fshije
 containers-remove-alert-title = Të Hiqet Ky Kontejner?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
