@@ -249,6 +249,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Marquer cette page ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Modifier ce marque-page
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Marquer cette page
 urlbar-split-view-button =
     .aria-label = Vue scindée
     .tooltiptext = Vue scindée
