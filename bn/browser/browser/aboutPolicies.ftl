@@ -22,3 +22,6 @@ inactive-message = এন্টারপ্রাইজ নীতিমালা
 policy-name = নীতির নাম
 policy-value = নীতির মান
 policy-errors = নীতির ত্রুটিসমূহ
+# Shown under the name of a policy in the Active list when at least one of the
+# operations of that policy failed to apply. The Errors tab has the details.
+policy-not-fully-applied = সম্পূর্ণরূপে প্রয়োগ করা হয়নি

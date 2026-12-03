@@ -947,6 +947,36 @@ urlbar-result-flight-status-airport = { $city } ({ $code })
 #   $flightNumber (string) - The flight number.
 #   $airlineName (string) - The airline name.
 urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = Sugestii despre starea zborurilor
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } contra { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } la { $time }
+urlbar-result-sports-status-live = În direct
+urlbar-result-sports-status-final = Final
+urlbar-result-menu-dont-show-sports = Nu afișa sugestii sportive
+    .accesskey = n
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Sugestii sportive
 
 ## Strings used for buttons in the urlbar
 
@@ -1080,6 +1110,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Căutări recente
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Comenzi rapide
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1253,6 +1288,7 @@ qrcode-save-button =
     .label = Salvează
 qrcode-window-title = Cod QR
 qrcode-dialog-title = Cod QR
+qrcode-dialog-title-download-mobile = Descarcă { -brand-product-name } pentru dispozitive mobile
 qrcode-image =
     .aria-label = Cod QR
 qrcode-close-button =
@@ -1785,6 +1821,7 @@ onboarding-aw-finish-setup-button =
 
 trustpanel-etp-label-enabled = Protecția îmbunătățită împotriva urmăririi este activată
 trustpanel-etp-label-disabled = Protecția îmbunătățită împotriva urmăririi este dezactivată
+trustpanel-etp-label-redesign = Protecție îmbunătățită împotriva urmăririi
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
@@ -1795,6 +1832,9 @@ trustpanel-etp-toggle-off =
     .aria-label = Protecție îmbunătățită împotriva urmăririi: dezactivată pentru { $host }
 trustpanel-etp-description-enabled = Dacă ceva pare defect pe acest site, încearcă să dezactivezi protecțiile.
 trustpanel-etp-description-disabled = { -brand-product-name } consideră că firmele ar trebui să te urmărească mai puțin. Blocăm cât mai multe elemente de urmărire posibil când activezi protecțiile.
+trustpanel-trackercount-label = Afișează elementele de urmărire blocate în bara de adrese
+trustpanel-trackercount-toggle =
+    .aria-label = Afișează elementele de urmărire blocate în bara de adrese
 trustpanel-connection-label-secure = Conexiune securizată
 trustpanel-connection-label-insecure = Conexiune nesecurizată
 trustpanel-header-enabled = { -brand-product-name } este în gardă
@@ -1804,7 +1844,10 @@ trustpanel-description-enabled-insecure = { -brand-product-name } a observat cev
 trustpanel-header-disabled = Ai dezactivat protecțiile
 trustpanel-description-disabled = { -brand-product-name } nu este în gardă. Îți sugerăm să reactivezi protecțiile.
 trustpanel-clear-cookies-button = Șterge cookie-urile și datele site-urilor
+trustpanel-delete-site-data-button = Șterge datele site-ului
+trustpanel-fix-site-issue-button = Remediază problema site-ului
 trustpanel-privacy-link = Setări de confidențialitate
+trustpanel-manage-settings-button = Gestionează setările
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
@@ -1814,10 +1857,23 @@ trustpanel-clear-cookies-subview-button-clear = Șterge
 trustpanel-clear-cookies-subview-button-cancel = Anulează
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Șterge datele site-ului pentru { $host }
+trustpanel-clear-cookies-description-redesign = Vei fi deconectat(ă) de pe toate site-urile. Este posibil să ți se golească coșurile de cumpărături.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Protecții de conexiune pentru { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Detalii conexiune pentru { $host }
+trustpanel-connection-secure = Conexiunea site-ului este securizată.
+trustpanel-connection-not-secure = Conexiunea site-ului nu este securizată.
+trustpanel-connection-not-secure-description = Evită introducerea de informații precum parole sau carduri de credit pentru a le proteja de furt.
 trustpanel-siteinformation-morelink = Mai multe informații despre site
 trustpanel-blocker-see-all = Afișează tot
+trustpanel-blocker-see-trackers-button = Vezi elementele de urmărire
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
@@ -1835,6 +1891,16 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [few] { $count } elemente de urmărire blocate
        *[other] { $count } de elemente de urmărire blocate
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } element de urmărire blocat pe acest site
+        [few] { $count } elemente de urmărire blocate pe acest site
+       *[other] { $count } de elemente de urmărire blocate pe acest site
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Nu au fost depistate elemente de urmărire pe acest site
+urlbar-trust-icon-tracking-protection-off-tooltip = Protecția împotriva urmăririi este dezactivată pentru acest site
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1845,6 +1911,9 @@ trustpanel-tracking-header = { -brand-product-name } a permis aceste elemente ca
 trustpanel-tracking-description = Fără elemente de urmărire, este posibil ca unele butoane, formulare și câmpuri de autentificare să nu funcționeze.
 trustpanel-insecure-section-header = Conexiunea nu este securizată
 trustpanel-insecure-description = Datele pe care le transmiți acestui site nu sunt criptate. Ar putea fi văzute, furate sau alterate.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Nu funcționează site-ul? Încearcă acești pași.
 # Shown when the user reports that the current site isn’t working. It
 # introduces a bulleted list of features (trustpanel-site-issue-step-*) that
 # can break sites: turning them off one at a time helps the user find out

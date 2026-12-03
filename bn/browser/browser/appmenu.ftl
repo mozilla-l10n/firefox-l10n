@@ -164,6 +164,9 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = প্রোফাইলিংয়ের জন্য প্রস্তাবিত প্রিসেট { -brand-shorter-name }।
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = স্পিডোমিটারের মতো বেঞ্চমার্কে { -brand-shorter-name }-এর পারফরম্যান্স যাচাই করার জন্য স্বল্প ওভারহেডে প্রিসেট করা।
+profiler-popup-presets-benchmark-label =
+    .label = বেঞ্চমার্ক
 profiler-popup-presets-graphics-description = { -brand-shorter-name }-এ গ্রাফিক্স বাগ তদন্ত করার প্রিসেট৷
 profiler-popup-presets-graphics-label =
     .label = গ্রাফিক্স
@@ -218,6 +221,9 @@ appmenu-help-share-ideas =
     .accesskey = S
 appmenu-help-switch-device =
     .label = একটি নতুন ডিভাইসে স্যুইচ করা হচ্ছে
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = সহায়তা
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

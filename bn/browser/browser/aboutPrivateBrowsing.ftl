@@ -75,13 +75,31 @@ about-private-browsing-felt-privacy-v1-info-link = কে আমার কার
 
 about-private-browsing-nova-info-body = আপনার সমস্ত ব্যক্তিগত উইন্ডো বন্ধ করলে আপনার কুকি, ইতিহাস এবং সাইট ডেটা মুছে যায়।
 about-private-browsing-nova-info-link = কারা এখনও আমার কার্যকলাপ দেখতে পারবে?
+about-private-browsing-private-window-basics-link = ব্যক্তিগত উইন্ডোর সাধারণ বিষয়গুলি
 about-private-browsing-private-window-redesign-subheader = আপনার ব্রাউজিংয়ের সময় গোপনীয়তা রক্ষা করার জন্য { -brand-short-name }  ডিজাইন করা হয়েছে, যাতে বিল্ট-ইন ট্র্যাকিং সুরক্ষা রয়েছে। এই উইন্ডোটি বন্ধ করলে এর ইতিহাস, কুকিজ এবং সাইটের ডেটা মুছে যায়, যাতে এই ডিভাইস ব্যবহারকারী অন্য কারো থেকে আপনার ব্রাউজিং ব্যক্তিগত থাকে।
 # "You're off the record" is an English idiom meant to communicate that you
 # are not being recorded. If there is not a comparable phrase in the locale,
 # fall back to "Your browsing will be deleted"
 about-private-browsing-nova-info-header = আপনার সমস্ত রেকর্ড সুরক্ষিত
+about-private-browsing-nova-info-subheader2 = আপনি আপনার সমস্ত ব্যক্তিগত উইন্ডো বন্ধ করলে আমরা প্রতিটি সার্চ এবং সাইন-ইন মুছে দেব। { -brand-short-name }-এর বিল্ট-ইন সুরক্ষাগুলোও এখানে রয়েছে, যেমন ট্র্যাকার ব্লক করা।
 
 ## Strings for the Private Window basics spotlight
 
+about-private-browsing-spotlight-basics-title = ব্যক্তিগত উইন্ডোর সাধারণ বিষয়গুলি
 about-private-browsing-spotlight-basics-subtitle = ব্যক্তিগত উইন্ডো এই ডিভাইসে আপনার ব্রাউজিংকে অন্যদের থেকে গোপন রাখতে সাহায্য করে। এগুলি আপনাকে বেনামী করে না বা আপনার সমস্ত ডেটা মুছে ফেলে না।
+# This is a section header in the Private Window basics spotlight dialog,
+# introducing information about what users should know about Private Windows.
+about-private-browsing-spotlight-basics-what-to-know = জানাতে চান
 about-private-browsing-spotlight-basics-activity-seen = বিভিন্ন সাইট, সার্চ ইঞ্জিন, ইন্টারনেট পরিষেবা প্রদানকারী বা আপনার নিয়োগকর্তা এখনও কিছু কার্যকলাপ দেখতে পারেন।
+about-private-browsing-spotlight-basics-bookmarks-downloads = বুকমার্ক এবং ডাউনলোডগুলো আপনার ডিভাইসে থেকে যায় এবং অ্যাড্রেস বারে প্রদর্শিত হতে পারে।
+# This is a section header in the Private Window basics spotlight dialog,
+# introducing additional privacy protection features available in { -brand-short-name }.
+about-private-browsing-spotlight-basics-more-privacy = আরও গোপনীয়তা সুরক্ষা
+about-private-browsing-spotlight-basics-malware-alerts = { -brand-short-name } আপনাকে ম্যালওয়্যার এবং প্রতারণামূলক সাইট সম্পর্কে স্বয়ংক্রিয়ভাবে সতর্ক করে।
+# "Participating sites" refers to websites that honor Global Privacy Control (GPC) signals, either voluntarily or where legally required.
+about-private-browsing-spotlight-basics-no-sell-data = { -brand-short-name } স্বয়ংক্রিয়ভাবে অংশগ্রহণকারী সাইটগুলিকে আপনার ব্যক্তিগত তথ্য বিক্রি বা শেয়ার না করার জন্য অনুরোধ করে।
+about-private-browsing-spotlight-basics-vpn = আপনার অবস্থান শনাক্ত করা কঠিন করতে বিল্ট-ইন VPN ব্যবহার করুন।
+# "Strict" refers to the Strict level of Enhanced Tracking Protection settings.
+# Translations should be consistent with the existing "Strict" string in about:preferences.
+about-private-browsing-spotlight-basics-strict-tracking = আরও শক্তিশালী ট্র্যাকিং সুরক্ষার জন্য সেটিংস থেকে ‘কঠোর’ মোড নির্বাচন করুন।
+about-private-browsing-spotlight-basics-learn-more = বিস্তারিত জানুন

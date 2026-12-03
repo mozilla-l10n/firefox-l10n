@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 # NOTE: New strings should use the about-logins- prefix.
 
-about-logins-page-title-name = পাসওয়ার্ড
+about-logins-page-title-name = পাসওয়ার্ডসমূহ
 about-logins-login-filter2 =
     .key = F
     .placeholder = পাসওয়ার্ড অনুসন্ধান
@@ -23,6 +23,7 @@ about-logins-menu-menuitem-import-from-another-browser = অন্য ব্র�
 about-logins-menu-menuitem-import-from-a-file = একটি ফাইল থেকে আমদানি করুন…
 about-logins-menu-menuitem-export-logins2 = পাসওয়ার্ড এক্সপোর্ট করুন…
 about-logins-menu-menuitem-remove-all-logins2 = সব পাসওয়ার্ড অপসারণ করুন…
+about-logins-menu-menuitem-delete-all-logins = সব পাসওয়ার্ড মুছে ফেলুন
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] অপশন
@@ -175,9 +176,15 @@ confirmation-dialog-dismiss-button =
     .title = বাতিল
 # Title for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-title = পাসওয়ার্ড অপসারণ করবেন?
+# Title for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-title2 = পাসওয়ার্ড মুছে ফেলবেন?
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = আপনি এই কাজটিকে আনডু (পূর্বাবস্থায় ফেরাতে) করতে পারবেন না৷
+# Message for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-message2 = আপনার পাসওয়ার্ড সিঙ্ক করা সব ডিভাইসের { -brand-short-name } থেকে মুছে যাবে। একবার মুছে ফেললে এটি আর ফিরিয়ে আনা যাবে না।
 about-logins-confirm-remove-dialog-confirm-button = সরান
+# Confirm button for the modal to delete one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-confirm-button = মুছে ফেলুন
 
 ## Variables
 ##   $count (number) - Number of items
@@ -188,10 +195,24 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [one] একটি সরান
        *[other] সব সরান
     }
+# Confirm button for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-confirm-button-label =
+    { $count ->
+        [1] মুছে ফেলুন
+        [one] সব মুছে ফেলুন
+       *[other] সব মুছে ফেলুন
+    }
 # Checkbox for modal to confirm the removal of saved passwords
 about-logins-confirm-remove-all-dialog-checkbox-label2 =
     { $count ->
         [1] হ্যাঁ, পাসওয়ার্ড মুছে ফেলুন
+        [one] হ্যাঁ, পাসওয়ার্ডটি মুছে ফেলুন
+       *[other] হ্যাঁ, পাসওয়ার্ডসমূহ মুছে ফেলুন
+    }
+# Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-checkbox-label =
+    { $count ->
+        [1] হ্যাঁ, পাসওয়ার্ডটি মুছে ফেলুন
         [one] হ্যাঁ, পাসওয়ার্ডটি মুছে ফেলুন
        *[other] হ্যাঁ, পাসওয়ার্ডসমূহ মুছে ফেলুন
     }
@@ -214,12 +235,18 @@ about-logins-confirm-remove-all-sync-dialog-title2 =
         [one] সমস্ত ডিভাইস থেকে { $count } টি পাসওয়ার্ড মুছে ফেলবেন?
        *[other] সমস্ত ডিভাইস থেকে { $count } গুলো পাসওয়ার্ড মুছে ফেলবেন?
     }
+# Title for modal to confirm the deletion of all saved passwords when user IS SYNCED with per-device sync
+about-logins-confirm-delete-all-sync-dialog-title =
+    { $count ->
+        [one] { $count }টি পাসওয়ার্ড মুছে ফেলতে চান?
+       *[other] { $count }টি পাসওয়ার্ড মুছে ফেলতে চান?
+    }
 # Message for modal to confirm the removal of saved passwords when user IS synced.
 about-logins-confirm-remove-all-sync-dialog-message3 =
     { $count ->
-        [1] এটি আপনার সমস্ত সিঙ্ক করা ডিভাইসে { -brand-short-name } এর সংরক্ষিত সমস্ত পাসওয়ার্ড মুছে ফেলবে৷ এটি এখানে উপস্থিত যেকোনও লঙ্ঘনের সতর্কতা বার্তাও সরিয়ে দেবে৷ আপনি আনডু (এই ক্রিয়াটিকে পূর্বাবস্থায় ফেরাতে) করতে পারবেন না৷
-        [one] এটি আপনার সমস্ত সিঙ্ক করা ডিভাইসে { -brand-short-name } এর সংরক্ষিত সমস্ত পাসওয়ার্ড মুছে ফেলবে৷ এটি এখানে উপস্থিত যেকোনও লঙ্ঘনের সতর্কতা বার্তাও সরিয়ে দেবে৷ আপনি আনডু (এই ক্রিয়াটিকে পূর্বাবস্থায় ফেরাতে) করতে পারবেন না৷
-       *[other] এটি আপনার সমস্ত সিঙ্ক করা ডিভাইসে { -brand-short-name } এর সংরক্ষিত সমস্ত পাসওয়ার্ড মুছে ফেলবে৷ এটি এখানে উপস্থিত যেকোনও লঙ্ঘনের সতর্কতা বার্তাও সরিয়ে দেবে৷ আপনি আনডু (এই ক্রিয়াটিকে পূর্বাবস্থায় ফেরাতে) করতে পারবেন না৷
+        [1] আপনার সিঙ্ক করা সব ডিভাইসে { -brand-short-name }-এ সংরক্ষিত পাসওয়ার্ডটি মুছে ফেলা হবে। পাশাপাশি, এখানে দেখানো তথ্য ফাঁস-সংক্রান্ত যেকোনো সতর্কবার্তাও সরিয়ে দেওয়া হবে। এই কাজটি আর পূর্বাবস্থায় ফিরিয়ে নেওয়া যাবে না।
+        [one] আপনার সিঙ্ক করা সব ডিভাইসে { -brand-short-name }-এ সংরক্ষিত পাসওয়ার্ডটি মুছে ফেলা হবে। পাশাপাশি, এখানে দেখানো তথ্য ফাঁস-সংক্রান্ত যেকোনো সতর্কবার্তাও সরিয়ে দেওয়া হবে। এই কাজটি আর পূর্বাবস্থায় ফিরিয়ে নেওয়া যাবে না।
+       *[other] আপনার সিঙ্ক করা সব ডিভাইসে { -brand-short-name }-এ সংরক্ষিত সব পাসওয়ার্ড মুছে ফেলা হবে। পাশাপাশি, এখানে দেখানো তথ্য ফাঁস-সংক্রান্ত যেকোনো সতর্কবার্তাও সরিয়ে দেওয়া হবে। এই কাজটি আর পূর্বাবস্থায় ফিরিয়ে নেওয়া যাবে না।
     }
 # Message for modal to confirm the deletion of saved passwords when user IS synced with per-device sync.
 about-logins-confirm-delete-all-sync-dialog-message =

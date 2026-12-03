@@ -63,6 +63,12 @@ customkeys-tools-screenshot = Fă o captură de ecran
 customkeys-tools-lock-windows = Blochează ferestrele private
 customkeys-category-split-view =
     .heading = Ecran divizat
+customkeys-split-view-add-split-view = Adaugă ecran divizat
+# Separate is a verb
+customkeys-split-view-separate-split-view = Separă ecranul divizat
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Inversează filele de vizualizare divizată
+customkeys-split-view-close-tabs-split-view = Închide filele de vizualizare divizată
 customkeys-category-navigation-2 =
     .heading = Navigare
 customkeys-caution-message = Funcția este experimentală și este posibil să nu funcționeze conform așteptărilor.
