@@ -15,6 +15,9 @@
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = ප්‍රමාදය: { $delay }
 # Variables:
+#   $rate (Number) - The playback rate of the animation (e.g. 2).
+animation-inspector-tooltip-playback-rate = පිළිවැයීමේ අනුපාතය: { $rate }
+# Variables:
 #   $timingFunction (String) - The animation-timing-function of a CSS
 #   Animation (e.g. linear).
 animation-inspector-tooltip-timing-function = සජීවිකරණ මුහුර්තන ක්‍රියාව: { $timingFunction }
