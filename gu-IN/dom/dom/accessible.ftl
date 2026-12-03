@@ -13,17 +13,41 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = મુખ્ય
+a11y-landmark-navigation = શોધખોળ
+a11y-landmark-search = શોધો
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML સમાવિષ્ટો
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = એપ્લિકેશન
 # The role description for a tab button.
 a11y-role-tab = ટૅબ
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = મર્યાદા
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = વ્યાખ્યા
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = પાઠ ક્ષેત્ર શોધો
+a11y-role-alert = ચેતવણી
+a11y-role-alert-dialog = ચેતવણી સંવાદ
+a11y-role-article = લેખ
+a11y-role-document = દસ્તાવેજ
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = આંકડો
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = મથાળું
+a11y-role-log = લોગ
+a11y-role-marquee = માર્કી
+a11y-role-math = ગણિત
+a11y-role-note = નૉૅધ
+a11y-role-status = એપ્લિકેશન સ્થિતિ
+a11y-role-timer = ટાઈમર
+a11y-role-tooltip = ટૂલટિપ
+a11y-role-separator = વિભાજક
+a11y-role-tab-panel = ટેબ પેનલ
 
 ## Values reported to accessibility clients.
 
