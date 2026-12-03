@@ -657,6 +657,25 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = Neuvo barcon privòu
+    .tooltiptext = Arvi 'n neuvo barcon privòu
+toolbar-button-history-without-shortcut =
+    .label = Stöia
+    .tooltiptext = Veddi a stöia
+toolbar-button-find-without-shortcut =
+    .label = Treuva
+    .tooltiptext = Treuva inta pagina
+toolbar-button-developer-without-shortcut =
+    .label = Sviluppo
+    .tooltiptext = Arvi i atressi do svilupatô
+toolbar-button-zoom-out-without-shortcut =
+    .label = Riduci zoom
+    .tooltiptext = Riduci zoom
+toolbar-button-zoom-reset-without-shortcut-tooltip = Repiggia o livello de zoom
+toolbar-button-zoom-in-without-shortcut =
+    .label = Aomenta zoom
+    .tooltiptext = Aomenta zoom
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
