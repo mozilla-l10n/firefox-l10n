@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Spring
+a11y-action-press = Druk
+a11y-action-check = Merk
+a11y-action-uncheck = Ontmerk
+a11y-action-select = Kies
+a11y-action-open = Open
+a11y-action-close = Sluit
+a11y-action-switch = Wissel
+a11y-action-click = Kliek
+a11y-action-collapse = Invou
+a11y-action-expand = Uitvou
+a11y-action-activate = Aktiveer
+a11y-action-cycle = Wissel
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
