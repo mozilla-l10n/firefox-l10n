@@ -57,3 +57,46 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = Kopiatu { $method } datuak
     .accesskey = K
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Kopiatu cURL gisa
+    .accesskey = c
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Kopiatu cURL gisa (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Kopiatu cURL gisa (POSIX)
+    .accesskey = o
+network-request-list-copy-as-powershell =
+    .label = Kopiatu PowerShell gisa
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Kopiatu Fetch gisa
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Kopiatu eskaeraren goiburuak
+    .accesskey = e
+network-request-list-copy-response-headers =
+    .label = Kopiatu erantzun-goiburuak
+    .accesskey = r
+network-request-list-copy-response =
+    .label = Kopiatu erantzuna
+    .accesskey = e
+network-request-list-copy-image-as-data-uri =
+    .label = Kopiatu irudia datu-URL gisa
+    .accesskey = i
+network-request-list-save-response-as =
+    .label = Gorde erantzuna honela
+    .accesskey = G
+network-request-list-set-override =
+    .label = Ezarri sarearen baliogabetzea
+    .accesskey = o
+network-request-list-remove-override =
+    .label = Kendu sarearen baliogabetzea
+    .accesskey = K
+network-request-list-use-as-fetch-in-console =
+    .label = Erabili Fetch gisa kontsolan
+    .accesskey = F
