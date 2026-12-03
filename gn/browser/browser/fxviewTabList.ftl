@@ -13,6 +13,10 @@ fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
 fxviewtabrow-tabs-list-tab =
     .title = Embojuruja { $targetURI } tendayke pyahúpe
 # Variables:
+#   $containerName (string) - Name of the container of the visit or tab
+fxviewtabrow-container-indicator =
+    .aria-label = Mba’eryru: { $containerName }
+# Variables:
 #   $tabTitle (string) - Title of tab being closed
 fxviewtabrow-close-tab-button =
     .title = Emboty { $tabTitle }

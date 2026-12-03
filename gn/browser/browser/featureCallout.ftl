@@ -203,6 +203,8 @@ closed-browser-notifications-callout-title = Og̃uahẽta ñanduti momarandu’i
 closed-browser-notifications-callout-manage-button = Ñangareko
 # Stops notifications from being delivered while the browser is closed.
 closed-browser-notifications-callout-turn-off-button = Eipe’aite
+# Keeps notifications being delivered while the browser is closed.
+closed-browser-notifications-callout-keep-on-button = Eime porã
 
 ## Sidebar Strings
 

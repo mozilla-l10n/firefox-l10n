@@ -43,7 +43,7 @@ about-networking-ssl-tokens-summary-capacity = { $used } / { $capacity } KB ({ $
 about-networking-ssl-tokens-partition-key = Mboja’opy reheguaite
 about-networking-ssl-tokens-tokens-column = Tokens
 about-networking-ssl-tokens-expires = Opataha
-about-networking-ssl-tokens-certificate = Mbojepyre
+about-networking-ssl-tokens-certificate = Mboajepyre
 # $count (Number) - Number of unexpired tokens sharing this row's host and certificate
 about-networking-ssl-tokens-unexpired-count =
     { $count ->
@@ -76,7 +76,7 @@ about-networking-ssl-tokens-expired =
 # $compressedLength (Number) - Total size in bytes after compression
 about-networking-ssl-tokens-compression-details =
     .title = Tokens: { $tokenLength } B. Papapypyre: { $decompressedLength } → { $compressedLength } B.
-about-networking-ssl-tokens-ev-status = EV mbojepyre
+about-networking-ssl-tokens-ev-status = EV mboajepyre
 about-networking-ssl-tokens-ct-status = Mboajepyre resakãkue
 about-networking-ssl-tokens-overridable-error = Oike jejavy ojepe’akuaávape
 about-networking-ssl-tokens-built-in-root = Tapo juajupyre
@@ -120,6 +120,28 @@ about-networking-ssl-tokens-show-expired =
     .label = Ehechauka tokens oikove’ỹva
 about-networking-ssl-tokens-expand-tokens =
     .label = Emyasãimba umi tokens
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = Token
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Taperekoite
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Jejopyha
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Avave
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Ojekuaa’ỹva
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = Ipapapy’ỹva
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = Mboajepyre
+about-networking-ssl-tokens-cert-subject = Mba’eregua
 
 ## Link is intended as "network link"
 

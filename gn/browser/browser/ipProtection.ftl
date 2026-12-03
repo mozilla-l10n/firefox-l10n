@@ -137,6 +137,9 @@ site-rules-status-heading = Mbojojaha mboavapyre
 site-rules-description-exclusion = VPN ogue ko tendápe g̃uarã
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = VPN hendy ko tendápe g̃uarã
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPN hendy ambue tendápe g̃uarã
+    .aria-label = VPN hendy ambue tendápe g̃uarã
 ipprotection-settings-link =
     .label = Ñemboheko
 
