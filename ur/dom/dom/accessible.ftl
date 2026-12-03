@@ -14,22 +14,41 @@
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
 a11y-landmark-main = مین
+a11y-landmark-navigation = نیویگیشن
+a11y-landmark-search = تلاش کریں
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML کا مواد
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = ایپلی کیشن
 # The role description for a tab button.
 a11y-role-tab = ٹیب
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = اصطلاح
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = تعریف
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = تلاش متن والے فیلڈ
 a11y-role-alert = انتباہ
 a11y-role-alert-dialog = انتباہ مکالمہ
 a11y-role-dialog = ڈائیلاگ
 a11y-role-article = عبارت
 a11y-role-document = دستاویز
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = اعداد و شمار
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = سرخی
+a11y-role-log = لاگ
+a11y-role-marquee = پھسلائیں
+a11y-role-math = میتھ
+a11y-role-note = نوٹ
+a11y-role-status = ایپلی کیشن صورت حال
+a11y-role-timer = ٹائمر
+a11y-role-tooltip = ٹول کا ٹوٹکا
+a11y-role-separator = جداگار
+a11y-role-tab-panel = ٹیب پینل
 
 ## Values reported to accessibility clients.
 
