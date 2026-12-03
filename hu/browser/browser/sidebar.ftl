@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Kiegészítő kezelése
 sidebar-context-menu-report-extension =
     .label = Kiegészítő jelentése
+sidebar-context-menu-open-in-tab2 =
+    .label = Megnyitás új lapon
+    .accesskey = l
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Megnyitás új konténerlapban
+    .accesskey = j
+sidebar-context-menu-open-in-window2 =
+    .label = Megnyitás új ablakban
+    .accesskey = a
+sidebar-context-menu-open-in-private-window2 =
+    .label = Megnyitás új privát ablakban
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Webhely összes adatának törlése…
+    .accesskey = W
+sidebar-context-menu-bookmark-tab2 =
+    .label = Lap könyvjelzőzése…
+    .accesskey = k
+sidebar-context-menu-copy-link2 =
+    .label = Hivatkozás másolása
+    .accesskey = m
 sidebar-context-menu-open-in-tab =
     .label = Megnyitás új lapon
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Törlés
+sidebar-history-context-menu-delete-page-3 =
+    .label = Oldal törlése az előzményekből
+    .accesskey = t
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Lap könyvjelzőzése…
+    .accesskey = k
+sidebar-history-context-menu-delete-pages2 =
+    .label = Oldalak törlése az előzményekből
+    .accesskey = t
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Törlés
+    .accesskey = s
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Könyvjelző törlése
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Törlés
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Könyvjelző szerkesztése…
+    .accesskey = e
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Könyvjelző törlése
+    .accesskey = t
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Törlés
+    .accesskey = s
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Lap bezárása
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Lap bezárása
+    .accesskey = L
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Rendezés
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Lapsorrend
+    .accesskey = L
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Nemrég aktív
+    .accesskey = N
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Lapsorrend
