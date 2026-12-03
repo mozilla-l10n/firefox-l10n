@@ -38,6 +38,9 @@ smart-window-model-section-v2 =
 smart-window-model-radio-group =
     .aria-label = Pytyvõhára recharã
 smart-window-model-learn-link = Eikuaa techarã rehegua
+smart-window-model-auto =
+    .description = { -smart-window-brand-name } oiporavo oikóva emba’apo porã hag̃ua.
+    .label = Peteĩchagua ijeheguíva
 
 ## Full name indicates the full version name of the model currently listed along with its publisher
 ##   $shortName (string) - The display name of the model collection

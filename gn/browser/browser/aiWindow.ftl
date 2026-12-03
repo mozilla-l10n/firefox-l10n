@@ -423,6 +423,10 @@ ai-smart-form-fill-edit-sources-button = Embosako’i teñoiha
 ai-smart-form-fill-edit-sources-title = Embosako’i teñoiha
 ai-smart-form-fill-suggested-tabs-heading = Tendayke je’epyre
 ai-smart-form-fill-other-tabs-heading = Ambue tendayke
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Embojopyru tendayke jeporavo “{ $tabTitle }”-pe g̃uarã
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Eheja
 ai-smart-form-fill-accept-tab-select-button =
@@ -434,8 +438,15 @@ ai-smart-form-fill-review-heading = Ehechajey ñemoñe’ẽ
 # its label.
 ai-smart-form-fill-field-fallback-label =
     .label = Ñuguasu
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Epo opahápe ñemoñe’ẽ
+    .tooltiptext = Epo opahápe
 ai-smart-form-fill-cancel-review-button =
     .label = Eheja
 ai-smart-form-fill-finding-suggestions = Ehekahína ñemoñe’ẽ
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Ejoko ñemoñe’ẽ jeheka
 ai-smart-form-fill-try-again-button =
     .label = Eha’ã jey
