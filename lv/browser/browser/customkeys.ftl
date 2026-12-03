@@ -66,6 +66,9 @@ customkeys-category-split-view =
 customkeys-split-view-add-split-view = Pievienot dalīto skatu
 # Separate is a verb
 customkeys-split-view-separate-split-view = Atsevišķs dalītais skats
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Apvērst dalītā skata cilnes
+customkeys-split-view-close-tabs-split-view = Aizvērt dalītā skata cilnes
 customkeys-category-navigation-2 =
     .heading = Navigācija
 customkeys-caution-message = Šī funkcija ir eksperimentāla un var nedarboties, kā paredzēts.

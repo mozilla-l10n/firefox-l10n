@@ -305,6 +305,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } izsekotāji ir liegti. Tā ir būtiska virzība ceļā uz privātumu pēc Taviem noteikumiem.
     }
 newtab-privacy-message-milestone-total-cta = Apskatīt aizsardzību
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Mazāk izsekotāju nozīmē vairāk privātuma.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Šodien liegti vairāk nekā 100 izsekotāju.) Mazāk izsekotāju nozīmē lielāku privātumu.
 newtab-privacy-message-daily-cap-cta = Apskatīt aizsardzību
@@ -1379,6 +1382,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Nepieciešama samaksa vai abonements
 newtab-report-content-requires-payment-subscription-learn-more = Uzzināt vairāk
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Ziņot
 newtab-report-cancel = Atcelt
 newtab-report-submit = Iesniegt
 newtab-toast-thanks-for-reporting =

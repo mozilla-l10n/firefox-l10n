@@ -8,10 +8,10 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .description = Open a new browser tab.
+    .description = Atvērt jaunu pārlūka cilni.
     .label = Atvērt jaunu cilni
 jump-list-task-new-window =
-    .description = Open a new browser window.
+    .description = Atvērt jaunu pārlūka logu
     .label = Atvērt jaunu logu
 jump-list-task-new-private-window =
     .description = Atvērt jaunu logu privātās pārlūkošanas režīmā.
@@ -19,4 +19,4 @@ jump-list-task-new-private-window =
 
 ## Header of the Jump List section with the most visited websites.
 
-jump-list-frequent = Frequent
+jump-list-frequent = Bieži apmeklētas
