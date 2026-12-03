@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Жабылған беттерді қайта ашу
         }
     .accesskey = й
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Вертикалды беттерді іске қосу
+    .accesskey = В
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Вертикалды беттерді сөндіру
+    .accesskey = В
+toolbar-context-customize-sidebar2 =
+    .label = Бүйір панелін баптау
+    .accesskey = Б
 toolbar-context-turn-on-vertical-tabs =
     .label = Вертикалды беттерді іске қосу
 toolbar-context-turn-off-vertical-tabs =
