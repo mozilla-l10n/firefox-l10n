@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = 回到上一頁（{ $shortcut }）
 toolbar-button-back-3 =
     .label = 上一頁
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = 回到上一頁
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -381,6 +385,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = 連結裝置即可傳
 main-context-menu-use-saved-password =
     .label = 使用已儲存的密碼
     .accesskey = o
+
+##
+
 main-context-menu-use-relay-mask =
     .label = 使用 { -relay-brand-short-name } 轉寄信箱
     .accesskey = E
