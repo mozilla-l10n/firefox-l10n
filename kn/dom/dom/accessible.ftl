@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = ತೆರಳು
+a11y-action-press = ಒತ್ತು
+a11y-action-check = ಗುರುತು ಹಾಕು
+a11y-action-uncheck = ಗುರುತು ಹಾಕಬೇಡ
+a11y-action-select = ಆರಿಸು
+a11y-action-open = ತೆರೆ
+a11y-action-close = ಮುಚ್ಚು
+a11y-action-switch = ಬದಲಾಯಿಸು
+a11y-action-click = ಕ್ಲಿಕ್
+a11y-action-collapse = ಬೀಳಿಸು
+a11y-action-expand = ವಿಸ್ತರಿಸು
+a11y-action-activate = ಸಕ್ರಿಯಗೊಳಿಸು
+a11y-action-cycle = ಆವರ್ತ
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
