@@ -999,6 +999,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = เปิดการแสดงภาพซ้อนภาพ ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = ปิดการแสดงภาพซ้อนภาพ ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = เปิดการแสดงภาพซ้อนภาพ
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = ปิดการแสดงภาพซ้อนภาพ
 picture-in-picture-panel-header = ภาพซ้อนภาพ
 picture-in-picture-panel-headline = เว็บไซต์นี้ไม่แนะนำภาพซ้อนภาพ
 picture-in-picture-panel-body = วิดีโออาจไม่แสดงตามที่นักพัฒนาคาดไว้ในขณะที่เปิดใช้งานการแสดงภาพซ้อนภาพ
