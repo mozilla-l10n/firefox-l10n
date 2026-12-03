@@ -116,6 +116,9 @@ debugger-editor-continue-to-here =
 debugger-editor-copy-to-clipboard =
     .label = העתקה ללוח העריכה
     .accesskey = ע
+debugger-editor-jump-to-original-location =
+    .label = קפיצה למיקום מקורי
+    .accesskey = מ
 debugger-editor-add-watch-expression =
     .label = הוספת ביטוי מעקב
     .accesskey = ב
@@ -142,6 +145,15 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = הצגה בעץ
     .accesskey = ע
+debugger-ignore-source =
+    .label = התעלמות מהמקור
+    .accesskey = ה
+debugger-unignore-source =
+    .label = ביטול התעלמות מהמקור
+    .accesskey = ב
+debugger-download-file =
+    .label = הורדת קובץ
+    .accesskey = ה
 
 ## Context menu of a source tab.
 
@@ -157,6 +169,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = סגירת כל הלשוניות
     .accesskey = כ
+debugger-tab-unignore-source =
+    .label = ביטול התעלמות מהמקור
+    .accesskey = ה
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = הצגת קוד מקור מיופה
