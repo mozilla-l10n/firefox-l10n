@@ -206,6 +206,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Гузоштани хатбарак барои ин саҳифа ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Таҳрир кардани хатбараки ҷорӣ
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Гузоштани хатбарак барои ин саҳифа
 urlbar-split-view-button =
     .aria-label = Намоиши тақсимшуда
     .tooltiptext = Намоиши тақсимшуда
@@ -951,6 +958,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Кушодани «Расм-дар-расм» ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Пӯшидани «Расм-дар-расм» ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Кушодани «Расм-дар-расм»
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Пӯшидани «Расм-дар-расм»
 picture-in-picture-panel-header = Расм-дар-расм
 picture-in-picture-panel-headline = Ин сомона истифодаи «Расм-дар-расм»-ро тавсия намедиҳад
 picture-in-picture-panel-body = Вақте ки «Расм-дар-расм» фаъол аст, видеоҳо метавонанд мувофиқи дастури барномасоз намоиш дода нашаванд.
