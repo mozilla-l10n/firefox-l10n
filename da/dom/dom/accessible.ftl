@@ -7,12 +7,33 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Spring
+a11y-action-press = Tryk
+a11y-action-check = Marker
+a11y-action-uncheck = Afmarker
+a11y-action-select = Vælg
+a11y-action-open = Åben
+a11y-action-close = Luk
+a11y-action-switch = Skift
+a11y-action-click = Klik
+a11y-action-collapse = Sammenfold
+a11y-action-expand = Udvid
+a11y-action-activate = Aktiver
+a11y-action-cycle = Bladre
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = supplerende
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] indhold
+       *[other] indholdsinformation
+    }
+a11y-landmark-region = region
 a11y-landmark-main = hoved
 a11y-landmark-search = søg
 
@@ -59,3 +80,8 @@ a11y-role-summary = sammenfatning
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% rød { $green }% grøn { $blue }% blå
