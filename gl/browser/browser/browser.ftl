@@ -817,6 +817,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Abrir imaxe sobre imaxe ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Pechar imaxe sobre imaxe ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Abrir imaxe sobre imaxe
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Pechar imaxe sobre imaxe
 picture-in-picture-panel-header = Imaxe en imaxe
 picture-in-picture-panel-headline = Este sitio web non recomenda imaxe en imaxe
 picture-in-picture-panel-body = É posible que os vídeos non se mostren tal e como pretendía o programador mentres a opción imaxe en imaxe está activada.
