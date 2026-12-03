@@ -42,6 +42,36 @@ network-menu-summary-tooltip-finish =
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-value =
+    .label = 값 복사
+    .accesskey = C
+network-request-list-copy-url =
+    .label = URL 복사
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL 매개 변수 복사
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method } 데이터 복사
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL 명령어로 바꿔 복사
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = cURL 명령어로 바꿔 복사 (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = cURL 명령어로 바꿔 복사 (POSIX)
+    .accesskey = X
+network-request-list-copy-as-powershell =
+    .label = PowerShell로 복사
+    .accesskey = S
 network-request-list-copy-as-fetch =
     .label = Fetch로 복사
     .accesskey = F
@@ -57,6 +87,9 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = 이미지를 Data URI로 바꿔 복사
     .accesskey = I
+network-request-list-save-response-as =
+    .label = 다른 이름으로 답변 저장
+    .accesskey = v
 network-request-list-set-override =
     .label = 네트워크 재정의 설정
     .accesskey = O
