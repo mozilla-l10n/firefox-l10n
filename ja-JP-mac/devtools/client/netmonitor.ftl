@@ -38,3 +38,10 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = 完了: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = 全要求の読み込みに必要な合計時間
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-save-response-as =
+    .label = 別名で応答を保存
+    .accesskey = v
