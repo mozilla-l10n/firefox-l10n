@@ -128,12 +128,24 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Жолдарды елемеуді тоқтату
     .accesskey = о
+debugger-editor-jump-to-generated-location =
+    .label = генерацияланған орналасуына өту
+    .accesskey = т
+debugger-editor-jump-to-original-location =
+    .label = бастапқы орналасуына өту
+    .accesskey = т
 debugger-editor-add-watch-expression =
     .label = Бақылау өрнегін қосу
     .accesskey = е
 debugger-editor-evaluate-in-console =
     .label = Консольде есептеу
     .accesskey = К
+debugger-editor-show-inline-preview =
+    .label = Жолма-жол алдын-ала қарауды көрсету
+    .accesskey = Ж
+debugger-editor-hide-inline-preview =
+    .label = Жолма-жол алдын-ала қарауды жасыру
+    .accesskey = Ж
 debugger-editor-wrap-lines =
     .label = Жолдарды аймалау
     .accesskey = Ж
@@ -160,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Бастапқы коды елемеуді тоқтату
     .accesskey = т
+debugger-download-file =
+    .label = Файлды жүктеп алу
+    .accesskey = п
 
 ## Context menu of a source tab.
 
