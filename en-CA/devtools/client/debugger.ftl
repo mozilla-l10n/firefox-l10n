@@ -136,6 +136,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Add script override
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Remove script override
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Collapse all
     .accesskey = c
