@@ -1221,6 +1221,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Sarva pàgina
+    .tooltiptext = Sarva custa pàgina
+toolbar-button-open-file-without-shortcut =
+    .label = Aberi archìviu
+    .tooltiptext = Aberi un'archìviu
+toolbar-button-new-private-window-without-shortcut =
+    .label = Ventana privada noa
+    .tooltiptext = Aberi una ventana privada de navigatzione noa
+toolbar-button-history-without-shortcut =
+    .label = Cronologia
+    .tooltiptext = Ammustra sa cronologia tua
+toolbar-button-find-without-shortcut =
+    .label = Agata
+    .tooltiptext = Agata in custa pàgina
+toolbar-button-developer-without-shortcut =
+    .label = Iscuadra de isvilupu
+    .tooltiptext = Aberi is ainas pro s'isvilupu web
+toolbar-button-zoom-out-without-shortcut =
+    .label = Impitica
+    .tooltiptext = Impitica
+toolbar-button-zoom-reset-without-shortcut-tooltip = Torra a s'ingrandimentu predefinidu
+toolbar-button-zoom-in-without-shortcut =
+    .label = Ismànnia
+    .tooltiptext = Ismànnia
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
