@@ -12,6 +12,9 @@
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
 # Variables:
+#   $duration (String) - The duration of the animation.
+animation-inspector-tooltip-duration = समसिमा: { $duration }
+# Variables:
 #   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
 animation-inspector-tooltip-fill = आबुं: { $fill }
 # Variables:
