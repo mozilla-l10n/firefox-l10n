@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Ignorera inte linjer
     .accesskey = g
+debugger-editor-jump-to-generated-location =
+    .label = Hoppa till position genererad
+    .accesskey = p
+debugger-editor-jump-to-original-location =
+    .label = Hoppa till position original
+    .accesskey = p
 debugger-editor-add-watch-expression =
     .label = Lägg till bevakningsuttryck
     .accesskey = b
@@ -166,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Ignorera inte källa
     .accesskey = n
+debugger-download-file =
+    .label = Hämta fil
+    .accesskey = H
 
 ## Context menu of a source tab.
 
