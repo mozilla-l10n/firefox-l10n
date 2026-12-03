@@ -83,6 +83,15 @@ sidebar-context-menu-open-in-window2 =
 sidebar-context-menu-open-in-private-window2 =
     .label = Abrir nunha nova xanela privada
     .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Borrar todos os datos do sitio web...
+    .accesskey = B
+sidebar-context-menu-bookmark-tab2 =
+    .label = Marcar a pestana…
+    .accesskey = M
+sidebar-context-menu-copy-link2 =
+    .label = Copiar ligazón
+    .accesskey = C
 sidebar-context-menu-open-in-tab =
     .label = Abrir nunha nova pestana
 sidebar-context-menu-open-in-container-tab =
@@ -105,6 +114,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Personalizar a barra lateral
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Pechar a pestana en { $deviceName }
+    .accesskey = P
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Pechar a pestana en { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -120,6 +134,15 @@ sidebar-history-context-menu-bookmark-page =
     .label = Engadir aos favoritos…
 sidebar-history-context-menu-delete-pages =
     .label = Eliminar páxinas do historial
+sidebar-history-context-menu-delete-page-3 =
+    .label = Eliminar páxina do historial
+    .accesskey = m
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Engadir aos favoritos…
+    .accesskey = E
+sidebar-history-context-menu-delete-pages2 =
+    .label = Eliminar páxinas do historial
+    .accesskey = m
 
 ## Labels for sidebar bookmarks context menu items
 
