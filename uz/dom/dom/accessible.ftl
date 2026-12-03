@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Oʻtish
+a11y-action-press = Bosish
+a11y-action-check = Tekshirish
+a11y-action-uncheck = Tekshirilmasin
+a11y-action-select = Tanlash
+a11y-action-open = Ochish
+a11y-action-close = Yopish
+a11y-action-switch = Almashish
+a11y-action-click = Bosish
+a11y-action-collapse = Yigʻish
+a11y-action-expand = Yoyish
+a11y-action-activate = Faollashtirish
+a11y-action-cycle = Aylantirish
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -19,8 +32,16 @@ a11y-landmark-search = izlash
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML kontent
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = Ilova dastur
+# The role description for a tab button.
+a11y-role-tab = ichki oyna
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = shart
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = aniqlash
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = izlash uchun matn kiritish maydonchasi
 a11y-role-alert = ogohlantirish
