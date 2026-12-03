@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Prispôsobiť bočný panel
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Zavrieť kartu v zariadení { $deviceName }
+    .accesskey = Z
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Zavrieť kartu v zariadení { $deviceName }
 sidebar-context-menu-remove-extension2 =
