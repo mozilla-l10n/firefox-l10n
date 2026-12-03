@@ -21,6 +21,8 @@ a11y-landmark-search = seet
 
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = jëfekaay
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = seetuwaay
 a11y-role-alert = aartu
 a11y-role-alert-dialog = palanteeru aartu
 a11y-role-article = jukki
