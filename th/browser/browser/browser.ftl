@@ -1188,6 +1188,25 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = หน้าต่างส่วนตัวใหม่
+    .tooltiptext = เปิดหน้าต่างเรียกดูแบบส่วนตัวใหม่
+toolbar-button-history-without-shortcut =
+    .label = ประวัติ
+    .tooltiptext = แสดงประวัติของคุณ
+toolbar-button-find-without-shortcut =
+    .label = ค้นหา
+    .tooltiptext = ค้นหาในหน้านี้
+toolbar-button-developer-without-shortcut =
+    .label = นักพัฒนา
+    .tooltiptext = เปิดเครื่องมือนักพัฒนาเว็บ
+toolbar-button-zoom-out-without-shortcut =
+    .label = ซูมออก
+    .tooltiptext = ซูมออก
+toolbar-button-zoom-reset-without-shortcut-tooltip = กลับค่าเดิมของระดับการซูม
+toolbar-button-zoom-in-without-shortcut =
+    .label = ซูมเข้า
+    .tooltiptext = ซูมเข้า
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
