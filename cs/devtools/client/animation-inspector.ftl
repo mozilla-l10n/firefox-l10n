@@ -14,19 +14,37 @@
 # Variables:
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = Zpoždění: { $delay }
+# Variables:
+#   $rate (Number) - The playback rate of the animation (e.g. 2).
+animation-inspector-tooltip-playback-rate = Rychlost přehrávání: { $rate }
+# Variables:
+#   $count (Number|String) - The number of times the animation is set to
+#   repeat, or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-count = Opakování: { $count }
 
 ##
 
+# Displayed in the tooltip when hovering over an animation in the timeline.
+# Variables:
+#   $iterationStart (Number) - The original iteration start value (e.g. 0.5).
+#   $time (String) - The time of the iteration start, formatted with
+#   animation-inspector-time-seconds (e.g. 0.5s), or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-start = Začátek iterace: { $iterationStart } ({ $time })
 
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
 
+animation-inspector-running-on-compositor = Tato animace běží na skladatelském vlákně
 
 ## Names of animations, displayed in the timeline and in the header of the
 ## animation details.
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
+animation-inspector-css-animation-name = { $name } - CSS Animace
+animation-inspector-css-transition-name = { $name } - CSS Přechod
+animation-inspector-script-animation-name = { $name } - Skript animace
+animation-inspector-script-animation-unnamed = Skript animace
 
 ##
 
