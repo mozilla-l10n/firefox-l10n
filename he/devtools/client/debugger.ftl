@@ -14,12 +14,54 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = הסרה
+    .accesskey = ס
+debugger-breakpoint-remove-all =
+    .label = הסרת הכל
+    .accesskey = כ
+debugger-breakpoint-remove-others =
+    .label = הסרת אחרים
+    .accesskey = ר
+debugger-breakpoint-enable =
+    .label = הפעלה
+    .accesskey = פ
+debugger-breakpoint-enable-all =
+    .label = הפעלת הכל
+    .accesskey = ל
+debugger-breakpoint-enable-others =
+    .label = הפעלת אחרים
+    .accesskey = ע
+debugger-breakpoint-disable =
+    .label = השבתה
+    .accesskey = ש
+debugger-breakpoint-disable-all =
+    .label = השבתת הכל
+    .accesskey = ת
+debugger-breakpoint-disable-others =
+    .label = השבתת אחרים
+    .accesskey = ב
+debugger-breakpoint-remove-condition =
+    .label = הסרת תנאי
+    .accesskey = נ
+debugger-breakpoint-add-condition =
+    .label = הוספת תנאי
+    .accesskey = א
+debugger-breakpoint-edit-condition =
+    .label = עריכת תנאי
+    .accesskey = כ
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = להשהות כאן
+    .accesskey = ל
+debugger-never-pause-here =
+    .label = לעולם לא להשהות כאן
+    .accesskey = ל
 debugger-add-log-point =
     .label = הוספת רישום
     .accesskey = ר
@@ -32,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = הוספת נקודת עצירה
+    .accesskey = נ
+debugger-editor-remove-breakpoint =
+    .label = הסרת נקודת עצירה
+    .accesskey = נ
 debugger-editor-add-condition =
     .label = הוספת תנאי
     .accesskey = ה
@@ -43,6 +91,15 @@ debugger-editor-enable-breakpoint =
     .accesskey = ש
 debugger-editor-disable-breakpoint =
     .label = השבתת נקודת עצירה
+    .accesskey = ש
+debugger-editor-remove-breakpoints-on-line =
+    .label = הסרת נקודות עצירה בשורה
+    .accesskey = ס
+debugger-editor-enable-breakpoints-on-line =
+    .label = הפעלת נקודות עצירה בשורה
+    .accesskey = פ
+debugger-editor-disable-breakpoints-on-line =
+    .label = השבתת נקודות עצירה בשורה
     .accesskey = ש
 # Resume execution until it reaches the line.
 debugger-editor-continue-to-here =
