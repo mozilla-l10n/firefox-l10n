@@ -991,6 +991,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Opna mynd-í-mynd ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Loka mynd-í-mynd ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Opna mynd-í-mynd
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Loka mynd-í-mynd
 picture-in-picture-panel-header = Mynd-í-mynd
 picture-in-picture-panel-headline = Þetta vefsvæði mælir ekki með mynd-í-mynd
 picture-in-picture-panel-body = Myndskeið birtast kannski ekki eins og hönnuðir ætluðu sér á meðan kveikt er á mynd-í-mynd.
