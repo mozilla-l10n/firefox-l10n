@@ -74,6 +74,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = ஒட்டுப் பலகைக்கு நகலெடு
+    .accesskey = C
 debugger-editor-add-watch-expression =
     .label = கவனிப்புத் தொடரைச் சேர்க்கவும்
     .accesskey = e
