@@ -8,6 +8,18 @@
 ## element.
 
 a11y-action-jump = Springe
+a11y-action-press = Parse
+a11y-action-check = Oanfinke
+a11y-action-uncheck = Utfinke
+a11y-action-select = Selektearje
+a11y-action-open = Iepenje
+a11y-action-close = Slute
+a11y-action-switch = Skeakelje
+a11y-action-click = Klikke
+a11y-action-collapse = Ynklappe
+a11y-action-expand = Utklappe
+a11y-action-activate = Aktivearje
+a11y-action-cycle = Siklysk ferrin
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
@@ -29,6 +41,10 @@ a11y-landmark-region = regio
 a11y-landmark-main = haad
 a11y-landmark-navigation = navigaasje
 a11y-landmark-search = sykje
+# The role description for a section footer.
+a11y-role-section-footer = seksjefuottekst
+# The role description for a section header.
+a11y-role-section-header = seksjekoptekst
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
