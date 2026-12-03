@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Gérer l’extension
 sidebar-context-menu-report-extension =
     .label = Signaler l’extension
+sidebar-context-menu-open-in-tab2 =
+    .label = Ouvrir dans un nouvel onglet
+    .accesskey = v
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Ouvrir dans un nouvel onglet conteneur
+    .accesskey = O
+sidebar-context-menu-open-in-window2 =
+    .label = Ouvrir dans une nouvelle fenêtre
+    .accesskey = n
+sidebar-context-menu-open-in-private-window2 =
+    .label = Ouvrir dans une nouvelle fenêtre privée
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Effacer toutes les données du site web…
+    .accesskey = E
+sidebar-context-menu-bookmark-tab2 =
+    .label = Ajouter aux marque-pages…
+    .accesskey = A
+sidebar-context-menu-copy-link2 =
+    .label = Copier le lien
+    .accesskey = C
 sidebar-context-menu-open-in-tab =
     .label = Ouvrir dans un nouvel onglet
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Supprimer
+sidebar-history-context-menu-delete-page-3 =
+    .label = Supprimer la page de l’historique
+    .accesskey = S
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Marquer cette page…
+    .accesskey = M
+sidebar-history-context-menu-delete-pages2 =
+    .label = Supprimer ces pages de l’historique
+    .accesskey = S
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Supprimer
+    .accesskey = s
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Supprimer le marque-page
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Supprimer
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Modifier le marque-page…
+    .accesskey = i
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Supprimer le marque-page
+    .accesskey = S
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Supprimer
+    .accesskey = s
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Fermer l’onglet
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Fermer l’onglet
+    .accesskey = F
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Trier par
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Ordre des onglets
+    .accesskey = O
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Récemment actifs
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Ordre des onglets
