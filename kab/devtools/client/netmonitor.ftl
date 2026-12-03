@@ -39,3 +39,41 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Ifuk: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Akud i yellaqen akken ad d-alint akk tisuturin
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Nɣel am cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Nɣel am cURL (Windows)
+    .accesskey = N
+network-request-list-copy-as-curl-posix =
+    .label = Nɣel am cURL (POSIX)
+    .accesskey = N
+network-request-list-copy-as-powershell =
+    .label = Nɣel am PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Nɣel am tuttra Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Nɣel iqeṛṛa n tuttra
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = Nɣel iqeṛṛa n tiririt
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Nɣel tiririt
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Nɣel tugna am isefka URI
+    .accesskey = I
+network-request-list-use-as-fetch-in-console =
+    .label = Seqdec am tuttra Fetch deg tdiwent
+    .accesskey = F
