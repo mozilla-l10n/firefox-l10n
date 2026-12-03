@@ -41,6 +41,10 @@ a11y-landmark-region = regiono
 a11y-landmark-main = ĉefa
 a11y-landmark-navigation = esplorado
 a11y-landmark-search = serĉo
+# The role description for a section footer.
+a11y-role-section-footer = piedo de sekcio
+# The role description for a section header.
+a11y-role-section-header = kaptitolo de sekcio
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
