@@ -74,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Աւելացնել խզակէտ
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Հեռացնել խզակէտը
+    .accesskey = B
 debugger-editor-add-condition =
     .label = Աւելացնել պայման
     .accesskey = c
