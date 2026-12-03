@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Customise Sidebar
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Close tab on { $deviceName }
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Close tab on { $deviceName }
 sidebar-context-menu-remove-extension2 =
