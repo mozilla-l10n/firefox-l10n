@@ -128,12 +128,24 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Neignorovat řádky
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = Přejít na umístění generováno
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Přejít na umístění originál
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = Přidat sledovaný výraz
     .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Vyhodnotit v konzoli
     .accesskey = V
+debugger-editor-show-inline-preview =
+    .label = Zobrazit přímý náhled proměnných
+    .accesskey = Z
+debugger-editor-hide-inline-preview =
+    .label = Skrýt přímý náhled proměnných
+    .accesskey = S
 debugger-editor-wrap-lines =
     .label = Zalamovat řádky
     .accesskey = Z
@@ -160,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Neignorovat zdroj
     .accesskey = N
+debugger-download-file =
+    .label = Stáhnout soubor
+    .accesskey = s
 
 ## Context menu of a source tab.
 
