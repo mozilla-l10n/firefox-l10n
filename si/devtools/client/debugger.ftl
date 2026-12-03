@@ -14,12 +14,45 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = ඉවත් කරන්න
+    .accesskey = R
+debugger-breakpoint-remove-all =
+    .label = සියල්ල ඉවත් කරන්න
+    .accesskey = a
+debugger-breakpoint-remove-others =
+    .label = අන් දෑ ඉවතලන්න
+    .accesskey = h
+debugger-breakpoint-enable =
+    .label = සබල
+    .accesskey = E
+debugger-breakpoint-enable-all =
+    .label = සියල්ල සබල
+    .accesskey = b
+debugger-breakpoint-enable-others =
+    .label = අන් දෑ සබල කරන්න
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = අබල
+    .accesskey = D
+debugger-breakpoint-disable-all =
+    .label = සියල්ල අබල
+    .accesskey = k
+debugger-breakpoint-disable-others =
+    .label = අන් දෑ අබල කරන්න
+    .accesskey = s
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-edit-log-point =
+    .label = සටහන සංස්කරණය
+    .accesskey = t
+debugger-remove-log-point =
+    .label = සටහන ඉවතලන්න
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -46,6 +79,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = රේඛා සලකන්න
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = උත්පාදිතයි ස්ථානයට පනින්න
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = මුල් ස්ථානයට පනින්න
+    .accesskey = m
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -59,6 +98,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = මූලාශ්‍රය සලකන්න
     .accesskey = U
+debugger-download-file =
+    .label = ගොනුව බාගන්න
+    .accesskey = d
 
 ## Context menu of a source tab.
 
