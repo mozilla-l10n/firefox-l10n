@@ -66,6 +66,9 @@ customkeys-category-split-view =
 customkeys-split-view-add-split-view = Adder visualisation scisse
 # Separate is a verb
 customkeys-split-view-separate-split-view = Separar visualisation scisse
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Inverter schedas de visualisation scisse
+customkeys-split-view-close-tabs-split-view = Clauder schedas de visualisation scisse
 customkeys-category-navigation-2 =
     .heading = Navigation
 customkeys-caution-message = Iste function es experimental e pote non functionar como expectate.

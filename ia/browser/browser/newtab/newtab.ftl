@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } traciatores blocate. Isto es un progresso major verso le confidentialitate in tu terminos.
     }
 newtab-privacy-message-milestone-total-cta = Vider protectiones
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Minus traciatores significa major confidentialitate.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Plus que 100 traciatores blocate hodie.) Minus traciatores significa plus confidentialitate
 newtab-privacy-message-daily-cap-cta = Vider protectiones

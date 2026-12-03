@@ -13,6 +13,9 @@ jump-list-task-new-tab =
 jump-list-task-new-window =
     .description = Aperi un nove fenestra del navigator.
     .label = Aperir nove fenestra
+jump-list-task-new-private-window =
+    .description = Aperir un nove fenestra in modalitate navigation private.
+    .label = Nove fenestra private
 
 ## Header of the Jump List section with the most visited websites.
 

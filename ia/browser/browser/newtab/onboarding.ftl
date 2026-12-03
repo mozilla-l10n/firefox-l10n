@@ -574,6 +574,11 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Un fenestra de navigator pro monstrar schedas como parve icones preter le latere del schermo, in un barra lateral minimisate.
+onboarding-refresh-ai-killswitch-use-body = Traductiones integrate, auxilio in organisar schedas, e plus.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Traductiones integrate, auxilio in organisar schedas, e plus.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Traductiones integrate, auxilio in organisar schedas, e plus.
 
 ## Smart window switcher callout
 
