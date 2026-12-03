@@ -6,11 +6,19 @@
 ### These strings are used in the Animation Inspector, a panel accessible in
 ### the Inspector sidebar.
 
+# Displayed in the panel when there are no animations to display (e.g. when the
+# selected node is not an element, or is not animated).
+animation-inspector-no-animation =
+    לא נמצאו הנפשות לרכיב הנוכחי.
+    נא לבחור ברכיב אחר מהדף.
 
 ## Lines of the tooltip displayed when hovering over an animation in the
 ## timeline. Durations are formatted with animation-inspector-time-seconds
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
+# Variables:
+#   $duration (String) - The duration of the animation.
+animation-inspector-tooltip-duration = משך זמן: { $duration }
 
 ##
 
@@ -35,6 +43,7 @@ animation-inspector-some-properties-on-compositor = חלק ממאפייני הה
 animation-inspector-css-animation-name = { $name } - הנפשת CSS
 animation-inspector-css-transition-name = { $name } - מעברון CSS
 animation-inspector-script-animation-name = { $name } - הנפשת תסריט
+animation-inspector-script-animation-unnamed = הנפשת תסריט
 
 ##
 
