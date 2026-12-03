@@ -143,6 +143,15 @@ extension-controlled-enable-2 = برای فعال‌سازی مجدد این ا�
 # are being controlled by an extension.
 extension-controlling-homepage = ‏{ $name } برخی از تنظیمات صفحهٔ اصلی شما را کنترل می‌کند.
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+
 ## Preferences UI Search Results
 
 search-results-header = نتایج جست‌وجو
@@ -745,6 +754,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = مرور وب
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = دسترسی‌پذیری
 preferences-default-zoom-select =
@@ -859,6 +871,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = افزونه ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = صفحهٔ خانگی سفارشی
 home-custom-homepage-subpage =
     .heading = صفحهٔ خانگی سفارشی
@@ -874,6 +889,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = سایت‌هایی که ذخیره یا بازدید کرده‌اید
 home-prefs-shortcuts-by-option-sponsored =
     .label = میانبرهای حامیان مالی
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = داستان‌های پیشنهادی
 home-prefs-recommended-by-description-generic = محتوای برگزیده‌شده توسط خانوادهٔ { -brand-product-name }
@@ -1138,6 +1156,11 @@ sync-signedin-login-failure = لطفاً برای اتصال دوباره وار
 sync-signedin-login-failure2 =
     .description = برای اتصال دوباره و شروع همگام‌سازی داده‌هایتان، دوباره وارد شوید.
     .label = شما از { $email } خارج شده‌اید
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1407,6 +1430,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = بیشتر بدانید
 forms-windows-sso-desc = حساب‌ها را در تنظیمات دستگاه خود مدیریت کنید
 windows-passkey-settings-label = مدیریت Passkeyها در تنظیمات سیستم
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = دریافت راهنمایی برای محافظت از اطلاعات آنلاین در { -brand-short-name }.
     .label = تنظیمات پنل حریم‌خصوصی
@@ -1544,28 +1570,6 @@ payment-moz-box-item-with-security-code-3 =
 #     on the card network (for example: CVV)
 payment-moz-box-item-security-code-only-3 =
     .description = { $securityCode } ذخیره‌شده
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself: "•••" stands for the hidden code, so keep it as is rather than
-# translating it into words.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-with-security-code-2 =
-    .description = { $expDate } | { $securityCode } •••
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item-with-security-code-2 for a card that has
-# a saved security code but no expiry date to show alongside it. "•••" stands for
-# the hidden code.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-security-code-only-2 =
-    .description = { $securityCode } •••
     .label = { $cardNumber }
 addresses-group =
     .label = نشانی‌ها و موارد بیشتر
@@ -1789,6 +1793,9 @@ content-blocking-fingerprinters = انگشت‌نگارها (Fingerprinters)
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = انگشت‌نگارهای شناخته‌شده و مشکوک
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = محافظت کامل از کوکی‌ها، کوکی‌ها را در همان سایتی که در آن هستید محدود می‌کند تا ردیاب‌ها نتوانند از آن‌ها برای دنبال کردن شما میان سایت‌ها استفاده کنند.
 content-blocking-etp-standard-tcp-rollout-learn-more = بیشتر بدانید
