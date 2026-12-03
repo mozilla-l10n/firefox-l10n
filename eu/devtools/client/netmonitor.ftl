@@ -39,3 +39,21 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Amaiera: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Eskaera guztiak kargatzeko beharrezko denbora guztira
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Kopiatu balioa
+    .accesskey = K
+network-request-list-copy-url =
+    .label = Kopiatu URLa
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Kopiatu URLaren parametroak
+    .accesskey = p
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Kopiatu { $method } datuak
+    .accesskey = K
