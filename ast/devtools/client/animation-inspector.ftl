@@ -12,6 +12,9 @@
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
 # Variables:
+#   $duration (String) - The duration of the animation.
+animation-inspector-tooltip-duration = Duración: { $duration }
+# Variables:
 #   $direction (String) - The CSS direction of the animation (e.g. alternate).
 animation-inspector-tooltip-direction = Direición: { $direction }
 
@@ -30,6 +33,9 @@ animation-inspector-tooltip-direction = Direición: { $direction }
 
 ##
 
+# Displayed instead of a duration or a number of repeats when the value is
+# infinite.
+animation-inspector-infinity = ∞
 # Duration in seconds, displayed in the tooltip of an animation.
 # Variables:
 #   $time (Number) - The duration in seconds (e.g. 1.5).
