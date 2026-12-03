@@ -27,9 +27,20 @@ a11y-action-cycle = דפדוף בין חלונות
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
 a11y-landmark-banner = כרזה
+a11y-landmark-complementary = משלים
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] תוכן
+       *[other] מידע תוכן
+    }
+a11y-landmark-region = אזור
 a11y-landmark-main = ראשי
 a11y-landmark-navigation = ניווט
 a11y-landmark-search = חיפוש
+# The role description for a section footer.
+a11y-role-section-footer = כותרת תחתונה של המקטע
+# The role description for a section header.
+a11y-role-section-header = כותרת עליונה של המקטע
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
