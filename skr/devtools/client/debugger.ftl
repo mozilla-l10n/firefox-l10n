@@ -153,12 +153,21 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = ماخذ URL نقل کرو
     .accesskey = s
+debugger-ignore-source =
+    .label = ماخذ کوں نظر انداز کرو
+    .accesskey = I
+debugger-unignore-source =
+    .label = ماخذ کوں نظر انداز نہ کرو
+    .accesskey = U
 debugger-download-file =
     .label = فائل ڈاؤن لوڈ کرو
     .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-unignore-source =
+    .label = ماخذ کوں نظر انداز نہ کرو
+    .accesskey = I
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
