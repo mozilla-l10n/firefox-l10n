@@ -37,6 +37,10 @@ report-broken-site-panel-instructions-other = Ehaipaite apañuái rehegua ore py
 report-broken-site-panel-instructions-other-optional = Ehaipaite apañuái rehegua ore pytyvõkuaa hag̃ua rohapykuehóvo. (ejaposérõ)
 report-broken-site-panel-description2 =
     .placeholder = ¿Mba’épa oiko? ¿ Mba’e upe eha’ãrõvara’e? Ikatúpa eme’ẽ tekotevẽva ojekuaa hag̃ua apañuái.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = Emondo marandu’i { $website } rupive
 report-broken-site-panel-send-more-info-button =
     .label = Emondove marandu
 report-broken-site-panel-button-cancel =
@@ -63,6 +67,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = Emondo tysýi mba’eporurã jokopyre tapykueho ñemo’ãha rovake.
 report-broken-site-panel-url-input-label =
     .aria-label = Kuatiarogue URL rehegua oñemomarandúva
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = Ehecha mba’ekuaarã jehechaite rehegua
 report-broken-site-panel-preview-button =
     .label = Marandu’i jehecha ypy
 report-broken-site-panel-preview-header2 =

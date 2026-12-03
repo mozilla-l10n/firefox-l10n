@@ -24,6 +24,9 @@ urlbar-translations-button-loading =
     .tooltiptext = Ñe’ẽasa oñemboguatáva
 translations-panel-settings-button =
     .aria-label = Eñangareko ñe’ẽasa ñembohekóre
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Emoñe’ẽasa ko kuatiarogue
 
 ## Options in the Firefox Translations settings.
 

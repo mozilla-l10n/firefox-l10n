@@ -90,6 +90,12 @@ item-active-logins =
 item-cache =
     .label = Kache
     .accesskey = a
+# Variables:
+#   $amount (Number) - Amount of cached data
+#   $unit (String) - Abbreviation of the unit that $amount is in, e.g. "MB"
+item-cached-content-with-size2 =
+    .label = Mararenda sapy’agua ({ $amount } { $unit })
+    .accesskey = f
 item-cached-content2 =
     .label = Marandurenda sapy’agua
     .accesskey = f
@@ -114,6 +120,10 @@ item-site-prefs =
 item-formdata-prefs =
     .label = Marandu ñongatupyre myanyhẽha rehegua
     .accesskey = o
+# Description for the "Saved form info" item, which can be selected for deletion
+item-formdata-description2 = Téra, ñanduri veve ha myanyhẽhápe jeike
+# Description for the "Site settings" item, which can be selected for deletion
+item-site-prefs-description2 = Ñemoneĩ ha erohoryvéva ñanduti roguégui
 item-formdata-description = Embogue marandu ikatúva téra, ñandutiveve ha ambue mba’eporurã oĩva myanyhẽhápe
 item-site-prefs-description = Erujey umi ñemoneĩ ha jerohoryvéva tenda rehegua ñemboheko ypyguápe
 data-section-label = Mba’ekuaarã
