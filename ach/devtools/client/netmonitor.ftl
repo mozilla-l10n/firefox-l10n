@@ -62,6 +62,12 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Lok cal calo tic me URI
     .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = Lok weng calo HAR
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = Gwok weng calo HAR
+    .accesskey = H
 # Resends the request immediately.
 network-request-list-resend =
     .label = Nwo cwalo
