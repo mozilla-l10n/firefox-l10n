@@ -47,6 +47,14 @@ network-menu-summary-tooltip-finish =
 network-request-list-copy-as-curl =
     .label = Sao chép như cURL
     .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Sao chép như cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Sao chép như cURL (POSIX)
+    .accesskey = X
 network-request-list-copy-as-powershell =
     .label = Sao chép dưới dạng PowerShell
     .accesskey = S
