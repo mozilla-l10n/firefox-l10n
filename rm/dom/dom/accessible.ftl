@@ -7,12 +7,33 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Siglir
+a11y-action-press = Smatgar
+a11y-action-check = Tscherner
+a11y-action-uncheck = Betg tscherner
+a11y-action-select = Selecziunar
+a11y-action-open = Avrir
+a11y-action-close = Serrar
+a11y-action-switch = Midar
+a11y-action-click = Cliccar
+a11y-action-collapse = Cumprimer
+a11y-action-expand = Extender
+a11y-action-activate = Activar
+a11y-action-cycle = Midar
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = cumplementar
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] cuntegn
+       *[other] infurmaziuns dal cuntegn
+    }
+a11y-landmark-region = regiun
 a11y-landmark-main = principal
 a11y-landmark-navigation = navigaziun
 a11y-landmark-search = tschertgar
@@ -31,6 +52,8 @@ a11y-role-term = term
 a11y-role-definition = definiziun
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = champ da text per tschertgar
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = champ da data
 a11y-role-alert = avertiment
 a11y-role-alert-dialog = dialog d'avertiment
 a11y-role-dialog = dialog
@@ -49,6 +72,12 @@ a11y-role-timer = svegliarin
 a11y-role-tooltip = tooltip
 a11y-role-separator = separader
 a11y-role-tab-panel = panela da tabs
+# The role description for the HTML mark element.
+a11y-role-highlight = marcà
+# The role description for the HTML details element.
+a11y-role-details = detagls
+# The role description for the HTML summary element.
+a11y-role-summary = resumaziun
 
 ## Values reported to accessibility clients.
 
