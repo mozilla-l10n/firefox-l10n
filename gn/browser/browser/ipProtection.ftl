@@ -140,6 +140,9 @@ site-rules-description-inclusion = VPN hendy ko tendápe g̃uarã
 # Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
 site-rules-status-on-elsewhere = VPN hendy ambue tendápe g̃uarã
     .aria-label = VPN hendy ambue tendápe g̃uarã
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = VPN oguéma ambue tendápe g̃uarã
+    .aria-label = VPN oguéma ambue tendápe g̃uarã
 ipprotection-settings-link =
     .label = Ñemboheko
 
@@ -166,6 +169,10 @@ ipprotection-connection-status-connecting-1 = Pe VPN oikehína…
     .aria-label = Pe VPN oikehína…
 # Button to turn off the VPN
 ipprotection-button-turn-vpn-off-1 = Embogue
+
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
+ipprotection-unlimited-bandwidth-upgraded = Ancho de banda opa’ỹva
 
 ## Location controls
 
