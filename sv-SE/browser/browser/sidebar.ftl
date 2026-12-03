@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Hantera tillägg
 sidebar-context-menu-report-extension =
     .label = Rapportera tillägg
+sidebar-context-menu-open-in-tab2 =
+    .label = Öppna i ny flik
+    .accesskey = f
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Öppna i ny innehållsflik
+    .accesskey = n
+sidebar-context-menu-open-in-window2 =
+    .label = Öppna i nytt fönster
+    .accesskey = f
+sidebar-context-menu-open-in-private-window2 =
+    .label = Öppna i nytt privat fönster
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Rensa all data för webbplatsen…
+    .accesskey = R
+sidebar-context-menu-bookmark-tab2 =
+    .label = Bokmärk flik…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = Kopiera länk
+    .accesskey = K
 sidebar-context-menu-open-in-tab =
     .label = Öppna i ny flik
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Ta bort
+sidebar-history-context-menu-delete-page-3 =
+    .label = Ta bort sida från historiken
+    .accesskey = T
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Bokmärk sida…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Ta bort sidor från historiken
+    .accesskey = T
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Ta bort
+    .accesskey = T
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Ta bort bokmärke
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Ta bort
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Redigera bokmärke…
+    .accesskey = R
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Ta bort bokmärke
+    .accesskey = b
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Ta bort
+    .accesskey = T
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Stäng flik
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Stäng flik
+    .accesskey = S
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Ordna efter
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Flikordning
+    .accesskey = F
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Nyligen aktiv
+    .accesskey = N
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Flikordning
