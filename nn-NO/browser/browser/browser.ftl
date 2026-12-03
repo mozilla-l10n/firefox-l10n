@@ -62,6 +62,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Del…
     .accesskey = D
+
+##
+
 urlbar-identity-button =
     .aria-label = Vis sideinfo
 
@@ -142,14 +145,6 @@ urlbar-result-menu-show-less-frequently3 = Vis sjeldnare
     .accesskey = V
 urlbar-result-menu-dont-show-weather-suggestions3 = Ikkje vis vêrforslag
     .accesskey = k
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Rapporter unøyaktig plassering
-urlbar-result-menu-show-less-frequently2 = Vis sjeldnare
-urlbar-result-menu-dont-show-weather-suggestions2 = Ikkje vis vêrforslag
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -776,6 +771,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsa
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Spør
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -852,8 +852,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Ikkje vis desse forslaga
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Ikkje vis marknadsforslag
     .accesskey = k
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Ikkje vis marknadsforslag
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Ikkje vis desse forslaga
 # This string is shown in the result menu.
@@ -1108,9 +1106,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = Ikkje vis populære søk
     .accesskey = k
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Ikkje vis populære søk
-    .accesskey = v
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Ikkje vis populære søk
     .accesskey = v
@@ -1329,6 +1324,10 @@ toolbar-button-paste =
     .label = Lim inn
     .tooltiptext = Lim inn ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1461,6 +1460,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = v
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1719,6 +1721,13 @@ file-picker-crashed-open = Windows-fildialogvindauget har krasja. Inga fil eller
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Windows-fildialogvindauget har krasja. Fila vil bli lagra i { $path }.
 file-picker-crashed-save-nowhere = Windows-fildialogvindauget har krasja. Fann inga standardmappe, og fila vil ikkje bli lagra.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Vis i mappe
     .accessKey = i
@@ -1806,6 +1815,9 @@ trustpanel-blocker-see-trackers-button = Sjå sporarar
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Sporingsvern for { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1913,6 +1925,9 @@ trustpanel-blocker-section-header2 =
        *[other] <span data-l10n-name="count">{ $count }</span> sporarar blokkerte på denne nettstaden
     }
 
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.
@@ -1920,6 +1935,9 @@ trustpanel-blocker-section-header2 =
 trustpanel-site-issue-step-extensions = Utvidingar
 trustpanel-site-issue-step-vpn = Innebygd VPN
 trustpanel-site-issue-step-etp = Utvida sporingsvern
+
+##  $count (String): the number of trackers blocked.
+
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
