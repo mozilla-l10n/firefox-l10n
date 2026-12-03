@@ -13,9 +13,28 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = sa asiniin
+a11y-landmark-navigation = gaché nu'
+a11y-landmark-search = Nanà'uì'
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = Sa mā riña HTLM
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = aplikasiôn
+# The role description for a tab button.
+a11y-role-tab = Rakíj ñanj
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = ganahui
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = nui si huin
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = Riña nana'ui'
+a11y-role-alert = Ga gudadû
+a11y-role-alert-dialog = gadadut ngà nuguan' na
+a11y-role-article = artikulu
+a11y-role-document = ñanj
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
 a11y-role-figure = da'ga'a
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
