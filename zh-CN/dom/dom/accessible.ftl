@@ -34,6 +34,17 @@ a11y-role-alert-dialog = 提示对话框
 a11y-role-dialog = 对话框
 a11y-role-article = 文章
 a11y-role-document = 文档
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = 标题
+a11y-role-log = 日志
+a11y-role-marquee = 滚动框
+a11y-role-math = 数学
+a11y-role-note = 注释
+a11y-role-status = 应用程序状态
+a11y-role-timer = 计时器
+a11y-role-tooltip = 工具提示
+a11y-role-separator = 分隔条
+a11y-role-tab-panel = 选项卡面板
 
 ## Values reported to accessibility clients.
 
