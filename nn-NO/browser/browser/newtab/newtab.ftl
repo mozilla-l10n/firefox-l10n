@@ -1369,6 +1369,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Krev betaling eller abonnement
 newtab-report-content-requires-payment-subscription-learn-more = Les meir
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Rapporter
 newtab-report-cancel = Avbryt
 newtab-report-submit = Send inn
 newtab-toast-thanks-for-reporting =

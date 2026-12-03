@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Produktivitet
 experimental-features-group-newtab-widgets =
     .label = Widgetar for { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Personvern
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Vel ein eigendefinert bakgrunn eller farge for Ny fane

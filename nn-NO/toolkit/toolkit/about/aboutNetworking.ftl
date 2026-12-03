@@ -112,6 +112,35 @@ about-networking-networkid-id = Nettverks-ID
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Denne sida er flytta til <a data-l10n-name="about-logging-url">about:logging</a>.
 
+## Headers of the per-row table listing each token.
+
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Protokoll
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Ingen
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Ukjend
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-cert-subject = Emne
+about-networking-ssl-tokens-cert-issuer = Utskrivar
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = Ikkje etter
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Referansar
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Storleik
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = Symbol
+about-networking-ssl-tokens-summary-capacity-term = Snøgglager
+
 ## Link is intended as "network link"
 
 about-networking-networkid-is-up = Lenka er oppe
