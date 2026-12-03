@@ -959,6 +959,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = താള്‍ സൂക്ഷിക്കുക
+    .tooltiptext = ഈ താള്‍ സൂക്ഷിയ്ക്കുക
+toolbar-button-open-file-without-shortcut =
+    .label = ഫയല്‍ തുറക്കുക
+    .tooltiptext = ഒരു ഫയല്‍ തുറക്കുക
+toolbar-button-new-private-window-without-shortcut =
+    .label = പുതിയ സ്വകാര്യ ജാലകം
+    .tooltiptext = പുതിയൊരു സ്വകാര്യ തിരച്ചിൽ ജാലകം തുറക്കുക
+toolbar-button-history-without-shortcut =
+    .label = നാള്‍വഴി
+    .tooltiptext = നാള്‍വഴി കാണിയ്ക്കുക
+toolbar-button-find-without-shortcut =
+    .label = കണ്ടെത്തുക
+    .tooltiptext = ഈ ഫയലില്‍ കണ്ടുപിടിയ്ക്കുക
+toolbar-button-developer-without-shortcut =
+    .label = വികസനാക്താവു്
+    .tooltiptext = ഓപ്പണ്‍ വെബ് ഡവലപ്പര്‍ ഉപകരണങ്ങള്‍
+toolbar-button-zoom-out-without-shortcut =
+    .label = ചെറുതാക്കുക
+    .tooltiptext = ചെറുതാക്കുക
+toolbar-button-zoom-reset-without-shortcut-tooltip = വലിപ്പം മാറ്റുന്ന മൂല്ല്യം വീണ്ടും സജ്ജമാക്കുക
+toolbar-button-zoom-in-without-shortcut =
+    .label = വലുതാക്കുക
+    .tooltiptext = വലുതാക്കുക
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
@@ -1079,6 +1104,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = അച്ചടിപ്പിക്കുക
     .tooltiptext = ഈ താളിന്റെ അച്ചടിപ്പു് എടുക്കുക... ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = അച്ചടിപ്പിക്കുക
+    .tooltiptext = ഈ താളിന്റെ അച്ചടിപ്പു് എടുക്കുക...
 navbar-home =
     .label = ആമുഖം
     .tooltiptext = { -brand-short-name } ആമുഖതാൾ
