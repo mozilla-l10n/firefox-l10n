@@ -22,3 +22,27 @@ network-menu-summary-tooltip-requests-count =
     .title = El númberu de solicitúes
 network-menu-summary-tooltip-finish =
     .title = El tiempu total precisu pa cargar toles solicitúes
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = Copiar la URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Copiar los parámetros de la URL
+    .accesskey = p
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Copiar como cURL
+    .accesskey = C
+network-request-list-copy-request-headers =
+    .label = Copiar les testeres de la solicitú
+    .accesskey = s
+network-request-list-copy-response-headers =
+    .label = Copiar les testeres de la rempuesta
+    .accesskey = r
+network-request-list-copy-image-as-data-uri =
+    .label = Copiar la imaxe como URI de datos
+    .accesskey = I
