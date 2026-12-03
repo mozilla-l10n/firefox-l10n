@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Rheoli estyniadau
 sidebar-context-menu-report-extension =
     .label = Adrodd am yr estyniad
+sidebar-context-menu-open-in-tab2 =
+    .label = Agor mewn Tab Newydd
+    .accesskey = A
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Agor mewn Tab Cynhwysydd Newydd
+    .accesskey = A
+sidebar-context-menu-open-in-window2 =
+    .label = Agor mewn Ffenestr Newydd
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = Agor mewn Ffenestr Breifat Newydd
+    .accesskey = B
+sidebar-context-menu-forget-site2 =
+    .label = Clirio'r Holl Ddata ar gyfer y Wefan…
+    .accesskey = C
+sidebar-context-menu-bookmark-tab2 =
+    .label = Gosod Nod Tudalen i'r Tab…
+    .accesskey = T
+sidebar-context-menu-copy-link2 =
+    .label = Copïo'r Ddolen
+    .accesskey = C
 sidebar-context-menu-open-in-tab =
     .label = Agor mewn Tab Newydd
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Dileu
+sidebar-history-context-menu-delete-page-3 =
+    .label = Dileu Tudalen o Hanes
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Gosod Nod i Dudalen…
+    .accesskey = N
+sidebar-history-context-menu-delete-pages2 =
+    .label = Dileu Tudalennau o Hanes
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Dileu
+    .accesskey = i
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Dileu Nod Tudalen
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Dileu
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Golygu Nod Tudalen…
+    .accesskey = G
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Dileu Nod Tudalen
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Dileu
+    .accesskey = i
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Cau Tab
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Cau Tab
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Trefnu yn ôl
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Trefn tabiau
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Yn weithgar yn ddiweddar
+    .accesskey = Y
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Trefn tabiau
