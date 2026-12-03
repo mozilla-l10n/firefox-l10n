@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Uzantıyı yönet
 sidebar-context-menu-report-extension =
     .label = Uzantıyı rapor et
+sidebar-context-menu-open-in-tab2 =
+    .label = Yeni sekmede aç
+    .accesskey = Y
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Yeni kapsayıcı sekmede aç
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Yeni pencerede aç
+    .accesskey = i
+sidebar-context-menu-open-in-private-window2 =
+    .label = Yeni gizli pencerede aç
+    .accesskey = z
+sidebar-context-menu-forget-site2 =
+    .label = Web sitesine ait tüm verileri temizle…
+    .accesskey = W
+sidebar-context-menu-bookmark-tab2 =
+    .label = Sekmeyi yer imlerine ekle…
+    .accesskey = m
+sidebar-context-menu-copy-link2 =
+    .label = Bağlantıyı kopyala
+    .accesskey = B
 sidebar-context-menu-open-in-tab =
     .label = Yeni sekmede aç
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Sil
+sidebar-history-context-menu-delete-page-3 =
+    .label = Sayfayı geçmişten sil
+    .accesskey = S
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Yer imlerine ekle…
+    .accesskey = m
+sidebar-history-context-menu-delete-pages2 =
+    .label = Sayfaları geçmişten sil
+    .accesskey = S
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Sil
+    .accesskey = S
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Yer imini sil
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Sil
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Yer imini düzenle…
+    .accesskey = d
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Yer imini sil
+    .accesskey = s
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Sil
+    .accesskey = S
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Sekmeyi kapat
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Sekmeyi kapat
+    .accesskey = S
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Sıralama koşulu
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Sekme sırası
+    .accesskey = S
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Son etkin olanlar
+    .accesskey = S
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Sekme sırası
