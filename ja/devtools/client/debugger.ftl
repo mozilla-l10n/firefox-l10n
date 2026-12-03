@@ -62,9 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = ここでは停止しない
     .accesskey = p
+debugger-add-log-point =
+    .label = ログを追加
+    .accesskey = l
+debugger-edit-log-point =
+    .label = ログを編集
+    .accesskey = t
+debugger-remove-log-point =
+    .label = ログを削除
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = ブレークポイントを追加
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = ブレークポイントを除去
+    .accesskey = B
+debugger-editor-add-condition =
+    .label = 条件を追加
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = 条件を編集
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = ブレークポイントを有効化
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = ブレークポイントを無効化
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = 行のブレークポイントを除去
     .accesskey = X
@@ -74,6 +101,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = 行のブレークポイントを無効化
     .accesskey = K
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = ここまで続行
+    .accesskey = H
 debugger-editor-ignore-line =
     .label = 行を無視
     .accesskey = g
@@ -97,12 +128,24 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = 行を無視しない
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = 生成場所 の位置へジャンプ
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = 元の場所 の位置へジャンプ
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = 監視式を追加
     .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = コンソール内で評価します
     .accesskey = v
+debugger-editor-show-inline-preview =
+    .label = インラインプレビューを表示
+    .accesskey = p
+debugger-editor-hide-inline-preview =
+    .label = インラインプレビューを隠す
+    .accesskey = p
 debugger-editor-wrap-lines =
     .label = 行を折り返す
     .accesskey = W
@@ -123,6 +166,15 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = ツリー表示
     .accesskey = r
+debugger-ignore-source =
+    .label = ソースを無視
+    .accesskey = I
+debugger-unignore-source =
+    .label = ソースを無視しない
+    .accesskey = U
+debugger-download-file =
+    .label = ファイルをダウンロード
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -138,6 +190,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = すべてのタブを閉じる
     .accesskey = a
+debugger-tab-unignore-source =
+    .label = ソースを無視しない
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = ソースコードを整形
@@ -162,6 +217,12 @@ debugger-source-tree-collapse-all =
 debugger-source-tree-expand-all =
     .label = すべて展開
     .accesskey = e
+debugger-source-tree-set-directory-root =
+    .label = ディレクトリールートに設定
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = ディレクトリールートを削除
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
