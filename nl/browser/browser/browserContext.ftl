@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Een pagina terug gaan ({ $shortcut })
 toolbar-button-back-3 =
     .label = Terug
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Een pagina terug gaan
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -381,6 +385,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Verbind een apparaat 
 main-context-menu-use-saved-password =
     .label = Opgeslagen wachtwoord gebruiken
     .accesskey = O
+
+##
+
 main-context-menu-use-relay-mask =
     .label = { -relay-brand-short-name }-e-mailmasker gebruiken
     .accesskey = m
