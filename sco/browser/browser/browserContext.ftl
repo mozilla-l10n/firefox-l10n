@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Gang back ane page ({ $shortcut })
 toolbar-button-back-3 =
     .label = Gang back
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Gang back ane page
+    .aria-label = Gang back
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -59,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Gang forrit ane page ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Forrit
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Gang forrit ane page
+    .aria-label = Forrit
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Gang forrit ane page
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
