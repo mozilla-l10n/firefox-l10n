@@ -10,6 +10,13 @@
 jump-list-task-new-tab =
     .label = Hilpekîneke nû veke
     .description = Hilpekîneke nû ya gerokê veke.
+jump-list-task-new-window =
+    .label = Pencereyeke nû veke
+    .description = Pencereyeke nû ya gerokê veke.
+jump-list-task-new-private-window =
+    .label = Pencereya taybet ya nû
+    .description = Pencereyeke nû di moda gera taybet de vedike.
 
 ## Header of the Jump List section with the most visited websites.
 
+jump-list-frequent = Her tim
