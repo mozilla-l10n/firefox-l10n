@@ -38,6 +38,9 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Kopiraj URI izvora
+    .accesskey = U
 
 ## Context menu of a source tab.
 
@@ -49,6 +52,18 @@ debugger-editor-evaluate-in-console =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Sklopi sve
+    .accesskey = S
+debugger-source-tree-expand-all =
+    .label = Rasklopi sve
+    .accesskey = R
+debugger-source-tree-set-directory-root =
+    .label = Postavi osnovni direktorij
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Ukloni osnovni direktorij
+    .accesskey = U
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
