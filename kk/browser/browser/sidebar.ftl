@@ -101,6 +101,18 @@ sidebar-context-menu-manage-extension =
     .label = Кеңейтуді басқару
 sidebar-context-menu-report-extension =
     .label = Кеңейтуге шағым жіберу
+sidebar-context-menu-open-in-tab2 =
+    .label = Жаңа бетте ашу
+    .accesskey = Ж
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Жаңа контейнерлік бетте ашу
+    .accesskey = т
+sidebar-context-menu-open-in-window2 =
+    .label = Жаңа терезеде ашу
+    .accesskey = Ж
+sidebar-context-menu-open-in-private-window2 =
+    .label = Жаңа жекелік терезесінде ашу
+    .accesskey = к
 sidebar-context-menu-open-in-tab =
     .label = Жаңа бетте ашу
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +135,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Бүйір панелін баптау
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = { $deviceName } құрылғыдағы бетті жабу
+    .accesskey = қ
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName } құрылғыдағы бетті жабу
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +158,15 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Өшіру
+sidebar-history-context-menu-delete-page-3 =
+    .label = Бетті тарихтан өшіру
+    .accesskey = ш
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Бетті бетбелгілерге қосу…
+    .accesskey = б
+sidebar-history-context-menu-delete-pages2 =
+    .label = Беттерді тарихтан өшіру
+    .accesskey = ш
 
 ## Labels for sidebar bookmarks context menu items
 
