@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Кіраваць пашырэннем
 sidebar-context-menu-report-extension =
     .label = Паведаміць пра пашырэнне
+sidebar-context-menu-open-in-tab2 =
+    .label = Адкрыць у новай картцы
+    .accesskey = ц
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Адкрыць у новай картцы ў кантэйнеры
+    .accesskey = ў
+sidebar-context-menu-open-in-window2 =
+    .label = Адкрыць у новым акне
+    .accesskey = н
+sidebar-context-menu-open-in-private-window2 =
+    .label = Адкрыць у новым прыватным акне
+    .accesskey = п
+sidebar-context-menu-forget-site2 =
+    .label = Ачысціць усе дадзеныя сайта…
+    .accesskey = А
+sidebar-context-menu-bookmark-tab2 =
+    .label = Зрабіць закладку на картку…
+    .accesskey = і
+sidebar-context-menu-copy-link2 =
+    .label = Капіяваць спасылку
+    .accesskey = с
 sidebar-context-menu-open-in-tab =
     .label = Адкрыць у новай картцы
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Выдаліць
+sidebar-history-context-menu-delete-page-3 =
+    .label = Выдаліць старонку з гісторыі
+    .accesskey = В
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Зрабіць закладку…
+    .accesskey = і
+sidebar-history-context-menu-delete-pages2 =
+    .label = Выдаліць старонкі з гісторыі
+    .accesskey = В
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Выдаліць
+    .accesskey = д
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Выдаліць закладку
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Выдаліць
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Рэдагаваць закладку…
+    .accesskey = Р
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Выдаліць закладку
+    .accesskey = В
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Выдаліць
+    .accesskey = д
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Закрыць картку
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Закрыць картку
+    .accesskey = З
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Размеркаваць па
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Парадак картак
+    .accesskey = П
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Нядаўна актыўныя
+    .accesskey = Н
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Парадак картак
