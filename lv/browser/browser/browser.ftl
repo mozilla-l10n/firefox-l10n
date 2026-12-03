@@ -1147,6 +1147,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Atvērt attēls-attēlā ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Aizvērt attēls-attēlā ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Atvērt attēls-attēlā
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Aizvērt attēls-attēlā
 picture-in-picture-panel-header = Attēls-attēlā
 picture-in-picture-panel-headline = Šī vietne neiesaka attēls-attēlā
 picture-in-picture-panel-body = Videoklipi var netikt parādīti tā, kā to paredzējis izstrādātājs, ja tiek izmantota funkcija attēls-attēlā.
