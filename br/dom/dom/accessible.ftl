@@ -51,6 +51,8 @@ a11y-role-separator = disranner
 a11y-role-tab-panel = penel an ivinelloù
 # The role description for the HTML mark element.
 a11y-role-highlight = sklerijennañ
+# The role description for the HTML details element.
+a11y-role-details = munudoù
 
 ## Values reported to accessibility clients.
 
