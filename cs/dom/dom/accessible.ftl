@@ -24,6 +24,11 @@ a11y-role-term = výraz
 a11y-role-definition = definice
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = pole pro vyhledávání textu
+a11y-role-alert = výstraha
+a11y-role-alert-dialog = dialog výstrahy
+a11y-role-dialog = dialog
+a11y-role-article = článek
+a11y-role-document = dokument
 
 ## Values reported to accessibility clients.
 
