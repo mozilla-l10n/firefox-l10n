@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Saltar
+a11y-action-press = Primir
+a11y-action-check = Marcar
+a11y-action-uncheck = Desmarcar
+a11y-action-select = Esbillar
+a11y-action-open = Abrir
+a11y-action-close = Zarrar
+a11y-action-switch = Cambiar
+a11y-action-click = Calcar
+a11y-action-collapse = Contrayer
+a11y-action-expand = Espander
+a11y-action-activate = Activar
+a11y-action-cycle = Percorrer
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
