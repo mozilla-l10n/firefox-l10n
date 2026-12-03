@@ -31,6 +31,8 @@ a11y-role-timer = időzítő
 a11y-role-tooltip = buboréksúgó
 a11y-role-separator = elválasztó
 a11y-role-tab-panel = lappanel
+# The role description for the HTML mark element.
+a11y-role-highlight = kiemelés
 
 ## Values reported to accessibility clients.
 
