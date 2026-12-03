@@ -39,3 +39,35 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Voltooien: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Totaal benodigde tijd voor het laden van alle aanvragen
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Opnieuw verzenden
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Bewerken en opnieuw verzenden
+    .accesskey = B
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = URL blokkeren
+    .accesskey = U
+network-request-list-unblock-url =
+    .label = URL deblokkeren
+    .accesskey = U
+network-request-list-open-in-new-tab =
+    .label = Openen in nieuw tabblad
+    .accesskey = t
+network-request-list-open-in-debugger =
+    .label = Openen in Debugger
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = Openen in Stijleditor
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = Prestatieanalyse starten…
+    .accesskey = P
