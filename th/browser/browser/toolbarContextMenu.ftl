@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] เปิดแท็บที่ปิดใหม่
         }
     .accesskey = เ
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = เปิดใช้งานแท็บแนวตั้ง
+    .accesskey = เ
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = ปิดใช้งานแท็บแนวตั้ง
+    .accesskey = ป
+toolbar-context-customize-sidebar2 =
+    .label = ปรับแต่งแถบข้าง
+    .accesskey = ป
 toolbar-context-turn-on-vertical-tabs =
     .label = เปิดใช้งานแท็บแนวตั้ง
 toolbar-context-turn-off-vertical-tabs =
