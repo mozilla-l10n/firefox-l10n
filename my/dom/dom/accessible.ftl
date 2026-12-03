@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = ခုန်ပါ
+a11y-action-press = ဖိပါ
+a11y-action-check = စစ်ဆေးပါ
+a11y-action-uncheck = ပြန်ရုပ်ပါ
+a11y-action-select = ရွေးချယ်ပါ
+a11y-action-open = ဖွင့်ပါ
+a11y-action-close = ပိတ်ပါ
+a11y-action-switch = ကူးပြောင်းပါ
+a11y-action-click = နှိုပ်ပါ
+a11y-action-collapse = ခေါက်သိမ်းပါ
+a11y-action-expand = ချဲ့ပါ
+a11y-action-activate = ဖွင့်ထားပါ
+a11y-action-cycle = ဝိုင်းပါ
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -19,8 +32,16 @@ a11y-landmark-search = ရှာရန်
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML ပါဝင်မှု
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = အသုံးပြုပရိုဂရမ်
+# The role description for a tab button.
+a11y-role-tab = မျက်နှာစာ
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = အသုံးအနူန်း
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = သတ်မှတ်ချက်
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = စာသား ရှာဖွေရန် နေရာ
 a11y-role-alert = အချက်ပေး
