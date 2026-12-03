@@ -92,6 +92,12 @@ debugger-editor-continue-to-here =
 debugger-editor-copy-to-clipboard =
     .label = Copia al porta-retalls
     .accesskey = C
+debugger-editor-jump-to-generated-location =
+    .label = Salta fins a la posició de generat
+    .accesskey = S
+debugger-editor-jump-to-original-location =
+    .label = Salta fins a la posició de original
+    .accesskey = S
 debugger-editor-add-watch-expression =
     .label = Afegeix una expressió de vigilància
     .accesskey = e
@@ -112,6 +118,9 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Mostra en l'arbre
     .accesskey = r
+debugger-download-file =
+    .label = Baixa el fitxer
+    .accesskey = x
 
 ## Context menu of a source tab.
 
