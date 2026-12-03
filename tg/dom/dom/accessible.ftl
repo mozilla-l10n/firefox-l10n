@@ -1,0 +1,83 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Actions provided to accessibility clients such as screen readers. They are
+## exposed as the localized names of the actions that can be performed on an
+## element.
+
+a11y-action-jump = Гузариш
+a11y-action-press = Пахш кардан
+a11y-action-check = Ба қайд гирифтан
+a11y-action-uncheck = Аз қайд гирифтан
+a11y-action-select = Интихоб кардан
+a11y-action-open = Кушодан
+a11y-action-close = Пӯшидан
+a11y-action-switch = Қатъу васл кардан
+a11y-action-click = Зер кардан
+a11y-action-collapse = Печондан
+a11y-action-expand = Баркушодан
+a11y-action-activate = Фаъол кардан
+a11y-action-cycle = Даврзанӣ
+
+## These messages are reported by accessibility clients such as screen readers to
+## indicate landmarks, which are significant sections of a document to which
+## users might want to navigate quickly. See this page for more information:
+## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
+
+a11y-landmark-banner = баннер
+a11y-landmark-complementary = иловагӣ
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] муҳтаво
+       *[other] маълумоти муҳтаво
+    }
+a11y-landmark-region = минтақа
+a11y-landmark-main = асосӣ
+a11y-landmark-navigation = паймоиш
+a11y-landmark-search = ҷустуҷӯ
+
+## Role descriptions spoken by screen readers on macOS (VoiceOver).
+
+# The role description for the web content area.
+a11y-role-html-content = Муҳтавои HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = барнома
+# The role description for a tab button.
+a11y-role-tab = варақа
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = истилоҳ
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = тафсир
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = сатри ҷустуҷӯи матн
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = майдони сана
+a11y-role-alert = огоҳӣ
+a11y-role-alert-dialog = равзанаи гуфтугӯии огоҳӣ
+a11y-role-dialog = равзанаи гуфтугӯӣ
+a11y-role-article = мақола
+a11y-role-document = ҳуҷҷат
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = нишон
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = сарлавҳа
+a11y-role-log = сабт
+a11y-role-marquee = сатри равон
+a11y-role-math = риёзиёт
+a11y-role-note = шарҳ
+a11y-role-status = вазъияти барнома
+a11y-role-timer = вақтсанҷ
+a11y-role-tooltip = маслиҳат
+a11y-role-separator = ҷудокунанда
+a11y-role-tab-panel = лавҳаи варақаҳо
+# The role description for the HTML mark element.
+a11y-role-highlight = ҷудокунӣ
+# The role description for the HTML details element.
+a11y-role-details = тафсилот
+# The role description for the HTML summary element.
+a11y-role-summary = ҷамъбаст
+
+## Values reported to accessibility clients.
+
