@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Επαναφορά κλειστών καρτελών
         }
     .accesskey = ο
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Ενεργοποίηση κάθετων καρτελών
+    .accesskey = Ε
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Απενεργοποίηση κάθετων καρτελών
+    .accesskey = Α
+toolbar-context-customize-sidebar2 =
+    .label = Προσαρμογή πλαϊνής γραμμής
+    .accesskey = Π
 toolbar-context-turn-on-vertical-tabs =
     .label = Ενεργοποίηση κάθετων καρτελών
 toolbar-context-turn-off-vertical-tabs =
