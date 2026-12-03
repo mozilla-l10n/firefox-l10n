@@ -19,8 +19,12 @@ a11y-landmark-search = որոնել
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML-ի բովանդակությունը
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = հավելված
+# The role description for a tab button.
+a11y-role-tab = ներդիրը
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = տերմինը
 # The role description for a definition in a definition list (HTML dd element).
