@@ -39,3 +39,30 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Rematar: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Tiempo total requiesto pa cargar totas las demandas
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = Copiar l'URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Copiar parametros URL
+    .accesskey = P
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Copiar como cURL
+    .accesskey = C
+network-request-list-copy-request-headers =
+    .label = Copiar capiters de requesta
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = Copiar capiters de respuesta
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Copiar respuesta
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Copiar a imachen como a URI de datos
+    .accesskey = I
