@@ -7,12 +7,33 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Atla
+a11y-action-press = Bas
+a11y-action-check = İşaretle
+a11y-action-uncheck = İşareti kaldır
+a11y-action-select = Seç
+a11y-action-open = Aç
+a11y-action-close = Kapat
+a11y-action-switch = Değiştir
+a11y-action-click = Tıkla
+a11y-action-collapse = Daralt
+a11y-action-expand = Genişlet
+a11y-action-activate = Etkinleştir
+a11y-action-cycle = Çevrim
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = ana başlık
+a11y-landmark-complementary = ek
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] içerik
+       *[other] içerik bilgisi
+    }
+a11y-landmark-region = bölge
 a11y-landmark-main = ana
 a11y-landmark-navigation = gezinti
 a11y-landmark-search = arama
@@ -31,6 +52,8 @@ a11y-role-term = terim
 a11y-role-definition = tanım
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = arama metni alanı
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = tarih alanı
 a11y-role-alert = uyarı
 a11y-role-alert-dialog = uyarı penceresi
 a11y-role-dialog = iletişim kutusu
