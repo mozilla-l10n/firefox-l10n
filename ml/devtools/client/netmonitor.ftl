@@ -16,3 +16,10 @@ network-menu-summary-tooltip-requests-count =
     .title = അഭ്യർത്ഥനകളുടെ എണ്ണം
 network-menu-summary-tooltip-finish =
     .title = എല്ലാ അഭ്യർത്ഥനകളും ലോഡുചെയ്യാൻ ആവശ്യമായ ആകെ സമയം
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-start-performance-analysis =
+    .label = പ്രവര്‍ത്തന നിരീക്ഷണം ആരംഭിയ്ക്കുക...
+    .accesskey = A
