@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = Папярэдняя старонка ({ $shortcut })
 toolbar-button-back-3 =
     .label = Назад
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Папярэдняя старонка
+    .aria-label = Назад
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Папярэдняя старонка
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
