@@ -7,12 +7,24 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = Klik moyang
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = spanduk
+a11y-landmark-complementary = pelengkap
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] konten
+       *[other] informasi konten
+    }
+a11y-landmark-region = wilayah
 a11y-landmark-main = utama
 a11y-landmark-navigation = navigasi
 a11y-landmark-search = cari
