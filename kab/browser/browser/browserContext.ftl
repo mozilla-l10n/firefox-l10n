@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Uɣal ɣer deffir s yiwen usebter ({ $shortcut })
 toolbar-button-back-3 =
     .label = Γer deffir
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Uɣal ɣer deffir s yiwen usebter
+    .aria-label = Γer deffir
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
