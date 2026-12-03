@@ -39,3 +39,50 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Beendet: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Gesamtzeit zum Laden aller Anfragen
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Als cURL-Adresse kopieren
+    .accesskey = c
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Als cURL-Adresse kopieren (Windows)
+    .accesskey = c
+network-request-list-copy-as-curl-posix =
+    .label = Als cURL-Adresse kopieren (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Als PowerShell kopieren
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Als Fetch kopieren
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Anfragekopfzeilen kopieren
+    .accesskey = g
+network-request-list-copy-response-headers =
+    .label = Antwortkopfzeilen kopieren
+    .accesskey = w
+network-request-list-copy-response =
+    .label = Antwort kopieren
+    .accesskey = o
+network-request-list-copy-image-as-data-uri =
+    .label = Grafik als Data-URI kopieren
+    .accesskey = D
+network-request-list-save-response-as =
+    .label = Antwort speichern unter
+    .accesskey = s
+network-request-list-set-override =
+    .label = Netzwerk-Überschreibung setzen
+    .accesskey = Ü
+network-request-list-remove-override =
+    .label = Netzwerk-Überschreibung entfernen
+    .accesskey = Ü
+network-request-list-use-as-fetch-in-console =
+    .label = Als Fetch in Konsole verwenden
+    .accesskey = F
