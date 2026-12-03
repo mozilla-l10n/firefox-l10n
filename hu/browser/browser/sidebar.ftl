@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Oldalsáv testreszabása
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Lap bezárása itt: { $deviceName }
+    .accesskey = L
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Lap bezárása itt: { $deviceName }
 sidebar-context-menu-remove-extension2 =
