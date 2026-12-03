@@ -15,12 +15,30 @@
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = 延迟： { $delay }
 # Variables:
+#   $endDelay (String) - The end delay of the animation.
+animation-inspector-tooltip-end-delay = 结束延迟： { $endDelay }
+# Variables:
 #   $rate (Number) - The playback rate of the animation (e.g. 2).
 animation-inspector-tooltip-playback-rate = 播放速率 { $rate }
 # Variables:
 #   $count (Number|String) - The number of times the animation is set to
 #   repeat, or animation-inspector-infinity.
 animation-inspector-tooltip-iteration-count = 重复: { $count }
+# The easing that applies to a whole iteration of the animation, as opposed to
+# the easing that applies between keyframes.
+# Variables:
+#   $easing (String) - A CSS easing function (e.g. steps(2)).
+animation-inspector-tooltip-overall-easing = 全局缓动： { $easing }
+# Variables:
+#   $timingFunction (String) - The animation-timing-function of a CSS
+#   Animation (e.g. linear).
+animation-inspector-tooltip-timing-function = 动画定时函数： { $timingFunction }
+# Variables:
+#   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
+animation-inspector-tooltip-fill = 填充： { $fill }
+# Variables:
+#   $direction (String) - The CSS direction of the animation (e.g. alternate).
+animation-inspector-tooltip-direction = 方向： { $direction }
 
 ##
 
@@ -35,23 +53,48 @@ animation-inspector-tooltip-iteration-start = 迭代开始：{ $iterationStart }
 ## the compositor thread.
 
 animation-inspector-running-on-compositor = 此动画运行在动画合成器线程上
+animation-inspector-all-properties-on-compositor = 所有动画属性已优化
+animation-inspector-some-properties-on-compositor = 一些动画属性已优化
 
 ## Names of animations, displayed in the timeline and in the header of the
 ## animation details.
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
+animation-inspector-css-animation-name = { $name } — CSS 动画
+animation-inspector-css-transition-name = { $name } — CSS 过渡(Transition)
+animation-inspector-script-animation-name = { $name } — 脚本动画
+animation-inspector-script-animation-unnamed = 脚本动画
 
 ##
 
+# Duration in seconds, displayed in the tooltip of an animation.
+# Variables:
+#   $time (Number) - The duration in seconds (e.g. 1.5).
+animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }秒
 
 ## Labels displayed next to each graduation of the timeline.
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
+animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }秒
+animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }毫秒
 
 ##
 
+# Label of the items in the dropdown used to change the playback rate of the
+# animations (1× being the default, 2× being twice as fast).
+# Variables:
+#   $rate (Number) - The playback rate multiplier.
+animation-inspector-playback-rate = { $rate }倍
+# Displayed in the header of the list of animated properties, as a progress
+# indicator for the animation.
+# Variables:
+#   $percentage (Number) - A percentage (e.g. 50).
+animation-inspector-percentage = { $percentage }%
 
 ## Tooltips for the buttons in the timeline toolbar.
 
+animation-inspector-resume-button-title = 继续播放动画
+animation-inspector-pause-button-title = 暂停播放动画
+animation-inspector-rewind-button-title = 反向播放动画
