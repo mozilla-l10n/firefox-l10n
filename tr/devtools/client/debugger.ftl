@@ -122,6 +122,15 @@ debugger-editor-unignore-line =
 debugger-editor-copy-to-clipboard =
     .label = Panoya kopyala
     .accesskey = P
+debugger-editor-ignore-lines =
+    .label = Satırları yok say
+    .accesskey = a
+debugger-editor-unignore-lines =
+    .label = Satırları yok sayma
+    .accesskey = m
+debugger-editor-add-watch-expression =
+    .label = İzlenecek ifade ekle
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Konsolda değerlendir
     .accesskey = K
@@ -147,9 +156,18 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Kaynak URI’sini kopyala
     .accesskey = u
+debugger-ignore-source =
+    .label = Kaynağı yok say
+    .accesskey = o
+debugger-unignore-source =
+    .label = Kaynağı yok sayma
+    .accesskey = m
 
 ## Context menu of a source tab.
 
+debugger-tab-unignore-source =
+    .label = Kaynağı yok sayma
+    .accesskey = o
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
