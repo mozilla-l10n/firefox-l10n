@@ -9,6 +9,7 @@
 # Displayed in place of the font URL when the font is installed locally on the
 # system.
 font-inspector-system = سیستم
+font-inspector-no-fonts-used = هیچ قلمی در عنصر فعلی به کار نرفته است.
 # Tooltip for the button that copies the font URL to the clipboard.
 font-inspector-copy-url-title = رونوشت از نشانی
 # An "instance" is the term used by font authors for a named group of
@@ -31,6 +32,14 @@ font-inspector-line-height-label = ارتفاع خط
 
 font-inspector-show-more = نمایش بیشتر
 font-inspector-show-less = نمایش کمتر
+
+##
+
+font-inspector-all-fonts-on-page-header = همهٔ قلم‌های صفحه
+# Label for the list of fonts used on the selected element.
+font-inspector-fonts-used-label = قلم‌های به‌کاررفته
+# Placeholder for the input used to type custom text to preview fonts with.
+font-inspector-preview-text-placeholder = متن پیش‌نمایش قلم
 
 ## Labels for font metadata, displayed in the "All Fonts on Page" section.
 

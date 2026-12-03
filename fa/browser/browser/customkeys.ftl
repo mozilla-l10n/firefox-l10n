@@ -61,6 +61,14 @@ customkeys-edit-find-previous = پیدا کردن مورد قبلی
 customkeys-edit-find-selection = استفاده از متن انتخاب‌شده برای یافتن
 customkeys-tools-screenshot = گرفتن عکس از صفحه
 customkeys-tools-lock-windows = قفل کردن پنجره‌های ناشناس
+customkeys-category-split-view =
+    .heading = نمای دوگانه
+customkeys-split-view-add-split-view = افزودن نمای دوگانه
+# Separate is a verb
+customkeys-split-view-separate-split-view = جدا کردن نمای دوگانه
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = جابه‌جا کردن زبانه‌های نمای دوگانه
+customkeys-split-view-close-tabs-split-view = بستن زبانه‌های نمای دوگانه
 customkeys-category-navigation-2 =
     .heading = ناوبری
 customkeys-caution-message = این قابلیت آزمایشی است و ممکن است آن‌طور که انتظار می‌رود عمل نکند.

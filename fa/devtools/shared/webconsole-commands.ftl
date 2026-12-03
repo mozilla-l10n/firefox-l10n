@@ -23,3 +23,32 @@ webconsole-commands-usage-unblock =
 # Displayed when a string is copied to the clipboard with the copy() command,
 # for example copy({hello: "world"}).
 webconsole-commands-copy-value-to-clipboard = رشته در تخته‌گیره رونوشت شد.
+# Displayed when the copy() command can’t stringify an object. “copy” is a
+# function name and should not be translated.
+# Variables:
+#   $error (String) - The original error message.
+webconsole-commands-copy-error = فرمان `copy` ناموفق بود، شیء را نمی‌توان به رشته تبدیل کرد: { $error }
+# Displayed when the :block command is successful.
+# Variables:
+#   $url (String) - The URL filter.
+webconsole-commands-blocked-url = درخواست‌ها به نشانی‌های دارای «{ $url }» اکنون مسدود می‌شوند
+# Displayed when the :unblock command is successful.
+# Variables:
+#   $url (String) - The URL filter.
+webconsole-commands-unblocked-url = پالایهٔ مسدودسازی «{ $url }» برداشته شد
+# Displayed when no filter is passed to the :block or :unblock commands.
+webconsole-commands-block-arg-missing = هیچ پالایه‌ای مشخص نشد
+
+## Messages displayed when the :trace command starts or stops the JavaScript
+## Tracer.
+
+webconsole-commands-start-tracing-to-web-console = ردگیری در کنسول وب آغاز شد
+webconsole-commands-start-tracing-to-debugger-sidebar = ردگیری در نوار کناری اشکال‌زدا آغاز شد
+webconsole-commands-start-tracing-to-stdout = ردگیری در stdout آغاز شد
+webconsole-commands-start-tracing-to-profiler = ردگیری در نمایه‌ساز آغاز شد. ردها هنگام توقف در نمایه‌ساز نمایش داده می‌شوند.
+webconsole-commands-stop-tracing = ردگیری متوقف شد
+# Displayed when the tracer stops for a reason other than the user request,
+# for example reaching the max-depth option, or an infinite loop.
+# Variables:
+#   $reason (String) - The reason why tracing stopped.
+webconsole-commands-stop-tracing-with-reason = ردگیری متوقف شد (دلیل: { $reason })

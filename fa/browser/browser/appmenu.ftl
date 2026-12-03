@@ -232,6 +232,9 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = پیش‌تنظیم پیشنهادی برای ارزیابی عملکرد { -brand-shorter-name }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = پیش‌تنظیمی برای بررسی کارایی { -brand-shorter-name } در محک‌هایی مانند Speedometer، با سربار کم.
+profiler-popup-presets-benchmark-label =
+    .label = محک
 profiler-popup-presets-graphics-description = پیش‌تنظیم برای بررسی اشکالات گرافیکی در { -brand-shorter-name }.
 profiler-popup-presets-graphics-label =
     .label = گرافیک
@@ -324,6 +327,9 @@ appmenu-help-switch-device =
 # Menu header for combination of "Help" menu and report broken site
 appmenu-help-and-report-header =
     .title = راهنما و گزارش
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = راهنما
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

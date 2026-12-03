@@ -134,3 +134,6 @@ network-request-list-open-in-style-editor =
 network-request-list-start-performance-analysis =
     .label = Initia analyse de prestationes…
     .accesskey = C
+network-request-list-use-as-fetch-in-console =
+    .label = Usar como Fetch in consola
+    .accesskey = U

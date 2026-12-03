@@ -908,6 +908,66 @@ urlbar-result-dates-today = { $name } · امروز
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · پایان در امروز
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = پیشنهادهای وضعیت پرواز نشان داده نشود
+    .accesskey = پ
+urlbar-result-flight-status-status-ontime = سر وقت
+urlbar-result-flight-status-status-inflight = در حال پرواز
+urlbar-result-flight-status-status-arrived = رسیده
+urlbar-result-flight-status-status-cancelled = لغوشده
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = با تأخیر تا { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = { $timeLeft } مانده
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }، { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = پیشنهادهای وضعیت پرواز
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } در برابر { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } ساعت { $time }
+urlbar-result-sports-status-live = زنده
+urlbar-result-sports-status-final = نتیجهٔ نهایی
+urlbar-result-menu-dont-show-sports = پیشنهادهای ورزشی نشان داده نشود
+    .accesskey = پ
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = پیشنهادهای ورزشی
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -1040,6 +1100,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = جست‌وجوهای اخیر
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = میان‌برها
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1775,8 +1840,20 @@ trustpanel-clear-cookies-subview-button-clear = پاک کردن
 trustpanel-clear-cookies-subview-button-cancel = انصراف
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = حذف داده‌های وبگاه برای { $host }
+trustpanel-clear-cookies-description-redesign = از وبگاه‌ها خارج می‌شوید. ممکن است سبدهای خرید خالی شوند.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = محافظت‌های اتصال برای { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = اطلاعات اتصال { $host }
+trustpanel-connection-secure = اتصال این وبگاه امن است.
+trustpanel-connection-not-secure = اتصال این وبگاه امن نیست.
+trustpanel-connection-not-secure-description = از وارد کردن اطلاعاتی مانند گذرواژه یا کارت اعتباری خودداری کنید تا از دزدیده شدن آن‌ها جلوگیری شود.
 trustpanel-siteinformation-morelink = اطلاعات بیشتر دربارهٔ سایت
 trustpanel-blocker-see-all = مشاهدهٔ همه
 trustpanel-blocker-see-trackers-button = دیدن ردیاب‌ها
@@ -1796,6 +1873,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } ردیاب مسدود شد
        *[other] { $count } ردیاب مسدود شدند
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } ردیاب در این وبگاه مسدود شد
+       *[other] { $count } ردیاب در این وبگاه مسدود شد
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = هیچ ردیابی در این وبگاه پیدا نشد
+urlbar-trust-icon-tracking-protection-off-tooltip = محافظت در برابر ردیابی برای این وبگاه خاموش است
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1806,6 +1892,16 @@ trustpanel-tracking-header = { -brand-product-name } برای کارکرد صح�
 trustpanel-tracking-description = بدون برخی ردیاب‌ها، عملکرد بعضی از دکمه‌ها، فرم‌ها و فیلدهای ورود ممکن است با اختلال روبه‌رو شود.
 trustpanel-insecure-section-header = اتصال شما امن نیست
 trustpanel-insecure-description = داده‌هایی که به این سایت می‌فرستید رمزگذاری نمی‌شوند و ممکن است مشاهده، سرقت یا دستکاری شوند.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = وبگاه کار نمی‌کند؟ این گام‌ها را امتحان کنید.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = این موارد را خاموش کنید تا ببینید مشکل برطرف می‌شود یا نه:
+trustpanel-report-broken-site-button = گزارش وبگاه خراب
+trustpanel-report-broken-site-description = گزارش شما به ما کمک می‌کند { -brand-short-name } را برای همه بهتر کنیم.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } کوکی ردیابی بین‌سایتی
@@ -1890,6 +1986,19 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> ردیاب در این سایت مسدود شد
        *[other] <span data-l10n-name="count">{ $count }</span> ردیاب در این سایت مسدود شدند
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = حریم خصوصی‌ای که برای شما کار می‌کند
+urlbar-trust-icon-tracker-count-callout-subtitle = ‏{ -brand-short-name } ردیابی شما را برای شرکت‌ها دشوارتر می‌کند. سپر را بگشایید تا ببینید چه ردیاب‌هایی را مسدود کرده‌ایم.
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = افزونه‌ها
+trustpanel-site-issue-step-vpn = VPN داخلی
+trustpanel-site-issue-step-etp = محافظت پیشرفته در برابر ردیابی
 
 ##  $count (String): the number of trackers blocked.
 

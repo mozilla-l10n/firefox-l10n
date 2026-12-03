@@ -11,6 +11,19 @@
 ### is the language in which you’d find the best documentation on web
 ### development on the web.
 
+
+## Browser Console window titles. They depend on the value of the
+## `devtools.browsertoolbox.scope` pref.
+
+# Used when the pref is set to "everything": the Browser Console logs
+# messages from all processes, not just the parent process.
+browserconsole-multiprocess-title = کنسول مرورگر چندپردازشی
+# Used when the pref is set to "parent-process".
+browserconsole-parent-process-title = کنسول مرورگر پردازش والد
+
+##
+
+webconsole-console-api-disabled = API ثبت گزارش کنسول وب (console.log، console.info، console.warn، console.error) را یک کدنوشته در این صفحه غیرفعال کرده است.
 # Indicator displayed before the URL of a request made with XMLHttpRequest.
 webconsole-xhr-indicator = XHR
 # Link displayed after some messages (e.g. security related messages), pointing

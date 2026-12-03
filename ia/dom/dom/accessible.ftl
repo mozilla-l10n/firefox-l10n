@@ -7,20 +7,23 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Saltar
+a11y-action-press = Pressar
 a11y-action-check = Marcar
 a11y-action-uncheck = Dismarcar
 a11y-action-select = Seliger
 a11y-action-open = Aperir
 a11y-action-close = Clauder
-a11y-action-switch = Commutar
+a11y-action-switch = Mutar
 a11y-action-click = Cliccar
 a11y-action-collapse = Contraher
 a11y-action-expand = Expander
 a11y-action-activate = Activar
+a11y-action-cycle = Cyclar
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
-a11y-action-click-ancestor = Cliccar predecessor
+a11y-action-click-ancestor = Cliccar progenitor
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -75,6 +78,8 @@ a11y-role-timer = temporisator
 a11y-role-tooltip = consilio
 a11y-role-separator = separator
 a11y-role-tab-panel = pannello del scheda
+# The role description for the HTML mark element.
+a11y-role-highlight = in evidentia
 # The role description for the HTML details element.
 a11y-role-details = detalios
 # The role description for the HTML summary element.
