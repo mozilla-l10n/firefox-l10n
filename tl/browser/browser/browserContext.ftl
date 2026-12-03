@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Bumalik nang isang pahina ({ $shortcut })
 toolbar-button-back-3 =
     .label = Bumalik
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Bumalik nang isang pahina
+    .aria-label = Bumalik
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
