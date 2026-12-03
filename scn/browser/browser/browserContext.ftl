@@ -21,6 +21,11 @@ navbar-tooltip-back-3 =
     .value = Vai na pàggina nn’arrè ({ $shortcut })
 toolbar-button-back-3 =
     .label = Nn’arrè
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Vai na pàggina nn’arrè
+    .aria-label = Nn’arrè
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -53,6 +58,15 @@ navbar-tooltip-forward-3 =
     .value = Vai avanti di na pàggina ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Avanti
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Vai avanti di na pàggina
+    .aria-label = Avanti
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Vai avanti di na pàggina
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
