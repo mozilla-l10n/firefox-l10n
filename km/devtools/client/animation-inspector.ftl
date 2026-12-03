@@ -46,6 +46,10 @@ animation-inspector-some-properties-on-compositor = លក្ខណសម្ប�
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
+animation-inspector-css-animation-name = { $name } - ចលនា CSS
+animation-inspector-css-transition-name = { $name } - ចលនា​ផ្លាស់ប្ដូរ CSS
+animation-inspector-script-animation-name = { $name } - ចលនា​ស្គ្រីប
+animation-inspector-script-animation-unnamed = ចលនា​ស្គ្រីប
 
 ##
 
@@ -59,6 +63,7 @@ animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }ms
 ##   $time (Number) - The time at the graduation.
 
 animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }ms
+animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }ms
 
 ##
 
@@ -67,6 +72,14 @@ animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1,
 # Variables:
 #   $rate (Number) - The playback rate multiplier.
 animation-inspector-playback-rate = { $rate }×
+# Displayed in the header of the list of animated properties, as a progress
+# indicator for the animation.
+# Variables:
+#   $percentage (Number) - A percentage (e.g. 50).
+animation-inspector-percentage = { $percentage }%
 
 ## Tooltips for the buttons in the timeline toolbar.
 
+animation-inspector-resume-button-title = បន្ត​ចលនា
+animation-inspector-pause-button-title = ផ្អាក​ចលនា
+animation-inspector-rewind-button-title = ខា​​ចលនា​ថយក្រោយ
