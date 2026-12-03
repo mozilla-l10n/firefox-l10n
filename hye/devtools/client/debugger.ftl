@@ -107,6 +107,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Պատճէնել գզրոցում
+    .accesskey = C
 debugger-editor-jump-to-generated-location =
     .label = Անցնել ստեղծուած նշուած տեղը
     .accesskey = m
@@ -135,6 +138,12 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Պատճէնել աղբիւրի գրոյթը
+    .accesskey = y
+debugger-copy-source-uri =
+    .label = Պատճէնել աղբիւր URI
+    .accesskey = u
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = Ցուցադրել ծառով
@@ -178,6 +187,18 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Կոծկել բոլորը
+    .accesskey = Կ
+debugger-source-tree-expand-all =
+    .label = Ընդարձակել բոլորը
+    .accesskey = Ը
+debugger-source-tree-set-directory-root =
+    .label = Ստանալ գրացուցակի արմատը
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Հեռացնել  արմատային պանակը
+    .accesskey = Հ
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
