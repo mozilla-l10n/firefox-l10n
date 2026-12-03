@@ -14,6 +14,12 @@
 
 ##
 
+# Displayed in the tooltip when hovering over an animation in the timeline.
+# Variables:
+#   $iterationStart (Number) - The original iteration start value (e.g. 0.5).
+#   $time (String) - The time of the iteration start, formatted with
+#   animation-inspector-time-seconds (e.g. 0.5s), or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-start = תחילת איטרציה { $iterationStart } ({ $time } שניות)
 
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
@@ -46,6 +52,11 @@ animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigit
 # Variables:
 #   $rate (Number) - The playback rate multiplier.
 animation-inspector-playback-rate = { $rate }×
+# Displayed in the header of the list of animated properties, as a progress
+# indicator for the animation.
+# Variables:
+#   $percentage (Number) - A percentage (e.g. 50).
+animation-inspector-percentage = { $percentage }%
 
 ## Tooltips for the buttons in the timeline toolbar.
 
