@@ -20,6 +20,10 @@ a11y-action-collapse = Collapse
 a11y-action-expand = Expand
 a11y-action-activate = Activate
 a11y-action-cycle = Cycle
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = Click ancestor
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -40,8 +44,16 @@ a11y-landmark-search = search
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML Content
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = application
+# The role description for a tab button.
+a11y-role-tab = tab
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = term
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = definition
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = search text field
 # Exposed as the title (AXTitle) of date pickers, not as a role description.
@@ -73,3 +85,8 @@ a11y-role-summary = summary
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% red { $green }% green { $blue }% blue
