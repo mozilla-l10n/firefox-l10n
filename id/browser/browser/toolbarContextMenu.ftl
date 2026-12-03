@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Buka Kembali Tab Tertutup
         }
     .accesskey = u
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Aktifkan Tab Vertikal
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Matikan Tab Vertikal
+    .accesskey = M
+toolbar-context-customize-sidebar2 =
+    .label = Ubahsuai Bilah Samping
+    .accesskey = U
 toolbar-context-turn-on-vertical-tabs =
     .label = Aktifkan Tab Vertikal
 toolbar-context-turn-off-vertical-tabs =
