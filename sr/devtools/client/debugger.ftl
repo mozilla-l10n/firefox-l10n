@@ -105,6 +105,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-continue-to-here =
     .label = Continue To Here
     .accesskey = H
+debugger-editor-ignore-line =
+    .label = Ignore line
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Unignore line
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -116,6 +122,12 @@ debugger-editor-continue-to-here =
 debugger-editor-copy-to-clipboard =
     .label = Copy to clipboard
     .accesskey = C
+debugger-editor-ignore-lines =
+    .label = Ignore lines
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Unignore lines
+    .accesskey = u
 debugger-editor-jump-to-generated-location =
     .label = Jump to generated location
     .accesskey = m
@@ -154,6 +166,12 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Reveal in Tree
     .accesskey = r
+debugger-ignore-source =
+    .label = Ignore source
+    .accesskey = I
+debugger-unignore-source =
+    .label = Unignore source
+    .accesskey = U
 debugger-download-file =
     .label = Download file
     .accesskey = d
@@ -172,6 +190,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Close all tabs
     .accesskey = a
+debugger-tab-unignore-source =
+    .label = Unignore source
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = Pretty Print Source
@@ -184,6 +205,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Add script override
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Remove script override
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Collapse all
     .accesskey = C
@@ -200,3 +227,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignore
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Ignore files in this group
+    .accesskey = n
+debugger-source-tree-unignore-in-group =
+    .label = Unignore files in this group
+    .accesskey = U
+debugger-source-tree-ignore-outside-group =
+    .label = Ignore files outside this group
+    .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Unignore files outside this group
+    .accesskey = U
+debugger-source-tree-ignore-in-directory =
+    .label = Ignore files in this directory
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Unignore files in this directory
+    .accesskey = U
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignore files outside this directory
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Unignore files outside this directory
+    .accesskey = U
