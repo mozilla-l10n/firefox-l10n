@@ -26,6 +26,9 @@ a11y-action-cycle = Zivirîn
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = bingehîn
+a11y-landmark-navigation = navîgasyon
+a11y-landmark-search = lêgerîn
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
