@@ -74,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Ajouter un point d’arrêt
+    .accesskey = p
+debugger-editor-remove-breakpoint =
+    .label = Supprimer le point d’arrêt
+    .accesskey = p
 debugger-editor-add-condition =
     .label = Ajouter une condition
     .accesskey = c
@@ -103,10 +109,19 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Copier dans le presse-papiers
+    .accesskey = o
+debugger-editor-evaluate-in-console =
+    .label = Évaluer dans la console
+    .accesskey = É
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Copier la source
+    .accesskey = C
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = Afficher dans l’arbre
