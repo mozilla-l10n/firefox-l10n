@@ -479,6 +479,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = រក្សាទុក​ទំព័រ
+    .tooltiptext = រក្សាទុក​ទំព័រ​នេះ
+toolbar-button-open-file-without-shortcut =
+    .label = បើក​ឯកសារ
+    .tooltiptext = បើក​ឯកសារ
 toolbar-button-new-private-window-without-shortcut =
     .label = បង្អួច​ឯកជន​ថ្មី
     .tooltiptext = បើក​បង្អួច​ការ​រុករក​ឯកជន​ថ្មី
