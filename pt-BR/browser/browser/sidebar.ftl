@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Gerenciar extensão
 sidebar-context-menu-report-extension =
     .label = Denunciar extensão
+sidebar-context-menu-open-in-tab2 =
+    .label = Abrir em nova aba
+    .accesskey = v
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Abrir em nova aba contêiner
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Abrir em nova janela
+    .accesskey = n
+sidebar-context-menu-open-in-private-window2 =
+    .label = Abrir em nova janela privativa
+    .accesskey = r
+sidebar-context-menu-forget-site2 =
+    .label = Limpar todos os dados do site…
+    .accesskey = L
+sidebar-context-menu-bookmark-tab2 =
+    .label = Adicionar aba aos favoritos…
+    .accesskey = b
+sidebar-context-menu-copy-link2 =
+    .label = Copiar link
+    .accesskey = l
 sidebar-context-menu-open-in-tab =
     .label = Abrir em nova aba
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Excluir
+sidebar-history-context-menu-delete-page-3 =
+    .label = Excluir página do histórico
+    .accesskey = A
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Adicionar página aos favoritos…
+    .accesskey = f
+sidebar-history-context-menu-delete-pages2 =
+    .label = Excluir páginas do histórico
+    .accesskey = A
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Excluir
+    .accesskey = x
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Excluir favorito
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Excluir
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Editar favorito…
+    .accesskey = i
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Excluir favorito
+    .accesskey = x
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Excluir
+    .accesskey = x
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Fechar aba
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Fechar aba
+    .accesskey = F
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Ordenar por
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Ordem de abas
+    .accesskey = O
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Recentemente ativo
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Ordem de abas
