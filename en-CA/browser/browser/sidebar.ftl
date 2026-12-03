@@ -176,6 +176,10 @@ sidebar-history-context-menu-bookmark-page2 =
 sidebar-history-context-menu-delete-pages2 =
     .label = Delete Pages from History
     .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Delete
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
