@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Tilpass sidestolpe
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Lukk fanen på { $deviceName }
+    .accesskey = L
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Lukk fanen på { $deviceName }
 sidebar-context-menu-remove-extension2 =
