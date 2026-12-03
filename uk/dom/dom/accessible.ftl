@@ -72,6 +72,8 @@ a11y-role-timer = таймер
 a11y-role-tooltip = підказка
 a11y-role-separator = розділювач
 a11y-role-tab-panel = панель вкладок
+# The role description for the HTML mark element.
+a11y-role-highlight = підсвітити
 
 ## Values reported to accessibility clients.
 
