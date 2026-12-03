@@ -15,6 +15,9 @@
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = Zpoždění: { $delay }
 # Variables:
+#   $endDelay (String) - The end delay of the animation.
+animation-inspector-tooltip-end-delay = Konec zpoždění: { $endDelay }
+# Variables:
 #   $rate (Number) - The playback rate of the animation (e.g. 2).
 animation-inspector-tooltip-playback-rate = Rychlost přehrávání: { $rate }
 # Variables:
@@ -50,6 +53,8 @@ animation-inspector-tooltip-iteration-start = Začátek iterace: { $iterationSta
 ## the compositor thread.
 
 animation-inspector-running-on-compositor = Tato animace běží na skladatelském vlákně
+animation-inspector-all-properties-on-compositor = Všechny vlastnosti animace jsou optimalizovány
+animation-inspector-some-properties-on-compositor = Některé vlastnosti animace jsou optimalizovány
 
 ## Names of animations, displayed in the timeline and in the header of the
 ## animation details.
@@ -73,6 +78,7 @@ animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }s
 ##   $time (Number) - The time at the graduation.
 
 animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }s
+animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }ms
 
 ##
 
@@ -89,3 +95,6 @@ animation-inspector-percentage = { $percentage } %
 
 ## Tooltips for the buttons in the timeline toolbar.
 
+animation-inspector-resume-button-title = Obnovit animace
+animation-inspector-pause-button-title = Pozastavit animace
+animation-inspector-rewind-button-title = Přetočit animace
