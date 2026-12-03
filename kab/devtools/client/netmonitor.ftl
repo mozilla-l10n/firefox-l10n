@@ -43,6 +43,20 @@ network-menu-summary-tooltip-finish =
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-value =
+    .label = Nɣel azal
+    .accesskey = C
+network-request-list-copy-url =
+    .label = Nɣel URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Nɣel iɣewwaṛen n URL
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Nɣel isefka n { $method }
+    .accesskey = N
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =
