@@ -142,6 +142,9 @@ extension-controlling-homepage = { $name } kontrollerer nogle af indstillingerne
 ## Variables:
 ##   $name (string) - Name of the extension
 
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = <strong>{ $name }</strong> kontrollerer denne indstilling.
 # This string is shown to notify the user that Container Tabs
 # are being enabled by an extension.
 extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> kræver, at kontekst-faneblade er aktiveret.
