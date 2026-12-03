@@ -1149,6 +1149,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Otwórz „Obraz w obrazie” ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Zamknij „Obraz w obrazie” ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Otwórz „Obraz w obrazie”
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Zamknij „Obraz w obrazie”
 picture-in-picture-panel-header = Obraz w obrazie
 picture-in-picture-panel-headline = Ta witryna nie zaleca korzystania z funkcji „Obraz w obrazie”
 picture-in-picture-panel-body = W trybie „Obraz w obrazie” filmy mogą nie wyświetlać się tak, jak przewidzieli to autorzy witryny.
