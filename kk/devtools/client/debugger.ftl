@@ -62,9 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Осында ешқашан аялдатпау
     .accesskey = О
+debugger-add-log-point =
+    .label = Логты қосу
+    .accesskey = л
+debugger-edit-log-point =
+    .label = Логты түзету
+    .accesskey = е
+debugger-remove-log-point =
+    .label = Журналды өшіру
+    .accesskey = р
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Үзу нүктесін қосу
+    .accesskey = з
+debugger-editor-remove-breakpoint =
+    .label = Үзу нүктесін өшіру
+    .accesskey = з
+debugger-editor-add-condition =
+    .label = Шартты қосу
+    .accesskey = ш
+debugger-editor-edit-condition =
+    .label = Шартты түзету
+    .accesskey = ш
+debugger-editor-enable-breakpoint =
+    .label = Үзу нүктесін іске қосу
+    .accesskey = д
+debugger-editor-disable-breakpoint =
+    .label = Үзу нүктесін сөндіру
+    .accesskey = д
 debugger-editor-remove-breakpoints-on-line =
     .label = Жолда үзу нүктелерін өшіру
     .accesskey = ш
@@ -74,6 +101,16 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Жолда үзу нүктелерін сөндіру
     .accesskey = к
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Осыған дейін жалғастыру
+    .accesskey = о
+debugger-editor-ignore-line =
+    .label = Жолды елемеу
+    .accesskey = л
+debugger-editor-unignore-line =
+    .label = Жолды елемеуді тоқтату
+    .accesskey = т
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,13 +119,69 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Алмасу буферіне көшіріп алу
+    .accesskey = к
+debugger-editor-ignore-lines =
+    .label = Жолдарды елемеу
+    .accesskey = л
+debugger-editor-unignore-lines =
+    .label = Жолдарды елемеуді тоқтату
+    .accesskey = о
+debugger-editor-add-watch-expression =
+    .label = Бақылау өрнегін қосу
+    .accesskey = е
+debugger-editor-evaluate-in-console =
+    .label = Консольде есептеу
+    .accesskey = К
+debugger-editor-wrap-lines =
+    .label = Жолдарды аймалау
+    .accesskey = Ж
+debugger-editor-unwrap-lines =
+    .label = Жолдарды аймаламау
+    .accesskey = Ж
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Бастапқы код мәтінін көшіріп алу
+    .accesskey = ш
+debugger-copy-source-uri =
+    .label = Бастапқы кодтың URI адресін көшіріп алу
+    .accesskey = а
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Ағаштан көрсету
+    .accesskey = r
+debugger-ignore-source =
+    .label = Бастапқы коды елемеу
+    .accesskey = е
+debugger-unignore-source =
+    .label = Бастапқы коды елемеуді тоқтату
+    .accesskey = т
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Бетті жабу
+    .accesskey = ж
+debugger-tab-close-others =
+    .label = Басқаларын жабу
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Оң жақтан беттерді жабу
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Барлық беттерді жабу
+    .accesskey = a
+debugger-tab-unignore-source =
+    .label = Бастапқы коды елемеуді тоқтату
+    .accesskey = е
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Бастапқы кодтарын әдемілеп көрсету
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -97,7 +190,52 @@ debugger-editor-disable-breakpoints-on-line =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Скриптті үстінен басып анықтауды қосу
+    .accesskey = с
+debugger-source-tree-remove-override =
+    .label = Скриптті үстінен басып анықтауды өшіру
+    .accesskey = с
+debugger-source-tree-collapse-all =
+    .label = Барлығын бүктеу
+    .accesskey = Б
+debugger-source-tree-expand-all =
+    .label = Барлығын жазық қылу
+    .accesskey = Б
+debugger-source-tree-set-directory-root =
+    .label = Бума түбірін орнату
+    .accesskey = р
+debugger-source-tree-remove-directory-root =
+    .label = Бума түбірін өшіру
+    .accesskey = Б
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Елемеу
+    .accesskey = Е
+debugger-source-tree-ignore-in-group =
+    .label = Бұл топтағы файлдарды елемеу
+    .accesskey = Б
+debugger-source-tree-unignore-in-group =
+    .label = Бұл топтағы файлдарды елемеуді тоқтату
+    .accesskey = Б
+debugger-source-tree-ignore-outside-group =
+    .label = Бұл топтан тыс файлдарды елемеу
+    .accesskey = Б
+debugger-source-tree-unignore-outside-group =
+    .label = Бұл топтан тыс файлдарды елемеуді тоқтату
+    .accesskey = Б
+debugger-source-tree-ignore-in-directory =
+    .label = Бұл бумадағы файлдарды елемеу
+    .accesskey = Б
+debugger-source-tree-unignore-in-directory =
+    .label = Бұл бумадағы файлдарды елемеуді тоқтату
+    .accesskey = Б
+debugger-source-tree-ignore-outside-directory =
+    .label = Бұл бумадан тыс файлдарды елемеу
+    .accesskey = Б
+debugger-source-tree-unignore-outside-directory =
+    .label = Бұл бумадан тыс файлдарды елемеуді тоқтату
+    .accesskey = Б
