@@ -1485,6 +1485,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Shtype
     .tooltiptext = Shtypeni këtë faqe… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Shtype
+    .tooltiptext = Shtypeni këtë faqe…
 navbar-home =
     .label = Kreu
     .tooltiptext = Faqe Hyrëse e { -brand-short-name }-it
