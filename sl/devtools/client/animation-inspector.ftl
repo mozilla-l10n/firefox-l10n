@@ -17,10 +17,17 @@ animation-inspector-tooltip-delay = Zakasnitev: { $delay }
 
 ##
 
+# Displayed in the tooltip when hovering over an animation in the timeline.
+# Variables:
+#   $iterationStart (Number) - The original iteration start value (e.g. 0.5).
+#   $time (String) - The time of the iteration start, formatted with
+#   animation-inspector-time-seconds (e.g. 0.5s), or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-start = Začetek ponavljanja: { $iterationStart } ({ $time })
 
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
 
+animation-inspector-running-on-compositor = Animacija teče v niti za sestavljanje
 
 ## Names of animations, displayed in the timeline and in the header of the
 ## animation details.
