@@ -1421,6 +1421,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Uložit stránku
+    .tooltiptext = Uloží aktuální stránku
+toolbar-button-open-file-without-shortcut =
+    .label = Otevřít soubor
+    .tooltiptext = Otevře soubor
 toolbar-button-new-private-window-without-shortcut =
     .label = Nové anonymní okno
     .tooltiptext = Otevře nové anonymní okno
