@@ -29,3 +29,27 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = முடிவு: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = அனைத்துக் கோரிக்கைகளையும் ஏற்ற தேவையான நேரம்
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = URL ஐ நகலெடு
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL அளவுருக்களை நகலெடு
+    .accesskey = P
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL ஆக நகலேடு
+    .accesskey = C
+network-request-list-copy-request-headers =
+    .label = கோரிக்கை தலைப்புகளை நகலெடு
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = பதிலளிப்பு தலைப்புகளை நகலெடு
+    .accesskey = n
+network-request-list-copy-image-as-data-uri =
+    .label = படத்தை தரவு URI ஆக நகலெடு
+    .accesskey = I
