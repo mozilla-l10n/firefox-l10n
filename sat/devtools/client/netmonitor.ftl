@@ -88,6 +88,40 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = ᱰᱟᱴᱟ  URI ᱞᱮᱠᱟ ᱪᱤᱛᱟᱹᱨ ᱱᱚᱠᱚᱞ
     .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = ᱡᱷᱚᱛᱚ HAR ᱞᱷᱠᱷᱟ ᱱᱚᱠᱚᱞ ᱢᱮ
+    .accesskey = o
+network-request-list-save-all-as-har =
+    .label = ᱡᱷᱚᱛᱚ HAR ᱞᱷᱠᱷᱟ ᱥᱟᱸᱪᱟᱣ ᱢᱮ
+    .accesskey = H
+# Resends the request immediately.
+network-request-list-resend =
+    .label = ᱫᱚᱦᱲᱟ ᱠᱩᱞ
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = ᱥᱟᱯᱲᱟᱣ ᱟᱨ ᱫᱩᱦᱲᱟᱹ ᱵᱷᱮᱡᱟᱭ ᱢᱮ
+    .accesskey = E
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = URL ᱟᱠᱚᱴ ᱢᱮ
+    .accesskey = B
+network-request-list-unblock-url =
+    .label = URL ᱨᱤᱦᱟᱹᱭᱢᱮ
+    .accesskey = U
+network-request-list-open-in-new-tab =
+    .label = ᱱᱟᱶᱟ ᱴᱮᱵᱽ ᱨᱮ ᱡᱷᱤᱡᱽ ᱢᱮ
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = ᱰᱮᱵᱩᱜᱚᱨ ᱨᱮ ᱠᱷᱩᱞᱟᱹᱭ ᱢᱮ
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = ᱥᱴᱟᱭᱤᱞ ᱥᱟᱯᱲᱟᱣᱤᱭᱟᱹ ᱨᱮ ᱡᱷᱤᱡᱽ ᱢᱮ
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = ᱦᱩᱭᱦᱚᱪᱚ ᱛᱟᱞᱟᱣ ᱮᱦᱚᱵ …
+    .accesskey = A
 network-request-list-use-as-fetch-in-console =
     .label = ᱠᱚᱱᱥᱚᱞ ᱨᱮ ᱟᱹᱛᱩᱨ ᱞᱮᱠᱷᱟ ᱵᱮᱵᱷᱟᱨ ᱢᱮ
     .accesskey = F
