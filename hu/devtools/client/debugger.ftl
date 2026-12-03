@@ -17,24 +17,97 @@
 debugger-breakpoint-remove =
     .label = Eltávolítás
     .accesskey = T
+debugger-breakpoint-remove-all =
+    .label = Összes eltávolítása
+    .accesskey = o
+debugger-breakpoint-remove-others =
+    .label = Mások eltávolítása
+    .accesskey = v
 debugger-breakpoint-enable =
     .label = Engedélyezés
     .accesskey = E
+debugger-breakpoint-enable-all =
+    .label = Összes engedélyezése
+    .accesskey = d
+debugger-breakpoint-enable-others =
+    .label = Mások engedélyezése
+    .accesskey = g
 debugger-breakpoint-disable =
     .label = Letiltás
     .accesskey = L
+debugger-breakpoint-disable-all =
+    .label = Összes letiltása
+    .accesskey = a
+debugger-breakpoint-disable-others =
+    .label = Mások letiltása
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = Feltétel eltávolítása
+    .accesskey = e
+debugger-breakpoint-add-condition =
+    .label = Feltétel hozzáadása
+    .accesskey = F
+debugger-breakpoint-edit-condition =
+    .label = Feltétel szerkesztése
+    .accesskey = k
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Szüneteltetés itt
+    .accesskey = S
+debugger-never-pause-here =
+    .label = Sose szüneteltesse itt
+    .accesskey = S
+debugger-add-log-point =
+    .label = Napló hozzáadása
+    .accesskey = N
+debugger-edit-log-point =
+    .label = Napló szerkesztése
+    .accesskey = E
 debugger-remove-log-point =
     .label = Napló eltávolítása
     .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Töréspont hozzáadása
+    .accesskey = T
+debugger-editor-remove-breakpoint =
+    .label = Töréspont eltávolítása
+    .accesskey = T
+debugger-editor-add-condition =
+    .label = Feltétel hozzáadása
+    .accesskey = f
+debugger-editor-edit-condition =
+    .label = Feltétel szerkesztése
+    .accesskey = f
+debugger-editor-enable-breakpoint =
+    .label = Töréspont engedélyezése
+    .accesskey = l
+debugger-editor-disable-breakpoint =
+    .label = Töréspont letiltása
+    .accesskey = l
+debugger-editor-enable-breakpoints-on-line =
+    .label = Töréspontok engedélyezése a sorban
+    .accesskey = L
+debugger-editor-disable-breakpoints-on-line =
+    .label = Töréspontok letiltása a sorban
+    .accesskey = T
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Folytatás erre
+    .accesskey = e
+debugger-editor-ignore-line =
+    .label = Sor figyelmen kívül hagyása
+    .accesskey = h
+debugger-editor-unignore-line =
+    .label = Sor figyelembe vétele
+    .accesskey = v
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -43,6 +116,18 @@ debugger-remove-log-point =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Vágólapra másolás
+    .accesskey = V
+debugger-editor-ignore-lines =
+    .label = Sorok figyelmen kívül hagyása
+    .accesskey = f
+debugger-editor-unignore-lines =
+    .label = Sorok figyelembe vétele
+    .accesskey = v
+debugger-editor-add-watch-expression =
+    .label = Figyelőkifejezés hozzáadása
+    .accesskey = F
 debugger-editor-evaluate-in-console =
     .label = Kiértékelés a konzolban
     .accesskey = K
@@ -51,6 +136,12 @@ debugger-editor-show-inline-preview =
     .accesskey = S
 debugger-editor-hide-inline-preview =
     .label = Soron belüli előnézet elrejtése
+    .accesskey = S
+debugger-editor-wrap-lines =
+    .label = Sorok tördelése
+    .accesskey = S
+debugger-editor-unwrap-lines =
+    .label = Sorok tördelésének megszüntetése
     .accesskey = S
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
@@ -62,6 +153,12 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Forrás URI másolása
     .accesskey = F
+debugger-ignore-source =
+    .label = A forrás figyelmen kívül hagyása
+    .accesskey = k
+debugger-unignore-source =
+    .label = A forrás figyelembe vétele
+    .accesskey = v
 
 ## Context menu of a source tab.
 
@@ -74,6 +171,9 @@ debugger-tab-close-others =
 debugger-tab-close-to-end =
     .label = Jobbra lévő lapok bezárása
     .accesskey = J
+debugger-tab-unignore-source =
+    .label = A forrás figyelembe vétele
+    .accesskey = k
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -104,3 +204,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Kihagyás
+    .accesskey = K
+debugger-source-tree-ignore-in-group =
+    .label = A csoportban szereplő fájlok figyelmen kívül hagyása
+    .accesskey = A
+debugger-source-tree-unignore-in-group =
+    .label = A csoportban szereplő fájlok figyelembe vétele
+    .accesskey = A
+debugger-source-tree-ignore-outside-group =
+    .label = A csoporton kívüli fájlok figyelmen kívül hagyása
+    .accesskey = A
+debugger-source-tree-unignore-outside-group =
+    .label = A csoporton kívüli fájlok figyelembe vétele
+    .accesskey = A
+debugger-source-tree-ignore-in-directory =
+    .label = A könyvtárban szereplő fájlok figyelmen kívül hagyása
+    .accesskey = A
+debugger-source-tree-unignore-in-directory =
+    .label = A könyvtárban szereplő fájlok figyelembe vétele
+    .accesskey = A
+debugger-source-tree-ignore-outside-directory =
+    .label = A könyvtáron kívüli fájlok figyelmen kívül hagyása
+    .accesskey = A
+debugger-source-tree-unignore-outside-directory =
+    .label = A könyvtáron kívüli fájlok figyelembe vétele
+    .accesskey = A
