@@ -244,6 +244,22 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-history-without-shortcut =
+    .label = इतिहास
+    .tooltiptext = तुमचो इतिहास  दाखयात
+toolbar-button-find-without-shortcut =
+    .label = सोदात
+    .tooltiptext = ह्या पानान  सोदात
+toolbar-button-developer-without-shortcut =
+    .label = विकासक
+    .tooltiptext = वेब विकासक साधनां  उगडात
+toolbar-button-zoom-out-without-shortcut =
+    .label = झूम आवट करचें
+    .tooltiptext = झूम आवट करचें
+toolbar-button-zoom-reset-without-shortcut-tooltip = झूम पातळी  परत थारायात
+toolbar-button-zoom-in-without-shortcut =
+    .label = झूम इन करचें
+    .tooltiptext = झूम इन करचें
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
