@@ -29,6 +29,13 @@ a11y-role-tab = tab
 a11y-role-term = term
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = diffiniad
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = chwilio'r maes testun
+a11y-role-alert = rhybudd
+a11y-role-alert-dialog = deialog rhybudd
+a11y-role-dialog = deialog
+a11y-role-article = erthygl
+a11y-role-document = dogfen
 
 ## Values reported to accessibility clients.
 
