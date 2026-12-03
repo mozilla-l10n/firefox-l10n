@@ -113,6 +113,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = ক্লিপবোর্ডে অনুলিপি করুন
+    .accesskey = C
 debugger-editor-jump-to-generated-location =
     .label = উৎপাদিত অবস্থানে যাও
     .accesskey = m
