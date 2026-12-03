@@ -33,6 +33,9 @@ neterror-view-certificate-link = සහතිකය පෙන්වන්න
 ## browser.netError.searchCTA.enabled is true. Offers a one-click web search
 ## derived from the address that failed to resolve.
 
+# Heading above the list of recovery hints on the search CTA error page.
+neterror-search-cta-things-to-try = මෙම පියවර උත්සාහ කරන්න:
+neterror-search-cta-hint-check-address = අඩවියේ ලිපිනය නැවත පරීක්‍ෂා කරන්න.
 # .tooltiptext doubles as the button's accessible description, so it explains
 # that results open in a new tab.
 neterror-search-cta-search-button =
