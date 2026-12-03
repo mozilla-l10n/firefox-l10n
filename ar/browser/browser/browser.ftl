@@ -1222,6 +1222,9 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = نافذة خاصة جديدة
+    .tooltiptext = افتح نافذة تصفح خاصة جديدة
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
