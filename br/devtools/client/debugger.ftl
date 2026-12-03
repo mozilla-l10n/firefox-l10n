@@ -138,6 +138,15 @@ debugger-download-file =
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Close tab
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Close others
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Close tabs to the right
+    .accesskey = e
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
