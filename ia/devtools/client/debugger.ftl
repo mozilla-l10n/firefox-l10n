@@ -14,12 +14,54 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Remover
+    .accesskey = R
+debugger-breakpoint-remove-all =
+    .label = Remover toto
+    .accesskey = t
+debugger-breakpoint-remove-others =
+    .label = Clauder le alteres
+    .accesskey = u
+debugger-breakpoint-enable =
+    .label = Activar
+    .accesskey = A
+debugger-breakpoint-enable-all =
+    .label = Activar toto
+    .accesskey = t
+debugger-breakpoint-enable-others =
+    .label = Activar le alteres
+    .accesskey = a
+debugger-breakpoint-disable =
+    .label = Disactivar
+    .accesskey = I
+debugger-breakpoint-disable-all =
+    .label = Disactivar toto
+    .accesskey = I
+debugger-breakpoint-disable-others =
+    .label = Disactivar le alteres
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = Remover le condition
+    .accesskey = c
+debugger-breakpoint-add-condition =
+    .label = Adder le condition
+    .accesskey = A
+debugger-breakpoint-edit-condition =
+    .label = Modificar le condition
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Pausa hic
+    .accesskey = P
+debugger-never-pause-here =
+    .label = Nunquam pausa hic
+    .accesskey = N
 debugger-add-log-point =
     .label = Adder registro
     .accesskey = r
@@ -50,6 +92,15 @@ debugger-editor-enable-breakpoint =
 debugger-editor-disable-breakpoint =
     .label = Disactivar le puncto de interruption
     .accesskey = D
+debugger-editor-remove-breakpoints-on-line =
+    .label = Remover punctos de interruption al linea
+    .accesskey = X
+debugger-editor-enable-breakpoints-on-line =
+    .label = Activar punctos de interruption al linea
+    .accesskey = L
+debugger-editor-disable-breakpoints-on-line =
+    .label = Disactivar punctos de interruption al linea
+    .accesskey = K
 # Resume execution until it reaches the line.
 debugger-editor-continue-to-here =
     .label = Continuar usque hic
@@ -77,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Non ignorar lineas
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = Saltar al position generate
+    .accesskey = S
+debugger-editor-jump-to-original-location =
+    .label = Saltar al position original
+    .accesskey = S
 debugger-editor-add-watch-expression =
     .label = Adder un expression a spectar
     .accesskey = e
@@ -115,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Non ignorar fonte
     .accesskey = N
+debugger-download-file =
+    .label = Discargar file
+    .accesskey = d
 
 ## Context menu of a source tab.
 
