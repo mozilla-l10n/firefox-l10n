@@ -31,6 +31,19 @@ a11y-role-alert-dialog = pogovorno okno z opozorilom
 a11y-role-dialog = pogovorno okno
 a11y-role-article = članek
 a11y-role-document = dokument
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = podoba
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = naslov
+a11y-role-log = dnevnik
+a11y-role-marquee = potujoč napis
+a11y-role-math = matematika
+a11y-role-note = opomba
+a11y-role-status = stanje aplikacije
+a11y-role-timer = časovnik
+a11y-role-tooltip = namig
+a11y-role-separator = razmejevalec
+a11y-role-tab-panel = plošča z zavihki
 
 ## Values reported to accessibility clients.
 
