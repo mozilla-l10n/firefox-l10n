@@ -1320,6 +1320,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = 儲存本頁
+    .tooltiptext = 儲存此頁面
+toolbar-button-open-file-without-shortcut =
+    .label = 開啟檔案
+    .tooltiptext = 開啟檔案
+toolbar-button-new-private-window-without-shortcut =
+    .label = 開新隱私視窗
+    .tooltiptext = 新增隱私瀏覽視窗
+toolbar-button-history-without-shortcut =
+    .label = 瀏覽紀錄
+    .tooltiptext = 顯示您的瀏覽紀錄
+toolbar-button-find-without-shortcut =
+    .label = 尋找
+    .tooltiptext = 在此頁面中尋找
+toolbar-button-developer-without-shortcut =
+    .label = 開發者
+    .tooltiptext = 開啟網頁開發者工具
+toolbar-button-zoom-out-without-shortcut =
+    .label = 縮小
+    .tooltiptext = 縮小
+toolbar-button-zoom-reset-without-shortcut-tooltip = 重設頁面縮放大小
+toolbar-button-zoom-in-without-shortcut =
+    .label = 放大
+    .tooltiptext = 放大
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
