@@ -55,6 +55,15 @@ navbar-tooltip-forward-3 =
     .value = رفتن به یک صفحه بعد ({ $shortcut })
 toolbar-button-forward-3 =
     .label = جلو رفتن
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = رفتن به یک صفحه بعد
+    .aria-label = جلو رفتن
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = رفتن به یک صفحه بعد
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -381,6 +390,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = برای ارسال �
 main-context-menu-use-saved-password =
     .label = استفاده از گذرواژهٔ ذخیره‌شده
     .accesskey = گ
+
+##
+
 main-context-menu-use-relay-mask =
     .label = استفاده از ماسک ایمیل { -relay-brand-short-name }
     .accesskey = م
