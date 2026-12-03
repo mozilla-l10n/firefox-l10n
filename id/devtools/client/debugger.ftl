@@ -113,6 +113,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Salin teks sumber
+    .accesskey = n
 debugger-copy-source-uri =
     .label = Salin URI sumber
     .accesskey = u
@@ -146,3 +149,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Abaikan
+    .accesskey = A
+debugger-source-tree-ignore-in-group =
+    .label = Abaikan berkas dalam grup ini
+    .accesskey = A
+debugger-source-tree-unignore-in-group =
+    .label = Abaikan berkas dalam grup ini
+    .accesskey = A
+debugger-source-tree-ignore-outside-group =
+    .label = Abaikan berkas di luar grup ini
+    .accesskey = A
+debugger-source-tree-unignore-outside-group =
+    .label = Batalkan mengabaikan berkas di luar grup ini
+    .accesskey = B
+debugger-source-tree-ignore-in-directory =
+    .label = Abaikan berkas dalam direktori ini
+    .accesskey = A
+debugger-source-tree-unignore-in-directory =
+    .label = Batalkan mengabaikan berkas dalam direktori ini
+    .accesskey = B
+debugger-source-tree-ignore-outside-directory =
+    .label = Abaikan berkas di luar direktori ini
+    .accesskey = A
+debugger-source-tree-unignore-outside-directory =
+    .label = Batalkan mengabaikan berkas di luar direktori ini
+    .accesskey = B
