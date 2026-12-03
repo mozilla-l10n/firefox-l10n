@@ -1231,6 +1231,22 @@ toolbar-button-open-file-without-shortcut =
 toolbar-button-new-private-window-without-shortcut =
     .label = نافذة خاصة جديدة
     .tooltiptext = افتح نافذة تصفح خاصة جديدة
+toolbar-button-history-without-shortcut =
+    .label = التأريخ
+    .tooltiptext = أظهر التأريخ
+toolbar-button-find-without-shortcut =
+    .label = ابحث
+    .tooltiptext = ابحث في هذه الصفحة
+toolbar-button-developer-without-shortcut =
+    .label = المطوّرين
+    .tooltiptext = أدوات مطوري الوب
+toolbar-button-zoom-out-without-shortcut =
+    .label = بعّد
+    .tooltiptext = بعّد
+toolbar-button-zoom-reset-without-shortcut-tooltip = صفّر مستوى التقريب
+toolbar-button-zoom-in-without-shortcut =
+    .label = قرّب
+    .tooltiptext = قرّب
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
