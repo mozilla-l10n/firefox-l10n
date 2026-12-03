@@ -20,6 +20,8 @@
 a11y-role-term = όρος
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = ορισμός
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = πεδίο κειμένου αναζήτησης
 
 ## Values reported to accessibility clients.
 
