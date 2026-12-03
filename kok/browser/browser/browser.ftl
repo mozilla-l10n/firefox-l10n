@@ -244,6 +244,15 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = पानाची जतनाय करात
+    .tooltiptext = ह्या पानाची  जतनाय करात
+toolbar-button-open-file-without-shortcut =
+    .label = फायल उगडात
+    .tooltiptext =  फायल उगडात
+toolbar-button-new-private-window-without-shortcut =
+    .label = नवो खाजगी विंडो
+    .tooltiptext = नवो खाजगी ब्रावजिंग विंडो  उगडात
 toolbar-button-history-without-shortcut =
     .label = इतिहास
     .tooltiptext = तुमचो इतिहास  दाखयात
