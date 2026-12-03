@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Buuka
+a11y-action-press = Nyiga
+a11y-action-check = Kebera
+a11y-action-uncheck = Tekirondeddwa
+a11y-action-select = Londa
+a11y-action-open = Gulawo
+a11y-action-close = Ggalawo
+a11y-action-switch = Kyuusa
+a11y-action-click = Koona
+a11y-action-collapse = Funza
+a11y-action-expand = Gaziya
+a11y-action-activate = Tandika
+a11y-action-cycle = Nkulungo
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
