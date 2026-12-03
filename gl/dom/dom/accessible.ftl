@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Saltar
+a11y-action-press = Premer
+a11y-action-check = Marcar
+a11y-action-uncheck = Desmarcar
+a11y-action-select = Seleccionar
+a11y-action-open = Abrir
+a11y-action-close = Pechar
+a11y-action-switch = Trocar
+a11y-action-click = Premer
+a11y-action-collapse = Contraer
+a11y-action-expand = Expandir
+a11y-action-activate = Activar
+a11y-action-cycle = Alternar
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
@@ -17,6 +30,14 @@ a11y-action-click-ancestor = Premer o contedor
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = cartel
+a11y-landmark-complementary = complementario
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] contido
+       *[other] información do contido
+    }
+a11y-landmark-region = rexión
 a11y-landmark-main = principal
 a11y-landmark-navigation = navegación
 a11y-landmark-search = busca
@@ -64,3 +85,8 @@ a11y-role-summary = resumo
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% vermello { $green }% verde { $blue }% azul
