@@ -249,6 +249,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = יצירת סימנייה לדף זה ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = עריכת סימנייה זו
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = יצירת סימנייה לדף זה
 urlbar-split-view-button =
     .aria-label = תצוגה מפוצלת
     .tooltiptext = תצוגה מפוצלת
