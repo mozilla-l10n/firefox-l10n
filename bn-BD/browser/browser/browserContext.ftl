@@ -32,6 +32,10 @@ toolbar-button-back-3 =
 main-context-menu-back-without-shortcut =
     .tooltiptext = পূর্ববর্তী পাতায় ফিরে যান
     .aria-label = পূর্ববর্তী
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = পূর্ববর্তী পাতায় ফিরে যান
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
