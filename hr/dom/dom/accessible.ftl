@@ -23,6 +23,10 @@ a11y-role-html-content = HTML sadržaj
 a11y-role-application = aplikacija
 # The role description for a tab button.
 a11y-role-tab = kartica
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = pojam
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = definicija
 
 ## Values reported to accessibility clients.
 
