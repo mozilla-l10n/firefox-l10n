@@ -113,6 +113,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-evaluate-in-console =
+    .label = ביצוע הערכה במסוף
+    .accesskey = ב
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -120,6 +123,9 @@ debugger-editor-continue-to-here =
 debugger-copy-source =
     .label = העתקת טקסט המקור
     .accesskey = ע
+debugger-copy-source-uri =
+    .label = העתקת כתובת המקור
+    .accesskey = כ
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = הצגה בעץ
