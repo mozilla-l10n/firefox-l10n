@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Mukauta sivupaneelia
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Sulje välilehti laitteella { $deviceName }
+    .accesskey = S
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Sulje välilehti laitteella { $deviceName }
 sidebar-context-menu-remove-extension2 =
