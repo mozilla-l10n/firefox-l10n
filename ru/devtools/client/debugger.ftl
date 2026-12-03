@@ -14,18 +14,97 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Удалить
+    .accesskey = л
+debugger-breakpoint-remove-all =
+    .label = Удалить все
+    .accesskey = в
+debugger-breakpoint-remove-others =
+    .label = Удалить другие
+    .accesskey = д
+debugger-breakpoint-enable =
+    .label = Включить
+    .accesskey = ю
+debugger-breakpoint-enable-all =
+    .label = Включить все
+    .accesskey = с
+debugger-breakpoint-enable-others =
+    .label = Включить другие
+    .accesskey = ч
+debugger-breakpoint-disable =
+    .label = Отключить
+    .accesskey = к
+debugger-breakpoint-disable-all =
+    .label = Отключить все
+    .accesskey = т
+debugger-breakpoint-disable-others =
+    .label = Отключить другие
+    .accesskey = г
+debugger-breakpoint-remove-condition =
+    .label = Удалить условие
+    .accesskey = л
+debugger-breakpoint-add-condition =
+    .label = Добавить условие
+    .accesskey = а
+debugger-breakpoint-edit-condition =
+    .label = Изменить условие
+    .accesskey = м
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Останавливаться здесь
+    .accesskey = О
+debugger-never-pause-here =
+    .label = Никогда не останавливаться здесь
+    .accesskey = Н
+debugger-add-log-point =
+    .label = Добавить логирование
+    .accesskey = а
+debugger-edit-log-point =
+    .label = Изменить логирование
+    .accesskey = м
 debugger-remove-log-point =
     .label = Убрать логирование
     .accesskey = б
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Добавить точку останова
+    .accesskey = л
+debugger-editor-remove-breakpoint =
+    .label = Удалить точку останова
+    .accesskey = л
+debugger-editor-add-condition =
+    .label = Добавить условие
+    .accesskey = в
+debugger-editor-edit-condition =
+    .label = Изменить условие
+    .accesskey = в
+debugger-editor-enable-breakpoint =
+    .label = Включить точку останова
+    .accesskey = ч
+debugger-editor-disable-breakpoint =
+    .label = Отключить точку останова
+    .accesskey = ч
+debugger-editor-remove-breakpoints-on-line =
+    .label = Удалить точки останова на этой строке
+    .accesskey = н
+debugger-editor-enable-breakpoints-on-line =
+    .label = Включить точки останова на этой строке
+    .accesskey = ч
+debugger-editor-disable-breakpoints-on-line =
+    .label = Отключить точки останова на этой строке
+    .accesskey = с
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Продолжить досюда
+    .accesskey = ю
 debugger-editor-ignore-line =
     .label = Игнорировать строку
     .accesskey = н
@@ -49,12 +128,24 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Не игнорировать строки
     .accesskey = е
+debugger-editor-jump-to-generated-location =
+    .label = Прыгнуть в расположение сгенерировано
+    .accesskey = ы
+debugger-editor-jump-to-original-location =
+    .label = Прыгнуть в расположение оригинал
+    .accesskey = ы
 debugger-editor-add-watch-expression =
     .label = Добавить выражение для отслеживания
     .accesskey = а
 debugger-editor-evaluate-in-console =
     .label = Выполнить в консоли
     .accesskey = В
+debugger-editor-show-inline-preview =
+    .label = Показывать встроенный предпросмотр
+    .accesskey = П
+debugger-editor-hide-inline-preview =
+    .label = Скрывать встроенный предпросмотр
+    .accesskey = С
 debugger-editor-wrap-lines =
     .label = Переносить строки
     .accesskey = П
@@ -81,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Перестать игнорировать исходник
     .accesskey = е
+debugger-download-file =
+    .label = Скачать файл
+    .accesskey = и
 
 ## Context menu of a source tab.
 
