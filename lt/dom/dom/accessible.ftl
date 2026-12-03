@@ -19,12 +19,36 @@ a11y-landmark-search = paieškos forma
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML turinys
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = programa
+# The role description for a tab button.
+a11y-role-tab = kortelė
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = terminas
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = apibrėžtis
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = paieškos tekstinis laukas
+a11y-role-alert = pranešimas
+a11y-role-alert-dialog = pranešimo dialogas
+a11y-role-dialog = dialogas
+a11y-role-article = straipsnis
+a11y-role-document = dokumentas
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = iliustracija
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = antraštė
+a11y-role-log = žurnalas
+a11y-role-marquee = grupė
+a11y-role-math = matematika
+a11y-role-note = pastaba
+a11y-role-status = programos būsena
+a11y-role-timer = laikmatis
+a11y-role-tooltip = mygtuko etiketė
+a11y-role-separator = skyriklis
+a11y-role-tab-panel = kortelių juosta
 
 ## Values reported to accessibility clients.
 
