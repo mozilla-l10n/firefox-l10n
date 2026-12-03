@@ -26,6 +26,11 @@ a11y-role-term = izraz
 a11y-role-definition = definicija
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = polje za iskanje
+a11y-role-alert = opozorilo
+a11y-role-alert-dialog = pogovorno okno z opozorilom
+a11y-role-dialog = pogovorno okno
+a11y-role-article = članek
+a11y-role-document = dokument
 
 ## Values reported to accessibility clients.
 
