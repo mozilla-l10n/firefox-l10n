@@ -31,6 +31,18 @@
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-jump-to-generated-location =
+    .label = Dir al allugamientu xeneráu
+    .accesskey = D
+debugger-editor-jump-to-original-location =
+    .label = Dir al allugamientu orixinal
+    .accesskey = D
+debugger-editor-wrap-lines =
+    .label = Axustar les llinies
+    .accesskey = A
+debugger-editor-unwrap-lines =
+    .label = Dexar d'axustar les llinies
+    .accesskey = D
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -41,6 +53,9 @@ debugger-copy-source-uri =
 debugger-ignore-source =
     .label = Inorar l'orixe
     .accesskey = I
+debugger-download-file =
+    .label = Baxar el ficheru
+    .accesskey = B
 
 ## Context menu of a source tab.
 
