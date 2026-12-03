@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Späť o jednu stránku ({ $shortcut })
 toolbar-button-back-3 =
     .label = Naspäť
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Späť o jednu stránku
+    .aria-label = Naspäť
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -59,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Dopredu o jednu stránku ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Dopredu
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Dopredu o jednu stránku
+    .aria-label = Dopredu
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Dopredu o jednu stránku
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
