@@ -99,6 +99,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-continue-to-here =
     .label = ᱱᱚᱰᱮ ᱛᱟᱦᱮᱸ ᱠᱚᱜ ᱢᱮ
     .accesskey = H
+debugger-editor-ignore-line =
+    .label = ᱞᱟᱹᱭᱤᱱ ᱮᱨᱮᱲᱜᱤᱰᱤᱢᱮ
+    .accesskey = g
+debugger-editor-unignore-line =
+    .label = ᱞᱟᱹᱭᱤᱱ ᱟᱞᱚ ᱮᱨᱮᱲᱜᱤᱰᱤᱭᱟ
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -107,6 +113,12 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-ignore-lines =
+    .label = ᱞᱟᱹᱭᱤᱱᱠᱚ ᱮᱨᱮᱲᱜᱤᱰᱤᱢᱮ
+    .accesskey = g
+debugger-editor-unignore-lines =
+    .label = ᱞᱟᱹᱭᱤᱱᱠᱚ ᱟᱞᱚ ᱮᱨᱮᱲᱜᱤᱰᱤᱭᱟ
+    .accesskey = n
 debugger-editor-jump-to-generated-location =
     .label = ᱛᱮᱭᱟᱨ ᱠᱟᱱᱟ ᱡᱟᱭᱜᱟ ᱛᱮ ᱫᱚᱱ ᱢᱮ
     .accesskey = m
@@ -135,12 +147,41 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = ᱫᱟᱨᱮᱛᱷᱚᱠ ᱨᱮ ᱫᱮᱠᱷᱟᱣ ᱢᱮ
+    .accesskey = r
+debugger-ignore-source =
+    .label = ᱥᱨᱚᱛ ᱮᱨᱮᱲᱜᱤᱰᱤ ᱢᱮ
+    .accesskey = I
+debugger-unignore-source =
+    .label = ᱥᱨᱚᱛ ᱟᱞᱚᱮᱨᱮᱲ ᱜᱤᱰᱤ ᱟ
+    .accesskey = U
 debugger-download-file =
     .label = ᱨᱮᱫᱽ ᱰᱟᱣᱱᱞᱚᱰ ᱢᱮ
     .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = ᱴᱮᱵᱽ ᱵᱚᱸᱫᱚᱭ ᱢᱮ
+    .accesskey = c
+debugger-tab-close-others =
+    .label = ᱮᱴᱟᱜ ᱴᱮᱵᱽ ᱠᱚ ᱵᱚᱸᱫᱚᱭ ᱢᱮ
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = ᱡᱚᱡᱚᱢ ᱥᱮᱫᱟᱜ ᱴᱮᱵᱽ ᱠᱚ ᱵᱚᱸᱫᱚᱭ ᱢᱮ
+    .accesskey = e
+debugger-tab-close-all =
+    .label = ᱡᱷᱚᱛᱚ ᱴᱮᱵᱽ ᱠᱚ ᱵᱚᱸᱫᱚᱭ ᱢᱮ
+    .accesskey = a
+debugger-tab-unignore-source =
+    .label = ᱥᱨᱚᱛ ᱟᱞᱚᱮᱨᱮᱲ ᱜᱤᱰᱤ ᱟ
+    .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = ᱪᱚᱨᱚᱠ ᱪᱷᱟᱯᱟ ᱥᱨᱚᱛ
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -149,6 +190,12 @@ debugger-download-file =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = ᱥᱠᱨᱤᱯᱴ ᱚᱣᱚᱨᱨᱟᱭᱤᱰ ᱥᱮᱞᱮᱫ ᱢᱮ
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = ᱥᱠᱨᱤᱯᱴ ᱚᱣᱚᱨᱨᱟᱭᱤᱰ ᱚᱪᱚᱜᱽ ᱢᱮ
+    .accesskey = o
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
