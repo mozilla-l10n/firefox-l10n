@@ -1199,6 +1199,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = Buka Berkas
     .tooltiptext = Buka berkas
+toolbar-button-new-private-window-without-shortcut =
+    .label = Jendela Mode Pribadi Baru
+    .tooltiptext = Buka jendela Penjelajahan Pribadi baru
+toolbar-button-history-without-shortcut =
+    .label = Riwayat
+    .tooltiptext = Tampilkan riwayat Anda
+toolbar-button-find-without-shortcut =
+    .label = Temukan
+    .tooltiptext = Temukan di laman ini
+toolbar-button-developer-without-shortcut =
+    .label = Pengembang
+    .tooltiptext = Buka Alat pengembang web
+toolbar-button-zoom-out-without-shortcut =
+    .label = Perkecil
+    .tooltiptext = Perkecil
+toolbar-button-zoom-reset-without-shortcut-tooltip = Setel ulang tingkat perbesaran
+toolbar-button-zoom-in-without-shortcut =
+    .label = Perbesar
+    .tooltiptext = Perbesar
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
