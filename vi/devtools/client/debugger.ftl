@@ -160,6 +160,12 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Hiển thị trên cây
     .accesskey = r
+debugger-ignore-source =
+    .label = Bỏ qua nguồn
+    .accesskey = I
+debugger-unignore-source =
+    .label = Không bỏ qua nguồn
+    .accesskey = U
 
 ## Context menu of a source tab.
 
@@ -175,6 +181,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Đóng tất cả các thẻ
     .accesskey = c
+debugger-tab-unignore-source =
+    .label = Không bỏ qua nguồn
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = In đẹp mã nguồn
