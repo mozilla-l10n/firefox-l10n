@@ -29,6 +29,25 @@ a11y-role-tab = tabbere
 a11y-role-term = helmere
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = ciforgol
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = yiylo gallol binndi
+a11y-role-alert = jeertino
+a11y-role-alert-dialog = kaaldol jeertino
+a11y-role-article = winndannde
+a11y-role-document = fiilannde
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = natal
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = tiitoonde
+a11y-role-log = log
+a11y-role-marquee = markiire
+a11y-role-math = hiisiwal
+a11y-role-note = ciifol
+a11y-role-status = ngonka jaaɓnirgal
+a11y-role-timer = limtorde
+a11y-role-tooltip = humpitere
+a11y-role-separator = ceerndirgal
+a11y-role-tab-panel = alluwal tabbe
 
 ## Values reported to accessibility clients.
 
