@@ -195,6 +195,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Отмятане на страницата ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Промяна на отметка
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Отмятане на страницата
 urlbar-split-view-button =
     .aria-label = Преглеждане на два раздела в един прозорец
     .tooltiptext = Преглеждане на два раздела в един прозорец
@@ -909,6 +916,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Отваряне на картина в картина ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Затваряне на картина в картината ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Отваряне на картина в картина
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Затваряне на картина в картината
 picture-in-picture-panel-header = Картина в картината
 picture-in-picture-panel-headline = Този уебсайт не препоръчва картина в картина
 picture-in-picture-panel-body = Видеоклиповете може да не се показват според очакванията на разработчика, докато картина в картината е включена.
