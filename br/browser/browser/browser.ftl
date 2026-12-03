@@ -1021,6 +1021,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Moullañ
     .tooltiptext = Moullañ ar bajenn-mañ… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Moullañ
+    .tooltiptext = Moullañ ar bajenn-mañ…
 navbar-home =
     .label = D'ar gêr
     .tooltiptext = Pennbajenn { -brand-short-name }
