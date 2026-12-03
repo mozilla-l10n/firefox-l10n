@@ -29,6 +29,10 @@ a11y-role-tab = ట్యాబ్
 a11y-role-term = పదం
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = నిర్వచనం
+a11y-role-alert = అప్రమత్తత
+a11y-role-alert-dialog = హెచ్చరిక డైలాగు
+a11y-role-article = వ్యాసం
+a11y-role-document = పత్రం
 
 ## Values reported to accessibility clients.
 
