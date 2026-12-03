@@ -40,3 +40,10 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Hotovo za { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Celkový čas potřebný pro načtení všech požadavků
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-save-response-as =
+    .label = Uložit odpověď jako
+    .accesskey = u
