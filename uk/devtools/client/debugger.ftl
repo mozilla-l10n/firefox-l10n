@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Не ігнорувати рядки
     .accesskey = е
+debugger-editor-jump-to-generated-location =
+    .label = Перейти в розташування згенеровано
+    .accesskey = й
+debugger-editor-jump-to-original-location =
+    .label = Перейти в розташування оригінал
+    .accesskey = й
 debugger-editor-add-watch-expression =
     .label = Додати вираз для відстеження
     .accesskey = ж
@@ -166,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Не ігнорувати джерело
     .accesskey = Н
+debugger-download-file =
+    .label = Завантажити файл
+    .accesskey = З
 
 ## Context menu of a source tab.
 
@@ -184,6 +193,10 @@ debugger-tab-close-all =
 debugger-tab-unignore-source =
     .label = Не ігнорувати джерело
     .accesskey = І
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Структурний друк джерела
+    .accesskey = т
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
