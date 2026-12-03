@@ -20,6 +20,9 @@
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-remove-log-point =
+    .label = Убрать логирование
+    .accesskey = б
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -53,6 +56,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Копировать исходный текст
+    .accesskey = в
 debugger-copy-source-uri =
     .label = Копировать URI исходника
     .accesskey = и
@@ -73,6 +79,18 @@ debugger-source-tree-add-override =
 debugger-source-tree-remove-override =
     .label = Удалить переопределение скрипта
     .accesskey = а
+debugger-source-tree-collapse-all =
+    .label = Свернуть всё
+    .accesskey = С
+debugger-source-tree-expand-all =
+    .label = Развернуть всё
+    .accesskey = Р
+debugger-source-tree-set-directory-root =
+    .label = Установить корневой каталог
+    .accesskey = ь
+debugger-source-tree-remove-directory-root =
+    .label = Удалить корневой каталог
+    .accesskey = У
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
