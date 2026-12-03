@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] അടച്ച ടാബുകളെ വീണ്ടും തുറക്കുക
         }
     .accesskey = ത
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = കുത്തനെയായ ടാബുക്രമം തുടങ്ങിവയ്ക്കുക
+    .accesskey = ക
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = കുത്തനെയായ ടാബുക്രമം അണക്കുക
+    .accesskey = ക
+toolbar-context-customize-sidebar2 =
+    .label = അണിവക്കം ഇഷ്ടാനുസൃതമാക്കുക
+    .accesskey = അ
 toolbar-context-turn-on-vertical-tabs =
     .label = കുത്തനെയായ ടാബുക്രമം തുടങ്ങിവയ്ക്കുക
 toolbar-context-turn-off-vertical-tabs =
