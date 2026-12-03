@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = Иди на претходну страницу ({ $shortcut })
 toolbar-button-back-3 =
     .label = Назад
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Иди на претходну страницу
+    .aria-label = Назад
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Иди на претходну страницу
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Иди на следећу страницу ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Напред
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Иди на следећу страницу
+    .aria-label = Напред
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Иди на следећу страницу
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -357,6 +375,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Повежите ур
 main-context-menu-use-saved-password =
     .label = Користи сачувану лозинку
     .accesskey = К
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Користи { -relay-brand-short-name } маскирање е-поште
     .accesskey = е

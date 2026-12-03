@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Врати затворене језичке
         }
     .accesskey = В
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Укључи усправне језичке
+    .accesskey = У
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Искључи усправне језичке
+    .accesskey = И
+toolbar-context-customize-sidebar2 =
+    .label = Прилагоди бочну површ
+    .accesskey = П
 toolbar-context-turn-on-vertical-tabs =
     .label = Укључи усправне језичке
 toolbar-context-turn-off-vertical-tabs =

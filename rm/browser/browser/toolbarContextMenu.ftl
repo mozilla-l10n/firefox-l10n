@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Reavrir ils tabs serrads
         }
     .accesskey = a
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Activar ils tabs verticals
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Deactivar ils tabs verticals
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Persunalisar la trav laterala
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Activar ils tabs verticals
 toolbar-context-turn-off-vertical-tabs =

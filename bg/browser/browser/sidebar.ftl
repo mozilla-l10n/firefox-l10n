@@ -71,6 +71,27 @@ sidebar-context-menu-manage-extension =
     .label = Управление на разширението
 sidebar-context-menu-report-extension =
     .label = Докладване на разширението
+sidebar-context-menu-open-in-tab2 =
+    .label = Отваряне в нов раздел
+    .accesskey = н
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Отворяне в нов изолиран раздел
+    .accesskey = и
+sidebar-context-menu-open-in-window2 =
+    .label = Отваряне в прозорец
+    .accesskey = О
+sidebar-context-menu-open-in-private-window2 =
+    .label = Отваряне в поверителен прозорец
+    .accesskey = р
+sidebar-context-menu-forget-site2 =
+    .label = Изчистване на всички данни за уебсайт…
+    .accesskey = И
+sidebar-context-menu-bookmark-tab2 =
+    .label = Отмятане на раздела…
+    .accesskey = т
+sidebar-context-menu-copy-link2 =
+    .label = Копиране на препратката
+    .accesskey = к
 sidebar-context-menu-open-in-tab =
     .label = Отваряне в нов раздел
 sidebar-context-menu-open-in-container-tab =
@@ -93,6 +114,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Персонализиране на страничната лента
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Затваряне на раздела на { $deviceName }
+    .accesskey = З
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Затваряне на раздела на { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -111,11 +137,36 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Изтриване
+sidebar-history-context-menu-delete-page-3 =
+    .label = Изтриване на страницата от историята
+    .accesskey = И
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Отмятане на страница…
+    .accesskey = м
+sidebar-history-context-menu-delete-pages2 =
+    .label = Изтриване на страници от История
+    .accesskey = И
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Изтриване
+    .accesskey = з
 
 ## Labels for sidebar bookmarks context menu items
 
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Изтриване
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Изтриване
+    .accesskey = з
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -176,6 +227,9 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Затваряне
 
+## Labels for sidebar bookmarks panel folder names.
+
+
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Приспособяване на страничната лента
@@ -217,6 +271,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Странични ленти
     .tooltiptext = Скриване на страничната лента ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Разгъване на страничната лента
+    .label = Странични ленти
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Свиване на страничната лента
+    .label = Странични ленти
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Показване на страничната лента
+    .label = Странични ленти
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Скриване на страничната лента
+    .label = Странични ленти
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

@@ -32,6 +32,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Začinjene rajtarki znowa wočinić
         }
     .accesskey = Z
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Wertikalne rajtarki wužiwać
+    .accesskey = W
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Wertikalne rajtarki njewužiwać
+    .accesskey = W
+toolbar-context-customize-sidebar2 =
+    .label = Bóčnicu přiměrić
+    .accesskey = B
 toolbar-context-turn-on-vertical-tabs =
     .label = Wertikalne rajtarki wužiwać
 toolbar-context-turn-off-vertical-tabs =

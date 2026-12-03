@@ -82,6 +82,27 @@ sidebar-context-menu-manage-extension =
     .label = จัดการส่วนขยาย
 sidebar-context-menu-report-extension =
     .label = รายงานส่วนขยาย
+sidebar-context-menu-open-in-tab2 =
+    .label = เปิดในแท็บใหม่
+    .accesskey = ใ
+sidebar-context-menu-open-in-container-tab2 =
+    .label = เปิดในแท็บแยกข้อมูลใหม่
+    .accesskey = ย
+sidebar-context-menu-open-in-window2 =
+    .label = เปิดในหน้าต่างใหม่
+    .accesskey = ห
+sidebar-context-menu-open-in-private-window2 =
+    .label = เปิดในหน้าต่างส่วนตัวใหม่
+    .accesskey = ส
+sidebar-context-menu-forget-site2 =
+    .label = ล้างข้อมูลทั้งหมดสำหรับเว็บไซต์…
+    .accesskey = ล
+sidebar-context-menu-bookmark-tab2 =
+    .label = เพิ่มที่คั่นหน้าสำหรับแท็บ…
+    .accesskey = ท
+sidebar-context-menu-copy-link2 =
+    .label = คัดลอกลิงก์
+    .accesskey = ค
 sidebar-context-menu-open-in-tab =
     .label = เปิดในแท็บใหม่
 sidebar-context-menu-open-in-container-tab =
@@ -104,6 +125,11 @@ sidebar-context-menu-customize-sidebar =
     .label = ปรับแต่งแถบข้าง
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = ปิดแท็บบน { $deviceName }
+    .accesskey = ป
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = ปิดแท็บบน { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -119,6 +145,15 @@ sidebar-history-context-menu-bookmark-page =
     .label = เพิ่มที่คั่นหน้าสำหรับหน้า…
 sidebar-history-context-menu-delete-pages =
     .label = ลบหน้าออกจากประวัติ
+sidebar-history-context-menu-delete-page-3 =
+    .label = ลบหน้าจากประวัติ
+    .accesskey = ล
+sidebar-history-context-menu-bookmark-page2 =
+    .label = เพิ่มที่คั่นหน้าสำหรับหน้า…
+    .accesskey = ท
+sidebar-history-context-menu-delete-pages2 =
+    .label = ลบหน้าออกจากประวัติ
+    .accesskey = ล
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -128,6 +163,24 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = ลบที่คั่นหน้า
 sidebar-bookmarks-context-menu-delete-separator =
     .label = ลบ
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = แก้ไขที่คั่นหน้า…
+    .accesskey = แ
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = ลบที่คั่นหน้า
+    .accesskey = ล
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = ลบ
+    .accesskey = บ
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -265,6 +318,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = แถบข้าง
     .tooltiptext = ซ่อนแถบข้าง ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = ขยายแถบข้าง
+    .label = แถบข้าง
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = ยุบแถบข้าง
+    .label = แถบข้าง
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = แสดงแถบข้าง
+    .label = แถบข้าง
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = ซ่อนแถบข้าง
+    .label = แถบข้าง
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

@@ -83,6 +83,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = ({ $shortcut }) পাতাটি বুকমার্ক করুন
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = এই বুকমার্কটি সম্পাদনা
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext =  পাতাটি বুকমার্ক করুন
 
 ## URLbar context menu
 
@@ -427,6 +434,35 @@ toolbar-button-paste =
     .label = প্রতিলেপন
     .tooltiptext = প্রতিলেপন ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = পাতা সংরক্ষণ করুন
+    .tooltiptext = এই পাতা সংরক্ষণ করুন
+toolbar-button-open-file-without-shortcut =
+    .label = ফাইল খুলুন
+    .tooltiptext = একটি ফাইল খুলুন
+toolbar-button-new-private-window-without-shortcut =
+    .label = নতুন ব্যক্তিগত উইন্ডো
+    .tooltiptext = একটি নতুন ব্যক্তিগত ব্রাউজিং উইন্ডো খুলুন
+toolbar-button-history-without-shortcut =
+    .label = ইতিহাস
+    .tooltiptext = আপনার ইতিহাস প্রদর্শন করুন
+toolbar-button-find-without-shortcut =
+    .label = অনুসন্ধান করুন
+    .tooltiptext = এই ফাইলে খুঁজুন
+toolbar-button-developer-without-shortcut =
+    .label = ডেভেলপার
+    .tooltiptext = ডেভলপার টুলসমূহ খুলুন
+toolbar-button-zoom-out-without-shortcut =
+    .label = ছোট আকারে প্রদর্শন
+    .tooltiptext = ছোট আকারে প্রদর্শন
+toolbar-button-zoom-reset-without-shortcut-tooltip = পুনরায় সেট করুন জুম লেভেলে
+toolbar-button-zoom-in-without-shortcut =
+    .label = বড় আকারে প্রদর্শন
+    .tooltiptext = বড় আকারে প্রদর্শন
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -528,6 +564,11 @@ navbar-downloads =
 navbar-print =
     .label = মুদ্রণ
     .tooltiptext = এই পাতাটি মুদ্রণ করুন… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = মুদ্রণ
+    .tooltiptext = এই পাতাটি মুদ্রণ করুন…
 navbar-home =
     .label = নীড়
     .tooltiptext = { -brand-short-name } নীড় পাতা

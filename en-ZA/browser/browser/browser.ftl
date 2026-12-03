@@ -40,6 +40,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Bookmark this page ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Edit this bookmark
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Bookmark this page
 
 ## URLbar context menu
 
@@ -319,6 +326,35 @@ toolbar-button-paste =
     .label = Paste
     .tooltiptext = Paste ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = Save Page
+    .tooltiptext = Save this page
+toolbar-button-open-file-without-shortcut =
+    .label = Open File
+    .tooltiptext = Open a file
+toolbar-button-new-private-window-without-shortcut =
+    .label = New Private Window
+    .tooltiptext = Open a new Private Browsing window
+toolbar-button-history-without-shortcut =
+    .label = History
+    .tooltiptext = Show your history
+toolbar-button-find-without-shortcut =
+    .label = Find
+    .tooltiptext = Find in this page
+toolbar-button-developer-without-shortcut =
+    .label = Developer
+    .tooltiptext = Open Web developer tools
+toolbar-button-zoom-out-without-shortcut =
+    .label = Zoom out
+    .tooltiptext = Zoom out
+toolbar-button-zoom-reset-without-shortcut-tooltip = Reset zoom level
+toolbar-button-zoom-in-without-shortcut =
+    .label = Zoom in
+    .tooltiptext = Zoom in
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -407,6 +443,11 @@ navbar-downloads =
 navbar-print =
     .label = Print
     .tooltiptext = Print this page… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Print
+    .tooltiptext = Print this page…
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string

@@ -1,0 +1,70 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Actions provided to accessibility clients such as screen readers. They are
+## exposed as the localized names of the actions that can be performed on an
+## element.
+
+a11y-action-jump = कूदें
+a11y-action-press = दबायें
+a11y-action-check = जांचें
+a11y-action-uncheck = अनचेक करें
+a11y-action-select = चुनें
+a11y-action-open = खोलें
+a11y-action-close = बंद करें
+a11y-action-switch = बदलें
+a11y-action-click = क्लिक
+a11y-action-collapse = समेटें
+a11y-action-expand = विस्तार करें
+a11y-action-activate = सक्रिय करें
+a11y-action-cycle = चक्र
+
+## These messages are reported by accessibility clients such as screen readers to
+## indicate landmarks, which are significant sections of a document to which
+## users might want to navigate quickly. See this page for more information:
+## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
+
+a11y-landmark-main = मुख्य
+a11y-landmark-navigation = संचरण
+a11y-landmark-search = खोजें
+
+## Role descriptions spoken by screen readers on macOS (VoiceOver).
+
+# The role description for the web content area.
+a11y-role-html-content = HTML अंतर्वस्तु
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = ऐप्लिकेशन
+# The role description for a tab button.
+a11y-role-tab = टैब
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = शब्द
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = परिभाषा
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = पाठ क्षेत्र खोजें
+a11y-role-alert = चेतावनी
+a11y-role-alert-dialog = चेतावनी संवाद
+a11y-role-article = आलेख
+a11y-role-document = दस्तावेज़
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = चित्र
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = शीर्षक
+a11y-role-log = लॉग
+a11y-role-marquee = मार्की
+a11y-role-math = गणित
+a11y-role-note = नोट
+a11y-role-status = अनुप्रयोग स्थिति
+a11y-role-timer = टाइमर
+a11y-role-tooltip = टूलटिप
+a11y-role-separator = विलगावक
+a11y-role-tab-panel = टैब पटल
+# The role description for the HTML details element.
+a11y-role-details = विवरण
+# The role description for the HTML summary element.
+a11y-role-summary = सारांश
+
+## Values reported to accessibility clients.
+

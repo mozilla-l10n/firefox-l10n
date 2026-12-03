@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = དྲ་ངོས་ཤིག་ཕྱིར་ལོག ({ $shortcut })
 toolbar-button-back-3 =
     .label = ཕྱིར་ལོག
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = དྲ་ངོས་ཤིག་ཕྱིར་ལོག
+    .aria-label = ཕྱིར་ལོག
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = དྲ་ངོས་ཤིག་ཕྱིར་ལོག
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = དྲ་ངོས་ཤིག་མདུན་སྐྱོད ({ $shortcut })
 toolbar-button-forward-3 =
     .label = མདུན་སྐྱོད
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = དྲ་ངོས་ཤིག་མདུན་སྐྱོད
+    .aria-label = མདུན་སྐྱོད
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = དྲ་ངོས་ཤིག་མདུན་སྐྱོད
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -103,6 +121,9 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = བསྐྱར་འཇུག
+
+## Account toolbar Button
+
 
 ## Save Page
 
@@ -210,6 +231,9 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = གློག་ཡིག་བརྒྱུད་ནས་སྒྲ་སྐུར་བ…
     .accesskey = a
+
+##
+
 
 ##
 

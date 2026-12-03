@@ -237,6 +237,11 @@ tabbrowser-manager-close-tab =
 tabbrowser-manager-closed-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Закрыта
+# .aria-description is read by screen readers after the tab group's name.
+tabbrowser-manager-current-window-tab-group-expanded =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Актыўнае акно
+    .aria-description = { $tabGroupName } — Група картак
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Актыўнае акно

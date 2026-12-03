@@ -43,3 +43,69 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = النهاية: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = مجمل الوقت اللازم لتحميل جميع الطلبات
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = انسخ المسار
+    .accesskey = س
+network-request-list-copy-url-params =
+    .label = انسخ معاملات المسار
+    .accesskey = خ
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = انسخ بيانات { $method }
+    .accesskey = ت
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = انسخ ك‍ cURL
+    .accesskey = ن
+network-request-list-copy-request-headers =
+    .label = انسخ ترويسات الطلب
+    .accesskey = ط
+network-request-list-copy-response-headers =
+    .label = انسخ ترويسات الرد
+    .accesskey = د
+network-request-list-copy-response =
+    .label = انسخ الرد
+    .accesskey = ا
+network-request-list-copy-image-as-data-uri =
+    .label = انسخ الصورة كمعرّف بيانات
+    .accesskey = ع
+network-request-list-copy-all-as-har =
+    .label = انسخ الكل ك‍ HAR
+    .accesskey = ك
+network-request-list-save-all-as-har =
+    .label = احفظ الكل ك‍ HAR
+    .accesskey = ف
+# Resends the request immediately.
+network-request-list-resend =
+    .label = أعِد الإرسال
+    .accesskey = س
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = حرّره وأعد إرساله
+    .accesskey = ح
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = احجب المسار
+    .accesskey = ا
+network-request-list-unblock-url =
+    .label = ارفع حجب المسار
+    .accesskey = ا
+network-request-list-open-in-new-tab =
+    .label = افتح في لسان جديد
+    .accesskey = ل
+network-request-list-open-in-debugger =
+    .label = افتح في المنقّح
+    .accesskey = ق
+network-request-list-open-in-style-editor =
+    .label = افتح في محرر الأنماط
+    .accesskey = ن
+network-request-list-start-performance-analysis =
+    .label = ابدأ تحليل الأداء…
+    .accesskey = ء

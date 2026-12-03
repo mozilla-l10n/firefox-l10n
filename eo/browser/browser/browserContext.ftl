@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = Unu paĝo malantaŭen ({ $shortcut })
 toolbar-button-back-3 =
     .label = Malantaŭen
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Unu paĝo malantaŭen
+    .aria-label = Malantaŭen
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Unu paĝo malantaŭen
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Unu paĝo antaŭen ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Antaŭen
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Unu paĝo antaŭen
+    .aria-label = Antaŭen
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Unu paĝo antaŭen
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -381,6 +399,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Konektu aparaton por 
 main-context-menu-use-saved-password =
     .label = Uzi konservitan pasvorton
     .accesskey = p
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Uzi retpoŝtan maskon de { -relay-brand-short-name }
     .accesskey = r

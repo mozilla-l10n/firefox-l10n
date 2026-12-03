@@ -31,6 +31,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Obnoviť zatvorené karty
         }
     .accesskey = b
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Zapnúť vertikálne karty
+    .accesskey = Z
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Vypnúť vertikálne karty
+    .accesskey = V
+toolbar-context-customize-sidebar2 =
+    .label = Prispôsobiť bočný panel
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Zapnúť vertikálne karty
 toolbar-context-turn-off-vertical-tabs =

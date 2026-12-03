@@ -58,6 +58,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Chia sẻ…
     .accesskey = h
+
+##
+
 urlbar-identity-button =
     .aria-label = Xem thông tin trang
 
@@ -138,14 +141,6 @@ urlbar-result-menu-show-less-frequently3 = Hiển thị ít thường xuyên hơ
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = Không hiển thị đề xuất về thời tiết
     .accesskey = n
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Báo cáo vị trí không chính xác
-urlbar-result-menu-show-less-frequently2 = Hiển thị ít thường xuyên hơn
-urlbar-result-menu-dont-show-weather-suggestions2 = Không hiển thị đề xuất về thời tiết
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -250,6 +245,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Đánh dấu trang này ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Chỉnh sửa dấu trang này
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Đánh dấu trang này
 urlbar-split-view-button =
     .aria-label = Chế độ chia cửa sổ
     .tooltiptext = Chế độ chia cửa sổ
@@ -768,6 +770,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Được tài trợ
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Hỏi
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -832,8 +839,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Không hiển thị những đề x
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Không hiển thị đề xuất thị trường
     .accesskey = n
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Không hiển thị đề xuất thị trường
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Không hiển thị những đề xuất này
 # This string is shown in the result menu.
@@ -1085,9 +1090,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = Không hiển thị các tìm kiếm thịnh hành
     .accesskey = n
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Không hiển thị các tìm kiếm thịnh hành
-    .accesskey = K
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Không hiển thị các tìm kiếm thịnh hành
     .accesskey = K
@@ -1112,6 +1114,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Mở hình trong hình ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Đóng hình trong hình ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Mở hình trong hình
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Đóng hình trong hình
 picture-in-picture-panel-header = Hình trong hình
 picture-in-picture-panel-headline = Trang web này không khuyến nghị hình trong hình
 picture-in-picture-panel-body = Video có thể không hiển thị như ý định của nhà phát triển khi hình trong hình được bật.
@@ -1306,6 +1315,35 @@ toolbar-button-paste =
     .label = Dán
     .tooltiptext = Dán ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = Lưu trang
+    .tooltiptext = Lưu trang này
+toolbar-button-open-file-without-shortcut =
+    .label = Mở tập tin
+    .tooltiptext = Mở một tập tin
+toolbar-button-new-private-window-without-shortcut =
+    .label = Cửa sổ riêng tư mới
+    .tooltiptext = Mở một cửa sổ duyệt web riêng tư mới
+toolbar-button-history-without-shortcut =
+    .label = Lịch sử
+    .tooltiptext = Hiển thị lịch sử của bạn
+toolbar-button-find-without-shortcut =
+    .label = Tìm
+    .tooltiptext = Tìm trong trang này
+toolbar-button-developer-without-shortcut =
+    .label = Nhà phát triển
+    .tooltiptext = Mở công cụ nhà phát triển Web
+toolbar-button-zoom-out-without-shortcut =
+    .label = Thu nhỏ
+    .tooltiptext = Thu nhỏ
+toolbar-button-zoom-reset-without-shortcut-tooltip = Đặt lại mức độ thu phóng
+toolbar-button-zoom-in-without-shortcut =
+    .label = Phóng to
+    .tooltiptext = Phóng to
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1435,6 +1473,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1449,6 +1490,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = In
     .tooltiptext = In trang này… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = In
+    .tooltiptext = In trang này…
 navbar-home =
     .label = Trang chủ
     .tooltiptext = { -brand-short-name } Trang Chủ
@@ -1686,6 +1732,13 @@ file-picker-crashed-open = Không thể mở hộp thoại tập tin Windows. Kh
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Hộp thoại tập tin Windows đã bị lỗi. Tập tin sẽ được lưu vào { $path }.
 file-picker-crashed-save-nowhere = Hộp thoại tập tin Windows đã bị lỗi. Không tìm thấy thư mục mặc định; tập tin sẽ không được lưu.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Hiển thị trong thư mục
     .accessKey = F
@@ -1781,6 +1834,9 @@ trustpanel-blocker-see-trackers-button = Xem các trình theo dõi
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Trình chống theo dõi cho { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.

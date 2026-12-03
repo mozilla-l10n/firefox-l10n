@@ -53,6 +53,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Moherakuã…
     .accesskey = h
+
+##
+
 urlbar-identity-button =
     .aria-label = Ehecha marandu ko tenda pegua
 
@@ -133,14 +136,6 @@ urlbar-result-menu-show-less-frequently3 = Ehechauka sa’ive eikóvo
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = Ani ehechauka je’epy arapytu rehegua
     .accesskey = n
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Emombe’u tendaite oĩ’ỹha
-urlbar-result-menu-show-less-frequently2 = Ehechauka sa’ive eikóvo
-urlbar-result-menu-dont-show-weather-suggestions2 = Ani ehechauka je’epy arapytu rehegua
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -245,6 +240,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Kuatiarogue ({ $shortcut }) mbojoapy
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Ko techaukaha mbosako’i
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Kuatiarogue  mbojoapy
 urlbar-split-view-button =
     .aria-label = Jehecha vorepyre
     .tooltiptext = Jehecha vorepyre
@@ -767,6 +769,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Ykekopyre
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Porandu
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -843,8 +850,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Ani ehechauka ko’ã ñemoñe’�
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Ani ehechauka ñemoñe’ẽ ñemuhagua
     .accesskey = n
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Ani ehechauka ñemoñe’ẽ ñemuhagua
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Ani ehechauka ko’ã ñemoñe’ẽ
 # This string is shown in the result menu.
@@ -1095,9 +1100,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = Anive ehechauka jeheka ojehayhuvéva
     .accesskey = n
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Anive ehechauka jeheka ojehayhuvéva
-    .accesskey = D
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Anive ehechauka jeheka ojehayhuvéva
     .accesskey = D
@@ -1122,6 +1124,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Embojuruja Picture-in-Picture ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Emboty Picture-in-Picture ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Embojuruja Picture-in-Picture
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Emboty Picture-in-Picture
 picture-in-picture-panel-header = Picture-in-picture
 picture-in-picture-panel-headline = Ko ñanduti renda noikuave’ẽi Picture-in-Picture
 picture-in-picture-panel-body = Ikatuhína ta’ãngamýi ndojehechái mboguatahára oipotaháicha Picture-in-Picture hendy aja.
@@ -1316,6 +1325,35 @@ toolbar-button-paste =
     .label = Mboja
     .tooltiptext = Mboja ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = Kuatiarogue ñongatu
+    .tooltiptext = Ko kuatiarogue ñongatu
+toolbar-button-open-file-without-shortcut =
+    .label = Marandurendápe jeike
+    .tooltiptext = Marandurendápe jeike
+toolbar-button-new-private-window-without-shortcut =
+    .label = Ovetã ñemi pyahu
+    .tooltiptext = Ovetã pyahu kundaha ñemíme jeike
+toolbar-button-history-without-shortcut =
+    .label = Tembiasakue
+    .tooltiptext = Tembiasakue jehechauka
+toolbar-button-find-without-shortcut =
+    .label = Eheka
+    .tooltiptext = Ejuhu ko kuatiaroguépe
+toolbar-button-developer-without-shortcut =
+    .label = Mboguatahára
+    .tooltiptext = Ñandutípe jeike tembiporu mboguatahápe
+toolbar-button-zoom-out-without-shortcut =
+    .label = Momichĩ
+    .tooltiptext = Momichĩ
+toolbar-button-zoom-reset-without-shortcut-tooltip = Mbotuichakue  moñepyrũjey
+toolbar-button-zoom-in-without-shortcut =
+    .label = Mbotuicha
+    .tooltiptext = Mbotuicha
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1449,6 +1487,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1463,6 +1504,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Mbokuatia
     .tooltiptext = Embokuatia ko kuatiarogue… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Mbokuatia
+    .tooltiptext = Embokuatia ko kuatiarogue…
 navbar-home =
     .label = Ñepyrũ
     .tooltiptext = Kuatiarogue ñepyrũ { -brand-short-name } mba’éva
@@ -1693,6 +1739,13 @@ file-picker-crashed-open = Marandurenda ñemongetaha Windows pegua ndoikói. Ndo
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Marandurenda ñemongetaha Windows pegua ndoikói. Marandurenda ohóta { $path }-pe.
 file-picker-crashed-save-nowhere = Marandurenda ñemongetaha Windows ndoikói. Ndojejuhúi marandurenda ypyguáva; marandurenda noñeñongatumo’ãi.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Ehechauka ñongatuhápe
     .accessKey = F
@@ -1775,6 +1828,9 @@ trustpanel-blocker-see-trackers-button = Ehecha tapykuehoha
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Tapykuehoha mo’ãha { $host }-pe g̃uarã
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1884,12 +1940,18 @@ trustpanel-blocker-section-header2 =
        *[other] <span data-l10n-name="count">{ $count }</span> Tapykuehohaita ojejoko ko tendápe
     }
 
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.
 
 trustpanel-site-issue-step-extensions = Jepysokue
 trustpanel-site-issue-step-vpn = VPN juajupyre
+
+##  $count (String): the number of trackers blocked.
+
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

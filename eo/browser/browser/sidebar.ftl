@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Administri etendaĵon
 sidebar-context-menu-report-extension =
     .label = Denunci etendaĵon
+sidebar-context-menu-open-in-tab2 =
+    .label = Malfermi en nova langeto
+    .accesskey = M
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Malfermi en nova inga langeto
+    .accesskey = n
+sidebar-context-menu-open-in-window2 =
+    .label = Malfermi en nova fenestro
+    .accesskey = f
+sidebar-context-menu-open-in-private-window2 =
+    .label = Malfermi en nova privata fenestro
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Viŝi ĉiujn datumojn por retejo…
+    .accesskey = V
+sidebar-context-menu-bookmark-tab2 =
+    .label = Aldoni langeton al legosignoj…
+    .accesskey = l
+sidebar-context-menu-copy-link2 =
+    .label = Kopii ligilon
+    .accesskey = l
 sidebar-context-menu-open-in-tab =
     .label = Malfermi en nova langeto
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Personecigi la flankan strion
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Fermi langeton en { $deviceName }
+    .accesskey = F
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Fermi langeton en { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Forigi
+sidebar-history-context-menu-delete-page-3 =
+    .label = Forigu paĝon el la historio
+    .accesskey = F
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Aldoni paĝon al legosignoj…
+    .accesskey = p
+sidebar-history-context-menu-delete-pages2 =
+    .label = Forigi paĝojn el la historio
+    .accesskey = F
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Forigi
+    .accesskey = F
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Forigi legosignon
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Forigi
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Modifi legosignon…
+    .accesskey = l
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Forigi legosignon
+    .accesskey = l
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Forigi
+    .accesskey = F
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Fermi langeton
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Fermi langeton
+    .accesskey = F
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Ordigi laŭ
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Taba ordo
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Ĵuse aktivaj
+    .accesskey = Ĵ
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Taba ordo
@@ -328,6 +389,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Flankaj strioj
     .tooltiptext = Kaŝi flankan strion ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Malfaldi flankan strion
+    .label = Flankaj strioj
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Faldi flankan strion
+    .label = Flankaj strioj
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Montri flankan strion
+    .label = Flankaj strioj
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Kaŝi flankan strion
+    .label = Flankaj strioj
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

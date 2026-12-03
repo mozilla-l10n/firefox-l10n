@@ -22,8 +22,23 @@ sidebar-history-delete =
 sidebar-history-sort-option-date =
     .label = తేదీ
 
+## Labels for sidebar search
+
+
+## Labels for sidebar customize panel
+
+
 ## Labels for sidebar context menu items
 
+sidebar-context-menu-open-in-window2 =
+    .label = కొత్త కిటికీలో తెరువు
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = కొత్త అంతరంగిక కిటికీలో తెరువు
+    .accesskey = P
+sidebar-context-menu-copy-link2 =
+    .label = లంకెను కాపీచేయి
+    .accesskey = L
 sidebar-context-menu-open-in-window =
     .label = కొత్త కిటికీలో తెరువు
 sidebar-context-menu-open-in-private-window =
@@ -31,10 +46,25 @@ sidebar-context-menu-open-in-private-window =
 sidebar-context-menu-copy-link =
     .label = లంకెను కాపీచేయి
 
+## Labels for sidebar history context menu items
+
+
 ## Labels for sidebar bookmarks context menu items
 
 sidebar-bookmarks-context-menu-delete-separator =
     .label = తొలగించు
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = తొలగించు
+    .accesskey = D
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -49,6 +79,15 @@ sidebar-menu-contextual-password-manager-label =
 sidebar-menu-more-tools-label =
     .label = మరిన్ని పనిముట్లు
 
+## Tooltips for sidebar menu items.
+
+
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-history-header =
@@ -60,6 +99,9 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = మూసివేయి
 
+## Labels for sidebar bookmarks panel folder names.
+
+
 ## Titles for sidebar menu panels.
 
 sidebar-history-title = చరిత్ర
@@ -69,3 +111,6 @@ sidebar-history-title = చరిత్ర
 show-sidebars =
     .label = పక్కపట్టీలు
     .tooltiptext = పక్కపట్టీలు చూపించు
+
+## Tooltips for the sidebar toolbar widget.
+

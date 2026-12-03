@@ -34,6 +34,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] أعِد فتح الألسنة المغلقة
         }
     .accesskey = ع
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = فعِّل الألسنة الرأسية
+    .accesskey = ف
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = عطّل الألسنة الرأسية
+    .accesskey = ع
+toolbar-context-customize-sidebar2 =
+    .label = تخصيص الشريط الجانبي
+    .accesskey = ت
 toolbar-context-turn-on-vertical-tabs =
     .label = فعِّل الألسنة الرأسية
 toolbar-context-turn-off-vertical-tabs =

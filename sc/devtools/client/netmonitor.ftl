@@ -37,3 +37,18 @@ network-menu-summary-transferred = { $formattedContentSize } / { $formattedTrans
 network-menu-summary-finish = Cumpletadu: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Tempus totale pro carrigare totu is rechestas
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = Bloca s’URL
+    .accesskey = B
+network-request-list-unblock-url =
+    .label = Isbloca s’URL
+    .accesskey = s
+network-request-list-open-in-new-tab =
+    .label = Aberi in ateruna ischeda
+    .accesskey = I

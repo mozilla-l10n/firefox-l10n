@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = Гузариш ба як саҳифа қафо ({ $shortcut })
 toolbar-button-back-3 =
     .label = Бозгашт
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Гузариш ба як саҳифа қафо
+    .aria-label = Бозгашт
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Гузариш ба як саҳифа қафо
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Гузариш ба як саҳифа пеш ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Гузариш ба пеш
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Гузариш ба як саҳифа пеш
+    .aria-label = Гузариш ба пеш
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Гузариш ба як саҳифа пеш
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -357,6 +375,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Пайваст кар
 main-context-menu-use-saved-password =
     .label = Истифода кардани ниҳонвожаи нигоҳдошташуда
     .accesskey = И
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Истифодаи ниқоби почтаи электронии «{ -relay-brand-short-name }»
     .accesskey = И

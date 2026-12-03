@@ -66,6 +66,27 @@ sidebar-context-menu-manage-extension =
     .label = Sýsla með forritsauka
 sidebar-context-menu-report-extension =
     .label = Kvarta yfir forritsauka
+sidebar-context-menu-open-in-tab2 =
+    .label = Opna í nýjum flipa
+    .accesskey = p
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Opna í nýjum sérefnisflipa
+    .accesskey = n
+sidebar-context-menu-open-in-window2 =
+    .label = Opna í nýjum glugga
+    .accesskey = n
+sidebar-context-menu-open-in-private-window2 =
+    .label = Opna í nýjum huliðsglugga
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Hreinsa öll gögn fyrir vefsvæði...
+    .accesskey = H
+sidebar-context-menu-bookmark-tab2 =
+    .label = Bókamerkja flipa…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = Afrita tengil
+    .accesskey = l
 sidebar-context-menu-open-in-tab =
     .label = Opna í nýjum flipa
 sidebar-context-menu-open-in-container-tab =
@@ -88,6 +109,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Sérsníða hliðarstiku
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Loka flipa á { $deviceName }
+    .accesskey = L
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Loka flipa á { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -103,6 +129,27 @@ sidebar-history-context-menu-bookmark-page =
     .label = Bókamerkja síðu…
 sidebar-history-context-menu-delete-pages =
     .label = Eyða síðum úr vafurferli
+sidebar-history-context-menu-delete-page-3 =
+    .label = Eyða síðu úr vafurferli
+    .accesskey = ð
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Bókamerkja síðu…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Eyða síðum úr vafurferli
+    .accesskey = ð
+
+## Labels for sidebar bookmarks context menu items
+
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -163,6 +210,9 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Loka
 
+## Labels for sidebar bookmarks panel folder names.
+
+
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Sérsníða hliðarstiku
@@ -203,6 +253,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Hliðarslá
     .tooltiptext = Fela hliðarstiku ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Fella út hliðarstikuna
+    .label = Hliðarslá
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Fella saman hliðarstikuna
+    .label = Hliðarslá
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Sýna hliðarstiku
+    .label = Hliðarslá
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Fela hliðarstiku
+    .label = Hliðarslá
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

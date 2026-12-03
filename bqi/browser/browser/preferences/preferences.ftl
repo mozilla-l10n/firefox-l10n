@@ -107,6 +107,24 @@ extension-controlling-privacy-containers = <img data-l10n-name="icon"/> <strong>
 # preferences are being controlled by an extension.
 extension-controlling-websites-content-blocking-all-trackers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> ای سامووݩ ن کونتورول اکونه.
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = <strong>{ $name }</strong> ای سامووݩ ن کونتورول اکونه.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> بلگه یل هامل ن اخو.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> ای سامووݩ ن کونتورول اکونه.
+
 ## Preferences UI Search Results
 
 search-results-header = نتیجه یل پیتینیڌن
@@ -168,6 +186,10 @@ warn-on-open-many-tabs =
 browser-containers-learn-more = قلوه دووسته بۊین
 startup-group =
     .label = ره وندن
+
+## Variables:
+##   $tabCount (number) - Number of tabs
+
 
 ##
 
@@ -409,6 +431,9 @@ support-get-help =
 support-share-ideas =
     .label = یک رسۊوی ایده یل وو منشڌا
 
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = قلوه دووسته بۊین
@@ -432,6 +457,9 @@ recommendations-group =
     .label = پؽشنهاڌا
 browsing-group =
     .label = گشتن
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = دسرسی پزیری
 preferences-default-zoom-select =
@@ -439,6 +467,9 @@ preferences-default-zoom-select =
 preferences-fonts-advanced-settings =
     .label = سامووا پؽش رئڌه
     .accesskey = A
+
+## General Section - Proxy
+
 
 ## Home Section
 
@@ -507,6 +538,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = وردنی ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = سفارشی کردن بلگه هووه
 home-custom-homepage-subpage =
     .heading = سفارشی کردن بلگه هووه
@@ -520,6 +554,9 @@ home-prefs-shortcuts-header =
     .label = ره نهنگا
 home-prefs-shortcuts-by-option-sponsored =
     .label = ره نهنگا هؽزگرووݩ
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-stories-header =
     .label = داستانا
 
@@ -657,6 +694,11 @@ sync-manage-account2 =
 ## $name (string) - Name used for Firefox account
 
 sync-signedin-unverified = { $email } تاییڌ نوابیڌه.
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -751,6 +793,9 @@ sync-connect-another-device = منپیز ی دسگا دیر
 sync-connect-another-device-2 =
     .label = منپیز ی دسگا دیر
 
+## Privacy Section
+
+
 ## Privacy Panel Settings
 
 # "Logins" is the former term for "Passwords". Users should find password settings
@@ -781,6 +826,9 @@ forms-primary-pw-learn-more-link = قلوه دووسته بۊین
 forms-master-pw-fips-desc = آلشت رزم شکست خرد
 forms-windows-sso-learn-more-link = قلوه دووسته بۊین
 forms-windows-sso-desc = هساوا ن من سامووا دسگا خوتووݩ دؽوۉداری کۊنین
+
+## Privacy Panel Settings
+
 
 ## OS Authentication dialog
 
@@ -942,6 +990,9 @@ content-blocking-fingerprinters = کلک نگارا
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = جا کلکا نشناخته وو مشکۊک
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 content-blocking-etp-standard-tcp-rollout-learn-more = قلوه دووسته بۊین
 content-blocking-warning-learn-how = قلوه دووسته بۊین
 content-blocking-baseline-uncheck-warning-dialog-ok-button = کۊر کردن رفع اشکالا
@@ -1097,6 +1148,9 @@ preferences-connection-link-button =
 desktop-folder-name = ری میزی
 downloads-folder-name = دانلودا
 
+## Appearance page
+
+
 ## AI controls page
 
 preferences-ai-controls-block-ai =
@@ -1161,3 +1215,9 @@ preferences-etp-custom-suspect-fingerprinting-protection-enabled =
     .label = جا کلکا مشکۊک
 preferences-etp-custom-suspect-fingerprinting-protection-enabled-context =
     .aria-label = جا کلکا مشکۊک
+
+## Warnings section
+
+
+## Referrals Section
+

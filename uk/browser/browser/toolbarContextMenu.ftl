@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[many] Відновити { $tabCount } закритих вкладок
         }
     .accesskey = В
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Увімкнути вертикальні вкладки
+    .accesskey = У
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Вимкнути вертикальні вкладки
+    .accesskey = В
+toolbar-context-customize-sidebar2 =
+    .label = Налаштувати бічну панель
+    .accesskey = Н
 toolbar-context-turn-on-vertical-tabs =
     .label = Увімкнути вертикальні вкладки
 toolbar-context-turn-off-vertical-tabs =

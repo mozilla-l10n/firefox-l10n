@@ -40,3 +40,57 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Pabeigts: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Total time needed to load all requests
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = Kopēt adresu
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Kopēt adresi parametrus
+    .accesskey = p
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Kopēt { $method } datus
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Kopēt kai cURL
+    .accesskey = c
+network-request-list-copy-request-headers =
+    .label = Kopēt pīprasiejuma golvenes
+    .accesskey = g
+network-request-list-copy-response-headers =
+    .label = Kopēt atbiļdis golvenes
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Kopēt atbiļdi
+    .accesskey = k
+network-request-list-copy-image-as-data-uri =
+    .label = Kopēt attālā datu adresu
+    .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = Kopēt vysu kai HAR
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = Saglobuot vysu kai HAR
+    .accesskey = H
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Lobuot i syuteit vēļreiz
+    .accesskey = L
+network-request-list-open-in-new-tab =
+    .label = Attaiseit jaunā cilnē
+    .accesskey = C
+network-request-list-open-in-debugger =
+    .label = Attaiseit atklaidōtōjā
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = Attaiseit stila redaktorā
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = Suokt veiktspiejis analizu...
+    .accesskey = A

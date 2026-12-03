@@ -103,6 +103,27 @@ extension-controlling-proxy-config = <img data-l10n-name ="icon"/> <strong>{ $na
 # <img data-l10n-name="menu-icon"/> will be replaced with Menu icon
 extension-controlled-enable = Iwakken ad tremdeḍ asiɣzef ddu ɣer <img data-l10n-name="addons-icon"/> n yizegraren deg wumuɣ n <img data-l10n-name="menu-icon"/>.
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = <strong>{ $name }</strong> issenqad aɣewwar-a.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> yesra accaren imagbaren.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> yessenqad aɣewwar-a.
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> issenqaden amek { -brand-short-name } iteqqen ɣer internet.
+
 ## Preferences UI Search Results
 
 search-results-header = Igmaḍ n unadi
@@ -388,6 +409,18 @@ update-in-progress-ok-button = &Kkes
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Kemmel
 
+## About Firefox
+
+
+## Firefox updates
+
+
+## Firefox support
+
+
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = Issin ugar
@@ -443,6 +476,12 @@ browsing-cfr-features =
 browsing-group =
     .label = Tunigin
 
+## Accessibility page
+
+
+## General Section - Proxy
+
+
 ## Home Section
 
 home-new-windows-tabs-header = Isfuyla d yiccaren imaynuten
@@ -491,6 +530,9 @@ home-homepage-new-tabs =
 home-prefs-homepage-extension-option =
     .label = Asiɣzef ({ $extension })
 
+## Custom Homepage subpage
+
+
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-content-header2 = Agbur { -firefox-home-brand-name }
@@ -502,6 +544,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Ismal i teskelseḍ neɣ wuɣur terziḍ
 home-prefs-shortcuts-by-option-sponsored =
     .label = Inegzumen yettwarefden
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Tiqsiḍin yelhan
 
@@ -577,6 +622,9 @@ search-engine-group =
 search-default-engine =
     .aria-label = Amsedday n unadi amezwer
 
+## Containers Section
+
+
 ## Account and sync
 
 sync-group-label =
@@ -627,6 +675,11 @@ sync-manage-account2 =
 
 sync-signedin-unverified = { $email } ur ittusenqed ara.
 sync-signedin-login-failure = Ma ulac aɣilif sesteb akken ad tkecmeḍ { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 
 ##
 
@@ -800,6 +853,9 @@ forms-windows-sso-learn-more-link = Issin ugar
 forms-windows-sso-desc = Sefrek imiḍanen deg yiɣewwaren n yibenk-ik·im
 windows-passkey-settings-label = Sefrek tisura n unekcum deg yiɣewwaren n unagraw
 
+## Privacy Panel Settings
+
+
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -958,6 +1014,9 @@ content-blocking-all-windows-tracking-content = Agbur yettwaseqdec i uḍfaṛ d
 content-blocking-all-cross-site-cookies = Meṛṛa inagan n tuqqna gar yismal
 content-blocking-cryptominers = Ikripṭuminaren
 content-blocking-fingerprinters = Idsilen umḍinen
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Ammesten asemday mgal inagan n tuqqna itegg talast i yinagan n tuqqna ɣef usmel ideg telliḍ, ineḍfaren ur ssawaḍen ara ad ak·akem-ḍefren seg usmel ɣer wayeḍ.
 content-blocking-etp-standard-tcp-rollout-learn-more = Issin ugar
@@ -1127,12 +1186,30 @@ preferences-doh-manage-exceptions =
     .label = Sefrek tisuraf
     .accesskey = f
 
+## Connection and software security section
+
+
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Tanarit
 downloads-folder-name = Isadaren
 
+## Appearance page
+
+
+## AI controls page
+
+
+## Privacy and security status card
+
+
 ## Enhanced Tracking Protection (ETP) status section
 
 preferences-etp-custom-cookie-behavior-isolate-cross-site-cookies =
     .label = Ɛzel inagan n tuqqna gar yismal
+
+## Warnings section
+
+
+## Referrals Section
+

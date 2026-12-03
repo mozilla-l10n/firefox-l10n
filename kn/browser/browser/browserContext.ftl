@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = ಒಂದು ಪುಟ ಹಿಂದಕ್ಕೆ ಹೋಗು ({ $shortcut })
 toolbar-button-back-3 =
     .label = ಹಿಂದೆ
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = ಒಂದು ಪುಟ ಹಿಂದಕ್ಕೆ ಹೋಗು
+    .aria-label = ಹಿಂದೆ
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = ಒಂದು ಪುಟ ಹಿಂದಕ್ಕೆ ಹೋಗು
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = ಒಂದು ಪುಟ ಮುಂದಕ್ಕೆ ಹೋಗು ({ $shortcut })
 toolbar-button-forward-3 =
     .label = ಮುಂದೆ
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = ಒಂದು ಪುಟ ಮುಂದಕ್ಕೆ ಹೋಗು
+    .aria-label = ಮುಂದೆ
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = ಒಂದು ಪುಟ ಮುಂದಕ್ಕೆ ಹೋಗು
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -103,6 +121,9 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = ಪುನಃ ಲೋಡ್ ಮಾಡು
+
+## Account toolbar Button
+
 
 ## Save Page
 
@@ -210,6 +231,9 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Email ಆಡಿಯೊ…
     .accesskey = a
+
+##
+
 
 ##
 

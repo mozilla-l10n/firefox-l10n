@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] დახურული ჩანართების დაბრუნება
         }
     .accesskey = უ
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = შვეული ჩანართების ჩართვა
+    .accesskey = შ
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = შვეული ჩანართების გამორთვა
+    .accesskey = შ
+toolbar-context-customize-sidebar2 =
+    .label = გვერდითი ზოლის მორგება
+    .accesskey = გ
 toolbar-context-turn-on-vertical-tabs =
     .label = შვეული ჩანართების ჩართვა
 toolbar-context-turn-off-vertical-tabs =

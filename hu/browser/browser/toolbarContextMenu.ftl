@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Bezárt lapok újranyitása
         }
     .accesskey = r
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Függőleges lapok bekapcsolása
+    .accesskey = F
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Függőleges lapok kikapcsolása
+    .accesskey = F
+toolbar-context-customize-sidebar2 =
+    .label = Oldalsáv testreszabása
+    .accesskey = O
 toolbar-context-turn-on-vertical-tabs =
     .label = Függőleges lapok bekapcsolása
 toolbar-context-turn-off-vertical-tabs =

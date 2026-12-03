@@ -65,6 +65,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Udostępnij…
     .accesskey = U
+
+##
+
 urlbar-identity-button =
     .aria-label = Wyświetl informacje o stronie
 
@@ -145,14 +148,6 @@ urlbar-result-menu-show-less-frequently3 = Pokazuj rzadziej
     .accesskey = P
 urlbar-result-menu-dont-show-weather-suggestions3 = Nie pokazuj informacji o pogodzie
     .accesskey = N
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Zgłoś niewłaściwe położenie
-urlbar-result-menu-show-less-frequently2 = Pokazuj rzadziej
-urlbar-result-menu-dont-show-weather-suggestions2 = Nie pokazuj informacji o pogodzie
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -257,6 +252,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Dodaj zakładkę do tej strony ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Edytuj zakładkę
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Dodaj zakładkę do tej strony
 urlbar-split-view-button =
     .aria-label = Podzielony widok
     .tooltiptext = Podzielony widok
@@ -780,6 +782,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsorowane
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = zapytaj
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -859,8 +866,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Nie pokazuj tych podpowiedzi
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Nie pokazuj danych giełdowych
     .accesskey = N
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Nie pokazuj danych giełdowych
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Nie pokazuj tych podpowiedzi
 # This string is shown in the result menu.
@@ -1127,9 +1132,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = Nie pokazuj popularnych wyszukiwań
     .accesskey = N
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Nie pokazuj popularnych wyszukiwań
-    .accesskey = N
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Nie pokazuj popularnych wyszukiwań
     .accesskey = N
@@ -1154,6 +1156,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Otwórz „Obraz w obrazie” ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Zamknij „Obraz w obrazie” ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Otwórz „Obraz w obrazie”
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Zamknij „Obraz w obrazie”
 picture-in-picture-panel-header = Obraz w obrazie
 picture-in-picture-panel-headline = Ta witryna nie zaleca korzystania z funkcji „Obraz w obrazie”
 picture-in-picture-panel-body = W trybie „Obraz w obrazie” filmy mogą nie wyświetlać się tak, jak przewidzieli to autorzy witryny.
@@ -1348,6 +1357,35 @@ toolbar-button-paste =
     .label = Wklej
     .tooltiptext = Wklej ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = Zapisz stronę
+    .tooltiptext = Zapisz tę stronę
+toolbar-button-open-file-without-shortcut =
+    .label = Otwórz plik
+    .tooltiptext = Otwórz plik
+toolbar-button-new-private-window-without-shortcut =
+    .label = Nowe okno prywatne
+    .tooltiptext = Otwórz nowe okno w trybie prywatnym
+toolbar-button-history-without-shortcut =
+    .label = Historia
+    .tooltiptext = Wyświetl historię
+toolbar-button-find-without-shortcut =
+    .label = Znajdź
+    .tooltiptext = Znajdź na tej stronie
+toolbar-button-developer-without-shortcut =
+    .label = Narzędzia
+    .tooltiptext = Otwórz narzędzia dla twórców witryn
+toolbar-button-zoom-out-without-shortcut =
+    .label = Pomniejsz
+    .tooltiptext = Pomniejsz
+toolbar-button-zoom-reset-without-shortcut-tooltip = Przywróć oryginalny rozmiar
+toolbar-button-zoom-in-without-shortcut =
+    .label = Powiększ
+    .tooltiptext = Powiększ
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1482,6 +1520,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1496,6 +1537,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Drukuj
     .tooltiptext = Wydrukuj tę stronę… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Drukuj
+    .tooltiptext = Wydrukuj tę stronę…
 navbar-home =
     .label = Strona startowa
     .tooltiptext = Przejdź do strony startowej { -brand-short-name(case: "gen") }
@@ -1749,6 +1795,13 @@ file-picker-crashed-open = Okno wyboru pliku systemu Windows uległo awarii. Nie
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Okno wyboru pliku systemu Windows uległo awarii. Plik zostanie zapisany jako { $path }.
 file-picker-crashed-save-nowhere = Okno wyboru pliku systemu Windows uległo awarii. Nie można odnaleźć żadnego folderu domyślnego. Plik nie zostanie zapisany.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Pokaż w folderze
     .accessKey = P
@@ -1844,6 +1897,9 @@ trustpanel-blocker-see-trackers-button = Pokaż elementy śledzące
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Ochrona przed śledzeniem na witrynie { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.

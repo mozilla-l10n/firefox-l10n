@@ -1,0 +1,77 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Actions provided to accessibility clients such as screen readers. They are
+## exposed as the localized names of the actions that can be performed on an
+## element.
+
+a11y-action-jump = Eiti
+a11y-action-press = Paspausti
+a11y-action-check = Žymėti
+a11y-action-uncheck = Naikinti žymėjimą
+a11y-action-select = Išrinkti
+a11y-action-open = Atverti
+a11y-action-close = Užverti
+a11y-action-switch = Perjungti
+a11y-action-click = Spustelėti
+a11y-action-collapse = Suskleisti
+a11y-action-expand = Išskleisti
+a11y-action-activate = Aktyvinti
+a11y-action-cycle = Keisti būseną
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = Spustelėti konteinerį
+
+## These messages are reported by accessibility clients such as screen readers to
+## indicate landmarks, which are significant sections of a document to which
+## users might want to navigate quickly. See this page for more information:
+## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
+
+a11y-landmark-main = pagrindinis turinys
+a11y-landmark-navigation = navigacija
+a11y-landmark-search = paieškos forma
+
+## Role descriptions spoken by screen readers on macOS (VoiceOver).
+
+# The role description for the web content area.
+a11y-role-html-content = HTML turinys
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = programa
+# The role description for a tab button.
+a11y-role-tab = kortelė
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = terminas
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = apibrėžtis
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = paieškos tekstinis laukas
+a11y-role-alert = pranešimas
+a11y-role-alert-dialog = pranešimo dialogas
+a11y-role-dialog = dialogas
+a11y-role-article = straipsnis
+a11y-role-document = dokumentas
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = iliustracija
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = antraštė
+a11y-role-log = žurnalas
+a11y-role-marquee = grupė
+a11y-role-math = matematika
+a11y-role-note = pastaba
+a11y-role-status = programos būsena
+a11y-role-timer = laikmatis
+a11y-role-tooltip = mygtuko etiketė
+a11y-role-separator = skyriklis
+a11y-role-tab-panel = kortelių juosta
+# The role description for the HTML mark element.
+a11y-role-highlight = paryškinimas
+# The role description for the HTML details element.
+a11y-role-details = išsamiau
+# The role description for the HTML summary element.
+a11y-role-summary = santrauka
+
+## Values reported to accessibility clients.
+

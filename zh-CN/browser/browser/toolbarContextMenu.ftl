@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] 恢复关闭的 { $tabCount } 个标签页
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = 开启垂直标签页
+    .accesskey = V
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = 关闭垂直标签页
+    .accesskey = V
+toolbar-context-customize-sidebar2 =
+    .label = 定制侧栏
+    .accesskey = d
 toolbar-context-turn-on-vertical-tabs =
     .label = 开启垂直标签页
 toolbar-context-turn-off-vertical-tabs =

@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Reabrir separadores fechados
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Ativar separadores verticais
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Desativar separadores verticais
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Personalizar barra lateral
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Ativar separadores verticais
 toolbar-context-turn-off-vertical-tabs =

@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] باز کردن دوبارهٔ زبانه‌های بسته شده
         }
     .accesskey = ا
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = روشن کردن زبانه‌های عمودی
+    .accesskey = ر
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = خاموش کردن زبانه‌های عمودی
+    .accesskey = خ
+toolbar-context-customize-sidebar2 =
+    .label = شخصی‌سازی نوار کناری
+    .accesskey = ش
 toolbar-context-turn-on-vertical-tabs =
     .label = روشن کردن زبانه‌های عمودی
 toolbar-context-turn-off-vertical-tabs =

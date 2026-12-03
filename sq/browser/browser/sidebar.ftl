@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Administroni zgjerim
 sidebar-context-menu-report-extension =
     .label = Raportojeni zgjerimin
+sidebar-context-menu-open-in-tab2 =
+    .label = Hape në Skedë të Re
+    .accesskey = R
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Hape në Skedë të Re Kontejneri
+    .accesskey = H
+sidebar-context-menu-open-in-window2 =
+    .label = Hape në Dritare të Re
+    .accesskey = R
+sidebar-context-menu-open-in-private-window2 =
+    .label = Hape në Dritare të Re Private
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = Spastroni Krejt të Dhënat për Sajtin…
+    .accesskey = S
+sidebar-context-menu-bookmark-tab2 =
+    .label = Faqeruaje Skedën…
+    .accesskey = q
+sidebar-context-menu-copy-link2 =
+    .label = Kopjoji Lidhjen
+    .accesskey = e
 sidebar-context-menu-open-in-tab =
     .label = Hape në Skedë të Re
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Përshtatni Anështyllën
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Mbylle skedën te { $deviceName }
+    .accesskey = M
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Mbylle skedën te { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Fshije
+sidebar-history-context-menu-delete-page-3 =
+    .label = Fshije Faqen nga Historiku
+    .accesskey = F
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Faqeruani Faqe…
+    .accesskey = F
+sidebar-history-context-menu-delete-pages2 =
+    .label = Fshini Faqe nga Historiku
+    .accesskey = F
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Fshije
+    .accesskey = F
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Fshije Faqerojtësin
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Fshije
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Përpunoni Faqerojtës…
+    .accesskey = u
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Fshije Faqerojtësin
+    .accesskey = F
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Fshije
+    .accesskey = F
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Mbylle Skedën
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Mbylle Skedën
+    .accesskey = M
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Renditi sipas
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Renditje skedash
+    .accesskey = R
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Aktive së fundi
+    .accesskey = A
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Renditje skedash
@@ -328,6 +389,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Anështylla
     .tooltiptext = Fshihe anështyllën ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Zgjeroje anështyllën
+    .label = Anështylla
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Tkurre anështyllën
+    .label = Anështylla
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Shfaqe anështyllën
+    .label = Anështylla
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Fshihe anështyllën
+    .label = Anështylla
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

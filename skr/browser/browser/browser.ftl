@@ -63,6 +63,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = شیئر کرو…
     .accesskey = h
+
+##
+
 urlbar-identity-button =
     .aria-label = سائٹ دیاں معلومات ݙیکھو
 
@@ -143,14 +146,6 @@ urlbar-result-menu-show-less-frequently3 = گھٹ وار وکھاؤ
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = موسم دیاں تجویزاں نہ وکھاؤ
     .accesskey = n
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = غلط مقام دی رپورٹ کرو
-urlbar-result-menu-show-less-frequently2 = گھٹ وار وکھاؤ
-urlbar-result-menu-dont-show-weather-suggestions2 = موسم دیاں تجویزاں نہ وکھاؤ
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -255,6 +250,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = ایہ ورقہ بک مارک کرو ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = ایں نشانی وچ ترمیم کرو
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = ایہ ورقہ بک مارک کرو
 urlbar-split-view-button =
     .aria-label = اسپلٹ ویو
     .tooltiptext = اسپلٹ ویو
@@ -777,6 +779,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · سپانسر شدہ
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = پچھو
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -853,8 +860,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = ایہہ تجویزاں نہ ݙکھ
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = مارکیٹ تجویزاں نہ ݙکھاؤ
     .accesskey = n
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = مارکیٹ تجویزاں نہ ݙکھاؤ
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = ایہہ تجویزاں نہ ݙکھاؤ
 # This string is shown in the result menu.
@@ -911,6 +916,15 @@ urlbar-result-dates-today = { $name } · اج
 # Variables:
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · اج ختم تھیسی
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
 
 ## Strings used for buttons in the urlbar
 
@@ -1045,9 +1059,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = ٹرینڈنگ ڳولاں نہ ݙکھاؤ
     .accesskey = n
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = ٹرینڈنگ ڳولاں نہ ݙکھاؤ
-    .accesskey = D
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = ٹرینڈنگ ڳولاں نہ ݙکھاؤ
     .accesskey = D
@@ -1072,6 +1083,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = تصویر وچ تصویر ({ $shortcut }) کھولو
 picture-in-picture-urlbar-button-close =
     .tooltiptext = تصویر وچ تصویر ({ $shortcut }) بند کرو
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = تصویر وچ تصویر  کھولو
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = تصویر وچ تصویر  بند کرو
 picture-in-picture-panel-header = تصویر وِچ تصویر
 picture-in-picture-panel-headline = ایہ ویب سائٹ تصویر وچ تصویر دی سفارش کائنی کریندی
 picture-in-picture-panel-body = تِھی سڳدا ہِے جو ویڈیوز اِیں طرحاں ظاہر نہ تِھیوِن جیویں جو ڈویلپر دے ارادے کنوں ہِے جݙݨ جو تصویر-وِچ-تصویر فعال ہووے۔
@@ -1265,6 +1283,35 @@ toolbar-button-paste =
     .label = چمباڑو
     .tooltiptext = ({ $shortcut }) چمباڑو
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = ورقہ ہتھیکڑا کرو
+    .tooltiptext = ایہ ورقہ ہتھیکڑا کرو
+toolbar-button-open-file-without-shortcut =
+    .label = فائل کھولو
+    .tooltiptext = ہک فائل کھولو
+toolbar-button-new-private-window-without-shortcut =
+    .label = نویں نجی ونڈو
+    .tooltiptext = ہک نویں نجی براؤزنگ ونڈو کھولو
+toolbar-button-history-without-shortcut =
+    .label = تاریخ
+    .tooltiptext = تہاݙی تاریخ ݙکھاؤ
+toolbar-button-find-without-shortcut =
+    .label = لبھو
+    .tooltiptext = ایں ورقے وِچ ڳولو
+toolbar-button-developer-without-shortcut =
+    .label = ڈویلپر
+    .tooltiptext = ویب ڈویلپر دے اوزار
+toolbar-button-zoom-out-without-shortcut =
+    .label = زوم آوٹ کرو
+    .tooltiptext = زوم آوٹ کرو
+toolbar-button-zoom-reset-without-shortcut-tooltip = زوم لیول ولا سیٹ کرو
+toolbar-button-zoom-in-without-shortcut =
+    .label = زوم ان کرو
+    .tooltiptext = زوم ان کرو
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1398,6 +1445,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1412,6 +1462,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = چھاپو
     .tooltiptext = اے ورقہ چھاپو… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = چھاپو
+    .tooltiptext = اے ورقہ چھاپو…
 navbar-home =
     .label = گھر
     .tooltiptext = مکھ پناں { -brand-short-name }
@@ -1657,6 +1712,13 @@ file-picker-crashed-open = ونڈوز فائل ڈائیلاگ کریش تھی ڳ
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = ونڈوز فائل ڈائیلاگ کریش تھی ڳیا ہے۔ فائل { $path } تے محفوظ تھیسی۔
 file-picker-crashed-save-nowhere = ونڈوز فائل ڈائیلاگ کریش تھی ڳیا ہے۔ کوئی ڈیفالٹ فولڈر کائنی لبھیا: فائل محفوظ کائناں تھیسی۔
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = فولڈر وِچ ݙکھاؤ
     .accessKey = F
@@ -1732,6 +1794,9 @@ trustpanel-blocker-see-all = سبھ ݙیکھو
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = { $host } کیتے ٹریکنگ تحفظ
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1838,6 +1903,17 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> ٹریکر ایں سائٹ تے بلاک تھیا
        *[other] <span data-l10n-name="count">{ $count }</span> ٹریکرز ایں سائٹ تے بلاک تھئے
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

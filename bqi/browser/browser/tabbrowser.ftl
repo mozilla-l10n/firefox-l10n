@@ -80,10 +80,16 @@ tabbrowser-confirm-close-tab-only-button = بستن بلگه سکویی
 tabbrowser-confirm-open-multiple-tabs-title = قوۊل کردن گۊشیڌن
 tabbrowser-confirm-open-multiple-tabs-button = گۊشیڌن بلگه یل
 
+## Confirmation dialog for enabling caret browsing
+
+
 ## Confirmation dialog for closing all duplicate tabs
 
 tabbrowser-confirm-close-all-duplicate-tabs-title = بستن بلگه یل تکراری؟
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = بستن بلگه یل
+
+##
+
 
 ## Context menu buttons, of which only one will be visible at a time
 
@@ -131,6 +137,11 @@ tabbrowser-manager-close-tab =
 tabbrowser-manager-closed-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — بسته وابیڌه
+# .aria-description is read by screen readers after the tab group's name.
+tabbrowser-manager-current-window-tab-group-expanded =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — نیمدری هیم سکویی
+    .aria-description = { $tabGroupName } — بونکۊ بلگه
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — نیمدری هیم سکویی

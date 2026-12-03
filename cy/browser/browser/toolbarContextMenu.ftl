@@ -34,6 +34,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Ailagor Tabiau wedi'u Cau
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Troi Tabiau Fertigol ymlaen
+    .accesskey = T
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Diffodd Tabiau Fertigol
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Cyfaddasu'r Bar Offer
+    .accesskey = C
 toolbar-context-turn-on-vertical-tabs =
     .label = Troi Tabiau Fertigol ymlaen
 toolbar-context-turn-off-vertical-tabs =

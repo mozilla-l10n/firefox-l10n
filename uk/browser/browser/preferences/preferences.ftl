@@ -135,6 +135,27 @@ extension-controlled-enable-2 = Щоб повторно ввімкнути це 
 # are being controlled by an extension.
 extension-controlling-homepage = { $name } контролює деякі налаштування вашої домівки.
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = <strong>{ $name }</strong> керує цим налаштуванням.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = Для <strong>{ $name }</strong> потрібні контейнери вкладок.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> керує цим налаштуванням.
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> контролює, як { -brand-short-name } під'єднується до інтернету.
+
 ## Preferences UI Search Results
 
 search-results-header = Результати пошуку
@@ -649,6 +670,9 @@ support-get-help =
 support-share-ideas =
     .label = Поділіться ідеями та відгуком
 
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = Докладніше
@@ -726,6 +750,9 @@ browsing-cfr-features =
     .accesskey = Р
 browsing-group =
     .label = Перегляд сайтів
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Доступність
 preferences-default-zoom-select =
@@ -835,6 +862,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Розширення ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Власна домівка
 home-custom-homepage-subpage =
     .heading = Власна домівка
@@ -850,6 +880,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Сайти, які ви зберігаєте чи відвідуєте
 home-prefs-shortcuts-by-option-sponsored =
     .label = Спонсоровані ярлики
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Рекомендовані матеріали
 home-prefs-recommended-by-description-generic = Виняткові матеріали, відібрані командою { -brand-product-name }
@@ -1091,6 +1124,11 @@ sync-signedin-login-failure = Увійдіть для повторного з'є
 sync-signedin-login-failure2 =
     .description = Увійдіть знову, щоб під'єднатися та почати синхронізувати свої дані.
     .label = Ви вийшли з облікового запису { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1325,6 +1363,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Докладніше
 forms-windows-sso-desc = Керування обліковими записами в налаштуваннях пристрою
 windows-passkey-settings-label = Керувати ключами доступу в налаштуваннях системи
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Отримайте допомогу в захисті ваших даних онлайн у { -brand-short-name }.
     .label = Налаштування панелі приватності
@@ -1636,6 +1677,9 @@ content-blocking-fingerprinters = Зчитування цифрового від
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Відомі й підозрювані зчитувачі цифрового відбитка
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Функція Total Cookie Protection ізолює файли cookie для відвідуваного сайту, тому елементи стеження не можуть використовувати їх для переслідування вас між сайтами.
 content-blocking-etp-standard-tcp-rollout-learn-more = Докладніше
@@ -2252,3 +2296,6 @@ security-privacy-issue-warning-ech =
 security-privacy-issue-warning-proxy-autodetection =
     .description = Автоматична конфігурація проксі може дозволити ненадійним мережам відстежувати вашу активність.
     .label = Увімкнено автоматичну конфігурацію проксі
+
+## Referrals Section
+

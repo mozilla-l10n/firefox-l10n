@@ -74,6 +74,27 @@ sidebar-context-menu-manage-extension =
     .label = Идоракунии васеъшавӣ
 sidebar-context-menu-report-extension =
     .label = Шикоят дар бораи васеъшавӣ
+sidebar-context-menu-open-in-tab2 =
+    .label = Кушодан дар варақаи нав
+    .accesskey = К
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Кушодан дар варақаи нави дарбаргиранда
+    .accesskey = К
+sidebar-context-menu-open-in-window2 =
+    .label = Кушодан дар равзанаи нав
+    .accesskey = К
+sidebar-context-menu-open-in-private-window2 =
+    .label = Кушодан дар равзанаи хусусии нав
+    .accesskey = К
+sidebar-context-menu-forget-site2 =
+    .label = Тоза кардани ҳамаи маълумот барои сомона…
+    .accesskey = Т
+sidebar-context-menu-bookmark-tab2 =
+    .label = Гузоштани хатбарак барои варақа…
+    .accesskey = Г
+sidebar-context-menu-copy-link2 =
+    .label = Нусха бардоштани пайванд
+    .accesskey = Н
 sidebar-context-menu-open-in-tab =
     .label = Кушодан дар варақаи нав
 sidebar-context-menu-open-in-container-tab =
@@ -96,6 +117,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Фармоишдиҳии навори ҷонибӣ
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Пӯшидани варақа дар «{ $deviceName }»
+    .accesskey = П
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Пӯшидани варақа дар «{ $deviceName }»
 sidebar-context-menu-remove-extension2 =
@@ -111,6 +137,15 @@ sidebar-history-context-menu-bookmark-page =
     .label = Гузоштани хатбарак барои ин саҳифа…
 sidebar-history-context-menu-delete-pages =
     .label = Нест кардани саҳифаҳо аз таърих
+sidebar-history-context-menu-delete-page-3 =
+    .label = Нест кардани саҳифа аз таърих
+    .accesskey = Н
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Гузоштани хатбарак барои ин саҳифа…
+    .accesskey = Х
+sidebar-history-context-menu-delete-pages2 =
+    .label = Нест кардани саҳифаҳо аз таърих
+    .accesskey = Н
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -120,6 +155,24 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Нест кардани хатбарак
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Нест кардан
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Таҳрир кардани хатбарак…
+    .accesskey = Т
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Нест кардани хатбарак
+    .accesskey = Н
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Нест кардан
+    .accesskey = Н
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -257,6 +310,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Наворҳои ҷонибӣ
     .tooltiptext = Пинҳон кардани навори ҷонибӣ ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Баркушодани навори ҷонибӣ
+    .label = Наворҳои ҷонибӣ
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Печондани навори ҷонибӣ
+    .label = Наворҳои ҷонибӣ
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Намоиш додани навори ҷонибӣ
+    .label = Наворҳои ҷонибӣ
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Пинҳон кардани навори ҷонибӣ
+    .label = Наворҳои ҷонибӣ
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

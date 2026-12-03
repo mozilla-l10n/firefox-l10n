@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = ניהול הרחבה
 sidebar-context-menu-report-extension =
     .label = דיווח על הרחבה
+sidebar-context-menu-open-in-tab2 =
+    .label = פתיחה בלשונית חדשה
+    .accesskey = ל
+sidebar-context-menu-open-in-container-tab2 =
+    .label = פתיחה במגירת לשוניות חדשה
+    .accesskey = ג
+sidebar-context-menu-open-in-window2 =
+    .label = פתיחה בחלון חדש
+    .accesskey = ת
+sidebar-context-menu-open-in-private-window2 =
+    .label = פתיחה בחלון פרטי חדש
+    .accesskey = ט
+sidebar-context-menu-forget-site2 =
+    .label = ניקוי כל הנתונים עבור האתר…
+    .accesskey = נ
+sidebar-context-menu-bookmark-tab2 =
+    .label = יצירת סימנייה ללשונית…
+    .accesskey = ס
+sidebar-context-menu-copy-link2 =
+    .label = העתקת קישור
+    .accesskey = ה
 sidebar-context-menu-open-in-tab =
     .label = פתיחה בלשונית חדשה
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = התאמה אישית של סרגל הצד
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = סגירת לשונית ב־{ $deviceName }
+    .accesskey = ס
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = סגירת לשונית ב־{ $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = מחיקה
+sidebar-history-context-menu-delete-page-3 =
+    .label = מחיקת הדף מההיסטוריה
+    .accesskey = ח
+sidebar-history-context-menu-bookmark-page2 =
+    .label = הוספת הדף לסימניות…
+    .accesskey = ה
+sidebar-history-context-menu-delete-pages2 =
+    .label = מחיקת הדפים מההיסטוריה
+    .accesskey = ח
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = מחיקה
+    .accesskey = ח
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = מחיקת סימנייה
 sidebar-bookmarks-context-menu-delete-separator =
     .label = מחיקה
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = עריכת סימנייה…
+    .accesskey = ע
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = מחיקת סימנייה
+    .accesskey = מ
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = מחיקה
+    .accesskey = ח
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = סגירת לשונית
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = סגירת לשונית
+    .accesskey = ס
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = מיון לפי
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = סדר לשוניות
+    .accesskey = ס
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = פעילות אחרונה
+    .accesskey = פ
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = סדר לשוניות
@@ -328,6 +389,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = סרגלי צד
     .tooltiptext = הסתרת סרגל הצד ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = הרחבת סרגל הצד
+    .label = סרגלי צד
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = כיווץ סרגל הצד
+    .label = סרגלי צד
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = הצגת סרגל הצד
+    .label = סרגלי צד
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = הסתרת סרגל הצד
+    .label = סרגלי צד
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

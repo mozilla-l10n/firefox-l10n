@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Opna aftur lokaða flipa
         }
     .accesskey = O
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Virkja lóðrétta flipa
+    .accesskey = V
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Loka lóðréttum flipum
+    .accesskey = L
+toolbar-context-customize-sidebar2 =
+    .label = Sérsníða hliðarstiku
+    .accesskey = S
 toolbar-context-turn-on-vertical-tabs =
     .label = Virkja lóðrétta flipa
 toolbar-context-turn-off-vertical-tabs =

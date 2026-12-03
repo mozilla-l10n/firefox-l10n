@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Кеңейтуді басқару
 sidebar-context-menu-report-extension =
     .label = Кеңейтуге шағым жіберу
+sidebar-context-menu-open-in-tab2 =
+    .label = Жаңа бетте ашу
+    .accesskey = Ж
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Жаңа контейнерлік бетте ашу
+    .accesskey = т
+sidebar-context-menu-open-in-window2 =
+    .label = Жаңа терезеде ашу
+    .accesskey = Ж
+sidebar-context-menu-open-in-private-window2 =
+    .label = Жаңа жекелік терезесінде ашу
+    .accesskey = к
+sidebar-context-menu-forget-site2 =
+    .label = Веб-сайтпен байланысты барлық деректерді өшіру…
+    .accesskey = В
+sidebar-context-menu-bookmark-tab2 =
+    .label = Бетті бетбелгілерге қосу…
+    .accesskey = Б
+sidebar-context-menu-copy-link2 =
+    .label = Сілтемені көшіріп алу
+    .accesskey = л
 sidebar-context-menu-open-in-tab =
     .label = Жаңа бетте ашу
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Бүйір панелін баптау
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = { $deviceName } құрылғыдағы бетті жабу
+    .accesskey = қ
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName } құрылғыдағы бетті жабу
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Өшіру
+sidebar-history-context-menu-delete-page-3 =
+    .label = Бетті тарихтан өшіру
+    .accesskey = ш
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Бетті бетбелгілерге қосу…
+    .accesskey = б
+sidebar-history-context-menu-delete-pages2 =
+    .label = Беттерді тарихтан өшіру
+    .accesskey = ш
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Өшіру
+    .accesskey = ш
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Бетбелгіні өшіру
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Өшіру
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Бетбелгіні түзету…
+    .accesskey = з
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Бетбелгіні өшіру
+    .accesskey = ш
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Өшіру
+    .accesskey = ш
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Бетті жабу
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Бетті жабу
+    .accesskey = Б
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Бойынша сұрыптау
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Беттер реті
+    .accesskey = Б
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Жуырда белсенді
+    .accesskey = Ж
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Беттер реті
@@ -328,6 +389,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Бүйір панельдер
     .tooltiptext = Бүйір панелін жасыру ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Бүйір панелін жазық қылу
+    .label = Бүйір панельдер
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Бүйір панелін бүктеу
+    .label = Бүйір панельдер
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Бүйір панелін көрсету
+    .label = Бүйір панельдер
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Бүйір панелін жасыру
+    .label = Бүйір панельдер
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

@@ -38,3 +38,101 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = 끝: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = 모든 요청을 읽어들이는 데 걸린 시간
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = 값 복사
+    .accesskey = C
+network-request-list-copy-url =
+    .label = URL 복사
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL 매개 변수 복사
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method } 데이터 복사
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL 명령어로 바꿔 복사
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = cURL 명령어로 바꿔 복사 (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = cURL 명령어로 바꿔 복사 (POSIX)
+    .accesskey = X
+network-request-list-copy-as-powershell =
+    .label = PowerShell로 복사
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Fetch로 복사
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = 요청 헤더 복사
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = 응답 헤더 복사
+    .accesskey = n
+network-request-list-copy-response =
+    .label = 응답 복사
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = 이미지를 Data URI로 바꿔 복사
+    .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = HAR로 복사
+    .accesskey = O
+network-request-list-save-as-har =
+    .label = HAR로 저장
+    .accesskey = R
+network-request-list-save-all-as-har =
+    .label = HAR로 저장
+    .accesskey = H
+network-request-list-save-response-as =
+    .label = 다른 이름으로 답변 저장
+    .accesskey = v
+# Resends the request immediately.
+network-request-list-resend =
+    .label = 다시 보내기
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = 편집 및 다시 보내기
+    .accesskey = R
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = URL 차단
+    .accesskey = B
+network-request-list-unblock-url =
+    .label = URL 차단 해제
+    .accesskey = U
+network-request-list-set-override =
+    .label = 네트워크 재정의 설정
+    .accesskey = O
+network-request-list-remove-override =
+    .label = 네트워크 재정의 제거
+    .accesskey = m
+network-request-list-open-in-new-tab =
+    .label = 새 탭에서 열기
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = 디버거에서 열기
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = 스타일 편집기에서 열기
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = 성능 분석 시작…
+    .accesskey = A
+network-request-list-use-as-fetch-in-console =
+    .label = 콘솔에서 Fetch로 사용
+    .accesskey = F

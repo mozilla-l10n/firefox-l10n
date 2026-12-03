@@ -44,6 +44,11 @@ screenshots-component-download-button-2 = הורדה
 screenshot-toolbar-button =
     .label = צילום מסך
     .tooltiptext = צילום מסך ({ $shortcut })
+# Used instead of screenshot-toolbar-button while taking a screenshot has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+screenshot-toolbar-button-without-shortcut =
+    .label = צילום מסך
+    .tooltiptext = צילום מסך
 
 ## The below strings are used to capture keydown events so the strings should
 ## not be changed unless the keyboard layout in the locale requires it.

@@ -32,6 +32,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] { $tabCount } zacynjone rejtariki znowego wócyniś
         }
     .accesskey = Z
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Wertikalne rejtariki wužywaś
+    .accesskey = W
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Wertikalne rejtariki njewužywaś
+    .accesskey = W
+toolbar-context-customize-sidebar2 =
+    .label = Bocnicu pśiměriś
+    .accesskey = B
 toolbar-context-turn-on-vertical-tabs =
     .label = Wertikalne rejtariki wužywaś
 toolbar-context-turn-off-vertical-tabs =

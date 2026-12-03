@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Hallitse laajennusta
 sidebar-context-menu-report-extension =
     .label = Raportoi laajennus
+sidebar-context-menu-open-in-tab2 =
+    .label = Avaa uuteen välilehteen
+    .accesskey = u
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Avaa uuteen eristettyyn välilehteen
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Avaa uudessa ikkunassa
+    .accesskey = v
+sidebar-context-menu-open-in-private-window2 =
+    .label = Avaa uuteen yksityiseen ikkunaan
+    .accesskey = y
+sidebar-context-menu-forget-site2 =
+    .label = Tyhjennä kaikki verkkosivuston tiedot…
+    .accesskey = T
+sidebar-context-menu-bookmark-tab2 =
+    .label = Lisää välilehti kirjanmerkkeihin…
+    .accesskey = L
+sidebar-context-menu-copy-link2 =
+    .label = Kopioi linkki
+    .accesskey = K
 sidebar-context-menu-open-in-tab =
     .label = Avaa uuteen välilehteen
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Mukauta sivupaneelia
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Sulje välilehti laitteella { $deviceName }
+    .accesskey = S
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Sulje välilehti laitteella { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Poista
+sidebar-history-context-menu-delete-page-3 =
+    .label = Poista sivu historiasta
+    .accesskey = P
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Lisää sivu kirjanmerkkeihin…
+    .accesskey = L
+sidebar-history-context-menu-delete-pages2 =
+    .label = Poista sivut historiasta
+    .accesskey = P
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Poista
+    .accesskey = o
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Poista kirjanmerkki
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Poista
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Muokkaa kirjanmerkkiä…
+    .accesskey = j
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Poista kirjanmerkki
+    .accesskey = r
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Poista
+    .accesskey = o
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Sulje välilehti
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Sulje välilehti
+    .accesskey = S
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Lajitteluperuste
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Välilehtien järjestys
+    .accesskey = V
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Äskettäin aktiivinen
+    .accesskey = Ä
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Välilehtien järjestys
@@ -328,6 +389,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Sivupaneelit
     .tooltiptext = Piilota sivupalkki ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Laajenna sivupalkki
+    .label = Sivupaneelit
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Supista sivupalkki
+    .label = Sivupaneelit
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Näytä sivupalkki
+    .label = Sivupaneelit
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Piilota sivupalkki
+    .label = Sivupaneelit
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

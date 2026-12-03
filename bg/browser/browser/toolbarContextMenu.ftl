@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Възстановяване на затворени раздели
         }
     .accesskey = т
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Включване на вертикални раздели
+    .accesskey = В
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Изключване на вертикални раздели
+    .accesskey = И
+toolbar-context-customize-sidebar2 =
+    .label = Персонализиране на страничната лента
+    .accesskey = П
 toolbar-context-turn-on-vertical-tabs =
     .label = Включване на вертикални раздели
 toolbar-context-turn-off-vertical-tabs =

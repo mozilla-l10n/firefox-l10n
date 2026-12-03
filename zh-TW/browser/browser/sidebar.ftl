@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = 管理擴充套件
 sidebar-context-menu-report-extension =
     .label = 檢舉擴充套件
+sidebar-context-menu-open-in-tab2 =
+    .label = 用新分頁開啟
+    .accesskey = w
+sidebar-context-menu-open-in-container-tab2 =
+    .label = 用新容器分頁開啟
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = 用新視窗開啟
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = 用新隱私視窗開啟
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = 清除網站所有資料…
+    .accesskey = f
+sidebar-context-menu-bookmark-tab2 =
+    .label = 將分頁加入書籤…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = 複製鏈結
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = 用新分頁開啟
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = 自訂側邊欄
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = 關閉 { $deviceName } 上的分頁
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = 關閉 { $deviceName } 上的分頁
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = 刪除
+sidebar-history-context-menu-delete-page-3 =
+    .label = 從瀏覽紀錄刪除頁面
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = 將頁面加入書籤…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = 從瀏覽紀錄刪除頁面
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = 刪除
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = 刪除書籤
 sidebar-bookmarks-context-menu-delete-separator =
     .label = 刪除
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = 編輯書籤…
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = 刪除書籤
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = 刪除
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = 關閉分頁
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = 關閉分頁
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = 排序方式
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = 分頁順序
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = 最近使用
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = 分頁順序
@@ -328,6 +389,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = 側邊欄
     .tooltiptext = 隱藏側邊欄 ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = 展開側邊欄
+    .label = 側邊欄
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = 摺疊側邊欄
+    .label = 側邊欄
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = 顯示側邊欄
+    .label = 側邊欄
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = 隱藏側邊欄
+    .label = 側邊欄
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

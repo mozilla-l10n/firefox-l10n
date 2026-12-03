@@ -39,3 +39,64 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = संपवा: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = सर्व विनंत्या लोड करण्यासाठी लागणारा वेळ
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = URL ची प्रत करा
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL प्रमापके कॉपी करा
+    .accesskey = P
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL म्हणून प्रत बनवा
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = cURL म्हणून प्रत बनवा (POSIX)
+    .accesskey = X
+network-request-list-copy-request-headers =
+    .label = विनंती शीर्षकांची प्रत बनवा
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = रेस्पाँस शीर्षकांची प्रत बनवा
+    .accesskey = n
+network-request-list-copy-response =
+    .label = प्रतिसादाची प्रत बनवा
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = प्रतिमातील डाटाचे URI म्हणून प्रत बनवा
+    .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = HAR म्हणून सर्वांची प्रत बनवा
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = HAR म्हणून सर्व साठवा
+    .accesskey = H
+# Resends the request immediately.
+network-request-list-resend =
+    .label = पुन्हा पाठवा
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = संपादित करा आणि पुन्हा पाठवा
+    .accesskey = E
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = URL अवरोधित करा
+    .accesskey = B
+network-request-list-open-in-new-tab =
+    .label = नवीन टॅबमध्ये उघडा
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = डिबगरमध्ये उघडा
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = शैली संपादकामध्ये उघडा
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = कामगिरी विश्लेषण सुरू करा…
+    .accesskey = A

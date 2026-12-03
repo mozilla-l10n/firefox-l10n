@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Handsam utviding
 sidebar-context-menu-report-extension =
     .label = Rapporter utviding
+sidebar-context-menu-open-in-tab2 =
+    .label = Opne i ny fane
+    .accesskey = O
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Opne i ny behaldarfane
+    .accesskey = O
+sidebar-context-menu-open-in-window2 =
+    .label = Opne i nytt vindauge
+    .accesskey = v
+sidebar-context-menu-open-in-private-window2 =
+    .label = Opne i nytt privat vindauge
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Fjern alle data for nettstaden…
+    .accesskey = F
+sidebar-context-menu-bookmark-tab2 =
+    .label = Bokmerk fane…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = Kopier lenke
+    .accesskey = l
 sidebar-context-menu-open-in-tab =
     .label = Opne i ny fane
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Tilpass sidestolpen
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Lat att fana på { $deviceName }
+    .accesskey = L
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Lat att fana på { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Slett
+sidebar-history-context-menu-delete-page-3 =
+    .label = Slett side frå historikken
+    .accesskey = S
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Bokmerk side…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Slett sider frå historikken
+    .accesskey = S
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Slett
+    .accesskey = t
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Slett bokmerke
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Slett
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Rediger bokmerke…
+    .accesskey = R
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Slett bokmerke
+    .accesskey = S
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Slett
+    .accesskey = t
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Lat att fane
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Lat att fane
+    .accesskey = L
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Sorter etter
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Fanerekkjefølgje
+    .accesskey = F
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Nyleg aktiv
+    .accesskey = N
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Fanerekkjefølgje
@@ -328,6 +389,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Sidestolpar
     .tooltiptext = Skjul sidestolpe ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Utvid sidestolpen
+    .label = Sidestolpar
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Skjul sidestolpen
+    .label = Sidestolpar
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Vis sidestolpe
+    .label = Sidestolpar
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Skjul sidestolpe
+    .label = Sidestolpar
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

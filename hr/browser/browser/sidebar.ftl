@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Upravljaj proširenjem
 sidebar-context-menu-report-extension =
     .label = Prijavi proširenje
+sidebar-context-menu-open-in-tab2 =
+    .label = Otvori u novoj kartici
+    .accesskey = v
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Otvori u novoj kontejnerskoj kartici
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Otvori u novom prozoru
+    .accesskey = n
+sidebar-context-menu-open-in-private-window2 =
+    .label = Otvori u novom privatnom prozoru
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Izbriši sve podatke za web stranicu …
+    .accesskey = z
+sidebar-context-menu-bookmark-tab2 =
+    .label = Zabilježi karticu…
+    .accesskey = b
+sidebar-context-menu-copy-link2 =
+    .label = Kopiraj poveznicu
+    .accesskey = K
 sidebar-context-menu-open-in-tab =
     .label = Otvori u novoj kartici
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Prilagodi bočnu traku
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Zatvori karticu na { $deviceName }
+    .accesskey = Z
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Zatvori karticu na { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Izbriši
+sidebar-history-context-menu-delete-page-3 =
+    .label = Izbriši stranicu iz povijesti
+    .accesskey = O
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Zabilježi stranicu …
+    .accesskey = Z
+sidebar-history-context-menu-delete-pages2 =
+    .label = Izbriši stranice iz povijesti
+    .accesskey = O
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Izbriši
+    .accesskey = I
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Izbriši zabilješku
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Izbriši
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Uredi zabilješku …
+    .accesskey = i
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Izbriši zabilješku
+    .accesskey = I
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Izbriši
+    .accesskey = I
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Zatvori karticu
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Zatvori karticu
+    .accesskey = Z
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Sortiraj po
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Redoslijed kartica
+    .accesskey = R
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Nedavno aktivno
+    .accesskey = N
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Redoslijed kartica
@@ -328,6 +389,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Bočne trake
     .tooltiptext = Sakrij bočnu traku ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Rasklopi bočnu traku
+    .label = Bočne trake
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Sklopi bočnu traku
+    .label = Bočne trake
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Prikaži bočnu traku
+    .label = Bočne trake
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Sakrij bočnu traku
+    .label = Bočne trake
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = 한 페이지 뒤로 가기 ({ $shortcut })
 toolbar-button-back-3 =
     .label = 뒤로
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = 한 페이지 뒤로 가기
+    .aria-label = 뒤로
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = 한 페이지 뒤로 가기
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = 한 페이지 앞으로 가기 ({ $shortcut })
 toolbar-button-forward-3 =
     .label = 앞으로
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = 한 페이지 앞으로 가기
+    .aria-label = 앞으로
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = 한 페이지 앞으로 가기
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -381,6 +399,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = 페이지를 보내�
 main-context-menu-use-saved-password =
     .label = 저장된 비밀번호 사용
     .accesskey = o
+
+##
+
 main-context-menu-use-relay-mask =
     .label = { -relay-brand-short-name } 이메일 가리기 사용
     .accesskey = E

@@ -29,3 +29,10 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = ਮੁਕੰਮਲ: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = ਸਾਰੀਆਂ ਬੇਨਤੀਆਂ ਲੋਡ ਕਰਨ ਲਈ ਚਾਹੀਦਾ ਕੁੱਲ ਸਮਾਂ
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = URL ਕਾਪੀ ਕਰੋ
+    .accesskey = U

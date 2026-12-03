@@ -224,6 +224,11 @@ tabbrowser-manager-close-tab =
 tabbrowser-manager-closed-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } – закрито
+# .aria-description is read by screen readers after the tab group's name.
+tabbrowser-manager-current-window-tab-group-expanded =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } – поточне вікно
+    .aria-description = { $tabGroupName } – група вкладок
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } – поточне вікно
@@ -266,6 +271,12 @@ tab-group-preview-name =
 tab-context-unnamed-group =
     .label = Група без назви
 tab-group-name-default = Група без назви
+
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
 
 ## When collapsed, the tab group label's aria-description will indicate
 ## whether the hover menu is open or closed.
@@ -340,6 +351,11 @@ tab-group-overflow-count-tooltip =
         [few] Ще { $tabCount } вкладки
        *[many] Ще { $tabCount } вкладок
     }
+
+## The tab groups list provides a list of all open tab groups and saved tab
+## groups in one place. When the user has no tab groups, the list instead
+## recommends that the user create a tab group.
+
 
 ## Open/saved tab group context menu
 

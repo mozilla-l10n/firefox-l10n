@@ -217,6 +217,11 @@ tabbrowser-manager-close-tab =
 tabbrowser-manager-closed-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Zatovreno
+# .aria-description is read by screen readers after the tab group's name.
+tabbrowser-manager-current-window-tab-group-expanded =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Trenutni prozor
+    .aria-description = { $tabGroupName } — Grupa tabova
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Trenutni prozor
@@ -255,6 +260,16 @@ tab-group-description = { $tabGroupName } — Grupa tabova
 tab-context-unnamed-group =
     .label = Neimenovana grupa
 tab-group-name-default = Neimenovana grupa
+
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+
+## When collapsed, the tab group label's aria-description will indicate
+## whether the hover menu is open or closed.
+
 
 ##
 
@@ -305,6 +320,11 @@ tab-context-ungroup-tab =
         }
     .accesskey = R
 
+## The tab groups list provides a list of all open tab groups and saved tab
+## groups in one place. When the user has no tab groups, the list instead
+## recommends that the user create a tab group.
+
+
 ## Open/saved tab group context menu
 
 # For a tab group open in any window, clicking this will create a new
@@ -334,3 +354,9 @@ tab-group-context-open-saved-group-in-new-window =
 
 tab-note-panel-add-note-new-badge =
     .label = Novo
+
+## Split View
+
+
+## Manage Split View (icon in the address bar & three-dot menu in the footer)
+

@@ -97,6 +97,27 @@ sidebar-context-menu-manage-extension =
     .label = Eñangareko jepysokuére
 sidebar-context-menu-report-extension =
     .label = Marandu’i pukukue
+sidebar-context-menu-open-in-tab2 =
+    .label = Embojuruja tendayke pyahúpe
+    .accesskey = w
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Embojuruja tendayke pyahu mbyatyhápe
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Eike Ovetã Pyahúpe
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = Eike Ovetã Ñemigua Pyahúpe
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = Emboguepa mba’ekuaarã ñanduti roguégui…
+    .accesskey = f
+sidebar-context-menu-bookmark-tab2 =
+    .label = Embojuaju kuatiarogue techaukaháre…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = Emonguatia juajuha
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = Embojuruja tendayke pyahúpe
 sidebar-context-menu-open-in-container-tab =
@@ -119,6 +140,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Embohéra pe tenda yke
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Emboty tendayke { $deviceName }-pe
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Emboty tendayke { $deviceName }-pe
 sidebar-context-menu-remove-extension2 =
@@ -137,6 +163,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Mboguete
+sidebar-history-context-menu-delete-page-3 =
+    .label = Emboguete tembiasakue kuatiaroguégui
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Embojuaju kuatiarogue techaukaháre…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Emboguete kuatiarogu rembiasakue
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Mboguete
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -146,6 +185,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Emboguete Techaukaha
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Mboguete
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Embosako’i Techaukaha…
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Emboguete Techaukaha
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Mboguete
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -153,6 +201,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Emboty Tendayke
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Emboty Tendayke
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -160,6 +213,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Omoĩporã:
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Tendayke oĩha
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Ramoite hendýva
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Tendayke oĩha
@@ -324,6 +385,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Tenda yke
     .tooltiptext = Eñomi tenda yke ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Emyasãi tenda yke
+    .label = Tenda yke
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Ta’ãngarupa yke momichĩ
+    .label = Tenda yke
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Ehechauka tenda yke
+    .label = Tenda yke
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Eñomi tenda yke
+    .label = Tenda yke
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

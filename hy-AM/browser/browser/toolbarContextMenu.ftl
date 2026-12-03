@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Կրկին բացել փակված ներդիրները
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Միացնել ուղղահայաց ներդիրները
+    .accesskey = Մ
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Անջատել ուղղահայաց ներդիրները
+    .accesskey = Ա
+toolbar-context-customize-sidebar2 =
+    .label = Հարմարեցնել կողագոտին
+    .accesskey = Հ
 toolbar-context-turn-on-vertical-tabs =
     .label = Միացնել ուղղահայաց ներդիրները
 toolbar-context-turn-off-vertical-tabs =

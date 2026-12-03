@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Rihap Skedat e Mbyllura
         }
     .accesskey = i
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Aktivizo Skeda Vertikale
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Çaktivizo Skeda Vertikale
+    .accesskey = Ç
+toolbar-context-customize-sidebar2 =
+    .label = Përshtatni Anështyllën
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Aktivizo Skeda Vertikale
 toolbar-context-turn-off-vertical-tabs =

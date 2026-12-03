@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Przywróć zamknięte karty
         }
     .accesskey = P
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Włącz pionowe karty
+    .accesskey = W
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Wyłącz pionowe karty
+    .accesskey = W
+toolbar-context-customize-sidebar2 =
+    .label = Dostosuj panel boczny
+    .accesskey = D
 toolbar-context-turn-on-vertical-tabs =
     .label = Włącz pionowe karty
 toolbar-context-turn-off-vertical-tabs =

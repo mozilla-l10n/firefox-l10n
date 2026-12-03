@@ -21,6 +21,15 @@ navbar-tooltip-back-3 =
     .value = Humelani murahu siaṱari ḽithihi ({ $shortcut })
 toolbar-button-back-3 =
     .label = Murahu
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Humelani murahu siaṱari ḽithihi
+    .aria-label = Murahu
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Humelani murahu siaṱari ḽithihi
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -49,6 +58,15 @@ navbar-tooltip-forward-3 =
     .value = Iyani phanḓa siaṱari ḽithihi ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Phanḓa
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Iyani phanḓa siaṱari ḽithihi
+    .aria-label = Phanḓa
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Iyani phanḓa siaṱari ḽithihi
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =

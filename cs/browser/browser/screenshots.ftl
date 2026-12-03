@@ -44,6 +44,11 @@ screenshots-component-download-button-2 = Stáhnout
 screenshot-toolbar-button =
     .label = Snímek obrazovky
     .tooltiptext = Vytvoří snímek obrazovky ({ $shortcut })
+# Used instead of screenshot-toolbar-button while taking a screenshot has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+screenshot-toolbar-button-without-shortcut =
+    .label = Snímek obrazovky
+    .tooltiptext = Vytvoří snímek obrazovky
 
 ## The below strings are used to capture keydown events so the strings should
 ## not be changed unless the keyboard layout in the locale requires it.

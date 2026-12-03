@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = عُد للخلف صفحة واحدة ({ $shortcut })
 toolbar-button-back-3 =
     .label = السابق
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = عُد للخلف صفحة واحدة
+    .aria-label = السابق
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = عُد للخلف صفحة واحدة
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = انتقل للأمام صفحة واحدة ({ $shortcut })
 toolbar-button-forward-3 =
     .label = التالي
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = انتقل للأمام صفحة واحدة
+    .aria-label = التالي
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = انتقل للأمام صفحة واحدة
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -357,6 +375,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = صلّ جهاز لإ�
 main-context-menu-use-saved-password =
     .label = استعمل كلمة سر محفوظة
     .accesskey = ع
+
+##
+
 main-context-menu-use-relay-mask =
     .label = استخدم قناع البريد الإلكتروني { -relay-brand-short-name }.
     .accesskey = د

@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Quản lý tiện ích
 sidebar-context-menu-report-extension =
     .label = Báo cáo tiện ích
+sidebar-context-menu-open-in-tab2 =
+    .label = Mở trong thẻ mới
+    .accesskey = w
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Mở trong thẻ ngăn chứa mới
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Mở trong cửa sổ mới
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = Mở trong cửa sổ riêng tư mới
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = Xóa toàn bộ dữ liệu cho trang web…
+    .accesskey = f
+sidebar-context-menu-bookmark-tab2 =
+    .label = Đánh dấu thẻ…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = Sao chép liên kết
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = Mở trong thẻ mới
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Tùy biến thanh lề
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Đóng thẻ trên { $deviceName }
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Đóng thẻ trên { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Xoá
+sidebar-history-context-menu-delete-page-3 =
+    .label = Xóa trang từ lịch sử
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Đánh dấu trang…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Xóa trang khỏi lịch sử
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Xoá
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Xóa dấu trang
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Xóa
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Chỉnh sửa dấu trang…
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Xóa dấu trang
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Xóa
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Đóng thẻ
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Đóng thẻ
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Sắp xếp theo
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Thứ tự thẻ
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Hoạt động gần đây
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Thứ tự thẻ
@@ -328,6 +389,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Thanh lề
     .tooltiptext = Ẩn thanh lề ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Mở rộng thanh lề
+    .label = Thanh lề
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Thu gọn thanh lề
+    .label = Thanh lề
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Hiện thanh lề
+    .label = Thanh lề
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Ẩn thanh lề
+    .label = Thanh lề
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

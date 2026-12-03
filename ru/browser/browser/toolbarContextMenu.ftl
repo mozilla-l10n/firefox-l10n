@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[many] Восстановить закрытые вкладки
         }
     .accesskey = н
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Включить вертикальные вкладки
+    .accesskey = В
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Отключить вертикальные вкладки
+    .accesskey = О
+toolbar-context-customize-sidebar2 =
+    .label = Настроить боковую панель
+    .accesskey = Н
 toolbar-context-turn-on-vertical-tabs =
     .label = Включить вертикальные вкладки
 toolbar-context-turn-off-vertical-tabs =

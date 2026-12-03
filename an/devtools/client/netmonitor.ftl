@@ -39,3 +39,52 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Rematar: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Tiempo total requiesto pa cargar totas las demandas
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = Copiar l'URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Copiar parametros URL
+    .accesskey = P
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Copiar como cURL
+    .accesskey = C
+network-request-list-copy-request-headers =
+    .label = Copiar capiters de requesta
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = Copiar capiters de respuesta
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Copiar respuesta
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Copiar a imachen como a URI de datos
+    .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = Copiar tot como HAR
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = Alzar tot como HAR
+    .accesskey = T
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Editar y reninviar
+    .accesskey = E
+network-request-list-open-in-new-tab =
+    .label = Ubrir en una pestanya nueva
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = Ubrir en o depurador
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = Ubrir en o editor d'estilo
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = Iniciar analís de rendimiento…
+    .accesskey = A

@@ -31,6 +31,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Obnovit zavřené panely
         }
     .accesskey = b
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Zapnout svislé panely
+    .accesskey = Z
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Vypnout svislé panely
+    .accesskey = V
+toolbar-context-customize-sidebar2 =
+    .label = Přizpůsobit postranní lištu
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Zapnout svislé panely
 toolbar-context-turn-off-vertical-tabs =

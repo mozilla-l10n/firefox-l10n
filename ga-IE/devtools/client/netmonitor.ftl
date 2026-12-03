@@ -29,3 +29,52 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Críoch: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Méid iomlán ama de dhíth gach iarratas a lódáil
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = Cóipeáil an URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Cóipeáil Paraiméadair URL
+    .accesskey = P
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Cóipeáil mar cURL
+    .accesskey = C
+network-request-list-copy-request-headers =
+    .label = Cóipeáil Ceanntásca an Iarratais
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = Cóipeáil Ceanntásca an Fhreagra
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Cóipeáil an Freagra
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Cóipeáil an Íomhá mar URI Sonraí
+    .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = Cóipeáil Uile mar HAR
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = Sábháil Uile mar HAR
+    .accesskey = H
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Cuir in Eagar agus Seol Arís
+    .accesskey = E
+network-request-list-open-in-new-tab =
+    .label = Oscail i gCluaisín Nua
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = Oscail sa Dífhabhtóir
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = Oscail san Eagarthóir Stíle
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = Tosaigh Anailís ar Fheidhmíocht…
+    .accesskey = A

@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] פתיחת הלשוניות שנסגרו מחדש
         }
     .accesskey = מ
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = הפעלת לשוניות אנכיות
+    .accesskey = ה
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = כיבוי לשוניות אנכיות
+    .accesskey = כ
+toolbar-context-customize-sidebar2 =
+    .label = התאמה אישית של סרגל הצד
+    .accesskey = ה
 toolbar-context-turn-on-vertical-tabs =
     .label = הפעלת לשוניות אנכיות
 toolbar-context-turn-off-vertical-tabs =

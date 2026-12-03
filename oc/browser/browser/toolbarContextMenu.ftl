@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Tornar dobrir los onglets tampats
         }
     .accesskey = T
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Activar los onglets verticals
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Desactivar los onglets verticals
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Personalizar la barra laterala
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Activar los onglets verticals
 toolbar-context-turn-off-vertical-tabs =

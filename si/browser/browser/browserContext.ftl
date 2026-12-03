@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = පිටුවක් ආපසු ({ $shortcut })
 toolbar-button-back-3 =
     .label = ආපසු
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = පිටුවක් ආපසු
+    .aria-label = ආපසු
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = පිටුවක් ආපසු
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = පිටුවක් ඉදිරියට ({ $shortcut })
 toolbar-button-forward-3 =
     .label = ඉදිරියට
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = පිටුවක් ඉදිරියට
+    .aria-label = ඉදිරියට
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = පිටුවක් ඉදිරියට
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -365,6 +383,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = පිටුවක්
 main-context-menu-use-saved-password =
     .label = සුරැකි මුරපදය භාවිතය
     .accesskey = o
+
+##
+
 main-context-menu-use-relay-mask =
     .label = { -relay-brand-short-name } වි-තැපැල් වැස්මක් දමන්න
     .accesskey = E

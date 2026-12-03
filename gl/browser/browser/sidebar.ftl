@@ -71,6 +71,27 @@ sidebar-context-menu-manage-extension =
     .label = Xestionar a extensión
 sidebar-context-menu-report-extension =
     .label = Denunciar a extensión
+sidebar-context-menu-open-in-tab2 =
+    .label = Abrir nunha nova pestana
+    .accesskey = A
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Abrir nunha nova pestana contedora
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Abrir nunha nova xanela
+    .accesskey = n
+sidebar-context-menu-open-in-private-window2 =
+    .label = Abrir nunha nova xanela privada
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Borrar todos os datos do sitio web...
+    .accesskey = B
+sidebar-context-menu-bookmark-tab2 =
+    .label = Marcar a pestana…
+    .accesskey = M
+sidebar-context-menu-copy-link2 =
+    .label = Copiar ligazón
+    .accesskey = C
 sidebar-context-menu-open-in-tab =
     .label = Abrir nunha nova pestana
 sidebar-context-menu-open-in-container-tab =
@@ -93,6 +114,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Personalizar a barra lateral
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Pechar a pestana en { $deviceName }
+    .accesskey = P
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Pechar a pestana en { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -108,6 +134,27 @@ sidebar-history-context-menu-bookmark-page =
     .label = Engadir aos favoritos…
 sidebar-history-context-menu-delete-pages =
     .label = Eliminar páxinas do historial
+sidebar-history-context-menu-delete-page-3 =
+    .label = Eliminar páxina do historial
+    .accesskey = m
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Engadir aos favoritos…
+    .accesskey = E
+sidebar-history-context-menu-delete-pages2 =
+    .label = Eliminar páxinas do historial
+    .accesskey = m
+
+## Labels for sidebar bookmarks context menu items
+
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -168,6 +215,9 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Pechar
 
+## Labels for sidebar bookmarks panel folder names.
+
+
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Personalizar a barra lateral
@@ -208,3 +258,18 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Barras laterais
     .tooltiptext = Ocultar a barra lateral ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Expandir a barra lateral
+    .label = Barras laterais
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Contraer a barra lateral
+    .label = Barras laterais
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Mostrar a barra lateral
+    .label = Barras laterais
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Ocultar a barra lateral
+    .label = Barras laterais

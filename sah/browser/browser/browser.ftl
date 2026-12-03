@@ -28,6 +28,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Сирэйи бэлиэтээ ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Бу бэлиэни уларытыы
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Сирэйи бэлиэтээ
 
 ## URLbar context menu
 
@@ -118,6 +125,15 @@ urlbar-go-button2 =
 ## These strings are used for suggestions of important dates in the urlbar.
 
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+
 ## Strings used for buttons in the urlbar
 
 
@@ -172,6 +188,10 @@ bookmarks-toolbar-placeholder-button =
 
 ## Variables:
 ##  $shortcut (String): keyboard shortcut to perform the action
+
+
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
 
 
 ## Default filenames used when saving a QR code. The file extension (.png)
@@ -329,6 +349,17 @@ popup-show-popup-menuitem =
 
 
 ## Variables
+##  $count (String): the number of trackers blocked.
+
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
 ##  $count (String): the number of trackers blocked.
 
 

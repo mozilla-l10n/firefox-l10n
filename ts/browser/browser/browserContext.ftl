@@ -21,6 +21,15 @@ navbar-tooltip-back-3 =
     .value = Thlelela endhaku pheji rin'we ({ $shortcut })
 toolbar-button-back-3 =
     .label = Endzhaku
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Thlelela endhaku pheji rin'we
+    .aria-label = Endzhaku
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Thlelela endhaku pheji rin'we
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -49,6 +58,15 @@ navbar-tooltip-forward-3 =
     .value = Yana emahlweni pheji rin'we ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Emahlweni
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Yana emahlweni pheji rin'we
+    .aria-label = Emahlweni
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Yana emahlweni pheji rin'we
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =

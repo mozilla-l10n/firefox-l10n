@@ -39,3 +39,101 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Foltôgje: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Totaal nedige tiid foar it laden fan alle oanfragen
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Wearde kopiearje
+    .accesskey = k
+network-request-list-copy-url =
+    .label = URL kopiearje
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL-parameters kopiearje
+    .accesskey = a
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method } gegevens kopiearje
+    .accesskey = g
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Kopiearje as cURL
+    .accesskey = K
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Kopiearje as cURL (Windows)
+    .accesskey = K
+network-request-list-copy-as-curl-posix =
+    .label = Kopiearje as cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = As PowerShell kopiearje
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = As fetch kopiearje
+    .accesskey = f
+network-request-list-copy-request-headers =
+    .label = Oanfraachheaders kopiearje
+    .accesskey = a
+network-request-list-copy-response-headers =
+    .label = Antwurdheaders kopiearje
+    .accesskey = w
+network-request-list-copy-response =
+    .label = Antwurd kopiearje
+    .accesskey = r
+network-request-list-copy-image-as-data-uri =
+    .label = Ofbylding as gegevens-URI kopiearje
+    .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = Alles kopiearje as HAR
+    .accesskey = o
+network-request-list-save-as-har =
+    .label = Bewarje as HAR
+    .accesskey = H
+network-request-list-save-all-as-har =
+    .label = Alles bewarje as HAR
+    .accesskey = H
+network-request-list-save-response-as =
+    .label = Antwurd bewarje as
+    .accesskey = s
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Opnij ferstjoere
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Bewurkje en opnij ferstjoere
+    .accesskey = f
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = URL blokkearje
+    .accesskey = U
+network-request-list-unblock-url =
+    .label = URL deblokkearje
+    .accesskey = U
+network-request-list-set-override =
+    .label = Netwurkoerskriuwing ynstelle
+    .accesskey = o
+network-request-list-remove-override =
+    .label = Netwurkoerskriuwing fuortsmite
+    .accesskey = o
+network-request-list-open-in-new-tab =
+    .label = Iepenje yn nij ljepblêd
+    .accesskey = I
+network-request-list-open-in-debugger =
+    .label = Iepenje yn Debugger
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = Iepenje yn Stylbewurker
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = Prestaasjanalyse starte…
+    .accesskey = P
+network-request-list-use-as-fetch-in-console =
+    .label = Yn console as fetch brûke
+    .accesskey = f

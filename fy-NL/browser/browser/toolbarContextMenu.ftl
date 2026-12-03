@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Sluten ljepblêden opnij iepenje
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Fertikale ljepblêden ynskeakelje
+    .accesskey = F
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Fertikale ljepblêden útskeakelje
+    .accesskey = F
+toolbar-context-customize-sidebar2 =
+    .label = Sydbalke oanpasse
+    .accesskey = S
 toolbar-context-turn-on-vertical-tabs =
     .label = Fertikale ljepblêden ynskeakelje
 toolbar-context-turn-off-vertical-tabs =

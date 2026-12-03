@@ -39,3 +39,57 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Bitiş: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = İstemlerniñ episi içün ihtiyac duyulğan topyekün zaman
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = URL'ni kopiyala
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL Parametrelerini Kopiyala
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method } Verilerini Kopiyala
+    .accesskey = V
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL olaraq kopiyala
+    .accesskey = c
+network-request-list-copy-request-headers =
+    .label = İstem Başlıqlarını Kopiyala
+    .accesskey = s
+network-request-list-copy-response-headers =
+    .label = Cevap Başlıqlarını Kopiyala
+    .accesskey = B
+network-request-list-copy-response =
+    .label = Cevapnı Kopiyala
+    .accesskey = a
+network-request-list-copy-image-as-data-uri =
+    .label = Suretni Veri URİ'si olaraq kopiyala
+    .accesskey = İ
+network-request-list-copy-all-as-har =
+    .label = Episini HAR Olaraq Kopiyala
+    .accesskey = o
+network-request-list-save-all-as-har =
+    .label = Episini HAR Olaraq Saqla
+    .accesskey = H
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Tarir Et ve Kene yiber
+    .accesskey = K
+network-request-list-open-in-new-tab =
+    .label = Yañı İlmekte Aç
+    .accesskey = l
+network-request-list-open-in-debugger =
+    .label = İlletsizlendiricide aç
+    .accesskey = l
+network-request-list-open-in-style-editor =
+    .label = Uslûp Muarriri'nde aç
+    .accesskey = s
+network-request-list-start-performance-analysis =
+    .label = İcraat Talilini Başlat…
+    .accesskey = T

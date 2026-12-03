@@ -5,6 +5,12 @@
 menu-view-genai-chat =
     .label = AI කතා ක්‍රමලේඛය
 
+## Labels for sidebar history panel
+
+
+## Labels for sidebar search
+
+
 ## Labels for sidebar customize panel
 
 sidebar-vertical-tabs =
@@ -19,6 +25,24 @@ sidebar-context-menu-manage-extension =
     .label = දිගුව කළමනාකරණය
 sidebar-context-menu-report-extension =
     .label = දිගුව වාර්තා කරන්න
+sidebar-context-menu-open-in-tab2 =
+    .label = නව පටිත්තකින් අරින්න
+    .accesskey = w
+sidebar-context-menu-open-in-container-tab2 =
+    .label = නව පටිති අඩංගුවකින් අරින්න
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = නව කවුළුවකින් අරින්න
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = නව පෞද්. කවුළුවකින් අරින්න
+    .accesskey = P
+sidebar-context-menu-bookmark-tab2 =
+    .label = පටිත්තට පොත්යොමුවක්…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = සබැඳියේ පිටපතක්
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = නව පටිත්තකින් අරින්න
 sidebar-context-menu-open-in-container-tab =
@@ -41,6 +65,10 @@ sidebar-context-menu-enable-vertical-tabs =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = මකන්න
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = මකන්න
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -50,6 +78,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = පොත්යොමුව මකන්න
 sidebar-bookmarks-context-menu-delete-separator =
     .label = මකන්න
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = පොත්යොමුව සංස්කරණය…
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = පොත්යොමුව මකන්න
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = මකන්න
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -57,6 +94,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = පටිත්ත වසන්න
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = පටිත්ත වසන්න
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -95,8 +137,26 @@ sidebar-menu-genai-chat-label =
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-open-bookmarks-tooltip = පොත්යොමු අරින්න ({ $shortcut })
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+
+## Headings for sidebar menu panels.
+
+
+## Labels for sidebar bookmarks panel folder names.
+
+
+## Titles for sidebar menu panels.
+
+
 ## Context for closing synced tabs when hovering over the items
 
 show-sidebars =
     .label = පැති තීරු
     .tooltiptext = පැතිතීරු පෙන්වන්න
+
+## Tooltips for the sidebar toolbar widget.
+

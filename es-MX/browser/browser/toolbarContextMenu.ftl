@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Reabrir pestañas cerradas
         }
     .accesskey = e
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Activar pestañas verticales
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Desactivar pestañas verticales
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Personalizar la barra lateral
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Activar pestañas verticales
 toolbar-context-turn-off-vertical-tabs =

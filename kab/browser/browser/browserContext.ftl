@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = Uɣal ɣer deffir s yiwen usebter ({ $shortcut })
 toolbar-button-back-3 =
     .label = Γer deffir
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Uɣal ɣer deffir s yiwen usebter
+    .aria-label = Γer deffir
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Uɣal ɣer deffir s yiwen usebter
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Aẓ ɣer zdat s yiwen usebter ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Ɣer zdat
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Aẓ ɣer zdat s yiwen usebter
+    .aria-label = Ɣer zdat
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Aẓ ɣer zdat s yiwen usebter
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -331,6 +349,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = Seqdec awal uffir yettwaskelsen
     .accesskey = a
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Seqdec agelmus n yimayl { -relay-brand-short-name }
     .accesskey = I

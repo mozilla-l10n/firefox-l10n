@@ -71,6 +71,27 @@ sidebar-context-menu-manage-extension =
     .label = Administrar l’extensiun
 sidebar-context-menu-report-extension =
     .label = Rapportar l’extensiun
+sidebar-context-menu-open-in-tab2 =
+    .label = Avrir en in nov tab
+    .accesskey = v
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Avrir en in nov tab da container
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Avrir en ina nova fanestra
+    .accesskey = n
+sidebar-context-menu-open-in-private-window2 =
+    .label = Avrir en ina nova fanestra privata
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Stizzar tut las datas per la website…
+    .accesskey = S
+sidebar-context-menu-bookmark-tab2 =
+    .label = Agiuntar in segnapagina per il tab…
+    .accesskey = b
+sidebar-context-menu-copy-link2 =
+    .label = Copiar la colliaziun
+    .accesskey = l
 sidebar-context-menu-open-in-tab =
     .label = Avrir en in nov tab
 sidebar-context-menu-open-in-container-tab =
@@ -93,6 +114,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Persunalisar la trav laterala
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Serrar il tab sin { $deviceName }
+    .accesskey = S
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Serrar il tab sin { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -108,6 +134,27 @@ sidebar-history-context-menu-bookmark-page =
     .label = Agiuntar in segnapagina per la pagina…
 sidebar-history-context-menu-delete-pages =
     .label = Stizzar questas paginas da la cronologia
+sidebar-history-context-menu-delete-page-3 =
+    .label = Stizzar la pagina da la cronologia
+    .accesskey = z
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Agiuntar in segnapagina per la pagina…
+    .accesskey = A
+sidebar-history-context-menu-delete-pages2 =
+    .label = Stizzar questas paginas da la cronologia
+    .accesskey = z
+
+## Labels for sidebar bookmarks context menu items
+
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -168,6 +215,9 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Serrar
 
+## Labels for sidebar bookmarks panel folder names.
+
+
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Persunalisar la trav laterala
@@ -208,6 +258,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Travs lateralas
     .tooltiptext = Zuppentar la trav laterala ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Expander la trav laterala
+    .label = Travs lateralas
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Reducir la trav laterala
+    .label = Travs lateralas
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Mussar la trav laterala
+    .label = Travs lateralas
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Zuppentar la trav laterala
+    .label = Travs lateralas
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

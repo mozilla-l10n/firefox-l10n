@@ -58,6 +58,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = 共享…
     .accesskey = h
+
+##
+
 urlbar-identity-button =
     .aria-label = 查看网站信息
 
@@ -138,14 +141,6 @@ urlbar-result-menu-show-less-frequently3 = 减少显示
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = 不再显示天气建议
     .accesskey = n
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = 报告位置不准确
-urlbar-result-menu-show-less-frequently2 = 减少显示
-urlbar-result-menu-dont-show-weather-suggestions2 = 不再显示天气建议
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -250,6 +245,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = 为此页面添加书签 ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = 编辑此书签
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = 为此页面添加书签
 urlbar-split-view-button =
     .aria-label = 分屏视图
     .tooltiptext = 分屏视图
@@ -768,6 +770,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · 赞助
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = 询问
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -832,8 +839,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = 不再显示此类建议
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = 不再显示市场建议
     .accesskey = n
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = 不再显示市场建议
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = 不再显示此类建议
 # This string is shown in the result menu.
@@ -1085,9 +1090,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = 不再显示热门搜索
     .accesskey = n
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = 不再显示热门搜索
-    .accesskey = D
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = 不再显示热门搜索
     .accesskey = D
@@ -1112,6 +1114,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = 打开画中画 ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = 关闭画中画 ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = 打开画中画
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = 关闭画中画
 picture-in-picture-panel-header = 画中画
 picture-in-picture-panel-headline = 不推荐在此网站使用画中画
 picture-in-picture-panel-body = 开启画中画后，视频可能会不按开发者预期的效果显示。
@@ -1306,6 +1315,35 @@ toolbar-button-paste =
     .label = 粘贴
     .tooltiptext = 粘贴 ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = 保存页面
+    .tooltiptext = 保存此页
+toolbar-button-open-file-without-shortcut =
+    .label = 打开文件
+    .tooltiptext = 打开文件
+toolbar-button-new-private-window-without-shortcut =
+    .label = 新建隐私窗口
+    .tooltiptext = 新建一个隐私浏览窗口
+toolbar-button-history-without-shortcut =
+    .label = 历史记录
+    .tooltiptext = 显示您的历史记录
+toolbar-button-find-without-shortcut =
+    .label = 查找
+    .tooltiptext = 在此页面中查找
+toolbar-button-developer-without-shortcut =
+    .label = 开发者
+    .tooltiptext = 打开 Web 开发者工具
+toolbar-button-zoom-out-without-shortcut =
+    .label = 缩小
+    .tooltiptext = 缩小
+toolbar-button-zoom-reset-without-shortcut-tooltip = 重置缩放
+toolbar-button-zoom-in-without-shortcut =
+    .label = 放大
+    .tooltiptext = 放大
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1435,6 +1473,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1449,6 +1490,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = 打印
     .tooltiptext = 打印此页… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = 打印
+    .tooltiptext = 打印此页…
 navbar-home =
     .label = 主页
     .tooltiptext = { -brand-short-name } 主页
@@ -1683,6 +1729,13 @@ file-picker-crashed-open = Windows 文件对话框发生崩溃，无法选择文
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Windows 文件对话框发生崩溃，此文件将保存至 { $path }。
 file-picker-crashed-save-nowhere = Windows 文件对话框发生崩溃，且找不到默认文件夹，此文件将不会保存。
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = 在文件夹中显示
     .accessKey = F
@@ -1778,6 +1831,9 @@ trustpanel-blocker-see-trackers-button = 查看跟踪器
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = 跟踪保护：{ $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1835,6 +1891,9 @@ trustpanel-breachalerts-anonymous-breached-description = { -brand-product-name }
 trustpanel-breachalerts-anonymous-breached-button-dismiss = 知道了
 trustpanel-breachalerts-anonymous-breached-button-check-monitor = 开始免费扫描
 trustpanel-blocker-section-header2 = 已在此网站上拦截 <span data-l10n-name="count">{ $count }</span> 个跟踪器
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes

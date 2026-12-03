@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Gesloten tabbladen opnieuw openen
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Verticale tabbladen inschakelen
+    .accesskey = V
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Verticale tabbladen uitschakelen
+    .accesskey = V
+toolbar-context-customize-sidebar2 =
+    .label = Zijbalk aanpassen
+    .accesskey = Z
 toolbar-context-turn-on-vertical-tabs =
     .label = Verticale tabbladen inschakelen
 toolbar-context-turn-off-vertical-tabs =

@@ -71,6 +71,27 @@ sidebar-context-menu-manage-extension =
     .label = Sefrek asiɣzef
 sidebar-context-menu-report-extension =
     .label = Mmel asiɣzef
+sidebar-context-menu-open-in-tab2 =
+    .label = Ldi deg yiccer amaynut
+    .accesskey = y
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Ldi deg yiccer n umagbar amaynut
+    .accesskey = d
+sidebar-context-menu-open-in-window2 =
+    .label = Ldi deg usfaylu amaynut
+    .accesskey = A
+sidebar-context-menu-open-in-private-window2 =
+    .label = Ldi deg usfaylu uslig amaynut
+    .accesskey = D
+sidebar-context-menu-forget-site2 =
+    .label = Sfeḍ akk isefka i usmel web…
+    .accesskey = S
+sidebar-context-menu-bookmark-tab2 =
+    .label = Iccer n tecraḍ n yisebtar…
+    .accesskey = I
+sidebar-context-menu-copy-link2 =
+    .label = Nɣel aseɣwen
+    .accesskey = N
 sidebar-context-menu-open-in-tab =
     .label = Ldi deg yiccer amaynut
 sidebar-context-menu-open-in-container-tab =
@@ -93,6 +114,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Sagen afeggag adigan
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Mdel iccer ɣef { $deviceName }
+    .accesskey = M
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Mdel iccer ɣef { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -108,6 +134,27 @@ sidebar-history-context-menu-bookmark-page =
     .label = Creḍ asebter…
 sidebar-history-context-menu-delete-pages =
     .label = Kkes isebtar seg uzray
+sidebar-history-context-menu-delete-page-3 =
+    .label = Kkes asebter seg uzray
+    .accesskey = K
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Creḍ asebter…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Kkes isebtar seg uzray
+    .accesskey = K
+
+## Labels for sidebar bookmarks context menu items
+
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -168,6 +215,9 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Mdel
 
+## Labels for sidebar bookmarks panel folder names.
+
+
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Sagen afeggag adigan
@@ -208,6 +258,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Igalisen idisanen
     .tooltiptext = Ffer afeggag adisan ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Derrec afeggag adisan
+    .label = Ifeggagen idisanen
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Fneẓ afeggag adisan
+    .label = Igalisen idisanen
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Sken afeggag adisan
+    .label = Igalisen idisanen
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Ffer afeggag adisan
+    .label = Igalisen idisanen
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

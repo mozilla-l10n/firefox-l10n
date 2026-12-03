@@ -74,6 +74,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Sdílet…
     .accesskey = S
+
+##
+
 urlbar-identity-button =
     .aria-label = Zobrazit informace o stránce
 
@@ -154,14 +157,6 @@ urlbar-result-menu-show-less-frequently3 = Zobrazit méně často
     .accesskey = Z
 urlbar-result-menu-dont-show-weather-suggestions3 = Nezobrazovat návrhy počasí
     .accesskey = N
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Nahlásit nepřesnou polohu
-urlbar-result-menu-show-less-frequently2 = Zobrazit méně často
-urlbar-result-menu-dont-show-weather-suggestions2 = Nezobrazovat návrhy počasí
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -266,6 +261,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Přidá tuto stránku do záložek ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Upraví tuto záložku
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Přidá tuto stránku do záložek
 urlbar-split-view-button =
     .aria-label = Rozdělené zobrazení
     .tooltiptext = Rozdělené zobrazení
@@ -845,6 +847,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Sponzorované
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Dotázat se
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -927,8 +934,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Tyto návrhy nezobrazovat
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Nezobrazovat návrhy z akciových trhů
     .accesskey = N
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Nezobrazovat návrhy z akciových trhů
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Tyto návrhy nezobrazovat
 # This string is shown in the result menu.
@@ -1198,9 +1203,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = Nezobrazovat populární vyhledávání
     .accesskey = N
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Nezobrazovat populární vyhledávání
-    .accesskey = N
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Nezobrazovat populární vyhledávání
     .accesskey = N
@@ -1225,6 +1227,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Zobrazit video jako obraz v obraze ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Zavřít obraz v obraze ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Zobrazit video jako obraz v obraze
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Zavřít obraz v obraze
 picture-in-picture-panel-header = Obraz v obraze
 picture-in-picture-panel-headline = Tato webová stránka nedoporučuje režim Obraz v obraze
 picture-in-picture-panel-body = Pokud je zapnutý režim Obraz v obraze, videa se nemusí zobrazovat tak, jak vývojář zamýšlel.
@@ -1423,6 +1432,35 @@ toolbar-button-paste =
     .label = Vložit
     .tooltiptext = Vloží obsah schránky ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = Uložit stránku
+    .tooltiptext = Uloží aktuální stránku
+toolbar-button-open-file-without-shortcut =
+    .label = Otevřít soubor
+    .tooltiptext = Otevře soubor
+toolbar-button-new-private-window-without-shortcut =
+    .label = Nové anonymní okno
+    .tooltiptext = Otevře nové anonymní okno
+toolbar-button-history-without-shortcut =
+    .label = Historie
+    .tooltiptext = Zobrazí vaši historii
+toolbar-button-find-without-shortcut =
+    .label = Najít na stránce
+    .tooltiptext = Prohledá aktuální stránku
+toolbar-button-developer-without-shortcut =
+    .label = Nástroje pro vývojáře
+    .tooltiptext = Otevře nástroje pro webové vývojáře
+toolbar-button-zoom-out-without-shortcut =
+    .label = Zmenšit
+    .tooltiptext = Zmenšit
+toolbar-button-zoom-reset-without-shortcut-tooltip = Obnoví velikost stránky
+toolbar-button-zoom-in-without-shortcut =
+    .label = Zvětšit
+    .tooltiptext = Zvětšit
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1562,6 +1600,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1576,6 +1617,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Vytisknout
     .tooltiptext = Vytiskne tuto stránku… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Vytisknout
+    .tooltiptext = Vytiskne tuto stránku…
 navbar-home =
     .label = Domů
     .tooltiptext =
@@ -1897,6 +1943,13 @@ file-picker-crashed-open = Souborový dialog systému Windows spadl. Nepodařilo
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Souborový dialog systému Windows spadl. Soubor bude uložen do cesty { $path }.
 file-picker-crashed-save-nowhere = Souborový dialog systému Windows spadl. Nebyla nalezena žádná výchozí složka; soubor nebude uložen.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Zobrazit ve složce
     .accessKey = Z
@@ -1996,6 +2049,9 @@ trustpanel-blocker-see-trackers-button = Zobrazit sledovací prvky
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Ochrana proti sledování pro { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.

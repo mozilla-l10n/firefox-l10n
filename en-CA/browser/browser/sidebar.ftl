@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Manage extension
 sidebar-context-menu-report-extension =
     .label = Report extension
+sidebar-context-menu-open-in-tab2 =
+    .label = Open in New Tab
+    .accesskey = w
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Open in New Container Tab
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Open in New Window
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = Open in New Private Window
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = Clear All Data for Website…
+    .accesskey = f
+sidebar-context-menu-bookmark-tab2 =
+    .label = Bookmark Tab…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = Copy Link
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = Open in New Tab
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Customize Sidebar
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Close tab on { $deviceName }
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Close tab on { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Delete
+sidebar-history-context-menu-delete-page-3 =
+    .label = Delete Page from History
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Bookmark Page…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Delete Pages from History
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Delete
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Delete Bookmark
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Delete
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Edit Bookmark…
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Delete Bookmark
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Delete
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Close Tab
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Close Tab
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Sort by
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Tab order
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Recently active
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Tab order
@@ -328,6 +389,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Sidebars
     .tooltiptext = Hide sidebar ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Expand sidebar
+    .label = Sidebars
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Collapse sidebar
+    .label = Sidebars
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Show sidebar
+    .label = Sidebars
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Hide sidebar
+    .label = Sidebars
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

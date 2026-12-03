@@ -29,3 +29,46 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = முடிவு: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = அனைத்துக் கோரிக்கைகளையும் ஏற்ற தேவையான நேரம்
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = URL ஐ நகலெடு
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL அளவுருக்களை நகலெடு
+    .accesskey = P
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL ஆக நகலேடு
+    .accesskey = C
+network-request-list-copy-request-headers =
+    .label = கோரிக்கை தலைப்புகளை நகலெடு
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = பதிலளிப்பு தலைப்புகளை நகலெடு
+    .accesskey = n
+network-request-list-copy-image-as-data-uri =
+    .label = படத்தை தரவு URI ஆக நகலெடு
+    .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = அனைத்தையும் HAR ஆக நகலெடு
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = அனைத்தையும் HAR ஆக சேமி
+    .accesskey = H
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Edit and Resend
+    .accesskey = E
+network-request-list-open-in-new-tab =
+    .label = புதிய கீற்றில் திற
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = வழுநீக்கியில் திற
+    .accesskey = D
+network-request-list-start-performance-analysis =
+    .label = செயல்திறன் பகுப்பாய்வைத் தொடங்கவும்…
+    .accesskey = A

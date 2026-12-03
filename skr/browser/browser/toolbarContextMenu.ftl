@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] بند ٹیباں ولدا کھولو
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = عمودی ٹیبز چالو کرو
+    .accesskey = V
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = عمودی ٹیبز بند کرو
+    .accesskey = V
+toolbar-context-customize-sidebar2 =
+    .label = سائیڈ بار مرضی مطابق بناؤ
+    .accesskey = d
 toolbar-context-turn-on-vertical-tabs =
     .label = عمودی ٹیبز چالو کرو
 toolbar-context-turn-off-vertical-tabs =

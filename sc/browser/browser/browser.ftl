@@ -36,6 +36,9 @@ urlbar-identity-button2 =
             [one] Ammustra informatziones de su situ (1 sighidore blocadu)
            *[other] Ammustra informatziones de su situ ({ $count } sighidores blocados)
         }
+
+##
+
 urlbar-identity-button =
     .aria-label = Visualiza informatziones de su situ
 
@@ -112,14 +115,6 @@ urlbar-result-menu-show-less-frequently3 = Ammustra prus pagu a s’ispissu
     .accesskey = A
 urlbar-result-menu-dont-show-weather-suggestions3 = No ammustres cussìgios de su tempus
     .accesskey = N
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Sinnala una positzione non pretzisa
-urlbar-result-menu-show-less-frequently2 = Ammustra prus pagu a s’ispissu
-urlbar-result-menu-dont-show-weather-suggestions2 = No ammustres cussìgios de su tempus
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -222,6 +217,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Pone custa pàgina in sinnalibros ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Modìfica custu sinnalibru
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Pone custa pàgina in sinnalibros
 urlbar-split-view-button =
     .aria-label = Visualizatzione partzida
     .tooltiptext = Visualizatzione partzida
@@ -735,6 +737,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Patrotzinadu
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Pregunta
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -811,8 +818,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = No ammustres custos cussìgios
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = No ammustres cussìgios de mercados
     .accesskey = N
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = No ammustres cussìgios de mercados
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = No ammustres custos cussìgios
 # This string is shown in the result menu.
@@ -866,6 +871,15 @@ urlbar-result-dates-today = { $name } · Oe
 # Variables:
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Acabbat oe
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
 
 ## Strings used for buttons in the urlbar
 
@@ -994,9 +1008,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = No ammustres is chircas de tendèntzias
     .accesskey = N
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = No ammustres is chircas de tendèntzias
-    .accesskey = N
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = No ammustres is chircas de tendèntzias
     .accesskey = N
@@ -1021,6 +1032,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Aberi immàgine subra immàgine ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Serra immàgine subra immàgine ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Aberi immàgine subra immàgine
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Serra immàgine subra immàgine
 picture-in-picture-panel-header = Immàgine-subra-immàgine
 picture-in-picture-panel-headline = Custu situ non racumandat s’impreu de sa funtzione de immàgine-subra-immàgine
 picture-in-picture-panel-body = Si ativas sa modalidade de Immàgine-subra-immàgine, podet èssere chi is vìdeos s’ammustrent in una manera non prevista dae s’iscuadra de isvilupu.
@@ -1214,6 +1232,35 @@ toolbar-button-paste =
     .label = Incolla
     .tooltiptext = Incolla ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = Sarva pàgina
+    .tooltiptext = Sarva custa pàgina
+toolbar-button-open-file-without-shortcut =
+    .label = Aberi archìviu
+    .tooltiptext = Aberi un'archìviu
+toolbar-button-new-private-window-without-shortcut =
+    .label = Ventana privada noa
+    .tooltiptext = Aberi una ventana privada de navigatzione noa
+toolbar-button-history-without-shortcut =
+    .label = Cronologia
+    .tooltiptext = Ammustra sa cronologia tua
+toolbar-button-find-without-shortcut =
+    .label = Agata
+    .tooltiptext = Agata in custa pàgina
+toolbar-button-developer-without-shortcut =
+    .label = Iscuadra de isvilupu
+    .tooltiptext = Aberi is ainas pro s'isvilupu web
+toolbar-button-zoom-out-without-shortcut =
+    .label = Impitica
+    .tooltiptext = Impitica
+toolbar-button-zoom-reset-without-shortcut-tooltip = Torra a s'ingrandimentu predefinidu
+toolbar-button-zoom-in-without-shortcut =
+    .label = Ismànnia
+    .tooltiptext = Ismànnia
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1345,6 +1392,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1359,6 +1409,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Imprenta
     .tooltiptext = Imprenta custa pàgina… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Imprenta
+    .tooltiptext = Imprenta custa pàgina…
 navbar-home =
     .label = Pàgina printzipale
     .tooltiptext = Pàgina printzipale de { -brand-short-name }
@@ -1391,6 +1446,13 @@ restore-session-startup-suggestion-button = Ammustra·mi comente
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
 
 filepicker-blocked-infobar = S’organizatzione tua at blocadu s’atzessu a is archìvios locales in custu elaboradore
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -1569,6 +1631,13 @@ file-picker-crashed-open = Sa ventana de seletzione de archìvios de Windows s�
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Sa ventana de seletzione de archìvios de Windows s’est serrada. S’archìviu at a èssere sarvadu in { $path }.
 file-picker-crashed-save-nowhere = Sa ventana de seletzione de archìvios de Windows s’est serrada. Impossìbile agatare sa cartella predefinida; s’archìviu no at a èssere sarvadu.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Ammustra in sa cartella
     .accessKey = A
@@ -1644,6 +1713,9 @@ trustpanel-blocker-see-all = Ammustra totu
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Amparu contra sa sighidura pro { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1749,6 +1821,17 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> sighidore blocadu in custu situ
        *[other] <span data-l10n-name="count">{ $count }</span> sighidores blocados in custu situ
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

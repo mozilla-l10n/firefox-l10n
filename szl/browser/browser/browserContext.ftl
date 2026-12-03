@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = Jedna strōna nazod ({ $shortcut })
 toolbar-button-back-3 =
     .label = Nazod
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Jedna strōna nazod
+    .aria-label = Nazod
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Jedna strōna nazod
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Jedna strōna do przodku ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Do przodku
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Jedna strōna do przodku
+    .aria-label = Do przodku
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Jedna strōna do przodku
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -103,6 +121,9 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = Przeladuj
+
+## Account toolbar Button
+
 
 ## Save Page
 
@@ -271,6 +292,9 @@ main-context-menu-send-to-device-2 =
 main-context-menu-use-saved-password =
     .label = Użyj spamiyntanego hasła
     .accesskey = u
+
+##
+
 main-context-menu-suggest-strong-password =
     .label = Doradź siylne hasło…
     .accesskey = S

@@ -31,6 +31,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Atkal atvērt aizvērtās cilnes
         }
     .accesskey = A
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Ieslēgt stateniskās cilnes
+    .accesskey = e
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Izslēgt stateniskās cilnes
+    .accesskey = z
+toolbar-context-customize-sidebar2 =
+    .label = Pielāgot sānjoslu
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Ieslēgt stateniskās cilnes
 toolbar-context-turn-off-vertical-tabs =

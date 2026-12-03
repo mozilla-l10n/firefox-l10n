@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Reaperir schedas claudite
         }
     .accesskey = a
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Activar schedas vertical
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Disactivar schedas vertical
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Personalisar barra lateral
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Activar schedas vertical
 toolbar-context-turn-off-vertical-tabs =

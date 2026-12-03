@@ -90,6 +90,27 @@ extension-controlling-proxy-config = Tha mar a nì { -brand-short-name } ceangal
 # <img data-l10n-name="menu-icon"/> will be replaced with Menu icon
 extension-controlled-enable = Gus an leudachan a chur an comas, tadhail air “Tuilleadain <img data-l10n-name="addons-icon"/>” sa chlàr-taice <img data-l10n-name="menu-icon"/>.
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = Tha an roghainn seo fo stiùireadh <strong>{ $name }</strong>.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = Tha <strong>{ $name }</strong> feumach air tabaichean soithich.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = Tha an roghainn seo fo stiùireadh <strong>{ $name }</strong>.
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config-noicon = Tha mar a nì { -brand-short-name } ceangal gun eadar-lìon fo stiùireadh <strong>{ $name }</strong>
+
 ## Preferences UI Search Results
 
 search-results-header = Toraidhean luirg
@@ -335,6 +356,18 @@ update-in-progress-ok-button = &Tilg air falbh
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Lean air adhart
 
+## About Firefox
+
+
+## Firefox updates
+
+
+## Firefox support
+
+
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = Barrachd fiosrachaidh
@@ -384,6 +417,12 @@ browsing-cfr-features =
 browsing-group =
     .label = A' brabhsadh
 
+## Accessibility page
+
+
+## General Section - Proxy
+
+
 ## Home Section
 
 home-new-windows-tabs-header = Uinneagan is tabaichean ùra
@@ -432,6 +471,9 @@ home-homepage-new-tabs =
 home-prefs-homepage-extension-option =
     .label = Extension ({ $extension })
 
+## Custom Homepage subpage
+
+
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-content-header2 = Susbaint { -firefox-home-brand-name }
@@ -443,6 +485,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Làraichean a shàbhail thu no a thadhail thu orra
 home-prefs-shortcuts-by-option-sponsored =
     .label = Ath-ghoiridean sponsairichte
+
+## Home Section - Firefox Home Content Customization
+
 
 ##
 
@@ -504,6 +549,9 @@ search-engine-group =
 search-default-engine =
     .aria-label = An t-einnsean-luirg bunaiteach
 
+## Containers Section
+
+
 ## Account and sync
 
 sync-group-label =
@@ -550,6 +598,11 @@ sync-manage-account2 =
 
 sync-signedin-unverified = Cha deach { $email } a dhearbhadh
 sync-signedin-login-failure = Clàraich a-steach airson ceangal ris a-rithist { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 
 ##
 
@@ -682,6 +735,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Barrachd fiosrachaidh
 forms-windows-sso-desc = Stiùirich na cunntasan ann an roghainnean an uidheim agad
 
+## Privacy Panel Settings
+
+
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -692,6 +748,9 @@ primary-password-os-auth-dialog-message-win = Airson prìomh fhacal-faire a chru
 # notes are only valid for English. Please test in your locale.
 primary-password-os-auth-dialog-message-macosx = prìomh fhacal-faire a chruthachadh
 master-password-os-auth-dialog-caption = { -brand-full-name }
+
+## Privacy section - Autofill
+
 
 ## Privacy Section - History
 
@@ -808,6 +867,9 @@ content-blocking-all-windows-tracking-content = Susbaint tracaidh air uinneag sa
 content-blocking-all-cross-site-cookies = Gach briosgaid thar-làraich
 content-blocking-cryptominers = Criopto-mhèinneadairean
 content-blocking-fingerprinters = Lorgairean-meòir
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Tha na briosgaidean a bhuineas dhan làrach air a bheil thu ann an gleus làn-dìon nam briosgaidean airson ’s nach fhaigh tracaichean cothrom orra gus do leantainn mun cuairt.
 content-blocking-etp-standard-tcp-rollout-learn-more = Barrachd fiosrachaidh
@@ -957,7 +1019,28 @@ preferences-doh-manage-exceptions =
     .label = Stiùirich na h-eisgeachdan…
     .accesskey = S
 
+## Connection and software security section
+
+
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Deasg
 downloads-folder-name = Luchdaidhean a-nuas
+
+## Appearance page
+
+
+## AI controls page
+
+
+## Privacy and security status card
+
+
+## Enhanced Tracking Protection (ETP) status section
+
+
+## Warnings section
+
+
+## Referrals Section
+

@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Denove malfermi fermitajn langetojn
         }
     .accesskey = M
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Ŝalti vertikalajn langetojn
+    .accesskey = Ŝ
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Malŝalti vertikalajn langetojn
+    .accesskey = M
+toolbar-context-customize-sidebar2 =
+    .label = Personecigi la flankan strion
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Ŝalti vertikalajn langetojn
 toolbar-context-turn-off-vertical-tabs =

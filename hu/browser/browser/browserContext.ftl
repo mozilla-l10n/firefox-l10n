@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = Ugrás az előző oldalra ({ $shortcut })
 toolbar-button-back-3 =
     .label = Vissza
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Ugrás az előző oldalra
+    .aria-label = Vissza
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Ugrás az előző oldalra
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Ugrás a következő oldalra ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Előre
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Ugrás a következő oldalra
+    .aria-label = Előre
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Ugrás a következő oldalra
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -381,6 +399,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Csatlakoztasson egy e
 main-context-menu-use-saved-password =
     .label = Mentett jelszó használata
     .accesskey = j
+
+##
+
 main-context-menu-use-relay-mask =
     .label = { -relay-brand-short-name } e-mail-maszk használata
     .accesskey = e

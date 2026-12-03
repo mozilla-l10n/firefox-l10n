@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = Înapoi cu o pagină ({ $shortcut })
 toolbar-button-back-3 =
     .label = Înapoi
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Înapoi cu o pagină
+    .aria-label = Înapoi
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Înapoi cu o pagină
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Înainte cu o pagină ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Înainte
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Înainte cu o pagină
+    .aria-label = Înainte
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Înainte cu o pagină
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -357,6 +375,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Conectează un dispoz
 main-context-menu-use-saved-password =
     .label = Folosește parola salvată
     .accesskey = o
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Folosește masca de e-mail { -relay-brand-short-name }
     .accesskey = E

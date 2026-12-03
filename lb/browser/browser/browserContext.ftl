@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = Eng Säit zréckgoen ({ $shortcut })
 toolbar-button-back-3 =
     .label = Zréck
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Eng Säit zréckgoen
+    .aria-label = Zréck
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Eng Säit zréckgoen
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Eng Säit no vir goen ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Virun
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Eng Säit no vir goen
+    .aria-label = Virun
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Eng Säit no vir goen
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -104,6 +122,9 @@ toolbar-button-stop-reload =
 toolbar-button-stop-reload-2 =
     .title = Nei lueden
 
+## Account toolbar Button
+
+
 ## Save Page
 
 main-context-menu-page-save =
@@ -124,9 +145,23 @@ main-context-menu-open-link-new-private-window =
 
 ##
 
+
+## Media (video/audio) controls
+##
+## The accesskey for "Play" and "Pause" are the
+## same because the two context-menu items are
+## mutually exclusive.
+
+
+##
+
 main-context-menu-media-loop =
     .label = Endlosschläif
     .accesskey = L
+
+## The access keys for "Show Controls" and "Hide Controls" are the same
+## because the two context-menu items are mutually exclusive.
+
 
 ## Displayed within the send tab submenu to prompt users to sign in, enable sync, pair a device, or troubleshoot device issues.
 
@@ -142,6 +177,9 @@ main-context-menu-image-reload =
 main-context-menu-image-info =
     .label = Informatioune vum Bild weisen
     .accesskey = f
+
+##
+
 
 ##
 

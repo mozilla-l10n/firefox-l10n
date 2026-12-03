@@ -63,6 +63,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = یک رسۊوی…
     .accesskey = ی
+
+##
+
 urlbar-identity-button =
     .aria-label = نیشتن دووسمندیا وبگه
 
@@ -141,14 +144,6 @@ urlbar-result-menu-show-less-frequently3 = دؽر و دؽر تر نشووݩ بڌ
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = پؽشنهاڌا ٱو وو هوا ن نشووݩ مڌه
     .accesskey = n
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = گوزارش جاگه نا دییق
-urlbar-result-menu-show-less-frequently2 = دؽر و دؽر تر نشووݩ بڌه
-urlbar-result-menu-dont-show-weather-suggestions2 = پؽشنهاڌا ٱو وو هوا ن نشووݩ مڌه
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -253,6 +248,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = نشووک ناهاڌن ای بلگه ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = آلشت ای نشووک
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = نشووک ناهاڌن ای بلگه
 urlbar-split-view-button =
     .aria-label = نما تقسیم وابیڌه
     .tooltiptext = نما تقسیم وابیڌه
@@ -776,6 +778,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · هؽزگری وابیڌه
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = پۊرسیڌن
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the result is bookmarked. The date will be
 # formatted as an absolute date like: "11 May", "11 May 2026"
 # Variables:
@@ -798,8 +805,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = ای پؽشنهاڌا ن نشووݩ
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = پؽشنهاڌا بازار ن نشووݩ مڌه
     .accesskey = n
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = پؽشنهاڌا بازار ن نشووݩ مڌه
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = ای پؽشنهاڌا ن نشووݩ مڌه
 # This string is shown in the result menu.
@@ -1021,9 +1026,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = پیتینیڌنا ترند ن نشووݩ مڌین
     .accesskey = n
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = پیتینیڌنا ترند ن نشووݩ مڌین
-    .accesskey = پ
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = پیتینیڌنا ترند ن نشووݩ مڌین
     .accesskey = D
@@ -1048,6 +1050,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = گۊشیڌن شؽوات من شؽوات ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = بستن شؽوات من شؽوات ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = گۊشیڌن شؽوات من شؽوات
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = بستن شؽوات من شؽوات
 picture-in-picture-panel-header = شؽوات من شؽوات
 picture-in-picture-panel-headline = ای وبگه هالت شؽوات من شؽوات ن پؽشنهاڌ نؽکونه
 picture-in-picture-panel-body = مجالی ک شؽوات من شؽوات فعال هڌ، گاشڌ ویدیو یل چونوو ک برنومه نویس اخاست، نشووݩ داڌه نبۊن.
@@ -1242,6 +1251,35 @@ toolbar-button-paste =
     .label = جا وندن
     .tooltiptext = جا وندن ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = زفت کردن بلگه
+    .tooltiptext = زفت کردن ای بلگه
+toolbar-button-open-file-without-shortcut =
+    .label = گۊشیڌن فایل
+    .tooltiptext = گۊشیڌن ی فایل
+toolbar-button-new-private-window-without-shortcut =
+    .label = نیمدری سیخومی نۊ
+    .tooltiptext = گۊشیڌن ی نیمدری گشتن سیخومی نۊ
+toolbar-button-history-without-shortcut =
+    .label = ویرگار
+    .tooltiptext = نشووݩ داڌن ویرگار ایسا
+toolbar-button-find-without-shortcut =
+    .label = جوستن
+    .tooltiptext = ز من ای بلگه بپیتین
+toolbar-button-developer-without-shortcut =
+    .label = برنومه نویس
+    .tooltiptext = گۊشیڌن ٱوزارا برنومه نویسی وب
+toolbar-button-zoom-out-without-shortcut =
+    .label = کۊچیر نمایی
+    .tooltiptext = کۊچیر نمایی
+toolbar-button-zoom-reset-without-shortcut-tooltip = سامووݩ دووارته هندا زۊم
+toolbar-button-zoom-in-without-shortcut =
+    .label = گپ نمایی
+    .tooltiptext = گپ نمایی
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1366,6 +1404,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1380,6 +1421,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = چاپ
     .tooltiptext = چاپ ای بلگه… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = چاپ
+    .tooltiptext = چاپ ای بلگه…
 navbar-home =
     .label = هووه
     .tooltiptext = { -brand-short-name } بلگه هووه ای
@@ -1603,6 +1649,13 @@ file-picker-crashed-open = نیمدری پسند فایل ویندووز کرش 
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = نیمدری پسند فایل ویندووز کرش کرد. فایل من تور { $path } زفت ابۊ.
 file-picker-crashed-save-nowhere = نیمدری پسند فایل ویندووز کرش کرد. دوبلگه پؽش فرز ن نجوست؛ فایل زفت نؽبۊ.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = نشووݩ داڌن من دوبلگه
     .accessKey = F
@@ -1677,6 +1730,9 @@ trustpanel-blocker-see-all = نیشتن پوی
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = زفت وابیڌنا جلاو رڌجۊری سی { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1783,6 +1839,17 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> رڌجۊر من ای وبگه مسدۊد وابین
        *[other] <span data-l10n-name="count">{ $count }</span> رڌجۊر من ای وبگه مسدۊد وابین
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

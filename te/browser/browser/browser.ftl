@@ -27,6 +27,9 @@ menu-share-links =
             [one] { $count } లంకె
            *[other] { $count } లంకెలు
         }
+
+##
+
 urlbar-identity-button =
     .aria-label = సైటు సమాచారం చూడండి
 
@@ -84,7 +87,6 @@ urlbar-result-menu-dismiss-suggestion2 = ఈ సూచనను తీసివ�
     .accesskey = D
 urlbar-result-menu-dont-show-weather-suggestions3 = వాతావరణ సూచనలను చూపించవద్దు
     .accesskey = n
-urlbar-result-menu-dont-show-weather-suggestions2 = వాతావరణ సూచనలను చూపించవద్దు
 urlbar-result-menu-learn-more =
     .label = ఇంకా తెలుసుకోండి
     .accesskey = L
@@ -149,6 +151,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = ఈ పేజీను ఇష్టాంశముచేయుము ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = ఈ ఇష్టాంశమును సవరించు
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = ఈ పేజీను ఇష్టాంశముచేయుము
 
 ## URLbar context menu
 
@@ -389,6 +398,9 @@ sharing-warning-proceed-to-tab =
 sharing-warning-disable-for-session =
     .label = ఈ సెషనుకి పంచుకోలు రక్షణను అచేతనంచేయి
 
+## WebSerial "select a port" popup
+
+
 ## URL Bar
 
 # This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
@@ -473,6 +485,11 @@ urlbar-result-mdn-subtitle = { -mdn-brand-name }
 # The sub title of a Yelp suggestion in the urlbar.
 urlbar-result-yelp-subtitle = { -yelp-brand-name }
 
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
+
 ## These strings are used for Realtime suggestions in the urlbar.
 ## Market refers to stocks, indexes, and funds.
 
@@ -501,6 +518,15 @@ urlbar-result-dates-today = { $name } · ఇవాళ
 # Variables:
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · ఇవాళ ముగుస్తుంది
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
 
 ## Strings used for buttons in the urlbar
 
@@ -535,6 +561,9 @@ urlbar-result-action-search-actions = వెతుకుడు చర్యల�
 # Label for a quickaction result used to switch to an open tab group.
 #  $group (String): the name of the tab group to switch to
 urlbar-result-action-switch-to-tabgroup = { $group }కి మారండి
+
+## Used in the menu of a urlbar result.
+
 
 ## Labels shown above groups of urlbar results
 
@@ -652,6 +681,9 @@ bookmarks-toolbar-placeholder-button =
 library-bookmarks-menu =
     .label = ఇష్టాంశాలు
 
+## Repair text encoding toolbar button
+
+
 ## Variables:
 ##  $shortcut (String): keyboard shortcut to perform the action
 
@@ -723,6 +755,39 @@ toolbar-button-copy =
 toolbar-button-paste =
     .label = అతికించు
     .tooltiptext = అతికించు ({ $shortcut })
+
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = పేజీని భద్రపరచు
+    .tooltiptext = ఈ పేజీని భద్రపరచు
+toolbar-button-open-file-without-shortcut =
+    .label = ఫైలుని తెరువు
+    .tooltiptext = ఒక ఫైలుని తెరువు
+toolbar-button-new-private-window-without-shortcut =
+    .label = కొత్త ఆంతరంగిక విండో
+    .tooltiptext = కొత్త ఆంతరంగిక విహరణ విండో తెరువు
+toolbar-button-history-without-shortcut =
+    .label = చరిత్ర
+    .tooltiptext = మీ చరిత్రను చూడండి
+toolbar-button-find-without-shortcut =
+    .label = వెతుకు
+    .tooltiptext = ఈ పేజీలో వెతకండి
+toolbar-button-developer-without-shortcut =
+    .label = డెవలపర్
+    .tooltiptext = వెబ్ డెవలపర్ పనిముట్లను తెరువు
+toolbar-button-zoom-out-without-shortcut =
+    .label = జూమ్ తగ్గించు
+    .tooltiptext = జూమ్ తగ్గించు
+toolbar-button-zoom-reset-without-shortcut-tooltip = జూమ్ స్థాయి పునరుద్ధరించు
+toolbar-button-zoom-in-without-shortcut =
+    .label = జూమ్ పెంచు
+    .tooltiptext = జూమ్ పెంచు
+
+## Default filenames used when saving a QR code. The file extension (.png)
+## is added automatically.
+
 
 ## EME notification panel
 
@@ -814,7 +879,21 @@ menu-share-windows2 =
 ui-tour-info-panel-close =
     .tooltiptext = మూసివేయి
 
+## Variables:
+##  $uriHost (String): URI host for which the popup was allowed or blocked.
+
+
 ##
+
+
+## Since the default position for PiP controls does not change for RTL layout,
+## right-to-left languages should use "Left" and "Right" as in the English strings,
+
+
+##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -830,6 +909,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = ముద్రించు
     .tooltiptext = ఈ పేజీని ముద్రించు… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = ముద్రించు
+    .tooltiptext = ఈ పేజీని ముద్రించు…
 navbar-home =
     .label = ముంగిలి
     .tooltiptext = { -brand-short-name } ముంగిలి పేజీ
@@ -849,9 +933,22 @@ tabs-toolbar-list-all-tabs =
     .label = అన్ని ట్యాబుల జాబితా చూపించు
     .tooltiptext = అన్ని ట్యాబుల జాబితా చూపించు
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+
 ## Infobar shown at startup to suggest session-restore
 
 restore-session-startup-suggestion-button = ఎలానో నాకు చూపించు
+
+## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
+
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -927,6 +1024,9 @@ refresh-blocked-allow =
     .label = అనుమతించు
     .accesskey = A
 
+## Firefox Relay integration
+
+
 ## Add-on Pop-up Notifications
 
 popup-notification-addon-install-unsigned =
@@ -961,6 +1061,13 @@ popup-show-popup-menuitem =
 
 ## File-picker crash notification ("FilePickerCrashed.sys.mjs")
 
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = సంచయంలో చూపించు
     .accessKey = F
@@ -980,6 +1087,9 @@ process-hang-stop-button =
     .label = ఆపివేయి
     .accesskey = S
 
+## Onboarding Finish Setup checklist
+
+
 ## The urlbar trust icon & panel
 
 trustpanel-header-enabled-insecure = ఈ సైటులో జాగ్రత్తగా ఉండండి
@@ -987,6 +1097,9 @@ trustpanel-privacy-link = అంతరంగిత అమరికలు
 trustpanel-clear-cookies-subview-button-cancel = రద్దుచేయి
 trustpanel-siteinformation-morelink = మరింత సైటు సమాచారం
 trustpanel-blocker-see-all = అన్నింటినీ చూడండి
+
+## The urlbar trust icon & panel
+
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1001,3 +1114,17 @@ trustpanel-list-label-cryptominer =
         [one] { $count } క్రిప్టోమైనర్
        *[other] { $count } క్రిప్టోమైనర్లు
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+
