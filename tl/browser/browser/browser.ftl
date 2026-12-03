@@ -700,6 +700,25 @@ toolbar-button-paste =
 toolbar-button-open-file-without-shortcut =
     .label = Magbukas ng file
     .tooltiptext = Magbukas ng file
+toolbar-button-new-private-window-without-shortcut =
+    .label = Bagong Private Window
+    .tooltiptext = Magbukas ng panibagong Private Browsing window
+toolbar-button-history-without-shortcut =
+    .label = Kasaysayan
+    .tooltiptext = Ipakita ang iyong kasaysayan
+toolbar-button-find-without-shortcut =
+    .label = Hanapin
+    .tooltiptext = Hanapin sa pahinang ito
+toolbar-button-developer-without-shortcut =
+    .label = Developer
+    .tooltiptext = Buksan ang Web developer na mga tools
+toolbar-button-zoom-out-without-shortcut =
+    .label = Paliitin
+    .tooltiptext = Paliitin
+toolbar-button-zoom-reset-without-shortcut-tooltip = I-reset ang etiketa ng pag-zoom
+toolbar-button-zoom-in-without-shortcut =
+    .label = Palakihin
+    .tooltiptext = Palakihin
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
