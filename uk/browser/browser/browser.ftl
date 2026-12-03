@@ -1244,6 +1244,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = Відкрити файл
     .tooltiptext = Відкрити файл
+toolbar-button-new-private-window-without-shortcut =
+    .label = Приватне вікно
+    .tooltiptext = Відкрити нове вікно приватного перегляду
+toolbar-button-history-without-shortcut =
+    .label = Історія
+    .tooltiptext = Показати історію
+toolbar-button-find-without-shortcut =
+    .label = Знайти
+    .tooltiptext = Знайти на цій сторінці
+toolbar-button-developer-without-shortcut =
+    .label = Розробник
+    .tooltiptext = Відкрити інструменти веброзробника
+toolbar-button-zoom-out-without-shortcut =
+    .label = Зменшити
+    .tooltiptext = Зменшити
+toolbar-button-zoom-reset-without-shortcut-tooltip = Скинути масштаб
+toolbar-button-zoom-in-without-shortcut =
+    .label = Збільшити
+    .tooltiptext = Збільшити
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
