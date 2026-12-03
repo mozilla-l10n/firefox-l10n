@@ -21,10 +21,23 @@ a11y-landmark-search = cari
 
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = aplikasi
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = carian medan teks
 a11y-role-alert = amaran
 a11y-role-alert-dialog = dialog amaran
 a11y-role-article = artikel
 a11y-role-document = dokumen
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = tajuk
+a11y-role-log = log
+a11y-role-marquee = marquee
+a11y-role-math = math
+a11y-role-note = nota
+a11y-role-status = status aplikasi
+a11y-role-timer = pemasa
+a11y-role-tooltip = panduan alatan
+a11y-role-separator = pemisah
+a11y-role-tab-panel = panel tab
 
 ## Values reported to accessibility clients.
 
