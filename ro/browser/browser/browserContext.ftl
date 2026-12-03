@@ -27,6 +27,15 @@ navbar-tooltip-back-3 =
     .value = Înapoi cu o pagină ({ $shortcut })
 toolbar-button-back-3 =
     .label = Înapoi
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Înapoi cu o pagină
+    .aria-label = Înapoi
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Înapoi cu o pagină
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
