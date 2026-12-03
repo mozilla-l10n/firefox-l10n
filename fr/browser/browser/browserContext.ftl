@@ -32,6 +32,10 @@ toolbar-button-back-3 =
 main-context-menu-back-without-shortcut =
     .tooltiptext = Reculer d’une page
     .aria-label = Page précédente
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Reculer d’une page
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
