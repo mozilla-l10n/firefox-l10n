@@ -62,6 +62,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Partekatu…
     .accesskey = P
+
+##
+
 urlbar-identity-button =
     .aria-label = Ikusi gunearen informazioa
 
@@ -142,14 +145,6 @@ urlbar-result-menu-show-less-frequently3 = Erakutsi maiztasun txikiagoarekin
     .accesskey = E
 urlbar-result-menu-dont-show-weather-suggestions3 = Ez erakutsi eguraldi gomendiorik
     .accesskey = E
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Eman kokaleku okerraren berri
-urlbar-result-menu-show-less-frequently2 = Erakutsi maiztasun txikiagoarekin
-urlbar-result-menu-dont-show-weather-suggestions2 = Ez erakutsi eguraldi gomendiorik
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -776,6 +771,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Babeslea
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Galdetu
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -852,8 +852,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Ez erakutsi gomendio hauek
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Ez erakutsi merkatuko gomendiorik
     .accesskey = E
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Ez erakutsi merkatuko gomendiorik
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Ez erakutsi gomendio hauek
 # This string is shown in the result menu.
@@ -1117,9 +1115,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = Ez erakutsi bilaketa-joerak
     .accesskey = E
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Ez erakutsi bilaketa-joerak
-    .accesskey = z
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Ez erakutsi bilaketa-joerak
     .accesskey = z
@@ -1338,6 +1333,10 @@ toolbar-button-paste =
     .label = Itsatsi
     .tooltiptext = Itsatsi ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1470,6 +1469,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = z
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1730,6 +1732,13 @@ file-picker-crashed-open = Windowsen fitxategien elkarrizketa-koadroak huts egin
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Windowsen fitxategien elkarrizketa-koadroak huts egin du. Fitxategia { $path } bidean gordeko da.
 file-picker-crashed-save-nowhere = Windowsen fitxategien elkarrizketa-koadroak huts egin du. Ezin da karpeta lehenetsirik aurkitu; fitxategia ez da gordeko.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Erakutsi karpetan
     .accessKey = k
@@ -1825,6 +1834,9 @@ trustpanel-blocker-see-trackers-button = Ikusi jarraipen-elementuak
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Jarraipenaren babesak { $host } ostalarirako
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
