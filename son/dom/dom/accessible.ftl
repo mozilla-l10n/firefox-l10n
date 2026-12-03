@@ -13,6 +13,7 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = boŋ
 a11y-landmark-navigation = naaruyan
 a11y-landmark-search = ceeci
 
