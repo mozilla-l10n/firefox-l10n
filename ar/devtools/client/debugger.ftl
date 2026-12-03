@@ -104,10 +104,25 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = انسخ إلى الحافظة
+    .accesskey = ن
+debugger-editor-add-watch-expression =
+    .label = أضف تعبير مراقبة
+    .accesskey = ق
+debugger-editor-evaluate-in-console =
+    .label = نفّذ في الطرفية
+    .accesskey = ن
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = انسخ النص المصدر
+    .accesskey = خ
+debugger-copy-source-uri =
+    .label = انسخ معرِّف المصدر
+    .accesskey = ص
 
 ## Context menu of a source tab.
 
@@ -119,6 +134,12 @@ debugger-editor-continue-to-here =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = اطوِ الكل
+    .accesskey = ا
+debugger-source-tree-expand-all =
+    .label = وسّع الكل
+    .accesskey = و
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
