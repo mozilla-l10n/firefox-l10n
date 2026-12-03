@@ -62,12 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = ไม่ต้องพักที่นี่
     .accesskey = ไ
+debugger-add-log-point =
+    .label = เพิ่มรายการบันทึก
+    .accesskey = ม
+debugger-edit-log-point =
+    .label = แก้ไขรายการบันทึก
+    .accesskey = ก
 debugger-remove-log-point =
     .label = เอารายการบันทึกออก
     .accesskey = อ
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = เพิ่มจุดพัก
+    .accesskey = ป
+debugger-editor-remove-breakpoint =
+    .label = เอาจุดพักออก
+    .accesskey = ป
+debugger-editor-add-condition =
+    .label = เพิ่มเงื่อนไข
+    .accesskey = พ
+debugger-editor-edit-condition =
+    .label = แก้ไขเงื่อนไข
+    .accesskey = พ
+debugger-editor-enable-breakpoint =
+    .label = เปิดใช้งานจุดพัก
+    .accesskey = ป
+debugger-editor-disable-breakpoint =
+    .label = ปิดใช้งานจุดพัก
+    .accesskey = ป
 debugger-editor-remove-breakpoints-on-line =
     .label = เอาจุดพักบนบรรทัดออก
     .accesskey = อ
@@ -77,6 +101,16 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = ปิดใช้งานจุดพักบนบรรทัด
     .accesskey = ป
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = ดำเนินการต่อไปยังที่นี่
+    .accesskey = น
+debugger-editor-ignore-line =
+    .label = เพิกเฉยบรรทัด
+    .accesskey = พ
+debugger-editor-unignore-line =
+    .label = ไม่เพิกเฉยบรรทัด
+    .accesskey = ม
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -85,6 +119,18 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = คัดลอกไปยังคลิปบอร์ด
+    .accesskey = ค
+debugger-editor-ignore-lines =
+    .label = เพิกเฉยบรรทัด
+    .accesskey = พ
+debugger-editor-unignore-lines =
+    .label = ไม่เพิกเฉยบรรทัด
+    .accesskey = ม
+debugger-editor-add-watch-expression =
+    .label = เพิ่มการดูนิพจน์
+    .accesskey = พ
 debugger-editor-evaluate-in-console =
     .label = ประเมินในคอนโซล
     .accesskey = ป
@@ -98,9 +144,38 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = คัดลอก URI ต้นฉบับ
     .accesskey = ล
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = แสดงในต้นไม้
+    .accesskey = ส
+debugger-ignore-source =
+    .label = เพิกเฉยต้นฉบับ
+    .accesskey = พ
+debugger-unignore-source =
+    .label = เลิกเพิกเฉยต้นฉบับ
+    .accesskey = ล
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = ปิดแท็บ
+    .accesskey = ป
+debugger-tab-close-others =
+    .label = ปิดแท็บอื่น ๆ
+    .accesskey = ด
+debugger-tab-close-to-end =
+    .label = ปิดแท็บไปทางขวา
+    .accesskey = ท
+debugger-tab-close-all =
+    .label = ปิดแท็บทั้งหมด
+    .accesskey = บ
+debugger-tab-unignore-source =
+    .label = เลิกเพิกเฉยต้นฉบับ
+    .accesskey = พ
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = แสดงซอร์สแบบสวยงาม (Pretty print)
+    .accesskey = ส
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -109,6 +184,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = เพิ่มการแทนที่สคริปต์
+    .accesskey = ท
+debugger-source-tree-remove-override =
+    .label = เอาการแทนที่สคริปต์ออก
+    .accesskey = ท
 debugger-source-tree-collapse-all =
     .label = ยุบทั้งหมด
     .accesskey = ย
@@ -125,3 +206,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = เพิกเฉย
+    .accesskey = เ
+debugger-source-tree-ignore-in-group =
+    .label = เพิกเฉยไฟล์ที่อยู่ในกลุ่มนี้
+    .accesskey = เ
+debugger-source-tree-unignore-in-group =
+    .label = เลิกเพิกเฉยไฟล์ที่อยู่ในกลุ่มนี้
+    .accesskey = เ
+debugger-source-tree-ignore-outside-group =
+    .label = เพิกเฉยไฟล์ที่อยู่นอกกลุ่มนี้
+    .accesskey = เ
+debugger-source-tree-unignore-outside-group =
+    .label = เลิกเพิกเฉยไฟล์ที่อยู่นอกกลุ่มนี้
+    .accesskey = เ
+debugger-source-tree-ignore-in-directory =
+    .label = เพิกเฉยไฟล์ที่อยู่ในไดเรกทอรีนี้
+    .accesskey = เ
+debugger-source-tree-unignore-in-directory =
+    .label = เลิกเพิกเฉยไฟล์ที่อยู่ในไดเรกทอรีนี้
+    .accesskey = เ
+debugger-source-tree-ignore-outside-directory =
+    .label = เพิกเฉยไฟล์ที่อยู่นอกไดเรกทอรีนี้
+    .accesskey = เ
+debugger-source-tree-unignore-outside-directory =
+    .label = เลิกเพิกเฉยไฟล์ที่อยู่นอกไดเรกทอรีนี้
+    .accesskey = เ
