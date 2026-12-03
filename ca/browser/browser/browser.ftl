@@ -1084,6 +1084,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Obre en mode d'Imatge sobre imatge ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Tanca el mode d'Imatge sobre imatge ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Obre en mode d'Imatge sobre imatge
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Tanca el mode d'Imatge sobre imatge
 picture-in-picture-panel-header = Imatge sobre imatge
 picture-in-picture-panel-headline = Aquest lloc web no recomana l'ús de la funció «imatge sobre imatge»
 picture-in-picture-panel-body = Si activeu la funció d'«imatge sobre imatge», és possible que els vídeos no es mostrin com pretenia el desenvolupador.
