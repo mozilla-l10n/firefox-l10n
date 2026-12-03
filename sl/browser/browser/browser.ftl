@@ -1310,6 +1310,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Shrani stran
+    .tooltiptext = Shrani trenutno stran
+toolbar-button-open-file-without-shortcut =
+    .label = Odpri datoteko
+    .tooltiptext = Odpri datoteko
 toolbar-button-new-private-window-without-shortcut =
     .label = Novo zasebno okno
     .tooltiptext = Odpri novo okno v zasebnem načinu brskanja
