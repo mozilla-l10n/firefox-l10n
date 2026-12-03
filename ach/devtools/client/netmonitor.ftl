@@ -30,3 +30,13 @@ network-menu-summary-transferred = { $formattedContentSize } / { $formattedTrans
 network-menu-summary-finish = Otum: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Wel cawa ma mite me cano kwac weng
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-open-in-debugger =
+    .label = Yabi i gin nongo bal
+    .accesskey = Y
+network-request-list-start-performance-analysis =
+    .label = Cak kwedo kit ma tic woto kwede…
+    .accesskey = A
