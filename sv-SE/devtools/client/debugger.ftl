@@ -62,6 +62,9 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Pausa aldrig här
     .accesskey = P
+debugger-remove-log-point =
+    .label = Ta bort logg
+    .accesskey = T
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -74,6 +77,12 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Inaktivera brytpunkter på rad
     .accesskey = t
+debugger-editor-ignore-line =
+    .label = Ignorera rad
+    .accesskey = g
+debugger-editor-unignore-line =
+    .label = Ignorera inte rad
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,13 +91,51 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-ignore-lines =
+    .label = Ignorera rader
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Ignorera inte linjer
+    .accesskey = g
+debugger-editor-add-watch-expression =
+    .label = Lägg till bevakningsuttryck
+    .accesskey = b
+debugger-editor-evaluate-in-console =
+    .label = Utvärdera i konsolen
+    .accesskey = U
+debugger-editor-show-inline-preview =
+    .label = Visa inline-förhandsvisning
+    .accesskey = V
+debugger-editor-hide-inline-preview =
+    .label = Dölj inline-förhandsvisning
+    .accesskey = D
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Visa i träd
+    .accesskey = V
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Stäng flik
+    .accesskey = f
+debugger-tab-close-others =
+    .label = Stäng andra
+    .accesskey = a
+debugger-tab-close-to-end =
+    .label = Stäng flikar till höger
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Stäng alla flikar
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Källa kodformatering
+    .accesskey = k
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -97,7 +144,46 @@ debugger-editor-disable-breakpoints-on-line =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Fäll ihop alla
+    .accesskey = F
+debugger-source-tree-expand-all =
+    .label = Expandera alla
+    .accesskey = E
+debugger-source-tree-set-directory-root =
+    .label = Ange rotkatalog
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Ta bort rotkatalog
+    .accesskey = T
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignorera
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Ignorera filer i denna grupp
+    .accesskey = n
+debugger-source-tree-unignore-in-group =
+    .label = Ignorera inte filer i denna grupp
+    .accesskey = n
+debugger-source-tree-ignore-outside-group =
+    .label = Ignorera filer utanför denna grupp
+    .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Ignorera inte filer utanför denna grupp
+    .accesskey = n
+debugger-source-tree-ignore-in-directory =
+    .label = Ignorera filer i den här katalogen
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Ignorera inte filer i den här katalogen
+    .accesskey = n
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignorera filer utanför den här katalogen
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Ignorera inte filer utanför den här katalogen
+    .accesskey = n
