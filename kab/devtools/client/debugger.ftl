@@ -162,3 +162,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Anef
+    .accesskey = A
+debugger-source-tree-ignore-in-group =
+    .label = Zgel ifuyla n ugraw-a
+    .accesskey = Z
+debugger-source-tree-unignore-in-group =
+    .label = Ur ttazgal ara ifuyla n ugraw-a
+    .accesskey = U
+debugger-source-tree-ignore-outside-group =
+    .label = Zgel ifuyla beṛṛa n ugraw-a
+    .accesskey = Z
+debugger-source-tree-unignore-outside-group =
+    .label = Ur ttazgal ara ifuyla beṛṛa n ugraw-a
+    .accesskey = U
+debugger-source-tree-ignore-in-directory =
+    .label = Zgel ifuyla n ukaram-a
+    .accesskey = Z
+debugger-source-tree-unignore-in-directory =
+    .label = Ur ttazgal ara ifuyla n ukaram-a
+    .accesskey = U
+debugger-source-tree-ignore-outside-directory =
+    .label = Zgel ifuyla beṛṛa n ukaram-a
+    .accesskey = Z
+debugger-source-tree-unignore-outside-directory =
+    .label = Ur ttazgal ara ifuyla beṛṛa n ukaram-a
+    .accesskey = U
