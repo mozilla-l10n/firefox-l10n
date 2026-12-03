@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = 取消忽略這些行
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = 跳到 產生的 位置
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = 跳到 原始 位置
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = 新增監看表達式
     .accesskey = e
@@ -140,10 +146,19 @@ debugger-editor-show-inline-preview =
 debugger-editor-hide-inline-preview =
     .label = 隱藏行內預覽
     .accesskey = p
+debugger-editor-wrap-lines =
+    .label = 自動換行
+    .accesskey = W
+debugger-editor-unwrap-lines =
+    .label = 取消自動換行
+    .accesskey = w
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = 複製原始文字
+    .accesskey = y
 debugger-copy-source-uri =
     .label = 複製原始碼網址
     .accesskey = s
@@ -157,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = 不忽略原始碼
     .accesskey = U
+debugger-download-file =
+    .label = 下載檔案
+    .accesskey = d
 
 ## Context menu of a source tab.
 
