@@ -103,6 +103,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Alle einklappen
+    .accesskey = A
+debugger-source-tree-expand-all =
+    .label = Alle ausklappen
+    .accesskey = A
 debugger-source-tree-set-directory-root =
     .label = Als Wurzelverzeichnis verwenden
     .accesskey = W
