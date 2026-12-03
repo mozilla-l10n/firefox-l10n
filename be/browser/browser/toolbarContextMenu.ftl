@@ -31,6 +31,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[many] Пераадкрыць закрытыя карткі
         }
     .accesskey = з
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Уключыць вертыкальныя карткі
+    .accesskey = У
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Выключыць вертыкальныя карткі
+    .accesskey = В
+toolbar-context-customize-sidebar2 =
+    .label = Уладкаваць бакавую панэль
+    .accesskey = У
 toolbar-context-turn-on-vertical-tabs =
     .label = Уключыць вертыкальныя карткі
 toolbar-context-turn-off-vertical-tabs =
