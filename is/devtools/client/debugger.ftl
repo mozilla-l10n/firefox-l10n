@@ -111,6 +111,9 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Afrita frumtexta
+    .accesskey = y
 debugger-copy-source-uri =
     .label = Copy source URI
     .accesskey = u
@@ -125,6 +128,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Fella allt saman
+    .accesskey = F
+debugger-source-tree-expand-all =
+    .label = Þenja út allt
+    .accesskey = Þ
 debugger-source-tree-set-directory-root =
     .label = Set directory root
     .accesskey = r
