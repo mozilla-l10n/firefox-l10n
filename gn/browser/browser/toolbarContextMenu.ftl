@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Embojurujajey umi tendayke mbotypyre
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Emyandy tendayke oñembo’ýva
+    .accesskey = V
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Embogue tendayke oñembo’ýva
+    .accesskey = V
+toolbar-context-customize-sidebar2 =
+    .label = Embohéra pe tenda yke
+    .accesskey = d
 toolbar-context-turn-on-vertical-tabs =
     .label = Emyandy tendayke oñembo’ýva
 toolbar-context-turn-off-vertical-tabs =
