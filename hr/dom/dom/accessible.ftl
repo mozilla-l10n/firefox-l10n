@@ -20,12 +20,18 @@ a11y-action-collapse = Sklopi
 a11y-action-expand = Rasklopi
 a11y-action-activate = Uključi
 a11y-action-cycle = Period
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = Klikni nadređeni element
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = zastavica
+a11y-landmark-complementary = komplementarno
 a11y-landmark-content-info =
     { PLATFORM() ->
         [macos] sadržaj
@@ -79,3 +85,8 @@ a11y-role-summary = sažetak
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red } % crvena { $green } % zelena { $blue } % plava
