@@ -51,9 +51,16 @@ animation-inspector-some-properties-on-compositor = కొన్ని యాన
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
+animation-inspector-css-animation-name = { $name } - CSS యానిమేషన్
+animation-inspector-css-transition-name = { $name } - CSS పరివర్తనం
+animation-inspector-script-animation-name = { $name } - స్క్రిప్ట్ యానిమేషన్
+animation-inspector-script-animation-unnamed = స్క్రిప్ట్ యానిమేషన్
 
 ##
 
+# Displayed instead of a duration or a number of repeats when the value is
+# infinite.
+animation-inspector-infinity = ∞
 # Duration in seconds, displayed in the tooltip of an animation.
 # Variables:
 #   $time (Number) - The duration in seconds (e.g. 1.5).
@@ -64,6 +71,7 @@ animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }�
 ##   $time (Number) - The time at the graduation.
 
 animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }క్ష
+animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }మిసె
 
 ##
 
@@ -72,6 +80,14 @@ animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1,
 # Variables:
 #   $rate (Number) - The playback rate multiplier.
 animation-inspector-playback-rate = { $rate }×
+# Displayed in the header of the list of animated properties, as a progress
+# indicator for the animation.
+# Variables:
+#   $percentage (Number) - A percentage (e.g. 50).
+animation-inspector-percentage = { $percentage }%
 
 ## Tooltips for the buttons in the timeline toolbar.
 
+animation-inspector-resume-button-title = యానిమేషన్లు రెస్యూమ్ చేయి
+animation-inspector-pause-button-title = యానిమేషన్లు ఆపివేయి
+animation-inspector-rewind-button-title = యానిమేషన్లు తిరిగి ప్లే చేయండి
