@@ -1076,6 +1076,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = تصویر وچ تصویر ({ $shortcut }) کھولو
 picture-in-picture-urlbar-button-close =
     .tooltiptext = تصویر وچ تصویر ({ $shortcut }) بند کرو
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = تصویر وچ تصویر  کھولو
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = تصویر وچ تصویر  بند کرو
 picture-in-picture-panel-header = تصویر وِچ تصویر
 picture-in-picture-panel-headline = ایہ ویب سائٹ تصویر وچ تصویر دی سفارش کائنی کریندی
 picture-in-picture-panel-body = تِھی سڳدا ہِے جو ویڈیوز اِیں طرحاں ظاہر نہ تِھیوِن جیویں جو ڈویلپر دے ارادے کنوں ہِے جݙݨ جو تصویر-وِچ-تصویر فعال ہووے۔
