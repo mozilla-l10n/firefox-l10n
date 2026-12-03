@@ -13,6 +13,10 @@ jump-list-task-new-tab =
 jump-list-task-new-window =
     .label = Bula lefasetere le leswa
     .description = Bula lefasetere le leswa la praosara.
+jump-list-task-new-private-window =
+    .label = Lefasetere le leswa la praebete
+    .description = Bula lefasetere le leswa ka mokgwa wa go praosa wa praebete.
 
 ## Header of the Jump List section with the most visited websites.
 
+jump-list-frequent = Kgafetša
