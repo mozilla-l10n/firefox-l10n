@@ -38,6 +38,17 @@ a11y-role-alert-dialog = dialog peringatan
 a11y-role-dialog = dialog
 a11y-role-article = artikel
 a11y-role-document = dokumen
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = heading
+a11y-role-log = catatan
+a11y-role-marquee = teks bergulir
+a11y-role-math = matematika
+a11y-role-note = catatan
+a11y-role-status = status aplikasi
+a11y-role-timer = timer
+a11y-role-tooltip = kiat pendek
+a11y-role-separator = pemisah
+a11y-role-tab-panel = panel tab
 # The role description for the HTML mark element.
 a11y-role-highlight = sorot
 
