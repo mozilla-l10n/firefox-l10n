@@ -35,6 +35,25 @@ a11y-role-alert-dialog = advarselsdialogboks
 a11y-role-dialog = dialogboks
 a11y-role-article = artikel
 a11y-role-document = dokument
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = figur
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = overskrift
+a11y-role-log = log
+a11y-role-marquee = lysavis
+a11y-role-math = matematik
+a11y-role-note = note
+a11y-role-status = programstatus
+a11y-role-timer = timer
+a11y-role-tooltip = værktøjstip
+a11y-role-separator = adskiller
+a11y-role-tab-panel = fanebladslinje
+# The role description for the HTML mark element.
+a11y-role-highlight = fremhæv
+# The role description for the HTML details element.
+a11y-role-details = detaljer
+# The role description for the HTML summary element.
+a11y-role-summary = sammenfatning
 
 ## Values reported to accessibility clients.
 
