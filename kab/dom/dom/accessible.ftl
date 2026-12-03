@@ -31,6 +31,10 @@ a11y-role-separator = anabraz
 a11y-role-tab-panel = agalis n yiccer
 # The role description for the HTML mark element.
 a11y-role-highlight = sebṛureq
+# The role description for the HTML details element.
+a11y-role-details = talqayt
+# The role description for the HTML summary element.
+a11y-role-summary = agzul
 
 ## Values reported to accessibility clients.
 
