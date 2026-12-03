@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> kontrolē, kā { -brand-short-name } savienojas ar internetu.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = Paplašinājums <strong>{ $name }</strong> pārvalda jūsu DNS, izmantojot HTTPS, iestatījumus.
 
 ## Preferences UI Search Results
 
@@ -297,6 +300,33 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Atstāt ieslēgtu
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Vai izdzēst konteineru { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } aizvērs šajā konteinerā atvērto cilni un notīrīs tās sīkfailus un vietņu datus. Jūs tiksiet izrakstīts no vietnēm, kuras tur izmantojāt.
+        [zero] { -brand-short-name } aizvērs šajā konteinerā atvērtās { $tabCount } cilnes un notīrīs tā sīkfailus un vietņu datus. Jūs tiksiet izrakstīts no vietnēm, kuras tur izmantojāt.
+       *[other] { -brand-short-name } aizvērs šajā konteinerā atvērtās { $tabCount } cilnes un notīrīs tā sīkfailus un vietņu datus. Jūs tiksiet izrakstīts no vietnēm, kuras tur izmantojāt.
+    }
+containers-delete-alert-msg = { -brand-short-name } notīrīs šī konteinera sīkfailus un vietņu datus. Jūs tiksiet izrakstīts no vietnēm, kuras tur izmantojāt.
+containers-delete-alert-ok-button = Dzēst
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Šī konteinera pārlūkošanas vēsture tiks saglabāta ārpus konteineriem, ja vien neizvēlēsieties to dzēst.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Dzēst arī pārlūkošanas vēsturi no šī konteinera ({ $pageCount } lapa)
+        [zero] Dzēst arī pārlūkošanas vēsturi no šī konteinera ({ $pageCount } lapas)
+       *[other] Dzēst arī pārlūkošanas vēsturi no šī konteinera ({ $pageCount } lapas)
+    }
 containers-remove-alert-title = Vai izņemt šo konteineri?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

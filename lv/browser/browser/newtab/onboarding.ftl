@@ -569,6 +569,18 @@ onboarding-refresh-ai-killswitch-use-description =
     .aria-description = Iebūvēta tulkošana, palīdzība cilņu kārtošanā un citas iespējas.
 onboarding-refresh-ai-killswitch-block-label = Bloķēt { -brand-short-name } MI funkcijas
 onboarding-refresh-ai-killswitch-block-body = Paslēpj MI funkcijas un tās reklamējošos uznirstošos logus.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Paslēpj MI funkcijas un tās reklamējošos uznirstošos logus.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Paslēpj MI funkcijas un tās reklamējošos uznirstošos logus.
+onboarding-refresh-ai-killswitch-block-notice = MI iestatījumi neietekmē Google meklēšanas rezultātus vai MI funkcijas jūsu apmeklētajās vietnēs.
+onboarding-refresh-ai-killswitch-block-notice-link = Uzzināt vairāk
+onboarding-refresh-primary-button-save-start = Saglabāt un sākt pārlūkot
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Izvēlieties modeli, kas nodrošinās MI darbību sānjoslā
+onboarding-refresh-dont-use-model-choice = Neizmantot MI { -brand-short-name } sānjoslā
 
 ## Smart window switcher callout
 
