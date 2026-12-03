@@ -105,6 +105,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-continue-to-here =
     .label = Continuar hasta aquí
     .accesskey = h
+debugger-editor-ignore-line =
+    .label = Ignorar la línea
+    .accesskey = I
+debugger-editor-unignore-line =
+    .label = No ignorar línea
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
