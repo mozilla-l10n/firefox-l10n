@@ -36,6 +36,25 @@ a11y-role-alert-dialog = dialógové okno upozornenia
 a11y-role-dialog = dialógové okno
 a11y-role-article = článok
 a11y-role-document = dokument
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = obrázok
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = hlavička
+a11y-role-log = denník
+a11y-role-marquee = pohybujúci sa text
+a11y-role-math = matematika
+a11y-role-note = poznámka
+a11y-role-status = stav aplikácie
+a11y-role-timer = časovač
+a11y-role-tooltip = popisok
+a11y-role-separator = oddeľovač
+a11y-role-tab-panel = panel kariet
+# The role description for the HTML mark element.
+a11y-role-highlight = zvýraznenie
+# The role description for the HTML details element.
+a11y-role-details = podrobnosti
+# The role description for the HTML summary element.
+a11y-role-summary = súhrn
 
 ## Values reported to accessibility clients.
 
