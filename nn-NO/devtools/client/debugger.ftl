@@ -77,6 +77,12 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Disable breakpoints on line
     .accesskey = K
+debugger-editor-ignore-line =
+    .label = Ignore line
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Unignore line
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -94,6 +100,9 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Unignore lines
     .accesskey = u
+debugger-editor-add-watch-expression =
+    .label = Add watch expression
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Evaluate in console
     .accesskey = E
@@ -150,6 +159,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Add script override
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Remove script override
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Collapse all
     .accesskey = C
