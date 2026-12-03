@@ -13,11 +13,16 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = prif
+a11y-landmark-navigation = llywio
+a11y-landmark-search = chwilio
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = Cynnwys HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = rhaglen
 # The role description for a tab button.
 a11y-role-tab = tab
 # The role description for a term in a definition list (HTML dt element).
