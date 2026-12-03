@@ -74,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = ເພີ່ມຈຸດຢຸດ
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = ລຶບຈຸດຢຸດອອກ
+    .accesskey = B
 debugger-editor-add-condition =
     .label = ເພີ່ມເງື່ອນໄຂ
     .accesskey = c
@@ -113,6 +119,9 @@ debugger-editor-unignore-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = ສຳເນົາໃສ່ຄລິບບອດ
+    .accesskey = C
 debugger-editor-ignore-lines =
     .label = ບໍ່ສົນໃຈແຖວ
     .accesskey = g
@@ -128,6 +137,9 @@ debugger-editor-jump-to-original-location =
 debugger-editor-add-watch-expression =
     .label = ເພີ່ມ watch expression
     .accesskey = e
+debugger-editor-evaluate-in-console =
+    .label = ປະເມີນໃນ console
+    .accesskey = v
 debugger-editor-show-inline-preview =
     .label = ສະແດງຕົວຢ່າງໃນແຖວ
     .accesskey = p
@@ -144,6 +156,12 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = ສຳເນົາຂໍ້ຄວາມແຫຼ່ງ
+    .accesskey = y
+debugger-copy-source-uri =
+    .label = ສຳເນົາ source URI
+    .accesskey = s
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = ເປີດໃນຕົ້ນໄມ້
@@ -193,7 +211,46 @@ debugger-source-tree-add-override =
 debugger-source-tree-remove-override =
     .label = ເອົາການລົບລ້າງສະຄຣິບອອກ
     .accesskey = o
+debugger-source-tree-collapse-all =
+    .label = ຫຍໍ້ທັງໝົດ
+    .accesskey = c
+debugger-source-tree-expand-all =
+    .label = ຂະຫຍາຍທັງໝົດ
+    .accesskey = e
+debugger-source-tree-set-directory-root =
+    .label = ຕັ້ງ directory root
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = ລຶບ directory root
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = ບໍ່ສົນໃຈ
+    .accesskey = I
+debugger-source-tree-ignore-in-group =
+    .label = ບໍ່ສົນໃຈໄຟລ໌ໃນກຸ່ມນີ້
+    .accesskey = i
+debugger-source-tree-unignore-in-group =
+    .label = ສົນໃຈໄຟລ໌ໃນກຸ່ມນີ້
+    .accesskey = u
+debugger-source-tree-ignore-outside-group =
+    .label = ບໍ່ສົນໃຈໄຟລ໌ນອກກຸ່ມນີ້
+    .accesskey = o
+debugger-source-tree-unignore-outside-group =
+    .label = ສົນໃຈໄຟລ໌ໃນກຸ່ມນີ້
+    .accesskey = o
+debugger-source-tree-ignore-in-directory =
+    .label = ບໍ່ສົນໃຈໄຟລ໌ໃນໄດເລກທໍລີນີ້
+    .accesskey = i
+debugger-source-tree-unignore-in-directory =
+    .label = ສົນໃຈໄຟລ໌ໃນໄດເລກທໍລີນີ້
+    .accesskey = u
+debugger-source-tree-ignore-outside-directory =
+    .label = ບໍ່ສົນໃຈໄຟລ໌ນອກໄດເລກທໍລີນີ້
+    .accesskey = o
+debugger-source-tree-unignore-outside-directory =
+    .label = ສົນໃຈໄຟລ໌ທີ່ຢູ່ນອກໄດເລກທໍລີນີ້
+    .accesskey = o
