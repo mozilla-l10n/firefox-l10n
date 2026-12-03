@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Jaden bok slědk ({ $shortcut })
 toolbar-button-back-3 =
     .label = Slědk
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Jaden bok slědk
+    .aria-label = Slědk
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +60,15 @@ navbar-tooltip-forward-3 =
     .value = Jaden bok doprědka ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Doprědka
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Jaden bok doprědka
+    .aria-label = Doprědka
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Jaden bok doprědka
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -381,6 +395,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Zwěžćo rěd, aby b
 main-context-menu-use-saved-password =
     .label = Skłaźone gronidło wužywaś
     .accesskey = r
+
+##
+
 main-context-menu-use-relay-mask =
     .label = E-mailowu masku { -relay-brand-short-name } wužywaś
     .accesskey = E
