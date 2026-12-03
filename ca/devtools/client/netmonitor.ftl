@@ -20,3 +20,43 @@ network-menu-summary-requests-count =
     }
 network-menu-summary-tooltip-requests-count =
     .title = Nombre de sol·licituds
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Copia les dades de { $method }
+    .accesskey = d
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Copia com a cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Copia com a cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Copia com a cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-fetch =
+    .label = Copia com a Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Copia les capçaleres de la sol·licitud
+    .accesskey = s
+network-request-list-copy-response-headers =
+    .label = Copia les capçaleres de la resposta
+    .accesskey = r
+network-request-list-copy-response =
+    .label = Copia la resposta
+    .accesskey = r
+network-request-list-copy-image-as-data-uri =
+    .label = Copia la imatge com a URI de dades
+    .accesskey = i
+network-request-list-use-as-fetch-in-console =
+    .label = Utilitza com a Fetch en la consola
+    .accesskey = F
