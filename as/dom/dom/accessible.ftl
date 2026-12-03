@@ -27,6 +27,10 @@ a11y-role-tab = টেব
 a11y-role-term = সংজ্ঞা
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = বিৱৰণ
+a11y-role-alert = সতৰ্ক
+a11y-role-document = দস্তাবেজ
+a11y-role-note = টোকা
+a11y-role-separator = বিভাজক
 
 ## Values reported to accessibility clients.
 
