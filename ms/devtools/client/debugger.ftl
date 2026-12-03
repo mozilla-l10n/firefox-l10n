@@ -14,6 +14,42 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Buang
+    .accesskey = B
+debugger-breakpoint-remove-all =
+    .label = Buang semua
+    .accesskey = a
+debugger-breakpoint-remove-others =
+    .label = Buang yang lain
+    .accesskey = n
+debugger-breakpoint-enable =
+    .label = Dayakan
+    .accesskey = D
+debugger-breakpoint-enable-all =
+    .label = Dayakan semua
+    .accesskey = s
+debugger-breakpoint-enable-others =
+    .label = Dayakan yang lain
+    .accesskey = l
+debugger-breakpoint-disable =
+    .label = Nyahdayakan
+    .accesskey = N
+debugger-breakpoint-disable-all =
+    .label = Nyahdayakan semua
+    .accesskey = d
+debugger-breakpoint-disable-others =
+    .label = Nyahdayakan yang lain
+    .accesskey = y
+debugger-breakpoint-remove-condition =
+    .label = Buang syarat
+    .accesskey = t
+debugger-breakpoint-add-condition =
+    .label = Tambah syarat
+    .accesskey = T
+debugger-breakpoint-edit-condition =
+    .label = Edit syarat
+    .accesskey = i
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
