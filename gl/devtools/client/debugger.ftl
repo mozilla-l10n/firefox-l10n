@@ -34,6 +34,9 @@
 debugger-editor-copy-to-clipboard =
     .label = Copiar ao portapapeis
     .accesskey = C
+debugger-editor-evaluate-in-console =
+    .label = Avaliar na consola
+    .accesskey = A
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
