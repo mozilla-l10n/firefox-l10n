@@ -14,15 +14,66 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = 移除
+    .accesskey = R
+debugger-breakpoint-remove-all =
+    .label = 全部移除
+    .accesskey = a
+debugger-breakpoint-remove-others =
+    .label = 移除其他
+    .accesskey = h
+debugger-breakpoint-enable =
+    .label = 启用
+    .accesskey = E
+debugger-breakpoint-enable-all =
+    .label = 全部启用
+    .accesskey = b
+debugger-breakpoint-enable-others =
+    .label = 启用其他
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = 禁用
+    .accesskey = D
+debugger-breakpoint-disable-all =
+    .label = 全部禁用
+    .accesskey = k
+debugger-breakpoint-disable-others =
+    .label = 禁用其他
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = 移除条件
+    .accesskey = c
+debugger-breakpoint-add-condition =
+    .label = 添加条件
+    .accesskey = c
+debugger-breakpoint-edit-condition =
+    .label = 编辑条件
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = 在此处暂停
+    .accesskey = P
+debugger-never-pause-here =
+    .label = 永不在此处暂停
+    .accesskey = p
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-remove-breakpoints-on-line =
+    .label = 移除此行的断点
+    .accesskey = X
+debugger-editor-enable-breakpoints-on-line =
+    .label = 启用此行的断点
+    .accesskey = o
+debugger-editor-disable-breakpoints-on-line =
+    .label = 禁用此行的断点
+    .accesskey = K
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
