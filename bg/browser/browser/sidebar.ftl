@@ -93,6 +93,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Персонализиране на страничната лента
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Затваряне на раздела на { $deviceName }
+    .accesskey = З
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Затваряне на раздела на { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -111,11 +116,29 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Изтриване
+sidebar-history-context-menu-delete-page-3 =
+    .label = Изтриване на страницата от историята
+    .accesskey = И
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Отмятане на страница…
+    .accesskey = м
+sidebar-history-context-menu-delete-pages2 =
+    .label = Изтриване на страници от История
+    .accesskey = И
 
 ## Labels for sidebar bookmarks context menu items
 
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Изтриване
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -175,6 +198,9 @@ sidebar-menu-cpm-header =
     .heading = Пароли
 sidebar-panel-header-close-button =
     .tooltiptext = Затваряне
+
+## Labels for sidebar bookmarks panel folder names.
+
 
 ## Titles for sidebar menu panels.
 
