@@ -107,10 +107,28 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-evaluate-in-console =
+    .label = Evaluate in console
+    .accesskey = E
+debugger-editor-show-inline-preview =
+    .label = Show inline preview
+    .accesskey = S
+debugger-editor-hide-inline-preview =
+    .label = Hide inline preview
+    .accesskey = H
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Copy source text
+    .accesskey = y
+debugger-copy-source-uri =
+    .label = Copy source URI
+    .accesskey = u
+debugger-download-file =
+    .label = Download file
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -122,7 +140,46 @@ debugger-editor-continue-to-here =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Collapse all
+    .accesskey = C
+debugger-source-tree-expand-all =
+    .label = Expand all
+    .accesskey = E
+debugger-source-tree-set-directory-root =
+    .label = Set directory root
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Remove directory root
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Leuskel a-gostez
+    .accesskey = L
+debugger-source-tree-ignore-in-group =
+    .label = Ignore files in this group
+    .accesskey = n
+debugger-source-tree-unignore-in-group =
+    .label = Unignore files in this group
+    .accesskey = U
+debugger-source-tree-ignore-outside-group =
+    .label = Ignore files outside this group
+    .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Unignore files outside this group
+    .accesskey = U
+debugger-source-tree-ignore-in-directory =
+    .label = Ignore files in this directory
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Unignore files in this directory
+    .accesskey = U
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignore files outside this directory
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Unignore files outside this directory
+    .accesskey = U
