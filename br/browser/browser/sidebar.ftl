@@ -155,3 +155,18 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Barrennoù kostez
     .tooltiptext = Kuzhat ar varrenn gostez ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Dispakañ ar varrenn gostez
+    .label = Barrennoù kostez
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Serriñ ar varrenn gostez
+    .label = Barrennoù kostez
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Diskouez ar varrenn gostez
+    .label = Barrennoù kostez
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Kuzhat ar varrenn gostez
+    .label = Barrennoù kostez
