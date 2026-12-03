@@ -27,6 +27,24 @@ a11y-role-tab = kartica
 a11y-role-term = pojam
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definicija
+a11y-role-alert = upozorenje
+a11y-role-alert-dialog = dijalog upozorenja
+a11y-role-dialog = dijalog
+a11y-role-article = članak
+a11y-role-document = dokument
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = slika
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = zaglavlje
+a11y-role-log = zapis
+a11y-role-marquee = marquee
+a11y-role-math = matematika
+a11y-role-note = bilješka
+a11y-role-status = status aplikacije
+a11y-role-timer = tajmer
+a11y-role-tooltip = tooltip
+a11y-role-separator = linija razgraničenja
+a11y-role-tab-panel = ploča kartica
 
 ## Values reported to accessibility clients.
 
