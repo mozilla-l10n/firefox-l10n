@@ -439,6 +439,22 @@ toolbar-button-open-file-without-shortcut =
 toolbar-button-new-private-window-without-shortcut =
     .label = নতুন ব্যক্তিগত উইন্ডো
     .tooltiptext = নতুন ব্যক্তিগত উইন্ডো খুলুন
+toolbar-button-history-without-shortcut =
+    .label = পূর্ববর্তী তথ্য
+    .tooltiptext = আপনার ইতিহাস দেখান
+toolbar-button-find-without-shortcut =
+    .label = অনুসন্ধান করুন
+    .tooltiptext = এই পেজের মধ্যে অনুসন্ধান করুন
+toolbar-button-developer-without-shortcut =
+    .label = নির্মাতা
+    .tooltiptext = ওয়েব ডেভেলপার টুল
+toolbar-button-zoom-out-without-shortcut =
+    .label = ছোট মাপে প্রদর্শন
+    .tooltiptext = ছোট মাপে প্রদর্শন
+toolbar-button-zoom-reset-without-shortcut-tooltip = যুম লেভেল পুনরায় সেট করুন
+toolbar-button-zoom-in-without-shortcut =
+    .label = বড় মাপে প্রদর্শন
+    .tooltiptext = বড় মাপে প্রদর্শন
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
