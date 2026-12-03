@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Håndter udvidelse
 sidebar-context-menu-report-extension =
     .label = Rapporter udvidelse
+sidebar-context-menu-open-in-tab2 =
+    .label = Åbn i nyt faneblad
+    .accesskey = f
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Åbn i nyt kontekst-faneblad
+    .accesskey = n
+sidebar-context-menu-open-in-window2 =
+    .label = Åbn i et nyt vindue
+    .accesskey = v
+sidebar-context-menu-open-in-private-window2 =
+    .label = Åbn i et nyt privat vindue
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Ryd alle data for websted…
+    .accesskey = R
+sidebar-context-menu-bookmark-tab2 =
+    .label = Bogmærk faneblad…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = Kopier link
+    .accesskey = K
 sidebar-context-menu-open-in-tab =
     .label = Åbn i nyt faneblad
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Slet
+sidebar-history-context-menu-delete-page-3 =
+    .label = Slet side fra historik
+    .accesskey = S
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Bogmærk side…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Slet sider fra historik
+    .accesskey = S
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Slet
+    .accesskey = S
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Slet bogmærke
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Slet
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Rediger bogmærke…
+    .accesskey = R
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Slet bogmærke
+    .accesskey = S
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Slet
+    .accesskey = S
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Luk faneblad
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Luk faneblad
+    .accesskey = L
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Sorter efter
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Fanebladsrækkefølge
+    .accesskey = F
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Senest aktiv
+    .accesskey = S
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Fanebladsrækkefølge
