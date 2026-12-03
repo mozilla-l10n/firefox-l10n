@@ -17,6 +17,12 @@ animation-inspector-tooltip-delay = 딜레이: { $delay }
 
 ##
 
+# Displayed in the tooltip when hovering over an animation in the timeline.
+# Variables:
+#   $iterationStart (Number) - The original iteration start value (e.g. 0.5).
+#   $time (String) - The time of the iteration start, formatted with
+#   animation-inspector-time-seconds (e.g. 0.5s), or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-start = 반복 시작: { $iterationStart } ({ $time }초)
 
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
