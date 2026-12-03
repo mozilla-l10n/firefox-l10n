@@ -201,6 +201,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Zonte cheste pagjine ai segnelibris ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Modifiche chest segnelibri
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Zonte cheste pagjine ai segnelibris
 urlbar-split-view-button =
     .aria-label = Schermi dividût
     .tooltiptext = Schermi dividût
@@ -977,6 +984,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Vierç Picture-in-Picture ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Siere Picture-in-Picture ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Vierç Picture-in-Picture
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Siere Picture-in-Picture
 picture-in-picture-panel-header = Picture-in-Picture
 picture-in-picture-panel-headline = Chest sît web nol consee la utilizazion dal Picture-in-Picture
 picture-in-picture-panel-body = Al è pussibil che i videos no si visualizin come previodût dal svilupadôr cuant che al è atîf il Picture-in-Picture.
