@@ -128,12 +128,30 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Deixar de ignorar as liñas
     .accesskey = u
+debugger-editor-jump-to-generated-location =
+    .label = Saltar a localización xerado
+    .accesskey = S
+debugger-editor-jump-to-original-location =
+    .label = Saltar a localización orixinal
+    .accesskey = S
 debugger-editor-add-watch-expression =
     .label = Engadir expresión a vixiar
     .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Avaliar na consola
     .accesskey = A
+debugger-editor-show-inline-preview =
+    .label = Amosar a vista previa en liña
+    .accesskey = A
+debugger-editor-hide-inline-preview =
+    .label = Agochar a vista previa na liña
+    .accesskey = A
+debugger-editor-wrap-lines =
+    .label = Liñas de axuste
+    .accesskey = L
+debugger-editor-unwrap-lines =
+    .label = Deixar de axustar as liñas
+    .accesskey = D
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -154,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Deixar de ignorar fonte
     .accesskey = U
+debugger-download-file =
+    .label = Descargar ficheiro
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -206,3 +227,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignorar
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Ignorar os ficheiros deste grupo
+    .accesskey = n
+debugger-source-tree-unignore-in-group =
+    .label = Non ignorar os ficheiros deste grupo
+    .accesskey = N
+debugger-source-tree-ignore-outside-group =
+    .label = Ignorar os ficheiros fóra deste grupo
+    .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Non ignorar ficheiros fóra deste grupo
+    .accesskey = N
+debugger-source-tree-ignore-in-directory =
+    .label = Ignorar os ficheiros deste directorio
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Non ignorar ficheiros neste directorio
+    .accesskey = N
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignorar os ficheiros fóra deste directorio
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Non ignorar ficheiros fóra deste directorio
+    .accesskey = N
