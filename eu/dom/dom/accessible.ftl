@@ -29,6 +29,26 @@ a11y-role-tab = fitxa
 a11y-role-term = terminoa
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definizioa
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = bilatzeko testu-eremua
+a11y-role-alert = alerta
+a11y-role-alert-dialog = alerta-koadroa
+a11y-role-dialog = elkarrizketa-koadroa
+a11y-role-article = artikulua
+a11y-role-document = dokumentua
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = irudia
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = goiburua
+a11y-role-log = erregistroa
+a11y-role-marquee = markesina
+a11y-role-math = matematika
+a11y-role-note = oharra
+a11y-role-status = aplikazioaren egoera
+a11y-role-timer = tenporizadorea
+a11y-role-tooltip = argibidea
+a11y-role-separator = bereizlea
+a11y-role-tab-panel = fitxen panela
 
 ## Values reported to accessibility clients.
 
