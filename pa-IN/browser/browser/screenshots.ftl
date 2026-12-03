@@ -44,6 +44,11 @@ screenshots-component-download-button-2 = ਡਾਊਨਲੋਡ
 screenshot-toolbar-button =
     .label = ਸਕਰੀਨਸ਼ਾਟ
     .tooltiptext = ਸਕਰੀਨਸ਼ਾਟ ਲਵੋ ({ $shortcut })
+# Used instead of screenshot-toolbar-button while taking a screenshot has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+screenshot-toolbar-button-without-shortcut =
+    .label = ਸਕਰੀਨਸ਼ਾਟ
+    .tooltiptext = ਸਕਰੀਨਸ਼ਾਟ ਲਵੋ
 
 ## The below strings are used to capture keydown events so the strings should
 ## not be changed unless the keyboard layout in the locale requires it.
