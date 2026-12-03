@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = ថយក្រោយ​មួយ​ទំព័រ ({ $shortcut })
 toolbar-button-back-3 =
     .label = ថយក្រោយ
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = ថយក្រោយ​មួយ​ទំព័រ
+    .aria-label = ថយក្រោយ
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +60,15 @@ navbar-tooltip-forward-3 =
     .value = ទៅមុខ​មួយ​ទំព័រ ({ $shortcut })
 toolbar-button-forward-3 =
     .label = ទៅមុខ
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = ទៅមុខ​មួយ​ទំព័រ
+    .aria-label = ទៅមុខ
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = ទៅមុខ​មួយ​ទំព័រ
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -293,6 +307,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = ប្រើពាក្យសម្ងាត់ដែលបានរក្សាទុក
     .accesskey = o
+
+##
+
 main-context-menu-suggest-strong-password =
     .label = ណែនាំពាក្យសម្ងាត់ខ្លាំង...
     .accesskey = S
