@@ -36,6 +36,19 @@ a11y-role-alert-dialog = fenêtre d’alerte
 a11y-role-dialog = dialogue
 a11y-role-article = article
 a11y-role-document = document
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = illustration
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = titre
+a11y-role-log = journal
+a11y-role-marquee = rectancle de sélection
+a11y-role-math = mathématiques
+a11y-role-note = note
+a11y-role-status = état de l’application
+a11y-role-timer = minuteur
+a11y-role-tooltip = infobulle
+a11y-role-separator = separator
+a11y-role-tab-panel = panneau à onglets
 # The role description for the HTML details element.
 a11y-role-details = détails
 # The role description for the HTML summary element.
