@@ -40,3 +40,32 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Завершення: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Загальний час, потрібний для завантаження всіх запитів
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Копіювати значення
+    .accesskey = ю
+network-request-list-copy-url =
+    .label = Копіювати URL
+    .accesskey = к
+network-request-list-copy-url-params =
+    .label = Копіювати параметри URL
+    .accesskey = п
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Копіювати дані { $method }
+    .accesskey = п
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Копіювати як cURL
+    .accesskey = о
+network-request-list-copy-as-powershell =
+    .label = Копіювати як PowerShell
+    .accesskey = S
+network-request-list-save-response-as =
+    .label = Зберегти відповідь як
+    .accesskey = в
