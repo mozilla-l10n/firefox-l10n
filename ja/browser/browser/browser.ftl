@@ -1314,6 +1314,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = ファイルを開く
     .tooltiptext = ファイルを開きます
+toolbar-button-new-private-window-without-shortcut =
+    .label = 新しいプライベートウィンドウ
+    .tooltiptext = 新しいプライベートブラウジングウィンドウを開きます
+toolbar-button-history-without-shortcut =
+    .label = 履歴
+    .tooltiptext = 履歴を表示します
+toolbar-button-find-without-shortcut =
+    .label = 検索
+    .tooltiptext = このページを検索します
+toolbar-button-developer-without-shortcut =
+    .label = 開発ツール
+    .tooltiptext = ウェブ開発ツールを開きます
+toolbar-button-zoom-out-without-shortcut =
+    .label = 縮小
+    .tooltiptext = 縮小
+toolbar-button-zoom-reset-without-shortcut-tooltip = 拡大/縮小をリセットします
+toolbar-button-zoom-in-without-shortcut =
+    .label = 拡大
+    .tooltiptext = 拡大
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
