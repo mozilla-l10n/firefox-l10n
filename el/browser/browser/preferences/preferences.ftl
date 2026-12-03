@@ -151,6 +151,18 @@ extension-controlling-homepage = Το { $name } ελέγχει ορισμένε�
 ## Variables:
 ##   $name (string) - Name of the extension
 
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = Αυτή η ρύθμιση ελέγχεται από το πρόσθετο <strong>{ $name }</strong>.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = Το <strong>{ $name }</strong> απαιτεί θεματικές καρτέλες.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = Αυτή η ρύθμιση ελέγχεται από το πρόσθετο <strong>{ $name }</strong>.
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config-noicon = Το <strong>{ $name }</strong> ελέγχει τον τρόπο σύνδεσης του { -brand-short-name } με το διαδίκτυο.
 
 ## Preferences UI Search Results
 
