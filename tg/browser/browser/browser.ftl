@@ -26,6 +26,9 @@ popups-infobar-dont-show-message2 =
 edit-popup-settings2 =
     .label = Идоракунии танзимоти равзанаҳои зоҳиршаванда ва тағйири масир аз тарафҳои сеюм…
     .accesskey = И
+
+##
+
 urlbar-identity-button =
     .aria-label = Дидани маълумот дар бораи сомона
 
@@ -104,14 +107,6 @@ urlbar-result-menu-show-less-frequently3 = Бисёр маротиба нишо�
     .accesskey = Б
 urlbar-result-menu-dont-show-weather-suggestions3 = Пешниҳодҳои обу ҳаво нишон дода нашаванд
     .accesskey = П
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Фиристодани гузориш дар бораи ҷойгиршавии нодуруст
-urlbar-result-menu-show-less-frequently2 = Бисёр маротиба нишон дода нашавад
-urlbar-result-menu-dont-show-weather-suggestions2 = Пешниҳодҳои обу ҳаво нишон дода нашаванд
 # Shown in the urlbar input field context menu to remove an adaptive autofill
 # URL from history.
 urlbar-input-remove-from-history =
@@ -718,6 +713,11 @@ urlbar-result-weather-provider-sponsored = { $provider } · Сарпарастӣ
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Пурсидан
 
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
+
 ## These strings are used for Realtime suggestions in the urlbar.
 ## Market refers to stocks, indexes, and funds.
 
@@ -734,8 +734,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Пешниҳодҳои зерин �
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Пешниҳодҳои бозоршиносӣ нишон дода нашаванд
     .accesskey = П
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Пешниҳодҳои бозоршиносӣ нишон дода нашаванд
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Пешниҳодҳои зерин нишон дода нашаванд
 # This string is shown in the result menu.
@@ -792,6 +790,15 @@ urlbar-result-dates-today = { $name } · Имрӯз
 # Variables:
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Имрӯз ба анҷом мерасад
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
 
 ## Strings used for buttons in the urlbar
 
@@ -919,9 +926,6 @@ urlbar-group-trending =
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = Ҷустуҷӯҳои ҳавасангез дигар нишон дода нашаванд
     .accesskey = Ҷ
-# The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Ҷустуҷӯҳои ҳавасангез дигар нишон дода нашаванд
-    .accesskey = D
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Ҷустуҷӯҳои ҳавасангез дигар нишон дода нашаванд
@@ -1135,6 +1139,29 @@ toolbar-button-paste =
     .label = Гузоштан
     .tooltiptext = Гузоштан ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-new-private-window-without-shortcut =
+    .label = Равзанаи хусусии нав
+    .tooltiptext = Кушодани равзанаи тамошобинии хусусии нав
+toolbar-button-history-without-shortcut =
+    .label = Таърих
+    .tooltiptext = Намоиш додани таърихи худ
+toolbar-button-find-without-shortcut =
+    .label = Ҷустуҷӯ
+    .tooltiptext = Ҷустуҷӯ дар ин саҳифа
+toolbar-button-developer-without-shortcut =
+    .label = Барномасоз
+    .tooltiptext = Кушодани абзорҳои барномарезии сомона
+toolbar-button-zoom-out-without-shortcut =
+    .label = Хурд кардан
+    .tooltiptext = Хурд кардан
+toolbar-button-zoom-reset-without-shortcut-tooltip = Бозсозии андозаи миқёс
+toolbar-button-zoom-in-without-shortcut =
+    .label = Калон кардан
+    .tooltiptext = Калон кардан
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1268,6 +1295,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1282,6 +1312,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Чоп кардан
     .tooltiptext = Чоп кардани саҳифаи ҷорӣ… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Чоп кардан
+    .tooltiptext = Чоп кардани саҳифаи ҷорӣ…
 navbar-home =
     .label = Саҳифаи асосӣ
     .tooltiptext = Саҳифаи асосии «{ -brand-short-name }»
@@ -1314,6 +1349,13 @@ restore-session-startup-suggestion-button = Нишон медиҳад, ки чӣ
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
 
 filepicker-blocked-infobar = Ташкилоти шумо ба файлҳои маҳаллӣ дар ин компютер дастрасиро манъ кард
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -1390,6 +1432,10 @@ reset-pbm-panel-complete = Маълумоти ҷаласаи хусусӣ нес
 reset-pbm-toolbar-button2 =
     .label = Пок кардани ҷаласаи хусусӣ
     .tooltiptext = Пок кардани ҷаласаи хусусӣ
+
+## Fire button. Clears the whole browsing session, then closes every window and
+## opens a new one.
+
 
 ## Autorefresh blocker
 
@@ -1481,6 +1527,13 @@ file-picker-crashed-open = Равзанаи «Файл» дар «Windows» ва
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Равзанаи «Файл» дар «Windows» вайрон шудааст. Файл ба «{ $path }» нигоҳ дошта мешавад.
 file-picker-crashed-save-nowhere = Равзанаи «Файл» дар «Windows» вайрон шудааст. Ягон ҷузвдон ба таври пешфарз ёфт нашуд ва файл нигоҳ дошта намешавад.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Намоиш додан дар ҷузвдон
     .accessKey = Н
@@ -1556,6 +1609,9 @@ trustpanel-blocker-see-all = Ҳамаро дидан
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Воситаҳои муҳофизат аз пайгирӣ барои { $host } фаъол аст
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1653,6 +1709,17 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> воситаи пайгирӣ дар ин сомона манъ шуд
        *[other] <span data-l10n-name="count">{ $count }</span> воситаи пайгирӣ дар ин сомона манъ шуданд
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
