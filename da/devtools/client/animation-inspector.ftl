@@ -28,6 +28,12 @@ animation-inspector-tooltip-iteration-count = Gentagelser: { $count }
 #   $timingFunction (String) - The animation-timing-function of a CSS
 #   Animation (e.g. linear).
 animation-inspector-tooltip-timing-function = Timing-funktion for animation: { $timingFunction }
+# Variables:
+#   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
+animation-inspector-tooltip-fill = Fyld: { $fill }
+# Variables:
+#   $direction (String) - The CSS direction of the animation (e.g. alternate).
+animation-inspector-tooltip-direction = Retning: { $direction }
 
 ##
 
@@ -41,6 +47,7 @@ animation-inspector-tooltip-iteration-start = Start på iteration: { $iterationS
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
 
+animation-inspector-running-on-compositor = Denne animation kører i en compositor-tråd
 animation-inspector-all-properties-on-compositor = Alle animations-egenskaber er optimerede
 animation-inspector-some-properties-on-compositor = Nogle animations-egenskaber er optimerede
 
@@ -59,11 +66,16 @@ animation-inspector-script-animation-unnamed = Script-animation
 # Displayed instead of a duration or a number of repeats when the value is
 # infinite.
 animation-inspector-infinity = ∞
+# Duration in seconds, displayed in the tooltip of an animation.
+# Variables:
+#   $time (Number) - The duration in seconds (e.g. 1.5).
+animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }s
 
 ## Labels displayed next to each graduation of the timeline.
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
+animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }s
 animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") } ms
 
 ##
