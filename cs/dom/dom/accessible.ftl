@@ -7,12 +7,33 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Přeskočit
+a11y-action-press = Stisknout
+a11y-action-check = Zaškrtnout
+a11y-action-uncheck = Zrušit zaškrtnutí
+a11y-action-select = Vybrat
+a11y-action-open = Otevřít
+a11y-action-close = Zavřít
+a11y-action-switch = Přepnout
+a11y-action-click = Klepnout
+a11y-action-collapse = Sbalit
+a11y-action-expand = Rozbalit
+a11y-action-activate = Aktivovat
+a11y-action-cycle = Opakovat
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = plakát
+a11y-landmark-complementary = doplněk
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] obsah
+       *[other] informace o obsahu
+    }
+a11y-landmark-region = oblast
 a11y-landmark-main = hlavní
 a11y-landmark-navigation = navigace
 a11y-landmark-search = vyhledávání
