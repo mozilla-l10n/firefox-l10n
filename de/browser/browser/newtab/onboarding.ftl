@@ -575,6 +575,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Ein Browser-Fenster, in dem Tabs als kleine Symbole am Rand des Bildschirms in einer minimierten Sidebar angezeigt werden.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = Sie entscheiden immer über KI
+onboarding-refresh-ai-killswitch-use-label = KI-Funktionen von { -brand-short-name } verwenden
+onboarding-refresh-ai-killswitch-use-body = Integrierte Übersetzungen, Unterstützung beim Organisieren von Tabs und mehr.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Integrierte Übersetzungen, Unterstützung beim Organisieren von Tabs und mehr.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Integrierte Übersetzungen, Unterstützung beim Organisieren von Tabs und mehr.
+onboarding-refresh-ai-killswitch-block-label = KI-Funktionen in { -brand-short-name } blockieren
+onboarding-refresh-ai-killswitch-block-body = Blendet KI-Funktionen und Pop-ups aus, die dafür werben.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Blendet KI-Funktionen und Pop-ups aus, die dafür werben.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Blendet KI-Funktionen und Pop-ups aus, die dafür werben.
+onboarding-refresh-ai-killswitch-block-notice = KI-Einstellungen wirken sich weder auf Google-Suchergebnisse noch auf KI-Funktionen besuchter Websites aus.
+onboarding-refresh-ai-killswitch-block-notice-link = Weitere Details erfahren
+onboarding-refresh-primary-button-save-start = Speichern und lossurfen
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Wählen Sie ein Modell für die KI in Ihrer Sidebar
+onboarding-refresh-dont-use-model-choice = KI in der { -brand-short-name }-Sidebar nicht verwenden
 
 ## Smart window switcher callout
 

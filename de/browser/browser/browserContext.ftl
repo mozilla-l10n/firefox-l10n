@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Gedrückt halten, um Chronik anzuzeigen
            *[other] Rechtsklick oder gedrückt halten, um Chronik anzuzeigen
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Auswahl kopieren
+    .accesskey = k
 
 ## Back
 
