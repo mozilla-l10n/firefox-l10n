@@ -74,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Adaugă punct de întrerupere
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Elimină punctul de întrerupere
+    .accesskey = B
 debugger-editor-add-condition =
     .label = Adaugă o condiție
     .accesskey = c
@@ -99,6 +105,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-continue-to-here =
     .label = Continuă până aici
     .accesskey = H
+debugger-editor-ignore-line =
+    .label = Ignoră linia
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Nu mai ignora linia
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -110,9 +122,30 @@ debugger-editor-continue-to-here =
 debugger-editor-copy-to-clipboard =
     .label = Copiază în clipboard
     .accesskey = C
+debugger-editor-ignore-lines =
+    .label = Ignoră liniile
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Nu mai ignora liniile
+    .accesskey = u
+debugger-editor-jump-to-generated-location =
+    .label = Sari la locația generate
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Sari la locația originale
+    .accesskey = m
+debugger-editor-add-watch-expression =
+    .label = Adaugă expresie de urmărit
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Evaluează în consolă
     .accesskey = E
+debugger-editor-show-inline-preview =
+    .label = Afișează previzualizarea inline
+    .accesskey = A
+debugger-editor-hide-inline-preview =
+    .label = Ascunde previzualizarea inline
+    .accesskey = A
 debugger-editor-wrap-lines =
     .label = Încadrează rândurile
     .accesskey = Î
@@ -133,6 +166,12 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Înfățișează în arbore
     .accesskey = r
+debugger-ignore-source =
+    .label = Ignoră sursa
+    .accesskey = I
+debugger-unignore-source =
+    .label = Anulează ignorarea sursei
+    .accesskey = U
 debugger-download-file =
     .label = Descarcă fișierul
     .accesskey = d
@@ -151,6 +190,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Închide toate filele
     .accesskey = a
+debugger-tab-unignore-source =
+    .label = Anulează ignorarea sursei
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = Reformatează sursa
@@ -163,6 +205,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Adaugă o suprascriere de script
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Elimină suprascrierea scriptului
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Restrânge tot
     .accesskey = R
@@ -179,3 +227,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignoră
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Ignoră fișierele din acest grup
+    .accesskey = n
+debugger-source-tree-unignore-in-group =
+    .label = Anulează ignorarea fișierelor din acest grup
+    .accesskey = A
+debugger-source-tree-ignore-outside-group =
+    .label = Ignoră fișierele din afara acestui grup
+    .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Anulează ignorarea fișierelor din afara acestui grup
+    .accesskey = A
+debugger-source-tree-ignore-in-directory =
+    .label = Ignoră fișierele din acest director
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Anulează ignorarea fișierelor din acest director
+    .accesskey = A
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignoră fișierele din afara acestui director
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Anulează ignorarea fișierelor din afara acestui director
+    .accesskey = A
