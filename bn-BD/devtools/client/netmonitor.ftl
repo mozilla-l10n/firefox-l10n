@@ -49,6 +49,34 @@ network-request-list-copy-url =
 network-request-list-copy-url-params =
     .label = URL-এর প্যারামিটার অনুলিপি করুন
     .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method } ডাটা অনুলিপি করুন
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL হিসাবে অনুলিপি করুন
+    .accesskey = C
+network-request-list-copy-request-headers =
+    .label = অনুরোধ হেডার অনুলিপি করুন
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = রেসপন্স হেডার অনুলিপি করুন
+    .accesskey = n
+network-request-list-copy-response =
+    .label = রেসপন্স অনুলিপি করুন
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = ছবি ডেটা URI হিসাবে অনুলিপি করুন
+    .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = HAR রূপে সব অনুলিপি করা হোক
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = HAR রূপে সব অনুলিপি করা হোক
+    .accesskey = H
 # Opens a form to edit and resend the request.
 network-request-list-edit-and-resend =
     .label = সম্পাদনা ও পুনঃপ্রেরণ
