@@ -49,6 +49,8 @@ a11y-role-timer = ժամաչափ
 a11y-role-tooltip = գործիքահուշ
 a11y-role-separator = բաժանիչ
 a11y-role-tab-panel = ներդիրի վահանակ
+# The role description for the HTML mark element.
+a11y-role-highlight = գունանշել
 
 ## Values reported to accessibility clients.
 
