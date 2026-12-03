@@ -79,6 +79,27 @@ sidebar-context-menu-manage-extension =
     .label = أدِر الامتداد
 sidebar-context-menu-report-extension =
     .label = أبلِغ عن الامتداد
+sidebar-context-menu-open-in-tab2 =
+    .label = افتح في لسان جديد
+    .accesskey = س
+sidebar-context-menu-open-in-container-tab2 =
+    .label = افتح في لسانٍ حاوٍ جديد
+    .accesskey = ف
+sidebar-context-menu-open-in-window2 =
+    .label = افتح في نافذة جديدة
+    .accesskey = د
+sidebar-context-menu-open-in-private-window2 =
+    .label = افتح في نافذة خاصة جديدة
+    .accesskey = ت
+sidebar-context-menu-forget-site2 =
+    .label = امحُ كل البيانات الخاصة بالموقع…
+    .accesskey = ا
+sidebar-context-menu-bookmark-tab2 =
+    .label = علّم اللسان…
+    .accesskey = ع
+sidebar-context-menu-copy-link2 =
+    .label = انسخ الرابط
+    .accesskey = ن
 sidebar-context-menu-open-in-tab =
     .label = افتح في لسان جديد
 sidebar-context-menu-open-in-container-tab =
@@ -101,6 +122,11 @@ sidebar-context-menu-customize-sidebar =
     .label = تخصيص الشريط الجانبي
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = أغلق اللسان على { $deviceName }
+    .accesskey = أ
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = أغلق اللسان على { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -116,6 +142,15 @@ sidebar-history-context-menu-bookmark-page =
     .label = علِّم الصفحة…
 sidebar-history-context-menu-delete-pages =
     .label = احذف الصفحات من التأريخ
+sidebar-history-context-menu-delete-page-3 =
+    .label = احذف الصفحة من التأريخ
+    .accesskey = ذ
+sidebar-history-context-menu-bookmark-page2 =
+    .label = علِّم الصفحة…
+    .accesskey = ف
+sidebar-history-context-menu-delete-pages2 =
+    .label = احذف الصفحات من التأريخ
+    .accesskey = ذ
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -125,6 +160,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = احذف العلامة
 sidebar-bookmarks-context-menu-delete-separator =
     .label = احذف
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = حرّر العلامة…
+    .accesskey = ح
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = احذف العلامة
+    .accesskey = ذ
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = احذف
+    .accesskey = ذ
 
 ## Labels for sidebar open tabs context menu items
 
@@ -132,6 +176,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = أغلق اللسان
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = أغلق اللسان
+    .accesskey = أ
 
 ## Labels for the open tabs panel options menu
 
@@ -139,6 +188,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = رتّب حسب
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = ترتيب اللسان
+    .accesskey = ت
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = نشط حديثًا
+    .accesskey = ن
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = ترتيب اللسان
