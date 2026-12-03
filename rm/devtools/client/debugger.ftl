@@ -128,12 +128,30 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Unignore lines
     .accesskey = u
+debugger-editor-jump-to-generated-location =
+    .label = Jump to generated location
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Jump to original location
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = Add watch expression
     .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Evaluate in console
     .accesskey = E
+debugger-editor-show-inline-preview =
+    .label = Show inline preview
+    .accesskey = S
+debugger-editor-hide-inline-preview =
+    .label = Hide inline preview
+    .accesskey = H
+debugger-editor-wrap-lines =
+    .label = Wrap lines
+    .accesskey = W
+debugger-editor-unwrap-lines =
+    .label = Unwrap lines
+    .accesskey = U
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -154,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Unignore source
     .accesskey = U
+debugger-download-file =
+    .label = Download file
+    .accesskey = d
 
 ## Context menu of a source tab.
 
