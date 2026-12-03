@@ -7,12 +7,26 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = 跳至
+a11y-action-press = 按
+a11y-action-check = 选中
+a11y-action-uncheck = 取消选中
+a11y-action-select = 选择
+a11y-action-open = 打开
+a11y-action-close = 关闭
+a11y-action-switch = 切换
+a11y-action-click = 点击
+a11y-action-collapse = 折叠
+a11y-action-expand = 展开
+a11y-action-activate = 激活
+a11y-action-cycle = 转换
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = 横幅
 a11y-landmark-main = 主要
 a11y-landmark-navigation = 导航
 a11y-landmark-search = 搜索
@@ -31,6 +45,8 @@ a11y-role-term = term
 a11y-role-definition = 定义
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = 文本搜索栏
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = 日期字段
 a11y-role-alert = 提示
 a11y-role-alert-dialog = 提示对话框
 a11y-role-dialog = 对话框
