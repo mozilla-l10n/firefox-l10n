@@ -576,6 +576,26 @@ onboarding-minimal-tabs-description =
     .aria-description = Окно браузера, отображающее вкладки в виде небольших значков сбоку экрана, в свёрнутой боковой панели.
 # AI Killswitch screen: present users with the choice to use or block AI features
 onboarding-refresh-ai-killswitch-title = ИИ — всегда ваш выбор
+onboarding-refresh-ai-killswitch-use-label = Используйте функции ИИ { -brand-short-name }
+onboarding-refresh-ai-killswitch-use-body = Встроенные переводы, помощь в организации вкладок и многое другое.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Встроенные переводы, помощь в организации вкладок и многое другое.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Встроенные переводы, помощь в организации вкладок и многое другое.
+onboarding-refresh-ai-killswitch-block-label = Блокировать функции ИИ { -brand-short-name }
+onboarding-refresh-ai-killswitch-block-body = Скрывает функции ИИ и всплывающие окна, продвигающие их.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Скрывает функции ИИ и всплывающие окна, продвигающие их.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Скрывает функции ИИ и всплывающие окна, продвигающие их.
+onboarding-refresh-ai-killswitch-block-notice = Управление ИИ не влияет на результаты поиска Google или функции ИИ на посещаемых вами сайтах.
+onboarding-refresh-ai-killswitch-block-notice-link = Узнать больше
+onboarding-refresh-primary-button-save-start = Сохраните и начните веб-сёрфинг
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Выберите модель, которая применит ИИ на боковой панели
+onboarding-refresh-dont-use-model-choice = Не использовать ИИ на боковой панели { -brand-short-name }
 
 ## Smart window switcher callout
 

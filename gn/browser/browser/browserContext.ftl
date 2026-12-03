@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Embotyryry yvy gotyo rehecha hag̃ua tembiasakue
            *[other] Eikutu akatuagua votõme térã embotyryry yvy gotyo rehecha hag̃ua tembiasakue
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Emonguatia poravopy
+    .accesskey = C
 
 ## Back
 

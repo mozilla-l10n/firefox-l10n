@@ -53,6 +53,19 @@ about-networking-ssl-tokens-partition-key = Ключ раздела
 about-networking-ssl-tokens-tokens-column = Токены
 about-networking-ssl-tokens-expires = Срок действия
 about-networking-ssl-tokens-certificate = Сертификат
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } токен
+        [few] { $count } токена
+       *[many] { $count } токенов
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } Б ({ $saved }% сохранено)
+    .title = Токены: { $tokenLength } Б. Зашифровано: { $decompressedLength } → { $compressedLength } Б.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -114,6 +127,33 @@ about-networking-networkid = Сетевой ID
 about-networking-networkid-id = Сетевой ID
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Эта страница была перемещена в <a data-l10n-name="about-logging-url">about:logging</a>.
+about-networking-ssl-tokens-show-expired =
+    .label = Показать истёкшие токены
+about-networking-ssl-tokens-expand-tokens =
+    .label = Развернуть все токены
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = Токен
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Протокол
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Сжатие
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Отсутствует
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Неизвестен
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = Не удалось декодировать
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = Сертификаты
+about-networking-ssl-tokens-cert-subject = Тема
+about-networking-ssl-tokens-cert-issuer = Центр выдачи
 
 ## Link is intended as "network link"
 

@@ -162,7 +162,7 @@ about-networking-ssl-tokens-cert-size = { $size } B
 ## messages that follow it.
 
 about-networking-ssl-tokens-summary-tokens-term = Tokens
-about-networking-ssl-tokens-summary-compression-term = Komprimiert
+about-networking-ssl-tokens-summary-compression-term = Komprimierung
 # $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
 # $compressedLength (Number) - Total compressed size in bytes across all tokens
 about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
