@@ -43,3 +43,24 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Gorffen: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Cyfanswm yr amser oedd ei angen i lwytho pob cais
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Copïo Gwerth
+    .accesskey = C
+network-request-list-copy-url =
+    .label = Copïo URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Copïo Paramedrau URL
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Copïo Data { $method }
+    .accesskey = D
+network-request-list-save-response-as =
+    .label = Cadw Ymateb Fel
+    .accesskey = f
