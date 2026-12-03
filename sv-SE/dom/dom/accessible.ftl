@@ -53,6 +53,10 @@ a11y-role-separator = avgränsare
 a11y-role-tab-panel = flikpanel
 # The role description for the HTML mark element.
 a11y-role-highlight = markera
+# The role description for the HTML details element.
+a11y-role-details = detaljer
+# The role description for the HTML summary element.
+a11y-role-summary = sammanfattning
 
 ## Values reported to accessibility clients.
 
