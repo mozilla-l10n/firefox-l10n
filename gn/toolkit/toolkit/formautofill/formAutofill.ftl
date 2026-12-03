@@ -123,6 +123,12 @@ credit-card-save-security-code-doorhanger-header = ¿Eñongatu tekorosãrã ayvu
 credit-card-capture-dismiss-button =
     .label = Mboyke
     .accessKey = D
+# The toggle turns saving security codes on and off. The label stays the same
+# in both states.
+credit-card-doorhanger-always-save-security-codes-toggle =
+    .label = Eñongatumeme ayvu rekorosãrã
+credit-card-doorhanger-dont-save-security-codes-toggle =
+    .label = Ani eñongatu ayvu rekorosãrã
 
 ## These are brand names and should only be translated when a locale-specific name for that brand is in common use
 

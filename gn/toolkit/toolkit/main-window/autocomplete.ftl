@@ -63,6 +63,7 @@ autocomplete-more-options-for-entry = Hetave porãvopyrã { $entry }
 ## Confirmation shown before a record is removed from the autocomplete dropdown.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
+autocomplete-remove-record-message = Ndaikatúi embojevy ko mba’e.
 autocomplete-delete-record-button = Mboguete
 autocomplete-delete-password-title = ¿ Embogue ñe’ẽñemi?
 autocomplete-delete-address-title = ¿Embogue kundaharape?
@@ -72,4 +73,8 @@ autocomplete-delete-payment-method-title = ¿Embogue mba’éichapa ehepyme’�
 ## dropdown. The -win and -macosx variants are selected at runtime; other platforms
 ## do not support device sign-in and fall back to the Primary Password dialog.
 
+# The macOS strings are preceded by the operating system with "Firefox is trying to "
+# and includes subtitle of "Enter password for the user "xxx" to allow this." These
+# strings together will be presented by the operating system.
+autocomplete-remove-password-os-auth-dialog-message-macosx = embogue ñe’ẽñemi ñongatupyre
 autocomplete-remove-password-os-auth-dialog-caption = { -brand-full-name }

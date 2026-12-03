@@ -99,3 +99,5 @@ user-context-icon-circle =
     .label = Kyta
 user-context-icon-fence =
     .label = Korajere
+user-context-icon-robot =
+    .label = Robot

@@ -35,6 +35,9 @@ unknowncontenttype-choose-handler =
 unknowncontenttype-save-file =
     .label = Marandurenda ñongatu
     .accesskey = S
+# Label of the accept button, used when saving the file is the only option.
+unknowncontenttype-accept-save-file =
+    .label = Marandurenda ñongatu
 unknowncontenttype-remember-choice =
     .label = Ejapo ijeheguietéva ko’ã marandurendápe g̃uarã ko’ag̃aite guive.
     .accesskey = a
