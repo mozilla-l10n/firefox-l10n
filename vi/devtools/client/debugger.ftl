@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Không bỏ qua hàng
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = Chuyển đến vị trí đã tạo
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Chuyển đến vị trí gốc
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = Thêm biến để theo dõi
     .accesskey = e
@@ -166,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Không bỏ qua nguồn
     .accesskey = U
+debugger-download-file =
+    .label = Tải tập tin
+    .accesskey = d
 
 ## Context menu of a source tab.
 
