@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = 拡張機能を管理
 sidebar-context-menu-report-extension =
     .label = 拡張機能を報告
+sidebar-context-menu-open-in-tab2 =
+    .label = 新規タブで開く
+    .accesskey = w
+sidebar-context-menu-open-in-container-tab2 =
+    .label = 新規コンテナータブで開く
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = 新規ウインドウで開く
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = 新規プライベートウインドウで開く
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = ウェブサイトのデータをすべて消去...
+    .accesskey = f
+sidebar-context-menu-bookmark-tab2 =
+    .label = タブをブックマークに追加...
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = リンクをコピー
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = 新規タブで開く
 sidebar-context-menu-open-in-container-tab =
@@ -152,6 +173,13 @@ sidebar-history-context-menu-delete-page-3 =
 sidebar-history-context-menu-bookmark-page2 =
     .label = ページをブックマークに追加...
     .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = 選択したページを履歴から削除
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = 削除
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -161,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = ブックマークを削除
 sidebar-bookmarks-context-menu-delete-separator =
     .label = 削除
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = ブックマークを編集...
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = ブックマークを削除
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = 削除
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -168,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = タブを閉じる
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = タブを閉じる
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -175,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = 並べ替え
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = タブの並び順
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = 最近使用した順
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = タブの並び順
