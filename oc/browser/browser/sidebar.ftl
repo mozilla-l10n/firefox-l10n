@@ -64,10 +64,30 @@ sidebar-context-menu-customize-sidebar =
     .label = Personalizar la barra laterala
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Tampar l’onglet sus { $deviceName }
+    .accesskey = T
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Tampar l’onglet sus { $deviceName }
 sidebar-context-menu-unpin-extension =
     .label = Tirar de la barra laterala
+
+## Labels for sidebar history context menu items
+
+
+## Labels for sidebar bookmarks context menu items
+
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -112,6 +132,9 @@ sidebar-menu-close-ai-chatbot-tooltip-generic = Tampar lo robòt de convèrsa d�
 sidebar-menu-customize-header =
     .heading = Personalizar la barra laterala
 
+## Labels for sidebar bookmarks panel folder names.
+
+
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Personalizar la barra laterala
@@ -121,3 +144,6 @@ sidebar-customize-title = Personalizar la barra laterala
 show-sidebars =
     .label = Panèl lateral
     .tooltiptext = Afichar los panèls laterals
+
+## Tooltips for the sidebar toolbar widget.
+
