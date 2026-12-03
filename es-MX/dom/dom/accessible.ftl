@@ -32,6 +32,19 @@ a11y-role-alert-dialog = alerta de diálogo
 a11y-role-dialog = diálogo
 a11y-role-article = artículo
 a11y-role-document = documento
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = figura
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = encabezado
+a11y-role-log = registro
+a11y-role-marquee = marquesina
+a11y-role-math = matemáticas
+a11y-role-note = nota
+a11y-role-status = estado de la aplicación
+a11y-role-timer = temporizador
+a11y-role-tooltip = consejo
+a11y-role-separator = separador
+a11y-role-tab-panel = panel de pestaña
 
 ## Values reported to accessibility clients.
 
