@@ -59,6 +59,12 @@ debugger-breakpoint-edit-condition =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Nutò' sa riña a'nej
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Nadure' riña a'nej
+    .accesskey = B
 debugger-editor-add-condition =
     .label = Gutà' sa huin ruhuât digahuin
     .accesskey = c
@@ -80,6 +86,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = 'Ngà nū sa'aj riña portapapeles
+    .accesskey = C
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
