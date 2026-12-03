@@ -137,6 +137,27 @@ extension-controlled-enable-2 = Para volver a habilitar esta extensión, visita 
 # are being controlled by an extension.
 extension-controlling-homepage = { $name } controla algunos de los ajustes de tu página de inicio.
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = <strong>{ $name }</strong> controla este ajuste.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> requiere pestañas contenedoras.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> controla este ajuste.
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> controla como { -brand-short-name } se conecta a internet.
+
 ## Preferences UI Search Results
 
 search-results-header = Resultados de búsqueda
@@ -648,6 +669,9 @@ support-get-help =
 support-share-ideas =
     .label = Compartir ideas y comentarios
 
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = Aprender más
@@ -729,6 +753,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Navegación
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Accesibilidad
 preferences-default-zoom-select =
@@ -841,6 +868,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Extensión ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Página de inicio personalizada
 home-custom-homepage-subpage =
     .heading = Página de inicio personalizada
@@ -856,6 +886,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sitios que guardas o visitas
 home-prefs-shortcuts-by-option-sponsored =
     .label = Atajos patrocinados
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Historias recomendadas
 home-prefs-recommended-by-description-generic = Contenido excepcional seleccionado por la familia { -brand-product-name }
@@ -1116,6 +1149,11 @@ sync-signedin-login-failure = Por favor, vuelve a conectarte { $email }
 sync-signedin-login-failure2 =
     .description = Vuelve a conectarte para empezar a sincronizar tus datos.
     .label = Has cerrado sesión en { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1361,6 +1399,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Aprender más
 forms-windows-sso-desc = Gestiona las cuentas en la configuración de tu dispositivo
 windows-passkey-settings-label = Administrar llaves de acceso en la configuración del sistema
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Recibe ayuda para proteger tu info en línea en { -brand-short-name }.
     .label = Ajustes del panel de privacidad
@@ -1697,6 +1738,9 @@ content-blocking-fingerprinters = Creadores de huellas (Fingerprinters)
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Creadores de huellas (fingerprinters) conocidos y presuntos
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = La protección total contra cookies aísla las cookies del sitio en el que estas, de forma tal que los rastreadores no pueden usarlas para seguirte entre sitios.
 content-blocking-etp-standard-tcp-rollout-learn-more = Aprender más
