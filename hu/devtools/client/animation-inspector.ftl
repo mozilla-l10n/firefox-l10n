@@ -29,6 +29,16 @@ animation-inspector-tooltip-iteration-count = Ismétlés: { $count }
 # Variables:
 #   $easing (String) - A CSS easing function (e.g. steps(2)).
 animation-inspector-tooltip-overall-easing = Teljes átmenet: { $easing }
+# Variables:
+#   $timingFunction (String) - The animation-timing-function of a CSS
+#   Animation (e.g. linear).
+animation-inspector-tooltip-timing-function = Animáció időzítő függvény: { $timingFunction }
+# Variables:
+#   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
+animation-inspector-tooltip-fill = Kitöltés: { $fill }
+# Variables:
+#   $direction (String) - The CSS direction of the animation (e.g. alternate).
+animation-inspector-tooltip-direction = Irány: { $direction }
 
 ##
 
