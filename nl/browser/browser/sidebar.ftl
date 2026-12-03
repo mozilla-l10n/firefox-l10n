@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Extensie beheren
 sidebar-context-menu-report-extension =
     .label = Extensie rapporteren
+sidebar-context-menu-open-in-tab2 =
+    .label = Openen in nieuw tabblad
+    .accesskey = w
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Openen in nieuw containertabblad
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Openen in nieuw venster
+    .accesskey = u
+sidebar-context-menu-open-in-private-window2 =
+    .label = Openen in nieuw privévenster
+    .accesskey = r
+sidebar-context-menu-forget-site2 =
+    .label = Alle gegevens voor website wissen…
+    .accesskey = A
+sidebar-context-menu-bookmark-tab2 =
+    .label = Bladwijzer voor tabblad maken…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = Koppeling kopiëren
+    .accesskey = K
 sidebar-context-menu-open-in-tab =
     .label = Openen in nieuw tabblad
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Verwijderen
+sidebar-history-context-menu-delete-page-3 =
+    .label = Pagina uit geschiedenis verwijderen
+    .accesskey = w
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Bladwijzer voor pagina maken…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Pagina’s uit geschiedenis verwijderen
+    .accesskey = w
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Verwijderen
+    .accesskey = V
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Bladwijzer verwijderen
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Verwijderen
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Bladwijzer bewerken…
+    .accesskey = b
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Bladwijzer verwijderen
+    .accesskey = v
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Verwijderen
+    .accesskey = V
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Tabblad sluiten
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Tabblad sluiten
+    .accesskey = T
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Sorteren op
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Tabbladvolgorde
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Onlangs actief
+    .accesskey = O
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Tabbladvolgorde
