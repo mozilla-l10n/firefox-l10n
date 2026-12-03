@@ -105,6 +105,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-continue-to-here =
     .label = Nastavi do ovdje
     .accesskey = o
+debugger-editor-ignore-line =
+    .label = Ignoriši liniju
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Prekini ignorisanje linije
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -113,6 +119,15 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Kopiraj na clipboard
+    .accesskey = C
+debugger-editor-ignore-lines =
+    .label = Ignoriši linije
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Prekini ignorisanje linija
+    .accesskey = u
 debugger-editor-jump-to-generated-location =
     .label = Skoči na generisano lokaciju
     .accesskey = m
@@ -141,6 +156,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Kopiraj izvorni tekst
+    .accesskey = y
 debugger-copy-source-uri =
     .label = Kopiraj URI izvora
     .accesskey = u
@@ -148,6 +166,12 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Prikaži u stablu
     .accesskey = r
+debugger-ignore-source =
+    .label = Ignoriši izvor
+    .accesskey = I
+debugger-unignore-source =
+    .label = Prekini ignorisanje izvora
+    .accesskey = U
 debugger-download-file =
     .label = Preuzmi datoteku
     .accesskey = d
@@ -166,6 +190,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Zatvori sve tabove
     .accesskey = a
+debugger-tab-unignore-source =
+    .label = Prekini ignorisanje izvora
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = Izvor Pretty Printa
@@ -178,6 +205,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Dodaj zamjenu skripte
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Ukloni zamjenu skripte
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Sažmi sve
     .accesskey = S
