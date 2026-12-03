@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Μετάβαση μία σελίδα πίσω ({ $shortcut })
 toolbar-button-back-3 =
     .label = Πίσω
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Μετάβαση μία σελίδα πίσω
+    .aria-label = Πίσω
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -59,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Μετάβαση μία σελίδα μπροστά ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Μπροστά
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Μετάβαση μία σελίδα μπροστά
+    .aria-label = Μπροστά
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Μετάβαση μία σελίδα μπροστά
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
