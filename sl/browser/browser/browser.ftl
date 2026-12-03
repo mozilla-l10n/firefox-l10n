@@ -1482,6 +1482,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Natisni
     .tooltiptext = Natisni stran … ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Natisni
+    .tooltiptext = Natisni stran …
 navbar-home =
     .label = Domov
     .tooltiptext = Domača stran { -brand-short-name }a
