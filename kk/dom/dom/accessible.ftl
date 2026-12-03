@@ -7,17 +7,43 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Өту
+a11y-action-press = Басу
+a11y-action-check = Жалаушаны белгілеу
+a11y-action-uncheck = Жалаушаны алу
+a11y-action-select = Таңдау
+a11y-action-open = Ашу
+a11y-action-close = Жабу
+a11y-action-switch = Ауыстыру
+a11y-action-click = Басу
+a11y-action-collapse = Бүктеу
+a11y-action-expand = Жазу
+a11y-action-activate = Белсендіру
+a11y-action-cycle = Аралап шығу
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = баннер
+a11y-landmark-complementary = қосымша
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] мазмұн
+       *[other] мазмұн ақпараты
+    }
+a11y-landmark-region = аймақ
+a11y-landmark-main = негізгі
+a11y-landmark-navigation = навигация
+a11y-landmark-search = іздеу
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML құрамасы
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = қолданба
 # The role description for a tab button.
 a11y-role-tab = tab
 # The role description for a term in a definition list (HTML dt element).
@@ -26,6 +52,8 @@ a11y-role-term = термин
 a11y-role-definition = анықтама
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = іздеу мәтіндік өрісі
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = күн өрісі
 a11y-role-alert = ескерту
 a11y-role-alert-dialog = ескерту сұхбаты
 a11y-role-dialog = сұхбат терезесі
@@ -44,6 +72,12 @@ a11y-role-timer = таймер
 a11y-role-tooltip = қалқымалы кеңес
 a11y-role-separator = ажыратқыш
 a11y-role-tab-panel = беттер панелі
+# The role description for the HTML mark element.
+a11y-role-highlight = ерекшелеу
+# The role description for the HTML details element.
+a11y-role-details = ақпараты
+# The role description for the HTML summary element.
+a11y-role-summary = жиынтық мәліметі
 
 ## Values reported to accessibility clients.
 
