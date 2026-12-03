@@ -61,6 +61,11 @@ customkeys-edit-find-previous = Cercar le precedente
 customkeys-edit-find-selection = Cercar le texto seligite
 customkeys-tools-screenshot = Capturar un instantaneo de schermo
 customkeys-tools-lock-windows = Blocar Fenestras private
+customkeys-category-split-view =
+    .heading = Visualisation scisse
+customkeys-split-view-add-split-view = Adder visualisation scisse
+# Separate is a verb
+customkeys-split-view-separate-split-view = Separar visualisation scisse
 customkeys-category-navigation-2 =
     .heading = Navigation
 customkeys-caution-message = Iste function es experimental e pote non functionar como expectate.

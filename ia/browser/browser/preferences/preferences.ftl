@@ -292,6 +292,7 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Mantener active
+containers-delete-alert-ok-button = Deler
 containers-remove-alert-title = Remover iste contentor?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

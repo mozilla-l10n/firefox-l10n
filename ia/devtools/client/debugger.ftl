@@ -36,13 +36,13 @@ debugger-breakpoint-disable-all =
     .label = Disactivar toto
     .accesskey = I
 debugger-breakpoint-remove-condition =
-    .label = Remover le condition
+    .label = Remover condition
     .accesskey = c
 debugger-breakpoint-add-condition =
-    .label = Adder le condition
+    .label = Adder condition
     .accesskey = A
 debugger-breakpoint-edit-condition =
-    .label = Modificar le condition
+    .label = Modificar condition
     .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
@@ -51,16 +51,16 @@ debugger-breakpoint-edit-condition =
 ## pausing. “Pause here” makes it pause again.
 
 debugger-pause-here =
-    .label = Pausa hic
+    .label = Pausar ci
     .accesskey = P
 debugger-never-pause-here =
-    .label = Nunquam pausa hic
+    .label = Jammais pausar ci
     .accesskey = N
 debugger-add-log-point =
     .label = Adder registro
     .accesskey = r
 debugger-edit-log-point =
-    .label = Rediger registro
+    .label = Modificar registro
     .accesskey = E
 debugger-remove-log-point =
     .label = Remover registro
@@ -69,41 +69,41 @@ debugger-remove-log-point =
 ## Context menu of the editor gutter, for the clicked line.
 
 debugger-editor-add-breakpoint =
-    .label = Adder un puncto de interruption
+    .label = Adder puncto de interruption
     .accesskey = A
 debugger-editor-remove-breakpoint =
-    .label = Remover le puncto de interruption
+    .label = Remover puncto de interruption
     .accesskey = A
 debugger-editor-add-condition =
-    .label = Adder le condition
+    .label = Adder condition
     .accesskey = c
 debugger-editor-edit-condition =
-    .label = Rediger le condition
+    .label = Modificar condition
     .accesskey = c
 debugger-editor-enable-breakpoint =
-    .label = Activar le puncto de interruption
+    .label = Activar puncto de interruption
     .accesskey = D
 debugger-editor-disable-breakpoint =
-    .label = Disactivar le puncto de interruption
+    .label = Disactivar puncto de interruption
     .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
-    .label = Remover punctos de interruption al linea
+    .label = Remover punctos de interruption del rango
     .accesskey = X
 debugger-editor-enable-breakpoints-on-line =
-    .label = Activar punctos de interruption al linea
+    .label = Activar punctos de interruption del rango
     .accesskey = L
 debugger-editor-disable-breakpoints-on-line =
-    .label = Disactivar punctos de interruption al linea
+    .label = Disactivar punctos de interruption del rango
     .accesskey = K
 # Resume execution until it reaches the line.
 debugger-editor-continue-to-here =
-    .label = Continuar usque hic
+    .label = Continuar usque ci
     .accesskey = h
 debugger-editor-ignore-line =
-    .label = Ignorar linea
+    .label = Ignorar rango
     .accesskey = I
 debugger-editor-unignore-line =
-    .label = Non ignorar linea
+    .label = Non plus ignorar rango
     .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
@@ -117,10 +117,10 @@ debugger-editor-copy-to-clipboard =
     .label = Copiar al area de transferentia
     .accesskey = C
 debugger-editor-ignore-lines =
-    .label = Ignorar lineas
+    .label = Ignorar rangos
     .accesskey = i
 debugger-editor-unignore-lines =
-    .label = Non ignorar lineas
+    .label = Non plus ignorar rangos
     .accesskey = n
 debugger-editor-jump-to-generated-location =
     .label = Saltar al position generate
@@ -139,7 +139,7 @@ debugger-editor-unwrap-lines =
 ## pane.
 
 debugger-copy-source =
-    .label = Copiar le texto fonte
+    .label = Copiar texto fonte
     .accesskey = C
 debugger-copy-source-uri =
     .label = Copiar le URI del fonte
