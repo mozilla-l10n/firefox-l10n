@@ -744,6 +744,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = Atverti failą
     .tooltiptext = Atverti failą
+toolbar-button-new-private-window-without-shortcut =
+    .label = Naujas privataus naršymo langas
+    .tooltiptext = Atverti naują privačiojo naršymo langą
+toolbar-button-history-without-shortcut =
+    .label = Žurnalas
+    .tooltiptext = Rodyti žurnalą
+toolbar-button-find-without-shortcut =
+    .label = Ieškoti
+    .tooltiptext = Ieškoti šiame tinklalapyje
+toolbar-button-developer-without-shortcut =
+    .label = Programuotojams
+    .tooltiptext = Atverti saityno kūrėjų priemones
+toolbar-button-zoom-out-without-shortcut =
+    .label = Sumažinti
+    .tooltiptext = Sumažinti
+toolbar-button-zoom-reset-without-shortcut-tooltip = Grąžinti pirminį mastelį
+toolbar-button-zoom-in-without-shortcut =
+    .label = Padidinti
+    .tooltiptext = Padidinti
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
