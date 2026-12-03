@@ -17,6 +17,18 @@ a11y-landmark-main = главно
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML-содржина
+# The role description for a tab button.
+a11y-role-tab = јазиче
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = термин
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = дефиниција
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = тектуално поле за пребарување
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = поле за датум
 a11y-role-alert = аларм
 a11y-role-alert-dialog = дијалог за аларм
 a11y-role-dialog = дијалог
