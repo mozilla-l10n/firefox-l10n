@@ -14,6 +14,33 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Kwany
+    .accesskey = K
+debugger-breakpoint-remove-all =
+    .label = Kwany weng
+    .accesskey = a
+debugger-breakpoint-remove-others =
+    .label = Kwany mukene
+    .accesskey = h
+debugger-breakpoint-enable =
+    .label = Caki
+    .accesskey = C
+debugger-breakpoint-enable-all =
+    .label = Cak weng
+    .accesskey = b
+debugger-breakpoint-enable-others =
+    .label = Cak mukene
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = Juki
+    .accesskey = J
+debugger-breakpoint-disable-all =
+    .label = Juk weng
+    .accesskey = k
+debugger-breakpoint-disable-others =
+    .label = Juk mukene
+    .accesskey = s
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
