@@ -83,6 +83,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Salin ke klipbod
+    .accesskey = S
 debugger-editor-jump-to-generated-location =
     .label = Langkau ke lokasi generated
     .accesskey = k
@@ -99,6 +102,9 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Salin teks sumber
+    .accesskey = n
 debugger-copy-source-uri =
     .label = Salin URI sumber
     .accesskey = u
