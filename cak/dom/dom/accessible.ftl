@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Tik'o
+a11y-action-press = Tipitz'
+a11y-action-check = tiya' retal
+a11y-action-uncheck = telesäx retal
+a11y-action-select = Ticha'
+a11y-action-open = Tijaq
+a11y-action-close = Titz'apïx
+a11y-action-switch = Tzijoj chupuj
+a11y-action-click = Tapitz'a'
+a11y-action-collapse = Tich'utinarisäx
+a11y-action-expand = Tinimirisäx
+a11y-action-activate = Titzij
+a11y-action-cycle = Tik'o
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -19,8 +32,16 @@ a11y-landmark-search = tikanöx
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML rupam
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = chokoy
+# The role description for a tab button.
+a11y-role-tab = ruchi'
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = tzij
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = q'ajarib'äl
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = tikanöx ruk'ojlem ri rucholajem tzij
 a11y-role-alert = retal k'ayewal
