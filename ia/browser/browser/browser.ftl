@@ -1140,6 +1140,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Aperir Imagine annidate ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Clauder Imagine annidate ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Aperir Imagine annidate
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Clauder Imagine annidate
 picture-in-picture-panel-header = Imagine-in-imagine
 picture-in-picture-panel-headline = Iste sito web non recommenda Imagine annidate
 picture-in-picture-panel-body = Le videos poterea non apparer como lor disveloppator desirava durante que Imagine annidate es activate.
