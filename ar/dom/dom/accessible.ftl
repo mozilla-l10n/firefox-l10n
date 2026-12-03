@@ -7,20 +7,53 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = اقفز
+a11y-action-press = اضغط
+a11y-action-check = علّم
+a11y-action-uncheck = أزل التعليم
+a11y-action-select = اختر
+a11y-action-open = افتح
+a11y-action-close = أغلق
+a11y-action-switch = حوّل
+a11y-action-click = انقر
+a11y-action-collapse = قلّص
+a11y-action-expand = وسّع
+a11y-action-activate = فعّل
+a11y-action-cycle = دوّر
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = انقر على السلف
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = ملصق شعار
+a11y-landmark-complementary = مكمّل
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] المحتوى
+       *[other] معلومات المحتوى
+    }
+a11y-landmark-region = المنطقة
 a11y-landmark-main = رئيسي
 a11y-landmark-navigation = إبحار
 a11y-landmark-search = بحث
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = محتوي HTML
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = تطبيق
+# The role description for a tab button.
+a11y-role-tab = لسان
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = مصطلح
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = تعريف
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = حقل نص للبحث
 # Exposed as the title (AXTitle) of date pickers, not as a role description.
@@ -52,3 +85,8 @@ a11y-role-summary = ملخص
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% أحمر { $green }% أخضر { $blue }% أزرق
