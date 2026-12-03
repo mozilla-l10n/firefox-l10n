@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Torne indaûr di une pagjine ({ $shortcut })
 toolbar-button-back-3 =
     .label = Indaûr
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Torne indaûr di une pagjine
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -357,6 +361,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Conet un dispositîf 
 main-context-menu-use-saved-password =
     .label = Dopre password salvade
     .accesskey = o
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Dopre une mascare di pueste eletroniche { -relay-brand-short-name }
     .accesskey = E
