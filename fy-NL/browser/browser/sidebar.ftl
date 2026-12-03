@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Utwreiding beheare
 sidebar-context-menu-report-extension =
     .label = Utwreiding rapportearje
+sidebar-context-menu-open-in-tab2 =
+    .label = Iepenje yn nij ljepblêd
+    .accesskey = n
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Iepenje yn nij kontenerljepblêd
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Iepenje yn nij finster
+    .accesskey = f
+sidebar-context-menu-open-in-private-window2 =
+    .label = Iepenje yn nij priveefinster
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Alle gegevens foar website wiskje…
+    .accesskey = A
+sidebar-context-menu-bookmark-tab2 =
+    .label = Blêdwizer foar ljepblêd meitsje…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = Keppeling kopiearje
+    .accesskey = K
 sidebar-context-menu-open-in-tab =
     .label = Iepenje yn nij ljepblêd
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Fuortsmite
+sidebar-history-context-menu-delete-page-3 =
+    .label = Side út skiednis fuortsmite
+    .accesskey = S
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Blêdwizer foar side meitsje…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Siden út skiednis fuortsmite
+    .accesskey = S
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Fuortsmite
+    .accesskey = F
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Blêdwizers fuortsmite
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Fuortsmite
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Blêdwizer bewurkje…
+    .accesskey = b
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Blêdwizers fuortsmite
+    .accesskey = f
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Fuortsmite
+    .accesskey = F
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Ljepblêd slute
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Ljepblêd slute
+    .accesskey = L
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Sortearje op
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Ljepblêdfolchoarder
+    .accesskey = L
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Koartlyn aktyf
+    .accesskey = K
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Ljepblêdfolchoarder
