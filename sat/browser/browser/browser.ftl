@@ -933,6 +933,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = ᱥᱟᱦᱴᱟ ᱥᱟᱺᱪᱟᱣ ᱢᱮ
+    .tooltiptext = ᱱᱚᱣᱟ ᱥᱟᱦᱟ ᱥᱟᱺᱪᱟᱣ ᱢᱮ
+toolbar-button-open-file-without-shortcut =
+    .label = ᱨᱮᱫ ᱡᱷᱤᱡᱽ ᱢᱮ
+    .tooltiptext = ᱢᱤᱫ ᱨᱮᱫ ᱡᱷᱤᱡᱽ ᱢᱮ
+toolbar-button-new-private-window-without-shortcut =
+    .label = ᱱᱟᱶᱟ ᱱᱤᱡᱮᱨᱟᱜ ᱣᱤᱱᱰᱚ
+    .tooltiptext = ᱢᱤᱫ ᱱᱟᱶᱟ ᱱᱤᱡᱮᱨᱟᱜ ᱵᱽᱨᱟᱣᱡᱤᱝ ᱣᱤᱱᱰᱚ ᱠᱷᱩᱞᱟᱹᱭ ᱢᱮ
+toolbar-button-history-without-shortcut =
+    .label = ᱱᱟᱜᱟᱢ
+    .tooltiptext = ᱟᱢᱟᱜ ᱦᱤᱛᱟᱹᱞ ᱩᱫᱩᱜᱽ ᱢᱮ
+toolbar-button-find-without-shortcut =
+    .label = ᱥᱮᱸᱫᱽᱨᱟᱭ ᱢᱮ
+    .tooltiptext = ᱱᱚᱶᱟ ᱥᱟᱦᱴᱟ ᱨᱮ ᱥᱮᱸᱫᱽᱨᱟᱭ ᱢᱮ
+toolbar-button-developer-without-shortcut =
+    .label = ᱛᱮᱭᱟᱨᱤᱡ
+    .tooltiptext = ᱣᱮᱵᱽ ᱛᱮᱭᱟᱨᱟᱜ ᱦᱟᱹᱛᱤᱭᱟᱹᱨ ᱡᱷᱤᱡᱽ ᱢᱮ
+toolbar-button-zoom-out-without-shortcut =
+    .label = ᱢᱟᱨᱟᱝ ᱠᱷᱚᱱ ᱦᱤᱲᱤᱧ ᱛᱮᱭᱟᱨ
+    .tooltiptext = ᱢᱟᱨᱟᱝ ᱠᱷᱚᱱ ᱦᱤᱲᱤᱧ ᱛᱮᱭᱟᱨ
+toolbar-button-zoom-reset-without-shortcut-tooltip = ᱦᱤᱰᱤᱧ ᱢᱟᱨᱟᱝ ᱛᱮᱭᱟᱨ ᱛᱟᱦ ᱫᱚᱦᱲᱟ ᱥᱟᱡᱟᱣ
+toolbar-button-zoom-in-without-shortcut =
+    .label = ᱢᱟᱨᱟᱝ ᱛᱮᱭᱟᱨ
+    .tooltiptext = ᱢᱟᱨᱟᱝ ᱛᱮᱭᱟᱨ
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
