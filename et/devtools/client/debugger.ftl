@@ -162,12 +162,41 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Copy source URI
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Reveal in Tree
+    .accesskey = r
+debugger-ignore-source =
+    .label = Ignore source
+    .accesskey = I
+debugger-unignore-source =
+    .label = Unignore source
+    .accesskey = U
 debugger-download-file =
     .label = Download file
     .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Close tab
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Close others
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Close tabs to the right
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Close all tabs
+    .accesskey = a
+debugger-tab-unignore-source =
+    .label = Unignore source
+    .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Pretty Print Source
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
