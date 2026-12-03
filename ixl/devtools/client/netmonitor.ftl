@@ -9,6 +9,9 @@
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-url =
+    .label = Eesa ivatz URL
+    .accesskey = U
 # Blocks any requests matching the URL of the request. Only one of Block URL
 # and Unblock URL is shown.
 network-request-list-block-url =
