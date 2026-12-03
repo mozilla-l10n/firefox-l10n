@@ -88,6 +88,40 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Nɣel tugna am isefka URI
     .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = Nɣel imaṛṛa am HAR
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = Kles imaṛṛa am HAR
+    .accesskey = H
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Azen tikelt nniḍen
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Snifel rnu azen
+    .accesskey = E
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = Sewḥel URL
+    .accesskey = S
+network-request-list-unblock-url =
+    .label = Serreḥ URL
+    .accesskey = S
+network-request-list-open-in-new-tab =
+    .label = Ldi deg yiccer amaynut
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = Ldi deg temseɣtayt
+    .accesskey = J
+network-request-list-open-in-style-editor =
+    .label = Ldi afaylu deg umaẓrag n uɣanib
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = Senker n tesleṭ n tmellit…
+    .accesskey = A
 network-request-list-use-as-fetch-in-console =
     .label = Seqdec am tuttra Fetch deg tdiwent
     .accesskey = F
