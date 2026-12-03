@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = ຂ້າມ
+a11y-action-press = ກົດ
+a11y-action-check = ກວດ
+a11y-action-uncheck = ບໍ່ກວດ
+a11y-action-select = ເລືອກ
+a11y-action-open = ເປີດ
+a11y-action-close = ປິດ
+a11y-action-switch = ປ່ຽນ
+a11y-action-click = ຄິກ
+a11y-action-collapse = ລົ້ມ
+a11y-action-expand = ຂະຫຍາຍອອກ
+a11y-action-activate = ເປີດໃຊ້ງານ
+a11y-action-cycle = ວົງມົນ
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
