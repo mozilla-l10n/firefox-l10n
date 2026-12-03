@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Unignore lines
     .accesskey = u
+debugger-editor-jump-to-generated-location =
+    .label = Jump to generated location
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Jump to original location
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = Add watch expression
     .accesskey = e
@@ -166,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Unignore source
     .accesskey = U
+debugger-download-file =
+    .label = Download file
+    .accesskey = d
 
 ## Context menu of a source tab.
 
