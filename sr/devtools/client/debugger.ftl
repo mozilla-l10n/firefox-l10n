@@ -122,6 +122,9 @@ debugger-editor-jump-to-original-location =
 debugger-editor-add-watch-expression =
     .label = Add watch expression
     .accesskey = e
+debugger-editor-evaluate-in-console =
+    .label = Evaluate in console
+    .accesskey = E
 debugger-editor-show-inline-preview =
     .label = Show inline preview
     .accesskey = S
@@ -138,6 +141,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Copy source URI
+    .accesskey = u
 debugger-download-file =
     .label = Download file
     .accesskey = d
@@ -152,6 +158,18 @@ debugger-download-file =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Collapse all
+    .accesskey = C
+debugger-source-tree-expand-all =
+    .label = Expand all
+    .accesskey = E
+debugger-source-tree-set-directory-root =
+    .label = Set directory root
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Remove directory root
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
