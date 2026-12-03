@@ -31,6 +31,23 @@ a11y-role-term = téarma
 a11y-role-definition = sainmhíniú
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = réimse cuardaigh
+a11y-role-alert = foláireamh
+a11y-role-alert-dialog = dialóg fholáirimh
+a11y-role-article = alt
+a11y-role-document = cáipéis
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = fíor
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = ceanntásc
+a11y-role-log = logchomhad
+a11y-role-marquee = suaitheantas
+a11y-role-math = mata
+a11y-role-note = nóta
+a11y-role-status = stádas an fheidhmchláir
+a11y-role-timer = amadóir
+a11y-role-tooltip = leid uirlise
+a11y-role-separator = deighilteoir
+a11y-role-tab-panel = painéal cluaisíní
 
 ## Values reported to accessibility clients.
 
