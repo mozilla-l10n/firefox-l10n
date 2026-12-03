@@ -43,6 +43,36 @@ network-menu-summary-tooltip-finish =
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-value =
+    .label = Kopier værdi
+    .accesskey = K
+network-request-list-copy-url =
+    .label = Kopier URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Kopier URL-parametre
+    .accesskey = p
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Kopier { $method }-data
+    .accesskey = a
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Kopier som cURL
+    .accesskey = c
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Kopier som cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Kopier som cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Kopier som PowerShell
+    .accesskey = S
 network-request-list-copy-as-fetch =
     .label = Kopier som Fetch
     .accesskey = F
