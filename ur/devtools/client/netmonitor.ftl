@@ -17,3 +17,13 @@ network-menu-summary-tooltip-requests-count =
 network-menu-summary-finish = ختم: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = تمام درخواست لوڈ کرنے کے لیئے درکار کل وقت
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-open-in-debugger =
+    .label = ڈیبگر میں کھولیں
+    .accesskey = D
+network-request-list-start-performance-analysis =
+    .label = سرانجام دہی تجزیہ شروع کریں…
+    .accesskey = A
