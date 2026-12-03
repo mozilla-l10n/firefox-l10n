@@ -110,6 +110,15 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-evaluate-in-console =
+    .label = Đánh giá trong bảng điều khiển
+    .accesskey = v
+debugger-editor-show-inline-preview =
+    .label = Hiện bản xem trước nội tuyến
+    .accesskey = p
+debugger-editor-hide-inline-preview =
+    .label = Ẩn bản xem trước nội tuyến
+    .accesskey = p
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
