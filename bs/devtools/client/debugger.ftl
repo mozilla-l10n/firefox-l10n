@@ -141,6 +141,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Kopiraj URI izvora
+    .accesskey = u
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = Prikaži u stablu
@@ -175,6 +178,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Sažmi sve
+    .accesskey = S
+debugger-source-tree-expand-all =
+    .label = Proširi sve
+    .accesskey = P
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
