@@ -137,6 +137,12 @@ debugger-source-tree-collapse-all =
 debugger-source-tree-expand-all =
     .label = Ընդարձակեք բոլորը
     .accesskey = Ը
+debugger-source-tree-set-directory-root =
+    .label = Ստանալ գրացուցակի արմատը
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Հեռացնել գրացուցակի արմատը
+    .accesskey = Հ
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
