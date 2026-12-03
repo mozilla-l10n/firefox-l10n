@@ -13,9 +13,22 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = गाहाइ
+a11y-landmark-navigation = नेभिगेसन
+a11y-landmark-search = नागिर
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML थानाय आयदा
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = एप्लिकेसन
+# The role description for a tab button.
+a11y-role-tab = टेब
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = सोदोब
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = बुंफुरलं
 a11y-role-alert = सांग्रां
 a11y-role-alert-dialog = सांग्रां बिबुं
 a11y-role-article = लिरनाय रायथाय
