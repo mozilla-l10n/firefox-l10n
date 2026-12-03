@@ -29,6 +29,8 @@ a11y-role-tab = cluaisín
 a11y-role-term = téarma
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = sainmhíniú
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = réimse cuardaigh
 
 ## Values reported to accessibility clients.
 
