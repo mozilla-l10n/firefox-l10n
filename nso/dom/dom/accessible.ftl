@@ -26,6 +26,9 @@ a11y-action-cycle = Modikologo
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = e kgolo
+a11y-landmark-navigation = tshepetšo
+a11y-landmark-search = nyaka
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
