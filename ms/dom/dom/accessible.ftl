@@ -21,6 +21,10 @@ a11y-landmark-search = cari
 
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = aplikasi
+a11y-role-alert = amaran
+a11y-role-alert-dialog = dialog amaran
+a11y-role-article = artikel
+a11y-role-document = dokumen
 
 ## Values reported to accessibility clients.
 
