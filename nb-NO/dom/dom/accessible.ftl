@@ -7,6 +7,10 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = Klikk på overordnet element
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -68,3 +72,8 @@ a11y-role-summary = sammendrag
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% rød { $green }% grønn { $blue }% blå
