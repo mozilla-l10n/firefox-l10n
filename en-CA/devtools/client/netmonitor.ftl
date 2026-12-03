@@ -39,3 +39,48 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Finish: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Total time needed to load all requests
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Copy Value
+    .accesskey = C
+network-request-list-copy-url =
+    .label = Copy URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Copy URL Parameters
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Copy { $method } Data
+    .accesskey = D
+network-request-list-copy-as-fetch =
+    .label = Copy as Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Copy Request Headers
+    .accesskey = q
+network-request-list-copy-response-headers =
+    .label = Copy Response Headers
+    .accesskey = n
+network-request-list-copy-response =
+    .label = Copy Response
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Copy Image as Data URI
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = Save Response As
+    .accesskey = v
+network-request-list-set-override =
+    .label = Set Network Override
+    .accesskey = O
+network-request-list-remove-override =
+    .label = Remove Network Override
+    .accesskey = m
+network-request-list-use-as-fetch-in-console =
+    .label = Use as Fetch in Console
+    .accesskey = F
