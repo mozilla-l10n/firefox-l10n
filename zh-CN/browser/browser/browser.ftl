@@ -1114,6 +1114,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = 打开画中画 ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = 关闭画中画 ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = 打开画中画
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = 关闭画中画
 picture-in-picture-panel-header = 画中画
 picture-in-picture-panel-headline = 不推荐在此网站使用画中画
 picture-in-picture-panel-body = 开启画中画后，视频可能会不按开发者预期的效果显示。
