@@ -44,6 +44,18 @@ about-networking-ssl-tokens-partition-key = Mboja’opy reheguaite
 about-networking-ssl-tokens-tokens-column = Tokens
 about-networking-ssl-tokens-expires = Opataha
 about-networking-ssl-tokens-certificate = Mbojepyre
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } token
+       *[other] { $count } tokens
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } B ({ $saved }% ñongatupyre)
+    .title = Tokens: { $tokenLength } B. Papapypyre: { $decompressedLength } → { $compressedLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -104,6 +116,10 @@ about-networking-networkid = Ñanduti ID
 about-networking-networkid-id = Ñanduti ID
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Ko kuatiarogue oñemongu’e <a data-l10n-name="about-logging-url">about:logging</a>-pe.
+about-networking-ssl-tokens-show-expired =
+    .label = Ehechauka tokens oikove’ỹva
+about-networking-ssl-tokens-expand-tokens =
+    .label = Emyasãimba umi tokens
 
 ## Link is intended as "network link"
 

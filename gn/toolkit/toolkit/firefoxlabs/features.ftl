@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Mba’eapopya’e
 experimental-features-group-newtab-widgets =
     .label = Widgets { -firefox-home-brand-name }-pe
+experimental-features-group-privacy =
+    .label = Ñemigua
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Emoĩ mba’erechaha rugua térã sa’y nemba’eteéva tendayke pyahúpe g̃uarã

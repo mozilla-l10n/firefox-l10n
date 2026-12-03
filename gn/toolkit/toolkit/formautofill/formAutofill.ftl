@@ -34,6 +34,9 @@ credit-card-capture-save-button =
 credit-card-capture-cancel-button =
     .label = Ani ko’ág̃a
     .accessKey = W
+credit-card-capture-never-save-payment-methods-button =
+    .label = Aníke eñongatu jehepyme’ẽngue
+    .accessKey = N
 credit-card-capture-never-save-button =
     .label = Aníke eñongatu kuatia’atã
     .accessKey = N
@@ -107,6 +110,7 @@ credit-card-doorhanger-card-details-name-2 = <span data-l10n-name="name">{ $name
 credit-card-capture-update-payment-method-button =
     .label = Mbohekopyahu
     .accessKey = U
+credit-card-update-saved-payment-method-doorhanger-header = ¿Embopyahu mba’éicha ehepyme’ẽta?
 # Saves the submitted details as a new payment method instead of updating
 # the saved one.
 credit-card-capture-save-as-new-payment-method-button =
@@ -120,6 +124,7 @@ credit-card-save-security-code-doorhanger-header = ¿Eñongatu tekorosãrã ayvu
 
 ## Used on the doorhanger when users submit a new card and security codes can be saved.
 
+credit-card-save-payment-method-doorhanger-header = ¿Eñongatu ko jehepyme’ẽrã?
 credit-card-capture-dismiss-button =
     .label = Mboyke
     .accessKey = D

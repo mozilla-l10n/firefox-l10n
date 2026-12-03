@@ -29,6 +29,15 @@ about-processes-expand-site =
 # See about-processes-expand-site for what a site is.
 about-processes-collapse-site =
     .title = Ipytupa tendaykeita ko tendagua
+# See about-processes-expand-site for what a site is.
+# Variables:
+#   $site (String) The site’s name, e.g. example.com.
+about-processes-unload-site =
+    .title = Emboguejy tendayke { $site } guive
+# Variables:
+#   $site (String) The site’s name, e.g. example.com.
+about-processes-reload-site =
+    .title = Emyanyhẽjey { $site } rendayke
 about-processes-expand-all-sites =
     .title = Embotuichave
 about-processes-collapse-all-sites =
@@ -48,6 +57,10 @@ about-processes-profile-process =
 about-processes-search-tabs =
     .aria-label = Eheka tendaykeita
     .placeholder = Eheka tendaykeita
+# Shown in place of the tab list when a search matches no open tabs.
+# Variables:
+#   $query (String) The search text the user typed, unmodified.
+about-processes-search-no-results = Ndaipóri tendayke ojokupytýva “{ $query }” ndive
 
 ## Column headers
 
@@ -146,6 +159,14 @@ about-processes-tab-count =
     { $count ->
         [one] { $count } tendayke
        *[other] { $count } tendaykeita
+    }
+# Selected-tab count shown in the groupby=tab view's bulk-action bar.
+# Variables:
+#   $count (Number) The number of selected tabs. Always ≥ 1.
+about-processes-bulk-selected-count =
+    { $count ->
+        [one] { $count } tendayke poravopyre
+       *[other] { $count } tendaykeita poravopyre
     }
 # Shown next to a site’s label in a group header row.
 # Variables:
