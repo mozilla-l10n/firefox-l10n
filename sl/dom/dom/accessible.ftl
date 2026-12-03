@@ -74,6 +74,10 @@ a11y-role-separator = razmejevalec
 a11y-role-tab-panel = plošča z zavihki
 # The role description for the HTML mark element.
 a11y-role-highlight = označi
+# The role description for the HTML details element.
+a11y-role-details = podrobnosti
+# The role description for the HTML summary element.
+a11y-role-summary = povzetek
 
 ## Values reported to accessibility clients.
 
