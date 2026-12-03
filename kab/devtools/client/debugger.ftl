@@ -62,9 +62,27 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Ur ḥebbes ara dagi
     .accesskey = U
+debugger-add-log-point =
+    .label = Rnu aɣmis
+    .accesskey = l
+debugger-edit-log-point =
+    .label = Ẓreg aɣmis
+    .accesskey = E
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-condition =
+    .label = Rnu tawtilt
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = Ẓreg tawtilt
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = Rmed agaz n uzgu
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Sens agaz n uzgu
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = Kkes igazen n uzgu deg tuqqna
     .accesskey = X
@@ -74,6 +92,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Sens igazen n uzgu deg tuqqna
     .accesskey = K
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Kemmel γer dagi
+    .accesskey = H
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -89,6 +111,9 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Nγel tansa URI n teγbalut
+    .accesskey = u
 
 ## Context menu of a source tab.
 
@@ -100,6 +125,12 @@ debugger-editor-evaluate-in-console =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Fneẓ akk
+    .accesskey = F
+debugger-source-tree-expand-all =
+    .label = Semɣeṛ akk
+    .accesskey = S
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
