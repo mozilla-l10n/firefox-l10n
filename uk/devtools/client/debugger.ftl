@@ -14,12 +14,54 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Вилучити
+    .accesskey = л
+debugger-breakpoint-remove-all =
+    .label = Вилучити всі
+    .accesskey = т
+debugger-breakpoint-remove-others =
+    .label = Вилучити інші
+    .accesskey = ч
+debugger-breakpoint-enable =
+    .label = Увімкнути
+    .accesskey = У
+debugger-breakpoint-enable-all =
+    .label = Увімкнути всі
+    .accesskey = с
+debugger-breakpoint-enable-others =
+    .label = Увімкнути інші
+    .accesskey = ш
+debugger-breakpoint-disable =
+    .label = Вимкнути
+    .accesskey = В
+debugger-breakpoint-disable-all =
+    .label = Вимкнути всі
+    .accesskey = и
+debugger-breakpoint-disable-others =
+    .label = Вимкнути інші
+    .accesskey = і
+debugger-breakpoint-remove-condition =
+    .label = Вилучити умову
+    .accesskey = м
+debugger-breakpoint-add-condition =
+    .label = Додати умову
+    .accesskey = Д
+debugger-breakpoint-edit-condition =
+    .label = Змінити умову
+    .accesskey = З
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Зупинити тут
+    .accesskey = З
+debugger-never-pause-here =
+    .label = Ніколи не зупиняти тут
+    .accesskey = Н
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -29,6 +71,15 @@ debugger-editor-enable-breakpoint =
 debugger-editor-disable-breakpoint =
     .label = Вимкнути точку зупинки
     .accesskey = м
+debugger-editor-remove-breakpoints-on-line =
+    .label = Вилучити точки зупинки на цьому рядку
+    .accesskey = л
+debugger-editor-enable-breakpoints-on-line =
+    .label = Увімкнути точки зупинки на цьому рядку
+    .accesskey = м
+debugger-editor-disable-breakpoints-on-line =
+    .label = Вимкнути точки зупинки на цьому рядку
+    .accesskey = и
 # Resume execution until it reaches the line.
 debugger-editor-continue-to-here =
     .label = Продовжити сюди
