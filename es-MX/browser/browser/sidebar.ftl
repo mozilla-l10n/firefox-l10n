@@ -87,6 +87,24 @@ sidebar-context-menu-manage-extension =
     .label = Administrar extensión
 sidebar-context-menu-report-extension =
     .label = Reportar extensión
+sidebar-context-menu-open-in-tab2 =
+    .label = Abrir en una nueva pestaña
+    .accesskey = A
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Abrir en nueva pestaña contenedora
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Abrir en una nueva ventana
+    .accesskey = v
+sidebar-context-menu-open-in-private-window2 =
+    .label = Abrir en una nueva ventana privada
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Borrar todos los datos del sitio web…
+    .accesskey = B
+sidebar-context-menu-bookmark-tab2 =
+    .label = Agregar pestaña a marcadores…
+    .accesskey = A
 sidebar-context-menu-open-in-tab =
     .label = Abrir en una nueva pestaña
 sidebar-context-menu-open-in-container-tab =
@@ -140,6 +158,12 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Cerrar pestaña
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
