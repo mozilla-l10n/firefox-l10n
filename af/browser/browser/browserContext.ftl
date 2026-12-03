@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Gaan een bladsy terug ({ $shortcut })
 toolbar-button-back-3 =
     .label = Terug
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Gaan een bladsy terug
+    .aria-label = Terug
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -59,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Gaan een bladsy vorentoe ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Vorentoe
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Gaan een bladsy vorentoe
+    .aria-label = Vorentoe
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Gaan een bladsy vorentoe
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
