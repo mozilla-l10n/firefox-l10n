@@ -43,6 +43,36 @@ network-menu-summary-tooltip-finish =
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-value =
+    .label = העתקת ערך
+    .accesskey = ע
+network-request-list-copy-url =
+    .label = העתקת כתובת
+    .accesskey = כ
+network-request-list-copy-url-params =
+    .label = העתקת משתני כתובת
+    .accesskey = ש
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = העתקת נתוני { $method }
+    .accesskey = נ
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = העתקה בתור cURL
+    .accesskey = ב
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = העתקה בתור cURL ‏(Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = העתקה בתור cURL ‏(POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = העתקה בתור PowerShell
+    .accesskey = S
 network-request-list-copy-as-fetch =
     .label = העתקה בתור Fetch
     .accesskey = F
