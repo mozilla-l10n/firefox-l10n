@@ -71,6 +71,9 @@ debugger-breakpoint-edit-condition =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = ഉറവിട URI പകര്‍ത്തുക
+    .accesskey = u
 
 ## Context menu of a source tab.
 
