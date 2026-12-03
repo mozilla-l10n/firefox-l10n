@@ -67,10 +67,16 @@ debugger-breakpoint-edit-condition =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = ક્લિપબોર્ડ પર કૉપિ કરો
+    .accesskey = C
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = સ્રોત લખાણની નકલ કરો
+    .accesskey = y
 
 ## Context menu of a source tab.
 
