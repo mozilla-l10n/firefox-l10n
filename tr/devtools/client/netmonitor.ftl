@@ -43,6 +43,22 @@ network-menu-summary-tooltip-finish =
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL olarak kopyala
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = cURL olarak kopyala (Windows)
+    .accesskey = K
+network-request-list-copy-as-curl-posix =
+    .label = cURL olarak kopyala (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = PowerShell olarak kopyala
+    .accesskey = S
 network-request-list-copy-as-fetch =
     .label = Fetch olarak kopyala
     .accesskey = F
@@ -58,6 +74,9 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Resmi data URI olarak kopyala
     .accesskey = I
+network-request-list-save-response-as =
+    .label = Yanıtı farklı kaydet
+    .accesskey = Y
 network-request-list-set-override =
     .label = Network override ayarla
     .accesskey = o
