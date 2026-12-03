@@ -221,6 +221,11 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Додати сторінку до закладок ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Редагувати цю закладку
 urlbar-split-view-button =
     .aria-label = Розділений екран
     .tooltiptext = Розділений екран
@@ -1042,6 +1047,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Відкрити Зображення в зображенні ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Закрити Зображення в зображенні ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Відкрити Зображення в зображенні
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Закрити Зображення в зображенні
 picture-in-picture-panel-header = Зображення в зображенні
 picture-in-picture-panel-headline = Цей вебсайт не рекомендує використовувати режим "Зображення в зображенні".
 picture-in-picture-panel-body = Відео може мати вигляд не такий, як передбачалося розробником, якщо увімкнено функцію "Зображення в зображенні".
