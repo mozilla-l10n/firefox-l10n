@@ -110,6 +110,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = ਕਲਿੱਪਬੋਰਡ 'ਚ ਕਾਪੀ ਕਰੋ
+    .accesskey = C
 debugger-editor-ignore-lines =
     .label = ਲਾਈਨਾਂ ਨੂੰ ਅਣਡਿੱਠਾ ਕਰੋ
     .accesskey = g
