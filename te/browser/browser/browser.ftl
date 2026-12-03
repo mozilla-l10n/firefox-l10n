@@ -151,6 +151,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = ఈ పేజీను ఇష్టాంశముచేయుము ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = ఈ ఇష్టాంశమును సవరించు
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = ఈ పేజీను ఇష్టాంశముచేయుము
 
 ## URLbar context menu
 
