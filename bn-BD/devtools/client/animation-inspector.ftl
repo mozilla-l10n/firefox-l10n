@@ -6,6 +6,11 @@
 ### These strings are used in the Animation Inspector, a panel accessible in
 ### the Inspector sidebar.
 
+# Displayed in the panel when there are no animations to display (e.g. when the
+# selected node is not an element, or is not animated).
+animation-inspector-no-animation =
+    বর্তমান উপাদানটির জন্য কোনো অ্যানিমেশন পাওয়া যায়নি।
+    পেজ থেকে অন্য উপাদান বাছাই করুন।
 
 ## Lines of the tooltip displayed when hovering over an animation in the
 ## timeline. Durations are formatted with animation-inspector-time-seconds
@@ -24,6 +29,10 @@ animation-inspector-tooltip-playback-rate = প্লেব্যাক রে�
 #   $count (Number|String) - The number of times the animation is set to
 #   repeat, or animation-inspector-infinity.
 animation-inspector-tooltip-iteration-count = পুনরাবৃত্তি: { $count }
+# Variables:
+#   $timingFunction (String) - The animation-timing-function of a CSS
+#   Animation (e.g. linear).
+animation-inspector-tooltip-timing-function = অ্যানিমেশন টাইমিং ফাংশন: { $timingFunction }
 # Variables:
 #   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
 animation-inspector-tooltip-fill = পূরণ করুন: { $fill }
