@@ -621,6 +621,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = पिक्चर-इन-पिक्चर खोल्नुहोस् ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = बन्द गर्नुहोस् Picture-in-Picture ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = पिक्चर-इन-पिक्चर खोल्नुहोस्
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = बन्द गर्नुहोस् Picture-in-Picture
 picture-in-picture-panel-header = चित्रमा चित्र
 picture-in-picture-panel-headline = यो वेबसाइटले Picture-in-Picture सिफारिस गर्दैन
 picture-in-picture-panel-body = Picture-in-Picture सक्षम हुँदा भिडियोहरू विकासकर्ताले चाहेजस्तो नदेख्न सक्छन्।
