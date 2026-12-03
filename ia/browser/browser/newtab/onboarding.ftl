@@ -574,11 +574,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Un fenestra de navigator pro monstrar schedas como parve icones preter le latere del schermo, in un barra lateral minimisate.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = Le IA sempre es tu selection
+onboarding-refresh-ai-killswitch-use-label = Usar functionalitates de IA de  { -brand-short-name }
 onboarding-refresh-ai-killswitch-use-body = Traductiones integrate, auxilio in organisar schedas, e plus.
 onboarding-refresh-ai-killswitch-use-tooltip =
     .title = Traductiones integrate, auxilio in organisar schedas, e plus.
 onboarding-refresh-ai-killswitch-use-description =
     .aria-description = Traductiones integrate, auxilio in organisar schedas, e plus.
+onboarding-refresh-ai-killswitch-block-label = Blocar le functionalitates de IA in { -brand-short-name }
+onboarding-refresh-ai-killswitch-block-body = Cela functionalitates de IA e fenestras contextual promovente los.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Cela functionalitates de IA e fenestras contextual promovente los.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Cela functionalitates de IA e fenestras contextual promovente los.
+onboarding-refresh-ai-killswitch-block-notice = Le controlos de IA non affice le resultatos del recerca de Google ni le functionalitates de IA sur le sitos que tu visita.
+onboarding-refresh-ai-killswitch-block-notice-link = Reciper altere detalios
+onboarding-refresh-primary-button-save-start = Salvar e initiar a navigar
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Elige un modello de IA a usar in tu barra lateral
+onboarding-refresh-dont-use-model-choice = Non usar IA in barra lateral de { -brand-short-name }
 
 ## Smart window switcher callout
 
