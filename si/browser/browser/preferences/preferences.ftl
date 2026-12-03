@@ -130,6 +130,15 @@ extension-controlling-proxy-config = <img data-l10n-name = "icon"/> <strong>{ $n
 # <img data-l10n-name="menu-icon"/> will be replaced with Menu icon
 extension-controlled-enable = මෙම දිගුව සබල කිරීමට <img data-l10n-name="menu-icon"/> වට්ටෝරුවෙහි <img data-l10n-name="addons-icon"/> එක්කහු වෙත යන්න.
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+
 ## Preferences UI Search Results
 
 search-results-header = සෙවුම් ප්‍රතිඵල
@@ -573,6 +582,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = පිරික්සීම
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = ප්‍රවේශ්‍යතාව
 preferences-default-zoom-select =
@@ -580,6 +592,9 @@ preferences-default-zoom-select =
 preferences-fonts-family =
     .label = රුවකුරු පවුල
     .accesskey = D
+
+## General Section - Proxy
+
 
 ## Home Section
 
@@ -659,6 +674,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = ({ $extension }) දිගුව
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = අභිරුචි මුල් පිටුව
 home-custom-homepage-subpage =
     .heading = අභිරුචි මුල් පිටුව
@@ -674,6 +692,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = ඔබ සුරකින හෝ ගොඩවදින අඩවි
 home-prefs-shortcuts-by-option-sponsored =
     .label = අනුග්‍රහය ලද කෙටිමං
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = නිර්දේශිත කතා
 
@@ -833,6 +854,11 @@ sync-manage-account2 =
 
 sync-signedin-unverified = { $email } සත්‍යාපනය කර නැත
 sync-signedin-login-failure = නැවත සබැඳීමට පිවිසෙන්න { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1020,6 +1046,9 @@ forms-windows-sso-learn-more-link = තව දැනගන්න
 forms-windows-sso-desc = ඔබගේ උපාංග සැකසුම් තුළ ගිණුම් කළමනාකරණය
 windows-passkey-settings-label = පද්ධතියේ සැකසුම් තුළ මුරයතුරු කළමනාකරණය කරන්න
 
+## Privacy Panel Settings
+
+
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -1102,28 +1131,6 @@ payment-moz-box-item-with-security-code-3 =
 #     on the card network (for example: CVV)
 payment-moz-box-item-security-code-only-3 =
     .description = { $securityCode } සුරැකිණි
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself: "•••" stands for the hidden code, so keep it as is rather than
-# translating it into words.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-with-security-code-2 =
-    .description = { $expDate } | { $securityCode } •••
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item-with-security-code-2 for a card that has
-# a saved security code but no expiry date to show alongside it. "•••" stands for
-# the hidden code.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-security-code-only-2 =
-    .description = { $securityCode } •••
     .label = { $cardNumber }
 
 ## Privacy Section - History
@@ -1272,6 +1279,9 @@ content-blocking-fingerprinters = ඇඟිලි සටහන්
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = දන්නා සහ සැක සහිත ඇඟිලි සටහන්
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = පූර්ණ දත්තකඩ රැකවරණය ඔබ සිටින අඩවියෙහි දත්තකඩ හුදකලා කරන බැවින් ලුහුබඳින්නන්ට අඩවි අතරින් ඔබව හඹා ඒමට භාවිතා කිරීමට නොහැකිය.
 content-blocking-etp-standard-tcp-rollout-learn-more = තව දැනගන්න
@@ -1504,6 +1514,9 @@ preferences-doh-radio-off =
 preferences-doh-select-resolver-label =
     .label = ප්‍රතිපාදකය තෝරන්න:
 
+## Connection and software security section
+
+
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = වැඩතලය
@@ -1540,3 +1553,9 @@ preferences-etp-custom-cookies-enabled =
     .label = දත්තකඩ
 preferences-etp-custom-cookie-behavior =
     .aria-label = දත්තකඩ
+
+## Warnings section
+
+
+## Referrals Section
+
