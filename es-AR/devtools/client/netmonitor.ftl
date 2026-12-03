@@ -57,6 +57,22 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = Copiar datos de { $method }
     .accesskey = d
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Copiar como cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Copiar como cURL (Windows)
+    .accesskey = W
+network-request-list-copy-as-curl-posix =
+    .label = Copiar como cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Copiar como PowerShell
+    .accesskey = S
 network-request-list-copy-as-fetch =
     .label = Copiar como Fetch
     .accesskey = F
