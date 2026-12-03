@@ -1,0 +1,34 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Actions provided to accessibility clients such as screen readers. They are
+## exposed as the localized names of the actions that can be performed on an
+## element.
+
+
+## These messages are reported by accessibility clients such as screen readers to
+## indicate landmarks, which are significant sections of a document to which
+## users might want to navigate quickly. See this page for more information:
+## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
+
+
+## Role descriptions spoken by screen readers on macOS (VoiceOver).
+
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = 삽화
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = 머릿말
+a11y-role-log = 로그
+a11y-role-marquee = 움직이는 텍스트
+a11y-role-math = 수학식
+a11y-role-note = 노트
+a11y-role-status = 애플리케이션 상태
+a11y-role-timer = 타이머
+a11y-role-tooltip = 툴팁
+a11y-role-separator = 구분자
+a11y-role-tab-panel = 탭패널
+
+## Values reported to accessibility clients.
+
