@@ -19,8 +19,16 @@ a11y-landmark-search = hanapin
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML ang Laman
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = application
+# The role description for a tab button.
+a11y-role-tab = tab
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = term
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = katuturan
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = paghahanap ng patlang ng teksto
 a11y-role-alert = alerto
