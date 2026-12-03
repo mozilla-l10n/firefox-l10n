@@ -74,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Илова кардани нуқтаи қатъ
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Тоза кардани нуқтаи қатъ
+    .accesskey = B
 debugger-editor-add-condition =
     .label = Илова кардани шарт
     .accesskey = c
@@ -122,9 +128,30 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Рад накардани сатрҳо
     .accesskey = u
+debugger-editor-jump-to-generated-location =
+    .label = Ба ҷойгиршавии эҷодшуда гузаред
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Ба ҷойгиршавии аслӣ гузаред
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = Илова кардани ифода барои назорат
     .accesskey = e
+debugger-editor-evaluate-in-console =
+    .label = Иҷро кардан дар консол
+    .accesskey = И
+debugger-editor-show-inline-preview =
+    .label = Намоиш додани пешнамоиши дарунсохт
+    .accesskey = Н
+debugger-editor-hide-inline-preview =
+    .label = Пинҳон кардани пешнамоиши дарунсохт
+    .accesskey = П
+debugger-editor-wrap-lines =
+    .label = Аз сатр ба сатр гузаронидан
+    .accesskey = А
+debugger-editor-unwrap-lines =
+    .label = Аз сатр ба сатр нагузаронидан
+    .accesskey = А
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -145,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Рад накардани манбаъ
     .accesskey = U
+debugger-download-file =
+    .label = Боргирӣ кардани файл
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -187,7 +217,40 @@ debugger-source-tree-collapse-all =
 debugger-source-tree-expand-all =
     .label = Ҳамаро баркушодан
     .accesskey = Ҳ
+debugger-source-tree-set-directory-root =
+    .label = Танзим кардани феҳристи реша
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Тоза кардани феҳристи реша
+    .accesskey = Т
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Рад кардан
+    .accesskey = Р
+debugger-source-tree-ignore-in-group =
+    .label = Рад кардани файлҳо дар ин гурӯҳ
+    .accesskey = Р
+debugger-source-tree-unignore-in-group =
+    .label = Рад накардани файлҳо дар ин гурӯҳ
+    .accesskey = Р
+debugger-source-tree-ignore-outside-group =
+    .label = Рад кардани файлҳо берун аз ин гурӯҳ
+    .accesskey = Р
+debugger-source-tree-unignore-outside-group =
+    .label = Рад накардани файлҳо берун аз ин гурӯҳ
+    .accesskey = Р
+debugger-source-tree-ignore-in-directory =
+    .label = Рад кардани файлҳо дар ин феҳрист
+    .accesskey = Р
+debugger-source-tree-unignore-in-directory =
+    .label = Рад накардани файлҳо дар ин феҳрист
+    .accesskey = Р
+debugger-source-tree-ignore-outside-directory =
+    .label = Рад кардани файлҳо берун аз ин феҳрист
+    .accesskey = Р
+debugger-source-tree-unignore-outside-directory =
+    .label = Рад накардани файлҳо берун аз ин феҳрист
+    .accesskey = Р
