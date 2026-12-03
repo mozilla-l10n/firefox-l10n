@@ -71,6 +71,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Add Breakpoint
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Remove Breakpoint
+    .accesskey = B
 debugger-editor-add-condition =
     .label = ਸ਼ਰਤ ਜੋੜੋ
     .accesskey = c
@@ -107,6 +113,9 @@ debugger-editor-continue-to-here =
 debugger-editor-ignore-lines =
     .label = ਲਾਈਨਾਂ ਨੂੰ ਅਣਡਿੱਠਾ ਕਰੋ
     .accesskey = g
+debugger-editor-evaluate-in-console =
+    .label = ਕਨਸੋਲ ਵਿੱਚ ਮੁਲਾਂਕਣ
+    .accesskey = v
 debugger-editor-wrap-lines =
     .label = ਲਾਈਨਾਂ ਨੂੰ ਸਮੇਟੋ
     .accesskey = W
