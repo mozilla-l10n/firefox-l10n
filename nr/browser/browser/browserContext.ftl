@@ -21,6 +21,15 @@ navbar-tooltip-back-3 =
     .value = Buyela emva ikhasi linye ({ $shortcut })
 toolbar-button-back-3 =
     .label = Emva
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Buyela emva ikhasi linye
+    .aria-label = Emva
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Buyela emva ikhasi linye
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -49,6 +58,15 @@ navbar-tooltip-forward-3 =
     .value = Iya phambili ikhasi linye ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Phambili
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Iya phambili ikhasi linye
+    .aria-label = Phambili
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Iya phambili ikhasi linye
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
