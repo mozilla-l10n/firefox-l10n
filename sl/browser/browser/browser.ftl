@@ -1114,6 +1114,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Odpri sliko v sliki ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Zapri sliko v sliki ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Odpri sliko v sliki
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Zapri sliko v sliki
 picture-in-picture-panel-header = Slika v sliki
 picture-in-picture-panel-headline = To spletno mesto ne priporoča uporabe slike v sliki
 picture-in-picture-panel-body = Z omogočeno sliko v sliki se videoposnetki morda ne bodo prikazali tako, kot so si zamislili razvijalci.
