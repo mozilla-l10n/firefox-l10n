@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Tùy biến thanh lề
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Đóng thẻ trên { $deviceName }
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Đóng thẻ trên { $deviceName }
 sidebar-context-menu-remove-extension2 =
