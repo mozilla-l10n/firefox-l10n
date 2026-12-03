@@ -55,6 +55,15 @@ navbar-tooltip-forward-3 =
     .value = Наступная старонка ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Наперад
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Наступная старонка
+    .aria-label = Наперад
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Наступная старонка
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -381,6 +390,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Падключыць 
 main-context-menu-use-saved-password =
     .label = Выкарыстаць захаваны пароль
     .accesskey = В
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Выкарыстаць маску эл. пошты { -relay-brand-short-name }
     .accesskey = у
