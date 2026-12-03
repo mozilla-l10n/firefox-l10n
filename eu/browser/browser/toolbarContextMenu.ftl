@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Ireki berriro itxitako fitxak
         }
     .accesskey = k
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Aktibatu fitxa bertikalak
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Desaktibatu fitxa bertikalak
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Pertsonalizatu alboko barra
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Aktibatu fitxa bertikalak
 toolbar-context-turn-off-vertical-tabs =
