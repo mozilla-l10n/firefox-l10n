@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Descolgar para mostrar historial
            *[other] Botón derecho o descolgar para mostrar historial
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Copiar selección
+    .accesskey = C
 
 ## Back
 
