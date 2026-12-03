@@ -13,11 +13,16 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = gadano
+a11y-landmark-navigation = peeragol
+a11y-landmark-search = njiylawu
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = Loowdi HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = jaaɓnirgal
 # The role description for a tab button.
 a11y-role-tab = tabbere
 # The role description for a term in a definition list (HTML dt element).
