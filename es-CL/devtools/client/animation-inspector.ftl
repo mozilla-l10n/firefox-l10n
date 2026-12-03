@@ -6,6 +6,11 @@
 ### These strings are used in the Animation Inspector, a panel accessible in
 ### the Inspector sidebar.
 
+# Displayed in the panel when there are no animations to display (e.g. when the
+# selected node is not an element, or is not animated).
+animation-inspector-no-animation =
+    No se encontraron animaciones para el elemento actual.
+    Toma otro elemento de la página.
 
 ## Lines of the tooltip displayed when hovering over an animation in the
 ## timeline. Durations are formatted with animation-inspector-time-seconds
