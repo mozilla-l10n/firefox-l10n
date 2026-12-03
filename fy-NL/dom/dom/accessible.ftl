@@ -24,6 +24,8 @@ a11y-role-tab = ljepblêd
 a11y-role-term = term
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definysje
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = syktekstfjild
 
 ## Values reported to accessibility clients.
 
