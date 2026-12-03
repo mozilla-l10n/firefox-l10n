@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Hue'
+a11y-action-press = Ru'màn ro'o'
+a11y-action-check = Natsi'
+a11y-action-uncheck = Nàninj ro'o'
+a11y-action-select = Naguī
+a11y-action-open = Na'nïn
+a11y-action-close = Ganarun
+a11y-action-switch = Naduno'
+a11y-action-click = Klik
+a11y-action-collapse = Giyi'nej
+a11y-action-expand = Nagi'iaj gachrà'
+a11y-action-activate = Dugi'iaj sun'
+a11y-action-cycle = Gun' ne'ñàan
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
