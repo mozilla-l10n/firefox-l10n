@@ -66,6 +66,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Moɲoo woo šilbay ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Doo-šilbaa woo fasal
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Moɲoo woo šilbay
 
 ## URLbar context menu
 
