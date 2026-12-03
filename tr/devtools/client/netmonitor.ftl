@@ -39,3 +39,31 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Bitiş: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Tüm isteklerin yüklenmesi için geçen toplam süre
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-as-fetch =
+    .label = Fetch olarak kopyala
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = İstek üst bilgisini kopyala
+    .accesskey = ü
+network-request-list-copy-response-headers =
+    .label = Yanıt üst bilgisini kopyala
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Yanıtı kopyala
+    .accesskey = a
+network-request-list-copy-image-as-data-uri =
+    .label = Resmi data URI olarak kopyala
+    .accesskey = I
+network-request-list-set-override =
+    .label = Network override ayarla
+    .accesskey = o
+network-request-list-remove-override =
+    .label = Network override’ı kaldır
+    .accesskey = o
+network-request-list-use-as-fetch-in-console =
+    .label = Konsolda fetch olarak kullan
+    .accesskey = F
