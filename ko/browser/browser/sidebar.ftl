@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = 확장 기능 관리
 sidebar-context-menu-report-extension =
     .label = 확장 기능 신고
+sidebar-context-menu-open-in-tab2 =
+    .label = 새 탭에서 열기
+    .accesskey = w
+sidebar-context-menu-open-in-container-tab2 =
+    .label = 새 컨테이너 탭에서 열기
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = 새 창에서 열기
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = 새 사생활 보호 창에서 열기
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = 웹 사이트의 모든 데이터 지우기…
+    .accesskey = f
+sidebar-context-menu-bookmark-tab2 =
+    .label = 탭 북마크…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = 링크 복사
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = 새 탭에서 열기
 sidebar-context-menu-open-in-container-tab =
@@ -146,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = 삭제
+sidebar-history-context-menu-delete-page-3 =
+    .label = 기록에서 페이지 삭제
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = 페이지 북마크…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = 기록에서 페이지 삭제
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = 삭제
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -155,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = 북마크 삭제
 sidebar-bookmarks-context-menu-delete-separator =
     .label = 삭제
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = 북마크 편집…
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = 북마크 삭제
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = 삭제
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -162,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = 탭 닫기
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = 탭 닫기
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -169,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = 정렬 기준
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = 탭 순서
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = 최근 사용 순
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = 탭 순서
