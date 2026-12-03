@@ -88,3 +88,6 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Αντιγραφή εικόνας ως URI δεδομένων
     .accesskey = Ε
+network-request-list-save-response-as =
+    .label = Αποθήκευση απάντησης ως
+    .accesskey = θ
