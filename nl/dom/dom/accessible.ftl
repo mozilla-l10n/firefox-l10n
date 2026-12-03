@@ -7,17 +7,31 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Springen
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = aanvullend
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] inhoud
+       *[other] inhoudsgegevens
+    }
+a11y-landmark-region = regio
+a11y-landmark-main = hoofd
+a11y-landmark-navigation = navigatie
+a11y-landmark-search = zoeken
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML-inhoud
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = toepassing
 # The role description for a tab button.
 a11y-role-tab = tab
 # The role description for a term in a definition list (HTML dt element).
@@ -26,6 +40,8 @@ a11y-role-term = term
 a11y-role-definition = definitie
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = zoektekstveld
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = datumveld
 a11y-role-alert = waarschuwing
 a11y-role-alert-dialog = waarschuwingsdialoogvenster
 a11y-role-dialog = dialoogvenster
@@ -44,6 +60,12 @@ a11y-role-timer = timer
 a11y-role-tooltip = tooltip
 a11y-role-separator = scheidingsteken
 a11y-role-tab-panel = tabbladpaneel
+# The role description for the HTML mark element.
+a11y-role-highlight = markeren
+# The role description for the HTML details element.
+a11y-role-details = details
+# The role description for the HTML summary element.
+a11y-role-summary = samenvatting
 
 ## Values reported to accessibility clients.
 
