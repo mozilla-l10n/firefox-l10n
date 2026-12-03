@@ -146,6 +146,12 @@ extension-controlling-homepage = { $name } управлява някои от н
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving-noicon = Разширението „<strong>{ $name }</strong>“ управлява тази настройка.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = Разширението „<strong>{ $name }</strong>“ има изискване за контейнерни раздели.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = Разширението „<strong>{ $name }</strong>“ управлява тази настройка.
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = Разширението „<strong>{ $name }</strong>“ управлява как { -brand-short-name } се свързва с интернет.
