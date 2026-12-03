@@ -51,6 +51,10 @@ a11y-role-separator = ตัวแบ่ง
 a11y-role-tab-panel = แผงแท็บ
 # The role description for the HTML mark element.
 a11y-role-highlight = การเน้น
+# The role description for the HTML details element.
+a11y-role-details = รายละเอียด
+# The role description for the HTML summary element.
+a11y-role-summary = สรุป
 
 ## Values reported to accessibility clients.
 
