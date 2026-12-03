@@ -19,8 +19,16 @@ a11y-landmark-search = অনুসন্ধান করুন
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML কন্টেন্ট
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = অ্যাপ্লিকেশন
+# The role description for a tab button.
+a11y-role-tab = ট্যাব
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = শর্ত
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = সংজ্ঞা
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = টেক্সট ফিল্ড খুঁজুন
 a11y-role-alert = সতর্কবার্তা
@@ -40,6 +48,8 @@ a11y-role-timer = টাইমার
 a11y-role-tooltip = টুলটিপ
 a11y-role-separator = বিভাজক
 a11y-role-tab-panel = ট্যাব প্যানেল
+# The role description for the HTML mark element.
+a11y-role-highlight = হাইলাইট
 
 ## Values reported to accessibility clients.
 
