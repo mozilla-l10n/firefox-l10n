@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = कूदें
+a11y-action-press = दबायें
+a11y-action-check = जांचें
+a11y-action-uncheck = अनचेक करें
+a11y-action-select = चुनें
+a11y-action-open = खोलें
+a11y-action-close = बंद करें
+a11y-action-switch = बदलें
+a11y-action-click = क्लिक
+a11y-action-collapse = समेटें
+a11y-action-expand = विस्तार करें
+a11y-action-activate = सक्रिय करें
+a11y-action-cycle = चक्र
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
