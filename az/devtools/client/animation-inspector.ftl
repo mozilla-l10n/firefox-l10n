@@ -43,6 +43,9 @@ animation-inspector-some-properties-on-compositor = Bəzi animasiya xassələri 
 
 ##
 
+# Displayed instead of a duration or a number of repeats when the value is
+# infinite.
+animation-inspector-infinity = ∞
 # Duration in seconds, displayed in the tooltip of an animation.
 # Variables:
 #   $time (Number) - The duration in seconds (e.g. 1.5).
@@ -61,6 +64,11 @@ animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1,
 # Variables:
 #   $rate (Number) - The playback rate multiplier.
 animation-inspector-playback-rate = { $rate }×
+# Displayed in the header of the list of animated properties, as a progress
+# indicator for the animation.
+# Variables:
+#   $percentage (Number) - A percentage (e.g. 50).
+animation-inspector-percentage = { $percentage }%
 
 ## Tooltips for the buttons in the timeline toolbar.
 
