@@ -14,6 +14,13 @@
 # Variables:
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = Delay: { $delay }
+# Variables:
+#   $rate (Number) - The playback rate of the animation (e.g. 2).
+animation-inspector-tooltip-playback-rate = Playback rate: { $rate }
+# Variables:
+#   $count (Number|String) - The number of times the animation is set to
+#   repeat, or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-count = Repeats: { $count }
 
 ##
 
