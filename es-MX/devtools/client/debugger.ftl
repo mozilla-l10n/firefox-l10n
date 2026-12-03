@@ -74,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Agregar punto de quiebre
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Eliminar punto de quiebre
+    .accesskey = B
 debugger-editor-add-condition =
     .label = Agregar condición
     .accesskey = c
