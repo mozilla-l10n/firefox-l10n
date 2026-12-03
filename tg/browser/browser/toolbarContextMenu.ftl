@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] А
         }
     .accesskey = А
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Фаъол кардани варақаҳои амудӣ
+    .accesskey = Ф
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Хомӯш кардани варақаҳои амудӣ
+    .accesskey = Х
+toolbar-context-customize-sidebar2 =
+    .label = Фармоишдиҳии навори ҷонибӣ
+    .accesskey = Ф
 toolbar-context-turn-on-vertical-tabs =
     .label = Фаъол кардани варақаҳои амудӣ
 toolbar-context-turn-off-vertical-tabs =
