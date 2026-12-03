@@ -107,6 +107,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Copiâ inti aponti
+    .accesskey = C
 debugger-editor-jump-to-generated-location =
     .label = Sata into leugo generou
     .accesskey = m
@@ -123,6 +126,9 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Còpia testo sorgente
+    .accesskey = i
 debugger-copy-source-uri =
     .label = Còpia URI Sorgente
     .accesskey = e
