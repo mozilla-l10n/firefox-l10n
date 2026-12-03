@@ -26,6 +26,16 @@ animation-inspector-tooltip-iteration-count = Taq rukamuluxik: { $count }
 # Variables:
 #   $easing (String) - A CSS easing function (e.g. steps(2)).
 animation-inspector-tooltip-overall-easing = Chijun ya'onem: { $easing }
+# Variables:
+#   $timingFunction (String) - The animation-timing-function of a CSS
+#   Animation (e.g. linear).
+animation-inspector-tooltip-timing-function = Rusamaj ruximojri'ïl silonem: { $timingFunction }
+# Variables:
+#   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
+animation-inspector-tooltip-fill = Tinojisäx: { $fill }
+# Variables:
+#   $direction (String) - The CSS direction of the animation (e.g. alternate).
+animation-inspector-tooltip-direction = Ochochib'äl: { $direction }
 
 ##
 
@@ -55,11 +65,16 @@ animation-inspector-script-animation-unnamed = Rucholajem tz'ib'anïk silonïk
 
 ##
 
+# Duration in seconds, displayed in the tooltip of an animation.
+# Variables:
+#   $time (Number) - The duration in seconds (e.g. 1.5).
+animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }s
 
 ## Labels displayed next to each graduation of the timeline.
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
+animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }s
 animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }ms
 
 ##
