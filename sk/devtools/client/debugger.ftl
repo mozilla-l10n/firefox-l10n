@@ -14,15 +14,66 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Odstrániť
+    .accesskey = r
+debugger-breakpoint-remove-all =
+    .label = Odstrániť všetky
+    .accesskey = e
+debugger-breakpoint-remove-others =
+    .label = Odstrániť ostatné
+    .accesskey = n
+debugger-breakpoint-enable =
+    .label = Povoliť
+    .accesskey = P
+debugger-breakpoint-enable-all =
+    .label = Povoliť všetky
+    .accesskey = v
+debugger-breakpoint-enable-others =
+    .label = Povoliť ostatné
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = Zakázať
+    .accesskey = Z
+debugger-breakpoint-disable-all =
+    .label = Zakázať všetky
+    .accesskey = k
+debugger-breakpoint-disable-others =
+    .label = Zakázať ostatné
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = Odstrániť podmienku
+    .accesskey = p
+debugger-breakpoint-add-condition =
+    .label = Pridať podmienku
+    .accesskey = a
+debugger-breakpoint-edit-condition =
+    .label = Upraviť podmienku
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Pozastaviť tu
+    .accesskey = P
+debugger-never-pause-here =
+    .label = Tu nikdy nepozastavovať
+    .accesskey = T
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-remove-breakpoints-on-line =
+    .label = Odstrániť body prerušenia na riadku
+    .accesskey = O
+debugger-editor-enable-breakpoints-on-line =
+    .label = Povoliť body prerušenia na riadku
+    .accesskey = P
+debugger-editor-disable-breakpoints-on-line =
+    .label = Zakázať body prerušenia na riadku
+    .accesskey = Z
 debugger-editor-ignore-line =
     .label = Ignorovať riadok
     .accesskey = I
