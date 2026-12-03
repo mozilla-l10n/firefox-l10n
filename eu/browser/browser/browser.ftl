@@ -1336,6 +1336,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Gorde orria
+    .tooltiptext = Gorde orri hau
+toolbar-button-open-file-without-shortcut =
+    .label = Ireki fitxategia
+    .tooltiptext = Ireki fitxategia
+toolbar-button-new-private-window-without-shortcut =
+    .label = Leiho pribatu berria
+    .tooltiptext = Ireki nabigatze pribatuko leiho berri bat
+toolbar-button-history-without-shortcut =
+    .label = Historia
+    .tooltiptext = Erakutsi historia
+toolbar-button-find-without-shortcut =
+    .label = Bilatu
+    .tooltiptext = Bilatu orri honetan
+toolbar-button-developer-without-shortcut =
+    .label = Garatzailea
+    .tooltiptext = Ireki web garapenerako tresnak
+toolbar-button-zoom-out-without-shortcut =
+    .label = Urrundu zooma
+    .tooltiptext = Urrundu zooma
+toolbar-button-zoom-reset-without-shortcut-tooltip = Berrezarri zoomaren maila
+toolbar-button-zoom-in-without-shortcut =
+    .label = Gerturatu zooma
+    .tooltiptext = Gerturatu zooma
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
