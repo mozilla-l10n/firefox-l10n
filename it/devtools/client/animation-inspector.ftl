@@ -109,4 +109,3 @@ animation-inspector-percentage = { $percentage }%
 animation-inspector-resume-button-title = Riprendi le animazioni
 animation-inspector-pause-button-title = Sospendi le animazioni
 animation-inspector-rewind-button-title = Riavvia le animazioni
-

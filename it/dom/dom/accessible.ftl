@@ -94,4 +94,3 @@ a11y-role-summary = sommario
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% rosso { $green }% verde { $blue }% blu
-

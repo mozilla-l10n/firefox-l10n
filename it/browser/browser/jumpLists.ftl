@@ -20,4 +20,3 @@ jump-list-task-new-private-window =
 ## Header of the Jump List section with the most visited websites.
 
 jump-list-frequent = Frequenti
-
