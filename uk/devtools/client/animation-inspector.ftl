@@ -17,6 +17,13 @@ animation-inspector-tooltip-delay = Затримка: { $delay }
 # Variables:
 #   $endDelay (String) - The end delay of the animation.
 animation-inspector-tooltip-end-delay = Затримка завершення: { $endDelay }
+# Variables:
+#   $rate (Number) - The playback rate of the animation (e.g. 2).
+animation-inspector-tooltip-playback-rate = Швидкість відтворення: { $rate }
+# Variables:
+#   $count (Number|String) - The number of times the animation is set to
+#   repeat, or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-count = Повтори: { $count }
 # The easing that applies to a whole iteration of the animation, as opposed to
 # the easing that applies between keyframes.
 # Variables:
