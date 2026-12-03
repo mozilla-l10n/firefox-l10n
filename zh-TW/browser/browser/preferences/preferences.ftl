@@ -151,6 +151,9 @@ extension-controlling-homepage = { $name } 會控制您的部分首頁設定。
 ## Variables:
 ##   $name (string) - Name of the extension
 
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = 此設定受 <strong>{ $name }</strong> 控制。
 
 ## Preferences UI Search Results
 
