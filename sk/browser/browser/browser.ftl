@@ -258,6 +258,8 @@ urlbar-star-add-bookmark =
 # about:keyboard.
 urlbar-star-edit-bookmark-without-shortcut =
     .tooltiptext = Umožní upraviť túto záložku
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Pridať stránku medzi záložky
 urlbar-split-view-button =
     .aria-label = Rozdelené zobrazenie
     .tooltiptext = Rozdelené zobrazenie
@@ -1161,6 +1163,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Spustiť režim Obraz v obraze ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Ukončiť režim Obraz v obraze ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Spustiť režim Obraz v obraze
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Ukončiť režim Obraz v obraze
 picture-in-picture-panel-header = Obraz v obraze
 picture-in-picture-panel-headline = Táto webová stránka neodporúča režim Obraz v obraze
 picture-in-picture-panel-body = Ak je zapnutý režim Obraz v obraze, videá sa nemusia zobrazovať tak, ako to vývojár zamýšľal.
