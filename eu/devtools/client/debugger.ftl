@@ -62,9 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Inoiz ez pausatu hemen
     .accesskey = n
+debugger-add-log-point =
+    .label = Gehitu erregistroa
+    .accesskey = r
+debugger-edit-log-point =
+    .label = Editatu erregistroa
+    .accesskey = E
+debugger-remove-log-point =
+    .label = Kendu erregistroa
+    .accesskey = K
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Gehitu eten-puntua
+    .accesskey = e
+debugger-editor-remove-breakpoint =
+    .label = Kendu eten-puntua
+    .accesskey = e
+debugger-editor-add-condition =
+    .label = Gehitu baldintza
+    .accesskey = b
+debugger-editor-edit-condition =
+    .label = Editatu baldintza
+    .accesskey = b
+debugger-editor-enable-breakpoint =
+    .label = Gaitu eten-puntua
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Desgaitu eten-puntua
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = Kendu lerroko eten-puntuak
     .accesskey = K
@@ -74,6 +101,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Desgaitu lerroko eten-puntuak
     .accesskey = r
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Jarraitu hona
+    .accesskey = h
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,10 +113,25 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-evaluate-in-console =
+    .label = Ebaluatu kontsolan
+    .accesskey = E
+debugger-editor-show-inline-preview =
+    .label = Erakutsi barneko aurrebista
+    .accesskey = E
+debugger-editor-hide-inline-preview =
+    .label = Ezkutatu barneko aurrebista
+    .accesskey = E
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Kopiatu iturburuaren URIa
+    .accesskey = K
+debugger-download-file =
+    .label = Deskargatu fitxategia
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -97,6 +143,18 @@ debugger-editor-disable-breakpoints-on-line =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Tolestu denak
+    .accesskey = T
+debugger-source-tree-expand-all =
+    .label = Zabaldu denak
+    .accesskey = Z
+debugger-source-tree-set-directory-root =
+    .label = Ezarri erro direktorio gisa
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Kendu erro direktorioa
+    .accesskey = K
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
