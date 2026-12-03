@@ -154,6 +154,12 @@ extension-controlling-homepage = Rozšírenie { $name } ovláda niektoré nastav
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving-noicon = Toto nastavenie je spravované rozšírením <strong>{ $name }</strong>
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> vyžaduje karty v kontajneroch.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = Toto nastavenie je spravované rozšírením <strong>{ $name }</strong>
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> spravuje, ako sa { -brand-short-name } pripája k internetu.
