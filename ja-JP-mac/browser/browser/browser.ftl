@@ -141,14 +141,6 @@ urlbar-result-menu-show-less-frequently3 = 表示頻度を減らす
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = 天気予報の提案を表示しない
     .accesskey = n
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = 位置情報の誤りを報告
-urlbar-result-menu-show-less-frequently2 = 表示頻度を減らす
-urlbar-result-menu-dont-show-weather-suggestions2 = 天気予報の提案を表示しない
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -386,9 +378,9 @@ quickactions-cmd-inspector2 = inspector, devtools, dev tools
 # Opens the devtools eyedropper to pick a color from the page
 quickactions-colorpicker = Pick a color
 quickactions-cmd-colorpicker = color picker, eyedropper, pick color
+quickactions-cmd-library = library
 # Opens Firefox Library
 quickactions-library = ライブラリーを開く
-quickactions-cmd-library = library
 # Opens about:logins
 quickactions-logins2 = パスワードを管理
 quickactions-cmd-logins = logins, passwords
@@ -844,8 +836,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = これらの候補を表示しな�
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = 市場データの候補を表示しない
     .accesskey = n
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = 市場データの候補を表示しない
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = これらの候補を表示しない
 # This string is shown in the result menu.
@@ -1097,9 +1087,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = 検索トレンドを表示しない
     .accesskey = n
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = 検索トレンドを表示しない
-    .accesskey = D
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = 検索トレンドを表示しない
     .accesskey = D
@@ -1317,6 +1304,10 @@ toolbar-button-copy =
 toolbar-button-paste =
     .label = ペースト
     .tooltiptext = ペースト ({ $shortcut })
+
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
