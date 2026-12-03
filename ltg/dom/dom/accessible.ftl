@@ -27,6 +27,19 @@ a11y-role-alert = alert
 a11y-role-alert-dialog = alert dialog
 a11y-role-article = article
 a11y-role-document = document
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = figure
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = heading
+a11y-role-log = log
+a11y-role-marquee = marquee
+a11y-role-math = math
+a11y-role-note = note
+a11y-role-status = application status
+a11y-role-timer = timer
+a11y-role-tooltip = tooltip
+a11y-role-separator = separator
+a11y-role-tab-panel = tab panel
 
 ## Values reported to accessibility clients.
 
