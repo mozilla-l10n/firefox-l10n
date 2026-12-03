@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Kudeatu hedapena
 sidebar-context-menu-report-extension =
     .label = Eman hedapenaren berri
+sidebar-context-menu-open-in-tab2 =
+    .label = Ireki fitxa berrian
+    .accesskey = b
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Ireki edukiontzi-fitxa berrian
+    .accesskey = k
+sidebar-context-menu-open-in-window2 =
+    .label = Ireki leiho berrian
+    .accesskey = b
+sidebar-context-menu-open-in-private-window2 =
+    .label = Ireki leiho pribatu berrian
+    .accesskey = r
+sidebar-context-menu-forget-site2 =
+    .label = Garbitu webgunearen datu guztiak…
+    .accesskey = G
+sidebar-context-menu-bookmark-tab2 =
+    .label = Egin fitxaren laster-marka…
+    .accesskey = m
+sidebar-context-menu-copy-link2 =
+    .label = Kopiatu lotura
+    .accesskey = K
 sidebar-context-menu-open-in-tab =
     .label = Ireki fitxa berrian
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Pertsonalizatu alboko barra
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Itxi { $deviceName } gailuko fitxa
+    .accesskey = t
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Itxi { $deviceName } gailuko fitxa
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Ezabatu
+sidebar-history-context-menu-delete-page-3 =
+    .label = Ezabatu orria historiatik
+    .accesskey = E
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Egin orriaren laster-marka…
+    .accesskey = m
+sidebar-history-context-menu-delete-pages2 =
+    .label = Ezabatu orriak historiatik
+    .accesskey = E
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Ezabatu
+    .accesskey = z
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Ezabatu-laster-marka
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Ezabatu
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Editatu laster-marka…
+    .accesskey = i
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Ezabatu-laster-marka
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Ezabatu
+    .accesskey = z
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Itxi fitxa
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Itxi fitxa
+    .accesskey = t
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Ordenatzeko irizpidea
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Fitxen ordena
+    .accesskey = F
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Aktibo izandako azkenak
+    .accesskey = A
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Fitxen ordena
