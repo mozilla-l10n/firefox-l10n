@@ -7,24 +7,53 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Nhảy
+a11y-action-press = Nhấp
+a11y-action-check = Chọn
+a11y-action-uncheck = Bỏ chọn
+a11y-action-select = Chọn
+a11y-action-open = Mở
+a11y-action-close = Đóng
+a11y-action-switch = Chuyển
+a11y-action-click = Nhấp
+a11y-action-collapse = Thu gọn
+a11y-action-expand = Mở rộng
+a11y-action-activate = Kích hoạt
+a11y-action-cycle = Xoay
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = biểu ngữ
+a11y-landmark-complementary = bổ sung
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] nội dung
+       *[other] thông tin nội dung
+    }
+a11y-landmark-region = vùng
 a11y-landmark-main = chính
+a11y-landmark-navigation = duyệt
+a11y-landmark-search = tìm kiếm
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = Nội dung HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = ứng dụng
 # The role description for a tab button.
 a11y-role-tab = thẻ
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = thuật ngữ
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = định nghĩa
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = trường tìm kiếm văn bản
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = trường ngày tháng
 a11y-role-alert = cảnh báo
 a11y-role-alert-dialog = hộp thoại cảnh báo
 a11y-role-dialog = hộp thoại
@@ -43,6 +72,12 @@ a11y-role-timer = hẹn giờ
 a11y-role-tooltip = chú giải
 a11y-role-separator = dấu ngăn cách
 a11y-role-tab-panel = bảng thẻ
+# The role description for the HTML mark element.
+a11y-role-highlight = tô sáng
+# The role description for the HTML details element.
+a11y-role-details = chi tiết
+# The role description for the HTML summary element.
+a11y-role-summary = tóm tắt
 
 ## Values reported to accessibility clients.
 
