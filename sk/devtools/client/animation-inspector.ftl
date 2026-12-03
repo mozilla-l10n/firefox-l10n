@@ -27,6 +27,7 @@ animation-inspector-tooltip-iteration-start = Začiatok iterácie: { $iterationS
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
 
+animation-inspector-running-on-compositor = Táto animácia beží vo vlákne kompozitora
 
 ## Names of animations, displayed in the timeline and in the header of the
 ## animation details.
