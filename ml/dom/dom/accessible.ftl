@@ -7,18 +7,36 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = നീങ്ങുക
+a11y-action-press = അമര്‍ത്തുക
+a11y-action-check = ചെക്
+a11y-action-uncheck = അണ്‍ചെക്ക് ചെയ്യുക
+a11y-action-select = തെരഞ്ഞെടുക്കുക
+a11y-action-open = തുറക്കുക
+a11y-action-close = അടയ്ക്കുക
+a11y-action-switch = മാറുക
+a11y-action-click = ക്ലിക്ക് ചെയ്യുക
+a11y-action-collapse = കൊളാപ്സ്
+a11y-action-expand = വികസിപ്പിക്കുക
+a11y-action-activate = സജീവമാക്കുക
+a11y-action-cycle = സൈക്കിള്‍
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = കൊടിക്കൂറ
 a11y-landmark-main = പ്രധാനം
+a11y-landmark-navigation = നാവിഗേഷന്‍
+a11y-landmark-search = തിരച്ചിൽ
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = എച്ടിഎംഎല്‍ ഉള്ളടക്കം
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = പ്രയോഗം
 # The role description for a tab button.
 a11y-role-tab = ടാബു്
 # The role description for a term in a definition list (HTML dt element).
@@ -27,7 +45,13 @@ a11y-role-term = വാക്ക്
 a11y-role-definition = നിഷ്കര്‍ഷിയ്ക്കുക
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = റ്റെക്സ്റ്റു തിരയാനുള്ള സ്ഥലം
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = തീയതിത്തലം
 a11y-role-alert = മുന്നറിയിപ്പു്
+a11y-role-alert-dialog = അറിയിപ്പു സന്ദേശപ്പെട്ടി
+a11y-role-dialog = സന്ദേശപ്പെട്ടി
+a11y-role-article = ലേഖനം
+a11y-role-document = രേഖ
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
 a11y-role-figure = പടം
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
