@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = 사이드바 사용자 지정
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = { $deviceName }의 탭 닫기
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName }의 탭 닫기
 sidebar-context-menu-remove-extension2 =
