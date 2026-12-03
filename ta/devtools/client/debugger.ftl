@@ -81,6 +81,9 @@ debugger-editor-add-watch-expression =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = மூல URI நகலெடு
+    .accesskey = s
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = கிளையில் வெளிப்படுத்து
