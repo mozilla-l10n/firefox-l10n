@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Recular d’una pagina ({ $shortcut })
 toolbar-button-back-3 =
     .label = Pagina precedenta
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Recular d’una pagina
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -334,6 +338,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = Utilizar senhal salvat
     .accesskey = U
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Utilizar un àlias { -relay-brand-short-name }
     .accesskey = U
