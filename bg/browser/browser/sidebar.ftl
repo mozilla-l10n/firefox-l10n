@@ -71,6 +71,27 @@ sidebar-context-menu-manage-extension =
     .label = Управление на разширението
 sidebar-context-menu-report-extension =
     .label = Докладване на разширението
+sidebar-context-menu-open-in-tab2 =
+    .label = Отваряне в нов раздел
+    .accesskey = н
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Отворяне в нов изолиран раздел
+    .accesskey = и
+sidebar-context-menu-open-in-window2 =
+    .label = Отваряне в прозорец
+    .accesskey = О
+sidebar-context-menu-open-in-private-window2 =
+    .label = Отваряне в поверителен прозорец
+    .accesskey = р
+sidebar-context-menu-forget-site2 =
+    .label = Изчистване на всички данни за уебсайт…
+    .accesskey = И
+sidebar-context-menu-bookmark-tab2 =
+    .label = Отмятане на раздела…
+    .accesskey = т
+sidebar-context-menu-copy-link2 =
+    .label = Копиране на препратката
+    .accesskey = к
 sidebar-context-menu-open-in-tab =
     .label = Отваряне в нов раздел
 sidebar-context-menu-open-in-container-tab =
@@ -125,11 +146,18 @@ sidebar-history-context-menu-bookmark-page2 =
 sidebar-history-context-menu-delete-pages2 =
     .label = Изтриване на страници от История
     .accesskey = И
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Изтриване
+    .accesskey = з
 
 ## Labels for sidebar bookmarks context menu items
 
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Изтриване
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Изтриване
+    .accesskey = з
 
 ## Labels for sidebar open tabs context menu items
 
