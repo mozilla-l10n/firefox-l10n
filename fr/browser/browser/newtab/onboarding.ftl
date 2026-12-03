@@ -576,8 +576,8 @@ onboarding-minimal-tabs-tooltip =
 onboarding-minimal-tabs-description =
     .aria-description = Une fenêtre de navigateur affichant les onglets sous forme de petites icônes sur le côté de l’écran, dans un panneau latéral réduit.
 # AI Killswitch screen: present users with the choice to use or block AI features
-onboarding-refresh-ai-killswitch-title = L’IA est toujours votre choix
-onboarding-refresh-ai-killswitch-use-label = Utiliser { -brand-short-name } fonctionnalités d’IA
+onboarding-refresh-ai-killswitch-title = L’IA, c’est toujours vous qui décidez
+onboarding-refresh-ai-killswitch-use-label = Activer les fonctionnalités IA de { -brand-short-name }
 onboarding-refresh-ai-killswitch-use-body = Traductions intégrées, aide à l’organisation des onglets, etc.
 onboarding-refresh-ai-killswitch-use-tooltip =
     .title = Traductions intégrées, aide à l’organisation des onglets, etc.

@@ -305,7 +305,7 @@ welcome-back-embedded-import-title = Importējiet savus datus un padariet { -bra
 
 ## Root Certificate Succession Infobar
 
-root-certificate-succession-infobar-january-message = <strong>Vecākām { -brand-short-name } versijām var sākt rasties problēmas 2025. gada 14. janvārī.</strong>
+root-certificate-succession-infobar-january-message = <strong>Vecākās { -brand-short-name } versijās var sākt rasties sarežģījumi 2025. gada 14. janvārī.</strong>
 root-certificate-succession-infobar-march-message = <strong>Atjauninājums, lai turpinātu lietot { -brand-short-name } pēc 2025. gada 14. marta.</strong>
 root-certificate-succession-infobar-link = Kāpēc man ir nepieciešams atjauninājums?
 root-certificate-succession-infobar-primary-button =

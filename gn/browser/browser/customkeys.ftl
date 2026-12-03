@@ -58,7 +58,17 @@ customkeys-nav-select-tab-8 = Eho tendayke 8
 customkeys-nav-select-last-tab = Eho kuatiarogue pahápe
 customkeys-nav-toggle-mute = Emokirĩ/Emyandy mba’epu
 customkeys-edit-find-previous = Eheka Mboyvegua
+customkeys-edit-find-selection = Eiporu poravoha eheka hag̃ua
 customkeys-tools-screenshot = Ejapyhy mba’erechaha
+customkeys-tools-lock-windows = Ejoko ovetã ñemigua
+customkeys-category-split-view =
+    .heading = Jehecha vorepyre
+customkeys-split-view-add-split-view = Embojuaju jehecha vorepyre
+# Separate is a verb
+customkeys-split-view-separate-split-view = Emomombyry jehecha vorepyre
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Emoambue tendayke jehecha vorepyre
+customkeys-split-view-close-tabs-split-view = Emboty tendayke jehecha vorepyre
 customkeys-category-navigation-2 =
     .heading = Ñeikundaha
 customkeys-caution-message = Ko tembiapoite ojejaporamo ha upévare ndoikoporãi gueteri.

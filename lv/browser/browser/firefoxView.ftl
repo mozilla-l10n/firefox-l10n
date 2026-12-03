@@ -46,7 +46,7 @@ firefoxview-tabpickup-network-offline-description = Ja izmanto ugunsmūri vai st
 firefoxview-tabpickup-network-offline-primarybutton = Mēģināt vēlreiz
 firefoxview-tabpickup-network-offline-header-2 = { -brand-short-name } šobrīd nevar izveidot savienojumu
 firefoxview-tabpickup-network-offline-description-2 = Iespējams, ka esi bezsaistē vai kaut kas aiztur savienojumu.
-firefoxview-tabpickup-sync-error-header = Mums ir problēmas ar sinhronizāciju
+firefoxview-tabpickup-sync-error-header = Mums ir sarežģījumi ar vienādošanu
 firefoxview-tabpickup-generic-sync-error-description = { -brand-short-name } pašlaik nevar sasniegt vienādošanas pakalpojumu. Pēc brīža jāmēģina vēlreiz.
 # “Sync hit a snag” means that the sync process is having a problem and can’t connect.
 firefoxview-tabpickup-sync-error-header-2 = Vienādošana saskārās ar aizķeršanos

@@ -137,7 +137,7 @@ backup-service-error-incorrect-password = Nepareiza parole. <a data-l10n-name="i
 # backup file itself
 backup-service-error-corrupt-file =
     .heading = Šī datne nedarbojas
-    .message = Radās problēma ar jūsu rezerves kopijas datni. Izvēlieties citu datni un mēģiniet vēlreiz.
+    .message = Radās sarežģījums ar dublējuma datni. Jāizvēlas cita datne un jāmēģina vēlreiz.
 # The backup file cannot be restored. The currently running application may
 # be too old and may not support features in the backed up profile.
 # Alternatively, the backup file may be too old and some of the feature in
@@ -159,7 +159,7 @@ backup-service-error-recovery-failed =
 # There was some error in the backup service but we don't have a more specific
 # idea of what went wrong
 backup-service-error-went-wrong2 =
-    .heading = Hmm, radās problēma ar rezerves kopijas izveidi.
+    .heading = Hmmm, radās sarežģījums ar dublējuma izveidi!
     .message = Pēc dažām minūtēm jāmēģina vēlreiz.
 
 ## These strings are displayed in a modal when users want to enable encryption or change the password for an existing backup.
