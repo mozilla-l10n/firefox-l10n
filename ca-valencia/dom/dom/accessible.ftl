@@ -7,15 +7,61 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Salta
+a11y-action-press = Prem
+a11y-action-check = Marca
+a11y-action-uncheck = Desmarca
+a11y-action-select = Selecciona
+a11y-action-open = Obri
+a11y-action-close = Tanca
+a11y-action-switch = Commuta
+a11y-action-click = Fes un clic
+a11y-action-collapse = Redueix
+a11y-action-expand = Amplia
+a11y-action-activate = Activa
+a11y-action-cycle = Roda
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = principal
+a11y-landmark-navigation = navegació
+a11y-landmark-search = cerca
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = Contingut HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = aplicació
+# The role description for a tab button.
+a11y-role-tab = pestanya
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = terme
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = definició
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = camp de text de cerca
+a11y-role-alert = alerta
+a11y-role-alert-dialog = diàleg d'alerta
+a11y-role-dialog = diàleg
+a11y-role-article = article
+a11y-role-document = document
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = figura
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = encapçalament
+a11y-role-log = registre
+a11y-role-marquee = marquesina
+a11y-role-math = matemàtiques
+a11y-role-note = nota
+a11y-role-status = estat de l'aplicació
+a11y-role-timer = temporitzador
+a11y-role-tooltip = indicador de funció
+a11y-role-separator = separador
+a11y-role-tab-panel = subfinestra de pestanyes
 # The role description for the HTML mark element.
 a11y-role-highlight = ressalta
 # The role description for the HTML details element.
