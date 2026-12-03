@@ -14,15 +14,103 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Retirar
+    .accesskey = R
+debugger-breakpoint-remove-all =
+    .label = Retirar todos
+    .accesskey = a
+debugger-breakpoint-remove-others =
+    .label = Retirar os outros
+    .accesskey = u
+debugger-breakpoint-enable =
+    .label = Activar
+    .accesskey = A
+debugger-breakpoint-enable-all =
+    .label = Activar todo
+    .accesskey = v
+debugger-breakpoint-enable-others =
+    .label = Activar os outros
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = Desactivar
+    .accesskey = D
+debugger-breakpoint-disable-all =
+    .label = Desactivar todo
+    .accesskey = e
+debugger-breakpoint-disable-others =
+    .label = Desactivar os outros
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = Retirar a condición
+    .accesskey = c
+debugger-breakpoint-add-condition =
+    .label = Engadir condición
+    .accesskey = A
+debugger-breakpoint-edit-condition =
+    .label = Editar a condición
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Deter aquí
+    .accesskey = D
+debugger-never-pause-here =
+    .label = Nunca deter aquí
+    .accesskey = N
+debugger-add-log-point =
+    .label = Engadir rexistro
+    .accesskey = l
+debugger-edit-log-point =
+    .label = Editar rexistro
+    .accesskey = E
+debugger-remove-log-point =
+    .label = Eliminar o rexistro
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Engadir un punto de quebra
+    .accesskey = b
+debugger-editor-remove-breakpoint =
+    .label = Retirar o punto de quebra
+    .accesskey = b
+debugger-editor-add-condition =
+    .label = Engadir condición
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = Editar a condición
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = Activar o punto de quebra
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Desactivar o punto de quebra
+    .accesskey = D
+debugger-editor-remove-breakpoints-on-line =
+    .label = Eliminar os puntos de quebra na liña
+    .accesskey = X
+debugger-editor-enable-breakpoints-on-line =
+    .label = Habilitar os puntos de interrupción en liña
+    .accesskey = L
+debugger-editor-disable-breakpoints-on-line =
+    .label = Desactivar os puntos de interrupción en liña
+    .accesskey = K
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Continuar ata aquí
+    .accesskey = q
+debugger-editor-ignore-line =
+    .label = Ignorar a liña
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Deixar de ignorar a liña
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -34,6 +122,15 @@
 debugger-editor-copy-to-clipboard =
     .label = Copiar ao portapapeis
     .accesskey = C
+debugger-editor-ignore-lines =
+    .label = Ignoras as liñas
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Deixar de ignorar as liñas
+    .accesskey = u
+debugger-editor-add-watch-expression =
+    .label = Engadir expresión a vixiar
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Avaliar na consola
     .accesskey = A
@@ -47,9 +144,38 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Copiar URL de orixe
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Revelar na árbore
+    .accesskey = r
+debugger-ignore-source =
+    .label = Ignorar fonte
+    .accesskey = I
+debugger-unignore-source =
+    .label = Deixar de ignorar fonte
+    .accesskey = U
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Pechar a lapela
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Pechar as outras lapelas
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Pechar as lapelas á dereita
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Pechar todas as lapelas
+    .accesskey = a
+debugger-tab-unignore-source =
+    .label = Deixar de ignorar fonte
+    .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Fonte de impresión bonita
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -58,6 +184,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Engadir unha substitución de script
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Retirar a substitución de script
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Contraer todo
     .accesskey = C
