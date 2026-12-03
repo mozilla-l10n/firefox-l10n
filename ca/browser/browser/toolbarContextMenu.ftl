@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Torna a obrir les pestanyes tancades
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Activa les pestanyes verticals
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Desactiva les pestanyes verticals
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Personalitza la barra lateral
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Activa les pestanyes verticals
 toolbar-context-turn-off-vertical-tabs =
