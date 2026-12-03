@@ -105,6 +105,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-continue-to-here =
     .label = Seguir aquí
     .accesskey = P
+debugger-editor-ignore-line =
+    .label = Ignorar la linha
+    .accesskey = I
+debugger-editor-unignore-line =
+    .label = Far pas cas a las linhas
+    .accesskey = a
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -113,22 +119,84 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Copiar dins lo quichapapièrs
+    .accesskey = C
+debugger-editor-ignore-lines =
+    .label = Ignorar las linhas
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Far pas cas a las linhas
+    .accesskey = f
+debugger-editor-jump-to-generated-location =
+    .label = Sautar al luòc generat
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Sautar al luòc original
+    .accesskey = m
+debugger-editor-add-watch-expression =
+    .label = Apondre una expression espiona
+    .accesskey = x
+debugger-editor-evaluate-in-console =
+    .label = Evaluar dins la consòla
+    .accesskey = E
 debugger-editor-show-inline-preview =
     .label = Afichar l’apercebut en linha
     .accesskey = A
 debugger-editor-hide-inline-preview =
     .label = Amagar l’apercebut en linha
     .accesskey = A
+debugger-editor-wrap-lines =
+    .label = Retorn a la linha auto.
+    .accesskey = R
+debugger-editor-unwrap-lines =
+    .label = Cap de retorn a la linha auto.
+    .accesskey = C
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Copiar lo tèxte font
+    .accesskey = c
+debugger-copy-source-uri =
+    .label = Copiar l’URI de la font
+    .accesskey = U
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Afichar dins l’arbre
+    .accesskey = a
+debugger-ignore-source =
+    .label = Ignorar la font
+    .accesskey = I
+debugger-unignore-source =
+    .label = Quitar d’ignorar la font
+    .accesskey = Q
 debugger-download-file =
     .label = Telecargar lo fichièr
     .accesskey = T
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Tampar l'onglet
+    .accesskey = t
+debugger-tab-close-others =
+    .label = Tampar los autres
+    .accesskey = a
+debugger-tab-close-to-end =
+    .label = Tampar los onglets situats a man drecha
+    .accesskey = r
+debugger-tab-close-all =
+    .label = Tampar totes los onglets
+    .accesskey = t
+debugger-tab-unignore-source =
+    .label = Quitar d’ignorar la font
+    .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Formatar e indentar la font
+    .accesskey = F
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -137,7 +205,46 @@ debugger-download-file =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = O plegar tot
+    .accesskey = O
+debugger-source-tree-expand-all =
+    .label = O desplegar tot
+    .accesskey = O
+debugger-source-tree-set-directory-root =
+    .label = Definir coma repertòri raiç
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Levar coma repertòri raiç
+    .accesskey = L
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignorar
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Ignorar los fichièrs d’aqueste grop
+    .accesskey = n
+debugger-source-tree-unignore-in-group =
+    .label = Quitar d’ignorar los fichièrs d’aqueste grop
+    .accesskey = Q
+debugger-source-tree-ignore-outside-group =
+    .label = Ignorar los fichièrs fòra d’aqueste grop
+    .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Quitar d’ignorar los fichièrs fòra d’aqueste grop
+    .accesskey = Q
+debugger-source-tree-ignore-in-directory =
+    .label = Ignorar los fichièrs d’aqueste repertòri
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Quitar d’ignorar los fichièrs d’aqueste repertòri
+    .accesskey = Q
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignorar los fichièrs fòra d’aqueste repertòri
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Quitar d’ignorar los fichièrs fòra d’aqueste repertòri
+    .accesskey = Q
