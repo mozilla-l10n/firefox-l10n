@@ -29,6 +29,13 @@ a11y-role-tab = flik
 a11y-role-term = term
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definition
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = söktextfält
+a11y-role-alert = avisering
+a11y-role-alert-dialog = aviseringsfönster
+a11y-role-dialog = dialog
+a11y-role-article = artikel
+a11y-role-document = dokument
 
 ## Values reported to accessibility clients.
 
