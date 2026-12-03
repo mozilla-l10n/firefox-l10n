@@ -658,6 +658,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = Oscail Comhad
     .tooltiptext = Oscail comhad
+toolbar-button-new-private-window-without-shortcut =
+    .label = Fuinneog Nua Phríobháideach
+    .tooltiptext = Oscail Fuinneog Nua Phríobháideach
+toolbar-button-history-without-shortcut =
+    .label = Stair
+    .tooltiptext = Taispeáin an stair
+toolbar-button-find-without-shortcut =
+    .label = Aimsigh
+    .tooltiptext = Aimsigh sa leathanach seo
+toolbar-button-developer-without-shortcut =
+    .label = Forbróir
+    .tooltiptext = Oscail na huirlisí forbartha Gréasáin
+toolbar-button-zoom-out-without-shortcut =
+    .label = Súmáil amach
+    .tooltiptext = Súmáil amach
+toolbar-button-zoom-reset-without-shortcut-tooltip = Athshocraigh leibhéal súmála
+toolbar-button-zoom-in-without-shortcut =
+    .label = Súmáil isteach
+    .tooltiptext = Súmáil isteach
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
@@ -777,6 +796,11 @@ navbar-downloads =
 navbar-print =
     .label = Clóbhuail
     .tooltiptext = Clóbhuail an leathanach seo… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Clóbhuail
+    .tooltiptext = Clóbhuail an leathanach seo…
 navbar-home =
     .label = Baile
     .tooltiptext = Leathanach Baile { -brand-short-name }
