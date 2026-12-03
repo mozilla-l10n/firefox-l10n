@@ -38,3 +38,35 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Selesai: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Jumlah masa yang diperlukan untuk memuatkan semua permintaan
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = Salin URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Salin Parameter URL
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Salin Data { $method }
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Salin sebagai cURL
+    .accesskey = S
+network-request-list-copy-request-headers =
+    .label = Salin Pengepala Permintaan
+    .accesskey = P
+network-request-list-copy-response-headers =
+    .label = Salin Pengepala Respon
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Salin Respon
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Salin Imej sebagai URI Data
+    .accesskey = I
