@@ -7,12 +7,33 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Preskočiť
+a11y-action-press = Stlačiť
+a11y-action-check = Označiť
+a11y-action-uncheck = Zrušiť označenie
+a11y-action-select = Vybrať
+a11y-action-open = Otvoriť
+a11y-action-close = Zavrieť
+a11y-action-switch = Prepnúť
+a11y-action-click = Kliknúť
+a11y-action-collapse = Zbaliť
+a11y-action-expand = Rozbaliť
+a11y-action-activate = Aktivovať
+a11y-action-cycle = Cyklovať
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = doplnkový
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] obsah
+       *[other] informácie o obsahu
+    }
+a11y-landmark-region = región
 a11y-landmark-main = hlavný
 a11y-landmark-navigation = navigácia
 a11y-landmark-search = vyhľadávanie
@@ -31,6 +52,8 @@ a11y-role-term = výraz
 a11y-role-definition = definícia
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = textové pole vyhľadávania
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = dátumové pole
 a11y-role-alert = upozornenie
 a11y-role-alert-dialog = dialógové okno upozornenia
 a11y-role-dialog = dialógové okno
