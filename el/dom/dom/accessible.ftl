@@ -32,6 +32,19 @@ a11y-role-alert-dialog = διάλογος ειδοποίησης
 a11y-role-dialog = διάλογος
 a11y-role-article = άρθρο
 a11y-role-document = έγγραφο
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = σχήμα
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = επικεφαλίδα
+a11y-role-log = καταγραφή
+a11y-role-marquee = κυλιόμενο μήνυμα
+a11y-role-math = μαθηματικά
+a11y-role-note = σημείωση
+a11y-role-status = κατάσταση εφαρμογής
+a11y-role-timer = χρονόμετρο
+a11y-role-tooltip = υπόδειξη
+a11y-role-separator = διαχωριστικό
+a11y-role-tab-panel = πίνακας καρτελών
 
 ## Values reported to accessibility clients.
 
