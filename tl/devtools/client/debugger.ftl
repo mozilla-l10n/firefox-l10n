@@ -113,6 +113,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Kopyahin sa clipboard
+    .accesskey = C
 debugger-editor-evaluate-in-console =
     .label = I-evaluate sa console
     .accesskey = v
@@ -132,12 +135,41 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Kopyahin ang source URI
     .accesskey = s
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Ipakita sa tree
+    .accesskey = r
+debugger-ignore-source =
+    .label = I-ignore ang source
+    .accesskey = I
+debugger-unignore-source =
+    .label = I-unignore ang source
+    .accesskey = U
 debugger-download-file =
     .label = I-download ang file
     .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Isara ang tab
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Isara ang ibang tab
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Isara ang mga tab sa kanan
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Isara ang lahat ng tab
+    .accesskey = a
+debugger-tab-unignore-source =
+    .label = I-unignore ang source
+    .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = I-pretty print ang source
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
