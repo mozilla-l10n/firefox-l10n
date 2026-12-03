@@ -153,6 +153,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = کپی URI سورس
+    .accesskey = u
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = نمایش در ساختار درختی
@@ -202,7 +205,46 @@ debugger-source-tree-add-override =
 debugger-source-tree-remove-override =
     .label = حذف جایگزینی اسکریپت (Script Override)
     .accesskey = o
+debugger-source-tree-collapse-all =
+    .label = بستن همه
+    .accesskey = ب
+debugger-source-tree-expand-all =
+    .label = باز کردن همه
+    .accesskey = ب
+debugger-source-tree-set-directory-root =
+    .label = تنظیم به عنوان دایرکتوری ریشه
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = حذف دایرکتوری ریشه
+    .accesskey = ح
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = نادیده گرفتن (Ignore)
+    .accesskey = ن
+debugger-source-tree-ignore-in-group =
+    .label = نادیده گرفتن فایل‌های این گروه
+    .accesskey = ن
+debugger-source-tree-unignore-in-group =
+    .label = لغو نادیده‌گرفتن فایل‌های این گروه
+    .accesskey = ل
+debugger-source-tree-ignore-outside-group =
+    .label = نادیده گرفتن فایل‌های خارج این گروه
+    .accesskey = ن
+debugger-source-tree-unignore-outside-group =
+    .label = لغو نادیده‌گرفتن فایل‌های خارج این گروه
+    .accesskey = ل
+debugger-source-tree-ignore-in-directory =
+    .label = نادیده گرفتن فایل‌های این دایرکتوری
+    .accesskey = ن
+debugger-source-tree-unignore-in-directory =
+    .label = لغو نادیده‌گرفتن فایل‌های این دایرکتوری
+    .accesskey = ل
+debugger-source-tree-ignore-outside-directory =
+    .label = نادیده گرفتن فایل‌های خارج این دایرکتوری
+    .accesskey = ن
+debugger-source-tree-unignore-outside-directory =
+    .label = لغو نادیده‌گرفتن فایل‌های خارج این دایرکتوری
+    .accesskey = ل
