@@ -25,6 +25,10 @@ a11y-role-html-content = HTML कंटेंट
 a11y-role-application = अनुप्रयोग
 # The role description for a tab button.
 a11y-role-tab = टॅब
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = टर्म
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = वर्णन
 
 ## Values reported to accessibility clients.
 
