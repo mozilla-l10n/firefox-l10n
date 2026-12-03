@@ -29,6 +29,12 @@ a11y-role-tab = ថេប
 a11y-role-term = ពាក្យ
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = និយមន័យ
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = ប្រឡោះ​អត្ថបទ​ស្វែងរក
+a11y-role-alert = ព្រមាន
+a11y-role-alert-dialog = ប្រអប់​រំលឹក
+a11y-role-article = អត្ថបទ
+a11y-role-document = ឯកសារ
 
 ## Values reported to accessibility clients.
 
