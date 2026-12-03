@@ -12,6 +12,9 @@
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
 # Variables:
+#   $endDelay (String) - The end delay of the animation.
+animation-inspector-tooltip-end-delay = End delay: { $endDelay }
+# Variables:
 #   $rate (Number) - The playback rate of the animation (e.g. 2).
 animation-inspector-tooltip-playback-rate = Playback rate: { $rate }
 # Variables:
@@ -31,12 +34,19 @@ animation-inspector-tooltip-iteration-start = Iteration start: { $iterationStart
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
 
+animation-inspector-running-on-compositor = This animation is running on compositor thread
+animation-inspector-all-properties-on-compositor = All animation properties are optimized
+animation-inspector-some-properties-on-compositor = Some animation properties are optimized
 
 ## Names of animations, displayed in the timeline and in the header of the
 ## animation details.
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
+animation-inspector-css-animation-name = { $name } — CSS Animation
+animation-inspector-css-transition-name = { $name } — CSS Transition
+animation-inspector-script-animation-name = { $name } — Script Animation
+animation-inspector-script-animation-unnamed = Script Animation
 
 ##
 
@@ -45,9 +55,18 @@ animation-inspector-tooltip-iteration-start = Iteration start: { $iterationStart
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
+animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }ms
 
 ##
 
+# Label of the items in the dropdown used to change the playback rate of the
+# animations (1× being the default, 2× being twice as fast).
+# Variables:
+#   $rate (Number) - The playback rate multiplier.
+animation-inspector-playback-rate = { $rate }x
 
 ## Tooltips for the buttons in the timeline toolbar.
 
+animation-inspector-resume-button-title = Resume the animations
+animation-inspector-pause-button-title = Pause the animations
+animation-inspector-rewind-button-title = Rewind the animations
