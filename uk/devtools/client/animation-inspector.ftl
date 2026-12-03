@@ -53,12 +53,18 @@ animation-inspector-tooltip-iteration-start = Початок ітерації: {
 ## the compositor thread.
 
 animation-inspector-running-on-compositor = Ця анімація виконується в потоці композитора
+animation-inspector-all-properties-on-compositor = Оптимізовані всі властивості анімації
+animation-inspector-some-properties-on-compositor = Оптимізовані деякі властивості анімації
 
 ## Names of animations, displayed in the timeline and in the header of the
 ## animation details.
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
+animation-inspector-css-animation-name = { $name } – CSS-анімація
+animation-inspector-css-transition-name = { $name } – CSS-перехід
+animation-inspector-script-animation-name = { $name } – анімація скрипту
+animation-inspector-script-animation-unnamed = Анімація скрипту
 
 ##
 
@@ -72,6 +78,7 @@ animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }с
 ##   $time (Number) - The time at the graduation.
 
 animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }с
+animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }мс
 
 ##
 
@@ -88,3 +95,6 @@ animation-inspector-percentage = { $percentage }%
 
 ## Tooltips for the buttons in the timeline toolbar.
 
+animation-inspector-resume-button-title = Продовжити анімації
+animation-inspector-pause-button-title = Призупинити анімації
+animation-inspector-rewind-button-title = Перемотати анімації
