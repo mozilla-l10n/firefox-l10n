@@ -763,6 +763,11 @@ navbar-downloads =
 navbar-print =
     .label = প্ৰিণ্ট কৰক
     .tooltiptext = এই পৃষ্ঠা প্ৰিণ্ট কৰক… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = প্ৰিণ্ট কৰক
+    .tooltiptext = এই পৃষ্ঠা প্ৰিণ্ট কৰক…
 navbar-home =
     .label = মুখ্যপৃষ্ঠা
     .tooltiptext = { -brand-short-name }-ৰ মুখ্যপৃষ্ঠা
