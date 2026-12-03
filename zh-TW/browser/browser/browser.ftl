@@ -1123,6 +1123,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = 開啟子母畫面（{ $shortcut }）
 picture-in-picture-urlbar-button-close =
     .tooltiptext = 關閉子母畫面（{ $shortcut }）
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = 開啟子母畫面
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = 關閉子母畫面
 picture-in-picture-panel-header = 子母畫面
 picture-in-picture-panel-headline = 此網站不建議使用子母畫面功能
 picture-in-picture-panel-body = 開啟子母畫面功能時，影片可能無法如開發者所預期的顯示。
