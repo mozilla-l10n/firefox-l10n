@@ -1334,6 +1334,25 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = Dritare e re private
+    .tooltiptext = Hapni një dritare të re shfletimi privat
+toolbar-button-history-without-shortcut =
+    .label = Historik
+    .tooltiptext = Shfaqni historikun tuaj
+toolbar-button-find-without-shortcut =
+    .label = Gjej
+    .tooltiptext = Gjeni në këtë faqe
+toolbar-button-developer-without-shortcut =
+    .label = Zhvillues
+    .tooltiptext = Hapni mjete zhvilluesish Web
+toolbar-button-zoom-out-without-shortcut =
+    .label = Zvogëlojeni
+    .tooltiptext = Zvogëlojeni
+toolbar-button-zoom-reset-without-shortcut-tooltip = Zeroni shkallën e zoom-it
+toolbar-button-zoom-in-without-shortcut =
+    .label = Zmadhojeni
+    .tooltiptext = Zmadhojeni
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
