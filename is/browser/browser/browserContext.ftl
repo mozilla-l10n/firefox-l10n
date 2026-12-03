@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Til baka um eina síðu ({ $shortcut })
 toolbar-button-back-3 =
     .label = Til baka
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Til baka um eina síðu
+    .aria-label = Til baka
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +60,15 @@ navbar-tooltip-forward-3 =
     .value = Áfram um eina síðu ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Áfram
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Áfram um eina síðu
+    .aria-label = Áfram
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Áfram um eina síðu
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -357,6 +371,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Tengdu tæki til að 
 main-context-menu-use-saved-password =
     .label = Nota vistað lykilorð
     .accesskey = o
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Notaðu { -relay-brand-short-name } tölvupósthulu
     .accesskey = o
