@@ -7,17 +7,35 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Siirry
+a11y-action-press = Paina
+a11y-action-check = Valitse
+a11y-action-uncheck = Poista valinta
+a11y-action-select = Valitse
+a11y-action-open = Avaa
+a11y-action-close = Sulje
+a11y-action-switch = Vaihda
+a11y-action-click = Napsauta
+a11y-action-collapse = Kutista
+a11y-action-expand = Laajenna
+a11y-action-activate = Aktivoi
+a11y-action-cycle = Kelaa
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = keskus
+a11y-landmark-navigation = siirtyminen
+a11y-landmark-search = haku
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML-sisältö
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = ohjelma
 # The role description for a tab button.
 a11y-role-tab = välilehti
 # The role description for a term in a definition list (HTML dt element).
@@ -26,6 +44,8 @@ a11y-role-term = termi
 a11y-role-definition = määritelmä
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = haun tekstikenttä
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = päivämääräkenttä
 a11y-role-alert = hälytys
 a11y-role-alert-dialog = hälytysikkuna
 a11y-role-dialog = ikkuna
@@ -44,6 +64,8 @@ a11y-role-timer = ajastin
 a11y-role-tooltip = työkaluvihje
 a11y-role-separator = erotin
 a11y-role-tab-panel = välilehtipaneeli
+# The role description for the HTML mark element.
+a11y-role-highlight = korostus
 
 ## Values reported to accessibility clients.
 
