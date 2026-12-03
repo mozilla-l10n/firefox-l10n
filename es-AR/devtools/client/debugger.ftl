@@ -68,9 +68,18 @@ debugger-add-log-point =
 debugger-edit-log-point =
     .label = Editar registro
     .accesskey = E
+debugger-remove-log-point =
+    .label = Eliminar registro
+    .accesskey = E
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Agregar punto de interrupción
+    .accesskey = i
+debugger-editor-remove-breakpoint =
+    .label = Eliminar punto de interrupción
+    .accesskey = i
 debugger-editor-add-condition =
     .label = Agregar condición
     .accesskey = c
@@ -125,16 +134,45 @@ debugger-editor-show-inline-preview =
 debugger-editor-hide-inline-preview =
     .label = Ocultar vista previa integrada
     .accesskey = O
+debugger-editor-wrap-lines =
+    .label = Ajustar líneas
+    .accesskey = A
+debugger-editor-unwrap-lines =
+    .label = No ajustar líneas
+    .accesskey = N
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Copiar texto fuente
+    .accesskey = C
 debugger-copy-source-uri =
     .label = Copiar URI fuente
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Mostrar en árbol
+    .accesskey = r
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Cerrar pestaña
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Cerrar las otras pestañas
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Cerrar pestañas a la derecha
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Cerrar todas las pestañas
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Imprimir código fuente mejorado
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -143,6 +181,18 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Agregar anulación de secuencia de comandos
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Eliminar anulación de secuencia de comandos
+    .accesskey = o
+debugger-source-tree-collapse-all =
+    .label = Contraer todo
+    .accesskey = C
+debugger-source-tree-expand-all =
+    .label = Expandir todo
+    .accesskey = E
 debugger-source-tree-set-directory-root =
     .label = Establecer raíz de directorio
     .accesskey = r
@@ -153,3 +203,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignorar
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Ignorar archivos en este grupo
+    .accesskey = n
+debugger-source-tree-unignore-in-group =
+    .label = Dejar de ignorar archivos en este grupo
+    .accesskey = D
+debugger-source-tree-ignore-outside-group =
+    .label = Ignorar archivos fuera de este grupo
+    .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Dejar de ignorar archivos en este grupo
+    .accesskey = D
+debugger-source-tree-ignore-in-directory =
+    .label = Ignorar archivos en este directorio
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Dejar de ignorar archivos en este directorio
+    .accesskey = D
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignorar archivos fuera de este directorio
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Dejar de ignorar archivos en este directorio
+    .accesskey = D
