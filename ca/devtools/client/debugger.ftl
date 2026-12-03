@@ -89,6 +89,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Copia al porta-retalls
+    .accesskey = C
 debugger-editor-evaluate-in-console =
     .label = Avalua a la consola
     .accesskey = A
@@ -96,6 +99,12 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Copia el text d’origen
+    .accesskey = o
+debugger-copy-source-uri =
+    .label = Copia l’URI d’origen
+    .accesskey = u
 
 ## Context menu of a source tab.
 
@@ -107,7 +116,34 @@ debugger-editor-evaluate-in-console =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Redueix-ho tot
+    .accesskey = R
+debugger-source-tree-expand-all =
+    .label = Amplia-ho tot
+    .accesskey = A
+debugger-source-tree-set-directory-root =
+    .label = Defineix el directori arrel
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Elimina el directori arrel
+    .accesskey = E
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignora
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Ignora els fitxers d'aquest grup
+    .accesskey = n
+debugger-source-tree-ignore-outside-group =
+    .label = Ignora els fitxers fora d'aquest grup
+    .accesskey = n
+debugger-source-tree-ignore-in-directory =
+    .label = Ignora els fitxers d'aquest directori
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = No ignoris els fitxers d'aquest directori
+    .accesskey = N
