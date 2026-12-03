@@ -1340,9 +1340,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = שמירת דף
+    .tooltiptext = שמירת דף זה
+toolbar-button-open-file-without-shortcut =
+    .label = פתיחת קובץ
+    .tooltiptext = פתיחת קובץ
 toolbar-button-new-private-window-without-shortcut =
     .label = חלון פרטי חדש
     .tooltiptext = פתיחת חלון גלישה פרטית חדש
+toolbar-button-history-without-shortcut =
+    .label = היסטוריה
+    .tooltiptext = הצגת ההיסטוריה שלך
+toolbar-button-find-without-shortcut =
+    .label = חיפוש
+    .tooltiptext = חיפוש בדף זה
+toolbar-button-developer-without-shortcut =
+    .label = כלי פיתוח
+    .tooltiptext = פתיחת כלי פיתוח
+toolbar-button-zoom-out-without-shortcut =
+    .label = התרחקות
+    .tooltiptext = התרחקות
+toolbar-button-zoom-reset-without-shortcut-tooltip = איפוס הגדרות מרחק מתצוגה
+toolbar-button-zoom-in-without-shortcut =
+    .label = התקרבות
+    .tooltiptext = התקרבות
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
