@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = ย้อนกลับไปหนึ่งหน้า ({ $shortcut })
 toolbar-button-back-3 =
     .label = ย้อนกลับ
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = ย้อนกลับไปหนึ่งหน้า
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -357,6 +361,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = เชื่อมต
 main-context-menu-use-saved-password =
     .label = ใช้รหัสผ่านที่บันทึกไว้
     .accesskey = ห
+
+##
+
 main-context-menu-use-relay-mask =
     .label = ใช้ตัวปกปิดอีเมลของ { -relay-brand-short-name }
     .accesskey = อ
