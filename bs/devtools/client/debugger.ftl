@@ -184,7 +184,40 @@ debugger-source-tree-collapse-all =
 debugger-source-tree-expand-all =
     .label = Proširi sve
     .accesskey = P
+debugger-source-tree-set-directory-root =
+    .label = Podesi kao root direktorij
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Ukloni root direktorij
+    .accesskey = U
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignoriši
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Ignoriši datoteke u ovoj grupi
+    .accesskey = n
+debugger-source-tree-unignore-in-group =
+    .label = Prestani ignorisati datoteke u ovoj grupi
+    .accesskey = P
+debugger-source-tree-ignore-outside-group =
+    .label = Ignoriši datoteke van ove grupe
+    .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Prestani ignorisati datoteke van ove grupe
+    .accesskey = P
+debugger-source-tree-ignore-in-directory =
+    .label = Ignoriši datoteke u ovom direktoriju
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Prestani ignorisati datoteke u ovom direktoriju
+    .accesskey = P
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignoriši datoteke van ovog direktorija
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Prestani ignorisati datoteke van ovog direktorija
+    .accesskey = P
