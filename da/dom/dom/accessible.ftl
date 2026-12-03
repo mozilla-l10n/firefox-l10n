@@ -20,6 +20,10 @@ a11y-action-collapse = Sammenfold
 a11y-action-expand = Udvid
 a11y-action-activate = Aktiver
 a11y-action-cycle = Bladre
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = Klik på overordnet element
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
