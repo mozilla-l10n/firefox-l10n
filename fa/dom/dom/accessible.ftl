@@ -51,6 +51,12 @@ a11y-role-timer = زمان سنج
 a11y-role-tooltip = راهنمای آنی
 a11y-role-separator = جداساز
 a11y-role-tab-panel = فضای زبانه
+# The role description for the HTML mark element.
+a11y-role-highlight = برجسته کردن
+# The role description for the HTML details element.
+a11y-role-details = ‏‏جزئيات
+# The role description for the HTML summary element.
+a11y-role-summary = خلاصه
 
 ## Values reported to accessibility clients.
 
