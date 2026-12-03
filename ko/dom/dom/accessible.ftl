@@ -41,6 +41,10 @@ a11y-landmark-region = 영역
 a11y-landmark-main = 메인
 a11y-landmark-navigation = 네비게이션
 a11y-landmark-search = 검색
+# The role description for a section footer.
+a11y-role-section-footer = 섹션 바닥글
+# The role description for a section header.
+a11y-role-section-header = 섹션 머리글
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
