@@ -7,12 +7,33 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Hoppa
+a11y-action-press = Tryck
+a11y-action-check = Markera
+a11y-action-uncheck = Avmarkera
+a11y-action-select = Välj
+a11y-action-open = Öppna
+a11y-action-close = Stäng
+a11y-action-switch = Byt
+a11y-action-click = Klicka
+a11y-action-collapse = Fäll ihop
+a11y-action-expand = Fäll ut
+a11y-action-activate = Aktivera
+a11y-action-cycle = Cirkulera
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = komplement
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] innehåll
+       *[other] innehållsinformation
+    }
+a11y-landmark-region = region
 a11y-landmark-main = huvudinnehåll
 a11y-landmark-navigation = navigation
 a11y-landmark-search = sök
