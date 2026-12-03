@@ -38,3 +38,31 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = 完成：{ $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = 加载所有请求所需的总时间
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-as-fetch =
+    .label = 复制为 Fetch 语句
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = 复制请求头
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = 复制响应头
+    .accesskey = n
+network-request-list-copy-response =
+    .label = 复制响应
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = 复制图像为 Data URI
+    .accesskey = I
+network-request-list-set-override =
+    .label = 对网络资源设置覆盖
+    .accesskey = O
+network-request-list-remove-override =
+    .label = 移除对网络资源的覆盖
+    .accesskey = m
+network-request-list-use-as-fetch-in-console =
+    .label = 在控制台中 Fetch
+    .accesskey = F
