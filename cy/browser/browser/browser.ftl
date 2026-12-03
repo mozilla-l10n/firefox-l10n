@@ -1528,6 +1528,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Argraffu
     .tooltiptext = Argraffu'r dudalen… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Argraffu
+    .tooltiptext = Argraffu'r dudalen…
 navbar-home =
     .label = Cartref
     .tooltiptext = Cartref { -brand-short-name }
