@@ -88,3 +88,6 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Kopier billede som en data-URI
     .accesskey = b
+network-request-list-save-response-as =
+    .label = Gem response som
+    .accesskey = e
