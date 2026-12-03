@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = পূর্ববর্তী পাতায় ফিরে যান ({ $shortcut })
 toolbar-button-back-3 =
     .label = পূর্ববর্তী
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = পূর্ববর্তী পাতায় ফিরে যান
+    .aria-label = পূর্ববর্তী
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +60,15 @@ navbar-tooltip-forward-3 =
     .value = পরবর্তী পাতায় যাও ({ $shortcut })
 toolbar-button-forward-3 =
     .label = পরবর্তী
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = পরবর্তী পাতায় যাও
+    .aria-label = পরবর্তী
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = পরবর্তী পাতায় যাও
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
