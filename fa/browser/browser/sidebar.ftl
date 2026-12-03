@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = مدیریت افزونه
 sidebar-context-menu-report-extension =
     .label = گزارش تخلف افزونه
+sidebar-context-menu-open-in-tab2 =
+    .label = باز کردن در زبانهٔ جدید
+    .accesskey = ب
+sidebar-context-menu-open-in-container-tab2 =
+    .label = باز کردن در زبانهٔ کانتینر جدید
+    .accesskey = ب
+sidebar-context-menu-open-in-window2 =
+    .label = باز کردن در پنجرهٔ جدید
+    .accesskey = ب
+sidebar-context-menu-open-in-private-window2 =
+    .label = باز کردن در پنجرهٔ ناشناس جدید
+    .accesskey = ن
+sidebar-context-menu-forget-site2 =
+    .label = پاک کردن تمام داده‌ها برای وب‌سایت…
+    .accesskey = پ
+sidebar-context-menu-bookmark-tab2 =
+    .label = نشانک کردن زبانه…
+    .accesskey = ن
+sidebar-context-menu-copy-link2 =
+    .label = کپی پیوند
+    .accesskey = ک
 sidebar-context-menu-open-in-tab =
     .label = باز کردن در زبانهٔ جدید
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = شخصی‌سازی نوار کناری
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = بستن زبانه در { $deviceName }
+    .accesskey = ب
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = بستن زبانه در { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = حذف
+sidebar-history-context-menu-delete-page-3 =
+    .label = حذف صفحه از تاریخچه
+    .accesskey = ح
+sidebar-history-context-menu-bookmark-page2 =
+    .label = نشانک کردن صفحه…
+    .accesskey = ن
+sidebar-history-context-menu-delete-pages2 =
+    .label = حذف صفحه‌ها از تاریخچه
+    .accesskey = ح
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = حذف
+    .accesskey = ح
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = حذف نشانک
 sidebar-bookmarks-context-menu-delete-separator =
     .label = حذف
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = ویرایش نشانک…
+    .accesskey = و
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = حذف نشانک
+    .accesskey = ح
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = حذف
+    .accesskey = ح
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = بستن زبانه
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = بستن زبانه
+    .accesskey = ب
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = مرتب‌سازی بر اساس
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = ترتیب زبانه‌ها
+    .accesskey = ت
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = آخرین موارد فعال
+    .accesskey = آ
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = ترتیب زبانه‌ها
