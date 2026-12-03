@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Настроить боковую панель
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Закрыть вкладку на { $deviceName }
+    .accesskey = З
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Закрыть вкладку на { $deviceName }
 sidebar-context-menu-remove-extension2 =
