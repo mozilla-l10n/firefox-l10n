@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Vienu tinklalapiu atgal ({ $shortcut })
 toolbar-button-back-3 =
     .label = Atgal
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Vienu tinklalapiu atgal
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -103,6 +107,9 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = Įkelti iš naujo
+
+## Account toolbar Button
+
 
 ## Save Page
 
@@ -316,6 +323,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = Naudoti įrašytą slaptažodį
     .accesskey = o
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Naudoti „{ -relay-brand-short-name }“ el. pašto kaukę
     .accesskey = e
