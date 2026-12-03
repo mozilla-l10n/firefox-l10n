@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Torne vierç schedis sieradis
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Ative schedis verticâls
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Disative schedis verticâls
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Personalize sbare laterâl
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Ative schedis verticâls
 toolbar-context-turn-off-vertical-tabs =
