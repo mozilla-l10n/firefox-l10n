@@ -71,6 +71,12 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = చిత్రాన్ని దత్తాంశ URI గా కాపీ చేయి
     .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = HAR గా అన్ని కాపీ చేయండి
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = HAR గా అన్ని భద్రపరచండి
+    .accesskey = H
 # Opens a form to edit and resend the request.
 network-request-list-edit-and-resend =
     .label = సవరించి తిరిగిపంపు
