@@ -163,6 +163,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Restrânge tot
+    .accesskey = R
+debugger-source-tree-expand-all =
+    .label = Extinde tot
+    .accesskey = E
 debugger-source-tree-set-directory-root =
     .label = Setează directorul-rădăcină
     .accesskey = r
