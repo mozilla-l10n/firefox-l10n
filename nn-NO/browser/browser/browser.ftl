@@ -1333,6 +1333,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = Opne fil
     .tooltiptext = Opne fil
+toolbar-button-new-private-window-without-shortcut =
+    .label = Nytt privat vindauge
+    .tooltiptext = Opne eit nytt privat nettlesarvindauge
+toolbar-button-history-without-shortcut =
+    .label = Historikk
+    .tooltiptext = Vis historikk
+toolbar-button-find-without-shortcut =
+    .label = Finn
+    .tooltiptext = Søk på denne sida
+toolbar-button-developer-without-shortcut =
+    .label = Utviklar
+    .tooltiptext = Opne webutviklarverktøya
+toolbar-button-zoom-out-without-shortcut =
+    .label = Zoom ut
+    .tooltiptext = Zoom ut
+toolbar-button-zoom-reset-without-shortcut-tooltip = Tilbakestill zoom
+toolbar-button-zoom-in-without-shortcut =
+    .label = Zoom inn
+    .tooltiptext = Zoom inn
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
