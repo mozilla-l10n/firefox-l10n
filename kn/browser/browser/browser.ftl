@@ -384,6 +384,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = ಪುಟ ಉಳಿಸು
+    .tooltiptext = ಈ ಪುಟ ಉಳಿಸು
+toolbar-button-open-file-without-shortcut =
+    .label = ಕಡತವನ್ನು ತೆರೆ
+    .tooltiptext = ಕಡತವನ್ನು ತೆಗೆ
 toolbar-button-new-private-window-without-shortcut =
     .label = ಹೊಸ ಖಾಸಗಿ ಕಿಟಕಿ
     .tooltiptext = ಒಂದು ಹೊಸ ಖಾಸಗಿ ಜಾಲಾಟ ಪರದೆಯನ್ನು ತೆರೆಯಿರಿ
