@@ -29,6 +29,8 @@ a11y-role-tab = 标签页
 a11y-role-term = term
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = 定义
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = 文本搜索栏
 a11y-role-alert = 提示
 a11y-role-alert-dialog = 提示对话框
 a11y-role-dialog = 对话框
@@ -47,6 +49,12 @@ a11y-role-timer = 计时器
 a11y-role-tooltip = 工具提示
 a11y-role-separator = 分隔条
 a11y-role-tab-panel = 选项卡面板
+# The role description for the HTML mark element.
+a11y-role-highlight = 高亮
+# The role description for the HTML details element.
+a11y-role-details = 详细信息
+# The role description for the HTML summary element.
+a11y-role-summary = 摘要
 
 ## Values reported to accessibility clients.
 
