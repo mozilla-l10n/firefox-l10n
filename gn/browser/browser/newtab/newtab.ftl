@@ -1277,6 +1277,8 @@ newtab-report-ads-reason-scam =
     .label = Monda térã ñembotavy
 newtab-report-ads-reason-misleading =
     .label = Marandu oporombotavy térã japugua
+newtab-report-ads-reason-offensive =
+    .label = Juru’atã térã oĩvaíva
 newtab-report-content-wrong-category =
     .label = Mboja’opy oĩvaíva
 newtab-report-content-outdated =
@@ -1288,6 +1290,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Oikotevẽ jehepyme’ẽ térã ñemboheraguapy
 newtab-report-content-requires-payment-subscription-learn-more = Eikuaave
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Momarandu
 newtab-report-cancel = Heja
 newtab-report-submit = Mondo
 newtab-toast-thanks-for-reporting =
@@ -1421,6 +1427,10 @@ newtab-widget-section-show-more =
 # allowing users to collapse it back to one row.
 newtab-widget-section-show-less =
     .label = Ehechauka’ive widgets
+# Shown in place of a widget's content when the widget could not be loaded.
+# The widget's name is shown and read out separately, just before this message,
+# so this message names no widget.
+newtab-widget-error-not-available = Widget oĩ’ỹva. Eha’ã jey uperireve.
 newtab-widget-lists-name-default = Tysýi hechajeyha
 
 ## Strings introduced by the Nova redesign of the Timer widget
