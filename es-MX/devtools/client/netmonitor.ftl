@@ -57,3 +57,46 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = Copiar datos de { $method }
     .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Copiar como cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Copiar como cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Copiar como cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Copiar como PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Copiar como Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Copiar encabezados solicitados
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = Copiar encabezados de respuesta
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Copiar respuesta
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Copiar imagen como URI de datos
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = Guardar respuesta como
+    .accesskey = v
+network-request-list-set-override =
+    .label = Establecer Anulación de Red
+    .accesskey = O
+network-request-list-remove-override =
+    .label = Eliminar Anulación de Red
+    .accesskey = O
+network-request-list-use-as-fetch-in-console =
+    .label = Usar como Fetch en la consola
+    .accesskey = F
