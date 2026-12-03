@@ -39,3 +39,16 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = সম্পন্ন: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = সকল অনুরোধ লোডে প্রয়োজনীয় মোট সময়
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-open-in-debugger =
+    .label = ডিবাগারে খুলুন
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = স্টাইল এডিটরে খুলুন
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = পারফরমেন্স বিশ্লেষণ শুরু করুন…
+    .accesskey = A
