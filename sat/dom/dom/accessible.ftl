@@ -19,8 +19,16 @@ a11y-landmark-search = ᱯᱟᱱᱛᱮ
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML ᱡᱤᱱᱤᱥ
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = ᱮᱯᱞᱤᱠᱮᱥᱚᱱ
+# The role description for a tab button.
+a11y-role-tab = ᱴᱮᱵᱽ
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = ᱢᱮᱭᱟᱫ
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = ᱩᱱᱩᱨᱩᱢ ᱮᱢ
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = ᱚᱞ ᱡᱟᱭᱜᱟ ᱥᱮᱸᱫᱽᱨᱟᱭ ᱢᱮ
 # Exposed as the title (AXTitle) of date pickers, not as a role description.
