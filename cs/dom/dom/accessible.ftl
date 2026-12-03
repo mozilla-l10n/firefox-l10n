@@ -13,9 +13,16 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = hlavní
+a11y-landmark-navigation = navigace
+a11y-landmark-search = vyhledávání
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = Obsah HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = aplikace
 # The role description for a tab button.
 a11y-role-tab = panel
 # The role description for a term in a definition list (HTML dt element).
@@ -24,11 +31,32 @@ a11y-role-term = výraz
 a11y-role-definition = definice
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = pole pro vyhledávání textu
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = pole datum
 a11y-role-alert = výstraha
 a11y-role-alert-dialog = dialog výstrahy
 a11y-role-dialog = dialog
 a11y-role-article = článek
 a11y-role-document = dokument
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = kresba
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = záhlaví
+a11y-role-log = protokol
+a11y-role-marquee = marquee
+a11y-role-math = matematika
+a11y-role-note = poznámka
+a11y-role-status = stav aplikace
+a11y-role-timer = časovač
+a11y-role-tooltip = vysvětlivka
+a11y-role-separator = oddělovač
+a11y-role-tab-panel = lišta s panely
+# The role description for the HTML mark element.
+a11y-role-highlight = zvýraznění
+# The role description for the HTML details element.
+a11y-role-details = podrobnosti
+# The role description for the HTML summary element.
+a11y-role-summary = souhrn
 
 ## Values reported to accessibility clients.
 
