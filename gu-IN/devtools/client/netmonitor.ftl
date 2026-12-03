@@ -71,3 +71,37 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = માહિતી URI તરીકે ઇમેજની નકલ કરો
     .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = HAR તરીકે બધા નકલ કરો
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = બધા HAR તરીકે સાચવો
+    .accesskey = H
+# Resends the request immediately.
+network-request-list-resend =
+    .label = પુનઃમોકલો
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = ફેરફાર કરો અને ફરીથી મોકલો
+    .accesskey = R
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = URL અવરોધો
+    .accesskey = B
+network-request-list-unblock-url =
+    .label = URL અનાવરોધિત કરો
+    .accesskey = U
+network-request-list-open-in-new-tab =
+    .label = નવી ટૅબમાં ખોલો
+    .accesskey = O
+network-request-list-open-in-debugger =
+    .label = ડીબગરમાં ખોલો
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = પ્રકાર એડિટરમાં ખોલો
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = પ્રભાવ વિશ્ર્લેષણને શરૂ કરો…
+    .accesskey = S
