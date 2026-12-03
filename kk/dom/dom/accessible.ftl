@@ -20,6 +20,10 @@ a11y-action-collapse = Бүктеу
 a11y-action-expand = Жазу
 a11y-action-activate = Белсендіру
 a11y-action-cycle = Аралап шығу
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = Аталық элементіне шерту
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -81,3 +85,8 @@ a11y-role-summary = жиынтық мәліметі
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% қызыл { $green }% жасыл { $blue }% көк
