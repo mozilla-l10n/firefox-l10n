@@ -41,6 +41,10 @@ a11y-landmark-region = eskualdea
 a11y-landmark-main = nagusia
 a11y-landmark-navigation = nabigazioa
 a11y-landmark-search = bilaketa
+# The role description for a section footer.
+a11y-role-section-footer = atalaren oina
+# The role description for a section header.
+a11y-role-section-header = atalaren goiburua
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
