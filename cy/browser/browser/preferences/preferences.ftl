@@ -151,6 +151,9 @@ extension-controlling-homepage = Mae { $name } yn rheoli rhai o osodiadau eich c
 ## Variables:
 ##   $name (string) - Name of the extension
 
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = <strong>{ $name }</strong> sy'n rheoli'r gosodiad hwn.
 
 ## Preferences UI Search Results
 
