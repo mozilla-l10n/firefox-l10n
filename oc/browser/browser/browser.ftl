@@ -824,6 +824,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Enregistrar la pagina
+    .tooltiptext = Enregistrar aquesta pagina
+toolbar-button-open-file-without-shortcut =
+    .label = Dobrir lo fichièr
+    .tooltiptext = Dobrir un fichièr
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
@@ -952,6 +958,11 @@ navbar-downloads =
 navbar-print =
     .label = Imprimir
     .tooltiptext = Imprimir aquesta pagina… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Imprimir
+    .tooltiptext = Imprimir aquesta pagina…
 navbar-home =
     .label = Acuèlh
     .tooltiptext = Acuèlh de { -brand-short-name }
