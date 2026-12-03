@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = 取消忽略这些行
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = 跳至生成的位置
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = 跳至原始位置
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = 添加监视表达式
     .accesskey = e
@@ -160,6 +166,15 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = 树状显示
     .accesskey = r
+debugger-ignore-source =
+    .label = 忽略源代码
+    .accesskey = I
+debugger-unignore-source =
+    .label = 取消忽略源代码
+    .accesskey = U
+debugger-download-file =
+    .label = 下载文件
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -175,6 +190,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = 关闭所有标签页
     .accesskey = a
+debugger-tab-unignore-source =
+    .label = 取消忽略源代码
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = 美化源代码
