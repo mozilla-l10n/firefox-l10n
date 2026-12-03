@@ -49,6 +49,8 @@ a11y-role-timer = ตัวจับเวลา
 a11y-role-tooltip = เคล็ดลับเครื่องมือ
 a11y-role-separator = ตัวแบ่ง
 a11y-role-tab-panel = แผงแท็บ
+# The role description for the HTML mark element.
+a11y-role-highlight = การเน้น
 
 ## Values reported to accessibility clients.
 
