@@ -68,6 +68,9 @@ debugger-add-log-point =
 debugger-edit-log-point =
     .label = Modifier la sortie console
     .accesskey = c
+debugger-remove-log-point =
+    .label = Supprimer la sortie console
+    .accesskey = c
 
 ## Context menu of the editor gutter, for the clicked line.
 
