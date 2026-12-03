@@ -62,6 +62,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Κοινή χρήση…
     .accesskey = η
+
+##
+
 urlbar-identity-button =
     .aria-label = Προβολή πληροφοριών ιστοτόπου
 
@@ -142,14 +145,6 @@ urlbar-result-menu-show-less-frequently3 = Εμφάνιση σπανιότερα
     .accesskey = Ε
 urlbar-result-menu-dont-show-weather-suggestions3 = Να μην εμφανίζονται προτάσεις καιρού
     .accesskey = Ν
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Αναφορά ανακριβούς τοποθεσίας
-urlbar-result-menu-show-less-frequently2 = Εμφάνιση σπανιότερα
-urlbar-result-menu-dont-show-weather-suggestions2 = Να μην εμφανίζονται προτάσεις καιρού
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -776,6 +771,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Χορηγία
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Ερώτηση
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -852,8 +852,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Να μην εμφανίζοντα�
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Να μην εμφανίζονται προτάσεις μετοχών
     .accesskey = Ν
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Να μην εμφανίζονται προτάσεις μετοχών
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Να μην εμφανίζονται αυτές οι προτάσεις
 # This string is shown in the result menu.
@@ -1117,9 +1115,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = Απόκρυψη δημοφιλών αναζητήσεων
     .accesskey = Α
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Απόκρυψη δημοφιλών αναζητήσεων
-    .accesskey = Α
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Απόκρυψη δημοφιλών αναζητήσεων
     .accesskey = Α
@@ -1338,6 +1333,10 @@ toolbar-button-paste =
     .label = Επικόλληση
     .tooltiptext = Επικόλληση ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1470,6 +1469,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = α
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1728,6 +1730,13 @@ file-picker-crashed-open = Το παράθυρο διαλόγου αρχείων
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Το παράθυρο διαλόγου αρχείων των Windows κατέρρευσε. Το αρχείο θα αποθηκευτεί στο { $path }.
 file-picker-crashed-save-nowhere = Το παράθυρο διαλόγου αρχείων των Windows κατέρρευσε. Δεν ήταν δυνατή η εύρεση προεπιλεγμένου φακέλου· το αρχείο δεν θα αποθηκευτεί.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Εμφάνιση στον φάκελο
     .accessKey = φ
@@ -1823,6 +1832,9 @@ trustpanel-blocker-see-trackers-button = Προβολή ιχνηλατών
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Προστασία από καταγραφή για το { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
