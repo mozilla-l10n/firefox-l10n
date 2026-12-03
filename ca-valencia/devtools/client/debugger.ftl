@@ -73,6 +73,9 @@ debugger-never-pause-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Copia al porta-retalls
+    .accesskey = C
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
