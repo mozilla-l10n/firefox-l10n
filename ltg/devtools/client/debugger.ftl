@@ -83,6 +83,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Kopēt storplyktuvī
+    .accesskey = K
 debugger-editor-jump-to-generated-location =
     .label = Puorlēkt iz Generated vītu
     .accesskey = o
