@@ -97,6 +97,9 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Salin ke papan klip
+    .accesskey = S
 debugger-editor-evaluate-in-console =
     .label = Evaluasi dalam konsol
     .accesskey = E
@@ -126,6 +129,12 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Tampilkan di Pohon
     .accesskey = p
+debugger-ignore-source =
+    .label = Abaikan sumber
+    .accesskey = b
+debugger-unignore-source =
+    .label = Batalkan mengabaikan sumber
+    .accesskey = s
 debugger-download-file =
     .label = Unduh berkas
     .accesskey = u
@@ -144,6 +153,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Tutup semua tab
     .accesskey = a
+debugger-tab-unignore-source =
+    .label = Batalkan mengabaikan sumber
+    .accesskey = b
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = Rapikan Sumber
@@ -156,6 +168,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Tambahkan penimpaan skrip
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Hapus penimpaan skrip
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Ciutkan semua
     .accesskey = C
