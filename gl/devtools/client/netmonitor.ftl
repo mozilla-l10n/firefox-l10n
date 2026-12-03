@@ -39,3 +39,64 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Final: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Tempo total necesario para cargar todas as solicitudes
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Copiar o valor
+    .accesskey = C
+network-request-list-copy-url =
+    .label = Copiar URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Copiar parámetros do URL
+    .accesskey = p
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Copiar os datos { $method }
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Copiar como cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Copiar como cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Copiar como cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Copiar como PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Copiar como fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Copiar cabeceiras da solicitude
+    .accesskey = b
+network-request-list-copy-response-headers =
+    .label = Copiar cabeceiras da resposta
+    .accesskey = s
+network-request-list-copy-response =
+    .label = Copiar resposta
+    .accesskey = r
+network-request-list-copy-image-as-data-uri =
+    .label = Copiar imaxe como URI de datos
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = Gardar a resposta como
+    .accesskey = v
+network-request-list-set-override =
+    .label = Establecer a substitución da rede
+    .accesskey = O
+network-request-list-remove-override =
+    .label = Eliminar a substitución da rede
+    .accesskey = O
+network-request-list-use-as-fetch-in-console =
+    .label = Use como fetch na consola
+    .accesskey = F
