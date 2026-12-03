@@ -128,12 +128,24 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Não ignorar linhas
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = Saltar para a localização de gerado
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Saltar para a localização de original
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = Adicionar expressão de monitorização
     .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Avaliar na consola
     .accesskey = A
+debugger-editor-show-inline-preview =
+    .label = Mostrar pré-visualização em linha
+    .accesskey = M
+debugger-editor-hide-inline-preview =
+    .label = Ocultar pré-visualização em linha
+    .accesskey = O
 debugger-editor-wrap-lines =
     .label = Moldar linhas
     .accesskey = M
@@ -160,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Deixar de ignorar fonte
     .accesskey = x
+debugger-download-file =
+    .label = Transferir ficheiro
+    .accesskey = T
 
 ## Context menu of a source tab.
 
