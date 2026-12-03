@@ -190,6 +190,10 @@ debugger-tab-close-all =
 debugger-tab-unignore-source =
     .label = Non plus ignorar fonte
     .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Formattar e indentar codification fonte
+    .accesskey = F
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -204,6 +208,9 @@ debugger-source-tree-add-override =
 debugger-source-tree-remove-override =
     .label = Remover substitution de script
     .accesskey = o
+debugger-source-tree-collapse-all =
+    .label = Collaber toto
+    .accesskey = C
 debugger-source-tree-expand-all =
     .label = Expander toto
     .accesskey = E
@@ -229,6 +236,9 @@ debugger-source-tree-unignore-in-group =
 debugger-source-tree-ignore-outside-group =
     .label = Ignorar files foras de iste gruppo
     .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Non plus ignorar files foras de iste gruppo
+    .accesskey = N
 debugger-source-tree-ignore-in-directory =
     .label = Ignorar files in iste directorio
     .accesskey = n

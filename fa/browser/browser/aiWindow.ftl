@@ -418,5 +418,63 @@ smartwindow-onboarding-save =
 ## Generates values for form fields from one or more sources, which are tabs
 ## selected by the user.
 
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = پر کردن از منابع
+ai-smart-form-fill-autocomplete-loading = در حال بار کردن
+ai-smart-form-fill-autocomplete-sources-label = پر کردن از منابع
+ai-smart-form-fill-autocomplete-choose-tabs = صفحه‌های مرتبط با این فرم را بگشایید یا انتخاب کنید تا پیشنهادهای پر کردن خودکار دریافت کنید
+ai-smart-form-fill-autocomplete-open-tabs = صفحه‌های مرتبط با این فرم را بگشایید تا پیشنهادهای پر کردن خودکار دریافت کنید
 ai-smart-form-fill-close-review-button =
     .label = بستن
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } زبانه
+       *[other] { $tabs } زبانه
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = ویرایش منابع
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = ویرایش منابع
+ai-smart-form-fill-suggested-tabs-heading = زبانه‌های پیشنهادی
+ai-smart-form-fill-other-tabs-heading = زبانه‌های دیگر
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = انتخاب یا لغو انتخاب زبانهٔ «{ $tabTitle }»
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = لغو
+ai-smart-form-fill-accept-tab-select-button =
+    .label = انجام شد
+ai-smart-form-fill-fill-form-button =
+    .label = پر کردن فرم
+ai-smart-form-fill-review-heading = بازبینی پیشنهادها
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] برای { $count } زمینه پیشنهاد پیدا کردیم. هر مورد نادرست را ویرایش یا حذف کنید.
+       *[other] برای { $count } زمینه پیشنهاد پیدا کردیم. هر مورد نادرست را ویرایش یا حذف کنید.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = زمینه
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = رفتن به پایین پیشنهادها
+    .tooltiptext = رفتن به پایین
+ai-smart-form-fill-cancel-review-button =
+    .label = لغو
+ai-smart-form-fill-finding-suggestions = در حال یافتن پیشنهادها
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = توقف یافتن پیشنهادها
+ai-smart-form-fill-success-heading = پیشنهادها به فرم افزوده شدند
+ai-smart-form-fill-success-description = پیش از فرستادن، فرم را بازبینی کنید و فیلدهای باقی‌مانده را پر کنید.
+ai-smart-form-fill-no-changes-heading = چیزی به فرم افزوده نشد
+ai-smart-form-fill-no-changes-description = ممکن است برخی زمینه‌ها تغییر کرده یا از پیش پر شده باشند. برای تلاش دوباره، یک زمینه را پاک کنید، آن را انتخاب کنید و سپس «پر کردن از منابع» را برگزینید.
+ai-smart-form-fill-no-suggestions-heading = پیشنهادی پیدا نشد
+ai-smart-form-fill-no-suggestions-description = نتوانستیم این فرم را بخوانیم یا موارد مناسبی در منابع شما پیدا کنیم. استفاده از منابع دیگر ممکن است کمک کند.
