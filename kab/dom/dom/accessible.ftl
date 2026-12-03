@@ -7,15 +7,46 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Nṭew
+a11y-action-press = Sit
+a11y-action-check = Ṛcem
+a11y-action-uncheck = Kkes aṛcam
+a11y-action-select = Fren
+a11y-action-open = Ldi
+a11y-action-close = Mdel
+a11y-action-switch = Nṭew
+a11y-action-click = Sit
+a11y-action-collapse = Fneẓ
+a11y-action-expand = Snefli
+a11y-action-activate = Rmed
+a11y-action-cycle = Cycle
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] agbur
+       *[other] talɣut n ugbur
+    }
+a11y-landmark-region = tamnaṭ
+a11y-landmark-main = agejdan
+a11y-landmark-navigation = tunigin
+a11y-landmark-search = anadi
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = asnas
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = ifukk wazemz
+a11y-role-alert = alɣu
+a11y-role-alert-dialog = tanak n ulɣu
+a11y-role-dialog = adiwenni
+a11y-role-article = amagrad
+a11y-role-document = isemli
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
 a11y-role-figure = tumela
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
