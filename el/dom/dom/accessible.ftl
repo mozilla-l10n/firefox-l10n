@@ -13,6 +13,7 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = κύριο
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
@@ -26,6 +27,11 @@ a11y-role-term = όρος
 a11y-role-definition = ορισμός
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = πεδίο κειμένου αναζήτησης
+a11y-role-alert = ειδοποίηση
+a11y-role-alert-dialog = διάλογος ειδοποίησης
+a11y-role-dialog = διάλογος
+a11y-role-article = άρθρο
+a11y-role-document = έγγραφο
 
 ## Values reported to accessibility clients.
 
