@@ -1448,6 +1448,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = چھاپو
     .tooltiptext = اے ورقہ چھاپو… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = چھاپو
+    .tooltiptext = اے ورقہ چھاپو…
 navbar-home =
     .label = گھر
     .tooltiptext = مکھ پناں { -brand-short-name }
