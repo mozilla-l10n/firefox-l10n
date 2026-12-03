@@ -124,6 +124,15 @@ urlbar-go-button2 =
 ## These strings are used for suggestions of important dates in the urlbar.
 
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+
 ## Strings used for buttons in the urlbar
 
 
@@ -232,6 +241,10 @@ toolbar-button-paste =
     .label = दसयात
     .tooltiptext = दसयात ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -310,6 +323,11 @@ navbar-downloads =
 navbar-print =
     .label = छापात
     .tooltiptext = हे पान... ({ $shortcut }) छापात
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = छापात
+    .tooltiptext = हे पान...  छापात
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -423,6 +441,17 @@ unsigned-addons-disabled-message = एक वो अदिक प्रतिष
 
 
 ## Variables
+##  $count (String): the number of trackers blocked.
+
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
 ##  $count (String): the number of trackers blocked.
 
 
