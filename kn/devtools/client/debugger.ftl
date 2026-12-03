@@ -87,6 +87,9 @@ debugger-editor-continue-to-here =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = ಮೂಲ URI ನಕಲಿಸು
+    .accesskey = s
 
 ## Context menu of a source tab.
 
