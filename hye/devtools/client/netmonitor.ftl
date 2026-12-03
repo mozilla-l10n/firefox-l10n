@@ -82,6 +82,40 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Պատճենել նկարի տուեալի URI-ն
     .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = Պաճենել բոլորը որպէս HAR
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = Պահպանել բոլորը որպէս HAR
+    .accesskey = H
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Կրկին ուղարկել
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Խմբագրել և կրկին ուղարկել
+    .accesskey = E
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = Արգելափակել URL
+    .accesskey = Ա
+network-request-list-unblock-url =
+    .label = Ազատել URL
+    .accesskey = Ա
+network-request-list-open-in-new-tab =
+    .label = Բացել Նոր Ներդիրում
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = Բացել Վրիպազերծիչում
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = Բացել Ոճի խմբագրիչում
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = Սկսել արտադրողականութեան ստուգումը...
+    .accesskey = A
 network-request-list-use-as-fetch-in-console =
     .label = Աւգտագործել որպէս դուրսբերում վահանակում
     .accesskey = F
