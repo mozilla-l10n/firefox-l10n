@@ -101,6 +101,12 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Désactiver les points d’arrêt de la ligne
     .accesskey = D
+debugger-editor-ignore-line =
+    .label = Ignorer la ligne
+    .accesskey = I
+debugger-editor-unignore-line =
+    .label = Ne plus ignorer la ligne
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -112,6 +118,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-copy-to-clipboard =
     .label = Copier dans le presse-papiers
     .accesskey = o
+debugger-editor-ignore-lines =
+    .label = Ignorer les lignes
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Ne plus ignorer les lignes
+    .accesskey = N
 debugger-editor-evaluate-in-console =
     .label = Évaluer dans la console
     .accesskey = É
@@ -153,6 +165,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Ajouter un remplacement du script
+    .accesskey = r
+debugger-source-tree-remove-override =
+    .label = Supprimer le remplacement du script
+    .accesskey = r
 debugger-source-tree-set-directory-root =
     .label = Définir comme répertoire racine
     .accesskey = r
