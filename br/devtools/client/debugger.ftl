@@ -116,6 +116,12 @@ debugger-editor-continue-to-here =
 debugger-editor-copy-to-clipboard =
     .label = Eilañ er golver
     .accesskey = E
+debugger-editor-jump-to-generated-location =
+    .label = Jump to generated location
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Jump to original location
+    .accesskey = m
 debugger-editor-evaluate-in-console =
     .label = Evaluate in console
     .accesskey = E
@@ -125,6 +131,12 @@ debugger-editor-show-inline-preview =
 debugger-editor-hide-inline-preview =
     .label = Hide inline preview
     .accesskey = H
+debugger-editor-wrap-lines =
+    .label = Wrap lines
+    .accesskey = W
+debugger-editor-unwrap-lines =
+    .label = Unwrap lines
+    .accesskey = U
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
