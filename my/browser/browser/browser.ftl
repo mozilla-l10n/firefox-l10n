@@ -574,6 +574,11 @@ navbar-downloads =
 navbar-print =
     .label = ပုံနှိပ်ရန်
     .tooltiptext = ဤစာမျက်နှာအား ပရင့်ထုတ်ပါ ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = ပုံနှိပ်ရန်
+    .tooltiptext = ဤစာမျက်နှာအား ပရင့်ထုတ်ပါ
 navbar-home =
     .label = အဖွင့်စာမျက်နှာ
     .tooltiptext = { -brand-short-name } အဖွင့်စာမျက်နှာ
