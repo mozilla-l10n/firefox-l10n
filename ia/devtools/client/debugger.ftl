@@ -26,9 +26,18 @@ debugger-add-log-point =
 debugger-edit-log-point =
     .label = Rediger registro
     .accesskey = E
+debugger-remove-log-point =
+    .label = Remover registro
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Adder un puncto de interruption
+    .accesskey = A
+debugger-editor-remove-breakpoint =
+    .label = Remover le puncto de interruption
+    .accesskey = A
 debugger-editor-add-condition =
     .label = Adder le condition
     .accesskey = c
@@ -59,6 +68,9 @@ debugger-editor-unignore-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Copiar al area de transferentia
+    .accesskey = C
 debugger-editor-ignore-lines =
     .label = Ignorar lineas
     .accesskey = i
