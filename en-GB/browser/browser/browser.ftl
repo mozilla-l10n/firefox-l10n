@@ -1139,6 +1139,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Open Picture-in-Picture ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Close Picture-in-Picture ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Open Picture-in-Picture
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Close Picture-in-Picture
 picture-in-picture-panel-header = Picture-in-Picture
 picture-in-picture-panel-headline = This web site does not recommend Picture-in-Picture
 picture-in-picture-panel-body = Videos might not display as the developer intended while Picture-in-Picture is enabled.
