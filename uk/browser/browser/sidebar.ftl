@@ -104,6 +104,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Налаштувати бічну панель
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Закрити вкладку на { $deviceName }
+    .accesskey = З
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Закрити вкладку на { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -128,6 +133,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Видалити закладку
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Видалити
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
