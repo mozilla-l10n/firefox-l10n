@@ -722,6 +722,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Salvesta leht
+    .tooltiptext = Salvesta see leht
+toolbar-button-open-file-without-shortcut =
+    .label = Ava fail
+    .tooltiptext = Ava fail
 toolbar-button-new-private-window-without-shortcut =
     .label = Uus privaatne aken
     .tooltiptext = Ava uus privaatse veebilehitsemise aken
