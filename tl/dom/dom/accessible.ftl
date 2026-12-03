@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Tumalon
+a11y-action-press = Pindutin
+a11y-action-check = I-check
+a11y-action-uncheck = I-uncheck
+a11y-action-select = Pumili
+a11y-action-open = Buksan
+a11y-action-close = Isara
+a11y-action-switch = Pagpalitin
+a11y-action-click = Pindutin
+a11y-action-collapse = Collapse
+a11y-action-expand = Expand
+a11y-action-activate = I-activate
+a11y-action-cycle = Cycle
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
