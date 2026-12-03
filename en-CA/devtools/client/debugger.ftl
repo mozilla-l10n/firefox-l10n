@@ -77,6 +77,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Unignore lines
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = Jump to generated location
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Jump to original location
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = Add watch expression
     .accesskey = e
@@ -109,6 +115,15 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Reveal in tree
     .accesskey = R
+debugger-ignore-source =
+    .label = Ignore source
+    .accesskey = I
+debugger-unignore-source =
+    .label = Unignore source
+    .accesskey = U
+debugger-download-file =
+    .label = Download file
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -124,6 +139,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Close all tabs
     .accesskey = A
+debugger-tab-unignore-source =
+    .label = Unignore source
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = Pretty print source
