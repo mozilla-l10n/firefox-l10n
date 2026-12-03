@@ -13,6 +13,10 @@ jump-list-task-new-tab =
 jump-list-task-new-window =
     .label = নতুন উইন্ডো খুলুন
     .description = নতুন ব্রাউজার উইন্ডো খুলুন।
+jump-list-task-new-private-window =
+    .label = নতুন ব্যক্তিগত উইন্ডো
+    .description = একান্ত ব্রাউজিং মোডে একটি নতুন উইন্ডো খুলুন।
 
 ## Header of the Jump List section with the most visited websites.
 
+jump-list-frequent = দ্রুত
