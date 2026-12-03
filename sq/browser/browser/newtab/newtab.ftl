@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } gjurmues të bllokuar. Ky është përparim i madh drejt privatësisë sipas rregullave tuaja.
     }
 newtab-privacy-message-milestone-total-cta = Shihni mbrojtje
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Më pak gjurmues do të thotë më tepër privatësi.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (100+ gjurmues të bllokuar sot.) Më pak gjurmues do të thotë më tepër privatësi.
 newtab-privacy-message-daily-cap-cta = Shihni mbrojtje
@@ -1368,6 +1371,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Lyp pagesë ose pajtim
 newtab-report-content-requires-payment-subscription-learn-more = Mësoni më tepër
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Raportojeni
 newtab-report-cancel = Anuloje
 newtab-report-submit = Parashtroje
 newtab-toast-thanks-for-reporting =

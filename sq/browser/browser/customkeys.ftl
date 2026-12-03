@@ -61,6 +61,11 @@ customkeys-edit-find-previous = Gjej të Mëparshmin
 customkeys-edit-find-selection = Për Gjetje përdor Përzgjedhjen
 customkeys-tools-screenshot = Bëni një Foto Ekrani
 customkeys-tools-lock-windows = Kyç Dritare Private
+customkeys-category-split-view =
+    .heading = Pamje Krah Për Krah
+customkeys-split-view-add-split-view = Shtoni Pamje Krah Për Krah
+# Separate is a verb
+customkeys-split-view-separate-split-view = Ndaje Pamjen Krah Për Krah
 customkeys-category-navigation-2 =
     .heading = Lëvizje
 customkeys-caution-message = Kjo veçori është eksperimentale dhe mund të mos punojë siç pritet.
