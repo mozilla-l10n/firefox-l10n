@@ -39,3 +39,31 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = הסתיים: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = הזמן הכולל הנדרש לטעינת כל הבקשות
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-as-fetch =
+    .label = העתקה בתור Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = העתקת כותרות הבקשה
+    .accesskey = כ
+network-request-list-copy-response-headers =
+    .label = העתקת כותרות הבקשה
+    .accesskey = ק
+network-request-list-copy-response =
+    .label = העתקת התגובה
+    .accesskey = ג
+network-request-list-copy-image-as-data-uri =
+    .label = העתקת תמונה בתור Data URI
+    .accesskey = ת
+network-request-list-set-override =
+    .label = הגדרת עקיפת רשת
+    .accesskey = ע
+network-request-list-remove-override =
+    .label = הסרת עקיפת רשת
+    .accesskey = ע
+network-request-list-use-as-fetch-in-console =
+    .label = שימוש כ־Fetch במסוף
+    .accesskey = F
