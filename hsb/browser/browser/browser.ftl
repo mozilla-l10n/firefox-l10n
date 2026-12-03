@@ -1158,6 +1158,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Wobraz we wobrazu wočinić ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Wobraz we wobrazu začinić ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Wobraz we wobrazu wočinić
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Wobraz we wobrazu začinić
 picture-in-picture-panel-header = Wobraz-we-wobrazu
 picture-in-picture-panel-headline = Tute websydło wobraz-we-wobrazu njeporuča.
 picture-in-picture-panel-body = Widejo so snano kaž wot wuwiwarja wotpohladane njepokazuja, mjeztym zo Wobraz-we-wobrazu je zmóžnjeny.
