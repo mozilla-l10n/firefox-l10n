@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Personalizar barra lateral
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Cerrar pestaña en { $deviceName }
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Cerrar pestaña en { $deviceName }
 sidebar-context-menu-remove-extension2 =
