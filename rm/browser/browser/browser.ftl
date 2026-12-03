@@ -197,6 +197,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Agiuntar in segnapagina ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Modifitgar quest segnapagina
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Agiuntar in segnapagina
 urlbar-split-view-button =
     .aria-label = Vista dividida
     .tooltiptext = Vista dividida
@@ -892,6 +899,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Avrir maletg-en-maletg ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Serrar maletg-en-maletg ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Avrir maletg-en-maletg
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Serrar maletg-en-maletg
 picture-in-picture-panel-header = Maletg-en-maletg
 picture-in-picture-panel-headline = Questa website scusseglia l'utilisaziun da maletg-en-maletg
 picture-in-picture-panel-body = Ils videos na vegnan eventualmain betg visualisads sco intenziunà dals sviluppaders durant che maletg-en-maletg è activà.
