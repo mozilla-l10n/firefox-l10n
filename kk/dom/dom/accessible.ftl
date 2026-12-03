@@ -41,6 +41,10 @@ a11y-landmark-region = аймақ
 a11y-landmark-main = негізгі
 a11y-landmark-navigation = навигация
 a11y-landmark-search = іздеу
+# The role description for a section footer.
+a11y-role-section-footer = бөлімнің төменгі колонтитулы
+# The role description for a section header.
+a11y-role-section-header = бөлімнің жоғарғы колонтитулы
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
