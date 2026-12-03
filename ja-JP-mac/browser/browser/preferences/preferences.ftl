@@ -143,6 +143,15 @@ extension-controlled-enable-2 = 拡張機能を再び有効にするには、<a 
 # are being controlled by an extension.
 extension-controlling-homepage = { $name } がホームページ設定の一部を制御しています。
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+
 ## Preferences UI Search Results
 
 search-results-header = 検索結果
@@ -1552,28 +1561,6 @@ payment-moz-box-item-with-security-code-3 =
 payment-moz-box-item-security-code-only-3 =
     .label = { $cardNumber }
     .description = { $securityCode } を保存しました
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself: "•••" stands for the hidden code, so keep it as is rather than
-# translating it into words.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-with-security-code-2 =
-    .label = { $cardNumber }
-    .description = { $expDate } | { $securityCode } •••
-# Used in place of payment-moz-box-item-with-security-code-2 for a card that has
-# a saved security code but no expiry date to show alongside it. "•••" stands for
-# the hidden code.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-security-code-only-2 =
-    .label = { $cardNumber }
-    .description = { $securityCode } •••
 addresses-group =
     .label = 住所など
 payments-group =
