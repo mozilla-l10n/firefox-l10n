@@ -13,6 +13,10 @@ fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
 fxviewtabrow-tabs-list-tab =
     .title = Abrir { $targetURI } num novo separador
 # Variables:
+#   $containerName (string) - Name of the container of the visit or tab
+fxviewtabrow-container-indicator =
+    .aria-label = Contentor: { $containerName }
+# Variables:
 #   $tabTitle (string) - Title of tab being closed
 fxviewtabrow-close-tab-button =
     .title = Fechar { $tabTitle }

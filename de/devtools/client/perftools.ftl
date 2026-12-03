@@ -157,6 +157,7 @@ perftools-presets-web-developer-label = Web-Entwickler
 perftools-presets-web-developer-description = Empfohlene Voreinstellung für das Debuggen der meisten Web-Apps mit geringem Overhead.
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = Empfohlene Voreinstellung für die Leistungsanalyse von { -brand-shorter-name }.
+perftools-presets-benchmark-label = Benchmark
 perftools-presets-graphics-label = Grafik
 perftools-presets-graphics-description = Voreinstellung zur Untersuchung von Grafikproblemen in { -brand-shorter-name }.
 perftools-presets-media-label = Medien

@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> kontrolliert, wie sich { -brand-short-name } mit dem Internet verbindet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> verwaltet Ihre DNS-über-HTTPS-Einstellungen.
 
 ## Preferences UI Search Results
 
@@ -295,6 +298,19 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Aktiviert belassen
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Tab-Umgebung { $name } löschen?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } schließt den Tab in dieser Umgebung und löscht seine Cookies und Website-Daten. Sie werden von Websites abgemeldet, die Sie dort verwendet haben.
+       *[other] { -brand-short-name } schließt { $tabCount } Tabs, die in dieser Umgebung geöffnet sind, und löscht die Cookies und Website-Daten. Sie werden von Websites abgemeldet, die Sie dort verwendet haben.
+    }
+containers-delete-alert-msg = { -brand-short-name } löscht die Cookies und Websitedaten dieser Tab-Umgebung. Sie werden von den Websites abgemeldet, die Sie darin genutzt haben.
+containers-delete-alert-ok-button = Löschen
 containers-remove-alert-title = Diese Umgebung löschen?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

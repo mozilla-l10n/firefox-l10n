@@ -61,6 +61,14 @@ customkeys-edit-find-previous = Localizar Anterior
 customkeys-edit-find-selection = Usar Seleção para Pesquisa
 customkeys-tools-screenshot = Tirar uma Captura de Ecrã
 customkeys-tools-lock-windows = Trancar Janelas Privadas
+customkeys-category-split-view =
+    .heading = Vista dividida
+customkeys-split-view-add-split-view = Adicionar vista dividida
+# Separate is a verb
+customkeys-split-view-separate-split-view = Separar vista dividida
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Inverter separadores da vista dividida
+customkeys-split-view-close-tabs-split-view = Fechar separadores de vista dividida
 customkeys-category-navigation-2 =
     .heading = Navegação
 customkeys-caution-message = Esta funcionalidade é experimental e pode não funcionar conforme o esperado.
