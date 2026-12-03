@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Smužki wěcej njeignorěrowaś
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = K městnoju napórany skócyś
+    .accesskey = s
+debugger-editor-jump-to-original-location =
+    .label = K městnoju originalny skócyś
+    .accesskey = s
 debugger-editor-add-watch-expression =
     .label = Doglědowański wuraz pśidaś
     .accesskey = l
@@ -166,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Žrědło wěcej njeignorěrowaś
     .accesskey = c
+debugger-download-file =
+    .label = Dataju ześěgnuś
+    .accesskey = D
 
 ## Context menu of a source tab.
 
