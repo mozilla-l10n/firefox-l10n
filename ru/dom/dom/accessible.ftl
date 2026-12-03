@@ -41,6 +41,10 @@ a11y-landmark-region = регион
 a11y-landmark-main = основное
 a11y-landmark-navigation = навигация
 a11y-landmark-search = поиск
+# The role description for a section footer.
+a11y-role-section-footer = нижний колонтитул раздела
+# The role description for a section header.
+a11y-role-section-header = заголовок раздела
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
@@ -85,3 +89,8 @@ a11y-role-summary = сводка
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% красный { $green }% зелёный { $blue }% синий
