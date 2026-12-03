@@ -1310,6 +1310,25 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = Novo zasebno okno
+    .tooltiptext = Odpri novo okno v zasebnem načinu brskanja
+toolbar-button-history-without-shortcut =
+    .label = Zgodovina
+    .tooltiptext = Prikaži zgodovino
+toolbar-button-find-without-shortcut =
+    .label = Najdi
+    .tooltiptext = Najdi na tej strani
+toolbar-button-developer-without-shortcut =
+    .label = Razvijalci
+    .tooltiptext = Odpri orodja za spletni razvoj
+toolbar-button-zoom-out-without-shortcut =
+    .label = Pomanjšaj
+    .tooltiptext = Pomanjšaj
+toolbar-button-zoom-reset-without-shortcut-tooltip = Ponastavi povečavo
+toolbar-button-zoom-in-without-shortcut =
+    .label = Povečaj
+    .tooltiptext = Povečaj
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
