@@ -72,6 +72,9 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Включване звука на { $tabCount } раздела
         }
 
+## Tooltips for tab audio control
+
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -197,6 +200,11 @@ tabbrowser-manager-close-tab =
 tabbrowser-manager-closed-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Затворено
+# .aria-description is read by screen readers after the tab group's name.
+tabbrowser-manager-current-window-tab-group-expanded =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Текущ прозорец
+    .aria-description = { $tabGroupName } — Група от раздели
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Текущ прозорец
@@ -217,6 +225,16 @@ tab-group-description = { $tabGroupName } — Група от раздели
 tab-context-unnamed-group =
     .label = Неименувана група
 tab-group-name-default = Неименувана група
+
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+
+## When collapsed, the tab group label's aria-description will indicate
+## whether the hover menu is open or closed.
+
 
 ##
 
@@ -319,3 +337,6 @@ tab-note-panel-add-note-new-badge =
 
 # The label of a badge shown in menu items to call out features that are in beta.
 tab-context-badge-beta = Бета
+
+## Manage Split View (icon in the address bar & three-dot menu in the footer)
+
