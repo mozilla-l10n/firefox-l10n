@@ -7,17 +7,43 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = jehasa ambuépe
+a11y-action-press = Jopy
+a11y-action-check = Mongurusu
+a11y-action-uncheck = Mongurusu’o
+a11y-action-select = eiporavo
+a11y-action-open = Jeike
+a11y-action-close = Emboty
+a11y-action-switch = jehasa......pe
+a11y-action-click = Eikutu
+a11y-action-collapse = Ñemomichĩ
+a11y-action-expand = Moasãi
+a11y-action-activate = Myandy
+a11y-action-cycle = Jehove
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = váner
+a11y-landmark-complementary = moĩmbaharã
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] pypegua
+       *[other] tetepy marandu
+    }
+a11y-landmark-region = tendaguasu
+a11y-landmark-main = ha’etéva
+a11y-landmark-navigation = kundaha
+a11y-landmark-search = heka
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML Retepy
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = tembiporu’i
 # The role description for a tab button.
 a11y-role-tab = tenda
 # The role description for a term in a definition list (HTML dt element).
@@ -26,6 +52,13 @@ a11y-role-term = ñe’ẽ
 a11y-role-definition = he’iséva
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = jehaipyre aty jeheka
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = arange kora
+a11y-role-alert = cháke
+a11y-role-alert-dialog = ñomongeta jesarekorã
+a11y-role-dialog = ñomongeta
+a11y-role-article = pehẽngue
+a11y-role-document = kuatia
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
 a11y-role-figure = ta’ãnga
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
@@ -39,6 +72,12 @@ a11y-role-timer = aravo
 a11y-role-tooltip = marandu tembiporu rehegua
 a11y-role-separator = mopa’ũha
 a11y-role-tab-panel = tendayke renda
+# The role description for the HTML mark element.
+a11y-role-highlight = jehechauka
+# The role description for the HTML details element.
+a11y-role-details = mba’emimi
+# The role description for the HTML summary element.
+a11y-role-summary = mombyky
 
 ## Values reported to accessibility clients.
 
