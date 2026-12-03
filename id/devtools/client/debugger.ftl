@@ -113,6 +113,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Salin URI sumber
+    .accesskey = u
 debugger-download-file =
     .label = Unduh berkas
     .accesskey = u
@@ -127,6 +130,12 @@ debugger-download-file =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Ciutkan semua
+    .accesskey = C
+debugger-source-tree-expand-all =
+    .label = Bentangkan semua
+    .accesskey = B
 debugger-source-tree-set-directory-root =
     .label = Setel akar direktori
     .accesskey = r
