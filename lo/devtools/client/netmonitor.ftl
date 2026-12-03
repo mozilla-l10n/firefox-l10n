@@ -66,3 +66,17 @@ network-request-list-copy-as-powershell =
 network-request-list-copy-response =
     .label = ສຳເນົາການຕອບສະໜອງ
     .accesskey = R
+# Resends the request immediately.
+network-request-list-resend =
+    .label = ສົ່ງຄືນໃຫມ່
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = ແກ້ໄຂ ແລະ ສົ່ງຄືນ
+    .accesskey = E
+network-request-list-open-in-new-tab =
+    .label = ເປີດໃນແທັບໃຫມ່
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = ເປີດໃນ Debugger
+    .accesskey = D
