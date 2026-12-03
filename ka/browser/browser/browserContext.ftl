@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = წინა გვერდი ({ $shortcut })
 toolbar-button-back-3 =
     .label = წინა
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = წინა გვერდი
+    .aria-label = წინა
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -59,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = მომდევნო გვერდი ({ $shortcut })
 toolbar-button-forward-3 =
     .label = მომდევნო
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = მომდევნო გვერდი
+    .aria-label = მომდევნო
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = მომდევნო გვერდი
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
