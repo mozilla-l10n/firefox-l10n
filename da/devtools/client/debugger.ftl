@@ -62,9 +62,33 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Afbryd aldrig her
     .accesskey = A
+debugger-add-log-point =
+    .label = Tilføj log
+    .accesskey = l
+debugger-edit-log-point =
+    .label = Rediger log
+    .accesskey = E
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Tilføj breakpoint
+    .accesskey = S
+debugger-editor-remove-breakpoint =
+    .label = Fjern breakpoint
+    .accesskey = S
+debugger-editor-add-condition =
+    .label = Tilføj betingelse
+    .accesskey = b
+debugger-editor-edit-condition =
+    .label = Rediger betingelse
+    .accesskey = b
+debugger-editor-enable-breakpoint =
+    .label = Aktiver breakpoint
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Deaktiver breakpoint
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = Fjern breakpoints på linje
     .accesskey = F
@@ -74,6 +98,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Deaktiver breakpoints på linje
     .accesskey = D
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Fortsæt hertil
+    .accesskey = h
 debugger-editor-ignore-line =
     .label = Ignorer linje
     .accesskey = I
