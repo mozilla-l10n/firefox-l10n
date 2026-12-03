@@ -62,6 +62,9 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = 여기서 일시 중지 안 함
     .accesskey = p
+debugger-remove-log-point =
+    .label = 로그 삭제
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -85,10 +88,19 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-evaluate-in-console =
     .label = 콘솔에서 실행
     .accesskey = v
+debugger-editor-show-inline-preview =
+    .label = 인라인 미리보기 표시
+    .accesskey = p
+debugger-editor-hide-inline-preview =
+    .label = 인라인 미리보기 숨기기
+    .accesskey = p
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = 원본 텍스트 복사
+    .accesskey = y
 debugger-copy-source-uri =
     .label = 원본 URI 복사
     .accesskey = s
