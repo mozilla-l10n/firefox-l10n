@@ -42,6 +42,60 @@ network-menu-summary-tooltip-finish =
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-value =
+    .label = 値をコピー
+    .accesskey = C
+network-request-list-copy-url =
+    .label = URL をコピー
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL パラメーターをコピー
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method } データをコピー
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL としてコピー
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = cURL としてコピー (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = cURL としてコピー (POSIX)
+    .accesskey = X
+network-request-list-copy-as-powershell =
+    .label = PowerShell としてコピー
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = fetch としてコピー
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = 要求ヘッダーをコピー
+    .accesskey = q
+network-request-list-copy-response-headers =
+    .label = 応答ヘッダーをコピー
+    .accesskey = n
+network-request-list-copy-response =
+    .label = 応答をコピー
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = 画像をデータ URI としてコピー
+    .accesskey = I
 network-request-list-save-response-as =
     .label = 別名で応答を保存
     .accesskey = v
+network-request-list-set-override =
+    .label = ネットワークオーバーライドを設定
+    .accesskey = O
+network-request-list-remove-override =
+    .label = ネットワークオーバーライドを削除
+    .accesskey = m
+network-request-list-use-as-fetch-in-console =
+    .label = コンソールで fetch として使用
+    .accesskey = F
