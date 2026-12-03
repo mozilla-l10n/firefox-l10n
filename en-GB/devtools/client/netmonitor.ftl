@@ -39,3 +39,40 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Finish: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Total time needed to load all requests
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Copy Value
+    .accesskey = C
+network-request-list-copy-url =
+    .label = Copy URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Copy URL Parameters
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Copy { $method } Data
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Copy as cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Copy as cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Copy as cURL (POSIX)
+    .accesskey = X
+network-request-list-copy-as-powershell =
+    .label = Copy as PowerShell
+    .accesskey = S
+network-request-list-save-response-as =
+    .label = Save Response As
+    .accesskey = v
