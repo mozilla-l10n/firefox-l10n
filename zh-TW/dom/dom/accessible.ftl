@@ -11,6 +11,15 @@ a11y-action-jump = 跳至
 a11y-action-press = 按下
 a11y-action-check = 勾選
 a11y-action-uncheck = 不勾選
+a11y-action-select = 選擇
+a11y-action-open = 開啟
+a11y-action-close = 關閉
+a11y-action-switch = 切換
+a11y-action-click = 點選
+a11y-action-collapse = 收起
+a11y-action-expand = 展開
+a11y-action-activate = 啟用
+a11y-action-cycle = 循環
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
@@ -32,6 +41,10 @@ a11y-landmark-region = 區域
 a11y-landmark-main = 主要
 a11y-landmark-navigation = 導覽
 a11y-landmark-search = 搜尋
+# The role description for a section footer.
+a11y-role-section-footer = 段落註腳
+# The role description for a section header.
+a11y-role-section-header = 段落標題
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
