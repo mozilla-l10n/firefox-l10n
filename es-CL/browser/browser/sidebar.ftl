@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Gestionar extensión
 sidebar-context-menu-report-extension =
     .label = Reportar extensión
+sidebar-context-menu-open-in-tab2 =
+    .label = Abrir en una nueva pestaña
+    .accesskey = A
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Abrir en nueva pestaña contenedora
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Abrir en una nueva ventana
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = Abrir en una nueva ventana privada
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = Borrar todos los datos del sitio web…
+    .accesskey = B
+sidebar-context-menu-bookmark-tab2 =
+    .label = Marcar pestaña…
+    .accesskey = M
+sidebar-context-menu-copy-link2 =
+    .label = Copiar enlace
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = Abrir en una nueva pestaña
 sidebar-context-menu-open-in-container-tab =
@@ -143,6 +164,15 @@ sidebar-history-context-menu-bookmark-page =
     .label = Marcar página…
 sidebar-history-context-menu-delete-pages =
     .label = Eliminar páginas del historial
+sidebar-history-context-menu-delete-page-3 =
+    .label = Eliminar página del historial
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Marcar página…
+    .accesskey = M
+sidebar-history-context-menu-delete-pages2 =
+    .label = Eliminar páginas del historial
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -152,6 +182,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Eliminar marcador
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Borrar
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Editar marcador…
+    .accesskey = i
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Eliminar marcador
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Borrar
+    .accesskey = B
 
 ## Labels for sidebar open tabs context menu items
 
@@ -159,6 +198,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Cerrar pestaña
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Cerrar pestaña
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -166,6 +210,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Ordenar por
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Orden de pestañas
+    .accesskey = O
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Activas recientemente
+    .accesskey = A
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Orden de pestañas
