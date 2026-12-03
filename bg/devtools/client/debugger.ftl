@@ -14,15 +14,63 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Премахване
+    .accesskey = п
+debugger-breakpoint-remove-all =
+    .label = Премахване на всички
+    .accesskey = х
+debugger-breakpoint-remove-others =
+    .label = Премахване на другите
+    .accesskey = р
+debugger-breakpoint-enable =
+    .label = Включване
+    .accesskey = в
+debugger-breakpoint-enable-all =
+    .label = Включване на всички
+    .accesskey = в
+debugger-breakpoint-enable-others =
+    .label = Включване на другите
+    .accesskey = д
+debugger-breakpoint-disable =
+    .label = Изключване
+    .accesskey = и
+debugger-breakpoint-disable-all =
+    .label = Изключване на всички
+    .accesskey = з
+debugger-breakpoint-disable-others =
+    .label = Изключване на другите
+    .accesskey = з
+debugger-breakpoint-remove-condition =
+    .label = Премахване на условие
+    .accesskey = у
+debugger-breakpoint-add-condition =
+    .label = Добавяне на условие
+    .accesskey = б
+debugger-breakpoint-edit-condition =
+    .label = Редактиране на условие
+    .accesskey = д
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Да спре тук
+    .accesskey = Д
+debugger-never-pause-here =
+    .label = Никога да не спира тук
+    .accesskey = Н
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Добавяне на точка на прекъсване
+    .accesskey = в
+debugger-editor-remove-breakpoint =
+    .label = Премахване на точката на прекъсване
+    .accesskey = в
 debugger-editor-add-condition =
     .label = Добавяне на условие
     .accesskey = у
