@@ -29,11 +29,26 @@ a11y-role-tab = แท็บ
 a11y-role-term = คำ
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = คำนิยาม
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = ช่องข้อความการค้นหา
 a11y-role-alert = การแจ้งเตือน
 a11y-role-alert-dialog = กล่องโต้ตอบการแจ้งเตือน
 a11y-role-dialog = กล่องโต้ตอบ
 a11y-role-article = บทความ
 a11y-role-document = เอกสาร
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = รูป
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = หัวเรื่อง
+a11y-role-log = รายการบันทึก
+a11y-role-marquee = ตัวอักษรวิ่ง
+a11y-role-math = คณิตศาสตร์
+a11y-role-note = หมายเหตุ
+a11y-role-status = สถานะแอปพลิเคชัน
+a11y-role-timer = ตัวจับเวลา
+a11y-role-tooltip = เคล็ดลับเครื่องมือ
+a11y-role-separator = ตัวแบ่ง
+a11y-role-tab-panel = แผงแท็บ
 
 ## Values reported to accessibility clients.
 
