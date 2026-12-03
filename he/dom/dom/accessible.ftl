@@ -35,6 +35,19 @@ a11y-role-alert = התראה
 a11y-role-alert-dialog = תיבת התראה
 a11y-role-article = מאמר
 a11y-role-document = מסמך
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = איור
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = כותרת
+a11y-role-log = רישום
+a11y-role-marquee = מלל נע
+a11y-role-math = מתמטיקה
+a11y-role-note = הערה
+a11y-role-status = מצב יישום
+a11y-role-timer = מונה זמן
+a11y-role-tooltip = תיאור כלי
+a11y-role-separator = קו מפריד
+a11y-role-tab-panel = לוח לשונית
 
 ## Values reported to accessibility clients.
 
