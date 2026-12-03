@@ -21,6 +21,21 @@ animation-inspector-tooltip-playback-rate = อัตราการเล่น
 #   $count (Number|String) - The number of times the animation is set to
 #   repeat, or animation-inspector-infinity.
 animation-inspector-tooltip-iteration-count = ทำซ้ำ: { $count }
+# The easing that applies to a whole iteration of the animation, as opposed to
+# the easing that applies between keyframes.
+# Variables:
+#   $easing (String) - A CSS easing function (e.g. steps(2)).
+animation-inspector-tooltip-overall-easing = Easing ทั้งหมด: { $easing }
+# Variables:
+#   $timingFunction (String) - The animation-timing-function of a CSS
+#   Animation (e.g. linear).
+animation-inspector-tooltip-timing-function = ฟังก์ชันการจับเวลาภาพเคลื่อนไหว: { $timingFunction }
+# Variables:
+#   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
+animation-inspector-tooltip-fill = เติม: { $fill }
+# Variables:
+#   $direction (String) - The CSS direction of the animation (e.g. alternate).
+animation-inspector-tooltip-direction = ทิศทาง: { $direction }
 
 ##
 
@@ -50,11 +65,16 @@ animation-inspector-script-animation-unnamed = ภาพเคลื่อนไ
 
 ##
 
+# Duration in seconds, displayed in the tooltip of an animation.
+# Variables:
+#   $time (Number) - The duration in seconds (e.g. 1.5).
+animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }s
 
 ## Labels displayed next to each graduation of the timeline.
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
+animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }s
 animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }ms
 
 ##
@@ -64,6 +84,11 @@ animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigit
 # Variables:
 #   $rate (Number) - The playback rate multiplier.
 animation-inspector-playback-rate = { $rate }×
+# Displayed in the header of the list of animated properties, as a progress
+# indicator for the animation.
+# Variables:
+#   $percentage (Number) - A percentage (e.g. 50).
+animation-inspector-percentage = { $percentage }%
 
 ## Tooltips for the buttons in the timeline toolbar.
 
