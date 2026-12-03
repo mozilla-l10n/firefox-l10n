@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Brinca
+a11y-action-press = Preme
+a11y-action-check = Sinnala
+a11y-action-uncheck = Boga su sinnu
+a11y-action-select = Seletziona
+a11y-action-open = Abertu
+a11y-action-close = Serra
+a11y-action-switch = Cuncàmbia
+a11y-action-click = Incarca
+a11y-action-collapse = Mìnima
+a11y-action-expand = Ismànnia
+a11y-action-activate = Ativa
+a11y-action-cycle = Repite
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
