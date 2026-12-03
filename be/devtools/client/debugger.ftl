@@ -119,6 +119,9 @@ debugger-editor-unignore-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Капіяваць у буфер абмену
+    .accesskey = К
 debugger-editor-ignore-lines =
     .label = Ігнараваць радкі
     .accesskey = н
