@@ -1310,6 +1310,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = 파일 열기
     .tooltiptext = 파일 열기
+toolbar-button-new-private-window-without-shortcut =
+    .label = 새 사생활 보호 창
+    .tooltiptext = 새 사생활 보호 창 열기
+toolbar-button-history-without-shortcut =
+    .label = 기록
+    .tooltiptext = 기록 보기
+toolbar-button-find-without-shortcut =
+    .label = 찾기
+    .tooltiptext = 이 페이지에서 찾기
+toolbar-button-developer-without-shortcut =
+    .label = 개발자
+    .tooltiptext = 웹 개발자 도구 열기
+toolbar-button-zoom-out-without-shortcut =
+    .label = 축소
+    .tooltiptext = 축소
+toolbar-button-zoom-reset-without-shortcut-tooltip = 확대/축소 초기화
+toolbar-button-zoom-in-without-shortcut =
+    .label = 확대
+    .tooltiptext = 확대
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
