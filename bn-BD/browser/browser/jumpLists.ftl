@@ -1,0 +1,18 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Windows taskbar Jump List, shown when right-clicking the app icon in the
+## taskbar. Each task has a .label, displayed in the list, and a .description,
+## displayed as a tooltip.
+
+jump-list-task-new-tab =
+    .label = নতুন ট্যাব খুলুন
+    .description = নতুন ব্রাউজার ট্যাব খুলুন।
+jump-list-task-new-window =
+    .label = নতুন উইন্ডো খুলুন
+    .description = নতুন ব্রাউজার উইন্ডো খুলুন।
+
+## Header of the Jump List section with the most visited websites.
+
