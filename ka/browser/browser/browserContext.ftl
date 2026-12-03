@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = წინა გვერდი ({ $shortcut })
 toolbar-button-back-3 =
     .label = წინა
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = წინა გვერდი
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -381,6 +385,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = დააკავშ
 main-context-menu-use-saved-password =
     .label = შენახული პაროლის გამოყენება
     .accesskey = ო
+
+##
+
 main-context-menu-use-relay-mask =
     .label = გამოიყენეთ { -relay-brand-short-name } ელფოსტის შესანიღბად
     .accesskey = ე
