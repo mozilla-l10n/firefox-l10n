@@ -14,6 +14,21 @@
 # Variables:
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = Zakasnitev: { $delay }
+# Variables:
+#   $endDelay (String) - The end delay of the animation.
+animation-inspector-tooltip-end-delay = Končna zakasnitev: { $endDelay }
+# Variables:
+#   $rate (Number) - The playback rate of the animation (e.g. 2).
+animation-inspector-tooltip-playback-rate = Hitrost predvajanja: { $rate }
+# Variables:
+#   $count (Number|String) - The number of times the animation is set to
+#   repeat, or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-count = Ponovitve: { $count }
+# The easing that applies to a whole iteration of the animation, as opposed to
+# the easing that applies between keyframes.
+# Variables:
+#   $easing (String) - A CSS easing function (e.g. steps(2)).
+animation-inspector-tooltip-overall-easing = Splošno pojenjanje: { $easing }
 
 ##
 
@@ -28,12 +43,18 @@ animation-inspector-tooltip-iteration-start = Začetek ponavljanja: { $iteration
 ## the compositor thread.
 
 animation-inspector-running-on-compositor = Animacija teče v niti za sestavljanje
+animation-inspector-all-properties-on-compositor = Optimizirane so vse lastnosti animacije
+animation-inspector-some-properties-on-compositor = Nekatere lastnosti animacije so optimizirane
 
 ## Names of animations, displayed in the timeline and in the header of the
 ## animation details.
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
+animation-inspector-css-animation-name = { $name } - Animacija CSS
+animation-inspector-css-transition-name = { $name } - Prehod CSS
+animation-inspector-script-animation-name = { $name } - skriptna animacija
+animation-inspector-script-animation-unnamed = Skriptna animacija
 
 ##
 
@@ -42,9 +63,18 @@ animation-inspector-running-on-compositor = Animacija teče v niti za sestavljan
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
+animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") } ms
 
 ##
 
+# Label of the items in the dropdown used to change the playback rate of the
+# animations (1× being the default, 2× being twice as fast).
+# Variables:
+#   $rate (Number) - The playback rate multiplier.
+animation-inspector-playback-rate = { $rate }x
 
 ## Tooltips for the buttons in the timeline toolbar.
 
+animation-inspector-resume-button-title = Nadaljuj animacije
+animation-inspector-pause-button-title = Premor animacij
+animation-inspector-rewind-button-title = Pomik animacij nazaj
