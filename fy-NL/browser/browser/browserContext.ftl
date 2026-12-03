@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Hâld yndrukt om skiednis te toanen
            *[other] Klik mei rjochts of hâld yndrukt om skiednis te toanen
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Seleksje kopiearje
+    .accesskey = k
 
 ## Back
 

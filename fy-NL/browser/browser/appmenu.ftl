@@ -232,6 +232,9 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Oanrekommandearre foarynstelling foar profilearjen { -brand-shorter-name }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = Foarynstelling foar it ûndersykjen fan de { -brand-shorter-name }-prestaasjes op benchmarks lykas Speedometer, mei lege oerhead.
+profiler-popup-presets-benchmark-label =
+    .label = Benchmark
 profiler-popup-presets-graphics-description = Foarynstelling foar it ûndersykjen fan grafyske bugs yn { -brand-shorter-name }.
 profiler-popup-presets-graphics-label =
     .label = Grafysk
@@ -324,6 +327,9 @@ appmenu-help-switch-device =
 # Menu header for combination of "Help" menu and report broken site
 appmenu-help-and-report-header =
     .title = Help en rapportearje
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = Help
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

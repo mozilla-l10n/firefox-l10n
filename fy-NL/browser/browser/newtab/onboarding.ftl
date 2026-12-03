@@ -575,6 +575,20 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = In browserfinster dat ljepblêden as lytse piktogrammen langs de sydkant fan it skerm toant, yn in ferlytse sydbalke.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = AI is altyd jo kar
+onboarding-refresh-ai-killswitch-use-label = AI-funksjes fan { -brand-short-name } brûke
+onboarding-refresh-ai-killswitch-use-body = Ynboude oersettingen, help by it organisearjen fan ljepblêden en mear.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Ynboude oersettingen, help by it organisearjen fan ljepblêden en mear.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Ynboude oersettingen, help by it organisearjen fan ljepblêden en mear.
+onboarding-refresh-ai-killswitch-block-label = AI-funksjes fan { -brand-short-name } blokkearje
+onboarding-refresh-ai-killswitch-block-body = Ferberget AI-funksjes en pop-ups dy’t se promoatsje.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Ferberget AI-funksjes en pop-ups dy’t se promoatsje.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Ferberget AI-funksjes en pop-ups dy’t se promoatsje.
 
 ## Smart window switcher callout
 

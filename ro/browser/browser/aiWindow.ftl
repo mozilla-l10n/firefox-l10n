@@ -424,3 +424,67 @@ smartwindow-onboarding-save =
 # readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
 ai-smart-form-fill-autocomplete-label = Completează din surse
 ai-smart-form-fill-autocomplete-loading = Se încarcă
+ai-smart-form-fill-autocomplete-sources-label = Completează din surse
+ai-smart-form-fill-autocomplete-choose-tabs = Deschizi sau alegi pagini legate de acest formular pentru sugestii de completare automată
+ai-smart-form-fill-autocomplete-open-tabs = Deschizi pagini legate de acest formular pentru sugestii de completare automată
+ai-smart-form-fill-close-review-button =
+    .label = Închide
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } filă
+        [few] { $tabs } file
+       *[other] { $tabs } de file
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Editează sursele
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Editează sursele
+ai-smart-form-fill-suggested-tabs-heading = File sugerate
+ai-smart-form-fill-other-tabs-heading = Alte file
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Activezi/dezactivezi selectarea filei pentru „{ $tabTitle }”
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Anulează
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Terminat
+ai-smart-form-fill-fill-form-button =
+    .label = Completează formularul
+ai-smart-form-fill-review-heading = Verifică sugestiile
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Am găsit sugestii pentru { $count } câmp. Editează sau șterge orice este incorect.
+        [few] Am găsit sugestii pentru { $count } câmpuri. Editează sau șterge orice este incorect.
+       *[other] Am găsit sugestii pentru { $count } de câmpuri. Editează sau șterge orice este incorect.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Câmp
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Sari la sfârșitul sugestiilor
+    .tooltiptext = Sari la sfârșit
+ai-smart-form-fill-cancel-review-button =
+    .label = Anulează
+ai-smart-form-fill-finding-suggestions = Se caută sugestii
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Oprește căutarea de sugestii
+ai-smart-form-fill-success-heading = Sugestii adăugate în formular
+ai-smart-form-fill-success-description = Verifică formularul și completează eventualele câmpuri rămase goale înainte de a-l trimite.
+ai-smart-form-fill-no-changes-heading = Nu a fost adăugat nimic în formular
+ai-smart-form-fill-no-changes-description = Este posibil ca unele câmpuri să se fi modificat sau să fi fost deja completate. Ca să încerci din nou, golește un câmp, selectează-l și apoi alege Completare din surse.
+ai-smart-form-fill-no-suggestions-heading = Nicio sugestie găsită
+ai-smart-form-fill-no-suggestions-description = Nu am putut citi formularul sau nu am găsit potriviri bune în surse. Ar putea ajuta utilizarea altor surse.
+ai-smart-form-fill-error-try-again-heading = Nu au fost inserate sugestii în formular
+ai-smart-form-fill-error-try-again-description = Ceva nu a funcționat. Încearcă să adaugi sugestii din nou.
+ai-smart-form-fill-error-heading = Nu au fost inserate sugestii
+ai-smart-form-fill-error-description = Ceva nu a funcționat corect. Ca să încerci din nou, selectează un câmp din formular și alege Completare din surse.
+ai-smart-form-fill-try-again-button =
+    .label = Încearcă din nou

@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } trackers blokkearre. Dat is in grutte stap op wei nei privacy ûnder jo betingsten.
     }
 newtab-privacy-message-milestone-total-cta = Beskermingen besjen
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Minder trackers betsjut mear privacy.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Mear as 100 trackers blokkearre hjoed.) Minder trackers betsjut mear privacy.
 newtab-privacy-message-daily-cap-cta = Beskermingen besjen
@@ -1369,6 +1372,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Fereasket betelling of abonnemint
 newtab-report-content-requires-payment-subscription-learn-more = Mear ynfo
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Rapportearje
 newtab-report-cancel = Annulearje
 newtab-report-submit = Yntsjinje
 newtab-toast-thanks-for-reporting =

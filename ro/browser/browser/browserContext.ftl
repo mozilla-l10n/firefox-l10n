@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Trage în jos pentru afișarea istoricului
            *[other] Dă clic dreapta sau trage în jos pentru afișarea istoricului
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Copiază selecția
+    .accesskey = C
 
 ## Back
 
@@ -165,6 +171,12 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Editează marcajul…
     .tooltiptext = Editează marcajul ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = Deschide
+    .accesskey = O
+main-context-menu-open-link-new-tab-2 =
+    .label = Deschide într-o filă nouă
+    .accesskey = T
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =

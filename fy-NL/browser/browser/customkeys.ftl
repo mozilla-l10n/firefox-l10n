@@ -61,6 +61,14 @@ customkeys-edit-find-previous = Foargeande sykje
 customkeys-edit-find-selection = Seleksje brûke foar sykjen
 customkeys-tools-screenshot = Skermôfdruk meitsje
 customkeys-tools-lock-windows = Priveefinsters beskoattelje
+customkeys-category-split-view =
+    .heading = Splitste werjefte
+customkeys-split-view-add-split-view = Splitste werjefte tafoegje
+# Separate is a verb
+customkeys-split-view-separate-split-view = Splitste werjefte ôfsûnderje
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Ljepblêden yn splitste werjefte omwikselje
+customkeys-split-view-close-tabs-split-view = Ljepblêden yn splitste werjefte slute
 customkeys-category-navigation-2 =
     .heading = Navigaasje
 customkeys-caution-message = Dizze funksje is eksperiminteel en wurket miskien net sa as ferwachte.
