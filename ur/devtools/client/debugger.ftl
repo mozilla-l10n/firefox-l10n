@@ -68,10 +68,16 @@ debugger-editor-jump-to-generated-location =
 debugger-editor-jump-to-original-location =
     .label = اصل محل وقوع پر جست لگائیں
     .accesskey = m
+debugger-editor-evaluate-in-console =
+    .label = کنسول میں تشخیص کریں
+    .accesskey = v
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = ماخز URL مقل کریں
+    .accesskey = s
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = درخت میں ظاہر کریں
@@ -102,6 +108,9 @@ debugger-tab-close-all =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-remove-directory-root =
+    .label = ڈائریکٹری کی جڑ کو ہٹا دیں
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
