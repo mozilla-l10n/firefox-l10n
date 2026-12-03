@@ -98,6 +98,9 @@ extension-controlled-enable = Evit gweredekaat an askouezh, kit e Askouezhioù <
 ## Variables:
 ##   $name (string) - Name of the extension
 
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = <strong>{ $name }</strong> reoliañ an arventenn-mañ.
 # This string is shown to notify the user that their content blocking "All Detected Trackers"
 # preferences are being controlled by an extension.
 extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> a reol an arventenn-mañ.
