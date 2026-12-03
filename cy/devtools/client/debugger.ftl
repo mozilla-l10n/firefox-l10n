@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Dadanwybyddu llinellau
     .accesskey = d
+debugger-editor-jump-to-generated-location =
+    .label = Neidio i leoliad cynhyrchwyd
+    .accesskey = n
+debugger-editor-jump-to-original-location =
+    .label = Neidio i leoliad gwreiddiol
+    .accesskey = n
 debugger-editor-add-watch-expression =
     .label = Ychwanegu mynegiant gwylio
     .accesskey = e
@@ -166,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Peidio anwybyddu ffynhonnell
     .accesskey = P
+debugger-download-file =
+    .label = Llwytho ffeil i lawr
+    .accesskey = L
 
 ## Context menu of a source tab.
 
