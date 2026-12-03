@@ -62,9 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Hjir nea pauzearje
     .accesskey = H
+debugger-add-log-point =
+    .label = Lochboek tafoegje
+    .accesskey = L
+debugger-edit-log-point =
+    .label = Lochboek bewurkje
+    .accesskey = b
+debugger-remove-log-point =
+    .label = Lochboek fuortsmite
+    .accesskey = L
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Brekpunt tafoegje
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Brekpunt fuortsmite
+    .accesskey = B
+debugger-editor-add-condition =
+    .label = Betingst tafoegje
+    .accesskey = B
+debugger-editor-edit-condition =
+    .label = Betingst bewurkje
+    .accesskey = B
+debugger-editor-enable-breakpoint =
+    .label = Brekpunt ynskeakelje
+    .accesskey = t
+debugger-editor-disable-breakpoint =
+    .label = Brekpunt útskeakelje
+    .accesskey = t
 debugger-editor-remove-breakpoints-on-line =
     .label = Breakpoints op rigel fuortsmite
     .accesskey = f
@@ -74,6 +101,16 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Breakpoints op rigel útskeakelje
     .accesskey = k
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Oant hjir trochgean
+    .accesskey = g
+debugger-editor-ignore-line =
+    .label = Rigel negearje
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Rigel net mear negearje
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,13 +119,75 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Nei klamboerd kopiearje
+    .accesskey = N
+debugger-editor-ignore-lines =
+    .label = Rigels negearje
+    .accesskey = n
+debugger-editor-unignore-lines =
+    .label = Rigels net mear negearje
+    .accesskey = m
+debugger-editor-add-watch-expression =
+    .label = Kontrôle-ekspresje tafoegje
+    .accesskey = e
+debugger-editor-evaluate-in-console =
+    .label = Yn console evaluearje
+    .accesskey = Y
+debugger-editor-show-inline-preview =
+    .label = Ynlinefoarbyld toane
+    .accesskey = Y
+debugger-editor-hide-inline-preview =
+    .label = Ynlinefoarbyld ferstopje
+    .accesskey = Y
+debugger-editor-wrap-lines =
+    .label = Rigels ôfbrekke
+    .accesskey = R
+debugger-editor-unwrap-lines =
+    .label = Rigels net ôfbrekke
+    .accesskey = R
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Boarnetekst kopiearje
+    .accesskey = i
+debugger-copy-source-uri =
+    .label = Boarne-URI kopiearje
+    .accesskey = o
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Untbleatsje yn struktuer
+    .accesskey = r
+debugger-ignore-source =
+    .label = Boarne negearje
+    .accesskey = g
+debugger-unignore-source =
+    .label = Boarne net mear negearje
+    .accesskey = a
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Ljepblêd slute
+    .accesskey = s
+debugger-tab-close-others =
+    .label = Oare slute
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Ljepblêden oan de rjochterkant slute
+    .accesskey = r
+debugger-tab-close-all =
+    .label = Alle ljepblêden slute
+    .accesskey = A
+debugger-tab-unignore-source =
+    .label = Boarne net mear negearje
+    .accesskey = g
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Pretty Print útfiere op boarne
+    .accesskey = P
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -97,7 +196,46 @@ debugger-editor-disable-breakpoints-on-line =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Scriptoerskriuwing tafoegje
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Scriptoerskriuwing fuortsmite
+    .accesskey = o
+debugger-source-tree-set-directory-root =
+    .label = Ynstelle as haadmap
+    .accesskey = h
+debugger-source-tree-remove-directory-root =
+    .label = Haadmap fuortsmite
+    .accesskey = H
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Negearje
+    .accesskey = N
+debugger-source-tree-ignore-in-group =
+    .label = Bestannen yn dizze groep negearje
+    .accesskey = B
+debugger-source-tree-unignore-in-group =
+    .label = Bestannen yn dizze groep net mear negearje
+    .accesskey = B
+debugger-source-tree-ignore-outside-group =
+    .label = Bestannen bûten dizze groep negearje
+    .accesskey = B
+debugger-source-tree-unignore-outside-group =
+    .label = Bestannen bûten dizze groep net mear negearje
+    .accesskey = B
+debugger-source-tree-ignore-in-directory =
+    .label = Bestannen yn dizze map negearje
+    .accesskey = B
+debugger-source-tree-unignore-in-directory =
+    .label = Bestannen yn dizze map net mear negearje
+    .accesskey = B
+debugger-source-tree-ignore-outside-directory =
+    .label = Bestannen bûten dizze map negearje
+    .accesskey = B
+debugger-source-tree-unignore-outside-directory =
+    .label = Bestannen bûten dizze map net mear negearje
+    .accesskey = B
