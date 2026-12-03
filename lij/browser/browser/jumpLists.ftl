@@ -7,6 +7,12 @@
 ## taskbar. Each task has a .label, displayed in the list, and a .description,
 ## displayed as a tooltip.
 
+jump-list-task-new-tab =
+    .label = Arvi neuvo feuggio
+    .description = Arvi neuvo feuggio.
+jump-list-task-new-window =
+    .label = Arvi neuvo barcon
+    .description = Arvi neuvo barcon.
 jump-list-task-new-private-window =
     .label = Neuvo barcon privòu
     .description = Arvi 'n neuvo barcon in navegaçion privâ
