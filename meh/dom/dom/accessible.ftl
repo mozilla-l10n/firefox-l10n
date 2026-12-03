@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Nava
+a11y-action-press = Kuaxin
+a11y-action-check = Marcar
+a11y-action-uncheck = Desmarcar
+a11y-action-select = Kaji
+a11y-action-open = Síne
+a11y-action-close = Nakasɨ
+a11y-action-switch = Sama
+a11y-action-click = Kuaxin
+a11y-action-collapse = Contraer
+a11y-action-expand = Sá´á ka´nu
+a11y-action-activate = Activar
+a11y-action-cycle = Kaka
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
