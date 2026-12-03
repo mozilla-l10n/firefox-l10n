@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = Pārvaldīt paplašinājumu
 sidebar-context-menu-report-extension =
     .label = Ziņot par paplašinājumu
+sidebar-context-menu-open-in-tab2 =
+    .label = Atvērt jaunā cilnē
+    .accesskey = c
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Atvērt jaunā konteinera cilnē
+    .accesskey = j
+sidebar-context-menu-open-in-window2 =
+    .label = Atvērt jaunā logā
+    .accesskey = n
+sidebar-context-menu-open-in-private-window2 =
+    .label = Atvērt jaunā privātā logā
+    .accesskey = p
+sidebar-context-menu-forget-site2 =
+    .label = Notīrīt visus vietnes datus…
+    .accesskey = N
+sidebar-context-menu-bookmark-tab2 =
+    .label = Grāmatzīmju cilne…
+    .accesskey = G
+sidebar-context-menu-copy-link2 =
+    .label = Kopēt saiti
+    .accesskey = s
 sidebar-context-menu-open-in-tab =
     .label = Atvērt jaunā cilnē
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Pielāgot sānjoslu
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Aizvērt cilni ierīcē { $deviceName }
+    .accesskey = A
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Aizvērt cilni ierīcē { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = Izdzēst
+sidebar-history-context-menu-delete-page-3 =
+    .label = Dzēst lapu no vēstures
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Pievienot lapu grāmatzīmēm…
+    .accesskey = g
+sidebar-history-context-menu-delete-pages2 =
+    .label = Dzēst lapas no vēstures
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Izdzēst
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Izdzēst grāmatzīmi
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Dzēst
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Labot grāmatzīmi…
+    .accesskey = g
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Izdzēst grāmatzīmi
+    .accesskey = I
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Dzēst
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Aizvērt cilni
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Aizvērt cilni
+    .accesskey = A
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Kārtot pēc
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Tabulēšanas secība
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Nesen aktīvi
+    .accesskey = N
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Tabulēšanas secība
