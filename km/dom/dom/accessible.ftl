@@ -35,6 +35,19 @@ a11y-role-alert = ព្រមាន
 a11y-role-alert-dialog = ប្រអប់​រំលឹក
 a11y-role-article = អត្ថបទ
 a11y-role-document = ឯកសារ
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = រូបភាព​ពន្យល់
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = ក្បាល
+a11y-role-log = កំណត់ហេតុ
+a11y-role-marquee = ម៉ាគ្វី
+a11y-role-math = គណិត
+a11y-role-note = ចំណាំ
+a11y-role-status = ស្ថានភាព​កម្មវិធី
+a11y-role-timer = កំណត់​ម៉ោង
+a11y-role-tooltip = អត្ថបទ​ជំនួយ
+a11y-role-separator = សញ្ញា​បំបែក
+a11y-role-tab-panel = ស្លាបព្រិល​ផ្ទាំង
 
 ## Values reported to accessibility clients.
 
