@@ -258,3 +258,18 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Barras laterais
     .tooltiptext = Ocultar a barra lateral ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Expandir a barra lateral
+    .label = Barras laterais
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Contraer a barra lateral
+    .label = Barras laterais
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Mostrar a barra lateral
+    .label = Barras laterais
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Ocultar a barra lateral
+    .label = Barras laterais
