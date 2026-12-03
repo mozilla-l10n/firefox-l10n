@@ -420,6 +420,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = फाइल खोलू
     .tooltiptext = एकटा फाइल खोलू
+toolbar-button-new-private-window-without-shortcut =
+    .label = नया निज विंडो (W)
+    .tooltiptext = नव विंडो खोलू निज ब्राउसिंग स्थिति मे
+toolbar-button-history-without-shortcut =
+    .label = इतिहास
+    .tooltiptext = इतिहास देखाबू
+toolbar-button-find-without-shortcut =
+    .label = ताकू
+    .tooltiptext = एहि पृष्ठमे ताकू
+toolbar-button-developer-without-shortcut =
+    .label = डेवलेपर
+    .tooltiptext = वेब डेवलेपर अओजार खोलू
+toolbar-button-zoom-out-without-shortcut =
+    .label = पैघ करू
+    .tooltiptext = पैघ करू
+toolbar-button-zoom-reset-without-shortcut-tooltip = जूम स्तर  रीसेट करू
+toolbar-button-zoom-in-without-shortcut =
+    .label = छोट करू
+    .tooltiptext = छोट करू
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
