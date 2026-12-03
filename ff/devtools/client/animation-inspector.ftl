@@ -6,11 +6,19 @@
 ### These strings are used in the Animation Inspector, a panel accessible in
 ### the Inspector sidebar.
 
+# Displayed in the panel when there are no animations to display (e.g. when the
+# selected node is not an element, or is not animated).
+animation-inspector-no-animation =
+    Alaa guurnire njiytanaa geɗel gonangel ngel.
+    Ƴettu geɗel gonngel e hello ngoo.
 
 ## Lines of the tooltip displayed when hovering over an animation in the
 ## timeline. Durations are formatted with animation-inspector-time-seconds
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
+# Variables:
+#   $duration (String) - The duration of the animation.
+animation-inspector-tooltip-duration = Juuteendi: { $duration }
 # Variables:
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = Leeltin: { $delay }
@@ -68,6 +76,9 @@ animation-inspector-script-animation-unnamed = Dokkorel guurnirel
 
 ##
 
+# Displayed instead of a duration or a number of repeats when the value is
+# infinite.
+animation-inspector-infinity = ∞
 # Duration in seconds, displayed in the tooltip of an animation.
 # Variables:
 #   $time (Number) - The duration in seconds (e.g. 1.5).
