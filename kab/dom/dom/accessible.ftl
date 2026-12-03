@@ -29,6 +29,8 @@ a11y-role-timer = amkudar
 a11y-role-tooltip = talɣut tačuffiṭ
 a11y-role-separator = anabraz
 a11y-role-tab-panel = agalis n yiccer
+# The role description for the HTML mark element.
+a11y-role-highlight = sebṛureq
 
 ## Values reported to accessibility clients.
 
