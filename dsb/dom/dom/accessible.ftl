@@ -41,6 +41,10 @@ a11y-landmark-region = region
 a11y-landmark-main = głowny
 a11y-landmark-navigation = nawigacija
 a11y-landmark-search = pytanje
+# The role description for a section footer.
+a11y-role-section-footer = nogowa smužka wótrězka
+# The role description for a section header.
+a11y-role-section-header = głowowa smužka wótrězka
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
