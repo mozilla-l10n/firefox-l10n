@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = サイドバーをカスタマイズ
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = { $deviceName } 端末上のタブを閉じる
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName } 端末上のタブを閉じる
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +146,12 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = 削除
+sidebar-history-context-menu-delete-page-3 =
+    .label = ページを履歴から削除
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = ページをブックマークに追加...
+    .accesskey = B
 
 ## Labels for sidebar bookmarks context menu items
 
