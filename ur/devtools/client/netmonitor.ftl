@@ -54,6 +54,31 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = نقش کو کوائف URI کے طور پر نقل کریں
     .accesskey = ی
+network-request-list-copy-all-as-har =
+    .label = HAR کے طور پر تمام کاپی کریں
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = نمام کو  HAR کیطرح نقل کریں
+    .accesskey = H
+# Resends the request immediately.
+network-request-list-resend =
+    .label = دوبارہ بھیجیں
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = تدوین کریں اور دوبارہ ارسال کریں
+    .accesskey = E
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = URL بلاک کریں
+    .accesskey = B
+network-request-list-unblock-url =
+    .label = URL انبلوک کریں
+    .accesskey = U
+network-request-list-open-in-new-tab =
+    .label = نئی ٹیب میں کھولیں
+    .accesskey = T
 network-request-list-open-in-debugger =
     .label = ڈیبگر میں کھولیں
     .accesskey = D
