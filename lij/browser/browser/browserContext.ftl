@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Vanni inderê de 'na pagina ({ $shortcut })
 toolbar-button-back-3 =
     .label = Inderê
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Vanni inderê de 'na pagina
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -103,6 +107,9 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = Recarega
+
+## Account toolbar Button
+
 
 ## Save Page
 
@@ -262,6 +269,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = Paròlle segrete sarvæ
     .accesskey = ò
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Deuvia alias de pòsta { -relay-brand-short-name }
     .accesskey = D
