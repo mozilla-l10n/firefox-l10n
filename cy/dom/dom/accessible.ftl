@@ -36,6 +36,19 @@ a11y-role-alert-dialog = deialog rhybudd
 a11y-role-dialog = deialog
 a11y-role-article = erthygl
 a11y-role-document = dogfen
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = ffigwr
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = pennawd
+a11y-role-log = cofnodi
+a11y-role-marquee = marquee
+a11y-role-math = math
+a11y-role-note = nodyn
+a11y-role-status = statws y rhaglen
+a11y-role-timer = amserydd
+a11y-role-tooltip = cyngor
+a11y-role-separator = ymwahanydd
+a11y-role-tab-panel = panel tab
 
 ## Values reported to accessibility clients.
 
