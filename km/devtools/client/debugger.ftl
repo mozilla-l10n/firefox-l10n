@@ -14,6 +14,42 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = លុបចេញ
+    .accesskey = R
+debugger-breakpoint-remove-all =
+    .label = យកទាំងអស់ចេញ
+    .accesskey = a
+debugger-breakpoint-remove-others =
+    .label = លុបផ្សេង​ៗ​ទៀត​ចេញ
+    .accesskey = h
+debugger-breakpoint-enable =
+    .label = បើកដំណើរការ
+    .accesskey = E
+debugger-breakpoint-enable-all =
+    .label = បើកទាំងអស់
+    .accesskey = b
+debugger-breakpoint-enable-others =
+    .label = បើក​ផ្សេងៗ​ទៀត
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = បិទ​ដំណើរការ
+    .accesskey = D
+debugger-breakpoint-disable-all =
+    .label = បិទ​ទាំងអស់
+    .accesskey = k
+debugger-breakpoint-disable-others =
+    .label = បិទ​ផ្សេងៗ​ទៀត
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = យកលក្ខខណ្ឌចេញ
+    .accesskey = c
+debugger-breakpoint-add-condition =
+    .label = បញ្ចូល​លក្ខខណ្ឌ
+    .accesskey = c
+debugger-breakpoint-edit-condition =
+    .label = កែ​លក្ខខណ្ឌ
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
