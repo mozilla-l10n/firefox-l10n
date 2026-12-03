@@ -1336,6 +1336,25 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = Жаңа жекелік терезе
+    .tooltiptext = Жаңа жекелік шолу терезені ашу
+toolbar-button-history-without-shortcut =
+    .label = Тарих
+    .tooltiptext = Сіздің тарихыңызды көрсету
+toolbar-button-find-without-shortcut =
+    .label = Табу
+    .tooltiptext = Бұл парақтан табу
+toolbar-button-developer-without-shortcut =
+    .label = Әзірлеуші
+    .tooltiptext = Веб-әзірлеуші құралдары
+toolbar-button-zoom-out-without-shortcut =
+    .label = Үлкейту
+    .tooltiptext = Үлкейту
+toolbar-button-zoom-reset-without-shortcut-tooltip = Масштабты тастау
+toolbar-button-zoom-in-without-shortcut =
+    .label = Кішірейту
+    .tooltiptext = Кішірейту
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
