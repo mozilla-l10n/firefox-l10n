@@ -88,6 +88,9 @@ debugger-editor-unignore-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Kopiraj v odložišče
+    .accesskey = K
 debugger-editor-ignore-lines =
     .label = Prezri vrstice
     .accesskey = z
@@ -97,13 +100,35 @@ debugger-editor-unignore-lines =
 debugger-editor-add-watch-expression =
     .label = Dodaj izraz za spremljanje
     .accesskey = i
+debugger-editor-evaluate-in-console =
+    .label = Izvedi v konzoli
+    .accesskey = z
+debugger-editor-show-inline-preview =
+    .label = Prikaži predogled v vrstici
+    .accesskey = P
+debugger-editor-hide-inline-preview =
+    .label = Skrij predogled v vrstici
+    .accesskey = S
+debugger-editor-wrap-lines =
+    .label = Prelomi vrstice
+    .accesskey = P
+debugger-editor-unwrap-lines =
+    .label = Ne prelomi vrstic
+    .accesskey = N
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Kopiraj besedilo vira
+    .accesskey = p
 debugger-copy-source-uri =
     .label = Kopiraj URI vira
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Pokaži v drevesu
+    .accesskey = r
 debugger-ignore-source =
     .label = Prezri vir
     .accesskey = z
@@ -113,9 +138,25 @@ debugger-unignore-source =
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Zapri zavihek
+    .accesskey = z
+debugger-tab-close-others =
+    .label = Zapri ostale
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Zapri zavihke na desni
+    .accesskey = d
+debugger-tab-close-all =
+    .label = Zapri vse zavihke
+    .accesskey = v
 debugger-tab-unignore-source =
     .label = Ne prezri vira
     .accesskey = z
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Olepšan izpis vira
+    .accesskey = O
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -146,3 +187,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Prezri
+    .accesskey = P
+debugger-source-tree-ignore-in-group =
+    .label = Prezri datoteke v tej skupini
+    .accesskey = P
+debugger-source-tree-unignore-in-group =
+    .label = Povrni datoteke v tej skupini
+    .accesskey = P
+debugger-source-tree-ignore-outside-group =
+    .label = Prezri datoteke izven te skupine
+    .accesskey = P
+debugger-source-tree-unignore-outside-group =
+    .label = Ne prezri datotek izven te skupine
+    .accesskey = N
+debugger-source-tree-ignore-in-directory =
+    .label = Prezri datoteke v tem imeniku
+    .accesskey = P
+debugger-source-tree-unignore-in-directory =
+    .label = Ne prezri datotek v tem imeniku
+    .accesskey = N
+debugger-source-tree-ignore-outside-directory =
+    .label = Prezri datoteke izven tega imenika
+    .accesskey = P
+debugger-source-tree-unignore-outside-directory =
+    .label = Ne prezri datotek izven tega imenika
+    .accesskey = N
