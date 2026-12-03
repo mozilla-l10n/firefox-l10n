@@ -39,3 +39,55 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Mbopaha: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Aravojere tekotevẽva emyanyhẽ hag̃ua opaite mba’ejerure
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Tepy monguatia
+    .accesskey = C
+network-request-list-copy-url =
+    .label = URL mbohasarã
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL rehegua mbohasarã
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Emonguatiapa mba’ekuaarã { $method } guive
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = CURL-ramo mbohasarã
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = CURL-ramo mbohasarã (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = CURL-ramo mbohasarã (POSIX)
+    .accesskey = X
+network-request-list-copy-as-powershell =
+    .label = Embokuatia PowerShell-ramo
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Fetch-ramo monguatia
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Jerure moakãha mbohasarã
+    .accesskey = q
+network-request-list-copy-response-headers =
+    .label = Ñembohovái moakãha mbohasarã
+    .accesskey = n
+network-request-list-copy-response =
+    .label = Mbohovái mbohasarã
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Mba’era’ãnga mbohasarã URI mba’ekuaarãramo
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = Eñongatu mbohováirõ
+    .accesskey = v
