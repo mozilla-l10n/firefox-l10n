@@ -82,10 +82,16 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-evaluate-in-console =
+    .label = Gwerthuso o fewn consol
+    .accesskey = G
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Copïo’r URI ffynhonnell
+    .accesskey = u
 
 ## Context menu of a source tab.
 
@@ -97,6 +103,12 @@ debugger-editor-disable-breakpoints-on-line =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-set-directory-root =
+    .label = Gosod gwraidd cyfeiriadur
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Tynnu cyfeiriadur gwraidd
+    .accesskey = T
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
