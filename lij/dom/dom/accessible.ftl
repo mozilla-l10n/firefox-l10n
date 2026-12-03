@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Sata
+a11y-action-press = Sciacca
+a11y-action-check = Seleçionn-a
+a11y-action-uncheck = Deseleçionn-a
+a11y-action-select = Seleçionn-a
+a11y-action-open = Arvi
+a11y-action-close = Særa
+a11y-action-switch = Cangia
+a11y-action-click = Sciacca
+a11y-action-collapse = Riduci
+a11y-action-expand = Espandi
+a11y-action-activate = Abilita
+a11y-action-cycle = Ciclo
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
