@@ -13,6 +13,14 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = Banner
+a11y-landmark-complementary = Ergänzungs-
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] Inhalte
+       *[other] Inhaltsinformationen
+    }
+a11y-landmark-region = Region
 a11y-landmark-main = Haupt-
 a11y-landmark-navigation = Navigation
 a11y-landmark-search = Suchen
@@ -31,6 +39,8 @@ a11y-role-term = Begriff
 a11y-role-definition = Definition
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = Suchtextfeld
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = Datumsfeld
 a11y-role-alert = Warnung
 a11y-role-alert-dialog = Warnungsdialog
 a11y-role-dialog = Dialog
