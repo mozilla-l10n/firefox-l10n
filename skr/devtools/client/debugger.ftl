@@ -74,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = بریک پوائنٹ دا اضافہ کرو
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = بریک پوائنٹ ہٹاؤ
+    .accesskey = B
 debugger-editor-add-condition =
     .label = شرط شامل کرو
     .accesskey = c
@@ -131,6 +137,9 @@ debugger-editor-jump-to-original-location =
 debugger-editor-add-watch-expression =
     .label = واچ ایکسپریشن شامل کرو
     .accesskey = e
+debugger-editor-evaluate-in-console =
+    .label = کنسول وِچ تشخیص کرو۔
+    .accesskey = v
 debugger-editor-show-inline-preview =
     .label = ان لائن پیش نظارہ ݙکھاؤ۔
     .accesskey = p
@@ -153,6 +162,10 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = ماخذ URL نقل کرو
     .accesskey = s
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = شجرے وِچ ظاہر کرو
+    .accesskey = r
 debugger-ignore-source =
     .label = ماخذ کوں نظر انداز کرو
     .accesskey = I
@@ -165,9 +178,25 @@ debugger-download-file =
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = ٹیب بند کرو
+    .accesskey = c
+debugger-tab-close-others =
+    .label = ٻیاں ٹیباں بند کرو
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = سڄے پاسوں ٹیباں بند کرو
+    .accesskey = e
+debugger-tab-close-all =
+    .label = ساریاں ٹیباں بند کرو
+    .accesskey = a
 debugger-tab-unignore-source =
     .label = ماخذ کوں نظر انداز نہ کرو
     .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = خوبصورت پرنٹ سورس
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -198,3 +227,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = نظر انداز کرو
+    .accesskey = I
+debugger-source-tree-ignore-in-group =
+    .label = ایں گروپ وِچ فائلاں کوں نظر انداز کرو۔
+    .accesskey = i
+debugger-source-tree-unignore-in-group =
+    .label = ایں گروپ وِچ فائلاں کوں نظر انداز کرو
+    .accesskey = u
+debugger-source-tree-ignore-outside-group =
+    .label = ایں گروپ کنوں ٻاہر دیاں فائلاں کوں نظر انداز کرو۔
+    .accesskey = o
+debugger-source-tree-unignore-outside-group =
+    .label = ایں گروپ کنوں ٻاہر دیاں فائلاں کوں نظر انداز کرو۔
+    .accesskey = o
+debugger-source-tree-ignore-in-directory =
+    .label = ایں ڈائریکٹری وِچ فائلاں کوں نظر انداز کرو۔
+    .accesskey = i
+debugger-source-tree-unignore-in-directory =
+    .label = ایں ڈائریکٹری وِچ فائلاں کوں نظر انداز کرو۔
+    .accesskey = u
+debugger-source-tree-ignore-outside-directory =
+    .label = ایں ڈائریکٹری کنوں ٻاہر دیاں فائلاں کوں نظر انداز کرو۔
+    .accesskey = o
+debugger-source-tree-unignore-outside-directory =
+    .label = ایں ڈائریکٹری کنوں ٻاہر دیاں فائلاں کوں نظر انداز کرو۔
+    .accesskey = o
