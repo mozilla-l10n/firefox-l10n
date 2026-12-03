@@ -1451,6 +1451,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = In
     .tooltiptext = In trang này… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = In
+    .tooltiptext = In trang này…
 navbar-home =
     .label = Trang chủ
     .tooltiptext = { -brand-short-name } Trang Chủ
