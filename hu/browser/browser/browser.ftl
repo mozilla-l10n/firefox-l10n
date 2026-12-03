@@ -1147,6 +1147,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Kép a képben megnyitása ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Kép a képben bezárása ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Kép a képben megnyitása
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Kép a képben bezárása
 picture-in-picture-panel-header = Kép a képben
 picture-in-picture-panel-headline = A weboldal nem ajánlja a Kép a képben módot
 picture-in-picture-panel-body = Előfordulhat, hogy a videók nem a fejlesztő által kívánt módon jelennek meg, ha a Kép a képben funkció engedélyezett.
