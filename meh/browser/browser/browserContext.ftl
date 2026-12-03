@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Sniko iin página ({ $shortcut })
 toolbar-button-back-3 =
     .label = Ichi yata
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Sniko iin página
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -103,6 +107,9 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = Nachu'un tuku
+
+## Account toolbar Button
+
 
 ## Save Page
 
@@ -275,6 +282,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = Ni´i contraseña nchuva'a
     .accesskey = g
+
+##
+
 main-context-menu-link-send-to-device =
     .label = Chu´un íchi enlace nuu ka̱a̱-nu
     .accesskey = d
