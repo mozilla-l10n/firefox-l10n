@@ -187,6 +187,8 @@ urlbar-star-add-bookmark =
 # about:keyboard.
 urlbar-star-edit-bookmark-without-shortcut =
     .tooltiptext = এই বুকমার্কটি সম্পাদনা করুন
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = এই পাতাটি বুকমার্ক করুন
 
 ## URLbar context menu
 
