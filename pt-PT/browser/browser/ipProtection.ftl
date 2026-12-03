@@ -155,6 +155,9 @@ site-rules-description-inclusion = A VPN está ativada para este site
 # Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
 site-rules-status-on-elsewhere = A VPN está ativada para outros sites
     .aria-label = A VPN está ativada para outros sites
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = A VPN está desativada para outros sites
+    .aria-label = A VPN está desativada para outros sites
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")

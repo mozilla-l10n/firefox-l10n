@@ -572,6 +572,8 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Uma janela de navegador a mostrar separadores como pequenos ícones ao longo do lado do ecrã, numa barra lateral minimizada.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = A IA é sempre uma escolha sua
 
 ## Smart window switcher callout
 

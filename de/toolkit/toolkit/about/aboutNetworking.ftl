@@ -51,6 +51,18 @@ about-networking-ssl-tokens-partition-key = Partition-Schlüssel
 about-networking-ssl-tokens-tokens-column = Token
 about-networking-ssl-tokens-expires = Gültig bis
 about-networking-ssl-tokens-certificate = Zertifikat
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } Token
+       *[other] { $count } Tokens
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } B ({ $saved }% gespart)
+    .title = Tokens: { $tokenLength } B. Kodiert: { $decompressedLength } → { $compressedLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -111,6 +123,56 @@ about-networking-networkid = Netzwerk-ID
 about-networking-networkid-id = Netzwerk-ID
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Diese Seite wurde nach <a data-l10n-name="about-logging-url">about:logging</a> verschoben.
+about-networking-ssl-tokens-show-expired =
+    .label = Abgelaufene Tokens anzeigen
+about-networking-ssl-tokens-expand-tokens =
+    .label = Alle Tokens einblenden
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = Token
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Protokoll
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Komprimierung
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Keine
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Unbekannt
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = Nicht dekodiert
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = Zertifikate
+about-networking-ssl-tokens-cert-issuer = Aussteller
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = Gültig bis
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Verwendungen
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Größe
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = Tokens
+about-networking-ssl-tokens-summary-compression-term = Komprimiert
+# $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
+# $compressedLength (Number) - Total compressed size in bytes across all tokens
+about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-summary-compression-saved = { $saved } % eingespart
+about-networking-ssl-tokens-summary-certs-term = Zertifikate
+# Each certificate is stored once, however many tokens use it.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by the stored certificates, in bytes
+about-networking-ssl-tokens-summary-certs-stored = { $count } Zertifikate gespeichert ({ $bytes } B)
 
 ## Link is intended as "network link"
 

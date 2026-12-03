@@ -311,6 +311,18 @@ containers-delete-alert-msg-with-tabs =
     }
 containers-delete-alert-msg = { -brand-short-name } löscht die Cookies und Websitedaten dieser Tab-Umgebung. Sie werden von den Websites abgemeldet, die Sie darin genutzt haben.
 containers-delete-alert-ok-button = Löschen
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Die Surf-Chronik dieser Tab-Umgebung wird außerhalb von Tab-Umgebungen gehalten, es sei denn, Sie löschen sie.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Auch Browser-Chronik aus dieser Tab-Umgebung ({ $pageCount }-Seite) löschen
+       *[other] Auch Browser-Chronik aus dieser Tab-Umgebung ({ $pageCount } Seiten) löschen
+    }
 containers-remove-alert-title = Diese Umgebung löschen?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

@@ -158,6 +158,7 @@ perftools-presets-web-developer-description = Empfohlene Voreinstellung für das
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = Empfohlene Voreinstellung für die Leistungsanalyse von { -brand-shorter-name }.
 perftools-presets-benchmark-label = Benchmark
+perftools-presets-benchmark-description = Voreinstellung zur Analyse der Leistung von { -brand-shorter-name } in Benchmarks wie Speedometer bei geringer Zusatzbelastung.
 perftools-presets-graphics-label = Grafik
 perftools-presets-graphics-description = Voreinstellung zur Untersuchung von Grafikproblemen in { -brand-shorter-name }.
 perftools-presets-media-label = Medien
