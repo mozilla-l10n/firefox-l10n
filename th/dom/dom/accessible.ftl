@@ -13,13 +13,22 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = ส่วนหลัก
+a11y-landmark-navigation = การนำทาง
+a11y-landmark-search = ค้นหา
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = เนื้อหา HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = แอปพลิเคชัน
 # The role description for a tab button.
 a11y-role-tab = แท็บ
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = คำ
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = คำนิยาม
 
 ## Values reported to accessibility clients.
 
