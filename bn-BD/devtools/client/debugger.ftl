@@ -31,9 +31,15 @@
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = ক্লিপবোর্ডে অনুলিপি করুন
+    .accesskey = C
 debugger-editor-add-watch-expression =
     .label = পর্যবেক্ষণ অভিব্যাক্তি যোগ করুন
     .accesskey = e
+debugger-editor-evaluate-in-console =
+    .label = কনসোলে নির্ণয় করুন
+    .accesskey = v
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -69,6 +75,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-set-directory-root =
+    .label = ডাইরেক্টরি রুট সেট করুন
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = ডাইরেক্টরি রুট অপসারণ
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
