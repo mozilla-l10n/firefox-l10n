@@ -153,6 +153,16 @@ about-networking-ssl-tokens-summary-compression-term = I ngjeshu
 # $compressedLength (Number) - Total compressed size in bytes across all tokens
 about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
 about-networking-ssl-tokens-summary-certs-term = Dëshmi
+# $references (Number) - Number of times tokens use a stored certificate
+about-networking-ssl-tokens-summary-certs-references =
+    { $references ->
+        [one] { $references } referencë
+       *[other] { $references } referenca
+    }
+about-networking-ssl-tokens-summary-capacity-term = Fshehtinë
+# $used (Number) - Cache size currently in use, in kilobytes
+# $capacity (Number) - Total cache capacity, in kilobytes
+about-networking-ssl-tokens-summary-capacity-used = { $used } / { $capacity } KB
 
 ## Link is intended as "network link"
 

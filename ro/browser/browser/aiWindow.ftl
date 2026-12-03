@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = Conversații recente
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Filă nouă
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Deschide într-o { -smart-window-brand-name } nouă
+    .accesskey = S
 
 ## Smart Window Toggle Button
 
@@ -121,10 +124,25 @@ aiwindow-input-model-select-button-label-fast = Rapid
 aiwindow-input-model-select-button-label-allpurpose = Flexibil
 aiwindow-input-model-select-button-label-personal = Personal
 aiwindow-input-model-select-button-label-custom = Personalizat
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Auto
 aiwindow-input-model-select-default-badge =
     .label = Implicit
     .title = Modelul implicit selectat
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Recomandat
+    .title = Modelul recomandat
 aiwindow-input-model-select-settings-link = Setări model
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } alege cel mai bun model pentru sarcină
+aiwindow-input-model-select-fast-description = Răspunsuri rapide când te grăbești
+aiwindow-input-model-select-flexible-description = Gata pentru o varietate de sarcini
+aiwindow-input-model-select-personal-description = Bun pentru conversații și navigare în mai multe limbi
 
 ## Firstrun memories onboarding
 
@@ -397,3 +415,12 @@ smartwindow-onboarding-default-window =
     .label = Începe în { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Salvează și continuă
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Completează din surse
+ai-smart-form-fill-autocomplete-loading = Se încarcă
