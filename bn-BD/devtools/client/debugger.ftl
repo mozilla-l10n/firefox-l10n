@@ -14,6 +14,42 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = অপসারণ
+    .accesskey = R
+debugger-breakpoint-remove-all =
+    .label = সব অপসারণ
+    .accesskey = a
+debugger-breakpoint-remove-others =
+    .label = অন্যদের অপসারণ করুন
+    .accesskey = h
+debugger-breakpoint-enable =
+    .label = সক্রিয়
+    .accesskey = E
+debugger-breakpoint-enable-all =
+    .label = সব সক্রিয় করুন
+    .accesskey = b
+debugger-breakpoint-enable-others =
+    .label = অন্যদের সক্রিয় করুন
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = নিষ্ক্রিয়
+    .accesskey = D
+debugger-breakpoint-disable-all =
+    .label = সব নিষ্ক্রিয় করুন
+    .accesskey = k
+debugger-breakpoint-disable-others =
+    .label = অন্যদের নিষ্ক্রিয় করুন
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = শর্ত মুছে দিন
+    .accesskey = c
+debugger-breakpoint-add-condition =
+    .label = শর্ত যোগ করুন
+    .accesskey = c
+debugger-breakpoint-edit-condition =
+    .label = শর্ত সম্পাদনা করুন
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
@@ -23,6 +59,22 @@
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = ব্রেকপয়েন্ট যোগ
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = ব্রেকপয়েন্ট অপসারণ করুন
+    .accesskey = B
+debugger-editor-enable-breakpoint =
+    .label = ব্রেকপয়েন্ট সক্রিয় করুন
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = ব্রেকপয়েন্ট নিষ্ক্রিয় করুন
+    .accesskey = D
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = এখান থেকে অব্যাহত রাখুন
+    .accesskey = H
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -34,6 +86,12 @@
 debugger-editor-copy-to-clipboard =
     .label = ক্লিপবোর্ডে অনুলিপি করুন
     .accesskey = C
+debugger-editor-jump-to-generated-location =
+    .label = উৎপাদিত অবস্থানে যাও
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = আসল অবস্থানে যাও
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = পর্যবেক্ষণ অভিব্যাক্তি যোগ করুন
     .accesskey = e
@@ -44,10 +102,16 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = সোর্স Url অনুলিপি
+    .accesskey = s
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = বৃক্ষ আকারে প্রকাশ করুন
     .accesskey = r
+debugger-download-file =
+    .label = ফাইল ডাউনলোড করুন
+    .accesskey = d
 
 ## Context menu of a source tab.
 
