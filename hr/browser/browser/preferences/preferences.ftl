@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> kontrolira kako se { -brand-short-name } povezuje na internet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> kontrolira tvoje postavke DNS-a preko HTTPS-a.
 
 ## Preferences UI Search Results
 
@@ -297,6 +300,10 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Ostavi aktivirano
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Izbrisati kontejner { $name }?
 containers-delete-alert-ok-button = Izbriši
 containers-remove-alert-title = Ukloniti ovaj kontejner?
 # Variables:

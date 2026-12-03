@@ -247,6 +247,9 @@ newtab-privacy-message-milestone-week-cta = Pogledaj zaštite
 newtab-privacy-message-milestone-month-cta = Pogledaj zaštite
 newtab-privacy-message-milestone-year-cta = Pogledaj zaštite
 newtab-privacy-message-milestone-total-cta = Pogledaj zaštite
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Manji broj programa za praćenje znači više privatnosti.
 newtab-privacy-message-daily-cap-cta = Pogledaj zaštite
 # Variables:
 #   $count (number) - Consecutive days the user has had trackers blocked

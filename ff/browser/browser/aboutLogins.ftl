@@ -124,3 +124,9 @@ about-logins-vulnerable-alert-learn-more-link = Ɓeydu humpito
 about-logins-error-message-duplicate-login-with-link = Naatol ngam { $loginTitle } e ndee innde kuutoro ina woodi kisa.  <a data-l10n-name="duplicate-link"> Yah to naatol goodngol ngol?</a>
 # This is a generic error message.
 about-logins-error-message-default = Juumre waɗii tuma etagol danndude ndee finnde.
+
+##
+## Variables:
+##  $count (number) - The number of affected elements
+
+about-logins-import-dialog-error-cancel = Haaytu

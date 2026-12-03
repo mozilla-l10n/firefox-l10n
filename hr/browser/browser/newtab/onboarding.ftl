@@ -552,11 +552,27 @@ onboarding-refresh-fro-tab-layout-title = Odaberi novi raspored kartica
 onboarding-refresh-tab-layout-top = Na vrhu
 onboarding-refresh-tab-layout-side = Sa strane
 onboarding-refresh-tab-layout-minimal = Minimalno
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = Umjetna inteligencija je uvijek tvoj izbor
+onboarding-refresh-ai-killswitch-use-label = Koristi funkcije umjetne inteligencije { -brand-short-name(case: "gen") }
+onboarding-refresh-ai-killswitch-use-body = Ugrađeni prijevodi, pomoć pri organiziranju kartica i još više.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Ugrađeni prijevodi, pomoć pri organiziranju kartica i još više.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Ugrađeni prijevodi, pomoć pri organiziranju kartica i još više.
+onboarding-refresh-ai-killswitch-block-label = Blokiraj funkcije umjetne inteligencije { -brand-short-name(case: "gen") }
+onboarding-refresh-ai-killswitch-block-body = Skriva funkcije umjetne inteligencije i skočne prozore koji ih promoviraju.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Skriva funkcije umjetne inteligencije i skočne prozore koji ih promoviraju.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Skriva funkcije umjetne inteligencije i skočne prozore koji ih promoviraju.
+onboarding-refresh-ai-killswitch-block-notice = Kontrole umjetne inteligencije ne utječu na rezultate Google pretrage ili funkcije umjetne inteligencije na web-stranicama koje posjećuješ.
 onboarding-refresh-ai-killswitch-block-notice-link = Saznaj više detalja
 onboarding-refresh-primary-button-save-start = Spremi i počni pregledavati
 
 ## Model choice screen
 
+onboarding-refresh-model-choice-title = Odaberi model za umjetnu inteligenciju u bočnoj traci
 onboarding-refresh-dont-use-model-choice = Nemoj koristiti umjetnu inteligenciju u bočnoj traci { -brand-short-name(case: "gen") }
 
 ## Smart Window ToU modal
