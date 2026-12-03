@@ -20,12 +20,18 @@ a11y-action-collapse = Fneẓ
 a11y-action-expand = Snefli
 a11y-action-activate = Rmed
 a11y-action-cycle = Cycle
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = Sit ɣef ujaddiw
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = aɣarrac
+a11y-landmark-complementary = asemmadan
 a11y-landmark-content-info =
     { PLATFORM() ->
         [macos] agbur
@@ -38,8 +44,18 @@ a11y-landmark-search = anadi
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = Agbur HTML
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = asnas
+# The role description for a tab button.
+a11y-role-tab = iccer
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = awal
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = tabadut
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = urti n unadi
 # Exposed as the title (AXTitle) of date pickers, not as a role description.
 a11y-role-date-field = ifukk wazemz
 a11y-role-alert = alɣu
@@ -69,3 +85,8 @@ a11y-role-summary = agzul
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% azewwaɣ { $green }% azegzaw { $blue }% amidadi
