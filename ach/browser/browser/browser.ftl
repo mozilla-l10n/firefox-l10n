@@ -80,6 +80,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Ket alama buk i pot buk man ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Yub alama buk man
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Ket alama buk i pot buk man
 
 ## URLbar context menu
 
