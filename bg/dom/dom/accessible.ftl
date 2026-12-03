@@ -38,6 +38,25 @@ a11y-role-alert-dialog = предупредителен диалог
 a11y-role-dialog = диалогов прозорец
 a11y-role-article = статия
 a11y-role-document = документ
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = фигура
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = заглавие
+a11y-role-log = журнал
+a11y-role-marquee = бягащ ред
+a11y-role-math = математика
+a11y-role-note = бележка
+a11y-role-status = състояние на приложение
+a11y-role-timer = хронометър
+a11y-role-tooltip = подсказка
+a11y-role-separator = разделител
+a11y-role-tab-panel = лента с раздели
+# The role description for the HTML mark element.
+a11y-role-highlight = осветяване
+# The role description for the HTML details element.
+a11y-role-details = подробности
+# The role description for the HTML summary element.
+a11y-role-summary = обобщение
 
 ## Values reported to accessibility clients.
 
