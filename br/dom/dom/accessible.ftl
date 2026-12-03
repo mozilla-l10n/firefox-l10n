@@ -7,12 +7,26 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Lammat
+a11y-action-press = Pouezañ
+a11y-action-check = Gwiriañ
+a11y-action-uncheck = Digevaskañ
+a11y-action-select = Diuzañ
+a11y-action-open = Digeriñ
+a11y-action-close = Serriñ
+a11y-action-switch = Trec'haoliñ
+a11y-action-click = Klikañ
+a11y-action-collapse = Bihanaat
+a11y-action-expand = Astenn
+a11y-action-activate = Gweredekaat
+a11y-action-cycle = Kelc'hiad
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-region = bro
 a11y-landmark-main = pennañ
 a11y-landmark-navigation = merdeiñ
 a11y-landmark-search = klask
