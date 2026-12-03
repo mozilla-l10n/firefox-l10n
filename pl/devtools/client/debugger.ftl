@@ -14,12 +14,54 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Usuń
+    .accesskey = U
+debugger-breakpoint-remove-all =
+    .label = Usuń wszystkie
+    .accesskey = i
+debugger-breakpoint-remove-others =
+    .label = Usuń pozostałe
+    .accesskey = s
+debugger-breakpoint-enable =
+    .label = Włącz
+    .accesskey = W
+debugger-breakpoint-enable-all =
+    .label = Włącz wszystkie
+    .accesskey = k
+debugger-breakpoint-enable-others =
+    .label = Włącz pozostałe
+    .accesskey = e
+debugger-breakpoint-disable =
+    .label = Wyłącz
+    .accesskey = z
+debugger-breakpoint-disable-all =
+    .label = Wyłącz wszystkie
+    .accesskey = t
+debugger-breakpoint-disable-others =
+    .label = Wyłącz pozostałe
+    .accesskey = c
+debugger-breakpoint-remove-condition =
+    .label = Usuń warunek
+    .accesskey = a
+debugger-breakpoint-add-condition =
+    .label = Dodaj warunek
+    .accesskey = D
+debugger-breakpoint-edit-condition =
+    .label = Edytuj warunek
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Wstrzymaj tutaj
+    .accesskey = W
+debugger-never-pause-here =
+    .label = Nigdy tu nie wstrzymuj
+    .accesskey = N
 debugger-add-log-point =
     .label = Dodaj dziennik
     .accesskey = D
@@ -50,6 +92,15 @@ debugger-editor-enable-breakpoint =
 debugger-editor-disable-breakpoint =
     .label = Wyłącz punkt wstrzymania
     .accesskey = W
+debugger-editor-remove-breakpoints-on-line =
+    .label = Usuń punkty wstrzymania na wierszu
+    .accesskey = U
+debugger-editor-enable-breakpoints-on-line =
+    .label = Włącz punkty wstrzymania na wierszu
+    .accesskey = W
+debugger-editor-disable-breakpoints-on-line =
+    .label = Wyłącz punkty wstrzymania na wierszu
+    .accesskey = c
 # Resume execution until it reaches the line.
 debugger-editor-continue-to-here =
     .label = Kontynuuj do tego miejsca
@@ -76,6 +127,12 @@ debugger-editor-ignore-lines =
     .accesskey = I
 debugger-editor-unignore-lines =
     .label = Przestań ignorować wiersze
+    .accesskey = P
+debugger-editor-jump-to-generated-location =
+    .label = Przejdź do położenia w generowanym źródle
+    .accesskey = P
+debugger-editor-jump-to-original-location =
+    .label = Przejdź do położenia w oryginalnym źródle
     .accesskey = P
 debugger-editor-add-watch-expression =
     .label = Dodaj wyrażenie do obserwowania
@@ -109,6 +166,15 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Wyświetl w drzewie
     .accesskey = d
+debugger-ignore-source =
+    .label = Ignoruj źródło
+    .accesskey = I
+debugger-unignore-source =
+    .label = Przestań ignorować źródło
+    .accesskey = P
+debugger-download-file =
+    .label = Pobierz plik
+    .accesskey = P
 
 ## Context menu of a source tab.
 
@@ -124,6 +190,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Zamknij wszystkie karty
     .accesskey = w
+debugger-tab-unignore-source =
+    .label = Przestań ignorować źródło
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = Popraw czytelność źródła
