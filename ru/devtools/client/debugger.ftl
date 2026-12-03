@@ -49,6 +49,9 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Не игнорировать строки
     .accesskey = е
+debugger-editor-add-watch-expression =
+    .label = Добавить выражение для отслеживания
+    .accesskey = а
 debugger-editor-evaluate-in-console =
     .label = Выполнить в консоли
     .accesskey = В
@@ -72,6 +75,12 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Показать в дереве
     .accesskey = а
+debugger-ignore-source =
+    .label = Игнорировать исходник
+    .accesskey = н
+debugger-unignore-source =
+    .label = Перестать игнорировать исходник
+    .accesskey = е
 
 ## Context menu of a source tab.
 
@@ -87,6 +96,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Закрыть все вкладки
     .accesskey = е
+debugger-tab-unignore-source =
+    .label = Перестать игнорировать исходник
+    .accesskey = н
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = «Красивая» печать исходников
