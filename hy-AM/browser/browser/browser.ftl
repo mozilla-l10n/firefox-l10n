@@ -1091,6 +1091,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Բացեք Նկարը նկարում ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Փակել Նկարը նկարում ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Բացեք Նկարը նկարում
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Փակել Նկարը նկարում
 picture-in-picture-panel-header = Նկարը նկարում
 picture-in-picture-panel-headline = Այս կայքը խորհուրդ չի տալիս «Նկարը նկարում»:
 picture-in-picture-panel-body = Տեսանյութերը կարող են չցուցադրվել այնպես, ինչպես մշակողը նախատեսել է, մինչ «Նկարը նկարում» միացված է:
