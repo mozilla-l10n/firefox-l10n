@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Rigels net mear negearje
     .accesskey = m
+debugger-editor-jump-to-generated-location =
+    .label = Ljep nei generearre-lokaasje
+    .accesskey = s
+debugger-editor-jump-to-original-location =
+    .label = Ljep nei orizjineel-lokaasje
+    .accesskey = s
 debugger-editor-add-watch-expression =
     .label = Kontrôle-ekspresje tafoegje
     .accesskey = e
@@ -166,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Boarne net mear negearje
     .accesskey = a
+debugger-download-file =
+    .label = Bestân downloade
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -202,6 +211,12 @@ debugger-source-tree-add-override =
 debugger-source-tree-remove-override =
     .label = Scriptoerskriuwing fuortsmite
     .accesskey = o
+debugger-source-tree-collapse-all =
+    .label = Alles ynklappe
+    .accesskey = A
+debugger-source-tree-expand-all =
+    .label = Alles útklappe
+    .accesskey = A
 debugger-source-tree-set-directory-root =
     .label = Ynstelle as haadmap
     .accesskey = h
