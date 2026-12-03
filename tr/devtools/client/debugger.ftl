@@ -62,9 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Burada asla duraklama
     .accesskey = B
+debugger-add-log-point =
+    .label = Log ekle
+    .accesskey = l
+debugger-edit-log-point =
+    .label = Log’u düzenle
+    .accesskey = E
+debugger-remove-log-point =
+    .label = Log’u sil
+    .accesskey = O
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Kesme noktası ekle
+    .accesskey = n
+debugger-editor-remove-breakpoint =
+    .label = Kesme noktasını kaldır
+    .accesskey = n
+debugger-editor-add-condition =
+    .label = Koşul ekle
+    .accesskey = o
+debugger-editor-edit-condition =
+    .label = Koşulu düzenle
+    .accesskey = o
+debugger-editor-enable-breakpoint =
+    .label = Kesme noktasını etkinleştir
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Kesme noktasını devre dışı bırak
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = Satırdaki kesme noktalarını kaldır
     .accesskey = S
@@ -74,6 +101,16 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Satırdaki kesme noktalarını devre dışı bırak
     .accesskey = K
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Buradan devam et
+    .accesskey = B
+debugger-editor-ignore-line =
+    .label = Satırı yok say
+    .accesskey = o
+debugger-editor-unignore-line =
+    .label = Satırı yok sayma
+    .accesskey = o
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,10 +119,22 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-evaluate-in-console =
+    .label = Konsolda değerlendir
+    .accesskey = K
+debugger-editor-show-inline-preview =
+    .label = Satır içi ön izlemeyi göster
+    .accesskey = S
+debugger-editor-hide-inline-preview =
+    .label = Satır içi ön izlemeyi gizle
+    .accesskey = S
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Kaynak metni kopyala
+    .accesskey = y
 
 ## Context menu of a source tab.
 
@@ -97,7 +146,46 @@ debugger-editor-disable-breakpoints-on-line =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Betiği geçersiz kıl
+    .accesskey = B
+debugger-source-tree-remove-override =
+    .label = Betiği geçersiz kılmayı kaldır
+    .accesskey = B
+debugger-source-tree-collapse-all =
+    .label = Tümünü daralt
+    .accesskey = T
+debugger-source-tree-expand-all =
+    .label = Tümünü genişlet
+    .accesskey = T
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Yok say
+    .accesskey = Y
+debugger-source-tree-ignore-in-group =
+    .label = Bu gruptaki dosyaları yok say
+    .accesskey = B
+debugger-source-tree-unignore-in-group =
+    .label = Bu gruptaki dosyaları yok sayma
+    .accesskey = B
+debugger-source-tree-ignore-outside-group =
+    .label = Bu grubun dışındaki dosyaları yok say
+    .accesskey = B
+debugger-source-tree-unignore-outside-group =
+    .label = Bu grubun dışındaki dosyaları yok sayma
+    .accesskey = B
+debugger-source-tree-ignore-in-directory =
+    .label = Bu klasördeki dosyaları yok say
+    .accesskey = B
+debugger-source-tree-unignore-in-directory =
+    .label = Bu klasördeki dosyaları yok sayma
+    .accesskey = B
+debugger-source-tree-ignore-outside-directory =
+    .label = Bu klasörün dışındaki dosyaları yok say
+    .accesskey = B
+debugger-source-tree-unignore-outside-directory =
+    .label = Bu klasörün dışındaki dosyaları yok sayma
+    .accesskey = B
