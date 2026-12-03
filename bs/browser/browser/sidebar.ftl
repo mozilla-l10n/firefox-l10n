@@ -71,6 +71,27 @@ sidebar-context-menu-manage-extension =
     .label = Upravljaj ekstenzijom
 sidebar-context-menu-report-extension =
     .label = Prijavi ekstenziju
+sidebar-context-menu-open-in-tab2 =
+    .label = Otvori u novom tabu
+    .accesskey = O
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Otvori u tabu Novi kontejner
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Otvori u novom prozoru
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = Otvori u novom privatnom prozoru
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = Obriši sve podatke za web stranicu…
+    .accesskey = O
+sidebar-context-menu-bookmark-tab2 =
+    .label = Tab sa zabilješkama…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = Kopiraj link
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = Otvori u novom tabu
 sidebar-context-menu-open-in-container-tab =
@@ -93,6 +114,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Prilagodi bočnu traku
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Zatvori tab na { $deviceName }
+    .accesskey = Z
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Zatvori tab na { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -108,6 +134,27 @@ sidebar-history-context-menu-bookmark-page =
     .label = Zabilježi stranicu…
 sidebar-history-context-menu-delete-pages =
     .label = Izbriši stranice iz historije
+sidebar-history-context-menu-delete-page-3 =
+    .label = Izbriši stranicu iz historije
+    .accesskey = z
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Zabilježi stranicu…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = Izbriši stranice iz historije
+    .accesskey = z
+
+## Labels for sidebar bookmarks context menu items
+
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -167,6 +214,9 @@ sidebar-menu-cpm-header =
     .heading = Lozinke
 sidebar-panel-header-close-button =
     .tooltiptext = Zatvori
+
+## Labels for sidebar bookmarks panel folder names.
+
 
 ## Titles for sidebar menu panels.
 
