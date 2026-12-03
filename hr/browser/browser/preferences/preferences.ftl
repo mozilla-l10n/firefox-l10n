@@ -157,6 +157,9 @@ extension-controlling-password-saving-noicon = <strong>{ $name }</strong> kontro
 # This string is shown to notify the user that Container Tabs
 # are being enabled by an extension.
 extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> zahtijeva kontejnerske kartice.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> kontrolira ovu postavku.
 
 ## Preferences UI Search Results
 
