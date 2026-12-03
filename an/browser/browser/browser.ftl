@@ -662,6 +662,11 @@ navbar-downloads =
 navbar-print =
     .label = Imprentar
     .tooltiptext = Imprente ista pachina... ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Imprentar
+    .tooltiptext = Imprente ista pachina...
 navbar-home =
     .label = Inicio
     .tooltiptext = Pachina d'inicio de { -brand-short-name }
