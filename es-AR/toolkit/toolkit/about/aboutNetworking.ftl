@@ -51,6 +51,18 @@ about-networking-ssl-tokens-partition-key = Clave de partición
 about-networking-ssl-tokens-tokens-column = Tokens
 about-networking-ssl-tokens-expires = Expira
 about-networking-ssl-tokens-certificate = Certificado
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } token
+       *[other] { $count } tokens
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } B ({ $saved }% ahorrado)
+    .title = Tokens: { $tokenLength } B. Codificado: { $decompressedLength } → { $compressedLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -111,6 +123,113 @@ about-networking-networkid = Identificación de red
 about-networking-networkid-id = Identificación de red
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Esta página se movió a <a data-l10n-name="about-logging-url">about:logging</a>.
+about-networking-ssl-tokens-show-expired =
+    .label = Mostrar tokens expirados
+about-networking-ssl-tokens-expand-tokens =
+    .label = Expandir todos los tokens
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = Token
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Protocolo
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Compresión
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Ninguno
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Desconocido
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = No decodificado
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = Certificados
+about-networking-ssl-tokens-cert-subject = Asunto
+about-networking-ssl-tokens-cert-issuer = Emisor
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = No después
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Referencias
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Tamaño
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = Tokens
+about-networking-ssl-tokens-summary-compression-term = Comprimido
+# $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
+# $compressedLength (Number) - Total compressed size in bytes across all tokens
+about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-summary-compression-saved = { $saved }% ahorrado
+about-networking-ssl-tokens-summary-certs-term = Certificados
+# Each certificate is stored once, however many tokens use it.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by the stored certificates, in bytes
+about-networking-ssl-tokens-summary-certs-stored = { $count } almacenados ({ $bytes } B)
+# $references (Number) - Number of times tokens use a stored certificate
+about-networking-ssl-tokens-summary-certs-references =
+    { $references ->
+        [one] { $references } referencia
+       *[other] { $references } referencias
+    }
+about-networking-ssl-tokens-summary-capacity-term = Caché
+# $used (Number) - Cache size currently in use, in kilobytes
+# $capacity (Number) - Total cache capacity, in kilobytes
+about-networking-ssl-tokens-summary-capacity-used = { $used } / { $capacity } KB
+# $percent (Number) - Percentage of the cache capacity currently in use
+about-networking-ssl-tokens-summary-capacity-percent = { $percent }% usado
+
+## Legend and tooltips of the cache capacity bar. Each certificate is stored
+## once, however many tokens use it, so the tokens' cache space excludes their
+## certificates. In the legend, "@" joins a number of items and the cache space
+## they take.
+
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-protocol = { $protocol }: { $count } @ { $size } KB
+# $count (Number) - Number of unexpired tokens of any other or no protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-other = Otros tokens: { $count } @ { $size } KB
+# $count (Number) - Number of stored certificates
+# $size (Number) - Cache space taken by the stored certificates, in kilobytes
+about-networking-ssl-tokens-capacity-certs = Certificados: { $count } @ { $size } KB
+# $count (Number) - Number of expired tokens
+# $size (Number) - Cache space taken by expired tokens, in kilobytes
+about-networking-ssl-tokens-capacity-expired = Expirados: { $count } @ { $size } KB
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of one protocol.
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-protocol-details =
+    .title = Tokens de { $protocol } no expirados: { $count }, { $bytes } B ({ $percent }% de la capacidad)
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of any other or no protocol.
+# $count (Number) - Number of those unexpired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-other-details =
+    .title = Otros tokens no expirados: { $count }, { $bytes } B ({ $percent }% de la capacidad)
+# Tooltip on the cache capacity bar's certificates segment.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by those certificates, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-certs-details =
+    .title = Certificados: { $count }, { $bytes } B ({ $percent }% de la capacidad)
+# Tooltip on the cache capacity bar's expired tokens segment.
+# $count (Number) - Number of expired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-expired-details =
+    .title = Tokens expirados: { $count }, { $bytes } B ({ $percent }% de la capacidad)
 
 ## Link is intended as "network link"
 

@@ -575,6 +575,25 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Una ventana del navegador que muestra las pestañas como pequeños iconos a lo largo del costado de la pantalla, en una barra lateral minimizada.
+onboarding-refresh-ai-killswitch-use-label = Usar las funciones de IA de { -brand-short-name }
+onboarding-refresh-ai-killswitch-use-body = Traducciones integradas, ayuda para organizar las pestañas y más.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Traducciones integradas, ayuda para organizar las pestañas y más.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Traducciones integradas, ayuda para organizar las pestañas y más.
+onboarding-refresh-ai-killswitch-block-label = Bloquear las funciones de IA de { -brand-short-name }
+onboarding-refresh-ai-killswitch-block-body = Ocultar las funciones de IA y las ventanas emergentes que las promocionan.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Ocultar las funciones de IA y las ventanas emergentes que las promocionan.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Ocultar las funciones de IA y las ventanas emergentes que las promocionan.
+onboarding-refresh-ai-killswitch-block-notice = Los controles de IA no afectan los resultados de búsqueda de Google ni las funciones de IA en los sitios visitados.
+onboarding-refresh-ai-killswitch-block-notice-link = Más detalles
+onboarding-refresh-primary-button-save-start = Guardar y empezar a navegar
+
+## Model choice screen
+
+onboarding-refresh-dont-use-model-choice = No usar IA en la barra lateral de { -brand-short-name }
 
 ## Smart window switcher callout
 
