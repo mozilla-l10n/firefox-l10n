@@ -1149,6 +1149,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Открыть «Картинку в картинке» ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Закрыть «Картинку в картинке» ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Открыть «Картинку в картинке»
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Закрыть «Картинку в картинке»
 picture-in-picture-panel-header = Картинка в картинке
 picture-in-picture-panel-headline = Этот веб-сайт не рекомендует функцию «Картинка в картинке».
 picture-in-picture-panel-body = Видео может отображаться не так, как задумано разработчиком, когда включена функция «Картинка в картинке».
