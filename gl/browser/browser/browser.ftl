@@ -978,6 +978,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Gardar páxina
+    .tooltiptext = Gardar esta páxina
+toolbar-button-open-file-without-shortcut =
+    .label = Abrir ficheiro
+    .tooltiptext = Abrir un ficheiro
 toolbar-button-new-private-window-without-shortcut =
     .label = Nova xanela privada
     .tooltiptext = Abrir unha nova xanela de navegación privada
