@@ -1,0 +1,108 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### These strings are used in the context menus of the Debugger.
+### A condition is an expression that must be true for a breakpoint to pause.
+### A log is a log point, a breakpoint that logs a message to the console
+### instead of pausing.
+### “Ignore” makes the Debugger skip a source or some lines, so that it never
+### pauses in them.
+
+
+## Context menu of a breakpoint in the Breakpoints pane.
+## “Others” refers to all breakpoints except the selected one.
+
+
+## Shared by the breakpoint context menus of the Breakpoints pane and the
+## editor gutter.
+## “Never pause here” is shown for a debugger statement, and makes it stop
+## pausing. “Pause here” makes it pause again.
+
+debugger-add-log-point =
+    .label = لاگ شامل کریں
+    .accesskey = I
+debugger-edit-log-point =
+    .label = لاگ  میں ترمیم کریں
+    .accesskey = t
+debugger-remove-log-point =
+    .label = لاگ ہٹائیں
+    .accesskey = V
+
+## Context menu of the editor gutter, for the clicked line.
+
+debugger-editor-add-breakpoint =
+    .label = توڑ مقام کا اضافہ کریں
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = بریک پوائنٹ ہٹائیں
+    .accesskey = B
+debugger-editor-add-condition =
+    .label = شرط شامل کریں
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = شرط میں تدوین کریں
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = بریک پوائنٹ کو اہل بنائیں
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = بریک پوائنٹ کو نا اہل بنائیں
+    .accesskey = D
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = یہاں جاری رکھیں
+    .accesskey = H
+
+## Context menu of the editor, for the selected text or lines.
+## For sources with a source map, “original” is the source code as written,
+## and “generated” is the code that actually runs in the browser, for example
+## after compiling or minifying it.
+## The inline preview shows the values of variables next to the code while
+## execution is paused.
+
+debugger-editor-jump-to-generated-location =
+    .label = تخلیق کردہ محل وقوع پر جست لگائیں
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = اصل محل وقوع پر جست لگائیں
+    .accesskey = m
+
+## Shared by the context menus of the editor, the source tabs and the Sources
+## pane.
+
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = درخت میں ظاہر کریں
+    .accesskey = r
+debugger-download-file =
+    .label = مسل ڈائونلوڈ کریں
+    .accesskey = d
+
+## Context menu of a source tab.
+
+debugger-tab-close =
+    .label = ٹیب بند کریں
+    .accesskey = c
+debugger-tab-close-others =
+    .label = دیگر بندكریں
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = درست کرنے کے لئے ٹیبز بند کریں
+    .accesskey = e
+debugger-tab-close-all =
+    .label = تمام ٹیب بند کریں
+    .accesskey = a
+
+## Context menu of an item in the Sources pane.
+## A script override replaces the source with a local file.
+## “Collapse all” and “Expand all” apply to the directory and all of its
+## subdirectories.
+## Setting a directory as root makes the Sources pane show only that directory
+## and its contents.
+
+
+## “Ignore” submenu of the Sources pane context menu.
+## A group is a top-level item of the Sources pane, like a thread or a domain.
+
