@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Undur satu halaman ({ $shortcut })
 toolbar-button-back-3 =
     .label = Undur
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Undur satu halaman
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
