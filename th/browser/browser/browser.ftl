@@ -216,6 +216,8 @@ urlbar-star-add-bookmark =
 # about:keyboard.
 urlbar-star-edit-bookmark-without-shortcut =
     .tooltiptext = แก้ไขที่คั่นหน้านี้
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = เพิ่มที่คั่นหน้าสำหรับหน้านี้
 urlbar-split-view-button =
     .aria-label = มุมมองแยก
     .tooltiptext = มุมมองแยก
