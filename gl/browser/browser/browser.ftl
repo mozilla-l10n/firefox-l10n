@@ -978,6 +978,25 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = Nova xanela privada
+    .tooltiptext = Abrir unha nova xanela de navegación privada
+toolbar-button-history-without-shortcut =
+    .label = Historial
+    .tooltiptext = Amosar o historial
+toolbar-button-find-without-shortcut =
+    .label = Atopar
+    .tooltiptext = Atopar nesta páxina
+toolbar-button-developer-without-shortcut =
+    .label = Desenvolvedor
+    .tooltiptext = Abrir as ferramentas de desenvolvemento web
+toolbar-button-zoom-out-without-shortcut =
+    .label = Reducir
+    .tooltiptext = Reducir
+toolbar-button-zoom-reset-without-shortcut-tooltip = Restabelecer nivel de zoom
+toolbar-button-zoom-in-without-shortcut =
+    .label = Ampliar
+    .tooltiptext = Ampliar
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
@@ -1108,6 +1127,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Imprimir
     .tooltiptext = Imprimir esta páxina… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Imprimir
+    .tooltiptext = Imprimir esta páxina…
 navbar-home =
     .label = Inicio
     .tooltiptext = Páxina de inicio de { -brand-short-name }
