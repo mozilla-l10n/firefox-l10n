@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Satırları yok sayma
     .accesskey = m
+debugger-editor-jump-to-generated-location =
+    .label = oluşturuldu konumuna git
+    .accesskey = o
+debugger-editor-jump-to-original-location =
+    .label = orijinal konumuna git
+    .accesskey = o
 debugger-editor-add-watch-expression =
     .label = İzlenecek ifade ekle
     .accesskey = e
@@ -156,18 +162,41 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Kaynak URI’sini kopyala
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Ağaçta göster
+    .accesskey = ö
 debugger-ignore-source =
     .label = Kaynağı yok say
     .accesskey = o
 debugger-unignore-source =
     .label = Kaynağı yok sayma
     .accesskey = m
+debugger-download-file =
+    .label = Dosyayı indir
+    .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Sekmeyi kapat
+    .accesskey = k
+debugger-tab-close-others =
+    .label = Diğerlerini kapat
+    .accesskey = D
+debugger-tab-close-to-end =
+    .label = Sağdaki sekmeleri kapat
+    .accesskey = S
+debugger-tab-close-all =
+    .label = Tüm sekmeleri kapat
+    .accesskey = m
 debugger-tab-unignore-source =
     .label = Kaynağı yok sayma
     .accesskey = o
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Kaynağı güzel yazdır
+    .accesskey = K
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
