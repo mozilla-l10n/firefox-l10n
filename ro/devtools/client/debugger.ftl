@@ -89,6 +89,12 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Copiază textul sursă
+    .accesskey = y
+debugger-copy-source-uri =
+    .label = Copiază URI-ul sursei
+    .accesskey = u
 
 ## Context menu of a source tab.
 
