@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Opne attlatne faner
         }
     .accesskey = a
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Slå på vertikale faner
+    .accesskey = S
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Slå av vertikale faner
+    .accesskey = S
+toolbar-context-customize-sidebar2 =
+    .label = Tilpass sidestolpen
+    .accesskey = T
 toolbar-context-turn-on-vertical-tabs =
     .label = Slå på vertikale faner
 toolbar-context-turn-off-vertical-tabs =
