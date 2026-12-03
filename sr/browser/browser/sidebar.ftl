@@ -95,6 +95,27 @@ sidebar-context-menu-manage-extension =
     .label = Управљај додатком
 sidebar-context-menu-report-extension =
     .label = Пријави додатак
+sidebar-context-menu-open-in-tab2 =
+    .label = Отвори у новом језичку
+    .accesskey = О
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Отвори у новом језичку контејнера
+    .accesskey = О
+sidebar-context-menu-open-in-window2 =
+    .label = Отвори у новом прозору
+    .accesskey = т
+sidebar-context-menu-open-in-private-window2 =
+    .label = Отвори у новом приватном прозору
+    .accesskey = п
+sidebar-context-menu-forget-site2 =
+    .label = Обриши све податке за веб сајт…
+    .accesskey = О
+sidebar-context-menu-bookmark-tab2 =
+    .label = Обележи језичак…
+    .accesskey = б
+sidebar-context-menu-copy-link2 =
+    .label = Копирај везу
+    .accesskey = К
 sidebar-context-menu-open-in-tab =
     .label = Отвори у новом језичку
 sidebar-context-menu-open-in-container-tab =
@@ -117,6 +138,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Прилагоди бочну траку
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Затвори језичак на { $deviceName }
+    .accesskey = З
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Затвори језичак на { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -132,6 +158,15 @@ sidebar-history-context-menu-bookmark-page =
     .label = Додај страницу у обележиваче…
 sidebar-history-context-menu-delete-pages =
     .label = Обриши странице из историјата
+sidebar-history-context-menu-delete-page-3 =
+    .label = Обриши страницу из историјата
+    .accesskey = И
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Додај страницу у обележиваче…
+    .accesskey = Д
+sidebar-history-context-menu-delete-pages2 =
+    .label = Обриши странице из историјата
+    .accesskey = И
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -141,6 +176,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Обриши обележивач
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Обриши
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Уреди обележивач…
+    .accesskey = е
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Обриши обележивач
+    .accesskey = О
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Обриши
+    .accesskey = ш
 
 ## Labels for sidebar open tabs context menu items
 
@@ -148,6 +192,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Затвори језичак
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Затвори језичак
+    .accesskey = З
 
 ## Labels for the open tabs panel options menu
 
@@ -155,6 +204,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Поређај по
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Редослед језичака
+    .accesskey = Р
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Недавно покренуто
+    .accesskey = Н
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Редослед језичака
