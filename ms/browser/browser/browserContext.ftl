@@ -55,6 +55,15 @@ navbar-tooltip-forward-3 =
     .value = Maju satu halaman ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Seterusnya
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Maju satu halaman
+    .aria-label = Seterusnya
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Maju satu halaman
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -357,6 +366,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Sambungkan Peranti un
 main-context-menu-use-saved-password =
     .label = Guna Kata Laluan Tersimpan
     .accesskey = G
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Guna Topeng E-mel { -relay-brand-short-name }
     .accesskey = T
