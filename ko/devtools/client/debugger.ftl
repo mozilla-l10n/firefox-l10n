@@ -62,12 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = 여기서 일시 중지 안 함
     .accesskey = p
+debugger-add-log-point =
+    .label = 로그 추가
+    .accesskey = l
+debugger-edit-log-point =
+    .label = 로그 수정
+    .accesskey = t
 debugger-remove-log-point =
     .label = 로그 삭제
     .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = 중단점 추가
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = 중단점 삭제
+    .accesskey = B
+debugger-editor-add-condition =
+    .label = 조건 추가
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = 조건 수정
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = 중단점 활성화
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = 중단점 비활성화
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = 줄에서 중단점 삭제
     .accesskey = X
@@ -77,6 +101,16 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = 줄에서 중단점 비활성화
     .accesskey = K
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = 여기부터 계속
+    .accesskey = H
+debugger-editor-ignore-line =
+    .label = 줄 무시
+    .accesskey = g
+debugger-editor-unignore-line =
+    .label = 줄 무시 해제
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -85,6 +119,18 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = 클립보드에 복사
+    .accesskey = C
+debugger-editor-ignore-lines =
+    .label = 줄 무시
+    .accesskey = g
+debugger-editor-unignore-lines =
+    .label = 줄 무시 해제
+    .accesskey = n
+debugger-editor-add-watch-expression =
+    .label = 조사식 추가
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = 콘솔에서 실행
     .accesskey = v
@@ -94,6 +140,12 @@ debugger-editor-show-inline-preview =
 debugger-editor-hide-inline-preview =
     .label = 인라인 미리보기 숨기기
     .accesskey = p
+debugger-editor-wrap-lines =
+    .label = 자동 줄 바꿈
+    .accesskey = W
+debugger-editor-unwrap-lines =
+    .label = 자동 줄 바꿈 해제
+    .accesskey = w
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -104,9 +156,38 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = 원본 URI 복사
     .accesskey = s
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = 트리에서 보기
+    .accesskey = r
+debugger-ignore-source =
+    .label = 소스 무시
+    .accesskey = I
+debugger-unignore-source =
+    .label = 소스 무시 해제
+    .accesskey = U
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = 탭 닫기
+    .accesskey = c
+debugger-tab-close-others =
+    .label = 다른 탭 닫기
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = 오른쪽 탭 닫기
+    .accesskey = e
+debugger-tab-close-all =
+    .label = 모든 탭 닫기
+    .accesskey = a
+debugger-tab-unignore-source =
+    .label = 소스 무시 해제
+    .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = 예쁜 출력 소스
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -115,6 +196,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = 스크립트 재정의 추가
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = 스크립트 재정의 제거
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = 모두 접기
     .accesskey = c
@@ -131,3 +218,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = 무시
+    .accesskey = I
+debugger-source-tree-ignore-in-group =
+    .label = 이 그룹의 파일 무시
+    .accesskey = i
+debugger-source-tree-unignore-in-group =
+    .label = 이 그룹의 파일 무시 해제
+    .accesskey = u
+debugger-source-tree-ignore-outside-group =
+    .label = 이 그룹 외부의 파일 무시
+    .accesskey = o
+debugger-source-tree-unignore-outside-group =
+    .label = 이 그룹 외부의 파일 무시 해제
+    .accesskey = o
+debugger-source-tree-ignore-in-directory =
+    .label = 이 디렉터리의 파일 무시
+    .accesskey = i
+debugger-source-tree-unignore-in-directory =
+    .label = 이 디렉터리의 파일 무시 해제
+    .accesskey = u
+debugger-source-tree-ignore-outside-directory =
+    .label = 이 디렉터리 외부의 파일 무시
+    .accesskey = o
+debugger-source-tree-unignore-outside-directory =
+    .label = 이 디렉터리 외부의 파일 무시 해제
+    .accesskey = o
