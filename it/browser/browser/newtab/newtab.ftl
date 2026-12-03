@@ -1065,7 +1065,7 @@ newtab-wallpaper-abstract-purple-green = Sfumatura di luce viola e verde
 newtab-wallpaper-abstract-blue-purple-waves = Forme ondulate blu e viola
 newtab-wallpaper-abstract-black-waves = Forme ondulate nere
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fotografie
 newtab-wallpaper-beach-at-sunrise = Spiaggia all’alba
@@ -1094,6 +1094,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Una volpe sul margine destro, su uno sfondo arancione
 newtab-wallpaper-firefox-colorful-sky = Onde arancioni attraversano un cielo notturno viola
 newtab-wallpaper-firefox-desert-dark = Una volpe seduta in un deserto viola scuro
