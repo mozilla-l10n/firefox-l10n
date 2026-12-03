@@ -53,6 +53,8 @@ a11y-role-tab-panel = penel an ivinelloù
 a11y-role-highlight = sklerijennañ
 # The role description for the HTML details element.
 a11y-role-details = munudoù
+# The role description for the HTML summary element.
+a11y-role-summary = diverradenn
 
 ## Values reported to accessibility clients.
 
