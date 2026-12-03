@@ -21,6 +21,28 @@ a11y-landmark-search = بحث
 
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = تطبيق
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = حقل نص للبحث
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = حقل التأريخ
+a11y-role-alert = تنبيه
+a11y-role-alert-dialog = حوار تنبيه
+a11y-role-dialog = مربع حواري
+a11y-role-article = مقالة
+a11y-role-document = مستند
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = شكل
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = رأس
+a11y-role-log = سِجل
+a11y-role-marquee = منساب
+a11y-role-math = رياضيات
+a11y-role-note = ملاحظة
+a11y-role-status = حالة التطبيق
+a11y-role-timer = مؤقِّت
+a11y-role-tooltip = تلميحة
+a11y-role-separator = فاصل
+a11y-role-tab-panel = لوحة ألسنة
 
 ## Values reported to accessibility clients.
 
