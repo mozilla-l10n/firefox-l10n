@@ -697,6 +697,9 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = i-Save ang Pahina
+    .tooltiptext = i-Save ang pahina na ito
 toolbar-button-open-file-without-shortcut =
     .label = Magbukas ng file
     .tooltiptext = Magbukas ng file
