@@ -41,6 +41,10 @@ a11y-landmark-region = ਖੇਤਰ
 a11y-landmark-main = ਮੁੱਖ
 a11y-landmark-navigation = ਨੇਵੀਗੇਸ਼ਨ
 a11y-landmark-search = ਖੋਜ
+# The role description for a section footer.
+a11y-role-section-footer = ਭਾਗ ਫੁੱਟਰ
+# The role description for a section header.
+a11y-role-section-header = ਭਾਗ ਹੈੱਡਰ
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
