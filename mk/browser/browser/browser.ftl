@@ -625,6 +625,18 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Зачувајте ја страницата
+    .tooltiptext = Зачувајте ја оваа страница
+toolbar-button-open-file-without-shortcut =
+    .label = Отворете датотека
+    .tooltiptext = Отворете датотека
+toolbar-button-new-private-window-without-shortcut =
+    .label = Нов приватен прозорец
+    .tooltiptext = Отворете нов приватен прозорец за прелистување
+toolbar-button-history-without-shortcut =
+    .label = Историја
+    .tooltiptext = Прикажете ја вашата историја
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
