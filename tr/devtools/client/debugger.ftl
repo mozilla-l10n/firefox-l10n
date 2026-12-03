@@ -119,6 +119,9 @@ debugger-editor-unignore-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Panoya kopyala
+    .accesskey = P
 debugger-editor-evaluate-in-console =
     .label = Konsolda değerlendir
     .accesskey = K
@@ -127,6 +130,12 @@ debugger-editor-show-inline-preview =
     .accesskey = S
 debugger-editor-hide-inline-preview =
     .label = Satır içi ön izlemeyi gizle
+    .accesskey = S
+debugger-editor-wrap-lines =
+    .label = Satırları kaydır
+    .accesskey = S
+debugger-editor-unwrap-lines =
+    .label = Satır kaydırmayı durdur
     .accesskey = S
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
