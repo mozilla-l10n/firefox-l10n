@@ -14,18 +14,60 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Noņemt
+    .accesskey = N
+debugger-breakpoint-remove-all =
+    .label = Noņemt visus
+    .accesskey = v
+debugger-breakpoint-remove-others =
+    .label = Noņemt citus
+    .accesskey = t
+debugger-breakpoint-enable =
+    .label = Aktivizēt
+    .accesskey = A
+debugger-breakpoint-enable-all =
+    .label = Aktivizēt visus
+    .accesskey = v
+debugger-breakpoint-enable-others =
+    .label = Aktivizēt citus
+    .accesskey = c
+debugger-breakpoint-disable =
+    .label = Deaktivizēt
+    .accesskey = D
+debugger-breakpoint-disable-all =
+    .label = Deaktivizēt visus
+    .accesskey = k
+debugger-breakpoint-disable-others =
+    .label = Deaktivizēt citus
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = Noņemt nosacījumu
+    .accesskey = n
+debugger-breakpoint-add-condition =
+    .label = Pievienot nosacījumu
+    .accesskey = P
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Apstāties šeit
+    .accesskey = A
+debugger-never-pause-here =
+    .label = Šeit nekad neapstāties
+    .accesskey = Š
 debugger-add-log-point =
     .label = Pievienot žurnāla ierakstu
     .accesskey = i
 debugger-edit-log-point =
     .label = Labot žurnāla ierakstu
     .accesskey = E
+debugger-remove-log-point =
+    .label = Noņemt žurnāla ierakstu
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -45,6 +87,12 @@ debugger-editor-disable-breakpoint =
 debugger-editor-continue-to-here =
     .label = Turpināt līdz šejienei
     .accesskey = T
+debugger-editor-ignore-line =
+    .label = Ignorēt rindu
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Neignorēt rindu
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -56,8 +104,29 @@ debugger-editor-continue-to-here =
 debugger-editor-copy-to-clipboard =
     .label = Kopēt starpliktuvē
     .accesskey = K
+debugger-editor-ignore-lines =
+    .label = Ignorēt rindas
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Neignorēt rindas
+    .accesskey = n
+debugger-editor-add-watch-expression =
+    .label = Pievienot uzraugāmo izteiksmi
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Izpildīt konsolē
+    .accesskey = z
+debugger-editor-show-inline-preview =
+    .label = Rādīt iekļauto priekšskatījumu
+    .accesskey = R
+debugger-editor-hide-inline-preview =
+    .label = Paslēpt iekļauto priekšskatījumu
+    .accesskey = P
+debugger-editor-wrap-lines =
+    .label = Aplauzt rindas
+    .accesskey = A
+debugger-editor-unwrap-lines =
+    .label = Iztaisnot rindas
     .accesskey = z
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
@@ -66,6 +135,9 @@ debugger-editor-evaluate-in-console =
 debugger-copy-source =
     .label = Kopēt avota tekstu
     .accesskey = k
+debugger-copy-source-uri =
+    .label = Kopēt pirmkoda URI
+    .accesskey = u
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = Atklāt kokā
@@ -97,6 +169,18 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Pievienot skripta pārrakstīšanu
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Noņemt skripta pārrakstīšanu
+    .accesskey = o
+debugger-source-tree-collapse-all =
+    .label = Sakļaut visu
+    .accesskey = S
+debugger-source-tree-expand-all =
+    .label = Izvērst visu
+    .accesskey = z
 debugger-source-tree-set-directory-root =
     .label = Iestatīt saknes direktoriju
     .accesskey = s
@@ -107,3 +191,18 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore-outside-group =
+    .label = Ignorēt datnes ārpus šīs grupas
+    .accesskey = n
+debugger-source-tree-ignore-in-directory =
+    .label = Ignorēt datnes šajā direktorijā
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Neignorēt datnes šajā direktorijā
+    .accesskey = N
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignorēt datnes ārpus šī direktorija
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Neignorēt datnes ārpus šī direktorija
+    .accesskey = N
