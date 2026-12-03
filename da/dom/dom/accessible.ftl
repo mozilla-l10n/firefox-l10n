@@ -20,6 +20,10 @@
 a11y-role-html-content = HTML-indhold
 # The role description for a tab button.
 a11y-role-tab = faneblad
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = begreb
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = definition
 
 ## Values reported to accessibility clients.
 
