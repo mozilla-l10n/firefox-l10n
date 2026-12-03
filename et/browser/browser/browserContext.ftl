@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Tagasi üks leht ({ $shortcut })
 toolbar-button-back-3 =
     .label = Tagasi
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Tagasi üks leht
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -354,6 +358,9 @@ main-context-menu-send-to-mobile-enable-sync-from-page = Lehe edastamiseks lüli
 main-context-menu-use-saved-password =
     .label = Kasuta salvestatud parooli
     .accesskey = u
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Kasuta { -relay-brand-short-name } e-posti peitmist
     .accesskey = e
