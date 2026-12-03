@@ -146,6 +146,9 @@ neterror-response-status-code = දෝෂයේ කේතය: { $responsestatus 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
 
+fp-neterror-connection-intro = { -brand-short-name } මගින් { $hostname } හි සේවාදායකයට ආරක්‍ෂිත සම්බන්‍ධතාවක් සෑදීමට නොහැකිය.
+fp-neterror-offline-intro = { -brand-short-name } මගින් <strong>{ $hostname }</strong> හි සේවාදායකයට සම්බන්‍ධ වීමට නොහැකිය.
+fp-neterror-offline-intro-2 = { -brand-short-name } මගින් <strong>{ $hostname }</strong> හි සේවාදායකයට සම්බන්‍ධ වීමට නොහැකිය.
 fp-learn-more-about-https-connections = HTTPS සම්බන්‍ධතා ගැන දැනගන්න
 fp-neterror-vpn-error-title = VPN වෙත සබැඳීමට නොහැකි විය
 fp-neterror-vpn-error-description = විනාඩි කිහිපයකින් උත්සාහ කරන්න
