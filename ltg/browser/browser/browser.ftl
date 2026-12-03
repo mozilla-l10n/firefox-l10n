@@ -427,6 +427,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Saglobōt lopu
+    .tooltiptext = Sagloboj itū lopu
+toolbar-button-open-file-without-shortcut =
+    .label = Attaiseit failu
+    .tooltiptext = Attaiseit failu
 toolbar-button-new-private-window-without-shortcut =
     .label = Jauns privatais lūgs
     .tooltiptext = Attaisa jaunu privatuos puorlūkuošonys lūgu
@@ -548,6 +554,11 @@ navbar-downloads =
 navbar-print =
     .label = Drukōt
     .tooltiptext = Print this page… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Drukōt
+    .tooltiptext = Print this page…
 navbar-home =
     .label = Suokumlopa
     .tooltiptext = { -brand-short-name } sōkuma lopa
