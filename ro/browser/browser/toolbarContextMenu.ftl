@@ -31,6 +31,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Redeschide filele închise
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Activează filele verticale
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Dezactivează filele verticale
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Personalizează bara laterală
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Activează filele verticale
 toolbar-context-turn-off-vertical-tabs =
