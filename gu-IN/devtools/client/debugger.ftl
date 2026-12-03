@@ -68,12 +68,28 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = બ્રેકપોઇંટ ઉમેરો
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = બ્રેકપોઇંટ દૂર કરો
+    .accesskey = B
 debugger-editor-add-condition =
     .label = શરત ઉમેરો
     .accesskey = C
 debugger-editor-edit-condition =
     .label = શરતમાં ફેરફાર કરો
     .accesskey = C
+debugger-editor-enable-breakpoint =
+    .label = બ્રેકપોઇંટ સક્રિય કરો
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = બ્રેકપોઇંટ નિષ્ક્રિય કરો
+    .accesskey = D
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = અહીં આગળ વધો
+    .accesskey = H
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
