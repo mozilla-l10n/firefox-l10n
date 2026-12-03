@@ -54,6 +54,24 @@ a11y-role-definition = definição
 a11y-role-search-text-field = pesquisar no campo de texto
 # Exposed as the title (AXTitle) of date pickers, not as a role description.
 a11y-role-date-field = campo de data
+a11y-role-alert = alerta
+a11y-role-alert-dialog = diálogo de alerta
+a11y-role-dialog = janela
+a11y-role-article = artigo
+a11y-role-document = documento
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = figura
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = cabeçalho
+a11y-role-log = registo
+a11y-role-marquee = marcação
+a11y-role-math = matemática
+a11y-role-note = nota
+a11y-role-status = estado da aplicação
+a11y-role-timer = temporizador
+a11y-role-tooltip = dica
+a11y-role-separator = separador
+a11y-role-tab-panel = painel de separador
 # The role description for the HTML mark element.
 a11y-role-highlight = destacar
 # The role description for the HTML details element.
