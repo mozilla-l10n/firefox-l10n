@@ -7,17 +7,37 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Sautar
+a11y-action-press = Quichar
+a11y-action-check = Seleccionar
+a11y-action-uncheck = Deseleccionar
+a11y-action-select = Seleccionar
+a11y-action-open = Dobrir
+a11y-action-close = Tampar
+a11y-action-switch = Bascular
+a11y-action-click = Clicar
+a11y-action-collapse = Plegar
+a11y-action-expand = Desplegar
+a11y-action-activate = Activar
+a11y-action-cycle = Boclar
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = principal
+a11y-landmark-navigation = navegacion
+a11y-landmark-search = recercar
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = aplicacion
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = camp de recèrca
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = camp de data
 a11y-role-alert = alèrta
 a11y-role-alert-dialog = dialòg d'alèrta
 a11y-role-dialog = dialòg
@@ -36,6 +56,12 @@ a11y-role-timer = temporizador
 a11y-role-tooltip = indicador de foncion
 a11y-role-separator = separador
 a11y-role-tab-panel = sosfenèstras d'onglet
+# The role description for the HTML mark element.
+a11y-role-highlight = enlusiment
+# The role description for the HTML details element.
+a11y-role-details = detalhs
+# The role description for the HTML summary element.
+a11y-role-summary = resumit
 
 ## Values reported to accessibility clients.
 
