@@ -50,6 +50,9 @@ animation-inspector-script-animation-unnamed = スクリプトアニメーショ
 
 ##
 
+# Displayed instead of a duration or a number of repeats when the value is
+# infinite.
+animation-inspector-infinity = ∞
 
 ## Labels displayed next to each graduation of the timeline.
 ## Variables:
@@ -59,6 +62,11 @@ animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigit
 
 ##
 
+# Label of the items in the dropdown used to change the playback rate of the
+# animations (1× being the default, 2× being twice as fast).
+# Variables:
+#   $rate (Number) - The playback rate multiplier.
+animation-inspector-playback-rate = { $rate } 倍速
 
 ## Tooltips for the buttons in the timeline toolbar.
 
