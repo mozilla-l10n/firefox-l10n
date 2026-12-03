@@ -74,6 +74,12 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Zakázat zarážky na řádku
     .accesskey = Z
+debugger-editor-ignore-line =
+    .label = Ignorovat řádek
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Neignorovat řádek
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -85,6 +91,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-copy-to-clipboard =
     .label = Zkopírovat do schránky
     .accesskey = k
+debugger-editor-ignore-lines =
+    .label = Ignorovat řádky
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Neignorovat řádky
+    .accesskey = n
 debugger-editor-evaluate-in-console =
     .label = Vyhodnotit v konzoli
     .accesskey = V
