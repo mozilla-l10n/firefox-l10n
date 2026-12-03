@@ -20,6 +20,15 @@
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-add-log-point =
+    .label = Dodaj zapis
+    .accesskey = D
+debugger-edit-log-point =
+    .label = Uredi zapis
+    .accesskey = U
+debugger-remove-log-point =
+    .label = Ukloni zapis
+    .accesskey = K
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -31,9 +40,21 @@
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-ignore-lines =
+    .label = Zanemari redak
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Poništi zanemarivanje retka
+    .accesskey = P
 debugger-editor-evaluate-in-console =
     .label = Ocijeni u konzoli
     .accesskey = O
+debugger-editor-wrap-lines =
+    .label = Prelomi retke
+    .accesskey = P
+debugger-editor-unwrap-lines =
+    .label = Ukloni prijelom redaka
+    .accesskey = U
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -41,9 +62,28 @@ debugger-editor-evaluate-in-console =
 debugger-copy-source-uri =
     .label = Kopiraj URI izvora
     .accesskey = U
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Prikaži u stablu
+    .accesskey = r
+debugger-ignore-source =
+    .label = Zanemari izvor
+    .accesskey = Z
+debugger-unignore-source =
+    .label = Poništi zanemarivanje izvora
+    .accesskey = P
 
 ## Context menu of a source tab.
 
+debugger-tab-close-to-end =
+    .label = Zatvori desne kartice
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Zatvori sve kartice
+    .accesskey = a
+debugger-tab-unignore-source =
+    .label = Poništi zanemarivanje izvora
+    .accesskey = Z
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
