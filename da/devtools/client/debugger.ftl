@@ -68,6 +68,9 @@ debugger-add-log-point =
 debugger-edit-log-point =
     .label = Rediger log
     .accesskey = E
+debugger-remove-log-point =
+    .label = Fjern log
+    .accesskey = F
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -125,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Ignorer ikke linjer
     .accesskey = g
+debugger-editor-jump-to-generated-location =
+    .label = Hop til placeringen af genereret
+    .accesskey = p
+debugger-editor-jump-to-original-location =
+    .label = Hop til placeringen af original
+    .accesskey = p
 debugger-editor-add-watch-expression =
     .label = Tilføj udtryk, der skal overvåges
     .accesskey = o
@@ -163,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Stop med at ignorere kilde
     .accesskey = S
+debugger-download-file =
+    .label = Hent fil
+    .accesskey = h
 
 ## Context menu of a source tab.
 
