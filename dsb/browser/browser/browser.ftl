@@ -1508,6 +1508,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Śišćaś
     .tooltiptext = Toś ten bok śišćaś... ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Śišćaś
+    .tooltiptext = Toś ten bok śišćaś...
 navbar-home =
     .label = Startowy bok
     .tooltiptext = Startowy bok { -brand-short-name }
