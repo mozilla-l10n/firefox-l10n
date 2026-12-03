@@ -62,9 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = এখানে কখনও বিরতি দেবেন না
     .accesskey = p
+debugger-add-log-point =
+    .label = লগ যোগ করুন
+    .accesskey = l
+debugger-edit-log-point =
+    .label = লগ সম্পাদনা করুন
+    .accesskey = t
+debugger-remove-log-point =
+    .label = লগ অপসারণ করুন
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = ব্রেকপয়েন্ট যোগ
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = ব্রেকপয়েন্ট অপসারণ করুন
+    .accesskey = B
+debugger-editor-add-condition =
+    .label = শর্ত যোগ করুন
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = শর্ত সম্পাদনা করুন
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = ব্রেকপয়েন্ট সক্রিয় করুন
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = ব্রেকপয়েন্ট নিষ্ক্রিয় করুন
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = লাইনের ব্রেকপয়েন্ট অপসারণ করুন
     .accesskey = X
@@ -74,6 +101,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = লাইনের ব্রেকপয়েন্ট নিষ্ক্রিয় করুন
     .accesskey = K
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = এখান থেকে অব্যাহত রাখুন
+    .accesskey = H
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -92,6 +123,9 @@ debugger-editor-evaluate-in-console =
 debugger-copy-source-uri =
     .label = উৎস URI অনুলিপি
     .accesskey = s
+debugger-download-file =
+    .label = ফাইল ডাউনলোড করুন
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -109,6 +143,12 @@ debugger-source-tree-collapse-all =
 debugger-source-tree-expand-all =
     .label = সব প্রসারিত করুন
     .accesskey = e
+debugger-source-tree-set-directory-root =
+    .label = ডাইরেক্টরি রুট সেট করুন
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = ডাইরেক্টরি রুট অপসারণ
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
