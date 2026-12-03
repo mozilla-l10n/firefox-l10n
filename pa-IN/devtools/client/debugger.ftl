@@ -126,6 +126,9 @@ debugger-editor-wrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = ਸਰੋਤ ਟੈਕਸਟ ਦੀ ਕਾਪੀ ਕਰੋ
+    .accesskey = y
 debugger-copy-source-uri =
     .label = ਸਰੋਤ URI ਕਾਪੀ ਕਰੋ
     .accesskey = s
