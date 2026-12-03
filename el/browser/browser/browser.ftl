@@ -1342,6 +1342,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = Άνοιγμα αρχείου
     .tooltiptext = Άνοιγμα αρχείου
+toolbar-button-new-private-window-without-shortcut =
+    .label = Νέο ιδιωτικό παράθυρο
+    .tooltiptext = Άνοιγμα σε νέο παράθυρο ιδιωτικής περιήγησης
+toolbar-button-history-without-shortcut =
+    .label = Ιστορικό
+    .tooltiptext = Εμφάνιση ιστορικού
+toolbar-button-find-without-shortcut =
+    .label = Εύρεση
+    .tooltiptext = Εύρεση στη σελίδα
+toolbar-button-developer-without-shortcut =
+    .label = Ανάπτυξη
+    .tooltiptext = Άνοιγμα εργαλείων ανάπτυξης web
+toolbar-button-zoom-out-without-shortcut =
+    .label = Σμίκρυνση
+    .tooltiptext = Σμίκρυνση
+toolbar-button-zoom-reset-without-shortcut-tooltip = Επαναφορά επιπέδου ζουμ
+toolbar-button-zoom-in-without-shortcut =
+    .label = Μεγέθυνση
+    .tooltiptext = Μεγέθυνση
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
