@@ -138,6 +138,8 @@ urlbar-star-add-bookmark =
 # about:keyboard.
 urlbar-star-edit-bookmark-without-shortcut =
     .tooltiptext = මෙම පොත්යොමුව සංස්කරණය
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = මෙම පිටුවට පොත්යොමුවක්
 
 ## URLbar context menu
 
