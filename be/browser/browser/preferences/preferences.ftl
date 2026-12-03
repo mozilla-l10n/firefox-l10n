@@ -143,6 +143,15 @@ extension-controlled-enable-2 = Каб зноў уключыць гэтае па
 # are being controlled by an extension.
 extension-controlling-homepage = { $name } кіруе некаторымі наладамі вашай хатняй старонкі.
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+
 ## Preferences UI Search Results
 
 search-results-header = Вынікі пошуку
@@ -751,6 +760,9 @@ browsing-cfr-features =
     .accesskey = а
 browsing-group =
     .label = Агляданне
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Даступнасць
 preferences-default-zoom-select =
@@ -865,6 +877,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Пашырэнне ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Уласная хатняя старонка
 home-custom-homepage-subpage =
     .heading = Уласная хатняя старонка
@@ -880,6 +895,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Сайты, якія вы захоўваеце або наведваеце
 home-prefs-shortcuts-by-option-sponsored =
     .label = Спонсарскія цэтлікі
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Рэкамендаваныя гісторыі
 home-prefs-recommended-by-description-generic = Выключнае змесціва, курыраванае сям'ёй { -brand-product-name }
@@ -1145,6 +1163,11 @@ sync-signedin-login-failure = Увайдіце, калі ласка, каб пе
 sync-signedin-login-failure2 =
     .description = Увайдзіце зноў, каб перападлучыцца і пачаць сінхранізаваць свае дадзеныя.
     .label = Вы выйшлі з { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1414,6 +1437,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Падрабязней
 forms-windows-sso-desc = Кіраванне ўліковымі запісамі ў наладах прылады
 windows-passkey-settings-label = Кіраваць ключамі доступу ў наладах сістэмы
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Атрымайце дапамогу ў ахове сваёй сеціўнай інфармацыі ў { -brand-short-name }.
     .label = Налады панэлі прыватнасці
@@ -1551,28 +1577,6 @@ payment-moz-box-item-with-security-code-3 =
 #     on the card network (for example: CVV)
 payment-moz-box-item-security-code-only-3 =
     .description = { $securityCode } захаваны
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself: "•••" stands for the hidden code, so keep it as is rather than
-# translating it into words.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-with-security-code-2 =
-    .description = { $expDate } | { $securityCode } •••
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item-with-security-code-2 for a card that has
-# a saved security code but no expiry date to show alongside it. "•••" stands for
-# the hidden code.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-security-code-only-2 =
-    .description = { $securityCode } •••
     .label = { $cardNumber }
 addresses-group =
     .label = Адрасы і іншае
@@ -1796,6 +1800,9 @@ content-blocking-fingerprinters = Збіральнікі лічбавых адб
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Вядомыя і падазраваныя збіральнікі лічбавых адбіткаў
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Поўная ахова кукаў абмяжоўвае кукі сайтам, на якім вы знаходзіцеся, таму трэкеры не могуць скарыстаць іх для сачэння за вамі ад сайта к сайту.
 content-blocking-etp-standard-tcp-rollout-learn-more = Падрабязней
