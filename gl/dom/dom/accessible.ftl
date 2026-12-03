@@ -19,8 +19,12 @@ a11y-landmark-search = busca
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = Contido HTML
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = aplicativo
+# The role description for a tab button.
+a11y-role-tab = lapela
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = termo
 # The role description for a definition in a definition list (HTML dd element).
