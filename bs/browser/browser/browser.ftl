@@ -995,6 +995,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = Otvori fajl
     .tooltiptext = Otvori fajl
+toolbar-button-new-private-window-without-shortcut =
+    .label = Novi privatni prozor
+    .tooltiptext = Otvori novi prozor privatnog surfanja
+toolbar-button-history-without-shortcut =
+    .label = Historija
+    .tooltiptext = Prikažite vašu historiju
+toolbar-button-find-without-shortcut =
+    .label = Traži
+    .tooltiptext = Traži na ovoj stranici
+toolbar-button-developer-without-shortcut =
+    .label = Developer
+    .tooltiptext = Otvori web developer alate
+toolbar-button-zoom-out-without-shortcut =
+    .label = Umanji
+    .tooltiptext = Umanji
+toolbar-button-zoom-reset-without-shortcut-tooltip = Poništi stepen uvećanja
+toolbar-button-zoom-in-without-shortcut =
+    .label = Uvećaj
+    .tooltiptext = Uvećaj
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
