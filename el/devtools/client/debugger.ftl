@@ -14,12 +14,24 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Αφαίρεση
+    .accesskey = Φ
+debugger-breakpoint-enable =
+    .label = Ενεργοποίηση
+    .accesskey = Ε
+debugger-breakpoint-disable =
+    .label = Απενεργοποίηση
+    .accesskey = Α
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-remove-log-point =
+    .label = Αφαίρεση αρχείου καταγραφής
+    .accesskey = Φ
 
 ## Context menu of the editor gutter, for the clicked line.
 
