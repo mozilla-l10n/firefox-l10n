@@ -52,6 +52,7 @@ animation-inspector-tooltip-iteration-start = Iteration start: { $iterationStart
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
 
+animation-inspector-running-on-compositor = This animation is running on compositor thread
 animation-inspector-all-properties-on-compositor = All animation properties are optimized
 animation-inspector-some-properties-on-compositor = Some animation properties are optimized
 
