@@ -843,6 +843,11 @@ navbar-downloads =
 navbar-print =
     .label = I-print
     .tooltiptext = I-print ang pahinang ito ... ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = I-print
+    .tooltiptext = I-print ang pahinang ito ...
 navbar-home =
     .label = Home
     .tooltiptext = { -brand-short-name } Home Page
