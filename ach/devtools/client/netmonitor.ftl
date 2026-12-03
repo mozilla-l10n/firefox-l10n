@@ -34,6 +34,53 @@ network-menu-summary-tooltip-finish =
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-url =
+    .label = Lok URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Lok jami tic me URL
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Lok Data me { $method }
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Lok calo cURL
+    .accesskey = L
+network-request-list-copy-request-headers =
+    .label = Wiye me kwac
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = Lagam me wiye
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Lok lagam
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Lok cal calo tic me URI
+    .accesskey = I
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Nwo cwalo
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Yubi ka i nwo cwalo
+    .accesskey = E
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = Geng URL
+    .accesskey = G
+network-request-list-unblock-url =
+    .label = Juk gengo URL
+    .accesskey = J
+network-request-list-open-in-new-tab =
+    .label = Yab i dirica matidi manyen
+    .accesskey = T
 network-request-list-open-in-debugger =
     .label = Yabi i gin nongo bal
     .accesskey = Y
