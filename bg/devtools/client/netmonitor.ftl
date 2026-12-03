@@ -71,6 +71,12 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Копиране на изображение като Data URI
     .accesskey = з
+network-request-list-copy-all-as-har =
+    .label = Копиране на всичко като HAR
+    .accesskey = ч
+network-request-list-save-all-as-har =
+    .label = Запазване на всичко като HAR
+    .accesskey = З
 # Resends the request immediately.
 network-request-list-resend =
     .label = Повторно изпращане
