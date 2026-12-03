@@ -58,6 +58,11 @@ customkeys-nav-toggle-mute = Isključi/uključi zvuk
 customkeys-edit-find-previous = Pronađi prethodno
 customkeys-tools-screenshot = Snimi ekran
 customkeys-tools-lock-windows = Zaključaj privatne prozore
+customkeys-category-split-view =
+    .heading = Podijeljeni prikaz
+customkeys-split-view-add-split-view = Dodaj podijeljeni prikaz
+# Separate is a verb
+customkeys-split-view-separate-split-view = Rastavi podijeljeni prikaz
 customkeys-category-navigation-2 =
     .heading = Navigacija
 customkeys-caution-message = Ovo je eksperimentalna funkcija i možda neće raditi kako se očekuje.

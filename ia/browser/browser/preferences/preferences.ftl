@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = Le <strong>{ $name }</strong> controla como { -brand-short-name } se connecte a internet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> controla le configuration de tu DNS sur HTTPS.
 
 ## Preferences UI Search Results
 
@@ -295,7 +298,31 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Mantener active
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Deler contentor { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } claudera le scheda aperte in iste contentor e vacuara su cookies e datos de sito. Tu sera disconnectite de sitos que tu usava illac.
+       *[other] { -brand-short-name } claudera le { $tabCount } schedas aperte in iste contentor e vacuara su cookies e datos de sito.<
+    }
+containers-delete-alert-msg = { -brand-short-name } vacuara le cookies e datos de sito de iste contentor. Tu sera disconnectite de sitos que tu usava illac.
 containers-delete-alert-ok-button = Deler
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Le chronologia de navigation ab iste contentor sera tenite foras de contentores si tu non selige de deler illo.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Alsi deler chronologia de navigation ab iste contentor pagina ({ $pageCount })
+       *[other] Alsi deler chronologia de navigation ab iste contentor paginas ({ $pageCount })
+    }
 containers-remove-alert-title = Remover iste contentor?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

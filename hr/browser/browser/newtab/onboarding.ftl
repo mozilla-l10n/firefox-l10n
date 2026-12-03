@@ -552,6 +552,12 @@ onboarding-refresh-fro-tab-layout-title = Odaberi novi raspored kartica
 onboarding-refresh-tab-layout-top = Na vrhu
 onboarding-refresh-tab-layout-side = Sa strane
 onboarding-refresh-tab-layout-minimal = Minimalno
+onboarding-refresh-ai-killswitch-block-notice-link = Saznaj više detalja
+onboarding-refresh-primary-button-save-start = Spremi i počni pregledavati
+
+## Model choice screen
+
+onboarding-refresh-dont-use-model-choice = Nemoj koristiti umjetnu inteligenciju u bočnoj traci { -brand-short-name(case: "gen") }
 
 ## Smart Window ToU modal
 

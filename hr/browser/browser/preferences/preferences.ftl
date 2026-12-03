@@ -297,6 +297,7 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Ostavi aktivirano
+containers-delete-alert-ok-button = Izbriši
 containers-remove-alert-title = Ukloniti ovaj kontejner?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

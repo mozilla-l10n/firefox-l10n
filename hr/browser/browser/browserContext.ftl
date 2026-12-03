@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Povuci dolje za prikaz povijesti
            *[other] Za prikaz povijesti pritisni desnu tipku miša ili povuci prema dolje
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Kopiraj odabir
+    .accesskey = K
 
 ## Back
 
