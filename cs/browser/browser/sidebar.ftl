@@ -109,6 +109,27 @@ sidebar-context-menu-manage-extension =
     .label = Spravovat rozšíření
 sidebar-context-menu-report-extension =
     .label = Nahlásit rozšíření
+sidebar-context-menu-open-in-tab2 =
+    .label = Otevřít v novém panelu
+    .accesskey = p
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Otevřít v novém kontejnerovém panelu
+    .accesskey = j
+sidebar-context-menu-open-in-window2 =
+    .label = Otevřít v novém okně
+    .accesskey = n
+sidebar-context-menu-open-in-private-window2 =
+    .label = Otevřít v novém anonymním okně
+    .accesskey = t
+sidebar-context-menu-forget-site2 =
+    .label = Vymazat všechna data stránky…
+    .accesskey = V
+sidebar-context-menu-bookmark-tab2 =
+    .label = Přidat panel do záložek…
+    .accesskey = P
+sidebar-context-menu-copy-link2 =
+    .label = Kopírovat odkaz
+    .accesskey = a
 sidebar-context-menu-open-in-tab =
     .label = Otevřít v novém panelu
 sidebar-context-menu-open-in-container-tab =
@@ -164,6 +185,13 @@ sidebar-history-context-menu-delete-page-3 =
 sidebar-history-context-menu-bookmark-page2 =
     .label = Přidat stránku do záložek…
     .accesskey = P
+sidebar-history-context-menu-delete-pages2 =
+    .label = Smazat stránky z historie
+    .accesskey = m
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Smazat
+    .accesskey = m
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -173,6 +201,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Smazat záložku
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Smazat
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Upravit záložku…
+    .accesskey = U
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Smazat záložku
+    .accesskey = m
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Smazat
+    .accesskey = m
 
 ## Labels for sidebar open tabs context menu items
 
@@ -180,6 +217,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Zavřít panel
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Zavřít panel
+    .accesskey = Z
 
 ## Labels for the open tabs panel options menu
 
@@ -187,6 +229,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Seřadit podle
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Pořadí panelů
+    .accesskey = P
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Nedávno aktivní
+    .accesskey = N
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Pořadí panelů
