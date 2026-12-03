@@ -31,6 +31,9 @@
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Copiar al cartafueyu
+    .accesskey = c
 debugger-editor-jump-to-generated-location =
     .label = Dir al allugamientu xeneráu
     .accesskey = D
@@ -47,6 +50,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Copiar el testu del orixe
+    .accesskey = i
 debugger-copy-source-uri =
     .label = Copiar la URI del orixe
     .accesskey = p
