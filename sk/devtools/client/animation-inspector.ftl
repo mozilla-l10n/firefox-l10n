@@ -14,6 +14,18 @@
 # Variables:
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = Oneskorenie: { $delay }
+# Variables:
+#   $rate (Number) - The playback rate of the animation (e.g. 2).
+animation-inspector-tooltip-playback-rate = Rýchlosť prehrávania: { $rate }
+# Variables:
+#   $count (Number|String) - The number of times the animation is set to
+#   repeat, or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-count = Počet opakovaní: { $count }
+# The easing that applies to a whole iteration of the animation, as opposed to
+# the easing that applies between keyframes.
+# Variables:
+#   $easing (String) - A CSS easing function (e.g. steps(2)).
+animation-inspector-tooltip-overall-easing = Celkový prechod: { $easing }
 
 ##
 
@@ -45,6 +57,11 @@ animation-inspector-running-on-compositor = Táto animácia beží vo vlákne ko
 
 ##
 
+# Label of the items in the dropdown used to change the playback rate of the
+# animations (1× being the default, 2× being twice as fast).
+# Variables:
+#   $rate (Number) - The playback rate multiplier.
+animation-inspector-playback-rate = { $rate }x
 
 ## Tooltips for the buttons in the timeline toolbar.
 
