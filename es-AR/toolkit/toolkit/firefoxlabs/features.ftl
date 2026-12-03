@@ -98,3 +98,6 @@ experimental-features-tab-context-menu-description = Un menú contextual más si
 # Resource Monitor
 experimental-features-resource-monitor =
     .label = Monitor de recursos
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Establecer 'Copiar enlace limpio' como la opción de copia predeterminada
