@@ -89,6 +89,9 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = คัดลอกข้อความต้นฉบับ
+    .accesskey = ด
 debugger-copy-source-uri =
     .label = คัดลอก URI ต้นฉบับ
     .accesskey = ล
@@ -109,6 +112,12 @@ debugger-source-tree-collapse-all =
 debugger-source-tree-expand-all =
     .label = ขยายทั้งหมด
     .accesskey = ข
+debugger-source-tree-set-directory-root =
+    .label = ตั้งค่าไดเรกทอรีราก
+    .accesskey = ต
+debugger-source-tree-remove-directory-root =
+    .label = เอาไดเรกทอรีรากออก
+    .accesskey = เ
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
