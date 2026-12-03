@@ -49,6 +49,8 @@ a11y-role-timer = eurier
 a11y-role-tooltip = klogorenn ditouriñ
 a11y-role-separator = disranner
 a11y-role-tab-panel = penel an ivinelloù
+# The role description for the HTML mark element.
+a11y-role-highlight = sklerijennañ
 
 ## Values reported to accessibility clients.
 
