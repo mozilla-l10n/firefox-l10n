@@ -177,6 +177,24 @@ main-context-menu-open-link-2 =
 main-context-menu-open-link-new-tab-2 =
     .label = Deschide într-o filă nouă
     .accesskey = T
+main-context-menu-open-link-split-view-2 =
+    .label = Deschide în ecran divizat
+    .accesskey = M
+main-context-menu-open-link-container-tab-2 =
+    .label = Deschide într-o filă container nouă
+    .accesskey = w
+main-context-menu-open-link-new-window-2 =
+    .label = Deschide într-o fereastră nouă
+    .accesskey = d
+main-context-menu-open-link-mini-window =
+    .label = Deschide într-o fereastră mini
+    .accesskey = M
+main-context-menu-open-link-new-private-window-2 =
+    .label = Deschide într-o fereastră privată nouă
+    .accesskey = P
+main-context-menu-bookmark-link-3 =
+    .label = Marchează…
+    .accesskey = B
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -403,6 +421,9 @@ main-context-menu-add-engine =
 main-context-menu-turn-on-actions-menu =
     .label = Activează meniul de acțiuni
     .accesskey = A
+main-context-menu-link-send-to-your-devices =
+    .label = Trimite către dispozitivele tale
+    .accesskey = n
 main-context-menu-link-send-to-device =
     .label = Trimite linkul către un dispozitiv
     .accesskey = n
@@ -470,6 +491,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = Află mai multe despre DRM…
     .accesskey = D
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Deschide într-o filă { $containerName } nouă
+    .accesskey = T
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =

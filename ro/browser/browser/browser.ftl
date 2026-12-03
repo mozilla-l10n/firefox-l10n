@@ -694,7 +694,7 @@ urlbar-result-action-search-in-private = Caută într-o fereastră privată
 urlbar-result-action-search-w-engine = Caută pe { $engine }
 urlbar-result-action-sponsored = Sponsorizat
 urlbar-result-action-switch-tab = Treci la filă
-urlbar-result-action-move-tab-to-split-view = Mută fila în vizualizare divizată
+urlbar-result-action-move-tab-to-split-view = Mută fila în vizualizare tip ecran divizat
 urlbar-result-action-visit = Vizitează
 # "Switch to tab with container" is used when the target tab is located in a
 # different container.
@@ -917,6 +917,36 @@ urlbar-result-dates-today = { $name } · Azi
 # Variables:
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Se termină azi
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = Nu afișa sugestii privind starea zborului
+    .accesskey = N
+urlbar-result-flight-status-status-ontime = La timp
+urlbar-result-flight-status-status-inflight = În aer
+urlbar-result-flight-status-status-arrived = Sosit
+urlbar-result-flight-status-status-cancelled = Anulat
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Întârziat până la { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = Au mai rămas { $timeLeft }
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
 
 ## Strings used for buttons in the urlbar
 
@@ -1815,6 +1845,13 @@ trustpanel-tracking-header = { -brand-product-name } a permis aceste elemente ca
 trustpanel-tracking-description = Fără elemente de urmărire, este posibil ca unele butoane, formulare și câmpuri de autentificare să nu funcționeze.
 trustpanel-insecure-section-header = Conexiunea nu este securizată
 trustpanel-insecure-description = Datele pe care le transmiți acestui site nu sunt criptate. Ar putea fi văzute, furate sau alterate.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Dezactivează următoarele opțiuni ca să vezi dacă rezolvă problema:
+trustpanel-report-broken-site-button = Raportează site nefuncțional
+trustpanel-report-broken-site-description = Raportul tău ne ajută să îmbunătățim { -brand-short-name } pentru toți.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } cookie de urmărire intersite-uri
@@ -1914,6 +1951,32 @@ trustpanel-blocker-section-header2 =
         [few] <span data-l10n-name="count">{ $count }</span> elemente de urmărire blocate pe acest site
        *[other] <span data-l10n-name="count">{ $count }</span> de elemente de urmărire blocate pe acest site
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Confidențialitatea care funcționează pentru tine
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } împiedică companiile să te urmărească. Deschide scutul ca să vezi ce elemente de urmărire am blocat.
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Extensii
+trustpanel-site-issue-step-vpn = VPN încorporat
+trustpanel-site-issue-step-etp = Protecție îmbunătățită împotriva urmăririi
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] { -brand-short-name } a blocat <span data-l10n-name="count">{ $count }</span> element de urmărire pe acest site
+        [few] { -brand-short-name } a blocat <span data-l10n-name="count">{ $count }</span> elemente de urmărire pe acest site
+       *[other] { -brand-short-name } a blocat <span data-l10n-name="count">{ $count }</span> de elemente de urmărire pe acest site
+    }
+trustpanel-blocker-description-redesign = Aceste elemente de urmărire au fost împiedicate să colecteze informații despre navigarea ta.
+trustpanel-no-trackers-header-redesign = Nu au fost depistate elemente de urmărire pe acest site
+trustpanel-no-trackers-description-redesign = { -brand-short-name } a verificat dacă există elemente de urmărire cunoscute și nu a găsit niciunul.
+trustpanel-etp-off-description-redesign = Activează protecțiile și { -brand-short-name } va bloca elementele de urmărire cunoscute ca să nu colecteze informații despre navigarea ta.
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

@@ -589,6 +589,14 @@ onboarding-refresh-ai-killswitch-block-tooltip =
     .title = Ferberget AI-funksjes en pop-ups dy’t se promoatsje.
 onboarding-refresh-ai-killswitch-block-description =
     .aria-description = Ferberget AI-funksjes en pop-ups dy’t se promoatsje.
+onboarding-refresh-ai-killswitch-block-notice = AI-kontrôles hawwe gjin ynfloed op de sykresultaten fan Google of AI-funksjes op websites dy’t jo besykje.
+onboarding-refresh-ai-killswitch-block-notice-link = Mear details
+onboarding-refresh-primary-button-save-start = Bewarje en begjinne mei sneupen
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Kies in model om AI yn jo sydbalke oan te stjoeren
+onboarding-refresh-dont-use-model-choice = Gjin AI brûke yn de sydbalke fan { -brand-short-name }
 
 ## Smart window switcher callout
 

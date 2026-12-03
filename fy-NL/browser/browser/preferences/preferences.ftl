@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> beheart hoe’t { -brand-short-name } ferbining makket mei it ynternet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> beheart jo DNS-oer-HTTPS-ynstellingen.
 
 ## Preferences UI Search Results
 
@@ -295,6 +298,19 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Ynskeakele litte
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Kontener { $name } fuortsmite?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } slút it iepene ljepblêd yn dizze kontener en wisket de cookies en websitegegevens derfan. Jo wurde ôfmeld by websites dy’t jo dêr brûkten.
+       *[other] { -brand-short-name } slút de { $tabCount } ljepblêden yn dizze kontener en wisket de cookies en websitegegevens derfan. Jo wurde ôfmeld by websites dy’t jo dêr brûkten.
+    }
+containers-delete-alert-msg = { -brand-short-name } wisket de cookies en websitegegevens fan dizze kontener. Jo wurde ôfmeld by websites dy’t jo dêr brûkten.
+containers-delete-alert-ok-button = Fuortsmite
 containers-remove-alert-title = Dizze kontener fuortsmite?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
