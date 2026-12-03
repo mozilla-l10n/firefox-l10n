@@ -92,6 +92,9 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Copiar texto fonte
+    .accesskey = r
 debugger-copy-source-uri =
     .label = Copiar URI de fonte
     .accesskey = o
