@@ -62,6 +62,9 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = 永不在此处暂停
     .accesskey = p
+debugger-remove-log-point =
+    .label = 移除记录点
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -103,6 +106,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = 全部折叠
+    .accesskey = c
+debugger-source-tree-expand-all =
+    .label = 全部展开
+    .accesskey = e
 debugger-source-tree-set-directory-root =
     .label = 设置目录根
     .accesskey = r
