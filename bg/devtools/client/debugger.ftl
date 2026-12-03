@@ -95,6 +95,15 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-jump-to-generated-location =
+    .label = Към генерираното местоположение
+    .accesskey = м
+debugger-editor-jump-to-original-location =
+    .label = Към оригиналното местоположение
+    .accesskey = м
+debugger-editor-add-watch-expression =
+    .label = Добавяне на израз за проследяване
+    .accesskey = б
 debugger-editor-evaluate-in-console =
     .label = Изчисляване в конзолата
     .accesskey = И
@@ -102,12 +111,38 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Копиране на изходния текст
+    .accesskey = К
 debugger-copy-source-uri =
     .label = Копиране на адреса
     .accesskey = а
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Показване в дървото
+    .accesskey = д
+debugger-unignore-source =
+    .label = Без пренебрегване на изходния код
+    .accesskey = б
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Затваряне на раздела
+    .accesskey = з
+debugger-tab-close-others =
+    .label = Затваряне на другите
+    .accesskey = д
+debugger-tab-close-to-end =
+    .label = Затваряне на разделите отдясно
+    .accesskey = д
+debugger-tab-close-all =
+    .label = Затваряне на всички раздели
+    .accesskey = р
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Подреждане на кода
+    .accesskey = д
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
