@@ -79,6 +79,12 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = डाटा URI के रूप में छवि नक़ल करें
     .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = HAR जैसा सभी को नकल करें
+    .accesskey = ओ
+network-request-list-save-all-as-har =
+    .label = HAR जैसा सभी को सहेजे
+    .accesskey = H
 # Resends the request immediately.
 network-request-list-resend =
     .label = फिर से भेजें
