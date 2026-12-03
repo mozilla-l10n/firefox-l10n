@@ -7,15 +7,44 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Jump
+a11y-action-press = Press
+a11y-action-check = Check
+a11y-action-uncheck = Uncheck
+a11y-action-select = Select
+a11y-action-open = Open
+a11y-action-close = Close
+a11y-action-switch = Switch
+a11y-action-click = Click
+a11y-action-collapse = Collapse
+a11y-action-expand = Expand
+a11y-action-activate = Activate
+a11y-action-cycle = Cycle
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = Klikšķa priekštecis
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = reklāmkarogs
+a11y-landmark-complementary = papildinošs
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] content
+       *[other] satura informācija
+    }
+a11y-landmark-region = reģions
 a11y-landmark-main = main
 a11y-landmark-navigation = navigation
 a11y-landmark-search = search
+# The role description for a section footer.
+a11y-role-section-footer = sadaļas kājene
+# The role description for a section header.
+a11y-role-section-header = sadaļas galvene
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
@@ -60,3 +89,8 @@ a11y-role-summary = kopsavilkums
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% sarkans { $green }% zaļš { $blue }% zils
