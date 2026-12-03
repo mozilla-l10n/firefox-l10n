@@ -26,6 +26,11 @@ a11y-role-term = term
 a11y-role-definition = definysje
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = syktekstfjild
+a11y-role-alert = warskôging
+a11y-role-alert-dialog = warskôgingsdialoochfinster
+a11y-role-dialog = dialoochfinster
+a11y-role-article = artikel
+a11y-role-document = dokumint
 
 ## Values reported to accessibility clients.
 
