@@ -319,6 +319,16 @@ toolbar-button-paste =
     .label = Paste
     .tooltiptext = Paste ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = Save Page
+    .tooltiptext = Save this page
+toolbar-button-open-file-without-shortcut =
+    .label = Open File
+    .tooltiptext = Open a file
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -407,6 +417,11 @@ navbar-downloads =
 navbar-print =
     .label = Print
     .tooltiptext = Print this page… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Print
+    .tooltiptext = Print this page…
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
