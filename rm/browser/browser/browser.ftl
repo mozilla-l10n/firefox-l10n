@@ -26,6 +26,9 @@ popups-infobar-dont-show-message2 =
 edit-popup-settings2 =
     .label = Administrar ils parameters per pop-ups u renviaments da terzas partidas…
     .accesskey = A
+
+##
+
 urlbar-identity-button =
     .aria-label = Mussar infurmaziuns davart la pagina
 
@@ -102,14 +105,6 @@ urlbar-result-menu-show-less-frequently3 = Mussar pli darar
     .accesskey = M
 urlbar-result-menu-dont-show-weather-suggestions3 = Betg mussar propostas cun prognosas da l’aura
     .accesskey = B
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Rapportar ina posiziun nunexacta
-urlbar-result-menu-show-less-frequently2 = Mussar pli darar
-urlbar-result-menu-dont-show-weather-suggestions2 = Betg mussar propostas cun prognosas da l’aura
 urlbar-result-menu-learn-more =
     .label = Ulteriuras infurmaziuns
     .accesskey = U
@@ -512,6 +507,9 @@ sharing-warning-proceed-to-tab =
 sharing-warning-disable-for-session =
     .label = Deactivar la protecziun da cundivisiun per questa sesida
 
+## WebSerial "select a port" popup
+
+
 ## URL Bar
 
 # This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
@@ -690,6 +688,11 @@ urlbar-result-weather-provider-sponsored = { $provider } · Sponsurisà
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Dumandar
 
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
+
 ## These strings are used for Realtime suggestions in the urlbar.
 ## Market refers to stocks, indexes, and funds.
 
@@ -706,8 +709,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Betg mussar questas propostas
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Betg mussar propostas en connex cun la bursa
     .accesskey = B
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Betg mussar propostas en connex cun la bursa
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Betg mussar questas propostas
 # This string is shown in the result menu.
@@ -764,6 +765,15 @@ urlbar-result-dates-today = { $name } · Oz
 # Variables:
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Finescha oz
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
 
 ## Strings used for buttons in the urlbar
 
@@ -826,6 +836,9 @@ urlbar-result-action-switch-to-tabgroup = Midar a { $group }
 #  $group (String): the name of the tab group to re-open
 urlbar-result-action-open-saved-tabgroup = Avrir { $group }
 
+## Used in the menu of a urlbar result.
+
+
 ## Labels shown above groups of urlbar results
 
 # A label shown above the "Firefox Suggest" (bookmarks/history) group in the
@@ -853,9 +866,6 @@ urlbar-group-trending =
     .label = Trend sin { $engine }
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = Betg mussar trends da tschertga
-    .accesskey = B
-# The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Betg mussar trends da tschertga
     .accesskey = B
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
@@ -1066,6 +1076,35 @@ toolbar-button-paste =
     .label = Encollar
     .tooltiptext = Encollar ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = Memorisar la pagina
+    .tooltiptext = Memorisar la pagina
+toolbar-button-open-file-without-shortcut =
+    .label = Avrir ina datoteca
+    .tooltiptext = Avrir ina datoteca
+toolbar-button-new-private-window-without-shortcut =
+    .label = Nova fanestra privata
+    .tooltiptext = Avrir ina nova fanestra en il modus privat
+toolbar-button-history-without-shortcut =
+    .label = Cronologia
+    .tooltiptext = Mussar tia cronologia
+toolbar-button-find-without-shortcut =
+    .label = Tschertgar
+    .tooltiptext = Tschertgar en la pagina
+toolbar-button-developer-without-shortcut =
+    .label = Sviluppaders
+    .tooltiptext = Utensils per sviluppaders dal web
+toolbar-button-zoom-out-without-shortcut =
+    .label = Empitschnir
+    .tooltiptext = Empitschnir
+toolbar-button-zoom-reset-without-shortcut-tooltip = Grondezza normala
+toolbar-button-zoom-in-without-shortcut =
+    .label = Engrondir
+    .tooltiptext = Engrondir
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1191,6 +1230,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1205,6 +1247,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Stampar
     .tooltiptext = Stampar questa pagina… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Stampar
+    .tooltiptext = Stampar questa pagina…
 navbar-home =
     .label = Pagina da partenza
     .tooltiptext = Pagina da partenza da { -brand-short-name }
@@ -1237,6 +1284,13 @@ restore-session-startup-suggestion-button = Mussar co
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
 
 filepicker-blocked-infobar = Tia organisaziun ha bloccà l’access a las datotecas localas sin quest computer
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -1301,6 +1355,10 @@ reset-pbm-panel-cancel-button =
     .label = Interrumper
     .accesskey = I
 reset-pbm-panel-complete = Stizzà las datas da la sesida privata
+
+## Fire button. Clears the whole browsing session, then closes every window and
+## opens a new one.
+
 
 ## Autorefresh blocker
 
@@ -1392,6 +1450,13 @@ file-picker-crashed-open = La fanestra per selecziunar datotecas da Windows è c
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = La fanestra per selecziunar datotecas da Windows è collabada. La datoteca vegn a vegnir memorisada en { $path }.
 file-picker-crashed-save-nowhere = La fanestra per selecziunar datotecas da Windows è collabada. Betg chattà in ordinatur predefinì; la datoteca na vegn betg memorisada.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Mussar en l’ordinatur
     .accessKey = F
@@ -1467,6 +1532,9 @@ trustpanel-blocker-see-all = Mussar tut
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Protecziuns cunter il fastizar per { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1560,3 +1628,17 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> fastizader bloccà sin questa website
        *[other] <span data-l10n-name="count">{ $count }</span> fastizaders bloccads sin questa website
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+
