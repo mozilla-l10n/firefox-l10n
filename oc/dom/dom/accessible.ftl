@@ -23,6 +23,19 @@ a11y-role-alert-dialog = dialòg d'alèrta
 a11y-role-dialog = dialòg
 a11y-role-article = article
 a11y-role-document = document
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = illustracion
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = títol
+a11y-role-log = jornal
+a11y-role-marquee = capitèl
+a11y-role-math = matematicas
+a11y-role-note = nòta
+a11y-role-status = estatut de l'aplicacion
+a11y-role-timer = temporizador
+a11y-role-tooltip = indicador de foncion
+a11y-role-separator = separador
+a11y-role-tab-panel = sosfenèstras d'onglet
 
 ## Values reported to accessibility clients.
 
