@@ -1147,6 +1147,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Malfermi inkrustitan videon ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Fermi inkrustitan videon ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Malfermi inkrustitan videon
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Fermi inkrustitan videon
 picture-in-picture-panel-header = Inkrustita video
 picture-in-picture-panel-headline = Tiu ĉi retejo ne rekomendas inkrustitan videon
 picture-in-picture-panel-body = Videaĵoj povus aperi ne tiel, kiel la programisto celis, se inkrustita video estas aktiva.
