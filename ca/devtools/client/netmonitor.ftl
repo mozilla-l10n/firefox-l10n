@@ -66,6 +66,40 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Copia la imatge com a URI de dades
     .accesskey = i
+network-request-list-copy-all-as-har =
+    .label = Copia-ho tot en format HAR
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = Desa-ho tot en format HAR
+    .accesskey = H
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Torna a enviar
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Edita i torna a enviar
+    .accesskey = E
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = Bloca l'URL
+    .accesskey = B
+network-request-list-unblock-url =
+    .label = Desbloca l'URL
+    .accesskey = D
+network-request-list-open-in-new-tab =
+    .label = Obre en una pestanya nova
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = Obre al depurador
+    .accesskey = d
+network-request-list-open-in-style-editor =
+    .label = Obre a l'editor d'estils
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = Inicia l'anàlisi de rendiment…
+    .accesskey = A
 network-request-list-use-as-fetch-in-console =
     .label = Utilitza com a Fetch en la consola
     .accesskey = F
