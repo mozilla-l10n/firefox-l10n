@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Pye
+a11y-action-press = Dii
+a11y-action-check = Gwet
+a11y-action-uncheck = Pe igwet
+a11y-action-select = Yer
+a11y-action-open = Yab
+a11y-action-close = Lor
+a11y-action-switch = Lok
+a11y-action-click = Dii
+a11y-action-collapse = Ban
+a11y-action-expand = Yar
+a11y-action-activate = Cak
+a11y-action-cycle = Lawala
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
