@@ -1283,6 +1283,9 @@ toolbar-button-paste =
 toolbar-button-save-page-without-shortcut =
     .label = Պահել էջը
     .tooltiptext = Պահել էջը
+toolbar-button-open-file-without-shortcut =
+    .label = Բացել ֆայլը
+    .tooltiptext = Բացել   ֆայլը
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
