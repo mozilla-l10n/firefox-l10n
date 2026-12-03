@@ -253,6 +253,8 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Зрабіць закладку на старонку ({ $shortcut })
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Зрабіць закладку на старонку
 urlbar-split-view-button =
     .aria-label = Падзелены выгляд
     .tooltiptext = Падзелены выгляд
@@ -1150,6 +1152,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Адкрыць "выяву ў выяве" ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Закрыць "выяву ў выяве" ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Адкрыць "выяву ў выяве"
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Закрыць "выяву ў выяве"
 picture-in-picture-panel-header = Выява ў выяве
 picture-in-picture-panel-headline = Гэты сайт не рэкамендуе функцыю «Выява ў выяве».
 picture-in-picture-panel-body = Відэа можа адлюстроўвацца не так, як меркаваў распрацоўшчык, калі ўключана функцыя «Выява ў выяве».
