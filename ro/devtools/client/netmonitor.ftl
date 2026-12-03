@@ -40,3 +40,64 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Finalizare: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Timp total necesar pentru încărcarea tuturor cererilor
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Copiază valoarea
+    .accesskey = C
+network-request-list-copy-url =
+    .label = Copiază URL-ul
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Copiază parametrii URL-ului
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Copiază datele { $method }
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Copiază ca cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Copiază ca cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Copiază ca cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Copiază ca PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Copiază ca cerere Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Copiază anteturile cererii
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = Copiază anteturile răspunsului
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Copiază răspunsul
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Copiază imaginea ca URI de date
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = Salvează răspunsul ca
+    .accesskey = v
+network-request-list-set-override =
+    .label = Setează suprascrierea rețelei
+    .accesskey = O
+network-request-list-remove-override =
+    .label = Elimină suprascrierea rețelei
+    .accesskey = O
+network-request-list-use-as-fetch-in-console =
+    .label = Folosește ca cerere Fetch în consolă
+    .accesskey = F
