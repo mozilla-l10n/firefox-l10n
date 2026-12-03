@@ -74,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Add Breakpoint
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Remove Breakpoint
+    .accesskey = B
 debugger-editor-add-condition =
     .label = Add condition
     .accesskey = c
@@ -99,6 +105,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-continue-to-here =
     .label = Continue to here
     .accesskey = H
+debugger-editor-ignore-line =
+    .label = Ignore line
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Unignore line
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -107,6 +119,15 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Copy to clipboard
+    .accesskey = C
+debugger-editor-ignore-lines =
+    .label = Ignore lines
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Unignore lines
+    .accesskey = u
 debugger-editor-jump-to-generated-location =
     .label = Jump to generated location
     .accesskey = m
@@ -135,12 +156,47 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Copy source text
+    .accesskey = y
+debugger-copy-source-uri =
+    .label = Copy source URI
+    .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Reveal in Tree
+    .accesskey = r
+debugger-ignore-source =
+    .label = Ignore source
+    .accesskey = I
+debugger-unignore-source =
+    .label = Unignore source
+    .accesskey = U
 debugger-download-file =
     .label = Download file
     .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Close tab
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Close others
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Close tabs to the right
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Close all tabs
+    .accesskey = a
+debugger-tab-unignore-source =
+    .label = Unignore source
+    .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Pretty Print Source
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -149,7 +205,52 @@ debugger-download-file =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Add script override
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Remove script override
+    .accesskey = o
+debugger-source-tree-collapse-all =
+    .label = Collapse all
+    .accesskey = C
+debugger-source-tree-expand-all =
+    .label = Expand all
+    .accesskey = E
+debugger-source-tree-set-directory-root =
+    .label = Set directory root
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Remove directory root
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignore
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Ignore files in this group
+    .accesskey = n
+debugger-source-tree-unignore-in-group =
+    .label = Unignore files in this group
+    .accesskey = U
+debugger-source-tree-ignore-outside-group =
+    .label = Ignore files outside this group
+    .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Unignore files outside this group
+    .accesskey = U
+debugger-source-tree-ignore-in-directory =
+    .label = Ignore files in this directory
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Unignore files in this directory
+    .accesskey = U
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignore files outside this directory
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Unignore files outside this directory
+    .accesskey = U
