@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Reabrir lapelas pechadas
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Activar as pestanas verticais
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Desactivar as pestanas verticais
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Personalizar a barra lateral
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Activar as pestanas verticais
 toolbar-context-turn-off-vertical-tabs =
