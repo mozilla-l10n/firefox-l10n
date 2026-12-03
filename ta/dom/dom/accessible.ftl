@@ -29,6 +29,18 @@ a11y-role-tab = கீற்று
 a11y-role-term = தவனை
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = வரையறை
+a11y-role-alert = எச்சரிக்கை
+a11y-role-article = கட்டுரை
+a11y-role-document = ஆவணம்
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = படம்
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = தலைப்பு
+a11y-role-log = பதிவு
+a11y-role-marquee = குறிப்பு
+a11y-role-math = கணிதம்
+a11y-role-note = குறிப்பு
+a11y-role-separator = பிரிப்பி
 
 ## Values reported to accessibility clients.
 
