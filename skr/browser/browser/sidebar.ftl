@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = ایکسٹینشن منظم کرو
 sidebar-context-menu-report-extension =
     .label = ایکسٹنشن دی رپورٹ کرو
+sidebar-context-menu-open-in-tab2 =
+    .label = نویں ٹیب وچ کھولو
+    .accesskey = w
+sidebar-context-menu-open-in-container-tab2 =
+    .label = نویں کنٹینر ٹیب وچ کھولو
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = نویں ونڈو وِچ کھولو
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = نویں نجی ونڈو وِچ کھولو
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = ویب سائٹ دا سارا ڈیٹا صاف کرو…
+    .accesskey = f
+sidebar-context-menu-bookmark-tab2 =
+    .label = ٹیب کوں نشان زد کرو …
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = لنک کاپی کرو
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = نویں ٹیب وچ کھولو
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = سائیڈ بار مرضی مطابق بناؤ
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = { $deviceName } تے ٹیب بند کرو
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName } تے ٹیب بند کرو
 sidebar-context-menu-remove-extension2 =
@@ -138,6 +164,15 @@ sidebar-history-context-menu-bookmark-page =
     .label = صفحہ بک مارک کرو…
 sidebar-history-context-menu-delete-pages =
     .label = تاریخ وچوں صفحے مٹاؤ
+sidebar-history-context-menu-delete-page-3 =
+    .label = تاریخ وچوں صفحہ مٹاؤ
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = صفحہ بک مارک کرو…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = تاریخ وچوں صفحے مٹاؤ
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -147,6 +182,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = بک مارک مٹاؤ
 sidebar-bookmarks-context-menu-delete-separator =
     .label = مٹاؤ
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = بک مارک وچ تبدیلی کرو…
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = بک مارک مٹاؤ
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = مٹاؤ
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -154,6 +198,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = ٹیب بند کرو
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = ٹیب بند کرو
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -161,6 +210,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = ترتیب ڈیو
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = ٹیبز دی ترتیب
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = حال ہی وچ فعال
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = ٹیبز دی ترتیب
