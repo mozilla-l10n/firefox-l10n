@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Reabrir abas fechadas
         }
     .accesskey = h
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Ativar abas na vertical
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Desativar abas na vertical
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Personalizar painel lateral
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Ativar abas na vertical
 toolbar-context-turn-off-vertical-tabs =
