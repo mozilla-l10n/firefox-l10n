@@ -143,6 +143,15 @@ extension-controlled-enable-2 = I ail-alluogi'r estyniad hwn ewch i <a data-l10n
 # are being controlled by an extension.
 extension-controlling-homepage = Mae { $name } yn rheoli rhai o osodiadau eich cartref.
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+
 ## Preferences UI Search Results
 
 search-results-header = Canlyniadau Chwilio
@@ -760,6 +769,9 @@ browsing-cfr-features =
     .accesskey = n
 browsing-group =
     .label = Pori
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Hygyrchedd
 preferences-default-zoom-select =
@@ -874,6 +886,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Estyniad ( { $extension } )
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Tudalen Cartref Cyfaddas
 home-custom-homepage-subpage =
     .heading = Tudalen Cartref Cyfaddas
@@ -889,6 +904,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Gwefannau rydych yn eu cadw neu'n ymweld â nhw
 home-prefs-shortcuts-by-option-sponsored =
     .label = Llwybrau byr wedi'u noddi
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Straeon cymeradwy
 home-prefs-recommended-by-description-generic = Cynnwys eithriadol wedi'i gasglu gan deulu { -brand-product-name }
@@ -1157,6 +1175,11 @@ sync-signedin-login-failure = Ail fewngofnodwch er mwyn ailgysylltu { $email }
 sync-signedin-login-failure2 =
     .description = Mewngofnodwch i ailgysylltu ac i gychwyn cydweddu'ch data.
     .label = Rydych wedi allgofnodi o { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1426,6 +1449,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Darllen rhagor
 forms-windows-sso-desc = Rheoli cyfrifon yn eich gosodiadau dyfais
 windows-passkey-settings-label = Rheoli cyfrinallweddi o fewn gosodiadau system
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Cael cymorth i ddiogelu eich manylion ar-lein o fewn { -brand-short-name }.
     .label = Gosodiadau panel preifatrwydd
@@ -1563,28 +1589,6 @@ payment-moz-box-item-with-security-code-3 =
 #     on the card network (for example: CVV)
 payment-moz-box-item-security-code-only-3 =
     .description = { $securityCode } wedi'i gadw
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself: "•••" stands for the hidden code, so keep it as is rather than
-# translating it into words.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-with-security-code-2 =
-    .description = { $expDate } | { $securityCode } •••
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item-with-security-code-2 for a card that has
-# a saved security code but no expiry date to show alongside it. "•••" stands for
-# the hidden code.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-security-code-only-2 =
-    .description = { $securityCode } •••
     .label = { $cardNumber }
 addresses-group =
     .label = Cyfeiriadau a mwy
@@ -1808,6 +1812,9 @@ content-blocking-fingerprinters = Bysbrintwyr
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Bysbrintwyr hysbys ac amheus
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Mae Diogelwch Cwcis Llwyr yn cyfyngu cwcis i'r wefan rydych chi arni, felly nid yw tracwyr yn gallu eu defnyddio i'ch dilyn rhwng gwefannau.
 content-blocking-etp-standard-tcp-rollout-learn-more = Darllen rhagor
