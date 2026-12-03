@@ -20,6 +20,10 @@
 a11y-role-html-content = Cynnwys HTML
 # The role description for a tab button.
 a11y-role-tab = tab
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = term
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = diffiniad
 
 ## Values reported to accessibility clients.
 
