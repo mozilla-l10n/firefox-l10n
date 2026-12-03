@@ -34,6 +34,19 @@ a11y-role-article = статья
 a11y-role-document = документ
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
 a11y-role-figure = врезка
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = заголовок
+a11y-role-log = лог
+a11y-role-marquee = бегущая строка
+a11y-role-math = математика
+a11y-role-note = заметка
+a11y-role-status = статус приложения
+a11y-role-timer = таймер
+a11y-role-tooltip = подсказка
+a11y-role-separator = разделитель
+a11y-role-tab-panel = панель вкладок
+# The role description for the HTML mark element.
+a11y-role-highlight = выделение
 
 ## Values reported to accessibility clients.
 
