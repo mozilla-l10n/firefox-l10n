@@ -13,17 +13,28 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = hoved
+a11y-landmark-search = søg
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML-indhold
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = program
 # The role description for a tab button.
 a11y-role-tab = faneblad
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = begreb
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definition
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = tekstfelt til søgning
+a11y-role-alert = advarsel
+a11y-role-alert-dialog = advarselsdialogboks
+a11y-role-dialog = dialogboks
+a11y-role-article = artikel
+a11y-role-document = dokument
 
 ## Values reported to accessibility clients.
 
