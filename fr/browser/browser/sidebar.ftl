@@ -389,6 +389,15 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Panneaux latéraux
     .tooltiptext = Masquer le panneau latéral ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Développer le panneau latéral
+    .label = Panneaux latéraux
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Réduire le panneau latéral
+    .label = Panneaux latéraux
 sidebar-widget-show-sidebar-without-shortcut =
     .tooltiptext = Afficher le panneau latéral
     .label = Panneaux latéraux
