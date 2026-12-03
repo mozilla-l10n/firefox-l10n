@@ -33,6 +33,10 @@ a11y-action-cycle = Modikologo
 a11y-role-html-content = Dikagare tša HTML
 # The role description for a tab button.
 a11y-role-tab = thepo
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = lereo
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = tlhaloso
 
 ## Values reported to accessibility clients.
 
