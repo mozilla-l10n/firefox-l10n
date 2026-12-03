@@ -71,6 +71,27 @@ sidebar-context-menu-manage-extension =
     .label = Kelola ekstensi
 sidebar-context-menu-report-extension =
     .label = Laporkan ekstensi
+sidebar-context-menu-open-in-tab2 =
+    .label = Buka di Tab Baru
+    .accesskey = T
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Buka di Tab Kontainer Baru
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = Buka di Jendela Baru
+    .accesskey = J
+sidebar-context-menu-open-in-private-window2 =
+    .label = Buka di Jendela Pribadi Baru
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = Bersihkan Semua Data untuk Situs Web…
+    .accesskey = B
+sidebar-context-menu-bookmark-tab2 =
+    .label = Markahi Tab…
+    .accesskey = M
+sidebar-context-menu-copy-link2 =
+    .label = Salin Tautan
+    .accesskey = S
 sidebar-context-menu-open-in-tab =
     .label = Buka di Tab Baru
 sidebar-context-menu-open-in-container-tab =
@@ -93,6 +114,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Ubahsuai Bilah Sisi
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Tutup tab di { $deviceName }
+    .accesskey = T
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Tutup tab di { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -108,6 +134,27 @@ sidebar-history-context-menu-bookmark-page =
     .label = Markahl Laman…
 sidebar-history-context-menu-delete-pages =
     .label = Hapus Laman dari Riwayat
+sidebar-history-context-menu-delete-page-3 =
+    .label = Hapus Laman dari Riwayat
+    .accesskey = H
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Markahl Laman…
+    .accesskey = M
+sidebar-history-context-menu-delete-pages2 =
+    .label = Hapus Laman dari Riwayat
+    .accesskey = H
+
+## Labels for sidebar bookmarks context menu items
+
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -167,6 +214,9 @@ sidebar-menu-cpm-header =
     .heading = Kata Sandi
 sidebar-panel-header-close-button =
     .tooltiptext = Tutup
+
+## Labels for sidebar bookmarks panel folder names.
+
 
 ## Titles for sidebar menu panels.
 
