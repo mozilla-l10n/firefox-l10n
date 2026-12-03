@@ -152,6 +152,12 @@ site-rules-status-heading = Quy tắc của bạn
 site-rules-description-exclusion = Đã tắt VPN cho trang web này
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = Đã bật VPN cho trang web này
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPN đang được bật cho trang web khác
+    .aria-label = VPN đang được bật cho trang web khác
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = VPN đã bị tắt cho trang web khác
+    .aria-label = VPN đã bị tắt cho trang web khác
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")

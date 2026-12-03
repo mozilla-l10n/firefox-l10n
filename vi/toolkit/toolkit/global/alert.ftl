@@ -10,3 +10,6 @@ alert-settings-title =
 ## Reminder Notifications
 
 notification-default-dismiss = Bỏ qua
+# Item in the "..." menu of a Windows notification. Opens the notification
+# settings of the browser, to tell it apart from the Windows settings item.
+notification-settings-with-brand = Cài đặt thông báo của { -brand-short-name }

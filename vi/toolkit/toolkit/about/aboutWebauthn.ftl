@@ -27,6 +27,7 @@ about-webauthn-text-select-device = Vui lòng chọn token bảo mật mong mu�
 # CTAP2 refers to Client to Authenticator Protocol version 2
 about-webauthn-text-non-ctap2-device = Không thể quản lý các tùy chọn vì token bảo mật của bạn không hỗ trợ CTAP2.
 about-webauthn-text-not-available = Không có sẵn trên nền tảng này.
+about-webauthn-logging-warning = Nhật ký này có thể chứa thông tin cá nhân, chẳng hạn như tên người dùng, mã định danh tài khoản và địa chỉ trang web. Vui lòng xem xét kỹ trước khi chia sẻ.
 
 ## Results label
 
@@ -65,6 +66,12 @@ about-webauthn-list-credentials-button = Danh sách thông tin xác thực
 about-webauthn-cancel-button = Hủy bỏ
 about-webauthn-send-pin-button = OK
 about-webauthn-delete-button = Xóa
+# Starts recording the log of messages exchanged with a security token.
+about-webauthn-start-button = Bắt đầu
+# Stops recording the log of messages exchanged with a security token.
+about-webauthn-stop-button = Dừng
+# Clears the log of messages exchanged with a security token.
+about-webauthn-clear-button = Xoá
 about-webauthn-update-button = Cập nhật
 
 ## Authenticator options fields
@@ -91,6 +98,8 @@ about-webauthn-auth-option-null = Không hỗ trợ
 ## Authenticator info fields
 ## Info fields correspond to the CTAP2 authenticatorGetInfo field member name and definitions found in https://fidoalliance.org/specs/fido-v2.1-ps-20210615/fido-client-to-authenticator-protocol-v2.1-ps-20210615.html#authenticatorGetInfo
 
+# Whether the authenticator requires the user to touch it for several seconds before it can be reset.
+about-webauthn-auth-info-long-touch-for-reset = Nhấn giữ để đặt lại
 about-webauthn-auth-info-certifications = Chứng nhận
 about-webauthn-auth-info-max-cred-blob-length = Độ dài tối đa của blob thông tin xác thực
 about-webauthn-auth-info-firmware-version = Phiên bản phần mềm

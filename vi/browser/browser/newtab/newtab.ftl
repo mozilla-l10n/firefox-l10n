@@ -270,6 +270,9 @@ newtab-privacy-message-milestone-year-cta = Xem báo cáo bảo vệ
 #   $count (number) - Trackers blocked all-time
 newtab-privacy-message-milestone-total = { $count } trình theo dõi đã bị chặn. Đó là một bước tiến lớn hướng tới quyền riêng tư theo ý muốn của bạn.
 newtab-privacy-message-milestone-total-cta = Xem báo cáo bảo vệ
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Ít trình theo dõi hơn đồng nghĩa với quyền riêng tư cao hơn.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (100 trình theo dõi đã bị chặn hôm nay.) Ít trình theo dõi hơn đồng nghĩa với quyền riêng tư cao hơn.
 newtab-privacy-message-daily-cap-cta = Xem báo cáo bảo vệ
@@ -1332,6 +1335,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Yêu cầu thanh toán hoặc gói đăng ký
 newtab-report-content-requires-payment-subscription-learn-more = Tìm hiểu thêm
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Báo cáo
 newtab-report-cancel = Hủy bỏ
 newtab-report-submit = Gửi
 newtab-toast-thanks-for-reporting =
