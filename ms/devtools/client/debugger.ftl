@@ -59,6 +59,12 @@ debugger-breakpoint-edit-condition =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Tambah titik putus
+    .accesskey = T
+debugger-editor-remove-breakpoint =
+    .label = Buang titik putus
+    .accesskey = T
 debugger-editor-enable-breakpoint =
     .label = Dayakan titik putus
     .accesskey = N
@@ -96,9 +102,29 @@ debugger-editor-evaluate-in-console =
 debugger-copy-source-uri =
     .label = Salin URI sumber
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Reveal in Tree
+    .accesskey = r
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Tutup tab
+    .accesskey = t
+debugger-tab-close-others =
+    .label = Tutup tab lain
+    .accesskey = l
+debugger-tab-close-to-end =
+    .label = Tutup tab ke kanan
+    .accesskey = p
+debugger-tab-close-all =
+    .label = Tutup semua tab
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Pretty Print Source
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
