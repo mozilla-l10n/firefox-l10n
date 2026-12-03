@@ -250,6 +250,8 @@ urlbar-star-add-bookmark =
 # about:keyboard.
 urlbar-star-edit-bookmark-without-shortcut =
     .tooltiptext = 북마크 편집
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = 이 페이지 북마크
 urlbar-split-view-button =
     .aria-label = 분할 화면
     .tooltiptext = 분할 화면
@@ -1112,6 +1114,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = 화면 속 화면 열기 ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = 화면 속 화면 닫기 ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = 화면 속 화면 열기
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = 화면 속 화면 닫기
 picture-in-picture-panel-header = 화면 속 화면
 picture-in-picture-panel-headline = 이 웹 사이트는 화면 속 화면을 권장하지 않음
 picture-in-picture-panel-body = 화면 속 화면을 사용하는 동안 동영상이 개발자가 의도한 대로 표시되지 않을 수 있습니다.
