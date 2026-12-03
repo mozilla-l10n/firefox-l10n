@@ -105,6 +105,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-continue-to-here =
     .label = Kemmel γer dagi
     .accesskey = H
+debugger-editor-ignore-line =
+    .label = Anef i yizirig
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Ur ttanef ara i yizirig
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -113,12 +119,21 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-ignore-lines =
+    .label = Anef i yizirigen
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = Ur ttanef ara i yizirigen
+    .accesskey = u
 debugger-editor-jump-to-generated-location =
     .label = Ddu ar wadig Ittwasurew
     .accesskey = m
 debugger-editor-jump-to-original-location =
     .label = Ddu ar wadig Aneẓli
     .accesskey = m
+debugger-editor-add-watch-expression =
+    .label = Rnu tanfalit n temrint
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Kemmel deg Kunsul
     .accesskey = K
@@ -128,6 +143,12 @@ debugger-editor-show-inline-preview =
 debugger-editor-hide-inline-preview =
     .label = Ffer taskant deg yizirig
     .accesskey = F
+debugger-editor-wrap-lines =
+    .label = Uɣal ɣer udur
+    .accesskey = U
+debugger-editor-unwrap-lines =
+    .label = Ulac tuɣalin tawurmant ɣer ujerrid
+    .accesskey = U
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -142,6 +163,12 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = mmel deg useklu
     .accesskey = r
+debugger-ignore-source =
+    .label = Zgel taɣbalut
+    .accesskey = I
+debugger-unignore-source =
+    .label = Ur ttazgal ara taɣbalut
+    .accesskey = U
 debugger-download-file =
     .label = Sader afaylu
     .accesskey = S
@@ -160,6 +187,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Mdel akk iccaren
     .accesskey = a
+debugger-tab-unignore-source =
+    .label = Ur ttazgal ara taɣbalut
+    .accesskey = I
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = aɣbalu n usiggez ucbiḥ
