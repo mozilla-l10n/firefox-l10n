@@ -1,0 +1,138 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### These strings are used in the context menus of the Debugger.
+### A condition is an expression that must be true for a breakpoint to pause.
+### A log is a log point, a breakpoint that logs a message to the console
+### instead of pausing.
+### “Ignore” makes the Debugger skip a source or some lines, so that it never
+### pauses in them.
+
+
+## Context menu of a breakpoint in the Breakpoints pane.
+## “Others” refers to all breakpoints except the selected one.
+
+debugger-breakpoint-remove =
+    .label = Supprimer
+    .accesskey = S
+debugger-breakpoint-remove-all =
+    .label = Tout supprimer
+    .accesskey = e
+debugger-breakpoint-remove-others =
+    .label = Supprimer les autres
+    .accesskey = S
+debugger-breakpoint-enable =
+    .label = Activer
+    .accesskey = v
+debugger-breakpoint-enable-all =
+    .label = Tout activer
+    .accesskey = o
+debugger-breakpoint-enable-others =
+    .label = Activer les autres
+    .accesskey = c
+debugger-breakpoint-disable =
+    .label = Désactiver
+    .accesskey = v
+debugger-breakpoint-disable-all =
+    .label = Tout désactiver
+    .accesskey = T
+debugger-breakpoint-disable-others =
+    .label = Désactiver les autres
+    .accesskey = D
+debugger-breakpoint-remove-condition =
+    .label = Supprimer la condition
+    .accesskey = c
+debugger-breakpoint-add-condition =
+    .label = Ajouter une condition
+    .accesskey = A
+debugger-breakpoint-edit-condition =
+    .label = Modifier la condition
+    .accesskey = M
+
+## Shared by the breakpoint context menus of the Breakpoints pane and the
+## editor gutter.
+## “Never pause here” is shown for a debugger statement, and makes it stop
+## pausing. “Pause here” makes it pause again.
+
+debugger-pause-here =
+    .label = Pause ici
+    .accesskey = P
+debugger-never-pause-here =
+    .label = Ne jamais faire une pause ici
+    .accesskey = N
+debugger-add-log-point =
+    .label = Ajouter une sortie console
+    .accesskey = s
+debugger-edit-log-point =
+    .label = Modifier la sortie console
+    .accesskey = c
+
+## Context menu of the editor gutter, for the clicked line.
+
+debugger-editor-add-condition =
+    .label = Ajouter une condition
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = Modifier la condition
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = Activer le point d’arrêt
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Désactiver le point d’arrêt
+    .accesskey = D
+debugger-editor-remove-breakpoints-on-line =
+    .label = Supprimer les points d’arrêt de la ligne
+    .accesskey = S
+debugger-editor-enable-breakpoints-on-line =
+    .label = Activer les points d’arrêt de la ligne
+    .accesskey = A
+debugger-editor-disable-breakpoints-on-line =
+    .label = Désactiver les points d’arrêt de la ligne
+    .accesskey = D
+
+## Context menu of the editor, for the selected text or lines.
+## For sources with a source map, “original” is the source code as written,
+## and “generated” is the code that actually runs in the browser, for example
+## after compiling or minifying it.
+## The inline preview shows the values of variables next to the code while
+## execution is paused.
+
+
+## Shared by the context menus of the editor, the source tabs and the Sources
+## pane.
+
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Afficher dans l’arbre
+    .accesskey = r
+debugger-download-file =
+    .label = Télécharger le fichier
+    .accesskey = t
+
+## Context menu of a source tab.
+
+debugger-tab-close-to-end =
+    .label = Fermer les onglets sur la droite
+    .accesskey = d
+debugger-tab-close-all =
+    .label = Fermer tous les onglets
+    .accesskey = t
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Formater et indenter la source
+    .accesskey = F
+
+## Context menu of an item in the Sources pane.
+## A script override replaces the source with a local file.
+## “Collapse all” and “Expand all” apply to the directory and all of its
+## subdirectories.
+## Setting a directory as root makes the Sources pane show only that directory
+## and its contents.
+
+
+## “Ignore” submenu of the Sources pane context menu.
+## A group is a top-level item of the Sources pane, like a thread or a domain.
+
