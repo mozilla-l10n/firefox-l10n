@@ -137,6 +137,15 @@ extension-controlled-enable-2 = Pentru a reactiva această extensie, intră pe<a
 # are being controlled by an extension.
 extension-controlling-homepage = { $name } controlează o parte din setările paginii tale de start.
 
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+
 ## Preferences UI Search Results
 
 search-results-header = Rezultatele căutării
@@ -742,6 +751,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Navigare
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Accesibilitate
 preferences-default-zoom-select =
@@ -856,6 +868,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Extensie ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Pagină de start personalizată
 home-custom-homepage-subpage =
     .heading = Pagină de start personalizată
@@ -871,6 +886,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Site-uri pe care le salvezi sau le vizitezi
 home-prefs-shortcuts-by-option-sponsored =
     .label = Comenzi rapide sponsorizate
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Articole recomandate
 home-prefs-recommended-by-description-generic = Conținut excepțional, selecționat de familia { -brand-product-name }
@@ -1136,6 +1154,11 @@ sync-signedin-login-failure = Te rugăm să te autentifici pentru reconectare { 
 sync-signedin-login-failure2 =
     .description = Intră din nou în cont pentru reconectare și ca să începi sincronizarea datelor.
     .label = Nu ești autentificat(ă) în { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1405,6 +1428,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Află mai multe
 forms-windows-sso-desc = Gestionează conturile în setările dispozitivului
 windows-passkey-settings-label = Gestionează cheile de acces în setările de sistem
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Obține ajutor la protejarea informațiilor tale online în { -brand-short-name }.
     .label = Setările panoului de confidențialitate
@@ -1522,28 +1548,6 @@ preferences-passwords-autofill-header =
 #   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
 payment-moz-box-item =
     .description = { $expDate }
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself: "•••" stands for the hidden code, so keep it as is rather than
-# translating it into words.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-with-security-code-2 =
-    .description = { $expDate } | { $securityCode } •••
-    .label = { $cardNumber }
-# Used in place of payment-moz-box-item-with-security-code-2 for a card that has
-# a saved security code but no expiry date to show alongside it. "•••" stands for
-# the hidden code.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-security-code-only-2 =
-    .description = { $securityCode } •••
     .label = { $cardNumber }
 addresses-group =
     .label = Adrese și multe altele
@@ -1767,6 +1771,9 @@ content-blocking-fingerprinters = Detectoare de amprente digitale
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Detectoare cunoscute și suspectate de amprente digitale
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Protecția totală a cookie-urilor izolează cookie-urile către site-ul pe care te afli, astfel încât elementele de urmărire nu le pot folosi pentru a te urmări între site-uri.
 content-blocking-etp-standard-tcp-rollout-learn-more = Află mai multe
