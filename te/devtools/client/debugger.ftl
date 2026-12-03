@@ -14,6 +14,42 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = తీసివేయి
+    .accesskey = R
+debugger-breakpoint-remove-all =
+    .label = అన్నీ తొలగించు
+    .accesskey = a
+debugger-breakpoint-remove-others =
+    .label = ఇతరలు తీసివేయి
+    .accesskey = h
+debugger-breakpoint-enable =
+    .label = చేతనం
+    .accesskey = E
+debugger-breakpoint-enable-all =
+    .label = అన్నీ చేతనించు
+    .accesskey = b
+debugger-breakpoint-enable-others =
+    .label = ఇతరలు చేతనంచేయి
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = అచేతనం
+    .accesskey = D
+debugger-breakpoint-disable-all =
+    .label = అన్నీ అచేతనించు
+    .accesskey = K
+debugger-breakpoint-disable-others =
+    .label = ఇతరలు అచేతనంచేయి
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = నియమాన్ని తొలగించు
+    .accesskey = c
+debugger-breakpoint-add-condition =
+    .label = స్థితిని జోడించండి
+    .accesskey = c
+debugger-breakpoint-edit-condition =
+    .label = పరిస్థితిని సవరించండి
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
@@ -23,6 +59,22 @@
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = బ్రేక్‌పాయింట్ జతచేయి
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = బ్రేక్‌పాయింట్ తీసివేయి
+    .accesskey = B
+debugger-editor-enable-breakpoint =
+    .label = బ్రేక్‌పాయింట్ చేతనంచేయి
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = బ్రేక్‌పాయింట్ అచేతనంచేయి
+    .accesskey = D
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = ఇక్కడికి కొనసాగండి
+    .accesskey = H
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -49,6 +101,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-set-directory-root =
+    .label = డైరెక్టరీ మూలాన్ని సెట్ చేయండి
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = డైరెక్టరీ మూలాన్ని తొలగించండి
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
