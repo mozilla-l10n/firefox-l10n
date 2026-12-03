@@ -56,6 +56,12 @@ debugger-breakpoint-edit-condition =
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-add-log-point =
+    .label = लॉग जोडा
+    .accesskey = l
+debugger-edit-log-point =
+    .label = लॉग संपादित करा
+    .accesskey = t
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -65,6 +71,12 @@ debugger-editor-add-breakpoint =
 debugger-editor-remove-breakpoint =
     .label = ब्रेकपॉईंट काढून टाका
     .accesskey = B
+debugger-editor-add-condition =
+    .label = स्थिती जोडा
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = स्थिती संपादित करा
+    .accesskey = c
 debugger-editor-enable-breakpoint =
     .label = ब्रेकपॉईंट सक्रीय करा
     .accesskey = D
@@ -104,6 +116,18 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = सर्व मिटवा
+    .accesskey = c
+debugger-source-tree-expand-all =
+    .label = सर्व विस्तारीत करा
+    .accesskey = e
+debugger-source-tree-set-directory-root =
+    .label = मार्गदर्शिकेचे रूट स्थापित करा
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = निर्देशिका रूट काढा
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
