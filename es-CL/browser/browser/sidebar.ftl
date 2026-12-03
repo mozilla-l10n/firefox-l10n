@@ -382,6 +382,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Barras laterales
     .tooltiptext = Ocultar barra lateral ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Expandir barra lateral
+    .label = Barras laterales
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Contraer barra lateral
+    .label = Barras laterales
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Mostrar barra lateral
+    .label = Barras laterales
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Ocultar barra lateral
+    .label = Barras laterales
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.
