@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Torra a abèrrere is ischedas serradas
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Ativa is ischedas verticales
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Disativa is ischedas verticales
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Personaliza sa barra laterale
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Ativa is ischedas verticales
 toolbar-context-turn-off-vertical-tabs =
