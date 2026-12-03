@@ -58,3 +58,46 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = Капіяваць дадзеныя { $method }
     .accesskey = в
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Капіяваць як cURL
+    .accesskey = ц
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Капіяваць як cURL (Windows)
+    .accesskey = в
+network-request-list-copy-as-curl-posix =
+    .label = Капіяваць як cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Капіяваць як PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Капіяваць як Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Капіяваць загалоўкі запыта
+    .accesskey = з
+network-request-list-copy-response-headers =
+    .label = Капіяваць загалоўкі адказа
+    .accesskey = в
+network-request-list-copy-response =
+    .label = Капіяваць адказ
+    .accesskey = к
+network-request-list-copy-image-as-data-uri =
+    .label = Капіяваць выяку як Data URI
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = Захаваць адказ як
+    .accesskey = ь
+network-request-list-set-override =
+    .label = Усталяваць перавызначэнне сеткі
+    .accesskey = п
+network-request-list-remove-override =
+    .label = Выдаліць перавызначэнне сеткі
+    .accesskey = п
+network-request-list-use-as-fetch-in-console =
+    .label = Выкарыстоўваць як Fetch у кансолі
+    .accesskey = F
