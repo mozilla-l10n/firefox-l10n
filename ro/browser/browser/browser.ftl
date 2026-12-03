@@ -1100,6 +1100,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Deschide imagine în imagine ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Închide modul imagine în imagine ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Deschide imagine în imagine
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Închide modul imagine în imagine
 picture-in-picture-panel-header = Imagine în imagine
 picture-in-picture-panel-headline = Acest site nu recomandă utilizarea modului de imagine în imagine
 picture-in-picture-panel-body = Este posibil ca videoclipurile să nu fie redate conform intenției dezvoltatorului atât timp cât ai activată funcționalitatea de imagine-în-imagine.
