@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Léim
+a11y-action-press = Brúigh
+a11y-action-check = Ticeáil
+a11y-action-uncheck = Díthiceáil
+a11y-action-select = Roghnaigh
+a11y-action-open = Oscail
+a11y-action-close = Dún
+a11y-action-switch = Athraigh
+a11y-action-click = Cliceáil
+a11y-action-collapse = Laghdaigh
+a11y-action-expand = Leathnaigh
+a11y-action-activate = Gníomhachtaigh
+a11y-action-cycle = Ciogal
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
