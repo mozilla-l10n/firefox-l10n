@@ -135,6 +135,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Marcar aquesta pagina ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Modificar aqueste marcapagina
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Marcar aquesta pagina
 urlbar-split-view-button =
     .aria-label = Vista dividida
     .tooltiptext = Vista dividida
@@ -656,6 +663,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Dobrir la vidèo incrustada ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Tampar la vidèo incrustada ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Dobrir la vidèo incrustada
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Tampar la vidèo incrustada
 picture-in-picture-panel-header = Vidèo incrustada
 picture-in-picture-panel-headline = Aqueste site web recomanda pas l’usatge de la foncion vidèo incrustada
 picture-in-picture-panel-body = S’activatz la foncion de vidèo incrustada, es possible que las vidèos s‘afichen pas coma los desvolopaires desiran.
