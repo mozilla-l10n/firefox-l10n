@@ -132,6 +132,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Copiar texto fuente
+    .accesskey = y
 debugger-copy-source-uri =
     .label = Copiar URI de fuente
     .accesskey = u
