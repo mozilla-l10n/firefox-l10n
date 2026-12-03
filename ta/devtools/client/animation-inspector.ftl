@@ -12,6 +12,9 @@
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
 # Variables:
+#   $duration (String) - The duration of the animation.
+animation-inspector-tooltip-duration = இடைப்பட்ட நேரம்: { $duration }
+# Variables:
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = தாமதம்: { $delay }
 # Variables:
