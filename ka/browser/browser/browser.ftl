@@ -1432,6 +1432,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = ამობეჭდვა
     .tooltiptext = გვერდის ამობეჭდვა… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = ამობეჭდვა
+    .tooltiptext = გვერდის ამობეჭდვა…
 navbar-home =
     .label = საწყისი გვერდი
     .tooltiptext = { -brand-short-name } საწყისი გვერდი
