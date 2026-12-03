@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Përshtatni Anështyllën
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Mbylle skedën te { $deviceName }
+    .accesskey = M
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Mbylle skedën te { $deviceName }
 sidebar-context-menu-remove-extension2 =
