@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] 닫은 탭 다시 열기
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = 세로 탭 켜기
+    .accesskey = V
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = 세로 탭 끄기
+    .accesskey = V
+toolbar-context-customize-sidebar2 =
+    .label = 사이드바 사용자 지정
+    .accesskey = d
 toolbar-context-turn-on-vertical-tabs =
     .label = 세로 탭 켜기
 toolbar-context-turn-off-vertical-tabs =
