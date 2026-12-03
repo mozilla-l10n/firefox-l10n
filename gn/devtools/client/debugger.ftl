@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Anive ehejarei líña
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = Epo japopy rendaitépe
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Epo ñepyrũgua rendaitépe
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = Embojuapy je’epyre ma’ẽag̃uigua
     .accesskey = e
@@ -166,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Ehejarei teñoiha
     .accesskey = U
+debugger-download-file =
+    .label = Emboguejy marandurenda
+    .accesskey = d
 
 ## Context menu of a source tab.
 
