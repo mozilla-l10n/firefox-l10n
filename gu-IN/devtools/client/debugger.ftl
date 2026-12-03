@@ -94,6 +94,9 @@ debugger-editor-jump-to-original-location =
 debugger-editor-add-watch-expression =
     .label = જોવાની અભિવ્યક્તિને ઉમેરો
     .accesskey = e
+debugger-editor-evaluate-in-console =
+    .label = કન્સોલમાં મૂલ્યાંકન કરો
+    .accesskey = v
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
