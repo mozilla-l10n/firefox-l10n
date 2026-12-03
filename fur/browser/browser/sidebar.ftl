@@ -258,6 +258,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Panei laterai
     .tooltiptext = Plate la sbare laterâl ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Slargje la sbare laterâl
+    .label = Panei laterai
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Strenç la sbare laterâl
+    .label = Panei laterai
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Mostre la sbare laterâl
+    .label = Panei laterai
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Plate la sbare laterâl
+    .label = Panei laterai
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.
