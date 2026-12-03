@@ -119,12 +119,32 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Salin URI sumber
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Tampilkan di Pohon
+    .accesskey = p
 debugger-download-file =
     .label = Unduh berkas
     .accesskey = u
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Tutup tab
+    .accesskey = T
+debugger-tab-close-others =
+    .label = Tutup lainnya
+    .accesskey = L
+debugger-tab-close-to-end =
+    .label = Tutup tab yang ada di kanan tab ini
+    .accesskey = k
+debugger-tab-close-all =
+    .label = Tutup semua tab
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Rapikan Sumber
+    .accesskey = r
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
