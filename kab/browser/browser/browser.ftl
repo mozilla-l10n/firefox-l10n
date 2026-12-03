@@ -1210,6 +1210,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Siggez
     .tooltiptext = Siggez asebter-a… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Siggez
+    .tooltiptext = Siggez asebter-a…
 navbar-home =
     .label = Asebter agejdan
     .tooltiptext = Asebter agejdan { -brand-short-name }
