@@ -51,6 +51,18 @@ about-networking-ssl-tokens-partition-key = Partysjekaai
 about-networking-ssl-tokens-tokens-column = Tokens
 about-networking-ssl-tokens-expires = Ferrint op
 about-networking-ssl-tokens-certificate = Sertifikaat
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } token
+       *[other] { $count } tokens
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } B ({ $saved }% besparre)
+    .title = Tokens: { $tokenLength } B. Fersifere: { $decompressedLength } → { $compressedLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -111,6 +123,14 @@ about-networking-networkid = Netwurk-ID
 about-networking-networkid-id = Netwurk-ID
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Dizze side is ferpleatst nei <a data-l10n-name="about-logging-url">about:logging</a>.
+about-networking-ssl-tokens-show-expired =
+    .label = Ferrûne tokens toane
+about-networking-ssl-tokens-expand-tokens =
+    .label = Alle tokens útklappe
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = Token
 
 ## Link is intended as "network link"
 

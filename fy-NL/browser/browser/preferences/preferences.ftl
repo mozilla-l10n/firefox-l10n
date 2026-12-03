@@ -311,6 +311,18 @@ containers-delete-alert-msg-with-tabs =
     }
 containers-delete-alert-msg = { -brand-short-name } wisket de cookies en websitegegevens fan dizze kontener. Jo wurde ôfmeld by websites dy’t jo dêr brûkten.
 containers-delete-alert-ok-button = Fuortsmite
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = De navigaasjeskiednis fan dizze kontener wurdt bûten konteners bewarre, útsein jo derfoar kieze dizze fuort te smiten.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Ek navigaasjeskiednis fan dizze kontener fuortsmite ({ $pageCount } side)
+       *[other] Ek navigaasjeskiednis fan dizze kontener fuortsmite ({ $pageCount } siden)
+    }
 containers-remove-alert-title = Dizze kontener fuortsmite?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
