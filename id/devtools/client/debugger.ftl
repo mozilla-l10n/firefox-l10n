@@ -14,15 +14,66 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Hapus
+    .accesskey = H
+debugger-breakpoint-remove-all =
+    .label = Hapus semua
+    .accesskey = s
+debugger-breakpoint-remove-others =
+    .label = Hapus yang lain
+    .accesskey = i
+debugger-breakpoint-enable =
+    .label = Aktifkan
+    .accesskey = A
+debugger-breakpoint-enable-all =
+    .label = Aktifkan semua
+    .accesskey = f
+debugger-breakpoint-enable-others =
+    .label = Aktifkan yang lain
+    .accesskey = l
+debugger-breakpoint-disable =
+    .label = Nonaktifkan
+    .accesskey = N
+debugger-breakpoint-disable-all =
+    .label = Nonaktifkan semua
+    .accesskey = k
+debugger-breakpoint-disable-others =
+    .label = Nonaktifkan yang lain
+    .accesskey = n
+debugger-breakpoint-remove-condition =
+    .label = Hapus kondisi
+    .accesskey = h
+debugger-breakpoint-add-condition =
+    .label = Tambah kondisi
+    .accesskey = T
+debugger-breakpoint-edit-condition =
+    .label = Edit kondisi
+    .accesskey = e
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Jeda di sini
+    .accesskey = J
+debugger-never-pause-here =
+    .label = Jangan pernah jeda di sini
+    .accesskey = J
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-remove-breakpoints-on-line =
+    .label = Hapus breakpoint pada baris
+    .accesskey = H
+debugger-editor-enable-breakpoints-on-line =
+    .label = Aktifkan breakpoint pada baris
+    .accesskey = A
+debugger-editor-disable-breakpoints-on-line =
+    .label = Nonaktifkan breakpoint pada baris
+    .accesskey = N
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
