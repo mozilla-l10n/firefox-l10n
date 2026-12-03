@@ -258,3 +258,18 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Bočne trake
     .tooltiptext = Sakrij bočnu traku ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Proširi bočnu traku
+    .label = Bočne trake
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Sažmi bočnu traku
+    .label = Bočne trake
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Prikaži bočnu traku
+    .label = Bočne trake
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Sakrij bočnu traku
+    .label = Bočne trake

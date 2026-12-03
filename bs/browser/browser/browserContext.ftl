@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Idi nazad jednu stranicu ({ $shortcut })
 toolbar-button-back-3 =
     .label = Nazad
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Idi nazad jednu stranicu
+    .aria-label = Nazad
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +60,15 @@ navbar-tooltip-forward-3 =
     .value = Idi naprijed jednu stranicu ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Naprijed
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Idi naprijed jednu stranicu
+    .aria-label = Naprijed
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Idi naprijed jednu stranicu
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -331,6 +345,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = Koristi sačuvanu lozinku
     .accesskey = o
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Koristi { -relay-brand-short-name } email masku
     .accesskey = E
