@@ -138,12 +138,32 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Nγel tansa URI n teγbalut
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = mmel deg useklu
+    .accesskey = r
 debugger-download-file =
     .label = Sader afaylu
     .accesskey = S
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Mdel Iccer
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Mdel wiyaḍ
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Mdel iccaren n uyeffus
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Mdel akk iccaren
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = aɣbalu n usiggez ucbiḥ
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
