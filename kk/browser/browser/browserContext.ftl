@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Тарихы үшін төмен тартыңыз
            *[other] Тарихы үшін оң жақпен шертіңіз не төмен тартыңыз
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Таңдауды көшіру
+    .accesskey = к
 
 ## Back
 

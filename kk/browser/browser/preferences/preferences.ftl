@@ -295,6 +295,7 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Іске қосылған ретінде қалдыру
+containers-delete-alert-ok-button = Өшіру
 containers-remove-alert-title = Бұл контейнерді өшіру керек пе?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

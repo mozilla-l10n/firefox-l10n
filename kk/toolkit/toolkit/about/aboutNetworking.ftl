@@ -114,6 +114,7 @@ about-networking-moved-about-logging = Бұл бет <a data-l10n-name="about-lo
 
 ## Headers of the per-row table listing each token.
 
+about-networking-ssl-tokens-token-column = Токен
 # Header of the column with the application protocol (such as h2 or h3) of the
 # connection each token is from
 about-networking-ssl-tokens-protocol-column = Хаттама
@@ -127,6 +128,16 @@ about-networking-ssl-tokens-protocol-none = Ешнәрсе
 about-networking-ssl-tokens-protocol-unknown = Белгісіз
 # Shown in the Protocol column for a token whose stored data couldn't be decoded
 about-networking-ssl-tokens-protocol-not-decoded = Декодталмаған
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = Сертификаттар
+about-networking-ssl-tokens-cert-subject = Тақырып
+about-networking-ssl-tokens-cert-issuer = Шығарушы
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = Кейін емес
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Сiлтемелер
 
 ## Link is intended as "network link"
 

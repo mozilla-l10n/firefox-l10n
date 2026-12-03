@@ -61,6 +61,11 @@ customkeys-edit-find-previous = Алдыңғы сәйкестікті табу
 customkeys-edit-find-selection = Іздеу үшін таңдалғанды пайдалану
 customkeys-tools-screenshot = Скриншотты түсіру
 customkeys-tools-lock-windows = Жеке терезелерді құлыптау
+customkeys-category-split-view =
+    .heading = Бөлінген көрініс
+customkeys-split-view-add-split-view = Бөлінген көріністі қосу
+# Separate is a verb
+customkeys-split-view-separate-split-view = Бөлінген көріністі ажырату
 customkeys-category-navigation-2 =
     .heading = Навигация
 customkeys-caution-message = Бұл функция эксперименталды болып табылады және күткендегідей жұмыс істемеуі мүмкін.
