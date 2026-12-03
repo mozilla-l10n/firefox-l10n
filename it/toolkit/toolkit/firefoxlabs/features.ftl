@@ -105,3 +105,4 @@ experimental-features-resource-monitor-description = Controlla direttamente nell
 experimental-features-copy-clean-link =
     .label = Imposta “Copia link pulito” come opzione di copia predefinita
 experimental-features-copy-clean-link-description = Rimuove automaticamente elementi superflui ed elementi traccianti dai link quando li copi, impostando “Copia link pulito” come modalità di copia predefinita.
+

@@ -413,3 +413,4 @@ sidebar-pins-promo-text = Trascina qui le schede più importanti per averle semp
 # this area to pin them.
 sidebar-pins-promo-text-2 =
     .heading = Trascina qui le schede più importanti per averle sempre a portata di mano
+

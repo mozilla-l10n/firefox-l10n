@@ -137,3 +137,4 @@ network-request-list-start-performance-analysis =
 network-request-list-use-as-fetch-in-console =
     .label = Usa Fetch nella console
     .accesskey = F
+
