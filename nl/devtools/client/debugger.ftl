@@ -74,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Breakpoint toevoegen
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Breakpoint verwijderen
+    .accesskey = B
 debugger-editor-add-condition =
     .label = Voorwaarde toevoegen
     .accesskey = V
