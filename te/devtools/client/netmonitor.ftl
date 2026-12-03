@@ -39,3 +39,45 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = పూర్తి: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = అభ్యర్థనలన్నింటినీ లోడు చెయ్యడానికి కావలసిన మొత్తం సమయం
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method } డేటా కాపీచెయ్యి
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL గా కాపీ చేయి
+    .accesskey = C
+network-request-list-copy-request-headers =
+    .label = అభ్యర్థన శీర్షికలను కాపీ చేయండి
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = ప్రతిస్పందన శీర్షికలను కాపీ చేయండి
+    .accesskey = n
+network-request-list-copy-response =
+    .label = స్పందనను కాపీ చేయండి
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = చిత్రాన్ని దత్తాంశ URI గా కాపీ చేయి
+    .accesskey = I
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = సవరించి తిరిగిపంపు
+    .accesskey = E
+network-request-list-open-in-new-tab =
+    .label = కొత్త ట్యాబులో తెరువు
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = డీబగ్గర్లో తెరువు
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = శైలి ఎడిటర్లో తెరవండి
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = పనితనం విశ్లేషణను ప్రారంభించు...
+    .accesskey = A
