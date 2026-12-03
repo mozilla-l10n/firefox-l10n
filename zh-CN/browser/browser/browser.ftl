@@ -1304,6 +1304,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = 保存页面
+    .tooltiptext = 保存此页
+toolbar-button-open-file-without-shortcut =
+    .label = 打开文件
+    .tooltiptext = 打开文件
+toolbar-button-new-private-window-without-shortcut =
+    .label = 新建隐私窗口
+    .tooltiptext = 新建一个隐私浏览窗口
+toolbar-button-history-without-shortcut =
+    .label = 历史记录
+    .tooltiptext = 显示您的历史记录
+toolbar-button-find-without-shortcut =
+    .label = 查找
+    .tooltiptext = 在此页面中查找
+toolbar-button-developer-without-shortcut =
+    .label = 开发者
+    .tooltiptext = 打开 Web 开发者工具
+toolbar-button-zoom-out-without-shortcut =
+    .label = 缩小
+    .tooltiptext = 缩小
+toolbar-button-zoom-reset-without-shortcut-tooltip = 重置缩放
+toolbar-button-zoom-in-without-shortcut =
+    .label = 放大
+    .tooltiptext = 放大
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
@@ -1451,6 +1476,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = 打印
     .tooltiptext = 打印此页… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = 打印
+    .tooltiptext = 打印此页…
 navbar-home =
     .label = 主页
     .tooltiptext = { -brand-short-name } 主页
