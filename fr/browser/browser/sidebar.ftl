@@ -389,6 +389,12 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Panneaux latéraux
     .tooltiptext = Masquer le panneau latéral ({ $shortcut })
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Afficher le panneau latéral
+    .label = Panneaux latéraux
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Masquer le panneau latéral
+    .label = Panneaux latéraux
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.
