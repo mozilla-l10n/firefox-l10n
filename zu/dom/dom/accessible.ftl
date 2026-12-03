@@ -19,6 +19,7 @@ a11y-action-click = Chofoza
 a11y-action-collapse = Cishile
 a11y-action-expand = Yandisa
 a11y-action-activate = Chofoza kukho
+a11y-action-cycle = i-Cycle
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
