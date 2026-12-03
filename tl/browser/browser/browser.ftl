@@ -101,6 +101,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = i-Bookmark ang pahinang ito ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Baguhin itong bookmark
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = i-Bookmark ang pahinang ito
 
 ## URLbar context menu
 
@@ -532,6 +539,11 @@ reader-view-close-button =
 
 picture-in-picture-urlbar-button-open =
     .tooltiptext = Buksan ang Picture-in-Picture ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Buksan ang Picture-in-Picture
 picture-in-picture-panel-header = Picture-in-Picture
 picture-in-picture-panel-headline = Hindi inirerekomenda ng website na ito ang Picture-in-Picture
 picture-in-picture-enable-toggle =
