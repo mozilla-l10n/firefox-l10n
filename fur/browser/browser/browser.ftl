@@ -1349,6 +1349,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Stampe
     .tooltiptext = Stampe cheste pagjine… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Stampe
+    .tooltiptext = Stampe cheste pagjine…
 navbar-home =
     .label = Inizi
     .tooltiptext = Pagjine iniziâl di { -brand-short-name }
