@@ -1341,6 +1341,9 @@ toolbar-button-paste =
 toolbar-button-save-page-without-shortcut =
     .label = ਸਫ਼ੇ ਨੂੰ ਸੰਭਾਲੋ
     .tooltiptext = ਇਹ ਸਫ਼ੇ ਨੂੰ ਸੰਭਾਲੋ
+toolbar-button-open-file-without-shortcut =
+    .label = ਫਾਇਲ ਨੂੰ ਖੋਲ੍ਹੋ
+    .tooltiptext = ਫਾਇਲ ਨੂੰ ਖੋਲ੍ਹੋ
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
