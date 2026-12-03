@@ -125,6 +125,12 @@ debugger-download-file =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-set-directory-root =
+    .label = निर्देशिका रूट सेट करें
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = निर्देशिका रूट हटायें
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
