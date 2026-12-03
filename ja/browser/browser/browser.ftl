@@ -1111,6 +1111,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = ピクチャーインピクチャーを開きます ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = ピクチャーインピクチャーを閉じます ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = ピクチャーインピクチャーを開きます
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = ピクチャーインピクチャーを閉じます
 picture-in-picture-panel-header = ピクチャーインピクチャー
 picture-in-picture-panel-headline = このウェブサイトでのピクチャーインピクチャーはおすすめしません
 picture-in-picture-panel-body = ピクチャーインピクチャーを有効にした場合、動画が開発者の意図したように表示されない可能性があります。
