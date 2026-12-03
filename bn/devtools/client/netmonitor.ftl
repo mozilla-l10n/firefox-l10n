@@ -82,6 +82,12 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = ছবি ডেটা URI হিসাবে অনুলিপি করুন
     .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = HAR রূপে সব অনুলিপি করা হোক
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = HAR রূপে সব অনুলিপি করা হোক
+    .accesskey = H
 # Resends the request immediately.
 network-request-list-resend =
     .label = পুনরায় পাঠান
