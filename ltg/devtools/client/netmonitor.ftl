@@ -40,3 +40,35 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Pabeigts: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Total time needed to load all requests
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = Kopēt adresu
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Kopēt adresi parametrus
+    .accesskey = p
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Kopēt { $method } datus
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Kopēt kai cURL
+    .accesskey = c
+network-request-list-copy-request-headers =
+    .label = Kopēt pīprasiejuma golvenes
+    .accesskey = g
+network-request-list-copy-response-headers =
+    .label = Kopēt atbiļdis golvenes
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Kopēt atbiļdi
+    .accesskey = k
+network-request-list-copy-image-as-data-uri =
+    .label = Kopēt attālā datu adresu
+    .accesskey = I
