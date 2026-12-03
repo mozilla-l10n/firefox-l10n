@@ -13,17 +13,42 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = pennañ
+a11y-landmark-navigation = merdeiñ
+a11y-landmark-search = klask
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = Endalc'had HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = arload
 # The role description for a tab button.
 a11y-role-tab = ivinell
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = termen
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = despizadur
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = maeziad testenn enklask
+a11y-role-alert = galv-diwall
+a11y-role-alert-dialog = boestad galv-diwall
+a11y-role-dialog = kendiviz
+a11y-role-article = pennad
+a11y-role-document = teuliad
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = tresadenn
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = titl
+a11y-role-log = kerzhlevr
+a11y-role-marquee = marquee
+a11y-role-math = matematikoù
+a11y-role-note = notenn
+a11y-role-status = stad an arload
+a11y-role-timer = eurier
+a11y-role-tooltip = klogorenn ditouriñ
+a11y-role-separator = disranner
+a11y-role-tab-panel = penel an ivinelloù
 
 ## Values reported to accessibility clients.
 
