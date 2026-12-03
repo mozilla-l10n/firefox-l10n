@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Pojdi na prejšnjo stran ({ $shortcut })
 toolbar-button-back-3 =
     .label = Nazaj
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Pojdi na prejšnjo stran
+    .aria-label = Nazaj
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -59,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Pojdi na naslednjo stran ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Naprej
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Pojdi na naslednjo stran
+    .aria-label = Naprej
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Pojdi na naslednjo stran
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
