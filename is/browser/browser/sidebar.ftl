@@ -88,6 +88,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Sérsníða hliðarstiku
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Loka flipa á { $deviceName }
+    .accesskey = L
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Loka flipa á { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -103,6 +108,18 @@ sidebar-history-context-menu-bookmark-page =
     .label = Bókamerkja síðu…
 sidebar-history-context-menu-delete-pages =
     .label = Eyða síðum úr vafurferli
+
+## Labels for sidebar bookmarks context menu items
+
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -162,6 +179,9 @@ sidebar-menu-cpm-header =
     .heading = Lykilorð
 sidebar-panel-header-close-button =
     .tooltiptext = Loka
+
+## Labels for sidebar bookmarks panel folder names.
+
 
 ## Titles for sidebar menu panels.
 
