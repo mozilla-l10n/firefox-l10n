@@ -77,6 +77,12 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = 禁用此行的断点
     .accesskey = K
+debugger-editor-ignore-line =
+    .label = 忽略这行
+    .accesskey = g
+debugger-editor-unignore-line =
+    .label = 取消忽略这行
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -88,6 +94,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-copy-to-clipboard =
     .label = 复制到剪贴板
     .accesskey = C
+debugger-editor-ignore-lines =
+    .label = 忽略这些行
+    .accesskey = g
+debugger-editor-unignore-lines =
+    .label = 取消忽略这些行
+    .accesskey = n
 debugger-editor-evaluate-in-console =
     .label = 在控制台中求值
     .accesskey = v
@@ -144,6 +156,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = 添加覆盖脚本
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = 移除覆盖脚本
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = 全部折叠
     .accesskey = c
