@@ -31,6 +31,8 @@ a11y-role-term = cik
 a11y-role-definition = lok kome
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = kacoc me yeny
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = kabedo me dwe
 a11y-role-alert = ciko
 a11y-role-alert-dialog = lok me ciko
 a11y-role-dialog = lok
@@ -49,6 +51,12 @@ a11y-role-timer = lapim cawa
 a11y-role-tooltip = ngec me gitic
 a11y-role-separator = gin mapoko
 a11y-role-tab-panel = dirica me dirica matino
+# The role description for the HTML mark element.
+a11y-role-highlight = lanyut
+# The role description for the HTML details element.
+a11y-role-details = kore ki kore
+# The role description for the HTML summary element.
+a11y-role-summary = wiyewiye
 
 ## Values reported to accessibility clients.
 
