@@ -1176,6 +1176,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Agor Llun-mewn-Llun ( { $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Cau Llun-mewn-Llun ( { $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Agor Llun-mewn-Llun
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Cau Llun-mewn-Llun
 picture-in-picture-panel-header = Llun-mewn-Llun
 picture-in-picture-panel-headline = Nid yw'r wefan hon yn argymell Llun-mewn-Llun
 picture-in-picture-panel-body = Mae'n bosibl na fydd fideos yn ymddangos fel y bwriadwyd gan y datblygwr tra bod Llun-mewn-Llun wedi'i alluogi.
