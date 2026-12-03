@@ -43,6 +43,12 @@ network-menu-summary-tooltip-finish =
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-url =
+    .label = URL की प्रतिलिपि बनाएँ
+    .accesskey = यू
+network-request-list-copy-url-params =
+    .label = URL पेरामीटर का नकल करें
+    .accesskey = पी
 # Variables:
 #   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
 network-request-list-copy-request-data =
