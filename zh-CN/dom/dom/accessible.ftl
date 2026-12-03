@@ -34,6 +34,8 @@ a11y-role-alert-dialog = 提示对话框
 a11y-role-dialog = 对话框
 a11y-role-article = 文章
 a11y-role-document = 文档
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = 图
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
 a11y-role-heading = 标题
 a11y-role-log = 日志
