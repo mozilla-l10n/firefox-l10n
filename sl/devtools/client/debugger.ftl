@@ -101,6 +101,9 @@ debugger-editor-add-watch-expression =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Kopiraj URI vira
+    .accesskey = u
 debugger-ignore-source =
     .label = Prezri vir
     .accesskey = z
@@ -127,6 +130,18 @@ debugger-source-tree-add-override =
 debugger-source-tree-remove-override =
     .label = Odstrani preglasitev skripta
     .accesskey = g
+debugger-source-tree-collapse-all =
+    .label = Strni vse
+    .accesskey = S
+debugger-source-tree-expand-all =
+    .label = Razširi vse
+    .accesskey = R
+debugger-source-tree-set-directory-root =
+    .label = Nastavi kot korensko mapo
+    .accesskey = m
+debugger-source-tree-remove-directory-root =
+    .label = Izbriši korensko mapo
+    .accesskey = z
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
