@@ -104,6 +104,12 @@ sidebar-context-menu-report-extension =
 sidebar-context-menu-open-in-tab2 =
     .label = Otvori u novoj kartici
     .accesskey = v
+sidebar-context-menu-bookmark-tab2 =
+    .label = Zabilježi karticu…
+    .accesskey = b
+sidebar-context-menu-copy-link2 =
+    .label = Kopiraj poveznicu
+    .accesskey = K
 sidebar-context-menu-open-in-tab =
     .label = Otvori u novoj kartici
 sidebar-context-menu-open-in-container-tab =
@@ -124,6 +130,11 @@ sidebar-context-menu-enable-vertical-tabs =
     .label = Uključi okomite kartice
 sidebar-context-menu-customize-sidebar =
     .label = Prilagodi bočnu traku
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Zatvori karticu na { $deviceName }
+    .accesskey = Z
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
