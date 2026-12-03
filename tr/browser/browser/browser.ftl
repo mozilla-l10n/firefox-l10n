@@ -1337,9 +1337,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Sayfayı kaydet
+    .tooltiptext = Bu sayfayı kaydet
+toolbar-button-open-file-without-shortcut =
+    .label = Dosya aç
+    .tooltiptext = Dosya aç
 toolbar-button-new-private-window-without-shortcut =
     .label = Yeni gizli pencere
     .tooltiptext = Yeni bir Gizli Gezinti penceresi aç
+toolbar-button-history-without-shortcut =
+    .label = Geçmiş
+    .tooltiptext = Geçmişimi göster
+toolbar-button-find-without-shortcut =
+    .label = Bul
+    .tooltiptext = Bu sayfada bul
+toolbar-button-developer-without-shortcut =
+    .label = Geliştirici
+    .tooltiptext = Web geliştirici araçlarını aç
+toolbar-button-zoom-out-without-shortcut =
+    .label = Uzaklaştır
+    .tooltiptext = Uzaklaştır
+toolbar-button-zoom-reset-without-shortcut-tooltip = Yakınlaştırma düzeyini sıfırla
+toolbar-button-zoom-in-without-shortcut =
+    .label = Yakınlaştır
+    .tooltiptext = Yakınlaştır
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
