@@ -1289,6 +1289,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Salvează pagina
+    .tooltiptext = Salvează această pagină
+toolbar-button-open-file-without-shortcut =
+    .label = Deschide fișier
+    .tooltiptext = Deschide un fișier
 toolbar-button-new-private-window-without-shortcut =
     .label = Fereastră privată nouă
     .tooltiptext = Deschide o fereastră nouă de navigare privată
