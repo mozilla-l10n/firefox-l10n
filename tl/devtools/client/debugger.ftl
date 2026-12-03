@@ -14,15 +14,97 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Tanggalin
+    .accesskey = R
+debugger-breakpoint-remove-all =
+    .label = Tanggalin lahat
+    .accesskey = a
+debugger-breakpoint-remove-others =
+    .label = Tanggalin ang iba
+    .accesskey = h
+debugger-breakpoint-enable =
+    .label = Paganahin
+    .accesskey = E
+debugger-breakpoint-enable-all =
+    .label = Paganahin lahat
+    .accesskey = b
+debugger-breakpoint-enable-others =
+    .label = Paganahin ang iba
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = Huwag paganahin
+    .accesskey = D
+debugger-breakpoint-disable-all =
+    .label = Huwag paganahin lahat
+    .accesskey = k
+debugger-breakpoint-disable-others =
+    .label = Huwag paganahin ang iba
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = Tanggalin ang kondisyon
+    .accesskey = c
+debugger-breakpoint-add-condition =
+    .label = Magdagdag ng kondisyon
+    .accesskey = c
+debugger-breakpoint-edit-condition =
+    .label = I-edit ang kondisyon
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Mag-pause dito
+    .accesskey = P
+debugger-never-pause-here =
+    .label = Huwag kailanman mag-pause dito
+    .accesskey = p
+debugger-add-log-point =
+    .label = Magdagdag ng log
+    .accesskey = l
+debugger-edit-log-point =
+    .label = I-edit ang log
+    .accesskey = t
+debugger-remove-log-point =
+    .label = Alisin ang log
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Maglagay ng breakpoint
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Tanggalin ang breakpoint
+    .accesskey = B
+debugger-editor-add-condition =
+    .label = Magdagdag ng kondisyon
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = I-edit ang kondisyon
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = Paganahin ang breakpoint
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Huwag paganahin ang breakppoint
+    .accesskey = D
+debugger-editor-remove-breakpoints-on-line =
+    .label = Tanggalin ang mga breakpoint sa line
+    .accesskey = X
+debugger-editor-enable-breakpoints-on-line =
+    .label = I-enable ang mga breakpoint sa line
+    .accesskey = o
+debugger-editor-disable-breakpoints-on-line =
+    .label = I-disable ang mga breakpoint sa line
+    .accesskey = K
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Magpatuloy hanggang dito
+    .accesskey = H
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -38,6 +120,9 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-download-file =
+    .label = I-download ang file
+    .accesskey = d
 
 ## Context menu of a source tab.
 
