@@ -39,3 +39,55 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Finio: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Tenpo totale pe caregâ tutte e domande
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = Còpia URL
+    .accesskey = C
+network-request-list-copy-url-params =
+    .label = Còpia parametri URL
+    .accesskey = m
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Còpia dæti { $method }
+    .accesskey = d
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Còpia con cURL
+    .accesskey = U
+network-request-list-copy-request-headers =
+    .label = Còpia testâ domanda
+    .accesskey = h
+network-request-list-copy-response-headers =
+    .label = Copia testâ risposta
+    .accesskey = s
+network-request-list-copy-response =
+    .label = Còpia risposta
+    .accesskey = o
+network-request-list-copy-image-as-data-uri =
+    .label = Còpia inmagine comme dæto URI
+    .accesskey = C
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Trasmetti torna
+    .accesskey = s
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Cangia e manda torna
+    .accesskey = r
+network-request-list-open-in-new-tab =
+    .label = Arvi into neuvo feuggio
+    .accesskey = A
+network-request-list-open-in-debugger =
+    .label = Arvi into Debugger
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = Arvi in Editô do Stile
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = Iniçia analixi prestaçioin…
+    .accesskey = I
