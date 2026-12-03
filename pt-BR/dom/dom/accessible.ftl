@@ -41,6 +41,10 @@ a11y-landmark-region = região
 a11y-landmark-main = principal
 a11y-landmark-navigation = navegação
 a11y-landmark-search = pesquisar
+# The role description for a section footer.
+a11y-role-section-footer = rodapé da seção
+# The role description for a section header.
+a11y-role-section-header = cabeçalho da seção
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
