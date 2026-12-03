@@ -39,3 +39,10 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Përfundim: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Kohë gjithsej e nevojshme për ngarkimin e krejt kërkesave
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-save-response-as =
+    .label = Ruaje Përgjigjen Si
+    .accesskey = v
