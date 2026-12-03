@@ -39,3 +39,77 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = সম্পন্ন: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = সকল অনুরোধ লোডে প্রয়োজনীয় মোট সময়
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = URL অনুলিপি করুন
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL-এর প্যারামিটার অনুলিপি করুন
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method } ডাটা অনুলিপি করুন
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL হিসাবে অনুলিপি করুন
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = cURL হিসাবে অনুলিপি করুন (উইন্ডো)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = cURL হিসাবে অনুলিপি করুন (POSIX)
+    .accesskey = X
+network-request-list-copy-as-fetch =
+    .label = Fetch হিসেবে অনুলিপি করুন
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = অনুরোধ হেডার অনুলিপি করুন
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = রেসপন্স হেডার অনুলিপি করুন
+    .accesskey = n
+network-request-list-copy-response =
+    .label = রেসপন্স অনুলিপি করুন
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = ছবি ডেটা URI হিসাবে অনুলিপি করুন
+    .accesskey = I
+# Resends the request immediately.
+network-request-list-resend =
+    .label = পুনরায় পাঠান
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = সম্পাদনা ও পুনঃপ্রেরণ
+    .accesskey = E
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = URL ব্লক করুন
+    .accesskey = B
+network-request-list-unblock-url =
+    .label = URL আনব্লক করুন
+    .accesskey = U
+network-request-list-open-in-new-tab =
+    .label = নতুন ট্যাবে খুলুন
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = ডিবাগারে খুলুন
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = স্টাইল এডিটরে খুলুন
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = পারফরমেন্স বিশ্লেষণ শুরু করুন…
+    .accesskey = A
+network-request-list-use-as-fetch-in-console =
+    .label = Console এ Fetch হিসেবে ব্যবহার করুন
+    .accesskey = F
