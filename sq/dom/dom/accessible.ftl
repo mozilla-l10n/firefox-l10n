@@ -41,6 +41,10 @@ a11y-landmark-region = rajon
 a11y-landmark-main = kryesorja
 a11y-landmark-navigation = lëvizje
 a11y-landmark-search = kërkim
+# The role description for a section footer.
+a11y-role-section-footer = fundfaqe ndarjeje
+# The role description for a section header.
+a11y-role-section-header = kryefaqe ndarjeje
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
