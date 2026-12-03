@@ -367,6 +367,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = Tuku feeri
     .tooltiptext = Tuku feeri
+toolbar-button-new-private-window-without-shortcut =
+    .label = Sutura zanfun taaga
+    .tooltiptext = Sutura ceeciyan zanfun taaga feeri
+toolbar-button-history-without-shortcut =
+    .label = Taariki
+    .tooltiptext = War taarikoo
+toolbar-button-find-without-shortcut =
+    .label = Ceeci
+    .tooltiptext = Guna moɲoo woo ra
+toolbar-button-developer-without-shortcut =
+    .label = Cinakaw
+    .tooltiptext = Interneti cinakaw goyjinawey feeri
+toolbar-button-zoom-out-without-shortcut =
+    .label = Nakasandi
+    .tooltiptext = Nakasandi
+toolbar-button-zoom-reset-without-shortcut-tooltip = Azzaati dimma yeeti
+toolbar-button-zoom-in-without-shortcut =
+    .label = Bebbeerandi
+    .tooltiptext = Bebbeerandi
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
