@@ -14,15 +14,66 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = เอาออก
+    .accesskey = อ
+debugger-breakpoint-remove-all =
+    .label = เอาทั้งหมดออก
+    .accesskey = อ
+debugger-breakpoint-remove-others =
+    .label = เอาอื่น ๆ ออก
+    .accesskey = น
+debugger-breakpoint-enable =
+    .label = เปิดใช้งาน
+    .accesskey = ป
+debugger-breakpoint-enable-all =
+    .label = เปิดใช้งานทั้งหมด
+    .accesskey = ช
+debugger-breakpoint-enable-others =
+    .label = เปิดใช้งานอื่น ๆ
+    .accesskey = ด
+debugger-breakpoint-disable =
+    .label = ปิดใช้งาน
+    .accesskey = ป
+debugger-breakpoint-disable-all =
+    .label = ปิดใช้งานทั้งหมด
+    .accesskey = ช
+debugger-breakpoint-disable-others =
+    .label = ปิดใช้งานอื่น ๆ
+    .accesskey = ด
+debugger-breakpoint-remove-condition =
+    .label = เอาเงื่อนไขออก
+    .accesskey = อ
+debugger-breakpoint-add-condition =
+    .label = เพิ่มเงื่อนไข
+    .accesskey = พ
+debugger-breakpoint-edit-condition =
+    .label = แก้ไขเงื่อนไข
+    .accesskey = ก
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = พักที่นี่
+    .accesskey = พ
+debugger-never-pause-here =
+    .label = ไม่ต้องพักที่นี่
+    .accesskey = ไ
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-remove-breakpoints-on-line =
+    .label = เอาจุดพักบนบรรทัดออก
+    .accesskey = อ
+debugger-editor-enable-breakpoints-on-line =
+    .label = เปิดใช้งานจุดพักบนบรรทัด
+    .accesskey = ป
+debugger-editor-disable-breakpoints-on-line =
+    .label = ปิดใช้งานจุดพักบนบรรทัด
+    .accesskey = ป
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
