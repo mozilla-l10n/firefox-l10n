@@ -1137,6 +1137,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Åbn billede-i-billede ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Luk billede-i-billede ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Åbn billede-i-billede
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Luk billede-i-billede
 picture-in-picture-panel-header = Billede-i-billede
 picture-in-picture-panel-headline = Dette websted anbefaler ikke billede-i-billede
 picture-in-picture-panel-body = Videoer vises muligvis ikke som udvikleren havde tænkt sig, når billede-i-billede er aktiveret.
