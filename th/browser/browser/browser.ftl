@@ -1188,6 +1188,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = บันทึกหน้า
+    .tooltiptext = บันทึกหน้านี้
+toolbar-button-open-file-without-shortcut =
+    .label = เปิดไฟล์
+    .tooltiptext = เปิดไฟล์
 toolbar-button-new-private-window-without-shortcut =
     .label = หน้าต่างส่วนตัวใหม่
     .tooltiptext = เปิดหน้าต่างเรียกดูแบบส่วนตัวใหม่
