@@ -12,6 +12,9 @@
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
 # Variables:
+#   $duration (String) - The duration of the animation.
+animation-inspector-tooltip-duration = ਅੰਤਰਾਲ: { $duration }
+# Variables:
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = ਦੇਰੀ: { $delay }
 # Variables:
@@ -25,6 +28,9 @@ animation-inspector-tooltip-playback-rate = ਪਲੇਬੈਕ ਦੀ ਦਰ: { 
 #   repeat, or animation-inspector-infinity.
 animation-inspector-tooltip-iteration-count = ਦੁਹਰਾ: { $count }
 # Variables:
+#   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
+animation-inspector-tooltip-fill = ਭਰੋ: { $fill }
+# Variables:
 #   $direction (String) - The CSS direction of the animation (e.g. alternate).
 animation-inspector-tooltip-direction = ਦਿਸ਼ਾ: { $direction }
 
@@ -35,6 +41,8 @@ animation-inspector-tooltip-direction = ਦਿਸ਼ਾ: { $direction }
 ## the compositor thread.
 
 animation-inspector-running-on-compositor = ਇਹ ਐਨੀਮੇਸ਼ਨ ਕੰਪੋਜ਼ੀਟਰ ਥਰੈਡ ਉੱਤੇ ਚੱਲ ਰਹੀ ਹੈ
+animation-inspector-all-properties-on-compositor = ਸਭ ਐਨੀਮੇਸ਼ਨਾਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਨੁਕੂਲ ਬਣਾਈਆਂ ਹਨ
+animation-inspector-some-properties-on-compositor = ਕੁਝ ਐਨੀਮੇਸ਼ਨ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਨੁਕੂਲ ਹਨ
 
 ## Names of animations, displayed in the timeline and in the header of the
 ## animation details.
