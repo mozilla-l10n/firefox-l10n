@@ -126,6 +126,9 @@ debugger-editor-hide-inline-preview =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Kopyahin ang source text
+    .accesskey = y
 debugger-copy-source-uri =
     .label = Kopyahin ang source URI
     .accesskey = s
