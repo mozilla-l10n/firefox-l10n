@@ -1285,6 +1285,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = Fayl Aç
     .tooltiptext = Fayl aç
+toolbar-button-new-private-window-without-shortcut =
+    .label = Yeni məxfi pəncərə
+    .tooltiptext = Yeni məxfi səyahət pəncərəsi açın
+toolbar-button-history-without-shortcut =
+    .label = Tarixçə
+    .tooltiptext = Sizin tarixçənizi göstərsin
+toolbar-button-find-without-shortcut =
+    .label = Tap
+    .tooltiptext = Bu səhifədə tap
+toolbar-button-developer-without-shortcut =
+    .label = Tərtibatçı
+    .tooltiptext = Web tərtibatçısı alətlərini aç
+toolbar-button-zoom-out-without-shortcut =
+    .label = Uzaqlaş
+    .tooltiptext = Uzaqlaş
+toolbar-button-zoom-reset-without-shortcut-tooltip = Yaxınlaşdırma səviyyəsini sıfırla
+toolbar-button-zoom-in-without-shortcut =
+    .label = Yaxınlaş
+    .tooltiptext = Yaxınlaş
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
