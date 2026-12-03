@@ -105,6 +105,13 @@ contextual-manager-passwords-remove-all-title =
         [one] ¿Emboguete { $total } ñe’ẽñeminguéra?
        *[other] ¿Emboguete { $total } ñe’ẽñeminguéra?
     }
+# Confirm the deletion of all saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-title =
+    { $total ->
+        [one] Embogue { $count } ñe’ẽñemi?
+       *[other] Embogue { $count } ñe’ẽñemieta?
+    }
 # Checkbox label to confirm the removal of saved passwords
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-confirm =

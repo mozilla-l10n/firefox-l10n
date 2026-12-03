@@ -1865,6 +1865,14 @@ trustpanel-tracking-header = { -brand-product-name } omoneĩ ko’ã mba’e ten
 trustpanel-tracking-description = Tapykueho’ỹre, heta votõ, myanyhẽha ha jeikeha renda ikatu ndoikoporãi.
 trustpanel-insecure-section-header = Nde jeike nahekorosãihína
 trustpanel-insecure-description = Umi mba’ekuaarã emondóva ko tendápe ndaipapapýi. Ikatu ojehecha, oñemonda térã oñemoambue.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = ¿Ko tenda ndoikói? Eiporu ko’ãva.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Eipe’a ko’ãva ehecha hag̃ua oikoporãmapa:
 trustpanel-report-broken-site-button = Emombe’u tenda vai
 trustpanel-list-label-tracking-cookies =
     { $count ->
@@ -1951,12 +1959,21 @@ trustpanel-blocker-section-header2 =
        *[other] <span data-l10n-name="count">{ $count }</span> Tapykuehohaita ojejoko ko tendápe
     }
 
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Tekoñemi oikóva ndéve g̃uarã
+
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.
 
 trustpanel-site-issue-step-extensions = Jepysokue
 trustpanel-site-issue-step-vpn = VPN juajupyre
+trustpanel-site-issue-step-etp = Tapykueho mo’ãha iporãvéva
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-no-trackers-header-redesign = Ndojejuhúi tapykuehohaita ko tendápe
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
