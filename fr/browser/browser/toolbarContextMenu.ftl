@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Rouvrir les onglets fermés
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Activer les onglets verticaux
+    .accesskey = A
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Désactiver les onglets verticaux
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Personnaliser le panneau latéral
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Activer les onglets verticaux
 toolbar-context-turn-off-vertical-tabs =
