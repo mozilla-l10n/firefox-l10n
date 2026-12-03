@@ -97,6 +97,9 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-evaluate-in-console =
+    .label = Evaluasi dalam konsol
+    .accesskey = E
 debugger-editor-show-inline-preview =
     .label = Tampilkan pratinjau sebaris
     .accesskey = T
