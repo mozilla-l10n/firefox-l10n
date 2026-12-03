@@ -26,6 +26,14 @@ a11y-action-cycle = Цыкл
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = банер
+a11y-landmark-complementary = дадатковы
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] змесціва
+       *[other] інфармацыя пра змест
+    }
+a11y-landmark-region = рэгіён
 a11y-landmark-main = галоўны
 a11y-landmark-navigation = навігацыя
 a11y-landmark-search = пошук
