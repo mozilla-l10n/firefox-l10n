@@ -25,6 +25,11 @@ a11y-role-tab = thẻ
 a11y-role-term = thuật ngữ
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = định nghĩa
+a11y-role-alert = cảnh báo
+a11y-role-alert-dialog = hộp thoại cảnh báo
+a11y-role-dialog = hộp thoại
+a11y-role-article = bài viết
+a11y-role-document = tài liệu
 
 ## Values reported to accessibility clients.
 
