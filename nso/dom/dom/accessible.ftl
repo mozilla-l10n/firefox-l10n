@@ -7,6 +7,10 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Tlola
+a11y-action-press = Gatelela
+a11y-action-check = Swaya
+a11y-action-uncheck = Swayolla
 a11y-action-select = Kgetha
 a11y-action-open = Bula
 a11y-action-close = Tswalela
@@ -25,6 +29,10 @@ a11y-action-cycle = Modikologo
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = Dikagare tša HTML
+# The role description for a tab button.
+a11y-role-tab = thepo
 
 ## Values reported to accessibility clients.
 
