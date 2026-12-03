@@ -25,6 +25,28 @@ a11y-role-tab = ടാബു്
 a11y-role-term = വാക്ക്
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = നിഷ്കര്‍ഷിയ്ക്കുക
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = റ്റെക്സ്റ്റു തിരയാനുള്ള സ്ഥലം
+a11y-role-alert = മുന്നറിയിപ്പു്
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = പടം
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = തലക്കെട്ട്
+a11y-role-log = കുറി
+a11y-role-marquee = മാര്‍ക്യു
+a11y-role-math = ഗണിതം
+a11y-role-note = കുറിപ്പു്
+a11y-role-status = പ്രയോഗങ്ങളുടെ സ്ഥിതി
+a11y-role-timer = ടൈമര്‍
+a11y-role-tooltip = ടൂള്‍ടിപ്പ്
+a11y-role-separator = വേൎതിരി
+a11y-role-tab-panel = ടാബ് ഫലകം
+# The role description for the HTML mark element.
+a11y-role-highlight = അടയാളപ്പെടുക
+# The role description for the HTML details element.
+a11y-role-details = വിശദാംശങ്ങള്‍
+# The role description for the HTML summary element.
+a11y-role-summary = ചുരുക്കം
 
 ## Values reported to accessibility clients.
 
