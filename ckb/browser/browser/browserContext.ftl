@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = یەک پەڕە بچۆ دواوە ({ $shortcut })
 toolbar-button-back-3 =
     .label = دواوە
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = یەک پەڕە بچۆ دواوە
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -103,6 +107,9 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = بارکردنەوە
+
+## Account toolbar Button
+
 
 ## Save Page
 
@@ -231,6 +238,9 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = ناردنی دەنگ...
     .accesskey = ن
+
+##
+
 
 ##
 
