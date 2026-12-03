@@ -331,6 +331,22 @@ toolbar-button-open-file-without-shortcut =
 toolbar-button-new-private-window-without-shortcut =
     .label = New Private Window
     .tooltiptext = Open a new Private Browsing window
+toolbar-button-history-without-shortcut =
+    .label = History
+    .tooltiptext = Show your history
+toolbar-button-find-without-shortcut =
+    .label = Find
+    .tooltiptext = Find in this page
+toolbar-button-developer-without-shortcut =
+    .label = Developer
+    .tooltiptext = Open Web developer tools
+toolbar-button-zoom-out-without-shortcut =
+    .label = Zoom out
+    .tooltiptext = Zoom out
+toolbar-button-zoom-reset-without-shortcut-tooltip = Reset zoom level
+toolbar-button-zoom-in-without-shortcut =
+    .label = Zoom in
+    .tooltiptext = Zoom in
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
