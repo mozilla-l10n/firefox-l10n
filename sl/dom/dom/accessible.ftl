@@ -20,6 +20,10 @@
 a11y-role-html-content = Vsebina HTML
 # The role description for a tab button.
 a11y-role-tab = tabulator
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = izraz
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = definicija
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = polje za iskanje
 
