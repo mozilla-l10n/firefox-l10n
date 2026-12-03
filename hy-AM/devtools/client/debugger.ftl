@@ -117,6 +117,9 @@ debugger-editor-continue-to-here =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Պատճենել աղբյուր URI
+    .accesskey = u
 
 ## Context menu of a source tab.
 
@@ -128,6 +131,12 @@ debugger-editor-continue-to-here =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Կոծկել բոլորը
+    .accesskey = Կ
+debugger-source-tree-expand-all =
+    .label = Ընդարձակեք բոլորը
+    .accesskey = Ը
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
