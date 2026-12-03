@@ -580,6 +580,22 @@ onboarding-refresh-ai-killswitch-use-label = A { -brand-short-name } MI-funkció
 onboarding-refresh-ai-killswitch-use-body = Beépített fordítás, segítség a lapok rendszerezéséhez és még sok más.
 onboarding-refresh-ai-killswitch-use-tooltip =
     .title = Beépített fordítás, segítség a lapok rendszerezéséhez és még sok más.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Beépített fordítás, segítség a lapok rendszerezéséhez és még sok más.
+onboarding-refresh-ai-killswitch-block-label = A { -brand-short-name } MI-funkcióinak letiltása
+onboarding-refresh-ai-killswitch-block-body = Elrejti az MI-funkciókat és az azokat népszerűsítő felugró ablakokat.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Elrejti az MI-funkciókat és az azokat népszerűsítő felugró ablakokat.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Elrejti az MI-funkciókat és az azokat népszerűsítő felugró ablakokat.
+onboarding-refresh-ai-killswitch-block-notice = Az MI-vezérlők nincsenek hatással a Google keresési találataira, vagy a felkeresett oldalakon lévő MI-funkciókra.
+onboarding-refresh-ai-killswitch-block-notice-link = További információk
+onboarding-refresh-primary-button-save-start = Mentés, és a böngészés megkezdése
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Válasszon modellt az oldalsáv MI-funkcióihoz
+onboarding-refresh-dont-use-model-choice = Ne használjon MI-t a { -brand-short-name } oldalsávjában
 
 ## Smart window switcher callout
 

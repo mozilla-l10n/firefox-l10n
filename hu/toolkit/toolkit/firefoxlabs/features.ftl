@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Produktivitás
 experimental-features-group-newtab-widgets =
     .label = Kisalkalmazások a { -firefox-home-brand-name }on
+experimental-features-group-privacy =
+    .label = Adatvédelem
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Válasszon egyéni háttérképet vagy színt az Új lap oldalhoz
@@ -99,3 +101,6 @@ experimental-features-tab-context-menu-description = Lásson egy egyszerűbb hel
 experimental-features-resource-monitor =
     .label = Erőforrás-figyelő
 experimental-features-resource-monitor-description = Tekintse meg a becsült memória- és CPU-használatot a nyitott lapoknál közvetlenül az oldalsávban, és ürítse ki a nem használt lapokat, hogy erőforrásokat szabadítson fel. <a data-l10n-name="connect">Visszajelzés megosztása</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = A „Tiszta hivatkozás másolása” beállítása alapértelmezett másolási lehetőségként

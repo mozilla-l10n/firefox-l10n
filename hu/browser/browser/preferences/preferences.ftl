@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = A(z) <stro
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = A(z) <strong>{ $name }</strong> vezérli, hogy a { -brand-short-name } hogyan kapcsolódik az internethez.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = A(z) <strong>{ $name }</strong> vezérli HTTPS feletti DNS beállításait.
 
 ## Preferences UI Search Results
 
@@ -295,6 +298,11 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Maradjon engedélyezve
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Törli a(z) { $name } konténert?
+containers-delete-alert-ok-button = Törlés
 containers-remove-alert-title = Eltávolítja ezt a konténert?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
