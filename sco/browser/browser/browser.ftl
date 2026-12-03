@@ -644,6 +644,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Save Page
+    .tooltiptext = Save this page
+toolbar-button-open-file-without-shortcut =
+    .label = Open File
+    .tooltiptext = Open a file
 toolbar-button-new-private-window-without-shortcut =
     .label = New Private Windae
     .tooltiptext = Open a new Private Stravaigin windae
@@ -785,6 +791,11 @@ navbar-downloads =
 navbar-print =
     .label = Prent
     .tooltiptext = Print this page… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Prent
+    .tooltiptext = Print this page…
 navbar-home =
     .label = Hame
     .tooltiptext = { -brand-short-name } Hame Page
