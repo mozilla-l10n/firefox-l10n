@@ -16,6 +16,10 @@
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = Περιεχόμενο HTML
+# The role description for a tab button.
+a11y-role-tab = καρτέλα
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = όρος
 # The role description for a definition in a definition list (HTML dd element).
