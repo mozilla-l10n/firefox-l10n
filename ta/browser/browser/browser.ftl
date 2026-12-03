@@ -425,6 +425,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = திற
     .tooltiptext = கோப்பினைத் திற
+toolbar-button-new-private-window-without-shortcut =
+    .label = புதிய கமுக்க சாளரம்
+    .tooltiptext = புதிய கமுக்க சாளரத்தைத் திற
+toolbar-button-history-without-shortcut =
+    .label = வரலாறு
+    .tooltiptext = உங்கள் வரலாற்றைக் காட்டு
+toolbar-button-find-without-shortcut =
+    .label = கண்டுபிடி
+    .tooltiptext = இந்தப் பக்கத்தில் கண்டுபிடி
+toolbar-button-developer-without-shortcut =
+    .label = கருவிகள்
+    .tooltiptext = வலை உருவாக்குநர் கருவிகள்
+toolbar-button-zoom-out-without-shortcut =
+    .label = சிறிதாக்கு
+    .tooltiptext = சிறிதாக்கு
+toolbar-button-zoom-reset-without-shortcut-tooltip = அளவை மீட்டமை
+toolbar-button-zoom-in-without-shortcut =
+    .label = பெரிதாக்கு
+    .tooltiptext = பெரிதாக்கு
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
