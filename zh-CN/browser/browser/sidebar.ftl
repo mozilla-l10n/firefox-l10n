@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = 定制侧栏
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = 关闭 { $deviceName } 中的标签页
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = 关闭 { $deviceName } 中的标签页
 sidebar-context-menu-remove-extension2 =
