@@ -1279,6 +1279,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Save page
+    .tooltiptext = Save this page
+toolbar-button-open-file-without-shortcut =
+    .label = Open file
+    .tooltiptext = Open a file
 toolbar-button-new-private-window-without-shortcut =
     .label = New private window
     .tooltiptext = Open a new private browsing window
