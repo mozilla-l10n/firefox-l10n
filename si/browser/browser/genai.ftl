@@ -108,6 +108,8 @@ genai-onboarding-lechat-tooltip =
 
 ## Link previews
 
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = යමක් වැරදී ඇත.
 # Text for the retry link when generation fails
 link-preview-generation-retry = නැවත
 # $provider (string) - name of the AI chatbot provider

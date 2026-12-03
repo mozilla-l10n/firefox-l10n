@@ -236,7 +236,7 @@ newtab-discovery-empty-section-topstories-timed-out = අපොයි! මෙම
 ## Error Fallback Content.
 ## This message and suggested action link are shown in each section of UI that fails to render.
 
-newtab-error-fallback-info = අහෝ, මෙම අන්තර්ගතය පූර්ණයෙදී යම් වරදක් සිදුවිය.
+newtab-error-fallback-info = අපොයි, මෙම අන්තර්ගතය පූරණයේ දී යමක් වැරදී ඇත.
 newtab-error-fallback-refresh-link = පිටුව නැවුම් කර බලන්න.
 
 ## New Tab Appearance (browser theme picker)

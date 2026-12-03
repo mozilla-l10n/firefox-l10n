@@ -157,5 +157,7 @@ smartwindow-onboarding-save =
 ## Generates values for form fields from one or more sources, which are tabs
 ## selected by the user.
 
+ai-smart-form-fill-error-try-again-description = යමක් වැරදී ඇත. නැවත යෝජනා එක් කර බලන්න.
+ai-smart-form-fill-error-description = යමක් වැරදී ඇත. ආකෘතිපත්‍ර ක්‍ෂේත්‍රයක් තෝරා මූලාශ්‍රවලින් පුරවන්න තේරීමෙන් නැවත උත්සාහ කළ හැකිය.
 ai-smart-form-fill-try-again-button =
     .label = නැවත
