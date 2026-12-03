@@ -1074,6 +1074,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Avaa kuva kuvassa ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Sulje kuva kuvassa ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Avaa kuva kuvassa
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Sulje kuva kuvassa
 picture-in-picture-panel-header = Kuva kuvassa
 picture-in-picture-panel-headline = Tämä sivusto ei suosittele kuva kuvassa -toimintoa
 picture-in-picture-panel-body = Videot eivät välttämättä näy kehittäjän tarkoittamalla tavalla, kun kuva kuvassa -toiminto on käytössä.
