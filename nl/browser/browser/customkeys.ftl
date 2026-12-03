@@ -61,6 +61,14 @@ customkeys-edit-find-previous = Vorige zoeken
 customkeys-edit-find-selection = Selectie gebruiken voor zoeken
 customkeys-tools-screenshot = Een schermafbeelding maken
 customkeys-tools-lock-windows = Privévensters vergrendelen
+customkeys-category-split-view =
+    .heading = Gesplitste weergave
+customkeys-split-view-add-split-view = Gesplitste weergave toevoegen
+# Separate is a verb
+customkeys-split-view-separate-split-view = Gesplitste weergave afzonderen
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Tabbladen in gesplitste weergave omwisselen
+customkeys-split-view-close-tabs-split-view = Tabbladen in gesplitste weergave sluiten
 customkeys-category-navigation-2 =
     .heading = Navigatie
 customkeys-caution-message = Deze functie is experimenteel en werkt mogelijk niet zoals verwacht.

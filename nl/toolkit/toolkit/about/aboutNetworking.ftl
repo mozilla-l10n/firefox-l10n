@@ -51,6 +51,18 @@ about-networking-ssl-tokens-partition-key = Partitiesleutel
 about-networking-ssl-tokens-tokens-column = Tokens
 about-networking-ssl-tokens-expires = Verloopt op
 about-networking-ssl-tokens-certificate = Certificaat
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } token
+       *[other] { $count } tokens
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } B ({ $saved }% bespaard)
+    .title = Tokens: { $tokenLength } B. Versleuteld: { $decompressedLength } → { $compressedLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -111,6 +123,25 @@ about-networking-networkid = Netwerk-ID
 about-networking-networkid-id = Netwerk-ID
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Deze pagina is verplaatst naar <a data-l10n-name="about-logging-url">about:logging</a>.
+about-networking-ssl-tokens-show-expired =
+    .label = Verlopen tokens tonen
+about-networking-ssl-tokens-expand-tokens =
+    .label = Alle tokens uitvouwen
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = Token
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Protocol
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Compressie
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Geen
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Onbekend
 
 ## Link is intended as "network link"
 

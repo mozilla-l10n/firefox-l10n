@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> beheert hoe { -brand-short-name } verbinding maakt met het internet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> beheert uw DNS-over-HTTPS-instellingen.
 
 ## Preferences UI Search Results
 
@@ -295,6 +298,31 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Ingeschakeld houden
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Container { $name } verwijderen?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } sluit het geopende tabblad in deze container en wist de cookies en websitegegevens ervan. U wordt afgemeld bij websites die u daar gebruikte.
+       *[other] { -brand-short-name } sluit de { $tabCount } tabbladen die in deze container zijn geopend en wist de cookies en websitegegevens ervan. U wordt afgemeld bij websites die u daar gebruikte.
+    }
+containers-delete-alert-msg = { -brand-short-name } wist de cookies en websitegegevens van deze container. U wordt afgemeld bij websites die u daar gebruikte.
+containers-delete-alert-ok-button = Verwijderen
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = De navigatiegeschiedenis van deze container wordt buiten containers bewaard, tenzij u ervoor kiest deze te verwijderen.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Ook navigatiegeschiedenis van deze container verwijderen ({ $pageCount } pagina)
+       *[other] Ook navigatiegeschiedenis van deze container verwijderen ({ $pageCount } pagina’s)
+    }
 containers-remove-alert-title = Deze container verwijderen?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

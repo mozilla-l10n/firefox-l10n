@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Houd ingedrukt om geschiedenis te tonen
            *[other] Klik met rechts of houd ingedrukt om geschiedenis te tonen
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Selectie kopiëren
+    .accesskey = k
 
 ## Back
 

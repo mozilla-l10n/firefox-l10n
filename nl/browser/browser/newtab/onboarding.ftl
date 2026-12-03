@@ -575,6 +575,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Een browservenster dat tabbladen als kleine pictogrammen langs de zijkant van het scherm toont, in een verkleinde zijbalk.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = AI is altijd uw keuze
+onboarding-refresh-ai-killswitch-use-label = AI-functies van { -brand-short-name } gebruiken
+onboarding-refresh-ai-killswitch-use-body = Ingebouwde vertalingen, hulp bij het ordenen van tabbladen en meer.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Ingebouwde vertalingen, hulp bij het ordenen van tabbladen en meer.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Ingebouwde vertalingen, hulp bij het ordenen van tabbladen en meer.
+onboarding-refresh-ai-killswitch-block-label = AI-functies van { -brand-short-name } blokkeren
+onboarding-refresh-ai-killswitch-block-body = Verbergt AI-functies en pop-ups die deze promoten.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Verbergt AI-functies en pop-ups die deze promoten.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Verbergt AI-functies en pop-ups die deze promoten.
+onboarding-refresh-ai-killswitch-block-notice = AI-bedieningselementen hebben geen invloed op de zoekresultaten van Google of AI-functies op websites die u bezoekt.
+onboarding-refresh-ai-killswitch-block-notice-link = Meer details
+onboarding-refresh-primary-button-save-start = Opslaan en beginnen met browsen
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Kies een model om AI in uw zijbalk aan te sturen
+onboarding-refresh-dont-use-model-choice = Geen AI gebruiken in de zijbalk van { -brand-short-name }
 
 ## Smart window switcher callout
 
