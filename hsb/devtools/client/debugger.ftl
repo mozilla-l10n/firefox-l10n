@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Linki hižo njeignorować
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = K městnu wutworjeny skočić
+    .accesskey = s
+debugger-editor-jump-to-original-location =
+    .label = K městnu originalny skočić
+    .accesskey = s
 debugger-editor-add-watch-expression =
     .label = Dohladowanski wuraz přidać
     .accesskey = h
@@ -166,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Žórło hižo njeignorować
     .accesskey = h
+debugger-download-file =
+    .label = Dataju sćahnyć
+    .accesskey = t
 
 ## Context menu of a source tab.
 
