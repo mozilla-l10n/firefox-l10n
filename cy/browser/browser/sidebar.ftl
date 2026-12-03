@@ -389,6 +389,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Barrau Ochr
     .tooltiptext = Cuddio'r bar ochr ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Ehangu'r bar ochr
+    .label = Barrau Ochr
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Cau'r bar ochr
+    .label = Barrau Ochr
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Dangos y bar ochr
+    .label = Barrau Ochr
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Cuddio'r bar ochr
+    .label = Barrau Ochr
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Nôl un tudalen ({ $shortcut })
 toolbar-button-back-3 =
     .label = Nôl
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Nôl un tudalen
+    .aria-label = Nôl
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -59,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Ymlaen un tudalen ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Ymlaen
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Ymlaen un tudalen
+    .aria-label = Ymlaen
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Ymlaen un tudalen
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
