@@ -38,3 +38,35 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = เสร็จสิ้น: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = เวลาทั้งหมดที่ต้องใช้ในการโหลดคำขอทั้งหมด
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+# Resends the request immediately.
+network-request-list-resend =
+    .label = ส่งใหม่
+    .accesskey = ส
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = แก้ไขและส่งใหม่
+    .accesskey = ก
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = ปิดกั้น URL
+    .accesskey = ป
+network-request-list-unblock-url =
+    .label = เลิกปิดกั้น URL
+    .accesskey = เ
+network-request-list-open-in-new-tab =
+    .label = เปิดในแท็บใหม่
+    .accesskey = ป
+network-request-list-open-in-debugger =
+    .label = เปิดในตัวดีบั๊ก
+    .accesskey = ด
+network-request-list-open-in-style-editor =
+    .label = เปิดในตัวแก้ไขสไตล์
+    .accesskey = น
+network-request-list-start-performance-analysis =
+    .label = เริ่มการวิเคราะห์ประสิทธิภาพ…
+    .accesskey = ร
