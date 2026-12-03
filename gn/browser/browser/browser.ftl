@@ -240,6 +240,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Kuatiarogue ({ $shortcut }) mbojoapy
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Ko techaukaha mbosako’i
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Kuatiarogue  mbojoapy
 urlbar-split-view-button =
     .aria-label = Jehecha vorepyre
     .tooltiptext = Jehecha vorepyre
@@ -1117,6 +1124,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Embojuruja Picture-in-Picture ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Emboty Picture-in-Picture ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Embojuruja Picture-in-Picture
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Emboty Picture-in-Picture
 picture-in-picture-panel-header = Picture-in-picture
 picture-in-picture-panel-headline = Ko ñanduti renda noikuave’ẽi Picture-in-Picture
 picture-in-picture-panel-body = Ikatuhína ta’ãngamýi ndojehechái mboguatahára oipotaháicha Picture-in-Picture hendy aja.
