@@ -31,6 +31,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Obnovi zaprte zavihke
         }
     .accesskey = h
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Vklopi navpične zavihke
+    .accesskey = V
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Izklopi navpične zavihke
+    .accesskey = z
+toolbar-context-customize-sidebar2 =
+    .label = Prilagodi stransko vrstico
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Vklopi navpične zavihke
 toolbar-context-turn-off-vertical-tabs =
