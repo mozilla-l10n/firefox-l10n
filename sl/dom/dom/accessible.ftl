@@ -41,6 +41,10 @@ a11y-landmark-region = območje
 a11y-landmark-main = glavno
 a11y-landmark-navigation = meni
 a11y-landmark-search = iskanje
+# The role description for a section footer.
+a11y-role-section-footer = noga razdelka
+# The role description for a section header.
+a11y-role-section-header = glava razdelka
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
