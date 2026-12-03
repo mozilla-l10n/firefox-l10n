@@ -62,6 +62,9 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Nunca pausar aqui
     .accesskey = N
+debugger-remove-log-point =
+    .label = Remover registo
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -82,10 +85,16 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-evaluate-in-console =
+    .label = Avaliar na consola
+    .accesskey = A
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Copiar URI de fonte
+    .accesskey = o
 
 ## Context menu of a source tab.
 
@@ -97,6 +106,18 @@ debugger-editor-disable-breakpoints-on-line =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = Colapsar tudo
+    .accesskey = C
+debugger-source-tree-expand-all =
+    .label = Expandir tudo
+    .accesskey = E
+debugger-source-tree-set-directory-root =
+    .label = Definir raiz do diretório
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Remover raiz do diretório
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
