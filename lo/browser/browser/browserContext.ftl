@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = ກັບໄປຫນຶ່ງຫນ້າ ({ $shortcut })
 toolbar-button-back-3 =
     .label = ກັບຄືນ
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = ກັບໄປຫນຶ່ງຫນ້າ
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -295,6 +299,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = ໃຊ້ລະຫັດຜ່ານທີ່ບັນທຶກໄວ້
     .accesskey = o
+
+##
+
 main-context-menu-use-relay-mask =
     .label = ໃຊ້ { -relay-brand-short-name } Email Mask
     .accesskey = E
