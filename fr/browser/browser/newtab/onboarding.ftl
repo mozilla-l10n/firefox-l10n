@@ -575,6 +575,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Une fenêtre de navigateur affichant les onglets sous forme de petites icônes sur le côté de l’écran, dans un panneau latéral réduit.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = L’IA est toujours votre choix
+onboarding-refresh-ai-killswitch-use-label = Utiliser { -brand-short-name } fonctionnalités d’IA
+onboarding-refresh-ai-killswitch-use-body = Traductions intégrées, aide à l’organisation des onglets, etc.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Traductions intégrées, aide à l’organisation des onglets, etc.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Traductions intégrées, aide à l’organisation des onglets, etc.
+onboarding-refresh-ai-killswitch-block-label = Bloquer { -brand-short-name } fonctionnalités d’IA
+onboarding-refresh-ai-killswitch-block-body = Masque les fonctionnalités de l’IA et les popups qui les font connaître.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Masque les fonctionnalités de l’IA et les popups qui les font connaître.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Masque les fonctionnalités de l’IA et les popups qui les font connaître.
+onboarding-refresh-ai-killswitch-block-notice = Les contrôles de l’IA n’affectent pas les résultats de recherche Google ni les fonctionnalités d’IA sur les sites que vous visitez.
+onboarding-refresh-ai-killswitch-block-notice-link = Obtenir plus de détails
+onboarding-refresh-primary-button-save-start = Enregistrer et commencer la navigation
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Choisissez un modèle pour propulser l’IA dans votre barre latérale
+onboarding-refresh-dont-use-model-choice = Ne pas utiliser l’IA dans la barre latérale de { -brand-short-name }
 
 ## Smart window switcher callout
 

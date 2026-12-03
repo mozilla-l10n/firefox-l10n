@@ -61,6 +61,14 @@ customkeys-edit-find-previous = Sök tidigare
 customkeys-edit-find-selection = Använd markering för sökning
 customkeys-tools-screenshot = Ta en skärmbild
 customkeys-tools-lock-windows = Lås privata fönster
+customkeys-category-split-view =
+    .heading = Delad vy
+customkeys-split-view-add-split-view = Lägg till delad vy
+# Separate is a verb
+customkeys-split-view-separate-split-view = Separera delad vy
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Omvänd delad vyflikar
+customkeys-split-view-close-tabs-split-view = Stäng delad vyflikar
 customkeys-category-navigation-2 =
     .heading = Navigering
 customkeys-caution-message = Den här funktionen är experimentell och kanske inte fungerar som förväntat.

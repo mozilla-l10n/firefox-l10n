@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Cliquer tout en déplaçant la souris vers le bas pour afficher l’historique
            *[other] Faire un clic droit ou cliquer en déplaçant la souris vers le bas pour afficher l’historique
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Copier la sélection
+    .accesskey = C
 
 ## Back
 

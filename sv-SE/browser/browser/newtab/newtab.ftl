@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } spårare blockerade. Det är stora framsteg mot integritet på dina villkor.
     }
 newtab-privacy-message-milestone-total-cta = Visa skydd
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Färre spårare betyder mer integritet.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (över 100 spårare blockerade idag.) Färre spårare innebär mer integritet.
 newtab-privacy-message-daily-cap-cta = Visa skydd
@@ -1369,6 +1372,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Kräver betalning eller abonnemang
 newtab-report-content-requires-payment-subscription-learn-more = Läs mer
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Rapportera
 newtab-report-cancel = Avbryt
 newtab-report-submit = Skicka in
 newtab-toast-thanks-for-reporting =

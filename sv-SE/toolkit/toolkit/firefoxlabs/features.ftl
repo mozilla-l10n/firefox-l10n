@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Produktivitet
 experimental-features-group-newtab-widgets =
     .label = Widgetar för { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Sekretess
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Välj en egen bakgrundsbild eller färg för Ny flik
@@ -99,3 +101,7 @@ experimental-features-tab-context-menu-description = Se en enklare kontextmeny n
 experimental-features-resource-monitor =
     .label = Resursövervakare
 experimental-features-resource-monitor-description = Se uppskattad minnes- och processoranvändning för dina öppna flikar direkt i sidofältet och inaktivera flikar du inte använder för att frigöra resurser. <a data-l10n-name="connect">Lämna feedback</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Ställ in ‘Copy Clean Link’ som standardalternativ för kopiering
+experimental-features-copy-clean-link-description = Skrubba automatiskt röran och spårare från dina länkar när du kopierar dem, vilket gör funktionen Kopiera ren länk till standardkopia.

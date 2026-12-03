@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> styr hur { -brand-short-name } ansluter till internet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> styr dina DNS över HTTPS-inställningar.
 
 ## Preferences UI Search Results
 
@@ -295,6 +298,31 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Behåll aktiverad
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Ta bort behållare { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } stänger fliken som är öppen i behållaren och rensar dess kakor och webbplatsdata. Du kommer att loggas ut från webbplatser du använde där.
+       *[other] { -brand-short-name } stänger de { $tabCount } flikarna som är öppna i den här behållaren och rensar dess kakor och webbplatsdata. Du kommer att loggas ut från webbplatser du använde där.
+    }
+containers-delete-alert-msg = { -brand-short-name } rensar den här behållarens kakor och webbplatsdata. Du kommer att loggas ut från webbplatser du använde där.
+containers-delete-alert-ok-button = Ta bort
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Webbhistorik från den här behållaren kommer att sparas utanför behållare om du inte väljer att ta bort den.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Ta också bort webbhistorik från den här behållaren ({ $pageCount } sida)
+       *[other] Ta också bort webbhistorik från den här behållaren ({ $pageCount } sidor)
+    }
 containers-remove-alert-title = Ta bort denna behållare?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

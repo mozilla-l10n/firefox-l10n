@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> contrôle la manière dont { -brand-short-name } se connecte à Internet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> contrôle vos paramètres DNS via HTTPS.
 
 ## Preferences UI Search Results
 
@@ -295,6 +298,31 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Garder activé
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Supprimer { $name } conteneur ?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } fermera l’onglet ouvert dans ce conteneur et effacera les cookies et les données de sites. Vous serez déconnecté·e des sites que vous utilisiez là-bas.
+       *[other] { -brand-short-name } va fermer les { $tabCount } onglets ouverts dans ce conteneur et effacer les cookies et les données de sites. Vous serez déconnecté·e des sites que vous utilisiez là-bas.
+    }
+containers-delete-alert-msg = { -brand-short-name } effacera les cookies et les données de sites de ce conteneur. Vous serez déconnecté·e des sites que vous utilisiez là-bas.
+containers-delete-alert-ok-button = Supprimer
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = L’historique de navigation de ce conteneur sera conservé en dehors des conteneurs, sauf si vous choisissez de le supprimer.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Supprimer également l’historique de navigation de ce conteneur (page { $pageCount })
+       *[other] Supprimer également l’historique de navigation de ce conteneur ({ $pageCount } pages)
+    }
 containers-remove-alert-title = Supprimer ce conteneur ?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Productivité
 experimental-features-group-newtab-widgets =
     .label = Widgets sur la { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Vie privée
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Choisir une couleur ou un fond d’écran personnalisé pour la page de nouvel onglet
@@ -99,3 +101,7 @@ experimental-features-tab-context-menu-description = Découvrez un menu contextu
 experimental-features-resource-monitor =
     .label = Moniteur de ressources
 experimental-features-resource-monitor-description = Consultez directement dans le panneau latéral l’utilisation estimée de la mémoire et du processeur par vos onglets ouverts, et déchargez les onglets que vous n’utilisez pas pour libérer des ressources. <a data-l10n-name="connect">Donnez votre avis</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Définissez « Copier en mode propre le lien » comme option de copie par défaut
+experimental-features-copy-clean-link-description = Nettoyez automatiquement les éléments inutiles et les traqueurs de vos liens lorsque vous les copiez, en faisant de la fonctionnalité « Copier et nettoyer » le lien par défaut.

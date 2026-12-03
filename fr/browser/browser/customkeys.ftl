@@ -61,6 +61,14 @@ customkeys-edit-find-previous = Rechercher le précédent
 customkeys-edit-find-selection = Rechercher le texte sélectionné
 customkeys-tools-screenshot = Effectuer une capture d’écran
 customkeys-tools-lock-windows = Verrouiller les fenêtres de navigation privée
+customkeys-category-split-view =
+    .heading = Vue scindée
+customkeys-split-view-add-split-view = Ajouter une vue scindée
+# Separate is a verb
+customkeys-split-view-separate-split-view = Séparer la vue scindée
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Inverser les onglets de la vue scindée
+customkeys-split-view-close-tabs-split-view = Fermer les onglets de la vue scindée
 customkeys-category-navigation-2 =
     .heading = Navigation
 customkeys-caution-message = Cette fonctionnalité est expérimentale et pourrait ne pas fonctionner comme prévu.
