@@ -128,12 +128,24 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Zrušiť ignorovanie riadkov
     .accesskey = u
+debugger-editor-jump-to-generated-location =
+    .label = Prejsť na umiestnenie vygenerované
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Prejsť na umiestnenie originálne
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = Pridať výraz sledovania
     .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Vyhodnotiť v konzole
     .accesskey = V
+debugger-editor-show-inline-preview =
+    .label = Zobraziť priamy náhľad premenných
+    .accesskey = Z
+debugger-editor-hide-inline-preview =
+    .label = Skryť priamy náhľad premenných
+    .accesskey = S
 debugger-editor-wrap-lines =
     .label = Zalomiť riadky
     .accesskey = Z
@@ -160,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Zrušiť ignorovanie zdroja
     .accesskey = i
+debugger-download-file =
+    .label = Stiahnuť súbor
+    .accesskey = t
 
 ## Context menu of a source tab.
 
@@ -212,3 +227,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignorovať
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Ignorovať súbory v tejto skupine
+    .accesskey = n
+debugger-source-tree-unignore-in-group =
+    .label = Zrušiť ignorovanie súborov v tejto skupine
+    .accesskey = Z
+debugger-source-tree-ignore-outside-group =
+    .label = Ignorovať súbory mimo tejto skupiny
+    .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Zrušiť ignorovanie súborov mimo tejto skupiny
+    .accesskey = Z
+debugger-source-tree-ignore-in-directory =
+    .label = Ignorovať súbory v tomto priečinku
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Zrušiť ignorovanie súborov v tomto priečinku
+    .accesskey = Z
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignorovať súbory mimo tohto priečinka
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Zrušiť ignorovanie súborov mimo tohto priečinka
+    .accesskey = Z
