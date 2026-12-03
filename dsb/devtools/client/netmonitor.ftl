@@ -41,3 +41,64 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Kóńc: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Trjebny cełkowny cas za zacytanje napšašowanjow
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Gódnotu kopěrowaś
+    .accesskey = G
+network-request-list-copy-url =
+    .label = URL kopěrowaś
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL-parametry kopěrowaś
+    .accesskey = m
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Daty { $method } kopěrowaś
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Ako cURL kopěrowaś
+    .accesskey = K
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Ako cURL kopěrowaś (Windows)
+    .accesskey = K
+network-request-list-copy-as-curl-posix =
+    .label = Ako cURL kopěrowaś (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Ako PowerShell kopěrowaś
+    .accesskey = P
+network-request-list-copy-as-fetch =
+    .label = Ako fetch kopěrowaś
+    .accesskey = f
+network-request-list-copy-request-headers =
+    .label = Napšašowańske głowy kopěrowaś
+    .accesskey = N
+network-request-list-copy-response-headers =
+    .label = Wótegronowe głowy kopěrowaś
+    .accesskey = W
+network-request-list-copy-response =
+    .label = Wótegrono kopěrowaś
+    .accesskey = r
+network-request-list-copy-image-as-data-uri =
+    .label = Wobraz ako datowy URI kopěrowaś
+    .accesskey = o
+network-request-list-save-response-as =
+    .label = Wótegrono składowaś ako
+    .accesskey = s
+network-request-list-set-override =
+    .label = Seśowe pśepisanje nastajiś
+    .accesskey = S
+network-request-list-remove-override =
+    .label = Seśowe pśepisanje wótwónoźeś
+    .accesskey = S
+network-request-list-use-as-fetch-in-console =
+    .label = Ako fetch w konsoli wužywaś
+    .accesskey = f
