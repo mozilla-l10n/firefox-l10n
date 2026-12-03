@@ -65,3 +65,34 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = දත්ත ඒ.ස.හැ. ලෙස රූපයේ පිටපතක්
     .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = සියල්ල HAR ලෙස පිටපතක්
+    .accesskey = o
+network-request-list-save-all-as-har =
+    .label = සියල්ල HAR ලෙස සුරකින්න
+    .accesskey = H
+# Resends the request immediately.
+network-request-list-resend =
+    .label = යළි යවන්න
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = සංස්කරණය කර යවන්න
+    .accesskey = E
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = ඒ.ස.නි. අවහිර
+    .accesskey = B
+network-request-list-unblock-url =
+    .label = ඒ.ස.නි. අනවහිර
+    .accesskey = U
+network-request-list-open-in-new-tab =
+    .label = නව පටිත්තක අරින්න
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = නිදොස්කරණය තුළ අරින්න
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = ශෛලි සංස්කරකයෙහි අරින්න
+    .accesskey = S
