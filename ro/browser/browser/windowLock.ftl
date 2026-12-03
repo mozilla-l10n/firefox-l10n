@@ -17,3 +17,9 @@ window-lock-auth-error =
     .message = Nu ți-am putut verifica identitatea. Încearcă din nou.
 # Title of the Windows authentication prompt when unlocking browser windows.
 window-lock-os-auth-dialog-caption = { -brand-full-name }
+# This message is shown in the Windows authentication prompt when unlocking Private Windows.
+window-lock-private-os-auth-dialog-message-win = Pentru deblocarea ferestrelor private, introdu-ți datele de autentificare în Windows pentru a-ți confirma identitatea.
+# This message is shown in the macOS authentication prompt when unlocking Private Windows.
+# On macOS, only provide the reason that account verification is needed. Do not put a complete sentence here
+# (the system adds “Firefox is trying to…” before it).
+window-lock-private-os-auth-dialog-message-macosx = deblochează-ți ferestrele private
