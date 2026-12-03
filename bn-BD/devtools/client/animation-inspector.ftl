@@ -20,6 +20,9 @@ animation-inspector-no-animation =
 #   $duration (String) - The duration of the animation.
 animation-inspector-tooltip-duration = সময়কাল: { $duration }
 # Variables:
+#   $delay (String) - The delay of the animation.
+animation-inspector-tooltip-delay = দেরী: { $delay }
+# Variables:
 #   $endDelay (String) - The end delay of the animation.
 animation-inspector-tooltip-end-delay = ডিলে শেষ: { $endDelay }
 # Variables:
@@ -73,6 +76,9 @@ animation-inspector-script-animation-unnamed = স্ক্রিপ্ট অ�
 
 ##
 
+# Displayed instead of a duration or a number of repeats when the value is
+# infinite.
+animation-inspector-infinity = ∞
 # Duration in seconds, displayed in the tooltip of an animation.
 # Variables:
 #   $time (Number) - The duration in seconds (e.g. 1.5).
