@@ -29,6 +29,13 @@ a11y-role-tab = karta
 a11y-role-term = výraz
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definícia
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = textové pole vyhľadávania
+a11y-role-alert = upozornenie
+a11y-role-alert-dialog = dialógové okno upozornenia
+a11y-role-dialog = dialógové okno
+a11y-role-article = článok
+a11y-role-document = dokument
 
 ## Values reported to accessibility clients.
 
