@@ -41,6 +41,12 @@ a11y-role-timer = q'ijunel
 a11y-role-tooltip = pixa'
 a11y-role-separator = jachöy
 a11y-role-tab-panel = rupas ruwi'
+# The role description for the HTML mark element.
+a11y-role-highlight = Ya'on ruq'ij
+# The role description for the HTML details element.
+a11y-role-details = Taq b'anikil
+# The role description for the HTML summary element.
+a11y-role-summary = ch'utitzijol
 
 ## Values reported to accessibility clients.
 
