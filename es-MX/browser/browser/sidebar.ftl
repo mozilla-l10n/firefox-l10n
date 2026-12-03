@@ -105,6 +105,9 @@ sidebar-context-menu-forget-site2 =
 sidebar-context-menu-bookmark-tab2 =
     .label = Agregar pestaña a marcadores…
     .accesskey = A
+sidebar-context-menu-copy-link2 =
+    .label = Copiar enlace
+    .accesskey = l
 sidebar-context-menu-open-in-tab =
     .label = Abrir en una nueva pestaña
 sidebar-context-menu-open-in-container-tab =
@@ -127,6 +130,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Personalizar la barra lateral
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Cerrar pestaña en { $deviceName }
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Cerrar pestaña en { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -142,6 +150,15 @@ sidebar-history-context-menu-bookmark-page =
     .label = Agregar página a marcadores…
 sidebar-history-context-menu-delete-pages =
     .label = Eliminar páginas del historial
+sidebar-history-context-menu-delete-page-3 =
+    .label = Eliminar página del historial
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Agregar página a marcadores…
+    .accesskey = A
+sidebar-history-context-menu-delete-pages2 =
+    .label = Eliminar páginas del historial
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
