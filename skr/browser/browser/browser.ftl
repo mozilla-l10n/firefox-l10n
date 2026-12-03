@@ -1272,6 +1272,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = ورقہ ہتھیکڑا کرو
+    .tooltiptext = ایہ ورقہ ہتھیکڑا کرو
+toolbar-button-open-file-without-shortcut =
+    .label = فائل کھولو
+    .tooltiptext = ہک فائل کھولو
+toolbar-button-new-private-window-without-shortcut =
+    .label = نویں نجی ونڈو
+    .tooltiptext = ہک نویں نجی براؤزنگ ونڈو کھولو
+toolbar-button-history-without-shortcut =
+    .label = تاریخ
+    .tooltiptext = تہاݙی تاریخ ݙکھاؤ
+toolbar-button-find-without-shortcut =
+    .label = لبھو
+    .tooltiptext = ایں ورقے وِچ ڳولو
+toolbar-button-developer-without-shortcut =
+    .label = ڈویلپر
+    .tooltiptext = ویب ڈویلپر دے اوزار
+toolbar-button-zoom-out-without-shortcut =
+    .label = زوم آوٹ کرو
+    .tooltiptext = زوم آوٹ کرو
+toolbar-button-zoom-reset-without-shortcut-tooltip = زوم لیول ولا سیٹ کرو
+toolbar-button-zoom-in-without-shortcut =
+    .label = زوم ان کرو
+    .tooltiptext = زوم ان کرو
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
