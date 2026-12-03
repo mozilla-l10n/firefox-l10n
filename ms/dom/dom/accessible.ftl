@@ -27,6 +27,8 @@ a11y-role-alert = amaran
 a11y-role-alert-dialog = dialog amaran
 a11y-role-article = artikel
 a11y-role-document = dokumen
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = gambar
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
 a11y-role-heading = tajuk
 a11y-role-log = log
