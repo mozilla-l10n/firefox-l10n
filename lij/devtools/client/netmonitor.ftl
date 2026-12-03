@@ -71,6 +71,12 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Còpia inmagine comme dæto URI
     .accesskey = C
+network-request-list-copy-all-as-har =
+    .label = Còpia tutto comme HAR
+    .accesskey = R
+network-request-list-save-all-as-har =
+    .label = Sarva tutto comme HAR
+    .accesskey = H
 # Resends the request immediately.
 network-request-list-resend =
     .label = Trasmetti torna
