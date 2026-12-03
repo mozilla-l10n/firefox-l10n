@@ -7,12 +7,33 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Egin salto
+a11y-action-press = Zapaldu
+a11y-action-check = Markatu
+a11y-action-uncheck = Desmarkatu
+a11y-action-select = Hautatu
+a11y-action-open = Ireki
+a11y-action-close = Itxi
+a11y-action-switch = Aldatu
+a11y-action-click = Egin klik
+a11y-action-collapse = Tolestu
+a11y-action-expand = Zabaldu
+a11y-action-activate = Aktibatu
+a11y-action-cycle = Txandakatu
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banerra
+a11y-landmark-complementary = osagarria
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] edukia
+       *[other] edukiaren informazioa
+    }
+a11y-landmark-region = eskualdea
 a11y-landmark-main = nagusia
 a11y-landmark-navigation = nabigazioa
 a11y-landmark-search = bilaketa
@@ -31,6 +52,8 @@ a11y-role-term = terminoa
 a11y-role-definition = definizioa
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = bilatzeko testu-eremua
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = dataren eremua
 a11y-role-alert = alerta
 a11y-role-alert-dialog = alerta-koadroa
 a11y-role-dialog = elkarrizketa-koadroa
@@ -49,6 +72,8 @@ a11y-role-timer = tenporizadorea
 a11y-role-tooltip = argibidea
 a11y-role-separator = bereizlea
 a11y-role-tab-panel = fitxen panela
+# The role description for the HTML mark element.
+a11y-role-highlight = nabarmendu
 
 ## Values reported to accessibility clients.
 
