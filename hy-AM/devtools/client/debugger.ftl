@@ -113,16 +113,66 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Պատճենել սեղմատախտակին
+    .accesskey = C
+debugger-editor-jump-to-generated-location =
+    .label = Անցնել ստեղծված տեղադրությանը
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Անցնել սկզբնական տեղադրությանը
+    .accesskey = m
+debugger-editor-add-watch-expression =
+    .label = Ավելացնել դիտման արտահայտություն
+    .accesskey = e
+debugger-editor-evaluate-in-console =
+    .label = Գնահատել վահանակում
+    .accesskey = Գ
+debugger-editor-wrap-lines =
+    .label = Ծալել տողերը
+    .accesskey = Ծ
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Պատճենել աղբյուրի գրույթը
+    .accesskey = y
 debugger-copy-source-uri =
     .label = Պատճենել աղբյուր URI
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Ցուցադրել ծառով
+    .accesskey = r
+debugger-ignore-source =
+    .label = Անտեսել աղբյուրը
+    .accesskey = I
+debugger-unignore-source =
+    .label = Չանտեսել աղբյուրը
+    .accesskey = U
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Փակել ներդիրը
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Փակել մյուս ներդիրները
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Փակել ներդիրները աջից
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Փակել բոլոր ներդիրները
+    .accesskey = a
+debugger-tab-unignore-source =
+    .label = Չանտեսել աղբյուրը
+    .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Բավականին տպելու աղբյուր
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -147,3 +197,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Անտեսել
+    .accesskey = Ա
+debugger-source-tree-ignore-in-group =
+    .label = Անտեսել այս խմբում առկա ֆայլերը
+    .accesskey = Ա
+debugger-source-tree-unignore-in-group =
+    .label = Չանտեսել այս խմբի ֆայլերը
+    .accesskey = Չ
+debugger-source-tree-ignore-outside-group =
+    .label = Անտեսել այս խմբից դուրս ֆայլերը
+    .accesskey = Ա
+debugger-source-tree-unignore-outside-group =
+    .label = Չանտեսել այս խմբից դուրս ֆայլերը
+    .accesskey = Չ
+debugger-source-tree-ignore-in-directory =
+    .label = Անտեսել գրացուցակի ֆայլերը
+    .accesskey = Ա
+debugger-source-tree-unignore-in-directory =
+    .label = Չանտեսել գրացուցակի ֆայլերը
+    .accesskey = Չ
+debugger-source-tree-ignore-outside-directory =
+    .label = Անտեսել գրացուցակից դուրս ֆայլերը
+    .accesskey = Ա
+debugger-source-tree-unignore-outside-directory =
+    .label = Չանտեսել գրացուցակից դուրս ֆայլերը
+    .accesskey = Չ
