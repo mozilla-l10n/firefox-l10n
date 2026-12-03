@@ -13,6 +13,9 @@ jump-list-task-new-tab =
 jump-list-task-new-window =
     .label = Òtemkni nowé òkno
     .description = Òtemkni nowé òkno przezérnika.
+jump-list-task-new-private-window =
+    .label = Nowé priwatné òkno
+    .description = Òtemkni nowé òkno w tribie priwatnégò przezérania.
 
 ## Header of the Jump List section with the most visited websites.
 
