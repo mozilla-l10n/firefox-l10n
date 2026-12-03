@@ -1032,6 +1032,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Aberi immàgine subra immàgine ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Serra immàgine subra immàgine ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Aberi immàgine subra immàgine
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Serra immàgine subra immàgine
 picture-in-picture-panel-header = Immàgine-subra-immàgine
 picture-in-picture-panel-headline = Custu situ non racumandat s’impreu de sa funtzione de immàgine-subra-immàgine
 picture-in-picture-panel-body = Si ativas sa modalidade de Immàgine-subra-immàgine, podet èssere chi is vìdeos s’ammustrent in una manera non prevista dae s’iscuadra de isvilupu.
