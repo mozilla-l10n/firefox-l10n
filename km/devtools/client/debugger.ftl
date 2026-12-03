@@ -71,13 +71,22 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = ចម្លង​​ទៅ​អង្គ​ចងចាំ
+    .accesskey = C
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = ចម្លងអត្ថបទប្រភព
+    .accesskey = y
 
 ## Context menu of a source tab.
 
+debugger-tab-close-all =
+    .label = បិទ​ផ្ទាំង​ទាំងអស់
+    .accesskey = a
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -86,6 +95,9 @@ debugger-editor-continue-to-here =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-collapse-all =
+    .label = បង្រួមទាំងអស់
+    .accesskey = c
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
