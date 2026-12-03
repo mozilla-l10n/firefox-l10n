@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Назад на одну сторінку ({ $shortcut })
 toolbar-button-back-3 =
     .label = Назад
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Назад на одну сторінку
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -357,6 +361,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Під'єднайте
 main-context-menu-use-saved-password =
     .label = Використати збережений пароль
     .accesskey = б
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Використати маску електронної пошти { -relay-brand-short-name }
     .accesskey = е
