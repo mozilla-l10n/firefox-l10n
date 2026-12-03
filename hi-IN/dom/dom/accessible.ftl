@@ -48,6 +48,10 @@ a11y-role-timer = टाइमर
 a11y-role-tooltip = टूलटिप
 a11y-role-separator = विलगावक
 a11y-role-tab-panel = टैब पटल
+# The role description for the HTML details element.
+a11y-role-details = विवरण
+# The role description for the HTML summary element.
+a11y-role-summary = सारांश
 
 ## Values reported to accessibility clients.
 
