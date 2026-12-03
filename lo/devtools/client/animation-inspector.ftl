@@ -12,6 +12,9 @@
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
 # Variables:
+#   $delay (String) - The delay of the animation.
+animation-inspector-tooltip-delay = ຄວາມຫລ້າຊ້າ: { $delay }
+# Variables:
 #   $endDelay (String) - The end delay of the animation.
 animation-inspector-tooltip-end-delay = ສິ້ນສຸດການຊັກຊ້າ: { $endDelay }
 # Variables:
@@ -65,6 +68,9 @@ animation-inspector-script-animation-unnamed = Script Animation
 
 ##
 
+# Displayed instead of a duration or a number of repeats when the value is
+# infinite.
+animation-inspector-infinity = ∞
 # Duration in seconds, displayed in the tooltip of an animation.
 # Variables:
 #   $time (Number) - The duration in seconds (e.g. 1.5).
