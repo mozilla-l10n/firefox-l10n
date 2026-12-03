@@ -62,9 +62,27 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Nunca pausar aquí
     .accesskey = N
+debugger-add-log-point =
+    .label = Agregar registro
+    .accesskey = A
+debugger-edit-log-point =
+    .label = Editar registro
+    .accesskey = E
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-condition =
+    .label = Agregar condición
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = Editar condición
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = Habilitar punto de interrupción
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Deshabilitar punto de interrupción
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = Eliminar los puntos de interrupción en línea
     .accesskey = u
@@ -74,6 +92,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Deshabilitar los puntos de interrupción en línea
     .accesskey = h
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Continuar hasta aquí
+    .accesskey = h
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,10 +104,34 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Copiar al portapapeles
+    .accesskey = C
+debugger-editor-ignore-lines =
+    .label = Ignorar líneas
+    .accesskey = i
+debugger-editor-unignore-lines =
+    .label = No ignorar líneas
+    .accesskey = N
+debugger-editor-add-watch-expression =
+    .label = Agregar expresión de monitoreo
+    .accesskey = e
+debugger-editor-evaluate-in-console =
+    .label = Evaluar en consola
+    .accesskey = E
+debugger-editor-show-inline-preview =
+    .label = Mostrar vista previa integrada
+    .accesskey = M
+debugger-editor-hide-inline-preview =
+    .label = Ocultar vista previa integrada
+    .accesskey = O
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source-uri =
+    .label = Copiar URI fuente
+    .accesskey = u
 
 ## Context menu of a source tab.
 
@@ -97,6 +143,12 @@ debugger-editor-disable-breakpoints-on-line =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-set-directory-root =
+    .label = Establecer raíz de directorio
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Eliminar el directorio raíz
+    .accesskey = E
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
