@@ -38,3 +38,42 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Đã xong: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Tổng thời gian cần thiết để tải tất cả các yêu cầu
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Sao chép như cURL
+    .accesskey = C
+network-request-list-copy-as-powershell =
+    .label = Sao chép dưới dạng PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Sao chép dưới dạng Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Sao chép yêu cầu header
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = Sao chép phản hồi header
+    .accesskey = n
+network-request-list-copy-response =
+    .label = Sao chép phản hồi
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Sao chép hình ảnh dưới dạng dữ liệu URI
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = Lưu phản hồi dưới dạng
+    .accesskey = v
+network-request-list-set-override =
+    .label = Đặt ghi đè mạng
+    .accesskey = O
+network-request-list-remove-override =
+    .label = Xoá ghi đè mạng
+    .accesskey = m
+network-request-list-use-as-fetch-in-console =
+    .label = Sử dụng như Fetch trong bảng điều khiển
+    .accesskey = F
