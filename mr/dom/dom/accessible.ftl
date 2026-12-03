@@ -29,6 +29,25 @@ a11y-role-tab = टॅब
 a11y-role-term = टर्म
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = वर्णन
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = मजकूर क्षेत्र शोधा
+a11y-role-alert = सातर्कता
+a11y-role-alert-dialog = सतर्कता संवाद
+a11y-role-article = लेख
+a11y-role-document = दस्तऐवज
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = आकृती
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = शीर्षक
+a11y-role-log = लॉग
+a11y-role-marquee = तंबु
+a11y-role-math = गणित
+a11y-role-note = टिप
+a11y-role-status = अनुप्रयोग स्थिती
+a11y-role-timer = समयदर्शक
+a11y-role-tooltip = टूलटिप
+a11y-role-separator = विभाजक
+a11y-role-tab-panel = टॅब फलक
 
 ## Values reported to accessibility clients.
 
