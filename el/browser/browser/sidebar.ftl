@@ -101,6 +101,9 @@ sidebar-context-menu-manage-extension =
     .label = Διαχείριση επέκτασης
 sidebar-context-menu-report-extension =
     .label = Αναφορά επέκτασης
+sidebar-context-menu-copy-link2 =
+    .label = Αντιγραφή συνδέσμου
+    .accesskey = σ
 sidebar-context-menu-open-in-tab =
     .label = Άνοιγμα σε νέα καρτέλα
 sidebar-context-menu-open-in-container-tab =
@@ -121,6 +124,11 @@ sidebar-context-menu-enable-vertical-tabs =
     .label = Ενεργοποίηση κάθετων καρτελών
 sidebar-context-menu-customize-sidebar =
     .label = Προσαρμογή πλαϊνής γραμμής
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Κλείσιμο καρτέλας στο «{ $deviceName }»
+    .accesskey = Κ
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
