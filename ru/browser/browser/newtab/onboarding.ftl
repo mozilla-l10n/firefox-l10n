@@ -574,6 +574,8 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Окно браузера, отображающее вкладки в виде небольших значков сбоку экрана, в свёрнутой боковой панели.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = ИИ — всегда ваш выбор
 
 ## Smart window switcher callout
 

@@ -173,6 +173,62 @@ about-networking-ssl-tokens-summary-certs-term = Zertifikate
 # $count (Number) - Number of stored certificates
 # $bytes (Number) - Cache space taken by the stored certificates, in bytes
 about-networking-ssl-tokens-summary-certs-stored = { $count } Zertifikate gespeichert ({ $bytes } B)
+# $references (Number) - Number of times tokens use a stored certificate
+about-networking-ssl-tokens-summary-certs-references =
+    { $references ->
+        [one] { $references } Verwendung
+       *[other] { $references } Verwendungen
+    }
+about-networking-ssl-tokens-summary-capacity-term = Cache
+# $used (Number) - Cache size currently in use, in kilobytes
+# $capacity (Number) - Total cache capacity, in kilobytes
+about-networking-ssl-tokens-summary-capacity-used = { $used } / { $capacity } KB
+# $percent (Number) - Percentage of the cache capacity currently in use
+about-networking-ssl-tokens-summary-capacity-percent = { $percent } % belegt
+
+## Legend and tooltips of the cache capacity bar. Each certificate is stored
+## once, however many tokens use it, so the tokens' cache space excludes their
+## certificates. In the legend, "@" joins a number of items and the cache space
+## they take.
+
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-protocol = { $protocol }: { $count } @ { $size } KB
+# $count (Number) - Number of unexpired tokens of any other or no protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-other = Sonstige Tokens: { $count } @ { $size } KB
+# $count (Number) - Number of stored certificates
+# $size (Number) - Cache space taken by the stored certificates, in kilobytes
+about-networking-ssl-tokens-capacity-certs = Zertifikate: { $count } @ { $size } KB
+# $count (Number) - Number of expired tokens
+# $size (Number) - Cache space taken by expired tokens, in kilobytes
+about-networking-ssl-tokens-capacity-expired = Abgelaufen: { $count } @ { $size } KB
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of one protocol.
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-protocol-details =
+    .title = Gültige { $protocol }-Tokens: { $count }, { $bytes } B ({ $percent }% der Kapazität)
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of any other or no protocol.
+# $count (Number) - Number of those unexpired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-other-details =
+    .title = Andere nicht abgelaufene Tokens: { $count }, { $bytes } B ({ $percent }% der Kapazität)
+# Tooltip on the cache capacity bar's certificates segment.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by those certificates, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-certs-details =
+    .title = Zertifikate: { $count }, { $bytes } B ({ $percent }% der Kapazität)
+# Tooltip on the cache capacity bar's expired tokens segment.
+# $count (Number) - Number of expired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-expired-details =
+    .title = Abgelaufene Tokens: { $count }, { $bytes } B ({ $percent }% der Kapazität)
 
 ## Link is intended as "network link"
 

@@ -61,6 +61,14 @@ customkeys-edit-find-previous = Найти предыдущее
 customkeys-edit-find-selection = Использовать выделенное для поиска
 customkeys-tools-screenshot = Сделать снимок экрана
 customkeys-tools-lock-windows = Блокировка приватных окон
+customkeys-category-split-view =
+    .heading = Разделение экрана
+customkeys-split-view-add-split-view = Добавить разделение экрана
+# Separate is a verb
+customkeys-split-view-separate-split-view = Разъединить разделение экрана
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Поменять местами вкладки при разделении экрана
+customkeys-split-view-close-tabs-split-view = Закрыть вкладки в режиме разделения экрана
 customkeys-category-navigation-2 =
     .heading = Навигация
 customkeys-caution-message = Эта функция является экспериментальной и может работать не так, как ожидалось.

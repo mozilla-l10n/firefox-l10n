@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Produktivität
 experimental-features-group-newtab-widgets =
     .label = Widgets auf { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Datenschutz
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Ein benutzerdefiniertes Hintergrundbild oder eine Farbe für die Firefox-Startseite wählen

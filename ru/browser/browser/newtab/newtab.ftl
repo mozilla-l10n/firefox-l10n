@@ -305,6 +305,9 @@ newtab-privacy-message-milestone-total =
        *[many] { $count } трекеров заблокировано. Это большой прогресс на пути к приватности на ваших условиях.
     }
 newtab-privacy-message-milestone-total-cta = Просмотр защиты
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Меньше трекеров — больше приватности.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Сегодня заблокировано более 100 трекеров). Меньше трекеров — больше приватности.
 newtab-privacy-message-daily-cap-cta = Просмотр защиты
@@ -1379,6 +1382,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Требуется оплата или подписка
 newtab-report-content-requires-payment-subscription-learn-more = Узнать больше
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Пожаловаться
 newtab-report-cancel = Отмена
 newtab-report-submit = Отправить
 newtab-toast-thanks-for-reporting =
