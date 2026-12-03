@@ -1,0 +1,101 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### These strings are used in the context menus of the Debugger.
+### A condition is an expression that must be true for a breakpoint to pause.
+### A log is a log point, a breakpoint that logs a message to the console
+### instead of pausing.
+### “Ignore” makes the Debugger skip a source or some lines, so that it never
+### pauses in them.
+
+
+## Context menu of a breakpoint in the Breakpoints pane.
+## “Others” refers to all breakpoints except the selected one.
+
+
+## Shared by the breakpoint context menus of the Breakpoints pane and the
+## editor gutter.
+## “Never pause here” is shown for a debugger statement, and makes it stop
+## pausing. “Pause here” makes it pause again.
+
+debugger-add-log-point =
+    .label = Add log
+    .accesskey = l
+debugger-edit-log-point =
+    .label = Edit log
+    .accesskey = E
+debugger-remove-log-point =
+    .label = Remove log
+    .accesskey = V
+
+## Context menu of the editor gutter, for the clicked line.
+
+debugger-editor-add-condition =
+    .label = Add condition
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = Edit condition
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = Enable Breakpoint
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Disable Breakpoint
+    .accesskey = D
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Continue To Here
+    .accesskey = H
+
+## Context menu of the editor, for the selected text or lines.
+## For sources with a source map, “original” is the source code as written,
+## and “generated” is the code that actually runs in the browser, for example
+## after compiling or minifying it.
+## The inline preview shows the values of variables next to the code while
+## execution is paused.
+
+debugger-editor-jump-to-generated-location =
+    .label = Jump to generated location
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = Jump to original location
+    .accesskey = m
+debugger-editor-add-watch-expression =
+    .label = Add watch expression
+    .accesskey = e
+debugger-editor-show-inline-preview =
+    .label = Show inline preview
+    .accesskey = S
+debugger-editor-hide-inline-preview =
+    .label = Hide inline preview
+    .accesskey = H
+debugger-editor-wrap-lines =
+    .label = Wrap lines
+    .accesskey = W
+debugger-editor-unwrap-lines =
+    .label = Unwrap lines
+    .accesskey = U
+
+## Shared by the context menus of the editor, the source tabs and the Sources
+## pane.
+
+debugger-download-file =
+    .label = Download file
+    .accesskey = d
+
+## Context menu of a source tab.
+
+
+## Context menu of an item in the Sources pane.
+## A script override replaces the source with a local file.
+## “Collapse all” and “Expand all” apply to the directory and all of its
+## subdirectories.
+## Setting a directory as root makes the Sources pane show only that directory
+## and its contents.
+
+
+## “Ignore” submenu of the Sources pane context menu.
+## A group is a top-level item of the Sources pane, like a thread or a domain.
+
