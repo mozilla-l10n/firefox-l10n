@@ -143,6 +143,12 @@ debugger-source-tree-collapse-all =
 debugger-source-tree-expand-all =
     .label = I-expand lahat
     .accesskey = e
+debugger-source-tree-set-directory-root =
+    .label = Mag-talaga ng directory root
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Tanggalin ang directory root
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
