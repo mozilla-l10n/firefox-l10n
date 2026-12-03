@@ -1150,6 +1150,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = פתיחת תמונה בתוך תמונה ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = סגירת תמונה בתוך תמונה ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = פתיחת תמונה בתוך תמונה
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = סגירת תמונה בתוך תמונה
 picture-in-picture-panel-header = תמונה בתוך תמונה
 picture-in-picture-panel-headline = אתר זה אינו ממליץ על תמונה בתוך תמונה
 picture-in-picture-panel-body = ייתכן שסרטונים לא יוצגו כפי שהמפתח התכוון בזמן שמצב תמונה בתוך תמונה מופעל.
