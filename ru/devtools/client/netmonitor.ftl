@@ -40,3 +40,31 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Передано за: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Время, необходимое для загрузки всех запросов
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-as-fetch =
+    .label = Копировать как Fetch
+    .accesskey = а
+network-request-list-copy-request-headers =
+    .label = Копировать заголовки запроса
+    .accesskey = з
+network-request-list-copy-response-headers =
+    .label = Копировать заголовки ответа
+    .accesskey = о
+network-request-list-copy-response =
+    .label = Копировать ответ
+    .accesskey = и
+network-request-list-copy-image-as-data-uri =
+    .label = Копировать изображение как URI данных
+    .accesskey = ж
+network-request-list-set-override =
+    .label = Установить переопределение сети
+    .accesskey = O
+network-request-list-remove-override =
+    .label = Удалить переопределение сети
+    .accesskey = O
+network-request-list-use-as-fetch-in-console =
+    .label = Использовать как Fetch в консоли
+    .accesskey = н
