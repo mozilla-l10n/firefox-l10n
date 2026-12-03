@@ -7,12 +7,34 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Salti
+a11y-action-press = Premi
+a11y-action-check = kontroli
+a11y-action-uncheck = Malaktivigi
+a11y-action-select = Elekti
+a11y-action-open = Malfermi
+a11y-action-close = Fermi
+a11y-action-switch = Baskuli
+a11y-action-click = Alklaku
+a11y-action-collapse = Faldi
+a11y-action-expand = Malfaldi
+a11y-action-activate = Aktivigi
+a11y-action-cycle = Cikli
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = limŝtono
+a11y-landmark-complementary = komplementa
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] enhavo
+       *[other] informo pri enhavo
+    }
+a11y-landmark-region = regiono
+a11y-landmark-main = ĉefa
 a11y-landmark-navigation = esplorado
 a11y-landmark-search = serĉo
 
@@ -30,6 +52,8 @@ a11y-role-term = termino
 a11y-role-definition = difino
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = teksta serĉokampo
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = data kampo
 a11y-role-alert = alarmo
 a11y-role-alert-dialog = dialogo de alarmo
 a11y-role-dialog = dialogo
@@ -50,6 +74,10 @@ a11y-role-separator = apartigilo
 a11y-role-tab-panel = langeta panelo
 # The role description for the HTML mark element.
 a11y-role-highlight = elstarigo
+# The role description for the HTML details element.
+a11y-role-details = detaloj
+# The role description for the HTML summary element.
+a11y-role-summary = resumo
 
 ## Values reported to accessibility clients.
 
