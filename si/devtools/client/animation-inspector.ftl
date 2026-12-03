@@ -21,6 +21,12 @@ animation-inspector-tooltip-playback-rate = පිළිවැයීමේ අ�
 #   $timingFunction (String) - The animation-timing-function of a CSS
 #   Animation (e.g. linear).
 animation-inspector-tooltip-timing-function = සජීවිකරණ මුහුර්තන ක්‍රියාව: { $timingFunction }
+# Variables:
+#   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
+animation-inspector-tooltip-fill = පිරවීම: { $fill }
+# Variables:
+#   $direction (String) - The CSS direction of the animation (e.g. alternate).
+animation-inspector-tooltip-direction = දිශාව: { $direction }
 
 ##
 
@@ -41,11 +47,16 @@ animation-inspector-script-animation-unnamed = අත්පත සජීවක�
 
 ##
 
+# Duration in seconds, displayed in the tooltip of an animation.
+# Variables:
+#   $time (Number) - The duration in seconds (e.g. 1.5).
+animation-inspector-time-seconds = ත. { NUMBER($time, maximumFractionDigits: 2) }
 
 ## Labels displayed next to each graduation of the timeline.
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
+animation-inspector-timeline-seconds = ත. { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }
 animation-inspector-timeline-milliseconds = මි.ත. { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }
 
 ##
