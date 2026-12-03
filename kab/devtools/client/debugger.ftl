@@ -119,6 +119,9 @@ debugger-editor-unignore-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Nɣel ɣeṛ ɣef afus
+    .accesskey = C
 debugger-editor-ignore-lines =
     .label = Anef i yizirigen
     .accesskey = i
