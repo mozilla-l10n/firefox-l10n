@@ -867,6 +867,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Enrollañ ar bajenn
+    .tooltiptext = Enrollañ ar bajenn-mañ
+toolbar-button-open-file-without-shortcut =
+    .label = Digeriñ ur restr
+    .tooltiptext = Digeriñ ur restr
 toolbar-button-new-private-window-without-shortcut =
     .label = Prenestr merdeiñ prevez nevez
     .tooltiptext = Digeriñ ur prenestr merdeiñ prevez nevez
