@@ -31,6 +31,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Ponovo otvori zatvorene kartice
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Uključi okomite kartice
+    .accesskey = U
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Isključi okomite kartice
+    .accesskey = s
+toolbar-context-customize-sidebar2 =
+    .label = Prilagodi bočnu traku
+    .accesskey = P
 toolbar-context-turn-on-vertical-tabs =
     .label = Uključi okomite kartice
 toolbar-context-turn-off-vertical-tabs =
