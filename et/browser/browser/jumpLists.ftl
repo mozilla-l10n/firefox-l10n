@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Ava uus kaart
     .description = Ava uus kaart.
+    .label = Ava uus kaart
 jump-list-task-new-window =
-    .label = Ava uus aken
     .description = Ava uus brauseriaken.
+    .label = Ava uus aken
 jump-list-task-new-private-window =
-    .label = Uus privaatne aken
     .description = Ava uus aken privaatse veebilehitsemise režiimis.
+    .label = Uus privaatne aken
 
 ## Header of the Jump List section with the most visited websites.
 

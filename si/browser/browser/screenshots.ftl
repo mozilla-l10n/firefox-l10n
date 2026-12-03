@@ -36,6 +36,3 @@ screenshot-toolbar-button-without-shortcut =
 ## not be changed unless the keyboard layout in the locale requires it.
 
 screenshots-component-download-key = S
-
-##
-

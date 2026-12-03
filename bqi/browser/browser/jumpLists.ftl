@@ -8,14 +8,11 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = گۊشیڌن بلگه نۊ
     .description = گۊشیڌن ی بلگه نۊ من گشتگر
+    .label = گۊشیڌن بلگه نۊ
 jump-list-task-new-window =
-    .label = گۊشیڌن نیمدری نۊ
     .description = گۊشیڌن ی نیمدری نۊ من گشتگر
+    .label = گۊشیڌن نیمدری نۊ
 jump-list-task-new-private-window =
-    .label = نیمدری سیخومی نۊ
     .description = ی نیمدری نۊ من هالت گشتن سیخومی بوگوئشه.
-
-## Header of the Jump List section with the most visited websites.
-
+    .label = نیمدری سیخومی نۊ

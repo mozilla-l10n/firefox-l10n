@@ -651,7 +651,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Yerleşik korumayı telefonunuzda da kullanın
 hnt-card-mobile-body = Her yerde daha fazla gizlilik için { -brand-product-name } mobil uygulamasını indirin.
 hnt-card-mobile-primary-button2 = Mobil cihazlar için { -brand-product-name }’u indirin
-hnt-card-mobile-primary-button = Mobil cihazlar için { -brand-product-name }’u indirin.
 hnt-card-wallpaper-header = Yeni bir duvar kâğıdı seçin
 hnt-card-wallpaper-body = Sevdiğiniz bir arka planla bu ekranı kendinize ait hissedin.
 hnt-card-wallpaper-primary-button = Özelleştirmeye başla

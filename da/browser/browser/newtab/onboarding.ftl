@@ -592,6 +592,5 @@ hnt-card-import-primary-button = Importer dine data
 hnt-card-default-body = { -brand-product-name } er den eneste større browser, der er bygget til at beskytte dig, ikke spore dig.
 hnt-card-default-primary-button = Åbn links med { -brand-short-name }
 hnt-card-mobile-primary-button2 = Hent { -brand-product-name } til mobilen
-hnt-card-mobile-primary-button = Hent { -brand-product-name } til mobilen.
 hnt-card-wallpaper-header = Vælg en ny frisk baggrund
 hnt-card-last-card-header-end = Beskyttelse mod sporing er slået til.

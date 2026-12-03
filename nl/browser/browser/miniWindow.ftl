@@ -93,5 +93,3 @@ mini-window-panel-header = Kies wat u naar een minivenster wilt verplaatsen
 mini-window-panel-part-of-page = Onderdeel van pagina
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Volledige pagina
-mini-window-panel-move-selection = Selectie verplaatsen
-mini-window-panel-move-full-tab = Volledig tabblad verplaatsen

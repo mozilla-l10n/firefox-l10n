@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Otevřít nový panel
     .description = Otevře v prohlížeči nový panel.
+    .label = Otevřít nový panel
 jump-list-task-new-window =
-    .label = Otevřít nové okno
     .description = Otevře nové okno prohlížeče.
+    .label = Otevřít nové okno
 jump-list-task-new-private-window =
-    .label = Nové anonymní okno
     .description = Otevře nové okno v režimu anonymního prohlížení.
+    .label = Nové anonymní okno
 
 ## Header of the Jump List section with the most visited websites.
 

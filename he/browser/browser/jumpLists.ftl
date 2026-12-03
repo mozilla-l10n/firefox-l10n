@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = פתיחת לשונית חדשה
     .description = פתיחת לשונית חדשה בדפדפן.
+    .label = פתיחת לשונית חדשה
 jump-list-task-new-window =
-    .label = פתיחת חלון חדש
     .description = פתיחת חלון דפדפן חדש.
+    .label = פתיחת חלון חדש
 jump-list-task-new-private-window =
-    .label = חלון פרטי חדש
     .description = פתיחת חלון חדש במצב גלישה פרטית.
+    .label = חלון פרטי חדש
 
 ## Header of the Jump List section with the most visited websites.
 

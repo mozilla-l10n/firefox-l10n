@@ -39,6 +39,3 @@ a11y-role-tab = awadirira
 a11y-role-term = ekigambo
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = okunnyonnyola
-
-## Values reported to accessibility clients.
-

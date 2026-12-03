@@ -634,7 +634,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = 手机同享内置保护
 hnt-card-mobile-body = 下载移动版 { -brand-product-name }，随时随地享受额外隐私保护。
 hnt-card-mobile-primary-button2 = 下载移动版 { -brand-product-name }
-hnt-card-mobile-primary-button = 下载移动版 { -brand-product-name }。
 hnt-card-wallpaper-header = 选择新壁纸
 hnt-card-wallpaper-body = 换上喜爱的背景，让这一页亲切如家。
 hnt-card-wallpaper-primary-button = 开始定制

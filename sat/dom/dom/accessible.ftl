@@ -74,6 +74,3 @@ a11y-role-highlight = ᱪᱤᱱᱦᱟᱹᱯᱟᱜ
 a11y-role-details = ᱵᱤᱵᱨᱚᱬ ᱠᱚ
 # The role description for the HTML summary element.
 a11y-role-summary = ᱥᱟᱨᱛᱮᱫ
-
-## Values reported to accessibility clients.
-

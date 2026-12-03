@@ -650,7 +650,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Profitu integritan protekton en via telefono
 hnt-card-mobile-body = Elŝutu { -brand-product-name } por poŝaparatoj kaj estu pli privata ĉie.
 hnt-card-mobile-primary-button2 = Elŝutu { -brand-product-name } por poŝaparatoj
-hnt-card-mobile-primary-button = Elŝutu { -brand-product-name } por poŝaparatoj.
 hnt-card-wallpaper-header = Elektu novan ekranfonon
 hnt-card-wallpaper-body = Personecigu tiun ĉi fenestro per ŝatata ekranfono.
 hnt-card-wallpaper-primary-button = Komenci personecigi

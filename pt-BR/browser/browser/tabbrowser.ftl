@@ -221,9 +221,9 @@ tabbrowser-manager-closed-tab-group =
     .tooltiptext = { $tabGroupName } — Fechado
 # .aria-description is read by screen readers after the tab group's name.
 tabbrowser-manager-current-window-tab-group-expanded =
+    .aria-description = { $tabGroupName } — Grupo de abas
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Janela atual
-    .aria-description = { $tabGroupName } — Grupo de abas
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Janela atual

@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Na'nïn' ñaj nakàa
     .description = Na'nin 'ngo rakïj ñaj da' gache nu'
+    .label = Na'nïn' ñaj nakàa
 jump-list-task-new-window =
-    .label = Na'nïn' ventana nakàa
     .description = Na'nin 'ngo ventana nakàa da' gache nu'
+    .label = Na'nïn' ventana nakàa
 jump-list-task-new-private-window =
-    .label = Ventana huìi
     .description = Na'nïn' ventana nakàa da' gache nu huì'.
+    .label = Ventana huìi
 
 ## Header of the Jump List section with the most visited websites.
 

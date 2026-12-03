@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = Գնալ Նախորդ Էջ
     .aria-label = Նախորդը
+    .tooltiptext = Գնալ Նախորդ Էջ
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = Գնալ մեկ Էջ առաջ
     .aria-label = Հաջորդը
+    .tooltiptext = Գնալ մեկ Էջ առաջ
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -375,9 +375,6 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Միացրեք սար
 main-context-menu-use-saved-password =
     .label = Օգտվել պահված գաղտնաբառից
     .accesskey = o
-
-##
-
 main-context-menu-use-relay-mask =
     .label = Օգտագործել { -relay-brand-short-name } Էլ․ փոստի դիմակը
     .accesskey = Է

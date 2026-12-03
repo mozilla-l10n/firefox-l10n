@@ -144,18 +144,6 @@ sidebar-history-context-menu-delete-pages2 =
     .label = Izbriši stranice iz historije
     .accesskey = z
 
-## Labels for sidebar bookmarks context menu items
-
-
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -215,9 +203,6 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Zatvori
 
-## Labels for sidebar bookmarks panel folder names.
-
-
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Prilagodi bočnu traku
@@ -262,14 +247,14 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Bočne trake
     .tooltiptext = Proširi bočnu traku
-    .label = Bočne trake
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Bočne trake
     .tooltiptext = Sažmi bočnu traku
-    .label = Bočne trake
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Bočne trake
     .tooltiptext = Prikaži bočnu traku
-    .label = Bočne trake
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Sakrij bočnu traku
     .label = Bočne trake
+    .tooltiptext = Sakrij bočnu traku

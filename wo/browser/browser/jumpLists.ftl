@@ -8,11 +8,11 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Ubbi koñ bu bees
     .description = Ubbi joowkat bi ci koñ bu bees.
+    .label = Ubbi koñ bu bees
 jump-list-task-new-window =
-    .label = Palanteer bu bees
     .description = Ubbi ci palanteer bu bees bu joowkat bi.
+    .label = Palanteer bu bees
 
 ## Header of the Jump List section with the most visited websites.
 

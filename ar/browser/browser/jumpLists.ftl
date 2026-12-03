@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = افتح لسانًا جديدًا
     .description = افتح لسانًا جديدًا في المتصفح.
+    .label = افتح لسانًا جديدًا
 jump-list-task-new-window =
-    .label = افتح نافذة جديدة
     .description = افتح نافذة جديدة من المتصفح.
+    .label = افتح نافذة جديدة
 jump-list-task-new-private-window =
-    .label = نافذة خاصة جديدة
     .description = افتح نافذة جديدة في وضع التصفح الخاص.
+    .label = نافذة خاصة جديدة
 
 ## Header of the Jump List section with the most visited websites.
 

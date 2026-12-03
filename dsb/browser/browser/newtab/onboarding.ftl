@@ -651,7 +651,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Dostańśo zatwarjony šćit na swójom telefonje.
 hnt-card-mobile-body = Ześěgniśo { -brand-product-name } za mobilne rědy za pśidatnu priwatnosć pó droze.
 hnt-card-mobile-primary-button2 = { -brand-product-name } za mobilny rěd wobstaraś
-hnt-card-mobile-primary-button = { -brand-product-name } za mobilny rěd wobstaraś.
 hnt-card-wallpaper-header = Wubjeŕśo nowy slězynowy wobraz
 hnt-card-wallpaper-body = Cujśo se ze swójeju nejlubšeju slězynu kaž doma.
 hnt-card-wallpaper-primary-button = Zachopśo pśiměrowaś

@@ -218,9 +218,9 @@ tabbrowser-manager-closed-tab-group =
     .tooltiptext = { $tabGroupName } — Έκλεισε
 # .aria-description is read by screen readers after the tab group's name.
 tabbrowser-manager-current-window-tab-group-expanded =
+    .aria-description = { $tabGroupName } — Ομάδα καρτελών
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Τρέχον παράθυρο
-    .aria-description = { $tabGroupName } — Ομάδα καρτελών
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Τρέχον παράθυρο

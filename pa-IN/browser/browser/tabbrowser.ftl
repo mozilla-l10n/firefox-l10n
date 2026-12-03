@@ -216,9 +216,9 @@ tabbrowser-manager-closed-tab-group =
     .tooltiptext = { $tabGroupName } — ਬੰਦ ਕੀਤਾ
 # .aria-description is read by screen readers after the tab group's name.
 tabbrowser-manager-current-window-tab-group-expanded =
+    .aria-description = { $tabGroupName } — ਟੈਬ ਗਰੁੱਪ
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — ਮੌਜੂਦਾ ਵਿੰਡੋ
-    .aria-description = { $tabGroupName } — ਟੈਬ ਗਰੁੱਪ
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — ਮੌਜੂਦਾ ਵਿੰਡੋ

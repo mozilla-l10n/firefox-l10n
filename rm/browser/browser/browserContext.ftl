@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = Ina pagina enavos
     .aria-label = Enavos
+    .tooltiptext = Ina pagina enavos
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = Ina pagina enavant
     .aria-label = Enavant
+    .tooltiptext = Ina pagina enavant
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -363,9 +363,6 @@ main-context-menu-send-to-mobile-2 =
 main-context-menu-use-saved-password =
     .label = Utilisar il pled-clav memorisà
     .accesskey = o
-
-##
-
 main-context-menu-use-relay-mask =
     .label = Utilisar in alias dad e-mail da { -relay-brand-short-name }
     .accesskey = e

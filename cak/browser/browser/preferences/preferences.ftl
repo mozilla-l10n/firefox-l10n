@@ -69,7 +69,7 @@ restart-later = Titikirisäx pa jun Mej
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> tasamajij re runuk'ulem re'.
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
@@ -336,18 +336,6 @@ update-in-progress-ok-button = &Tich'aqïx
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Titikïr chik el
 
-## About Firefox
-
-
-## Firefox updates
-
-
-## Firefox support
-
-
-## Firefox newsletter
-
-
 ## General Section - Performance
 
 performance-settings-learn-more = Tetamäx ch'aqa' chik
@@ -397,12 +385,6 @@ browsing-cfr-features =
 browsing-group =
     .label = Okik'amaya'l
 
-## Accessibility page
-
-
-## General Section - Proxy
-
-
 ## Home Section
 
 home-new-windows-tabs-header = K'ak'a' taq Tzuwäch chuqa' taq Ruwi'
@@ -446,9 +428,6 @@ choose-bookmark =
 home-homepage-new-tabs =
     .label = K'ak'a' taq ruwi'
 
-## Custom Homepage subpage
-
-
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-content-header2 = Rupam { -firefox-home-brand-name }
@@ -460,9 +439,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Taq ruxaq xe'ayäk o xe'atz'ët
 home-prefs-shortcuts-by-option-sponsored =
     .label = Xto' chojmin okem
-
-## Home Section - Firefox Home Content Customization
-
 
 ##
 
@@ -522,9 +498,6 @@ search-engine-group =
 search-default-engine =
     .aria-label = K'o wi chi Kanob'äl
 
-## Containers Section
-
-
 ## Account and sync
 
 sync-group-label =
@@ -571,11 +544,6 @@ sync-manage-account2 =
 
 sync-signedin-unverified = { $email } man jikib'an ta.
 sync-signedin-login-failure = Tatikirisaj molojri'ïl richin yatok chik { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 
 ##
 
@@ -707,9 +675,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Tetamäx ch'aqa' chik
 forms-windows-sso-desc = Kenuk'samajïx taq rub'i' taqoya'l pa runuk'ulem okisaxel
 
-## Privacy Panel Settings
-
-
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -720,9 +685,6 @@ primary-password-os-auth-dialog-message-win = Richin natz'ük jun Nab'ey Ewan Tz
 # notes are only valid for English. Please test in your locale.
 primary-password-os-auth-dialog-message-macosx = Titz'uk jun Nab'ey Ewan Tzij
 master-password-os-auth-dialog-caption = { -brand-full-name }
-
-## Privacy section - Autofill
-
 
 ## Privacy Section - History
 
@@ -839,9 +801,6 @@ content-blocking-all-windows-tracking-content = Rojqaxik rupam pa ronojel tzuwä
 content-blocking-all-cross-site-cookies = Ronojel Kikuki xoch'in taq ruxaq
 content-blocking-cryptominers = Cryptominers
 content-blocking-fingerprinters = Fingerprinters
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 content-blocking-etp-standard-tcp-rollout-learn-more = Tetamäx ch'aqa' chik
 content-blocking-warning-learn-how = Tetamäx achike rub'eyal
 content-blocking-reload-description = K'o chi ye'asamajib'ej chik ri taq ruwi' richin ye'awokisaj re taq jaloj re'.
@@ -970,28 +929,7 @@ preferences-doh-manage-exceptions =
     .label = Kenuk'samajïx taq Man Relik Ta...
     .accesskey = R
 
-## Connection and software security section
-
-
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Kematz'ib'ab'äl
 downloads-folder-name = Taq qasanïk
-
-## Appearance page
-
-
-## AI controls page
-
-
-## Privacy and security status card
-
-
-## Enhanced Tracking Protection (ETP) status section
-
-
-## Warnings section
-
-
-## Referrals Section
-

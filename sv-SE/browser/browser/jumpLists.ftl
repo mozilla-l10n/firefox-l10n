@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Öppna ny flik
     .description = Öppna en ny webbläsarflik.
+    .label = Öppna ny flik
 jump-list-task-new-window =
-    .label = Öppna nytt fönster
     .description = Öppna ett nytt webbläsarfönster.
+    .label = Öppna nytt fönster
 jump-list-task-new-private-window =
-    .label = Nytt privat fönster
     .description = Öppna ett nytt fönster för privat surfning.
+    .label = Nytt privat fönster
 
 ## Header of the Jump List section with the most visited websites.
 

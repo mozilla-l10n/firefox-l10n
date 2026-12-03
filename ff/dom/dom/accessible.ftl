@@ -61,6 +61,3 @@ a11y-role-timer = limtorde
 a11y-role-tooltip = humpitere
 a11y-role-separator = ceerndirgal
 a11y-role-tab-panel = alluwal tabbe
-
-## Values reported to accessibility clients.
-

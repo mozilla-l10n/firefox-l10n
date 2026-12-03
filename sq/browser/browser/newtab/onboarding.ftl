@@ -648,7 +648,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Merrni mbrojtje të brendshme në telefonin tuaj
 hnt-card-mobile-body = Shkarkoni { -brand-product-name }-in për celular, për privatësi shtesë gjatë lëvizjesh.
 hnt-card-mobile-primary-button2 = Merrni { -brand-product-name } për celular
-hnt-card-mobile-primary-button = Merrni { -brand-product-name } për celular.
 hnt-card-wallpaper-header = Merrni një sfond të freskët
 hnt-card-wallpaper-body = Bëjeni këtë skenë të ndiheni si në shtëpi, me një sfond që e doni.
 hnt-card-wallpaper-primary-button = Filloni ta përshtatni

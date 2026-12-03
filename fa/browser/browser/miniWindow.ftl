@@ -81,5 +81,3 @@ mini-window-panel-header = انتخاب کنید چه چیزی به پنجرهٔ
 mini-window-panel-part-of-page = بخشی از صفحه
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = کل صفحه
-mini-window-panel-move-selection = انتقال بخش انتخاب‌شده
-mini-window-panel-move-full-tab = انتقال کل زبانه

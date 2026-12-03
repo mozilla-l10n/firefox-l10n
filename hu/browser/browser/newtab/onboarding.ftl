@@ -650,7 +650,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Szerezzen beépített védelmet a telefonján
 hnt-card-mobile-body = Töltse le a mobilos { -brand-product-name }ot a menet közbeni további adatvédelemért.
 hnt-card-mobile-primary-button2 = Szerezze be a mobilos { -brand-product-name }ot
-hnt-card-mobile-primary-button = Szerezze be a mobilos { -brand-product-name }ot.
 hnt-card-wallpaper-header = Válasszon friss háttérképet
 hnt-card-wallpaper-body = Tegye otthonossá ezt a képernyőt egy Önnek tetsző háttérrel.
 hnt-card-wallpaper-primary-button = Testreszabás megkezdése

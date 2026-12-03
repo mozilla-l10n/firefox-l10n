@@ -61,6 +61,3 @@ a11y-role-timer = ટાઈમર
 a11y-role-tooltip = ટૂલટિપ
 a11y-role-separator = વિભાજક
 a11y-role-tab-panel = ટેબ પેનલ
-
-## Values reported to accessibility clients.
-

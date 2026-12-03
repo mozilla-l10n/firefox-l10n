@@ -70,6 +70,3 @@ a11y-role-highlight = lanyut
 a11y-role-details = kore ki kore
 # The role description for the HTML summary element.
 a11y-role-summary = wiyewiye
-
-## Values reported to accessibility clients.
-

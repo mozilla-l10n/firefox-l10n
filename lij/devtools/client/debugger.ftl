@@ -178,7 +178,3 @@ debugger-source-tree-set-directory-root =
 debugger-source-tree-remove-directory-root =
     .label = Scancella reixe da directory
     .accesskey = S
-
-## “Ignore” submenu of the Sources pane context menu.
-## A group is a top-level item of the Sources pane, like a thread or a domain.
-

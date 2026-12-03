@@ -61,6 +61,3 @@ a11y-role-timer = ಟೈಮರ್
 a11y-role-tooltip = ಉಪಕರಣಸುಳಿವು
 a11y-role-separator = ವಿಭಜಕ
 a11y-role-tab-panel = ಹಾಳೆ ಮುಖ್ಯ ಪಟ್ಟಿ
-
-## Values reported to accessibility clients.
-

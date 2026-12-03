@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Tijaq jun k'ak'a' ruwi'
     .description = Tijaq jun k'ak'a' ruwi' richin okem pa k'amaya'l.
+    .label = Tijaq jun k'ak'a' ruwi'
 jump-list-task-new-window =
-    .label = Tijaq jun k'ak'a' tzuwäch
     .description = Tijaq jun k'ak'a' rutzuwäch okik'amaya'l.
+    .label = Tijaq jun k'ak'a' tzuwäch
 jump-list-task-new-private-window =
-    .label = K'ak'a' ichinan tzuwäch
     .description = Tijaq jun k'ak'a' tzuwäch pa rub'anikil ichinan okem pa k'amaya'l.
+    .label = K'ak'a' ichinan tzuwäch
 
 ## Header of the Jump List section with the most visited websites.
 

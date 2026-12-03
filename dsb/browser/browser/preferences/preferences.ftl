@@ -118,7 +118,7 @@ restart-later = Pózdźej znowego startowaś
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> toś to nastajenje wóźi.
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
@@ -775,9 +775,6 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Pśeglědowanje
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Bźezbariernosć
 preferences-default-zoom-select =
@@ -892,9 +889,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Rozšyrjenje ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Swójski startowy bok
 home-custom-homepage-subpage =
     .heading = Swójski startowy bok
@@ -910,9 +904,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sedła, kótarež składujośo abo ku kótarymž se woglědujośo
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponserowane zwězanja
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Dopórucone tšojeńka
 home-prefs-recommended-by-description-generic = Wuwześowe wopśimjeśe, kótarež se pśez swójźbu { -brand-product-name } wótwardujo
@@ -1179,11 +1170,6 @@ sync-signedin-login-failure = Pšosym zregistrěrujśo se, aby znowego zwězał 
 sync-signedin-login-failure2 =
     .description = Pśizjawśo se zasej, aby zasej zwězał a zachopśo swóje daty synchronizěrowaś.
     .label = Sćo wót { $email } wótzjawjony
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1453,9 +1439,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Dalšne informacije
 forms-windows-sso-desc = Konta we wašych rědowych nastajenjach zastojaś
 windows-passkey-settings-label = Gronidłowe kluce w systemowych nastajenjach zastojaś
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Wobstarajśo se pomoc, aby swóje informacije online w { -brand-short-name } šćitał.
     .label = Nastajenja wokna priwatnosći
@@ -1816,9 +1799,6 @@ content-blocking-fingerprinters = Zběrarje palcowych wótśišćow
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Znate a suspektne zběrarje palcowych wótśišćow
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Dopołny cookiejowy šćit cookieje k sedłoju, na kótaremž sćo, aby pśeslědowaki njemógli je wužywaś, aby was na rozdźělnych sedłach slědowali.
 content-blocking-etp-standard-tcp-rollout-learn-more = Dalšne informacije

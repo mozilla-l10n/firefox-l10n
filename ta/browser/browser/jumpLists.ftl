@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = புதிய கீற்றைத் திற
     .description = ஒரு புதிய உலாவி கீற்றைத் திற.
+    .label = புதிய கீற்றைத் திற
 jump-list-task-new-window =
-    .label = புதிய சாளரத்தை திற
     .description = ஒரு புதிய உலாவி சாளரத்தை திறக்கவும்.
+    .label = புதிய சாளரத்தை திற
 jump-list-task-new-private-window =
-    .label = புதிய கமுக்க சாளரம்
     .description = கமுக்க உலாவலுக்கு ஒரு புதிய சாளரத்தைத் திற.
+    .label = புதிய கமுக்க சாளரம்
 
 ## Header of the Jump List section with the most visited websites.
 

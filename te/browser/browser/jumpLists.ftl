@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = కొత్త ట్యాబును తెరువు
     .description = కొత్త విహారిణి ట్యాబును తెరువు.
+    .label = కొత్త ట్యాబును తెరువు
 jump-list-task-new-window =
-    .label = కొత్త విండో తెరువు
     .description = కొత్త విహారిణి విండో తెరువు.
+    .label = కొత్త విండో తెరువు
 jump-list-task-new-private-window =
-    .label = కొత్త ఆంతరంగిక విండో
     .description = కొత్త విండోను ఆంతరంగిక విహారణ రీతిలో తెరువు.
+    .label = కొత్త ఆంతరంగిక విండో
 
 ## Header of the Jump List section with the most visited websites.
 

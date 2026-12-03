@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Nowy rajtark wočinić
     .description = Nowy rajtark wobhladowaka wočinić.
+    .label = Nowy rajtark wočinić
 jump-list-task-new-window =
-    .label = Nowe wokno wočinić
     .description = Nowe wokno wobhladowaka wočinić.
+    .label = Nowe wokno wočinić
 jump-list-task-new-private-window =
-    .label = Nowe priwatne wokno
     .description = Nowe wokno w priwatnym modusu wočinić.
+    .label = Nowe priwatne wokno
 
 ## Header of the Jump List section with the most visited websites.
 

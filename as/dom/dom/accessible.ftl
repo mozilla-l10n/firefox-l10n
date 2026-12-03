@@ -44,6 +44,3 @@ a11y-role-alert = সতৰ্ক
 a11y-role-document = দস্তাবেজ
 a11y-role-note = টোকা
 a11y-role-separator = বিভাজক
-
-## Values reported to accessibility clients.
-

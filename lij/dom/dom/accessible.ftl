@@ -61,6 +61,3 @@ a11y-role-timer = timer
 a11y-role-tooltip = conseggio
 a11y-role-separator = separatô
 a11y-role-tab-panel = panello feuggi
-
-## Values reported to accessibility clients.
-

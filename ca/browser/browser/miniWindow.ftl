@@ -72,5 +72,3 @@ mini-window-overlay-instructions = Arrossegueu o feu clic per seleccionar l'àre
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
 mini-window-panel-header = Trieu què voleu moure a una minifinestra
-mini-window-panel-move-selection = Mou la selecció
-mini-window-panel-move-full-tab = Mou la pestanya completa

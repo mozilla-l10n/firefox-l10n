@@ -63,9 +63,6 @@ debugger-never-pause-here =
     .label = No faces mai una pausa ací
     .accesskey = N
 
-## Context menu of the editor gutter, for the clicked line.
-
-
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
 ## and “generated” is the code that actually runs in the browser, for example
@@ -87,9 +84,6 @@ debugger-copy-source =
 debugger-reveal-in-tree =
     .label = Mostra en l'arbre
     .accesskey = r
-
-## Context menu of a source tab.
-
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.

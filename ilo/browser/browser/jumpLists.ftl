@@ -8,11 +8,11 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Ilukat ti baro nga etiketa
     .description = Ilukat ti baro nga etiketa.
+    .label = Ilukat ti baro nga etiketa
 jump-list-task-new-window =
-    .label = Ilukat ti baro a tawa
     .description = Ilukat ti baro a tawa.
+    .label = Ilukat ti baro a tawa
 
 ## Header of the Jump List section with the most visited websites.
 

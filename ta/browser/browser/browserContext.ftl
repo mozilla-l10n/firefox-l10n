@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = ஒரு பக்கம் பின்செல்
     .aria-label = பின்செல்
+    .tooltiptext = ஒரு பக்கம் பின்செல்
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = ஒரு பக்கம் முன்செல்
     .aria-label = முன்செல்
+    .tooltiptext = ஒரு பக்கம் முன்செல்
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -121,9 +121,6 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = மீளேற்று
-
-## Account toolbar Button
-
 
 ## Save Page
 
@@ -231,9 +228,6 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = ஒலி மின்னஞ்சல்...
     .accesskey = ம
-
-##
-
 
 ##
 

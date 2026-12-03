@@ -650,7 +650,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Атрымайце ўбудаваную ахову на сваім тэлефоне
 hnt-card-mobile-body = Сцягніце { -brand-product-name } для мабільных прылад, каб атрымаць дадатковую прыватнасць у дарозе.
 hnt-card-mobile-primary-button2 = Атрымаць { -brand-product-name } для мабільных прылад
-hnt-card-mobile-primary-button = Атрымаць { -brand-product-name } для мабільных прылад.
 hnt-card-wallpaper-header = Выберыце свежыя шпалеры
 hnt-card-wallpaper-body = Зрабіце гэты экран сваім, як дома, з дапамогай фону, які вам падабаецца.
 hnt-card-wallpaper-primary-button = Пачаць уладкаванне

@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Atverti naują kortelę
     .description = Atverti naują naršyklės kortelę.
+    .label = Atverti naują kortelę
 jump-list-task-new-window =
-    .label = Atverti naują langą
     .description = Atverti naują naršyklės langą.
+    .label = Atverti naują langą
 jump-list-task-new-private-window =
-    .label = Atverti privačiojo naršymo langą
     .description = Atverti naują privačiojo naršymo langą.
+    .label = Atverti privačiojo naršymo langą
 
 ## Header of the Jump List section with the most visited websites.
 

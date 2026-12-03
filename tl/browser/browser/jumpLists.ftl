@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Magbukas ng bagong tab
     .description = Magbukas ng bagong browser tab.
+    .label = Magbukas ng bagong tab
 jump-list-task-new-window =
-    .label = Magbukas ng bagong window
     .description = Magbukas ng bagong browser window.
+    .label = Magbukas ng bagong window
 jump-list-task-new-private-window =
-    .label = Bagong private window
     .description = Magbukas ng bagong window sa pribadong pagba-browse mode.
+    .label = Bagong private window
 
 ## Header of the Jump List section with the most visited websites.
 

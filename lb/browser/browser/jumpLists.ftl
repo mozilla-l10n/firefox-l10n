@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Neien Tab opmaachen
     .description = En neie Browser-Tab opmaachen.
+    .label = Neien Tab opmaachen
 jump-list-task-new-window =
-    .label = Nei Fënster opmaachen
     .description = Eng nei Browser-Fënster opmaachen.
+    .label = Nei Fënster opmaachen
 jump-list-task-new-private-window =
-    .label = Nei privat Fënster
     .description = Eng nei Fënster am private Modus opmaachen.
+    .label = Nei privat Fënster
 
 ## Header of the Jump List section with the most visited websites.
 

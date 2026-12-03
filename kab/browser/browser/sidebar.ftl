@@ -144,18 +144,6 @@ sidebar-history-context-menu-delete-pages2 =
     .label = Kkes isebtar seg uzray
     .accesskey = K
 
-## Labels for sidebar bookmarks context menu items
-
-
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -215,9 +203,6 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Mdel
 
-## Labels for sidebar bookmarks panel folder names.
-
-
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Sagen afeggag adigan
@@ -262,17 +247,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
-    .tooltiptext = Derrec afeggag adisan
     .label = Ifeggagen idisanen
+    .tooltiptext = Derrec afeggag adisan
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Igalisen idisanen
     .tooltiptext = Fneẓ afeggag adisan
-    .label = Igalisen idisanen
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Igalisen idisanen
     .tooltiptext = Sken afeggag adisan
-    .label = Igalisen idisanen
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Ffer afeggag adisan
     .label = Igalisen idisanen
+    .tooltiptext = Ffer afeggag adisan
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

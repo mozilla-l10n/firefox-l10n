@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
+    .description = Yangi brauzer varagʻini ochish
     .label = Yangi varaq ochish
-    .description = Yangi brauzer varagʻini ochish
 jump-list-task-new-window =
-    .label = Yangi oyna ochish
     .description = Yangi brauzer varagʻini ochish
+    .label = Yangi oyna ochish
 jump-list-task-new-private-window =
-    .label = Yangi shaxsiy oyna
     .description = Yangi oyna maxfiy ko‘rish usulida ochilsin.
+    .label = Yangi shaxsiy oyna
 
 ## Header of the Jump List section with the most visited websites.
 

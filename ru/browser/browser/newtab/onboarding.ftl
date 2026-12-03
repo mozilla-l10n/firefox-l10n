@@ -650,7 +650,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Получите на вашем телефоне встроенную защиту
 hnt-card-mobile-body = Скачайте { -brand-product-name } для мобильных устройств и получите дополнительную приватность в пути.
 hnt-card-mobile-primary-button2 = Скачать { -brand-product-name } для мобильных устройств
-hnt-card-mobile-primary-button = Скачать { -brand-product-name } для мобильных устройств.
 hnt-card-wallpaper-header = Выберите свежие обои
 hnt-card-wallpaper-body = Сделайте этот экран своим, как дома, с любимым фоном.
 hnt-card-wallpaper-primary-button = Начать настройку

@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = एक पृष्ठ पीछे जाएँ
     .aria-label = पीछे
+    .tooltiptext = एक पृष्ठ पीछे जाएँ
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = एक पृष्ठ आगे जाएँ
     .aria-label = आगे
+    .tooltiptext = एक पृष्ठ आगे जाएँ
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -121,9 +121,6 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = फिर लोड करें
-
-## Account toolbar Button
-
 
 ## Save Page
 
@@ -253,9 +250,6 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = ऑडियो ईमेल करें …
     .accesskey = a
-
-##
-
 
 ##
 

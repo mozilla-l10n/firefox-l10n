@@ -75,5 +75,3 @@ mini-window-overlay-instructions = Povlecite ali kliknite, da izberete območje,
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
 mini-window-panel-header = Izberite, kaj premakniti v mini okno
-mini-window-panel-move-selection = Premakni izbor
-mini-window-panel-move-full-tab = Premakni cel zavihek

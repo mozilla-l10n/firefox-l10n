@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Uddit tabbere hesere
     .description = Uddit tabbere wanngorde hesere.
+    .label = Uddit tabbere hesere
 jump-list-task-new-window =
-    .label = Uddit henorde hesere
     .description = Uddit henorde wanngorde hesere.
+    .label = Uddit henorde hesere
 jump-list-task-new-private-window =
-    .label = Henorde suturo hesere
     .description = Uddit e henorde hesere e mbayka peeragol suturo.
+    .label = Henorde suturo hesere
 
 ## Header of the Jump List section with the most visited websites.
 

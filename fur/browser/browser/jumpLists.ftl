@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Vierç gnove schede
     .description = Vierç une gnove schede dal navigadôr.
+    .label = Vierç gnove schede
 jump-list-task-new-window =
-    .label = Vierç gnûf barcon
     .description = Vierç un gnûf barcon dal navigadôr.
+    .label = Vierç gnûf barcon
 jump-list-task-new-private-window =
-    .label = Gnûf barcon privât
     .description = Vierç un gnûf barcon te modalitât di navigazion privade.
+    .label = Gnûf barcon privât
 
 ## Header of the Jump List section with the most visited websites.
 

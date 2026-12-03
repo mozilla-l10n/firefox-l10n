@@ -171,7 +171,3 @@ debugger-source-tree-expand-all =
 debugger-source-tree-remove-directory-root =
     .label = ڈائریکٹری کی جڑ کو ہٹا دیں
     .accesskey = R
-
-## “Ignore” submenu of the Sources pane context menu.
-## A group is a top-level item of the Sources pane, like a thread or a domain.
-

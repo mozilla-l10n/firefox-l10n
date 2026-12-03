@@ -69,6 +69,3 @@ a11y-role-highlight = sklerijennañ
 a11y-role-details = munudoù
 # The role description for the HTML summary element.
 a11y-role-summary = diverradenn
-
-## Values reported to accessibility clients.
-

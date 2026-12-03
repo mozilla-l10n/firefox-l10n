@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Hap skedë të re
     .description = Hap skedë të re shfletuesi.
+    .label = Hap skedë të re
 jump-list-task-new-window =
-    .label = Hap dritare të re
     .description = Hap dritare të re shfletuesi.
+    .label = Hap dritare të re
 jump-list-task-new-private-window =
-    .label = Dritare e re private
     .description = Hapni një dritare të re nën mënyrën shfletim privat.
+    .label = Dritare e re private
 
 ## Header of the Jump List section with the most visited websites.
 

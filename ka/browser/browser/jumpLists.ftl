@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = ახალი ჩანართის გახსნა
     .description = ბრაუზერის ახალი ჩანართის გახსნა.
+    .label = ახალი ჩანართის გახსნა
 jump-list-task-new-window =
-    .label = ახალი ფანჯრის გახსნა
     .description = ბრაუზერის ახალი ფანჯრის გახსნა.
+    .label = ახალი ფანჯრის გახსნა
 jump-list-task-new-private-window =
-    .label = ახალი პირადი ფანჯარა
     .description = ახალი ფანჯრის გახსნა პირად რეჟიმში.
+    .label = ახალი პირადი ფანჯარა
 
 ## Header of the Jump List section with the most visited websites.
 

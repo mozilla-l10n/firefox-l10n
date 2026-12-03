@@ -649,7 +649,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = ਆਪਣੇ ਫ਼ੋਨ ਉੱਤੇ ਵਿਚੇ ਮੌਜੂਦ ਸੁਰੱਖਿਆ ਲਵੋ
 hnt-card-mobile-body = ਹਰ ਵੇਲੇ ਵਾਧੂ ਸੁਰੱਖਿਆ ਲਈ ਮੋਬਾਈਲ ਵਾਸਤੇ { -brand-product-name } ਡਾਊਨਲੋਡ ਕਰੋ।
 hnt-card-mobile-primary-button2 = ਮੋਬਾਈਲ ਲਈ { -brand-product-name } ਲਵੋ
-hnt-card-mobile-primary-button = ਮੋਬਾਈਲ ਲਈ { -brand-product-name } ਲਵੋ।
 hnt-card-wallpaper-header = ਕੋਈ ਨਵਾਂ ਵਾਲਪੇਪਰ ਚੁਣੋ
 hnt-card-wallpaper-body = ਇਸ ਸਕਰੀਨ ਨੂੰ ਤੁਹਾਨੂੰ ਚੰਗੀ ਲੱਗਦੀ ਬੈਕਗਰਾਊਂਡ ਨਾਲ ਆਪਣੀ ਮਨਪਸੰਦ ਬਣਾਓ।
 hnt-card-wallpaper-primary-button = ਪਸੰਦੀਦਾ ਬਣਾਉਣਾ ਸ਼ੁਰੂ ਕਰੋ

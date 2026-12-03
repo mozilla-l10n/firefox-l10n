@@ -75,5 +75,3 @@ mini-window-overlay-instructions = Քաշեք կամ սեղմեք՝ մինի պ�
 mini-window-panel-header = Ընտրեք, թե ինչը տեղափոխել մինի պատուհան
 # Selection for what to move to a Mini Window
 mini-window-panel-part-of-page = Էջի մի մասը
-mini-window-panel-move-selection = Տեղափոխել ընտրությունը
-mini-window-panel-move-full-tab = Տեղափոխել ամբողջ ներդիրը

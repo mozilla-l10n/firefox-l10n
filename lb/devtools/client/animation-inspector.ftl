@@ -17,30 +17,3 @@ animation-inspector-tooltip-duration = Dauer: { $duration }
 # Variables:
 #   $direction (String) - The CSS direction of the animation (e.g. alternate).
 animation-inspector-tooltip-direction = Richtung: { $direction }
-
-##
-
-
-## Notes displayed at the end of the tooltip, when the animation is running on
-## the compositor thread.
-
-
-## Names of animations, displayed in the timeline and in the header of the
-## animation details.
-## Variables:
-##   $name (String) - The name of the animation or transition.
-
-
-##
-
-
-## Labels displayed next to each graduation of the timeline.
-## Variables:
-##   $time (Number) - The time at the graduation.
-
-
-##
-
-
-## Tooltips for the buttons in the timeline toolbar.
-

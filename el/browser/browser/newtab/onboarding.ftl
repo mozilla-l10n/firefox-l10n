@@ -650,7 +650,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Αποκτήστε ενσωματωμένη προστασία στο τηλέφωνό σας
 hnt-card-mobile-body = Κάντε λήψη του { -brand-product-name } για κινητές συσκευές για επιπλέον ιδιωτικότητα εν κινήσει.
 hnt-card-mobile-primary-button2 = Απόκτηση του { -brand-product-name } για κινητές συσκευές
-hnt-card-mobile-primary-button = Απόκτηση του { -brand-product-name } για κινητές συσκευές.
 hnt-card-wallpaper-header = Επιλέξτε μια νέα ταπετσαρία
 hnt-card-wallpaper-body = Κάντε αυτήν την οθόνη σαν το σπίτι σας με ένα αγαπημένο φόντο.
 hnt-card-wallpaper-primary-button = Έναρξη προσαρμογής

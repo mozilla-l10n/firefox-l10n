@@ -8,11 +8,11 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Gulawo awaddirira awapya
     .description = Gulawo awaddirira awapya ku kanonyesa.
+    .label = Gulawo awaddirira awapya
 jump-list-task-new-window =
-    .label = Gulawo eddirisa eppya
     .description = Gulawo edirisa epya ku kanonyesa.
+    .label = Gulawo eddirisa eppya
 
 ## Header of the Jump List section with the most visited websites.
 

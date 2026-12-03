@@ -57,6 +57,3 @@ a11y-role-timer = isibali-xesha
 a11y-role-tooltip = i-tooltip
 a11y-role-separator = isihlukanisi
 a11y-role-tab-panel = ithebhu yephaneli
-
-## Values reported to accessibility clients.
-

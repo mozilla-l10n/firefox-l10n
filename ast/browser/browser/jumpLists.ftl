@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Abrir una llingüeta nueva
     .description = Abre una llingüeta nueva del restolador.
+    .label = Abrir una llingüeta nueva
 jump-list-task-new-window =
-    .label = Abrir una ventana nueva
     .description = Abre una ventana nueva del restolador.
+    .label = Abrir una ventana nueva
 jump-list-task-new-private-window =
-    .label = Ventana privada nueva
     .description = Abre una ventana nueva nel mou Restolar en Privao.
+    .label = Ventana privada nueva
 
 ## Header of the Jump List section with the most visited websites.
 

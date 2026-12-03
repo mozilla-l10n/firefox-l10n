@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Avaa uusi välilehti
     .description = Avaa selaimeen uusi välilehti.
+    .label = Avaa uusi välilehti
 jump-list-task-new-window =
-    .label = Avaa uusi ikkuna
     .description = Avaa uusi selainikkuna.
+    .label = Avaa uusi ikkuna
 jump-list-task-new-private-window =
-    .label = Uusi yksityinen ikkuna
     .description = Avaa uusi ikkuna yksityinen selaus -tilaan.
+    .label = Uusi yksityinen ikkuna
 
 ## Header of the Jump List section with the most visited websites.
 

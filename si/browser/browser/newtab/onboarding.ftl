@@ -366,4 +366,3 @@ welcome-back-onboarding-card-tilebutton-label = අත්විඳින්න
 ## New Tab Onboarding cards
 
 hnt-card-mobile-primary-button2 = දුරකථන සඳහා { -brand-product-name } ගන්න
-hnt-card-mobile-primary-button = දුරකථන සඳහා { -brand-product-name } ගන්න

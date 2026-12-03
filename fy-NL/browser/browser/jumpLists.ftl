@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Nij ljepblêd iepenje
     .description = Iepenje in nij browserljepblêd.
+    .label = Nij ljepblêd iepenje
 jump-list-task-new-window =
-    .label = Nij finster iepenje
     .description = Iepenje in nij browserfinster.
+    .label = Nij finster iepenje
 jump-list-task-new-private-window =
-    .label = Nij priveefinster
     .description = In nij finster iepenje yn de priveenavigaasjemodus.
+    .label = Nij priveefinster
 
 ## Header of the Jump List section with the most visited websites.
 

@@ -266,9 +266,9 @@ tabbrowser-manager-closed-tab-group =
     .tooltiptext = { $tabGroupName } — zavřená
 # .aria-description is read by screen readers after the tab group's name.
 tabbrowser-manager-current-window-tab-group-expanded =
+    .aria-description = { $tabGroupName } — Skupina panelů
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — aktuální okno
-    .aria-description = { $tabGroupName } — Skupina panelů
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — aktuální okno

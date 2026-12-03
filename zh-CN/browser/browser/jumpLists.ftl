@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = 打开新标签页
     .description = 新建一个浏览器标签页。
+    .label = 打开新标签页
 jump-list-task-new-window =
-    .label = 打开新窗口
     .description = 新建一个浏览器窗口。
+    .label = 打开新窗口
 jump-list-task-new-private-window =
-    .label = 新建隐私窗口
     .description = 以隐私浏览模式打开新窗口。
+    .label = 新建隐私窗口
 
 ## Header of the Jump List section with the most visited websites.
 

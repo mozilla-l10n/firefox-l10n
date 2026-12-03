@@ -1474,9 +1474,6 @@ newtab-promo-card-dismiss-button =
 newtab-crossword-widget-open-menu-button =
     .aria-label = Embojuruja poravorã crucigramagua
     .title = Embojuruja poravorã crucigramagua
-# Context menu item linking to the Particle website, the provider of the
-# crossword. “Particle” is a brand name and should not be translated.
-newtab-crossword-menu-powered-by-particle = Particle rembiporupyahu ndive
 
 ## Strings introduced by the Nova redesign of the Timer widget
 

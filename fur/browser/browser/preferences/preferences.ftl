@@ -110,7 +110,7 @@ restart-later = Torne invie plui indenant
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/><strong>{ $name }</strong> al controle cheste impostazion.
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
@@ -667,9 +667,6 @@ support-get-help =
 support-share-ideas =
     .label = Condivît ideis e opinions
 
-## Firefox newsletter
-
-
 ## General Section - Performance
 
 performance-settings-learn-more = Plui informazions
@@ -742,9 +739,6 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Navigazion
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Acès facilitât
 preferences-default-zoom-select =
@@ -857,9 +851,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Estension ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Pagjine iniziâl personalizade
 home-custom-homepage-subpage =
     .heading = Pagjine iniziâl personalizade
@@ -875,9 +866,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sîts che tu salvis o visitis
 home-prefs-shortcuts-by-option-sponsored =
     .label = Scurtis sponsorizadis
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Storiis conseadis
 home-prefs-recommended-by-description-generic = Contignûts ecezionâi curâts de famee di prodots { -brand-product-name }
@@ -1110,11 +1098,6 @@ sync-signedin-login-failure = Jentre par tornâ a coneti { $email }
 sync-signedin-login-failure2 =
     .description = Torne jentre par tornâ a conetiti e inviâ la sincronizazion dai tiei dâts.
     .label = Tu sês disconetût/disconetude di { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1345,9 +1328,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Plui informazions
 forms-windows-sso-desc = Gjestìs i accounts tes tôs impostazions dal dispositîf
 windows-passkey-settings-label = Gjestìs passkeys tes impostazions di sisteme
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Oten assistence par protezi lis tôs informazions in rêt in { -brand-short-name }.
     .label = Impostazions dal panel su la riservatece
@@ -1659,9 +1639,6 @@ content-blocking-fingerprinters = Rilevadôrs di stamp numeric (fingerprinters)
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Rilevadôrs di stamp numeric cognossûts o suspiets
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Protezion totâl dai cookies al conten i cookies al sît che tu stâs navigant, cussì che i spions no puedin doprâju par stâti daûr tra i sîts.
 content-blocking-etp-standard-tcp-rollout-learn-more = Plui informazions
@@ -2170,9 +2147,3 @@ preferences-etp-reload-tabs-hint-button =
     .label = Torne cjame dutis lis schedis
 preferences-etp-custom-cookie-behavior-isolate-cross-site-cookies =
     .label = Isole i cookies inter-sît
-
-## Warnings section
-
-
-## Referrals Section
-

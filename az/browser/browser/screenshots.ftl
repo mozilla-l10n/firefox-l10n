@@ -35,10 +35,3 @@ screenshot-toolbar-button =
 screenshot-toolbar-button-without-shortcut =
     .label = Ekran görüntüsü
     .tooltiptext = Ekran görüntüsü
-
-## The below strings are used to capture keydown events so the strings should
-## not be changed unless the keyboard layout in the locale requires it.
-
-
-##
-

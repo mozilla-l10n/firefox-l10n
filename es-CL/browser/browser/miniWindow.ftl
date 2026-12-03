@@ -73,5 +73,3 @@ mini-window-overlay-instructions = Arrastra o haz clic para seleccionar un área
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
 mini-window-panel-header = Elegir qué mover a una mini ventana
-mini-window-panel-move-selection = Mover selección
-mini-window-panel-move-full-tab = Mover pestaña completa

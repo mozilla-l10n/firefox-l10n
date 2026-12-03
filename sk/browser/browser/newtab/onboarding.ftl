@@ -650,7 +650,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Získajte vstavanú ochranu vo svojom telefóne
 hnt-card-mobile-body = Stiahnite si mobilnú verziu { -brand-product-name(case: "gen") } a získajte viac súkromia aj na cestách.
 hnt-card-mobile-primary-button2 = Získať { -brand-product-name } pre mobilné zariadenia
-hnt-card-mobile-primary-button = Získať { -brand-product-name } pre mobilné zariadenia
 hnt-card-wallpaper-header = Vyberte si sviežu tapetu
 hnt-card-wallpaper-body = Vyberte si obľúbené pozadie a cíťte sa na tejto obrazovke ako doma.
 hnt-card-wallpaper-primary-button = Začať s prispôsobením

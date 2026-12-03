@@ -92,5 +92,3 @@ mini-window-panel-header = Elektu kion movi al fenestreto
 mini-window-panel-part-of-page = Parto de paĝo
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Tuta paĝo
-mini-window-panel-move-selection = Movi elektaĵon
-mini-window-panel-move-full-tab = Movi tutan langeton

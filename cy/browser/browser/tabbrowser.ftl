@@ -266,9 +266,9 @@ tabbrowser-manager-closed-tab-group =
     .tooltiptext = { $tabGroupName } — Caewyd
 # .aria-description is read by screen readers after the tab group's name.
 tabbrowser-manager-current-window-tab-group-expanded =
+    .aria-description = { $tabGroupName } — Grŵp Tab
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Y ffenestr gyfredol
-    .aria-description = { $tabGroupName } — Grŵp Tab
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Y ffenestr gyfredol

@@ -598,6 +598,5 @@ welcome-back-onboarding-card-tilebutton-label = Փորձել
 
 hnt-card-import-primary-button = Ներմուծել դիտարկիչի տվյալները
 hnt-card-mobile-primary-button2 = Ստացեք { -brand-product-name }-ը բջջայինի համար
-hnt-card-mobile-primary-button = Ստացեք { -brand-product-name }-ը բջջայինի համար
 hnt-card-taskbar-tabs-primary-button = Ավելացնել ներդիրը խնդրագոտիում
 hnt-card-extensions-primary-button = Դիտարկել

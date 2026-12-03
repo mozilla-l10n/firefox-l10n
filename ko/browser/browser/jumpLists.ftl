@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = 새 탭 열기
     .description = 새 브라우저 탭을 엽니다.
+    .label = 새 탭 열기
 jump-list-task-new-window =
-    .label = 새 창 열기
     .description = 새 브라우저 창을 엽니다.
+    .label = 새 창 열기
 jump-list-task-new-private-window =
-    .label = 새 사생활 보호 창
     .description = 사생활 보호 모드인 새 창을 엽니다.
+    .label = 새 사생활 보호 창
 
 ## Header of the Jump List section with the most visited websites.
 

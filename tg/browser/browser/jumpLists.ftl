@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Кушодани варақаи нав
     .description = Кушодани варақаи нави браузер.
+    .label = Кушодани варақаи нав
 jump-list-task-new-window =
-    .label = Кушодани равзанаи нав
     .description = Кушодани равзанаи нави браузер.
+    .label = Кушодани равзанаи нав
 jump-list-task-new-private-window =
-    .label = Равзанаи хусусии нав
     .description = Кушодани равзанаи нав дар реҷаи тамошобинии хусусӣ.
+    .label = Равзанаи хусусии нав
 
 ## Header of the Jump List section with the most visited websites.
 

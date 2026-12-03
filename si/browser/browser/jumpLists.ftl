@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = නව පටිත්තක් අරින්න
     .description = නව අතිරික්සු පටිත්තක් අරින්න.
+    .label = නව පටිත්තක් අරින්න
 jump-list-task-new-window =
-    .label = නව කවුළුවක් අරින්න
     .description = නව අතිරික්සු කවුළුවක් අරින්න.
+    .label = නව කවුළුවක් අරින්න
 jump-list-task-new-private-window =
-    .label = නව පෞද්ගලික කවුළුව
     .description = පෞද්. පිරික්සුම් ප්‍රකාරය තුළ නව කවුළුවක් අරින්න.
+    .label = නව පෞද්ගලික කවුළුව
 
 ## Header of the Jump List section with the most visited websites.
 

@@ -72,5 +72,3 @@ mini-window-overlay-instructions = Mini Pəncərəyə köçürmək üçün bir s
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
 mini-window-panel-header = Mini Pəncərəyə nəyin köçürüləcəyini seçin
-mini-window-panel-move-selection = Seçimi köçür
-mini-window-panel-move-full-tab = Bütün vərəqi köçür

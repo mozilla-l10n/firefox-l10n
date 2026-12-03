@@ -42,6 +42,3 @@ a11y-role-term = term
 a11y-role-definition = definisie
 a11y-role-document = dokument
 a11y-role-separator = skeier
-
-## Values reported to accessibility clients.
-

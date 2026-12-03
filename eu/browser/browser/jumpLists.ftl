@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Ireki fitxa berria
     .description = Ireki nabigatzaile-fitxa berria.
+    .label = Ireki fitxa berria
 jump-list-task-new-window =
-    .label = Ireki leiho berria
     .description = Ireki nabigatzaile-leiho berria.
+    .label = Ireki leiho berria
 jump-list-task-new-private-window =
-    .label = Leiho pribatu berria
     .description = Ireki leiho berria nabigatze pribatuko moduan.
+    .label = Leiho pribatu berria
 
 ## Header of the Jump List section with the most visited websites.
 

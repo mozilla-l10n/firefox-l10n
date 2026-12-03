@@ -92,5 +92,3 @@ mini-window-panel-header = Sélectionnez le contenu à déplacer dans une mini-f
 mini-window-panel-part-of-page = Zone de la page
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Page entière
-mini-window-panel-move-selection = Déplacer la sélection
-mini-window-panel-move-full-tab = Déplacer tout l’onglet

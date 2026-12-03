@@ -118,7 +118,7 @@ restart-later = Riniseni Më Vonë
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = Këtë rregullim e kontrollon <img data-l10n-name="icon"/> <strong>{ $name }</strong>.
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
@@ -769,9 +769,6 @@ browsing-cfr-features =
     .accesskey = R
 browsing-group =
     .label = Shfletim
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Përdorim nga persona me aftësi të kufizuara
 preferences-default-zoom-select =
@@ -886,9 +883,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Zgjerim ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Faqe Hyrëse e Përshtatur
 home-custom-homepage-subpage =
     .heading = Faqe Hyrëse e Përshtatur
@@ -904,9 +898,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sajte që ruani ose vizitoni
 home-prefs-shortcuts-by-option-sponsored =
     .label = Shkurtore të sponsorizuara
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Histori të rekomanduara
 home-prefs-recommended-by-description-generic = Lëndë e veçantë, nën kujdesin e familjes { -brand-product-name }
@@ -1171,11 +1162,6 @@ sync-signedin-login-failure = Ju lutemi, bëni hyrjen që të rilidheni { $email
 sync-signedin-login-failure2 =
     .description = Rihyni, që të rilidheni dhe të filloni të njëkohësoni të dhënat tuaja.
     .label = Keni bërë daljen nga llogaria { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1445,9 +1431,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Mësoni më tepër
 forms-windows-sso-desc = Administroni llogari që nga rregullimet e pajisjes tuaj
 windows-passkey-settings-label = Administroni kyçkalime te rregullime sistemi
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Merrni ndihmë në mbrojtjen e informacioneve tuaja në internet në { -brand-short-name }.
     .label = Rregullime paneli privatësie
@@ -1808,9 +1791,6 @@ content-blocking-fingerprinters = Krijues shenjash gishtash
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Krijues shenjash gishtash të dyshuar dhe të ditur
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Mbrojtja Tërësore Nga Cookie-t i mban “cookies” te sajti ku gjendeni, që gjurmuesit të mos i përdorin dot për t’ju ndjekur nga një saj te tjetri.
 content-blocking-etp-standard-tcp-rollout-learn-more = Mësoni më tepër

@@ -626,7 +626,6 @@ hnt-card-default-primary-button = Embojuruja juajuha { -brand-short-name } ndive
 hnt-card-mobile-header = Ereko ñemo’ã jehe’apyre ne pumbyrýpe
 hnt-card-mobile-body = Emboguejy { -brand-product-name } pumbyrýpe ha nderekoñemíta eimehápe.
 hnt-card-mobile-primary-button2 = Ereko { -brand-product-name } ne pumbyrýpe
-hnt-card-mobile-primary-button = Ereko { -brand-product-name } ne pumbyrýpe.
 hnt-card-wallpaper-header = Eiporavo mba’erechaha rugua pyahu
 hnt-card-wallpaper-primary-button = Eñepyrũ emboava
 hnt-card-taskbar-tabs-header = Embojuaju tenda erohoryvéva tembiaporãita rupápe

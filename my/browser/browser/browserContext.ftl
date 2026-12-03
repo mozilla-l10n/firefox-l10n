@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = တစ်မျက်နှာ နောက်ဆုတ်ပါ
     .aria-label = နောက်သို့
+    .tooltiptext = တစ်မျက်နှာ နောက်ဆုတ်ပါ
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = တစ်မျက်နှာ ရှေ့သွားပါ
     .aria-label = ရှေ့သို့
+    .tooltiptext = တစ်မျက်နှာ ရှေ့သွားပါ
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -121,9 +121,6 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = ပြန်ဖွင့်ပါ
-
-## Account toolbar Button
-
 
 ## Save Page
 
@@ -231,9 +228,6 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = အော်ဒီယိုကို အီးမေးလ်ပို့ရန်…
     .accesskey = a
-
-##
-
 
 ##
 

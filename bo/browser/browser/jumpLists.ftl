@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = ཡན་ལག་ངོས་གསར་བ་ཁ་ཕྱེ
     .description = ལྟ་བྱེད་ཀྱི་ཡན་ལག་ངོས་གསར་བ་ཞིག་ཁ་ཕྱེ
+    .label = ཡན་ལག་ངོས་གསར་བ་ཁ་ཕྱེ
 jump-list-task-new-window =
-    .label = འཆར་སྒྲོམ་གསར་བ་ཁ་ཕྱེ
     .description = ལྟ་བྱེད་ཀྱི་འཆར་སྒྲོམ་གསར་བ་ཞིག་ཁ་ཕྱེ
+    .label = འཆར་སྒྲོམ་གསར་བ་ཁ་ཕྱེ
 jump-list-task-new-private-window =
-    .label = སྒེར་གྱི་འཆར་སྒྲོམ་གསར་བ
     .description = མི་སྒེར་རྣམ་པའི་ནང་དུ་འཆར་སྒྲོམ་གསར་བ་ཞིག་ཁ་ཕྱེ།
+    .label = སྒེར་གྱི་འཆར་སྒྲོམ་གསར་བ
 
 ## Header of the Jump List section with the most visited websites.
 

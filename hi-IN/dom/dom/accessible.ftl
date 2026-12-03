@@ -65,6 +65,3 @@ a11y-role-tab-panel = टैब पटल
 a11y-role-details = विवरण
 # The role description for the HTML summary element.
 a11y-role-summary = सारांश
-
-## Values reported to accessibility clients.
-

@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Opna nýjan flipa
     .description = Opna nýjan vafraflipa.
+    .label = Opna nýjan flipa
 jump-list-task-new-window =
-    .label = Opna nýjan glugga
     .description = Opna nýjan vafraglugga.
+    .label = Opna nýjan glugga
 jump-list-task-new-private-window =
-    .label = Nýr huliðsgluggi
     .description = Opna nýjan glugga i huliðsvafurham.
+    .label = Nýr huliðsgluggi
 
 ## Header of the Jump List section with the most visited websites.
 

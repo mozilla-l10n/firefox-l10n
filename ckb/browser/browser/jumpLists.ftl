@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = بازدەری نوێ بکەرەوە
     .description = بازدەرێکی وێبگەڕی نوێ بکەرەوە.
+    .label = بازدەری نوێ بکەرەوە
 jump-list-task-new-window =
-    .label = پەنجەرەی نوێبکەرەوە
     .description = پەنجەرەیەکی وێبگەڕی نوێ بکەرەوە.
+    .label = پەنجەرەی نوێبکەرەوە
 jump-list-task-new-private-window =
-    .label = پەنجەرەی تایبەتی نوێ
     .description = پەنجەرەیەکی نوێب کەرەوە لە ناو دۆخی وێبگەڕی تایبەت.
+    .label = پەنجەرەی تایبەتی نوێ
 
 ## Header of the Jump List section with the most visited websites.
 

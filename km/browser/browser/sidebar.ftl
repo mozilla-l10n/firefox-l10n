@@ -14,12 +14,6 @@ sidebar-history-delete =
 sidebar-history-clear =
     .label = សម្អាត​ប្រវត្តិ
 
-## Labels for sidebar search
-
-
-## Labels for sidebar customize panel
-
-
 ## Labels for sidebar context menu items
 
 sidebar-context-menu-open-in-tab2 =
@@ -61,18 +55,6 @@ sidebar-history-context-menu-delete-pages2 =
     .label = លុបទំព័រចេញពីប្រវត្តិ
     .accesskey = D
 
-## Labels for sidebar bookmarks context menu items
-
-
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-history-label =
@@ -101,21 +83,12 @@ sidebar-menu-open-bookmarks-tooltip = បើក​ចំណាំ ({ $shortcut }
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = បិទ​ចំណាំ ({ $shortcut })
 
-## Tooltips displayed over the AI chatbot icon.
-## Variables:
-##   $shortcut (String) - The OS specific keyboard shortcut.
-##   $provider (String) - The name of the AI chatbot provider (if available).
-
-
 ## Headings for sidebar menu panels.
 
 sidebar-menu-history-header =
     .heading = ប្រវត្តិ
 sidebar-menu-cpm-header =
     .heading = ពាក្យ​សម្ងាត់
-
-## Labels for sidebar bookmarks panel folder names.
-
 
 ## Titles for sidebar menu panels.
 
@@ -126,6 +99,3 @@ sidebar-history-title = ប្រវត្តិ
 show-sidebars =
     .label = របារ​ចំហៀង
     .tooltiptext = បង្ហាញ​របារ​ចំហៀង
-
-## Tooltips for the sidebar toolbar widget.
-

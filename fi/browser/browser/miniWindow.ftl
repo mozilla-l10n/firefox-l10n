@@ -73,5 +73,3 @@ mini-window-overlay-instructions = Vedä tai napsauta valitaksesi alueen, jonka 
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
 mini-window-panel-header = Valitse, mitä pienoisikkunaan siirretään
-mini-window-panel-move-selection = Siirrä valinta
-mini-window-panel-move-full-tab = Siirrä koko välilehti

@@ -18,9 +18,6 @@ sidebar-history-delete =
 sidebar-history-clear =
     .label = Skarzhañ ar roll istor
 
-## Labels for sidebar search
-
-
 ## Labels for sidebar customize panel
 
 sidebar-vertical-tabs =
@@ -66,21 +63,6 @@ sidebar-context-menu-remove-extension2 =
 sidebar-context-menu-unpin-extension =
     .label = Lemel diouzh ar varrenn gostez
 
-## Labels for sidebar history context menu items
-
-
-## Labels for sidebar bookmarks context menu items
-
-
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-history-label =
@@ -92,15 +74,6 @@ sidebar-menu-bookmarks-label =
 sidebar-menu-customize-label =
     .label = Personelaat ar varrenn gostez
 
-## Tooltips for sidebar menu items.
-
-
-## Tooltips displayed over the AI chatbot icon.
-## Variables:
-##   $shortcut (String) - The OS specific keyboard shortcut.
-##   $provider (String) - The name of the AI chatbot provider (if available).
-
-
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -111,9 +84,6 @@ sidebar-menu-syncedtabs-header =
     .heading = Ivinelloù an trevnadoù all
 sidebar-panel-header-close-button =
     .tooltiptext = Serriñ
-
-## Labels for sidebar bookmarks panel folder names.
-
 
 ## Titles for sidebar menu panels.
 
@@ -159,14 +129,14 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Barrennoù kostez
     .tooltiptext = Dispakañ ar varrenn gostez
-    .label = Barrennoù kostez
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Barrennoù kostez
     .tooltiptext = Serriñ ar varrenn gostez
-    .label = Barrennoù kostez
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Barrennoù kostez
     .tooltiptext = Diskouez ar varrenn gostez
-    .label = Barrennoù kostez
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Kuzhat ar varrenn gostez
     .label = Barrennoù kostez
+    .tooltiptext = Kuzhat ar varrenn gostez

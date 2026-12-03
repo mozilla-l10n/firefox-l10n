@@ -650,7 +650,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Få innebygd beskyttelse på telefonen din
 hnt-card-mobile-body = Last ned { -brand-product-name } for mobil for ekstra personvern når du er på farten.
 hnt-card-mobile-primary-button2 = Få { -brand-product-name } for mobil
-hnt-card-mobile-primary-button = Få { -brand-product-name } for mobil.
 hnt-card-wallpaper-header = Velg et nytt bakgrunnsbilde
 hnt-card-wallpaper-body = Gjør denne skjermen mer personlig med et bakgrunnsbilde du liker.
 hnt-card-wallpaper-primary-button = Begynn å tilpasse

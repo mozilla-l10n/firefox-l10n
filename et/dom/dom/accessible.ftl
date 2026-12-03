@@ -82,6 +82,3 @@ a11y-role-highlight = esiletõstetud
 a11y-role-details = üksikasjad
 # The role description for the HTML summary element.
 a11y-role-summary = kokkuvõte
-
-## Values reported to accessibility clients.
-

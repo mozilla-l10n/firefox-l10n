@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
+    .description = Tendayke pyahu kundahára mba’évape jeike.
     .label = Tendayke pyahúpe jeike
-    .description = Tendayke pyahu kundahára mba’évape jeike.
 jump-list-task-new-window =
-    .label = Ovetã pyahúpe jeike
     .description = Tendayke pyahu kundahára mba’évape jeike.
+    .label = Ovetã pyahúpe jeike
 jump-list-task-new-private-window =
-    .label = Ovetã pyahu ñemigua
     .description = Ovetã pyahu kundaha ñemiguávape jeike.
+    .label = Ovetã pyahu ñemigua
 
 ## Header of the Jump List section with the most visited websites.
 

@@ -69,7 +69,7 @@ restart-later = Perleisti vėliau
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = Šį nustatymą valdo <img data-l10n-name="icon"/> <strong>„{ $name }“</strong>.
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
@@ -350,18 +350,6 @@ update-in-progress-ok-button = &Atmesti
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Tęsti
 
-## About Firefox
-
-
-## Firefox updates
-
-
-## Firefox support
-
-
-## Firefox newsletter
-
-
 ## General Section - Performance
 
 performance-settings-learn-more = Sužinoti daugiau
@@ -411,12 +399,6 @@ browsing-cfr-features =
 browsing-group =
     .label = Naršymas
 
-## Accessibility page
-
-
-## General Section - Proxy
-
-
 ## Home Section
 
 home-new-windows-tabs-header = Nauji langai ir kortelės
@@ -460,9 +442,6 @@ choose-bookmark =
 home-homepage-new-tabs =
     .label = Naujos kortelės
 
-## Custom Homepage subpage
-
-
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-content-header2 = „{ -firefox-home-brand-name }“ turinys
@@ -474,9 +453,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Jūsų įrašytos arba lankomos svetainės
 home-prefs-shortcuts-by-option-sponsored =
     .label = Rėmėjų leistukai
-
-## Home Section - Firefox Home Content Customization
-
 
 ##
 
@@ -537,9 +513,6 @@ search-engine-group =
 search-default-engine =
     .aria-label = Numatytoji ieškyklė
 
-## Containers Section
-
-
 ## Account and sync
 
 sync-group-label =
@@ -586,11 +559,6 @@ sync-manage-account2 =
 
 sync-signedin-unverified = Paskyra { $email } yra nepatvirtinta.
 sync-signedin-login-failure = Prie { $email } reikia prisijungti iš naujo
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 
 ##
 
@@ -722,9 +690,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Sužinoti daugiau
 forms-windows-sso-desc = Tvarkykite paskyras savo įrenginio nuostatose
 
-## Privacy Panel Settings
-
-
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -735,9 +700,6 @@ primary-password-os-auth-dialog-message-win = Norėdami sukurti pagrindinį slap
 # notes are only valid for English. Please test in your locale.
 primary-password-os-auth-dialog-message-macosx = sukurti pagrindinį slaptažodį
 master-password-os-auth-dialog-caption = { -brand-full-name }
-
-## Privacy section - Autofill
-
 
 ## Privacy Section - History
 
@@ -787,9 +749,6 @@ sitedata-cookies-exceptions =
     .accesskey = m
 cookies-site-data-group =
     .label = Slapukai ir svetainių duomenys
-
-## Privacy Section - Cookie Banner Blocking
-
 
 ## Search Section
 
@@ -850,9 +809,6 @@ content-blocking-unvisited-cookies = Slapukai iš nelankytų svetainių
 content-blocking-all-windows-tracking-content = Stebėjimui naudojamas turinys visuose languose
 content-blocking-cryptominers = Kriptovaliutų kasėjai
 content-blocking-fingerprinters = Skaitmeninių atspaudų stebėjimas
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Visapusiška slapukų apsauga riboja slapukų pasiekimą jūsų lankomoje svetainėje, todėl stebėjimo elementai negali jų naudoti jūsų sekimui tarp svetainių.
 content-blocking-etp-standard-tcp-rollout-learn-more = Sužinoti daugiau
@@ -951,31 +907,7 @@ httpsonly-radio-enabled =
 httpsonly-radio-enabled-pbm =
     .label = Įjungti tik HTTPS veikseną privačiojo naršymo languose
 
-## DoH Section
-
-
-## Connection and software security section
-
-
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Darbalaukis
 downloads-folder-name = Atsiuntimų aplankas
-
-## Appearance page
-
-
-## AI controls page
-
-
-## Privacy and security status card
-
-
-## Enhanced Tracking Protection (ETP) status section
-
-
-## Warnings section
-
-
-## Referrals Section
-

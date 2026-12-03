@@ -393,17 +393,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Barrau Ochr
     .tooltiptext = Ehangu'r bar ochr
-    .label = Barrau Ochr
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Barrau Ochr
     .tooltiptext = Cau'r bar ochr
-    .label = Barrau Ochr
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Barrau Ochr
     .tooltiptext = Dangos y bar ochr
-    .label = Barrau Ochr
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Cuddio'r bar ochr
     .label = Barrau Ochr
+    .tooltiptext = Cuddio'r bar ochr
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

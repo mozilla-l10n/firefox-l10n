@@ -68,6 +68,3 @@ a11y-role-highlight = sinyalar
 a11y-role-details = detalles
 # The role description for the HTML summary element.
 a11y-role-summary = resumen
-
-## Values reported to accessibility clients.
-

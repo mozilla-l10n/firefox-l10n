@@ -393,17 +393,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Бакавыя панэлі
     .tooltiptext = Разгарнуць бакавую панэль
-    .label = Бакавыя панэлі
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Бакавыя панэлі
     .tooltiptext = Згарнуць бакавую панэль
-    .label = Бакавыя панэлі
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Бакавыя панэлі
     .tooltiptext = Паказаць бакавую панэль
-    .label = Бакавыя панэлі
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Схаваць бакавую панэль
     .label = Бакавыя панэлі
+    .tooltiptext = Схаваць бакавую панэль
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

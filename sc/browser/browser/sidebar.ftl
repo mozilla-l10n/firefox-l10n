@@ -163,9 +163,6 @@ sidebar-opentabs-context-close-tab2 =
     .label = Serra s’ischeda
     .accesskey = S
 
-## Labels for the open tabs panel options menu
-
-
 ## Labels for the open tabs hover preview
 
 # Heading at the top of the preview shown when hovering the Open Tabs button
@@ -309,17 +306,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Barras laterales
     .tooltiptext = Ismànnia sa barra laterale
-    .label = Barras laterales
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Barras laterales
     .tooltiptext = Mìnima sa barra laterale
-    .label = Barras laterales
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Barras laterales
     .tooltiptext = Ammustra sa barra laterale
-    .label = Barras laterales
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Cua sa barra laterale
     .label = Barras laterales
+    .tooltiptext = Cua sa barra laterale
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

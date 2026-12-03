@@ -118,7 +118,7 @@ restart-later = მოგვიანებით გაშვება
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> განსაზღვრავს ამ პარამეტრს.
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
@@ -766,9 +766,6 @@ browsing-cfr-features =
     .accesskey = ზ
 browsing-group =
     .label = გვერდების მონახულება
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = ხელმისაწვდომობა
 preferences-default-zoom-select =
@@ -883,9 +880,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = გაფართოება ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = მორგებული საწყისი გვერდი
 home-custom-homepage-subpage =
     .heading = მორგებული საწყისი გვერდი
@@ -901,9 +895,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = საიტები, რომლებსაც ინახავთ ან სტუმრობთ
 home-prefs-shortcuts-by-option-sponsored =
     .label = მალსახმობები დამკვეთებისგან
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = შემოთავაზებული ამბები
 home-prefs-recommended-by-description-generic = გამორჩეული მასალები, რომელთაც გთავაზობთ { -brand-product-name }-ოჯახი
@@ -1168,11 +1159,6 @@ sync-signedin-login-failure = ხელახლა დასაკავში�
 sync-signedin-login-failure2 =
     .description = კვლავ შედით მისაერთებლად და მონაცემთა დასინქრონებისთვის.
     .label = თქვენ გამოსული ხართ ანგარიშიდან { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1442,9 +1428,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = ვრცლად
 forms-windows-sso-desc = ანგარიშების მართვა, მოწყობილობის პარამეტრებიდან
 windows-passkey-settings-label = საშვების მართვა სისტემის პარამეტრებში
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = დაიხმარეთ { -brand-short-name } თქვენი მონაცემების დასაცავად ინტერნეტში.
     .label = პირადულობის განყოფილების გამართვა
@@ -1805,9 +1788,6 @@ content-blocking-fingerprinters = მომხმარებლის ამო
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = ცნობილი და სავარაუდო ამომცნობები
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = ფუნთუშებისგან ყოველმხრივი დაცვა ფუნთუშებს იმ საიტის საზღვრებშივე აქცევს, რომელზეც იმყოფებით და მეთვალყურეები ვეღარ დაგედევნებიან სხვა საიტებზე გადასვლისას.
 content-blocking-etp-standard-tcp-rollout-learn-more = ვრცლად

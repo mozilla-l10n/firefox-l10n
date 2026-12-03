@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = نئو ٹیب كھولیو
     .description = نئو براوزر ٹیب كھولیو
+    .label = نئو ٹیب كھولیو
 jump-list-task-new-window =
-    .label = نئو وِنڈو كھولیو
     .description = نئوبراوزر وِنڈو كھولیو
+    .label = نئو وِنڈو كھولیو
 jump-list-task-new-private-window =
-    .label = نْو پرایوٹ وینڈو
     .description = اوپْن کْریو اکھ نْو وینڈو پرایوٹ براوزینگ موڈس منز۔
+    .label = نْو پرایوٹ وینڈو
 
 ## Header of the Jump List section with the most visited websites.
 

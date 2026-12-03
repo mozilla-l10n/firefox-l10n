@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
+    .description = Xhal lo loo yib kub
     .label = Xhal lo loo yib
-    .description = Xhal lo loo yib kub
 jump-list-task-new-window =
-    .label = Xhal loo yib kub
     .description = Xhal lo loo yib kub
+    .label = Xhal loo yib kub
 jump-list-task-new-private-window =
-    .label = Xhal taa diif loo koo lut ta taak güi
     .description = Xhal taa diif loo koo lut ta taak güi
+    .label = Xhal taa diif loo koo lut ta taak güi
 
 ## Header of the Jump List section with the most visited websites.
 

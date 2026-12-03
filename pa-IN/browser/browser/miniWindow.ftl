@@ -92,5 +92,3 @@ mini-window-panel-header = ਮਿੰਨੀ ਵਿੰਡੋ ਵਿੱਚ ਭੇ�
 mini-window-panel-part-of-page = ਸਫ਼ੇ ਦਾ ਹਿੱਸਾ
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = ਪੂਰਾ ਸਫ਼ਾ
-mini-window-panel-move-selection = ਚੋਣ ਨੂੰ ਭੇਜੋ
-mini-window-panel-move-full-tab = ਪੂਰੀ ਟੈਬ ਨੂੰ ਭੇਜੋ

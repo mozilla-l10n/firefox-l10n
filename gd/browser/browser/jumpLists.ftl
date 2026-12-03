@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Fosgail taba ùr
     .description = Fosgail taba brabhsair ùr.
+    .label = Fosgail taba ùr
 jump-list-task-new-window =
-    .label = Fosgail uinneag ùr
     .description = Fosgail uinneag brabhsair ùr.
+    .label = Fosgail uinneag ùr
 jump-list-task-new-private-window =
-    .label = Uinneag phrìobhaideach ùr
     .description = Fosgail uinneag ùr sa mhodh bhrabhsaidh phrìobhaideach.
+    .label = Uinneag phrìobhaideach ùr
 
 ## Header of the Jump List section with the most visited websites.
 

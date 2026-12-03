@@ -651,7 +651,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Untfang ynboude beskerming op jo telefoan
 hnt-card-mobile-body = Download { -brand-product-name } foar mobyl foar ekstra privacy ûnderweis.
 hnt-card-mobile-primary-button2 = { -brand-product-name } foar mobyl downloade
-hnt-card-mobile-primary-button = { -brand-product-name } foar mobyl downloade
 hnt-card-wallpaper-header = Kies in frisse eftergrûn
 hnt-card-wallpaper-body = Lit dit skerm as thús fiele mei in eftergrûn dêr’t jo wol oer meie.
 hnt-card-wallpaper-primary-button = Begjinne mei oanpassen

@@ -650,7 +650,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = 휴대폰에 내장된 보호 기능 받기
 hnt-card-mobile-body = 이동 중에도 추가 개인 정보 보호를 위해 모바일용 { -brand-product-name }를 다운로드하세요.
 hnt-card-mobile-primary-button2 = 모바일용 { -brand-product-name } 받기
-hnt-card-mobile-primary-button = 모바일용 { -brand-product-name } 받기
 hnt-card-wallpaper-header = 새로운 배경화면 선택
 hnt-card-wallpaper-body = 좋아하는 배경 화면으로 이 화면을 내 집처럼 편안하게 꾸며보세요.
 hnt-card-wallpaper-primary-button = 맞춤 설정 시작하기

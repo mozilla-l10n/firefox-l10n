@@ -61,6 +61,3 @@ a11y-role-timer = టైమర్
 a11y-role-tooltip = టూల్ చిట్కా
 a11y-role-separator = విచ్ఛేదని
 a11y-role-tab-panel = ట్యాబు ప్యానెల్
-
-## Values reported to accessibility clients.
-

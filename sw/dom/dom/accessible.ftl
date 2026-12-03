@@ -40,6 +40,3 @@ a11y-role-tab = kichupo
 a11y-role-term = neno
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = ufafanuzi
-
-## Values reported to accessibility clients.
-

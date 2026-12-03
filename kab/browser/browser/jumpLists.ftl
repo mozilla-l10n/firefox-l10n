@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Ldi accer amaynut
     .description = Ldi accer amaynut n iminig.
+    .label = Ldi accer amaynut
 jump-list-task-new-window =
-    .label = Ldi asfaylu amaynut
     .description = Ldi asfaylu amaynut n iminig
+    .label = Ldi asfaylu amaynut
 jump-list-task-new-private-window =
-    .label = Asfaylu amaynut n tunigin tusligt
     .description = Ldi asfaylu amaynut s uskar n tunigit tusligt.
+    .label = Asfaylu amaynut n tunigin tusligt
 
 ## Header of the Jump List section with the most visited websites.
 

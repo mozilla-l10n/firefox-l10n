@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = गोदान टेबखौ खेव
     .description = गोदान ब्राउजार टेबखौ खेव।
+    .label = गोदान टेबखौ खेव
 jump-list-task-new-window =
-    .label = गोदान उइन्ड'खौ खेव
     .description = गोदान ब्राउजार उइन्ड'खौ खेव
+    .label = गोदान उइन्ड'खौ खेव
 jump-list-task-new-private-window =
-    .label = गोदान प्राइभेट उइन्ड'
     .description = प्राइभेट ब्राउजिं म'डआव गोदान उइन्ड'खौ खेव
+    .label = गोदान प्राइभेट उइन्ड'
 
 ## Header of the Jump List section with the most visited websites.
 

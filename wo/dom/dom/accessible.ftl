@@ -59,6 +59,3 @@ a11y-role-timer = waxtukaay
 a11y-role-tooltip = xelal
 a11y-role-separator = xàjjalekaay
 a11y-role-tab-panel = lefu làcc
-
-## Values reported to accessibility clients.
-

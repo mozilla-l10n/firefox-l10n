@@ -61,6 +61,3 @@ a11y-role-timer = ໂຕຈັບເວລາ
 a11y-role-tooltip = ເຄັດລັບເຄື່ອງມື
 a11y-role-separator = ໂຕແບ່ງ
 a11y-role-tab-panel = ແຜງແຖບ
-
-## Values reported to accessibility clients.
-

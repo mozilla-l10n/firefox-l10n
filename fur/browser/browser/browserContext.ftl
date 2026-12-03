@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = Torne indaûr di une pagjine
     .aria-label = Indaûr
+    .tooltiptext = Torne indaûr di une pagjine
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = Va indenant di une pagjine
     .aria-label = Indenant
+    .tooltiptext = Va indenant di une pagjine
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -375,9 +375,6 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Conet un dispositîf 
 main-context-menu-use-saved-password =
     .label = Dopre password salvade
     .accesskey = o
-
-##
-
 main-context-menu-use-relay-mask =
     .label = Dopre une mascare di pueste eletroniche { -relay-brand-short-name }
     .accesskey = E

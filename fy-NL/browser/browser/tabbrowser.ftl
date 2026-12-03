@@ -218,9 +218,9 @@ tabbrowser-manager-closed-tab-group =
     .tooltiptext = { $tabGroupName } – Sluten
 # .aria-description is read by screen readers after the tab group's name.
 tabbrowser-manager-current-window-tab-group-expanded =
+    .aria-description = { $tabGroupName } – Ljepblêdgroep
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } – Aktueel finster
-    .aria-description = { $tabGroupName } – Ljepblêdgroep
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } – Aktueel finster

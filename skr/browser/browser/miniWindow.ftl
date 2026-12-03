@@ -73,5 +73,3 @@ mini-window-overlay-instructions = منی ونڈو وچ گھن ون٘ڄݨ کیت
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
 mini-window-panel-header = چُݨو جو منی ونڈو وچ کیا گھن ون٘ڄݨا ہے یا انتخاب کرو جو منی ونڈو وچ کیا منتقل کرن٘ا ہے
-mini-window-panel-move-selection = چݨی ہوئی شئے گھن ون٘ڄو
-mini-window-panel-move-full-tab = پوری ٹیب ٹورو

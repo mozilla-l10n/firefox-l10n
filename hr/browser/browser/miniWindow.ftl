@@ -92,5 +92,3 @@ mini-window-overlay-instructions = Povuci ili klikni za označavanje područja k
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
 mini-window-panel-header = Odaberi što će se premjestiti u mini prozor
-mini-window-panel-move-selection = Premjesti odabir
-mini-window-panel-move-full-tab = Premjesti cijelu karticu

@@ -81,6 +81,3 @@ a11y-role-highlight = in evidèntzia
 a11y-role-details = detàllios
 # The role description for the HTML summary element.
 a11y-role-summary = resumu
-
-## Values reported to accessibility clients.
-

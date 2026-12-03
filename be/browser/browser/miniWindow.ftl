@@ -96,5 +96,3 @@ mini-window-panel-header = Абярыце, што перамясціць у м�
 mini-window-panel-part-of-page = Частку старонкі
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Усю старонку
-mini-window-panel-move-selection = Перамясціць вылучэнне
-mini-window-panel-move-full-tab = Перамясціць усю картку

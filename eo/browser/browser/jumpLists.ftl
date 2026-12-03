@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Malfermi novan langeton
     .description = Malfermi novan retumilan langeton.
+    .label = Malfermi novan langeton
 jump-list-task-new-window =
-    .label = Malfermi novan fenestron
     .description = Malfermi novan retumilan fenestron.
+    .label = Malfermi novan fenestron
 jump-list-task-new-private-window =
-    .label = Nova privata fenestro
     .description = Malfermi novan fenestro en reĝimo de privata retumo.
+    .label = Nova privata fenestro
 
 ## Header of the Jump List section with the most visited websites.
 

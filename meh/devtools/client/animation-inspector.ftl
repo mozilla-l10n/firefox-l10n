@@ -6,27 +6,6 @@
 ### These strings are used in the Animation Inspector, a panel accessible in
 ### the Inspector sidebar.
 
-
-## Lines of the tooltip displayed when hovering over an animation in the
-## timeline. Durations are formatted with animation-inspector-time-seconds
-## (e.g. 1.5s), or animation-inspector-infinity.
-
-
-##
-
-
-## Notes displayed at the end of the tooltip, when the animation is running on
-## the compositor thread.
-
-
-## Names of animations, displayed in the timeline and in the header of the
-## animation details.
-## Variables:
-##   $name (String) - The name of the animation or transition.
-
-
-##
-
 # Displayed instead of a duration or a number of repeats when the value is
 # infinite.
 animation-inspector-infinity = ∞
@@ -39,7 +18,7 @@ animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }s
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
-animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }s
+animation-inspector-timeline-seconds = { NUMBER($time, maximumFractionDigits: 1, minimumFractionDigits: 1, useGrouping: "false") }s
 animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }ms
 
 ##
@@ -54,6 +33,3 @@ animation-inspector-playback-rate = { $rate }×
 # Variables:
 #   $percentage (Number) - A percentage (e.g. 50).
 animation-inspector-percentage = { $percentage }%
-
-## Tooltips for the buttons in the timeline toolbar.
-

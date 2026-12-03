@@ -98,5 +98,3 @@ mini-window-panel-header = Wubjerće, štož so ma do miniwokna přesunyć
 mini-window-panel-part-of-page = Dźěl strony
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Cyła strona
-mini-window-panel-move-selection = Wuběr přesunyć
-mini-window-panel-move-full-tab = Cyły rajtark přesunyć

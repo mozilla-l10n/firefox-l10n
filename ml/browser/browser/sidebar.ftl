@@ -34,9 +34,6 @@ sidebar-history-clear =
 sidebar-search-results-header =
     .heading = { $query } എന്നതിനായുള്ള തിരയൽഫലങ്ങൾ
 
-## Labels for sidebar customize panel
-
-
 ## Labels for sidebar context menu items
 
 sidebar-context-menu-manage-extension =
@@ -70,21 +67,6 @@ sidebar-context-menu-close-remote-tab2 =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName }-ൽ ടാബു് അടയ്ക്കുക
-
-## Labels for sidebar history context menu items
-
-
-## Labels for sidebar bookmarks context menu items
-
-
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
 
 ## Labels for sidebar menu items.
 
@@ -120,12 +102,6 @@ sidebar-menu-open-bookmarks-tooltip = അടയാളക്കുറിപ്പ
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = അടയാളക്കുറിപ്പുകളെ അടയ്ക്കുക ({ $shortcut })
 
-## Tooltips displayed over the AI chatbot icon.
-## Variables:
-##   $shortcut (String) - The OS specific keyboard shortcut.
-##   $provider (String) - The name of the AI chatbot provider (if available).
-
-
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -138,9 +114,6 @@ sidebar-menu-cpm-header =
     .heading = ഒളിവാക്കുകൾ
 sidebar-panel-header-close-button =
     .tooltiptext = അടയ്ക്കുക
-
-## Labels for sidebar bookmarks panel folder names.
-
 
 ## Titles for sidebar menu panels.
 
@@ -186,14 +159,14 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = അണിവക്കങ്ങൾ
     .tooltiptext = അണിവക്കം വലുതാക്കുക
-    .label = അണിവക്കങ്ങൾ
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = അണിവക്കങ്ങൾ
     .tooltiptext = അണിവക്കം ചുരുക്കുക
-    .label = അണിവക്കങ്ങൾ
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = അണിവക്കങ്ങൾ
     .tooltiptext = അണിവക്കം കാണിക്കുക
-    .label = അണിവക്കങ്ങൾ
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = അണിവക്കം ഒളിപ്പിക്കുക
     .label = അണിവക്കങ്ങൾ
+    .tooltiptext = അണിവക്കം ഒളിപ്പിക്കുക

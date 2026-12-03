@@ -94,5 +94,3 @@ mini-window-panel-header = Mini pencereye taşınacak içeriği seçin
 mini-window-panel-part-of-page = Sayfanın bir kısmı
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Sayfanın tamamı
-mini-window-panel-move-selection = Seçimi taşı
-mini-window-panel-move-full-tab = Sekmenin tamamını taşı

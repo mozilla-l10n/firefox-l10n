@@ -57,6 +57,3 @@ a11y-role-timer = taymer
 a11y-role-tooltip = maslahatlar
 a11y-role-separator = ajratgich
 a11y-role-tab-panel = ichki oyna paneli
-
-## Values reported to accessibility clients.
-

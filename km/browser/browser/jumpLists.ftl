@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = បើក​ផ្ទាំង​ថ្មី
     .description = បើក​ផ្ទាំង​កម្មវិធី​រុករក​ថ្មី ។
+    .label = បើក​ផ្ទាំង​ថ្មី
 jump-list-task-new-window =
-    .label = បើក​បង្អួច​ថ្មី
     .description = បើក​បង្អួច​កម្មវិធី​រុករក​ថ្មី ។
+    .label = បើក​បង្អួច​ថ្មី
 jump-list-task-new-private-window =
-    .label = បង្អួច​ឯកជន​ថ្មី
     .description = បើក​បង្អួច​ថ្មី​នៅ​ក្នុង​របៀប​រុករក​ឯកជន ។
+    .label = បង្អួច​ឯកជន​ថ្មី
 
 ## Header of the Jump List section with the most visited websites.
 

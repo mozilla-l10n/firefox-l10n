@@ -76,5 +76,3 @@ mini-window-panel-header = Eiporavo mba’e emongu’étava ovetã’ípe
 mini-window-panel-part-of-page = Kuatiarogue rehegua
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Kuatiarogue tuichakue
-mini-window-panel-move-selection = Erova jeporavopy
-mini-window-panel-move-full-tab = Erovapaite tendayke

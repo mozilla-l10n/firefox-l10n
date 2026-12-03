@@ -651,7 +651,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = მიიღეთ ჩაშენებული დაცვა ტელეფონზეც
 hnt-card-mobile-body = ჩამოტვირთეთ { -brand-product-name } მობილურზე პირდულობის უკეთ დასაცავად გარეთ გასვლისას.
 hnt-card-mobile-primary-button2 = გადმოწერეთ { -brand-product-name } მობილურზე
-hnt-card-mobile-primary-button = გადმოწერეთ { -brand-product-name } მობილურზე.
 hnt-card-wallpaper-header = აირჩიეთ ახალი ფონი
 hnt-card-wallpaper-body = მოაწყვეთ ეკრანი თქვენებურად საყვარელი ფონების გამოყენებით.
 hnt-card-wallpaper-primary-button = დაიწყეთ მორგება

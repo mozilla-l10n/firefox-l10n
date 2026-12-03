@@ -88,7 +88,7 @@ animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }�
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
-animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }秒
+animation-inspector-timeline-seconds = { NUMBER($time, maximumFractionDigits: 1, minimumFractionDigits: 1, useGrouping: "false") }秒
 animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }毫秒
 
 ##

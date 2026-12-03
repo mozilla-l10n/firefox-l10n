@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Tabအသစ်ဖွင့်ပါ။
     .description = ဘရောက်ဆာတပ်ဗ်တစ်ခုအသစ်ဖွင့်ပါ။
+    .label = Tabအသစ်ဖွင့်ပါ။
 jump-list-task-new-window =
-    .label = ၀င်းဒိုးအသစ်တစ်ခုဖွင့်ပါ။
     .description = ဘရောက်ဆာ၀င်းဒိုးတစ်ခုအသစ်ဖွင့်ပါ။
+    .label = ၀င်းဒိုးအသစ်တစ်ခုဖွင့်ပါ။
 jump-list-task-new-private-window =
-    .label = တကိုယ်ရေသုံး ဝင်းဒိုးအသစ်
     .description = သီးသန့်ကြည့်ရန် ဝင်းဒိုးအသစ်ဖွင့်
+    .label = တကိုယ်ရေသုံး ဝင်းဒိုးအသစ်
 
 ## Header of the Jump List section with the most visited websites.
 

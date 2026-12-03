@@ -61,6 +61,3 @@ a11y-role-timer = zamanlayıcı
 a11y-role-tooltip = ipucu
 a11y-role-separator = ayraç
 a11y-role-tab-panel = ilmek paneli
-
-## Values reported to accessibility clients.
-

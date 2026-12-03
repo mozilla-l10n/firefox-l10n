@@ -144,18 +144,6 @@ sidebar-history-context-menu-delete-pages2 =
     .label = Stizzar questas paginas da la cronologia
     .accesskey = z
 
-## Labels for sidebar bookmarks context menu items
-
-
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -215,9 +203,6 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Serrar
 
-## Labels for sidebar bookmarks panel folder names.
-
-
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Persunalisar la trav laterala
@@ -262,17 +247,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Travs lateralas
     .tooltiptext = Expander la trav laterala
-    .label = Travs lateralas
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Travs lateralas
     .tooltiptext = Reducir la trav laterala
-    .label = Travs lateralas
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Travs lateralas
     .tooltiptext = Mussar la trav laterala
-    .label = Travs lateralas
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Zuppentar la trav laterala
     .label = Travs lateralas
+    .tooltiptext = Zuppentar la trav laterala
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

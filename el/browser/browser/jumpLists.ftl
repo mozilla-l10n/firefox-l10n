@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Άνοιγμα νέας καρτέλας
     .description = Άνοιγμα νέας καρτέλας στο πρόγραμμα περιήγησης.
+    .label = Άνοιγμα νέας καρτέλας
 jump-list-task-new-window =
-    .label = Άνοιγμα νέου παραθύρου
     .description = Άνοιγμα νέου παραθύρου στο πρόγραμμα περιήγησης.
+    .label = Άνοιγμα νέου παραθύρου
 jump-list-task-new-private-window =
-    .label = Νέο ιδιωτικό παράθυρο
     .description = Άνοιγμα νέου παραθύρου σε λειτουργία ιδιωτικής περιήγησης.
+    .label = Νέο ιδιωτικό παράθυρο
 
 ## Header of the Jump List section with the most visited websites.
 

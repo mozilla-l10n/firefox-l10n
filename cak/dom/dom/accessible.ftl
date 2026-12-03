@@ -68,6 +68,3 @@ a11y-role-highlight = Ya'on ruq'ij
 a11y-role-details = Taq b'anikil
 # The role description for the HTML summary element.
 a11y-role-summary = ch'utitzijol
-
-## Values reported to accessibility clients.
-

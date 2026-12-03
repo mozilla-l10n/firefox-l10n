@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Avrir in nov tab
     .description = Avrir in nov tab en il navigatur.
+    .label = Avrir in nov tab
 jump-list-task-new-window =
-    .label = Avrir ina nova fanestra
     .description = Avrir ina nova fanestra en il navigatur.
+    .label = Avrir ina nova fanestra
 jump-list-task-new-private-window =
-    .label = Nova fanestra privata
     .description = Avrir ina nova fanestra en il modus privat.
+    .label = Nova fanestra privata
 
 ## Header of the Jump List section with the most visited websites.
 

@@ -57,6 +57,3 @@ a11y-role-timer = အချိန်မှတ်
 a11y-role-tooltip = ကိရိယာ အညွှန်း
 a11y-role-separator = ကြားခံ
 a11y-role-tab-panel = ကော်လံ အကွက်
-
-## Values reported to accessibility clients.
-

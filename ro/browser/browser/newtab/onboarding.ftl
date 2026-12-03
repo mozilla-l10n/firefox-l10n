@@ -651,7 +651,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Obține protecție încorporată pe telefon
 hnt-card-mobile-body = Descarcă { -brand-product-name } pentru dispozitive mobile pentru un plus de confidențialitate în mers.
 hnt-card-mobile-primary-button2 = Obține { -brand-product-name } pentru dispozitive mobile
-hnt-card-mobile-primary-button = Obține { -brand-product-name } pentru dispozitive mobile.
 hnt-card-wallpaper-header = Alege o imagine de fundal nouă
 hnt-card-wallpaper-body = Personalizează acest ecran cu o imagine de fundal care îți place foarte mult.
 hnt-card-wallpaper-primary-button = Începe personalizarea

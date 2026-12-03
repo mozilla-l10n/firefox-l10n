@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Åbn nyt faneblad
     .description = Åbn et nyt faneblad i browseren.
+    .label = Åbn nyt faneblad
 jump-list-task-new-window =
-    .label = Åbn nyt vindue
     .description = Åbn et nyt browser-vindue.
+    .label = Åbn nyt vindue
 jump-list-task-new-private-window =
-    .label = Nyt privat vindue
     .description = Åbn et nyt vindue i privat browsing-tilstand.
+    .label = Nyt privat vindue
 
 ## Header of the Jump List section with the most visited websites.
 

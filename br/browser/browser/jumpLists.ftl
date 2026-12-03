@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Digeriñ un ivinell nevez
     .description = Digeriñ un ivinell merdeiñ nevez.
+    .label = Digeriñ un ivinell nevez
 jump-list-task-new-window =
-    .label = Digeriñ ur prenestr nevez
     .description = Digeriñ ur prenestr merdeiñ nevez.
+    .label = Digeriñ ur prenestr nevez
 jump-list-task-new-private-window =
-    .label = Prenestr merdeiñ prevez nevez
     .description = Digeriñ ur prenestr nevez e mod merdeiñ prevez.
+    .label = Prenestr merdeiñ prevez nevez
 
 ## Header of the Jump List section with the most visited websites.
 

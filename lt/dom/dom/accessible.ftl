@@ -72,6 +72,3 @@ a11y-role-highlight = paryškinimas
 a11y-role-details = išsamiau
 # The role description for the HTML summary element.
 a11y-role-summary = santrauka
-
-## Values reported to accessibility clients.
-

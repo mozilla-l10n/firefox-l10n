@@ -96,5 +96,3 @@ mini-window-panel-header = Vyberte, čo sa má presunúť do miniatúrneho okna
 mini-window-panel-part-of-page = Časť stránky
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Celú stránku
-mini-window-panel-move-selection = Presunúť výber
-mini-window-panel-move-full-tab = Presunúť celú kartu

@@ -51,12 +51,6 @@ debugger-breakpoint-edit-condition =
     .label = ಷರತ್ತನ್ನು ಸಂಪಾದಿಸಿ
     .accesskey = n
 
-## Shared by the breakpoint context menus of the Breakpoints pane and the
-## editor gutter.
-## “Never pause here” is shown for a debugger statement, and makes it stop
-## pausing. “Pause here” makes it pause again.
-
-
 ## Context menu of the editor gutter, for the clicked line.
 
 debugger-editor-add-breakpoint =
@@ -75,14 +69,6 @@ debugger-editor-disable-breakpoint =
 debugger-editor-continue-to-here =
     .label = ಇಲ್ಲಿಗೆ ಮುಂದೆ ಸಾಗಿ
     .accesskey = H
-
-## Context menu of the editor, for the selected text or lines.
-## For sources with a source map, “original” is the source code as written,
-## and “generated” is the code that actually runs in the browser, for example
-## after compiling or minifying it.
-## The inline preview shows the values of variables next to the code while
-## execution is paused.
-
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -109,15 +95,3 @@ debugger-tab-close-all =
 debugger-tab-pretty-print =
     .label = ಆಕರವನ್ನು ಮುದ್ರಿಸಲು ಸುಂದರಗೊಳಿಸು
     .accesskey = p
-
-## Context menu of an item in the Sources pane.
-## A script override replaces the source with a local file.
-## “Collapse all” and “Expand all” apply to the directory and all of its
-## subdirectories.
-## Setting a directory as root makes the Sources pane show only that directory
-## and its contents.
-
-
-## “Ignore” submenu of the Sources pane context menu.
-## A group is a top-level item of the Sources pane, like a thread or a domain.
-

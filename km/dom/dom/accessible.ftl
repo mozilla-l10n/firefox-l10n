@@ -61,6 +61,3 @@ a11y-role-timer = កំណត់​ម៉ោង
 a11y-role-tooltip = អត្ថបទ​ជំនួយ
 a11y-role-separator = សញ្ញា​បំបែក
 a11y-role-tab-panel = ស្លាបព្រិល​ផ្ទាំង
-
-## Values reported to accessibility clients.
-

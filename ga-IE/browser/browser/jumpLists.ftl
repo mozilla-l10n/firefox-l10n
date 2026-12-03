@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Oscail i gcluaisín nua
     .description = Oscail cluaisín nua.
+    .label = Oscail i gcluaisín nua
 jump-list-task-new-window =
-    .label = Oscail fuinneog nua
     .description = Oscail fuinneog nua bhrabhsála.
+    .label = Oscail fuinneog nua
 jump-list-task-new-private-window =
-    .label = Fuinneog nua phríobháideach
     .description = Oscail fuinneog nua i gcomhair brabhsáil phríobháideach.
+    .label = Fuinneog nua phríobháideach
 
 ## Header of the Jump List section with the most visited websites.
 

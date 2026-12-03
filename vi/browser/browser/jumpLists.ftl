@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Mở thẻ mới
     .description = Mở một thẻ trình duyệt mới.
+    .label = Mở thẻ mới
 jump-list-task-new-window =
-    .label = Mở cửa sổ mới
     .description = Mở một cửa sổ trình duyệt mới.
+    .label = Mở cửa sổ mới
 jump-list-task-new-private-window =
-    .label = Cửa sổ riêng tư mới
     .description = Mở một cửa sổ mới ở chế độ duyệt riêng tư.
+    .label = Cửa sổ riêng tư mới
 
 ## Header of the Jump List section with the most visited websites.
 

@@ -393,17 +393,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
-    .tooltiptext = Izvērst sānjoslu
     .label = Sānjoslas
+    .tooltiptext = Izvērst sānjoslu
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Sānu joslas
     .tooltiptext = Sakļaut sānu joslu
-    .label = Sānu joslas
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Sānu joslas
     .tooltiptext = Rādīt sānu joslu
-    .label = Sānu joslas
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Slēpt sānu joslu
     .label = Sānu joslas
+    .tooltiptext = Slēpt sānu joslu
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

@@ -651,7 +651,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Cael diogelwch mewnol ar eich ffôn
 hnt-card-mobile-body = Llwythwch { -brand-product-name } i lawr ar gyfer ffonau symudol a chael preifatrwydd ychwanegol wrth fynd.
 hnt-card-mobile-primary-button2 = Cael { -brand-product-name } ar gyfer ffonau symudol
-hnt-card-mobile-primary-button = Cael { -brand-product-name } ar gyfer ffonau symudol.
 hnt-card-wallpaper-header = Dewiswch bapur wal ffres
 hnt-card-wallpaper-body = Gwnewch i'r sgrin hon deimlo fel eich cartref gyda chefndir rydych chi'n ei hoffi.
 hnt-card-wallpaper-primary-button = Cychwyn cyfaddasu

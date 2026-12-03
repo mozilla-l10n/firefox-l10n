@@ -650,7 +650,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Nhận tính năng bảo vệ tích hợp trên điện thoại của bạn
 hnt-card-mobile-body = Tải xuống ứng dụng { -brand-product-name } cho thiết bị di động để tăng cường bảo mật khi di chuyển.
 hnt-card-mobile-primary-button2 = Tải { -brand-product-name } cho thiết bị di động
-hnt-card-mobile-primary-button = Tải { -brand-product-name } cho thiết bị di động.
 hnt-card-wallpaper-header = Chọn một hình nền mới
 hnt-card-wallpaper-body = Biến màn hình này thành nơi ấm cúng như ở nhà với hình nền mà bạn yêu thích.
 hnt-card-wallpaper-primary-button = Bắt đầu tuỳ chỉnh

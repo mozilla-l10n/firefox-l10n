@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Жаңа бетті ашу
     .description = Браузердің жаңа бетін ашу.
+    .label = Жаңа бетті ашу
 jump-list-task-new-window =
-    .label = Жаңа терезені ашу
     .description = Браузердің жаңа терезесін ашу.
+    .label = Жаңа терезені ашу
 jump-list-task-new-private-window =
-    .label = Жаңа жекелік терезе
     .description = Жаңа жекелік режиміндегі терезені ашу.
+    .label = Жаңа жекелік терезе
 
 ## Header of the Jump List section with the most visited websites.
 

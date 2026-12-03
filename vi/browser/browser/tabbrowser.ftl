@@ -194,9 +194,9 @@ tabbrowser-manager-closed-tab-group =
     .tooltiptext = { $tabGroupName } — Đã đóng
 # .aria-description is read by screen readers after the tab group's name.
 tabbrowser-manager-current-window-tab-group-expanded =
+    .aria-description = { $tabGroupName } — Nhóm thẻ
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Cửa sổ hiện tại
-    .aria-description = { $tabGroupName } — Nhóm thẻ
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Cửa sổ hiện tại

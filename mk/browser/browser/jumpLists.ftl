@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Отвори ново јазиче
     .description = Отвора ново јазиче.
+    .label = Отвори ново јазиче
 jump-list-task-new-window =
-    .label = Отвори нов прозорец
     .description = Отвора нов прозорец.
+    .label = Отвори нов прозорец
 jump-list-task-new-private-window =
-    .label = Нов прозорец за приватно прелистување
     .description = Отвора нов прозорец во режим за приватно прелистување.
+    .label = Нов прозорец за приватно прелистување
 
 ## Header of the Jump List section with the most visited websites.
 

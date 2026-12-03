@@ -651,7 +651,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Hanki sisäänrakennettu suojaus puhelimeesi
 hnt-card-mobile-body = Lataa { -brand-product-name } mobiililaitteellesi ja suojaa yksityisyyttäsi myös liikkeellä ollessasi.
 hnt-card-mobile-primary-button2 = Hanki { -brand-product-name } mobiililaitteelle
-hnt-card-mobile-primary-button = Hanki { -brand-product-name } mobiililaitteelle.
 hnt-card-wallpaper-header = Valitse raikas taustakuva
 hnt-card-wallpaper-body = Tee tästä näkymästä kotoisa valitsemalla mieleisesi taustakuva.
 hnt-card-wallpaper-primary-button = Aloita mukauttaminen

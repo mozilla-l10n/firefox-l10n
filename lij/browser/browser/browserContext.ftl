@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = Vanni inderê de 'na pagina
     .aria-label = Inderê
+    .tooltiptext = Vanni inderê de 'na pagina
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = Vanni avanti de 'na pagina
     .aria-label = Avanti
+    .tooltiptext = Vanni avanti de 'na pagina
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -121,9 +121,6 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = Recarega
-
-## Account toolbar Button
-
 
 ## Save Page
 
@@ -283,9 +280,6 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = Paròlle segrete sarvæ
     .accesskey = ò
-
-##
-
 main-context-menu-use-relay-mask =
     .label = Deuvia alias de pòsta { -relay-brand-short-name }
     .accesskey = D

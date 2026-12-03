@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Kanji taaga feeri
     .description = Ceecikaw kanji taaga feeri.
+    .label = Kanji taaga feeri
 jump-list-task-new-window =
-    .label = Zanfun taaga feeri
     .description = Ceecikaw zanfun taaga feeri.
+    .label = Zanfun taaga feeri
 jump-list-task-new-private-window =
-    .label = Sutura zanfun taaga
     .description = Zanfun taaga feeri sutura naarumi alhaali ra.
+    .label = Sutura zanfun taaga
 
 ## Header of the Jump List section with the most visited websites.
 

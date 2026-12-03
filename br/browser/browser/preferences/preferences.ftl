@@ -72,7 +72,7 @@ restart-later = Adloc'hañ diwezhatoc'h
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/><strong>{ $name }</strong> reoliañ an arventenn-mañ.
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
@@ -360,18 +360,6 @@ update-in-progress-ok-button = &Argas
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Kenderc'hel
 
-## About Firefox
-
-
-## Firefox updates
-
-
-## Firefox support
-
-
-## Firefox newsletter
-
-
 ## General Section - Performance
 
 performance-settings-learn-more = Gouzout hiroc'h
@@ -421,12 +409,6 @@ browsing-cfr-features =
 browsing-group =
     .label = Furchal
 
-## Accessibility page
-
-
-## General Section - Proxy
-
-
 ## Home Section
 
 home-new-windows-tabs-header = Prenestroù hag ivinelloù nevez
@@ -475,9 +457,6 @@ home-homepage-new-tabs =
 home-prefs-homepage-extension-option =
     .label = Askouezh ({ $extension })
 
-## Custom Homepage subpage
-
-
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-search-header =
@@ -487,9 +466,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Lec’hiennoù a enrollit pe a weladennit
 home-prefs-shortcuts-by-option-sponsored =
     .label = Berradennoù paeroniet
-
-## Home Section - Firefox Home Content Customization
-
 
 ##
 
@@ -561,9 +537,6 @@ search-engine-group =
 search-default-engine =
     .aria-label = Keflusker enklask dre ziouer
 
-## Containers Section
-
-
 ## Account and sync
 
 sync-group-label =
@@ -614,11 +587,6 @@ sync-manage-account2 =
 
 sync-signedin-unverified = { $email } n'eo ket gwiriet.
 sync-signedin-login-failure = En em zilesait evit adkennaskañ { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 
 ##
 
@@ -781,9 +749,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Gouzout hiroc’h
 forms-windows-sso-desc = Merañ ar c'hontoù e arventennoù ho trevnad
 
-## Privacy Panel Settings
-
-
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -795,9 +760,6 @@ primary-password-os-auth-dialog-message-win = Evit krouiñ ur ger-tremen mestr, 
 primary-password-os-auth-dialog-message-macosx = krouiñ ur ger-tremen pennañ
 master-password-os-auth-dialog-caption = { -brand-full-name }
 autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
-
-## Privacy section - Autofill
-
 
 ## Privacy Section - History
 
@@ -913,9 +875,6 @@ content-blocking-unvisited-cookies = Toupinoù al lec'hiennoù n'int ket bet gwe
 content-blocking-all-windows-tracking-content = Endalc'had heuliañ en holl brenestroù
 content-blocking-cryptominers = Kriptogleuzerien
 content-blocking-fingerprinters = Dinoerien roudoù niverel
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Ar gwarez toupinoù klok a endalc'h toupinoù al lec'hienn m'emaoc'h warni, evel-se n’hall ket an heulierien ober ganto evit heuliañ ac'hanoc'h etre al lec'hiennoù.
 content-blocking-etp-standard-tcp-rollout-learn-more = Gouzout hiroc’h
@@ -1044,28 +1003,7 @@ preferences-doh-manage-exceptions =
     .label = Merañ an nemedennoù…
     .accesskey = x
 
-## Connection and software security section
-
-
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Burev
 downloads-folder-name = Pellgargadurioù
-
-## Appearance page
-
-
-## AI controls page
-
-
-## Privacy and security status card
-
-
-## Enhanced Tracking Protection (ETP) status section
-
-
-## Warnings section
-
-
-## Referrals Section
-

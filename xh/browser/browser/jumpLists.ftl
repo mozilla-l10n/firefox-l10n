@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Vula ithebhu entsha
     .description = Vula ithebhu yebhrawuza entsha.
+    .label = Vula ithebhu entsha
 jump-list-task-new-window =
-    .label = Vula iwindow entsha
     .description = Vula ifestile yebhrawuza entsha.
+    .label = Vula iwindow entsha
 jump-list-task-new-private-window =
-    .label = Ifestile yangasese entsha
     .description = Vula ifestile entsha kwimo yokubhrawuza kwangasese.
+    .label = Ifestile yangasese entsha
 
 ## Header of the Jump List section with the most visited websites.
 

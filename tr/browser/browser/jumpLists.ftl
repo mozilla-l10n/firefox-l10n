@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Yeni sekme aç
     .description = Yeni tarayıcı sekmesi aç.
+    .label = Yeni sekme aç
 jump-list-task-new-window =
-    .label = Yeni pencere aç
     .description = Yeni tarayıcı penceresi aç.
+    .label = Yeni pencere aç
 jump-list-task-new-private-window =
-    .label = Yeni gizli pencere
     .description = Gizli gezinti modunda yeni pencere aç.
+    .label = Yeni gizli pencere
 
 ## Header of the Jump List section with the most visited websites.
 

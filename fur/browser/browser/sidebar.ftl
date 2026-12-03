@@ -144,18 +144,6 @@ sidebar-history-context-menu-delete-pages2 =
     .label = Elimine pagjinis de cronologjie
     .accesskey = E
 
-## Labels for sidebar bookmarks context menu items
-
-
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -215,9 +203,6 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Siere
 
-## Labels for sidebar bookmarks panel folder names.
-
-
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Personalize sbare laterâl
@@ -262,17 +247,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Panei laterai
     .tooltiptext = Slargje la sbare laterâl
-    .label = Panei laterai
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Panei laterai
     .tooltiptext = Strenç la sbare laterâl
-    .label = Panei laterai
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Panei laterai
     .tooltiptext = Mostre la sbare laterâl
-    .label = Panei laterai
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Plate la sbare laterâl
     .label = Panei laterai
+    .tooltiptext = Plate la sbare laterâl
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

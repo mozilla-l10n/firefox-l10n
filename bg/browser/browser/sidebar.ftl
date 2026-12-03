@@ -159,15 +159,6 @@ sidebar-bookmarks-context-menu-delete-separator2 =
     .label = Изтриване
     .accesskey = з
 
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -227,9 +218,6 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Затваряне
 
-## Labels for sidebar bookmarks panel folder names.
-
-
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Приспособяване на страничната лента
@@ -275,17 +263,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Странични ленти
     .tooltiptext = Разгъване на страничната лента
-    .label = Странични ленти
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Странични ленти
     .tooltiptext = Свиване на страничната лента
-    .label = Странични ленти
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Странични ленти
     .tooltiptext = Показване на страничната лента
-    .label = Странични ленти
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Скриване на страничната лента
     .label = Странични ленти
+    .tooltiptext = Скриване на страничната лента
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

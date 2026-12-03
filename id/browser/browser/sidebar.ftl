@@ -144,18 +144,6 @@ sidebar-history-context-menu-delete-pages2 =
     .label = Hapus Laman dari Riwayat
     .accesskey = H
 
-## Labels for sidebar bookmarks context menu items
-
-
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -215,9 +203,6 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Tutup
 
-## Labels for sidebar bookmarks panel folder names.
-
-
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Sesuaikan bilah sisi
@@ -262,17 +247,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Bilah Samping
     .tooltiptext = Bentangkan bilah sisi
-    .label = Bilah Samping
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Bilah Samping
     .tooltiptext = Ciutkan bilah sisi
-    .label = Bilah Samping
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Bilah Samping
     .tooltiptext = Tampilkan bilah sisi
-    .label = Bilah Samping
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Sembunyikan bilah samping
     .label = Bilah Samping
+    .tooltiptext = Sembunyikan bilah samping
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

@@ -56,6 +56,3 @@ a11y-role-highlight = උද්දීපනය
 a11y-role-details = විස්තර
 # The role description for the HTML summary element.
 a11y-role-summary = සාරාංශය
-
-## Values reported to accessibility clients.
-

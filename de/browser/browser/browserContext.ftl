@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = Eine Seite zurück
     .aria-label = Zurück
+    .tooltiptext = Eine Seite zurück
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = Eine Seite vor
     .aria-label = Vor
+    .tooltiptext = Eine Seite vor
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -399,9 +399,6 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Verbinden Sie ein Ger
 main-context-menu-use-saved-password =
     .label = Gespeichertes Passwort verwenden
     .accesskey = G
-
-##
-
 main-context-menu-use-relay-mask =
     .label = { -relay-brand-short-name }-E-Mail-Maske verwenden
     .accesskey = E

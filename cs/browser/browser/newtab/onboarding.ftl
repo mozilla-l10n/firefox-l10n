@@ -910,11 +910,6 @@ hnt-card-mobile-primary-button2 =
         [with-cases] Získat { -brand-product-name(case: "acc") } do mobilu
        *[no-cases] Získat aplikaci { -brand-product-name } do mobilu
     }
-hnt-card-mobile-primary-button =
-    { -brand-product-name.case-status ->
-        [with-cases] Získat { -brand-product-name(case: "acc") } do mobilu.
-       *[no-cases] Získat aplikaci { -brand-product-name } do mobilu.
-    }
 hnt-card-wallpaper-header = Zvolte si novou tapetu
 hnt-card-wallpaper-body = Vyberte si oblíbené pozadí a ciťte se na této obrazovce jako doma.
 hnt-card-wallpaper-primary-button = Začít s přizpůsobováním

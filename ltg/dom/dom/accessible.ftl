@@ -61,6 +61,3 @@ a11y-role-timer = timer
 a11y-role-tooltip = tooltip
 a11y-role-separator = separator
 a11y-role-tab-panel = tab panel
-
-## Values reported to accessibility clients.
-

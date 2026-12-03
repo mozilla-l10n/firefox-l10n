@@ -24,8 +24,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = Vai na pàggina nn’arrè
     .aria-label = Nn’arrè
+    .tooltiptext = Vai na pàggina nn’arrè
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -61,8 +61,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = Vai avanti di na pàggina
     .aria-label = Avanti
+    .tooltiptext = Vai avanti di na pàggina
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -115,9 +115,6 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = Càrrica arrè
-
-## Account toolbar Button
-
 
 ## Save Page
 
@@ -187,10 +184,6 @@ main-context-menu-media-loop =
     .label = Ripeti
     .accesskey = R
 
-## The access keys for "Show Controls" and "Hide Controls" are the same
-## because the two context-menu items are mutually exclusive.
-
-
 ## Displayed within the send tab submenu to prompt users to sign in, enable sync, pair a device, or troubleshoot device issues.
 
 main-context-menu-image-reload =
@@ -217,9 +210,6 @@ main-context-menu-audio-save-as =
 main-context-menu-audio-email =
     .label = Manna u sonu…
     .accesskey = a
-
-##
-
 
 ##
 

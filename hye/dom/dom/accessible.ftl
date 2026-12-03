@@ -68,6 +68,3 @@ a11y-role-highlight = գունանշել
 a11y-role-details = մանրամասներ
 # The role description for the HTML summary element.
 a11y-role-summary = ամփոփագիր
-
-## Values reported to accessibility clients.
-

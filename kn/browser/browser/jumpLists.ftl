@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = ಹೊಸ ಹಾಳೆಯನ್ನು ತೆರೆ
     .description = ಹೊಸ ಜಾಲ ವೀಕ್ಷಕ ಹಾಳೆಯನ್ನು ತೆರೆ.
+    .label = ಹೊಸ ಹಾಳೆಯನ್ನು ತೆರೆ
 jump-list-task-new-window =
-    .label = ಹೊಸ ವಿಂಡೊವನ್ನು ತೆರೆ
     .description = ಹೊಸ ಜಾಲವೀಕ್ಷಕ ವಿಂಡೊವನ್ನು ತೆರೆ.
+    .label = ಹೊಸ ವಿಂಡೊವನ್ನು ತೆರೆ
 jump-list-task-new-private-window =
-    .label = ಹೊಸ ಖಾಸಗಿ ಕಿಟಕಿ
     .description = ಖಾಸಗಿ ವೀಕ್ಷಣಾ ಕ್ರಮದಲ್ಲಿ ಒಂದು ಹೊಸ ಕಿಟಕಿಯನ್ನು ತೆರೆ.
+    .label = ಹೊಸ ಖಾಸಗಿ ಕಿಟಕಿ
 
 ## Header of the Jump List section with the most visited websites.
 

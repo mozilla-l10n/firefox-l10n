@@ -15,9 +15,3 @@ a11y-action-open = Kuna
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
 a11y-landmark-search = nduku
-
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
-
-
-## Values reported to accessibility clients.
-

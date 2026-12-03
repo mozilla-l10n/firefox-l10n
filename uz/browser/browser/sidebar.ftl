@@ -3,34 +3,10 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Labels for sidebar history panel
-
-
-## Labels for sidebar search
-
-
-## Labels for sidebar customize panel
-
-
 ## Labels for sidebar context menu items
 
 sidebar-context-menu-customize-sidebar =
     .label = Yon panelni sozlash
-
-## Labels for sidebar history context menu items
-
-
-## Labels for sidebar bookmarks context menu items
-
-
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
 
 ## Labels for sidebar menu items.
 
@@ -48,19 +24,10 @@ sidebar-menu-open-history-tooltip = Tarixni ochish ({ $shortcut })
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-open-bookmarks-tooltip = Xatchoʻplarni ochish ({ $shortcut })
 
-## Tooltips displayed over the AI chatbot icon.
-## Variables:
-##   $shortcut (String) - The OS specific keyboard shortcut.
-##   $provider (String) - The name of the AI chatbot provider (if available).
-
-
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
     .heading = Yon panelni sozlash
-
-## Labels for sidebar bookmarks panel folder names.
-
 
 ## Titles for sidebar menu panels.
 
@@ -88,8 +55,8 @@ sidebar-widget-collapse-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Yon panel
     .tooltiptext = Yon panelni yoyish
-    .label = Yon panel
 sidebar-widget-collapse-sidebar-without-shortcut =
-    .tooltiptext = Yon panelni yigʻish
     .label = Yon panel
+    .tooltiptext = Yon panelni yigʻish

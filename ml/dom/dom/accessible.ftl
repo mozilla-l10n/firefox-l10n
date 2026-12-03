@@ -71,6 +71,3 @@ a11y-role-highlight = അടയാളപ്പെടുക
 a11y-role-details = വിശദാംശങ്ങള്‍
 # The role description for the HTML summary element.
 a11y-role-summary = ചുരുക്കം
-
-## Values reported to accessibility clients.
-

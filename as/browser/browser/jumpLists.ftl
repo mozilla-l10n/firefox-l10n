@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = নতুন টেব খোলক
     .description = এটা নতুন ব্ৰাউছাৰ টেব খোলক।
+    .label = নতুন টেব খোলক
 jump-list-task-new-window =
-    .label = নতুন উইণ্ড' খোলক
     .description = এটা নতুন ব্ৰাউছাৰ উইণ্ড' খোলক
+    .label = নতুন উইণ্ড' খোলক
 jump-list-task-new-private-window =
-    .label = নতুন ব্যক্তিগত উইণ্ড'
     .description = ব্যক্তিগত ব্ৰাউছিং অৱস্থাত এটা নতুন উইণ্ড' খোলক।
+    .label = নতুন ব্যক্তিগত উইণ্ড'
 
 ## Header of the Jump List section with the most visited websites.
 

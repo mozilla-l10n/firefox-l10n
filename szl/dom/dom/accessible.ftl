@@ -68,6 +68,3 @@ a11y-role-highlight = ôznaczynie
 a11y-role-details = detajle
 # The role description for the HTML summary element.
 a11y-role-summary = podsumowanie
-
-## Values reported to accessibility clients.
-

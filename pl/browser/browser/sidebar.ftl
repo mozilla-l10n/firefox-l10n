@@ -393,17 +393,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Panele boczne
     .tooltiptext = Rozwiń panel boczny
-    .label = Panele boczne
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Panele boczne
     .tooltiptext = Zwiń panel boczny
-    .label = Panele boczne
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Panele boczne
     .tooltiptext = Wyświetl panel boczny
-    .label = Panele boczne
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Ukryj panel boczny
     .label = Panele boczne
+    .tooltiptext = Ukryj panel boczny
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

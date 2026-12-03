@@ -102,5 +102,3 @@ mini-window-panel-header = Dewiswch beth i'w symud i Ffenestr Fach
 mini-window-panel-part-of-page = Rhan o dudalen
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Tudalen lawn
-mini-window-panel-move-selection = Symud y dewis
-mini-window-panel-move-full-tab = Symud tab llawn

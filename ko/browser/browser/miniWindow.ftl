@@ -92,5 +92,3 @@ mini-window-panel-header = 미니 창으로 이동할 항목 선택
 mini-window-panel-part-of-page = 페이지 일부
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = 전체 페이지
-mini-window-panel-move-selection = 선택 영역 이동
-mini-window-panel-move-full-tab = 전체 탭 이동

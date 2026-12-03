@@ -393,17 +393,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Flankaj strioj
     .tooltiptext = Malfaldi flankan strion
-    .label = Flankaj strioj
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Flankaj strioj
     .tooltiptext = Faldi flankan strion
-    .label = Flankaj strioj
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Flankaj strioj
     .tooltiptext = Montri flankan strion
-    .label = Flankaj strioj
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Kaŝi flankan strion
     .label = Flankaj strioj
+    .tooltiptext = Kaŝi flankan strion
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

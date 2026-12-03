@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Yeni vərəq aç
     .description = Yeni səyyah vərəqi aç.
+    .label = Yeni vərəq aç
 jump-list-task-new-window =
-    .label = Yeni pəncərə aç
     .description = Yeni səyyah pəncərəsi aç.
+    .label = Yeni pəncərə aç
 jump-list-task-new-private-window =
-    .label = Yeni məxfi pəncərə
     .description = Məxfi səyyah modunda yeni pəncərə aç.
+    .label = Yeni məxfi pəncərə
 
 ## Header of the Jump List section with the most visited websites.
 

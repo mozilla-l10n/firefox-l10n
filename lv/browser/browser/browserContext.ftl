@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = Doties vienu lapu atpakaļ
     .aria-label = Atpakaļ
+    .tooltiptext = Doties vienu lapu atpakaļ
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = Doties vienu lapu uz priekšu
     .aria-label = Uz priekšu
+    .tooltiptext = Doties vienu lapu uz priekšu
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -399,9 +399,6 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Pievienojiet ierīci,
 main-context-menu-use-saved-password =
     .label = Izmantot saglabāto paroli
     .accesskey = o
-
-##
-
 main-context-menu-use-relay-mask =
     .label = Izmantot { -relay-brand-short-name } e-pasta aizsegu
     .accesskey = e

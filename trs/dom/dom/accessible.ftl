@@ -61,6 +61,3 @@ a11y-role-timer = sa ahia diu
 a11y-role-tooltip = rasun un
 a11y-role-separator = sa 'iaj ninin
 a11y-role-tab-panel = riñ ma rakij ñanj
-
-## Values reported to accessibility clients.
-

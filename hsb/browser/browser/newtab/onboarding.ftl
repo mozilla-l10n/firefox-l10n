@@ -651,7 +651,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Dóstańće zatwarjeny škit na swojim telefonje.
 hnt-card-mobile-body = Sćehńće { -brand-product-name } za mobilne graty za přidatnu priwatnosć po puću.
 hnt-card-mobile-primary-button2 = { -brand-product-name } za mobilny grat wobstarać
-hnt-card-mobile-primary-button = { -brand-product-name } za mobilny grat wobstarać.
 hnt-card-wallpaper-header = Wubjerće nowy pozadkowy wobraz
 hnt-card-wallpaper-body = Čujće so ze swojim najlubšim pozadkom kaž doma.
 hnt-card-wallpaper-primary-button = Započńće přiměrjeć

@@ -40,6 +40,3 @@ a11y-role-tab = tab
 a11y-role-term = k'amarhukukua
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = arhikakua
-
-## Values reported to accessibility clients.
-

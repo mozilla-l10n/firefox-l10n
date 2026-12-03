@@ -651,7 +651,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Eskuratu integratutako babesa zure telefonoan
 hnt-card-mobile-body = Deskargatu mugikorrerako { -brand-product-name } pribatutasun estra izateko edonon.
 hnt-card-mobile-primary-button2 = Eskuratu mugikorrerako { -brand-product-name }
-hnt-card-mobile-primary-button = Eskuratu mugikorrerako { -brand-product-name }.
 hnt-card-wallpaper-header = Hautatu horma-paper berri bat
 hnt-card-wallpaper-body = Sentitu etxean bezala orri honetan zure gustuko atzeko plano bat erabiliz.
 hnt-card-wallpaper-primary-button = Hasi pertsonalizatzen

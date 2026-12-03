@@ -96,5 +96,3 @@ mini-window-panel-header = Vyberte, co se má přesunout do mini okna
 mini-window-panel-part-of-page = Část stránky
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Celou stránku
-mini-window-panel-move-selection = Přesunout výběr
-mini-window-panel-move-full-tab = Přesunout celý panel

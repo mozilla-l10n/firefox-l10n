@@ -42,10 +42,6 @@ screenshot-toolbar-button-without-shortcut =
     .label = Екранна снимка
     .tooltiptext = Направете снимка на екрана
 
-## The below strings are used to capture keydown events so the strings should
-## not be changed unless the keyboard layout in the locale requires it.
-
-
 ##
 
 # This string represents the selection size area

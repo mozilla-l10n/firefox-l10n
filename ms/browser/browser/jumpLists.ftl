@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Buka tab baru
     .description = Buka tab pelayar baru.
+    .label = Buka tab baru
 jump-list-task-new-window =
-    .label = Buka tetingkap baru
     .description = Buka tetingkap pelayar baru.
+    .label = Buka tetingkap baru
 jump-list-task-new-private-window =
-    .label = Tetingkap peribadi baru
     .description = Buka tetingkap baru dalam mod pelayaran peribadi.
+    .label = Tetingkap peribadi baru
 
 ## Header of the Jump List section with the most visited websites.
 

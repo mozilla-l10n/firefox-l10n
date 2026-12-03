@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Deschide o filă nouă
     .description = Deschide o nouă filă a browserului.
+    .label = Deschide o filă nouă
 jump-list-task-new-window =
-    .label = Deschide o nouă fereastră
     .description = Deschide o nouă fereastră a browserului.
+    .label = Deschide o nouă fereastră
 jump-list-task-new-private-window =
-    .label = Fereastră privată nouă
     .description = Deschide o fereastră nouă în modul de navigare privată.
+    .label = Fereastră privată nouă
 
 ## Header of the Jump List section with the most visited websites.
 

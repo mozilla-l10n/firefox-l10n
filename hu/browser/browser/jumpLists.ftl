@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Új lap megnyitása
     .description = Megnyit egy új lapot az aktuális böngészőablakban.
+    .label = Új lap megnyitása
 jump-list-task-new-window =
-    .label = Új ablak megnyitása
     .description = Megnyit egy új böngészőablakot.
+    .label = Új ablak megnyitása
 jump-list-task-new-private-window =
-    .label = Új privát ablak
     .description = Új ablak nyitása privát böngészési módban
+    .label = Új privát ablak
 
 ## Header of the Jump List section with the most visited websites.
 

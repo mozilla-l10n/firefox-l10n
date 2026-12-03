@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Fungua kichupo kipya
     .description = Fungua kichupo kipya cha kivinjari.
+    .label = Fungua kichupo kipya
 jump-list-task-new-window =
-    .label = Fungua dirisha mpya
     .description = Fungua dirisha mpya ya kivinjari.
+    .label = Fungua dirisha mpya
 jump-list-task-new-private-window =
-    .label = Dirisha mpya ya kibinafsi
     .description = Fungua dirisha mpya katika hali ya kuvinjari ya kibinafsi.
+    .label = Dirisha mpya ya kibinafsi
 
 ## Header of the Jump List section with the most visited websites.
 

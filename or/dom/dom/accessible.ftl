@@ -44,6 +44,3 @@ a11y-role-alert = ସତର୍କ
 a11y-role-document = ଦଲିଲ
 a11y-role-note = ଟିପ୍ପଣୀ
 a11y-role-separator = ପୃଥକକାରୀ
-
-## Values reported to accessibility clients.
-

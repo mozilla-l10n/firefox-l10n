@@ -57,6 +57,3 @@ a11y-role-timer = waatidiikaw
 a11y-role-tooltip = goyjinay yaamar
 a11y-role-separator = fayari
 a11y-role-tab-panel = kanji feddi
-
-## Values reported to accessibility clients.
-

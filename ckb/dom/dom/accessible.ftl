@@ -66,6 +66,3 @@ a11y-role-highlight = نیشانەکردن
 a11y-role-details = وردەکاری
 # The role description for the HTML summary element.
 a11y-role-summary = کورتە
-
-## Values reported to accessibility clients.
-

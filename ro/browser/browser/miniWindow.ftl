@@ -78,5 +78,3 @@ mini-window-panel-header = Alege ce vrei să muți într-o fereastră mini
 mini-window-panel-part-of-page = Parte din pagină
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Pagină completă
-mini-window-panel-move-selection = Mută selecția
-mini-window-panel-move-full-tab = Mută fila întreagă

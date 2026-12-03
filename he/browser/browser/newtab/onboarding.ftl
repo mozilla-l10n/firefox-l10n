@@ -636,7 +636,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = קבלת הגנה מובנית בטלפון שלך
 hnt-card-mobile-body = הורדת { -brand-product-name } לנייד לקבלת פרטיות מוגברת בדרכים.
 hnt-card-mobile-primary-button2 = קבלת { -brand-product-name } לנייד
-hnt-card-mobile-primary-button = קבלת { -brand-product-name } לנייד.
 hnt-card-wallpaper-header = בחירה בתמונת רקע חדשה
 hnt-card-wallpaper-body = תנו למסך הזה להרגיש כמו בית עם רקע שאתם אוהבים.
 hnt-card-wallpaper-primary-button = להתחיל להתאים אישית

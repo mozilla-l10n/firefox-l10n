@@ -42,12 +42,6 @@ debugger-breakpoint-edit-condition =
     .label = நிபந்தனையைத் திருத்து
     .accesskey = n
 
-## Shared by the breakpoint context menus of the Breakpoints pane and the
-## editor gutter.
-## “Never pause here” is shown for a debugger statement, and makes it stop
-## pausing. “Pause here” makes it pause again.
-
-
 ## Context menu of the editor gutter, for the clicked line.
 
 debugger-editor-add-breakpoint =
@@ -124,7 +118,3 @@ debugger-source-tree-set-directory-root =
 debugger-source-tree-remove-directory-root =
     .label = மூல அடைவை நீக்கு
     .accesskey = R
-
-## “Ignore” submenu of the Sources pane context menu.
-## A group is a top-level item of the Sources pane, like a thread or a domain.
-

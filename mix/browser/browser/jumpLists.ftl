@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
+    .description = Kunàa iin xikua tsaa.
     .label = Kunàa nu xikua tsàa
-    .description = Kunàa iin xikua tsaa.
 jump-list-task-new-window =
-    .label = Kuna iin ventana tsaa
     .description = Kunàa iin xikua tsaa.
+    .label = Kuna iin ventana tsaa
 jump-list-task-new-private-window =
-    .label = Ntu tsàa xikua
     .description = Kuna iin ventana tsaa nu ku nduku seu.
+    .label = Ntu tsàa xikua
 
 ## Header of the Jump List section with the most visited websites.
 

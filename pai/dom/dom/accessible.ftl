@@ -27,6 +27,3 @@ a11y-role-definition = kwaaw knaabch
 a11y-role-alert = ipeekjanchu
 a11y-role-document = tñuur
 a11y-role-separator = chapayt ujinchu
-
-## Values reported to accessibility clients.
-

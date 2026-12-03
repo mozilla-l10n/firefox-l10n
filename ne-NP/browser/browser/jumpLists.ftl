@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = नयाँ ट्याब खोल्नुहोस्
     .description = एउटा नयाँ ब्राउजर ट्याब खोल्नुहोस्।
+    .label = नयाँ ट्याब खोल्नुहोस्
 jump-list-task-new-window =
-    .label = नयाँ सञ्झ्याल खोल्नुहोस्
     .description = एउटा नँया ब्राउजर सञ्झ्याल खोल्नुहोस् ।
+    .label = नयाँ सञ्झ्याल खोल्नुहोस्
 jump-list-task-new-private-window =
-    .label = नयाँ निजी सञ्झ्याल
     .description = निजी ब्राउजिङ्ग मोड मा एउटा नँया सञ्झ्याल खोल्नुहोस् ।
+    .label = नयाँ निजी सञ्झ्याल
 
 ## Header of the Jump List section with the most visited websites.
 

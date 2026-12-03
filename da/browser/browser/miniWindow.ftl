@@ -92,5 +92,3 @@ mini-window-panel-header = Vælg hvad der skal flyttes til et minivindue
 mini-window-panel-part-of-page = En del af siden
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Hele siden
-mini-window-panel-move-selection = Flyt markering
-mini-window-panel-move-full-tab = Flyt hele fanebladet

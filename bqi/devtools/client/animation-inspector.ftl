@@ -6,38 +6,6 @@
 ### These strings are used in the Animation Inspector, a panel accessible in
 ### the Inspector sidebar.
 
-
-## Lines of the tooltip displayed when hovering over an animation in the
-## timeline. Durations are formatted with animation-inspector-time-seconds
-## (e.g. 1.5s), or animation-inspector-infinity.
-
-
-##
-
-
-## Notes displayed at the end of the tooltip, when the animation is running on
-## the compositor thread.
-
-
-## Names of animations, displayed in the timeline and in the header of the
-## animation details.
-## Variables:
-##   $name (String) - The name of the animation or transition.
-
-
-##
-
 # Displayed instead of a duration or a number of repeats when the value is
 # infinite.
 animation-inspector-infinity = ∞
-
-## Labels displayed next to each graduation of the timeline.
-## Variables:
-##   $time (Number) - The time at the graduation.
-
-
-##
-
-
-## Tooltips for the buttons in the timeline toolbar.
-

@@ -650,7 +650,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Korzystaj z wbudowanej ochrony na telefonie
 hnt-card-mobile-body = Pobierz { -brand-product-name(case: "acc") } na telefon, aby korzystać z dodatkowej prywatności wszędzie tam, gdzie jesteś.
 hnt-card-mobile-primary-button2 = Pobierz { -brand-product-name(case: "acc") } na telefon
-hnt-card-mobile-primary-button = Pobierz { -brand-product-name(case: "acc") } na telefon
 hnt-card-wallpaper-header = Wybierz nową tapetę
 hnt-card-wallpaper-body = Dodaj ulubione tło, aby czuć się na tym ekranie jak w domu.
 hnt-card-wallpaper-primary-button = Dostosuj

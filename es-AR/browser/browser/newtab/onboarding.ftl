@@ -645,7 +645,6 @@ hnt-card-default-primary-button = Abrir enlaces con { -brand-short-name }
 hnt-card-pin-header = Mantenga { -brand-short-name } a un clic de distancia
 hnt-card-mobile-header = Obtenga protección integrada en su teléfono
 hnt-card-mobile-primary-button2 = Consiga { -brand-product-name } para dispositivos móviles
-hnt-card-mobile-primary-button = Consiga { -brand-product-name } para dispositivos móviles
 hnt-card-wallpaper-header = Elegir un fondo de pantalla nuevo
 hnt-card-wallpaper-primary-button = Empezar a personalizar
 hnt-card-taskbar-tabs-header = Agregue sus sitios favoritos a la barra de tareas de Windows

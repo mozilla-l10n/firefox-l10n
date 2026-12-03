@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Arvi neuvo feuggio
     .description = Arvi neuvo feuggio.
+    .label = Arvi neuvo feuggio
 jump-list-task-new-window =
-    .label = Arvi neuvo barcon
     .description = Arvi neuvo barcon.
+    .label = Arvi neuvo barcon
 jump-list-task-new-private-window =
-    .label = Neuvo barcon privòu
     .description = Arvi 'n neuvo barcon in navegaçion privâ
+    .label = Neuvo barcon privòu
 
 ## Header of the Jump List section with the most visited websites.
 

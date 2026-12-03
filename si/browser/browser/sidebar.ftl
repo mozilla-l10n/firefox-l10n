@@ -5,12 +5,6 @@
 menu-view-genai-chat =
     .label = AI කතා ක්‍රමලේඛය
 
-## Labels for sidebar history panel
-
-
-## Labels for sidebar search
-
-
 ## Labels for sidebar customize panel
 
 sidebar-vertical-tabs =
@@ -137,26 +131,8 @@ sidebar-menu-genai-chat-label =
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-open-bookmarks-tooltip = පොත්යොමු අරින්න ({ $shortcut })
 
-## Tooltips displayed over the AI chatbot icon.
-## Variables:
-##   $shortcut (String) - The OS specific keyboard shortcut.
-##   $provider (String) - The name of the AI chatbot provider (if available).
-
-
-## Headings for sidebar menu panels.
-
-
-## Labels for sidebar bookmarks panel folder names.
-
-
-## Titles for sidebar menu panels.
-
-
 ## Context for closing synced tabs when hovering over the items
 
 show-sidebars =
     .label = පැති තීරු
     .tooltiptext = පැතිතීරු පෙන්වන්න
-
-## Tooltips for the sidebar toolbar widget.
-

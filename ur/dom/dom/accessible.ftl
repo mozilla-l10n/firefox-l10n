@@ -66,6 +66,3 @@ a11y-role-tab-panel = ٹیب پینل
 a11y-role-highlight = نمایاں کریں
 # The role description for the HTML summary element.
 a11y-role-summary = خلاصہ
-
-## Values reported to accessibility clients.
-

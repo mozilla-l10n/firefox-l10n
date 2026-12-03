@@ -42,12 +42,6 @@ debugger-breakpoint-disable-others =
     .label = Juk mukene
     .accesskey = s
 
-## Shared by the breakpoint context menus of the Breakpoints pane and the
-## editor gutter.
-## “Never pause here” is shown for a debugger statement, and makes it stop
-## pausing. “Pause here” makes it pause again.
-
-
 ## Context menu of the editor gutter, for the clicked line.
 
 debugger-editor-enable-breakpoint =
@@ -113,7 +107,3 @@ debugger-source-tree-collapse-all =
 debugger-source-tree-expand-all =
     .label = Yar weng
     .accesskey = Y
-
-## “Ignore” submenu of the Sources pane context menu.
-## A group is a top-level item of the Sources pane, like a thread or a domain.
-

@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Open new tab
     .description = Open a new stravaiger tab.
+    .label = Open new tab
 jump-list-task-new-window =
-    .label = Open new windae
     .description = Open a new stravaiger windae.
+    .label = Open new windae
 jump-list-task-new-private-window =
-    .label = New private windae
     .description = Open a new windae in private stravaigin mode.
+    .label = New private windae
 
 ## Header of the Jump List section with the most visited websites.
 

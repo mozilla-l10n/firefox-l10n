@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Grapi na nova scheda
     .description = Grapi na nova scheda dû navicaturi.
+    .label = Grapi na nova scheda
 jump-list-task-new-window =
-    .label = Grapi na nova finestra
     .description = Grapi na nova finestra dû navicaturi.
+    .label = Grapi na nova finestra
 jump-list-task-new-private-window =
-    .label = Nova finestra privata
     .description = Grapi na nova finestra ’n mudalità di navicazzioni privata.
+    .label = Nova finestra privata
 
 ## Header of the Jump List section with the most visited websites.
 

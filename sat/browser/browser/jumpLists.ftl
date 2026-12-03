@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = ᱱᱟᱶᱟ ᱴᱮᱵᱽ ᱡᱷᱤᱡᱽ ᱢᱮ
     .description = ᱢᱤᱫ ᱱᱟᱶᱟ ᱵᱽᱨᱟᱣᱩᱡᱚᱨ ᱴᱮᱵᱽ ᱡᱷᱤᱡᱽ ᱢᱮ ᱾
+    .label = ᱱᱟᱶᱟ ᱴᱮᱵᱽ ᱡᱷᱤᱡᱽ ᱢᱮ
 jump-list-task-new-window =
-    .label = ᱱᱟᱶᱟ ᱣᱤᱱᱰᱳ ᱡᱷᱤᱡᱽ ᱢᱮ
     .description = ᱢᱤᱫ ᱱᱟᱶᱟ ᱵᱨᱽᱟᱣᱡᱚᱨ ᱣᱤᱱᱰᱳ ᱡᱷᱤᱡᱽ ᱢᱮ ᱾
+    .label = ᱱᱟᱶᱟ ᱣᱤᱱᱰᱳ ᱡᱷᱤᱡᱽ ᱢᱮ
 jump-list-task-new-private-window =
-    .label = ᱱᱟᱶᱟ ᱯᱨᱟᱭᱣᱮᱴ ᱣᱤᱱᱰᱚ
     .description = ᱱᱤᱡᱚᱨ ᱵᱽᱨᱟᱣᱡᱤᱝ ᱚᱵᱚᱥᱛᱟ ᱨᱮ ᱢᱤᱫ ᱱᱟᱶᱟ ᱣᱤᱱᱰᱳ ᱡᱷᱤᱡᱽ ᱢᱮ ᱾
+    .label = ᱱᱟᱶᱟ ᱯᱨᱟᱭᱣᱮᱴ ᱣᱤᱱᱰᱚ
 
 ## Header of the Jump List section with the most visited websites.
 

@@ -92,5 +92,3 @@ mini-window-panel-header = Choose what to move to a Mini Window
 mini-window-panel-part-of-page = Part of page
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Full page
-mini-window-panel-move-selection = Move selection
-mini-window-panel-move-full-tab = Move full tab

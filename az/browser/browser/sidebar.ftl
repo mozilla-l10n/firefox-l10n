@@ -5,12 +5,6 @@
 menu-view-genai-chat =
     .label = Sİ Söhbət Botu
 
-## Labels for sidebar history panel
-
-
-## Labels for sidebar search
-
-
 ## Labels for sidebar customize panel
 
 sidebar-vertical-tabs =
@@ -30,21 +24,6 @@ sidebar-context-menu-enable-vertical-tabs =
     .label = Şaquli vərəqləri aktiv et
 sidebar-context-menu-customize-sidebar =
     .label = Yan paneli özəlləşdir
-
-## Labels for sidebar history context menu items
-
-
-## Labels for sidebar bookmarks context menu items
-
-
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
 
 ## Labels for sidebar menu items.
 
@@ -83,9 +62,6 @@ sidebar-menu-customize-header =
 sidebar-menu-syncedtabs-header =
     .heading = Digər cihazda olan vərəqələr
 
-## Labels for sidebar bookmarks panel folder names.
-
-
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Yan paneli özəlləşdir
@@ -110,8 +86,8 @@ sidebar-widget-hide-sidebar2 =
     .label = Yan panellər
     .tooltiptext = Yan paneli gizlət ({ $shortcut })
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Yan panellər
     .tooltiptext = Yan paneli göstər
-    .label = Yan panellər
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Yan paneli gizlət
     .label = Yan panellər
+    .tooltiptext = Yan paneli gizlət

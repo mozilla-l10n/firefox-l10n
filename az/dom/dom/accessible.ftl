@@ -63,6 +63,3 @@ a11y-role-separator = ayırıcı
 a11y-role-tab-panel = vərəq paneli
 # The role description for the HTML mark element.
 a11y-role-highlight = vurğulama
-
-## Values reported to accessibility clients.
-

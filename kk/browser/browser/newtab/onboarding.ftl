@@ -650,7 +650,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Телефоныңызға кірістірілген қорғауды алыңыз
 hnt-card-mobile-body = Жол жүргенде қосымша жекелік үшін мобильді { -brand-product-name } жүктеп алыңыз.
 hnt-card-mobile-primary-button2 = Мобильді құрылғыларға арналған { -brand-product-name } алу
-hnt-card-mobile-primary-button = Мобильді құрылғыларға арналған { -brand-product-name } алу.
 hnt-card-wallpaper-header = Жаңа тұсқағаз таңдаңыз
 hnt-card-wallpaper-body = Өзіңізге ұнайтын фонмен осы экранды үйіңіздей жайлы етіңіз.
 hnt-card-wallpaper-primary-button = Баптауды бастау

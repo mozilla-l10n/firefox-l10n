@@ -651,7 +651,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = محافظت داخلی را در تلفن خود داشته باشید
 hnt-card-mobile-body = { -brand-product-name } نگارش تلفن همراه را برای حریم خصوصی بیشتر در هر کجا بارگیری کنید.
 hnt-card-mobile-primary-button2 = دریافت { -brand-product-name } نگارش تلفن همراه
-hnt-card-mobile-primary-button = دریافت { -brand-product-name } نگارش تلفن همراه.
 hnt-card-wallpaper-header = پس‌زمینه‌ای تازه انتخاب کنید
 hnt-card-wallpaper-body = با پس‌زمینه‌ای که دوست دارید، به این صفحه حس خانه بدهید.
 hnt-card-wallpaper-primary-button = آغاز سفارشی‌سازی

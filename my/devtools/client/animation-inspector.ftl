@@ -28,9 +28,6 @@ animation-inspector-tooltip-playback-rate = ပလေးဘက် သွား�
 #   repeat, or animation-inspector-infinity.
 animation-inspector-tooltip-iteration-count = ထပ်လုပ်ပါ - { $count }
 
-##
-
-
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
 
@@ -59,7 +56,7 @@ animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }�
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
-animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }စက္ကန့်
+animation-inspector-timeline-seconds = { NUMBER($time, maximumFractionDigits: 1, minimumFractionDigits: 1, useGrouping: "false") }စက္ကန့်
 animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }မီလီစက္ကန့်
 
 ##

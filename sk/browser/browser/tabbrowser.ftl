@@ -239,9 +239,9 @@ tabbrowser-manager-closed-tab-group =
     .tooltiptext = { $tabGroupName } — zatvorená
 # .aria-description is read by screen readers after the tab group's name.
 tabbrowser-manager-current-window-tab-group-expanded =
+    .aria-description = { $tabGroupName } — Skupina kariet
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — aktuálne okno
-    .aria-description = { $tabGroupName } — Skupina kariet
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — aktuálne okno

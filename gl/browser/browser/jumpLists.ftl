@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Abrir unha nova lapela
     .description = Abre unha nova lapela do navegador.
+    .label = Abrir unha nova lapela
 jump-list-task-new-window =
-    .label = Abrir unha nova xanela
     .description = Abre unha nova xanela do navegador.
+    .label = Abrir unha nova xanela
 jump-list-task-new-private-window =
-    .label = Nova xanela privada
     .description = Abre unha nova xanela no modo de navegación privada.
+    .label = Nova xanela privada
 
 ## Header of the Jump List section with the most visited websites.
 

@@ -141,18 +141,6 @@ sidebar-history-context-menu-delete-pages2 =
     .label = Ջնջել էջերը պատմությունից
     .accesskey = Ջ
 
-## Labels for sidebar bookmarks context menu items
-
-
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -270,14 +258,14 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Կողագոտիներ
     .tooltiptext = Ընդարձակել կողագոտին
-    .label = Կողագոտիներ
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Կողագոտիներ
     .tooltiptext = Ցուցադրել  կողագոտին
-    .label = Կողագոտիներ
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Թաքցնել կողագոտին
     .label = Կողագոտիներ
+    .tooltiptext = Թաքցնել կողագոտին
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

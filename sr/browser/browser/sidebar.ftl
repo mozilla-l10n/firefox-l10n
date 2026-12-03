@@ -380,17 +380,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Бочни панели
     .tooltiptext = Прошири бочни панел
-    .label = Бочни панели
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Бочни панели
     .tooltiptext = Скупи бочни панел
-    .label = Бочни панели
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Бочни панели
     .tooltiptext = Прикажи бочни панел
-    .label = Бочни панели
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Сакриј бочни панел
     .label = Бочни панели
+    .tooltiptext = Сакриј бочни панел
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

@@ -141,15 +141,6 @@ sidebar-bookmarks-context-menu-delete-separator2 =
     .label = پاک کردن
     .accesskey = D
 
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -251,6 +242,3 @@ sidebar-bookmarks-title = نشووکا
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = بستن بلگه ز { $deviceName }
-
-## Tooltips for the sidebar toolbar widget.
-

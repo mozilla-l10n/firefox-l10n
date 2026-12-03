@@ -144,18 +144,6 @@ sidebar-history-context-menu-delete-pages2 =
     .label = Eliminar páxinas do historial
     .accesskey = m
 
-## Labels for sidebar bookmarks context menu items
-
-
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -215,9 +203,6 @@ sidebar-menu-cpm-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Pechar
 
-## Labels for sidebar bookmarks panel folder names.
-
-
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Personalizar a barra lateral
@@ -262,14 +247,14 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Barras laterais
     .tooltiptext = Expandir a barra lateral
-    .label = Barras laterais
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Barras laterais
     .tooltiptext = Contraer a barra lateral
-    .label = Barras laterais
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Barras laterais
     .tooltiptext = Mostrar a barra lateral
-    .label = Barras laterais
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Ocultar a barra lateral
     .label = Barras laterais
+    .tooltiptext = Ocultar a barra lateral

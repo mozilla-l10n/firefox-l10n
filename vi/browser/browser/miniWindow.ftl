@@ -92,5 +92,3 @@ mini-window-panel-header = Chọn những gì bạn muốn di chuyển vào Cử
 mini-window-panel-part-of-page = Một phần trang
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Toàn bộ trang
-mini-window-panel-move-selection = Chuyển phần đã chọn
-mini-window-panel-move-full-tab = Chuyển toàn bộ thẻ

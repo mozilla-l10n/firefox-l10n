@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = Torra in segus de una pàgina
     .aria-label = In segus
+    .tooltiptext = Torra in segus de una pàgina
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = Bae a in antis de una pàgina
     .aria-label = In antis
+    .tooltiptext = Bae a in antis de una pàgina
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -375,9 +375,6 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Connete unu dispositi
 main-context-menu-use-saved-password =
     .label = Imprea una crae sarvada
     .accesskey = I
-
-##
-
 main-context-menu-use-relay-mask =
     .label = Imprea un'alias de posta eletrònica de { -relay-brand-short-name }
     .accesskey = I

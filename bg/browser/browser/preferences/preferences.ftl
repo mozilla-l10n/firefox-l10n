@@ -110,7 +110,7 @@ restart-later = Рестартиране по-късно
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = Разширението „<img data-l10n-name="icon"/> <strong>{ $name }</strong>“ управлява тази настройка.
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
@@ -669,9 +669,6 @@ support-get-help =
 support-share-ideas =
     .label = Споделяне на идеи и обратна връзка
 
-## Firefox newsletter
-
-
 ## General Section - Performance
 
 performance-settings-learn-more = Научете повече
@@ -753,9 +750,6 @@ browsing-cfr-features =
     .accesskey = ф
 browsing-group =
     .label = Разглеждане
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Достъпност
 preferences-default-zoom-select =
@@ -852,9 +846,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Разширение ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Персонализирана начална страница
 home-custom-homepage-subpage =
     .heading = Персонализирана начална страница
@@ -870,9 +861,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Страници за преглед по-късно
 home-prefs-shortcuts-by-option-sponsored =
     .label = Спонсорирани препратки
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Препоръчани истории
 home-prefs-recommended-by-description-generic = Изключително съдържание, подбрано от семейството на { -brand-product-name }
@@ -1123,11 +1111,6 @@ sync-signedin-login-failure = Моля, впишете се, за да се св
 sync-signedin-login-failure2 =
     .description = Влезте отново, за да синхронизирате данните си.
     .label = Излизали сте от { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1373,9 +1356,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Научете повече
 forms-windows-sso-desc = Управление на профили в настройките на устройството
 windows-passkey-settings-label = Управление на ключовете за достъп в системните настройки
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Получете помощ за защитата на вашата информация онлайн в { -brand-short-name }.
     .label = Настройки на панела за поверителност
@@ -1722,9 +1702,6 @@ content-blocking-fingerprinters = Снемане на цифров отпеча�
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Познати и подозрителни скриптове, които събират данни
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Цялостната защита изолира бисквитките само до страницата която посещавате, така че  проследяващите скриптове да не могат ви следват в други сайтове.
 content-blocking-etp-standard-tcp-rollout-learn-more = Научете повече

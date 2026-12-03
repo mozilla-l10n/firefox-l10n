@@ -15,15 +15,3 @@ a11y-action-switch = Sukatan
 a11y-action-click = Klikan
 a11y-action-activate = Paguddogen
 a11y-action-cycle = Tarusan
-
-## These messages are reported by accessibility clients such as screen readers to
-## indicate landmarks, which are significant sections of a document to which
-## users might want to navigate quickly. See this page for more information:
-## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
-
-
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
-
-
-## Values reported to accessibility clients.
-

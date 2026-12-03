@@ -1564,9 +1564,6 @@ newtab-promo-card-dismiss-button =
 newtab-crossword-widget-open-menu-button =
     .aria-label = Abrir menú del crucigrama
     .title = Abrir menú del crucigrama
-# Context menu item linking to the Particle website, the provider of the
-# crossword. “Particle” is a brand name and should not be translated.
-newtab-crossword-menu-powered-by-particle = Con la tecnología de Particle
 
 ## Strings introduced by the Nova redesign of the Timer widget
 

@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Opne ny fane
     .description = Opne ei ny nettlesarfane.
+    .label = Opne ny fane
 jump-list-task-new-window =
-    .label = Opne nytt vindauge
     .description = Opne eit nytt nettlesarvindauge.
+    .label = Opne nytt vindauge
 jump-list-task-new-private-window =
-    .label = Nytt privat vindauge
     .description = Opnar eit nytt vindauge med privat nettlesingsmodus
+    .label = Nytt privat vindauge
 
 ## Header of the Jump List section with the most visited websites.
 

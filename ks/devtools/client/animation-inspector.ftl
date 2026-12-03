@@ -24,19 +24,6 @@ animation-inspector-tooltip-iteration-count = دوہرأمِت: { $count }
 
 ##
 
-
-## Notes displayed at the end of the tooltip, when the animation is running on
-## the compositor thread.
-
-
-## Names of animations, displayed in the timeline and in the header of the
-## animation details.
-## Variables:
-##   $name (String) - The name of the animation or transition.
-
-
-##
-
 # Duration in seconds, displayed in the tooltip of an animation.
 # Variables:
 #   $time (Number) - The duration in seconds (e.g. 1.5).
@@ -46,10 +33,4 @@ animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }s
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
-animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }s
-
-##
-
-
-## Tooltips for the buttons in the timeline toolbar.
-
+animation-inspector-timeline-seconds = { NUMBER($time, maximumFractionDigits: 1, minimumFractionDigits: 1, useGrouping: "false") }s

@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = باز کردن زبانهٔ جدید
     .description = باز کردن یک زبانهٔ جدید در مرورگر
+    .label = باز کردن زبانهٔ جدید
 jump-list-task-new-window =
-    .label = باز کردن پنجرهٔ جدید
     .description = باز کردن یک پنجرهٔ جدید در مرورگر
+    .label = باز کردن پنجرهٔ جدید
 jump-list-task-new-private-window =
-    .label = پنجرهٔ ناشناس جدید
     .description = یک پنجره جدید در حالت مرور ناشناس باز شود.
+    .label = پنجرهٔ ناشناس جدید
 
 ## Header of the Jump List section with the most visited websites.
 

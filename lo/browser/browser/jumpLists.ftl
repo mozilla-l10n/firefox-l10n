@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = ເປີດແທັບໃຫມ່
     .description = ເປີດແທັບບຣາວເຊີໃຫມ່.
+    .label = ເປີດແທັບໃຫມ່
 jump-list-task-new-window =
-    .label = ເປີດວິນໂດໃຫມ່
     .description = ເປີດວິນໂດບຣາວເຊີໃຫມ່.
+    .label = ເປີດວິນໂດໃຫມ່
 jump-list-task-new-private-window =
-    .label = ວິນໂດສ່ວນຕົວໃຫມ່
     .description = ເປີດວິນໂດໃໝ່ໃນໂໝດການທ່ອງເວັບສ່ວນຕົວ.
+    .label = ວິນໂດສ່ວນຕົວໃຫມ່
 
 ## Header of the Jump List section with the most visited websites.
 

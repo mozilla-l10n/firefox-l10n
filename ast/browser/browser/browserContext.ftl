@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = Dir p'atrás una páxina
     .aria-label = Atrás
+    .tooltiptext = Dir p'atrás una páxina
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = Dir p'alantre una páxina
     .aria-label = Alantre
+    .tooltiptext = Dir p'alantre una páxina
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -121,9 +121,6 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = Volver cargar
-
-## Account toolbar Button
-
 
 ## Save Page
 
@@ -280,9 +277,6 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = Usar una contraseña guardada
     .accesskey = U
-
-##
-
 main-context-menu-suggest-strong-password =
     .label = Suxerir una contraseña segura…
     .accesskey = S

@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = Μετάβαση μία σελίδα πίσω
     .aria-label = Πίσω
+    .tooltiptext = Μετάβαση μία σελίδα πίσω
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = Μετάβαση μία σελίδα μπροστά
     .aria-label = Μπροστά
+    .tooltiptext = Μετάβαση μία σελίδα μπροστά
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -399,9 +399,6 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Συνδέστε μι
 main-context-menu-use-saved-password =
     .label = Χρήση αποθηκευμένου κωδικού πρόσβασης
     .accesskey = υ
-
-##
-
 main-context-menu-use-relay-mask =
     .label = Χρήση μάσκας email του { -relay-brand-short-name }
     .accesskey = e

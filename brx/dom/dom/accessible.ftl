@@ -54,6 +54,3 @@ a11y-role-note = लिरसुंथाइ
 a11y-role-status = एप्लिकेचन्नि थाखोमान
 a11y-role-timer = टाइमार
 a11y-role-separator = आलादा खालामग्रा
-
-## Values reported to accessibility clients.
-

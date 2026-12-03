@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Abrir pestaña nueva
     .description = Abrir una pestaña nueva del navegador.
+    .label = Abrir pestaña nueva
 jump-list-task-new-window =
-    .label = Abrir nueva ventana
     .description = Abrir una ventana nueva del navegado.
+    .label = Abrir nueva ventana
 jump-list-task-new-private-window =
-    .label = Nueva ventana privada
     .description = Abre una nueva ventana en el modo de navegación privada.
+    .label = Nueva ventana privada
 
 ## Header of the Jump List section with the most visited websites.
 

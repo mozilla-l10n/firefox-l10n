@@ -82,6 +82,3 @@ a11y-role-highlight = enlusiment
 a11y-role-details = detalhs
 # The role description for the HTML summary element.
 a11y-role-summary = resumit
-
-## Values reported to accessibility clients.
-

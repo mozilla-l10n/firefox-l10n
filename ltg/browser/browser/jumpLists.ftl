@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Attaiseit jaunu cilni
     .description = Open a new browser tab.
+    .label = Attaiseit jaunu cilni
 jump-list-task-new-window =
-    .label = Attaiseit jaunu lūgu
     .description = Open a new browser window.
+    .label = Attaiseit jaunu lūgu
 jump-list-task-new-private-window =
-    .label = Jauns privatais lūgs
     .description = Attaiseit jaunu lūgu privatuos puorlūkuošonys režymā.
+    .label = Jauns privatais lūgs
 
 ## Header of the Jump List section with the most visited websites.
 

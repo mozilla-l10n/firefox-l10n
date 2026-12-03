@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Open nuwe oortjie
     .description = Open 'n nuwe blaaieroortjie.
+    .label = Open nuwe oortjie
 jump-list-task-new-window =
-    .label = Open nuwe venster
     .description = Open 'n nuwe blaaiervenster.
+    .label = Open nuwe venster
 jump-list-task-new-private-window =
-    .label = Nuwe privaatvenster
     .description = Open 'n nuwe venster in privaatblaaimodus.
+    .label = Nuwe privaatvenster
 
 ## Header of the Jump List section with the most visited websites.
 

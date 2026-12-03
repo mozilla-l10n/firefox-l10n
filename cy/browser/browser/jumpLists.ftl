@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Agor tab newydd
     .description = Agor tab porwr newydd.
+    .label = Agor tab newydd
 jump-list-task-new-window =
-    .label = Agor ffenestr newydd
     .description = Agor ffenestr porwr newydd.
+    .label = Agor ffenestr newydd
 jump-list-task-new-private-window =
-    .label = Ffenestr breifat newydd
     .description = Agor ffenestr newydd yn y modd preifat.
+    .label = Ffenestr breifat newydd
 
 ## Header of the Jump List section with the most visited websites.
 

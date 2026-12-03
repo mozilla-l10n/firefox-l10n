@@ -54,6 +54,3 @@ a11y-role-marquee = குறிப்பு
 a11y-role-math = கணிதம்
 a11y-role-note = குறிப்பு
 a11y-role-separator = பிரிப்பி
-
-## Values reported to accessibility clients.
-

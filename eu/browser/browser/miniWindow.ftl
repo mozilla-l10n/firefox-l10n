@@ -92,5 +92,3 @@ mini-window-panel-header = Aukeratu zer eraman behar den leiho txikira
 mini-window-panel-part-of-page = Orriaren zatia
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Orri osoa
-mini-window-panel-move-selection = Eraman hautapena
-mini-window-panel-move-full-tab = Eraman fitxa osoa

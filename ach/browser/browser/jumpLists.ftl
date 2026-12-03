@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Yab dirica matidi manyen
     .description = Yan dirica matidi me layeny.
+    .label = Yab dirica matidi manyen
 jump-list-task-new-window =
-    .label = Yab dirica manyen
     .description = Yab dirica manyen me layeny.
+    .label = Yab dirica manyen
 jump-list-task-new-private-window =
-    .label = Dirica manyen me mung
     .description = Yab dirica manyen i kit me yeny me mung.
+    .label = Dirica manyen me mung
 
 ## Header of the Jump List section with the most visited websites.
 

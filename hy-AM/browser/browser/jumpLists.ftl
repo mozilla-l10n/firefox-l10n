@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Բացել նոր ներդիր
     .description = Բացեք զննարկչի նոր ներդիր:
+    .label = Բացել նոր ներդիր
 jump-list-task-new-window =
-    .label = Բացել նոր պատուհան
     .description = Բացել զնարկչի նոր պատուհան։
+    .label = Բացել նոր պատուհան
 jump-list-task-new-private-window =
-    .label = Նոր գաղտնի պատուհան
     .description = Բացել նոր պատուհան գաղտնի դիտարկման կերպում:
+    .label = Նոր գաղտնի պատուհան
 
 ## Header of the Jump List section with the most visited websites.
 

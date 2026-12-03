@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = Tagasi üks leht
     .aria-label = Tagasi
+    .tooltiptext = Tagasi üks leht
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = Edasi üks leht
     .aria-label = Edasi
+    .tooltiptext = Edasi üks leht
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -372,9 +372,6 @@ main-context-menu-send-to-mobile-enable-sync-from-page = Lehe edastamiseks lüli
 main-context-menu-use-saved-password =
     .label = Kasuta salvestatud parooli
     .accesskey = u
-
-##
-
 main-context-menu-use-relay-mask =
     .label = Kasuta { -relay-brand-short-name } e-posti peitmist
     .accesskey = e

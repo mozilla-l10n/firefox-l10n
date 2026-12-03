@@ -68,6 +68,3 @@ a11y-role-highlight = highlight
 a11y-role-details = mga detalye
 # The role description for the HTML summary element.
 a11y-role-summary = buod
-
-## Values reported to accessibility clients.
-

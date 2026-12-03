@@ -386,17 +386,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = بغلی بار
     .tooltiptext = سائیڈ بار کھنڈاؤ
-    .label = بغلی بار
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = بغلی بار
     .tooltiptext = سائیڈ بار ولھیٹو
-    .label = بغلی بار
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = بغلی بار
     .tooltiptext = سائیڈ بار ݙکھاؤ
-    .label = بغلی بار
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = سائیڈ بار لکاؤ
     .label = بغلی بار
+    .tooltiptext = سائیڈ بار لکاؤ
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

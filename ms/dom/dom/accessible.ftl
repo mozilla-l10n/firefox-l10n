@@ -61,6 +61,3 @@ a11y-role-timer = pemasa
 a11y-role-tooltip = panduan alatan
 a11y-role-separator = pemisah
 a11y-role-tab-panel = panel tab
-
-## Values reported to accessibility clients.
-

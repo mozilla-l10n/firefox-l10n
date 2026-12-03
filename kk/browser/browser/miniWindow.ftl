@@ -92,5 +92,3 @@ mini-window-panel-header = Мини терезеге нені жылжыту к�
 mini-window-panel-part-of-page = Беттің бөлігі
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Толық бет
-mini-window-panel-move-selection = Таңдауды жылжыту
-mini-window-panel-move-full-tab = Бетті толығымен жылжыту

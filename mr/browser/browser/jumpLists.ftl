@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = नवीन टॅब उघडा
     .description = नवीन ब्राउझर टॅब उघडा.
+    .label = नवीन टॅब उघडा
 jump-list-task-new-window =
-    .label = नवीन पटल उघडा
     .description = नवीन ब्राउझर पटल उघडा.
+    .label = नवीन पटल उघडा
 jump-list-task-new-private-window =
-    .label = नवीन खाजगी पटल
     .description = खाजगी ब्राउजिंग मोडमध्ये नवीन पटल उघडा.
+    .label = नवीन खाजगी पटल
 
 ## Header of the Jump List section with the most visited websites.
 

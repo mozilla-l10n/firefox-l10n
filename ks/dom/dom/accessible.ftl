@@ -44,6 +44,3 @@ a11y-role-alert = خبردار
 a11y-role-document = دستاویز
 a11y-role-note = نوٹ
 a11y-role-separator = الگ كرن وۄل
-
-## Values reported to accessibility clients.
-

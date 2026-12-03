@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Ôdewrzij nowo karta
     .description = Ôdewrzij nowo karta przeglōndarki.
+    .label = Ôdewrzij nowo karta
 jump-list-task-new-window =
-    .label = Ôdewrzij nowe ôkno
     .description = Ôdewrzij nowe ôkno przeglōndarki.
+    .label = Ôdewrzij nowe ôkno
 jump-list-task-new-private-window =
-    .label = Nowe prywatne ôkno
     .description = Ôdewrzij nowe ôkno w trybie prywatnego przeglōndanio.
+    .label = Nowe prywatne ôkno
 
 ## Header of the Jump List section with the most visited websites.
 

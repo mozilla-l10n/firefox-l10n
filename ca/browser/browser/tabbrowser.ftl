@@ -218,9 +218,9 @@ tabbrowser-manager-closed-tab-group =
     .tooltiptext = { $tabGroupName } — Tancat
 # .aria-description is read by screen readers after the tab group's name.
 tabbrowser-manager-current-window-tab-group-expanded =
+    .aria-description = { $tabGroupName } — Grup de pestanyes
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Finestra actual
-    .aria-description = { $tabGroupName } — Grup de pestanyes
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Finestra actual

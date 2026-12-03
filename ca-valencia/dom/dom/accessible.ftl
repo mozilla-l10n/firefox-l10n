@@ -68,6 +68,3 @@ a11y-role-highlight = ressalta
 a11y-role-details = detalls
 # The role description for the HTML summary element.
 a11y-role-summary = resum
-
-## Values reported to accessibility clients.
-

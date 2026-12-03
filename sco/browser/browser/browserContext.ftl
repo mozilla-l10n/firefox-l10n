@@ -30,8 +30,8 @@ toolbar-button-back-3 =
 # Used instead of main-context-menu-back-3 while the Go Back command has no
 # keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-back-without-shortcut =
-    .tooltiptext = Gang back ane page
     .aria-label = Gang back
+    .tooltiptext = Gang back ane page
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -67,8 +67,8 @@ toolbar-button-forward-3 =
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
-    .tooltiptext = Gang forrit ane page
     .aria-label = Forrit
+    .tooltiptext = Gang forrit ane page
 # Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
 # keyboard shortcut.
 navbar-tooltip-forward-without-shortcut =
@@ -121,9 +121,6 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = Reload
-
-## Account toolbar Button
-
 
 ## Save Page
 
@@ -280,9 +277,6 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = Yaise Saved Passwird
     .accesskey = i
-
-##
-
 main-context-menu-suggest-strong-password =
     .label = Propone Strang Passwird…
     .accesskey = S

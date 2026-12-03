@@ -8,14 +8,14 @@
 ## displayed as a tooltip.
 
 jump-list-task-new-tab =
-    .label = Aberi un'ischeda noa
     .description = Aberi un'ischeda noa de su navigadore.
+    .label = Aberi un'ischeda noa
 jump-list-task-new-window =
-    .label = Aberi una ventana noa
     .description = Aberi una ventana noa de su navigadore.
+    .label = Aberi una ventana noa
 jump-list-task-new-private-window =
-    .label = Ventana privada noa
     .description = Aberi una ventana noa in modalidade de navigatzione privada.
+    .label = Ventana privada noa
 
 ## Header of the Jump List section with the most visited websites.
 

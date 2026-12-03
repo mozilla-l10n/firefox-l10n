@@ -92,5 +92,3 @@ mini-window-panel-header = Επιλέξτε τι θέλετε να μεταφέ�
 mini-window-panel-part-of-page = Μέρος της σελίδας
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Ολόκληρη σελίδα
-mini-window-panel-move-selection = Μετακίνηση επιλογής
-mini-window-panel-move-full-tab = Μετακίνηση πλήρους καρτέλας

@@ -94,5 +94,3 @@ mini-window-panel-header = Escolha o que mover para uma Mini Janela
 mini-window-panel-part-of-page = Parte da página
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = Página inteira
-mini-window-panel-move-selection = Mover seleção
-mini-window-panel-move-full-tab = Mover separador inteiro

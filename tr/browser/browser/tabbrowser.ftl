@@ -226,9 +226,9 @@ tabbrowser-manager-closed-tab-group =
     .tooltiptext = { $tabGroupName } — Kapalı
 # .aria-description is read by screen readers after the tab group's name.
 tabbrowser-manager-current-window-tab-group-expanded =
+    .aria-description = { $tabGroupName } — Sekme grubu
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Geçerli pencere
-    .aria-description = { $tabGroupName } — Sekme grubu
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Geçerli pencere

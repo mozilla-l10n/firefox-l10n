@@ -21,6 +21,3 @@ a11y-landmark-search = kwàɁn
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 a11y-role-document = yêtz
-
-## Values reported to accessibility clients.
-

@@ -650,7 +650,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Obtenga protección integrada en su teléfono
 hnt-card-mobile-body = Descargue { -brand-product-name } para móviles y obtenga privacidad adicional dondequiera que vaya.
 hnt-card-mobile-primary-button2 = Obtener { -brand-product-name } para móviles
-hnt-card-mobile-primary-button = Obtener { -brand-product-name } para móviles.
 hnt-card-wallpaper-header = Elija un fondo de pantalla nuevo
 hnt-card-wallpaper-body = Haga que esta pantalla se sienta como en casa con un fondo que le encante.
 hnt-card-wallpaper-primary-button = Empezar a personalizar

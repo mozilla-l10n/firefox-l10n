@@ -34,9 +34,6 @@ animation-inspector-tooltip-fill = நிரப்பு: { $fill }
 #   $direction (String) - The CSS direction of the animation (e.g. alternate).
 animation-inspector-tooltip-direction = திசை: { $direction }
 
-##
-
-
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
 
@@ -65,7 +62,7 @@ animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }�
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
-animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }வி
+animation-inspector-timeline-seconds = { NUMBER($time, maximumFractionDigits: 1, minimumFractionDigits: 1, useGrouping: "false") }வி
 animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }மிவி
 
 ##

@@ -651,7 +651,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Ontvang ingebouwde bescherming op uw telefoon
 hnt-card-mobile-body = Download { -brand-product-name } voor mobiel voor extra privacy onderweg.
 hnt-card-mobile-primary-button2 = Download { -brand-product-name } voor mobiel
-hnt-card-mobile-primary-button = Download { -brand-product-name } voor mobiel.
 hnt-card-wallpaper-header = Kies een nieuwe achtergrond
 hnt-card-wallpaper-body = Laat dit scherm als thuis voelen met een achtergrond die u leuk vindt.
 hnt-card-wallpaper-primary-button = Beginnen met aanpassen

@@ -173,15 +173,6 @@ sidebar-bookmarks-context-menu-delete-separator2 =
     .label = Видалити
     .accesskey = В
 
-## Labels for sidebar open tabs context menu items
-
-
-## Labels for the open tabs panel options menu
-
-
-## Labels for the open tabs hover preview
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -322,17 +313,17 @@ sidebar-widget-hide-sidebar2 =
 # sidebar has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 sidebar-widget-expand-sidebar-without-shortcut =
+    .label = Бічні панелі
     .tooltiptext = Розгорнути бічну панель
-    .label = Бічні панелі
 sidebar-widget-collapse-sidebar-without-shortcut =
+    .label = Бічні панелі
     .tooltiptext = Згорнути бічну панель
-    .label = Бічні панелі
 sidebar-widget-show-sidebar-without-shortcut =
+    .label = Бічні панелі
     .tooltiptext = Показати бічну панель
-    .label = Бічні панелі
 sidebar-widget-hide-sidebar-without-shortcut =
-    .tooltiptext = Сховати бічну панель
     .label = Бічні панелі
+    .tooltiptext = Сховати бічну панель
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.
