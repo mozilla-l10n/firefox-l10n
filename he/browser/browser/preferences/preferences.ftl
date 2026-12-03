@@ -314,6 +314,15 @@ containers-delete-alert-ok-button = מחיקה
 # Shown after the message of the dialog shown before deleting a container, when
 # the container has browsing history.
 containers-delete-alert-history-kept = היסטוריית הגלישה ממגירה זו תישמר מחוץ למגירות אלא אם תיבחר האפשרות למחוק אותה
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] למחוק גם את היסטוריית הגלישה מהמגירה הזו (עמוד אחד)
+       *[other] למחוק גם את היסטוריית הגלישה מהמגירה הזו ({ $pageCount } עמודים)
+    }
 containers-remove-alert-title = האם להסיר מגירה זו?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

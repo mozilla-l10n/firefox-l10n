@@ -448,5 +448,6 @@ ai-smart-form-fill-finding-suggestions = Ehekahína ñemoñe’ẽ
 # only.
 ai-smart-form-fill-stop-finding-suggestions =
     .aria-label = Ejoko ñemoñe’ẽ jeheka
+ai-smart-form-fill-success-heading = Ñemoñe’ẽ myanyhẽhápe mbojuajupyre
 ai-smart-form-fill-try-again-button =
     .label = Eha’ã jey

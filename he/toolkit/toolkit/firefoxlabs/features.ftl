@@ -104,3 +104,4 @@ experimental-features-resource-monitor-description = הצגת השימוש המ�
 # Copy Clean Link
 experimental-features-copy-clean-link =
     .label = הגדרת ״העתקת קישור נקי״ כאפשרות ההעתקה ברירת המחדל
+experimental-features-copy-clean-link-description = ניקוי אוטומטי של עומס ורכיבי מעקב מהקישורים שלך בעת העתקתם, מה שהופך את תכונת העתקת הקישור הנקי לברירת המחדל.
