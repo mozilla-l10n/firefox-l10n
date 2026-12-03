@@ -30,6 +30,8 @@ a11y-role-term = begreb
 a11y-role-definition = definition
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = tekstfelt til søgning
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = datofelt
 a11y-role-alert = advarsel
 a11y-role-alert-dialog = advarselsdialogboks
 a11y-role-dialog = dialogboks
