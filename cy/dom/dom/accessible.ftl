@@ -41,6 +41,10 @@ a11y-landmark-region = ardal
 a11y-landmark-main = prif
 a11y-landmark-navigation = llywio
 a11y-landmark-search = chwilio
+# The role description for a section footer.
+a11y-role-section-footer = troedyn adran
+# The role description for a section header.
+a11y-role-section-header = troedyn pennyn
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
