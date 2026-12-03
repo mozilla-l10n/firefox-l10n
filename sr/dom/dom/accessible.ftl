@@ -38,6 +38,12 @@ a11y-role-timer = тајмер
 a11y-role-tooltip = објашњење
 a11y-role-separator = сепаратор
 a11y-role-tab-panel = површ са језичцима
+# The role description for the HTML mark element.
+a11y-role-highlight = истицање
+# The role description for the HTML details element.
+a11y-role-details = детаљи
+# The role description for the HTML summary element.
+a11y-role-summary = сажетак
 
 ## Values reported to accessibility clients.
 
