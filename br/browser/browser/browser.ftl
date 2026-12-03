@@ -706,6 +706,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Digeriñ Skeudenn-ouzh-skeudenn ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Serriñ Skeudenn-ouzh-skeudenn ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Digeriñ Skeudenn-ouzh-skeudenn
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Serriñ Skeudenn-ouzh-skeudenn
 picture-in-picture-panel-header = Skeudenn-ouzh-skeudenn
 picture-in-picture-panel-headline = N’eo ket erbedet ar mod Skeudenn-ouzh-skeudenn gant al lec’hienn-mañ.
 picture-in-picture-panel-body = Gallout a ra ar videoioù chom hep bezañ skrammet evel ma fell d’an diorroer⋅ez ma vez lakaet ar mod Skeudenn-ouzh-Skeudenn.
