@@ -39,3 +39,64 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = اتمام: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = زمان کلی مورد نیاز برای بارگذاری تمامی درخواست ها
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = کپی مقدار
+    .accesskey = C
+network-request-list-copy-url =
+    .label = کپی URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = کپی پارامترهای URL
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = کپی داده‌های { $method }
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = کپی به‌صورت cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = کپی به‌صورت cURL (ویندوز)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = کپی به‌صورت cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = کپی به‌صورت PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = کپی به‌صورت Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = کپی هدرهای درخواست
+    .accesskey = q
+network-request-list-copy-response-headers =
+    .label = کپی هدرهای پاسخ
+    .accesskey = s
+network-request-list-copy-response =
+    .label = کپی پاسخ
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = کپی تصویر به‌صورت Data URI
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = ذخیرهٔ پاسخ با نام…
+    .accesskey = v
+network-request-list-set-override =
+    .label = تنظیم جایگزینی شبکه (Network Override)
+    .accesskey = O
+network-request-list-remove-override =
+    .label = حذف جایگزینی شبکه (Network Override)
+    .accesskey = O
+network-request-list-use-as-fetch-in-console =
+    .label = استفاده به‌صورت Fetch در Console
+    .accesskey = F
