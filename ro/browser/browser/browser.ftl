@@ -252,6 +252,8 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Marchează pagina ({ $shortcut })
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Marchează pagina
 urlbar-split-view-button =
     .aria-label = Vizualizare divizată
     .tooltiptext = Vizualizare divizată
