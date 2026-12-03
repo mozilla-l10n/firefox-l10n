@@ -195,6 +195,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Cruthaich comharra-lìn dhan duilleag seo ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Deasaich an comharra-lìn seo
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Cruthaich comharra-lìn dhan duilleag seo
 urlbar-split-view-button =
     .aria-label = Sealladh sgoilte
     .tooltiptext = Sealladh sgoilte
