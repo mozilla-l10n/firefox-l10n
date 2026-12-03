@@ -49,6 +49,10 @@ a11y-role-timer = ٹائمر
 a11y-role-tooltip = ٹول کا ٹوٹکا
 a11y-role-separator = جداگار
 a11y-role-tab-panel = ٹیب پینل
+# The role description for the HTML mark element.
+a11y-role-highlight = نمایاں کریں
+# The role description for the HTML summary element.
+a11y-role-summary = خلاصہ
 
 ## Values reported to accessibility clients.
 
