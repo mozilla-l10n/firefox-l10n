@@ -19,8 +19,36 @@ a11y-landmark-search = yeny
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = Gin manonge iye HTML
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = purugram
+# The role description for a tab button.
+a11y-role-tab = dirica matidi
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = cik
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = lok kome
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = kacoc me yeny
+a11y-role-alert = ciko
+a11y-role-alert-dialog = lok me ciko
+a11y-role-dialog = lok
+a11y-role-article = coc
+a11y-role-document = dokumen
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = cal
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = wiye
+a11y-role-log = ket
+a11y-role-marquee = marquee
+a11y-role-math = cura
+a11y-role-note = ngec
+a11y-role-status = tye pa purugram
+a11y-role-timer = lapim cawa
+a11y-role-tooltip = ngec me gitic
+a11y-role-separator = gin mapoko
+a11y-role-tab-panel = dirica me dirica matino
 
 ## Values reported to accessibility clients.
 
