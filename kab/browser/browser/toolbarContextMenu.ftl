@@ -30,6 +30,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Ales tawaledyawt n waccaren imedlen
         }
     .accesskey = a
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Rmed accaren ubdiden
+    .accesskey = R
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Sens accaren ubdiden
+    .accesskey = S
+toolbar-context-customize-sidebar2 =
+    .label = Sagen afeggag adigan
+    .accesskey = S
 toolbar-context-turn-on-vertical-tabs =
     .label = Rmed accaren ubdiden
 toolbar-context-turn-off-vertical-tabs =
