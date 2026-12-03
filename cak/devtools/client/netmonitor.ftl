@@ -88,6 +88,40 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Tiwachib'ëx wachib'äl achi'el URI richin tzij
     .accesskey = w
+network-request-list-copy-all-as-har =
+    .label = Tiwachib'ëx Ronojel achi'el HAR
+    .accesskey = A
+network-request-list-save-all-as-har =
+    .label = Tiyak Ronojel Achi'el HAR
+    .accesskey = H
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Titaq chik
+    .accesskey = q
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Tinuk' chuqa' titaq chik el
+    .accesskey = T
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = Tiq'at URL
+    .accesskey = T
+network-request-list-unblock-url =
+    .label = Man tiq'at chik URL
+    .accesskey = M
+network-request-list-open-in-new-tab =
+    .label = Tijaq pa jun k'ak'a' ruwi'
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = Tijaq pa Chojmirisanel
+    .accesskey = C
+network-request-list-open-in-style-editor =
+    .label = Tijaq pa ri Kinuk'unel taq B'anikil
+    .accesskey = K
+network-request-list-start-performance-analysis =
+    .label = Titikirisäx runik'oxik rub'eyal nisamäj…
+    .accesskey = r
 network-request-list-use-as-fetch-in-console =
     .label = Tokisäx achi'el Fetch pa Temeb'äl
     .accesskey = F
