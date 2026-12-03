@@ -88,16 +88,45 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-evaluate-in-console =
     .label = 在控制台中求值
     .accesskey = v
+debugger-editor-show-inline-preview =
+    .label = 显示内联预览
+    .accesskey = p
+debugger-editor-hide-inline-preview =
+    .label = 隐藏内联预览
+    .accesskey = p
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = 复制源代码文本
+    .accesskey = y
 debugger-copy-source-uri =
     .label = 复制源代码地址
     .accesskey = s
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = 树状显示
+    .accesskey = r
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = 关闭标签页
+    .accesskey = c
+debugger-tab-close-others =
+    .label = 关闭其他标签页
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = 关闭右侧标签页
+    .accesskey = e
+debugger-tab-close-all =
+    .label = 关闭所有标签页
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = 美化源代码
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
