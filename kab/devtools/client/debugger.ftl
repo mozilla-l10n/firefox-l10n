@@ -68,6 +68,9 @@ debugger-add-log-point =
 debugger-edit-log-point =
     .label = Ẓreg aɣmis
     .accesskey = E
+debugger-remove-log-point =
+    .label = Kkes aɣmis
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -107,13 +110,25 @@ debugger-editor-continue-to-here =
 debugger-editor-evaluate-in-console =
     .label = Kemmel deg Kunsul
     .accesskey = K
+debugger-editor-show-inline-preview =
+    .label = Sken taskant deg yizirig
+    .accesskey = S
+debugger-editor-hide-inline-preview =
+    .label = Ffer taskant deg yizirig
+    .accesskey = F
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Nɣel aḍris aɣbalu
+    .accesskey = y
 debugger-copy-source-uri =
     .label = Nγel tansa URI n teγbalut
     .accesskey = u
+debugger-download-file =
+    .label = Sader afaylu
+    .accesskey = S
 
 ## Context menu of a source tab.
 
