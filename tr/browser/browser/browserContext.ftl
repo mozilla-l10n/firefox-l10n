@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Bir sayfa geriye ({ $shortcut })
 toolbar-button-back-3 =
     .label = Geri
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Bir sayfa geriye
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -381,6 +385,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Sayfa göndermek içi
 main-context-menu-use-saved-password =
     .label = Kayıtlı parolayı kullan
     .accesskey = u
+
+##
+
 main-context-menu-use-relay-mask =
     .label = { -relay-brand-short-name } e-posta maskesini kullan
     .accesskey = E
