@@ -1116,6 +1116,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Titz'ajb'äx
     .tooltiptext = Titz'ajb'äx re ruxaq re'… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Titz'ajb'äx
+    .tooltiptext = Titz'ajb'äx re ruxaq re'…
 navbar-home =
     .label = Tikirib'äl
     .tooltiptext = { -brand-short-name } Rutikirib'al Ruxaq
