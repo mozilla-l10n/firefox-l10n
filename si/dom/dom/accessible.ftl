@@ -27,6 +27,10 @@ a11y-role-application = යෙදුම
 a11y-role-tab = පටිත්ත
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = පදය
+a11y-role-alert = ඇඟවීම
+a11y-role-alert-dialog = ඇඟවීමේ කවුළුව
+a11y-role-article = ලිපිය
+a11y-role-document = ලේඛනය
 
 ## Values reported to accessibility clients.
 
