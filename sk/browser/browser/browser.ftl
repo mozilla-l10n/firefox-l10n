@@ -1506,6 +1506,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Tlačiť
     .tooltiptext = Umožní vytlačiť túto stránku… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Tlačiť
+    .tooltiptext = Umožní vytlačiť túto stránku…
 navbar-home =
     .label = Domov
     .tooltiptext = Úvodná stránka prehliadača { -brand-short-name }
