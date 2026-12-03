@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Pavilkt uz leju, lai redzētu vēsturi
            *[other] Jāveic labais klikšķis vai jāpavelk uz leju, lai redzētu vēsturi
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Ievietot iezīmēto starpliktuvē
+    .accesskey = k
 
 ## Back
 

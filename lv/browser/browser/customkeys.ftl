@@ -61,6 +61,11 @@ customkeys-edit-find-previous = Atrast iepriekšējo
 customkeys-edit-find-selection = Izmantot atlasi meklēšanai
 customkeys-tools-screenshot = Uzņemiet ekrānuzņēmumu
 customkeys-tools-lock-windows = Aizslēgt privātos logus
+customkeys-category-split-view =
+    .heading = Dalītais skats
+customkeys-split-view-add-split-view = Pievienot dalīto skatu
+# Separate is a verb
+customkeys-split-view-separate-split-view = Atsevišķs dalītais skats
 customkeys-category-navigation-2 =
     .heading = Navigācija
 customkeys-caution-message = Šī funkcija ir eksperimentāla un var nedarboties, kā paredzēts.

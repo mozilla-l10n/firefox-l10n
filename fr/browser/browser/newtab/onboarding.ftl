@@ -583,20 +583,20 @@ onboarding-refresh-ai-killswitch-use-tooltip =
     .title = Traductions intégrées, aide à l’organisation des onglets, etc.
 onboarding-refresh-ai-killswitch-use-description =
     .aria-description = Traductions intégrées, aide à l’organisation des onglets, etc.
-onboarding-refresh-ai-killswitch-block-label = Bloquer { -brand-short-name } fonctionnalités d’IA
-onboarding-refresh-ai-killswitch-block-body = Masque les fonctionnalités de l’IA et les popups qui les font connaître.
+onboarding-refresh-ai-killswitch-block-label = Désactiver les fonctionnalités IA de { -brand-short-name }
+onboarding-refresh-ai-killswitch-block-body = Masque les fonctionnalités IA et les popups qui en font la promotion.
 onboarding-refresh-ai-killswitch-block-tooltip =
-    .title = Masque les fonctionnalités de l’IA et les popups qui les font connaître.
+    .title = Masque les fonctionnalités IA et les popups qui en font la promotion.
 onboarding-refresh-ai-killswitch-block-description =
-    .aria-description = Masque les fonctionnalités de l’IA et les popups qui les font connaître.
-onboarding-refresh-ai-killswitch-block-notice = Les contrôles de l’IA n’affectent pas les résultats de recherche Google ni les fonctionnalités d’IA sur les sites que vous visitez.
+    .aria-description = Masque les fonctionnalités IA et les popups qui en font la promotion.
+onboarding-refresh-ai-killswitch-block-notice = Les paramètres d’IA n’ont aucun effet sur les résultats de recherche Google ni sur les fonctionnalités IA des sites que vous consultez.
 onboarding-refresh-ai-killswitch-block-notice-link = Obtenir plus de détails
 onboarding-refresh-primary-button-save-start = Enregistrer et commencer la navigation
 
 ## Model choice screen
 
-onboarding-refresh-model-choice-title = Choisissez un modèle pour propulser l’IA dans votre barre latérale
-onboarding-refresh-dont-use-model-choice = Ne pas utiliser l’IA dans la barre latérale de { -brand-short-name }
+onboarding-refresh-model-choice-title = Choisissez le modèle d’IA à utiliser dans votre panneau latéral
+onboarding-refresh-dont-use-model-choice = Ne pas utiliser l’IA dans le panneau latéral de { -brand-short-name }
 
 ## Smart window switcher callout
 

@@ -232,6 +232,9 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Ieteicamais priekšiestatījums profilēšanai { -brand-shorter-name }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = Priekšiestatījums { -brand-shorter-name } veiktspējas izpētei novērtēšanas rīkos, piemēram, Speedometer, ar zemu papildu patēriņu.
+profiler-popup-presets-benchmark-label =
+    .label = Novērtēšana
 profiler-popup-presets-graphics-description = Priekšiestatījums grafikas kļūdu izmeklēšanai { -brand-shorter-name }.
 profiler-popup-presets-graphics-label =
     .label = Grafika
@@ -324,6 +327,9 @@ appmenu-help-switch-device =
 # Menu header for combination of "Help" menu and report broken site
 appmenu-help-and-report-header =
     .title = Palīdzība un ziņojumi
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = Palīdzība
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

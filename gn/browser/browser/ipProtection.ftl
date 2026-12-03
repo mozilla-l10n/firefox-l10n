@@ -234,6 +234,9 @@ ipprotection-open-button = Embojuruja { -brand-product-name }
 ipprotection-come-back-title = Ejevy eiporu hag̃ua VPN jehe’apype
 ipprotection-connection-status-generic-error-title-1 = Ndaikatúi eike VPN-pe
     .aria-label = Ndaikatúi eike VPN-pe
+ipprotection-connection-status-try-again-button = Eha’ã jey
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn = Eku’ejey VPN-ỹ rehe
 
 ## IP Protection bandwidth callouts
 

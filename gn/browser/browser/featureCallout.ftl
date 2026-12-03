@@ -194,6 +194,16 @@ tab-groups-2026-onboarding-callout-subtitle = Embyaty ne rendayke tembiaporã t�
 # callout UI. "Start a group" means "create a new tab group."
 tab-groups-2026-onboarding-cta-button = Emoheñói aty
 
+## Closed-browser web notifications callout
+## Shown after the browser starts delivering notifications from sites the
+## user has allowed, even while the browser is closed.
+
+closed-browser-notifications-callout-title = Og̃uahẽta ñanduti momarandu’i { -brand-short-name } mbotypyre ndive
+# Opens the notification settings.
+closed-browser-notifications-callout-manage-button = Ñangareko
+# Stops notifications from being delivered while the browser is closed.
+closed-browser-notifications-callout-turn-off-button = Eipe’aite
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Ehechauka tendayke reratee tenda yképe

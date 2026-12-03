@@ -251,7 +251,7 @@ ask-on-close-multiple-tabs =
     .label = Me demander avant de fermer plusieurs onglets
     .accesskey = M
 ask-on-close-multiple-tabs-pbmode =
-    .label = Demander avant la fermeture de plusieurs onglets dans une fenêtre de navigation privée
+    .label = Demander confirmation avant de fermer plusieurs onglets dans les fenêtres de navigation privée
     .accesskey = D
 # This string is used for the confirm before quitting preference.
 # Variables:
@@ -301,7 +301,7 @@ containers-disable-alert-cancel-button = Garder activé
 # Title of the confirmation dialog shown before deleting a container.
 # Variables:
 #   $name (string) - Name of the container being deleted.
-containers-delete-alert-title = Supprimer { $name } conteneur ?
+containers-delete-alert-title = Supprimer le conteneur { $name } ?
 # Variables:
 #   $tabCount (number) - Number of tabs open in the container that will be closed.
 containers-delete-alert-msg-with-tabs =
