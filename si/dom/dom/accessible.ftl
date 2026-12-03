@@ -31,6 +31,21 @@ a11y-role-alert = ඇඟවීම
 a11y-role-alert-dialog = ඇඟවීමේ කවුළුව
 a11y-role-article = ලිපිය
 a11y-role-document = ලේඛනය
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = ශ්‍රීර්ෂය
+a11y-role-log = සටහන
+a11y-role-math = ගණිතය
+a11y-role-note = සටහන
+a11y-role-status = යෙදුමේ තත්‍වය
+a11y-role-timer = මුහුර්තකය
+a11y-role-separator = වෙන්කරුව
+a11y-role-tab-panel = පටිති මඬල
+# The role description for the HTML mark element.
+a11y-role-highlight = උද්දීපනය
+# The role description for the HTML details element.
+a11y-role-details = විස්තර
+# The role description for the HTML summary element.
+a11y-role-summary = සාරාංශය
 
 ## Values reported to accessibility clients.
 
