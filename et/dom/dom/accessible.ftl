@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Hüppa
+a11y-action-press = Vajuta
+a11y-action-check = Linnuke
+a11y-action-uncheck = Eemalda linnuke
+a11y-action-select = Vali
+a11y-action-open = Ava
+a11y-action-close = Sulge
+a11y-action-switch = Vaheta
+a11y-action-click = Klõpsa
+a11y-action-collapse = Ahenda
+a11y-action-expand = Laienda
+a11y-action-activate = Aktiveeri
+a11y-action-cycle = Ringle
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
@@ -17,6 +30,14 @@ a11y-action-click-ancestor = Klõpsa ülemal objektil
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = bänner
+a11y-landmark-complementary = täiendav sisu
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] sisu
+       *[other] sisu teave
+    }
+a11y-landmark-region = ala
 a11y-landmark-main = põhisisu
 a11y-landmark-navigation = navigatsioon
 a11y-landmark-search = otsing
@@ -35,6 +56,8 @@ a11y-role-term = termin
 a11y-role-definition = definitsioon
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = teksti otsimise väli
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = kuupäeva väli
 a11y-role-alert = hoiatus
 a11y-role-alert-dialog = hoiatuse dialoog
 a11y-role-dialog = dialoog
