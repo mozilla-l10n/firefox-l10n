@@ -68,6 +68,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Lok i bao coc
+    .accesskey = L
 debugger-editor-jump-to-generated-location =
     .label = Pye i kabedo me kiyubo
     .accesskey = m
