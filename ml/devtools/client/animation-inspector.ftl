@@ -20,6 +20,9 @@ animation-inspector-no-animation =
 #   $duration (String) - The duration of the animation.
 animation-inspector-tooltip-duration = ദൈര്‍ഘ്യം: { $duration }
 # Variables:
+#   $delay (String) - The delay of the animation.
+animation-inspector-tooltip-delay = താമസം: { $delay }
+# Variables:
 #   $rate (Number) - The playback rate of the animation (e.g. 2).
 animation-inspector-tooltip-playback-rate = പ്ലേബാക്ക് നിരക്ക്: { $rate }
 # Variables:
@@ -55,6 +58,9 @@ animation-inspector-script-animation-unnamed = സ്ക്രിപ്റ്റ
 
 ##
 
+# Displayed instead of a duration or a number of repeats when the value is
+# infinite.
+animation-inspector-infinity = ∞
 # Duration in seconds, displayed in the tooltip of an animation.
 # Variables:
 #   $time (Number) - The duration in seconds (e.g. 1.5).
