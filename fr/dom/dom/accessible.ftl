@@ -29,6 +29,13 @@ a11y-role-tab = tabulation
 a11y-role-term = terme
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = définition
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = champ de recherche
+a11y-role-alert = alerte
+a11y-role-alert-dialog = fenêtre d’alerte
+a11y-role-dialog = dialogue
+a11y-role-article = article
+a11y-role-document = document
 # The role description for the HTML details element.
 a11y-role-details = détails
 # The role description for the HTML summary element.
