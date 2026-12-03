@@ -44,13 +44,13 @@ network-menu-summary-tooltip-finish =
 ## Copy Value opens a submenu of the Copy items.
 
 network-request-list-copy-value =
-    .label = Copiar le valor
+    .label = Copiar valor
     .accesskey = C
 network-request-list-copy-url =
-    .label = Copiar le URL
+    .label = Copiar URL
     .accesskey = U
 network-request-list-copy-url-params =
-    .label = Copiar le parametros del URL
+    .label = Copiar parametros del URL
     .accesskey = P
 # Variables:
 #   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
@@ -74,13 +74,13 @@ network-request-list-copy-as-powershell =
     .label = Copiar como PowerShell
     .accesskey = S
 network-request-list-copy-as-fetch =
-    .label = Copiar como recuperation
-    .accesskey = R
+    .label = Copiar como Fetch
+    .accesskey = F
 network-request-list-copy-response =
-    .label = Copiar le responsa
+    .label = Copiar responsa
     .accesskey = R
 network-request-list-copy-image-as-data-uri =
-    .label = Copiar le imagine como URI de datos
+    .label = Copiar imagine como URI de datos
     .accesskey = I
 network-request-list-copy-all-as-har =
     .label = Copiar toto como HAR
@@ -92,7 +92,7 @@ network-request-list-save-all-as-har =
     .label = Salvar toto como HAR
     .accesskey = H
 network-request-list-save-response-as =
-    .label = Salvar le responsa como
+    .label = Salvar responsa como
     .accesskey = v
 # Resends the request immediately.
 network-request-list-resend =
