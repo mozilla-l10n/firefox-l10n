@@ -7,12 +7,28 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = 跳至
+a11y-action-press = 按下
+a11y-action-check = 勾選
+a11y-action-uncheck = 不勾選
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = 點擊上游元素
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = 橫幅
+a11y-landmark-complementary = 補充
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] 內容
+       *[other] 內容資訊
+    }
+a11y-landmark-region = 區域
 a11y-landmark-main = 主要
 a11y-landmark-navigation = 導覽
 a11y-landmark-search = 搜尋
@@ -31,11 +47,37 @@ a11y-role-term = 詞彙
 a11y-role-definition = 定義
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = 搜尋欄位
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = 日期欄位
 a11y-role-alert = 警告
 a11y-role-alert-dialog = 警告對話框
 a11y-role-dialog = 對話框
 a11y-role-article = 文章
 a11y-role-document = 文件
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = 圖形
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = 標題
+a11y-role-log = 記錄
+a11y-role-marquee = 跑馬燈
+a11y-role-math = 數學公式
+a11y-role-note = 附註
+a11y-role-status = 應用程式狀態
+a11y-role-timer = 計時器
+a11y-role-tooltip = 提示
+a11y-role-separator = 分隔線
+a11y-role-tab-panel = 分頁區塊
+# The role description for the HTML mark element.
+a11y-role-highlight = 強調
+# The role description for the HTML details element.
+a11y-role-details = 詳細資訊
+# The role description for the HTML summary element.
+a11y-role-summary = 摘要
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% 紅 { $green }% 綠 { $blue }% 藍
