@@ -13,6 +13,13 @@ a11y-action-check = Kontrol Bike
 a11y-action-uncheck = Azad
 a11y-action-select = Hilbijêre
 a11y-action-open = Veke
+a11y-action-close = Girtin
+a11y-action-switch = Gav Bike
+a11y-action-click = Bitikîne
+a11y-action-collapse = Hilweşîne
+a11y-action-expand = Mezin Bike
+a11y-action-activate = Çalak Bike
+a11y-action-cycle = Zivirîn
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
