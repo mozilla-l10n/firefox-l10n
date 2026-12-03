@@ -1337,6 +1337,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Konservi paĝon
+    .tooltiptext = Konservi tiun ĉi paĝon
+toolbar-button-open-file-without-shortcut =
+    .label = Malfermi dosieron
+    .tooltiptext = Malfermi dosieron
+toolbar-button-new-private-window-without-shortcut =
+    .label = Nova privata fenestro
+    .tooltiptext = Malfermi novan privatan retuman fenestron
+toolbar-button-history-without-shortcut =
+    .label = Historio
+    .tooltiptext = Montri vian historion
+toolbar-button-find-without-shortcut =
+    .label = Serĉi
+    .tooltiptext = Serĉi en tiu ĉi paĝo
+toolbar-button-developer-without-shortcut =
+    .label = Programisto
+    .tooltiptext = Malfermi la ilojn por Teksaĵaj programistoj
+toolbar-button-zoom-out-without-shortcut =
+    .label = Malpligrandigi
+    .tooltiptext = Malpligrandigi
+toolbar-button-zoom-reset-without-shortcut-tooltip = Ŝanĝi grandon
+toolbar-button-zoom-in-without-shortcut =
+    .label = Grandigi
+    .tooltiptext = Grandigi
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
@@ -1488,6 +1513,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Presi
     .tooltiptext = Presi tiun ĉi paĝon… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Presi
+    .tooltiptext = Presi tiun ĉi paĝon…
 navbar-home =
     .label = Eka paĝo
     .tooltiptext = Eka paĝo de { -brand-short-name }
