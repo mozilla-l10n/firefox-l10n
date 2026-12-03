@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Titzolïx jun ruxaq ({ $shortcut })
 toolbar-button-back-3 =
     .label = Chi rij
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Titzolïx jun ruxaq
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -325,6 +329,9 @@ main-context-menu-send-to-device-2 =
 main-context-menu-use-saved-password =
     .label = Tokisäx Yakon Ewan Tzij
     .accesskey = z
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Tokisäx Ruk'oj rutaqoya'l { -relay-brand-short-name }
     .accesskey = t
