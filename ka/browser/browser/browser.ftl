@@ -1091,6 +1091,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = გაიხსნას ეკრანი-ეკრანში ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = დაიხუროს ეკრანი-ეკრანში ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = გაიხსნას ეკრანი-ეკრანში
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = დაიხუროს ეკრანი-ეკრანში
 picture-in-picture-panel-header = ეკრანი-ეკრანში
 picture-in-picture-panel-headline = ამ ვებსაიტს არასასურველად მიაჩნია ეკრანი-ეკრანში
 picture-in-picture-panel-body = ვიდეო შეიძლება არ გამოჩნდეს ისე, როგორც დეველოპერმა განიზრახა, სანამ Picture-in-Picture ჩართულია.
