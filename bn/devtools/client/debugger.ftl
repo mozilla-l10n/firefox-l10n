@@ -116,6 +116,12 @@ debugger-editor-continue-to-here =
 debugger-editor-evaluate-in-console =
     .label = কনসোলে নির্ণয় করুন
     .accesskey = v
+debugger-editor-show-inline-preview =
+    .label = ইনলাইন পূর্বরূপ দেখান
+    .accesskey = p
+debugger-editor-hide-inline-preview =
+    .label = ইনলাইন পূর্বরূপ লুকান
+    .accesskey = p
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
