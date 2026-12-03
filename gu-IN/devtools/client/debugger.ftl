@@ -107,12 +107,32 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = URI સ્રોત નકલ કરો
     .accesskey = s
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = ટ્રી માં જણાવો
+    .accesskey = r
 debugger-download-file =
     .label = ફાઈલ ડાઉનલોડ
     .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = ટૅબ બંધ કરો
+    .accesskey = c
+debugger-tab-close-others =
+    .label = અન્ય ટૅબ્સ બંધ કરો
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = જમણી ટૅબ્સ બંધ કરો
+    .accesskey = e
+debugger-tab-close-all =
+    .label = બધી ટૅબ્સ બંધ કરો
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = આકર્ષક પ્રિન્ટ સોર્સ
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
