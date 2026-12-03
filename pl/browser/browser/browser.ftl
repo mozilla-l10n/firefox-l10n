@@ -1346,6 +1346,25 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = Nowe okno prywatne
+    .tooltiptext = Otwórz nowe okno w trybie prywatnym
+toolbar-button-history-without-shortcut =
+    .label = Historia
+    .tooltiptext = Wyświetl historię
+toolbar-button-find-without-shortcut =
+    .label = Znajdź
+    .tooltiptext = Znajdź na tej stronie
+toolbar-button-developer-without-shortcut =
+    .label = Narzędzia
+    .tooltiptext = Otwórz narzędzia dla twórców witryn
+toolbar-button-zoom-out-without-shortcut =
+    .label = Pomniejsz
+    .tooltiptext = Pomniejsz
+toolbar-button-zoom-reset-without-shortcut-tooltip = Przywróć oryginalny rozmiar
+toolbar-button-zoom-in-without-shortcut =
+    .label = Powiększ
+    .tooltiptext = Powiększ
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
