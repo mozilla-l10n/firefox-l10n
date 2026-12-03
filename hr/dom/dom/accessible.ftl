@@ -7,12 +7,33 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Preskoči
+a11y-action-press = Pritisni
+a11y-action-check = Označi
+a11y-action-uncheck = Odznači
+a11y-action-select = Odaberi
+a11y-action-open = Otvori
+a11y-action-close = Zatvori
+a11y-action-switch = Prebaci
+a11y-action-click = Klik
+a11y-action-collapse = Sklopi
+a11y-action-expand = Rasklopi
+a11y-action-activate = Uključi
+a11y-action-cycle = Period
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] sadržaj
+       *[other] informacije o sadržaju
+    }
+a11y-landmark-region = regija
+a11y-landmark-main = glavni
+a11y-landmark-navigation = navigacija
 a11y-landmark-search = traži
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
@@ -27,6 +48,10 @@ a11y-role-tab = kartica
 a11y-role-term = pojam
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definicija
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = tekstualno polje za pretraživanje
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = polje datuma
 a11y-role-alert = upozorenje
 a11y-role-alert-dialog = dijalog upozorenja
 a11y-role-dialog = dijalog
@@ -45,6 +70,12 @@ a11y-role-timer = tajmer
 a11y-role-tooltip = tooltip
 a11y-role-separator = linija razgraničenja
 a11y-role-tab-panel = ploča kartica
+# The role description for the HTML mark element.
+a11y-role-highlight = isticanje
+# The role description for the HTML details element.
+a11y-role-details = detalji
+# The role description for the HTML summary element.
+a11y-role-summary = sažetak
 
 ## Values reported to accessibility clients.
 
