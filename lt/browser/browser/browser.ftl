@@ -572,6 +572,11 @@ reader-view-close-button =
 
 picture-in-picture-urlbar-button-open =
     .tooltiptext = Atidaryti funkciją „vaizdas vaizde“ ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Atidaryti funkciją „vaizdas vaizde“
 picture-in-picture-panel-header = Vaizdas vaizde
 picture-in-picture-enable-toggle =
     .label = Vis tiek įjungti
