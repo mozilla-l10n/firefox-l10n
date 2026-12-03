@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Bocnicu pśiměriś
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Rejtarik na { $deviceName } zacyniś
+    .accesskey = R
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Rejtarik na { $deviceName } zacyniś
 sidebar-context-menu-remove-extension2 =
