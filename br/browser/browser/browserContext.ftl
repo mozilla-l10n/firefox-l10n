@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Mont d’ar bajennad kent ({ $shortcut })
 toolbar-button-back-3 =
     .label = Kent
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Mont d’ar bajennad kent
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -339,6 +343,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = Implijout ar ger-tremen enrollet
     .accesskey = g
+
+##
+
 main-context-menu-use-relay-mask =
     .label = Implijout aliazoù chomlec'h postel { -relay-brand-short-name }
     .accesskey = I
