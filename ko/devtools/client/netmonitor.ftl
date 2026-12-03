@@ -38,3 +38,31 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = 끝: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = 모든 요청을 읽어들이는 데 걸린 시간
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-as-fetch =
+    .label = Fetch로 복사
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = 요청 헤더 복사
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = 응답 헤더 복사
+    .accesskey = n
+network-request-list-copy-response =
+    .label = 응답 복사
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = 이미지를 Data URI로 바꿔 복사
+    .accesskey = I
+network-request-list-set-override =
+    .label = 네트워크 재정의 설정
+    .accesskey = O
+network-request-list-remove-override =
+    .label = 네트워크 재정의 제거
+    .accesskey = m
+network-request-list-use-as-fetch-in-console =
+    .label = 콘솔에서 Fetch로 사용
+    .accesskey = F
