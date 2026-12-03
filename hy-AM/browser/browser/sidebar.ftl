@@ -68,6 +68,27 @@ sidebar-context-menu-manage-extension =
     .label = Կառավարել ընդլայնումը
 sidebar-context-menu-report-extension =
     .label = Զեկուցել ընդլայնման մասին
+sidebar-context-menu-open-in-tab2 =
+    .label = Բացել նոր ներդիրում
+    .accesskey = Բ
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Բացել նոր պարունակ ներդիրում
+    .accesskey = Բ
+sidebar-context-menu-open-in-window2 =
+    .label = Բացել նոր պատուհանում
+    .accesskey = Բ
+sidebar-context-menu-open-in-private-window2 =
+    .label = Բացել նոր գաղտնի պատուհանում
+    .accesskey = Գ
+sidebar-context-menu-forget-site2 =
+    .label = Մաքրել բոլոր տվյալները վեբ կայքի համար…
+    .accesskey = Մ
+sidebar-context-menu-bookmark-tab2 =
+    .label = Էջանշել ներդիրը…
+    .accesskey = Է
+sidebar-context-menu-copy-link2 =
+    .label = Պատճենել հղումը
+    .accesskey = Պ
 sidebar-context-menu-open-in-tab =
     .label = Բացել նոր ներդիրում
 sidebar-context-menu-open-in-container-tab =
@@ -90,6 +111,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Հարմարեցնել կողագոտին
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Փակել ներդիրը { $deviceName }-ում
+    .accesskey = Փ
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Փակել ներդիրը { $deviceName }-ում
 sidebar-context-menu-remove-extension2 =
@@ -105,6 +131,27 @@ sidebar-history-context-menu-bookmark-page =
     .label = Էջանշել էջը…
 sidebar-history-context-menu-delete-pages =
     .label = Ջնջել էջերը պատմությունից
+sidebar-history-context-menu-delete-page-3 =
+    .label = Ջնջել էջը պատմությունից
+    .accesskey = Ջ
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Էջանշել էջը…
+    .accesskey = Է
+sidebar-history-context-menu-delete-pages2 =
+    .label = Ջնջել էջերը պատմությունից
+    .accesskey = Ջ
+
+## Labels for sidebar bookmarks context menu items
+
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
