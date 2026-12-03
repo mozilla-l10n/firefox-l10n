@@ -24,6 +24,17 @@ animation-inspector-tooltip-playback-rate = ప్లేబ్యాక్ ర�
 #   $count (Number|String) - The number of times the animation is set to
 #   repeat, or animation-inspector-infinity.
 animation-inspector-tooltip-iteration-count = పునరావృతాలు: { $count }
+# The easing that applies to a whole iteration of the animation, as opposed to
+# the easing that applies between keyframes.
+# Variables:
+#   $easing (String) - A CSS easing function (e.g. steps(2)).
+animation-inspector-tooltip-overall-easing = మొత్తం సులభమైంది: { $easing }
+# Variables:
+#   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
+animation-inspector-tooltip-fill = పూరించు: { $fill }
+# Variables:
+#   $direction (String) - The CSS direction of the animation (e.g. alternate).
+animation-inspector-tooltip-direction = దిశ: { $direction }
 
 ##
 
@@ -43,11 +54,16 @@ animation-inspector-some-properties-on-compositor = కొన్ని యాన
 
 ##
 
+# Duration in seconds, displayed in the tooltip of an animation.
+# Variables:
+#   $time (Number) - The duration in seconds (e.g. 1.5).
+animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }క్ష
 
 ## Labels displayed next to each graduation of the timeline.
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
+animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }క్ష
 
 ##
 
