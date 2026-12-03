@@ -34,10 +34,25 @@ sidebar-history-clear =
 sidebar-search-results-header =
     .heading = { $query } എന്നതിനായുള്ള തിരയൽഫലങ്ങൾ
 
+## Labels for sidebar customize panel
+
+
 ## Labels for sidebar context menu items
 
 sidebar-context-menu-manage-extension =
     .label = വിപുലീകരണങ്ങളെ കൈകാര്യം ചെയ്യുക
+sidebar-context-menu-open-in-window2 =
+    .label = പുതിയ ജാലകത്തില്‍ തുറക്കുക
+    .accesskey = പ
+sidebar-context-menu-open-in-private-window2 =
+    .label = പുതിയ സ്വകാര്യ ജാലകത്തില്‍ തുറക്കുക
+    .accesskey = സ
+sidebar-context-menu-bookmark-tab2 =
+    .label = ടാബു് കുറിച്ചിടുക
+    .accesskey = ക
+sidebar-context-menu-copy-link2 =
+    .label = കണ്ണി പകൎത്തുക
+    .accesskey = ക
 sidebar-context-menu-open-in-window =
     .label = പുതിയ ജാലകത്തില്‍ തുറക്കുക
 sidebar-context-menu-open-in-private-window =
@@ -48,8 +63,28 @@ sidebar-context-menu-copy-link =
     .label = കണ്ണി പകൎത്തുക
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = { $deviceName }-ൽ ടാബു് അടയ്ക്കുക
+    .accesskey = ൽ
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName }-ൽ ടാബു് അടയ്ക്കുക
+
+## Labels for sidebar history context menu items
+
+
+## Labels for sidebar bookmarks context menu items
+
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -85,6 +120,12 @@ sidebar-menu-open-bookmarks-tooltip = അടയാളക്കുറിപ്പ
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = അടയാളക്കുറിപ്പുകളെ അടയ്ക്കുക ({ $shortcut })
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -97,6 +138,9 @@ sidebar-menu-cpm-header =
     .heading = ഒളിവാക്കുകൾ
 sidebar-panel-header-close-button =
     .tooltiptext = അടയ്ക്കുക
+
+## Labels for sidebar bookmarks panel folder names.
+
 
 ## Titles for sidebar menu panels.
 
