@@ -41,6 +41,10 @@ a11y-landmark-region = terület
 a11y-landmark-main = elsődleges
 a11y-landmark-navigation = navigáció
 a11y-landmark-search = keresés
+# The role description for a section footer.
+a11y-role-section-footer = szakasz lábléce
+# The role description for a section header.
+a11y-role-section-header = szakasz fejléce
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
