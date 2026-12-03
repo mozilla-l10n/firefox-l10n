@@ -39,3 +39,58 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Foltôgje: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Totaal nedige tiid foar it laden fan alle oanfragen
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Wearde kopiearje
+    .accesskey = k
+network-request-list-copy-url =
+    .label = URL kopiearje
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL-parameters kopiearje
+    .accesskey = a
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method } gegevens kopiearje
+    .accesskey = g
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Kopiearje as cURL
+    .accesskey = K
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Kopiearje as cURL (Windows)
+    .accesskey = K
+network-request-list-copy-as-curl-posix =
+    .label = Kopiearje as cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = As PowerShell kopiearje
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = As fetch kopiearje
+    .accesskey = f
+network-request-list-copy-request-headers =
+    .label = Oanfraachheaders kopiearje
+    .accesskey = a
+network-request-list-copy-response-headers =
+    .label = Antwurdheaders kopiearje
+    .accesskey = w
+network-request-list-copy-response =
+    .label = Antwurd kopiearje
+    .accesskey = r
+network-request-list-copy-image-as-data-uri =
+    .label = Ofbylding as gegevens-URI kopiearje
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = Antwurd bewarje as
+    .accesskey = s
+network-request-list-set-override =
+    .label = Netwurkoerskriuwing ynstelle
+    .accesskey = o
