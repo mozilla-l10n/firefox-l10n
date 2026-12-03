@@ -6,11 +6,19 @@
 ### These strings are used in the Animation Inspector, a panel accessible in
 ### the Inspector sidebar.
 
+# Displayed in the panel when there are no animations to display (e.g. when the
+# selected node is not an element, or is not animated).
+animation-inspector-no-animation =
+    Geen animaties voor het huidige element gevonden.
+    Kies een ander element van de pagina.
 
 ## Lines of the tooltip displayed when hovering over an animation in the
 ## timeline. Durations are formatted with animation-inspector-time-seconds
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
+# Variables:
+#   $duration (String) - The duration of the animation.
+animation-inspector-tooltip-duration = Duur: { $duration }
 # Variables:
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = Vertraging: { $delay }
@@ -61,6 +69,10 @@ animation-inspector-some-properties-on-compositor = Sommige animatie-eigenschapp
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
+animation-inspector-css-animation-name = { $name } – CSS-animatie
+animation-inspector-css-transition-name = { $name } – CSS-overgang
+animation-inspector-script-animation-name = { $name } – Scriptanimatie
+animation-inspector-script-animation-unnamed = Scriptanimatie
 
 ##
 
