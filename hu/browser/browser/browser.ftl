@@ -1337,6 +1337,9 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = Új privát ablak
+    .tooltiptext = Új privát ablak megnyitása
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
@@ -1488,6 +1491,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Nyomtatás
     .tooltiptext = Oldal kinyomtatása… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Nyomtatás
+    .tooltiptext = Oldal kinyomtatása…
 navbar-home =
     .label = Kezdőlap
     .tooltiptext = { -brand-short-name } kezdőoldal
