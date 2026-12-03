@@ -74,6 +74,12 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Onemogoči prekinitvene točke v vrstici
     .accesskey = i
+debugger-editor-ignore-line =
+    .label = Prezri vrstico
+    .accesskey = z
+debugger-editor-unignore-line =
+    .label = Ne prezri vrstice
+    .accesskey = N
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,6 +88,15 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-ignore-lines =
+    .label = Prezri vrstice
+    .accesskey = z
+debugger-editor-unignore-lines =
+    .label = Ne prezri vrstic
+    .accesskey = N
+debugger-editor-add-watch-expression =
+    .label = Dodaj izraz za spremljanje
+    .accesskey = i
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
