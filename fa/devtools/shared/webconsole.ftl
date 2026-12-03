@@ -23,7 +23,7 @@ browserconsole-parent-process-title = کنسول مرورگر پردازش وا�
 
 ##
 
-webconsole-console-api-disabled = API ثبت گزارش کنسول وب (console.log، console.info، console.warn، console.error) را یک کدنوشته در این صفحه غیرفعال کرده است.
+webconsole-console-api-disabled = API ثبت گزارش کنسول وب (console.log، console.info، console.warn، console.error) را یک کدنوشته در این صفحه ازکار افتاده است.
 # Indicator displayed before the URL of a request made with XMLHttpRequest.
 webconsole-xhr-indicator = XHR
 # Link displayed after some messages (e.g. security related messages), pointing
@@ -51,12 +51,18 @@ webconsole-time-end = { $name }: { $duration } میلی‌ثانیه - تایم�
 ## Variables:
 ##   $name (String) - Name of the timer or counter.
 
+# Displayed when console.clear() removes the previous messages.
+webconsole-console-cleared = کنسول پاک شد.
+# Displayed when console.clear() is ignored because the “Persist Logs” setting
+# is enabled. “Persist Logs” should match webconsole-settings-persistent-logs.label.
+webconsole-console-clear-prevented = console.clear() به دلیل «ثابت ماندن لاگ‌ها» اجرا نشد
 # Displayed for console.count() calls without a label.
 webconsole-no-counter-label = <بدون برچسب>
 # Displayed when console.countReset() is called with a counter that doesn’t exist.
 webconsole-counter-doesnt-exist = شمارندهٔ «{ $name }» وجود ندارد.
 # Displayed for console.group() calls without a label.
 webconsole-no-group-label = <بدون برچسب گروه>
+webconsole-max-timers-exceeded = تعداد زمان‌سنج‌ها در این صفحه از حداکثر مجاز فراتر رفت.
 webconsole-timer-already-exists = تایمر «{ $name }» از قبل وجود دارد.
 webconsole-timer-doesnt-exist = تایمر «{ $name }» وجود ندارد.
 webconsole-timer-js-error = پردازش نام تایمر ناموفق بود.
@@ -81,8 +87,22 @@ webconsole-warning-group-message-count =
        *[other] { $count } پیام
     }
 
+## Warning shown when a user pastes code in the console for the first time.
+
+# Text that the user needs to type to allow pasting. Avoid characters that
+# can’t be typed with a keyboard.
+webconsole-selfxss-ok-string = اجازه چسباندن
+# Variables:
+#   $okString (String) - The text to type, from webconsole-selfxss-ok-string.
+webconsole-selfxss-message = هشدار کلاهبرداری: در چسباندن چیزهایی که آن‌ها را نمی‌فهمید احتیاط کنید. این کار ممکن است به مهاجمان اجازه دهد هویت شما را بدزدند یا کنترل رایانهٔ شما را به دست بگیرند. لطفاً برای اجازهٔ چسباندن، عبارت «{ $okString }» را در زیر بنویسید (نیازی به فشردن Enter نیست).
+
 ##
 
+# Notification displayed when the debugger is paused in an original file that
+# isn’t pretty printed, and original variable mapping is disabled.
+# `Show original variables` should match the checkbox label in the Scopes panel
+# of the debugger.
+webconsole-evaluation-notification-no-original-variable-mapping = نگاشت نام متغیرهای اصلی در اشکال‌زدا ازکار افتاده است. ممکن است نتایج ارزیابی دقیق نباشند. برای به‌کار انداختن آن، کادر «Show original variables» را در پنل حوزه‌های اشکال‌زدا علامت بزنید.
 # Tooltip of the arrow used to expand or collapse the details of a message
 # (e.g. the stack trace of console.error()).
 webconsole-message-toggle-details = نمایش/پنهان‌سازی جزئیات پیام.
@@ -105,6 +125,7 @@ webconsole-level-log = لاگ
 webconsole-level-debug = دیباگ
 # Used for function calls logged by the JavaScript Tracer.
 webconsole-level-jstracer = فراخوانی تابع
+webconsole-logpoint-title = نقطه‌های ثبت گزارش از اشکال‌زدا
 webconsole-blocked-request = مسدودشده
 webconsole-disabled-icon-title = این پیام دیگر فعال نیست و جزئیات آن در دسترس نمی‌باشد
 webconsole-command-title = کد ارزیابی‌شده
@@ -125,6 +146,16 @@ webconsole-clear-alternative-key-macos = Cmd+K
 
 ## Context menu items.
 
+# Displayed for network messages.
+webconsole-menu-copy-url =
+    .label = رونوشت نشانی پیوند
+    .accesskey = ر
+webconsole-menu-open-url =
+    .label = گشودن نشانی در زبانهٔ جدید
+    .accesskey = ز
+webconsole-menu-open-in-network-panel =
+    .label = گشودن در پنل شبکه
+    .accesskey = ش
 webconsole-menu-resend-network-request =
     .label = ارسال دوبارهٔ درخواست
     .accesskey = ر
@@ -140,9 +171,25 @@ webconsole-menu-store-as-global-var =
 webconsole-menu-copy-message =
     .label = رونوشت پیام
     .accesskey = ر
+webconsole-menu-copy-object =
+    .label = رونوشت شیء
+    .accesskey = ی
+webconsole-menu-open-in-sidebar =
+    .label = بازرسی شیء در نوار کناری
+    .accesskey = ن
+webconsole-menu-copy-all-messages =
+    .label = رونوشت همهٔ پیام‌ها
+    .accesskey = م
+webconsole-menu-save-all-messages-file =
+    .label = ذخیرهٔ همهٔ پیام‌ها در پرونده
+    .accesskey = پ
 
 ## Toolbar at the top of the console.
 
+# Variables:
+#   $shortcut (String) - Keyboard shortcut to clear the output.
+webconsole-clear-button-tooltip = پاک کردن خروجی کنسول وب ({ $shortcut })
+webconsole-filter-input-placeholder = پالایش خروجی
 # Displayed in the filter input when some messages are hidden by the text filter.
 # Variables:
 #   $count (Number) - Number of hidden messages.

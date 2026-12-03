@@ -51,3 +51,21 @@ dom-form-validation-step-mismatch-one-value = لطفاً مقداری معتبر
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = لطفاً مقداری بین { $minimum } و { $maximum } انتخاب کنید.
 dom-form-validation-bad-input-number = لطفاً یک عدد وارد کنید.
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long =
+    { $maxLength ->
+        [one] لطفاً این متن را به { $maxLengthText } نویسه یا کمتر کوتاه کنید (طول فعلی: { $textLength }).
+       *[other] لطفاً این متن را به { $maxLengthText } نویسه یا کمتر کوتاه کنید (طول فعلی: { $textLength }).
+    }
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] لطفاً دست‌کم { $minLengthText } نویسه به کار ببرید (طول فعلی: { $textLength }).
+       *[other] لطفاً دست‌کم { $minLengthText } نویسه به کار ببرید (طول فعلی: { $textLength }).
+    }

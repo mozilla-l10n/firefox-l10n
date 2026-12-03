@@ -62,6 +62,8 @@ a11y-role-definition = definition
 a11y-role-search-text-field = campo de texto de recerca
 # Exposed as the title (AXTitle) of date pickers, not as a role description.
 a11y-role-date-field = campo del data
+a11y-role-alert = alerta
+a11y-role-alert-dialog = fenestra de dialogo de alerta
 a11y-role-dialog = fenestra de dialogo
 a11y-role-article = articulo
 a11y-role-document = documento

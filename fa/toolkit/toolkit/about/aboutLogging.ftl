@@ -66,6 +66,11 @@ about-logging-preset-gfx-description = ماژول‌های گزارش برای �
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = ویندوز
 about-logging-preset-windows-description = ماژول‌های گزارش برای عیب‌یابی مشکلات خاص Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = روش ورودی
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = ماژول‌های گزارش برای عیب‌یابی مشکلات صفحه‌کلید، از جمله ویرایشگر روش ورودی (IME)
 about-logging-preset-custom-label = سفارشی
 about-logging-preset-custom-description = ماژول‌های گزارشی که دستی انتخاب شده‌اند
 # Error handling

@@ -575,6 +575,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = پنجرهٔ مرورگری که زبانه‌ها را به صورت آیکون‌های کوچک در نوار کناری کمینه‌شده نمایش می‌دهد.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = هوش مصنوعی همیشه به انتخاب شماست
+onboarding-refresh-ai-killswitch-use-label = استفاده از ویژگی‌های هوش مصنوعی { -brand-short-name }
+onboarding-refresh-ai-killswitch-use-body = ترجمهٔ داخلی، کمک به سازمان‌دهی زبانه‌ها و موارد دیگر.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = ترجمهٔ داخلی، کمک به سازمان‌دهی زبانه‌ها و موارد دیگر.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = ترجمهٔ داخلی، کمک به سازمان‌دهی زبانه‌ها و موارد دیگر.
+onboarding-refresh-ai-killswitch-block-label = مسدود کردن ویژگی‌های هوش مصنوعی { -brand-short-name }
+onboarding-refresh-ai-killswitch-block-body = ویژگی‌های هوش مصنوعی و پنجره‌های بازشویی را که آن‌ها را تبلیغ می‌کنند پنهان می‌کند.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = ویژگی‌های هوش مصنوعی و پنجره‌های بازشویی را که آن‌ها را تبلیغ می‌کنند پنهان می‌کند.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = ویژگی‌های هوش مصنوعی و پنجره‌های بازشویی را که آن‌ها را تبلیغ می‌کنند پنهان می‌کند.
+onboarding-refresh-ai-killswitch-block-notice = کنترل‌های هوش مصنوعی بر نتایج جست‌وجوی Google یا ویژگی‌های هوش مصنوعی وبگاه‌هایی که بازدید می‌کنید اثری ندارند.
+onboarding-refresh-ai-killswitch-block-notice-link = جزئیات بیشتر
+onboarding-refresh-primary-button-save-start = ذخیره و آغاز مرور
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = مدلی برای به کار انداختن هوش مصنوعی در نوار کناری انتخاب کنید
+onboarding-refresh-dont-use-model-choice = از هوش مصنوعی در نوار کناری { -brand-short-name } استفاده نشود
 
 ## Smart window switcher callout
 

@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } ردیاب مسدود شدند. پیشرفتی چشمگیر به‌سوی حریم خصوصی به سبک دلخواه شما.
     }
 newtab-privacy-message-milestone-total-cta = مشاهدهٔ محافظت‌ها
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = ردیاب کمتر یعنی حریم خصوصی بیشتر.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (امروز بیش از ۱۰۰ ردیاب مسدود شد.) ردیاب کمتر به‌معنای حریم خصوصی بیشتر است.
 newtab-privacy-message-daily-cap-cta = مشاهدهٔ محافظت‌ها
@@ -1369,6 +1372,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = نیازمند پرداخت یا اشتراک است
 newtab-report-content-requires-payment-subscription-learn-more = بیشتر بدانید
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = گزارش
 newtab-report-cancel = انصراف
 newtab-report-submit = ارسال گزارش
 newtab-toast-thanks-for-reporting =

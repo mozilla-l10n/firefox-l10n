@@ -6,8 +6,11 @@ report-broken-site-mainview-title = گزارش سایت خراب
 report-broken-site-panel-header =
     .label = گزارش سایت خراب
     .title = گزارش سایت خراب
+report-broken-site-panel-intro-text2 = گزارش شما به ما کمک می‌کند { -brand-product-name } را برای همه بهتر کنیم.
 report-broken-site-panel-intro-text = گزارش شما به ما کمک می‌کند تا اشکالات موجود در { -brand-product-name } را بشناسیم و برطرف کنیم تا آن را برای همه بهتر سازیم.
 report-broken-site-panel-learn-more-link = بیشتر بدانید
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = نشانی وبگاه
 report-broken-site-panel-url-label = نشانی اینترنتی (URL) سایت خراب
 report-broken-site-panel-reason-intro-text = چه چیزی درست کار نمی‌کند؟
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = موردی دیگر
 report-broken-site-panel-instructions-other = برای کمک به ما در بررسی مشکل، موضوع را با جزئیات شرح دهید.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = مشکل را با جزئیات شرح دهید (اختیاری)
 report-broken-site-panel-instructions-other-optional = برای کمک به ما در بررسی مشکل، موضوع را با جزئیات شرح دهید. (اختیاری)
 report-broken-site-panel-description2 =
     .placeholder = چه اتفاقی افتاد؟ انتظار داشتید چه اتفاقی بیفتد؟ لطفاً مراحل بازتولید مشکل را بنویسید.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = فرستادن اطلاعات از طریق { $website }
 report-broken-site-panel-send-more-info-button =
     .label = ارسال اطلاعات بیشتر
 report-broken-site-panel-button-cancel =
@@ -60,6 +69,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = ارسال فهرست موارد مسدودشده توسط محافظت در برابر ردگیری
 report-broken-site-panel-url-input-label =
     .aria-label = نشانی اینترنتی (URL) صفحه‌ای که گزارش می‌شود
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = دیدن داده‌های عیب‌یابی
 report-broken-site-panel-preview-button =
     .label = پیش‌نمایش گزارش
 report-broken-site-panel-preview-header2 =

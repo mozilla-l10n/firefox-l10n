@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> نحوهٔ اتصال { -brand-short-name } به اینترنت را کنترل می‌کند.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> تنظیمات DNS روی HTTPS شما را کنترل می‌کند.
 
 ## Preferences UI Search Results
 
@@ -247,6 +250,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = پرسش قبل از بستن چندین زبانه
     .accesskey = m
+ask-on-close-multiple-tabs-pbmode =
+    .label = پرسیدن پیش از بستن چند زبانه در پنجره‌های ناشناس
+    .accesskey = ن
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -292,6 +298,31 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = فعال باقی بماند
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = کانتینر { $name } حذف شود؟
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] ‏{ -brand-short-name } زبانهٔ باز در این کانتینر را می‌بندد و کلوچک‌ها و داده‌های وبگاه آن را پاک می‌کند. از وبگاه‌هایی که آنجا استفاده می‌کردید خارج می‌شوید.
+       *[other] ‏{ -brand-short-name } { $tabCount } زبانهٔ باز در این کانتینر را می‌بندد و کلوچک‌ها و داده‌های وبگاه آن را پاک می‌کند. از وبگاه‌هایی که آنجا استفاده می‌کردید خارج می‌شوید.
+    }
+containers-delete-alert-msg = ‏{ -brand-short-name } کلوچک‌ها و داده‌های وبگاه این کانتینر را پاک می‌کند. از وبگاه‌هایی که آنجا استفاده می‌کردید خارج می‌شوید.
+containers-delete-alert-ok-button = حذف
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = تاریخچهٔ مرور این کانتینر بیرون از کانتینرها نگه داشته می‌شود، مگر اینکه حذف آن را انتخاب کنید.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] تاریخچهٔ مرور این کانتینر هم حذف شود ({ $pageCount } صفحه)
+       *[other] تاریخچهٔ مرور این کانتینر هم حذف شود ({ $pageCount } صفحه)
+    }
 containers-remove-alert-title = این کانتینر حذف شود؟
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

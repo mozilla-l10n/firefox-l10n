@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = مجاز بودن پنجره‌های گفت�
 policy-AppAutoUpdate = فعال یا غیرفعال کردن به‌روزرسانی خودکار برنامه.
 policy-AppUpdatePin = جلوگیری از به‌روزرسانی { -brand-short-name } به نسخه‌های بالاتر از نسخهٔ مشخص‌شده.
 policy-AppUpdateURL = تعیین نشانی اینترنتی سفارشی برای به‌روزرسانی برنامه.
+policy-Authentication2 = پیکربندی احراز هویت یکپارچه برای وبگاه‌هایی که از آن پشتیبانی می‌کنند، و اینکه کدام طرح‌های احراز هویت HTTP غیرفعال باشند.
 policy-Authentication = پیکربندی احراز هویت یکپارچه برای وب‌سایت‌هایی که از آن پشتیبانی می‌کنند.
 policy-AutofillAddressEnabled = فعال‌سازی تکمیل خودکار برای نشانی‌ها.
 policy-AutofillCreditCardEnabled = فعال‌سازی تکمیل خودکار برای روش‌های پرداخت.

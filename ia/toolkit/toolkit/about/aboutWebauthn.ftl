@@ -126,6 +126,7 @@ about-webauthn-auth-option-null = Non supportate
 ## Info fields correspond to the CTAP2 authenticatorGetInfo field member name and definitions found in https://fidoalliance.org/specs/fido-v2.1-ps-20210615/fido-client-to-authenticator-protocol-v2.1-ps-20210615.html#authenticatorGetInfo
 
 about-webauthn-auth-info-vendor-prototype-config-commands = Commandos de configuration del prototypo pro le venditor
+about-webauthn-auth-info-attestation-formats = Formatos de attestation
 about-webauthn-auth-info-remaining-discoverable-credentials = Credentiales detectabile restante
 about-webauthn-auth-info-certifications = Certificationes
 about-webauthn-auth-info-uv-modality = Modalitate de verification de usator

@@ -51,6 +51,18 @@ about-networking-ssl-tokens-partition-key = کلید پارتیشن (Partition K
 about-networking-ssl-tokens-tokens-column = توکن‌ها
 about-networking-ssl-tokens-expires = تاریخ انقضا
 about-networking-ssl-tokens-certificate = گواهی
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } ژتون
+       *[other] { $count } ژتون
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } بایت ({ $saved }٪ صرفه‌جویی)
+    .title = ژتون‌ها: { $tokenLength } بایت. کدگذاری‌شده: { $decompressedLength } ← { $compressedLength } بایت.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -111,6 +123,31 @@ about-networking-networkid = شناسهٔ شبکه
 about-networking-networkid-id = شناسهٔ شبکه
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = این صفحه به <a data-l10n-name="about-logging-url">about:logging</a> منتقل شده است.
+about-networking-ssl-tokens-show-expired =
+    .label = نمایش ژتون‌های منقضی‌شده
+about-networking-ssl-tokens-expand-tokens =
+    .label = گسترش همهٔ ژتون‌ها
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = ژتون
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = پروتکل
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = فشرده‌سازی
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = هیچ
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = ناشناخته
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = رمزگشایی نشده
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = گواهی‌ها
 
 ## Link is intended as "network link"
 
