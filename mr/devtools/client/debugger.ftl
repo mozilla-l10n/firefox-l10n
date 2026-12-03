@@ -62,6 +62,9 @@ debugger-add-log-point =
 debugger-edit-log-point =
     .label = लॉग संपादित करा
     .accesskey = t
+debugger-remove-log-point =
+    .label = लॉग काढा
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -95,6 +98,15 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-jump-to-generated-location =
+    .label = उत्पन्न केलेले स्थानावर जा
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = मूळ स्थानावर जा
+    .accesskey = m
+debugger-editor-add-watch-expression =
+    .label = वॉच एक्सप्रेशन जोडा
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = कन्सोल मध्ये मुल्यांकित करा
     .accesskey = v
@@ -102,12 +114,38 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = स्त्रोत मजकूर कॉपी करा
+    .accesskey = y
 debugger-copy-source-uri =
     .label = स्त्रोत URI कॉपी करा
     .accesskey = s
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = वृक्षरचने मध्ये दर्शवा
+    .accesskey = r
+debugger-download-file =
+    .label = फाइल डाउनलोड करा
+    .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = टॅब बंद करा
+    .accesskey = c
+debugger-tab-close-others =
+    .label = इतर बंद करा
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = उजवीकडचे टॅब्स बंद करा
+    .accesskey = e
+debugger-tab-close-all =
+    .label = सर्व टॅब्स बंद करा
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = प्रिटी प्रिंट स्रोत
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
