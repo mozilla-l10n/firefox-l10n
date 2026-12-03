@@ -40,3 +40,49 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Pabaiga: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Bendras laikas, užtruktas vykdant visas užklausas
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = Kopijuoti URL adresą
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Kopijuot URL parametrus
+    .accesskey = p
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Kopijuoti { $method } duomenis
+    .accesskey = d
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Kopijuoti kaip „cURL“ komandą
+    .accesskey = K
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Kopijuoti kaip „cURL“ komandą („Windows“)
+    .accesskey = K
+network-request-list-copy-as-curl-posix =
+    .label = Kopijuoti kaip „cURL“ komandą (POSIX)
+    .accesskey = P
+network-request-list-copy-as-fetch =
+    .label = Kopijuoti kaip „fetch“
+    .accesskey = f
+network-request-list-copy-request-headers =
+    .label = Kopijuoti užklausos antraštes
+    .accesskey = u
+network-request-list-copy-response-headers =
+    .label = Kopijuoti atsako antraštes
+    .accesskey = n
+network-request-list-copy-response =
+    .label = Kopijuoti atsaką
+    .accesskey = t
+network-request-list-copy-image-as-data-uri =
+    .label = Kopijuoti paveikslo turinį kaip Data-URI
+    .accesskey = p
+network-request-list-use-as-fetch-in-console =
+    .label = Naudoti pulte kaip „fetch
+    .accesskey = f
