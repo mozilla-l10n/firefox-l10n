@@ -25,6 +25,19 @@ a11y-role-alert-dialog = дијалог упозорења
 a11y-role-dialog = дијалог
 a11y-role-article = чланак
 a11y-role-document = документ
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = слика
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = заглавље
+a11y-role-log = дневник
+a11y-role-marquee = marquee
+a11y-role-math = математика
+a11y-role-note = белешка
+a11y-role-status = статус програма
+a11y-role-timer = тајмер
+a11y-role-tooltip = објашњење
+a11y-role-separator = сепаратор
+a11y-role-tab-panel = површ са језичцима
 
 ## Values reported to accessibility clients.
 
