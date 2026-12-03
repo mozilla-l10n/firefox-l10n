@@ -752,6 +752,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = పేజీని భద్రపరచు
+    .tooltiptext = ఈ పేజీని భద్రపరచు
+toolbar-button-open-file-without-shortcut =
+    .label = ఫైలుని తెరువు
+    .tooltiptext = ఒక ఫైలుని తెరువు
+toolbar-button-new-private-window-without-shortcut =
+    .label = కొత్త ఆంతరంగిక విండో
+    .tooltiptext = కొత్త ఆంతరంగిక విహరణ విండో తెరువు
+toolbar-button-history-without-shortcut =
+    .label = చరిత్ర
+    .tooltiptext = మీ చరిత్రను చూడండి
+toolbar-button-find-without-shortcut =
+    .label = వెతుకు
+    .tooltiptext = ఈ పేజీలో వెతకండి
+toolbar-button-developer-without-shortcut =
+    .label = డెవలపర్
+    .tooltiptext = వెబ్ డెవలపర్ పనిముట్లను తెరువు
+toolbar-button-zoom-out-without-shortcut =
+    .label = జూమ్ తగ్గించు
+    .tooltiptext = జూమ్ తగ్గించు
+toolbar-button-zoom-reset-without-shortcut-tooltip = జూమ్ స్థాయి పునరుద్ధరించు
+toolbar-button-zoom-in-without-shortcut =
+    .label = జూమ్ పెంచు
+    .tooltiptext = జూమ్ పెంచు
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
