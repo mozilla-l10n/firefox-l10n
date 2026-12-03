@@ -20,7 +20,7 @@ a11y-action-activate = Activar
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
-a11y-action-click-ancestor = Cliccar le predecessor
+a11y-action-click-ancestor = Cliccar predecessor
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -58,7 +58,8 @@ a11y-role-definition = definition
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = campo de texto de recerca
 # Exposed as the title (AXTitle) of date pickers, not as a role description.
-a11y-role-date-field = campo data
+a11y-role-date-field = campo del data
+a11y-role-dialog = fenestra de dialogo
 a11y-role-article = articulo
 a11y-role-document = documento
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
@@ -67,6 +68,7 @@ a11y-role-figure = figura
 a11y-role-heading = titulo
 a11y-role-log = registro
 a11y-role-marquee = texto rolante
+a11y-role-math = mathematica
 a11y-role-note = nota
 a11y-role-status = stato del application
 a11y-role-timer = temporisator

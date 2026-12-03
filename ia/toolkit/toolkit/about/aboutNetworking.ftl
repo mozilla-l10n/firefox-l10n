@@ -112,6 +112,30 @@ about-networking-networkid-id = ID de rete
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Iste pagina es ora disponibile in <a data-l10n-name="about-logging-url">about:logging</a>.
 
+## Headers of the per-row table listing each token.
+
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Incognite
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = Non post
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Referentias
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Dimension
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+# $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
+# $compressedLength (Number) - Total compressed size in bytes across all tokens
+about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
+
 ## Link is intended as "network link"
 
 about-networking-networkid-is-up = Ligamine active
