@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Uɣal ɣer deffir s yiwen usebter ({ $shortcut })
 toolbar-button-back-3 =
     .label = Γer deffir
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Uɣal ɣer deffir s yiwen usebter
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
