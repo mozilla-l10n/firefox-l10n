@@ -29,6 +29,13 @@ a11y-role-tab = sekme
 a11y-role-term = terim
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = tanım
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = arama metni alanı
+a11y-role-alert = uyarı
+a11y-role-alert-dialog = uyarı penceresi
+a11y-role-dialog = iletişim kutusu
+a11y-role-article = makale
+a11y-role-document = belge
 
 ## Values reported to accessibility clients.
 
