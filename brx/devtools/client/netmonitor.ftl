@@ -9,6 +9,20 @@
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-url =
+    .label = URL खौ कपि खालाम
+    .accesskey = U
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL महरै कपि खालाम
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = cURL महरै कपि खालाम (POSIX)
+    .accesskey = X
+network-request-list-copy-image-as-data-uri =
+    .label = मुसुखाखौ डाटा URI महरै कपि खालाम
+    .accesskey = I
 network-request-list-open-in-debugger =
     .label = डेबागारआव खेव
     .accesskey = D
