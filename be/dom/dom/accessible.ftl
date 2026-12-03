@@ -25,6 +25,8 @@ a11y-role-tab = зрух
 a11y-role-term = тэрмін
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = азначэнне
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = поле пошуку тэксту
 a11y-role-alert = перасцярога
 a11y-role-alert-dialog = дыялог перасцярогі
 a11y-role-dialog = дыялог
