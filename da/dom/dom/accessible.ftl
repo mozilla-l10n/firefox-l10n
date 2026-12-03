@@ -39,6 +39,7 @@ a11y-landmark-content-info =
     }
 a11y-landmark-region = region
 a11y-landmark-main = hoved
+a11y-landmark-navigation = navigation
 a11y-landmark-search = søg
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
