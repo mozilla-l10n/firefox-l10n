@@ -271,6 +271,21 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .label = Странични ленти
     .tooltiptext = Скриване на страничната лента ({ $shortcut })
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = Разгъване на страничната лента
+    .label = Странични ленти
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = Свиване на страничната лента
+    .label = Странични ленти
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = Показване на страничната лента
+    .label = Странични ленти
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = Скриване на страничната лента
+    .label = Странични ленти
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.
