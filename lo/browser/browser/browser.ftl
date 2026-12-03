@@ -11,6 +11,9 @@ browser-main-window-default-title = { -brand-full-name }
 # This is only used on macOS; on other OSes we use the full private window
 # title (so including the brand name) as a suffix
 browser-main-private-suffix-for-content = ການທ່ອງເວັບແບບສ່ວນຕົວ
+
+##
+
 urlbar-identity-button =
     .aria-label = ເບິ່ງຂໍ້ມູນເວັບໄຊທ໌
 
@@ -87,14 +90,6 @@ urlbar-result-menu-show-less-frequently3 = ສະແດງໜ້ອຍລົງ�
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = ຢ່າສະແດງຄຳແນະນຳສະພາບອາກາດ
     .accesskey = n
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = ລາຍງານສະຖານທີ່ບໍ່ຖືກຕ້ອງ
-urlbar-result-menu-show-less-frequently2 = ສະແດງໜ້ອຍລົງເລື້ອຍໆ
-urlbar-result-menu-dont-show-weather-suggestions2 = ຢ່າສະແດງຄຳແນະນຳສະພາບອາກາດ
 urlbar-result-menu-learn-more =
     .label = ຮຽນຮູ້ເພີ່ມເຕີມ
     .accesskey = L
@@ -467,6 +462,9 @@ sharing-warning-proceed-to-tab =
 sharing-warning-disable-for-session =
     .label = ປິດການນຳໃຊ້ການປົກປ້ອງການແບ່ງປັນສຳລັບເຊດຊັນນີ້
 
+## WebSerial "select a port" popup
+
+
 ## URL Bar
 
 # This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
@@ -614,6 +612,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · ສະໜັບສະໜູນ
 
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
+
 ## These strings are used for Realtime suggestions in the urlbar.
 ## Market refers to stocks, indexes, and funds.
 
@@ -630,8 +633,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = ຢ່າສະແດງຄໍາ�
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = ຢ່າສະແດງຄໍາແນະນໍາໃນຕະຫຼາດ
     .accesskey = n
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = ຢ່າສະແດງຄໍາແນະນໍາໃນຕະຫຼາດ
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = ຢ່າສະແດງຄໍາແນະນໍາເຫຼົ່ານີ້
 # This string is shown in the result menu.
@@ -673,6 +674,15 @@ urlbar-result-dates-today = { $name } · ມື້ນີ້
 # Variables:
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · ສິ້ນສຸດມື້ນີ້
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
 
 ## Strings used for buttons in the urlbar
 
@@ -717,6 +727,9 @@ urlbar-result-action-switch-to-tabgroup = ປ່ຽນເປັນ { $group }
 #  $group (String): the name of the tab group to re-open
 urlbar-result-action-open-saved-tabgroup = ເປີດ { $group }
 
+## Used in the menu of a urlbar result.
+
+
 ## Labels shown above groups of urlbar results
 
 # A label shown above the "Firefox Suggest" (bookmarks/history) group in the
@@ -745,9 +758,6 @@ urlbar-group-trending =
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = ຢ່າສະແດງການຄົ້ນຫາທີ່ມີກຳລັງມາແຮງ
     .accesskey = n
-# The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = ຢ່າສະແດງການຄົ້ນຫາທີ່ມີກຳລັງມາແຮງ
-    .accesskey = D
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = ຢ່າສະແດງການຄົ້ນຫາທີ່ມີກຳລັງມາແຮງ
@@ -857,6 +867,9 @@ bookmarks-subview-bookmark-tab =
 library-bookmarks-menu =
     .label = ບຸກມາກ
 
+## Repair text encoding toolbar button
+
+
 ## Variables:
 ##  $shortcut (String): keyboard shortcut to perform the action
 
@@ -921,6 +934,39 @@ toolbar-button-copy =
 toolbar-button-paste =
     .label = ວາງ
     .tooltiptext = ວາງ ({ $shortcut })
+
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = ບັນທຶກຫນ້າເວັບ
+    .tooltiptext = ບັນທຶກຫນ້ານີ້
+toolbar-button-open-file-without-shortcut =
+    .label = ເປີດໄຟລ໌
+    .tooltiptext = ເປີດຟາຍ
+toolbar-button-new-private-window-without-shortcut =
+    .label = ວິນໂດສ່ວນຕົວໃໝ່
+    .tooltiptext = ເປີດວິນໂດການທ່ອງເວັບສ່ວນຕົວໃໝ່
+toolbar-button-history-without-shortcut =
+    .label = ປະວັດການໃຊ້ງານ
+    .tooltiptext = ສະແດງປະຫວັດຂອງທ່ານ
+toolbar-button-find-without-shortcut =
+    .label = ຄົ້ນຫາ
+    .tooltiptext = ຄົ້ນຫາໃນຫນ້ານີ້
+toolbar-button-developer-without-shortcut =
+    .label = ນັກພັດທະນາ
+    .tooltiptext = ເປີດເຄື່ອງມືຂອງນັກພັດທະນາ
+toolbar-button-zoom-out-without-shortcut =
+    .label = ຂະຫຍາຍອອກ
+    .tooltiptext = ຂະຫຍາຍອອກ
+toolbar-button-zoom-reset-without-shortcut-tooltip = ຕັ້ງຄ່າລະດັບການຍໍ້-ຂະຫຍາຍໃຫມ່
+toolbar-button-zoom-in-without-shortcut =
+    .label = ຂະຫຍາຍເຂົ້າ
+    .tooltiptext = ຂະຫຍາຍເຂົ້າ
+
+## Default filenames used when saving a QR code. The file extension (.png)
+## is added automatically.
+
 
 ## EME notification panel
 
@@ -1008,6 +1054,10 @@ menu-share-more =
 ui-tour-info-panel-close =
     .tooltiptext = ປິດ
 
+## Variables:
+##  $uriHost (String): URI host for which the popup was allowed or blocked.
+
+
 ##
 
 picture-in-picture-hide-toggle =
@@ -1025,6 +1075,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = L
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1073,6 +1126,13 @@ restore-session-startup-suggestion-button = ບອກວິທີເຮັດໃ
 
 filepicker-blocked-infobar = ອົງກອນຂອງທ່ານໄດ້ບລັອກການເຂົ້າເຖິງໄຟລ໌ທ້ອງຖິ່ນຢູ່ໃນຄອມພິວເຕີເຄື່ອງນີ້
 
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
+
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
 data-reporting-notification-message = { -brand-short-name } ສົ່ງຂໍ້ມູນບາງຢ່າງໄປ { -vendor-short-name } ໂດຍອັດຕະໂນມັດ ເພື່ອໃຫ້ພວກເຮົາສາມາດປັບປຸງປະສົບການຂອງທ່ານໄດ້.
@@ -1107,6 +1167,14 @@ unified-extensions-button-permissions-needed =
     .label = ສ່ວນຂະຫຍາຍ
     .tooltiptext = ສ່ວນຂະຫຍາຍ
 
+## Unified extensions button when some extensions are quarantined.
+## Note that the new line is intentionally part of the tooltip.
+
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+
 ## Private browsing reset button
 
 reset-pbm-panel-always-ask-checkbox =
@@ -1116,6 +1184,10 @@ reset-pbm-panel-cancel-button =
     .label = ຍົກເລີກ
     .accesskey = C
 reset-pbm-panel-complete = ລຶບຂໍ້ມູນເຊສຊັນສ່ວນຕົວແລ້ວ
+
+## Fire button. Clears the whole browsing session, then closes every window and
+## opens a new one.
+
 
 ## Autorefresh blocker
 
@@ -1183,6 +1255,13 @@ file-picker-crashed-open = Windows file-dialog ໄດ້ຂັດຂ້ອງ. �
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Windows file-dialog ໄດ້ຂັດຂ້ອງ. ໄຟລ໌ດັ່ງກ່າວຈະຖືກບັນທຶກໄວ້ໃນ { $path }.
 file-picker-crashed-save-nowhere = Windows file-dialog ໄດ້ຂັດຂ້ອງ. ບໍ່ພົບໂຟນເດີເລີ່ມຕົ້ນ; ໄຟລ໌ຈະບໍ່ຖືກບັນທຶກໄວ້.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = ສະແດງໃນ Finder
     .accessKey = F
@@ -1253,6 +1332,9 @@ trustpanel-blocker-see-all = ເບິງທັງໝົດ
 trustpanel-blocker-header =
     .title = ການຕິດຕາມການປົກປ້ອງສໍາລັບ { $host }
 
+## The urlbar trust icon & panel
+
+
 ## Variables
 ##  $count (String): the number of trackers blocked.
 
@@ -1280,3 +1362,17 @@ trustpanel-fingerprinter-list-header = ເວັບໄຊເຫຼົ່ານ�
 trustpanel-cryptominer-blocking-tab-header = { -brand-product-name } ຖືກປິດກັ້ນ { $count } cryptominers
 trustpanel-cryptominer-not-blocking-tab-header = { -brand-product-name } ອະນຸຍາດໃຫ້ { $count } cryptominers
 trustpanel-cryptominer-tab-list-header = ເວັບເຫຼົ່ານີ້ກໍາລັງພະຍາຍາມ cryptomine:
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+
