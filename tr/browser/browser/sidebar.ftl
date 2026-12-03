@@ -123,6 +123,11 @@ sidebar-context-menu-customize-sidebar =
     .label = Kenar çubuğunu özelleştir
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = { $deviceName } cihazındaki sekmeyi kapat
+    .accesskey = c
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName } cihazındaki sekmeyi kapat
 sidebar-context-menu-remove-extension2 =
