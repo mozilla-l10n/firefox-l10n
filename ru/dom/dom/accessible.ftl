@@ -7,18 +7,47 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Перейти
+a11y-action-press = Нажать
+a11y-action-check = Установить флажок
+a11y-action-uncheck = Снять флажок
+a11y-action-select = Выбрать
+a11y-action-open = Открыть
+a11y-action-close = Закрыть
+a11y-action-switch = Переключиться
+a11y-action-click = Щёлкнуть
+a11y-action-collapse = Свернуть
+a11y-action-expand = Развернуть
+a11y-action-activate = Активировать
+a11y-action-cycle = Обходить по циклу
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = Щёлкнуть по родителю
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = баннер
+a11y-landmark-complementary = дополнительное
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] содержимое
+       *[other] информация о содержимом
+    }
+a11y-landmark-region = регион
 a11y-landmark-main = основное
+a11y-landmark-navigation = навигация
+a11y-landmark-search = поиск
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = Содержимое HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = приложение
 # The role description for a tab button.
 a11y-role-tab = вкладка
 # The role description for a term in a definition list (HTML dt element).
@@ -27,6 +56,8 @@ a11y-role-term = термин
 a11y-role-definition = определение
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = поле поискового запроса
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = поле даты
 a11y-role-alert = предупреждение
 a11y-role-alert-dialog = диалог предупреждения
 a11y-role-dialog = диалог
