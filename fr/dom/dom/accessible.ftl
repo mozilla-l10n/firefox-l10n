@@ -7,12 +7,33 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Sauter
+a11y-action-press = Appuyer
+a11y-action-check = Sélectionner
+a11y-action-uncheck = Désélectionner
+a11y-action-select = Sélectionner
+a11y-action-open = Ouvrir
+a11y-action-close = Fermer
+a11y-action-switch = Basculer
+a11y-action-click = Cliquer
+a11y-action-collapse = Réduire
+a11y-action-expand = Développer
+a11y-action-activate = Activer
+a11y-action-cycle = Boucler
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = bannière
+a11y-landmark-complementary = complémentaire
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] contenu
+       *[other] informations sur le contenu
+    }
+a11y-landmark-region = région
 a11y-landmark-main = principal
 a11y-landmark-navigation = navigation
 a11y-landmark-search = recherche
