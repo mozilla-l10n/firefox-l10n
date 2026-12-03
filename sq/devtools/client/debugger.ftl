@@ -14,12 +14,54 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = Hiqe
+    .accesskey = H
+debugger-breakpoint-remove-all =
+    .label = Hiqi krejt
+    .accesskey = i
+debugger-breakpoint-remove-others =
+    .label = Hiqi të tjerat
+    .accesskey = q
+debugger-breakpoint-enable =
+    .label = Aktivizoje
+    .accesskey = A
+debugger-breakpoint-enable-all =
+    .label = Aktivizoji krejt
+    .accesskey = e
+debugger-breakpoint-enable-others =
+    .label = Aktivizo të tjera
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = Çaktivizoje
+    .accesskey = Ç
+debugger-breakpoint-disable-all =
+    .label = Çaktivizoji krejt
+    .accesskey = v
+debugger-breakpoint-disable-others =
+    .label = Çaktivizo të tjera
+    .accesskey = ç
+debugger-breakpoint-remove-condition =
+    .label = Hiqe kushtin
+    .accesskey = H
+debugger-breakpoint-add-condition =
+    .label = Shtoni kusht
+    .accesskey = S
+debugger-breakpoint-edit-condition =
+    .label = Përpunoni kusht
+    .accesskey = ë
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = Ndalu këtu
+    .accesskey = N
+debugger-never-pause-here =
+    .label = Mos u ndal kurrë këtu
+    .accesskey = M
 debugger-add-log-point =
     .label = Shtoni një regjistrim
     .accesskey = r
@@ -32,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Shtoni pikëndërprerje
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Hiqe pikëndërprerjen
+    .accesskey = B
 debugger-editor-add-condition =
     .label = Shtoni kusht
     .accesskey = t
@@ -44,6 +92,15 @@ debugger-editor-enable-breakpoint =
 debugger-editor-disable-breakpoint =
     .label = Çaktivizo pikëndërprerje
     .accesskey = Ç
+debugger-editor-remove-breakpoints-on-line =
+    .label = Hiq pikëndërprerje në rresht
+    .accesskey = E
+debugger-editor-enable-breakpoints-on-line =
+    .label = Aktivizo pikëndërprerje në rresht
+    .accesskey = d
+debugger-editor-disable-breakpoints-on-line =
+    .label = Çaktivizo pikëndërprerje në rresht
+    .accesskey = K
 # Resume execution until it reaches the line.
 debugger-editor-continue-to-here =
     .label = Vazhdo nga këtu
