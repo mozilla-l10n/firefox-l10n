@@ -73,8 +73,6 @@ a11y-role-timer = temporisator
 a11y-role-tooltip = consilio
 a11y-role-separator = separator
 a11y-role-tab-panel = pannello del scheda
-# The role description for the HTML mark element.
-a11y-role-highlight = in evidentia
 # The role description for the HTML details element.
 a11y-role-details = detalios
 # The role description for the HTML summary element.
