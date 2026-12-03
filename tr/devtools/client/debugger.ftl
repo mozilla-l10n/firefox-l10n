@@ -135,6 +135,9 @@ debugger-editor-hide-inline-preview =
 debugger-copy-source =
     .label = Kaynak metni kopyala
     .accesskey = y
+debugger-copy-source-uri =
+    .label = Kaynak URI’sini kopyala
+    .accesskey = u
 
 ## Context menu of a source tab.
 
