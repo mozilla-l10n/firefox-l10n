@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = عُد للخلف صفحة واحدة ({ $shortcut })
 toolbar-button-back-3 =
     .label = السابق
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = عُد للخلف صفحة واحدة
+    .aria-label = السابق
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
