@@ -1082,9 +1082,31 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = Запазване на страницата
+    .tooltiptext = Запазване на страницата
 toolbar-button-open-file-without-shortcut =
     .label = Отваряне на файл
     .tooltiptext = Отваряне на файл
+toolbar-button-new-private-window-without-shortcut =
+    .label = Поверителен прозорец
+    .tooltiptext = Отваряне на поверителен прозорец
+toolbar-button-history-without-shortcut =
+    .label = История
+    .tooltiptext = Показване на история
+toolbar-button-find-without-shortcut =
+    .label = Търсене
+    .tooltiptext = Търсене в страницата
+toolbar-button-developer-without-shortcut =
+    .label = Разработчик
+    .tooltiptext = Отваряне на развойни инструменти
+toolbar-button-zoom-out-without-shortcut =
+    .label = Намаляване
+    .tooltiptext = Намаляване
+toolbar-button-zoom-reset-without-shortcut-tooltip = Нулиране на мащабирането
+toolbar-button-zoom-in-without-shortcut =
+    .label = Увеличаване
+    .tooltiptext = Увеличаване
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
@@ -1218,6 +1240,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Отпечатване
     .tooltiptext = Отпечатване на страница… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Отпечатване
+    .tooltiptext = Отпечатване на страница…
 navbar-home =
     .label = Начало
     .tooltiptext = Начална страница на { -brand-short-name }
