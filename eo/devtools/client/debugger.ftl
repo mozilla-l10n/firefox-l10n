@@ -62,9 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Neniam paŭzi ĉi tie
     .accesskey = N
+debugger-add-log-point =
+    .label = Aldoni registron
+    .accesskey = r
+debugger-edit-log-point =
+    .label = Modifi registron
+    .accesskey = M
+debugger-remove-log-point =
+    .label = Forigi registron
+    .accesskey = F
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Aldoni haltopunkton
+    .accesskey = h
+debugger-editor-remove-breakpoint =
+    .label = Forigi haltopunkton
+    .accesskey = h
+debugger-editor-add-condition =
+    .label = Aldoni kondiĉon
+    .accesskey = A
+debugger-editor-edit-condition =
+    .label = Modifi kondiĉon
+    .accesskey = A
+debugger-editor-enable-breakpoint =
+    .label = Aktivigi haltopunkton
+    .accesskey = M
+debugger-editor-disable-breakpoint =
+    .label = Malaktivigi haltopunkton
+    .accesskey = M
 debugger-editor-remove-breakpoints-on-line =
     .label = Forigi haltopunktojn en linio
     .accesskey = F
@@ -74,6 +101,16 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Malebligi haltopunktojn en linio
     .accesskey = h
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Daŭrigi ĉi tie
+    .accesskey = D
+debugger-editor-ignore-line =
+    .label = Ignori linion
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Ne plu ignori linion
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,6 +119,18 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Kopii al tondujo
+    .accesskey = K
+debugger-editor-ignore-lines =
+    .label = Ignori liniojn
+    .accesskey = I
+debugger-editor-unignore-lines =
+    .label = Ne plu ignori liniojn
+    .accesskey = p
+debugger-editor-add-watch-expression =
+    .label = Aldoni observan esprimon
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Taksi en konzolo
     .accesskey = T
@@ -95,9 +144,38 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Kopii fontan URI
     .accesskey = U
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Montri en la arbo
+    .accesskey = a
+debugger-ignore-source =
+    .label = Ignori fonton
+    .accesskey = I
+debugger-unignore-source =
+    .label = Ne plu ignori fonton
+    .accesskey = N
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Fermi langeton
+    .accesskey = l
+debugger-tab-close-others =
+    .label = Fermi la aliajn langetojn
+    .accesskey = a
+debugger-tab-close-to-end =
+    .label = Fermi dekstrajn langetojn
+    .accesskey = d
+debugger-tab-close-all =
+    .label = Fermi ĉiujn langetojn
+    .accesskey = F
+debugger-tab-unignore-source =
+    .label = Ne plu ignori fonton
+    .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Aranĝi kaj deŝovi fonton
+    .accesskey = A
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -106,6 +184,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Aldoni superregadon de skripto
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Forigi superregadon de skripto
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Faldi ĉion
     .accesskey = F
@@ -122,3 +206,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignori
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Ignori dosierojn en tiu ĉi grupo
+    .accesskey = n
+debugger-source-tree-unignore-in-group =
+    .label = Ne plu ignori dosierojn en tiu ĉi grupo
+    .accesskey = N
+debugger-source-tree-ignore-outside-group =
+    .label = Ignori dosierojn ekster tiu ĉi grupo
+    .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Ne plu ignori dosierojn ekster tiu ĉi grupo
+    .accesskey = N
+debugger-source-tree-ignore-in-directory =
+    .label = Ignori dosierojn en tiu ĉi dosierujo
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Ne plu ignori dosierojn en tiu ĉi dosierujo
+    .accesskey = N
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignori dosierojn ekster tiu ĉi dosierujo
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Ne plu ignori dosierojn ekster tiu ĉi dosierujo
+    .accesskey = N
