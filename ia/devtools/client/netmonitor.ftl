@@ -39,3 +39,55 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Fin: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Tempore total necessari pro cargar tote le requestas
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Copiar le valor
+    .accesskey = C
+network-request-list-copy-url =
+    .label = Copiar le URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Copiar le parametros del URL
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Copiar le datos de { $method }
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Copiar como cURL
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Copiar como cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Copiar como cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Copiar como PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Copiar como recuperation
+    .accesskey = R
+network-request-list-copy-request-headers =
+    .label = Copiar le capites del requesta
+    .accesskey = Q
+network-request-list-copy-response-headers =
+    .label = Copiar le capites del responsa
+    .accesskey = S
+network-request-list-copy-response =
+    .label = Copiar le responsa
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = Copiar le imagine como URI de datos
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = Salvar le responsa como
+    .accesskey = v
