@@ -20,6 +20,10 @@ a11y-action-collapse = 축소
 a11y-action-expand = 확장
 a11y-action-activate = 활성화
 a11y-action-cycle = 순환
+# An action provided to accessibility clients such as screen readers to allow
+# them to click an element when the click will be handled by a container
+# (ancestor) element. This is not normally reported to users.
+a11y-action-click-ancestor = 상위 요소 클릭
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -40,8 +44,18 @@ a11y-landmark-search = 검색
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = HTML 콘텐츠
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = 애플리케이션
+# The role description for a tab button.
+a11y-role-tab = 탭
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = 용어
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = 정의
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = 텍스트 필드 검색
 # Exposed as the title (AXTitle) of date pickers, not as a role description.
 a11y-role-date-field = 날짜 필드
 a11y-role-alert = 경고
@@ -71,3 +85,8 @@ a11y-role-summary = 요약
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% 빨간색 { $green }% 녹색 { $blue }% 파란색
