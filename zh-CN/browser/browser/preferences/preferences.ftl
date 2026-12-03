@@ -151,6 +151,15 @@ extension-controlling-homepage = “{ $name }”控制主页的部分设置。
 ## Variables:
 ##   $name (string) - Name of the extension
 
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = <strong>{ $name }</strong> 控制此设置。
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> 需启用身份标签页功能。
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> 控制此设置。
 
 ## Preferences UI Search Results
 
