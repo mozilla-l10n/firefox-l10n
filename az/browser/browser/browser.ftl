@@ -1090,6 +1090,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Şəkil-içində-şəkili aç ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Şəkil-içində-şəkili qapat ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Şəkil-içində-şəkili aç
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Şəkil-içində-şəkili qapat
 picture-in-picture-panel-header = Şəkil-içində-şəkil
 picture-in-picture-panel-headline = Bu veb-sayt Şəkil-içində-şəkili tövsiyə etmir
 picture-in-picture-panel-body = Şəkil-içində-şəkil aktiv olduqda videolar tərtibatçının nəzərdə tutduğu kimi göstərilməyə bilər.

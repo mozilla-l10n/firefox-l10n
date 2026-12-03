@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Əvvəlki səhifəyə qayıt ({ $shortcut })
 toolbar-button-back-3 =
     .label = Geri
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Əvvəlki səhifəyə qayıt
+    .aria-label = Geri
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -55,6 +60,15 @@ navbar-tooltip-forward-3 =
     .value = Sonrakı səhifəyə keç ({ $shortcut })
 toolbar-button-forward-3 =
     .label = İrəli
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Sonrakı səhifəyə keç
+    .aria-label = İrəli
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Sonrakı səhifəyə keç
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -357,6 +371,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = Səhifə Göndərmək
 main-context-menu-use-saved-password =
     .label = Saxlanmış Parolu İşlət
     .accesskey = P
+
+##
+
 main-context-menu-use-relay-mask =
     .label = { -relay-brand-short-name } E-poçt Maskası İşlət
     .accesskey = E
