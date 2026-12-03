@@ -29,6 +29,34 @@ a11y-role-tab = taba
 a11y-role-term = teirm
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = deifinisean
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = raon lorg teacsa
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = date field
+a11y-role-alert = caismeachd
+a11y-role-alert-dialog = còmhradh caismeachd
+a11y-role-dialog = dialog
+a11y-role-article = artaigeil
+a11y-role-document = sgrìobhainn
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = cumadh
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = bann-cinn
+a11y-role-log = loga
+a11y-role-marquee = teacsa ’na ruith
+a11y-role-math = matamataig
+a11y-role-note = nòta
+a11y-role-status = staid na h-aplacaid
+a11y-role-timer = tìmear
+a11y-role-tooltip = gliocas-sgrìn
+a11y-role-separator = sgaradair
+a11y-role-tab-panel = panail nan taba
+# The role description for the HTML mark element.
+a11y-role-highlight = highlight
+# The role description for the HTML details element.
+a11y-role-details = details
+# The role description for the HTML summary element.
+a11y-role-summary = summary
 
 ## Values reported to accessibility clients.
 
