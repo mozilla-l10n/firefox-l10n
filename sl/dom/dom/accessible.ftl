@@ -7,17 +7,43 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Skoči
+a11y-action-press = Pritisni
+a11y-action-check = Označi
+a11y-action-uncheck = Prekliči
+a11y-action-select = Izberi
+a11y-action-open = Odpri
+a11y-action-close = Zapri
+a11y-action-switch = Zamenjaj
+a11y-action-click = Klikni
+a11y-action-collapse = Strni
+a11y-action-expand = Razširi
+a11y-action-activate = Aktiviraj
+a11y-action-cycle = Zaokroži
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = pasica
+a11y-landmark-complementary = dopolnilno
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] vsebina
+       *[other] podatki o vsebini
+    }
+a11y-landmark-region = območje
+a11y-landmark-main = glavno
+a11y-landmark-navigation = meni
+a11y-landmark-search = iskanje
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = Vsebina HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = aplikacija
 # The role description for a tab button.
 a11y-role-tab = tabulator
 # The role description for a term in a definition list (HTML dt element).
@@ -26,6 +52,8 @@ a11y-role-term = izraz
 a11y-role-definition = definicija
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = polje za iskanje
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = polje za vnos datuma
 a11y-role-alert = opozorilo
 a11y-role-alert-dialog = pogovorno okno z opozorilom
 a11y-role-dialog = pogovorno okno
@@ -44,6 +72,8 @@ a11y-role-timer = časovnik
 a11y-role-tooltip = namig
 a11y-role-separator = razmejevalec
 a11y-role-tab-panel = plošča z zavihki
+# The role description for the HTML mark element.
+a11y-role-highlight = označi
 
 ## Values reported to accessibility clients.
 
