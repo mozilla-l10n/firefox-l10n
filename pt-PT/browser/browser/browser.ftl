@@ -1147,6 +1147,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Abrir janela flutuante ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Fechar janela flutuante ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Abrir janela flutuante
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Fechar janela flutuante
 picture-in-picture-panel-header = Janela Flutuante
 picture-in-picture-panel-headline = Este site não recomenda a Janela Flutuante
 picture-in-picture-panel-body = Os vídeos podem não ser apresentados tal como o programador pretendia enquanto estiver ativada a janela Flutuante.
