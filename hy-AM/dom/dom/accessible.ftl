@@ -51,6 +51,10 @@ a11y-role-separator = բաժանիչ
 a11y-role-tab-panel = ներդիրի վահանակ
 # The role description for the HTML mark element.
 a11y-role-highlight = գունանշել
+# The role description for the HTML details element.
+a11y-role-details = մանրամասներ
+# The role description for the HTML summary element.
+a11y-role-summary = ամփոփում
 
 ## Values reported to accessibility clients.
 
