@@ -30,6 +30,19 @@ a11y-role-alert-dialog = hộp thoại cảnh báo
 a11y-role-dialog = hộp thoại
 a11y-role-article = bài viết
 a11y-role-document = tài liệu
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = hình
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = tiêu đề
+a11y-role-log = bản ghi
+a11y-role-marquee = vùng đánh dấu
+a11y-role-math = toán học
+a11y-role-note = ghi chú
+a11y-role-status = trạng thái ứng dụng
+a11y-role-timer = hẹn giờ
+a11y-role-tooltip = chú giải
+a11y-role-separator = dấu ngăn cách
+a11y-role-tab-panel = bảng thẻ
 
 ## Values reported to accessibility clients.
 
