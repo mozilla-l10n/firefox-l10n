@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = No ignorar líneas
     .accesskey = N
+debugger-editor-jump-to-generated-location =
+    .label = Ir a la ubicación generada
+    .accesskey = b
+debugger-editor-jump-to-original-location =
+    .label = Ir a la ubicación original
+    .accesskey = b
 debugger-editor-add-watch-expression =
     .label = Agregar expresión de monitoreo
     .accesskey = e
@@ -166,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Dejar de ignorar fuente
     .accesskey = U
+debugger-download-file =
+    .label = Descargar archivo
+    .accesskey = d
 
 ## Context menu of a source tab.
 
