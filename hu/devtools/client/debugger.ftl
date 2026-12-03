@@ -82,12 +82,24 @@ debugger-tab-close-to-end =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Parancsfájl felülbírálásának hozzáadása
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Parancsfájl felülbírálásának eltávolítása
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Összes összecsukása
     .accesskey = Ö
 debugger-source-tree-expand-all =
     .label = Összes kinyitása
     .accesskey = Ö
+debugger-source-tree-set-directory-root =
+    .label = Könyvtár gyökér beállítása
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Könyvtár gyökér eltávolítása
+    .accesskey = K
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
