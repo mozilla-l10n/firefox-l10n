@@ -14,12 +14,54 @@
 ## Context menu of a breakpoint in the Breakpoints pane.
 ## “Others” refers to all breakpoints except the selected one.
 
+debugger-breakpoint-remove =
+    .label = ہٹائیں
+    .accesskey = R
+debugger-breakpoint-remove-all =
+    .label = تمام ہٹائیں
+    .accesskey = a
+debugger-breakpoint-remove-others =
+    .label = دیگر ہٹائیں
+    .accesskey = h
+debugger-breakpoint-enable =
+    .label = اہل بنائیں
+    .accesskey = E
+debugger-breakpoint-enable-all =
+    .label = تمام فعال بنائیں
+    .accesskey = b
+debugger-breakpoint-enable-others =
+    .label = دیگر کو اہل بنائیں
+    .accesskey = o
+debugger-breakpoint-disable =
+    .label = نااہل
+    .accesskey = D
+debugger-breakpoint-disable-all =
+    .label = تمام غیر فعال بنائیں
+    .accesskey = k
+debugger-breakpoint-disable-others =
+    .label = دیگر کو نااہل بنائیں
+    .accesskey = s
+debugger-breakpoint-remove-condition =
+    .label = شرط ہٹائیں
+    .accesskey = c
+debugger-breakpoint-add-condition =
+    .label = شرط شامل کریں
+    .accesskey = c
+debugger-breakpoint-edit-condition =
+    .label = شرط میں تدوین کریں
+    .accesskey = n
 
 ## Shared by the breakpoint context menus of the Breakpoints pane and the
 ## editor gutter.
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-pause-here =
+    .label = یہاں توقف کریں
+    .accesskey = P
+debugger-never-pause-here =
+    .label = یہاں کبھی توقف نہ کریں
+    .accesskey = p
 debugger-add-log-point =
     .label = لاگ شامل کریں
     .accesskey = I
@@ -50,6 +92,12 @@ debugger-editor-enable-breakpoint =
 debugger-editor-disable-breakpoint =
     .label = بریک پوائنٹ کو نا اہل بنائیں
     .accesskey = D
+debugger-editor-remove-breakpoints-on-line =
+    .label = سطر پر بریک پوائنٹ کو ہٹائیں
+    .accesskey = X
+debugger-editor-disable-breakpoints-on-line =
+    .label = سطر پربریک پوائنٹ کو غیرفعال بناییں
+    .accesskey = K
 # Resume execution until it reaches the line.
 debugger-editor-continue-to-here =
     .label = یہاں جاری رکھیں
