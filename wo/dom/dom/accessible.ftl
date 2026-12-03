@@ -19,14 +19,33 @@ a11y-landmark-search = seet
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
+# The role description for the web content area.
+a11y-role-html-content = Ëmbéefu HTML
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = jëfekaay
+# The role description for a tab button.
+a11y-role-tab = làcc
+# The role description for a term in a definition list (HTML dt element).
+a11y-role-term = baat
+# The role description for a definition in a definition list (HTML dd element).
+a11y-role-definition = tekki
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = seetuwaay
 a11y-role-alert = aartu
 a11y-role-alert-dialog = palanteeru aartu
 a11y-role-article = jukki
 a11y-role-document = wayndare
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = koj
+a11y-role-log = yéenekaay
+a11y-role-marquee = falukaay
+a11y-role-math = xayma
+a11y-role-note = karmat
+a11y-role-status = nekkiinu jëfekaay bi
+a11y-role-timer = waxtukaay
+a11y-role-tooltip = xelal
+a11y-role-separator = xàjjalekaay
+a11y-role-tab-panel = lefu làcc
 
 ## Values reported to accessibility clients.
 
