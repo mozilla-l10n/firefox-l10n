@@ -41,6 +41,10 @@ a11y-landmark-region = oblast
 a11y-landmark-main = hlavní
 a11y-landmark-navigation = navigace
 a11y-landmark-search = vyhledávání
+# The role description for a section footer.
+a11y-role-section-footer = zápatí oddílu
+# The role description for a section header.
+a11y-role-section-header = nadpis oddílu
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
