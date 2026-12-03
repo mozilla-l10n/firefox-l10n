@@ -136,6 +136,12 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-set-directory-root =
+    .label = Toɗɗo ɗaɗol regginorde
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Momtu ɗaɗol regginorde
+    .accesskey = M
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
