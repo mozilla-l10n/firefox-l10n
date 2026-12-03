@@ -19,6 +19,16 @@ animation-inspector-no-animation =
 # Variables:
 #   $duration (String) - The duration of the animation.
 animation-inspector-tooltip-duration = Διάρκεια: { $duration }
+# Variables:
+#   $endDelay (String) - The end delay of the animation.
+animation-inspector-tooltip-end-delay = Καθυστέρηση τερματισμού: { $endDelay }
+# Variables:
+#   $rate (Number) - The playback rate of the animation (e.g. 2).
+animation-inspector-tooltip-playback-rate = Ταχύτητα αναπαραγωγής: { $rate }
+# Variables:
+#   $count (Number|String) - The number of times the animation is set to
+#   repeat, or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-count = Επαναλήψεις: { $count }
 
 ##
 
