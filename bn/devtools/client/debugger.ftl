@@ -120,6 +120,9 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = উত্স পাঠ্য অনুলিপি
+    .accesskey = y
 debugger-copy-source-uri =
     .label = উৎস URI অনুলিপি
     .accesskey = s
