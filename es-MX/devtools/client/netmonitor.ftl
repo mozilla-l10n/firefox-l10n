@@ -39,3 +39,21 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Fin: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Tiempo total que se necesita para cargar todas las solicitudes
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Copiar valor
+    .accesskey = C
+network-request-list-copy-url =
+    .label = Copiar URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Copiar parámetros de la URL
+    .accesskey = P
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Copiar datos de { $method }
+    .accesskey = D
