@@ -44,6 +44,20 @@ network-menu-summary-tooltip-finish =
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-value =
+    .label = Копировать значение
+    .accesskey = з
+network-request-list-copy-url =
+    .label = Копировать URL
+    .accesskey = а
+network-request-list-copy-url-params =
+    .label = Копировать параметры URL
+    .accesskey = ы
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Копировать данные { $method }
+    .accesskey = ь
 network-request-list-copy-as-fetch =
     .label = Копировать как Fetch
     .accesskey = а
