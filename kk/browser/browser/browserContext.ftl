@@ -27,6 +27,11 @@ navbar-tooltip-back-3 =
     .value = Алдыңғы бетке қайту ({ $shortcut })
 toolbar-button-back-3 =
     .label = Артқа
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = Алдыңғы бетке қайту
+    .aria-label = Артқа
 # Used instead of navbar-tooltip-back-3 while the Go Back command has no
 # keyboard shortcut.
 navbar-tooltip-back-without-shortcut =
@@ -59,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = Келесі бетке өту ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Алға
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Келесі бетке өту
+    .aria-label = Алға
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Келесі бетке өту
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
