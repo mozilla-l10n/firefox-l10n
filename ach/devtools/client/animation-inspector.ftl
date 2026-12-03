@@ -46,6 +46,9 @@ animation-inspector-css-transition-name = { $name } - Loke me CSS
 
 ##
 
+# Displayed instead of a duration or a number of repeats when the value is
+# infinite.
+animation-inspector-infinity = ∞
 # Duration in seconds, displayed in the tooltip of an animation.
 # Variables:
 #   $time (Number) - The duration in seconds (e.g. 1.5).
