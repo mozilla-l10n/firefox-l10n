@@ -74,6 +74,10 @@ a11y-role-separator = bereizlea
 a11y-role-tab-panel = fitxen panela
 # The role description for the HTML mark element.
 a11y-role-highlight = nabarmendu
+# The role description for the HTML details element.
+a11y-role-details = xehetasunak
+# The role description for the HTML summary element.
+a11y-role-summary = laburpena
 
 ## Values reported to accessibility clients.
 
