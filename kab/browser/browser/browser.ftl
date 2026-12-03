@@ -877,6 +877,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Ldi tugna-deg-tugnz ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Mdel tugna-deg-tugnz ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Ldi tugna-deg-tugnz
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Mdel tugna-deg-tugnz
 picture-in-picture-panel-header = Tugna-deg-tugna
 picture-in-picture-panel-headline = Asmel-a ur yettwellih ara aseqdec n tugna deg tugna
 picture-in-picture-enable-toggle =
