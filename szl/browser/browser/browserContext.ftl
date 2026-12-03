@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = Jedna strōna nazod ({ $shortcut })
 toolbar-button-back-3 =
     .label = Nazod
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = Jedna strōna nazod
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -103,6 +107,9 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = Przeladuj
+
+## Account toolbar Button
+
 
 ## Save Page
 
@@ -271,6 +278,9 @@ main-context-menu-send-to-device-2 =
 main-context-menu-use-saved-password =
     .label = Użyj spamiyntanego hasła
     .accesskey = u
+
+##
+
 main-context-menu-suggest-strong-password =
     .label = Doradź siylne hasło…
     .accesskey = S
