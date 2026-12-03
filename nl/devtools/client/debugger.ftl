@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Regels niet meer negeren
     .accesskey = m
+debugger-editor-jump-to-generated-location =
+    .label = Naar gegenereerd-locatie springen
+    .accesskey = s
+debugger-editor-jump-to-original-location =
+    .label = Naar origineel-locatie springen
+    .accesskey = s
 debugger-editor-add-watch-expression =
     .label = Controle-expressie toevoegen
     .accesskey = e
@@ -166,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Bron niet meer negeren
     .accesskey = i
+debugger-download-file =
+    .label = Bestand downloaden
+    .accesskey = d
 
 ## Context menu of a source tab.
 
