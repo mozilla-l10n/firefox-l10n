@@ -99,6 +99,12 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Nattu faade binndi
+    .accesskey = y
+debugger-copy-source-uri =
+    .label = Natto iwdi URI
+    .accesskey = u
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
     .label = Yaltin e lekki
