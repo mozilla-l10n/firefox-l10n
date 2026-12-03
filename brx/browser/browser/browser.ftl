@@ -81,6 +81,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = बे बिलाइ ({ $shortcut }) खौ बुकमार्क हो
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = नोंथांनि बुकमार्क  खौ सुजु
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = बे बिलाइ  खौ बुकमार्क हो
 
 ## URLbar context menu
 
@@ -464,10 +471,10 @@ toolbar-button-paste =
 
 toolbar-button-save-page-without-shortcut =
     .label = बिलाइखौ थिना दोन
-    .tooltiptext =  बे बिलाइखौ थिना दोन
+    .tooltiptext = बे बिलाइखौ थिना दोन
 toolbar-button-open-file-without-shortcut =
     .label = फाइलखौ खेव
-    .tooltiptext =  फाइलखौ खेव
+    .tooltiptext = फाइलखौ खेव
 toolbar-button-new-private-window-without-shortcut =
     .label = गोदान प्राइभेट उइन्ड'
     .tooltiptext = गोदान प्राइभेट ब्राउजिं उइन्ड'  खौ खेव
@@ -476,14 +483,14 @@ toolbar-button-history-without-shortcut =
     .tooltiptext = नोंथांनि जारिमिन  खौ दिन्थि
 toolbar-button-find-without-shortcut =
     .label = नागिरना दिहुन
-    .tooltiptext =  बे बिलाइआव नागिरना दिहुन
+    .tooltiptext = बे बिलाइआव नागिरना दिहुन
 toolbar-button-developer-without-shortcut =
     .label = जौगाखांहोग्रा
     .tooltiptext = वेब जौगाखां होग्रा टुल्स  खौ खेव
 toolbar-button-zoom-out-without-shortcut =
     .label = फिसायै जुम खालाम
     .tooltiptext = फिसायै जुम खालाम
-toolbar-button-zoom-reset-without-shortcut-tooltip =  जुम लेभेलखौ फिन फज
+toolbar-button-zoom-reset-without-shortcut-tooltip = जुम लेभेलखौ फिन फज
 toolbar-button-zoom-in-without-shortcut =
     .label = गेदेरै जुम खालाम
     .tooltiptext = गेदेरै जुम खालाम
