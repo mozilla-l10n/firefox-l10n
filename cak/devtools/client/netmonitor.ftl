@@ -39,3 +39,55 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Tik'is: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Ronojel ri ramaj richin xesamajib'ëx konojel ri taq k'utuj
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Tiwachib'ëx retal
+    .accesskey = w
+network-request-list-copy-url =
+    .label = Tiwachib'ëx URL
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = Tiwachib'ëx URL etab'äl
+    .accesskey = e
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Tiwachib'ëx { $method } Tzij
+    .accesskey = T
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Tiwachib'ëx achi'el cURL
+    .accesskey = T
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Tiwachib'ëx achi'el cURL (Windows)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = Tiwachib'ëx achi'el cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Tiwachib'ëx achi'el PowerShell
+    .accesskey = S
+network-request-list-copy-as-fetch =
+    .label = Tiwachib'ëx achi'el Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Kewachib'ëx ri taq Kijub'i'aj K'utuj
+    .accesskey = u
+network-request-list-copy-response-headers =
+    .label = Kewachib'ëx ri taq Kijub'i'aj Tzolin Tzij
+    .accesskey = o
+network-request-list-copy-response =
+    .label = Tiwachib'ëx Tzolin Tzij
+    .accesskey = T
+network-request-list-copy-image-as-data-uri =
+    .label = Tiwachib'ëx wachib'äl achi'el URI richin tzij
+    .accesskey = w
+network-request-list-use-as-fetch-in-console =
+    .label = Tokisäx achi'el Fetch pa Temeb'äl
+    .accesskey = F
