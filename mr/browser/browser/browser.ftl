@@ -579,6 +579,11 @@ navbar-downloads =
 navbar-print =
     .label = छापा
     .tooltiptext = ह्या पृष्ठाची छपाई करा… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = छापा
+    .tooltiptext = ह्या पृष्ठाची छपाई करा…
 navbar-home =
     .label = घर, आरंभस्थळ
     .tooltiptext = { -brand-short-name } मुख्यपृष्ठ
