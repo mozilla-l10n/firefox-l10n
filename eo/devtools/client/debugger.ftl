@@ -128,12 +128,30 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Ne plu ignori liniojn
     .accesskey = p
+debugger-editor-jump-to-generated-location =
+    .label = Salti al la loko produktita
+    .accesskey = S
+debugger-editor-jump-to-original-location =
+    .label = Salti al la loko originala
+    .accesskey = S
 debugger-editor-add-watch-expression =
     .label = Aldoni observan esprimon
     .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Taksi en konzolo
     .accesskey = T
+debugger-editor-show-inline-preview =
+    .label = Montri enmetitan antaŭvidon
+    .accesskey = M
+debugger-editor-hide-inline-preview =
+    .label = Kaŝi enmetitan antaŭvidon
+    .accesskey = K
+debugger-editor-wrap-lines =
+    .label = Faldi liniojn
+    .accesskey = F
+debugger-editor-unwrap-lines =
+    .label = Ne faldi liniojn
+    .accesskey = N
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -154,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Ne plu ignori fonton
     .accesskey = N
+debugger-download-file =
+    .label = Elŝuti dosieron
+    .accesskey = E
 
 ## Context menu of a source tab.
 
