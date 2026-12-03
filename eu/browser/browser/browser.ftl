@@ -1146,6 +1146,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Ireki bideoa beste leiho batean ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Itxi bideoa beste leiho batean ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Ireki bideoa beste leiho batean
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Itxi bideoa beste leiho batean
 picture-in-picture-panel-header = Bideoa beste leiho batean
 picture-in-picture-panel-headline = Webgune honek ez du gomendatzen bideoa beste leiho batean ikustea
 picture-in-picture-panel-body = Bideoak agian ez dira garatzaileak nahi zuen moduan bistaratuko bideoa beste leiho batean ikusteko gaituta badago.
