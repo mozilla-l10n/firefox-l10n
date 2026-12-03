@@ -46,6 +46,11 @@ urlbar-screen-blocked =
 #   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
 urlbar-star-edit-bookmark =
     .tooltiptext = Dëst Lieszeechen änneren ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Dëst Lieszeechen änneren
 
 ## URLbar context menu
 
