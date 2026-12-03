@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = ٹپ مارو
+a11y-action-press = دٻاؤ
+a11y-action-check = پڑٹال کرو
+a11y-action-uncheck = بے نشان کرو
+a11y-action-select = چݨو
+a11y-action-open = کھولو
+a11y-action-close = بند کرو
+a11y-action-switch = سوئچ
+a11y-action-click = کلک کرو
+a11y-action-collapse = ولھیٹو
+a11y-action-expand = کھنڈاؤ
+a11y-action-activate = فعال کرو
+a11y-action-cycle = چکر
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
@@ -72,3 +85,8 @@ a11y-role-summary = خلاصہ
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% سرخ { $green }% سبز { $blue }% نیلا
