@@ -68,6 +68,9 @@ debugger-add-log-point =
 debugger-edit-log-point =
     .label = Chỉnh sửa nhật ký
     .accesskey = t
+debugger-remove-log-point =
+    .label = Xóa nhật ký
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
@@ -110,6 +113,9 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-add-watch-expression =
+    .label = Thêm biến để theo dõi
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Đánh giá trong bảng điều khiển
     .accesskey = v
@@ -126,9 +132,29 @@ debugger-editor-hide-inline-preview =
 debugger-copy-source-uri =
     .label = Sao chép URI nguồn
     .accesskey = s
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Hiển thị trên cây
+    .accesskey = r
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Đóng thẻ
+    .accesskey = n
+debugger-tab-close-others =
+    .label = Đóng các thẻ khác
+    .accesskey = k
+debugger-tab-close-to-end =
+    .label = Đóng các thẻ ở bên phải
+    .accesskey = p
+debugger-tab-close-all =
+    .label = Đóng tất cả các thẻ
+    .accesskey = c
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = In đẹp mã nguồn
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -147,3 +173,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Bỏ qua
+    .accesskey = I
+debugger-source-tree-ignore-in-group =
+    .label = Bỏ qua các tập tin trong nhóm này
+    .accesskey = i
+debugger-source-tree-unignore-in-group =
+    .label = Không bỏ qua các tập tin trong nhóm này
+    .accesskey = u
+debugger-source-tree-ignore-outside-group =
+    .label = Bỏ qua các tập tin ngoài nhóm này
+    .accesskey = o
+debugger-source-tree-unignore-outside-group =
+    .label = Không bỏ qua các tập tin ngoài nhóm này
+    .accesskey = o
+debugger-source-tree-ignore-in-directory =
+    .label = Bỏ qua các tập tin trong thư mục này
+    .accesskey = i
+debugger-source-tree-unignore-in-directory =
+    .label = Không bỏ qua các tập tin trong thư mục này
+    .accesskey = u
+debugger-source-tree-ignore-outside-directory =
+    .label = Bỏ qua các tập tin ngoài thư mục này
+    .accesskey = o
+debugger-source-tree-unignore-outside-directory =
+    .label = Không bỏ qua các tập tin ngoài thư mục này
+    .accesskey = o
