@@ -1403,6 +1403,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Одштампај
     .tooltiptext = Одштампај ову страницу… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Одштампај
+    .tooltiptext = Одштампај ову страницу…
 navbar-home =
     .label = Почетна
     .tooltiptext = Отвори почетну страницу програма { -brand-short-name }
