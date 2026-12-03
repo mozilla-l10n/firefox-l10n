@@ -250,6 +250,8 @@ urlbar-star-add-bookmark =
 # about:keyboard.
 urlbar-star-edit-bookmark-without-shortcut =
     .tooltiptext = 编辑此书签
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = 为此页面添加书签
 urlbar-split-view-button =
     .aria-label = 分屏视图
     .tooltiptext = 分屏视图
