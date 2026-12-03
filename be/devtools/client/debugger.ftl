@@ -128,12 +128,30 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Не ігнараваць радкі
     .accesskey = г
+debugger-editor-jump-to-generated-location =
+    .label = Перайсці у размяшчэнне створана
+    .accesskey = а
+debugger-editor-jump-to-original-location =
+    .label = Перайсці у размяшчэнне арыгінал
+    .accesskey = а
 debugger-editor-add-watch-expression =
     .label = Дадаць выраз для назірання
     .accesskey = в
 debugger-editor-evaluate-in-console =
     .label = Ацаніць у кансолі
     .accesskey = А
+debugger-editor-show-inline-preview =
+    .label = Паказаць убудаваны папярэдні прагляд
+    .accesskey = П
+debugger-editor-hide-inline-preview =
+    .label = Схаваць убудаваны папярэдні прагляд
+    .accesskey = С
+debugger-editor-wrap-lines =
+    .label = Пераносіць радкі
+    .accesskey = П
+debugger-editor-unwrap-lines =
+    .label = Не пераносіць радкі
+    .accesskey = Н
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -154,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Не ігнараваць крыніцу
     .accesskey = Н
+debugger-download-file =
+    .label = Сцягнуць файл
+    .accesskey = с
 
 ## Context menu of a source tab.
 
