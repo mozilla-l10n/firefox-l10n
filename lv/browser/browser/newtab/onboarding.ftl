@@ -561,6 +561,14 @@ onboarding-minimal-tabs-description =
     .aria-description = Pārlūka logs, kurā cilnes attēlotas kā mazas ikonas ekrāna sānā samazinātā sānjoslā.
 # AI Killswitch screen: present users with the choice to use or block AI features
 onboarding-refresh-ai-killswitch-title = MI vienmēŗ ir Tava izvēle
+onboarding-refresh-ai-killswitch-use-label = Lietot { -brand-short-name } MI funkcijas
+onboarding-refresh-ai-killswitch-use-body = Iebūvēta tulkošana, palīdzība cilņu kārtošanā un citas iespējas.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Iebūvēta tulkošana, palīdzība cilņu kārtošanā un citas iespējas.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Iebūvēta tulkošana, palīdzība cilņu kārtošanā un citas iespējas.
+onboarding-refresh-ai-killswitch-block-label = Bloķēt { -brand-short-name } MI funkcijas
+onboarding-refresh-ai-killswitch-block-body = Paslēpj MI funkcijas un tās reklamējošos uznirstošos logus.
 
 ## Smart window switcher callout
 
