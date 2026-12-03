@@ -18,6 +18,9 @@ sidebar-history-delete =
 sidebar-history-clear =
     .label = Skarzhañ ar roll istor
 
+## Labels for sidebar search
+
+
 ## Labels for sidebar customize panel
 
 sidebar-vertical-tabs =
@@ -29,6 +32,18 @@ sidebar-context-menu-manage-extension =
     .label = Merañ an askouezh
 sidebar-context-menu-report-extension =
     .label = Danevelliñ an askouezh
+sidebar-context-menu-open-in-window2 =
+    .label = Digeriñ e-barzh ur prenestr nevez
+    .accesskey = n
+sidebar-context-menu-open-in-private-window2 =
+    .label = Digeriñ e-barzh ur prenestr merdeiñ prevez nevez
+    .accesskey = r
+sidebar-context-menu-bookmark-tab2 =
+    .label = Ouzhpennañ er sinedoù…
+    .accesskey = O
+sidebar-context-menu-copy-link2 =
+    .label = Eilañ an ere
+    .accesskey = E
 sidebar-context-menu-open-in-window =
     .label = Digeriñ e-barzh ur prenestr nevez
 sidebar-context-menu-open-in-private-window =
@@ -39,12 +54,32 @@ sidebar-context-menu-copy-link =
     .label = Eilañ an ere
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = Serriñ an ivinell war { $deviceName }
+    .accesskey = S
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Serriñ an ivinell war { $deviceName }
 sidebar-context-menu-remove-extension2 =
     .label = Lemel diouzh { -brand-short-name }
 sidebar-context-menu-unpin-extension =
     .label = Lemel diouzh ar varrenn gostez
+
+## Labels for sidebar history context menu items
+
+
+## Labels for sidebar bookmarks context menu items
+
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -57,6 +92,15 @@ sidebar-menu-bookmarks-label =
 sidebar-menu-customize-label =
     .label = Personelaat ar varrenn gostez
 
+## Tooltips for sidebar menu items.
+
+
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -67,6 +111,9 @@ sidebar-menu-syncedtabs-header =
     .heading = Ivinelloù an trevnadoù all
 sidebar-panel-header-close-button =
     .tooltiptext = Serriñ
+
+## Labels for sidebar bookmarks panel folder names.
+
 
 ## Titles for sidebar menu panels.
 
