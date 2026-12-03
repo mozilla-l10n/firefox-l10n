@@ -797,6 +797,11 @@ navbar-downloads =
 navbar-print =
     .label = Տպել
     .tooltiptext = Տպել էջը… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Տպել
+    .tooltiptext = Տպել էջը…
 navbar-home =
     .label = Տուն
     .tooltiptext = { -brand-short-name } Տնէջ
