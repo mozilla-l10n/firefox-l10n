@@ -1286,6 +1286,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = Բացել ֆայլը
     .tooltiptext = Բացել   ֆայլը
+toolbar-button-new-private-window-without-shortcut =
+    .label = Նոր գաղտնի պատուհան
+    .tooltiptext = Բացել նոր գաղտնի դիտարկման պատուհան
+toolbar-button-history-without-shortcut =
+    .label = Պատմություն
+    .tooltiptext = Ցուցադրել պատմությունը
+toolbar-button-find-without-shortcut =
+    .label = Գտնել
+    .tooltiptext = Գտնել այս Էջում
+toolbar-button-developer-without-shortcut =
+    .label = Մշակող
+    .tooltiptext = Բացել Մշակողի գործիքները
+toolbar-button-zoom-out-without-shortcut =
+    .label = Մանրացնել
+    .tooltiptext = Մանրացնել
+toolbar-button-zoom-reset-without-shortcut-tooltip = Վերակայել խոշորացման մակարդակը
+toolbar-button-zoom-in-without-shortcut =
+    .label = Խոշորացնել
+    .tooltiptext = Խոշորացնել
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
