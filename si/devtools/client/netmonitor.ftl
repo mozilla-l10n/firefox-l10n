@@ -22,3 +22,46 @@ network-menu-summary-tooltip-requests-count =
 # Variables:
 #   $formattedTime (String): The formatted transfer time.
 network-menu-summary-finish = අවසන්: { $formattedTime }
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = අගයෙහි පිටපතක්
+    .accesskey = C
+network-request-list-copy-url =
+    .label = ඒ.ස.නි. පිටපතක්
+    .accesskey = U
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method } දත්ත පිටපත් කරන්න
+    .accesskey = D
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = cURL ලෙස පිටපතක්
+    .accesskey = C
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = cURL ලෙස පිටපතක් (කවුළු)
+    .accesskey = C
+network-request-list-copy-as-curl-posix =
+    .label = cURL ලෙස පිටපතක් (POSIX)
+    .accesskey = X
+network-request-list-copy-as-powershell =
+    .label = පවර්ෂෙල් ලෙස පිටපතක්
+    .accesskey = S
+network-request-list-copy-request-headers =
+    .label = ඉල්ලුම් ශ්‍රීර්ෂක පිටපතක්
+    .accesskey = q
+network-request-list-copy-response-headers =
+    .label = ප්‍රතිචාර ශ්‍රීර්ෂක පිටපතක්
+    .accesskey = n
+network-request-list-copy-response =
+    .label = ප්‍රතිචාරයේ පිටපතක්
+    .accesskey = R
+network-request-list-copy-image-as-data-uri =
+    .label = දත්ත ඒ.ස.හැ. ලෙස රූපයේ පිටපතක්
+    .accesskey = I
