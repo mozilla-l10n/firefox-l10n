@@ -55,6 +55,15 @@ navbar-tooltip-forward-3 =
     .value = جلاو رئڌن و بلگه نیایی ({ $shortcut })
 toolbar-button-forward-3 =
     .label = نیایی
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = جلاو رئڌن و بلگه نیایی
+    .aria-label = نیایی
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = جلاو رئڌن و بلگه نیایی
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -381,6 +390,9 @@ main-context-menu-send-to-mobile-connect-phone-from-page = منپیز دسگا �
 main-context-menu-use-saved-password =
     .label = و کار گرؽڌن رزم زفت وابیڌه
     .accesskey = o
+
+##
+
 main-context-menu-use-relay-mask =
     .label = و کار گرؽڌن ماسک ایمیل { -relay-brand-short-name }
     .accesskey = E

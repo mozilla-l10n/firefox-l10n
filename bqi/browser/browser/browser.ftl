@@ -248,6 +248,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = نشووک ناهاڌن ای بلگه ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = آلشت ای نشووک
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = نشووک ناهاڌن ای بلگه
 urlbar-split-view-button =
     .aria-label = نما تقسیم وابیڌه
     .tooltiptext = نما تقسیم وابیڌه
@@ -1043,6 +1050,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = گۊشیڌن شؽوات من شؽوات ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = بستن شؽوات من شؽوات ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = گۊشیڌن شؽوات من شؽوات
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = بستن شؽوات من شؽوات
 picture-in-picture-panel-header = شؽوات من شؽوات
 picture-in-picture-panel-headline = ای وبگه هالت شؽوات من شؽوات ن پؽشنهاڌ نؽکونه
 picture-in-picture-panel-body = مجالی ک شؽوات من شؽوات فعال هڌ، گاشڌ ویدیو یل چونوو ک برنومه نویس اخاست، نشووݩ داڌه نبۊن.
