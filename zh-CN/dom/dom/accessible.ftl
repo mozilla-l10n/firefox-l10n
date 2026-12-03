@@ -27,6 +27,13 @@ a11y-action-cycle = 转换
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
 a11y-landmark-banner = 横幅
+a11y-landmark-complementary = 补充
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] 内容
+       *[other] 内容信息
+    }
+a11y-landmark-region = 区域
 a11y-landmark-main = 主要
 a11y-landmark-navigation = 导航
 a11y-landmark-search = 搜索
