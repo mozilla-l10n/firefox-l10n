@@ -1013,6 +1013,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Buka Gambar dalam Gambar ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Tutup Gambar dalam Gambar ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = Buka Gambar dalam Gambar
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = Tutup Gambar dalam Gambar
 picture-in-picture-panel-header = Gambar dalam Gambar
 picture-in-picture-panel-headline = Situs web ini tidak merekomendasikan Gambar dalam Gambar
 picture-in-picture-panel-body = Video mungkin tidak ditampilkan seperti yang dinginkan pengembang saat fitur Gambar dalam Gambar diaktifkan.
