@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Kapatılan sekmeleri yeniden aç
         }
     .accesskey = a
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Dikey sekmeleri aç
+    .accesskey = D
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Dikey sekmeleri kapat
+    .accesskey = D
+toolbar-context-customize-sidebar2 =
+    .label = Kenar çubuğunu özelleştir
+    .accesskey = K
 toolbar-context-turn-on-vertical-tabs =
     .label = Dikey sekmeleri aç
 toolbar-context-turn-off-vertical-tabs =
