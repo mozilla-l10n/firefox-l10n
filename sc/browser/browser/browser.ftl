@@ -1370,6 +1370,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Imprenta
     .tooltiptext = Imprenta custa pàgina… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Imprenta
+    .tooltiptext = Imprenta custa pàgina…
 navbar-home =
     .label = Pàgina printzipale
     .tooltiptext = Pàgina printzipale de { -brand-short-name }
