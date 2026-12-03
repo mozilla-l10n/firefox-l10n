@@ -7,6 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Sar
+a11y-action-press = Naagu
+a11y-action-check = Guna
+a11y-action-uncheck = Tammaasa kaa
+a11y-action-select = Suuba
+a11y-action-open = Feeri
+a11y-action-close = Daabu
+a11y-action-switch = Bere
+a11y-action-click = Naagu
+a11y-action-collapse = Nakaši
+a11y-action-expand = Hayandi
+a11y-action-activate = Dirandi
+a11y-action-cycle = Kuubi
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
