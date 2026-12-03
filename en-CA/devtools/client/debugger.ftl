@@ -20,12 +20,46 @@
 ## “Never pause here” is shown for a debugger statement, and makes it stop
 ## pausing. “Pause here” makes it pause again.
 
+debugger-add-log-point =
+    .label = Add log
+    .accesskey = l
+debugger-edit-log-point =
+    .label = Edit log
+    .accesskey = t
 debugger-remove-log-point =
     .label = Remove log
     .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Add breakpoint
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Remove breakpoint
+    .accesskey = B
+debugger-editor-add-condition =
+    .label = Add condition
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = Edit condition
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = Enable breakpoint
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Disable breakpoint
+    .accesskey = D
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Continue to here
+    .accesskey = H
+debugger-editor-ignore-line =
+    .label = Ignore line
+    .accesskey = g
+debugger-editor-unignore-line =
+    .label = Unignore line
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -37,6 +71,12 @@ debugger-remove-log-point =
 debugger-editor-copy-to-clipboard =
     .label = Copy to clipboard
     .accesskey = C
+debugger-editor-ignore-lines =
+    .label = Ignore lines
+    .accesskey = g
+debugger-editor-unignore-lines =
+    .label = Unignore lines
+    .accesskey = n
 debugger-editor-add-watch-expression =
     .label = Add watch expression
     .accesskey = e
