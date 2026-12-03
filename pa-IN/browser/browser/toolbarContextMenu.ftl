@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] ਬੰਦ ਕੀਤੀਆਂ ਟੈਬਾਂ ਮੁੜ-ਖੋਲ੍ਹੋ
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = ਖੜ੍ਹਵੀਆਂ ਟੈਬਾਂ ਨੂੰ ਚਾਲੂ ਕਰੋ
+    .accesskey = V
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = ਖੜ੍ਹਵੀਆਂ ਟੈਬਾਂ ਨੂੰ ਬੰਦ ਕਰੋ
+    .accesskey = V
+toolbar-context-customize-sidebar2 =
+    .label = ਬਾਹੀ ਨੂੰ ਕਸਟਮਾਈਜ਼ ਕਰੋ
+    .accesskey = d
 toolbar-context-turn-on-vertical-tabs =
     .label = ਖੜ੍ਹਵੀਆਂ ਟੈਬਾਂ ਨੂੰ ਚਾਲੂ ਕਰੋ
 toolbar-context-turn-off-vertical-tabs =
