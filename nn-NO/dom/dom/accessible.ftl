@@ -24,11 +24,26 @@ a11y-role-tab = fane
 a11y-role-term = omgrep
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definisjon
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = søkjetekstfelt
 a11y-role-alert = varsel
 a11y-role-alert-dialog = varslingsdialog
 a11y-role-dialog = dialog
 a11y-role-article = artikkel
 a11y-role-document = dokument
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = figur
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = overskrift
+a11y-role-log = logg
+a11y-role-marquee = marquee
+a11y-role-math = matematikk
+a11y-role-note = merknad
+a11y-role-status = applikasjonsstatus
+a11y-role-timer = timer
+a11y-role-tooltip = verktøytips
+a11y-role-separator = skiljelinje
+a11y-role-tab-panel = fanepanel
 
 ## Values reported to accessibility clients.
 
