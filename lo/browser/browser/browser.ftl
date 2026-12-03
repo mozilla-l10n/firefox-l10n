@@ -1093,6 +1093,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = ພິມ
     .tooltiptext = ພິມຫນ້ານີ້… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = ພິມ
+    .tooltiptext = ພິມຫນ້ານີ້…
 navbar-home =
     .label = ຫນ້າຫລັກ
     .tooltiptext = ຫນ້າຫລັກ { -brand-short-name }
