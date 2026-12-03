@@ -29,6 +29,25 @@ a11y-role-tab = ಟ್ಯಾಬ್
 a11y-role-term = ಅವಧಿ
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = ವಿವರಣೆ
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = search text field
+a11y-role-alert = ಎಚ್ಚರಿಕೆ
+a11y-role-alert-dialog = ಎಚ್ಚರಿಕೆ ಸಂವಾದ
+a11y-role-article = ಲೇಖನ
+a11y-role-document = ದಸ್ತಾವೇಜು
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = figure
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = heading
+a11y-role-log = ದಿನಚರಿ
+a11y-role-marquee = ಮಾರ್ಕ್ಯೂ
+a11y-role-math = ಗಣಿತ
+a11y-role-note = ಸೂಚನೆ
+a11y-role-status = ಅನ್ವಯ ಸ್ಥಿತಿ
+a11y-role-timer = ಟೈಮರ್
+a11y-role-tooltip = ಉಪಕರಣಸುಳಿವು
+a11y-role-separator = ವಿಭಜಕ
+a11y-role-tab-panel = ಹಾಳೆ ಮುಖ್ಯ ಪಟ್ಟಿ
 
 ## Values reported to accessibility clients.
 
