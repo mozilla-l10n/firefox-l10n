@@ -29,6 +29,26 @@ a11y-role-tab = pestanya
 a11y-role-term = termin
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definición
+# The role description for a search text field (HTML input type="search").
+a11y-role-search-text-field = campo de texto de busca
+a11y-role-alert = notificación
+a11y-role-alert-dialog = dialogo d'alerta
+a11y-role-dialog = dialogo
+a11y-role-article = articlo
+a11y-role-document = documento
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = figura
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = capitero
+a11y-role-log = rechistro
+a11y-role-marquee = marquesina
+a11y-role-math = matematicas
+a11y-role-note = nota
+a11y-role-status = estau d'a aplicacion
+a11y-role-timer = cronometro
+a11y-role-tooltip = consello
+a11y-role-separator = separador
+a11y-role-tab-panel = panel de pestanyas
 
 ## Values reported to accessibility clients.
 
