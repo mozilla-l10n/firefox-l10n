@@ -105,6 +105,12 @@ debugger-editor-disable-breakpoints-on-line =
 debugger-editor-continue-to-here =
     .label = להמשיך לכאן
     .accesskey = ל
+debugger-editor-ignore-line =
+    .label = התעלמות מהשורה
+    .accesskey = ה
+debugger-editor-unignore-line =
+    .label = ביטול התעלמות מהשורה
+    .accesskey = ב
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -116,6 +122,12 @@ debugger-editor-continue-to-here =
 debugger-editor-copy-to-clipboard =
     .label = העתקה ללוח העריכה
     .accesskey = ע
+debugger-editor-ignore-lines =
+    .label = התעלמות מהשורות
+    .accesskey = ה
+debugger-editor-unignore-lines =
+    .label = ביטול התעלמות מהשורות
+    .accesskey = ב
 debugger-editor-jump-to-original-location =
     .label = קפיצה למיקום מקורי
     .accesskey = מ
