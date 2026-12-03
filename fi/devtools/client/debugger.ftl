@@ -62,9 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Never pause here
     .accesskey = N
+debugger-add-log-point =
+    .label = Add log
+    .accesskey = l
+debugger-edit-log-point =
+    .label = Edit log
+    .accesskey = E
+debugger-remove-log-point =
+    .label = Remove log
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Add Breakpoint
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Remove Breakpoint
+    .accesskey = B
+debugger-editor-add-condition =
+    .label = Add condition
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = Edit condition
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = Enable Breakpoint
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Disable Breakpoint
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = Remove breakpoints on line
     .accesskey = X
@@ -74,6 +101,16 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Disable breakpoints on line
     .accesskey = K
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Continue To Here
+    .accesskey = H
+debugger-editor-ignore-line =
+    .label = Ignore line
+    .accesskey = l
+debugger-editor-unignore-line =
+    .label = Unignore line
+    .accesskey = n
 
 ## Context menu of the editor, for the selected text or lines.
 ## For sources with a source map, “original” is the source code as written,
@@ -82,25 +119,75 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = Copy to clipboard
+    .accesskey = C
 debugger-editor-ignore-lines =
     .label = Ignore lines
     .accesskey = i
 debugger-editor-unignore-lines =
     .label = Unignore lines
     .accesskey = u
+debugger-editor-add-watch-expression =
+    .label = Add watch expression
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Evaluate in console
     .accesskey = E
+debugger-editor-show-inline-preview =
+    .label = Show inline preview
+    .accesskey = S
+debugger-editor-hide-inline-preview =
+    .label = Hide inline preview
+    .accesskey = H
+debugger-editor-wrap-lines =
+    .label = Wrap lines
+    .accesskey = W
+debugger-editor-unwrap-lines =
+    .label = Unwrap lines
+    .accesskey = U
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Copy source text
+    .accesskey = y
 debugger-copy-source-uri =
     .label = Copy source URI
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Reveal in Tree
+    .accesskey = r
+debugger-ignore-source =
+    .label = Ignore source
+    .accesskey = I
+debugger-unignore-source =
+    .label = Unignore source
+    .accesskey = U
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Close tab
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Close others
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Close tabs to the right
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Close all tabs
+    .accesskey = a
+debugger-tab-unignore-source =
+    .label = Unignore source
+    .accesskey = I
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Pretty Print Source
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -109,6 +196,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = Add script override
+    .accesskey = o
+debugger-source-tree-remove-override =
+    .label = Remove script override
+    .accesskey = o
 debugger-source-tree-collapse-all =
     .label = Collapse all
     .accesskey = C
