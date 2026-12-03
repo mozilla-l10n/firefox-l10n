@@ -41,6 +41,10 @@ a11y-landmark-region = περιοχή
 a11y-landmark-main = κύριο
 a11y-landmark-navigation = πλοήγηση
 a11y-landmark-search = αναζήτηση
+# The role description for a section footer.
+a11y-role-section-footer = υποσέλιδο ενότητας
+# The role description for a section header.
+a11y-role-section-header = επικεφαλίδα ενότητας
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
