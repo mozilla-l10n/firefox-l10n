@@ -145,6 +145,15 @@ extension-controlling-homepage = { $name } controla alguns dels paràmetres de l
 ## Variables:
 ##   $name (string) - Name of the extension
 
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = L'extensió <strong>{ $name }</strong> controla aquest paràmetre.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = L'extensió <strong>{ $name }</strong> requereix pestanyes de contenidor.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = L'extensió <strong>{ $name }</strong> controla aquest paràmetre.
 
 ## Preferences UI Search Results
 
