@@ -62,12 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Pausa aldrig här
     .accesskey = P
+debugger-add-log-point =
+    .label = Lägg till logg
+    .accesskey = l
+debugger-edit-log-point =
+    .label = Redigera logg
+    .accesskey = R
 debugger-remove-log-point =
     .label = Ta bort logg
     .accesskey = T
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Lägg till brytpunkt
+    .accesskey = b
+debugger-editor-remove-breakpoint =
+    .label = Ta bort brytpunkt
+    .accesskey = b
+debugger-editor-add-condition =
+    .label = Lägg till villkor
+    .accesskey = v
+debugger-editor-edit-condition =
+    .label = Redigera villkor
+    .accesskey = v
+debugger-editor-enable-breakpoint =
+    .label = Aktivera brytpunkt
+    .accesskey = n
+debugger-editor-disable-breakpoint =
+    .label = Inaktivera brytpunkt
+    .accesskey = n
 debugger-editor-remove-breakpoints-on-line =
     .label = Ta bort brytpunkter på rad
     .accesskey = T
@@ -77,6 +101,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Inaktivera brytpunkter på rad
     .accesskey = t
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Fortsätt till hit
+    .accesskey = h
 debugger-editor-ignore-line =
     .label = Ignorera rad
     .accesskey = g
@@ -132,6 +160,12 @@ debugger-copy-source-uri =
 debugger-reveal-in-tree =
     .label = Visa i träd
     .accesskey = V
+debugger-ignore-source =
+    .label = Ignorera källa
+    .accesskey = g
+debugger-unignore-source =
+    .label = Ignorera inte källa
+    .accesskey = n
 
 ## Context menu of a source tab.
 
@@ -147,6 +181,9 @@ debugger-tab-close-to-end =
 debugger-tab-close-all =
     .label = Stäng alla flikar
     .accesskey = a
+debugger-tab-unignore-source =
+    .label = Ignorera inte källa
+    .accesskey = g
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
     .label = Källa kodformatering
