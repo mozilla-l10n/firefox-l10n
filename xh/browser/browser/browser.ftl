@@ -368,6 +368,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = Vula Ifayile
     .tooltiptext = Vula ifayile
+toolbar-button-new-private-window-without-shortcut =
+    .label = Ifestile yangasese entsha
+    .tooltiptext = Vula ifestile entsha yokubhrawuza ngasese
+toolbar-button-history-without-shortcut =
+    .label = Imbali
+    .tooltiptext = Bonisa imbali yakho
+toolbar-button-find-without-shortcut =
+    .label = Fumana
+    .tooltiptext = Fumana kweli khasi
+toolbar-button-developer-without-shortcut =
+    .label = Umphuhlisi
+    .tooltiptext = Vula izixhobo zesiphuhlisi sewebhu
+toolbar-button-zoom-out-without-shortcut =
+    .label = Bhekelisela kudana
+    .tooltiptext = Bhekelisela kudana
+toolbar-button-zoom-reset-without-shortcut-tooltip = Seta ngokutsha umlinganiselo wokubona kude nakufutshane
+toolbar-button-zoom-in-without-shortcut =
+    .label = Sondeza kufuphi
+    .tooltiptext = Sondeza kufuphi
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
