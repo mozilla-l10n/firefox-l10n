@@ -24,6 +24,21 @@ animation-inspector-tooltip-playback-rate = Kecepatan pemutaran: { $rate }
 #   $count (Number|String) - The number of times the animation is set to
 #   repeat, or animation-inspector-infinity.
 animation-inspector-tooltip-iteration-count = Perulangan: { $count }
+# The easing that applies to a whole iteration of the animation, as opposed to
+# the easing that applies between keyframes.
+# Variables:
+#   $easing (String) - A CSS easing function (e.g. steps(2)).
+animation-inspector-tooltip-overall-easing = Keseluruhan easing: { $easing }
+# Variables:
+#   $timingFunction (String) - The animation-timing-function of a CSS
+#   Animation (e.g. linear).
+animation-inspector-tooltip-timing-function = Fungsi pengaturan waktu animasi: { $timingFunction }
+# Variables:
+#   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
+animation-inspector-tooltip-fill = Mengisi: { $fill }
+# Variables:
+#   $direction (String) - The CSS direction of the animation (e.g. alternate).
+animation-inspector-tooltip-direction = Arah: { $direction }
 
 ##
 
@@ -53,11 +68,16 @@ animation-inspector-script-animation-unnamed = Animasi Skrip
 
 ##
 
+# Duration in seconds, displayed in the tooltip of an animation.
+# Variables:
+#   $time (Number) - The duration in seconds (e.g. 1.5).
+animation-inspector-time-seconds = { NUMBER($time, maximumFractionDigits: 2) }d
 
 ## Labels displayed next to each graduation of the timeline.
 ## Variables:
 ##   $time (Number) - The time at the graduation.
 
+animation-inspector-timeline-seconds = { NUMBER($time, minimumFractionDigits: 1, maximumFractionDigits: 1, useGrouping: "false") }d
 animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigits: 0, useGrouping: "false") }md
 
 ##
