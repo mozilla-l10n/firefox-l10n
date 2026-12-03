@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Năng suất
 experimental-features-group-newtab-widgets =
     .label = Widget trên { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Riêng tư
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Chọn hình nền hoặc màu tùy chỉnh cho thẻ mới
@@ -99,3 +101,7 @@ experimental-features-tab-context-menu-description = Bạn sẽ thấy menu ng�
 experimental-features-resource-monitor =
     .label = Trình giám sát tài nguyên
 experimental-features-resource-monitor-description = Xem mức sử dụng bộ nhớ và CPU ước tính cho các thẻ đang mở ngay trong thanh lề, và đóng các thẻ bạn không sử dụng để giải phóng tài nguyên. <a data-l10n-name="connect">Chia sẻ phản hồi</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Đặt ‘Sao chép liên kết sạch’ làm tùy chọn sao chép mặc định
+experimental-features-copy-clean-link-description = Tự động loại bỏ các dữ liệu thừa và trình theo dõi khỏi liên kết khi bạn sao chép chúng, biến tính năng Sao chép liên kết sạch trở thành tính năng sao chép mặc định.

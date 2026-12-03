@@ -232,6 +232,9 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Giá trị đặt trước được đề xuất để kiểm tra hiệu suất { -brand-shorter-name }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = Thiết lập sẵn để nghiên cứu hiệu năng của { -brand-shorter-name } trên các bài kiểm tra hiệu năng như Speedometer, với mức tiêu hao tài nguyên thấp.
+profiler-popup-presets-benchmark-label =
+    .label = Benchmark
 profiler-popup-presets-graphics-description = Giá trị đặt trước để điều tra lỗi đồ họa trong { -brand-shorter-name }.
 profiler-popup-presets-graphics-label =
     .label = Đồ họa
@@ -324,6 +327,9 @@ appmenu-help-switch-device =
 # Menu header for combination of "Help" menu and report broken site
 appmenu-help-and-report-header =
     .title = Trợ giúp và báo cáo
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = Trợ giúp
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

@@ -61,6 +61,13 @@ customkeys-edit-find-previous = Tìm trước đó
 customkeys-edit-find-selection = Sử dụng phần đã chọn để tìm kiếm
 customkeys-tools-screenshot = Chụp ảnh màn hình
 customkeys-tools-lock-windows = Khoá cửa sổ riêng tư
+customkeys-category-split-view =
+    .heading = Chế độ chia cửa sổ
+customkeys-split-view-add-split-view = Chế độ chia cửa sổ
+# Separate is a verb
+customkeys-split-view-separate-split-view = Tách các thẻ
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Đảo vị trí các thẻ
 customkeys-category-navigation-2 =
     .heading = Điều hướng
 customkeys-caution-message = Tính năng này đang trong giai đoạn thử nghiệm và có thể không hoạt động như mong đợi.
