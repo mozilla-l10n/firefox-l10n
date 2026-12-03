@@ -74,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Rnu tanqqiḍt n useḥbes
+    .accesskey = B
+debugger-editor-remove-breakpoint =
+    .label = Kkes taneqqiṭ n useḥbes
+    .accesskey = B
 debugger-editor-add-condition =
     .label = Rnu tawtilt
     .accesskey = c
