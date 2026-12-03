@@ -82,6 +82,9 @@ debugger-editor-disable-breakpoints-on-line =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-evaluate-in-console =
+    .label = Executar no console
+    .accesskey = E
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -100,6 +103,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-set-directory-root =
+    .label = Definir raiz do diretório
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Remover raiz do diretório
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
