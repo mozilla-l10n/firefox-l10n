@@ -7,12 +7,26 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = קפיצה
+a11y-action-press = לחץ
+a11y-action-check = סמן
+a11y-action-uncheck = ביטול סימון
+a11y-action-select = בחירה
+a11y-action-open = פתח
+a11y-action-close = סגירה
+a11y-action-switch = החלף
+a11y-action-click = לחץ
+a11y-action-collapse = צמצם
+a11y-action-expand = הרחב
+a11y-action-activate = הפעלה
+a11y-action-cycle = דפדוף בין חלונות
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = כרזה
 a11y-landmark-main = ראשי
 a11y-landmark-navigation = ניווט
 a11y-landmark-search = חיפוש
@@ -31,6 +45,8 @@ a11y-role-term = מונח
 a11y-role-definition = הגדרה
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = שדה מלל לחיפוש
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = שדה תאריך
 a11y-role-alert = התראה
 a11y-role-alert-dialog = תיבת התראה
 a11y-role-article = מאמר
@@ -51,3 +67,8 @@ a11y-role-tab-panel = לוח לשונית
 
 ## Values reported to accessibility clients.
 
+# Variables:
+#   $red (Number) - Red component of the color, as a percentage.
+#   $green (Number) - Green component of the color, as a percentage.
+#   $blue (Number) - Blue component of the color, as a percentage.
+a11y-input-color-value = { $red }% אדום { $green }% ירוק { $blue }% כחול
