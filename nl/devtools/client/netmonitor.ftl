@@ -43,6 +43,38 @@ network-menu-summary-tooltip-finish =
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
+network-request-list-copy-value =
+    .label = Waarde kopiëren
+    .accesskey = k
+network-request-list-copy-url =
+    .label = URL kopiëren
+    .accesskey = U
+network-request-list-copy-url-params =
+    .label = URL-parameters kopiëren
+    .accesskey = a
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = { $method }-gegevens kopiëren
+    .accesskey = e
+network-request-list-copy-as-fetch =
+    .label = Kopiëren als Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Aanvraagheaders kopiëren
+    .accesskey = v
+network-request-list-copy-response-headers =
+    .label = Antwoordheaders kopiëren
+    .accesskey = w
+network-request-list-copy-response =
+    .label = Antwoord kopiëren
+    .accesskey = r
+network-request-list-copy-image-as-data-uri =
+    .label = Afbeelding als gegevens-URI kopiëren
+    .accesskey = A
+network-request-list-save-response-as =
+    .label = Antwoord opslaan als
+    .accesskey = s
 # Resends the request immediately.
 network-request-list-resend =
     .label = Opnieuw verzenden
@@ -59,6 +91,12 @@ network-request-list-block-url =
 network-request-list-unblock-url =
     .label = URL deblokkeren
     .accesskey = U
+network-request-list-set-override =
+    .label = Netwerkoverschrijving instellen
+    .accesskey = o
+network-request-list-remove-override =
+    .label = Netwerkoverschrijving verwijderen
+    .accesskey = o
 network-request-list-open-in-new-tab =
     .label = Openen in nieuw tabblad
     .accesskey = t
@@ -71,3 +109,6 @@ network-request-list-open-in-style-editor =
 network-request-list-start-performance-analysis =
     .label = Prestatieanalyse starten…
     .accesskey = P
+network-request-list-use-as-fetch-in-console =
+    .label = Als Fetch in console gebruiken
+    .accesskey = F
