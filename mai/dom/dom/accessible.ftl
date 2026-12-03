@@ -13,6 +13,7 @@
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-main = मुख्य
 a11y-landmark-navigation = संचरण
 a11y-landmark-search = ढूंढें
 
@@ -28,6 +29,19 @@ a11y-role-tab = टैब
 a11y-role-term = शब्द
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = परिभाषा
+a11y-role-alert = सावधान
+a11y-role-alert-dialog = चेतावनी संवाद
+a11y-role-article = आलेख
+a11y-role-document = दस्तावेज
+a11y-role-log = लॉग
+a11y-role-marquee = मार्की
+a11y-role-math = पथ
+a11y-role-note = टिप्पणी
+a11y-role-status = अनुप्रयोग स्थिति
+a11y-role-timer = टाइमर
+a11y-role-tooltip = टूलटिप
+a11y-role-separator = पृथक्कारक
+a11y-role-tab-panel = टैब पटल
 
 ## Values reported to accessibility clients.
 
