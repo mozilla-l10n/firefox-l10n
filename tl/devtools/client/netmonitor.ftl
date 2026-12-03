@@ -82,6 +82,40 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Kopyahin ang Larawan bilang Data URI
     .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = Kopyahin Lahat Bilang HAR
+    .accesskey = O
+network-request-list-save-all-as-har =
+    .label = i-Save ang lahat bilang HAR
+    .accesskey = H
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Ipadala uli
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = i-Edit at Ipadala Muli
+    .accesskey = E
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = Harangin ang URL
+    .accesskey = B
+network-request-list-unblock-url =
+    .label = Payagan ang URL
+    .accesskey = U
+network-request-list-open-in-new-tab =
+    .label = Buksan sa Bagong Tab
+    .accesskey = T
+network-request-list-open-in-debugger =
+    .label = Buksan sa Debugger
+    .accesskey = D
+network-request-list-open-in-style-editor =
+    .label = Buksan sa Style Editor
+    .accesskey = S
+network-request-list-start-performance-analysis =
+    .label = Simulan ang Performance Analysis…
+    .accesskey = A
 network-request-list-use-as-fetch-in-console =
     .label = Gamitin bilang Fetch sa Console
     .accesskey = F
