@@ -39,3 +39,55 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Време: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Общо време необходимо за изпълняване на всички заявки
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = Копиране на адреса
+    .accesskey = К
+network-request-list-copy-url-params =
+    .label = Копиране параметрите на URL
+    .accesskey = п
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Копиране на данните на { $method }
+    .accesskey = д
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Копиране като cURL
+    .accesskey = о
+network-request-list-copy-request-headers =
+    .label = Копиране заглавките на заявката
+    .accesskey = з
+network-request-list-copy-response-headers =
+    .label = Копиране заглавките на отговора
+    .accesskey = о
+network-request-list-copy-response =
+    .label = Копиране на отговора
+    .accesskey = т
+network-request-list-copy-image-as-data-uri =
+    .label = Копиране на изображение като Data URI
+    .accesskey = з
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Повторно изпращане
+    .accesskey = п
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Редактиране и изпращане
+    .accesskey = Р
+network-request-list-open-in-new-tab =
+    .label = Отваряне в раздел
+    .accesskey = д
+network-request-list-open-in-debugger =
+    .label = Отваряне в дебъгера
+    .accesskey = д
+network-request-list-open-in-style-editor =
+    .label = Отваряне в редактора за стилове
+    .accesskey = с
+network-request-list-start-performance-analysis =
+    .label = Пускане на анализ на производителността…
+    .accesskey = П
