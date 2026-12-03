@@ -1053,6 +1053,9 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-open-file-without-shortcut =
+    .label = Ldi afaylu
+    .tooltiptext = Ldi afaylu
 toolbar-button-new-private-window-without-shortcut =
     .label = Asfaylu amaynut n tunigin tusligt
     .tooltiptext = Asfaylu amaynut n tunigin tusligt
