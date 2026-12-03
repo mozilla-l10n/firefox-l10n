@@ -27,6 +27,10 @@ navbar-tooltip-back-3 =
     .value = পূর্ববর্তী পাতায় ফিরে যান ({ $shortcut })
 toolbar-button-back-3 =
     .label = পূর্ববর্তী
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = পূর্ববর্তী পাতায় ফিরে যান
 navbar-tooltip-back-2 =
     .value = { main-context-menu-back-2.tooltiptext }
 toolbar-button-back-2 =
@@ -322,6 +326,9 @@ main-context-menu-audio-email =
 main-context-menu-use-saved-password =
     .label = সংরক্ষিত পাসওয়ার্ড ব্যবহার করুন
     .accesskey = o
+
+##
+
 main-context-menu-use-relay-mask =
     .label = { -relay-brand-short-name } ইমেল মাস্ক ব্যবহার করুন
     .accesskey = E
