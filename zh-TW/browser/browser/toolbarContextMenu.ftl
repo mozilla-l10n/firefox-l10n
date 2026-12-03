@@ -29,6 +29,15 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] 回復關閉的 { $tabCount } 個分頁
         }
     .accesskey = o
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = 開啟垂直分頁功能
+    .accesskey = V
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = 關閉垂直分頁功能
+    .accesskey = V
+toolbar-context-customize-sidebar2 =
+    .label = 自訂側邊欄
+    .accesskey = d
 toolbar-context-turn-on-vertical-tabs =
     .label = 開啟垂直分頁功能
 toolbar-context-turn-off-vertical-tabs =
