@@ -31,11 +31,28 @@ a11y-role-term = term
 a11y-role-definition = definition
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = söktextfält
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = datumfält
 a11y-role-alert = avisering
 a11y-role-alert-dialog = aviseringsfönster
 a11y-role-dialog = dialog
 a11y-role-article = artikel
 a11y-role-document = dokument
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = figur
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = rubrik
+a11y-role-log = logg
+a11y-role-marquee = marquee
+a11y-role-math = matematik
+a11y-role-note = anteckning
+a11y-role-status = programstatus
+a11y-role-timer = timer
+a11y-role-tooltip = verktygstips
+a11y-role-separator = avgränsare
+a11y-role-tab-panel = flikpanel
+# The role description for the HTML mark element.
+a11y-role-highlight = markera
 
 ## Values reported to accessibility clients.
 
