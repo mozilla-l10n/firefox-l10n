@@ -48,6 +48,8 @@ a11y-role-timer = amadóir
 a11y-role-tooltip = leid uirlise
 a11y-role-separator = deighilteoir
 a11y-role-tab-panel = painéal cluaisíní
+# The role description for the HTML mark element.
+a11y-role-highlight = aibhsiú
 
 ## Values reported to accessibility clients.
 
