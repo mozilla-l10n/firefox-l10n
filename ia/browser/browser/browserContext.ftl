@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Trahe a basso pro monstrar le chronologia
            *[other] Clicca dextre o trahe a basso pro monstrar le chronologia
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Copiar selection
+    .accesskey = C
 
 ## Back
 
@@ -64,6 +70,15 @@ navbar-tooltip-forward-3 =
     .value = Ir un pagina avante ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Avante
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .aria-label = Proceder
+    .tooltiptext = Proceder un pagina
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Proceder un pagina
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
