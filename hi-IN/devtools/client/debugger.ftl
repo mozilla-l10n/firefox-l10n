@@ -104,6 +104,15 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-jump-to-generated-location =
+    .label = तैयार करें स्थान पर जायें
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = असली स्थान पर जायें
+    .accesskey = m
+debugger-editor-add-watch-expression =
+    .label = एक्सप्रेशन चौकसी जोड़ें
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = कंसोल में मूल्यांकन करें
     .accesskey = v
@@ -111,15 +120,38 @@ debugger-editor-evaluate-in-console =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = स्रोत पाठ्य भाग की प्रतिलिपि बनाएँ
+    .accesskey = y
 debugger-copy-source-uri =
     .label = स्रोत URI की प्रतिलिपि बनाएँ
     .accesskey = s
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = वृक्ष में प्रकट करें
+    .accesskey = r
 debugger-download-file =
     .label = फाइल डाउनलोड करें
     .accesskey = d
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = टैब बंद करें
+    .accesskey = c
+debugger-tab-close-others =
+    .label = अन्य टैब बंद करें
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = दाहिने तरफ के टैब्स बंद करें
+    .accesskey = e
+debugger-tab-close-all =
+    .label = सभी टैब बंद करें
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = स्रोत सुंदरीकरण
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
