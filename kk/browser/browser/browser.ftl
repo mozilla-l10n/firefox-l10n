@@ -1487,6 +1487,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = Баспаға шығару
     .tooltiptext = Ағымдағы бетті баспаға шығару… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Баспаға шығару
+    .tooltiptext = Ағымдағы бетті баспаға шығару…
 navbar-home =
     .label = Үйге
     .tooltiptext = { -brand-short-name } үй беті
