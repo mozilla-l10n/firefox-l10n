@@ -128,6 +128,12 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = 줄 무시 해제
     .accesskey = n
+debugger-editor-jump-to-generated-location =
+    .label = 성성됨 위치로 이동
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = 원본 위치로 이동
+    .accesskey = m
 debugger-editor-add-watch-expression =
     .label = 조사식 추가
     .accesskey = e
@@ -166,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = 소스 무시 해제
     .accesskey = U
+debugger-download-file =
+    .label = 파일 다운로드
+    .accesskey = d
 
 ## Context menu of a source tab.
 
