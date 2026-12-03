@@ -203,3 +203,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Huwag pansinin
+    .accesskey = I
+debugger-source-tree-ignore-in-group =
+    .label = Huwag pansinin ang mga file sa pangkat na ito
+    .accesskey = i
+debugger-source-tree-unignore-in-group =
+    .label = I-unignore ang mga file sa pangkat na ito
+    .accesskey = u
+debugger-source-tree-ignore-outside-group =
+    .label = Huwag pansinin ang mga file sa labas ng pangkat na ito
+    .accesskey = o
+debugger-source-tree-unignore-outside-group =
+    .label = I-unignore ang mga file sa labas ng pangkat na ito
+    .accesskey = o
+debugger-source-tree-ignore-in-directory =
+    .label = Huwag pansinin ang mga file sa directory na ito
+    .accesskey = i
+debugger-source-tree-unignore-in-directory =
+    .label = I-unignore ang mga file sa directory na ito
+    .accesskey = u
+debugger-source-tree-ignore-outside-directory =
+    .label = Huwag pansinin ang mga file sa labas ng directory na ito
+    .accesskey = o
+debugger-source-tree-unignore-outside-directory =
+    .label = I-unignore ang mga file sa labas ng directory na ito
+    .accesskey = o
