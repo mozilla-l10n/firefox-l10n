@@ -9,13 +9,10 @@
 
 jump-list-task-new-tab =
     .description = Aperi un nove scheda del navigator.
-    .label = Aperir un nove scheda
+    .label = Aperir nove scheda
 jump-list-task-new-window =
     .description = Aperi un nove fenestra del navigator.
-    .label = Aperir un nove fenestra
-jump-list-task-new-private-window =
-    .description = Aperir un nove fenestra in modo Navigation private.
-    .label = Nove fenestra private
+    .label = Aperir nove fenestra
 
 ## Header of the Jump List section with the most visited websites.
 

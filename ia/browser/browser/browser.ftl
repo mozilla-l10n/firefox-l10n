@@ -1358,13 +1358,7 @@ toolbar-button-find-without-shortcut =
 toolbar-button-developer-without-shortcut =
     .label = Disveloppamento
     .tooltiptext = Aperir le instrumentos de disveloppamento web
-toolbar-button-zoom-out-without-shortcut =
-    .label = Distantiar
-    .tooltiptext = Distantiar
 toolbar-button-zoom-reset-without-shortcut-tooltip = Reinitialisar le nivello de zoom
-toolbar-button-zoom-in-without-shortcut =
-    .label = Approximar
-    .tooltiptext = Approximar
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
