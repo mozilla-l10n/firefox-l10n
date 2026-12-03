@@ -857,7 +857,7 @@ newtab-custom-shortcuts-nova =
     .label = Snelkoppelingen
 newtab-custom-web-notifications-toggle =
     .description = Meldingen van uw websites via hun snelkoppelingen tonen
-    .label = Webnotificaties
+    .label = Websitemeldingen
 newtab-custom-row-description =
     .description = Aantal rijen
 # Variables
