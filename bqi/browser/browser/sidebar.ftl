@@ -69,6 +69,21 @@ sidebar-context-menu-manage-extension =
     .label = دؽوۉداری وردنی
 sidebar-context-menu-report-extension =
     .label = گوزارش وردنی
+sidebar-context-menu-open-in-tab2 =
+    .label = گۊشیڌن من بلگه نۊ
+    .accesskey = w
+sidebar-context-menu-open-in-window2 =
+    .label = گۊشیڌن من نیمدری نۊ
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = گۊشیڌن من نیمدری سیخومی نۊ
+    .accesskey = P
+sidebar-context-menu-bookmark-tab2 =
+    .label = نشووک ناهاڌن بلگه…
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = لف گیری لینگ
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = گۊشیڌن من بلگه نۊ
 sidebar-context-menu-open-in-window =
@@ -81,6 +96,11 @@ sidebar-context-menu-copy-link =
     .label = لف گیری لینگ
 sidebar-context-menu-customize-sidebar =
     .label = سفارشی کردن نوار کلی
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = بستن بلگه ز { $deviceName }
+    .accesskey = C
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -98,6 +118,15 @@ sidebar-history-context-menu-bookmark-page =
     .label = نشووک ناهاڌن بلگه…
 sidebar-history-context-menu-delete-pages =
     .label = پاک کردن بلگه ز ویرگار
+sidebar-history-context-menu-delete-page-3 =
+    .label = پاک کردن بلگه ز ویرگار
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = نشووک ناهاڌن بلگه…
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = پاک کردن بلگه ز ویرگار
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -105,6 +134,21 @@ sidebar-bookmarks-context-menu-edit-bookmark =
     .label = آلشت نشووک
 sidebar-bookmarks-context-menu-delete-separator =
     .label = پاک کردن
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = آلشت نشووک
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = پاک کردن
+    .accesskey = D
+
+## Labels for sidebar open tabs context menu items
+
+
+## Labels for the open tabs panel options menu
+
+
+## Labels for the open tabs hover preview
+
 
 ## Labels for sidebar menu items.
 
@@ -207,3 +251,6 @@ sidebar-bookmarks-title = نشووکا
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = بستن بلگه ز { $deviceName }
+
+## Tooltips for the sidebar toolbar widget.
+
