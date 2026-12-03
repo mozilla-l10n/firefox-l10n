@@ -42,7 +42,7 @@ about-networking-ssl-tokens-summary-capacity = { $used } / { $capacity } KB ({ $
 # $totalBytes (Number) - Uncompressed size of all stored copies, in bytes
 # $distinct (Number) - Number of unique certificates across all tokens
 # $distinctBytes (Number) - Uncompressed size of the unique certificates, in bytes
-about-networking-ssl-tokens-summary-certs = Certificati memorizzati: { $references } ({ $totalBytes } B), univoci: { $distinct } ({ $distinctBytes } B)
+about-networking-ssl-tokens-summary-certs = Certificati salvati: { $references } ({ $totalBytes } B), univoci: { $distinct } ({ $distinctBytes } B)
 about-networking-ssl-tokens-partition-key = Chiave di partizione
 about-networking-ssl-tokens-tokens-column = Token
 about-networking-ssl-tokens-expires = Scade
@@ -163,8 +163,8 @@ about-networking-ssl-tokens-summary-certs-term = Cert.
 # $bytes (Number) - Cache space taken by the stored certificates, in bytes
 about-networking-ssl-tokens-summary-certs-stored =
     { $count ->
-        [one] salvato ({ $bytes } B)
-       *[other] salvati ({ $bytes } B)
+        [one] { $count } salvato ({ $bytes } B)
+       *[other] { $count } salvati ({ $bytes } B)
     }
 # $references (Number) - Number of times tokens use a stored certificate
 about-networking-ssl-tokens-summary-certs-references =
