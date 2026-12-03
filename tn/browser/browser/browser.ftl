@@ -304,6 +304,22 @@ toolbar-button-open-file-without-shortcut =
 toolbar-button-new-private-window-without-shortcut =
     .label = Window e Ntšha ya Poraefete
     .tooltiptext = Bula window e ntšhwa ya Patlo e Poraefete
+toolbar-button-history-without-shortcut =
+    .label = Hisetori
+    .tooltiptext = Supa motlhala wa gago
+toolbar-button-find-without-shortcut =
+    .label = Batla
+    .tooltiptext = Batla tsebe e
+toolbar-button-developer-without-shortcut =
+    .label = Moagi
+    .tooltiptext = Didiriswa tsa Baagi ba Webo tse di Butsweng
+toolbar-button-zoom-out-without-shortcut =
+    .label = Nyenyefatsa
+    .tooltiptext = Nyenyefatsa
+toolbar-button-zoom-reset-without-shortcut-tooltip = Rulaganyasešwa maemo a taolabogolo
+toolbar-button-zoom-in-without-shortcut =
+    .label = Godisa
+    .tooltiptext = Godisa
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
