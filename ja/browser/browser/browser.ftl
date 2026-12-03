@@ -1308,6 +1308,12 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-save-page-without-shortcut =
+    .label = ページを保存
+    .tooltiptext = このページを保存します
+toolbar-button-open-file-without-shortcut =
+    .label = ファイルを開く
+    .tooltiptext = ファイルを開きます
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
@@ -1459,6 +1465,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = 印刷
     .tooltiptext = このページを印刷します... ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = 印刷
+    .tooltiptext = このページを印刷します...
 navbar-home =
     .label = ホーム
     .tooltiptext = { -brand-short-name } のホームページです
