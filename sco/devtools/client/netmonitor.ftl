@@ -10,3 +10,22 @@
 # Variables:
 #   $formattedTime (String): The formatted transfer time.
 network-menu-summary-finish = Feenish: { $formattedTime }
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-url =
+    .label = Copy URL
+    .accesskey = U
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Resend
+    .accesskey = n
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = Block URL
+    .accesskey = B
+network-request-list-open-in-new-tab =
+    .label = Open in New Tab
+    .accesskey = T
