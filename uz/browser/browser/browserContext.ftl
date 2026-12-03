@@ -55,6 +55,15 @@ navbar-tooltip-forward-3 =
     .value = Bir sahifa oldinga oʻtish ({ $shortcut })
 toolbar-button-forward-3 =
     .label = Oldinga
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = Bir sahifa oldinga oʻtish
+    .aria-label = Oldinga
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = Bir sahifa oldinga oʻtish
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
@@ -103,6 +112,9 @@ toolbar-button-stop-reload =
     .title = { main-context-menu-reload.aria-label }
 toolbar-button-stop-reload-2 =
     .title = Qayta yuklash
+
+## Account toolbar Button
+
 
 ## Save Page
 
@@ -234,6 +246,9 @@ main-context-menu-audio-email =
 main-context-menu-send-to-device-2 =
     .label = Qurilmaga joʻnatish
     .accesskey = Q
+
+##
+
 
 ##
 
