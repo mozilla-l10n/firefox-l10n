@@ -128,6 +128,12 @@ debugger-editor-add-watch-expression =
 debugger-editor-evaluate-in-console =
     .label = Գնահատել վահանակում
     .accesskey = Գ
+debugger-editor-show-inline-preview =
+    .label = Ցուցադրել ներտողային նախադիտումը
+    .accesskey = Ց
+debugger-editor-hide-inline-preview =
+    .label = Թաքցնել ներածված նախադիտումը
+    .accesskey = Թ
 debugger-editor-wrap-lines =
     .label = Ծալել տողերը
     .accesskey = Ծ
@@ -151,6 +157,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Չանտեսել աղբյուրը
     .accesskey = U
+debugger-download-file =
+    .label = Ներբեռնել ֆայլը
+    .accesskey = d
 
 ## Context menu of a source tab.
 
