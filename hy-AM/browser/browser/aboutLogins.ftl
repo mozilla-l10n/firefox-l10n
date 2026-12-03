@@ -23,6 +23,7 @@ about-logins-menu-menuitem-import-from-another-browser = Ներմուծել այ
 about-logins-menu-menuitem-import-from-a-file = Ներմուծել ֆայլից…
 about-logins-menu-menuitem-export-logins2 = Արտահանել գաղտնաբառերը…
 about-logins-menu-menuitem-remove-all-logins2 = Հեռացնել բոլոր գաղտնաբառերը
+about-logins-menu-menuitem-delete-all-logins = Ջնջել բոլոր գաղտնաբառերը…
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] Ընտրանքներ
@@ -165,6 +166,8 @@ confirmation-dialog-dismiss-button =
     .title = Չեղարկել
 # Title for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-title = Հեռացնե՞լ գաղտնաբառը:
+# Title for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-title2 = Ջնջե՞լ գաղտնաբառը:
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = Դուք չեք կարող հետարկել այս գործողությունը:
 about-logins-confirm-remove-dialog-confirm-button = Հեռացնել
@@ -212,6 +215,12 @@ about-logins-confirm-remove-all-sync-dialog-title2 =
     { $count ->
         [one] Հեռացնե՞լ  { $count } գաղտնաբառը բոլոր սարքերից:
        *[other] Հեռացնե՞լ բոլոր { $count } գաղտնաբառերը բոլոր սարքերից:
+    }
+# Title for modal to confirm the deletion of all saved passwords when user IS SYNCED with per-device sync
+about-logins-confirm-delete-all-sync-dialog-title =
+    { $count ->
+        [one] Ջնջե՞լ { $count } գաղտնաբառը։
+       *[other] Ջնջե՞լ { $count } գաղտնաբառերը։
     }
 
 ##

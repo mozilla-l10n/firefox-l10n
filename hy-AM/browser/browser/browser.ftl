@@ -909,6 +909,54 @@ urlbar-result-dates-today = { $name } · Այսօր
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Ավարտվում է այսօր
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = Չցուցադրել չվերթի կարգավիճակի առաջարկներ
+    .accesskey = Չ
+urlbar-result-flight-status-status-ontime = Ժամանակին
+urlbar-result-flight-status-status-inflight = Թռիչքի մեջ
+urlbar-result-flight-status-status-arrived = Ժամանել է
+urlbar-result-flight-status-status-cancelled = Չեղարկված
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Հետաձգվել է մինչև { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = Մնացել է { $timeLeft }
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = Թռիչքի կարգավիճակի առաջարկներ
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } ընդդեմ { $awayTeam }
+urlbar-result-menu-dont-show-sports = Չցուցադրել սպորտային առաջարկներ
+    .accesskey = Չ
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -1041,6 +1089,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Վերջին որոնումները
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Դյուրանցումներ
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1730,7 +1783,10 @@ trustpanel-header-enabled-insecure = Զգույշ եղեք այս կայքում
 trustpanel-description-enabled-insecure = { -brand-product-name }-ը նկատել է կասկածելի բան։
 trustpanel-header-disabled = Դուք անջատեցիք պաշտպանությունը
 trustpanel-clear-cookies-button = Մաքրել թխուկները և կայքի տվյալները
+trustpanel-delete-site-data-button = Ջնջել կայքի տվյալները
+trustpanel-fix-site-issue-button = Կայքի խնդրի լուծում
 trustpanel-privacy-link = Գաղտնիության կարգավորումներ
+trustpanel-manage-settings-button = Կառավարել կարգավորումները
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
@@ -1738,6 +1794,11 @@ trustpanel-clear-cookies-header =
 trustpanel-clear-cookies-description = Թխուկների և կայքի տվյալների հեռացումը կարող է ձեզ դուրս բերել կայքերից և մաքրել գնումների զամբյուղները։
 trustpanel-clear-cookies-subview-button-clear = Մաքրել
 trustpanel-clear-cookies-subview-button-cancel = Չեղարկել
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Ջնջել կայքի տվյալները { $host }-ի համար
+trustpanel-clear-cookies-description-redesign = Դուք դուրս կգրվեք կայքերից։ Դա կարող է մաքրել գնումների զամբյուղները։
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
@@ -1762,6 +1823,7 @@ trustpanel-tracking-header = { -brand-product-name }-ը թույլատրել է 
 trustpanel-tracking-description = Առանց հետագծիչների, որոշ կոճակներ, ձևեր և մուտքի դաշտեր կարող են չաշխատել։
 trustpanel-insecure-section-header = Ձեր միացումն անվտանգ չէ
 trustpanel-insecure-description = Այս կայքին ուղարկվող տվյալները գաղտնագրված չեն։ Դրանք կարող են դիտվել, գողացվել կամ փոփոխվել։
+trustpanel-report-broken-site-button = Զեկուցել խոտանված կայքի մասին
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } միջկայքային հետևող թխուկ

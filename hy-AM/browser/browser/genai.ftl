@@ -237,6 +237,9 @@ link-preview-settings-enable =
     .label = Միացնել հղումների նախադիտումները
 link-preview-settings-long-press =
     .label = Դյուրանցում. Սեղմեք և պահեք հղումը 1 վայրկյան (երկար սեղմեք)
+highlight-to-search-settings-enable =
+    .description = Բովանդակություն ընտրելիս արագ մուտք գործեք օգտակար գործողությունների։
+    .label = Ցուցադրել գործողությունների ցանկը տեքստ ընտրելիս
 # $provider (string) - name of the AI chatbot provider
 highlight-to-search-settings-ask-provider =
     .label = Հարցրեք { $provider }-ին

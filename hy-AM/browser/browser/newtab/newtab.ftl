@@ -829,6 +829,9 @@ newtab-custom-widget-privacy-toggle =
 # Crossword is a widget on New Tab that shows a daily crossword puzzle.
 newtab-custom-widget-crossword-toggle =
     .label = Խաչբառ
+# Finance is a widget on New Tab that shows stock ticker prices.
+newtab-custom-widget-stocks-toggle2 =
+    .label = Ֆինանսներ
 newtab-custom-widget-picture-toggle =
     .label = Օրվա նկարը
 newtab-custom-widget-search-toggle =
@@ -1269,6 +1272,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Պահանջվում է վճարում կամ բաժանորդագրություն
 newtab-report-content-requires-payment-subscription-learn-more = Իմանալ ավելին
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Զեկուցել
 newtab-report-cancel = Չեղարկել
 newtab-report-submit = Ուղարկել
 newtab-toast-thanks-for-reporting =
@@ -1740,6 +1747,10 @@ newtab-clock-widget-menu-edit = Ժամացույցների խմբագրում
 newtab-clock-widget-menu-switch-to-12h = Անցնել 12-ժամյա ձևաչափի
 newtab-clock-widget-menu-switch-to-24h = Անցնել 24-ժամյա ձևաչափի
 newtab-clock-widget-label-your-clocks = Ձեր ժամացույցները
+# "Back" is an icon-only button next to the city search field form that returns to the list of clocks.
+newtab-clock-widget-search-back-button =
+    .aria-label = Նախորդը
+    .title = Նախորդը
 newtab-clock-widget-search-location-input2 =
     .aria-label = Որոնել քաղաք
     .placeholder = Որոնել քաղաք

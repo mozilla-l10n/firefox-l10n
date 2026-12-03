@@ -11,6 +11,11 @@ mini-window-close-button =
 mini-window-restore-button =
     .label = Տեղադրեք ներդիրը հետ
     .tooltiptext = Տեղադրեք ներդիրը հետ
+# Button appearing in a Mini Window that was opened from a link on a webpage.
+# Clicking the button will move the Mini Window tab to the window it was opened from.
+mini-window-link-restore-button =
+    .label = Տեղափոխել ներդիրը պատուհան
+    .tooltiptext = Տեղափոխել ներդիրը պատուհան
 
 ## These strings are used as the label and tooltip for the button that mutes
 ## and unmutes the mini window's tab. The button only appears while the tab is
@@ -62,6 +67,18 @@ move-to-mini-window =
            *[other] Տեղափոխվել Mini Windows-ի
         }
     .accesskey = Տ
+# Moves full tabs to Mini Windows, one window per tab.
+# Appears as an option for the context menu "Move to"
+# Variables
+#  $tabCount (Number): The number of tabs that will be moved.
+move-to-mini-window-alt =
+    .label =
+        { $tabCount ->
+            [1] Փոքր պատուհան
+            [one] Փոքր պատուհաններ
+           *[other] Փոքր պատուհաններ
+        }
+    .accesskey = Մ
 
 ## These strings label the Screenshots overlay while it is being used to pick
 ## what to move into a Mini Window.
@@ -75,3 +92,5 @@ mini-window-overlay-instructions = Քաշեք կամ սեղմեք՝ մինի պ�
 mini-window-panel-header = Ընտրեք, թե ինչը տեղափոխել մինի պատուհան
 # Selection for what to move to a Mini Window
 mini-window-panel-part-of-page = Էջի մի մասը
+# Selection for what to move to a Mini Window
+mini-window-panel-full-page = Ամբողջ էջ

@@ -166,6 +166,10 @@ startup-restore-windows-and-tabs =
 windows-launch-on-login =
     .label = Բացել { -brand-short-name }-ն ինքնաբերաբար, երբ Ձեր համակարգիչը մեկնարկում է
     .accesskey = Բ
+# Option to also opens a new tab, in addition to restoring previous tabs and windows
+windows-launch-on-login-open-new-tab =
+    .label = Բացել նաև նոր ներդիր
+    .accesskey = Բ
 disable-extension =
     .label = Անջատել ընդլայնումը
 preferences-data-migration-group =
@@ -265,6 +269,7 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Պահել միացված
+containers-delete-alert-ok-button = Ջնջել
 containers-remove-alert-title = ՀԵռացնե՞լ այս Պարունակը:
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1454,6 +1459,8 @@ history-group =
     .label = Պատմություն
 history-mode-radio-group =
     .aria-label = Պատմություն
+history-remember-option-all2 =
+    .label = Հիշել պատմությունը
 
 ## Privacy Section - Site Data
 
@@ -1989,6 +1996,9 @@ preferences-ai-controls-translations-control =
     .description = Աննկատ դիտարկել վեբը ձեր նախընտրած լեզվով:
     .label = Թարգմանություններ
 preferences-ai-controls-translations-more-link = Թարգմանության ավելի շատ կարգավորումներ
+preferences-ai-controls-tab-group-suggestions-control =
+    .description = Ստացեք առաջարկներ՝ ձեր ներդիրները անվանելու և կազմակերպելու համար։
+    .label = Ներդիրների խմբի առաջարկներ
 preferences-ai-controls-sidebar-chatbot-group =
     .description = Դիտարկելիս տեսադաշտում պահեք չաթբոտը։ Ընտրեք Anthropic Claude, ChatGPT, Copilot, Google Gemini և Le Chat Mistral տարբերակներից։
     .label = ԱԲ չաթբոտերի մատակարարներ կողային վահանակում

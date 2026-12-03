@@ -165,6 +165,30 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Խմբագրել Էջանիշը…
     .tooltiptext = Խմբագրել { $shortcut } Էջանիշը
+main-context-menu-open-link-2 =
+    .label = Բացել
+    .accesskey = Բ
+main-context-menu-open-link-new-tab-2 =
+    .label = Բացել նոր ներդիրում
+    .accesskey = Բ
+main-context-menu-open-link-split-view-2 =
+    .label = Բացել տրոհված տեսքով
+    .accesskey = Բ
+main-context-menu-open-link-container-tab-2 =
+    .label = Բացել նոր պարունակ ներդիրում
+    .accesskey = Բ
+main-context-menu-open-link-new-window-2 =
+    .label = Բացել նոր պատուհանում
+    .accesskey = Բ
+main-context-menu-open-link-mini-window =
+    .label = Բացել փոքր պատուհանում
+    .accesskey = Բ
+main-context-menu-open-link-new-private-window-2 =
+    .label = Բացել նոր գաղտնի պատուհանում
+    .accesskey = Բ
+main-context-menu-bookmark-link-3 =
+    .label = Էջանիշ…
+    .accesskey = Է
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -391,6 +415,9 @@ main-context-menu-add-engine =
 main-context-menu-turn-on-actions-menu =
     .label = Միացնել գործողությունների ցանկը
     .accesskey = Մ
+main-context-menu-link-send-to-your-devices =
+    .label = Ուղարկել ձեր սարքերին
+    .accesskey = Ո
 main-context-menu-link-send-to-device =
     .label = Ուղարկել հղումը սարքին
     .accesskey = ս
@@ -458,6 +485,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = Իմանալ ավելին DRM-ի մասին...
     .accesskey = D
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Բացել նոր { $containerName } ներդիրում
+    .accesskey = Բ
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =

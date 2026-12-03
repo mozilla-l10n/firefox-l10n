@@ -573,6 +573,10 @@ smartwindow-onboarding-primary-button = Շարունակել
 ## Smart Window Sidebar Auto-Open Pref
 
 smartwindow-sidebar-auto-open-callout-title = Ուզո՞ւմ եք օգնականը փակ պահել։
+smartwindow-sidebar-auto-open-callout-accept = Այո, պահել փակ
+smartwindow-sidebar-auto-open-callout-dismiss = Ոչ, շնորհակալ եմ
+smartwindow-sidebar-auto-open-callout-accepted-title = Օգնականը կմնա փակ
+smartwindow-sidebar-auto-open-callout-rejected-title = Հասկացա
 
 ## Theme Picker screen strings
 

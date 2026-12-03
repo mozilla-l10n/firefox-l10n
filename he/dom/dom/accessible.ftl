@@ -75,6 +75,8 @@ a11y-role-timer = מונה זמן
 a11y-role-tooltip = תיאור כלי
 a11y-role-separator = קו מפריד
 a11y-role-tab-panel = לוח לשונית
+# The role description for the HTML details element.
+a11y-role-details = פרטים
 
 ## Values reported to accessibility clients.
 

@@ -111,8 +111,18 @@ autofill-card-number = Քատի համարը
 autofill-card-invalid-number = Մուտքագրեք ճիշտ քարտի համար
 autofill-card-name-on-card-2 =
     .label = Անունը քարտի վրա
+autofill-card-expires-month-2 =
+    .label = Ժամկետը ավարտվում է՝
+autofill-card-expires-year-2 =
+    .label = Ժամկետը ավարտվում է՝
 autofill-card-billing-address-2 =
     .label = Վճարման հասցե
+# Variables:
+#   $securityCode (String): The name of the card's security code, which depends
+#     on the card network (for example "CVV", or "Security code" when the
+#     network isn't known yet)
+autofill-card-security-code-optional-2 =
+    .label = { $securityCode } (ըստ ցանկության)
 autofill-card-name-on-card = Անունը քարտի վրա
 autofill-card-expires-month = Սպռ. ամիս
 autofill-card-expires-year = Սպռ. տարի

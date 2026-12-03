@@ -28,6 +28,10 @@ appearance-browser-icon-subpage-title =
 
 appearance-browser-icon-basic-group =
     .label = Սովորական
+# “Bonus” rather than “Special” as these are additional icons unlocked by an
+# action.
+appearance-browser-icon-bonus-group2 =
+    .label = Բոնուս
 
 ##
 
@@ -44,3 +48,10 @@ appearance-browser-icon-retro2004 =
     .label = Ռետրո 2004
 appearance-browser-icon-retro2017 =
     .label = Ռետրո 2017
+appearance-browser-icon-pride =
+    .label = Հպարտություն
+appearance-browser-icon-minimal =
+    .label = Նվազագույն
+# Kit is the name of the new Firefox mascot, it shouldn't be translated.
+appearance-browser-icon-kit =
+    .label = Հավաքածու

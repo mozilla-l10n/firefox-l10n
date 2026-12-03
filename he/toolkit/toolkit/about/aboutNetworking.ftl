@@ -47,6 +47,18 @@ about-networking-ssl-tokens-partition-key = מפתח מחיצה
 about-networking-ssl-tokens-tokens-column = אסימונים
 about-networking-ssl-tokens-expires = תפוגה
 about-networking-ssl-tokens-certificate = תעודה
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] אסימון אחד
+       *[other] { $count } אסימונים
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } בתים (חסכון של { $saved }%)
+    .title = אסימונים: { $tokenLength } בתים. קודדו: { $decompressedLength } ← { $compressedLength } בתים.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -106,3 +118,64 @@ about-networking-networkid = מזהה רשת
 about-networking-networkid-id = מזהה רשת
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = דף זה עבר אל <a data-l10n-name="about-logging-url">about:logging</a>.
+about-networking-ssl-tokens-show-expired =
+    .label = הצגת אסימונים שפג תוקפם
+about-networking-ssl-tokens-expand-tokens =
+    .label = הרחבת כל האסימונים
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = אסימון
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = פרוטוקול
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = דחיסה
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = ללא
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = לא ידוע
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = לא מפוענח
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = תעודות אבטחה
+about-networking-ssl-tokens-cert-subject = נושא
+about-networking-ssl-tokens-cert-issuer = מנפיק
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = לא לאחר
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = אזכורים
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = גודל
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } בתים
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = אסימונים
+about-networking-ssl-tokens-summary-compression-term = נדחס
+# $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
+# $compressedLength (Number) - Total compressed size in bytes across all tokens
+about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } ← { $compressedLength } בתים
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-summary-compression-saved = חסכון של { $saved }%
+about-networking-ssl-tokens-summary-certs-term = תעודות אבטחה
+# Each certificate is stored once, however many tokens use it.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by the stored certificates, in bytes
+about-networking-ssl-tokens-summary-certs-stored = { $count } מאוחסנים ({ $bytes } בתים)
+# $references (Number) - Number of times tokens use a stored certificate
+about-networking-ssl-tokens-summary-certs-references =
+    { $references ->
+        [one] אזכור אחד
+       *[other] { $references } אזכורים
+    }
+about-networking-ssl-tokens-summary-capacity-term = מטמון
+# $used (Number) - Cache size currently in use, in kilobytes
+# $capacity (Number) - Total cache capacity, in kilobytes
+about-networking-ssl-tokens-summary-capacity-used = { $used } מתוך { $capacity } ק״ב

@@ -139,6 +139,9 @@ site-rules-status-heading = Ձեր կանոնը
 site-rules-description-exclusion = VPN-ն անջատված է այս կայքի համար
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = VPN-ը միացված է այս կայքի համար
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPN-ը միացված է այլ կայքերի համար
+    .aria-label = VPN-ը միացված է այլ կայքերի համար
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -244,6 +247,12 @@ ipprotection-come-back-title = Վերադարձեք՝ ներկառուցված V
 ipprotection-message-body-hide-location = Թաքցրեք ձեր գտնվելու վայրը { -brand-product-name }-ում դիտարկելիս՝ ավելի շատ գաղտնիության և վերահսկողության համար։
 ipprotection-connection-status-generic-error-title-1 = Չհաջողվեց միանալ VPN-ին
     .aria-label = Չհաջողվեց միանալ VPN-ին
+ipprotection-connection-status-try-again-button = Կրկին փորձել
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn = Շարունակել առանց VPN-ի
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title = Կրկին փորձում ենք…
+    .aria-label = Կրկին փորձում ենք…
 
 ## IP Protection bandwidth callouts
 

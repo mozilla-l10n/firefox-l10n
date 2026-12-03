@@ -128,6 +128,9 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = ביטול התעלמות מהשורות
     .accesskey = ב
+debugger-editor-jump-to-generated-location =
+    .label = קפיצה למיקום שנוצר
+    .accesskey = ק
 debugger-editor-jump-to-original-location =
     .label = קפיצה למיקום מקורי
     .accesskey = מ
@@ -196,8 +199,14 @@ debugger-tab-pretty-print =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-add-override =
+    .label = הוספת מעקף תסריט
+    .accesskey = ה
+debugger-source-tree-remove-override =
+    .label = הסרת מעקף תסריט
+    .accesskey = ס
 debugger-source-tree-collapse-all =
-    .label = צמצום הכל
+    .label = כיווץ הכל
     .accesskey = צ
 debugger-source-tree-expand-all =
     .label = הרחבת הכל
