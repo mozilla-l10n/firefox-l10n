@@ -151,6 +151,9 @@ extension-controlling-homepage = { $name } kontrolliert einige Ihrer Startseiten
 ## Variables:
 ##   $name (string) - Name of the extension
 
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = <strong>{ $name }</strong> kontrolliert diese Einstellung.
 # This string is shown to notify the user that Container Tabs
 # are being enabled by an extension.
 extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> benötigt die Tab-Umgebungen.
