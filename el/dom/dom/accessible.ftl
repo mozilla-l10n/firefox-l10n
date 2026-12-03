@@ -7,18 +7,43 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
+a11y-action-jump = Μετάβαση
+a11y-action-press = Παρατεταμένο πάτημα
+a11y-action-check = Επιλογή
+a11y-action-uncheck = Αποεπιλογή
+a11y-action-select = Επιλογή
+a11y-action-open = Άνοιγμα
+a11y-action-close = Κλείσιμο
+a11y-action-switch = Εναλλαγή
+a11y-action-click = Κλικ
+a11y-action-collapse = Σύμπτυξη
+a11y-action-expand = Ανάπτυξη
+a11y-action-activate = Ενεργοποίηση
+a11y-action-cycle = Κυκλική εναλλαγή
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = τίτλος
+a11y-landmark-complementary = συμπληρωματικό
+a11y-landmark-content-info =
+    { PLATFORM() ->
+        [macos] περιεχόμενο
+       *[other] πληροφορίες περιεχομένου
+    }
+a11y-landmark-region = περιοχή
 a11y-landmark-main = κύριο
+a11y-landmark-navigation = πλοήγηση
+a11y-landmark-search = αναζήτηση
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
 a11y-role-html-content = Περιεχόμενο HTML
+# The role description for a web application, or for the WAI-ARIA application landmark.
+a11y-role-application = εφαρμογή
 # The role description for a tab button.
 a11y-role-tab = καρτέλα
 # The role description for a term in a definition list (HTML dt element).
@@ -27,6 +52,8 @@ a11y-role-term = όρος
 a11y-role-definition = ορισμός
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = πεδίο κειμένου αναζήτησης
+# Exposed as the title (AXTitle) of date pickers, not as a role description.
+a11y-role-date-field = πεδίο ημερομηνίας
 a11y-role-alert = ειδοποίηση
 a11y-role-alert-dialog = διάλογος ειδοποίησης
 a11y-role-dialog = διάλογος
@@ -45,6 +72,12 @@ a11y-role-timer = χρονόμετρο
 a11y-role-tooltip = υπόδειξη
 a11y-role-separator = διαχωριστικό
 a11y-role-tab-panel = πίνακας καρτελών
+# The role description for the HTML mark element.
+a11y-role-highlight = επισήμανση
+# The role description for the HTML details element.
+a11y-role-details = λεπτομέρειες
+# The role description for the HTML summary element.
+a11y-role-summary = περίληψη
 
 ## Values reported to accessibility clients.
 
