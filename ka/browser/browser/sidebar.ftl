@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = გაფართოების მართვა
 sidebar-context-menu-report-extension =
     .label = გაფართოების გასაჩივრება
+sidebar-context-menu-open-in-tab2 =
+    .label = გახსნა ახალ ჩანართში
+    .accesskey = ლ
+sidebar-context-menu-open-in-container-tab2 =
+    .label = გახსნა ახალ სათავს ჩანართში
+    .accesskey = ვ
+sidebar-context-menu-open-in-window2 =
+    .label = გახსნა ახალ ფანჯარაში
+    .accesskey = ფ
+sidebar-context-menu-open-in-private-window2 =
+    .label = გახსნა ახალ პირად ფანჯარაში
+    .accesskey = პ
+sidebar-context-menu-forget-site2 =
+    .label = ყველა მონაცემის წაშლა საიტისთვის…
+    .accesskey = ყ
+sidebar-context-menu-bookmark-tab2 =
+    .label = ჩანართის ჩანიშვნა…
+    .accesskey = ნ
+sidebar-context-menu-copy-link2 =
+    .label = ბმულის ასლი
+    .accesskey = ბ
 sidebar-context-menu-open-in-tab =
     .label = გახსნა ახალ ჩანართში
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = გვერდითი ზოლის მორგება
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = ჩანართის დახურვა – { $deviceName }
+    .accesskey = ჩ
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = ჩანართის დახურვა – { $deviceName }
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = წაშლა
+sidebar-history-context-menu-delete-page-3 =
+    .label = გვერდის ისტორიიდან ამოშლა
+    .accesskey = გ
+sidebar-history-context-menu-bookmark-page2 =
+    .label = გვერდის ჩანიშვნა…
+    .accesskey = ნ
+sidebar-history-context-menu-delete-pages2 =
+    .label = გვერდების ისტორიიდან ამოშლა
+    .accesskey = გ
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = წაშლა
+    .accesskey = წ
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = სანიშნის წაშლა
 sidebar-bookmarks-context-menu-delete-separator =
     .label = წაშლა
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = სანიშნის ჩასწორება…
+    .accesskey = წ
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = სანიშნის წაშლა
+    .accesskey = წ
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = წაშლა
+    .accesskey = წ
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = ჩანართის დახურვა
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = ჩანართის დახურვა
+    .accesskey = ჩ
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = დალაგება
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = ჩანართების მიმდევრობა
+    .accesskey = ჩ
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = ბოლოს მოქმედი
+    .accesskey = ბ
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = ჩანართების მიმდევრობა
