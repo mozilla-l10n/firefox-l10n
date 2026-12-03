@@ -128,12 +128,30 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Hiq shpërfillje rreshtash
     .accesskey = q
+debugger-editor-jump-to-generated-location =
+    .label = Kalo te vendndodhja E prodhuar
+    .accesskey = K
+debugger-editor-jump-to-original-location =
+    .label = Kalo te vendndodhja origjinali
+    .accesskey = K
 debugger-editor-add-watch-expression =
     .label = Shtoni shprehje për vëzhgim
     .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Vlerësoje në konsol
     .accesskey = V
+debugger-editor-show-inline-preview =
+    .label = Shfaq paraparje brendazi
+    .accesskey = S
+debugger-editor-hide-inline-preview =
+    .label = Fshihe paraparjen brendazi
+    .accesskey = F
+debugger-editor-wrap-lines =
+    .label = Mbështilli rreshtat
+    .accesskey = M
+debugger-editor-unwrap-lines =
+    .label = Hiqe mbështjelljen e rreshtave
+    .accesskey = H
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -154,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = Hiqe shpërfilljen për burimin
     .accesskey = H
+debugger-download-file =
+    .label = Shkarko kartelën
+    .accesskey = S
 
 ## Context menu of a source tab.
 
