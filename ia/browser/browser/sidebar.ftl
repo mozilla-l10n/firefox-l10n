@@ -116,9 +116,6 @@ sidebar-context-menu-open-in-private-window2 =
 sidebar-context-menu-forget-site2 =
     .label = Vacuar tote le datos pro le sito web…
     .accesskey = V
-sidebar-context-menu-bookmark-tab2 =
-    .label = Adder le scheda al marcapaginas
-    .accesskey = A
 sidebar-context-menu-copy-link2 =
     .label = Copiar ligamine
     .accesskey = l
@@ -168,7 +165,7 @@ sidebar-history-context-menu-delete-pages =
 sidebar-history-context-menu-delete =
     .label = Deler
 sidebar-history-context-menu-delete-page-3 =
-    .label = Deler pagina de chronologia
+    .label = Deler pagina del chronologia
     .accesskey = D
 sidebar-history-context-menu-bookmark-page2 =
     .label = Adder pagina al marcapaginas…
@@ -208,7 +205,7 @@ sidebar-opentabs-context-close-tab =
 # Label for the context menu item that closes the tab the user
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab2 =
-    .label = Clauder le scheda
+    .label = Clauder scheda
     .accesskey = C
 
 ## Labels for the open tabs panel options menu

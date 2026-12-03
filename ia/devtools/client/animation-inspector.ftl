@@ -6,11 +6,6 @@
 ### These strings are used in the Animation Inspector, a panel accessible in
 ### the Inspector sidebar.
 
-# Displayed in the panel when there are no animations to display (e.g. when the
-# selected node is not an element, or is not animated).
-animation-inspector-no-animation =
-    Nulle animation trovate pro le elemento actual.
-    Elige un altere elemento del pagina.
 
 ## Lines of the tooltip displayed when hovering over an animation in the
 ## timeline. Durations are formatted with animation-inspector-time-seconds
@@ -32,37 +27,13 @@ animation-inspector-tooltip-playback-rate = Velocitate de reproduction: { $rate 
 #   $count (Number|String) - The number of times the animation is set to
 #   repeat, or animation-inspector-infinity.
 animation-inspector-tooltip-iteration-count = Repetitiones: { $count }
-# The easing that applies to a whole iteration of the animation, as opposed to
-# the easing that applies between keyframes.
-# Variables:
-#   $easing (String) - A CSS easing function (e.g. steps(2)).
-animation-inspector-tooltip-overall-easing = Alleviation general: { $easing }
 # Variables:
 #   $timingFunction (String) - The animation-timing-function of a CSS
 #   Animation (e.g. linear).
 animation-inspector-tooltip-timing-function = Function de temporisation de animation: { $timingFunction }
 # Variables:
-#   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
-animation-inspector-tooltip-fill = Completion: { $fill }
-# Variables:
 #   $direction (String) - The CSS direction of the animation (e.g. alternate).
 animation-inspector-tooltip-direction = Direction: { $direction }
-
-##
-
-# Displayed in the tooltip when hovering over an animation in the timeline.
-# Variables:
-#   $iterationStart (Number) - The original iteration start value (e.g. 0.5).
-#   $time (String) - The time of the iteration start, formatted with
-#   animation-inspector-time-seconds (e.g. 0.5s), or animation-inspector-infinity.
-animation-inspector-tooltip-iteration-start = Initio del iteration: { $iterationStart } ({ $time })
-
-## Notes displayed at the end of the tooltip, when the animation is running on
-## the compositor thread.
-
-animation-inspector-running-on-compositor = Iste animation es exequite sur le filo de execution del compositor
-animation-inspector-all-properties-on-compositor = Tote le proprietates del animationes es optimisate
-animation-inspector-some-properties-on-compositor = Certe proprietates del animationes es optimisate
 
 ## Names of animations, displayed in the timeline and in the header of the
 ## animation details.
