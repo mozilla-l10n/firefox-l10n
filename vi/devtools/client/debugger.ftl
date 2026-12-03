@@ -137,6 +137,12 @@ debugger-copy-source-uri =
 ## Setting a directory as root makes the Sources pane show only that directory
 ## and its contents.
 
+debugger-source-tree-set-directory-root =
+    .label = Đặt thư mục gốc
+    .accesskey = r
+debugger-source-tree-remove-directory-root =
+    .label = Xóa thư mục gốc
+    .accesskey = R
 
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
