@@ -62,9 +62,29 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Копировать URI исходника
     .accesskey = и
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Показать в дереве
+    .accesskey = а
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Закрыть вкладку
+    .accesskey = ы
+debugger-tab-close-others =
+    .label = Закрыть другие
+    .accesskey = к
+debugger-tab-close-to-end =
+    .label = Закрыть вкладки справа
+    .accesskey = п
+debugger-tab-close-all =
+    .label = Закрыть все вкладки
+    .accesskey = е
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = «Красивая» печать исходников
+    .accesskey = я
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
