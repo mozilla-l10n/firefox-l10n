@@ -74,6 +74,12 @@ debugger-remove-log-point =
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Haltepunkt hinzufügen
+    .accesskey = H
+debugger-editor-remove-breakpoint =
+    .label = Haltepunkt entfernen
+    .accesskey = H
 debugger-editor-add-condition =
     .label = Bedingung hinzufügen
     .accesskey = B
@@ -125,6 +131,12 @@ debugger-editor-unignore-lines =
 debugger-editor-evaluate-in-console =
     .label = Evaluieren in Konsole
     .accesskey = E
+debugger-editor-wrap-lines =
+    .label = Zeilen umbrechen
+    .accesskey = Z
+debugger-editor-unwrap-lines =
+    .label = Zeilen nicht umbrechen
+    .accesskey = Z
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
