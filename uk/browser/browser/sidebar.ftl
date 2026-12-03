@@ -82,6 +82,27 @@ sidebar-context-menu-manage-extension =
     .label = Керувати розширенням
 sidebar-context-menu-report-extension =
     .label = Поскаржитись на розширення
+sidebar-context-menu-open-in-tab2 =
+    .label = Відкрити в новій вкладці
+    .accesskey = н
+sidebar-context-menu-open-in-container-tab2 =
+    .label = Відкрити в новій вкладці контейнера
+    .accesskey = в
+sidebar-context-menu-open-in-window2 =
+    .label = Відкрити в новому вікні
+    .accesskey = о
+sidebar-context-menu-open-in-private-window2 =
+    .label = Відкрити в приватному вікні
+    .accesskey = п
+sidebar-context-menu-forget-site2 =
+    .label = Очистити всі дані для вебсайту…
+    .accesskey = О
+sidebar-context-menu-bookmark-tab2 =
+    .label = Додати вкладку до закладок…
+    .accesskey = л
+sidebar-context-menu-copy-link2 =
+    .label = Копіювати посилання
+    .accesskey = п
 sidebar-context-menu-open-in-tab =
     .label = Відкрити в новій вкладці
 sidebar-context-menu-open-in-container-tab =
@@ -124,6 +145,15 @@ sidebar-history-context-menu-bookmark-page =
     .label = Додати сторінку до закладок…
 sidebar-history-context-menu-delete-pages =
     .label = Видалити сторінки з історії
+sidebar-history-context-menu-delete-page-3 =
+    .label = Видалити сторінку з історії
+    .accesskey = В
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Додати сторінку до закладок…
+    .accesskey = з
+sidebar-history-context-menu-delete-pages2 =
+    .label = Видалити сторінки з історії
+    .accesskey = В
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -133,6 +163,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Видалити закладку
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Видалити
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Редагувати закладку…
+    .accesskey = г
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Видалити закладку
+    .accesskey = з
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Видалити
+    .accesskey = В
 
 ## Labels for sidebar open tabs context menu items
 
