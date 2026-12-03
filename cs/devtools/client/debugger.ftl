@@ -95,6 +95,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Zkopírovat zdrojový text
+    .accesskey = K
 debugger-copy-source-uri =
     .label = Zkopírovat zdrojovou URI
     .accesskey = u
