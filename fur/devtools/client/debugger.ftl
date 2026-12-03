@@ -62,9 +62,36 @@ debugger-pause-here =
 debugger-never-pause-here =
     .label = Mai meti in pause achì
     .accesskey = M
+debugger-add-log-point =
+    .label = Zonte regjistri
+    .accesskey = g
+debugger-edit-log-point =
+    .label = Modifiche regjistri
+    .accesskey = E
+debugger-remove-log-point =
+    .label = Gjave regjistri
+    .accesskey = V
 
 ## Context menu of the editor gutter, for the clicked line.
 
+debugger-editor-add-breakpoint =
+    .label = Zonte pont di interuzion
+    .accesskey = p
+debugger-editor-remove-breakpoint =
+    .label = Gjave pont di interuzion
+    .accesskey = p
+debugger-editor-add-condition =
+    .label = Zonte cundizion
+    .accesskey = c
+debugger-editor-edit-condition =
+    .label = Modifiche cundizion
+    .accesskey = c
+debugger-editor-enable-breakpoint =
+    .label = Ative pont di interuzion
+    .accesskey = D
+debugger-editor-disable-breakpoint =
+    .label = Disative pont di interuzion
+    .accesskey = D
 debugger-editor-remove-breakpoints-on-line =
     .label = Gjave i ponts di interuzion te linie
     .accesskey = X
@@ -74,6 +101,10 @@ debugger-editor-enable-breakpoints-on-line =
 debugger-editor-disable-breakpoints-on-line =
     .label = Disative i ponts di interuzion te linie
     .accesskey = n
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Continue fin chi
+    .accesskey = H
 debugger-editor-ignore-line =
     .label = Ignore rie
     .accesskey = l
@@ -97,9 +128,30 @@ debugger-editor-ignore-lines =
 debugger-editor-unignore-lines =
     .label = Inclût riis
     .accesskey = c
+debugger-editor-jump-to-generated-location =
+    .label = Salte ae posizion gjenerade
+    .accesskey = s
+debugger-editor-jump-to-original-location =
+    .label = Salte ae posizion origjinâl
+    .accesskey = s
 debugger-editor-add-watch-expression =
     .label = Zonte espression di control
     .accesskey = e
+debugger-editor-evaluate-in-console =
+    .label = Valute te console
+    .accesskey = V
+debugger-editor-show-inline-preview =
+    .label = Visualize anteprime in linie
+    .accesskey = V
+debugger-editor-hide-inline-preview =
+    .label = Plate anteprime in linie
+    .accesskey = P
+debugger-editor-wrap-lines =
+    .label = Gnove rie automatiche
+    .accesskey = G
+debugger-editor-unwrap-lines =
+    .label = No gnove rie automatiche
+    .accesskey = N
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -120,6 +172,9 @@ debugger-ignore-source =
 debugger-unignore-source =
     .label = No sta ignorâ il sorzint
     .accesskey = O
+debugger-download-file =
+    .label = Discjame il file
+    .accesskey = d
 
 ## Context menu of a source tab.
 
@@ -172,3 +227,30 @@ debugger-source-tree-remove-directory-root =
 ## “Ignore” submenu of the Sources pane context menu.
 ## A group is a top-level item of the Sources pane, like a thread or a domain.
 
+debugger-source-tree-ignore =
+    .label = Ignore
+    .accesskey = n
+debugger-source-tree-ignore-in-group =
+    .label = Ignore i files in chest grup
+    .accesskey = n
+debugger-source-tree-unignore-in-group =
+    .label = Ferme di ignorâ i files in chest grup
+    .accesskey = F
+debugger-source-tree-ignore-outside-group =
+    .label = Ignore i files fûr di chest grup
+    .accesskey = n
+debugger-source-tree-unignore-outside-group =
+    .label = Ferme di ignorâ i files fûr di chest grup
+    .accesskey = F
+debugger-source-tree-ignore-in-directory =
+    .label = Ignore i files in cheste cartele
+    .accesskey = n
+debugger-source-tree-unignore-in-directory =
+    .label = Ferme di ignorâ i files in cheste cartele
+    .accesskey = F
+debugger-source-tree-ignore-outside-directory =
+    .label = Ignore i files fûr di cheste cartele
+    .accesskey = n
+debugger-source-tree-unignore-outside-directory =
+    .label = Ferme di ignorâ i files fûr di cheste cartele
+    .accesskey = F
