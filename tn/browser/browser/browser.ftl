@@ -167,6 +167,15 @@ urlbar-result-action-search-w-engine = Batla ka: { $engine }
 ## These strings are used for suggestions of important dates in the urlbar.
 
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+
 ## Strings used for buttons in the urlbar
 
 
@@ -283,6 +292,19 @@ toolbar-button-paste =
     .label = Manega
     .tooltiptext = Kgomaretsa ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = Boloka Tsebe
+    .tooltiptext = Boloka tsebe e
+toolbar-button-open-file-without-shortcut =
+    .label = Bula Faele
+    .tooltiptext = Bula faele
+toolbar-button-new-private-window-without-shortcut =
+    .label = Window e Ntšha ya Poraefete
+    .tooltiptext = Bula window e ntšhwa ya Patlo e Poraefete
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -364,6 +386,11 @@ navbar-downloads =
 navbar-print =
     .label = Gatisa
     .tooltiptext = Gatisa tsebe e... ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Gatisa
+    .tooltiptext = Gatisa tsebe e...
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -477,6 +504,17 @@ unsigned-addons-disabled-message = Seoketswa kgotsa dioketswa tse di tsentsweng 
 
 
 ## Variables
+##  $count (String): the number of trackers blocked.
+
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
 ##  $count (String): the number of trackers blocked.
 
 
