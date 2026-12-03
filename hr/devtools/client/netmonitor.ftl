@@ -89,3 +89,46 @@ network-request-list-copy-response =
 network-request-list-copy-image-as-data-uri =
     .label = Kopiraj sliku kao podatkovni URI
     .accesskey = I
+network-request-list-copy-all-as-har =
+    .label = Kopiraj sve kao HAR
+    .accesskey = o
+network-request-list-save-as-har =
+    .label = Spremi kao HAR
+    .accesskey = H
+network-request-list-save-all-as-har =
+    .label = Spremi sve kao HAR
+    .accesskey = H
+network-request-list-save-response-as =
+    .label = Spremi odgovor kao
+    .accesskey = m
+# Resends the request immediately.
+network-request-list-resend =
+    .label = Pošalji ponovo
+    .accesskey = n
+# Opens a form to edit and resend the request.
+network-request-list-edit-and-resend =
+    .label = Uredi i pošalji ponovo
+    .accesskey = E
+# Blocks any requests matching the URL of the request. Only one of Block URL
+# and Unblock URL is shown.
+network-request-list-block-url =
+    .label = Blokiraj URL
+    .accesskey = B
+network-request-list-unblock-url =
+    .label = Deblokiraj URL
+    .accesskey = D
+network-request-list-open-in-new-tab =
+    .label = Otvori u novoj kartici
+    .accesskey = K
+network-request-list-open-in-debugger =
+    .label = Otvori u ispravljaču grešaka
+    .accesskey = i
+network-request-list-open-in-style-editor =
+    .label = Otvori u uređivaču stilova
+    .accesskey = s
+network-request-list-start-performance-analysis =
+    .label = Pokreni analizu performanse …
+    .accesskey = a
+network-request-list-use-as-fetch-in-console =
+    .label = Koristi kao dohvaćanje u konzoli
+    .accesskey = d
