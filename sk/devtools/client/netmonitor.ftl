@@ -40,3 +40,64 @@ network-menu-summary-tooltip-transferred =
 network-menu-summary-finish = Hotovo: { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Celkový čas potrebný pre načítanie všetkých požiadaviek
+
+## Context menu of a request in the request list of the DevTools Network Panel.
+## Copy Value opens a submenu of the Copy items.
+
+network-request-list-copy-value =
+    .label = Kopírovať hodnotu
+    .accesskey = h
+network-request-list-copy-url =
+    .label = Kopírovať adresu URL
+    .accesskey = K
+network-request-list-copy-url-params =
+    .label = Kopírovať parametre adresy
+    .accesskey = m
+# Variables:
+#   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
+network-request-list-copy-request-data =
+    .label = Kopírovať údaje { $method }
+    .accesskey = d
+# The capitalization of “cURL” is part of the official name and should be used
+# throughout all languages. http://en.wikipedia.org/wiki/CURL
+network-request-list-copy-as-curl =
+    .label = Kopírovať ako cURL
+    .accesskey = c
+# Shown on Windows instead of network-request-list-copy-as-curl, together with
+# network-request-list-copy-as-curl-posix.
+network-request-list-copy-as-curl-windows =
+    .label = Kopírovať ako cURL (Windows)
+    .accesskey = W
+network-request-list-copy-as-curl-posix =
+    .label = Kopírovať ako cURL (POSIX)
+    .accesskey = P
+network-request-list-copy-as-powershell =
+    .label = Kopírovať ako PowerShell
+    .accesskey = w
+network-request-list-copy-as-fetch =
+    .label = Kopírovať ako Fetch
+    .accesskey = F
+network-request-list-copy-request-headers =
+    .label = Kopírovať hlavičky požiadavky
+    .accesskey = h
+network-request-list-copy-response-headers =
+    .label = Kopírovať hlavičky odpovede
+    .accesskey = v
+network-request-list-copy-response =
+    .label = Kopírovať odpoveď
+    .accesskey = d
+network-request-list-copy-image-as-data-uri =
+    .label = Kopírovať obrázok vo formáte data URI
+    .accesskey = I
+network-request-list-save-response-as =
+    .label = Uložiť odpoveď ako
+    .accesskey = l
+network-request-list-set-override =
+    .label = Nastaviť sieťové prepísanie
+    .accesskey = e
+network-request-list-remove-override =
+    .label = Odstrániť sieťové prepísanie
+    .accesskey = e
+network-request-list-use-as-fetch-in-console =
+    .label = Použiť v konzole ako Fetch
+    .accesskey = F
