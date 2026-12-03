@@ -1,0 +1,144 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### These strings are used in the context menus of the Debugger.
+### A condition is an expression that must be true for a breakpoint to pause.
+### A log is a log point, a breakpoint that logs a message to the console
+### instead of pausing.
+### “Ignore” makes the Debugger skip a source or some lines, so that it never
+### pauses in them.
+
+
+## Context menu of a breakpoint in the Breakpoints pane.
+## “Others” refers to all breakpoints except the selected one.
+
+
+## Shared by the breakpoint context menus of the Breakpoints pane and the
+## editor gutter.
+## “Never pause here” is shown for a debugger statement, and makes it stop
+## pausing. “Pause here” makes it pause again.
+
+
+## Context menu of the editor gutter, for the clicked line.
+
+debugger-editor-enable-breakpoint =
+    .label = Увімкнути точку зупинки
+    .accesskey = м
+debugger-editor-disable-breakpoint =
+    .label = Вимкнути точку зупинки
+    .accesskey = м
+# Resume execution until it reaches the line.
+debugger-editor-continue-to-here =
+    .label = Продовжити сюди
+    .accesskey = П
+debugger-editor-ignore-line =
+    .label = Ігнорувати рядок
+    .accesskey = г
+debugger-editor-unignore-line =
+    .label = Не ігнорувати рядок
+    .accesskey = е
+
+## Context menu of the editor, for the selected text or lines.
+## For sources with a source map, “original” is the source code as written,
+## and “generated” is the code that actually runs in the browser, for example
+## after compiling or minifying it.
+## The inline preview shows the values of variables next to the code while
+## execution is paused.
+
+debugger-editor-ignore-lines =
+    .label = Ігнорувати рядки
+    .accesskey = г
+debugger-editor-unignore-lines =
+    .label = Не ігнорувати рядки
+    .accesskey = е
+debugger-editor-add-watch-expression =
+    .label = Додати вираз для відстеження
+    .accesskey = ж
+debugger-editor-wrap-lines =
+    .label = Переносити рядки
+    .accesskey = П
+debugger-editor-unwrap-lines =
+    .label = Не переносити рядки
+    .accesskey = Н
+
+## Shared by the context menus of the editor, the source tabs and the Sources
+## pane.
+
+debugger-copy-source-uri =
+    .label = Копіювати URI-адресу джерела
+    .accesskey = К
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Показати в дереві
+    .accesskey = е
+debugger-ignore-source =
+    .label = Ігнорувати джерело
+    .accesskey = І
+debugger-unignore-source =
+    .label = Не ігнорувати джерело
+    .accesskey = Н
+
+## Context menu of a source tab.
+
+debugger-tab-close =
+    .label = Закрити вкладку
+    .accesskey = З
+debugger-tab-close-others =
+    .label = Закрити інші
+    .accesskey = і
+debugger-tab-close-to-end =
+    .label = Закрити вкладки праворуч
+    .accesskey = п
+debugger-tab-close-all =
+    .label = Закрити всі вкладки
+    .accesskey = і
+debugger-tab-unignore-source =
+    .label = Не ігнорувати джерело
+    .accesskey = І
+
+## Context menu of an item in the Sources pane.
+## A script override replaces the source with a local file.
+## “Collapse all” and “Expand all” apply to the directory and all of its
+## subdirectories.
+## Setting a directory as root makes the Sources pane show only that directory
+## and its contents.
+
+debugger-source-tree-add-override =
+    .label = Додати перевизначення скрипту
+    .accesskey = о
+debugger-source-tree-remove-override =
+    .label = Видалити перевизначення скрипту
+    .accesskey = и
+
+## “Ignore” submenu of the Sources pane context menu.
+## A group is a top-level item of the Sources pane, like a thread or a domain.
+
+debugger-source-tree-ignore =
+    .label = Ігнорувати
+    .accesskey = І
+debugger-source-tree-ignore-in-group =
+    .label = Ігнорувати файли в цій групі
+    .accesskey = І
+debugger-source-tree-unignore-in-group =
+    .label = Не ігнорувати файли в цій групі
+    .accesskey = Н
+debugger-source-tree-ignore-outside-group =
+    .label = Ігнорувати файли поза цією групою
+    .accesskey = І
+debugger-source-tree-unignore-outside-group =
+    .label = Не ігнорувати файли поза цією групою
+    .accesskey = Н
+debugger-source-tree-ignore-in-directory =
+    .label = Ігнорувати файли в цьому каталозі
+    .accesskey = І
+debugger-source-tree-unignore-in-directory =
+    .label = Не ігнорувати файли в цьому каталозі
+    .accesskey = Н
+debugger-source-tree-ignore-outside-directory =
+    .label = Ігнорувати файли поза цим каталогом
+    .accesskey = І
+debugger-source-tree-unignore-outside-directory =
+    .label = Не ігнорувати файли поза цим каталогом
+    .accesskey = Н
