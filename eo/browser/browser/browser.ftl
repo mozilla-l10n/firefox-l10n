@@ -250,6 +250,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = Aldoni legosignon por tiu ĉi paĝo ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = Redakti tiun ĉi legosignon
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = Aldoni legosignon por tiu ĉi paĝo
 urlbar-split-view-button =
     .aria-label = Apartigita vido
     .tooltiptext = Apartigita vido
