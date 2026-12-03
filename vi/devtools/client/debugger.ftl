@@ -138,6 +138,9 @@ debugger-editor-unwrap-lines =
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
 
+debugger-copy-source =
+    .label = Sao chép văn bản nguồn
+    .accesskey = y
 debugger-copy-source-uri =
     .label = Sao chép URI nguồn
     .accesskey = s
