@@ -11,6 +11,16 @@
 ## timeline. Durations are formatted with animation-inspector-time-seconds
 ## (e.g. 1.5s), or animation-inspector-infinity.
 
+# Variables:
+#   $duration (String) - The duration of the animation.
+animation-inspector-tooltip-duration = अवधि: { $duration }
+# Variables:
+#   $delay (String) - The delay of the animation.
+animation-inspector-tooltip-delay = देरीः { $delay }
+# Variables:
+#   $count (Number|String) - The number of times the animation is set to
+#   repeat, or animation-inspector-infinity.
+animation-inspector-tooltip-iteration-count = दोहराबू: { $count }
 
 ##
 
