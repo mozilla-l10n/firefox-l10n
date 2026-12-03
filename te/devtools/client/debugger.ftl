@@ -83,6 +83,15 @@ debugger-editor-continue-to-here =
 ## The inline preview shows the values of variables next to the code while
 ## execution is paused.
 
+debugger-editor-copy-to-clipboard =
+    .label = క్లిప్‌బోర్డుకి కాపీచేయి
+    .accesskey = C
+debugger-editor-jump-to-generated-location =
+    .label = ఉత్పత్తి చేయబడింది స్థానానికి వెళ్ళు
+    .accesskey = m
+debugger-editor-jump-to-original-location =
+    .label = అసలైనది స్థానానికి వెళ్ళు
+    .accesskey = m
 
 ## Shared by the context menus of the editor, the source tabs and the Sources
 ## pane.
@@ -90,9 +99,29 @@ debugger-editor-continue-to-here =
 debugger-copy-source-uri =
     .label = మూల URIను నకలు చేయండి
     .accesskey = s
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Reveal in Tree
+    .accesskey = r
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = ట్యాబును మూసివేయి
+    .accesskey = c
+debugger-tab-close-others =
+    .label = ఇతరత్రా మూసివేయి
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = కుడివైపున ఉన్న ట్యాబులను మూసివేయి
+    .accesskey = e
+debugger-tab-close-all =
+    .label = అన్ని ట్యాబ్‌లను మూసివేయి
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Pretty Print Source
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
