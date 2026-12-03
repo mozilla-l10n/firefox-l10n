@@ -1286,6 +1286,25 @@ toolbar-button-save-page-without-shortcut =
 toolbar-button-open-file-without-shortcut =
     .label = Abrir archivo
     .tooltiptext = Abrir archivo
+toolbar-button-new-private-window-without-shortcut =
+    .label = Nueva ventana privada
+    .tooltiptext = Abrir una nueva ventana de navegación privada
+toolbar-button-history-without-shortcut =
+    .label = Historial
+    .tooltiptext = Mostrar el historial
+toolbar-button-find-without-shortcut =
+    .label = Buscar
+    .tooltiptext = Buscar en esta página…
+toolbar-button-developer-without-shortcut =
+    .label = Desarrollador
+    .tooltiptext = Abrir herramientas de desarrollador web
+toolbar-button-zoom-out-without-shortcut =
+    .label = Alejar
+    .tooltiptext = Alejar
+toolbar-button-zoom-reset-without-shortcut-tooltip = Reiniciar nivel de zoom
+toolbar-button-zoom-in-without-shortcut =
+    .label = Acercar
+    .tooltiptext = Acercar
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
