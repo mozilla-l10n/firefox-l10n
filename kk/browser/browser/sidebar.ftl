@@ -113,6 +113,15 @@ sidebar-context-menu-open-in-window2 =
 sidebar-context-menu-open-in-private-window2 =
     .label = Жаңа жекелік терезесінде ашу
     .accesskey = к
+sidebar-context-menu-forget-site2 =
+    .label = Веб-сайтпен байланысты барлық деректерді өшіру…
+    .accesskey = В
+sidebar-context-menu-bookmark-tab2 =
+    .label = Бетті бетбелгілерге қосу…
+    .accesskey = Б
+sidebar-context-menu-copy-link2 =
+    .label = Сілтемені көшіріп алу
+    .accesskey = л
 sidebar-context-menu-open-in-tab =
     .label = Жаңа бетте ашу
 sidebar-context-menu-open-in-container-tab =
@@ -167,6 +176,10 @@ sidebar-history-context-menu-bookmark-page2 =
 sidebar-history-context-menu-delete-pages2 =
     .label = Беттерді тарихтан өшіру
     .accesskey = ш
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Өшіру
+    .accesskey = ш
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -176,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Бетбелгіні өшіру
 sidebar-bookmarks-context-menu-delete-separator =
     .label = Өшіру
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Бетбелгіні түзету…
+    .accesskey = з
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Бетбелгіні өшіру
+    .accesskey = ш
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Өшіру
+    .accesskey = ш
 
 ## Labels for sidebar open tabs context menu items
 
@@ -183,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = Бетті жабу
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Бетті жабу
+    .accesskey = Б
 
 ## Labels for the open tabs panel options menu
 
@@ -190,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = Бойынша сұрыптау
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Беттер реті
+    .accesskey = Б
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = Жуырда белсенді
+    .accesskey = Ж
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = Беттер реті
