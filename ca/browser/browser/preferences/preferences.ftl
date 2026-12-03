@@ -154,6 +154,9 @@ extension-controlling-privacy-containers-noicon = L'extensió <strong>{ $name }<
 # This string is shown to notify the user that their content blocking "All Detected Trackers"
 # preferences are being controlled by an extension.
 extension-controlling-websites-content-blocking-all-trackers-noicon = L'extensió <strong>{ $name }</strong> controla aquest paràmetre.
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config-noicon = L'extensió <strong>{ $name }</strong> controla com el { -brand-short-name } es connecta a Internet.
 
 ## Preferences UI Search Results
 
