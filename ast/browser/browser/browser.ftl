@@ -2,6 +2,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+##
+
 urlbar-identity-button =
     .aria-label = Ver la información del sitiu
 
@@ -73,6 +76,9 @@ clear-search-history =
     .label = Llimpiar l'historial de busques
     .accesskey = h
 
+## Page Action Context Menu
+
+
 ## Auto-hide Context Menu
 
 full-screen-autohide =
@@ -127,6 +133,11 @@ search-one-offs-tabs =
     .tooltiptext = Llingüetes ({ $restrict })
 search-one-offs-history =
     .tooltiptext = Historial ({ $restrict })
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action. English commas should be used, i.e. ,
+
 
 ## Bookmark Panel
 
@@ -232,6 +243,12 @@ popup-select-window-or-screen =
     .accesskey = V
 popup-all-windows-shared = Van compartise toles ventanes visibles de la pantalla.
 
+## WebRTC window or screen share tab switch warning
+
+
+## WebSerial "select a port" popup
+
+
 ## URL Bar
 
 # This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
@@ -271,6 +288,27 @@ urlbar-result-action-switch-tab = Dir pa la llingüeta
 #  (e.g. Amazon).
 urlbar-result-action-tabtosearch-other-engine = Buscar en «{ $engine }» direutamente dende la barra de direiciones
 
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+
 ## Strings used for buttons in the urlbar
 
 urlbar-searchmode-bookmarks4 = Marcadores
@@ -283,6 +321,12 @@ urlbar-searchmode-history4 = Historial
 
 urlbar-result-action-search-bookmarks = Buscar nos marcadores
 
+## Used in the menu of a urlbar result.
+
+
+## Labels shown above groups of urlbar results
+
+
 ## Reader View toolbar buttons
 
 # This should match menu-view-enter-readerview in menubar.ftl
@@ -291,6 +335,11 @@ reader-view-enter-button =
 # This should match menu-view-close-readerview in menubar.ftl
 reader-view-close-button =
     .aria-label = Zarrar la Vista de Llector
+
+## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
+
 
 ## Full Screen and Pointer Lock UI
 
@@ -358,6 +407,9 @@ bookmarks-toolbar-placeholder-button =
 library-bookmarks-menu =
     .label = Marcadores
 
+## Repair text encoding toolbar button
+
+
 ## Variables:
 ##  $shortcut (String): keyboard shortcut to perform the action
 
@@ -423,6 +475,39 @@ toolbar-button-paste =
     .label = Apegar
     .tooltiptext = Apiega ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = Guardar la páxina
+    .tooltiptext = Guarda esta páxina
+toolbar-button-open-file-without-shortcut =
+    .label = Abrir un ficheru
+    .tooltiptext = Abre un ficheru
+toolbar-button-new-private-window-without-shortcut =
+    .label = Ventana privada nueva
+    .tooltiptext = Abre una ventana nueva de Restolar en Privao
+toolbar-button-history-without-shortcut =
+    .label = Historial
+    .tooltiptext = Amuesa l'historial
+toolbar-button-find-without-shortcut =
+    .label = Atopar
+    .tooltiptext = Atopa nesta páxina
+toolbar-button-developer-without-shortcut =
+    .label = Desendolcador
+    .tooltiptext = Abre les DevTools web
+toolbar-button-zoom-out-without-shortcut =
+    .label = Alloñar
+    .tooltiptext = Alloñar
+toolbar-button-zoom-reset-without-shortcut-tooltip = Reafita'l nivel del zoom
+toolbar-button-zoom-in-without-shortcut =
+    .label = Averar
+    .tooltiptext = Averar
+
+## Default filenames used when saving a QR code. The file extension (.png)
+## is added automatically.
+
+
 ## EME notification panel
 
 eme-notifications-drm-content-playing-manage = Xestionar los axustes
@@ -446,6 +531,9 @@ plugin-crashed-notification-message = El plugin { $pluginName } cascó.
 plugin-crashed-notification-reload-button =
     .label = Recargar la páxina
     .accesskey = R
+
+## Notification bar shown after the user chooses to visit a site flagged by Safe Browsing
+
 
 ## Notification bar shown when a captive portal is blocking network access
 ## and requires the user to log in before browsing.
@@ -473,7 +561,21 @@ menu-share-more =
 ui-tour-info-panel-close =
     .tooltiptext = Zarrar
 
+## Variables:
+##  $uriHost (String): URI host for which the popup was allowed or blocked.
+
+
 ##
+
+
+## Since the default position for PiP controls does not change for RTL layout,
+## right-to-left languages should use "Left" and "Right" as in the English strings,
+
+
+##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -487,6 +589,11 @@ navbar-downloads =
 navbar-print =
     .label = Imprentar
     .tooltiptext = Imprenta esta páxina… ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = Imprentar
+    .tooltiptext = Imprenta esta páxina…
 navbar-home =
     .label = Aniciu
     .tooltiptext = Páxina d'aniciu de { -brand-short-name }
@@ -499,13 +606,54 @@ tabs-toolbar-list-all-tabs =
     .label = Llistar toles llingüetes
     .tooltiptext = Llistar toles llingüetes
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+
+## Infobar shown at startup to suggest session-restore
+
+
+## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
+
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
+
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
 data-reporting-notification-message = { -brand-short-name } unvia automáticamente dalgunos datos a { -vendor-short-name } pa que podamos ameyorar la to esperiencia.
 
+## Unified extensions (toolbar) button
+
+
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+
+## Unified extensions button when some extensions are quarantined.
+## Note that the new line is intentionally part of the tooltip.
+
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+
+## Private browsing reset button
+
+
+## Fire button. Clears the whole browsing session, then closes every window and
+## opens a new one.
+
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = { -brand-short-name } evitó qu'esta páxina se volviere cargar automáticamente.
+
+## Firefox Relay integration
+
 
 ## Add-on Pop-up Notifications
 
@@ -541,6 +689,16 @@ popup-warning-button =
 popup-show-popup-menuitem =
     .label = Amosar «{ $popupURI }»
 
+## File-picker crash notification ("FilePickerCrashed.sys.mjs")
+
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
+
 ## Unsigned add-ons notification
 
 unsigned-addons-disabled-learn-more =
@@ -551,3 +709,30 @@ unsigned-addons-disabled-learn-more =
 
 process-hang-addon-learn-more =
     .value = Lleer más
+
+## Onboarding Finish Setup checklist
+
+
+## The urlbar trust icon & panel
+
+
+## The urlbar trust icon & panel
+
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+
