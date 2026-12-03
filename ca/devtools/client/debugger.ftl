@@ -92,6 +92,9 @@ debugger-editor-continue-to-here =
 debugger-editor-copy-to-clipboard =
     .label = Copia al porta-retalls
     .accesskey = C
+debugger-editor-add-watch-expression =
+    .label = Afegeix una expressió de vigilància
+    .accesskey = e
 debugger-editor-evaluate-in-console =
     .label = Avalua a la consola
     .accesskey = A
@@ -105,9 +108,29 @@ debugger-copy-source =
 debugger-copy-source-uri =
     .label = Copia l’URI d’origen
     .accesskey = u
+# Select the source in the Sources pane.
+debugger-reveal-in-tree =
+    .label = Mostra en l'arbre
+    .accesskey = r
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = Tanca la pestanya
+    .accesskey = c
+debugger-tab-close-others =
+    .label = Tanca les altres
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = Tanca les pestanyes de la dreta
+    .accesskey = e
+debugger-tab-close-all =
+    .label = Tanca totes les pestanyes
+    .accesskey = a
+# Pretty printing reformats minified code to make it readable.
+debugger-tab-pretty-print =
+    .label = Mostra la font en un format intel·ligible
+    .accesskey = p
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
