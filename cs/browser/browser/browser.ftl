@@ -1430,6 +1430,22 @@ toolbar-button-open-file-without-shortcut =
 toolbar-button-new-private-window-without-shortcut =
     .label = Nové anonymní okno
     .tooltiptext = Otevře nové anonymní okno
+toolbar-button-history-without-shortcut =
+    .label = Historie
+    .tooltiptext = Zobrazí vaši historii
+toolbar-button-find-without-shortcut =
+    .label = Najít na stránce
+    .tooltiptext = Prohledá aktuální stránku
+toolbar-button-developer-without-shortcut =
+    .label = Nástroje pro vývojáře
+    .tooltiptext = Otevře nástroje pro webové vývojáře
+toolbar-button-zoom-out-without-shortcut =
+    .label = Zmenšit
+    .tooltiptext = Zmenšit
+toolbar-button-zoom-reset-without-shortcut-tooltip = Obnoví velikost stránky
+toolbar-button-zoom-in-without-shortcut =
+    .label = Zvětšit
+    .tooltiptext = Zvětšit
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
