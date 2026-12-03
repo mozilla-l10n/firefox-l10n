@@ -36,6 +36,19 @@ a11y-role-alert-dialog = ਚੇਤਾਵਨੀ ਡਾਈਲਾਗ
 a11y-role-dialog = ਡਾਈਲਾਗ
 a11y-role-article = ਲੇਖ
 a11y-role-document = ਦਸਤਾਵੇਜ਼
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = ਸ਼ਕਲ
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = ਹੈੱਡਿੰਗ
+a11y-role-log = ਲਾਗ
+a11y-role-marquee = ਸ਼ਾਮਿਆਨਾ
+a11y-role-math = ਗਣਿਤ
+a11y-role-note = ਨੋਟ
+a11y-role-status = ਐਪਲੀਕੇਸ਼ਨ ਹਾਲਤ
+a11y-role-timer = ਟਾਈਮਰ
+a11y-role-tooltip = ਸੰਦ-ਸੰਕੇਤ
+a11y-role-separator = ਵੱਖਰੇਵਾਂ
+a11y-role-tab-panel = ਟੈਬ ਪੈਨਲ
 
 ## Values reported to accessibility clients.
 
