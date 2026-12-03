@@ -7,8 +7,6 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
-a11y-action-jump = Ir
-a11y-action-press = Pressar
 a11y-action-check = Marcar
 a11y-action-uncheck = Dismarcar
 a11y-action-select = Seliger
@@ -19,7 +17,6 @@ a11y-action-click = Cliccar
 a11y-action-collapse = Contraher
 a11y-action-expand = Expander
 a11y-action-activate = Activar
-a11y-action-cycle = Cyclo
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
@@ -62,9 +59,6 @@ a11y-role-definition = definition
 a11y-role-search-text-field = campo de texto de recerca
 # Exposed as the title (AXTitle) of date pickers, not as a role description.
 a11y-role-date-field = campo data
-a11y-role-alert = alerta
-a11y-role-alert-dialog = fenestra de dialogo de alerta
-a11y-role-dialog = dialogo
 a11y-role-article = articulo
 a11y-role-document = documento
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
@@ -73,7 +67,6 @@ a11y-role-figure = figura
 a11y-role-heading = titulo
 a11y-role-log = registro
 a11y-role-marquee = texto rolante
-a11y-role-math = math
 a11y-role-note = nota
 a11y-role-status = stato del application
 a11y-role-timer = temporisator
