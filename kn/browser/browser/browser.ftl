@@ -384,6 +384,25 @@ toolbar-button-paste =
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
+toolbar-button-new-private-window-without-shortcut =
+    .label = ಹೊಸ ಖಾಸಗಿ ಕಿಟಕಿ
+    .tooltiptext = ಒಂದು ಹೊಸ ಖಾಸಗಿ ಜಾಲಾಟ ಪರದೆಯನ್ನು ತೆರೆಯಿರಿ
+toolbar-button-history-without-shortcut =
+    .label = ಇತಿಹಾಸ
+    .tooltiptext = ನಿಮ್ಮ ಇತಿಹಾಸವನ್ನು ಪ್ರದರ್ಶಿಸಿ
+toolbar-button-find-without-shortcut =
+    .label = ಹುಡುಕು
+    .tooltiptext = ಈ ಪುಟದಲ್ಲಿ ಹುಡುಕು
+toolbar-button-developer-without-shortcut =
+    .label = ವಿಕಸನೆಗಾರ
+    .tooltiptext = ಜಾಲ ವಿಕಸನ ಉಪಕರಣಗಳನ್ನು ತೆರೆ
+toolbar-button-zoom-out-without-shortcut =
+    .label = ಕುಗ್ಗಿಸು
+    .tooltiptext = ಕುಗ್ಗಿಸು
+toolbar-button-zoom-reset-without-shortcut-tooltip = ಹಿಗ್ಗಿಸುವಿಕೆ ಮಟ್ಟವನ್ನು ಮರುಹೊಂದಿಸು
+toolbar-button-zoom-in-without-shortcut =
+    .label = ಹಿಗ್ಗಿಸು
+    .tooltiptext = ಹಿಗ್ಗಿಸು
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
