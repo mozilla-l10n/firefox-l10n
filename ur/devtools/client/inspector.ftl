@@ -27,6 +27,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = قاعده نقل کریں
     .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = رنگ نقل کریں
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = یو ار ایل نقل کریں
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = نقش کا کوائف یو ار ایل نقل کریں
+    .accesskey = I
 style-inspector-context-menu-copy-declaration =
     .label = اعلان نقل کریں
     .accesskey = D
@@ -42,6 +54,13 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = تمام منتخب کریں
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = نیا قائدہ اضافہ کریں
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = اصل ذرائع دکھائیں
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
