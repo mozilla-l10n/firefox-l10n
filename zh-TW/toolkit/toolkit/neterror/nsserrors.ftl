@@ -2,6 +2,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+# DO NOT ADD THINGS OTHER THAN ERROR MESSAGES HERE.
+# This file gets parsed into a JS dictionary of all known error message ids in
+# gen_aboutneterror_codes.py . If we end up needing fluent attributes or
+# refactoring them in some way, the script will need updating.
+
 psmerr-ssl-disabled = 無法安全連線，因為 SSL 通訊協定已停用。
 psmerr-ssl2-disabled = 無法安全連線，因為該網站使用舊版、不安全的 SSL 通訊協定。
 # This is a multi-line message.
@@ -325,6 +331,7 @@ mozilla-pkix-error-invalid-integer-encoding = 伺服器提供了一張包含無�
 mozilla-pkix-error-empty-issuer-name = 伺服器提供了發行者識別名稱空白的憑證。
 mozilla-pkix-error-additional-policy-constraint-failed = 驗證此憑證時，發生附加政策限制驗證失敗。
 mozilla-pkix-error-self-signed-cert = 該憑證未受信任，因為憑證是自己簽署的憑證。
+mozilla-pkix-error-insufficient-certificate-transparency = 伺服器提供的憑證透明度資訊不足，該憑證可能沒有公開揭露，或可能是錯發的憑證。
 mozilla-pkix-error-issuer-no-longer-trusted = 簽發憑證的憑證機構，在憑證簽發前就已經被取消信任。
 xp-java-remove-principal-error = 無法移除 Principal
 xp-java-delete-privilege-error = 無法刪除 Privilege
