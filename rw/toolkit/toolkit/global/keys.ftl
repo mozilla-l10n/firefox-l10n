@@ -24,3 +24,12 @@ keyboard-key-modifier-separator = +
 ## Other keys. If keyboards for your locale usually show a symbol instead of
 ## text on a key (for example “↹” for Tab), you can use that symbol.
 
+keyboard-key-up = Akambi ko Hejuru
+keyboard-key-down = Akambi ko Hasi
+keyboard-key-left = Akambi k'Ibumoso
+keyboard-key-right = Akambi k'Iburyo
+keyboard-key-page-up = PageUp
+keyboard-key-page-down = PageDown
+keyboard-key-home = Intangiriro
+keyboard-key-delete = Delete
+keyboard-key-insert = Insert
