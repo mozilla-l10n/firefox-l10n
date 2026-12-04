@@ -83,6 +83,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Szerkesztés XML-ként
     .accesskey = H
+markup-context-menu-create-new-node =
+    .label = Új csomópont létrehozása
+    .accesskey = c
+markup-context-menu-duplicate-node =
+    .label = Csomópont kettőzése
+    .accesskey = C
 markup-context-menu-delete-node =
     .label = Csomópont törlése
     .accesskey = C
@@ -90,9 +96,34 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Attribútumok
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Töréspont…
+    .accesskey = T
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Egyéni elem megjelenítése
+    .accesskey = E
+markup-context-menu-change-pseudo-class =
+    .label = Pszeudo-osztály módosítása
+    .accesskey = P
+markup-context-menu-screenshot-node =
+    .label = Képernyőkép a csomópontról
+    .accesskey = K
 markup-context-menu-scroll-into-view =
     .label = Görgetés a nézetbe
     .accesskey = G
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Másolás
+    .accesskey = M
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Beillesztés
+    .accesskey = B
+markup-context-menu-collapse-all =
+    .label = Összes összecsukása
+    .accesskey = Ö
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Hivatkozás megnyitása új lapon
