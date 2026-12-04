@@ -100,3 +100,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Keɓe Natal-URL
     .accesskey = K
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML nderiiwo
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = HTML boowaliiwo
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = Hade
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = Caggal
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = Hono Cukalel Gadanel
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = Hono Cukalel Cakkitel
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Ɓeydu joopannde
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Natto Ɓeto Joopol “{ $value }”
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Taƴto joopol “{ $name }”
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Ittu Joopol “{ $name }”
+    .accesskey = R
