@@ -83,6 +83,16 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Editar como XML
     .accesskey = E
+markup-context-menu-delete-node =
+    .label = Borrar nodo
+    .accesskey = d
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributos
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = Desplazar en la vista
+    .accesskey = z
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Abrir enlace en nueva pestaña
@@ -106,3 +116,6 @@ markup-context-menu-copy-outer-html =
 markup-context-menu-copy-css-selector =
     .label = Selector CSS
     .accesskey = S
+markup-context-menu-copy-xpath =
+    .label = Xpath
+    .accesskey = X
