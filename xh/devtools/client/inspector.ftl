@@ -19,6 +19,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = Umgaqo Wokukopa
     .accesskey = U
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Umbala Wekopi
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kopa i-URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kopa Inkcazelo yoMfanekiso-URL
+    .accesskey = I
 style-inspector-context-menu-copy-property-name =
     .label = Kopa iGama lePropati
     .accesskey = K
@@ -31,6 +43,13 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = Khetha konke
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Yongeza uMgaqo oMtsha
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Bonisa Oovimba bokuQala
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
