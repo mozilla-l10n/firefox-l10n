@@ -31,9 +31,29 @@ inspector-emulation-panel-reduced-motion-none = ਕੋਈ ਇਮੁਲੇਸ਼ਨ 
 
 ## Context menu of a node in the markup view of the Inspector
 
+markup-context-menu-create-new-node =
+    .label = ਨਵੀਂ ਨੋਡ ਬਣਾਓ
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = ਡੁਪਲੀਕੇਟ ਨੋਡ
+    .accesskey = N
 markup-context-menu-delete-node =
     .label = ਨੋਡ ਮਿਟਾਓ
     .accesskey = D
+markup-context-menu-screenshot-node =
+    .label = ਸਕਰੀਨਸ਼ਾਟ ਨੋਡ
+    .accesskey = r
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = ਕਾਪੀ ਕਰੋ
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = ਚੇਪੋ
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = ਸਭ ਸਮੇਟੋ
+    .accesskey = l
 markup-context-menu-open-in-style-editor =
     .label = ਫਾਇਲ ਨੂੰ ਅੰਦਾਜ ਸੰਪਾਦਕ ਵਿੱਚ ਖੋਲ੍ਹੋ
     .accesskey = F
