@@ -19,6 +19,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = Copiar regla
     .accesskey = C
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Copiar color
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Copiar l'URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Copiar a Data-URL d'a imachen
+    .accesskey = I
 style-inspector-context-menu-copy-property-name =
     .label = Copiar o nombre d'a propiedat
     .accesskey = C
@@ -31,6 +43,10 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = Seleccionar-lo tot
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Anyadir nueva regla
+    .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
     .label = Amostrar as fuents orichinals
     .accesskey = O
