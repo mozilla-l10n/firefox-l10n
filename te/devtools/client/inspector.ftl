@@ -19,6 +19,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = నిబంధన కాపీచేయాలి
     .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = రంగు కాపీ చేయి
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL కాపీ చేయి
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = చిత్ర దత్తాంశ-URL కాపీ చేయి
+    .accesskey = I
 style-inspector-context-menu-copy-property-name =
     .label = ప్రాపర్టి పేరు కాపీ చేయండి
     .accesskey = P
@@ -31,6 +43,9 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = అన్నీ ఎంచుకో
     .accesskey = A
+style-inspector-context-menu-toggle-original-sources =
+    .label = అసలు మూలాలను చూపించు
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
