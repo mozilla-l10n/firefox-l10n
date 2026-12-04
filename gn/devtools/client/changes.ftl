@@ -34,11 +34,13 @@ changes-context-menu-copy =
     .label = Mbokuatia
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Monguatia mbojojaha
+    .accesskey = R
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Emonguatia je’epy
+    .accesskey = D
 changes-context-menu-select-all =
     .label = Embosa’ypa
     .accesskey = A
