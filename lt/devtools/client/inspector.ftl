@@ -18,3 +18,61 @@ colorpicker-tooltip-color-name-title = Panašiausia į: { $colorName }
 colorpicker-tooltip-hue-slider-title = Atspalvis
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Nepermatomumas
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Redaguoti HTML kodą
+    .accesskey = R
+markup-context-menu-edit-as-svg =
+    .label = Redaguoti kaip SVG
+    .accesskey = R
+markup-context-menu-edit-as-mathml =
+    .label = Redaguoti kaip MathML
+    .accesskey = R
+markup-context-menu-edit-as-xml =
+    .label = Redaguoti kaip XML
+    .accesskey = R
+markup-context-menu-delete-node =
+    .label = Naikinti elementą
+    .accesskey = N
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributai
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = Rodyti svetainėje
+    .accesskey = R
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Atverti saitą naujoje kortelėje
+    .accesskey = A
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Pasirinkti „#{ $id }“ elementą
+    .accesskey = P
+markup-context-menu-copy-link-address =
+    .label = Kopijuoti saito adresą
+    .accesskey = K
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Vidinis HTML
+    .accesskey = V
+markup-context-menu-copy-outer-html =
+    .label = Išorinis HTML
+    .accesskey = I
+markup-context-menu-copy-css-selector =
+    .label = CSS selektorius
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS kelias
+    .accesskey = k
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
