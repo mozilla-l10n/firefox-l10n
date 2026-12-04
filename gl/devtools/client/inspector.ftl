@@ -18,3 +18,74 @@ colorpicker-tooltip-color-name-title = Máis próximo a: { $colorName }
 colorpicker-tooltip-hue-slider-title = Matiz
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Opacidade
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Editar como HTML
+    .accesskey = e
+markup-context-menu-edit-as-svg =
+    .label = Editar como SVG
+    .accesskey = e
+markup-context-menu-edit-as-mathml =
+    .label = Editar como MathML
+    .accesskey = e
+markup-context-menu-edit-as-xml =
+    .label = Editar como XML
+    .accesskey = e
+markup-context-menu-delete-node =
+    .label = Eliminar nodo
+    .accesskey = d
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributos
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Quebrar en…
+    .accesskey = Q
+markup-context-menu-change-pseudo-class =
+    .label = Cambiar pseudo-clase
+    .accesskey = C
+markup-context-menu-scroll-into-view =
+    .label = Desprazarse ata a vista
+    .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Abrir a ligazón nunha nova lapela
+    .accesskey = A
+markup-context-menu-open-in-style-editor =
+    .label = Abrir ficheiro no editor de estilos
+    .accesskey = A
+markup-context-menu-open-in-debugger =
+    .label = Abrir ficheiro no depurador
+    .accesskey = A
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Seleccionar elemento #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Copiar o enderezo da ligazón
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML interno
+    .accesskey = i
+markup-context-menu-copy-outer-html =
+    .label = HTML externo
+    .accesskey = o
+markup-context-menu-copy-css-selector =
+    .label = Selector CSS
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = Ruta CSS
+    .accesskey = R
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
