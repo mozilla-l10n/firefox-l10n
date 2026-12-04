@@ -2187,6 +2187,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Используйте свой DNS-резолвер по умолчанию
     .label = Отключено
+preferences-doh-advanced-button-on =
+    .description = DNS через HTTPS включён.
+    .label = Дополнительные настройки
+preferences-doh-advanced-button-off =
+    .description = DNS через HTTPS отключён.
+    .label = Дополнительные настройки
 preferences-doh-advanced-button =
     .label = Дополнительные настройки
 preferences-doh-advanced-section =
@@ -2208,6 +2214,16 @@ preferences-doh-fallback-label =
     .label = Всегда предупреждать, если безопасный DNS недоступен
 preferences-doh-status-item-off =
     .message = DNS через HTTPS отключён
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS через HTTPS отключён
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Автоматический DNS через HTTPS пока недоступен в { $region }.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } не смог определить ваш регион.
+preferences-doh-off-reason-user = Ниже вы выбрали «Отключено».
+preferences-doh-off-reason-manual = Настройки в about:config переопределяют автоматические настройки.
+preferences-doh-off-reason-pending = { -brand-short-name } всё ещё проверяет вашу сеть.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2241,6 +2257,20 @@ preferences-doh-custom-provider-label =
     .aria-label = Введите URL своего провайдера
 preferences-doh-header2 =
     .heading = DNS через HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Ваша сеть применяет Google SafeSearch.
+preferences-doh-heuristic-youtube = Ваша сеть включает ограниченный режим YouTube.
+preferences-doh-heuristic-zscaler-canary = Ваша сеть использует Zscaler Shift.
+preferences-doh-heuristic-canary = Ваша сеть попросила { -brand-short-name } не использовать DNS через HTTPS.
+preferences-doh-heuristic-browser-parent = Родительский контроль включён.
+preferences-doh-heuristic-policy = { -brand-short-name } управляется вашей организацией.
+preferences-doh-heuristic-vpn = VPN используется.
+preferences-doh-heuristic-proxy = Прокси используется.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = В вашей системе есть правила таблицы политики разрешения имён.
 
 ## Connection and software security section
 

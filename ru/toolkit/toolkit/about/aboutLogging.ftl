@@ -126,6 +126,7 @@ about-logging-save-error = При сохранении файла произош
 about-logging-uploaded-profile-name = Профиль { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Загруженные профили
 about-logging-no-uploaded-profiles = Ни одного профиля пока не загружено.
+about-logging-share-uploaded-profile = Поделиться
 about-logging-delete-uploaded-profile = Удалить
 about-logging-view-uploaded-profile = Просмотреть профиль
 about-logging-delete-profile-confirm-title = Удалить профиль

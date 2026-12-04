@@ -71,6 +71,23 @@ certificate-viewer-timestamp = Метка времени
 certificate-viewer-value = Значение
 certificate-viewer-version = Версия
 certificate-viewer-business-category = Категория бизнеса
+certificate-viewer-street-address = Улица, дом, квартира
+certificate-viewer-postal-code = Почтовый индекс
+certificate-viewer-user-id = ID пользователя
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Часть доменного имени
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Заголовок
+# The initials of a person's name.
+certificate-viewer-initials = Инициалы
+certificate-viewer-pseudonym = Псевдоним
+certificate-viewer-description = Описание
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Имя директории
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Зарегистрированный ID
 certificate-viewer-subject-name = Субъект
 certificate-viewer-issuer-name = Издатель
 certificate-viewer-validity = Срок действия
