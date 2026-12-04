@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Eguneraketa</strong> { -brand-short-name } <
 existing-user-privacy-notice-update-message = Gure <a data-l10n-name="privacy-notice-link">pribatutasun-oharra</a> eguneratu dugu { -brand-short-name }(e)n azken eginbideak islatzeko.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Argibide gehiago
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Argibide gehiago
+    .accesskey = A
 # Text for primary button
 existing-user-tou-accept = Onartu
 
