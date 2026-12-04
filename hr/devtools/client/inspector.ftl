@@ -58,6 +58,12 @@ markup-context-menu-scroll-into-view =
 markup-context-menu-open-link-in-new-tab =
     .label = Otvori poveznicu u novoj kartici
     .accesskey = O
+markup-context-menu-open-in-style-editor =
+    .label = Otvori datoteku u uređivaču stilova
+    .accesskey = O
+markup-context-menu-open-in-debugger =
+    .label = Otvori datoteku u ispravljaču grešaka
+    .accesskey = O
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
