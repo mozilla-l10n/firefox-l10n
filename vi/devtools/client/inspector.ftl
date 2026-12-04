@@ -201,3 +201,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = Xóa thuộc tính "{ $name }"
     .accesskey = R
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Sửa đổi cây con
+markup-context-menu-break-on-attribute-modification =
+    .label = Sửa đổi thuộc tính
+markup-context-menu-break-on-node-removal =
+    .label = Loại bỏ node
