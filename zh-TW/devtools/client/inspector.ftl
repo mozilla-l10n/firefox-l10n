@@ -174,6 +174,34 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = 圖片的 Data-URL
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = 內部 HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = 外部 HTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = 之前
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = 之後
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = 第一個子元素
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = 最後一個子元素
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = 新增屬性
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = 複製屬性值「{ $value }」
+    .accesskey = V
 # Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
@@ -184,3 +212,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = 移除屬性「{ $name }」
     .accesskey = R
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Subtree 修改
+markup-context-menu-break-on-attribute-modification =
+    .label = 修改屬性
+markup-context-menu-break-on-node-removal =
+    .label = 節點移除
