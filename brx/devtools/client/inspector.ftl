@@ -20,6 +20,10 @@ markup-context-menu-copy =
 markup-context-menu-paste =
     .label = फोनांजाब हो
     .accesskey = P
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = गोदान टेबआव लिंकखौ खेव
+    .accesskey = k
 markup-context-menu-copy-css-selector =
     .label = CSS सायखगिरि
     .accesskey = S
