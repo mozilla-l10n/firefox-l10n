@@ -9,6 +9,39 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = অনুলিপি
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = লোকেশন অনুলিপি করুন
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = রুল অনুলিপি করুন
+    .accesskey = e
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = ইমেজ ডাটা URI অনুলিপি করুন
+    .accesskey = I
+style-inspector-context-menu-copy-property-name =
+    .label = প্রোপার্টি নাম অনুলিপি করুন
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = প্রোপার্টি ভ্যালু অনুলিপি করুন
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = সিলেক্টর অনুলিপি করুন
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = সব নির্বাচন
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = নতুন রুল যোগ
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = মূল উৎস প্রদর্শন দেখাও
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
