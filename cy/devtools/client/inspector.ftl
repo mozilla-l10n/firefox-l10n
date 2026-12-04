@@ -67,6 +67,16 @@ inspector-emulation-panel-reduced-motion-none = Dim efelychu
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Copïo
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Copïo'r Lleoliad
+    .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Dewis Popeth
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
