@@ -119,3 +119,43 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Image Data-URL
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Inner HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = Outer HTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = Bago
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = Pagkatapos
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = Bilang First Child
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = Bilang Last Child
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Magdagdag ng Attribute
+    .accesskey = A
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Baguhin ang Attribute na “{ $name }”
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Tanggalin ang Attribute na “{ $name }”
+    .accesskey = R
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Subtree Modification
+markup-context-menu-break-on-attribute-modification =
+    .label = Attribute Modification
+markup-context-menu-break-on-node-removal =
+    .label = Pagtanggal ng Node
