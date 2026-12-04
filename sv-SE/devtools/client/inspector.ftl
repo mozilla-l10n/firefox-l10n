@@ -67,6 +67,19 @@ inspector-emulation-panel-reduced-motion-none = Ingen emulering
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopiera
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopiera adress
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Markera allt
+    .accesskey = a
+style-inspector-context-menu-toggle-original-sources =
+    .label = Visa originalkällor
+    .accesskey = o
 
 ## Context menu of a node in the markup view of the Inspector
 
