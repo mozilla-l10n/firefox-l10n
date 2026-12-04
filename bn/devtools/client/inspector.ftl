@@ -37,6 +37,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = XML হিসাবে সম্পাদনা করুন
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = নতুন নোড তৈরী করুন
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = অনুরূপ নোড
+    .accesskey = N
 markup-context-menu-delete-node =
     .label = নোড মুছে ফেলুন
     .accesskey = D
@@ -48,12 +54,30 @@ markup-context-menu-attributes =
 markup-context-menu-break-on =
     .label = বিরতি…
     .accesskey = B
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = কাস্টম উপাদান দেখান
+    .accesskey = t
 markup-context-menu-change-pseudo-class =
     .label = সিউডো-ক্লাস পরিবর্তন করুন
     .accesskey = h
+markup-context-menu-screenshot-node =
+    .label = স্ক্রিনশট নোড
+    .accesskey = r
 markup-context-menu-scroll-into-view =
     .label = প্রদর্শনে স্ক্রল করুন
     .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = অনুলিপি
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = প্রতিলেপন
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = সব সংকুচিত করুন
+    .accesskey = l
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = নতুন ট্যাবে লিঙ্ক খুলুন
