@@ -128,3 +128,48 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Wachib'äl Rutzij-URL
     .accesskey = W
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Chupam HTML
+    .accesskey = C
+markup-context-menu-paste-outer-html =
+    .label = Chi rij HTML
+    .accesskey = C
+markup-context-menu-paste-before =
+    .label = Chuwäch
+    .accesskey = C
+markup-context-menu-paste-after =
+    .label = Chi rij
+    .accesskey = C
+markup-context-menu-paste-as-first-child =
+    .label = Achi'el Nab'ey Alk'walaxel
+    .accesskey = N
+markup-context-menu-paste-as-last-child =
+    .label = Achi'el Ruk'isib'al Alk'walaxel
+    .accesskey = R
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Titz'aqatisäx b'anikil
+    .accesskey = T
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Tiwachib'ëx rub'anikil Rajil “{ $value }”
+    .accesskey = R
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Tinuk' b'anikil “{ $name }”
+    .accesskey = T
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Tiyuj el ri b'anikil “{ $name }”
+    .accesskey = T
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Ruk'exik Achche'
+markup-context-menu-break-on-attribute-modification =
+    .label = K'exoj Rub'anikil
+markup-context-menu-break-on-node-removal =
+    .label = Ruyujik Wiqoj
