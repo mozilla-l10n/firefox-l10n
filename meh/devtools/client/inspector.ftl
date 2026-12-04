@@ -9,6 +9,16 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Tɨɨn
+    .accesskey = C
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Tɨɨn URL
+    .accesskey = U
+style-inspector-context-menu-select-all =
+    .label = Kaji kuaiyo
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
