@@ -1,0 +1,41 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### These strings are used inside the Inspector
+### which is available from the Browser Tools sub-menu -> 'Inspect'.
+
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = HTML వలె సరిచేయి
+    .accesskey = E
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = లింకును కొత్త ట్యాబులో తెరువు
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = #{ $id } ఎలిమెంట్ ఎంచుకోండి
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = లింకు చిరునామాను కాపీచేయి
+    .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = లోపలి HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = వెలుపలి HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS సెలక్టార్
+    .accesskey = S
