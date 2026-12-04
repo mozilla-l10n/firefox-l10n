@@ -21,6 +21,35 @@ colorpicker-tooltip-alpha-slider-title = Q'equmal
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Tiwachib'ëx
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Tiwachib'ëx ri k'ojlib'äl
+    .accesskey = T
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Tiwachib'ëx b'onil
+    .accesskey = K
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Tiwachib'ëx URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Tiwachib'ëx Rutzij-URL wachib'äl
+    .accesskey = I
+style-inspector-context-menu-select-all =
+    .label = Ticha' Ronojel
+    .accesskey = R
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Titz'aqatisäx K'ak'a' B'eyal
+    .accesskey = B
+style-inspector-context-menu-toggle-original-sources =
+    .label = Kek'ut pe ri qitzij taq xe'el
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
