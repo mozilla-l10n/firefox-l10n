@@ -83,6 +83,47 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Redakti kiel XML
     .accesskey = R
+markup-context-menu-create-new-node =
+    .label = Krei novan nodon
+    .accesskey = K
+markup-context-menu-duplicate-node =
+    .label = Duobligi nodon
+    .accesskey = D
+markup-context-menu-delete-node =
+    .label = Forigi nodon
+    .accesskey = F
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributoj
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Halti je…
+    .accesskey = H
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Montri personecigitan elementon
+    .accesskey = M
+markup-context-menu-change-pseudo-class =
+    .label = Ŝanĝi pseŭdoklason
+    .accesskey = Ŝ
+markup-context-menu-screenshot-node =
+    .label = Ekrankopio de nodo
+    .accesskey = E
+markup-context-menu-scroll-into-view =
+    .label = Rulumi ĝis videbligo
+    .accesskey = v
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopii
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Alglui
+    .accesskey = A
+markup-context-menu-collapse-all =
+    .label = Faldi ĉion
+    .accesskey = F
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Malfermi ligilon en nova langeto
@@ -109,3 +150,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = Vojo de CSS
     .accesskey = V
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
