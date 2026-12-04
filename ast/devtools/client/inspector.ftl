@@ -12,3 +12,36 @@ colorpicker-tooltip-spectrum-dragger-title = Espectru
 colorpicker-tooltip-hue-slider-title = Tonu
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Opacidá
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Editar como HTML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Editar como XML
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = Desaniciar el noyu
+    .accesskey = D
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Abrir l'enllaz nuna llingüeta nueva
+    .accesskey = A
+markup-context-menu-copy-link-address =
+    .label = Copiar la direición del enllaz
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML internu
+    .accesskey = i
+markup-context-menu-copy-outer-html =
+    .label = HTML esternu
+    .accesskey = e
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
