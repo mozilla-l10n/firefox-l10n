@@ -70,6 +70,25 @@ inspector-emulation-panel-reduced-motion-none = Χωρίς εξομοίωση
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Επεξεργασία ως HTML
+    .accesskey = Π
+markup-context-menu-edit-as-svg =
+    .label = Επεξεργασία ως SVG
+    .accesskey = Π
+markup-context-menu-edit-as-mathml =
+    .label = Επεξεργασία ως MathML
+    .accesskey = Π
+markup-context-menu-edit-as-xml =
+    .label = Επεξεργασία ως XML
+    .accesskey = Π
+markup-context-menu-create-new-node =
+    .label = Δημιουργία νέου κόμβου
+    .accesskey = Δ
+markup-context-menu-duplicate-node =
+    .label = Αντιγραφή κόμβου
+    .accesskey = Α
 markup-context-menu-use-in-console =
     .label = Χρήση σε κονσόλα
     .accesskey = Χ
@@ -79,9 +98,37 @@ markup-context-menu-show-dom-properties =
 markup-context-menu-show-accessibility-properties =
     .label = Εμφάνιση ιδιοτήτων προσβασιμότητας
     .accesskey = Ε
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Προβολή προσαρμοσμένου στοιχείου
+    .accesskey = Π
+markup-context-menu-screenshot-node =
+    .label = Στιγμιότυπο κόμβου
+    .accesskey = Σ
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Αντιγραφή
+    .accesskey = Α
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Επικόλληση
+    .accesskey = Ε
 markup-context-menu-expand-all =
     .label = Ανάπτυξη όλων
     .accesskey = Α
+markup-context-menu-collapse-all =
+    .label = Σύμπτυξη όλων
+    .accesskey = Σ
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Εσωτερικό HTML
+    .accesskey = Σ
+markup-context-menu-copy-outer-html =
+    .label = Εξωτερικό HTML
+    .accesskey = Ξ
+markup-context-menu-copy-css-selector =
+    .label = Επιλογή CSS
+    .accesskey = Ι
 markup-context-menu-copy-image-data-url =
     .label = Δεδομένα-URL εικόνας
     .accesskey = Δ
