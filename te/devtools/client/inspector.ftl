@@ -20,6 +20,12 @@ markup-context-menu-edit-as-html =
 markup-context-menu-open-link-in-new-tab =
     .label = లింకును కొత్త ట్యాబులో తెరువు
     .accesskey = k
+markup-context-menu-open-in-style-editor =
+    .label = శైలి ఎడిటర్ లో ఫైల్ తెరవండి
+    .accesskey = F
+markup-context-menu-open-in-debugger =
+    .label = ఫైల్ డీబగ్గర్ లో తెరువు
+    .accesskey = F
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
