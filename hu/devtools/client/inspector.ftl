@@ -174,3 +174,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Kép adatwebcíme
     .accesskey = K
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Belső HTML
+    .accesskey = B
+markup-context-menu-paste-outer-html =
+    .label = Külső HTML
+    .accesskey = K
+markup-context-menu-paste-before =
+    .label = Elé
+    .accesskey = E
+markup-context-menu-paste-after =
+    .label = Mögé
+    .accesskey = M
+markup-context-menu-paste-as-first-child =
+    .label = Első gyermekként
+    .accesskey = g
+markup-context-menu-paste-as-last-child =
+    .label = Utolsó gyermekként
+    .accesskey = U
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Attribútum hozzáadása
+    .accesskey = o
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = A(z) „{ $value }” attribútumérték másolása
+    .accesskey = r
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = A(z) „{ $name }” attribútum szerkesztése
+    .accesskey = e
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = { $name } attribútum eltávolítása
+    .accesskey = a
