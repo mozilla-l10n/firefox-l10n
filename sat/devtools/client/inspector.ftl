@@ -24,6 +24,19 @@ colorpicker-tooltip-alpha-slider-title = ᱟᱨᱯᱟᱨ
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = HTML ᱞᱮᱠᱷᱟ ᱥᱟᱯᱲᱟᱣ ᱢᱮ
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = SVG ᱞᱮᱠᱷᱟ ᱥᱟᱯᱲᱟᱣ ᱢᱮ
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = MathML ᱞᱮᱠᱷᱟ ᱥᱟᱯᱲᱟᱣ ᱢᱮ
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = XML ᱞᱮᱠᱷᱟ ᱥᱟᱯᱲᱟᱣ ᱢᱮ
+    .accesskey = E
 markup-context-menu-delete-node =
     .label = ᱱᱳᱰ ᱢᱮᱴᱟᱣ ᱢᱮ
     .accesskey = D
@@ -41,6 +54,38 @@ markup-context-menu-change-pseudo-class =
 markup-context-menu-scroll-into-view =
     .label = ᱧᱮᱞ ᱞᱮᱠᱷᱟᱛᱮ ᱠᱷᱚᱥᱨᱚᱫᱽ ᱢᱮ
     .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = ᱱᱟᱶᱟ ᱴᱮᱵᱽ ᱨᱮ ᱡᱷᱤᱡᱽ ᱢᱮ
+    .accesskey = k
+markup-context-menu-open-in-style-editor =
+    .label = ᱥᱴᱟᱭᱤᱞ ᱥᱟᱯᱲᱟᱣᱤᱭᱟᱹ ᱨᱮ ᱨᱮᱫᱽ ᱡᱷᱤᱡᱽ ᱢᱮ
+    .accesskey = F
+markup-context-menu-open-in-debugger =
+    .label = ᱰᱮᱵᱩᱜᱚᱨ ᱨᱮ ᱨᱮᱫᱽ ᱠᱷᱩᱞᱟᱹᱭ ᱢᱮ
+    .accesskey = F
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = ᱱᱚᱢᱩᱱᱟ #{ $id } ᱵᱟᱪᱷᱟᱣ ᱢᱮ
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = ᱞᱤᱝᱠ ᱴᱷᱤᱠᱬᱟᱹ ᱱᱚᱠᱚᱞ ᱢᱮ
+    .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = ᱵᱷᱤᱛᱤᱨ HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = ᱵᱟᱦᱨᱮ HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS ᱵᱟᱪᱷᱟᱣᱤᱭᱟᱹ
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS ᱦᱚᱨ
+    .accesskey = P
 markup-context-menu-copy-xpath =
     .label = XPath
     .accesskey = X
