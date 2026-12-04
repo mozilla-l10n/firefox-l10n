@@ -212,3 +212,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = { $name } attribútum eltávolítása
     .accesskey = a
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Részfa módosításakor
+markup-context-menu-break-on-attribute-modification =
+    .label = Attribútum módosításakor
+markup-context-menu-break-on-node-removal =
+    .label = Csomópont eltávolításakor
