@@ -84,3 +84,36 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-image-data-url =
     .label = ইমেজ ডাটা-URL
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = ইনার HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = আউটার HTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = পূর্বে
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = পরে
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = প্রথম সন্তান হিসেবে
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = শেষ সন্তান হিসেবে
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = বৈশিষ্ট্য যোগ করুন
+    .accesskey = A
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = বৈশিষ্ট্য { $name } সম্পাদনা করুন
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = বৈশিষ্ট্য { $name } মুছে ফেলুন
+    .accesskey = R
