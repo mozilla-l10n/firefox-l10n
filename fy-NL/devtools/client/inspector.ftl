@@ -83,13 +83,59 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Bewurkje as XML
     .accesskey = B
+markup-context-menu-create-new-node =
+    .label = Nije noade meitsje
+    .accesskey = N
+markup-context-menu-duplicate-node =
+    .label = Noade duplisearje
+    .accesskey = N
+markup-context-menu-delete-node =
+    .label = Noade fuortsmite
+    .accesskey = f
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Attributen
+    .accesskey = A
 # Opens a submenu of DOM mutation breakpoints.
 markup-context-menu-break-on =
     .label = Ofbrekke by…
     .accesskey = O
+markup-context-menu-use-in-console =
+    .label = Brûke yn konsôle
+    .accesskey = B
+markup-context-menu-show-dom-properties =
+    .label = DOM-eigenskippen toane
+    .accesskey = D
+markup-context-menu-show-accessibility-properties =
+    .label = Tagonklikheidseigenskippen toane
+    .accesskey = T
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Oanpast-elemint toane
+    .accesskey = O
 markup-context-menu-change-pseudo-class =
     .label = Pseudo-klasse wizigje
     .accesskey = P
+markup-context-menu-screenshot-node =
+    .label = Skermôfbylding fan noade meitsje
+    .accesskey = S
+markup-context-menu-scroll-into-view =
+    .label = Skowe yn werjefte
+    .accesskey = k
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopiearje
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Plakke
+    .accesskey = P
+markup-context-menu-expand-all =
+    .label = Alles útklappe
+    .accesskey = A
+markup-context-menu-collapse-all =
+    .label = Alles ynklappe
+    .accesskey = A
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Keppeling iepenje yn nij ljepblêd
@@ -125,3 +171,6 @@ markup-context-menu-copy-css-path =
 markup-context-menu-copy-xpath =
     .label = XPath
     .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = Ofbyldingsgegevens-URL
+    .accesskey = O
