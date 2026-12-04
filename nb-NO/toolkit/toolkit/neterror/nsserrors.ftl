@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Du har mottatt et ugyldig sertifikat. Kontakt den ansvarlige for serveren, eller e-postmottakeren, og gi dem følgende informasjon:
     
     Sertifikatet inneholder det samme serienummeret som et annet sertifikat utgitt av denne sertifikatutstederen. Skaff et nytt sertifikat med unikt serienummer.
+psmerr-mitm-detected = Tilkoblingen din blir fanget opp av en TLS-proxy. Avinstaller det hvis det er mulig, eller konfigurer enheten til å stole på rotsertifikatet.
 ssl-error-export-only-server = Klarte ikke kommunisere sikkert. Motparten støtter ikke sterk kryptering.
 ssl-error-us-only-server = Klarte ikke kommunisere sikkert. Motparten krever en type sterk kryptering som ikke støttes.
 ssl-error-no-cypher-overlap = Kan ikke kommunisere sikkert med motparten: Har ingen felles krypteringsalgoritme.
