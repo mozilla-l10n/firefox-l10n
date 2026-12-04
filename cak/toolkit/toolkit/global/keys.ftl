@@ -12,10 +12,35 @@
 ## Modifier keys. On macOS, they are displayed as the symbols printed on Apple
 ## keyboards.
 
+keyboard-key-shift =
+    { PLATFORM() ->
+        [macos] ⇧
+       *[other] Nimatz'ib'
+    }
+# The Option key on macOS, the Alt key on other platforms.
+keyboard-key-alt =
+    { PLATFORM() ->
+        [macos] ⌥
+       *[other] Alt
+    }
+keyboard-key-control =
+    { PLATFORM() ->
+        [macos] ⌃
+       *[other] Ctrl
+    }
+# Displayed between the keys of a shortcut, like the "+" in "Ctrl+Shift+T".
+# Not used on macOS, where keys are displayed next to each other.
+keyboard-key-modifier-separator = +
 
 ## Other keys. If keyboards for your locale usually show a symbol instead of
 ## text on a key (for example “↹” for Tab), you can use that symbol.
 
+keyboard-key-up = Ajsik ch'ab'
+keyboard-key-down = Chuxe' chi ch'ab'
+keyboard-key-left = Xokon chi ch'ab'
+keyboard-key-right = Ajkiq'a' chi ch'ab'
+keyboard-key-page-up = Jotolem ruxaq
+keyboard-key-page-down = Xulan ruxaq
 keyboard-key-home = Tikirib'äl
 keyboard-key-end = K'isib'äl
 keyboard-key-tab = Ruwi'
@@ -23,3 +48,10 @@ keyboard-key-backspace = Chi rij
 keyboard-key-delete = Del
 keyboard-key-escape = Esc
 keyboard-key-insert = Tich'ap
+# The Enter key, on the main keyboard or on the numeric keypad. It’s labeled
+# Return on macOS.
+keyboard-key-return =
+    { PLATFORM() ->
+        [macos] Return
+       *[other] Enter
+    }
