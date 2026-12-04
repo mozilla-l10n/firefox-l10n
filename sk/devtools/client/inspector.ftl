@@ -67,6 +67,12 @@ inspector-emulation-panel-reduced-motion-none = Žiadna emulácia
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopírovať
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Vybrať všetko
+    .accesskey = a
 
 ## Context menu of a node in the markup view of the Inspector
 
