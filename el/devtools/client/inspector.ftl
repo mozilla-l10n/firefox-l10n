@@ -96,6 +96,10 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Ιδιότητες
     .accesskey = Ι
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Διακοπή σε…
+    .accesskey = Δ
 markup-context-menu-use-in-console =
     .label = Χρήση σε κονσόλα
     .accesskey = Χ
@@ -109,6 +113,9 @@ markup-context-menu-show-accessibility-properties =
 markup-context-menu-show-custom-element =
     .label = Προβολή προσαρμοσμένου στοιχείου
     .accesskey = Π
+markup-context-menu-change-pseudo-class =
+    .label = Αλλαγή ψευδοκλάσης
+    .accesskey = Α
 markup-context-menu-screenshot-node =
     .label = Στιγμιότυπο κόμβου
     .accesskey = Σ
@@ -129,6 +136,25 @@ markup-context-menu-expand-all =
 markup-context-menu-collapse-all =
     .label = Σύμπτυξη όλων
     .accesskey = Σ
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Άνοιγμα συνδέσμου σε νέα καρτέλα
+    .accesskey = Ά
+markup-context-menu-open-in-style-editor =
+    .label = Άνοιγμα του αρχείου στην επεξεργασία στυλ
+    .accesskey = Ά
+markup-context-menu-open-in-debugger =
+    .label = Άνοιγμα αρχείου στον έλεγχο σφαλμάτων
+    .accesskey = Ά
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Επιλογή στοιχείου #{ $id }
+    .accesskey = Ε
+markup-context-menu-copy-link-address =
+    .label = Αντιγραφή διεύθυνσης συνδέσμου
+    .accesskey = Α
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = Εσωτερικό HTML
