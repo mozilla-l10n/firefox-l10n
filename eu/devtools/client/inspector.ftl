@@ -83,6 +83,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Editatu XML gisa
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = Sortu nodo berria
+    .accesskey = S
+markup-context-menu-duplicate-node =
+    .label = Bikoiztu nodoa
+    .accesskey = B
 markup-context-menu-delete-node =
     .label = Ezabatu nodoa
     .accesskey = E
@@ -90,9 +96,34 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Atributuak
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Eten…
+    .accesskey = E
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Erakutsi elementu pertsonalizatua
+    .accesskey = E
+markup-context-menu-change-pseudo-class =
+    .label = Aldatu pseudo-klasea
+    .accesskey = A
+markup-context-menu-screenshot-node =
+    .label = Egin nodoaren pantaila-argazkia
+    .accesskey = E
 markup-context-menu-scroll-into-view =
     .label = Eraman bistara
     .accesskey = r
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopiatu
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Itsatsi
+    .accesskey = t
+markup-context-menu-collapse-all =
+    .label = Tolestu denak
+    .accesskey = T
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = Barneko HTMLa
