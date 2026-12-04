@@ -64,3 +64,61 @@ inspector-emulation-panel-reduced-motion-no-preference = No preference
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = No emulation
     .aria-label = Disable reduced motion emulation
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Edit As HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Edit As SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Edit As MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Edit As XML
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = Delete Node
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Attributes
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = Scroll Into View
+    .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Open Link in New Tab
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Select Element #{ $id }
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = Copy Link Address
+    .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Inner HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = Outer HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS Selector
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS Path
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
