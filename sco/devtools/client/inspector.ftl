@@ -9,6 +9,10 @@
 
 ## Context menu of the Rules and Computed views
 
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Copy URL
+    .accesskey = U
 
 ## Context menu of a node in the markup view of the Inspector
 
