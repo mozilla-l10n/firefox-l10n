@@ -9,6 +9,31 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Copiar
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Copiar l'adreza
+    .accesskey = C
+style-inspector-context-menu-copy-rule =
+    .label = Copiar regla
+    .accesskey = C
+style-inspector-context-menu-copy-property-name =
+    .label = Copiar o nombre d'a propiedat
+    .accesskey = C
+style-inspector-context-menu-copy-property-value =
+    .label = Copiar a valor d'a propiedat
+    .accesskey = C
+style-inspector-context-menu-copy-selector =
+    .label = Copiar o selector
+    .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Seleccionar-lo tot
+    .accesskey = A
+style-inspector-context-menu-toggle-original-sources =
+    .label = Amostrar as fuents orichinals
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
