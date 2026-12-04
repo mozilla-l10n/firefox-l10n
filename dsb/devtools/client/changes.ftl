@@ -34,11 +34,13 @@ changes-context-menu-copy =
     .label = Kopěrowaś
     .accesskey = K
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Pšawidło kopěrowaś
+    .accesskey = P
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Deklaraciju kopěrowaś
+    .accesskey = D
 changes-context-menu-select-all =
     .label = Wšykno wubraś
     .accesskey = u
