@@ -16,6 +16,12 @@
 markup-context-menu-edit-as-html =
     .label = HTML ફાઇલ તરીકે ફેરફાર કરો
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = નવો નોડ બનાવો
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = ડુપ્લિકેટ નોડ
+    .accesskey = N
 markup-context-menu-delete-node =
     .label = નોડ કાઢી નાખો
     .accesskey = D
@@ -23,9 +29,27 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = લક્ષણો
     .accesskey = A
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = જાતે બનાવેલ તત્ત્વ બતાવો
+    .accesskey = t
+markup-context-menu-screenshot-node =
+    .label = સ્ક્રીનશોટ નોડ
+    .accesskey = r
 markup-context-menu-scroll-into-view =
     .label = જોવા માટે સ્ક્રોલ કરો
     .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = નકલ
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = પેસ્ટ
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = તમામ સંકુચિત કરો
+    .accesskey = l
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = આંતરિક HTML
