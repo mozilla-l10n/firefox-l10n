@@ -96,10 +96,17 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = 属性
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = 打断点于…
+    .accesskey = B
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = 显示自定义元素
     .accesskey = t
+markup-context-menu-change-pseudo-class =
+    .label = 更改伪类
+    .accesskey = h
 markup-context-menu-screenshot-node =
     .label = 节点截图
     .accesskey = r
