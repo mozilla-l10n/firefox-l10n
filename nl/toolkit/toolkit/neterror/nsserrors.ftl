@@ -332,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = De server heeft een certificaat ge
 mozilla-pkix-error-empty-issuer-name = De server heeft een certificaat gepresenteerd met een lege DN-naam van de uitgever.
 mozilla-pkix-error-additional-policy-constraint-failed = Een aanvullende beleidsbeperking is mislukt bij het valideren van dit certificaat.
 mozilla-pkix-error-self-signed-cert = Het certificaat wordt niet vertrouwd, omdat het zelfondertekend is.
+mozilla-pkix-error-insufficient-certificate-transparency = De server levert onvoldoende informatie over certificaattransparantie. Het certificaat is mogelijk niet openbaar gemaakt en mogelijk op een onjuiste manier uitgegeven.
 mozilla-pkix-error-issuer-no-longer-trusted = De certificaatautoriteit die het certificaat heeft uitgegeven, werd gewantrouwd voordat het certificaat werd uitgegeven.
 xp-java-remove-principal-error = Kon de hoofdpersoon niet verwijderen
 xp-java-delete-privilege-error = Kon het privilege niet verwijderen
