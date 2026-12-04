@@ -100,3 +100,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Attālā datu adress
     .accesskey = A
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Īkšiejais HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = Uorejais HTML
+    .accesskey = r
+markup-context-menu-paste-before =
+    .label = Pyrms
+    .accesskey = P
+markup-context-menu-paste-after =
+    .label = Piec
+    .accesskey = C
+markup-context-menu-paste-as-first-child =
+    .label = Kai pyrmū bārnu
+    .accesskey = P
+markup-context-menu-paste-as-last-child =
+    .label = Kai piedejū bārnu
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Pīvīnuot atributu
+    .accesskey = T
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Kopēt atributa vierteiba “{ $value }”
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Redigeit atributu { $name }
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Aizvuokt atributu { $name }
+    .accesskey = R
