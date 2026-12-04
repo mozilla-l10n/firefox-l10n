@@ -332,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = سرور امضا را ارائه 
 mozilla-pkix-error-empty-issuer-name = این سرور گواهینامه‌ای را ارائه می‌کند که نام صادرکننده برجسته‌ آن خالی می‌ باشد.
 mozilla-pkix-error-additional-policy-constraint-failed = علاوه بر این محدودیت مقررات در هنگام ارزیابی این گواهینامه با خطا مواجه شد.
 mozilla-pkix-error-self-signed-cert = این گواهینامه مورد اعتماد نیست زیرا بدون امضا است.
+mozilla-pkix-error-insufficient-certificate-transparency = سرور اطلاعات کافی دربارهٔ شفافیت گواهی ارائه نکرد. ممکن است گواهی آن به‌طور عمومی افشا نشده باشد و به اشتباه صادر شده باشد.
 mozilla-pkix-error-issuer-no-longer-trusted = اعتماد به مرجع صدور گواهی، پیش از صدور این گواهی سلب شده بود.
 xp-java-remove-principal-error = قادر به حذف مجوز نیست
 xp-java-delete-privilege-error = قادر به حذف امتیاز نیست
