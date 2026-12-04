@@ -212,3 +212,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = Αφαίρεση ιδιότητας «{ $name }»
     .accesskey = Α
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Τροποποίηση υποδέντρου
+markup-context-menu-break-on-attribute-modification =
+    .label = Τροποποίηση ιδιότητας
+markup-context-menu-break-on-node-removal =
+    .label = Αφαίρεση κόμβου
