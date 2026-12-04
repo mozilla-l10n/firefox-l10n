@@ -89,6 +89,13 @@ markup-context-menu-create-new-node =
 markup-context-menu-duplicate-node =
     .label = Дубликат узла
     .accesskey = Д
+markup-context-menu-delete-node =
+    .label = Удалить узел
+    .accesskey = з
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Атрибуты
+    .accesskey = ы
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = Показать свой элемент
@@ -96,6 +103,9 @@ markup-context-menu-show-custom-element =
 markup-context-menu-screenshot-node =
     .label = Скриншот узла
     .accesskey = С
+markup-context-menu-scroll-into-view =
+    .label = Прокрутить до элемента
+    .accesskey = о
 # Opens a submenu of Copy items.
 markup-context-menu-copy =
     .label = Копировать
@@ -133,3 +143,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = Путь к CSS
     .accesskey = ь
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
