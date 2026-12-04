@@ -21,6 +21,21 @@ colorpicker-tooltip-alpha-slider-title = Opacity
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy-rule =
+    .label = Copy Rule
+    .accesskey = C
+style-inspector-context-menu-copy-declaration =
+    .label = Copy Declaration
+    .accesskey = C
+style-inspector-context-menu-copy-property-name =
+    .label = Copy Property Name
+    .accesskey = C
+style-inspector-context-menu-copy-property-value =
+    .label = Copy Property Value
+    .accesskey = C
+style-inspector-context-menu-copy-selector =
+    .label = Copy Selector
+    .accesskey = C
 
 ## Context menu of a node in the markup view of the Inspector
 
