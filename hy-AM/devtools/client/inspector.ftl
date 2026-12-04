@@ -31,6 +31,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = Պատճենել կանոնը
     .accesskey = Պ
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Պատճենել գույնը
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Պատճենել URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Պատճենել նկարի տվյալի URL-ն
+    .accesskey = I
 style-inspector-context-menu-copy-declaration =
     .label = Պատճենել հռչակագիրը
     .accesskey = Պ
@@ -46,6 +58,13 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = Նշել բոլորը
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Ավելացնել նոր կանոն
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Ցուցադրել իրական աղբյուրները
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
