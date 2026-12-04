@@ -89,7 +89,7 @@ ai-window-delete-all-memories-button =
 ai-window-delete-all-memories-title = 모든 기억을 삭제하시겠습니까?
 # “Learn from…” refers to two different options in settings that start with "Learn from"
 # (ai-window-learn-from-chat-activity and ai-window-learn-from-browsing-activity)
-ai-window-delete-all-memories-message = 기존에 저장된 기억이 모두 삭제됩니다. 새로운 기억이 생성되는 것을 원치 않으시면 { -smart-window-brand-name } 설정에서 '...에서 학습' 옵션을 끄세요.
+ai-window-delete-all-memories-message = 기존에 저장된 기억이 모두 삭제됩니다. 새로운 기억이 생성되는 것을 원치 않으시면 { -smart-window-brand-name } 설정에서 '…에서 학습' 옵션을 끄세요.
 ai-window-delete-all-memories-confirm = 삭제
 ai-window-delete-all-memories-cancel = 취소
 # Variables:

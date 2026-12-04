@@ -209,6 +209,6 @@ about-glean-submitted-ping-ping-info-title = 핑 정보
 ## These labels are displayed to organize the different ping types within the dropdown.
 
 about-glean-ping-list-optgroup-built-in =
-    .label = 내장 Ping
+    .label = 내장 핑
 about-glean-ping-list-optgroup-custom =
     .label = 사용자 지정 핑

@@ -6,19 +6,50 @@
 ### Firefox Home / New Tab strings for about:home / about:newtab.
 
 newtab-page-title = නව පටිත්ත
+newtab-settings-dialog-label =
+    .aria-label = සැකසුම්
 newtab-logo-and-wordmark =
     .aria-label = { -brand-full-name }
+newtab-card-dismiss-button =
+    .aria-label = ඉවතලන්න
+    .title = ඉවතලන්න
 
 ## Strings for "Homepage" and "Firefox Home" sections of about:settings#home.
 ## Homepage panel
 
+home-homepage-title =
+    .label = මුල් පිටුව
+home-homepage-new-windows =
+    .label = නව කවුළු
 home-homepage-new-tabs =
     .label = නව පටිති
+# This option leads to the "Custom Homepage" subpage
+home-homepage-custom-homepage-button =
+    .label = නිශ්චිත අඩවියක් තෝරන්න
+
+## Custom URLs subpage
+
+# Subheader on the Custom Homepage subpage. Followed by a form to enter URLs and a list of URLs already saved, if any.
+home-custom-homepage-card-header =
+    .label = අඩවි ලිපින(ය)
+home-custom-homepage-address =
+    .placeholder = ලිපිනය ලියන්න
+home-custom-homepage-delete-address-button =
+    .aria-label = ලිපිනය මකන්න
+    .title = ලිපිනය මකන්න
+# Button that appears in-line after text "Replace with" (home-custom-homepage-replace-with-prompt)
+home-custom-homepage-current-pages-button =
+    .label = වත්මන් විවෘත පිටු
+# Button that appears in-line after text "Replace with" (home-custom-homepage-replace-with-prompt)
+home-custom-homepage-bookmarks-button =
+    .label = පොත්යොමු…
 
 ## Firefox Home content
 
 home-prefs-content-header =
     .label = { -firefox-home-brand-name }
+home-prefs-search-header2 =
+    .label = සොයන්න
 home-prefs-choose-wallpaper-link2 =
     .label = බිතුපතක් තෝරන්න
 # Variables:
@@ -63,15 +94,76 @@ home-prefs-recent-activity-select =
     .aria-label = මෑත ක්‍රියාකාරකම
 home-prefs-weather-header-srd =
     .label = කාලගුණය
+home-prefs-support-firefox-header-srd =
+    .label = { -brand-product-name } සහාය
+
+## Strings for the Privacy widget
+
+# Context menu item linking to more information about the Privacy widget.
+newtab-privacy-menu-learn-more = තව දැනගන්න
+
+## Privacy widget — informational messages
+##
+## Rotating "info" secondary messages. Each message has a body plus a matched
+## "-cta" button label sharing the same id stem (the CTA button isn't rendered
+## yet; the labels are authored so the pairing is ready).
+
+newtab-privacy-message-info-1-cta = රැකවරණ දකින්න
+newtab-privacy-message-info-2-cta = රැකවරණ දකින්න
+newtab-privacy-message-info-3-cta = රැකවරණ දකින්න
+newtab-privacy-message-info-4-cta = රැකවරණ දකින්න
+newtab-privacy-message-info-12-cta = රැකවරණ දකින්න
+newtab-privacy-message-info-13-cta = රැකවරණ දකින්න
 
 ## Privacy widget — promotional messages
 ##
 ## Rotating "promo" secondary messages suggesting another Firefox feature. Each
 ## has a body plus a matched "-cta" button label.
 
+newtab-privacy-message-promo-monitor-1-cta = තව දැනගන්න
+newtab-privacy-message-promo-monitor-2-cta = තව දැනගන්න
+newtab-privacy-message-promo-signin-1-cta = පිවිසෙන්න
+newtab-privacy-message-promo-vpn-1-cta = VPN අරින්න
+newtab-privacy-message-promo-vpn-2-cta = VPN අරින්න
+newtab-privacy-message-promo-vpn-3-cta = VPN අරින්න
+newtab-privacy-message-promo-private-window-1-cta = පෞද්. කවුළුවක් අරින්න
 newtab-privacy-message-promo-relay-1-cta = වැසුම් ගන්න
 newtab-privacy-message-promo-relay-2-cta = වැසුම් ගන්න
 newtab-privacy-message-promo-relay-3-cta = වැසුම් ගන්න
+
+## Privacy widget — celebration messages
+##
+## Earned "celebration" moments (milestones, daily cap, streak, first
+## protection). Count-bearing ones interpolate { $count }.
+
+newtab-privacy-message-milestone-week-cta = රැකවරණ දකින්න
+newtab-privacy-message-milestone-month-cta = රැකවරණ දකින්න
+newtab-privacy-message-milestone-year-cta = රැකවරණ දකින්න
+newtab-privacy-message-milestone-total-cta = රැකවරණ දකින්න
+newtab-privacy-message-daily-cap-cta = රැකවරණ දකින්න
+newtab-privacy-message-streak-cta = රැකවරණ දකින්න
+newtab-privacy-message-first-protection-cta = රැකවරණ දකින්න
+
+## Strings for the Finance widget
+
+# Context menu item linking to more information about the Finance widget.
+newtab-stocks-menu-learn-more = තව දැනගන්න
+# Toolbar button that opens the stock search. It shows only the icon until it is
+# hovered or focused, then the .label as well; "Search" is a verb. .title and
+# .aria-label name it for tooltips and screen readers.
+newtab-stocks-search-button =
+    .aria-label = නමකින් හෝ සංකේතයකින් සොයන්න
+    .label = සොයන්න
+    .title = නමකින් හෝ සංකේතයකින් සොයන්න
+# Button under the empty-watchlist message that opens the stock search. Shown
+# with a magnifying-glass icon and the .label, where "Search" is a verb; .title
+# and .aria-label name it the same way as the toolbar search button.
+newtab-stocks-watchlist-empty-search =
+    .aria-label = නමකින් හෝ සංකේතයකින් සොයන්න
+    .label = සොයන්න
+    .title = නමකින් හෝ සංකේතයකින් සොයන්න
+# Context menu item that opens the stock search (by company name or ticker symbol).
+newtab-stocks-menu-search-stocks = නමකින් හෝ සංකේතයකින් සොයන්න
 
 ## Strings for the Travel widget
 

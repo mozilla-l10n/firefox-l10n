@@ -101,3 +101,7 @@ experimental-features-tab-context-menu-description = 탭을 마우스 오른쪽 
 experimental-features-resource-monitor =
     .label = 리소스 모니터
 experimental-features-resource-monitor-description = 사이드바에서 바로 열린 탭의 예상 메모리 및 CPU 사용량을 확인하고 사용하지 않은 탭을 언로드하여 리소스를 확보하세요. <a data-l10n-name="connect">의견 공유</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = ‘링크 정리 복사’를 기본 복사 옵션으로 설정
+experimental-features-copy-clean-link-description = 링크를 복사할 때 불필요한 요소와 추적기를 자동으로 제거하는 ‘링크 정리 복사’ 기능을 기본 복사 방식으로 사용합니다.
