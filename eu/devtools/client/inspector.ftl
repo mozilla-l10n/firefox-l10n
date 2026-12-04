@@ -212,3 +212,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = Kendu "{ $name }" atributua
     .accesskey = K
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Azpizuhaitza aldatzean
+markup-context-menu-break-on-attribute-modification =
+    .label = Atributua aldatzean
+markup-context-menu-break-on-node-removal =
+    .label = Nodoa kentzean
