@@ -13,6 +13,10 @@ fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
 fxviewtabrow-tabs-list-tab =
     .title = 새 탭에서 { $targetURI } 열기
 # Variables:
+#   $containerName (string) - Name of the container of the visit or tab
+fxviewtabrow-container-indicator =
+    .aria-label = 컨테이너: { $containerName }
+# Variables:
 #   $tabTitle (string) - Title of tab being closed
 fxviewtabrow-close-tab-button =
     .title = { $tabTitle } 닫기

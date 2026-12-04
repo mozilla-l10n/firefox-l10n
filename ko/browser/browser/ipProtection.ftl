@@ -152,6 +152,12 @@ site-rules-status-heading = 내 규칙
 site-rules-description-exclusion = 이 사이트에서 VPN 꺼짐
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = 이 사이트에서 VPN 켜짐
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = 다른 사이트에서는 VPN이 켜져 있음
+    .aria-label = 다른 사이트에서는 VPN이 켜져 있음
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = 다른 사이트에서는 VPN이 꺼져 있음
+    .aria-label = 다른 사이트에서는 VPN이 꺼져 있음
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
