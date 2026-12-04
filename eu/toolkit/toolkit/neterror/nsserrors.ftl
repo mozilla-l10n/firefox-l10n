@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Ziurtagiri baliogabe bat jaso duzu. Jar zaitez harremanetan zerbitzariaren kudeatzailearekin edo dagokionari idatzi hurrengo argibideak emanaz:
     
     Zure ziurtagiriak ziurtagiri-autoritateak jaulkitako beste ziurtagiri baten serie-zenbaki berdina du. Mesedez lortu serie-zenbaki esklusiboa duen beste ziurtagiri bat.
+psmerr-mitm-detected = TLS proxy bat zure konexioa atzematen ari da. Ahal baduzu, desinstalatu; bestela, konfiguratu zure gailua proxyaren erro-ziurtagiria fidagarritzat jotzeko.
 ssl-error-export-only-server = Ezin da modu seguruan komunikatu. Parekoak ez du maila altuko zifraketarik onartzen.
 ssl-error-us-only-server = Ezin da modu seguruan komunikatu. Parekoak onartzen ez den maila altuko zifraketa eskatzen du.
 ssl-error-no-cypher-overlap = Ezin da parekoarekin modu seguruan konektatu: ez dago zifraketa algoritmo bateraturik.
