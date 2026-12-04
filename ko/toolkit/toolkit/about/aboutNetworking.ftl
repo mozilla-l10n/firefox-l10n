@@ -43,6 +43,14 @@ about-networking-ssl-tokens-partition-key = 파티션 키
 about-networking-ssl-tokens-tokens-column = 토큰
 about-networking-ssl-tokens-expires = 만료일
 about-networking-ssl-tokens-certificate = 인증서
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count = 토큰 { $count }개
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } B ({ $saved }% 절약됨)
+    .title = 토큰: { $tokenLength } B. 인코딩됨: { $decompressedLength } → { $compressedLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list = 토큰 { $count }개
 about-networking-ssl-tokens-restored =
@@ -99,6 +107,84 @@ about-networking-networkid = 네트워크 ID
 about-networking-networkid-id = 네트워크 ID
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = 이 페이지는 <a data-l10n-name="about-logging-url">about:logging</a>으로 이동되었습니다.
+about-networking-ssl-tokens-show-expired =
+    .label = 만료된 토큰 보기
+about-networking-ssl-tokens-expand-tokens =
+    .label = 모든 토큰 펼치기
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = 토큰
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = 프로토콜
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = 압축
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = 없음
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = 알 수 없음
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = 복호화되지 않음
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = 인증서
+about-networking-ssl-tokens-cert-subject = 제목
+about-networking-ssl-tokens-cert-issuer = 발급자
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = 만료일
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = 참조 횟수
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = 크기
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = 토큰
+about-networking-ssl-tokens-summary-compression-term = 압축됨
+# $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
+# $compressedLength (Number) - Total compressed size in bytes across all tokens
+about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-summary-compression-saved = { $saved }% 저장됨
+about-networking-ssl-tokens-summary-certs-term = 인증서
+# Each certificate is stored once, however many tokens use it.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by the stored certificates, in bytes
+about-networking-ssl-tokens-summary-certs-stored = { $count } 저장됨 ({ $bytes } B)
+# $references (Number) - Number of times tokens use a stored certificate
+about-networking-ssl-tokens-summary-certs-references = 참조 { $references }개
+about-networking-ssl-tokens-summary-capacity-term = 캐시
+# $used (Number) - Cache size currently in use, in kilobytes
+# $capacity (Number) - Total cache capacity, in kilobytes
+about-networking-ssl-tokens-summary-capacity-used = { $used } / { $capacity } KB
+# $percent (Number) - Percentage of the cache capacity currently in use
+about-networking-ssl-tokens-summary-capacity-percent = { $percent }% 사용됨
+
+## Legend and tooltips of the cache capacity bar. Each certificate is stored
+## once, however many tokens use it, so the tokens' cache space excludes their
+## certificates. In the legend, "@" joins a number of items and the cache space
+## they take.
+
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-protocol = { $protocol }: { $count } @ { $size } KB
+# $count (Number) - Number of unexpired tokens of any other or no protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-other = 기타 토큰: { $count } @ { $size } KB
+# $count (Number) - Number of stored certificates
+# $size (Number) - Cache space taken by the stored certificates, in kilobytes
+about-networking-ssl-tokens-capacity-certs = 인증서: { $count } @ { $size } KB
+# $count (Number) - Number of expired tokens
+# $size (Number) - Cache space taken by expired tokens, in kilobytes
+about-networking-ssl-tokens-capacity-expired = 만료됨: { $count } @ { $size } KB
 
 ## Link is intended as "network link"
 

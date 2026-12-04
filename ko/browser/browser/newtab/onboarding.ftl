@@ -592,6 +592,11 @@ onboarding-refresh-ai-killswitch-block-notice = AI 제어는 Google 검색 결�
 onboarding-refresh-ai-killswitch-block-notice-link = 상세 정보
 onboarding-refresh-primary-button-save-start = 저장하고 탐색 시작
 
+## Model choice screen
+
+onboarding-refresh-model-choice-title = 사이드바에서 사용할 AI 모델을 선택하세요
+onboarding-refresh-dont-use-model-choice = { -brand-short-name } 사이드바에 AI 사용 안 함
+
 ## Smart window switcher callout
 
 smartwindow-switcher-callout = 언제든지 스마트 창과 일반 창 간에 전환할 수 있습니다.
