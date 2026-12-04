@@ -70,6 +70,29 @@ inspector-emulation-panel-reduced-motion-none = Nincs emuláció
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Szerkesztés HTML-ként
+    .accesskey = H
+markup-context-menu-edit-as-svg =
+    .label = Szerkesztés SVG-ként
+    .accesskey = H
+markup-context-menu-edit-as-mathml =
+    .label = Szerkesztés MathML-ként
+    .accesskey = H
+markup-context-menu-edit-as-xml =
+    .label = Szerkesztés XML-ként
+    .accesskey = H
+markup-context-menu-delete-node =
+    .label = Csomópont törlése
+    .accesskey = C
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Attribútumok
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = Görgetés a nézetbe
+    .accesskey = G
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Hivatkozás megnyitása új lapon
@@ -83,3 +106,19 @@ markup-context-menu-select-element =
 markup-context-menu-copy-link-address =
     .label = Hivatkozás címének másolása
     .accesskey = H
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Belső HTML
+    .accesskey = B
+markup-context-menu-copy-outer-html =
+    .label = Külső HTML
+    .accesskey = K
+markup-context-menu-copy-css-selector =
+    .label = CSS választó
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS Útvonal
+    .accesskey = t
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
