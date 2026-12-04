@@ -74,9 +74,21 @@ style-inspector-context-menu-copy =
 style-inspector-context-menu-copy-location =
     .label = Hely másolása
     .accesskey = H
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Szín másolása
+    .accesskey = n
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kép adatwebcímének másolása
+    .accesskey = p
 style-inspector-context-menu-select-all =
     .label = Minden kijelölése
     .accesskey = k
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Új szabály hozzáadása
+    .accesskey = z
 style-inspector-context-menu-toggle-original-sources =
     .label = Eredeti források megjelenítése
     .accesskey = E
