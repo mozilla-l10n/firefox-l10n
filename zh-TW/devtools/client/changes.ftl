@@ -33,6 +33,14 @@ changes-copy-rule-button-title = 將此 CSS 規則內容複製到剪貼簿。
 changes-context-menu-copy =
     .label = 複製
     .accesskey = C
+# Copies the complete contents of the CSS rule.
+changes-context-menu-copy-rule2 =
+    .label = 複製規則
+    .accesskey = R
+# Copies the single CSS declaration that was right-clicked.
+changes-context-menu-copy-declaration2 =
+    .label = 複製宣告
+    .accesskey = D
 changes-context-menu-select-all =
     .label = 全選
     .accesskey = A
