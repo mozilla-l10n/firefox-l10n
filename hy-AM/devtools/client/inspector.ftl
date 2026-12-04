@@ -128,3 +128,48 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Պատկերի տվյալ URL
     .accesskey = Պ
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Ներքին HTML
+    .accesskey = Ն
+markup-context-menu-paste-outer-html =
+    .label = Արտաքին HTML
+    .accesskey = Ա
+markup-context-menu-paste-before =
+    .label = Մինչև
+    .accesskey = Մ
+markup-context-menu-paste-after =
+    .label = Հետո
+    .accesskey = Հ
+markup-context-menu-paste-as-first-child =
+    .label = Որպես առաջին զավակ
+    .accesskey = ա
+markup-context-menu-paste-as-last-child =
+    .label = Որպես վերջին զավակ
+    .accesskey = զ
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Ավելացնել հատկանիշ
+    .accesskey = Ա
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Պատճենել “{ $value }” հատկանիշի արժեքը
+    .accesskey = ա
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Խմբագրել “{ $name }” հատկությունը
+    .accesskey = Խ
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Հեռացնել “{ $name }” հատկությունը
+    .accesskey = Հ
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Ենթածրագրի փոփոխություն
+markup-context-menu-break-on-attribute-modification =
+    .label = Հատկությունների ձևափոխում
+markup-context-menu-break-on-node-removal =
+    .label = Հանգույցի հեռացում
