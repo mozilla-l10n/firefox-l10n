@@ -21,6 +21,50 @@ colorpicker-tooltip-alpha-slider-title = Մգութիւն
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Պատճենել
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Պատճենել տեղադրութիւնը
+    .accesskey = Պ
+style-inspector-context-menu-copy-rule =
+    .label = Պատճենել կանոնը
+    .accesskey = Պ
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Պատճէնել գոյնը
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Պատճենել URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Պատճենել նկարի տուեալի URL-ն
+    .accesskey = I
+style-inspector-context-menu-copy-declaration =
+    .label = Պատճենել հռչակագիրը
+    .accesskey = Պ
+style-inspector-context-menu-copy-property-name =
+    .label = Պատճենել յատկութեան անունը
+    .accesskey = Պ
+style-inspector-context-menu-copy-property-value =
+    .label = Պատճենել յատկութեան արժէքը
+    .accesskey = Պ
+style-inspector-context-menu-copy-selector =
+    .label = Պատճենել ընտրիչը
+    .accesskey = Պ
+style-inspector-context-menu-select-all =
+    .label = Նշել բոլորը
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Աւելացնել նոր կանոն
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Ցուցադրել իրական աղբիւրները
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
