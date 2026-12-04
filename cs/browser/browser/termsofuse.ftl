@@ -13,7 +13,7 @@ existing-user-privacy-notice-update-message =
         [with-cases] Aktualizovali jsme naše <a data-l10n-name="privacy-notice-link">zásady ochrany osobních údajů</a>, aby odrážely nejnovější funkce { -brand-short-name(case: "gen") }.
        *[no-cases] Aktualizovali jsme naše <a data-l10n-name="privacy-notice-link">zásady ochrany osobních údajů</a>, aby odrážely nejnovější funkce aplikace { -brand-short-name }.
     }
-# Text for secondary button linking to FAQ page
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more = Zjistit více
 # Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more-2 = Zjistit více

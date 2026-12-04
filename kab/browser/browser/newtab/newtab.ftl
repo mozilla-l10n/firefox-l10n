@@ -338,7 +338,7 @@ newtab-wallpaper-brown = Aqehwi
 
 newtab-wallpaper-category-title-abstract = Amadwan
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Tiwlafin
 newtab-wallpaper-white-mountains = Idurar imellalen

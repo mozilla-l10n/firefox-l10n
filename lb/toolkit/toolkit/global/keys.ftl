@@ -9,10 +9,6 @@
 ### commonly used by your target users.
 
 
-## Modifier keys. On macOS, they are displayed as the symbols printed on Apple
-## keyboards.
-
-
 ## Other keys. If keyboards for your locale usually show a symbol instead of
 ## text on a key (for example “↹” for Tab), you can use that symbol.
 

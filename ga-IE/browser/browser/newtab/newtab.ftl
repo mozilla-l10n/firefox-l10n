@@ -350,7 +350,7 @@ newtab-wallpaper-pink = Bándearg
 newtab-wallpaper-light-pink = Bándearg éadrom
 newtab-wallpaper-red = Dearg
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

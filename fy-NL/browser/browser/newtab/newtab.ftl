@@ -1069,7 +1069,7 @@ newtab-wallpaper-abstract-purple-green = Pears en griene ljochtgradiïnt
 newtab-wallpaper-abstract-blue-purple-waves = Blauwe en pearze golvjende foarmen
 newtab-wallpaper-abstract-black-waves = Swarte golvjende foarmen
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Foto’s
 newtab-wallpaper-beach-at-sunrise = Strân by sinneopgong
@@ -1098,6 +1098,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = In foks oan de rjochterkant op in oranje eftergrûn
 newtab-wallpaper-firefox-colorful-sky = Oranje golven tsjin in pearse nachtloft
 newtab-wallpaper-firefox-desert-dark = In foks dy’t yn in donkerpearse woestyn sit

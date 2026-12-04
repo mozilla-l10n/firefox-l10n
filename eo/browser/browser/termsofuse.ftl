@@ -9,7 +9,7 @@
 existing-user-tou-message = <strong>Novaĵo</strong> Ni aldonis { -brand-short-name } <a data-l10n-name="terms-of-use-link">kondiĉojn de uzo</a> kaj ĝisdatigis nian <a data-l10n-name="privacy-notice-link">rimarkon pri privateco</a>. Bonvolu paŭzi momenton por revizii kaj akcepti.
 # Infobar message for when the Privacy Notice is updated.
 existing-user-privacy-notice-update-message = Ni ĝisdatigis nian <a data-l10n-name="privacy-notice-link">Rimarkon pri privateco</a> por akompani la lastajn trajtojn en { -brand-short-name }.
-# Text for secondary button linking to FAQ page
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more = Pli da informo
 # Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more-2 = Pli da informo

@@ -1066,7 +1066,7 @@ newtab-wallpaper-abstract-purple-green = Gradiento luma purpura kaj verda
 newtab-wallpaper-abstract-blue-purple-waves = Bluaj kaj purpuraj ondaj formoj
 newtab-wallpaper-abstract-black-waves = Nigraj ondaj formoj
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fotoj
 newtab-wallpaper-beach-at-sunrise = Strando dum suneliro
@@ -1095,6 +1095,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Vulpo je la dekstra flanko sur oranĝkolora fono
 newtab-wallpaper-firefox-colorful-sky = Ondoj oranĝkoloraj tra purpura nokta ĉielo
 newtab-wallpaper-firefox-desert-dark = Vulpo, kiu sidiĝas en malhele purpura dezerto

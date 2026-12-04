@@ -478,7 +478,7 @@ newtab-wallpaper-abstract-purple-green = Sfumadure di lûs viole e verde
 newtab-wallpaper-abstract-blue-purple-waves = Formis ondadis blu e viole
 newtab-wallpaper-abstract-black-waves = Formis ondadis neris
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fotografiis
 newtab-wallpaper-beach-at-sunrise = Splaze al cricâ dal dì

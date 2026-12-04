@@ -1032,7 +1032,7 @@ newtab-wallpaper-abstract-purple-green = 보라색과 녹색 빛 그라데이션
 newtab-wallpaper-abstract-blue-purple-waves = 파란색과 보라색 물결 모양
 newtab-wallpaper-abstract-black-waves = 검은 물결 모양
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = 사진
 newtab-wallpaper-beach-at-sunrise = 일출의 해변
@@ -1061,6 +1061,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = 주황색 배경의 오른쪽 가장자리에 있는 여우
 newtab-wallpaper-firefox-colorful-sky = 보라색 밤하늘을 가로지르는 주황색 물결
 newtab-wallpaper-firefox-desert-dark = 어두운 보라색 사막에 앉아 있는 여우

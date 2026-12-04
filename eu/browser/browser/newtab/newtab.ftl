@@ -1066,7 +1066,7 @@ newtab-wallpaper-abstract-purple-green = Gradiente more eta berde argia
 newtab-wallpaper-abstract-blue-purple-waves = Forma kizkur urdin eta moreak
 newtab-wallpaper-abstract-black-waves = Forma izurtsu beltzak
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Argazkiak
 newtab-wallpaper-beach-at-sunrise = Hondartza egunsentian
@@ -1095,6 +1095,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Azeria eskuineko ertzean atzeko plano laranja batean
 newtab-wallpaper-firefox-colorful-sky = Laranja-olatuak gaueko zeru morean zehar
 newtab-wallpaper-firefox-desert-dark = Azeria desertu ilun batean eserita

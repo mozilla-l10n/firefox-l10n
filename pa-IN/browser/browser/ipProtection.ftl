@@ -284,11 +284,6 @@ ipprotection-message-body-hide-location = ਹੋਰ ਪਰਦੇਦਾਰੀ ਅ
 ipprotection-connection-status-generic-error-title-1 = VPN ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ
     .aria-label = VPN ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ
 ipprotection-connection-status-try-again-button = ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = VPN ਤੋਂ ਬਿਨਾਂ ਜਾਰੀ ਰੱਖੋ
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = …ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ
-    .aria-label = …ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ
 
 ## IP Protection bandwidth callouts
 

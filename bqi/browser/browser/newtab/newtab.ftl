@@ -772,7 +772,7 @@ newtab-wallpaper-abstract-purple-green = شؽو رنگی نۊر بناوش وو 
 newtab-wallpaper-abstract-blue-purple-waves = شلگا ماوج دار کوۊ وو بناوش
 newtab-wallpaper-abstract-black-waves = شلگا ماوج دار شه
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = شؽوات گرافی
 newtab-wallpaper-beach-at-sunrise = ساهل من ٱفتاو زنووݩ
@@ -796,6 +796,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = ی رۊوا من لبه سمت راست ری ی پس زمینه نارنجی
 newtab-wallpaper-firefox-colorful-sky = ماوجا نارنجی من آسمووݩ بناوش شاو
 newtab-wallpaper-firefox-desert-dark = رۊوایی نشسته من بیابۊوی بناوش تاریک

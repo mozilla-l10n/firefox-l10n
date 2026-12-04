@@ -939,7 +939,7 @@ newtab-wallpaper-abstract-purple-green = Gradient med lilla og grønt lys
 newtab-wallpaper-abstract-blue-purple-waves = Blå og lilla bølgeformer
 newtab-wallpaper-abstract-black-waves = Sorte bølgeformer
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fotografier
 newtab-wallpaper-beach-at-sunrise = Strand ved solopgang

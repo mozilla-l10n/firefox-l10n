@@ -1069,7 +1069,7 @@ newtab-wallpaper-abstract-purple-green = Gradiente purpuree e verde clar
 newtab-wallpaper-abstract-blue-purple-waves = Formas undulate blau e purpuree
 newtab-wallpaper-abstract-black-waves = Formas undulate nigre
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Photos
 newtab-wallpaper-beach-at-sunrise = Plagia al levar del sol
@@ -1098,6 +1098,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Un vulpe al bordo dextre sur un fundo orange
 newtab-wallpaper-firefox-colorful-sky = Undas de orange a transverso un celo nocturne purpuree
 newtab-wallpaper-firefox-desert-dark = Un vulpe sedente in un deserto purpuree obscur

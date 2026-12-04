@@ -1066,7 +1066,7 @@ newtab-wallpaper-abstract-purple-green = Fargeovergang med lilla og grønt lys
 newtab-wallpaper-abstract-blue-purple-waves = Blå og lilla bølgete former
 newtab-wallpaper-abstract-black-waves = Svarte bølgeformer
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fotografier
 newtab-wallpaper-beach-at-sunrise = Strand ved soloppgang
@@ -1095,6 +1095,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = En rev i høyre kant på oransje bakgrunn
 newtab-wallpaper-firefox-colorful-sky = Oransje bølger over en lilla nattehimmel
 newtab-wallpaper-firefox-desert-dark = En rev som sitter i en mørkelilla ørken

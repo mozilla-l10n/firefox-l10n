@@ -2,12 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-# DO NOT ADD THINGS OTHER THAN ERROR MESSAGES HERE.
-# This file gets parsed into a JS dictionary of all known error message ids in
-# gen_aboutneterror_codes.py . If we end up needing fluent attributes or
-# refactoring them in some way, the script will need updating.
-
 psmerr-ssl-disabled = సురక్షితంగా అనుసంధానించబడలేదు ఎంచేతంటే SSL ప్రొటోకాల్ అచేతనం చేయబడింది.
 psmerr-ssl2-disabled = సురక్షితంగా అనుసంధానించబడలేదు ఎంచేతంటే సైటు పాతదైన, సురక్షితంకాని SSL ప్రొటోకాల్ వర్షన్‌ను ఉపయోగిస్తోంది.
 # This is a multi-line message.

@@ -9,7 +9,7 @@
 existing-user-tou-message = <strong>Aktualiziraj</strong> Uveli smo { -brand-short-name } <a data-l10n-name="terms-of-use-link">Uvjete korištenja</a> i aktualizirali naše <a data-l10n-name="privacy-notice-link">Napomene o privatnosti</a>. Odvoji trenutak za pregled i prihvaćanje.
 # Infobar message for when the Privacy Notice is updated.
 existing-user-privacy-notice-update-message = Aktualizirali smo naše <a data-l10n-name="privacy-notice-link">Napomene o privatnosti</a> kako bismo odrazili najnovije { -brand-short-name } funkcije.
-# Text for secondary button linking to FAQ page
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more = Saznaj više
 # Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more-2 = Saznaj više

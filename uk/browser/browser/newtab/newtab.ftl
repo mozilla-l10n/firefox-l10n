@@ -457,7 +457,7 @@ newtab-wallpaper-abstract-purple-green = Пурпуровий і зелений 
 newtab-wallpaper-abstract-blue-purple-waves = Сині та пурпурові хвилясті форми
 newtab-wallpaper-abstract-black-waves = Чорні хвилясті форми
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Фотографії
 newtab-wallpaper-beach-at-sunrise = Пляж на сході сонця
@@ -486,6 +486,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-colorful-sky = Хвилі помаранчевого кольору на пурпуровому нічному небі
 newtab-wallpaper-firefox-desert-dark = Лисиця сидить у темно-пурпуровій пустелі
 newtab-wallpaper-firefox-sitting-hill-dark = Лисиця сидить на темно-пурпурових пагорбах

@@ -609,7 +609,7 @@ newtab-wallpaper-abstract-purple-green = Тобиши лоҷувард ва са
 newtab-wallpaper-abstract-blue-purple-waves = Шаклҳои мавҷноки кабуд ва норинҷӣ
 newtab-wallpaper-abstract-black-waves = Шаклҳои мавҷноки сиёҳ
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Суратҳо
 newtab-wallpaper-beach-at-sunrise = Соҳил дар тулӯи офтоб

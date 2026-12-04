@@ -384,7 +384,7 @@ newtab-wallpaper-abstract-purple-green = Fjólublár og grænn ljósleitur litst
 newtab-wallpaper-abstract-blue-purple-waves = Blá og fjólublá bylgjuform
 newtab-wallpaper-abstract-black-waves = Svört bylgjuform
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Ljósmyndir
 newtab-wallpaper-beach-at-sunrise = Strönd við sólarupprás

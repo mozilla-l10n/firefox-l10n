@@ -284,11 +284,6 @@ ipprotection-message-body-hide-location = Skjul plasseringen din når du surfer 
 ipprotection-connection-status-generic-error-title-1 = Kunne ikke koble til VPN
     .aria-label = Kunne ikke koble til VPN
 ipprotection-connection-status-try-again-button = Prøv igjen
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = Fortsett uten VPN
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = Prøver igjen…
-    .aria-label = Prøver igjen…
 
 ## IP Protection bandwidth callouts
 

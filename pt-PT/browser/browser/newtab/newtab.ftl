@@ -1069,7 +1069,7 @@ newtab-wallpaper-abstract-purple-green = Gradiente roxo e verde claro
 newtab-wallpaper-abstract-blue-purple-waves = Formas onduladas azuis e roxas
 newtab-wallpaper-abstract-black-waves = Formas onduladas pretas
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fotografias
 newtab-wallpaper-beach-at-sunrise = Praia ao nascer do sol
@@ -1098,6 +1098,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Uma raposa junto à margem direita sobre um fundo laranja
 newtab-wallpaper-firefox-colorful-sky = Ondas laranja num céu noturno púrpura
 newtab-wallpaper-firefox-desert-dark = Uma raposa sentada num deserto púrpura escuro

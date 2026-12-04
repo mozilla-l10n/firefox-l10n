@@ -287,11 +287,6 @@ ipprotection-message-body-hide-location = Lai nodrošinātu lielāku privātumu 
 ipprotection-connection-status-generic-error-title-1 = Nevarēja izveidot savienojumu ar VPN
     .aria-label = Nevarēja izveidot savienojumu ar VPN
 ipprotection-connection-status-try-again-button = Mēģināt vēlreiz
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = Turpināt bez VPN
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = Mēģina vēlreiz…
-    .aria-label = Mēģina vēlreiz…
 
 ## IP Protection bandwidth callouts
 

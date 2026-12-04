@@ -9,7 +9,7 @@
 existing-user-tou-message = <strong>Aktualisierung</strong> Wir haben { -brand-short-name } <a data-l10n-name="terms-of-use-link">Nutzungsbedingungen</a> eingeführt und unseren <a data-l10n-name="privacy-notice-link">Datenschutzhinweis</a> aktualisiert. Bitte nehmen Sie sich einen Moment Zeit, um dies zu überprüfen und zu akzeptieren.
 # Infobar message for when the Privacy Notice is updated.
 existing-user-privacy-notice-update-message = Wir haben unseren <a data-l10n-name="privacy-notice-link">Datenschutzhinweis</a> aktualisiert, um auf die neuesten Funktionen von { -brand-short-name } zu reagieren.
-# Text for secondary button linking to FAQ page
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more = Weitere Informationen
 # Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more-2 = Weitere Informationen

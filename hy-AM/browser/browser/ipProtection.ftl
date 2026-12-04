@@ -248,11 +248,6 @@ ipprotection-message-body-hide-location = Թաքցրեք ձեր գտնվելու
 ipprotection-connection-status-generic-error-title-1 = Չհաջողվեց միանալ VPN-ին
     .aria-label = Չհաջողվեց միանալ VPN-ին
 ipprotection-connection-status-try-again-button = Կրկին փորձել
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = Շարունակել առանց VPN-ի
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = Կրկին փորձում ենք…
-    .aria-label = Կրկին փորձում ենք…
 
 ## IP Protection bandwidth callouts
 

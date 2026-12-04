@@ -1069,7 +1069,7 @@ newtab-wallpaper-abstract-purple-green = Gradient ndriçimi të purpur dhe të g
 newtab-wallpaper-abstract-blue-purple-waves = Forma të valëzuara blu dhe të purpurta
 newtab-wallpaper-abstract-black-waves = Forma të valëzuara të zeza
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fotografi
 newtab-wallpaper-beach-at-sunrise = Plazh në agim
@@ -1098,6 +1098,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Një dhelpër në skajin e djathtë, në një sfond portokalli
 newtab-wallpaper-firefox-colorful-sky = Valë portokalli përmes një qielli ngjyrë vjollcë  mbrëmjeje
 newtab-wallpaper-firefox-desert-dark = Një dhelpër ulur në një shkretëtirë ngjyrë vjollcë

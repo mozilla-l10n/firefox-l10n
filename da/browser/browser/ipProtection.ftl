@@ -236,11 +236,6 @@ ipprotection-open-button = Åbn { -brand-product-name }
 ipprotection-connection-status-generic-error-title-1 = Kunne ikke oprette forbindelse til VPN
     .aria-label = Kunne ikke oprette forbindelse til VPN
 ipprotection-connection-status-try-again-button = Prøv igen
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = Fortsæt uden VPN
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = Prøver igen…
-    .aria-label = Prøver igen…
 
 ## IP Protection bandwidth callouts
 

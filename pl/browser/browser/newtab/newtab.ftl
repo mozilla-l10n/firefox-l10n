@@ -1076,7 +1076,7 @@ newtab-wallpaper-abstract-purple-green = Gradient fioletowego i zielonego świa
 newtab-wallpaper-abstract-blue-purple-waves = Niebieskie i fioletowe faliste kształty
 newtab-wallpaper-abstract-black-waves = Czarne faliste kształty
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Zdjęcia
 newtab-wallpaper-beach-at-sunrise = Plaża o wschodzie słońca
@@ -1105,6 +1105,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Lis po prawej stronie na pomarańczowym tle
 newtab-wallpaper-firefox-colorful-sky = Pomarańczowe fale na tle fioletowego nocnego nieba
 newtab-wallpaper-firefox-desert-dark = Lis siedzący na pustyni w ciemnofioletowych barwach

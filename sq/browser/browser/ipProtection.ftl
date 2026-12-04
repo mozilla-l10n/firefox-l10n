@@ -286,11 +286,6 @@ ipprotection-message-body-hide-location = Fshihni vendndodhjen tuaj kur shfleton
 ipprotection-connection-status-generic-error-title-1 = S’u lidh dot me VPN-në
     .aria-label = S’u lidh dot me VPN-në
 ipprotection-connection-status-try-again-button = Riprovoni
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = Vazhdo pa VPN
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = Po riprovohet…
-    .aria-label = Po riprovohet…
 
 ## IP Protection bandwidth callouts
 

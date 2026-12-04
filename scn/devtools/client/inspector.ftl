@@ -7,9 +7,6 @@
 ### which is available from the Browser Tools sub-menu -> 'Inspect'.
 
 
-## Context menu of the Rules and Computed views
-
-
 ## Context menu of a node in the markup view of the Inspector
 
 # Opens a submenu of Paste items.

@@ -992,7 +992,7 @@ newtab-wallpaper-abstract-purple-green = Gradijent ljubičaste boje i zelenog sv
 newtab-wallpaper-abstract-blue-purple-waves = Plavi i ljubičasti valoviti oblici
 newtab-wallpaper-abstract-black-waves = Crni valoviti oblici
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fotografije
 newtab-wallpaper-beach-at-sunrise = Plaža pri izlasku sunca
@@ -1021,6 +1021,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Lisica na desnom rubu na narančastoj pozadini
 newtab-wallpaper-firefox-colorful-sky = Narančasti valovi preko ljubičastog noćnog neba
 newtab-wallpaper-firefox-desert-dark = Lisica u tamnoljubičastoj pustinji

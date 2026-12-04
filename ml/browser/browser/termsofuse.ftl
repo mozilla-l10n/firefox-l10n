@@ -5,7 +5,7 @@
 
 ## Existing User Terms of Use InfoBar
 
-# Text for secondary button linking to FAQ page
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more = കൂടുതലറിയുക
 # Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more-2 = കൂടുതലറിയുക

@@ -9,7 +9,7 @@
 existing-user-tou-message = <strong>Atjauninājums</strong> Esam ieviesuši { -brand-short-name } <a data-l10n-name="terms-of-use-link">Lietošanas noteikumus</a> un atjauninājuši mūsu <a data-l10n-name="privacy-notice-link">Paziņojumu par konfidencialitāti</a>. Lūdzu, veltiet brīdi, lai tos pārskatītu un pieņemtu.
 # Infobar message for when the Privacy Notice is updated.
 existing-user-privacy-notice-update-message = Esam atjauninājuši savu <a data-l10n-name="privacy-notice-link">Paziņojumu par konfidencialitāti</a>, lai atspoguļotu jaunāko { -brand-short-name } funkcionalitāti.
-# Text for secondary button linking to FAQ page
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more = Uzzināt vairāk
 # Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more-2 = Uzzināt vairāk

@@ -1066,7 +1066,7 @@ newtab-wallpaper-abstract-purple-green = Gradient de llum morada i verda
 newtab-wallpaper-abstract-blue-purple-waves = Formes ondulades blaves i morades
 newtab-wallpaper-abstract-black-waves = Formes ondulades negres
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fotografies
 newtab-wallpaper-beach-at-sunrise = Platja a l'alba
@@ -1095,6 +1095,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Una guineu a la vora dreta sobre un fons taronja
 newtab-wallpaper-firefox-colorful-sky = Ones de color taronja en un cel nocturn porpra
 newtab-wallpaper-firefox-desert-dark = Una guineu asseguda en un desert porpra fosc

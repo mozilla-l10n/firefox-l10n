@@ -9,7 +9,7 @@
 existing-user-tou-message = <strong>Päivitys</strong> Olemme esitelleet { -brand-short-name }in <a data-l10n-name="terms-of-use-link">käyttöehdot</a> ja päivittäneet <a data-l10n-name="privacy-notice-link">tietosuojakäytäntömme</a>. Käytä hetki aikaa lukeaksesi ja hyväksyäksesi ne.
 # Infobar message for when the Privacy Notice is updated.
 existing-user-privacy-notice-update-message = Olemme päivittäneet <a data-l10n-name="privacy-notice-link">tietosuojakäytäntömme</a> vastaamaan { -brand-short-name }in uusimpia ominaisuuksia.
-# Text for secondary button linking to FAQ page
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more = Lue lisää
 # Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more-2 = Lue lisää

@@ -9,7 +9,7 @@
 existing-user-tou-message = <strong>Cập nhật</strong> Chúng tôi đã đưa ra <a data-l10n-name="terms-of-use-link">điều khoản sử dụng</a> { -brand-short-name } và đã cập nhật <a data-l10n-name="privacy-notice-link">thông báo về quyền riêng tư</a> của chúng tôi. Vui lòng dành chút thời gian để xem xét và chấp nhận.
 # Infobar message for when the Privacy Notice is updated.
 existing-user-privacy-notice-update-message = Chúng tôi đã cập nhật <a data-l10n-name="privacy-notice-link">thông báo về quyền riêng tư</a> của chúng tôi để phản ánh các tính năng mới nhất trong { -brand-short-name }.
-# Text for secondary button linking to FAQ page
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more = Tìm hiểu thêm
 # Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more-2 = Tìm hiểu thêm

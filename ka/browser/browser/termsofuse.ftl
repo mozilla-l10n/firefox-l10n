@@ -9,7 +9,7 @@
 existing-user-tou-message = <strong>სიახლე</strong> შესწორებები შევიტანეთ { -brand-short-name } <a data-l10n-name="terms-of-use-link">გამოყენების პირობებში</a> და განვაახლეთ <a data-l10n-name="privacy-notice-link">პირადულობის დაცვის განაცხადი</a>. გთხოვთ, გამონახოთ დრო, რომ გადახედოთ და დაეთანხმოთ.
 # Infobar message for when the Privacy Notice is updated.
 existing-user-privacy-notice-update-message = უკვე განვაახლეთ <a data-l10n-name="privacy-notice-link">პირადულობის განაცხადი</a> იმ შესაძლებლობების ასახვისთვის, უახლესი { -brand-short-name } რომ შეიცავს.
-# Text for secondary button linking to FAQ page
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more = ვრცლად
 # Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more-2 = ვრცლად

@@ -1079,7 +1079,7 @@ newtab-wallpaper-abstract-purple-green = Violeta un zaļa gaismas gradients
 newtab-wallpaper-abstract-blue-purple-waves = Zili un purpura viļņoti laukumi
 newtab-wallpaper-abstract-black-waves = Melni viļņoti laukumi
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fotogrāfijas
 newtab-wallpaper-beach-at-sunrise = Pludmale saullēktā
@@ -1108,6 +1108,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Lapsa uz labās malas uz oranža fona
 newtab-wallpaper-firefox-colorful-sky = Oranži viļņi pār violetām nakts debesīm
 newtab-wallpaper-firefox-desert-dark = Lapsa, kas sēž tumši violetā tuksnesī

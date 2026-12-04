@@ -1086,7 +1086,7 @@ newtab-wallpaper-abstract-purple-green = Wioletny a zeleny swětłowy přeběh
 newtab-wallpaper-abstract-blue-purple-waves = Módre a wioletne žołmate twary
 newtab-wallpaper-abstract-black-waves = Čorne žołmate twary
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fota
 newtab-wallpaper-beach-at-sunrise = Brjóh při schadźenju słónca
@@ -1115,6 +1115,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Liška na prawej kromje na oranžowym pozadku
 newtab-wallpaper-firefox-colorful-sky = Oranžowe žołmy přez wioletne nócne njebjo
 newtab-wallpaper-firefox-desert-dark = Liška, kotraž w ćmowej wioletnej pusćinje sedźi

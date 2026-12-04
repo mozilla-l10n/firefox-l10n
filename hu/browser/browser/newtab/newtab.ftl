@@ -1069,7 +1069,7 @@ newtab-wallpaper-abstract-purple-green = Lila és zöld fényátmenet
 newtab-wallpaper-abstract-blue-purple-waves = Kék és lila hullámos alakzatok
 newtab-wallpaper-abstract-black-waves = Fekete hullámos alakzatok
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fényképek
 newtab-wallpaper-beach-at-sunrise = Strand napkeltekor
@@ -1098,6 +1098,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Egy róka a jobb szélen, narancssárga háttérrel
 newtab-wallpaper-firefox-colorful-sky = Narancssárga hullámok a lila éjszakai égbolton
 newtab-wallpaper-firefox-desert-dark = Egy róka ül egy sötét lila sivatagban

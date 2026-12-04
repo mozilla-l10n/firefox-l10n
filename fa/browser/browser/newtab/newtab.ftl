@@ -1069,7 +1069,7 @@ newtab-wallpaper-abstract-purple-green = گرادیان نوری بنفش و س�
 newtab-wallpaper-abstract-blue-purple-waves = امواج آبی و بنفش
 newtab-wallpaper-abstract-black-waves = امواج مشکی
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = عکاسی و طبیعت
 newtab-wallpaper-beach-at-sunrise = ساحل در طلوع خورشید
@@ -1098,6 +1098,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = روباهی در لبهٔ راست روی پس‌زمینهٔ نارنجی
 newtab-wallpaper-firefox-colorful-sky = امواج نارنجی در آسمان شب بنفش
 newtab-wallpaper-firefox-desert-dark = روباهی نشسته در کویر ارغوانی تیره

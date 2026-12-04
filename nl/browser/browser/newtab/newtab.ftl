@@ -1069,7 +1069,7 @@ newtab-wallpaper-abstract-purple-green = Paars en groene lichtgradiënt
 newtab-wallpaper-abstract-blue-purple-waves = Blauwe en paarse golvende vormen
 newtab-wallpaper-abstract-black-waves = Zwarte golvende vormen
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Foto’s
 newtab-wallpaper-beach-at-sunrise = Strand bij zonsopgang
@@ -1098,6 +1098,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Een vos aan de rechterkant op een oranje achtergrond
 newtab-wallpaper-firefox-colorful-sky = Oranje golven tegen een paarse nachtelijke hemel
 newtab-wallpaper-firefox-desert-dark = Een vos zittend in een donkerpaarse woestijn

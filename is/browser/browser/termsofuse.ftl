@@ -7,7 +7,7 @@
 
 #  Full infobar message, with inline links to the Terms of Use and Privacy Notice that will be added at runtime.
 existing-user-tou-message = <strong>Uppfærsla</strong> Við höfum kynnt til sögunnar <a data-l10n-name="terms-of-use-link">notkunarskilmála</a> fyrir { -brand-short-name } og uppfært <a data-l10n-name="privacy-notice-link">persónuverndaryfirlýsingu</a> okkar. Gefðu þér smástund til að fara yfir hana og samþykkja.
-# Text for secondary button linking to FAQ page
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more = Fræðast meira
 # Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more-2 = Fræðast meira

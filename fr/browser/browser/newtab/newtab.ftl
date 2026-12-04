@@ -1069,7 +1069,7 @@ newtab-wallpaper-abstract-purple-green = Dégradé violet et vert clair
 newtab-wallpaper-abstract-blue-purple-waves = Formes ondulées bleues et violettes
 newtab-wallpaper-abstract-black-waves = Formes ondulées noires
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Photos
 newtab-wallpaper-beach-at-sunrise = Plage au lever du soleil
@@ -1098,6 +1098,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Un renard sur le bord droit d’un fond orange
 newtab-wallpaper-firefox-colorful-sky = Ondulations orangées dans un ciel nocturne violet
 newtab-wallpaper-firefox-desert-dark = Un renard assis dans un désert violet foncé

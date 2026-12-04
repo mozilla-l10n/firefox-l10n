@@ -3,9 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Extension permission description keys are derived from permission names.
-## Permissions for which the message has been changed and the key updated
-## must have a corresponding entry in the `PERMISSION_L10N_ID_OVERRIDES` map.
+## Extension permission description keys are mapped to permission names in
+## `ExtensionPermissionMessages.sys.mjs`.
 
 webext-perms-description-bookmarks = စာမှတ်များကို ဖတ်ရန်နှင့် ပြင်ဆင်ရန်
 webext-perms-description-browserSettings = ဘရောင်ဇာအပြင်အဆင်များကို ဖတ်ရှုပြင်ဆင်ရန်

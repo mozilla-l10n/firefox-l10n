@@ -424,7 +424,7 @@ newtab-wallpaper-abstract-purple-green = Dissoluziun da glisch violetta e verda
 newtab-wallpaper-abstract-blue-purple-waves = Furmas undegiadas blauas e violettas
 newtab-wallpaper-abstract-black-waves = Furmas nairas undegiadas
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fotografias
 newtab-wallpaper-beach-at-sunrise = Splagia sin il far di

@@ -561,7 +561,7 @@ newtab-wallpaper-abstract-purple-green = تدرج الضوء الأرجواني 
 newtab-wallpaper-abstract-blue-purple-waves = أشكال متموجة باللون الأزرق والأرجواني
 newtab-wallpaper-abstract-black-waves = أشكال متموجة سوداء
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-storm-sky = سماء العاصفة
 newtab-wallpaper-sky-with-pink-clouds = سماء مع غيوم وردية

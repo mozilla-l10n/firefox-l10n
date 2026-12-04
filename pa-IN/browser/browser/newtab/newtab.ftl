@@ -1066,7 +1066,7 @@ newtab-wallpaper-abstract-purple-green = ਜਾਮਨੀ ਅਤੇ ਹਰਾ ਫ
 newtab-wallpaper-abstract-blue-purple-waves = ਨੀਲੀਆਂ ਤੇ ਜਾਮਨੀ ਲਹਿਰਦਾਰ ਸ਼ਕਲਾਂ
 newtab-wallpaper-abstract-black-waves = ਕਾਲੀਆਂ ਲਹਿਰਦਾਰ ਸ਼ਕਲਾਂ
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = ਫ਼ੋਟੋਗਰਾਫ਼
 newtab-wallpaper-beach-at-sunrise = ਬੀਚ ਉੱਤੇ ਚੜ੍ਹਦਾ ਸੂਰਜ
@@ -1095,6 +1095,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = ਸੰਤਰੀ ਬੈਕਗਰਾਊਂਡ ਨਾਲ ਸੱਜੇ ਕੋਨੇ ਉੱਤੇ ਇੱਕ ਲੂੰਬੜ
 newtab-wallpaper-firefox-colorful-sky = ਜਾਮਨੀ ਰਾਤ ਦੇ ਅਸਮਾਨ ਦੇ ਆਰਪਾਰ ਸੰਤਰੀ ਰੰਗੀਆਂ ਲਹਿਰਾਂ
 newtab-wallpaper-firefox-desert-dark = ਗੂੜ੍ਹੇ ਜਾਮਨੀ ਥਲ ਵਿੱਚ ਬੈਠਾ ਹੋਇਆ ਕੋਈ ਲੂੰਬੜ

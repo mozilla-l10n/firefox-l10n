@@ -284,11 +284,6 @@ ipprotection-message-body-hide-location = Oculta tu ubicación real cuando naveg
 ipprotection-connection-status-generic-error-title-1 = No se pudo conectar a la VPN
     .aria-label = No se pudo conectar a la VPN
 ipprotection-connection-status-try-again-button = Reintentar
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = Continuar sin VPN
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = Reintentando conectar…
-    .aria-label = Reintentando conectar…
 
 ## IP Protection bandwidth callouts
 

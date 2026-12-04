@@ -284,11 +284,6 @@ ipprotection-message-body-hide-location = Kaŝu vian pozicion kiam dum vi retuma
 ipprotection-connection-status-generic-error-title-1 = Ne eblis konektiĝi al la VPN
     .aria-label = Ne eblis konektiĝi al la VPN
 ipprotection-connection-status-try-again-button = Provi denove
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = Daŭrigi sen VPN
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = Nova klopodo…
-    .aria-label = Nova klopodo…
 
 ## IP Protection bandwidth callouts
 

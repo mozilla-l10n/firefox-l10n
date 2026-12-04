@@ -1065,7 +1065,7 @@ newtab-wallpaper-abstract-purple-green = Күлгін және жасыл жар
 newtab-wallpaper-abstract-blue-purple-waves = Көк және күлгін толқынды пішіндер
 newtab-wallpaper-abstract-black-waves = Қара толқынды пішіндер
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Фотосуреттер
 newtab-wallpaper-beach-at-sunrise = Күн шыққанда жағажай
@@ -1094,6 +1094,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Қызғылт сары фондағы оң жақ шетіндегі түлкі
 newtab-wallpaper-firefox-colorful-sky = Күлгін түнгі аспандағы қызғылт сары толқындар
 newtab-wallpaper-firefox-desert-dark = Қара күлгін шөлде отырған түлкі

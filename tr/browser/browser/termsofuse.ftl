@@ -9,7 +9,7 @@
 existing-user-tou-message = <strong>Güncelleme</strong> { -brand-short-name } <a data-l10n-name="terms-of-use-link">Kullanım Koşullarımızı</a> yayımladık ve <a data-l10n-name="privacy-notice-link">Gizlilik Bildirimimizi</a> güncelledik. Lütfen birkaç dakikanızı ayırarak bunları inceleyip kabul edin.
 # Infobar message for when the Privacy Notice is updated.
 existing-user-privacy-notice-update-message = En yeni { -brand-short-name } özelliklerini yansıtmak amacıyla <a data-l10n-name="privacy-notice-link">Gizlilik Bildirimimizi</a> güncelledik.
-# Text for secondary button linking to FAQ page
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more = Daha fazla bilgi al
 # Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more-2 = Daha fazla bilgi al

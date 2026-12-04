@@ -1076,7 +1076,7 @@ newtab-wallpaper-abstract-purple-green = Gradient de lumină violet și verde
 newtab-wallpaper-abstract-blue-purple-waves = Forme ondulate albastre și violete
 newtab-wallpaper-abstract-black-waves = Forme ondulate negre
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Fotografii
 newtab-wallpaper-beach-at-sunrise = Plajă la răsărit
@@ -1105,6 +1105,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = O vulpe în partea dreaptă, pe un fundal portocaliu
 newtab-wallpaper-firefox-colorful-sky = Valuri portocalii pe un cer nocturn violet
 newtab-wallpaper-firefox-desert-dark = O vulpe așezată într-un deșert violet întunecat

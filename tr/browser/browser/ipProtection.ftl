@@ -284,11 +284,6 @@ ipprotection-message-body-hide-location = { -brand-product-name } ile gezinirken
 ipprotection-connection-status-generic-error-title-1 = VPN’e bağlanılamadı
     .aria-label = VPN’e bağlanılamadı
 ipprotection-connection-status-try-again-button = Yeniden dene
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = VPN olmadan devam et
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = Yeniden deneniyor…
-    .aria-label = Yeniden deneniyor…
 
 ## IP Protection bandwidth callouts
 

@@ -1079,7 +1079,7 @@ newtab-wallpaper-abstract-purple-green = Фиолетово-зелёный св�
 newtab-wallpaper-abstract-blue-purple-waves = Синие и фиолетовые волнистые формы
 newtab-wallpaper-abstract-black-waves = Чёрные волнообразные формы
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Фотографии
 newtab-wallpaper-beach-at-sunrise = Пляж на восходе
@@ -1108,6 +1108,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = Лиса справа на оранжевом фоне
 newtab-wallpaper-firefox-colorful-sky = Оранжевые волны на фоне фиолетового ночного неба
 newtab-wallpaper-firefox-desert-dark = Лиса сидит в тёмно-фиолетовой пустыне

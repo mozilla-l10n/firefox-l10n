@@ -285,11 +285,6 @@ ipprotection-message-body-hide-location = { -brand-product-name }에서 탐색�
 ipprotection-connection-status-generic-error-title-1 = VPN에 연결할 수 없음
     .aria-label = VPN에 연결할 수 없음
 ipprotection-connection-status-try-again-button = 다시 시도
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = VPN 없이 계속하기
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = 다시 시도 중…
-    .aria-label = 다시 시도 중…
 
 ## IP Protection bandwidth callouts
 

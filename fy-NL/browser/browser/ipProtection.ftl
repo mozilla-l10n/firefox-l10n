@@ -286,11 +286,6 @@ ipprotection-message-body-hide-location = Ferbergje jo lokaasje as jo navigearje
 ipprotection-connection-status-generic-error-title-1 = Kin net ferbine mei VPN
     .aria-label = Kin net ferbine mei VPN
 ipprotection-connection-status-try-again-button = Opnij probearje
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = Trochgean sûnder VPN
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = Opnij probearje…
-    .aria-label = Opnij probearje…
 
 ## IP Protection bandwidth callouts
 

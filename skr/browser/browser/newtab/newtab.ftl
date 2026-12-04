@@ -1029,7 +1029,7 @@ newtab-wallpaper-abstract-purple-green = جامنی تے سبز رنگاں دا 
 newtab-wallpaper-abstract-blue-purple-waves = نیلے تے جامنی خمدار شکلاں
 newtab-wallpaper-abstract-black-waves = کالے خمدار شکلاں
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = فوٹو
 newtab-wallpaper-beach-at-sunrise = ݙین٘ہ ابھرݨ ویلے ساحل
@@ -1058,6 +1058,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
+
+## Firefox wallpaper descriptions used for screen readers
+
 newtab-wallpaper-firefox-orange = سنترے رنگ دے پس منظر وچ سڄے کنارے تے ہِک لومڑی
 newtab-wallpaper-firefox-colorful-sky = جامنی رات دے آسمان تے سنترے رنگ دیاں لہراں
 newtab-wallpaper-firefox-desert-dark = ڳہرے جامنی ریگستان وچ بیٹھی ہوئی ہِک لومڑی
