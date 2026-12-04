@@ -81,3 +81,18 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-image-data-url =
     .label = URL de is datos de s’immàgine
     .accesskey = U
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Còpia su valore de s’atributu “{ $value }”
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Modìfica s'elementu “{ $name }”
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Cantzella s’atributu “{ $name }”
+    .accesskey = B
