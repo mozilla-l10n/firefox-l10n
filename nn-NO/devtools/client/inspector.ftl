@@ -83,6 +83,19 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Edit As XML
     .accesskey = E
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Open Link in New Tab
+    .accesskey = O
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Select Element #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Copy Link Address
+    .accesskey = C
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = Inner HTML
