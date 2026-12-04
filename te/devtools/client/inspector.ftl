@@ -90,3 +90,13 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = చిత్రం యొక్క డేటా-URL
     .accesskey = g
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = లక్షణమును { $name } సవరించు
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = లక్షణం తొలగించు { $name }
+    .accesskey = R
