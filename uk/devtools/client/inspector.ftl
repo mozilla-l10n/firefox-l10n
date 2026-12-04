@@ -166,6 +166,11 @@ markup-context-menu-add-attribute =
     .label = Додати атрибут
     .accesskey = б
 # Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Копіювати значення атрибуту “{ $value }”
+    .accesskey = К
+# Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
     .label = Змінити атрибут { $name }
