@@ -202,3 +202,20 @@ markup-context-menu-add-attribute =
 markup-context-menu-copy-attribute-value =
     .label = Капіяваць значэнне атрыбута “{ $value }”
     .accesskey = К
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Рэдагаваць атрыбут { $name }
+    .accesskey = Р
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Выдаліць атрыбут { $name }
+    .accesskey = В
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Мадыфікацыі паддрэва
+markup-context-menu-break-on-attribute-modification =
+    .label = Змене атрыбутаў
+markup-context-menu-break-on-node-removal =
+    .label = Выдаленні вузла
