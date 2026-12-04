@@ -50,10 +50,17 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Imyerren
     .accesskey = m
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Seḥbes deg…
+    .accesskey = S
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = Sken-d aferdis asganan
     .accesskey = S
+markup-context-menu-change-pseudo-class =
+    .label = Beddel azun taneɣrit
+    .accesskey = B
 markup-context-menu-screenshot-node =
     .label = Tikerrist n tuṭṭfa n wegdil
     .accesskey = T
