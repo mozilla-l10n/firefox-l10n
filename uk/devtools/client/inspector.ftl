@@ -35,6 +35,18 @@ inspector-emulation-panel-color-scheme-dark = Темна
 
 ## Context menu of the Rules and Computed views
 
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Копіювати розташування
+    .accesskey = К
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Копіювати колір
+    .accesskey = к
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Копіювати URL
+    .accesskey = U
 # Shown for an image URL. Copies the image as a Data-URL to the clipboard.
 style-inspector-context-menu-copy-image-data-url =
     .label = Копіювати URL-дані зображення
