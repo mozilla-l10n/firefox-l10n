@@ -68,6 +68,12 @@ markup-context-menu-expand-all =
 markup-context-menu-open-link-in-new-tab =
     .label = ربط نئے ٹیب میں کھولیں
     .accesskey = k
+markup-context-menu-open-in-style-editor =
+    .label = انداز -تدوین کار میں مسل کھولیں
+    .accesskey = F
+markup-context-menu-open-in-debugger =
+    .label = ٹھیک کرنے والے میں مسل کھولیں
+    .accesskey = F
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
