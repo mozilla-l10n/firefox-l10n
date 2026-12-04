@@ -174,3 +174,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Суреттің Data-URL
     .accesskey = С
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Ішкі HTML
+    .accesskey = ш
+markup-context-menu-paste-outer-html =
+    .label = Сыртқы HTML
+    .accesskey = ы
+markup-context-menu-paste-before =
+    .label = Дейін
+    .accesskey = Д
+markup-context-menu-paste-after =
+    .label = Кейін
+    .accesskey = К
+markup-context-menu-paste-as-first-child =
+    .label = Бірінші ұрпақ ретінде
+    .accesskey = Б
+markup-context-menu-paste-as-last-child =
+    .label = Соңғы ұрпақ ретінде
+    .accesskey = С
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Атрибутты қосу
+    .accesskey = о
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Атрибуттың "{ $value }" мәнін көшіріп алу
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = "{ $name }" атрибутын түзету
+    .accesskey = е
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = "{ $name }" атрибутын өшіру
+    .accesskey = ш
