@@ -37,6 +37,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Edit As XML
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = Create New Node
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Duplicate Node
+    .accesskey = D
 markup-context-menu-delete-node =
     .label = Delete Node
     .accesskey = D
@@ -48,12 +54,30 @@ markup-context-menu-attributes =
 markup-context-menu-break-on =
     .label = Break on…
     .accesskey = B
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Show Custom Element
+    .accesskey = S
 markup-context-menu-change-pseudo-class =
     .label = Change Pseudo-class
     .accesskey = C
+markup-context-menu-screenshot-node =
+    .label = Screenshot Node
+    .accesskey = S
 markup-context-menu-scroll-into-view =
     .label = Scroll Into View
     .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Copy
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Paste
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = Collapse All
+    .accesskey = C
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Open Link in New Tab
