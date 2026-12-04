@@ -64,3 +64,74 @@ inspector-emulation-panel-reduced-motion-no-preference = Bez preferencji
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Bez emulacji
     .aria-label = Wyłącz emulację zmniejszonego ruchu
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Edytuj jako HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Edytuj jako SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Edytuj jako MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Edytuj jako XML
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = Usuń węzeł
+    .accesskey = U
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atrybuty
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Wstrzymaj na…
+    .accesskey = W
+markup-context-menu-change-pseudo-class =
+    .label = Zmień pseudoklasę
+    .accesskey = Z
+markup-context-menu-scroll-into-view =
+    .label = Przewiń stronę do zaznaczonego elementu
+    .accesskey = P
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Otwórz odnośnik w nowej karcie
+    .accesskey = O
+markup-context-menu-open-in-style-editor =
+    .label = Otwórz plik w edytorze stylów
+    .accesskey = O
+markup-context-menu-open-in-debugger =
+    .label = Otwórz plik w debugerze
+    .accesskey = O
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Zaznacz element „#{ $id }”
+    .accesskey = Z
+markup-context-menu-copy-link-address =
+    .label = Kopiuj adres odnośnika
+    .accesskey = K
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Wewnętrzny HTML
+    .accesskey = W
+markup-context-menu-copy-outer-html =
+    .label = Zewnętrzny HTML
+    .accesskey = Z
+markup-context-menu-copy-css-selector =
+    .label = Selektor CSS
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = Ścieżka CSS
+    .accesskey = C
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
