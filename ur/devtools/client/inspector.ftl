@@ -14,3 +14,52 @@ colorpicker-tooltip-eyedropper-title = صفحے پر رنگ کا انتخاب ک
 colorpicker-tooltip-color-name-title = کے  قریب ترین: { $colorName }
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = ‏‏دُھندلا پن
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = تدوین HTML کے طور پر
+    .accesskey = ت
+markup-context-menu-delete-node =
+    .label = نوڈ حذف کریں
+    .accesskey = ح
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = اوصاف
+    .accesskey = ا
+markup-context-menu-scroll-into-view =
+    .label = طومار کریں نظارہ میں
+    .accesskey = ط
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = ربط نئے ٹیب میں کھولیں
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = عنصر#{ $id } منتخب کریں
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = ربط پتہ نقل کریں
+    .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = اندرونی HTML
+    .accesskey = ا
+markup-context-menu-copy-outer-html =
+    .label = بیرونی HTML
+    .accesskey = ب
+markup-context-menu-copy-css-selector =
+    .label = CSS  منتخب کار
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS راہ
+    .accesskey = ر
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
