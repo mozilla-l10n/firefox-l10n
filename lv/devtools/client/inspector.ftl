@@ -202,6 +202,16 @@ markup-context-menu-add-attribute =
 markup-context-menu-copy-attribute-value =
     .label = Kopēt atribūta vērtību “{ $value }”
     .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Labot īpašību “{ $name }”
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Noņemt atribūtu “{ $name }”
+    .accesskey = R
 # Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
 markup-context-menu-break-on-subtree-modification =
     .label = Modificē apakškoku
