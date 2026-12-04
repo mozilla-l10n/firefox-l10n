@@ -41,6 +41,19 @@ keyboard-key-modifier-separator = +
 ## Other keys. If keyboards for your locale usually show a symbol instead of
 ## text on a key (for example “↹” for Tab), you can use that symbol.
 
+keyboard-key-up = Flecha arriba
+keyboard-key-down = Flecha abajo
+keyboard-key-left = Flecha izquierda
+keyboard-key-right = Flecha derecha
+keyboard-key-page-up = Re. Pág.
+keyboard-key-page-down = Av. Pág.
+keyboard-key-home = Inicio
+keyboard-key-end = Fin
+keyboard-key-tab = Tab
+keyboard-key-backspace = Retroceso
+keyboard-key-delete = Supr.
+keyboard-key-escape = Esc
+keyboard-key-insert = Insert
 # The Enter key, on the main keyboard or on the numeric keypad. It’s labeled
 # Return on macOS.
 keyboard-key-return =
