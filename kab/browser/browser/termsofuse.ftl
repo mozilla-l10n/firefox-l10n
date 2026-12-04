@@ -7,6 +7,9 @@
 
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Issin ugar
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Issin ugar
+    .accesskey = s
 # Text for primary button
 existing-user-tou-accept = Qbel
 
