@@ -28,6 +28,16 @@ inspector-emulation-panel-reduced-motion-none = ਕੋਈ ਇਮੁਲੇਸ਼ਨ 
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = ਕਾਪੀ ਕਰੋ
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = ਟਿਕਾਣਾ ਕਾਪੀ ਕਰੋ
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = ਨਿਯਮ ਨਕਲ ਕਰੋ
+    .accesskey = e
 # Shown when a color value was clicked.
 style-inspector-context-menu-copy-color =
     .label = ਰੰਗ ਦੀ ਨਕਲ ਕਰੋ
@@ -40,6 +50,21 @@ style-inspector-context-menu-copy-url =
 style-inspector-context-menu-copy-image-data-url =
     .label = ਤਸਵੀਰ ਦੇ ਡਾਟਾ-URL ਦੀ ਨਕਲ ਕਰੋ
     .accesskey = I
+style-inspector-context-menu-copy-declaration =
+    .label = ਐਲਾਨ ਕਾਪੀ ਕਰੋ
+    .accesskey = D
+style-inspector-context-menu-copy-property-name =
+    .label = ਵਿਸ਼ੇਸ਼ਤਾ ਨਾਂ ਨੂੰ ਕਾਪੀ ਕਰੋ
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = ਵਿਸ਼ੇਸ਼ਤਾ ਮੁੱਲ ਨੂੰ ਕਾਪੀ ਕਰੋ
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = ਚੋਣਕਾਰ ਨਕਲ ਕਰੋ
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = ਸਭ ਚੁਣੋ
+    .accesskey = A
 style-inspector-context-menu-toggle-original-sources =
     .label = ਅਸਲ ਸਰੋਤ ਵਿਖਾਓ
     .accesskey = O
