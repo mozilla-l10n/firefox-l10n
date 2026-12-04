@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Ti has retschavì in certificat nunvalid. Contactescha per plaschair l'administratur dal server u il correspundent dad e-mail e dà vinavant las suandantas infurmaziuns:
     
     Voss certificat cuntegna il medem numer da seria sco in auter certificat dal medem post da certificaziun. Cumprai per plaschair in nov certificat cun in numer da seria exact.
+psmerr-mitm-detected = Ti connexiun vegn controllada dad in proxy TLS. Al deinstallescha sche pussaivel u configurescha tes apparat uschia ch'el sa fida dal certificat da ragisch.
 ssl-error-export-only-server = Impussibel da communitgar a moda segira. La cuntrapart na sustegna nagin criptadi dad aut grad.
 ssl-error-us-only-server = Impussibel da communitgar a moda segira. La cuntrapart basegna in criptadi dad aut grad che na vegn betg sustegnì.
 ssl-error-no-cypher-overlap = Impussibel da communitgar a moda segira cun la cuntrapart: nagins algoritmus da criptadi communabels.
