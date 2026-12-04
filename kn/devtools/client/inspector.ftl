@@ -90,3 +90,26 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = ಚಿತ್ರ ದತ್ತಾಂಶ-URL
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = ಒಳ HTML ‍
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = ‍ಹೊರ HTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = ಮೊದಲು
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = ನಂತರ
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = ಮೊದಲ ಚೈಲ್ಡ್‌ ಆಗಿ
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = ಕೊನೆಯ ಚೈಲ್ಡ್‌ ಆಗಿ
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = ಗುಣವಿಶೇಷವನ್ನು ಸೇರಿಸು
+    .accesskey = A
