@@ -9,6 +9,20 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kapsxidun
+    .accesskey = C
+style-inspector-context-menu-copy-rule =
+    .label = kaapsxidun phewuhn
+    .accesskey = k
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kaapsxidun kbxitenxi's
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kaapsxidun URL-te
+    .accesskey = U
 
 ## Context menu of a node in the markup view of the Inspector
 
