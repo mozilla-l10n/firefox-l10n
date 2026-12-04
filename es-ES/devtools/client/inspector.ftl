@@ -20,3 +20,61 @@ colorpicker-tooltip-hue-slider-title = Tonalidad
 colorpicker-tooltip-alpha-slider-title = Opacidad
 # A text for the toggle for the element-specific pseudo-classes panel.
 inspector-element-specific-pseudo-classes-heading = Pseudo-clases específicas del elemento
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Editar como HTML
+    .accesskey = H
+markup-context-menu-edit-as-svg =
+    .label = Editar como SVG
+    .accesskey = H
+markup-context-menu-edit-as-mathml =
+    .label = Editar como MathML
+    .accesskey = H
+markup-context-menu-edit-as-xml =
+    .label = Editar como HTML
+    .accesskey = H
+markup-context-menu-delete-node =
+    .label = Eliminar nodo
+    .accesskey = r
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributos
+    .accesskey = u
+markup-context-menu-scroll-into-view =
+    .label = Desplazarse a la vista
+    .accesskey = v
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Abrir enlace en una pestaña nueva
+    .accesskey = A
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Seleccionar elemento #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Copiar dirección del enlace
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML interno
+    .accesskey = L
+markup-context-menu-copy-outer-html =
+    .label = HTML externo
+    .accesskey = M
+markup-context-menu-copy-css-selector =
+    .label = Selector CSS
+    .accesskey = C
+markup-context-menu-copy-css-path =
+    .label = Ruta CSS
+    .accesskey = R
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
