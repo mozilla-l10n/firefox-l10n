@@ -9,6 +9,47 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopiyala
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Qonumnı Kopiyala
+    .accesskey = Q
+style-inspector-context-menu-copy-rule =
+    .label = Qaideni Kopiyala
+    .accesskey = Q
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Tüsni Kopiyala
+    .accesskey = T
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL'ni kopiyala
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Suret Veriler-URL'sini Kopiyala
+    .accesskey = S
+style-inspector-context-menu-copy-property-name =
+    .label = Hasiyet İsmini Kopiyala
+    .accesskey = H
+style-inspector-context-menu-copy-property-value =
+    .label = Hasiyet Qıymetini Kopiyala
+    .accesskey = H
+style-inspector-context-menu-copy-selector =
+    .label = Saylamnı Kopiyala
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = Episini Sayla
+    .accesskey = e
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Yañı Qaide Ekle
+    .accesskey = Y
+style-inspector-context-menu-toggle-original-sources =
+    .label = Özgün Menbalarnı Köster
+    .accesskey = Ö
 
 ## Context menu of a node in the markup view of the Inspector
 
