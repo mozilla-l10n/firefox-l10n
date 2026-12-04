@@ -83,10 +83,23 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Bewurkje as XML
     .accesskey = B
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Ofbrekke by…
+    .accesskey = O
+markup-context-menu-change-pseudo-class =
+    .label = Pseudo-klasse wizigje
+    .accesskey = P
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Keppeling iepenje yn nij ljepblêd
     .accesskey = K
+markup-context-menu-open-in-style-editor =
+    .label = Bestân iepenje yn Styleditor
+    .accesskey = B
+markup-context-menu-open-in-debugger =
+    .label = Bestân iepenje yn Debugger
+    .accesskey = B
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
@@ -106,3 +119,6 @@ markup-context-menu-copy-outer-html =
 markup-context-menu-copy-css-selector =
     .label = CSS-selektor
     .accesskey = s
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
