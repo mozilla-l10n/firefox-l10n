@@ -77,6 +77,10 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = Kopii regulon
     .accesskey = K
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kopii koloron
+    .accesskey = l
 # Shown for an image URL. Copies the URL to the clipboard.
 style-inspector-context-menu-copy-url =
     .label = Kopii URL
