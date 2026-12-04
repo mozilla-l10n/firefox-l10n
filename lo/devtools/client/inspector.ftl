@@ -122,3 +122,48 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = ຮູບພາບຂໍ້ມູນ-URL
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML ພາຍໃນ
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = HTML ພາຍນອກ
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = ກ່ອນ
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = ຫຼັງຈາກ
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = ເປັນລູກຄົນທຳອິດ
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = ເປັນລູກາສຸດທ້າຍ
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = ເພີ່ມຄຸນສົມບັດ
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = ສຳເນົາຄ່າຄຸນສົມບັດ “{ $value }”
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = ແກ້ໄຂຄຸນສົມບັດ “{ $name }”
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = ລຶບຄຸນສົມບັດ “{ $name }”
+    .accesskey = R
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = ການ​ດັດ​ແກ້​ຕົ້ນ​ຕໍ​
+markup-context-menu-break-on-attribute-modification =
+    .label = ການແກ້ໄຂຄຸນສົມບັດ
+markup-context-menu-break-on-node-removal =
+    .label = ການກໍາຈັດ Node
