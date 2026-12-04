@@ -10,3 +10,15 @@
 # Variables:
 #   $colorName (String): the color name the current color is closest to.
 colorpicker-tooltip-color-name-title = Colore prus sìmile a: { $colorName }
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+markup-context-menu-open-in-style-editor =
+    .label = Aberi s'archìviu in s'editore de istiles
+    .accesskey = A
+markup-context-menu-open-in-debugger =
+    .label = Aberi s'archìviu in su curretore de faddinas
+    .accesskey = A
