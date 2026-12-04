@@ -50,6 +50,19 @@ markup-context-menu-paste =
 markup-context-menu-collapse-all =
     .label = તમામ સંકુચિત કરો
     .accesskey = l
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = નવી ટૅબમાં લિંક ખોલો
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = તત્વ પસંદ કરો #{ $id }
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = લિંકના સરનામાની નકલ કરો
+    .accesskey = y
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = આંતરિક HTML
