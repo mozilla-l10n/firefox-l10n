@@ -16,6 +16,12 @@
 markup-context-menu-edit-as-html =
     .label = Editar como HTML
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = Creyar un Nuevo Nodo
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Duplicar lo Nodo
+    .accesskey = D
 markup-context-menu-delete-node =
     .label = Eliminar lo nodo
     .accesskey = d
@@ -23,9 +29,23 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Atributos
     .accesskey = A
+markup-context-menu-screenshot-node =
+    .label = Nodo de foto de pantalla
+    .accesskey = N
 markup-context-menu-scroll-into-view =
     .label = Mover dica que se veiga
     .accesskey = M
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Copiar
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Apegar
+    .accesskey = A
+markup-context-menu-collapse-all =
+    .label = Plegar-lo tot
+    .accesskey = P
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Ubrir o vinclo en una Nueva Pestanya
