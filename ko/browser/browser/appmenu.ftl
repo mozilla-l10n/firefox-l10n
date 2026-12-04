@@ -232,6 +232,9 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = { -brand-shorter-name } 프로파일링에 권장되는 프리셋입니다.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = 속도계와 같은 벤치마크에서 오버헤드가 낮은 { -brand-shorter-name } 성능을 조사하기 위한 프리셋입니다.
+profiler-popup-presets-benchmark-label =
+    .label = 벤치마크
 profiler-popup-presets-graphics-description = { -brand-shorter-name }의 그래픽 버그를 조사하기 위한 프리셋입니다.
 profiler-popup-presets-graphics-label =
     .label = 그래픽
@@ -324,6 +327,9 @@ appmenu-help-switch-device =
 # Menu header for combination of "Help" menu and report broken site
 appmenu-help-and-report-header =
     .title = 도움말 및 신고
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = 도움말
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] 아래로 잡아당겨 기록 보기
            *[other] 오른쪽 클릭 또는 아래로 잡아당겨 기록 보기
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = 선택 영역 복사
+    .accesskey = C
 
 ## Back
 
