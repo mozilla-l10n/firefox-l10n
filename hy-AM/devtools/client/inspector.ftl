@@ -21,6 +21,31 @@ colorpicker-tooltip-alpha-slider-title = Մգություն
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Պատճենել
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Պատճենել տեղադրությունը
+    .accesskey = Պ
+style-inspector-context-menu-copy-rule =
+    .label = Պատճենել կանոնը
+    .accesskey = Պ
+style-inspector-context-menu-copy-declaration =
+    .label = Պատճենել հռչակագիրը
+    .accesskey = Պ
+style-inspector-context-menu-copy-property-name =
+    .label = Պատճենել հատկության անունը
+    .accesskey = Պ
+style-inspector-context-menu-copy-property-value =
+    .label = Պատճենել հատկության արժեքը
+    .accesskey = Պ
+style-inspector-context-menu-copy-selector =
+    .label = Պատճենել ընտրիչը
+    .accesskey = Պ
+style-inspector-context-menu-select-all =
+    .label = Նշել բոլորը
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
