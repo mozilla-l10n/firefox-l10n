@@ -77,6 +77,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = ルールをコピー
     .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = 色をコピー
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL をコピー
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = 画像のデータ URL をコピー
+    .accesskey = I
 style-inspector-context-menu-copy-declaration =
     .label = CSS 宣言をコピー
     .accesskey = D
@@ -92,6 +104,13 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = すべて選択
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = 新しいルールを追加
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = 元のソースを表示
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
