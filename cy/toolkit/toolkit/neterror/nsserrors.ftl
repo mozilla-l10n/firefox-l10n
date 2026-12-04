@@ -332,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Cyflwynodd y gweinydd dystysgrif s
 mozilla-pkix-error-empty-issuer-name = Cyflwynodd y gweinydd dystysgrif gydag enw cyhoeddwr penodol gwag.
 mozilla-pkix-error-additional-policy-constraint-failed = Methodd cyfyngiad polisi ychwanegol wrth ddilysu'r dystysgrif hon.
 mozilla-pkix-error-self-signed-cert = Nid oes modd ymddiried yn y dystysgrif am ei fod wedi ei hunanlofnodi.
+mozilla-pkix-error-insufficient-certificate-transparency = Cyflwynodd y gweinydd wybodaeth annigonol am dryloywder tystysgrif. Mae’n bosibl nad yw ei thystysgrif wedi’i datgelu’n gyhoeddus, ac efallai ei bod wedi’i chamgyhoeddi.
 mozilla-pkix-error-issuer-no-longer-trusted = Roedd diffyg ymddiriedaeth yn yr awdurdod tystysgrif a gyhoeddodd y dystysgrif cyn i'r dystysgrif gael ei chyhoeddi.
 xp-java-remove-principal-error = Methu tynnu'r prif
 xp-java-delete-privilege-error = Methu dileu'r fraint
