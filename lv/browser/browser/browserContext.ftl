@@ -417,6 +417,13 @@ main-context-menu-manage-passwords =
 main-context-menu-add-engine =
     .label = Pievienot meklētāju
     .accesskey = m
+# Only shown on macOS. Opens the system dictionary popover for the selected
+# text. "Look Up" is the name macOS uses for this command, so it should match
+# the macOS translation of "Look Up “…”" where possible.
+# Variables
+#   $text (String) - The selected text, shortened if it is long.
+main-context-menu-look-up =
+    .label = Uzmeklēt “{ $text }”
 # Actions menu that appears when selecting text with actions like Ask AI, Search, or Copy.
 main-context-menu-turn-on-actions-menu =
     .label = Ieslēgt darbību izvēlni

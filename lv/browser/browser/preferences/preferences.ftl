@@ -2188,6 +2188,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Izmantojiet savu noklusējuma DNS risinātāju.
     .label = Izslēgts
+preferences-doh-advanced-button-on =
+    .description = DNS protokols, izmantojot HTTPS, ir ieslēgts.
+    .label = Paplašinātie iestatījumi
+preferences-doh-advanced-button-off =
+    .description = DNS protokols pār HTTPS ir atspējots.
+    .label = Paplašinātie iestatījumi
 preferences-doh-advanced-button =
     .label = Paplašinātie iestatījumi
 preferences-doh-advanced-section =
@@ -2209,6 +2215,13 @@ preferences-doh-fallback-label =
     .label = Vienmēr brīdināt mani, ja drošs DNS nav pieejams
 preferences-doh-status-item-off =
     .message = DNS pār HTTPS ir izslēgts
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS protokols pār HTTPS ir atspējots.
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Automātiska DNS pārsūtīšana, izmantojot HTTPS, vēl nav pieejama reģionā { $region }.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } nevarēja noteikt jūsu reģionu.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.

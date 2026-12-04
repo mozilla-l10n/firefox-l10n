@@ -39,6 +39,7 @@ policy-ClearOnShutdown = Notīrīt pārlūkošanas datus, kad { -brand-short-nam
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = Iespējojiet CNSA 2.0 ML-KEM-1024 atslēgas līgumu TLS protokolam.
+policy-CompressionDictionaryTransportEnabled = Iespējot vai atspējot HTTP saspiešanas vārdnīcas.
 policy-ContentAnalysis = Ieslēgt vai izslēgt savienojumu ar datu zudumu novēršanas aģentu.
 policy-Cookies = Atļaujiet vai aizliedziet vietnēm iestatīt sīkdatnes.
 # Containers in this context is referring to container tabs in Firefox.

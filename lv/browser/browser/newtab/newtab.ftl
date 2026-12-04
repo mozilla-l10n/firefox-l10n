@@ -1132,6 +1132,19 @@ newtab-wallpaper-firefox-sky-light = Gaiši pakalni zem maigām debesīm
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = Wrexham AFC ģerbonis uz sarkana fona
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kits dienā peld baseinā uz peldriņķa ar saulesbrillēm
+newtab-wallpaper-firefox-seasonal-summer-dark = Kits naktī peld baseinā uz piepūšamā riņķa ar saulesbrillēm
+newtab-wallpaper-firefox-seasonal-new-year-light = Kits pūš svētku taurītē, kamēr gaišajās debesīs virs pilsētas panorāmas uzplaiksnī uguņošana
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kits pūš ballītes tauri, kamēr uguņošana izgaismo nakts debesis virs pilsētas panorāmas.
+newtab-wallpaper-firefox-seasonal-winter-light = Kits adītā cepurē dienas laikā skatās uz lapsas formas sniegavīru sniegā
+newtab-wallpaper-firefox-seasonal-winter-dark = Kits adītā cepurē naktī skatās uz lapsas formas sniegavīru sniegā
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1890,6 +1903,32 @@ newtab-nova-customization-callout-header = Veic pabeidzošo pieskārienu { -bran
 newtab-nova-customization-callout-message = Izpēti gaišās vai tumšās tēmas un ekrāntapetes, kas padara jauno { -brand-product-name } vairāk kā Tavu!
 newtab-nova-customization-callout-primary-button =
     .label = Izvēlies izskatu
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Jaunas tapetes mājīgai sezonai
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Izvēlies savu noskaņu sniegotām ziemas dienām vai mirdzošām Jaungada svinībām.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Jaunas tapetes ienes vasaras noskaņu
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Izvēlies savu noskaņojumu saules baudīšanai vai jaunā gada sagaidīšanai.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Izpētīt ekrāntapetes
 
 ## Strings for the Clock widget
 
