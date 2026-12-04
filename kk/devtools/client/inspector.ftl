@@ -83,6 +83,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = XML ретінде түзету
     .accesskey = е
+markup-context-menu-create-new-node =
+    .label = Жаңа торапты жасау
+    .accesskey = с
+markup-context-menu-duplicate-node =
+    .label = Торапты қосарлау
+    .accesskey = Т
 markup-context-menu-delete-node =
     .label = Ноданы өшіру
     .accesskey = ш
@@ -90,13 +96,44 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Атрибуттар
     .accesskey = А
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Қайда аялдату…
+    .accesskey = Қ
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Таңдауыңызша элементті көрсету
+    .accesskey = Т
+markup-context-menu-change-pseudo-class =
+    .label = Псевдокласты өзгерту
+    .accesskey = П
+markup-context-menu-screenshot-node =
+    .label = Торап скриншоты
+    .accesskey = Т
 markup-context-menu-scroll-into-view =
     .label = Көрініске масштабтау
     .accesskey = с
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Көшіріп алу
+    .accesskey = К
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Кірістіру
+    .accesskey = К
+markup-context-menu-collapse-all =
+    .label = Барлығын бүктеу
+    .accesskey = Б
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Сілтемені жаңа бетте ашу
     .accesskey = С
+markup-context-menu-open-in-style-editor =
+    .label = Файлды стильдер түзеткішісінде ашу
+    .accesskey = Ф
+markup-context-menu-open-in-debugger =
+    .label = Файлды жөндеуіште ашу
+    .accesskey = Ф
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
