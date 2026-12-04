@@ -37,6 +37,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Tinuk' Achi'el XML
     .accesskey = T
+markup-context-menu-create-new-node =
+    .label = Titz'uk k'ak'a' wiqoj
+    .accesskey = T
+markup-context-menu-duplicate-node =
+    .label = Tikamulüx wiqoj
+    .accesskey = T
 markup-context-menu-delete-node =
     .label = Tiyuj el Wiqoj
     .accesskey = T
@@ -48,12 +54,43 @@ markup-context-menu-attributes =
 markup-context-menu-break-on =
     .label = Q'aton pa…
     .accesskey = Q
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Tik'ut Ichinan Ch'akulal
+    .accesskey = T
 markup-context-menu-change-pseudo-class =
     .label = Tijal Junam-ruwäch
     .accesskey = T
+markup-context-menu-screenshot-node =
+    .label = Chapoj ruwäch Wiqoj
+    .accesskey = C
 markup-context-menu-scroll-into-view =
     .label = Jät chutz'etik
     .accesskey = J
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Tiwachib'ëx
+    .accesskey = T
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Titz'ajb'äx
+    .accesskey = T
+markup-context-menu-collapse-all =
+    .label = Tich'utinisäx Ronojel
+    .accesskey = T
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Tijaq Ximonel pa K'ak'a' Ruwi'
+    .accesskey = T
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Ticha' ch'akulal #{ $id }
+    .accesskey = T
+markup-context-menu-copy-link-address =
+    .label = Tiwachib'ëx ri rochochib'al ximonel
+    .accesskey = T
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = Chupam HTML
