@@ -175,6 +175,11 @@ markup-context-menu-copy-image-data-url =
     .label = 이미지 Data-URL
     .accesskey = g
 # Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = “{ $value }” 속성 값 복사
+    .accesskey = V
+# Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
     .label = “{ $name }” 속성 수정
