@@ -325,7 +325,7 @@ containers-delete-alert-msg = Bydd { -brand-short-name } yn clirio cwcis a data 
 containers-delete-alert-ok-button = Dileu
 # Shown after the message of the dialog shown before deleting a container, when
 # the container has browsing history.
-containers-delete-alert-history-kept = Bydd hanes pori o'r cynhwysydd hwn yn cael ei gadw y tu allan i gynwysyddion oni bai eich bod yn dewis ei ddileu.
+containers-delete-alert-history-kept = Bydd hanes pori o'r cynhwysydd hwn yn cael ei gadw tu allan i gynwysyddion oni bai eich bod yn dewis ei ddileu.
 # Checkbox in the dialog shown before deleting a container. When unchecked, the
 # history of the container is kept and moved outside of any container.
 # Variables:

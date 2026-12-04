@@ -153,11 +153,11 @@ site-rules-description-exclusion = Mae VPN i ffwrdd ar gyfer y wefan hon
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = Mae VPN ymlaen ar gyfer y wefan hon
 # Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
-site-rules-status-on-elsewhere = Mae VPN ymlaen ar gyfer gwefannau eraill
-    .aria-label = Mae VPN ymlaen ar gyfer gwefannau eraill
+site-rules-status-on-elsewhere = Mae'r VPN ymlaen ar gyfer gwefannau eraill
+    .aria-label = Mae'r VPN ymlaen ar gyfer gwefannau eraill
 # Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
-site-rules-status-off-elsewhere = Mae VPN i ffwrdd ar gyfer gwefannau eraill
-    .aria-label = Mae VPN i ffwrdd ar gyfer gwefannau eraill
+site-rules-status-off-elsewhere = Mae'r VPN i ffwrdd ar gyfer gwefannau eraill
+    .aria-label = Mae'r VPN i ffwrdd ar gyfer gwefannau eraill
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")

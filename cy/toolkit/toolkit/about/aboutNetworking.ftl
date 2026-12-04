@@ -161,6 +161,12 @@ about-networking-ssl-tokens-protocol-unknown = Anhysbys
 # Shown in the Protocol column for a token whose stored data couldn't be decoded
 about-networking-ssl-tokens-protocol-not-decoded = Heb ei ddatgodio
 
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = Tystysgrifau
+about-networking-ssl-tokens-cert-subject = Pwnc
+about-networking-ssl-tokens-cert-issuer = Cyhoeddwr
+
 ## Link is intended as "network link"
 
 about-networking-networkid-is-up = Mae'r cyswllt ar i fyny
