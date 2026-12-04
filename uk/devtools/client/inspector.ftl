@@ -32,3 +32,82 @@ inspector-emulation-panel-color-scheme-light = Світла
 # A label text for the dark color scheme emulation radio button option.
 inspector-emulation-panel-color-scheme-dark = Темна
     .aria-label = Увімкнути емуляцію темної схеми кольорів
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Редагувати як HTML
+    .accesskey = Р
+markup-context-menu-edit-as-svg =
+    .label = Редагувати як SVG
+    .accesskey = Р
+markup-context-menu-edit-as-mathml =
+    .label = Редагувати як MathML
+    .accesskey = Р
+markup-context-menu-edit-as-xml =
+    .label = Редагувати як XML
+    .accesskey = Р
+markup-context-menu-create-new-node =
+    .label = Створити новий вузол
+    .accesskey = С
+markup-context-menu-duplicate-node =
+    .label = Дублікат вузла
+    .accesskey = Д
+markup-context-menu-delete-node =
+    .label = Видалити вузол
+    .accesskey = и
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Атрибути
+    .accesskey = А
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Показати власний елемент
+    .accesskey = П
+markup-context-menu-screenshot-node =
+    .label = Знімок вузла
+    .accesskey = З
+markup-context-menu-scroll-into-view =
+    .label = Прокрутити у вигляд
+    .accesskey = к
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Копіювати
+    .accesskey = К
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Вставити
+    .accesskey = В
+markup-context-menu-collapse-all =
+    .label = Згорнути все
+    .accesskey = З
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Відкрити посилання в новій вкладці
+    .accesskey = В
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Вибрати елемент #{ $id }
+    .accesskey = В
+markup-context-menu-copy-link-address =
+    .label = Копіювати адресу посилання
+    .accesskey = К
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Внутрішній HTML
+    .accesskey = н
+markup-context-menu-copy-outer-html =
+    .label = Зовнішній HTML
+    .accesskey = о
+markup-context-menu-copy-css-selector =
+    .label = CSS селектор
+    .accesskey = с
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
