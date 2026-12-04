@@ -130,6 +130,34 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Data-URL ภาพ
     .accesskey = D
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML ภายใน
+    .accesskey = ภ
+markup-context-menu-paste-outer-html =
+    .label = HTML ภายนอก
+    .accesskey = ย
+markup-context-menu-paste-before =
+    .label = ก่อนหน้า
+    .accesskey = ก
+markup-context-menu-paste-after =
+    .label = หลังจาก
+    .accesskey = ห
+markup-context-menu-paste-as-first-child =
+    .label = เป็นรายการย่อยแรก
+    .accesskey = ป
+markup-context-menu-paste-as-last-child =
+    .label = เป็นรายการย่อยสุดท้าย
+    .accesskey = น
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = เพิ่มแอตทริบิวต์
+    .accesskey = พ
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = คัดลอกค่าแอตทริบิวต์ “{ $value }”
+    .accesskey = ค
 # Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
@@ -140,3 +168,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = เอาแอตทริบิวต์ “{ $name }” ออก
     .accesskey = อ
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = การปรับเปลี่ยนทรีย่อย
+markup-context-menu-break-on-attribute-modification =
+    .label = การปรับเปลี่ยนแอตทริบิวต์
+markup-context-menu-break-on-node-removal =
+    .label = การเอาโหนดออก
