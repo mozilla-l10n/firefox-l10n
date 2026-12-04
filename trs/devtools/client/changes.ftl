@@ -6,6 +6,12 @@
 ### These strings are used in the Changes panel, accessible from the Inspector
 ### sidebar.
 
+
+## Displayed when no changes have been made yet.
+
+
+##
+
 # Displayed in place of a stylesheet file name, above changes made to the
 # style attribute of an element.
 changes-element-style-label = 'Ngo sa nika
@@ -21,11 +27,13 @@ changes-context-menu-copy =
     .label = Guxun' ni nachrun' a'ngô hiuj u
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Chrej nikāj sa uxunt nī nachrûnt
+    .accesskey = R
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Si nuguàn' sa uxunt ni nachrûnt
+    .accesskey = D
 changes-context-menu-select-all =
     .label = Gida'a daran'anj
     .accesskey = A
