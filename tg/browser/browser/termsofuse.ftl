@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Тағйиру иловаҳо</strong> Мо 
 existing-user-privacy-notice-update-message = Барои инъикос кардани хусусиятҳои навтарини «{ -brand-short-name }», мо <a data-l10n-name="privacy-notice-link">Огоҳиномаи махфияти</a> худро нав кардем.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Маълумоти бештар
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Маълумоти бештар
+    .accesskey = М
 # Text for primary button
 existing-user-tou-accept = Қабул кардан
 
