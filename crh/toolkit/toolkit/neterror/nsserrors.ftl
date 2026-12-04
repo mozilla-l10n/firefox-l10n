@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Keçersiz bir şeadetname aldıñız. Lütfen sunucı memurı ile temasqa keçip ya da muhbiriñizge e-poçta yazıp aşağıdaki malümatnı beriñiz:
     
     Şeadetnameñiz, bu şeadetname salâhiyeti tarafından ihrac etilgen başqa bir şeadetname ile aynı seriya nomerasını ihtiva ete. Lütfen emsalsiz bir seriya numarasına saip yañı bir şeadetname elde etiñiz.
+psmerr-mitm-detected = Bağlantıñız bir TLS proksisi tarafından diñlene. Mümkün ise onı çetleştiriñiz yaki cihazıñıznı onıñ tamır şeadetnamesine itimat etmege endamlandırıñız.
 ssl-error-export-only-server = Güvenli iletişim kurulamadı. Karşı taraf yüksek düzeyde şifrelemeyi desteklemiyor.
 ssl-error-us-only-server = Güvenli iletişim kurulamadı. Karşı taraf şu an desteklenmeyen yüksek düzey şifreleme istiyor.
 ssl-error-no-cypher-overlap = Karşı tarafla güvenli iletişim kurulamadı: Ortak bir şifreleme çözüm yolu yok.
