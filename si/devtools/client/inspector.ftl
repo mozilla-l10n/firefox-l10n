@@ -11,6 +11,21 @@ colorpicker-tooltip-eyedropper-title = පිටුවේ වර්ණය තෝ
 
 ## Context menu of the Rules and Computed views
 
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = වර්ණයේ පිටපතක්
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = ඒ.ස.නි. පිටපතක්
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = රූපයේ දත්ත ඒ.ස.නි. පිටපතක්
+    .accesskey = I
+style-inspector-context-menu-toggle-original-sources =
+    .label = මුල් මූලාශ්‍ර පෙන්වන්න
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
