@@ -52,3 +52,22 @@ inspector-emulation-panel-color-scheme-dark = Temna
 # A label text for the no color scheme emulation radio button option (uses user's preference).
 inspector-emulation-panel-color-scheme-none = Brez emulacije
     .aria-label = Onemogoči emulacijo barvnih shem
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Odpri povezavo v novem zavihku
+    .accesskey = O
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Izberi element #{ $id }
+    .accesskey = z
+markup-context-menu-copy-link-address =
+    .label = Kopiraj naslov povezave
+    .accesskey = K
