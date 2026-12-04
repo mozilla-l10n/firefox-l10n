@@ -79,6 +79,13 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Thuộc tính
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Tạo điểm dừng trên…
+    .accesskey = B
+markup-context-menu-change-pseudo-class =
+    .label = Thay đổi pseudo-class
+    .accesskey = h
 markup-context-menu-scroll-into-view =
     .label = Cuộn đến vị trí của phần tử này
     .accesskey = S
@@ -86,6 +93,12 @@ markup-context-menu-scroll-into-view =
 markup-context-menu-open-link-in-new-tab =
     .label = Mở liên kết trong thẻ mới
     .accesskey = k
+markup-context-menu-open-in-style-editor =
+    .label = Mở tập tin trong trình soạn thảo kiểu mẫu
+    .accesskey = F
+markup-context-menu-open-in-debugger =
+    .label = Mở tập tin trong trình gỡ lỗi
+    .accesskey = F
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
