@@ -128,3 +128,33 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = ᱪᱤᱛᱟᱹᱨ ᱰᱟᱴᱟ URL
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = ᱵᱷᱤᱛᱤᱨ HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = ᱵᱟᱦᱨᱮ HTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = ᱢᱟᱲᱟᱝᱟᱜ
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = ᱤᱱᱟᱹ ᱛᱟᱭᱚᱢ
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = ᱯᱩᱭᱞᱩ ᱜᱤᱫᱽᱨᱟᱹ ᱞᱮᱠᱷᱟ
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = ᱢᱩᱪᱟᱹᱫ ᱜᱤᱫᱽᱨᱟᱹ ᱞᱮᱠᱷᱟ
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = ᱮᱴᱨᱤᱵᱭᱩᱴ ᱥᱮᱞᱮᱫᱢᱮ
+    .accesskey = A
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = ᱥᱚᱵᱴᱨᱤ ᱛᱷᱚᱠ ᱵᱚᱫᱚᱞ
+markup-context-menu-break-on-attribute-modification =
+    .label = ᱵᱚᱫᱚᱞᱠᱚ ᱧᱩᱛᱩᱢᱟᱜ ᱢᱮ
+markup-context-menu-break-on-node-removal =
+    .label = ᱱᱳᱰ ᱚᱪᱚᱜ
