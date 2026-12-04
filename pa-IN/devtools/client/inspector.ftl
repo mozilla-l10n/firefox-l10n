@@ -28,6 +28,21 @@ inspector-emulation-panel-reduced-motion-none = ਕੋਈ ਇਮੁਲੇਸ਼ਨ 
 
 ## Context menu of the Rules and Computed views
 
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = ਰੰਗ ਦੀ ਨਕਲ ਕਰੋ
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL ਕਾਪੀ ਕਰੋ
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = ਤਸਵੀਰ ਦੇ ਡਾਟਾ-URL ਦੀ ਨਕਲ ਕਰੋ
+    .accesskey = I
+style-inspector-context-menu-toggle-original-sources =
+    .label = ਅਸਲ ਸਰੋਤ ਵਿਖਾਓ
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
