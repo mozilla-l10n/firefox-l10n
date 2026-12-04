@@ -25,6 +25,40 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Редактиране като XML
     .accesskey = Р
+markup-context-menu-create-new-node =
+    .label = Създаване на възел
+    .accesskey = в
+markup-context-menu-duplicate-node =
+    .label = Дублиране на възела
+    .accesskey = Д
+markup-context-menu-delete-node =
+    .label = Изтриване на възела
+    .accesskey = в
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Атрибути
+    .accesskey = А
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Показване на собствен елемент
+    .accesskey = П
+markup-context-menu-screenshot-node =
+    .label = Екранна снимка на възела
+    .accesskey = Е
+markup-context-menu-scroll-into-view =
+    .label = Плъзване във видимото поле
+    .accesskey = и
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Копиране
+    .accesskey = К
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Поставяне
+    .accesskey = П
+markup-context-menu-collapse-all =
+    .label = Сгъване на всички
+    .accesskey = С
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Отваряне в раздел
@@ -51,3 +85,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = Път в CSS
     .accesskey = П
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
