@@ -8,6 +8,19 @@ tabbrowser-menuitem-close-tab =
     .label = පටිත්ත වසන්න
 tabbrowser-menuitem-close =
     .label = වසන්න
+# Displayed within the tooltip on tabs inside of a tab group.
+# Variables:
+#   $tabGroupName (String): the user-defined name of the current tab group.
+tabbrowser-tab-tooltip-tab-group = { $tabGroupName }
+# Displayed within the tooltip on tabs in a container.
+# Variables:
+#   $containerName (String): the name of the current container.
+tabbrowser-tab-tooltip-container = { $containerName }
+# Displayed within the tooltip on tabs inside of a tab group if the tab is also in a container.
+# Variables:
+#   $tabGroupName (String): the user-defined name of the current tab group.
+#   $containerName (String): the name of the current container.
+tabbrowser-tab-tooltip-tab-group-container = { $tabGroupName } — { $containerName }
 # This text serves as an on-screen tooltip as well as an accessible name for
 # the "X" button that is shown on the active tab or, when multiple tabs are
 # selected, to all their "X" buttons.
@@ -59,6 +72,9 @@ tabbrowser-unmute-tab-audio-aria-label =
     .aria-label = පටිත්ත නොනිහඬ
 tabbrowser-mute-tab-audio-aria-label =
     .aria-label = පටිත්ත නිහඬ
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = පටිත්ත වාදනය
 
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
@@ -168,6 +184,21 @@ tab-group-editor-color-selector2-gray = අළු
     .title = අළු
 tab-group-editor-color-selector2-red = රතු
     .title = රතු
+tab-group-menu-closed-tab-group =
+    .label = { $tabGroupName }
+    .title = { $tabGroupName } — වසා ඇත
+tab-group-description = { $tabGroupName } — පටිති සමූහය
+tab-context-unnamed-group =
+    .label = නම් නොකළ සමූහය
+tab-group-name-default = නම් නොකළ සමූහය
+
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+# Title placed over a list of all of the user's tab groups
+tab-groups-list-title = පටිති සමූහ
 
 ##
 
@@ -186,11 +217,33 @@ tab-group-editor-action-copy-links =
             [1] සමූහයෙහි සබැඳියේ පිටපතක්
            *[other] සමූහයෙහි සබැඳි { $linkCount } පිටපතක්
         }
+# Share is a verb here. Meaning to "Share" the "tab group"
+tab-group-editor-action-share-group =
+    .label = සමූහය බෙදාගන්න
+# Share is a verb here. Meaning to "Share" the "tab group"
+tab-group-editor-action-share-tab-group =
+    .label = පටිති සමූහය බෙදාගන්න
+tab-context-reopen-tab-group =
+    .label = පටිති සමූහය යළි අරින්න
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] සමූහයෙන් ඉවත් කරන්න
+           *[other] සමූහවලින් ඉවත් කරන්න
+        }
+    .accesskey = R
 # When a tab group containing the active tab is collapsed, the active tab
 # remains visible. An indicator appears at the end of the group showing the
 # number of remaining tabs that are hidden by the collapsed group,
 # e.g. "+2" for a group with 3 total tabs.
 tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] තවත් පටිති { $tabCount }
+       *[other] තවත් පටිති { $tabCount }
+    }
 
 ## The tab groups list provides a list of all open tab groups and saved tab
 ## groups in one place. When the user has no tab groups, the list instead

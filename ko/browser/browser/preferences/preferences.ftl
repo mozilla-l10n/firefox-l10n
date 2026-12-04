@@ -294,6 +294,19 @@ containers-disable-alert-cancel-button = 활성화 하기
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = { $name } 컨테이너를 삭제하시겠습니까?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs = { -brand-short-name }가 이 컨테이너에 열려 있는 탭 { $tabCount }개를 닫고 쿠키와 사이트 데이터를 지웁니다. 사용 중이던 사이트에서 로그아웃됩니다.
+containers-delete-alert-msg = { -brand-short-name }가 이 컨테이너의 쿠키와 사이트 데이터를 지웁니다. 사용 중이던 사이트에서 로그아웃됩니다.
+containers-delete-alert-ok-button = 삭제
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = 이 컨테이너의 탐색 기록은 삭제하지 않는 한 컨테이너 외부에 보관됩니다.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox = 이 컨테이너에서 방문 기록도 삭제 (페이지 { $pageCount }개)
 containers-remove-alert-title = 이 컨테이너를 삭제하시겠습니까?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

@@ -125,6 +125,10 @@ about-webauthn-auth-option-null = 지원되지 않음
 ## Info fields correspond to the CTAP2 authenticatorGetInfo field member name and definitions found in https://fidoalliance.org/specs/fido-v2.1-ps-20210615/fido-client-to-authenticator-protocol-v2.1-ps-20210615.html#authenticatorGetInfo
 
 about-webauthn-auth-info-vendor-prototype-config-commands = 공급업체 프로토타입 구성 명령
+about-webauthn-auth-info-attestation-formats = 증명 형식
+about-webauthn-auth-info-uv-count-since-last-pin-entry = 마지막 PIN 입력 이후 사용자 확인 횟수
+# Whether the authenticator requires the user to touch it for several seconds before it can be reset.
+about-webauthn-auth-info-long-touch-for-reset = 재설정을 위한 긴 터치
 about-webauthn-auth-info-remaining-discoverable-credentials = 검색 가능한 나머지 자격 증명
 about-webauthn-auth-info-certifications = 인증
 about-webauthn-auth-info-uv-modality = 사용자 확인 형식

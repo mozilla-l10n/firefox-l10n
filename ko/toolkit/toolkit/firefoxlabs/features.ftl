@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = 생산성
 experimental-features-group-newtab-widgets =
     .label = { -firefox-home-brand-name } 위젯
+experimental-features-group-privacy =
+    .label = 개인정보 보호
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = 새 탭의 사용자 지정 배경 화면 또는 색상 선택
