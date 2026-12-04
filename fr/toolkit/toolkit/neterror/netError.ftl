@@ -262,6 +262,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Essayez de changer l’URL
 fp-neterror-coop-coep-why-did-this-happen-body = Il arrive que les sites web se protègent contre les interactions indésirables avec d’autres sites.
 fp-learn-more-about-https-connections = En savoir plus sur les connexions HTTPS
 fp-neterror-vpn-error-title = Impossible de se connecter au VPN
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Essayez de vous connecter à nouveau. Si le VPN n’est pas connecté, { $hostname } peut voir votre localisation.
 fp-neterror-vpn-error-description = Réessayez dans quelques minutes.
 fp-neterror-vpn-error-continue-button = Continuer sans le VPN
     .accesskey = C

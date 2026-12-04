@@ -68,6 +68,12 @@ about-processes-column-name = Nom
 about-processes-column-memory-resident = Mémoire
 about-processes-column-cpu-total = Processeur
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = Processeur
+    .title = % de la capacité totale du processeur pour l’ensemble des cœurs. Les onglets qui fonctionnent ensemble affichent une part estimée.
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Les onglets qui s’exécutent ensemble affichent une estimation de la part de mémoire.
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = Processeur
     .title = % de la capacité totale du processeur sur l’ensemble des cœurs
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
@@ -261,6 +267,20 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) } { $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) } { $totalUnit }
+# Tooltip for a CPU or memory figure that is an estimated share of a process.
+about-processes-tab-estimate-tooltip = Estimation. Les onglets qui fonctionnent ensemble peuvent uniquement être mesurés en tant que groupe. Ce chiffre est donc approximatif.
+# As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
+    .aria-label = Estimation { about-processes-tab-cpu2 }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-total-memory-size-no-change, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-mb-estimated = ~{ about-processes-total-memory-size-no-change }
+    .aria-label = Estimation { about-processes-total-memory-size-no-change }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-tab-memory-gb, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-gb-estimated = ~{ about-processes-tab-memory-gb }
+    .aria-label = Estimation { about-processes-tab-memory-gb }
+    .title = { about-processes-tab-estimate-tooltip }
 
 ## Duration units
 

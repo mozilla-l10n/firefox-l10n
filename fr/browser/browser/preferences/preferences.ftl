@@ -2180,6 +2180,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Utiliser votre serveur DNS par défaut.
     .label = Désactivé
+preferences-doh-advanced-button-on =
+    .description = Le DNS via HTTPS est activé.
+    .label = Paramètres avancés
+preferences-doh-advanced-button-off =
+    .description = Le DNS via HTTPS est désactivé.
+    .label = Paramètres avancés
 preferences-doh-advanced-button =
     .label = Paramètres avancés
 preferences-doh-advanced-section =
@@ -2201,6 +2207,16 @@ preferences-doh-fallback-label =
     .label = Toujours m’avertir si le DNS sécurisé n’est pas disponible
 preferences-doh-status-item-off =
     .message = Le DNS via HTTPS est désactivé
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = Le DNS via HTTPS est désactivé
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Le DNS automatique via HTTPS n’est pas encore disponible dans { $region }.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } n’a pas pu déterminer votre région.
+preferences-doh-off-reason-user = Vous avez sélectionné Désactivé ci-dessous.
+preferences-doh-off-reason-manual = Une préférence contenue dans about:config outrepasse le paramètre automatique.
+preferences-doh-off-reason-pending = { -brand-short-name } vérifie toujours votre réseau.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2234,6 +2250,20 @@ preferences-doh-custom-provider-label =
     .aria-label = Saisissez l’URL d’un fournisseur personnalisé
 preferences-doh-header2 =
     .heading = DNS via HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Votre réseau utilise Google SafeSearch.
+preferences-doh-heuristic-youtube = Votre réseau applique le mode restreint de YouTube.
+preferences-doh-heuristic-zscaler-canary = Votre réseau utilise Zscaler Shift.
+preferences-doh-heuristic-canary = Votre réseau a demandé à { -brand-short-name } de ne pas utiliser le DNS via HTTPS.
+preferences-doh-heuristic-browser-parent = Le contrôle parental est activé.
+preferences-doh-heuristic-policy = { -brand-short-name } est géré par votre organisation.
+preferences-doh-heuristic-vpn = Un VPN est en cours d’utilisation.
+preferences-doh-heuristic-proxy = Un proxy est en cours d’utilisation.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Votre système possède des règles de table de résolution de noms.
 
 ## Connection and software security section
 

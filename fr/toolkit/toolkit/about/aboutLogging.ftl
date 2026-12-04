@@ -126,6 +126,7 @@ about-logging-save-error = Une erreur s’est produite lors de l’enregistremen
 about-logging-uploaded-profile-name = Profil { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Profils envoyés
 about-logging-no-uploaded-profiles = Aucun profil n’a encore été envoyé.
+about-logging-share-uploaded-profile = Partager
 about-logging-delete-uploaded-profile = Supprimer
 about-logging-view-uploaded-profile = Afficher le profil
 about-logging-delete-profile-confirm-title = Supprimer le profil

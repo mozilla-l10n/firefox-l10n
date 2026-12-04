@@ -127,6 +127,15 @@ ipprotection-holiday-promo-primary-button = Ouvrir le VPN
 ipprotection-holiday-promo-secondary-button = Ignorer
 ipprotection-holiday-promo-title-1 = Profitez d’un VPN en illimité jusqu’au 31 janvier
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Les données VPN illimitées se terminent le 31 janvier
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Un Wi-Fi public ou les achats ? Utilisez le VPN pour garder votre navigation privée. Votre limite mensuelle de { $maxUsage } Go sera réinitialisée le 1er février.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -253,6 +262,8 @@ ipprotection-connection-status-generic-error-try-again = Veuillez réessayer plu
 ipprotection-connection-status-network-error-title-1 = Vérifiez votre connexion à Internet
     .aria-label = Vérifiez votre connexion à Internet
 ipprotection-connection-status-network-error-description = Connectez-vous à Internet, puis essayez d’activer le VPN.
+ipprotection-connection-status-blocked-error-title-2 = Impossible de se connecter au VPN
+    .aria-label = Impossible de se connecter au VPN
 ipprotection-connection-status-blocked-error-title-1 = Le VPN est indisponible
     .aria-label = Le VPN est indisponible
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -290,6 +301,11 @@ ipprotection-message-body-hide-location = Masquez votre localisation lorsque vou
 ipprotection-connection-status-generic-error-title-1 = Impossible de se connecter au VPN
     .aria-label = Impossible de se connecter au VPN
 ipprotection-connection-status-try-again-button = Réessayer
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Désactiver le VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Connexion…
+    .aria-label = Connexion…
 
 ## IP Protection bandwidth callouts
 

@@ -126,6 +126,7 @@ about-logging-save-error = Ett fel inträffade när filen sparades: { $errorText
 about-logging-uploaded-profile-name = Profil { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Överförda profiler
 about-logging-no-uploaded-profiles = Inga profiler har laddats upp än.
+about-logging-share-uploaded-profile = Dela
 about-logging-delete-uploaded-profile = Ta bort
 about-logging-view-uploaded-profile = Visa profil
 about-logging-delete-profile-confirm-title = Ta bort profil

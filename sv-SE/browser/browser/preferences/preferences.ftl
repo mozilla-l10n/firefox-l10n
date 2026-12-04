@@ -2180,6 +2180,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Använd din standard DNS-resolver.
     .label = Av
+preferences-doh-advanced-button-on =
+    .description = DNS över HTTPS är på.
+    .label = Avancerade inställningar
+preferences-doh-advanced-button-off =
+    .description = DNS över HTTPS är avstängt.
+    .label = Avancerade inställningar
 preferences-doh-advanced-button =
     .label = Avancerade inställningar
 preferences-doh-advanced-section =
@@ -2201,6 +2207,16 @@ preferences-doh-fallback-label =
     .label = Varna alltid om säker DNS inte är tillgänglig
 preferences-doh-status-item-off =
     .message = DNS över HTTPS är avstängt
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS över HTTPS är avstängt
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Automatisk DNS över HTTPS är inte tillgängligt i { $region } ännu.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } kunde inte bestämma din region.
+preferences-doh-off-reason-user = Du valde Av nedan.
+preferences-doh-off-reason-manual = En inställning i about:config åsidosätter den automatiska inställningen.
+preferences-doh-off-reason-pending = { -brand-short-name } kontrollerar fortfarande ditt nätverk.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2234,6 +2250,20 @@ preferences-doh-custom-provider-label =
     .aria-label = Ange en anpassad leverantörsadress
 preferences-doh-header2 =
     .heading = DNS över HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Ditt nätverk använder Google SafeSearch.
+preferences-doh-heuristic-youtube = Ditt nätverk tillämpar YouTube Begränsat läge.
+preferences-doh-heuristic-zscaler-canary = Ditt nätverk använder Zscaler Shift.
+preferences-doh-heuristic-canary = Ditt nätverk bad { -brand-short-name } att inte använda DNS över HTTPS.
+preferences-doh-heuristic-browser-parent = Föräldrakontroll är på.
+preferences-doh-heuristic-policy = { -brand-short-name } hanteras av din organisation.
+preferences-doh-heuristic-vpn = Ett VPN används.
+preferences-doh-heuristic-proxy = En proxy används.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Ditt system har regler för Name Resolution Policy Table.
 
 ## Connection and software security section
 

@@ -71,6 +71,23 @@ certificate-viewer-timestamp = Tidsstämpel
 certificate-viewer-value = Värde
 certificate-viewer-version = Version
 certificate-viewer-business-category = Affärskategori
+certificate-viewer-street-address = Gatuadress
+certificate-viewer-postal-code = Postnummer
+certificate-viewer-user-id = Användar-ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Domänkomponent
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Titel
+# The initials of a person's name.
+certificate-viewer-initials = Initialer
+certificate-viewer-pseudonym = Pseudonym
+certificate-viewer-description = Beskrivning
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Mappnamn
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Registrerad ID
 certificate-viewer-subject-name = Ämnesnamn
 certificate-viewer-issuer-name = Utfärdarnamn
 certificate-viewer-validity = Giltighet
