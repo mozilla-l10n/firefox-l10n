@@ -35,6 +35,9 @@ inspector-emulation-panel-color-scheme-dark = Темна
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Копіювати
+    .accesskey = К
 # Copies the source location of the rule.
 style-inspector-context-menu-copy-location =
     .label = Копіювати розташування
@@ -51,6 +54,13 @@ style-inspector-context-menu-copy-url =
 style-inspector-context-menu-copy-image-data-url =
     .label = Копіювати URL-дані зображення
     .accesskey = К
+style-inspector-context-menu-select-all =
+    .label = Вибрати все
+    .accesskey = в
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Додати нове правило
+    .accesskey = п
 style-inspector-context-menu-toggle-original-sources =
     .label = Показати оригінальні джерела
     .accesskey = о
