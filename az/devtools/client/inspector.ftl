@@ -40,3 +40,7 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-xpath =
     .label = XPath
     .accesskey = X
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Atribut əlavə et
+    .accesskey = A
