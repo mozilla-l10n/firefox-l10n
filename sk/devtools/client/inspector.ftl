@@ -83,6 +83,47 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Upraviť ako XML
     .accesskey = U
+markup-context-menu-create-new-node =
+    .label = Vytvoriť nový uzol
+    .accesskey = V
+markup-context-menu-duplicate-node =
+    .label = Duplikovať uzol
+    .accesskey = D
+markup-context-menu-delete-node =
+    .label = Odstrániť uzol
+    .accesskey = O
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atribúty
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Prerušiť pri…
+    .accesskey = P
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Zobraziť vlastný prvok
+    .accesskey = Z
+markup-context-menu-change-pseudo-class =
+    .label = Zmeniť pseudotriedu
+    .accesskey = Z
+markup-context-menu-screenshot-node =
+    .label = Vytvoriť snímku uzla
+    .accesskey = V
+markup-context-menu-scroll-into-view =
+    .label = Prejsť do zobrazenia
+    .accesskey = P
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopírovať
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Prilepiť
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = Zbaliť všetko
+    .accesskey = Z
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Otvoriť odkaz na novej karte
@@ -115,3 +156,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = Cesta k CSS
     .accesskey = C
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
