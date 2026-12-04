@@ -67,6 +67,31 @@ inspector-emulation-panel-reduced-motion-none = بدون شبیه‌سازی
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = رونوشت
+    .accesskey = ر
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = رونوشت از موقعیت مکانی
+    .accesskey = ر
+style-inspector-context-menu-copy-rule =
+    .label = رونوشت از قاعده
+    .accesskey = ر
+style-inspector-context-menu-copy-declaration =
+    .label = رونوشت از اعلان (Declaration)
+    .accesskey = ر
+style-inspector-context-menu-copy-property-name =
+    .label = رونوشت از نام ویژگی
+    .accesskey = ر
+style-inspector-context-menu-copy-property-value =
+    .label = رونوشت از مقدار ویژگی
+    .accesskey = ر
+style-inspector-context-menu-copy-selector =
+    .label = رونوشت از انتخابگر (Selector)
+    .accesskey = ر
+style-inspector-context-menu-select-all =
+    .label = انتخاب همه
+    .accesskey = ه
 
 ## Context menu of a node in the markup view of the Inspector
 
