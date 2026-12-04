@@ -18,3 +18,55 @@ colorpicker-tooltip-color-name-title = Naqaj chi re: { $colorName }
 colorpicker-tooltip-hue-slider-title = Ruwa
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Q'equmal
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Tinuk' achi'el HTML
+    .accesskey = T
+markup-context-menu-edit-as-svg =
+    .label = Tinuk' Achi'el SVG
+    .accesskey = T
+markup-context-menu-edit-as-mathml =
+    .label = Tinuk' Achi'el MathML
+    .accesskey = T
+markup-context-menu-edit-as-xml =
+    .label = Tinuk' Achi'el XML
+    .accesskey = T
+markup-context-menu-delete-node =
+    .label = Tiyuj el Wiqoj
+    .accesskey = T
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Taq B'anikil:
+    .accesskey = B
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Q'aton pa…
+    .accesskey = Q
+markup-context-menu-change-pseudo-class =
+    .label = Tijal Junam-ruwäch
+    .accesskey = T
+markup-context-menu-scroll-into-view =
+    .label = Jät chutz'etik
+    .accesskey = J
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Chupam HTML
+    .accesskey = C
+markup-context-menu-copy-outer-html =
+    .label = Chi rij HTML
+    .accesskey = C
+markup-context-menu-copy-css-selector =
+    .label = CSS Cha'onel
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS B'ey
+    .accesskey = B
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
