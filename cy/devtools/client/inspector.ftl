@@ -64,3 +64,48 @@ inspector-emulation-panel-reduced-motion-no-preference = Dim dewis
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Dim efelychu
     .aria-label = Analluogi efelychu symudiad llai
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Golygu fel HTML
+    .accesskey = G
+markup-context-menu-edit-as-svg =
+    .label = Golygu Fel SVG
+    .accesskey = G
+markup-context-menu-edit-as-mathml =
+    .label = Golygu Fel MathML
+    .accesskey = G
+markup-context-menu-edit-as-xml =
+    .label = Golygu Fel XML
+    .accesskey = G
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Agor Dolen mewn Tab Newydd
+    .accesskey = A
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Dewis Elfen #{ $id }
+    .accesskey = D
+markup-context-menu-copy-link-address =
+    .label = Copïo Cyfeiriad Dolen
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML Mewnol
+    .accesskey = H
+markup-context-menu-copy-outer-html =
+    .label = HTML Allanol
+    .accesskey = A
+markup-context-menu-copy-css-selector =
+    .label = Dewisydd CSS
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = Llwybr CSS
+    .accesskey = L
