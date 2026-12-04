@@ -174,3 +174,38 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = URL de los datos de la imagen
     .accesskey = U
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML interno
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = HTML externo
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = Antes
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = Después
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = Como primer hijo
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = Como último hijo
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Añadir atributo
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Copiar valor del atributo "{ $value }"
+    .accesskey = V
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Modificación de subárbol
+markup-context-menu-break-on-attribute-modification =
+    .label = Modificación de atributo
+markup-context-menu-break-on-node-removal =
+    .label = Eliminación de nodo
