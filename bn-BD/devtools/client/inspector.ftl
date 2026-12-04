@@ -29,9 +29,15 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = বৈশিষ্ট্যাবলী
     .accesskey = A
+markup-context-menu-use-in-console =
+    .label = কনসোলে ব্যবহার
+    .accesskey = U
 markup-context-menu-show-dom-properties =
     .label = DOM এর বৈশিষ্ট্যাবলী দেখাও
     .accesskey = O
+markup-context-menu-show-accessibility-properties =
+    .label = অভিগম্যতা বৈশিষ্ট্যগুলো দেখাও
+    .accesskey = i
 markup-context-menu-screenshot-node =
     .label = স্ক্রিনশট নোড
     .accesskey = r
@@ -52,12 +58,25 @@ markup-context-menu-expand-all =
 markup-context-menu-collapse-all =
     .label = সব সংকুচিত করুন
     .accesskey = l
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = নতুন ট্যাবে লিঙ্ক খুলুন
+    .accesskey = k
 markup-context-menu-open-in-style-editor =
     .label = ফাইলটি স্টাইল-এডিটরে খুলুন
     .accesskey = F
 markup-context-menu-open-in-debugger =
     .label = ফাইলটি ডিবাগারে খুলুন
     .accesskey = F
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = উপাদান নির্বাচন করুন #{ $id }
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = লিঙ্কের ঠিকানা অনুলিপি
+    .accesskey = y
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = Inner HTML
