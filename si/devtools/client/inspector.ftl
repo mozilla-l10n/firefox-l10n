@@ -11,6 +11,16 @@ colorpicker-tooltip-eyedropper-title = පිටුවේ වර්ණය තෝ
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = පිටපතක්
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = ස්ථානයේ පිටපතක්
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = නීතියෙහි පිටපතක්
+    .accesskey = e
 # Shown when a color value was clicked.
 style-inspector-context-menu-copy-color =
     .label = වර්ණයේ පිටපතක්
@@ -23,6 +33,13 @@ style-inspector-context-menu-copy-url =
 style-inspector-context-menu-copy-image-data-url =
     .label = රූපයේ දත්ත ඒ.ස.නි. පිටපතක්
     .accesskey = I
+style-inspector-context-menu-select-all =
+    .label = සියල්ල තෝරන්න
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = නව නීතියක් යොදන්න
+    .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
     .label = මුල් මූලාශ්‍ර පෙන්වන්න
     .accesskey = O
