@@ -27,6 +27,9 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = XML ලෙස සංස්කරණය
     .accesskey = E
+markup-context-menu-scroll-into-view =
+    .label = දැක්මට අනුචලනය
+    .accesskey = S
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = නව පටිත්තකින් සබැඳිය අරින්න
@@ -43,3 +46,6 @@ markup-context-menu-copy-link-address =
 markup-context-menu-copy-css-path =
     .label = CSS පෙත
     .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
