@@ -25,6 +25,14 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = Copiar la regla
     .accesskey = C
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Copiar el color
+    .accesskey = l
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Copiar la URL de datos de la imaxe
+    .accesskey = i
 style-inspector-context-menu-copy-declaration =
     .label = Copiar la declaración
     .accesskey = C
