@@ -31,11 +31,13 @@ changes-context-menu-copy =
     .label = انسخ
     .accesskey = ن
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = انسخ القاعدة
+    .accesskey = ا
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = انسخ التعريف
+    .accesskey = ا
 changes-context-menu-select-all =
     .label = حدّد الكل
     .accesskey = ح
