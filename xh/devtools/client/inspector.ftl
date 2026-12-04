@@ -84,3 +84,26 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-image-data-url =
     .label = I-URL yeDatha yoMfanekiso
     .accesskey = U
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Eyangaphakathi iHTML
+    .accesskey = E
+markup-context-menu-paste-outer-html =
+    .label = eyangaPhandle iHTML
+    .accesskey = e
+markup-context-menu-paste-before =
+    .label = Ngaphambi
+    .accesskey = N
+markup-context-menu-paste-after =
+    .label = Emva
+    .accesskey = E
+markup-context-menu-paste-as-first-child =
+    .label = Njengomntwana woKuqala
+    .accesskey = m
+markup-context-menu-paste-as-last-child =
+    .label = Njengomntwana woKugqibela
+    .accesskey = m
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Yongeza Uphawu
+    .accesskey = Y
