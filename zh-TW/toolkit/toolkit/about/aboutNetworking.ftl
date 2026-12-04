@@ -47,6 +47,14 @@ about-networking-ssl-tokens-partition-key = Partition Key
 about-networking-ssl-tokens-tokens-column = Token
 about-networking-ssl-tokens-expires = 有效期限
 about-networking-ssl-tokens-certificate = 憑證
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count = { $count } 個 token
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } 位元組（節省 { $saved }%）
+    .title = Token：{ $tokenLength } 位元組。編碼：{ $decompressedLength } → { $compressedLength } 位元組。
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list = { $count } 個 token
 about-networking-ssl-tokens-restored =
@@ -103,6 +111,63 @@ about-networking-networkid = 網路 ID
 about-networking-networkid-id = 網路 ID
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = 此頁面已移動至 <a data-l10n-name="about-logging-url">about:logging</a>。
+about-networking-ssl-tokens-show-expired =
+    .label = 顯示過期的 token
+about-networking-ssl-tokens-expand-tokens =
+    .label = 展開所有 token
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = Token
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = 通訊協定
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = 壓縮
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = 無
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = 未知
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = 未解碼
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = 憑證
+about-networking-ssl-tokens-cert-subject = 主體
+about-networking-ssl-tokens-cert-issuer = 簽發者
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = 不晚於
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = 參考資料
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = 大小
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } 位元組
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = Token
+about-networking-ssl-tokens-summary-compression-term = 壓縮
+# $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
+# $compressedLength (Number) - Total compressed size in bytes across all tokens
+about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } 位元組
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-summary-compression-saved = 節省 { $saved }%
+about-networking-ssl-tokens-summary-certs-term = 憑證
+# Each certificate is stored once, however many tokens use it.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by the stored certificates, in bytes
+about-networking-ssl-tokens-summary-certs-stored = 已儲存 { $count } 份（{ $bytes } 位元組）
+# $references (Number) - Number of times tokens use a stored certificate
+about-networking-ssl-tokens-summary-certs-references = { $references } 筆參考資料
+about-networking-ssl-tokens-summary-capacity-term = 快取
+# $used (Number) - Cache size currently in use, in kilobytes
+# $capacity (Number) - Total cache capacity, in kilobytes
+about-networking-ssl-tokens-summary-capacity-used = { $used } / { $capacity } KB
 
 ## Link is intended as "network link"
 

@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = 生產力
 experimental-features-group-newtab-widgets =
     .label = { -firefox-home-brand-name } 當中的小工具
+experimental-features-group-privacy =
+    .label = 隱私權
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = 為新分頁選擇自訂背景或色彩
@@ -99,3 +101,7 @@ experimental-features-tab-context-menu-description = 對分頁按右鍵時可看
 experimental-features-resource-monitor =
     .label = 資源監視器
 experimental-features-resource-monitor-description = 直接在側邊欄檢視開啟分頁的記憶體與 CPU 用量估計值，並卸載未使用的分頁以釋放資源。<a data-l10n-name="connect">分享意見回饋</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = 將「複製乾淨鏈結」設為預設複製選項
+experimental-features-copy-clean-link-description = 將「複製乾淨連結」設為預設複製方式，在複製連結時自動清除多餘內容與追蹤資訊。

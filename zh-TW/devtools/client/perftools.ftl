@@ -152,6 +152,7 @@ perftools-presets-web-developer-label = 網頁開發者
 perftools-presets-web-developer-description = 推薦於對大部分網頁應用程式除錯時使用，額外負荷較低。
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = 對 { -brand-shorter-name } 進行效能檢測的建議預設值。
+perftools-presets-benchmark-label = 效能測試
 perftools-presets-graphics-label = 圖形
 perftools-presets-graphics-description = 於 { -brand-shorter-name } 診斷圖形 Bug 時的預設值。
 perftools-presets-media-label = 媒體

@@ -576,6 +576,14 @@ onboarding-refresh-ai-killswitch-block-tooltip =
     .title = 隱藏 AI 功能及其宣傳資訊。
 onboarding-refresh-ai-killswitch-block-description =
     .aria-description = 隱藏 AI 功能及其宣傳資訊。
+onboarding-refresh-ai-killswitch-block-notice = AI 控制項目無法影響 Google 搜尋結果，也不會影響您開啟的網站當中的 AI 功能。
+onboarding-refresh-ai-killswitch-block-notice-link = 獲得更多詳細資訊
+onboarding-refresh-primary-button-save-start = 儲存並開始上網
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = 挑選一套模型於側邊欄 AI 功能使用
+onboarding-refresh-dont-use-model-choice = 不要在 { -brand-short-name } 側邊欄中使用 AI
 
 ## Smart window switcher callout
 
