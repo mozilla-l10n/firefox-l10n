@@ -70,12 +70,32 @@ inspector-emulation-panel-reduced-motion-none = Necun emulation
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Modificar como HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Rediger como SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Rediger como MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Rediger como XML
+    .accesskey = E
 markup-context-menu-create-new-node =
     .label = Crear un nodo nove
     .accesskey = C
 markup-context-menu-duplicate-node =
     .label = Duplicar le nodo
     .accesskey = D
+markup-context-menu-delete-node =
+    .label = Deler le nodo
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Attributos
+    .accesskey = A
 markup-context-menu-use-in-console =
     .label = Usar in le consola
     .accesskey = U
@@ -89,6 +109,9 @@ markup-context-menu-show-custom-element =
 markup-context-menu-screenshot-node =
     .label = Prender un captura del nodo
     .accesskey = P
+markup-context-menu-scroll-into-view =
+    .label = Rolar al vista
+    .accesskey = S
 # Opens a submenu of Copy items.
 markup-context-menu-copy =
     .label = Copiar
@@ -103,9 +126,38 @@ markup-context-menu-expand-all =
 markup-context-menu-collapse-all =
     .label = Collaber toto
     .accesskey = C
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Aperir le ligamine in un nove scheda
+    .accesskey = A
 markup-context-menu-open-in-style-editor =
     .label = Aperir le file in le editor de stilos
     .accesskey = A
 markup-context-menu-open-in-debugger =
     .label = Aperir le file in le depurator
     .accesskey = A
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Seliger le elemento #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Copiar le adresse del ligamine
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML interne
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = HTML externe
+    .accesskey = e
+markup-context-menu-copy-css-selector =
+    .label = Selector CSS
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = Route CSS
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
