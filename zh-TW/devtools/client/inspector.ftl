@@ -83,10 +83,66 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = 編輯 XML
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = 建立新節點
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = 重製節點
+    .accesskey = N
+markup-context-menu-delete-node =
+    .label = 刪除節點
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = 屬性
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = 中斷於…
+    .accesskey = B
+markup-context-menu-use-in-console =
+    .label = 在主控台使用
+    .accesskey = U
+markup-context-menu-show-accessibility-properties =
+    .label = 顯示輔助功能環境屬性
+    .accesskey = i
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = 顯示自訂元素
+    .accesskey = t
+markup-context-menu-change-pseudo-class =
+    .label = 變更 Pseudo-class
+    .accesskey = h
+markup-context-menu-screenshot-node =
+    .label = 擷取該節點的圖片
+    .accesskey = r
+markup-context-menu-scroll-into-view =
+    .label = 將畫面捲動至此節點
+    .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = 複製
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = 貼上
+    .accesskey = P
+markup-context-menu-expand-all =
+    .label = 全部展開
+    .accesskey = x
+markup-context-menu-collapse-all =
+    .label = 全部摺疊
+    .accesskey = l
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = 用新分頁開啟鏈結
     .accesskey = k
+markup-context-menu-open-in-style-editor =
+    .label = 用樣式編輯器開啟檔案
+    .accesskey = F
+markup-context-menu-open-in-debugger =
+    .label = 用除錯器開啟檔案
+    .accesskey = F
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
@@ -106,3 +162,6 @@ markup-context-menu-copy-outer-html =
 markup-context-menu-copy-css-selector =
     .label = CSS 選擇器
     .accesskey = S
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
