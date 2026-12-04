@@ -212,3 +212,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = “{ $name }” 속성 삭제
     .accesskey = R
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = 하위 트리 수정
+markup-context-menu-break-on-attribute-modification =
+    .label = 속성 수정
+markup-context-menu-break-on-node-removal =
+    .label = 노드 제거
