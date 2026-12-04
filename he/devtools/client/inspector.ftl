@@ -65,6 +65,13 @@ inspector-emulation-panel-reduced-motion-none = ללא הדמייה
 
 ## Context menu of the Rules and Computed views
 
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = העתקת תמונה בתור Data-URL
+    .accesskey = ת
+style-inspector-context-menu-toggle-original-sources =
+    .label = הצגת המקורות המקוריים
+    .accesskey = ק
 
 ## Context menu of a node in the markup view of the Inspector
 
