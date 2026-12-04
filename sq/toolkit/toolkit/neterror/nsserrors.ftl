@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Keni marrë një dëshmi të pavlefshme. Ju lutemi, lidhuni me administratorin e shërbyesit ose i dërgoni një email korrespondentit dhe jepuni atyre hollësitë vijuese:
     
     Dëshmia juaj përmban të njëjtin numër serial me një tjetër dëshmi të lëshuar nga autoriteti i dëshmive. Ju lutemi, merrni një dëshmi të re që të përmbajë një numër serial unik.
+psmerr-mitm-detected = Lidhja juaj po përgjohet nga një ndërmjetës TLS. Në qoftë e mundur, çinstalojeni, ose formësojeni pajisjen tuaj që të besojë dëshminë rrënjë për të.
 ssl-error-export-only-server = S’arrihet të komunikohet në mënyrë të siguruar. Ana tjetër s’mbulon fshehtëzim të shkallës së lartë.
 ssl-error-us-only-server = S’arrihet të komunikohet në mënyrë të siguruar. Ana tjetër kërkon fshehtëzim të shkallës së lartë, i cili s’mbulohet.
 ssl-error-no-cypher-overlap = S’komunikohet dot në mënyrë të siguruar me anën tjetër: s’ka algoritëm(e) të njëjtë fshehtëzimesh.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Shërbyesi paraqiti një dëshmi q
 mozilla-pkix-error-empty-issuer-name = Shërbyesi paraqiti një dëshmi me emër të dalluar lëshuesi të zbrazët.
 mozilla-pkix-error-additional-policy-constraint-failed = Dështoi një kufizim shtesë rregulli teksa vlerësohej kjo dëshmi.
 mozilla-pkix-error-self-signed-cert = Dëshmia nuk besohet, ngaqë është e vetënënshkruar.
+mozilla-pkix-error-insufficient-certificate-transparency = Shërbyesi paraqiti informacion të pamjaftueshëm transparence dëshmie. Dëshmia e tij mund të mos jetë dhënë publikisht dhe mund të jetë keqpërdorur.
 mozilla-pkix-error-issuer-no-longer-trusted = Autoritetit të dëshmive që ka emetuar dëshminë s’i qe zënë besë, para se të qe emetuar dëshmia.
 xp-java-remove-principal-error = S’hoqi dot kryesorin
 xp-java-delete-privilege-error = S’fshiu dot privilegjin
