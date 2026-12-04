@@ -9,6 +9,47 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = कापी करू
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = स्थान नक़ल करू
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = नियम कॉपी करू
+    .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = रंग केर नक़ल लिअ
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL कापी करू
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = डाटा URI केर छवि नकल करू
+    .accesskey = I
+style-inspector-context-menu-copy-property-name =
+    .label = प्रॉपर्टी नाम कॉपी करू
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = प्रॉपर्टी मान कॉपी करू
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = सेलेक्टर कॉपी करू
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = सभ चुनू
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = नव नियम जोड़ू
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = मूल स्रोत देखाउ
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
