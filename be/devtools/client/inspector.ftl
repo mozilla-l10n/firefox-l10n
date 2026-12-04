@@ -64,3 +64,12 @@ inspector-emulation-panel-reduced-motion-no-preference = Без пераваг
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Без эмуляцыі
     .aria-label = Адключыць эмуляцыю паменшанага руху
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+markup-context-menu-copy-css-path =
+    .label = Шлях CSS
+    .accesskey = Ш
