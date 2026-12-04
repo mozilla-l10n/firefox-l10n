@@ -9,6 +9,21 @@
 
 ## Context menu of the Rules and Computed views
 
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = রঙ কপি করুন
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL কপি করুন
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = ছবি ডেটা-URL অনুলিপি করুন
+    .accesskey = I
+style-inspector-context-menu-toggle-original-sources =
+    .label = আসল উৎস প্রদর্শন  করুন
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
