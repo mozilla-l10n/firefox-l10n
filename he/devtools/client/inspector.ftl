@@ -170,6 +170,11 @@ markup-context-menu-copy-image-data-url =
     .label = תמונת Data-URL
     .accesskey = ת
 # Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = העתקת ערך התכונה “{ $value }”
+    .accesskey = ר
+# Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
     .label = עריכת תכונה { $name }
