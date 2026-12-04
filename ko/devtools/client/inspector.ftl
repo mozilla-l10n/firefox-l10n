@@ -74,6 +74,10 @@ style-inspector-context-menu-copy =
 style-inspector-context-menu-copy-location =
     .label = 위치 복사
     .accesskey = t
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = 이미지 Data-URL 복사
+    .accesskey = U
 style-inspector-context-menu-select-all =
     .label = 모두 선택
     .accesskey = A
