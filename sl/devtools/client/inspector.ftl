@@ -58,6 +58,19 @@ inspector-emulation-panel-color-scheme-none = Brez emulacije
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Uredi kot HTML
+    .accesskey = U
+markup-context-menu-edit-as-svg =
+    .label = Uredi kot SVG
+    .accesskey = U
+markup-context-menu-edit-as-mathml =
+    .label = Uredi kot MathML
+    .accesskey = U
+markup-context-menu-edit-as-xml =
+    .label = Uredi kot XML
+    .accesskey = U
 markup-context-menu-use-in-console =
     .label = Uporabi v konzoli
     .accesskey = U
@@ -83,6 +96,16 @@ markup-context-menu-select-element =
 markup-context-menu-copy-link-address =
     .label = Kopiraj naslov povezave
     .accesskey = K
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Notranji HTML
+    .accesskey = N
+markup-context-menu-copy-outer-html =
+    .label = Zunanji HTML
+    .accesskey = Z
+markup-context-menu-copy-css-selector =
+    .label = Izbirnik CSS
+    .accesskey = z
 markup-context-menu-copy-image-data-url =
     .label = Data-URL slike
     .accesskey = D
