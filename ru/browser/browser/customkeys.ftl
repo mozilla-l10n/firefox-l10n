@@ -75,7 +75,7 @@ customkeys-caution-message = Эта функция является экспер
 # Displayed in the new key field when the key that was pressed isn't valid.
 customkeys-key-invalid = Недействителен
 customkeys-shortcut-unassigned =
-    .placeholder = Добавить ярлык
+    .placeholder = Добавить сочетание
 # Variables:
 # $keyLabel (string) - The name of the shortcut, e.g. “New Tab”.
 customkeys-shortcut-input = Ярлык для: { $keyLabel }
