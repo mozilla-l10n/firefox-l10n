@@ -13,6 +13,37 @@ colorpicker-tooltip-color-name-title = Colore prus sìmile a: { $colorName }
 
 ## Context menu of the Rules and Computed views
 
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Còpia sa positzione
+    .accesskey = C
+style-inspector-context-menu-copy-rule =
+    .label = Còpia sa règula
+    .accesskey = C
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Còpia su colore
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Còpia URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Còpia s’URL de is datos de s’immàgine
+    .accesskey = I
+style-inspector-context-menu-copy-declaration =
+    .label = Còpia sa decraratzione
+    .accesskey = C
+style-inspector-context-menu-copy-property-name =
+    .label = Còpia su nòmine de sa propiedade
+    .accesskey = C
+style-inspector-context-menu-copy-property-value =
+    .label = Còpia su valore de sa propiedade
+    .accesskey = C
+style-inspector-context-menu-copy-selector =
+    .label = Còpia su seletore
+    .accesskey = C
 
 ## Context menu of a node in the markup view of the Inspector
 
