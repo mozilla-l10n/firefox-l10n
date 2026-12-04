@@ -67,6 +67,16 @@ inspector-emulation-panel-reduced-motion-none = Χωρίς εξομοίωση
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Αντιγραφή
+    .accesskey = Α
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Αντιγραφή τοποθεσίας
+    .accesskey = Α
+style-inspector-context-menu-copy-rule =
+    .label = Αντιγραφή κανόνα
+    .accesskey = Α
 # Shown when a color value was clicked.
 style-inspector-context-menu-copy-color =
     .label = Αντιγραφή χρώματος
@@ -79,6 +89,25 @@ style-inspector-context-menu-copy-url =
 style-inspector-context-menu-copy-image-data-url =
     .label = Αντιγραφή δεδομένων-URL εικόνας
     .accesskey = U
+style-inspector-context-menu-copy-declaration =
+    .label = Αντιγραφή δήλωσης
+    .accesskey = Α
+style-inspector-context-menu-copy-property-name =
+    .label = Αντιγραφή ονόματος ιδιότητας
+    .accesskey = Α
+style-inspector-context-menu-copy-property-value =
+    .label = Αντιγραφή τιμής ιδιότητας
+    .accesskey = Α
+style-inspector-context-menu-copy-selector =
+    .label = Αντιγραφή επιλογέα
+    .accesskey = Α
+style-inspector-context-menu-select-all =
+    .label = Επιλογή όλων
+    .accesskey = Ο
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Νέος κανόνας
+    .accesskey = Κ
 style-inspector-context-menu-toggle-original-sources =
     .label = Εμφάνιση αρχικών πηγών
     .accesskey = Π
