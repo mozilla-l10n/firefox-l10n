@@ -20,6 +20,13 @@ inspector-split-orientation-stacked = ٱنباشته
 
 ## Context menu of the Rules and Computed views
 
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = لف گیری ز جاگه
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = لف گیری قوانین
+    .accesskey = e
 
 ## Context menu of a node in the markup view of the Inspector
 
