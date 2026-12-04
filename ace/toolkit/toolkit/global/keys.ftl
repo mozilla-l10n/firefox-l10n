@@ -12,6 +12,22 @@
 ## Modifier keys. On macOS, they are displayed as the symbols printed on Apple
 ## keyboards.
 
+keyboard-key-shift =
+    { PLATFORM() ->
+        [macos] ⇧
+       *[other] Shift
+    }
+# The Option key on macOS, the Alt key on other platforms.
+keyboard-key-alt =
+    { PLATFORM() ->
+        [macos] ⌥
+       *[other] Alt
+    }
+keyboard-key-control =
+    { PLATFORM() ->
+        [macos] ⌃
+       *[other] Ctrl
+    }
 
 ## Other keys. If keyboards for your locale usually show a symbol instead of
 ## text on a key (for example “↹” for Tab), you can use that symbol.
@@ -23,3 +39,10 @@ keyboard-key-backspace = Backspace
 keyboard-key-delete = Del
 keyboard-key-escape = Esc
 keyboard-key-insert = Ins
+# The Enter key, on the main keyboard or on the numeric keypad. It’s labeled
+# Return on macOS.
+keyboard-key-return =
+    { PLATFORM() ->
+        [macos] Return
+       *[other] Enter
+    }
