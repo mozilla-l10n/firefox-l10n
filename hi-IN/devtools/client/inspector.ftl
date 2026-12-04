@@ -18,6 +18,12 @@ colorpicker-tooltip-eyedropper-title = पृष्ठ पर रंग चु�
 markup-context-menu-edit-as-html =
     .label = HTML के रूप में संपादित करें
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = नया नोड बनाएँ
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = दोहरा नोड
+    .accesskey = N
 markup-context-menu-delete-node =
     .label = नोड मिटाएँ
     .accesskey = D
@@ -25,9 +31,27 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = विशेषताएँ
     .accesskey = A
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = मनपसंद तत्व दिखाएँ
+    .accesskey = t
+markup-context-menu-screenshot-node =
+    .label = प्रपट्ट छवि नोड
+    .accesskey = r
 markup-context-menu-scroll-into-view =
     .label = परिदृश्य में पृष्ठ चालन
     .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = प्रतिलिपि
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = चिपकाएँ
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = सब समेटें
+    .accesskey = l
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = नए टैब में लिंक खोलें
