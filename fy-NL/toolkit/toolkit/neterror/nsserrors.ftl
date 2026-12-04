@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Jo hawwe in ûnjildich sertifikaat ûntfangen. Nim kontakt op mei de serverbehearder of e-mailkorrespondint en jou harren de folgjende ynformaasje:
     
     Jo sertifikaat hat itselde searjenûmer as in oare troch de sertifikaatautoriteit útjûne sertifikaat. Helje in nij sertifikaat mei in unyk searjenûmer op.
+psmerr-mitm-detected = Jo ferbining wurdt opfongen troch in TLS-proxy. De-ynstallearje wannear mooglik of konfigurearje jo apparaat om it rootsertifikaat te fertrouwen.
 ssl-error-export-only-server = Befeilige kommunikaasje net mooglik. Peer stipet gjin hege graad fan fersifering.
 ssl-error-us-only-server = Befeilige kommunikaasje net mooglik. Peer fereasket hege graad fan fersifering, hokker net stipe wurdt.
 ssl-error-no-cypher-overlap = Kin net befeiligd kommunisearje mei peer: gjin algemien(e) fersiferingsalgoritme(n).
