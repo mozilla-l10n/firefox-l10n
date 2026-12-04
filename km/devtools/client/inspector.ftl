@@ -16,6 +16,16 @@
 markup-context-menu-edit-as-html =
     .label = កែសម្រួល​ជា HTML
     .accesskey = E
+markup-context-menu-delete-node =
+    .label = លុប​ថ្នាំង
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = គុណ​លក្ខណៈ
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = រំកិល​ចូល​​មើល
+    .accesskey = S
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = បើក​តំណ​ក្នុង​ផ្ទាំង​ថ្មី
@@ -39,3 +49,9 @@ markup-context-menu-copy-outer-html =
 markup-context-menu-copy-css-selector =
     .label = កម្មវិធី​ជ្រើស CSS
     .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = ផ្លូវ CSS
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
