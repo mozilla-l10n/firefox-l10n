@@ -67,6 +67,31 @@ inspector-emulation-panel-reduced-motion-none = 不模擬
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = 複製
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = 複製位置
+    .accesskey = t
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = 複製色彩
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = 複製網址
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = 複製圖片的 Data URL
+    .accesskey = I
+style-inspector-context-menu-select-all =
+    .label = 全選
+    .accesskey = A
+style-inspector-context-menu-toggle-original-sources =
+    .label = 顯示原始來源
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
