@@ -19,6 +19,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = Salin Peraturan
     .accesskey = S
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Salin Warna
+    .accesskey = S
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Salin URL
+    .accesskey = S
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Salin Imej Data-URL
+    .accesskey = I
 style-inspector-context-menu-copy-property-name =
     .label = Salin Nama Sifat
     .accesskey = S
@@ -30,6 +42,9 @@ style-inspector-context-menu-copy-selector =
     .accesskey = S
 style-inspector-context-menu-select-all =
     .label = Pilih Semua
+    .accesskey = S
+style-inspector-context-menu-toggle-original-sources =
+    .label = Papar Sumber Asal
     .accesskey = S
 
 ## Context menu of a node in the markup view of the Inspector
