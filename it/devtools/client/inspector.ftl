@@ -263,4 +263,3 @@ markup-context-menu-break-on-attribute-modification =
     .label = Modifica attributo
 markup-context-menu-break-on-node-removal =
     .label = Rimozione nodo
-

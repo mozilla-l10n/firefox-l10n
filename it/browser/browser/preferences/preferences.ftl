@@ -2148,7 +2148,7 @@ preferences-doh-default-desc = { -brand-short-name } decide quando utilizzare un
 preferences-doh-default-detailed-desc-1 = Utilizza un DNS sicuro nei Paesi in cui è disponibile
 preferences-doh-default-detailed-desc-2 = Utilizza il sistema predefinito di risoluzione dei nomi se si verifica un problema con il fornitore di DNS sicuro
 preferences-doh-default-detailed-desc-3 = Utilizza un fornitore locale dove possibile
-preferences-doh-default-detailed-desc-4 = Disattiva in presenza di VPN, controllo parentale o criteri aziendali
+preferences-doh-default-detailed-desc-4 = Disattiva in presenza di VPN, controllo genitori o criteri aziendali
 preferences-doh-default-detailed-desc-5 = Disattiva nel caso in cui la rete richieda a { -brand-short-name } di non utilizzare un DNS sicuro
 preferences-doh-setting-enabled =
     .label = Protezione maggiore
@@ -2180,6 +2180,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Utilizza il meccanismo di risoluzione DNS predefinito.
     .label = Disattivata
+preferences-doh-advanced-button-on =
+    .description = DNS over HTTPS è attivo.
+    .label = Impostazioni avanzate
+preferences-doh-advanced-button-off =
+    .description = DNS over HTTPS è disattivato.
+    .label = Impostazioni avanzate
 preferences-doh-advanced-button =
     .label = Impostazioni avanzate
 preferences-doh-advanced-section =
@@ -2201,6 +2207,16 @@ preferences-doh-fallback-label =
     .label = Avvisa sempre se il DNS sicuro non è disponibile
 preferences-doh-status-item-off =
     .message = DNS su HTTPS è disattivato
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS su HTTPS è disattivato
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = DNS su HTTPS automatico non è ancora disponibile in { $region }.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } non è riuscito a rilevare la tua area geografica.
+preferences-doh-off-reason-user = Hai selezionato Disattivato di seguito.
+preferences-doh-off-reason-manual = Una preferenza in about:config sostituisce l’impostazione automatica.
+preferences-doh-off-reason-pending = { -brand-short-name } sta ancora controllando la rete.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2234,6 +2250,20 @@ preferences-doh-custom-provider-label =
     .aria-label = Inserire un indirizzo personalizzato per il fornitore
 preferences-doh-header2 =
     .heading = DNS su HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = La rete impone l’uso di Google SafeSearch.
+preferences-doh-heuristic-youtube = La rete impone la modalità con restrizioni di YouTube.
+preferences-doh-heuristic-zscaler-canary = La rete utilizza Zscaler Shift.
+preferences-doh-heuristic-canary = La rete ha chiesto a { -brand-short-name } di non utilizzare DNS su HTTPS.
+preferences-doh-heuristic-browser-parent = Il controllo genitori è attivo.
+preferences-doh-heuristic-policy = { -brand-short-name } è gestito dalla tua organizzazione.
+preferences-doh-heuristic-vpn = È attiva una VPN.
+preferences-doh-heuristic-proxy = È attivo un proxy.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Nel sistema sono configurate regole nella tabella dei criteri di risoluzione dei nomi.
 
 ## Connection and software security section
 
@@ -2528,4 +2558,3 @@ referrals-section-header2 =
 # use the browser. "Share" here means recommending or referring the browser
 referrals-link2 =
     .label = Condividi { -brand-product-name }
-

@@ -61,4 +61,3 @@ keyboard-key-return =
         [macos] Invio
        *[other] Invio
     }
-

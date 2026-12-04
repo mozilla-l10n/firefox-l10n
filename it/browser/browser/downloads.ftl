@@ -266,7 +266,7 @@ downloads-state-completed = Completato
 # Indicates that the download was blocked by the Parental Controls feature of
 # Windows. "Parental Controls" should be consistently named and capitalized
 # with the display of this feature in Windows.
-downloads-state-blocked-parental-controls = Bloccato dal Controllo genitori
+downloads-state-blocked-parental-controls = Bloccato dal controllo genitori
 
 ## These strings are shown in the status line and in the details sub-panel
 ## for some types of blocked downloads.
