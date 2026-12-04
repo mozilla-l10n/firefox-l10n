@@ -127,6 +127,15 @@ ipprotection-holiday-promo-primary-button = VPN öffnen
 ipprotection-holiday-promo-secondary-button = Schließen
 ipprotection-holiday-promo-title-1 = VPN bis zum 31. Januar unbegrenzt nutzen
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Unbegrenztes VPN-Datenvolumen endet am 31. Januar
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Im öffentlichen WLAN oder beim Onlineshopping? Nutzen Sie VPN, um Ihre Browseraktivitäten besser zu schützen. Ab dem 1. Februar gilt wieder Ihr monatliches Limit von { $maxUsage } GB.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -249,6 +258,8 @@ ipprotection-connection-status-generic-error-try-again = Bitte versuchen Sie es 
 ipprotection-connection-status-network-error-title-1 = Überprüfen Sie Ihre Internetverbindung
     .aria-label = Überprüfen Sie Ihre Internetverbindung
 ipprotection-connection-status-network-error-description = Stellen Sie eine Internetverbindung her und versuchen Sie dann, VPN zu aktivieren.
+ipprotection-connection-status-blocked-error-title-2 = Verbindung mit VPN fehlgeschlagen
+    .aria-label = Verbindung mit VPN fehlgeschlagen
 ipprotection-connection-status-blocked-error-title-1 = VPN ist nicht verfügbar
     .aria-label = VPN ist nicht verfügbar
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox

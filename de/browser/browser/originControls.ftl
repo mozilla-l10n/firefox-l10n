@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = Kann keine Daten auf dieser Website lesen und ändern
 origin-controls-state-quarantined = Von { -vendor-short-name } auf dieser Website nicht erlaubt
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = Von Ihrer Organisation auf dieser Website blockiert
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = Von { -vendor-short-name } auf dieser Website nicht erlaubt
 origin-controls-state-always-on = Kann immer Daten auf dieser Website lesen und ändern
 origin-controls-state-when-clicked = Berechtigung zum Lesen und Ändern von Daten erforderlich
 origin-controls-state-hover-run-visit-only = Nur für diesen Besuch ausführen

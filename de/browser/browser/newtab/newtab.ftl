@@ -1122,6 +1122,15 @@ newtab-wallpaper-firefox-sky-light = Sanfte Hügel unter einem weichen Himmel
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = Das Wappen des Wrexham AFC auf rotem Hintergrund
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit treibt tagsüber mit Sonnenbrille auf einem Schwimmreifen im Pool
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit treibt nachts mit Sonnenbrille auf einem Schwimmreifen im Pool
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1881,6 +1890,24 @@ newtab-nova-customization-callout-header = Verleihen Sie { -brand-product-name }
 newtab-nova-customization-callout-message = Entdecken Sie helle und dunkle Themes sowie Hintergrundbilder, die den neuen { -brand-product-name } ganz nach Ihren Wünschen gestalten.
 newtab-nova-customization-callout-primary-button =
     .label = Design auswählen
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Neue Hintergrundbilder bringen einen Hauch Sommer
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Wählen Sie, in welcher Stimmung Sie die Sonnenstrahlen genießen oder das neue Jahr begrüßen.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Hintergrundbilder entdecken
 
 ## Strings for the Clock widget
 

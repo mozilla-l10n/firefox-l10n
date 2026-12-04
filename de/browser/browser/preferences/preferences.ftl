@@ -2180,6 +2180,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Verwenden Sie Ihren Standard-DNS-Resolver.
     .label = Deaktiviert
+preferences-doh-advanced-button-on =
+    .description = DNS über HTTPS ist aktiviert.
+    .label = Erweiterte Einstellungen
+preferences-doh-advanced-button-off =
+    .description = DNS über HTTPS ist deaktiviert.
+    .label = Erweiterte Einstellungen
 preferences-doh-advanced-button =
     .label = Erweiterte Einstellungen
 preferences-doh-advanced-section =
@@ -2201,6 +2207,16 @@ preferences-doh-fallback-label =
     .label = Immer warnen, wenn kein sicheres DNS verfügbar ist
 preferences-doh-status-item-off =
     .message = DNS über HTTPS ist deaktiviert
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS über HTTPS ist deaktiviert
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Automatisches DNS über HTTPS ist in { $region } noch nicht verfügbar.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } konnte Ihre Region nicht ermitteln.
+preferences-doh-off-reason-user = Sie haben unten "Deaktiviert" ausgewählt.
+preferences-doh-off-reason-manual = Eine Einstellung in about:config überschreibt die automatische Einstellung.
+preferences-doh-off-reason-pending = { -brand-short-name } überprüft noch Ihr Netzwerk.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2234,6 +2250,12 @@ preferences-doh-custom-provider-label =
     .aria-label = Geben Sie eine benutzerdefinierte Anbieter-URL ein
 preferences-doh-header2 =
     .heading = DNS über HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Ihr Netzwerk erzwingt Google SafeSearch.
+preferences-doh-heuristic-youtube = Ihr Netzwerk erzwingt den eingeschränkten Modus für YouTube.
 
 ## Connection and software security section
 
