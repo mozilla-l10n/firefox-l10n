@@ -295,6 +295,10 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = 保持启用
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = 确定要删除“{ $name }”身份吗？
 containers-remove-alert-title = 移除此身份？
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
