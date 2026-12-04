@@ -72,6 +72,16 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Chỉnh sửa dưới dạng XML
     .accesskey = E
+markup-context-menu-delete-node =
+    .label = Xóa node
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Thuộc tính
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = Cuộn đến vị trí của phần tử này
+    .accesskey = S
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Mở liên kết trong thẻ mới
@@ -98,3 +108,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = Đường dẫn CSS
     .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
