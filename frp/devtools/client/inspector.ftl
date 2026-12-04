@@ -20,3 +20,16 @@ markup-context-menu-copy =
 markup-context-menu-paste =
     .label = Gllètar
     .accesskey = G
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML de dediens
+    .accesskey = D
+markup-context-menu-paste-outer-html =
+    .label = HTML de fôra
+    .accesskey = F
+markup-context-menu-paste-before =
+    .label = D'amont
+    .accesskey = A
+markup-context-menu-paste-after =
+    .label = D'avâl
+    .accesskey = V
