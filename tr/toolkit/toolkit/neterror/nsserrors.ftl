@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Geçersiz bir sertifika aldınız. Lütfen sunucu yöneticisiyle iletişime geçin veya karşı tarafa e-posta yazarak bu bilgiyi verin:
     
     Sertifikanız, sertifika makamının verdiği başka bir sertifikayla aynı seri numarasını taşıyor. Lütfen benzersiz seri numaraya sahip yeni bir sertifika edinin.
+psmerr-mitm-detected = Bağlantınız bir TLS vekil sunucusu tarafından dinleniyor. Mümkünse vekil sunucuyu kaldırın veya cihazınızı vekil sunucunun kök sertifikasına güvenecek şekilde yapılandırın.
 ssl-error-export-only-server = Güvenli iletişim kurulamadı. Karşı taraf yüksek düzeyde şifrelemeyi desteklemiyor.
 ssl-error-us-only-server = Güvenli iletişim kurulamadı. Karşı taraf şu an desteklenmeyen yüksek düzey şifreleme istiyor.
 ssl-error-no-cypher-overlap = Eş ile güvenli iletişim kurulamadı: Ortak şifreleme algoritmaları yok.
