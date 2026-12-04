@@ -212,3 +212,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = { $name } özniteliğini kaldır
     .accesskey = k
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Alt ağaç değişikliği
+markup-context-menu-break-on-attribute-modification =
+    .label = Öznitelik değişikliği
+markup-context-menu-break-on-node-removal =
+    .label = Düğüm kaldırma
