@@ -67,6 +67,16 @@ inspector-emulation-panel-reduced-motion-none = Žádná emulace
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopírovat
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopírovat umístění
+    .accesskey = K
+style-inspector-context-menu-copy-rule =
+    .label = Kopírovat pravidlo
+    .accesskey = K
 # Shown when a color value was clicked.
 style-inspector-context-menu-copy-color =
     .label = Kopírovat barvu
@@ -79,6 +89,25 @@ style-inspector-context-menu-copy-url =
 style-inspector-context-menu-copy-image-data-url =
     .label = Kopírovat URL obrázku
     .accesskey = r
+style-inspector-context-menu-copy-declaration =
+    .label = Kopírovat deklaraci
+    .accesskey = K
+style-inspector-context-menu-copy-property-name =
+    .label = Kopírovat název vlastnosti
+    .accesskey = K
+style-inspector-context-menu-copy-property-value =
+    .label = Kopírovat hodnotu vlastnosti
+    .accesskey = K
+style-inspector-context-menu-copy-selector =
+    .label = Kopírovat selektor
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Vybrat vše
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Přidat nové pravidlo
+    .accesskey = p
 style-inspector-context-menu-toggle-original-sources =
     .label = Zobrazit původní zdroje
     .accesskey = O
