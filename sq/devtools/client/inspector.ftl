@@ -67,6 +67,50 @@ inspector-emulation-panel-reduced-motion-none = Pa emulim
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopjoje
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopjoji Vendndodhjen
+    .accesskey = K
+style-inspector-context-menu-copy-rule =
+    .label = Kopjo Rregullin
+    .accesskey = K
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kopjo Ngjyrën
+    .accesskey = N
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kopjoji URL-në
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kopjoni Data-URL-në e Figurës
+    .accesskey = U
+style-inspector-context-menu-copy-declaration =
+    .label = Kopjoje Pohimin
+    .accesskey = K
+style-inspector-context-menu-copy-property-name =
+    .label = Kopjoji Emër Vetie
+    .accesskey = K
+style-inspector-context-menu-copy-property-value =
+    .label = Kopjoji Vlerë Vetie
+    .accesskey = K
+style-inspector-context-menu-copy-selector =
+    .label = Kopjo Përzgjedhës
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Përzgjidhe Krejt
+    .accesskey = K
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Shtoni Rregull të Ri
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Shfaq Burime Origjinale
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
