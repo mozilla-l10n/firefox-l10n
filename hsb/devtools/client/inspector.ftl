@@ -83,6 +83,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Jako XML wobdźěłać
     .accesskey = d
+markup-context-menu-create-new-node =
+    .label = Nowy suk wutworić
+    .accesskey = N
+markup-context-menu-duplicate-node =
+    .label = Suk podwojić
+    .accesskey = S
 markup-context-menu-delete-node =
     .label = Suk zhašeć
     .accesskey = S
@@ -90,13 +96,53 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Atributy
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Přetorhnyć pola…
+    .accesskey = P
+markup-context-menu-use-in-console =
+    .label = W konsoli wužiwać
+    .accesskey = W
+markup-context-menu-show-accessibility-properties =
+    .label = Kajkosće bjezbarjernosće pokazać
+    .accesskey = K
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Swójski element pokazać
+    .accesskey = S
+markup-context-menu-change-pseudo-class =
+    .label = Pseudoklasu změnić
+    .accesskey = P
+markup-context-menu-screenshot-node =
+    .label = Suk fota wobrazowki
+    .accesskey = S
 markup-context-menu-scroll-into-view =
     .label = Do napohlada kulić
     .accesskey = k
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopěrować
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Zasadźić
+    .accesskey = Z
+markup-context-menu-expand-all =
+    .label = Wšě pokazać
+    .accesskey = W
+markup-context-menu-collapse-all =
+    .label = Wšě schować
+    .accesskey = W
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Wotkaz w nowym rajtarku wočinić
     .accesskey = W
+markup-context-menu-open-in-style-editor =
+    .label = Dataju w stilowym editorje wočinić
+    .accesskey = D
+markup-context-menu-open-in-debugger =
+    .label = Dataju w zmylkowym pytanju wočinić
+    .accesskey = D
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
