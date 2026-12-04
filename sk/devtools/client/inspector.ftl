@@ -64,3 +64,51 @@ inspector-emulation-panel-reduced-motion-no-preference = Žiadna preferencia
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Žiadna emulácia
     .aria-label = Zakázať emuláciu redukovaného pohybu
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Upraviť ako HTML
+    .accesskey = U
+markup-context-menu-edit-as-svg =
+    .label = Upraviť ako SVG
+    .accesskey = U
+markup-context-menu-edit-as-mathml =
+    .label = Upraviť ako MathML
+    .accesskey = U
+markup-context-menu-edit-as-xml =
+    .label = Upraviť ako XML
+    .accesskey = U
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Otvoriť odkaz na novej karte
+    .accesskey = O
+markup-context-menu-open-in-style-editor =
+    .label = Otvoriť súbor v Editore štýlov
+    .accesskey = O
+markup-context-menu-open-in-debugger =
+    .label = Otvoriť súbor v Nástroji pre ladenie
+    .accesskey = O
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Zvoliť prvok #{ $id }
+    .accesskey = Z
+markup-context-menu-copy-link-address =
+    .label = Kopírovať adresu odkazu
+    .accesskey = K
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Vnútorné HTML
+    .accesskey = V
+markup-context-menu-copy-outer-html =
+    .label = Vonkajšie HTML
+    .accesskey = V
+markup-context-menu-copy-css-selector =
+    .label = Selektor CSS
+    .accesskey = S
