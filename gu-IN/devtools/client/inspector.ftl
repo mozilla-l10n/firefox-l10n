@@ -16,6 +16,18 @@ style-inspector-context-menu-copy =
 style-inspector-context-menu-copy-location =
     .label = સ્થાન નકલ કરો
     .accesskey = t
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = રંગ નકલ કરો
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL ની નકલ
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = છબી ડેટા-URL નકલ કરો
+    .accesskey = I
 style-inspector-context-menu-select-all =
     .label = બધું પસંદ કરો
     .accesskey = A
@@ -23,6 +35,9 @@ style-inspector-context-menu-select-all =
 style-inspector-context-menu-add-new-rule =
     .label = નવો નિયમ ઉમેરો
     .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = મૂળ સ્ત્રોતો બતાવો
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
