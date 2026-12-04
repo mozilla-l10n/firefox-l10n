@@ -21,6 +21,31 @@ colorpicker-tooltip-alpha-slider-title = Neprozirnost
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopiraj
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopiraj adresu
+    .accesskey = K
+style-inspector-context-menu-copy-rule =
+    .label = Kopiraj pravilo
+    .accesskey = K
+style-inspector-context-menu-copy-declaration =
+    .label = Kopiraj deklaraciju
+    .accesskey = K
+style-inspector-context-menu-copy-property-name =
+    .label = Kopiraj ime svojstva
+    .accesskey = K
+style-inspector-context-menu-copy-property-value =
+    .label = Kopiraj vrijednost svojstva
+    .accesskey = K
+style-inspector-context-menu-copy-selector =
+    .label = Kopiraj selektora
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Označi sve
+    .accesskey = a
 
 ## Context menu of a node in the markup view of the Inspector
 
