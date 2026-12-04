@@ -34,11 +34,13 @@ changes-context-menu-copy =
     .label = Нусха бардоштан
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Нусха бардоштани қоида
+    .accesskey = Н
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Нусха бардоштани изҳорнома
+    .accesskey = Н
 changes-context-menu-select-all =
     .label = Ҳамаро интихоб кардан
     .accesskey = A
