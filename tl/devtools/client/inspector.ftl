@@ -21,6 +21,35 @@ colorpicker-tooltip-alpha-slider-title = Opacity
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopyahin
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopyahin ang Lokasyon
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = Kopyahin ang Panuntunan
+    .accesskey = e
+style-inspector-context-menu-copy-declaration =
+    .label = Kopyahin ang Declaration
+    .accesskey = D
+style-inspector-context-menu-copy-property-name =
+    .label = Kopyahin ang Property Name
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = Kopyahin ang Property Value
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = Kopyahin ang Selector
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = Piliin Lahat
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Magdagdag ng Bagong Panuntunan
+    .accesskey = R
 
 ## Context menu of a node in the markup view of the Inspector
 
