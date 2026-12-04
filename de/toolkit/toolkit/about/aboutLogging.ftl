@@ -126,6 +126,7 @@ about-logging-save-error = Beim Speichern der Datei ist ein Fehler aufgetreten: 
 about-logging-uploaded-profile-name = Profil { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Hochgeladene Profile
 about-logging-no-uploaded-profiles = Es wurden noch keine Profile hochgeladen.
+about-logging-share-uploaded-profile = Teilen
 about-logging-delete-uploaded-profile = Löschen
 about-logging-view-uploaded-profile = Profil anzeigen
 about-logging-delete-profile-confirm-title = Profil löschen
