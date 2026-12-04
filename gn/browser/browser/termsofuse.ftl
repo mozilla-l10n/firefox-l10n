@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Ñembohekopyahu</strong>: rombohekóma ko’
 existing-user-privacy-notice-update-message = Rombohekopyahu ore <a data-l10n-name="privacy-notice-link">Tekoñemi marandu’i</a> ohechauka hag̃ua mba’e pyahuve { -brand-short-name } rehegua.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Kuaave
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Kuaave
+    .accesskey = L
 # Text for primary button
 existing-user-tou-accept = Moneĩ
 
