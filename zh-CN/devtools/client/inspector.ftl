@@ -108,6 +108,9 @@ style-inspector-context-menu-select-all =
 style-inspector-context-menu-add-new-rule =
     .label = 添加新规则
     .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = 显示原始源代码
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
