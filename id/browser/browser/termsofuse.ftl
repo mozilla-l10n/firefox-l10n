@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Pembaruan</strong> Kami telah memperkenalkan
 existing-user-privacy-notice-update-message = Kami telah memperbarui <a data-l10n-name="privacy-notice-link">Pemberitahuan Privasi</a> kami untuk mencerminkan fitur-fitur terbaru di { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Pelajari lebih lanjut
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Pelajari lebih lanjut
+    .accesskey = P
 # Text for primary button
 existing-user-tou-accept = Terima
 
