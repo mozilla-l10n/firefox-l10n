@@ -87,6 +87,17 @@ markup-context-menu-create-new-node =
 markup-context-menu-duplicate-node =
     .label = שכפול צומת
     .accesskey = ש
+markup-context-menu-delete-node =
+    .label = מחיקת צומת
+    .accesskey = ח
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = תכונות
+    .accesskey = ת
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = עצירה ב־…
+    .accesskey = ע
 markup-context-menu-use-in-console =
     .label = שימוש במסוף
     .accesskey = ש
@@ -103,6 +114,9 @@ markup-context-menu-show-custom-element =
 markup-context-menu-screenshot-node =
     .label = צילום צומת
     .accesskey = צ
+markup-context-menu-scroll-into-view =
+    .label = גלילה לתוך התצוגה
+    .accesskey = ג
 # Opens a submenu of Copy items.
 markup-context-menu-copy =
     .label = העתקה
@@ -143,6 +157,9 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = נתיב CSS
     .accesskey = נ
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
 markup-context-menu-copy-image-data-url =
     .label = תמונת Data-URL
     .accesskey = ת
