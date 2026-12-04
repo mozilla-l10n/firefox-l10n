@@ -67,6 +67,16 @@ inspector-emulation-panel-reduced-motion-none = Öykünüm yok
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopyala
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Konumu kopyala
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Tümünü seç
+    .accesskey = ü
 style-inspector-context-menu-toggle-original-sources =
     .label = Asıl kaynakları göster
     .accesskey = ö
