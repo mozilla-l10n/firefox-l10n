@@ -37,6 +37,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Redaguoti kaip XML
     .accesskey = R
+markup-context-menu-create-new-node =
+    .label = Sukurti naują elementą
+    .accesskey = k
+markup-context-menu-duplicate-node =
+    .label = Dubliuoti elementą
+    .accesskey = D
 markup-context-menu-delete-node =
     .label = Naikinti elementą
     .accesskey = N
@@ -44,12 +50,43 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Atributai
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Stabdyti ties…
+    .accesskey = S
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Rodyti tinkintą elementą
+    .accesskey = R
+markup-context-menu-change-pseudo-class =
+    .label = Keisti pseudoklasę
+    .accesskey = K
+markup-context-menu-screenshot-node =
+    .label = Elemento ekrano kopija
+    .accesskey = E
 markup-context-menu-scroll-into-view =
     .label = Rodyti svetainėje
     .accesskey = R
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopijuoti
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Įdėti
+    .accesskey = Į
+markup-context-menu-collapse-all =
+    .label = Suskleisti visus
+    .accesskey = S
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Atverti saitą naujoje kortelėje
+    .accesskey = A
+markup-context-menu-open-in-style-editor =
+    .label = Atverti failą stilių rengyklėje
+    .accesskey = A
+markup-context-menu-open-in-debugger =
+    .label = Atverti failą tyriklyje
     .accesskey = A
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
