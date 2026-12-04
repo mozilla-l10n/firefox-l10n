@@ -331,6 +331,7 @@ mozilla-pkix-error-invalid-integer-encoding = Сервер гувоҳномае�
 mozilla-pkix-error-empty-issuer-name = Сервер гувоҳномаеро пешниҳод кард, ки номи мушаххаси барорандаи он холӣ мебошад.
 mozilla-pkix-error-additional-policy-constraint-failed = Ҳангоми санҷиши эътибори ин гувоҳнома, маҳдудияти иловагии сиёсат ба нокомӣ дучор шуд.
 mozilla-pkix-error-self-signed-cert = Гувоҳнома эътибор надорад, зеро ки он ба таври худ имзо кардааст.
+mozilla-pkix-error-insufficient-certificate-transparency = Сервер маълумоти нокифояро дар бораи шаффофияти гувоҳинома пешниҳод кард. Гувоҳиномаи он шояд ба таври оммавӣ ифшо нашуда бошад ва эҳтимол он нодуруст дода шуда бошад.
 mozilla-pkix-error-issuer-no-longer-trusted = Мақомоти иҷозатномадиҳандае, ки ин гувоҳиномаро эҷод кард, пеш аз эҷод кардани ин гувоҳинома беэътибор буд.
 xp-java-remove-principal-error = Нуқтаи асосиро нест карда натавонист
 xp-java-delete-privilege-error = Имтиёзро нест карда натавонист
