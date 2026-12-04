@@ -55,6 +55,18 @@ inspector-emulation-panel-color-scheme-none = Brez emulacije
 
 ## Context menu of the Rules and Computed views
 
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kopiraj barvo
+    .accesskey = B
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kopiraj URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kopiraj Data-URL slike
+    .accesskey = U
 style-inspector-context-menu-toggle-original-sources =
     .label = Prikaži izvirne vire
     .accesskey = I
