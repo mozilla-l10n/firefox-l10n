@@ -18,3 +18,107 @@ colorpicker-tooltip-color-name-title = ໃກ້ທີ່ສຸດກັບ: { $
 colorpicker-tooltip-hue-slider-title = ສີສັນ
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = ຄວາມໂປ່ງໃສ
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = ແກ້ໄຂເປັນ HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = ແກ້ໄຂເປັນ SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = ແກ້ໄຂເປັນ MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = ແກ້ໄຂເປັນ XML
+    .accesskey = E
+markup-context-menu-create-new-node =
+    .label = ສ້າງ Node ໃໝ່
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = Node ຊໍ້າກັນ
+    .accesskey = N
+markup-context-menu-delete-node =
+    .label = ລຶບ Node
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = ຄຸນສົມບັດ
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = ຢຸດສຸດ…
+    .accesskey = B
+markup-context-menu-use-in-console =
+    .label = ໃຊ້ໃນ Console
+    .accesskey = U
+markup-context-menu-show-dom-properties =
+    .label = ສະແດງຄຸນສົມບັດ DOM
+    .accesskey = O
+markup-context-menu-show-accessibility-properties =
+    .label = ສະແດງຄຸນສົມບັດການຊ່ວຍເຂົ້າເຖິງ
+    .accesskey = i
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = ສະແດງອົງປະກອບແບບກຳນົດເອງ
+    .accesskey = t
+markup-context-menu-change-pseudo-class =
+    .label = ປ່ຽນ Pseudo-class
+    .accesskey = h
+markup-context-menu-screenshot-node =
+    .label = ຖ່າຍພາບຫນ້າຈໍ Node
+    .accesskey = r
+markup-context-menu-scroll-into-view =
+    .label = ເລື່ອນເຂົ້າໄປເບິ່ງ
+    .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = ສຳເນົາ
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = ວາງ
+    .accesskey = P
+markup-context-menu-expand-all =
+    .label = ຂະຫຍາຍທັງໝົດ
+    .accesskey = x
+markup-context-menu-collapse-all =
+    .label = ຫຍໍ້ທັງໝົດ
+    .accesskey = l
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = ເປີດລີ້ງໃນແທັບໃຫມ່
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = ເລືອກອົງປະກອບ #{ $id }
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = ສຳເນົາທີ່ຢູ່ຂອງລີ້ງ
+    .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML ພາຍໃນ
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = HTML ພາຍນອກ
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS Selector
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS Path
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = ຮູບພາບຂໍ້ມູນ-URL
+    .accesskey = g
