@@ -39,6 +39,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Editar como HTML
     .accesskey = H
+markup-context-menu-create-new-node =
+    .label = Crear nodo nuevo
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Duplicar nodo
+    .accesskey = D
 markup-context-menu-delete-node =
     .label = Eliminar nodo
     .accesskey = r
@@ -46,12 +52,45 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Atributos
     .accesskey = u
+markup-context-menu-use-in-console =
+    .label = Usar en consola
+    .accesskey = U
+markup-context-menu-show-accessibility-properties =
+    .label = Mostrar propiedades de accesibilidad
+    .accesskey = M
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Mostrar elemento personalizado
+    .accesskey = M
+markup-context-menu-screenshot-node =
+    .label = Obtener instantánea del nodo
+    .accesskey = O
 markup-context-menu-scroll-into-view =
     .label = Desplazarse a la vista
     .accesskey = v
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Copiar
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Pegar
+    .accesskey = P
+markup-context-menu-expand-all =
+    .label = Expandir todo
+    .accesskey = E
+markup-context-menu-collapse-all =
+    .label = Contraer todo
+    .accesskey = C
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Abrir enlace en una pestaña nueva
+    .accesskey = A
+markup-context-menu-open-in-style-editor =
+    .label = Abrir archivo en el editor de estilos
+    .accesskey = A
+markup-context-menu-open-in-debugger =
+    .label = Abrir archivo en el depurador
     .accesskey = A
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
