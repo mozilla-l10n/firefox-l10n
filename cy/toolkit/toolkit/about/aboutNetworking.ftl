@@ -166,6 +166,19 @@ about-networking-ssl-tokens-protocol-not-decoded = Heb ei ddatgodio
 about-networking-ssl-tokens-certs-heading = Tystysgrifau
 about-networking-ssl-tokens-cert-subject = Pwnc
 about-networking-ssl-tokens-cert-issuer = Cyhoeddwr
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = Nid ar Ôl
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Cyfeirnodau
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Maint
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = Tocynnau
 
 ## Link is intended as "network link"
 

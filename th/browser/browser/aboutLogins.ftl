@@ -23,6 +23,7 @@ about-logins-menu-menuitem-import-from-another-browser = นำเข้าจ�
 about-logins-menu-menuitem-import-from-a-file = นำเข้าจากไฟล์…
 about-logins-menu-menuitem-export-logins2 = ส่งออกรหัสผ่าน…
 about-logins-menu-menuitem-remove-all-logins2 = ลบรหัสผ่านทั้งหมด…
+about-logins-menu-menuitem-delete-all-logins = ลบรหัสผ่านทั้งหมด…
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] ตัวเลือก
@@ -81,6 +82,7 @@ about-logins-intro-import3 = เลือกปุ่มเครื่องห
 about-logins-login-item-new-login-title = เพิ่มรหัสผ่าน
 login-item-edit-button = แก้ไข
 about-logins-login-item-remove-button = ลบ
+about-logins-login-item-delete-button = ลบ
 login-item-origin-label = ที่อยู่เว็บไซต์
 about-logins-origin-tooltip2 = ป้อนที่อยู่แบบเต็มและตรวจสอบให้แน่ใจว่าที่อยู่นั้นตรงกันทุกประการกับที่อยู่ที่คุณใช้ลงชื่อเข้า
 # Variables
@@ -166,9 +168,15 @@ confirmation-dialog-dismiss-button =
     .title = ยกเลิก
 # Title for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-title = ลบรหัสผ่านหรือไม่?
+# Title for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-title2 = ลบรหัสผ่าน?
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = คุณไม่สามารถยกเลิกการกระทำนี้ได้
+# Message for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-message2 = การดำเนินการนี้จะลบข้อมูลดังกล่าวออกจาก { -brand-short-name } บนอุปกรณ์ทุกเครื่องที่ซิงค์รหัสผ่านของคุณ และคุณจะไม่สามารถกู้คืนกลับมาได้
 about-logins-confirm-remove-dialog-confirm-button = ลบ
+# Confirm button for the modal to delete one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-confirm-button = ลบ
 
 ## Variables
 ##   $count (number) - Number of items
@@ -178,8 +186,20 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [1] ลบ
        *[other] ลบทั้งหมด
     }
+# Confirm button for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-confirm-button-label =
+    { $count ->
+        [1] ลบ
+       *[other] ลบทั้งหมด
+    }
 # Checkbox for modal to confirm the removal of saved passwords
 about-logins-confirm-remove-all-dialog-checkbox-label2 =
+    { $count ->
+        [1] ใช่ ลบรหัสผ่าน
+       *[other] ใช่ ลบรหัสผ่าน
+    }
+# Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-checkbox-label =
     { $count ->
         [1] ใช่ ลบรหัสผ่าน
        *[other] ใช่ ลบรหัสผ่าน
@@ -202,11 +222,19 @@ about-logins-confirm-remove-all-sync-dialog-title2 =
         [one] ลบ { $count } รหัสผ่านจากทุกอุปกรณ์หรือไม่?
        *[other] ลบทั้งหมด { $count } รหัสผ่านจากทุกอุปกรณ์หรือไม่?
     }
+# Title for modal to confirm the deletion of all saved passwords when user IS SYNCED with per-device sync
+about-logins-confirm-delete-all-sync-dialog-title = ลบ { $count } รหัสผ่านหรือไม่?
 # Message for modal to confirm the removal of saved passwords when user IS synced.
 about-logins-confirm-remove-all-sync-dialog-message3 =
     { $count ->
         [1] การกระทำนี้จะลบรหัสผ่านที่บันทึกไว้ใน { -brand-short-name } ในอุปกรณ์ที่ซิงค์ทั้งหมดของคุณออก และจะเอาการแจ้งเตือนการรั่วไหลซึ่งปรากฏที่นี่ออกด้วย คุณจะไม่สามารถยกเลิกการกระทำนี้ได้
        *[other] การกระทำนี้จะลบรหัสผ่านที่บันทึกไว้ใน { -brand-short-name } ในอุปกรณ์ที่ซิงค์ทั้งหมดของคุณออก และจะเอาการแจ้งเตือนการรั่วไหลซึ่งปรากฏที่นี่ออกด้วย คุณจะไม่สามารถยกเลิกการกระทำนี้ได้
+    }
+# Message for modal to confirm the deletion of saved passwords when user IS synced with per-device sync.
+about-logins-confirm-delete-all-sync-dialog-message =
+    { $count ->
+        [1] การดำเนินการนี้จะลบข้อมูลดังกล่าวออกจาก { -brand-short-name } บนอุปกรณ์ทุกเครื่องที่ซิงค์รหัสผ่านของคุณ และคุณจะไม่สามารถกู้คืนกลับมาได้
+       *[other] การดำเนินการนี้จะลบข้อมูลเหล่านั้นออกจาก { -brand-short-name } บนอุปกรณ์ทุกเครื่องที่ซิงค์รหัสผ่านของคุณ และคุณจะไม่สามารถกู้คืนกลับมาได้
     }
 
 ##
