@@ -82,6 +82,12 @@ markup-context-menu-collapse-all =
 markup-context-menu-open-link-in-new-tab =
     .label = Ldi aseɣwen deg iccer amaynut
     .accesskey = L
+markup-context-menu-open-in-style-editor =
+    .label = Ldi afaylu deg umaẓrag n uɣanib
+    .accesskey = L
+markup-context-menu-open-in-debugger =
+    .label = Lḍi afaylu ɣef temseɣtayt
+    .accesskey = L
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
