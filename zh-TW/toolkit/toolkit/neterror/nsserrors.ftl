@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     您收到無效的憑證，請與伺服器管理員或郵件聯絡人聯絡，並提供下列資訊:
     
     您的憑證內含與其他憑證機構所簽發憑證相同的序號，請用不同的序號產生新的憑證。
+psmerr-mitm-detected = 您的連線正被 TLS 代理伺服器攔截。可以的話請移除該代理伺服器，或讓您的裝置信任其根憑證。
 ssl-error-export-only-server = 無法安全通訊，節點不支援高等級加密。
 ssl-error-us-only-server = 無法安全通訊，不支援節點所要求的高等級加密。
 ssl-error-no-cypher-overlap = 無法安全地與對方通訊: 無雙方接受的加密演算法。
