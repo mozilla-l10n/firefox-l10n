@@ -165,7 +165,7 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> pārvalda, kā { -brand-short-name } savienojas ar internetu.
 # This string is shown to notify the user that their DNS over HTTPS settings
 # are being controlled by an extension.
-extension-controlling-doh-noicon = Paplašinājums <strong>{ $name }</strong> pārvalda jūsu DNS, izmantojot HTTPS, iestatījumus.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> pārvalda DNS caur HTTPS iestatījumus.
 
 ## Preferences UI Search Results
 
@@ -303,29 +303,30 @@ containers-disable-alert-cancel-button = Atstāt ieslēgtu
 # Title of the confirmation dialog shown before deleting a container.
 # Variables:
 #   $name (string) - Name of the container being deleted.
-containers-delete-alert-title = Vai izdzēst konteineru { $name }?
+containers-delete-alert-title = Izdzēst konteineru { $name }?
 # Variables:
 #   $tabCount (number) - Number of tabs open in the container that will be closed.
 containers-delete-alert-msg-with-tabs =
     { $tabCount ->
-        [one] { -brand-short-name } aizvērs šajā konteinerā atvērto cilni un notīrīs tās sīkfailus un vietņu datus. Jūs tiksiet izrakstīts no vietnēm, kuras tur izmantojāt.
-        [zero] { -brand-short-name } aizvērs šajā konteinerā atvērtās { $tabCount } cilnes un notīrīs tā sīkfailus un vietņu datus. Jūs tiksiet izrakstīts no vietnēm, kuras tur izmantojāt.
-       *[other] { -brand-short-name } aizvērs šajā konteinerā atvērtās { $tabCount } cilnes un notīrīs tā sīkfailus un vietņu datus. Jūs tiksiet izrakstīts no vietnēm, kuras tur izmantojāt.
+        [1] { -brand-short-name } aizvērs šajā konteinerā atvērto cilni un notīrīs tās sīkdatnes un vietnes datus. Notiks izrakstīšanās no tās.
+        [one] { -brand-short-name } aizvērs šajā konteinerā atvērto { $tabCount } cilni un notīrīs tās sīkdatnes un vietnes datus. Notiks izrakstīšanās no vietnēm, kuras tur izmantoji.
+        [zero] { -brand-short-name } aizvērs šajā konteinerā atvērtās { $tabCount } cilnes un notīrīs to sīkdatnes un vietņu datus. Notiks izrakstīšanās no vietnēm, kuras tur izmantoji.
+       *[other] { -brand-short-name } aizvērs šajā konteinerā atvērtās { $tabCount } cilnes un notīrīs to sīkdatnes un vietņu datus. Notiks izrakstīšanās no vietnēm, kuras tur izmantoji.
     }
-containers-delete-alert-msg = { -brand-short-name } notīrīs šī konteinera sīkfailus un vietņu datus. Jūs tiksiet izrakstīts no vietnēm, kuras tur izmantojāt.
-containers-delete-alert-ok-button = Dzēst
+containers-delete-alert-msg = { -brand-short-name } notīrīs šī konteinera sīkdatnes un vietņu datus. Notiks izrakstīšanās no vietnēm, kuras tur izmantoji.
+containers-delete-alert-ok-button = Izdzēst
 # Shown after the message of the dialog shown before deleting a container, when
 # the container has browsing history.
-containers-delete-alert-history-kept = Šī konteinera pārlūkošanas vēsture tiks saglabāta ārpus konteineriem, ja vien neizvēlēsieties to dzēst.
+containers-delete-alert-history-kept = Šī konteinera pārlūkošanas vēsture tiks saglabāta ārpus konteineriem, ja vien neizvēlēsies to izdzēst.
 # Checkbox in the dialog shown before deleting a container. When unchecked, the
 # history of the container is kept and moved outside of any container.
 # Variables:
 #   $pageCount (number) - Number of pages visited in the container.
 containers-delete-alert-history-checkbox =
     { $pageCount ->
-        [one] Dzēst arī pārlūkošanas vēsturi no šī konteinera ({ $pageCount } lapa)
-        [zero] Dzēst arī pārlūkošanas vēsturi no šī konteinera ({ $pageCount } lapas)
-       *[other] Dzēst arī pārlūkošanas vēsturi no šī konteinera ({ $pageCount } lapas)
+        [one] No šī konteinera izdzēst arī pārlūkošanas vēsturi ({ $pageCount } lapa)
+        [zero] No šī konteinera izdzēst arī pārlūkošanas vēsturi ({ $pageCount } lapu)
+       *[other] No šī konteinera izdzēst arī pārlūkošanas vēsturi ({ $pageCount } lapas)
     }
 containers-remove-alert-title = Vai izņemt šo konteineri?
 # Variables:

@@ -82,7 +82,7 @@ policy-DisableThirdPartyModuleBlocking2 = Neļaut lietotājam izmantot trešo pu
 policy-DisableThirdPartyModuleBlocking = Neļaut lietotājam liegt trešo pušu moduļus, kas tiek ievadīti { -brand-short-name } procesā.
 policy-DisplayBookmarksToolbar = Pēc noklusējuma rāda grāmatzīmju rīkjoslu.
 policy-DisplayMenuBar = Pēc noklusējuma rāda izvēlnes joslu.
-policy-DNSOverHTTPS = DNS konfigurēšana, izmantojot HTTPS.
+policy-DNSOverHTTPS = DNS caur HTTPS konfigurēšana.
 policy-DontCheckDefaultBrowser = Atspējot noklusējuma pārlūka pārbaudi pēc palaišanas.
 policy-DownloadDirectory = Iestatīt un noslēgt lejupielādes mapi.
 # “lock” means that the user won’t be able to change this setting

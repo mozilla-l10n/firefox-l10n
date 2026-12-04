@@ -75,8 +75,8 @@ connection-proxy-socks-remote-dns =
 #   $name (String) - Display name or URL for the DNS over HTTPS provider
 connection-dns-over-https-url-item-default =
     .label = { $name } (noklusējuma)
-    .tooltiptext = Izmantot noklusējuma URL, lai noskaidrotu DNS caur HTTPS
+    .tooltiptext = Izmantot noklusējuma URL, lai atrisinātu DNS caur HTTPS
 connection-dns-over-https-url-custom =
     .label = Pielāgots
-    .tooltiptext = Ievadisavu adresi, ko izmantot, lai strādātu ar DNS pa HTTPS
+    .tooltiptext = Ievadi savu adresi, ko izmantot, lai strādātu ar DNS caur HTTPS
     .accesskey = P
