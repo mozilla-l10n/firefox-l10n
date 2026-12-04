@@ -40,6 +40,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = انسخ القاعدة
     .accesskey = ا
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = انسخ اللون
+    .accesskey = س
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = انسخ المسار
+    .accesskey = ن
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = انسخ عنوان بيانات الصورة
+    .accesskey = ص
 style-inspector-context-menu-copy-declaration =
     .label = انسخ التصريح
     .accesskey = ا
@@ -55,6 +67,13 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = اختر الكل
     .accesskey = خ
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = أضِف قاعدة جديدة
+    .accesskey = ق
+style-inspector-context-menu-toggle-original-sources =
+    .label = اعرض المصادر الأصلية
+    .accesskey = ع
 
 ## Context menu of a node in the markup view of the Inspector
 
