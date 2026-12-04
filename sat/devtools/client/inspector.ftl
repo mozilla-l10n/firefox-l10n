@@ -21,6 +21,50 @@ colorpicker-tooltip-alpha-slider-title = ᱟᱨᱯᱟᱨ
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = ᱱᱚᱠᱚᱞ ᱢᱮ
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = ᱡᱟᱭᱜᱟ ᱱᱚᱠᱚᱞ ᱢᱮ
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = ᱱᱚᱠᱚᱞ ᱱᱤᱭᱚᱢ
+    .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = ᱱᱚᱠᱚᱞ ᱨᱚᱝ
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL ᱱᱚᱠᱚᱞ‌ ᱢᱮ
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = ᱪᱤᱛᱟᱹᱨ ᱴᱟᱰᱟ -URL ᱱᱚᱠᱚᱞ ᱢᱮ
+    .accesskey = I
+style-inspector-context-menu-copy-declaration =
+    .label = ᱱᱚᱠᱚᱞ ᱵᱟᱛᱟᱣ
+    .accesskey = D
+style-inspector-context-menu-copy-property-name =
+    .label = ᱯᱨᱚᱯᱚᱴᱤ ᱧᱩᱛᱩᱢ ᱱᱚᱠᱚᱞ ᱢᱮ
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = ᱯᱨᱚᱯᱚᱴᱤ ᱮᱞ ᱱᱚᱠᱚᱞ ᱢᱮ
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = ᱥᱤᱞᱮᱠᱴᱚᱨ ᱱᱚᱠᱚᱞ ᱢᱮ
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = ᱡᱚᱛᱚ ᱵᱟᱪᱷᱟᱣ ᱢᱮ
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = ᱚᱱᱶᱟ ᱱᱤᱭᱟᱢ ᱥᱮᱞᱮᱫ ᱢᱮ
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = ᱢᱩᱞ ᱥᱨᱚᱛ ᱠᱚ ᱫᱮᱠᱷᱟᱣ ᱢᱮ
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
