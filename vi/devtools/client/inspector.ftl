@@ -53,3 +53,48 @@ inspector-emulation-panel-color-scheme-dark = Tối
 # A label text for the no color scheme emulation radio button option (uses user's preference).
 inspector-emulation-panel-color-scheme-none = Không mô phỏng
     .aria-label = Vô hiệu hoá mô phỏng bảng màu
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Chỉnh sửa dưới dạng HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Chỉnh sửa dưới dạng SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Chỉnh sửa dưới dạng MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Chỉnh sửa dưới dạng XML
+    .accesskey = E
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Mở liên kết trong thẻ mới
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Chọn phần tử #{ $id }
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = Sao chép địa chỉ liên kết
+    .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML bên trong
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = HTML bên ngoài
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = Bộ chọn CSS
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = Đường dẫn CSS
+    .accesskey = P
