@@ -67,6 +67,50 @@ inspector-emulation-panel-reduced-motion-none = Fără emulare
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Copiază
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Copiază locația
+    .accesskey = C
+style-inspector-context-menu-copy-rule =
+    .label = Copiază regula
+    .accesskey = C
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Copiază culoarea
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Copiază URL-ul
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Copiază Data-URL al imaginii
+    .accesskey = I
+style-inspector-context-menu-copy-declaration =
+    .label = Copiază declarația
+    .accesskey = C
+style-inspector-context-menu-copy-property-name =
+    .label = Copiază denumirea proprietății
+    .accesskey = C
+style-inspector-context-menu-copy-property-value =
+    .label = Copiază valoarea proprietății
+    .accesskey = C
+style-inspector-context-menu-copy-selector =
+    .label = Copiază selectorul
+    .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Selectează tot
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Adaugă o regulă nouă
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Afișează sursele originale
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
