@@ -9,6 +9,28 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Salin
+    .accesskey = S
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Salin Lokasi
+    .accesskey = S
+style-inspector-context-menu-copy-rule =
+    .label = Salin Peraturan
+    .accesskey = S
+style-inspector-context-menu-copy-property-name =
+    .label = Salin Nama Sifat
+    .accesskey = S
+style-inspector-context-menu-copy-property-value =
+    .label = Salin Nilai Sifat
+    .accesskey = S
+style-inspector-context-menu-copy-selector =
+    .label = Salin Pemilih
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = Pilih Semua
+    .accesskey = S
 
 ## Context menu of a node in the markup view of the Inspector
 
