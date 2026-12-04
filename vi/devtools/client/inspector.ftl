@@ -163,6 +163,29 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = URL dữ liệu hình ảnh
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML bên trong
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = HTML bên ngoài
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = Ở trước
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = Ở sau
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = Như là nút con đầu tiên
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = Như là nút con cuối cùng
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Thêm thuộc tính
+    .accesskey = A
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
