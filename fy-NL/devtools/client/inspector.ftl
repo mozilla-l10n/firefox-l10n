@@ -64,3 +64,45 @@ inspector-emulation-panel-reduced-motion-no-preference = Gjin foarkar
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Gjin emulaasje
     .aria-label = Beheine-bewegingsemulaasje útskeakelje
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Bewurkje as HTML
+    .accesskey = B
+markup-context-menu-edit-as-svg =
+    .label = Bewurkje as SVG
+    .accesskey = B
+markup-context-menu-edit-as-mathml =
+    .label = Bewurkje as MathML
+    .accesskey = B
+markup-context-menu-edit-as-xml =
+    .label = Bewurkje as XML
+    .accesskey = B
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Keppeling iepenje yn nij ljepblêd
+    .accesskey = K
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Elemint #{ $id } selektearje
+    .accesskey = E
+markup-context-menu-copy-link-address =
+    .label = Keppelingsadres kopiearje
+    .accesskey = K
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Binnenste HTML
+    .accesskey = B
+markup-context-menu-copy-outer-html =
+    .label = Bûtenste HTML
+    .accesskey = t
+markup-context-menu-copy-css-selector =
+    .label = CSS-selektor
+    .accesskey = s
