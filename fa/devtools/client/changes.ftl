@@ -37,6 +37,10 @@ changes-context-menu-copy =
 changes-context-menu-copy-rule2 =
     .label = رونوشت قوانین
     .accesskey = ر
+# Copies the single CSS declaration that was right-clicked.
+changes-context-menu-copy-declaration2 =
+    .label = رونوشت اعلان
+    .accesskey = ر
 changes-context-menu-select-all =
     .label = انتخاب همه
     .accesskey = A
