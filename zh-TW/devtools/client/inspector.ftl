@@ -64,3 +64,45 @@ inspector-emulation-panel-reduced-motion-no-preference = 無偏好
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = 不模擬
     .aria-label = 停用減少動畫模擬功能
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = 編輯 HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = 編輯 SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = 編輯 MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = 編輯 XML
+    .accesskey = E
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = 用新分頁開啟鏈結
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = 選擇元素 #{ $id }
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = 複製鏈結網址
+    .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = 內部 HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = 外部 HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS 選擇器
+    .accesskey = S
