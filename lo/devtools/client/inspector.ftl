@@ -21,6 +21,29 @@ colorpicker-tooltip-alpha-slider-title = ຄວາມໂປ່ງໃສ
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = ສໍາເນົາ
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = ສໍາເນົາຕຳແຫນ່ງທີ່ຕັ້ງ
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = ສໍາເນົາກົດບັງຄັບ
+    .accesskey = e
+style-inspector-context-menu-copy-property-name =
+    .label = ສໍາເນົາຊື່ຄຸນສົມບັດ
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = ສໍາເນົາຄ່າຄຸນສົມບັດ
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = ສໍາເນົາຕົວເລືອກ
+    .accesskey = S
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = ເພິ່ມກົດບັງຄັບໃໝ່
+    .accesskey = R
 
 ## Context menu of a node in the markup view of the Inspector
 
