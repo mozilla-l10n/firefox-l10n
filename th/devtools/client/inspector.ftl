@@ -20,3 +20,45 @@ colorpicker-tooltip-hue-slider-title = สีสัน
 colorpicker-tooltip-alpha-slider-title = ความทึบ
 # A text for the toggle for the element-specific pseudo-classes panel.
 inspector-element-specific-pseudo-classes-heading = คลาสแฝงเฉพาะอิลิเมนต์
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = แก้ไขเป็น HTML
+    .accesskey = ก
+markup-context-menu-edit-as-svg =
+    .label = แก้ไขเป็น SVG
+    .accesskey = ก
+markup-context-menu-edit-as-mathml =
+    .label = แก้ไขเป็น MathML
+    .accesskey = ก
+markup-context-menu-edit-as-xml =
+    .label = แก้ไขเป็น XML
+    .accesskey = ก
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = เปิดลิงก์ในแท็บใหม่
+    .accesskey = เ
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = เลือกอิลิเมนต์ #{ $id }
+    .accesskey = เ
+markup-context-menu-copy-link-address =
+    .label = คัดลอกที่อยู่ลิงก์
+    .accesskey = ค
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML ภายใน
+    .accesskey = ภ
+markup-context-menu-copy-outer-html =
+    .label = HTML ภายนอก
+    .accesskey = ย
+markup-context-menu-copy-css-selector =
+    .label = ตัวเลือก CSS
+    .accesskey = ต
