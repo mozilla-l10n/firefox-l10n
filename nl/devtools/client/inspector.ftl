@@ -64,3 +64,94 @@ inspector-emulation-panel-reduced-motion-no-preference = Geen voorkeur
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Geen emulatie
     .aria-label = Beperkte-bewegingsemulatie uitschakelen
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Bewerken als HTML
+    .accesskey = B
+markup-context-menu-edit-as-svg =
+    .label = Bewerken als SVG
+    .accesskey = B
+markup-context-menu-edit-as-mathml =
+    .label = Bewerken als MathML
+    .accesskey = B
+markup-context-menu-edit-as-xml =
+    .label = Bewerken als XML
+    .accesskey = B
+markup-context-menu-create-new-node =
+    .label = Nieuwe node maken
+    .accesskey = N
+markup-context-menu-duplicate-node =
+    .label = Node dupliceren
+    .accesskey = N
+markup-context-menu-delete-node =
+    .label = Node verwijderen
+    .accesskey = v
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Attributen
+    .accesskey = A
+markup-context-menu-use-in-console =
+    .label = Gebruiken in console
+    .accesskey = G
+markup-context-menu-show-accessibility-properties =
+    .label = Toegankelijkheidseigenschappen tonen
+    .accesskey = T
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Aangepast element tonen
+    .accesskey = A
+markup-context-menu-screenshot-node =
+    .label = Schermafbeelding van node maken
+    .accesskey = S
+markup-context-menu-scroll-into-view =
+    .label = Scrollen in weergave
+    .accesskey = c
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopiëren
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Plakken
+    .accesskey = P
+markup-context-menu-expand-all =
+    .label = Alles uitvouwen
+    .accesskey = A
+markup-context-menu-collapse-all =
+    .label = Alles samenvouwen
+    .accesskey = A
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Koppeling openen in nieuw tabblad
+    .accesskey = K
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Element #{ $id } selecteren
+    .accesskey = E
+markup-context-menu-copy-link-address =
+    .label = Koppelingsadres kopiëren
+    .accesskey = K
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Binnenste HTML
+    .accesskey = B
+markup-context-menu-copy-outer-html =
+    .label = Buitenste HTML
+    .accesskey = u
+markup-context-menu-copy-css-selector =
+    .label = CSS-selector
+    .accesskey = s
+markup-context-menu-copy-css-path =
+    .label = CSS-pad
+    .accesskey = p
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
