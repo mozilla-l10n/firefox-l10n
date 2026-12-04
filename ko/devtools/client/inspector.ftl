@@ -174,3 +174,13 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = 이미지 Data-URL
     .accesskey = g
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = “{ $name }” 속성 수정
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = “{ $name }” 속성 삭제
+    .accesskey = R
