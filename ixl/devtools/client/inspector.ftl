@@ -9,6 +9,9 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Eesa ivatz
+    .accesskey = E
 
 ## Context menu of a node in the markup view of the Inspector
 
