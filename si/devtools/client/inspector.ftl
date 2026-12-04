@@ -8,3 +8,22 @@
 
 # A title text for the eyedropper in the color picker tooltip.
 colorpicker-tooltip-eyedropper-title = පිටුවේ වර්ණය තෝරන්න
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = නව පටිත්තකින් සබැඳිය අරින්න
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = #{ $id } අංගය තෝරන්න
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = සබැඳි ලිපිනයේ පිටපතක්
+    .accesskey = y
