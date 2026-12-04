@@ -67,6 +67,35 @@ inspector-emulation-panel-reduced-motion-none = Žana emulacija
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopěrować
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Adresu kopěrować
+    .accesskey = A
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Barbu kopěrować
+    .accesskey = B
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL kopěrować
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = URL wobrazowych datow kopěrować
+    .accesskey = o
+style-inspector-context-menu-select-all =
+    .label = Wšě wubrać
+    .accesskey = u
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Nowe prawidło přidać
+    .accesskey = r
+style-inspector-context-menu-toggle-original-sources =
+    .label = Originalne žórła pokazać
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
