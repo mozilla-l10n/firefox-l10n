@@ -9,6 +9,28 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopa
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopa iNdawo
+    .accesskey = K
+style-inspector-context-menu-copy-rule =
+    .label = Umgaqo Wokukopa
+    .accesskey = U
+style-inspector-context-menu-copy-property-name =
+    .label = Kopa iGama lePropati
+    .accesskey = K
+style-inspector-context-menu-copy-property-value =
+    .label = Kopa iXabiso lePropati
+    .accesskey = K
+style-inspector-context-menu-copy-selector =
+    .label = Kopa iSikhethi
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Khetha konke
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
