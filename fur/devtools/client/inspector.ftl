@@ -18,3 +18,15 @@ colorpicker-tooltip-color-name-title = Il plui dongje a: { $colorName }
 colorpicker-tooltip-hue-slider-title = Tonalitât
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Opacitât
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+markup-context-menu-open-in-style-editor =
+    .label = Vierç il file tal editôr di stîi
+    .accesskey = V
+markup-context-menu-open-in-debugger =
+    .label = Vierç il file tal strument pal debug
+    .accesskey = V
