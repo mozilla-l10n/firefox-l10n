@@ -124,6 +124,12 @@ markup-context-menu-paste =
 markup-context-menu-collapse-all =
     .label = Tolestu denak
     .accesskey = T
+markup-context-menu-open-in-style-editor =
+    .label = Ireki fitxategia estiloen editorean
+    .accesskey = r
+markup-context-menu-open-in-debugger =
+    .label = Ireki fitxategia araztailean
+    .accesskey = r
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = Barneko HTMLa
