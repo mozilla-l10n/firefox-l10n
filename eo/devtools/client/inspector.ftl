@@ -67,6 +67,46 @@ inspector-emulation-panel-reduced-motion-none = Sen imito
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopii
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopii lokon
+    .accesskey = K
+style-inspector-context-menu-copy-rule =
+    .label = Kopii regulon
+    .accesskey = K
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kopii URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kopii datuman URL de bildo
+    .accesskey = U
+style-inspector-context-menu-copy-declaration =
+    .label = Kopii deklaron
+    .accesskey = K
+style-inspector-context-menu-copy-property-name =
+    .label = Kopii nomon de atributo
+    .accesskey = K
+style-inspector-context-menu-copy-property-value =
+    .label = Kopii valoron de atributo
+    .accesskey = K
+style-inspector-context-menu-copy-selector =
+    .label = Kopii elektilon
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Elekti ĉion
+    .accesskey = E
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Aldoni novan regulon
+    .accesskey = r
+style-inspector-context-menu-toggle-original-sources =
+    .label = Montri originalajn fontojn
+    .accesskey = o
 
 ## Context menu of a node in the markup view of the Inspector
 
