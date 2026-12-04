@@ -174,3 +174,18 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Delwedd Data-URL
     .accesskey = D
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Copïo Gwerth Priodoledd “{ $value }”
+    .accesskey = G
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Golygu Priodoledd “{ $name }”
+    .accesskey = G
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Tynnu Priodoledd “{ $name }”
+    .accesskey = T
