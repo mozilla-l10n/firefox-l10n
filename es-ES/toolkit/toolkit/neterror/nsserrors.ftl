@@ -332,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = El servidor ha presentado un certi
 mozilla-pkix-error-empty-issuer-name = El servidor ha presentado un certificado con un nombre distinguido de emisor vacío.
 mozilla-pkix-error-additional-policy-constraint-failed = Una restricción de política adicional falló al validar este certificado.
 mozilla-pkix-error-self-signed-cert = No se confía en el certificado porque está autofirmado.
+mozilla-pkix-error-insufficient-certificate-transparency = El servidor no presentó suficiente información sobre la transparencia del certificado. Es posible que el certificado no se haya divulgado públicamente y que se haya emitido incorrectamente.
 mozilla-pkix-error-issuer-no-longer-trusted = La autoridad de certificación que emitió el certificado fue considerada no fiable antes de la emisión del certificado.
 xp-java-remove-principal-error = No se puede eliminar el principal
 xp-java-delete-privilege-error = No se puede eliminar el privilegio
