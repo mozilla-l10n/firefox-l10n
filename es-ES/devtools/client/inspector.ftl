@@ -23,6 +23,35 @@ inspector-element-specific-pseudo-classes-heading = Pseudo-clases específicas d
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Copiar
+    .accesskey = o
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Copiar dirección
+    .accesskey = C
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Copiar color
+    .accesskey = C
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Copiar URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Copiar URL-Data de la imagen
+    .accesskey = I
+style-inspector-context-menu-select-all =
+    .label = Seleccionar todo
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Añadir regla nueva
+    .accesskey = A
+style-inspector-context-menu-toggle-original-sources =
+    .label = Mostrar fuentes originales
+    .accesskey = M
 
 ## Context menu of a node in the markup view of the Inspector
 
