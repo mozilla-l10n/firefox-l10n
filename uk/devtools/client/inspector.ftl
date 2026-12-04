@@ -142,3 +142,26 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = URL даних зображення
     .accesskey = U
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Внутрішній HTML
+    .accesskey = н
+markup-context-menu-paste-outer-html =
+    .label = Зовнішній HTML
+    .accesskey = о
+markup-context-menu-paste-before =
+    .label = Перед
+    .accesskey = е
+markup-context-menu-paste-after =
+    .label = Після
+    .accesskey = л
+markup-context-menu-paste-as-first-child =
+    .label = Як першого нащадка
+    .accesskey = а
+markup-context-menu-paste-as-last-child =
+    .label = Як останнього нащадка
+    .accesskey = г
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Додати атрибут
+    .accesskey = б
