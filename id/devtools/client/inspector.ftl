@@ -129,6 +129,11 @@ markup-context-menu-copy-image-data-url =
     .label = Data Gambar-URL
     .accesskey = D
 # Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Menyalin Nilai Atribut “{ $value }”
+    .accesskey = N
+# Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
     .label = Edit Atribut { $name }
