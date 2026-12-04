@@ -82,6 +82,12 @@ markup-context-menu-collapse-all =
 markup-context-menu-open-link-in-new-tab =
     .label = Tijaq Ximonel pa K'ak'a' Ruwi'
     .accesskey = T
+markup-context-menu-open-in-style-editor =
+    .label = Tijaq yakb'äl pa ri kinuk'unel taq b'anikil
+    .accesskey = T
+markup-context-menu-open-in-debugger =
+    .label = Tijaq yakb'äl pa chojmirisanel
+    .accesskey = T
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
