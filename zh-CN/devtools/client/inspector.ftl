@@ -89,6 +89,10 @@ style-inspector-context-menu-copy-image-data-url =
 style-inspector-context-menu-select-all =
     .label = 全选
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = 添加新规则
+    .accesskey = R
 
 ## Context menu of a node in the markup view of the Inspector
 
