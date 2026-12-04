@@ -37,6 +37,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Modificar coma XML
     .accesskey = M
+markup-context-menu-create-new-node =
+    .label = Crear un nos novèl
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Duplicar lo nos
+    .accesskey = D
 markup-context-menu-delete-node =
     .label = Suprimir lo nos
     .accesskey = S
@@ -48,15 +54,39 @@ markup-context-menu-attributes =
 markup-context-menu-break-on =
     .label = Punt d’arrèst sus…
     .accesskey = P
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Mostrar l’element personalizat
+    .accesskey = M
 markup-context-menu-change-pseudo-class =
     .label = Cambiar de pseudo-classa
+    .accesskey = C
+markup-context-menu-screenshot-node =
+    .label = Captura d'ecran del nos
     .accesskey = C
 markup-context-menu-scroll-into-view =
     .label = Ajustar a la vista
     .accesskey = u
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Copiar
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Pegar
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = O reduire tot
+    .accesskey = O
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Dobrir lo ligam dins un onglet novèl
+    .accesskey = D
+markup-context-menu-open-in-style-editor =
+    .label = Dobrir lo fichièr dins l’editor d'estil
+    .accesskey = D
+markup-context-menu-open-in-debugger =
+    .label = Dobrir lo desbugador
     .accesskey = D
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
