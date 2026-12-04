@@ -74,9 +74,25 @@ style-inspector-context-menu-copy =
 style-inspector-context-menu-copy-location =
     .label = Konumu kopyala
     .accesskey = K
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Rengi kopyala
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL’yi kopyala
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Resim verisi URL’sini kopyala
+    .accesskey = R
 style-inspector-context-menu-select-all =
     .label = Tümünü seç
     .accesskey = ü
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Yeni kural ekle
+    .accesskey = u
 style-inspector-context-menu-toggle-original-sources =
     .label = Asıl kaynakları göster
     .accesskey = ö
