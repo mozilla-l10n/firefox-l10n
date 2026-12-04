@@ -67,6 +67,16 @@ inspector-emulation-panel-reduced-motion-none = Эмуляция жоқ
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Көшіріп алу
+    .accesskey = ш
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Орналасуын көшіріп алу
+    .accesskey = О
+style-inspector-context-menu-select-all =
+    .label = Барлығын таңдау
+    .accesskey = а
 
 ## Context menu of a node in the markup view of the Inspector
 
