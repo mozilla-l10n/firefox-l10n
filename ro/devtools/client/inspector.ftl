@@ -64,3 +64,45 @@ inspector-emulation-panel-reduced-motion-no-preference = Nicio preferință
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Fără emulare
     .aria-label = Dezactivează emularea redusă a mișcării
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+markup-context-menu-delete-node =
+    .label = Șterge nodul
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atribute
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Întrerupe la…
+    .accesskey = Î
+markup-context-menu-change-pseudo-class =
+    .label = Schimbă pseudoclasa
+    .accesskey = S
+markup-context-menu-scroll-into-view =
+    .label = Derulează înspre vizualizare
+    .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Deschide linkul într-o filă nouă
+    .accesskey = D
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Selectează elementul #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Copiază adresa linkului
+    .accesskey = C
+markup-context-menu-copy-css-path =
+    .label = Cale CSS
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
