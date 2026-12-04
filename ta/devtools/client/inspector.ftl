@@ -9,6 +9,28 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = நகலெடு
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = இடத்தை நகலெடு
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = விதியை நகலெடு
+    .accesskey = e
+style-inspector-context-menu-copy-property-name =
+    .label = பண்பின் பெயரை நகலெடு
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = பண்பின் மதிப்பை நகலெடு
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = தேர்வியை நகலெடு
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = அனைத்தையும் தேர்ந்தெடு
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
