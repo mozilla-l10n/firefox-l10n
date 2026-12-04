@@ -74,3 +74,13 @@ markup-context-menu-copy-css-path =
 markup-context-menu-copy-xpath =
     .label = XPath
     .accesskey = X
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = ഉള്ളിലെ HTML
+    .accesskey = I
+markup-context-menu-paste-before =
+    .label = മുന്‍പ്
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = ശേഷം
+    .accesskey = A
