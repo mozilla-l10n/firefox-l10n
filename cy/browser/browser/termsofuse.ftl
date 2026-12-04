@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Diweddariad</strong> Rydym wedi cyflwyno { -
 existing-user-privacy-notice-update-message = Rydym wedi diweddaru ein <a data-l10n-name="privacy-notice-link">Hysbysiad Preifatrwydd</a> i adlewyrchu'r nodweddion diweddaraf yn { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Dysgu rhagor
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Dysgu rhagor
+    .accesskey = D
 # Text for primary button
 existing-user-tou-accept = Derbyn
 
