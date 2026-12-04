@@ -82,6 +82,12 @@ markup-context-menu-collapse-all =
 markup-context-menu-open-link-in-new-tab =
     .label = Buka Tautan di Tab Baru
     .accesskey = B
+markup-context-menu-open-in-style-editor =
+    .label = Buka Berkas dalam Editor Gaya
+    .accesskey = B
+markup-context-menu-open-in-debugger =
+    .label = Buka Berkas di Debugger
+    .accesskey = B
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
