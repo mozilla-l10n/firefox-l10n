@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Жаңарту</strong> Біз { -brand-shor
 existing-user-privacy-notice-update-message = Біз { -brand-short-name } бағдарламасының соңғы мүмкіндіктерін көрсету үшін <a data-l10n-name="privacy-notice-link">Жекелік ескертуін</a> жаңарттық.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Көбірек білу
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Көбірек білу
+    .accesskey = К
 # Text for primary button
 existing-user-tou-accept = Қабылдау
 
