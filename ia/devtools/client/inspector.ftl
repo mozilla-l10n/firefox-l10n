@@ -212,3 +212,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = Remover le attributo “{ $name }”
     .accesskey = R
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Modification de subarbore
+markup-context-menu-break-on-attribute-modification =
+    .label = Modification de attributos
+markup-context-menu-break-on-node-removal =
+    .label = Remotion de nodos
