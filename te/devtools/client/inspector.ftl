@@ -91,6 +91,11 @@ markup-context-menu-copy-image-data-url =
     .label = చిత్రం యొక్క డేటా-URL
     .accesskey = g
 # Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = “{ $value }” లక్షణం విలువ నకలుచేయి
+    .accesskey = V
+# Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
     .label = లక్షణమును { $name } సవరించు
