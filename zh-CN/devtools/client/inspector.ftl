@@ -64,3 +64,22 @@ inspector-emulation-panel-reduced-motion-no-preference = 无偏好
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = 不模拟
     .aria-label = 禁用减弱动态效果模拟
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = 新建标签页打开链接
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = 选择元素 #{ $id }
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = 复制链接地址
+    .accesskey = y
