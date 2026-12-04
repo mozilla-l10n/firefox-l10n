@@ -143,6 +143,11 @@ markup-context-menu-add-attribute =
     .label = Magdagdag ng Attribute
     .accesskey = A
 # Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Kopyahin ang Attribute Value na “{ $value }”
+    .accesskey = V
+# Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
     .label = Baguhin ang Attribute na “{ $name }”
