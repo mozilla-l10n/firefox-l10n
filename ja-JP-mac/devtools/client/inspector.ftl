@@ -174,6 +174,34 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = 画像のデータ URI
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = innerHTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = outerHTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = 前
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = 後
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = 最初の子要素として
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = 最後の子要素として
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = 属性を追加
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = 属性値 “{ $value }” をコピー
+    .accesskey = V
 # Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
@@ -184,3 +212,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = 属性 “{ $name }” を削除
     .accesskey = R
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = サブツリーの変更
+markup-context-menu-break-on-attribute-modification =
+    .label = 属性の変更
+markup-context-menu-break-on-node-removal =
+    .label = ノードの削除
