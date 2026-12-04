@@ -55,6 +55,9 @@ inspector-emulation-panel-color-scheme-none = Brez emulacije
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-toggle-original-sources =
+    .label = Prikaži izvirne vire
+    .accesskey = I
 
 ## Context menu of a node in the markup view of the Inspector
 
