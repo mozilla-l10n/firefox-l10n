@@ -55,7 +55,7 @@ appmenuitem-more-tools =
     .label = Más herramientas
 # Menu combining the previous "Help" menu and report broken site
 appmenuitem-help-and-report =
-    .label = Ayuda e informe
+    .label = Ayuda e informar
 appmenuitem-help =
     .label = Ayuda
 appmenuitem-exit2 =
@@ -89,7 +89,7 @@ appmenuitem-fullscreen =
 appmenu-remote-tabs-sign-into-sync =
     .label = Ingresar a Sync…
 appmenu-remote-tabs-turn-on-sync =
-    .label = Habilitar Sync…
+    .label = Habilitar sincronización…
 # This is shown after the tabs list if we can display more tabs by clicking on the button
 appmenu-remote-tabs-showmore =
     .label = Mostrar más pestañas
