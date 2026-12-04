@@ -100,6 +100,15 @@ markup-context-menu-attributes =
 markup-context-menu-break-on =
     .label = Eten…
     .accesskey = E
+markup-context-menu-use-in-console =
+    .label = Erabili kontsolan
+    .accesskey = E
+markup-context-menu-show-dom-properties =
+    .label = Erakutsi DOM propietateak
+    .accesskey = E
+markup-context-menu-show-accessibility-properties =
+    .label = Erakutsi erabilgarritasun-propietateak
+    .accesskey = E
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = Erakutsi elementu pertsonalizatua
@@ -121,15 +130,31 @@ markup-context-menu-copy =
 markup-context-menu-paste =
     .label = Itsatsi
     .accesskey = t
+markup-context-menu-expand-all =
+    .label = Zabaldu denak
+    .accesskey = Z
 markup-context-menu-collapse-all =
     .label = Tolestu denak
     .accesskey = T
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Ireki lotura fitxa berrian
+    .accesskey = r
 markup-context-menu-open-in-style-editor =
     .label = Ireki fitxategia estiloen editorean
     .accesskey = r
 markup-context-menu-open-in-debugger =
     .label = Ireki fitxategia araztailean
     .accesskey = r
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Hautatu #{ $id } elementua
+    .accesskey = H
+markup-context-menu-copy-link-address =
+    .label = Kopiatu loturaren helbidea
+    .accesskey = K
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = Barneko HTMLa
@@ -146,3 +171,6 @@ markup-context-menu-copy-css-path =
 markup-context-menu-copy-xpath =
     .label = XPath
     .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = Irudiaren datu-URLa
+    .accesskey = r
