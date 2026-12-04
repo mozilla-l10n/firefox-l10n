@@ -100,6 +100,15 @@ markup-context-menu-attributes =
 markup-context-menu-break-on =
     .label = توقف در… (Break on)
     .accesskey = ت
+markup-context-menu-use-in-console =
+    .label = استفاده در کنسول
+    .accesskey = ا
+markup-context-menu-show-dom-properties =
+    .label = نمایش ویژگی‌های DOM
+    .accesskey = ن
+markup-context-menu-show-accessibility-properties =
+    .label = نمایش مشخصه‌های دسترسی‌پذیری
+    .accesskey = ن
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = نمایش عنصر سفارشی (Custom Element)
@@ -121,12 +130,21 @@ markup-context-menu-copy =
 markup-context-menu-paste =
     .label = چسباندن
     .accesskey = چ
+markup-context-menu-expand-all =
+    .label = گسترش همه
+    .accesskey = گ
 markup-context-menu-collapse-all =
     .label = جمع کردن همه
     .accesskey = ج
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = باز کردن پیوند در زبانهٔ جدید
+    .accesskey = ب
+markup-context-menu-open-in-style-editor =
+    .label = باز کردن فایل در ویرایشگر سبک
+    .accesskey = ب
+markup-context-menu-open-in-debugger =
+    .label = باز کردن فایل در اشکال‌زدا
     .accesskey = ب
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
@@ -153,3 +171,6 @@ markup-context-menu-copy-css-path =
 markup-context-menu-copy-xpath =
     .label = XPath
     .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = نشانی داده‌ای تصویر (Image Data-URL)
+    .accesskey = ن
