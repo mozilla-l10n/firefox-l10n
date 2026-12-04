@@ -35,6 +35,10 @@ inspector-emulation-panel-color-scheme-dark = Темна
 
 ## Context menu of the Rules and Computed views
 
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Копіювати URL-дані зображення
+    .accesskey = К
 style-inspector-context-menu-toggle-original-sources =
     .label = Показати оригінальні джерела
     .accesskey = о
