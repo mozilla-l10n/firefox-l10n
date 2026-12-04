@@ -49,6 +49,12 @@ markup-context-menu-scroll-into-view =
 markup-context-menu-open-link-in-new-tab =
     .label = Buksan ang Link sa Bagong Tab
     .accesskey = k
+markup-context-menu-open-in-style-editor =
+    .label = Buksan ang File sa Style-Editor
+    .accesskey = F
+markup-context-menu-open-in-debugger =
+    .label = Buksan ang File sa Debugger
+    .accesskey = F
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
