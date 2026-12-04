@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Оновлення</strong> Ми запро�
 existing-user-privacy-notice-update-message = Ми оновили наше <a data-l10n-name="privacy-notice-link">Положення про приватність</a>, щоб охопити нові функції у { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Докладніше
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Докладніше
+    .accesskey = Д
 # Text for primary button
 existing-user-tou-accept = Прийняти
 
