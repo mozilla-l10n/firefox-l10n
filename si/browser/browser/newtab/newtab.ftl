@@ -112,6 +112,13 @@ newtab-privacy-message-info-1-cta = රැකවරණ දකින්න
 newtab-privacy-message-info-2-cta = රැකවරණ දකින්න
 newtab-privacy-message-info-3-cta = රැකවරණ දකින්න
 newtab-privacy-message-info-4-cta = රැකවරණ දකින්න
+newtab-privacy-message-info-5-cta = රැකවරණ දකින්න
+newtab-privacy-message-info-6-cta = තව දැනගන්න
+newtab-privacy-message-info-7-cta = රැකවරණ දකින්න
+newtab-privacy-message-info-8-cta = තව දැනගන්න
+newtab-privacy-message-info-9-cta = පෙරනිමි කරන්න
+newtab-privacy-message-info-10-cta = මුරපද වෙත යන්න
+newtab-privacy-message-info-11-cta = තව දැනගන්න
 newtab-privacy-message-info-12-cta = රැකවරණ දකින්න
 newtab-privacy-message-info-13-cta = රැකවරණ දකින්න
 
@@ -165,8 +172,36 @@ newtab-stocks-watchlist-empty-search =
 # Context menu item that opens the stock search (by company name or ticker symbol).
 newtab-stocks-menu-search-stocks = නමකින් හෝ සංකේතයකින් සොයන්න
 
+## Finance widget ticker search
+
+# Placeholder and screen-reader label for the ticker search input.
+newtab-stocks-search-input =
+    .aria-label = නමකින් හෝ සංකේතයකින් සොයන්න
+    .placeholder = නමකින් හෝ සංකේතයකින් සොයන්න
+# "Search results" is the accessible label for the list of tickers matching the
+# search. It means "results of the search", not "search within the results".
+newtab-stocks-search-results =
+    .aria-label = සෙවුම් ප්‍රතිඵල
+# "Back" is an icon-only button in the search panel header that returns to the
+# widget — the attributes are consumed as tooltip/screen-reader label only. The
+# button never renders visible text.
+newtab-stocks-search-back-button =
+    .aria-label = ආපසු
+    .title = ආපසු
+# Shown when a ticker search returns no matching symbols.
+# Variables:
+#   $query (String) - the text the user searched for.
+newtab-stocks-search-no-results = “{ $query }” සඳහා ප්‍රතිඵල නැත
+# Shown while a ticker search is running; also announced to screen readers.
+newtab-stocks-search-loading = පූරණය වෙමින්…
+
 ## Strings for the Picture of the Day widget
 
+# Attribution line shown under the title once a picture loads: an author
+# credit, a link to the picture's source page, and a link to its license.
+# "©" is the copyright symbol.
+# $author (string) - the name of the image's author.
+newtab-picture-attribution-author = © { $author }
 # Button that sets the picture shown in the widget, which may be today’s or the
 # previous day’s, as the New Tab background wallpaper. The button collapses to an
 # icon when not hovered/focused, so .title is its tooltip.
@@ -195,11 +230,58 @@ newtab-recent-searches-menu-learn-more = තව දැනගන්න
 newtab-recent-searches-tab-recent = මෑත සෙවුම්
 # Tab listing what is trending with the user's search engine.
 newtab-recent-searches-tab-trending = නැඟී එන
+# Relative time shown for a search made less than a minute ago.
+newtab-recent-searches-just-now = මේ දැන්
+# Screen reader label for the button that forgets one listed search.
+# Variables:
+#   $search (string) - The search the row shows, e.g. "puffin colonies".
+newtab-recent-searches-row-remove =
+    .aria-label = මෑත සෙවුම් වලින් “{ $search }” ඉවත් කරන්න
+
+## Recent searches widget — empty states
+
+# Shown in place of the list when there are no trending search results.
+newtab-recent-searches-empty-trending = නැඟී එන සෙවුම් දැනට නොතිබේ.
 
 ## Strings for the Travel widget
 
 # Context menu item linking to more information about the widget.
 newtab-travel-menu-learn-more = තව දැනගන්න
+
+## Strings for the Solitaire widget. Solitaire is a widget on New Tab where you
+## can play solitaire, a card game for one player, also known as patience.
+## Game displays within an iframe with name “Yahoo Solitaire”
+
+# Context menu item linking to more information about the widget.
+newtab-solitaire-menu-learn-more = තව දැනගන්න
+
+## Strings for the Wrexham AFC widget. Wrexham AFC is a football club from
+## Wrexham, Wales. For now, the widget is only expected to be shown in Welsh
+## and British English. “Wrexham AFC” is the club’s name. Use the name the
+## club is known by in your language, if it has one: in Welsh, “CPD Wrecsam”.
+
+# The widget's name. .title is its heading and accessible name, .label its
+# Customize panel toggle, and .menu-label the screen reader label of the
+# button that opens its menu.
+newtab-custom-widget-wrexhamafc =
+    .label = Wrexham AFC
+    .menu-label = Wrexham AFC වට්ටෝරුව අරින්න
+    .title = Wrexham AFC
+
+## Options in the View submenu, each switching the widget to a different view.
+## These are football terms: “Matches” shows the club’s latest or next match,
+## with its score once it has started; “Table” shows the league table, the
+## standings of the teams in the club’s league; and “Fixtures” lists the club’s
+## upcoming scheduled matches.
+
+newtab-widget-wrexhamafc-view-table = වගුව
+# Menu item opening the New Tab customize panel, where wallpapers are chosen.
+newtab-widget-wrexhamafc-menu-wallpapers = බිතුපත්
+
+## Strings for the navigable panels that new tab content area can be
+## split into.
+
+newtab-spaces-tab-activity = ක්‍රියාකාරකම
 
 ## Search box component.
 
@@ -246,6 +328,8 @@ newtab-topsites-image-url-label = අභිරුචි රූපයේ ඒ.ස.
 newtab-topsites-use-custom-image-link = අභිරුචි රූපයක් යොදා ගන්න
 newtab-topsites-use-image-link = අභිරුචි රූපයක් යොදා ගන්න...
 newtab-topsites-image-validation = රූපය පූරණයට අසමත් විය. අන් ඒ.ස.නි. බලන්න.
+newtab-topsites-clear-input =
+    .aria-label = පෙළ මකන්න
 
 ## Top Sites - General form dialog buttons. These are verbs/actions.
 
@@ -263,6 +347,28 @@ newtab-confirm-delete-history-p2 = මෙම ක්‍රියාමාර්�
 ## Top Sites - Sponsored label
 
 newtab-topsite-sponsored = අනුග්‍රහය ලද
+
+## Label used by screen readers for pinned top sites
+
+# Variables:
+#   $title (string) - The label or hostname of the site.
+topsite-label-pinned =
+    .aria-label = { $title } (අමුණා ඇත)
+    .title = { $title }
+
+## Top Sites - Web notifications hover card
+
+# Variables:
+#   $site (string) - The label or hostname of the site the notifications are from.
+newtab-topsites-hover-card-header = { $site } වෙතින් දැනුම්දීම්
+# Relative time shown for a notification posted less than a minute ago.
+newtab-topsites-hover-card-just-now = මේ දැන්
+newtab-topsites-hover-card-settings =
+    .aria-label = දැනුම්දීම් සැකසුම්
+    .title = දැනුම්දීම් සැකසුම්
+newtab-topsites-hover-card-dismiss =
+    .aria-label = ඉවතලන්න
+    .title = ඉවතලන්න
 
 ## Context Menu - Action Tooltips.
 
@@ -287,8 +393,14 @@ newtab-menu-pin = අමුණන්න
 newtab-menu-unpin = ගළවන්න
 newtab-menu-delete-history = ඉතිහාසයෙන් මකන්න
 newtab-menu-show-privacy-info = අපගේ අනුග්‍රහකයින් හා ඔබගේ පෞද්ගලිකත්‍වය
+# Report is a verb (i.e. report issue with the content).
+newtab-menu-report = වාර්තා කරන්න
 # Context menu option to open a support page explaining the New Tab personalization features and privacy controls.
 newtab-menu-section-learn-more = තව දැනගන්න
+
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-report-this-ad = දැන්වීම වාර්තා කරන්න
 
 ##
 
@@ -333,6 +445,8 @@ newtab-label-sponsored-by = { $sponsor } මගින් අනුග්‍ර�
 #   $source (string) - The name of a company or their domain
 #   $timeToRead (number) - The estimated number of minutes to read this story
 newtab-label-source-read-time = { $source } · විනාඩි { $timeToRead }
+# This string is used under fixed size ads to indicate sponsored content
+newtab-label-sponsored-fixed = අනුග්‍රහය ලද
 
 ## Section Menu: These strings are displayed in the section context menu and are
 ## meant as a call to action for the given section.
@@ -355,6 +469,21 @@ newtab-discovery-empty-section-topstories-try-again-button = නැවත
 newtab-discovery-empty-section-topstories-loading = පූරණය වෙමින්…
 # Displays when a layout in a section took too long to fetch articles.
 newtab-discovery-empty-section-topstories-timed-out = අපොයි! මෙම කොටස මුළුමනින්ම පාහේ පූරණය වී ඇත, නමුත් හරියටම නොවේ.
+
+## Strings for the story cards carousel
+
+# Identifies the current carousel slide to screen reader users.
+# Variables:
+#   $index - the position of this slide
+#   $total - how many slides there are
+newtab-carousel-slide =
+    .aria-label = { $total } න් { $index }
+# Button that goes to the previous carousel slide.
+newtab-carousel-previous =
+    .aria-label = කලින්
+# Button that goes to the next carousel slide.
+newtab-carousel-next =
+    .aria-label = ඊළඟ
 
 ## Error Fallback Content.
 ## This message and suggested action link are shown in each section of UI that fails to render.
