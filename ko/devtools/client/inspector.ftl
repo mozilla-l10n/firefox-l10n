@@ -70,6 +70,19 @@ inspector-emulation-panel-reduced-motion-none = 에뮬레이션 없음
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = HTML로 편집
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = SVG로 편집
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = MathML로 편집
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = XML로 편집
+    .accesskey = E
 markup-context-menu-create-new-node =
     .label = 새 노드 만들기
     .accesskey = w
@@ -103,6 +116,9 @@ markup-context-menu-paste =
 markup-context-menu-expand-all =
     .label = 모두 펼치기
     .accesskey = x
+markup-context-menu-collapse-all =
+    .label = 모두 접기
+    .accesskey = l
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = 링크를 새 탭에서 열기
@@ -116,6 +132,16 @@ markup-context-menu-select-element =
 markup-context-menu-copy-link-address =
     .label = 링크 주소 복사
     .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = 내부 HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = 외부 HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS 선택자
+    .accesskey = S
 markup-context-menu-copy-image-data-url =
     .label = 이미지 Data-URL
     .accesskey = g
