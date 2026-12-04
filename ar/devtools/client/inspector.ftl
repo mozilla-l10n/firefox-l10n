@@ -46,6 +46,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = حرّر كـ‍ XML
     .accesskey = ح
+markup-context-menu-create-new-node =
+    .label = أضف عقدة جديدة
+    .accesskey = ض
+markup-context-menu-duplicate-node =
+    .label = كرّر العقدة
+    .accesskey = ك
 markup-context-menu-delete-node =
     .label = احذف العقدة
     .accesskey = ح
@@ -60,9 +66,29 @@ markup-context-menu-break-on =
 markup-context-menu-change-pseudo-class =
     .label = غيّر الصنف الزائف
     .accesskey = غ
+markup-context-menu-screenshot-node =
+    .label = خُذ لقطة للعقدة
+    .accesskey = خ
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = انسخ
+    .accesskey = ا
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = ألصق
+    .accesskey = أ
+markup-context-menu-collapse-all =
+    .label = اطوِ الكل
+    .accesskey = ا
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = افتح الرابط في لسان جديد
+    .accesskey = ا
+markup-context-menu-open-in-style-editor =
+    .label = افتح الملف في محرر الأنماط
+    .accesskey = ا
+markup-context-menu-open-in-debugger =
+    .label = افتح الملف في المنقّح
     .accesskey = ا
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
