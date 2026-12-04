@@ -28,9 +28,25 @@ style-inspector-context-menu-copy =
 style-inspector-context-menu-copy-location =
     .label = Kopijuoti adresą
     .accesskey = K
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kopijuoti spalvą
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kopijuoti URL adresą
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kopijuoti paveikslo Data-URI
+    .accesskey = P
 style-inspector-context-menu-select-all =
     .label = Pažymėti viską
     .accesskey = v
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Pridėti naują taisyklę
+    .accesskey = T
 style-inspector-context-menu-toggle-original-sources =
     .label = Rodyti pirminius šaltinius
     .accesskey = P
