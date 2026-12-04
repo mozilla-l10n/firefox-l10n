@@ -19,6 +19,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = விதியை நகலெடு
     .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = நிறத்தை நகலெடு
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL ஐ நகலெடு
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = படத்தரவின் இணைப்பை நகலெடு
+    .accesskey = I
 style-inspector-context-menu-copy-property-name =
     .label = பண்பின் பெயரை நகலெடு
     .accesskey = P
@@ -31,6 +43,13 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = அனைத்தையும் தேர்ந்தெடு
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = புதிய விதியைச் சேர்
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = அசல் மூலங்களைக் காட்டு
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
