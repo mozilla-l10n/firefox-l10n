@@ -93,6 +93,19 @@ markup-context-menu-attributes =
 markup-context-menu-scroll-into-view =
     .label = Tereho Jechaukápe
     .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Tendayke pyahu joajuhápe jeike
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Eiporavo mba’eporu #{ $id }
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = Kundaharape joajuha mbohasarã
+    .accesskey = y
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = Inner HTML
