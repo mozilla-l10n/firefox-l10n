@@ -332,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Server menggunakan sertifikat yang
 mozilla-pkix-error-empty-issuer-name = Server menggunakan sertifikat dengan nama penerbit dibedakan yang kosong.
 mozilla-pkix-error-additional-policy-constraint-failed = Batasan kebijakan tambahan gagal ketika memvalidasi sertifikat ini.
 mozilla-pkix-error-self-signed-cert = Sertifikat ini tidak dipercayai karena ditandatangani sendiri.
+mozilla-pkix-error-insufficient-certificate-transparency = Server menyajikan informasi transparansi sertifikat yang tidak memadai. Sertifikatnya mungkin belum diungkapkan kepada publik, dan mungkin telah salah diterbitkan.
 mozilla-pkix-error-issuer-no-longer-trusted = Otoritas sertifikat yang menerbitkan sertifikat tidak dipercaya sebelum sertifikat diterbitkan.
 xp-java-remove-principal-error = Tidak dapat membuang prinsipal
 xp-java-delete-privilege-error = Tidak dapat menghapus privilege
