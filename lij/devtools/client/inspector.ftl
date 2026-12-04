@@ -128,3 +128,13 @@ markup-context-menu-add-attribute =
 markup-context-menu-copy-attribute-value =
     .label = Còpia o valô de l'atributo “{ $value }”
     .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Cangia Atributo { $name }
+    .accesskey = C
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Scancella Atributo { $name }
+    .accesskey = S
