@@ -175,6 +175,11 @@ markup-context-menu-copy-image-data-url =
     .label = Δεδομένα-URL εικόνας
     .accesskey = Δ
 # Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Αντιγραφή τιμής ιδιότητας «{ $value }»
+    .accesskey = Τ
+# Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
     .label = Επεξεργασία ιδιότητας «{ $name }»
