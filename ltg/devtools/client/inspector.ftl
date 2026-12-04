@@ -29,6 +29,15 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Atributi
     .accesskey = A
+markup-context-menu-use-in-console =
+    .label = Izmantuot konsolej
+    .accesskey = z
+markup-context-menu-show-dom-properties =
+    .label = Ruodeit DOM īstatiejumus
+    .accesskey = R
+markup-context-menu-show-accessibility-properties =
+    .label = Rōdēt pīejameibys īstatejumus
+    .accesskey = R
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = Rōdēt dalāgōtū elementu
@@ -47,12 +56,21 @@ markup-context-menu-copy =
 markup-context-menu-paste =
     .label = Īleimeit
     .accesskey = Ī
+markup-context-menu-expand-all =
+    .label = Izvierst vysu
+    .accesskey = z
 markup-context-menu-collapse-all =
     .label = Sakļaut vysu
     .accesskey = S
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Attaiseit saiti jaunā cilnē
+    .accesskey = A
+markup-context-menu-open-in-style-editor =
+    .label = Attaiseit failu stila redaktorā
+    .accesskey = A
+markup-context-menu-open-in-debugger =
+    .label = Attaiseit failu atklaiduotajā
     .accesskey = A
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
@@ -79,3 +97,6 @@ markup-context-menu-copy-css-path =
 markup-context-menu-copy-xpath =
     .label = XPath
     .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = Attālā datu adress
+    .accesskey = A
