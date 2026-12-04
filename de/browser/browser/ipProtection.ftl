@@ -286,6 +286,11 @@ ipprotection-message-body-hide-location = Verbergen Sie Ihren Standort, wenn Sie
 ipprotection-connection-status-generic-error-title-1 = Verbindung mit VPN fehlgeschlagen
     .aria-label = Verbindung mit VPN fehlgeschlagen
 ipprotection-connection-status-try-again-button = Erneut versuchen
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = VPN deaktivieren
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Verbindung wird hergestellt…
+    .aria-label = Verbindung wird hergestellt…
 
 ## IP Protection bandwidth callouts
 
