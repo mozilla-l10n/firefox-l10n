@@ -56,6 +56,16 @@ inspector-emulation-panel-color-scheme-none = Không mô phỏng
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Sao chép
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Sao chép địa chỉ
+    .accesskey = t
+style-inspector-context-menu-select-all =
+    .label = Chọn tất cả
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
