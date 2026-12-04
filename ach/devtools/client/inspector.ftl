@@ -16,6 +16,9 @@
 markup-context-menu-edit-as-html =
     .label = Yub calo HTML
     .accesskey = Y
+markup-context-menu-create-new-node =
+    .label = Cwe kakube manyen
+    .accesskey = C
 markup-context-menu-delete-node =
     .label = Kwany kakube
     .accesskey = K
@@ -25,9 +28,20 @@ markup-context-menu-use-in-console =
 markup-context-menu-scroll-into-view =
     .label = Wii i neno
     .accesskey = W
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Lok
+    .accesskey = L
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Mwon
+    .accesskey = M
 markup-context-menu-expand-all =
     .label = Yar weng
     .accesskey = Y
+markup-context-menu-collapse-all =
+    .label = Kan weng
+    .accesskey = K
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Yab kakube i tab manyen
