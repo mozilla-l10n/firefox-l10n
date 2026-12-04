@@ -30,8 +30,9 @@ changes-context-menu-copy =
     .label = Afrita
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Afrita reglu
+    .accesskey = A
 changes-context-menu-select-all =
     .label = Velja allt
     .accesskey = A
