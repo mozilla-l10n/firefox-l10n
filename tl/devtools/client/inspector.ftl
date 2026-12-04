@@ -18,3 +18,59 @@ colorpicker-tooltip-color-name-title = Pinakamalapit sa: { $colorName }
 colorpicker-tooltip-hue-slider-title = Hue
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Opacity
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Baguhin bilang HTML
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = Burahin ang Node
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Mga attribute
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Mag-break sa…
+    .accesskey = B
+markup-context-menu-change-pseudo-class =
+    .label = Baguhin ang Pseudo-class
+    .accesskey = h
+markup-context-menu-scroll-into-view =
+    .label = Scroll Into View
+    .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Buksan ang Link sa Bagong Tab
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Select Element #{ $id }
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = Kopyahin ang Link Address
+    .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Inner HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = Panlabas na HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS Selector
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS Path
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
