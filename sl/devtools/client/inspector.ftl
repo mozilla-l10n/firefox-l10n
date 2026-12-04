@@ -58,6 +58,18 @@ inspector-emulation-panel-color-scheme-none = Brez emulacije
 
 ## Context menu of a node in the markup view of the Inspector
 
+markup-context-menu-use-in-console =
+    .label = Uporabi v konzoli
+    .accesskey = U
+markup-context-menu-show-dom-properties =
+    .label = Prikaži lastnosti DOM
+    .accesskey = P
+markup-context-menu-show-accessibility-properties =
+    .label = Prikaži lastnosti dostopnosti
+    .accesskey = P
+markup-context-menu-expand-all =
+    .label = Razširi vse
+    .accesskey = R
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Odpri povezavo v novem zavihku
@@ -71,3 +83,6 @@ markup-context-menu-select-element =
 markup-context-menu-copy-link-address =
     .label = Kopiraj naslov povezave
     .accesskey = K
+markup-context-menu-copy-image-data-url =
+    .label = Data-URL slike
+    .accesskey = D
