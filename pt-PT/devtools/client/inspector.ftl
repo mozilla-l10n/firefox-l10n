@@ -64,3 +64,61 @@ inspector-emulation-panel-reduced-motion-no-preference = Sem preferência
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Sem emulação
     .aria-label = Desativar emulação de movimento reduzido
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Editar como HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Editar como SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Editar como MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Editar como XML
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = Apagar nó
+    .accesskey = A
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributos
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = Deslocar para a vista
+    .accesskey = s
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Abrir ligação num novo separador
+    .accesskey = A
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Selecionar o elemento #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Copiar endereço da ligação
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML intrínseco
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = HTML extrínseco
+    .accesskey = o
+markup-context-menu-copy-css-selector =
+    .label = Seletor de CSS
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = Caminho CSS
+    .accesskey = C
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
