@@ -137,6 +137,12 @@ markup-context-menu-collapse-all =
 markup-context-menu-open-link-in-new-tab =
     .label = Abrir ligação num novo separador
     .accesskey = A
+markup-context-menu-open-in-style-editor =
+    .label = Abrir ficheiro no editor de estilos
+    .accesskey = A
+markup-context-menu-open-in-debugger =
+    .label = Abrir ficheiro no depurador
+    .accesskey = A
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
