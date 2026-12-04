@@ -212,3 +212,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = Tynnu Priodoledd “{ $name }”
     .accesskey = T
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Addasiad Is-goeden
+markup-context-menu-break-on-attribute-modification =
+    .label = Newid Priodoledd
+markup-context-menu-break-on-node-removal =
+    .label = Tynnu Nodau
