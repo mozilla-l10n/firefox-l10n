@@ -21,6 +21,50 @@ colorpicker-tooltip-alpha-slider-title = Opacidade
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Copiar
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Copiar localización
+    .accesskey = C
+style-inspector-context-menu-copy-rule =
+    .label = Copiar regra
+    .accesskey = C
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Copiar cor
+    .accesskey = C
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Copiar URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Copiar a data-URL da imaxe
+    .accesskey = i
+style-inspector-context-menu-copy-declaration =
+    .label = Declaración de copia
+    .accesskey = D
+style-inspector-context-menu-copy-property-name =
+    .label = Copiar o nome da propiedade
+    .accesskey = C
+style-inspector-context-menu-copy-property-value =
+    .label = Copiar o valor da propiedade
+    .accesskey = C
+style-inspector-context-menu-copy-selector =
+    .label = Copiar selector
+    .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Seleccionar todo
+    .accesskey = a
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Engadir nova regra
+    .accesskey = r
+style-inspector-context-menu-toggle-original-sources =
+    .label = Amosar as fontes orixinais
+    .accesskey = o
 
 ## Context menu of a node in the markup view of the Inspector
 
