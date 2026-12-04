@@ -42,6 +42,17 @@ about-networking-networkid-id = ජාලයේ හැඳු.
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = මෙම පිටුව <a data-l10n-name="about-logging-url">about:logging</a> වෙත ගෙන ගොස් ඇත.
 
+## Headers of the per-row table listing each token.
+
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = නොදන්නා
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-capacity-term = නිහිතය
+
 ## Link is intended as "network link"
 
 about-networking-networkid-status-known = සබැඳියේ තත්‍වය දනී

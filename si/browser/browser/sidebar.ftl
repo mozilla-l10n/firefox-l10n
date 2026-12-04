@@ -4,6 +4,19 @@
 
 menu-view-genai-chat =
     .label = AI කතා ක්‍රමලේඛය
+menu-view-contextual-password-manager =
+    .label = මුරපද
+
+## Labels for sidebar history panel
+
+# Variables:
+#   $date (string) - Date to be formatted based on locale
+sidebar-history-date-today =
+    .heading = අද - { DATETIME($date, dateStyle: "full") }
+sidebar-history-date-yesterday =
+    .heading = ඊයේ - { DATETIME($date, dateStyle: "full") }
+sidebar-history-date-this-month =
+    .heading = { DATETIME($date, dateStyle: "full") }
 
 ## Labels for sidebar customize panel
 
