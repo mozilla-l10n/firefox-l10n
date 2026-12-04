@@ -64,3 +64,28 @@ inspector-emulation-panel-reduced-motion-no-preference = Žádná preference
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Žádná emulace
     .aria-label = Zakázat emulaci omezeného pohybu
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Otevřít odkaz v novém panelu
+    .accesskey = O
+markup-context-menu-open-in-style-editor =
+    .label = Otevřít soubor v Editoru stylů
+    .accesskey = O
+markup-context-menu-open-in-debugger =
+    .label = Otevřít soubor v debuggeru
+    .accesskey = O
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Zvolit prvek #{ $id }
+    .accesskey = Z
+markup-context-menu-copy-link-address =
+    .label = Kopírovat adresu odkazu
+    .accesskey = K
