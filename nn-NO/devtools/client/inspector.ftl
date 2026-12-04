@@ -67,6 +67,13 @@ inspector-emulation-panel-reduced-motion-none = No emulation
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Copy
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Copy Location
+    .accesskey = C
 # Shown when a color value was clicked.
 style-inspector-context-menu-copy-color =
     .label = Copy Color
@@ -79,6 +86,13 @@ style-inspector-context-menu-copy-url =
 style-inspector-context-menu-copy-image-data-url =
     .label = Copy Image Data-URL
     .accesskey = U
+style-inspector-context-menu-select-all =
+    .label = Select All
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Add New Rule
+    .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
     .label = Show Original Sources
     .accesskey = O
