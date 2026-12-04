@@ -1,0 +1,63 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### These strings are used inside the Inspector
+### which is available from the Browser Tools sub-menu -> 'Inspect'.
+
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = HTML ಆಗಿ ಸಂಪಾದಿಸು
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = ನೋಡ್ ಅನ್ನು ಅಳಿಸು
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = ಗುಣವಿಶೇಷಗಳು
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = ನೋಟದ ಒಳಕ್ಕೆ ಸರಿ
+    .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = ಹೊಸ ಹಾಳೆಯಲ್ಲಿ ಕೊಂಡಿಯನ್ನು ತೆರೆ
+    .accesskey = k
+markup-context-menu-open-in-style-editor =
+    .label = ಕಡತವನ್ನು ಶೈಲಿ-ಸಂಪಾದಕದಲ್ಲಿ ತೆಗೆ
+    .accesskey = F
+markup-context-menu-open-in-debugger =
+    .label = ಕಡತವನ್ನು ಡೀಬಗ್ಗರ್‌ನಲ್ಲಿ ತೆರೆ
+    .accesskey = F
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = ಎಲಿಮೆಂಟ್ ಆಯ್ಕೆಮಾಡು #{ $id }
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = ಕೊಂಡಿಯ ವಿಳಾಸ ಕಾಪಿ ಮಾಡು
+    .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = ಒಳ HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = ‍ಹೊರ HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS ಆಯ್ಕೆಗಾರ
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS ಹಾದಿ
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = Xpath
+    .accesskey = X
