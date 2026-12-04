@@ -574,6 +574,23 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = 화면 가장자리를 따라 탭이 미니멀 사이드바 안에 작은 아이콘으로 표시된 브라우저 창
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = AI는 항상 당신의 선택입니다
+onboarding-refresh-ai-killswitch-use-label = { -brand-short-name } AI 기능 사용
+onboarding-refresh-ai-killswitch-use-body = 내장 번역, 탭 정리 도우미 등 다양한 기능을 만나보세요.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = 내장 번역, 탭 정리 도우미 등 다양한 기능을 만나보세요.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = 내장 번역, 탭 정리 도우미 등 다양한 기능을 만나보세요.
+onboarding-refresh-ai-killswitch-block-label = { -brand-short-name } AI 기능 차단
+onboarding-refresh-ai-killswitch-block-body = AI 기능 및 홍보 팝업을 숨깁니다.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = AI 기능 및 홍보 팝업을 숨깁니다.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = AI 기능 및 홍보 팝업을 숨깁니다.
+onboarding-refresh-ai-killswitch-block-notice = AI 제어는 Google 검색 결과 또는 방문한 사이트의 AI 기능에 영향을 미치지 않습니다.
+onboarding-refresh-ai-killswitch-block-notice-link = 상세 정보
+onboarding-refresh-primary-button-save-start = 저장하고 탐색 시작
 
 ## Smart window switcher callout
 

@@ -270,6 +270,9 @@ newtab-privacy-message-milestone-year-cta = 보호 기능 보기
 #   $count (number) - Trackers blocked all-time
 newtab-privacy-message-milestone-total = 추적기가 { $count }개 차단되었습니다. 내가 주도하는 개인 정보 보호를 향한 큰 진전입니다.
 newtab-privacy-message-milestone-total-cta = 보호 기능 보기
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = 추적기가 적을 수록 더 많은 사생활 보호가 가능합니다.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (오늘 100개 이상의 추적기가 차단되었습니다.) 더 적은 추적기가 더 많은 개인 정보 보호를 의미합니다.
 newtab-privacy-message-daily-cap-cta = 보호 기능 보기
@@ -1332,6 +1335,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = 결제나 구독이 필요함
 newtab-report-content-requires-payment-subscription-learn-more = 더 알아보기
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = 신고
 newtab-report-cancel = 취소
 newtab-report-submit = 보내기
 newtab-toast-thanks-for-reporting =
