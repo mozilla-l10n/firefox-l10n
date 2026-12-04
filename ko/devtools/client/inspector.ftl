@@ -74,6 +74,14 @@ style-inspector-context-menu-copy =
 style-inspector-context-menu-copy-location =
     .label = 위치 복사
     .accesskey = t
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = 색상 복사
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL 복사
+    .accesskey = U
 # Shown for an image URL. Copies the image as a Data-URL to the clipboard.
 style-inspector-context-menu-copy-image-data-url =
     .label = 이미지 Data-URL 복사
