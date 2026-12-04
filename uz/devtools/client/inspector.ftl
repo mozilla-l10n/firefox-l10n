@@ -9,6 +9,47 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Nusxa olish
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Manzildan nusxa olish
+    .accesskey = M
+style-inspector-context-menu-copy-rule =
+    .label = Qoidadan nusxa olish
+    .accesskey = Q
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Rangdan nusxa olish
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL'dan nusxa olish
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Rasm ma’lumot-URL’dan nusxa olish
+    .accesskey = I
+style-inspector-context-menu-copy-property-name =
+    .label = Xossa nomidan nusxa olish
+    .accesskey = X
+style-inspector-context-menu-copy-property-value =
+    .label = Xossa qiymatidan nusxa olish
+    .accesskey = X
+style-inspector-context-menu-copy-selector =
+    .label = Tanlagichdan nusxa olish
+    .accesskey = T
+style-inspector-context-menu-select-all =
+    .label = Barchasini belgilash
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Yangi qoida qo‘shish
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Asl manbalarni ko‘rsatish
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
