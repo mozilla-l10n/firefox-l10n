@@ -174,3 +174,48 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Data-URL Figure
     .accesskey = D
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML Brendazi
+    .accesskey = B
+markup-context-menu-paste-outer-html =
+    .label = HTML Jashtazi
+    .accesskey = J
+markup-context-menu-paste-before =
+    .label = Përpara
+    .accesskey = ë
+markup-context-menu-paste-after =
+    .label = Pas
+    .accesskey = s
+markup-context-menu-paste-as-first-child =
+    .label = Si Pjella e Parë
+    .accesskey = ë
+markup-context-menu-paste-as-last-child =
+    .label = Si Pjella e Fundit
+    .accesskey = F
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Shtoni Atribut
+    .accesskey = S
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Kopjo Vlerë Atributi “{ $value }”
+    .accesskey = K
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Përpunoni Atributin { $name }
+    .accesskey = P
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Hiqe Atributin { $name }
+    .accesskey = H
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Modifikim Nënpeme
+markup-context-menu-break-on-attribute-modification =
+    .label = Modifikim Atributi
+markup-context-menu-break-on-node-removal =
+    .label = Heqje Nyje
