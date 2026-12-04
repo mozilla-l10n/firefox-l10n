@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Sće njepłaćiwy certifikat dóstał. Prošu stajće so ze serwerowym administratorom abo e-mejlowym dopisowarjom do zwiska a zdźělće jemu slědowace informacije:
     
     Waš certifikat wobsahuje samsne serijowe čisło kaž druhi certifikat wudaty wot certifikatoweje awtority. Prošu wobstarajće sej nowy certifikat, kotryž jednozmyslne certifikatowe čisło wobsahuje.
+psmerr-mitm-detected = Waš zwisk bu přez TLS-proksy wotpopadnjeny. Wotinstalujće jón, jeli móžno, abo konfigurujće swój grat, zo by jeho korjenjowemu certifikatej dowěrił.
 ssl-error-export-only-server = Wěsta komunikacija móžna njeje. Napřećiwne městno njepodpěruje wysoke zaklučowanje.
 ssl-error-us-only-server = Wěsta komunikacija móžna njeje. Napřećiwne městno wužaduje sej wysoke zaklučowanje, kotrež so njepodpěruje.
 ssl-error-no-cypher-overlap = Wěsta komunikacija z napřećiwmnym městnom móžna njeje: žane přihódne zaklučowanske algoritmusy.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Serwer je certifikat prezentował,
 mozilla-pkix-error-empty-issuer-name = Serwer je certifikat bjez rozeznawajomneho mjena (jendź.: distinguished name) wudawarja prezentował.
 mozilla-pkix-error-additional-policy-constraint-failed = Přidatne wobmjezowanje prawidła njemóžeše tutón certifikat přepruwować.
 mozilla-pkix-error-self-signed-cert = Certifikat njeje dowěry hódny, dokelž je so sam podpisał.
+mozilla-pkix-error-insufficient-certificate-transparency = Serwer njedosahace informacije wo transparency certifikata skići. Jeho certifikat snano njeje wozjewił a je so snano znjewužiwał.
 mozilla-pkix-error-issuer-no-longer-trusted = Certifikowanskemu městnu, kotrež je certifikat wudało, su njedowěrili, prjedy hač certifikat je so wudał.
 xp-java-remove-principal-error = Principal njeda so wotstronić
 xp-java-delete-privilege-error = Priwileg njeda so zhašeć
