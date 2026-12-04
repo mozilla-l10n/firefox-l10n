@@ -174,3 +174,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = URL mba’ekuaarã ra’ãnga
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML hyepypegua
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = HTML okaygua
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = Kóva mboyve
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = Rire
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = Mitã tenondegua
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = Mitã pahaguéramo
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Tekome’ẽ mbojuaju
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Emonguatia tekome’ẽ ha tepykue “{ $value }”
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Tekome’ẽ mbosako’i “{ $name }”
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Tekome’ẽ mboguete “{ $name }”
+    .accesskey = R
