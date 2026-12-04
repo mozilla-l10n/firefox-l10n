@@ -399,11 +399,18 @@ smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } vel
 smartwindow-onboarding-model-mistral-description = Bra om du chattar og surfar på fleire språk
 smartwindow-onboarding-model-gemini-description = Raske svar når du har det travelt.
 smartwindow-onboarding-memories-label = Vel korleis { -smart-window-brand-name } lærer om deg
+smartwindow-onboarding-memories-description = { -smart-window-brand-name } kan lære frå chattar, surfing eller begge delar for å skape minne. Han brukar dei til å tilpasse opplevinga di over tid.
 smartwindow-onboarding-memories-both = Chattar og surfing
 smartwindow-onboarding-memories-browsing = Berre surfing
 smartwindow-onboarding-memories-chats = Berre chattar
 smartwindow-onboarding-memories-none = Ikkje lær av aktivitet
+smartwindow-onboarding-memories-both-description = Chattar i { -smart-window-brand-name }, surfing på tvers av { -brand-short-name }
+smartwindow-onboarding-memories-browsing-description = Surfing på tvers av { -brand-short-name }
 smartwindow-onboarding-memories-chats-description = Chattar i { -smart-window-brand-name }
+smartwindow-onboarding-memories-none-description = Du vil sjå færre skreddarsydde forslag, og det kan hende du må gjenta detaljar på tvers av chattar.
+smartwindow-onboarding-default-window =
+    .description = Bruk det når { -brand-short-name } startar, startar på nytt eller opnar lenker frå andre appar.
+    .label = Start i { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Lagre og hald fram
 
@@ -416,6 +423,8 @@ smartwindow-onboarding-save =
 ai-smart-form-fill-autocomplete-label = Fyll ut frå kjelder
 ai-smart-form-fill-autocomplete-loading = Lastar
 ai-smart-form-fill-autocomplete-sources-label = Fyll ut frå kjelder
+ai-smart-form-fill-autocomplete-choose-tabs = Opne eller vel sider relatert til dette skjemaet for å få forslag til autofyll
+ai-smart-form-fill-autocomplete-open-tabs = Opne sider relatert til dette skjemaet for å få forslag til autofyll
 ai-smart-form-fill-close-review-button =
     .label = Lat att
 # Variables:
@@ -431,12 +440,24 @@ ai-smart-form-fill-edit-sources-button = Rediger kjelder
 ai-smart-form-fill-edit-sources-title = Rediger kjelder
 ai-smart-form-fill-suggested-tabs-heading = Føreslåtte faner
 ai-smart-form-fill-other-tabs-heading = Andre faner
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Aktiver/deaktiver faneval for «{ $tabTitle }»
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Avbryt
 ai-smart-form-fill-accept-tab-select-button =
     .label = Ferdig
 ai-smart-form-fill-fill-form-button =
     .label = Fyll ut skjema
+ai-smart-form-fill-review-heading = Vurder forslag
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Vi fann forslag for { $count } felt. Rediger eller slett det som ikkje er rett.
+       *[other] Vi fann forslag for { $count } felt. Rediger eller slett det som ikkje er rett.
+    }
 # Used when a field of the form being filled in doesn’t have a name to use as
 # its label.
 ai-smart-form-fill-field-fallback-label =

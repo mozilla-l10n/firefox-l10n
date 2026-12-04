@@ -9,8 +9,8 @@
 # Displayed in the panel when there are no animations to display (e.g. when the
 # selected node is not an element, or is not animated).
 animation-inspector-no-animation =
-    Šim elementam nav atrasta neviena animācija.
-    Izvēlieties citu elementu lapā.
+    Pašreizējam elementam nav atrasta neviena animācija.
+    Jāizvēlas cits lapas elements.
 
 ## Lines of the tooltip displayed when hovering over an animation in the
 ## timeline. Durations are formatted with animation-inspector-time-seconds
@@ -21,10 +21,10 @@ animation-inspector-no-animation =
 animation-inspector-tooltip-duration = Ilgums: { $duration }
 # Variables:
 #   $delay (String) - The delay of the animation.
-animation-inspector-tooltip-delay = Aizture: { $delay }
+animation-inspector-tooltip-delay = Aizkave: { $delay }
 # Variables:
 #   $endDelay (String) - The end delay of the animation.
-animation-inspector-tooltip-end-delay = Beigu noildze: { $endDelay }
+animation-inspector-tooltip-end-delay = Beigu aizkave: { $endDelay }
 # Variables:
 #   $rate (Number) - The playback rate of the animation (e.g. 2).
 animation-inspector-tooltip-playback-rate = Atskaņošanas ātrums: { $rate }
@@ -55,23 +55,23 @@ animation-inspector-tooltip-direction = Virziens: { $direction }
 #   $iterationStart (Number) - The original iteration start value (e.g. 0.5).
 #   $time (String) - The time of the iteration start, formatted with
 #   animation-inspector-time-seconds (e.g. 0.5s), or animation-inspector-infinity.
-animation-inspector-tooltip-iteration-start = Iterācijas sākums: { $iterationStart } ({ $time })
+animation-inspector-tooltip-iteration-start = Atkārtojuma sākums: { $iterationStart } ({ $time })
 
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
 
-animation-inspector-running-on-compositor = Šī animācija darbojas apstrādes pavedienā
-animation-inspector-all-properties-on-compositor = Visi animāciju parametri ir optimizēti
-animation-inspector-some-properties-on-compositor = Daži animāciju parametri ir optimizēti
+animation-inspector-running-on-compositor = Šī animācija darbojas sastādītāja pavedienā
+animation-inspector-all-properties-on-compositor = Visas animāciju īpašības ir optimizētas
+animation-inspector-some-properties-on-compositor = Dažas animāciju īpašības ir optimizētas
 
 ## Names of animations, displayed in the timeline and in the header of the
 ## animation details.
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
-animation-inspector-css-animation-name = { $name } - CSS animācija
-animation-inspector-css-transition-name = { $name } - CSS pārejas efekts
-animation-inspector-script-animation-name = { $name } - Skripta animācija
+animation-inspector-css-animation-name = { $name } — CSS animācija
+animation-inspector-css-transition-name = { $name } — CSS pāreja
+animation-inspector-script-animation-name = { $name } — Skripta animācija
 animation-inspector-script-animation-unnamed = Skripta animācija
 
 ##
@@ -106,6 +106,6 @@ animation-inspector-percentage = { $percentage }%
 
 ## Tooltips for the buttons in the timeline toolbar.
 
-animation-inspector-resume-button-title = Palaist animācijas
-animation-inspector-pause-button-title = Apturēt aminācijas
+animation-inspector-resume-button-title = Atsākt animācijas
+animation-inspector-pause-button-title = Pārtraukt animācijas
 animation-inspector-rewind-button-title = Attīt animācijas
