@@ -35,6 +35,9 @@ inspector-emulation-panel-color-scheme-dark = Темна
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-toggle-original-sources =
+    .label = Показати оригінальні джерела
+    .accesskey = о
 
 ## Context menu of a node in the markup view of the Inspector
 
