@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = Mae estyniad <strong>{ $name }</strong>, yn rheoli sut mae { -brand-short-name } yn cysylltu â'r rhyngrwyd.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> sy'n rheoli eich DNS dros osodiadau HTTPS.
 
 ## Preferences UI Search Results
 
@@ -303,6 +306,39 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Cadw wedi ei alluogi
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Dileu cynhwysydd { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] Bydd { -brand-short-name } yn cau'r tab sydd ar agor yn y cynhwysydd hwn ac yn clirio ei gwcis a data'r wefan. Byddwch yn cael eich allgofnodi o wefannau roeddech yn eu defnyddio yno.
+        [zero] Bydd { -brand-short-name } yn cau'r  { $tabCount } tabiau sydd ar agor yn y cynhwysydd hwn ac yn clirio ei gwcis a data gwefan. Byddwch yn cael eich allgofnodi o wefannau roeddech yn eu defnyddio yno.
+        [two] Bydd { -brand-short-name } yn cau'r  { $tabCount } tab sydd ar agor yn y cynhwysydd hwn ac yn clirio ei gwcis a data gwefan. Byddwch yn cael eich allgofnodi o wefannau roeddech yn eu defnyddio yno.
+        [few] Bydd { -brand-short-name } yn cau'r  { $tabCount } tab sydd ar agor yn y cynhwysydd hwn ac yn clirio ei gwcis a data gwefan. Byddwch yn cael eich allgofnodi o wefannau roeddech yn eu defnyddio yno.
+        [many] Bydd { -brand-short-name } yn cau'r  { $tabCount } tab sydd ar agor yn y cynhwysydd hwn ac yn clirio ei gwcis a data gwefan. Byddwch yn cael eich allgofnodi o wefannau roeddech yn eu defnyddio yno.
+       *[other] Bydd { -brand-short-name } yn cau'r  { $tabCount } tab sydd ar agor yn y cynhwysydd hwn ac yn clirio ei gwcis a data gwefan. Byddwch yn cael eich allgofnodi o wefannau roeddech yn eu defnyddio yno.
+    }
+containers-delete-alert-msg = Bydd { -brand-short-name } yn clirio cwcis a data gwefan y cynhwysydd hwn. Byddwch yn cael eich allgofnodi o wefannau roeddech yn eu defnyddio yno.
+containers-delete-alert-ok-button = Dileu
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Bydd hanes pori o'r cynhwysydd hwn yn cael ei gadw y tu allan i gynwysyddion oni bai eich bod yn dewis ei ddileu.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Hefyd dileu hanes pori o'r cynhwysydd hwn ({ $pageCount } tudalen)
+        [zero] Hefyd dileu hanes pori o'r cynhwysydd hwn ({ $pageCount } tudalennau)
+        [two] Hefyd dileu hanes pori o'r cynhwysydd hwn ({ $pageCount } tudalen)
+        [few] Hefyd dileu hanes pori o'r cynhwysydd hwn ({ $pageCount } tudalen)
+        [many] Hefyd dileu hanes pori o'r cynhwysydd hwn ({ $pageCount } tudalen)
+       *[other] Hefyd dileu hanes pori o'r cynhwysydd hwn ({ $pageCount } tudalen)
+    }
 containers-remove-alert-title = Tynnu'r Cynhwysydd Hwn?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
