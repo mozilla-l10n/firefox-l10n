@@ -16,6 +16,12 @@
 markup-context-menu-edit-as-html =
     .label = HTML হিসাবে সম্পাদনা করুন
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = নতুন নোড তৈরি করুন
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = অনুরূপ নোড
+    .accesskey = N
 markup-context-menu-delete-node =
     .label = নোড মুছে ফেলুন
     .accesskey = D
@@ -29,9 +35,23 @@ markup-context-menu-use-in-console =
 markup-context-menu-show-dom-properties =
     .label = DOM-এর বৈশিষ্ট্য দেখুন
     .accesskey = O
+markup-context-menu-screenshot-node =
+    .label = স্ক্রিনশট নোড
+    .accesskey = r
 markup-context-menu-scroll-into-view =
     .label = দেখতে হলে স্ক্রল করুন
     .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = কপি
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = পেস্ট
+    .accesskey = P
+markup-context-menu-expand-all =
+    .label = সকল সম্প্রসারণ
+    .accesskey = x
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = নতুন ট্যাবের মধ্যে লিঙ্ক খুলুন
