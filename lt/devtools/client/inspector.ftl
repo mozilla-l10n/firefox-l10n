@@ -128,3 +128,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Paveikslo Data-URL
     .accesskey = P
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Vidinis HTML
+    .accesskey = V
+markup-context-menu-paste-outer-html =
+    .label = Išorinis HTML
+    .accesskey = I
+markup-context-menu-paste-before =
+    .label = Prieš
+    .accesskey = P
+markup-context-menu-paste-after =
+    .label = Po
+    .accesskey = P
+markup-context-menu-paste-as-first-child =
+    .label = Kaip pirmą poelementį
+    .accesskey = m
+markup-context-menu-paste-as-last-child =
+    .label = Kaip paskutinį poelementį
+    .accesskey = k
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Pridėti atributą
+    .accesskey = d
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Kopijuoti atributo reikšmę „{ $value }“
+    .accesskey = r
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Keisti atributą „{ $name }“
+    .accesskey = K
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Šalinti atributą „{ $name }“
+    .accesskey = Š
