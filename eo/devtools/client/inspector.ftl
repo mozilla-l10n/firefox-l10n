@@ -64,3 +64,48 @@ inspector-emulation-panel-reduced-motion-no-preference = Sen prefero
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Sen imito
     .aria-label = Malŝalti imiton de reduktita movo
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Redakti kiel HTML
+    .accesskey = R
+markup-context-menu-edit-as-svg =
+    .label = Redakti kiel SVG
+    .accesskey = R
+markup-context-menu-edit-as-mathml =
+    .label = Redakti kiel MathML
+    .accesskey = R
+markup-context-menu-edit-as-xml =
+    .label = Redakti kiel XML
+    .accesskey = R
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Malfermi ligilon en nova langeto
+    .accesskey = M
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Elekti elementon #{ $id }
+    .accesskey = E
+markup-context-menu-copy-link-address =
+    .label = Kopii adreson de ligilo
+    .accesskey = K
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Ena HTML
+    .accesskey = E
+markup-context-menu-copy-outer-html =
+    .label = Ekstera HTML
+    .accesskey = k
+markup-context-menu-copy-css-selector =
+    .label = Elektilo CSS
+    .accesskey = E
+markup-context-menu-copy-css-path =
+    .label = Vojo de CSS
+    .accesskey = V
