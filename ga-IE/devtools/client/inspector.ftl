@@ -9,6 +9,44 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Cóipeáil
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Cóipeáil an Suíomh
+    .accesskey = C
+style-inspector-context-menu-copy-rule =
+    .label = Cóipeáil an Riail
+    .accesskey = C
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Cóipeáil Dath
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Cóipeáil an URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Cóipeáil URL ina bhfuil sonraí na híomhá
+    .accesskey = I
+style-inspector-context-menu-copy-property-name =
+    .label = Cóipeáil Ainm an Airí
+    .accesskey = C
+style-inspector-context-menu-copy-property-value =
+    .label = Cóipeáil Luach an Airí
+    .accesskey = C
+style-inspector-context-menu-copy-selector =
+    .label = Cóipeáil an Roghnóir
+    .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Roghnaigh Uile
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Cuir Riail Nua Leis
+    .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
     .label = Taispeáin na Bunfhoinsí
     .accesskey = O
