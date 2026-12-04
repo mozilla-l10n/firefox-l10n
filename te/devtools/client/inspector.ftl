@@ -9,6 +9,28 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = కాపీ చేయి
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = స్థానమును కాపీ చేయి
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = నిబంధన కాపీచేయాలి
+    .accesskey = e
+style-inspector-context-menu-copy-property-name =
+    .label = ప్రాపర్టి పేరు కాపీ చేయండి
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = ప్రాపర్ విలువ కాపీ చేయండి
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = సెలక్టార్ ను కాపీ చేయండీ
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = అన్నీ ఎంచుకో
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
