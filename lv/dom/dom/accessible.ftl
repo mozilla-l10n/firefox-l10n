@@ -57,33 +57,33 @@ a11y-role-tab = cilne
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = term
 # The role description for a definition in a definition list (HTML dd element).
-a11y-role-definition = definition
+a11y-role-definition = definīcija
 # The role description for a search text field (HTML input type="search").
 a11y-role-search-text-field = meklēšanas teksta lauks
 # Exposed as the title (AXTitle) of date pickers, not as a role description.
 a11y-role-date-field = datuma lauks
-a11y-role-alert = alert
-a11y-role-alert-dialog = alert dialog
-a11y-role-dialog = dialogs
-a11y-role-article = article
-a11y-role-document = document
+a11y-role-alert = brīdinājums
+a11y-role-alert-dialog = brīdinājuma dialoglogs
+a11y-role-dialog = dialoglogs
+a11y-role-article = raksts
+a11y-role-document = dokuments
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
-a11y-role-figure = figure
+a11y-role-figure = uzskatāms materiāls
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
-a11y-role-heading = heading
-a11y-role-log = log
+a11y-role-heading = virsraksts
+a11y-role-log = žurnāls
 a11y-role-marquee = marquee
 a11y-role-math = math
-a11y-role-note = note
-a11y-role-status = application status
-a11y-role-timer = timer
-a11y-role-tooltip = tooltip
-a11y-role-separator = separator
-a11y-role-tab-panel = tab panel
+a11y-role-note = piezīme
+a11y-role-status = lietotnes stāvoklis
+a11y-role-timer = laika atskaitītājs
+a11y-role-tooltip = paskaidre
+a11y-role-separator = atdalītājs
+a11y-role-tab-panel = ciļņu rūts
 # The role description for the HTML mark element.
-a11y-role-highlight = izcelt
+a11y-role-highlight = izcēlums
 # The role description for the HTML details element.
-a11y-role-details = detaļas
+a11y-role-details = informācija
 # The role description for the HTML summary element.
 a11y-role-summary = kopsavilkums
 

@@ -56,16 +56,16 @@ about-networking-ssl-tokens-certificate = Sertifikāts
 # $count (Number) - Number of unexpired tokens sharing this row's host and certificate
 about-networking-ssl-tokens-unexpired-count =
     { $count ->
-        [one] { $count } pilnvaras vienība
-        [zero] { $count } pilnvaras vienības
-       *[other] { $count } pilnvaras vienības
+        [one] { $count } pilnvara
+        [zero] { $count } pilnvaru
+       *[other] { $count } pilnvaras
     }
 # $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
 # $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
 # $compressedLength (Number) - Total size in bytes of this row's tokens after compression
 # $saved (Number) - Percentage of space saved by compression
 about-networking-ssl-tokens-tokens-size = { $compressedLength } B ({ $saved }% ietaupījums)
-    .title = Pilnvaras vienība: { $tokenLength } B. Kodēts: { $decompressedLength } → { $compressedLength } B.
+    .title = Pilnvaras: { $tokenLength } B. Kodēts: { $decompressedLength } → { $compressedLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -128,7 +128,7 @@ about-networking-networkid-id = Tīkla ID
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Šī lapa ir pārvietota uz <a data-l10n-name="about-logging-url">about:logging</a>.
 about-networking-ssl-tokens-show-expired =
-    .label = Rādīt derīguma termiņu beigušās pilnvaras
+    .label = Rādīt izbeigušās pilnvaras
 about-networking-ssl-tokens-expand-tokens =
     .label = Izvērst visas pilnvaras
 
@@ -147,7 +147,7 @@ about-networking-ssl-tokens-protocol-none = Nav
 # couldn't be read
 about-networking-ssl-tokens-protocol-unknown = Nezināms
 # Shown in the Protocol column for a token whose stored data couldn't be decoded
-about-networking-ssl-tokens-protocol-not-decoded = Nav dekodēts
+about-networking-ssl-tokens-protocol-not-decoded = Nav atkodēts
 
 ## Table of the certificates stored for the TLS tokens, each once.
 
