@@ -96,6 +96,29 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Image Data-URL
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Inner HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = Outer HTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = পূর্বে
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = পরে
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = প্রথম Child হিসেবে
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = শেষ Child হিসেবে
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = বৈশিষ্ট্য যোগ
+    .accesskey = A
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
