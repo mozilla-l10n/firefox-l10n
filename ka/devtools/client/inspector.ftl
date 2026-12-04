@@ -96,6 +96,10 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Attributes
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Break on…
+    .accesskey = B
 markup-context-menu-use-in-console =
     .label = Use in Console
     .accesskey = U
@@ -106,6 +110,9 @@ markup-context-menu-show-accessibility-properties =
 markup-context-menu-show-custom-element =
     .label = Show Custom Element
     .accesskey = S
+markup-context-menu-change-pseudo-class =
+    .label = Change Pseudo-class
+    .accesskey = C
 markup-context-menu-screenshot-node =
     .label = Screenshot Node
     .accesskey = S
@@ -129,6 +136,12 @@ markup-context-menu-collapse-all =
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Open Link in New Tab
+    .accesskey = O
+markup-context-menu-open-in-style-editor =
+    .label = Open File in Style-Editor
+    .accesskey = O
+markup-context-menu-open-in-debugger =
+    .label = Open File in Debugger
     .accesskey = O
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
