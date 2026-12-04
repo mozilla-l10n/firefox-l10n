@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Bạn vừa nhận được một chứng nhận không hợp lệ.  Vui lòng liên hệ quản trị máy chủ hoặc email tương ứng và đưa họ thông tin sau:
     
     Chứng nhận của bạn có cùng số sê-ri với chứng nhận khác được cấp bởi cùng một nhà thẩm định chứng nhận.  Vui lòng tạo một chứng nhận mới có số sê-ri riêng biệt.
+psmerr-mitm-detected = Kết nối của bạn đang bị chặn bởi proxy TLS. Gỡ cài đặt nếu có thể hoặc định cấu hình thiết bị của bạn để tin tưởng chứng chỉ gốc.
 ssl-error-export-only-server = Không thể giao tiếp một cách an toàn. Peer không hỗ trợ mã hóa cấp cao.
 ssl-error-us-only-server = Không thể giao tiếp một cách an toàn. Peer yêu cầu mã hóa cao cấp mà không được hỗ trợ.
 ssl-error-no-cypher-overlap = Không thể kết nối an toàn với máy ngang hàng: không dùng chung thuật toán mã hoá dữ liệu.
