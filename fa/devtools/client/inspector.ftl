@@ -64,3 +64,68 @@ inspector-emulation-panel-reduced-motion-no-preference = بدون ترجیح
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = بدون شبیه‌سازی
     .aria-label = غیرفعال کردن شبیه‌سازی حرکت کاهش‌یافته
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = ویرایش به صورت HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = ویرایش به صورت SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = ویرایش به صورت MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = ویرایش به صورت XML
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = حذف گره
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = صفت‌ها
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = توقف در… (Break on)
+    .accesskey = ت
+markup-context-menu-change-pseudo-class =
+    .label = تغییر کلاس شبه‌عنصر (Pseudo-class)
+    .accesskey = ت
+markup-context-menu-scroll-into-view =
+    .label = پیمایش تا قرارگیری در دید
+    .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = باز کردن پیوند در زبانهٔ جدید
+    .accesskey = ب
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = انتخاب عنصر #{ $id }
+    .accesskey = ا
+markup-context-menu-copy-link-address =
+    .label = رونوشت از نشانی پیوند
+    .accesskey = ر
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Inner HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = Outer HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = انتخابگر CSS (CSS Selector)
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = مسیر CSS (CSS Path)
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
