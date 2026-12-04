@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Update</strong> We hebben <a data-l10n-name=
 existing-user-privacy-notice-update-message = We hebben onze <a data-l10n-name="privacy-notice-link">Privacyverklaring</a> bijgewerkt om de nieuwste functies in { -brand-short-name } te weerspiegelen.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Meer info
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Meer info
+    .accesskey = M
 # Text for primary button
 existing-user-tou-accept = Accepteren
 
