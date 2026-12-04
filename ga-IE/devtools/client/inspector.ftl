@@ -30,6 +30,12 @@ markup-context-menu-scroll-into-view =
 markup-context-menu-open-link-in-new-tab =
     .label = Oscail an Nasc i gCluaisín Nua
     .accesskey = O
+markup-context-menu-open-in-style-editor =
+    .label = Oscail an Comhad san Eagarthóir Stíle
+    .accesskey = O
+markup-context-menu-open-in-debugger =
+    .label = Oscail an Comhad sa Dífhabhtóir
+    .accesskey = O
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
