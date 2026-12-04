@@ -332,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = เซิร์ฟเวอร์�
 mozilla-pkix-error-empty-issuer-name = เซิร์ฟเวอร์เสนอใบรับรองที่มีชื่อต่างหากของผู้ออกที่ว่างเปล่า
 mozilla-pkix-error-additional-policy-constraint-failed = ข้อจำกัดนโยบายเพิ่มเติมล้มเหลวเมื่อตรวจสอบความถูกต้องของใบรับรองนี้
 mozilla-pkix-error-self-signed-cert = ใบรับรองของไม่น่าเชื่อถือเพราะเป็นการออกใบรับรองโดยเจ้าของเว็บไซต์เอง
+mozilla-pkix-error-insufficient-certificate-transparency = เซิร์ฟเวอร์แสดงข้อมูลความโปร่งใสของใบรับรองไม่เพียงพอ ใบรับรองดังกล่าวอาจไม่ได้เปิดเผยต่อสาธารณะ และอาจถูกออกให้โดยไม่ถูกต้อง
 mozilla-pkix-error-issuer-no-longer-trusted = ผู้ออกใบรับรองที่ออกใบรับรองนี้ถูกไม่เชื่อถือก่อนที่จะมีการออกใบรับรองนี้มาให้
 xp-java-remove-principal-error = ไม่สามารถเอา principal ออกได้
 xp-java-delete-privilege-error = ไม่สามารถลบ privilege ได้
