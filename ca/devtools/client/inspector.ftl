@@ -64,3 +64,74 @@ inspector-emulation-panel-reduced-motion-no-preference = Sense preferència
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Sense emulació
     .aria-label = Desactiva l'emulació de moviment reduït
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Edita com a HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Edita com a SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Edita com a MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Edita com a XML
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = Suprimeix el node
+    .accesskey = d
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributs
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Interromp per…
+    .accesskey = n
+markup-context-menu-change-pseudo-class =
+    .label = Canvia la pseudoclasse
+    .accesskey = C
+markup-context-menu-scroll-into-view =
+    .label = Ajusta a la vista
+    .accesskey = s
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Obre l'enllaç en una pestanya nova
+    .accesskey = O
+markup-context-menu-open-in-style-editor =
+    .label = Obre el fitxer a l'Editor d'estil
+    .accesskey = O
+markup-context-menu-open-in-debugger =
+    .label = Obre el fitxer al depurador
+    .accesskey = O
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Selecciona l'element #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Copia l'adreça de l'enllaç
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML interior
+    .accesskey = i
+markup-context-menu-copy-outer-html =
+    .label = HTML exterior
+    .accesskey = e
+markup-context-menu-copy-css-selector =
+    .label = Selector CSS
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = Camí CSS
+    .accesskey = C
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
