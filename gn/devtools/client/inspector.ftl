@@ -64,3 +64,48 @@ inspector-emulation-panel-reduced-motion-no-preference = jerohory’ỹva
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Ñeha’ã’ỹva
     .aria-label = Eipe’a pe ñemongu’e’i ra’ãha
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Embosako’i HTML-ramo
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Embosako’i SVG-ramo
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Embosako’i MathML-ramo
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Embosako’i HTML-ramo
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = Mohendaha Mboguete
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Tekome’ẽ
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = Tereho Jechaukápe
+    .accesskey = S
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Inner HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = HTML okaygua
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS Poravoha
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS Tape
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
