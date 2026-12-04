@@ -23,6 +23,16 @@ inspector-element-specific-pseudo-classes-heading = คลาสแฝงเฉ�
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = คัดลอก
+    .accesskey = ค
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = คัดลอกตำแหน่งที่ตั้ง
+    .accesskey = ค
+style-inspector-context-menu-select-all =
+    .label = เลือกทั้งหมด
+    .accesskey = ล
 
 ## Context menu of a node in the markup view of the Inspector
 
