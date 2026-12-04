@@ -151,6 +151,21 @@ markup-context-menu-paste-as-last-child =
 markup-context-menu-add-attribute =
     .label = ᱮᱴᱨᱤᱵᱭᱩᱴ ᱥᱮᱞᱮᱫᱢᱮ
     .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = ᱮᱴᱨᱤᱵᱭᱩᱴ ᱜᱩᱱ “{ $value }” ᱱᱚᱠᱚᱞ ᱢᱮ
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = ᱮᱴᱨᱤᱵᱭᱩᱴ “{ $name }” ᱥᱟᱯᱲᱟᱣ ᱢᱮ
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = ᱮᱴᱨᱤᱵᱭᱩᱴ “{ $name }” ᱚᱪᱚᱜᱽ ᱢᱮ
+    .accesskey = R
 # Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
 markup-context-menu-break-on-subtree-modification =
     .label = ᱥᱚᱵᱴᱨᱤ ᱛᱷᱚᱠ ᱵᱚᱫᱚᱞ
