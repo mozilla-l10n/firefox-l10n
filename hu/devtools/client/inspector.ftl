@@ -67,6 +67,19 @@ inspector-emulation-panel-reduced-motion-none = Nincs emuláció
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Másolás
+    .accesskey = M
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Hely másolása
+    .accesskey = H
+style-inspector-context-menu-select-all =
+    .label = Minden kijelölése
+    .accesskey = k
+style-inspector-context-menu-toggle-original-sources =
+    .label = Eredeti források megjelenítése
+    .accesskey = E
 
 ## Context menu of a node in the markup view of the Inspector
 
