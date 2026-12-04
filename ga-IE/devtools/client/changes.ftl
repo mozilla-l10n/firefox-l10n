@@ -21,8 +21,9 @@ changes-context-menu-copy =
     .label = Cóipeáil
     .accesskey = C
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Cóipeáil an Dearbhú
+    .accesskey = C
 changes-context-menu-select-all =
     .label = Roghnaigh Uile
     .accesskey = A
