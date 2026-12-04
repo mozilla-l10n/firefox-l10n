@@ -18,3 +18,35 @@ colorpicker-tooltip-color-name-title = Ini iqerben: { $colorName }
 colorpicker-tooltip-hue-slider-title = Meqqer aṭas
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Tebrek
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Ẓreg am HTML
+    .accesskey = Ẓ
+markup-context-menu-edit-as-svg =
+    .label = Ẓreg am SVG
+    .accesskey = Ẓ
+markup-context-menu-edit-as-mathml =
+    .label = Ẓreg am MathML
+    .accesskey = Ẓ
+markup-context-menu-edit-as-xml =
+    .label = Ẓreg am XML
+    .accesskey = Ẓ
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML agensan
+    .accesskey = g
+markup-context-menu-copy-outer-html =
+    .label = HTML azɣaray
+    .accesskey = r
+markup-context-menu-copy-css-selector =
+    .label = Amsefren CSS
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS abrid
+    .accesskey = a
