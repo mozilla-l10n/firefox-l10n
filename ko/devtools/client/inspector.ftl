@@ -174,6 +174,29 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = 이미지 Data-URL
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = 내부 HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = 외부 HTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = 이전
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = 이후
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = 첫번째 자식으로
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = 마지막 자식으로
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = 속성 추가
+    .accesskey = A
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
