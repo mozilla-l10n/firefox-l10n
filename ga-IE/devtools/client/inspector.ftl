@@ -90,3 +90,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = URL ina bhfuil sonraí na híomhá
     .accesskey = U
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML Istigh
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = HTML Amuigh
+    .accesskey = A
+markup-context-menu-paste-before =
+    .label = Roimh
+    .accesskey = R
+markup-context-menu-paste-after =
+    .label = Tar éis
+    .accesskey = a
+markup-context-menu-paste-as-first-child =
+    .label = Mar an chéad mhacnód
+    .accesskey = c
+markup-context-menu-paste-as-last-child =
+    .label = Mar an macnód deireanach
+    .accesskey = d
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Cuir Aitreabúid Leis
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Cóipeáil Luach na hAitreabúide “{ $value }”
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Cuir Aitreabúid “{ $name }” in Eagar
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Bain Aitreabúid “{ $name }”
+    .accesskey = r
