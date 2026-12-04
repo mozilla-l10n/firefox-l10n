@@ -174,6 +174,29 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Δεδομένα-URL εικόνας
     .accesskey = Δ
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Εσωτερικό HTML
+    .accesskey = Σ
+markup-context-menu-paste-outer-html =
+    .label = Εξωτερικό HTML
+    .accesskey = Ξ
+markup-context-menu-paste-before =
+    .label = Πριν
+    .accesskey = Ρ
+markup-context-menu-paste-after =
+    .label = Μετά
+    .accesskey = Μ
+markup-context-menu-paste-as-first-child =
+    .label = Ως πρώτο παιδί
+    .accesskey = Π
+markup-context-menu-paste-as-last-child =
+    .label = Ως τελευταίο παιδί
+    .accesskey = Τ
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Προσθήκη ιδιότητας
+    .accesskey = Π
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
