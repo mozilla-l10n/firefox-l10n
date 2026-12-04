@@ -96,10 +96,17 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Атрыбуты
     .accesskey = А
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Спыняць на…
+    .accesskey = С
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = Паказаць уласны элемент
     .accesskey = П
+markup-context-menu-change-pseudo-class =
+    .label = Змяніць псеўда-клас
+    .accesskey = З
 markup-context-menu-screenshot-node =
     .label = Вузел здымка экрана
     .accesskey = В
@@ -117,6 +124,25 @@ markup-context-menu-paste =
 markup-context-menu-collapse-all =
     .label = Згарнуць усё
     .accesskey = З
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Адкрыць спасылку ў новай картцы
+    .accesskey = А
+markup-context-menu-open-in-style-editor =
+    .label = Адкрыць файл у рэдактары стыляў
+    .accesskey = А
+markup-context-menu-open-in-debugger =
+    .label = Адкрыць файл у адладчыку
+    .accesskey = А
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Вылучыць элемент #{ $id }
+    .accesskey = В
+markup-context-menu-copy-link-address =
+    .label = Капіяваць адрас спасылкі
+    .accesskey = К
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = Унутраны HTML
