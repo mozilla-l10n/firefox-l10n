@@ -83,6 +83,40 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Modifier comme XML
     .accesskey = M
+markup-context-menu-create-new-node =
+    .label = Créer un nouveau nœud
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Dupliquer le nœud
+    .accesskey = D
+markup-context-menu-delete-node =
+    .label = Supprimer le nœud
+    .accesskey = S
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Attributs
+    .accesskey = A
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Afficher l’élément personnalisé
+    .accesskey = A
+markup-context-menu-screenshot-node =
+    .label = Prendre une capture du nœud
+    .accesskey = P
+markup-context-menu-scroll-into-view =
+    .label = Faire défiler la vue jusqu’au nœud
+    .accesskey = d
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Copier
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Coller
+    .accesskey = C
+markup-context-menu-collapse-all =
+    .label = Tout réduire
+    .accesskey = T
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Ouvrir le lien dans un nouvel onglet
@@ -109,3 +143,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = Le chemin CSS
     .accesskey = c
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
