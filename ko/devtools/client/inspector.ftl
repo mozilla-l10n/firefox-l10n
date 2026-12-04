@@ -64,3 +64,22 @@ inspector-emulation-panel-reduced-motion-no-preference = 설정하지 않음
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = 에뮬레이션 없음
     .aria-label = 동작 줄이기 에뮬레이션 비활성화
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = 링크를 새 탭에서 열기
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = 요소 #{ $id } 선택
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = 링크 주소 복사
+    .accesskey = y
