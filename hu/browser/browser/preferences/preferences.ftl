@@ -302,6 +302,13 @@ containers-disable-alert-cancel-button = Maradjon engedélyezve
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Törli a(z) { $name } konténert?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] A { -brand-short-name } bezárja a konténerben megnyitott lapját, és törli a sütijeit és a webhelyadatait. Az abban használt webhelyekről ki lesz jelentkezve.
+       *[other] A { -brand-short-name } bezárja a konténerben megnyitott { $tabCount } lapját, és törli a sütijeit és a webhelyadatait. Az abban használt webhelyekről ki lesz jelentkezve.
+    }
 containers-delete-alert-msg = A { -brand-short-name } törli a konténer sütijeit és webhelyadatait. Az abban használt webhelyekről ki lesz jelentkezve.
 containers-delete-alert-ok-button = Törlés
 # Shown after the message of the dialog shown before deleting a container, when
