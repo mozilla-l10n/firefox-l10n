@@ -83,6 +83,47 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = XML として編集
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = 新しいノードを作成
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = ノードを複製
+    .accesskey = N
+markup-context-menu-delete-node =
+    .label = ノードを削除
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = 属性
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = ブレークポイントを設定...
+    .accesskey = B
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = カスタム要素を表示
+    .accesskey = t
+markup-context-menu-change-pseudo-class =
+    .label = 疑似クラスを変更
+    .accesskey = h
+markup-context-menu-screenshot-node =
+    .label = ノードのスクリーンショットを撮影
+    .accesskey = r
+markup-context-menu-scroll-into-view =
+    .label = この要素の位置にスクロール
+    .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = コピー
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = 貼り付け
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = すべて折りたたむ
+    .accesskey = l
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = リンクを新しいタブで開く
@@ -106,3 +147,9 @@ markup-context-menu-copy-outer-html =
 markup-context-menu-copy-css-selector =
     .label = CSS セレクター
     .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS パス
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
