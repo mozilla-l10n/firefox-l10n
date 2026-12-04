@@ -32,6 +32,18 @@ searchbar-icon =
 
 remove-search-engine-button = හරි
 
+## Infobar shown when default search engine is reset due to an issue reading the settings file.
+## Variables
+## $newEngine (String) - the name of the new default search engine.
+
+reset-search-settings-button = හරි
+
+## Infobar shown when user is prompted to install search engine.
+## Variables
+## $engineName (String) - the name of the search engine to install.
+
+install-search-engine-add = එකතු
+
 ## The following strings are used as input labels.
 
 add-engine-window =

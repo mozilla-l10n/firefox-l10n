@@ -719,6 +719,12 @@ newtab-sports-widget-watch-dialog-close =
     .title = වසන්න
 # Tag: user can watch without paying (sign-in may still be required).
 newtab-sports-widget-watch-stream-free = නොමිලේ
+# Tag: user can start watching via a trial; continued access may require payment after it ends.
+newtab-sports-widget-watch-stream-free-trial = නොමිලේ නැහැසුම
+# Tag: provider offers both a no-cost or trial path and a paid path.
+newtab-sports-widget-watch-stream-free-paid = නොමිලේ සහ ගෙවන
+# Tag: user must pay to watch (subscription, TV provider, premium plan, or add-on).
+newtab-sports-widget-watch-stream-paid = ගෙවන
 
 ## World Cup wallpaper OMC messages
 ## Shown as on-screen messages promoting the World Cup wallpapers.
