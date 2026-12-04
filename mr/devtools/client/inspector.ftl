@@ -9,6 +9,47 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = प्रत बनवा
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = ठिकाणाची प्रत बनवा
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = नियमाची प्रत बनवा
+    .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = रंगाचे प्रत बनवा
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL ची प्रत करा
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = प्रतिमा डाटा-URL चे प्रत बनवा
+    .accesskey = I
+style-inspector-context-menu-copy-property-name =
+    .label = मालमत्तेच्या नावाची प्रत बनवा
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = मालमत्तेच्या मूल्याची प्रत बनवा
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = निवडकाची प्रत बनवा
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = सर्व निवडा
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = नवीन नियम समाविष्ट करा
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = मूळ स्रोत दाखवा
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
