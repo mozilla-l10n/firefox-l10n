@@ -267,6 +267,9 @@ newtab-privacy-message-milestone-month-cta = 查看保护信息
 newtab-privacy-message-milestone-year = 今年已拦截 { $count } 个跟踪器。这一年对您的隐私保护，卓有成效。
 newtab-privacy-message-milestone-year-cta = 查看保护信息
 newtab-privacy-message-milestone-total-cta = 查看保护信息
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = 减少跟踪器，浏览更私密。
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = （今日已拦截超过 100 个跟踪器。）减少跟踪器，浏览更私密。
 newtab-privacy-message-daily-cap-cta = 查看保护信息
@@ -1329,6 +1332,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = 需要付款或订阅
 newtab-report-content-requires-payment-subscription-learn-more = 详细了解
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = 反馈
 newtab-report-cancel = 取消
 newtab-report-submit = 提交
 newtab-toast-thanks-for-reporting =
