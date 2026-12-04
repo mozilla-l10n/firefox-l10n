@@ -96,10 +96,17 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Priodweddau
     .accesskey = P
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Torri ar…
+    .accesskey = T
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = Dangos Elfen Gyfaddas
     .accesskey = D
+markup-context-menu-change-pseudo-class =
+    .label = Newid dosbarth ffug
+    .accesskey = N
 markup-context-menu-screenshot-node =
     .label = Nod Llun Sgrin
     .accesskey = N
@@ -120,6 +127,12 @@ markup-context-menu-collapse-all =
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Agor Dolen mewn Tab Newydd
+    .accesskey = A
+markup-context-menu-open-in-style-editor =
+    .label = Agor Ffeil yn y Golygydd Arddull
+    .accesskey = A
+markup-context-menu-open-in-debugger =
+    .label = Agor Ffeil yn y Dadfygiwr
     .accesskey = A
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
