@@ -64,7 +64,7 @@ settings-data-change-password2 =
 ## These strings are displayed in a modal when users want to turn on scheduled backups.
 
 turn-on-scheduled-backups-header = 백업 켜기
-turn-on-scheduled-backups-description = { -brand-short-name }는 24시간마다 데이터의 스냅샷을 생성합니다. 문제가 있거나 새 기기를 받은 경우 복원할 수 있습니다.
+turn-on-scheduled-backups-description = { -brand-short-name }는 24시간마다 데이터의 스냅샷을 생성합니다. 문제가 발생하거나 새 기기를 사용할 때 데이터를 복원할 수 있습니다.
 turn-on-scheduled-backups-support-link = 어떤 것이 백업되나요?
 # "Location" refers to the save location or a folder where users want backups stored.
 turn-on-scheduled-backups-location-label = 위치
