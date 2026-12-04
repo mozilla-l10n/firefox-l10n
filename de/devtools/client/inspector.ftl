@@ -67,6 +67,50 @@ inspector-emulation-panel-reduced-motion-none = Keine Emulation
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopieren
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Adresse kopieren
+    .accesskey = A
+style-inspector-context-menu-copy-rule =
+    .label = Regel kopieren
+    .accesskey = R
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Farbe kopieren
+    .accesskey = F
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Adresse kopieren
+    .accesskey = s
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Grafik als Data-URI kopieren
+    .accesskey = D
+style-inspector-context-menu-copy-declaration =
+    .label = Deklaration kopieren
+    .accesskey = D
+style-inspector-context-menu-copy-property-name =
+    .label = Name der Eigenschaft kopieren
+    .accesskey = N
+style-inspector-context-menu-copy-property-value =
+    .label = Wert der Eigenschaft kopieren
+    .accesskey = W
+style-inspector-context-menu-copy-selector =
+    .label = Selektor kopieren
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = Alles auswählen
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Neue Regel hinzufügen
+    .accesskey = h
+style-inspector-context-menu-toggle-original-sources =
+    .label = Ursprüngliche Quelldateien anzeigen
+    .accesskey = U
 
 ## Context menu of a node in the markup view of the Inspector
 
