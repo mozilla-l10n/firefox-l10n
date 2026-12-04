@@ -128,6 +128,12 @@ markup-context-menu-collapse-all =
 markup-context-menu-open-link-in-new-tab =
     .label = リンクを新しいタブで開く
     .accesskey = k
+markup-context-menu-open-in-style-editor =
+    .label = スタイルエディターでファイルを開く
+    .accesskey = F
+markup-context-menu-open-in-debugger =
+    .label = デバッガーでファイルを開く
+    .accesskey = F
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
