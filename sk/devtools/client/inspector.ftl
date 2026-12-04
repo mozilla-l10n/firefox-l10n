@@ -70,9 +70,28 @@ inspector-emulation-panel-reduced-motion-none = Žiadna emulácia
 style-inspector-context-menu-copy =
     .label = Kopírovať
     .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopírovať umiestnenie
+    .accesskey = K
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kopírovať farbu
+    .accesskey = f
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kopírovať adresu URL
+    .accesskey = L
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kopírovať dátovú URL obrázka
+    .accesskey = U
 style-inspector-context-menu-select-all =
     .label = Vybrať všetko
     .accesskey = a
+style-inspector-context-menu-toggle-original-sources =
+    .label = Zobraziť pôvodné zdroje
+    .accesskey = o
 
 ## Context menu of a node in the markup view of the Inspector
 
