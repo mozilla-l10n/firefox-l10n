@@ -67,6 +67,9 @@ inspector-emulation-panel-reduced-motion-none = Gjin emulaasje
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-toggle-original-sources =
+    .label = Orizjinele boarnen toane
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
