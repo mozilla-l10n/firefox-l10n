@@ -10,7 +10,7 @@ urlbar-translations-button2 =
 # Note that here "Beta" should not be translated, as it is a reflection of the
 # un-localized BETA icon that is in the panel.
 urlbar-translations-button-intro =
-    .tooltiptext = { -brand-shorter-name } පෞද්. පරිවර්තනය බලන්න - බීටා
+    .tooltiptext = { -brand-shorter-name } පෞද්. පරිවර්තනය අත්විඳින්න - බීටා
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -27,6 +27,8 @@ translations-panel-settings-button =
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button3 =
     .tooltiptext = පිටුව පරිවර්තනය කරන්න
+urlbar-translations-button-intro-2 =
+    .tooltiptext = { -brand-shorter-name } පෞද්. පරිවර්තනය අත්විඳින්න
 
 ## Options in the Firefox Translations settings.
 
@@ -162,14 +164,35 @@ main-context-menu-translate-selection =
 main-context-menu-translate-selection-to-language =
     .label = තේරීම { $language } පරිවර්තනය කරන්න
     .accesskey = n
+# Text displayed in the select translations panel header.
+select-translations-panel-header = පරිවර්තනය
+# Text displayed above the from-language dropdown menu.
+select-translations-panel-from-label = වෙතින්
+# Text displayed above the to-language dropdown menu.
+select-translations-panel-to-label = වෙත
 select-translations-panel-cancel-button =
     .label = අවලංගු
+# Text displayed on the copy button before it is clicked.
+select-translations-panel-copy-button =
+    .label = පිටපතක්
+# Text displayed on the copy button after it is clicked.
+select-translations-panel-copy-button-copied =
+    .label = පිටපත් විය
+select-translations-panel-done-button =
+    .label = අහවරයි
 select-translations-panel-translate-full-page-button =
     .label = පූර්ණ පිටුව පරිවර්තනය
 select-translations-panel-translate-button =
     .label = පරිවර්තනය
 select-translations-panel-try-again-button =
     .label = නැවත
+# Text displayed as a placeholder when the panel is actively translating.
+select-translations-panel-translating-placeholder-text = පරිවර්තනය වෙමින්…
 # Text displayed when the translation fails to complete.
 select-translations-panel-translation-failure-message =
     .message = පරිවර්තන ගැටලුවක් මතු විය. නැවත උත්සාහ කරන්න.
+# Text displayed on the menuitem that opens the Translation Settings page.
+select-translations-panel-open-translations-settings-menuitem =
+    .label = පරිවර්තන සැකසුම්
+# An announcement made to assistive technology when the translation is complete
+select-translations-panel-translation-complete-announcement = පරිවර්තනය සම්පූර්ණයි

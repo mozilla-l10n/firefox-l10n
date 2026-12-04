@@ -10,6 +10,7 @@ ipprotection-locations-subview =
 
 ## Messages and errors
 
+ipprotection-connection-status-generic-error-description = විනාඩි කිහිපයකින් උත්සාහ කරන්න.
 ipprotection-connection-status-generic-error-try-again = කරුණාකර පසුව උත්සාහ කරන්න.
 ipprotection-connection-status-try-again-button = නැවත
 
