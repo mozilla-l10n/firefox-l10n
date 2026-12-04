@@ -18,3 +18,48 @@ colorpicker-tooltip-color-name-title = Color mai prèp : { $colorName }
 colorpicker-tooltip-hue-slider-title = Tinta
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Opacitat
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Modificar coma HTML
+    .accesskey = M
+markup-context-menu-edit-as-svg =
+    .label = Modificar coma SVG
+    .accesskey = M
+markup-context-menu-edit-as-mathml =
+    .label = Modificar coma MathML
+    .accesskey = M
+markup-context-menu-edit-as-xml =
+    .label = Modificar coma XML
+    .accesskey = M
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Dobrir lo ligam dins un onglet novèl
+    .accesskey = D
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Seleccionar l'element #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Copiar l'adreça del ligam
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML interior
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = HTML exterior
+    .accesskey = X
+markup-context-menu-copy-css-selector =
+    .label = Selector CSS
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = Camin CSS
+    .accesskey = C
