@@ -24,6 +24,12 @@ colorpicker-tooltip-alpha-slider-title = ‏‏دُھندلا پن
 markup-context-menu-edit-as-html =
     .label = تدوین HTML کے طور پر
     .accesskey = ت
+markup-context-menu-create-new-node =
+    .label = نیا نوڈ نائیں
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = مثنی نوڈ
+    .accesskey = N
 markup-context-menu-delete-node =
     .label = نوڈ حذف کریں
     .accesskey = ح
@@ -31,9 +37,33 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = اوصاف
     .accesskey = ا
+markup-context-menu-use-in-console =
+    .label = کنسول میں استعمال کریں
+    .accesskey = U
+markup-context-menu-show-accessibility-properties =
+    .label = قابل رسائی خصوصیات دکھائیں
+    .accesskey = i
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = مخصوص عنصر دکھائیں
+    .accesskey = t
+markup-context-menu-screenshot-node =
+    .label = سکرینشاٹ نوڈ
+    .accesskey = r
 markup-context-menu-scroll-into-view =
     .label = طومار کریں نظارہ میں
     .accesskey = ط
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = نقل
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = چسپاں
+    .accesskey = P
+markup-context-menu-expand-all =
+    .label = تمام وسیع کریں
+    .accesskey = x
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = ربط نئے ٹیب میں کھولیں
