@@ -130,3 +130,48 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = عنوان بيانات الصورة
     .accesskey = ع
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML الداخلي
+    .accesskey = د
+markup-context-menu-paste-outer-html =
+    .label = HTML الخارجي
+    .accesskey = خ
+markup-context-menu-paste-before =
+    .label = قبل
+    .accesskey = ق
+markup-context-menu-paste-after =
+    .label = بعد
+    .accesskey = ع
+markup-context-menu-paste-as-first-child =
+    .label = كأول ابن
+    .accesskey = ك
+markup-context-menu-paste-as-last-child =
+    .label = كآخر ابن
+    .accesskey = خ
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = أضف صفة
+    .accesskey = ض
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = انسخ قيمة الخاصية ”{ $value }“
+    .accesskey = ن
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = حرر الخاصية ”{ $name }“
+    .accesskey = ح
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = أزل الخاصية ”{ $name }“
+    .accesskey = ز
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = تعديل شجرة فرعية
+markup-context-menu-break-on-attribute-modification =
+    .label = تعديل خاصية
+markup-context-menu-break-on-node-removal =
+    .label = إزالة عقدة
