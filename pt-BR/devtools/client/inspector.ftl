@@ -70,6 +70,18 @@ inspector-emulation-panel-reduced-motion-none = Sem emulação
 
 ## Context menu of a node in the markup view of the Inspector
 
+markup-context-menu-use-in-console =
+    .label = Usar no console
+    .accesskey = U
+markup-context-menu-show-dom-properties =
+    .label = Exibir propriedades do DOM
+    .accesskey = E
+markup-context-menu-show-accessibility-properties =
+    .label = Exibir propriedades de acessibilidade
+    .accesskey = E
+markup-context-menu-expand-all =
+    .label = Expandir tudo
+    .accesskey = E
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Abrir link em nova aba
@@ -83,3 +95,6 @@ markup-context-menu-select-element =
 markup-context-menu-copy-link-address =
     .label = Copiar endereço do link
     .accesskey = C
+markup-context-menu-copy-image-data-url =
+    .label = URL de dados da imagem
+    .accesskey = U
