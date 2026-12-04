@@ -70,9 +70,107 @@ inspector-emulation-panel-reduced-motion-none = کوئی ایمولیشن نہی
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = HTML دے بطور تدوین کرو۔
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = SVG دے بطور ترمیم کرو۔
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = MathML دے بطور ترمیم کرو۔
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = XML دے بطور ترمیم کرو۔
+    .accesskey = E
+markup-context-menu-create-new-node =
+    .label = نواں نوڈ بݨاؤ
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = ڈپلیکیٹ نوڈ
+    .accesskey = N
+markup-context-menu-delete-node =
+    .label = نوڈ مٹاؤ
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = صفتاں
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = وقفے…
+    .accesskey = B
+markup-context-menu-use-in-console =
+    .label = کنسول وِچ استعمال کرو
+    .accesskey = U
+markup-context-menu-show-dom-properties =
+    .label = DOM پراپرٹیز ݙکھاؤ
+    .accesskey = O
+markup-context-menu-show-accessibility-properties =
+    .label = قابل رسائی خصوصیات ݙکھاؤ
+    .accesskey = i
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = من مرضی دا عنصر ݙکھاؤ
+    .accesskey = t
+markup-context-menu-change-pseudo-class =
+    .label = سیوڈو کلاس کوں تبدیل کرو۔
+    .accesskey = h
+markup-context-menu-screenshot-node =
+    .label = سکرین شاٹ نوڈ
+    .accesskey = r
+markup-context-menu-scroll-into-view =
+    .label = نظارے وِچ سکرول کرو
+    .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = نقل کرو
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = چمباڑو
+    .accesskey = P
+markup-context-menu-expand-all =
+    .label = ساریاں کوں پھیلاؤ
+    .accesskey = x
+markup-context-menu-collapse-all =
+    .label = ساریاں کوں سنگوڑو
+    .accesskey = l
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = نویں ٹیب اِچ لنک کھولو
+    .accesskey = k
 markup-context-menu-open-in-style-editor =
     .label = انداز تدوین کار وِچ فائل کھولو
     .accesskey = F
 markup-context-menu-open-in-debugger =
     .label = ڈیبگر وِچ فائل کھولو
     .accesskey = F
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = عنصر #{ $id } کوں منتخب کرو۔
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = لنک ایڈریس کاپی کرو
+    .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = اندرونی HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = باہرلا HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS سلیکٹر
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS پاتھ
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = تصویری Data-URL
+    .accesskey = g
