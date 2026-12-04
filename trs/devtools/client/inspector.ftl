@@ -75,3 +75,26 @@ markup-context-menu-copy-css-path =
 markup-context-menu-copy-xpath =
     .label = XPath
     .accesskey = X
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Sa ruhuàa HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = Sa ye'e HTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = Sa tàj ñaa
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = Sa nikò'o
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = Daj rû' da'nïn sinïn'
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = Dàj rû' da'nïn' yatûn
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Nutà' doj sa huaj
+    .accesskey = A
