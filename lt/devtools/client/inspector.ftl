@@ -166,3 +166,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = Šalinti atributą „{ $name }“
     .accesskey = Š
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Medžio pakeitimas
+markup-context-menu-break-on-attribute-modification =
+    .label = Atributo pakeitimas
+markup-context-menu-break-on-node-removal =
+    .label = Elemento pašalinimas
