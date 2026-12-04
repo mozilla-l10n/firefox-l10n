@@ -65,6 +65,14 @@ inspector-emulation-panel-reduced-motion-none = ללא הדמייה
 
 ## Context menu of the Rules and Computed views
 
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = העתקת צבע
+    .accesskey = צ
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = העתקת כתובת
+    .accesskey = כ
 # Shown for an image URL. Copies the image as a Data-URL to the clipboard.
 style-inspector-context-menu-copy-image-data-url =
     .label = העתקת תמונה בתור Data-URL
