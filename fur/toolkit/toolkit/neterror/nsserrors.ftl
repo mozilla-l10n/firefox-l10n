@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Tu âs ricevût un certificât no valit. Contate l'aministradôr dal servidôr o la direzion e-mail di contat dal servidôr e dai chest messaç:
     
     Il to certificât al à il stes numar di serie di un altri certificât dât fûr de autoritât di certificazion. Par plasê cjatiti un gnûf certificât cuntun numar di serie unic.
+psmerr-mitm-detected = La tô conession e je intercetade di un proxy TLS. Disinstalilu se pussibil o configure il to dispositîf in mût di considerâ atendibil il certificât lidrîs dal proxy.
 ssl-error-export-only-server = Impussibil comunicâ cun sigurece. Chê altre bande no supuarte la cifradure di grât elevât.
 ssl-error-us-only-server = Impussibil comunicâ cun sigurece. Chê altre bande e domande une cifradure di grât elevât che no je supuartade.
 ssl-error-no-cypher-overlap = Impussibil comunicâ cun sigurece cun chê altre bande: nissun algoritmi di cifradure in comun.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Il servidôr al à presentât un c
 mozilla-pkix-error-empty-issuer-name = Il servidôr al à presentât un certificât cuntun non distintîf de autoritât emitent vueit.
 mozilla-pkix-error-additional-policy-constraint-failed = Un vincul di politiche adizionâl al à falât cuant che si validave chest certificât.
 mozilla-pkix-error-self-signed-cert = Il certificât nol è fidât par vie che al è auto-firmât.
+mozilla-pkix-error-insufficient-certificate-transparency = Il servidôr nol à dât informazion suficientis su la trasparence dal certificât. Al è pussibil che il so certificât nol sedi stât pandût in mût public e che al sedi stât mandât fûr in mût sbaliât.
 mozilla-pkix-error-issuer-no-longer-trusted = La autoritât di certificazion che e à mandât fûr il certificât e je stade scualificade tant che atendibile ancjemò prime che il certificât al fos mandât fûr.
 xp-java-remove-principal-error = Nol è stât pussibil gjavâ il principâl
 xp-java-delete-privilege-error = Nol è stât pussibil eliminâ il privileç

@@ -2,6 +2,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+# DO NOT ADD THINGS OTHER THAN ERROR MESSAGES HERE.
+# This file gets parsed into a JS dictionary of all known error message ids in
+# gen_aboutneterror_codes.py . If we end up needing fluent attributes or
+# refactoring them in some way, the script will need updating.
+
 psmerr-ssl-disabled = Kin gjin befeilige ferbining opsette, omdat it SSL-protokol útskeakele is.
 psmerr-ssl2-disabled = Kin gjin befeilige ferbining opsette, omdat de side in âldere, minder feilige ferzje fan it SSL-protokol brûkt.
 # This is a multi-line message.
@@ -9,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Jo hawwe in ûnjildich sertifikaat ûntfangen. Nim kontakt op mei de serverbehearder of e-mailkorrespondint en jou harren de folgjende ynformaasje:
     
     Jo sertifikaat hat itselde searjenûmer as in oare troch de sertifikaatautoriteit útjûne sertifikaat. Helje in nij sertifikaat mei in unyk searjenûmer op.
+psmerr-mitm-detected = Jo ferbining wurdt opfongen troch in TLS-proxy. De-ynstallearje wannear mooglik of konfigurearje jo apparaat om it rootsertifikaat te fertrouwen.
 ssl-error-export-only-server = Befeilige kommunikaasje net mooglik. Peer stipet gjin hege graad fan fersifering.
 ssl-error-us-only-server = Befeilige kommunikaasje net mooglik. Peer fereasket hege graad fan fersifering, hokker net stipe wurdt.
 ssl-error-no-cypher-overlap = Kin net befeiligd kommunisearje mei peer: gjin algemien(e) fersiferingsalgoritme(n).
@@ -325,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = De server hat in sertifikaat presi
 mozilla-pkix-error-empty-issuer-name = De server presintearre in sertifikaat mei in lege namme foar de ûnderskiedende útjouwer.
 mozilla-pkix-error-additional-policy-constraint-failed = In oanfoljende beliedsbeheining is mislearre by it falidearjen fan dit sertifikaat.
 mozilla-pkix-error-self-signed-cert = It sertifikaat is net fertroud, omdat it sels ûndertekene is.
+mozilla-pkix-error-insufficient-certificate-transparency = De server leveret net genôch ynformaasje oer sertifikaattransparânsje. It sertifikaat is mooglik net iepenbier makke en mooglik op in net krekte manier útjûn.
 mozilla-pkix-error-issuer-no-longer-trusted = De sertifikaatautoriteit dy’t it sertifikaat útjoech, waard wantroud eardat it sertifikaat útjûn waard.
 xp-java-remove-principal-error = Koe de haadpersoan net fuortsmite
 xp-java-delete-privilege-error = Koe it privilege net fuortsmite

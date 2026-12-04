@@ -2,6 +2,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+# DO NOT ADD THINGS OTHER THAN ERROR MESSAGES HERE.
+# This file gets parsed into a JS dictionary of all known error message ids in
+# gen_aboutneterror_codes.py . If we end up needing fluent attributes or
+# refactoring them in some way, the script will need updating.
+
 psmerr-ssl-disabled = محفوظ طریقے نال نئیں جڑ سڳدا کیوں جو SSL پروٹوکول کوں غیر فعال کر ݙتا ڳیا ہے۔
 psmerr-ssl2-disabled = محفوظ طریقے نال نئیں جڑ سڳدا کیوں جو سائٹ SSL پروٹوکول دا پراݨا، غیر محفوظ ورژن استعمال کریندی ہے۔
 # This is a multi-line message.
@@ -9,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     تہاکوں ہک غلط سرٹیفکیٹ وصول تھیا ہے۔ براہ مہربانی سرور ایڈمنسٹریٹر یا ای میل نمائندے نال رابطہ کرو تے انہاں کوں ہیٹھ درج معلومات ݙیوو۔
     
     تہاݙے سرٹیفکیٹ وِچ اوہو سیریل نمبر ہے جیڑھا سرٹیفکیٹ اتھارٹی دے ذریعے جاری کردہ ہک ٻئے سرٹیفکیٹ تے ہے۔ براہ مہربانی ہک نواں سرٹیفکیٹ حاصل کرو جیندے وِچ ہک منفرد سیریل نمبر ہووے۔
+psmerr-mitm-detected = تہاݙا کنکشن ہک TLS پراکسی دے ذریعے روکیا ویندا پیا ہے۔ جے ممکن ہووے تاں اینکوں ان انسٹال کرو یا اپݨے آلے کوں ایندے روٹ سرٹیفکیٹ تے بھروسہ کرݨ کیتے ترتیب ݙیو۔
 ssl-error-export-only-server = محفوظ طریقے نال ڳالھ مہاڑ کرݨ قاصر۔ پیر اعلیٰ درجے دی خفیہ کاری دی حمایت نئیں کریندا۔
 ssl-error-us-only-server = محفوظ طریقے نال ڳالھ مہاڑ کرݨ کنوں قاصر۔ پیر کوں اعلیٰ درجے دی خفیہ کاری دی ضرورت ہے جو تعاون یافتہ کائنی۔
 ssl-error-no-cypher-overlap = ساتھی دے نال محفوظ طریقے نال مواصلت نہیں کر سڳدے: کوئی عام خفیہ کاری الگورتھم کائنی۔
@@ -325,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = سرور ہک سرٹیفکیٹ پ�
 mozilla-pkix-error-empty-issuer-name = سرور ہک خالی جاری کرݨ والے دے ڄاتے سنڄاتے ناں دے نال ہک سرٹیفکیٹ پیش کیتا۔
 mozilla-pkix-error-additional-policy-constraint-failed = ایں سرٹیفکیٹ دی توثیق کریندے ویلھے ہک اضافی پالیسی رکاوٹ ناکام تھی ڳئی۔
 mozilla-pkix-error-self-signed-cert = ایہ تصدیق نامہ قابل اعتماد کائنی کوں جو ایہ آپوں دستخط شدہ ہے۔
+mozilla-pkix-error-insufficient-certificate-transparency = سرور نے ناکافی سرٹیفیکیٹ شفافیت دی معلومات پیش کیتیاں۔ ایندا سرٹیفیکیٹ شائت پبلک طور تے ظاہر نہیں کیتا ڳیا تے ایہ غلط جاری کیتا ڳیا ہو سڳدا اے۔
 mozilla-pkix-error-issuer-no-longer-trusted = سرٹیفکیٹ جاری کرݨ آلا سرٹیفکیٹ اتھارٹی سرٹیفکیٹ جاری تھیوݨ توں پہلے ہی ناقابل اعتبار قرار ݙتا ڳیا ہا۔
 xp-java-remove-principal-error = پرنسپل کوں ہٹایا نئیں ونڄ سڳدا
 xp-java-delete-privilege-error = استحقاق کوں حذف نہیں کیتا ونڄ سڳدا

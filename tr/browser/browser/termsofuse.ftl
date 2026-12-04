@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Güncelleme</strong> { -brand-short-name } <
 existing-user-privacy-notice-update-message = En yeni { -brand-short-name } özelliklerini yansıtmak amacıyla <a data-l10n-name="privacy-notice-link">Gizlilik Bildirimimizi</a> güncelledik.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Daha fazla bilgi al
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Daha fazla bilgi al
+    .accesskey = D
 # Text for primary button
 existing-user-tou-accept = Kabul et
 

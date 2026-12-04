@@ -26,8 +26,9 @@ changes-context-menu-copy =
     .label = පිටපතක්
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = නීතියේ පිටපතක්
+    .accesskey = R
 changes-context-menu-select-all =
     .label = සියල්ල තෝරන්න
     .accesskey = A

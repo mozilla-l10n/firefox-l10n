@@ -34,11 +34,13 @@ changes-context-menu-copy =
     .label = رونوشت‌
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = رونوشت قوانین
+    .accesskey = ر
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = رونوشت اعلان
+    .accesskey = ر
 changes-context-menu-select-all =
     .label = انتخاب همه
     .accesskey = A

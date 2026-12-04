@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Atjauninājums</strong> Esam ieviesuši { -b
 existing-user-privacy-notice-update-message = Esam atjauninājuši savu <a data-l10n-name="privacy-notice-link">Paziņojumu par konfidencialitāti</a>, lai atspoguļotu jaunāko { -brand-short-name } funkcionalitāti.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Uzzināt vairāk
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Uzzināt vairāk
+    .accesskey = U
 # Text for primary button
 existing-user-tou-accept = Piekrist
 

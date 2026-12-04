@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>อัปเดต</strong> เราได�
 existing-user-privacy-notice-update-message = เราได้ปรับปรุง<a data-l10n-name="privacy-notice-link">ประกาศความเป็นส่วนตัว</a>ให้สอดคล้องกับคุณลักษณะล่าสุดใน { -brand-short-name }
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = เรียนรู้เพิ่มเติม
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = เรียนรู้เพิ่มเติม
+    .accesskey = เ
 # Text for primary button
 existing-user-tou-accept = ยอมรับ
 

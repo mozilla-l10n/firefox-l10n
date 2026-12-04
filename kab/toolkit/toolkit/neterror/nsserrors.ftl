@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Tremseḍ-d aselkin aruɣbil. Ma ulac aɣilif, nermes anedbal n uqeddac neɣ amneɣru n yimayl rnu mudd-asen talɣut-agi:
     
     Aselkin-inek igber uṭṭun n uzrir am uselkin nniḍen i d-yefka udabu n uselkin. Ma ulac aɣilif, awi-d aselkin amaynut s wuṭṭun n uzrir asuf.
+psmerr-mitm-detected = Tuqqna-ik yeṭṭef-itt-id upṛuksi TLS proxy. Kkes-it ma tzemreḍ neɣ swel ibenl-ik akken ad yamen aselkin aẓaṛ.
 ssl-error-export-only-server = Ur izmir ara ad iselɣu s wudem aɣelsan. Ayugan ur isefrak ara awgelhen n uswir aɛlayan.
 ssl-error-us-only-server = Ur izmir ara ad iselɣu s wudem aɣelsan. Ayugan isra awgelhen n uswir aɛlayan ur nettusefrak ara.
 ssl-error-no-cypher-overlap = Ur izmir ara ad iselɣu s wudem aɣlsan d uyugan: Ulac alguritm n uwgelhen unmim.

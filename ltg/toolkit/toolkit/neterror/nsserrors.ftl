@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Ir sajimts nadereigs sertifikats.  Lyudzu sasazynojit ar servera administratoru voi sovu eposta sarakstes bīdru i nūdūdit jam sekūjūšu informaceju:
     
     Jiusu sertifikata numurs sakreit ar kaida cyta sertifikata serejis numuru, kū izdevusi itei sertifikatu autoritate. Lyudzu īgiustit jaunu sertifikatu ar unikalu serejis numuru.
+psmerr-mitm-detected = Tovu savīnojumu portver TLS proxu servers. Atinstalej jū, ka vari, voi konfigurej sovu īreici tai, kab jei uzatyc storpnīka servera saknes sertifikatam.
 ssl-error-export-only-server = Navar sasazynuot drūsais.  Komunikacejis partneris naatbolsta augstys raudzes šifriešonu.
 ssl-error-us-only-server = Navar sasazynuot drūsais.  Komunikacejis partneris pīprosa augstys raudzes šifriešonu, kas nav pīejama.
 ssl-error-no-cypher-overlap = Navar sasazynuot drūsais ar komunikacejis partneri : nav kūpeigu šifriešonys algoritmu.

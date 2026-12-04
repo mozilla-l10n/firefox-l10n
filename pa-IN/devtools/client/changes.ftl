@@ -34,11 +34,13 @@ changes-context-menu-copy =
     .label = ਕਾਪੀ ਕਰੋ
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = ਨਿਯਮ ਕਾਪੀ ਕਰੋ
+    .accesskey = R
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = ਐਲਾਨ ਕਾਪੀ ਕਰੋ
+    .accesskey = D
 changes-context-menu-select-all =
     .label = ਸਭ ਚੁਣੋ
     .accesskey = A

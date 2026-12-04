@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Xak'ül jun ruwujil b'i'aj ri ma nokel ta.  Katzijon rik'in ri runuk'samajel ruk'u'x samaj o tataqa' jun taqoya'l rik'in re na'oj re':
     
     Ri ruwujil ab'i' junam ri rajilab'al rucholajil kik'in ri ch'aqa' chik taq ruwujil b'i'aj elesan kuma ri taqanel ya'öl ruwujil b'i'al.  Tak'ulu' jun k'ak'a' ruwujil b'i'aj, ri ruk'wan juyonil rajilab'al rucholajil.
+psmerr-mitm-detected = Jun TLS proxi nuq'eleb'ej ri awokem. We yatikïr, tawelesaj el o tab'ana' runuk'ulem ri awokisaxel richin tukuqub'a' ruk'u'x chi rij ri ruxe'el awiqitzijib'al.
 ssl-error-export-only-server = Man tikirel ta nib'an ütz chi ch'owen. Ri jun chik rutza'm okem, man nuk'ül ta chi ri ewan rusik'ixik nïm ruxak.
 ssl-error-us-only-server = Man tikirel ta nib'an ütz ch'owen. Ri jun chik rutza'm okem nrajo' ewan rusik'ixik ri nïm ruxaq, ri man yek'ulutäj ta.
 ssl-error-no-cypher-overlap = Man tikirel ta nib'an ütz ch'owen rik'in ri jun chik peraj: majun chi rub'eyal rujik'oj (taq) relik ewan rusik'ixik.

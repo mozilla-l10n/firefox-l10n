@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Og̃uahẽ ndéve peteĩ mboajepyre ndoikóiva. Eñe’ẽ pe me’ẽhára ndive térã ñanduti veve kundaharape mohendahavusu rehegua ha embohasa chupe marandu:
     
     Nemboajepyre oguereko peteĩchaguaite papapy syryrýva pe ambue mboajepyre oguenohẽva moakãhára omboajepyrekuaáva. Eñeha’ã eguereko mboajepyre pyahu ipapapy syryry ha’eñoitéva.
+psmerr-mitm-detected = Nde jeike ojoko hína proxy TLS. Eipe’aite ikatúramo térã emboheko ne mba’e’oka ojerovia hag̃ua oguerohoryvéva rapóre.
 ssl-error-export-only-server = Ndaikatúi oñemongeta jeroviaitépe. Avei nomoneĩri mbopapapy ijyvatetereíva.
 ssl-error-us-only-server = Ndaikatúi oñomongeta jeroviápe. Peer oikotevẽ mbopapapy tuicháva rehegua ndojogueraháiva.
 ssl-error-no-cypher-overlap = Ndaikatúi eñemomarandu jeroviápe ambuéva ndive: ndaipóri algoritmo ipapapýva opavaveguáva.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Ko mohendahavusu ohechauka mboajep
 mozilla-pkix-error-empty-issuer-name = Mohendahavusu ohechauka peteĩ mboajepyre téra tee rechaha nandíva.
 mozilla-pkix-error-additional-policy-constraint-failed = Oñemomichĩ porureko joapýva ndoikói oñemoneĩsévo mboajepyre.
 mozilla-pkix-error-self-signed-cert = Mboajepyre ndojegueroviapái heraguapy rupi ijehegui.
+mozilla-pkix-error-insufficient-certificate-transparency = Pe mohendagavusu nome’ẽi heta marandu pe certificado rekosakãrã rehegua. Ikatu pe certificado ndojekuaaukái opavave renondépe ha avei oñeguenohẽvaikuaa.
 mozilla-pkix-error-issuer-no-longer-trusted = Mburuvicha mboajeháva oguenohẽva upe mboajepyre ndojejeroviái hese osẽ mboyve pe mboajepyre.
 xp-java-remove-principal-error = Ndaikatúi emboguete pe tuichavéva
 xp-java-delete-privilege-error = Ndaikatúi emboguete pe techaramovéva

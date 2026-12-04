@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Uppdatering</strong> Vi har introducerat <a 
 existing-user-privacy-notice-update-message = Vi har uppdaterat vår <a data-l10n-name="privacy-notice-link">sekretesspolicy</a> för att spegla de senaste funktionerna i { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Läs mer
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Läs mer
+    .accesskey = L
 # Text for primary button
 existing-user-tou-accept = Acceptera
 

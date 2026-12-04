@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>اپ ڈیٹ</strong> اساں { -brand-short
 existing-user-privacy-notice-update-message = اساں ساݙی <a data-l10n-name="privacy-notice-link">رازداری نوٹس</a> کوں { -brand-short-name } دیاں تازہ ترین خصوصیات دے مطابق اپ ڈیٹ کیتا ہے۔
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = ٻیا سِکھو
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = ٻیا سِکھو
+    .accesskey = L
 # Text for primary button
 existing-user-tou-accept = قبول کرو۔
 

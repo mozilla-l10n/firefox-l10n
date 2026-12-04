@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Recebeu um certificado inválido.  Por favor contacte o administrador do servidor ou endereço de email equivalente e dê-lhes a seguinte informação:
     
     O seu certificado contém o mesmo número de série que o de outro certificado emitido pela mesma autoridade certificadora.  Por favor obtenha um novo certificado com um número de série único.
+psmerr-mitm-detected = A sua ligação está a ser intercetada por um proxy TLS. Desinstale-o se possível ou configure o seu dispositivo para confiar no seu certificado de raiz.
 ssl-error-export-only-server = Não foi possível comunicar de forma segura. O par não suporta encriptação de alta qualidade.
 ssl-error-us-only-server = Não foi possível comunicar de forma segura. O par requer uma encriptação de alta qualidade que não é suportada.
 ssl-error-no-cypher-overlap = Não foi possível comunicar de forma segura com o par: não existe(m) algoritmo(s) de encriptação em comum.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = O servidor apresentou um certifica
 mozilla-pkix-error-empty-issuer-name = O servidor apresentou um certificado com um nome de emissor distinto vazio.
 mozilla-pkix-error-additional-policy-constraint-failed = Uma restrição de política adicional falhou ao validar este certificado.
 mozilla-pkix-error-self-signed-cert = O certificado não é de confiança porque é auto-assinado.
+mozilla-pkix-error-insufficient-certificate-transparency = O servidor não apresentou informações suficientes sobre a transparência do certificado. O seu certificado pode não ter sido divulgado publicamente e pode ter sido emitido incorretamente.
 mozilla-pkix-error-issuer-no-longer-trusted = A autoridade certificadora que emitiu o certificado foi marcada como não confiável antes da emissão do certificado.
 xp-java-remove-principal-error = Não foi possível remover o principal
 xp-java-delete-privilege-error = Não foi possível apagar o privilégio

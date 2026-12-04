@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Novaĵo</strong> Ni aldonis { -brand-short-n
 existing-user-privacy-notice-update-message = Ni ĝisdatigis nian <a data-l10n-name="privacy-notice-link">Rimarkon pri privateco</a> por akompani la lastajn trajtojn en { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Pli da informo
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Pli da informo
+    .accesskey = P
 # Text for primary button
 existing-user-tou-accept = Akcepti
 

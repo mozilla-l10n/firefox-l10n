@@ -2,6 +2,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+# DO NOT ADD THINGS OTHER THAN ERROR MESSAGES HERE.
+# This file gets parsed into a JS dictionary of all known error message ids in
+# gen_aboutneterror_codes.py . If we end up needing fluent attributes or
+# refactoring them in some way, the script will need updating.
+
 psmerr-ssl-disabled = 無法安全連線，因為 SSL 通訊協定已停用。
 psmerr-ssl2-disabled = 無法安全連線，因為該網站使用舊版、不安全的 SSL 通訊協定。
 # This is a multi-line message.
@@ -9,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     您收到無效的憑證，請與伺服器管理員或郵件聯絡人聯絡，並提供下列資訊:
     
     您的憑證內含與其他憑證機構所簽發憑證相同的序號，請用不同的序號產生新的憑證。
+psmerr-mitm-detected = 您的連線正被 TLS 代理伺服器攔截。可以的話請移除該代理伺服器，或讓您的裝置信任其根憑證。
 ssl-error-export-only-server = 無法安全通訊，節點不支援高等級加密。
 ssl-error-us-only-server = 無法安全通訊，不支援節點所要求的高等級加密。
 ssl-error-no-cypher-overlap = 無法安全地與對方通訊: 無雙方接受的加密演算法。
@@ -325,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = 伺服器提供了一張包含無�
 mozilla-pkix-error-empty-issuer-name = 伺服器提供了發行者識別名稱空白的憑證。
 mozilla-pkix-error-additional-policy-constraint-failed = 驗證此憑證時，發生附加政策限制驗證失敗。
 mozilla-pkix-error-self-signed-cert = 該憑證未受信任，因為憑證是自己簽署的憑證。
+mozilla-pkix-error-insufficient-certificate-transparency = 伺服器提供的憑證透明度資訊不足，該憑證可能沒有公開揭露，或可能是錯發的憑證。
 mozilla-pkix-error-issuer-no-longer-trusted = 簽發憑證的憑證機構，在憑證簽發前就已經被取消信任。
 xp-java-remove-principal-error = 無法移除 Principal
 xp-java-delete-privilege-error = 無法刪除 Privilege

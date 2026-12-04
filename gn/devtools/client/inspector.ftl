@@ -64,3 +64,202 @@ inspector-emulation-panel-reduced-motion-no-preference = jerohory’ỹva
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Ñeha’ã’ỹva
     .aria-label = Eipe’a pe ñemongu’e’i ra’ãha
+
+## Context menu of the Rules and Computed views
+
+style-inspector-context-menu-copy =
+    .label = Mbohasarã
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Tendaite mbohasarã
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = Mbojojaha mbohasarã
+    .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Sa’y mbohasarã
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL mbohasarã
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = URL mba’era’ãnga mba’ekuaarã mbohasarã
+    .accesskey = I
+style-inspector-context-menu-copy-declaration =
+    .label = Emonguatia je’epy
+    .accesskey = D
+style-inspector-context-menu-copy-property-name =
+    .label = Mba’etee réra mbohasarã
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = Mba’etee repy mbohasarã
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = Poravoha mbohasarã
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = Mbosa’ypa
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Embojoaju mbojojaha pyahu
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Teñoiha añetéva jehechauka
+    .accesskey = O
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Embosako’i HTML-ramo
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Embosako’i SVG-ramo
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Embosako’i MathML-ramo
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Embosako’i HTML-ramo
+    .accesskey = E
+markup-context-menu-create-new-node =
+    .label = Emoheñói peteĩ mohendaha pyahu
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = Mohendaha momokõi
+    .accesskey = N
+markup-context-menu-delete-node =
+    .label = Mohendaha Mboguete
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Tekome’ẽ
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Oso amo…
+    .accesskey = B
+markup-context-menu-use-in-console =
+    .label = Mba’e’okarupápe jeporu
+    .accesskey = U
+markup-context-menu-show-dom-properties =
+    .label = DOM mba’etee jehechauka
+    .accesskey = O
+markup-context-menu-show-accessibility-properties =
+    .label = Ehechauka umi mba’etee jeikerãva
+    .accesskey = i
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Ehechauka mba’eporu ñemomba’epyre
+    .accesskey = t
+markup-context-menu-change-pseudo-class =
+    .label = Emoambue pseudo-clase
+    .accesskey = h
+markup-context-menu-screenshot-node =
+    .label = Mohendaha mba’erechaha japyhypy
+    .accesskey = r
+markup-context-menu-scroll-into-view =
+    .label = Tereho Jechaukápe
+    .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Monguatia
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Mboja
+    .accesskey = P
+markup-context-menu-expand-all =
+    .label = Jepysopaite
+    .accesskey = x
+markup-context-menu-collapse-all =
+    .label = Emomichĩmbaite
+    .accesskey = l
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Tendayke pyahu joajuhápe jeike
+    .accesskey = k
+markup-context-menu-open-in-style-editor =
+    .label = Mbosako’iha marandurendápe jeike
+    .accesskey = F
+markup-context-menu-open-in-debugger =
+    .label = Eike marandurenda Mopotĩha peguápe
+    .accesskey = F
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Eiporavo mba’eporu #{ $id }
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = Kundaharape joajuha mbohasarã
+    .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Inner HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = HTML okaygua
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS Poravoha
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS Tape
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = URL mba’ekuaarã ra’ãnga
+    .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML hyepypegua
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = HTML okaygua
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = Kóva mboyve
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = Rire
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = Mitã tenondegua
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = Mitã pahaguéramo
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Tekome’ẽ mbojuaju
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Emonguatia tekome’ẽ ha tepykue “{ $value }”
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Tekome’ẽ mbosako’i “{ $name }”
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Tekome’ẽ mboguete “{ $name }”
+    .accesskey = R
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Subárbol ñemoambue
+markup-context-menu-break-on-attribute-modification =
+    .label = Tekome’ẽ ñemoambue
+markup-context-menu-break-on-node-removal =
+    .label = Mohendaha ñemboguete

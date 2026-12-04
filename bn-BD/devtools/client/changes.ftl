@@ -25,8 +25,9 @@ changes-context-menu-copy =
     .label = অনুলিপি
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = নিয়মাবলী অনুলিপি করুন
+    .accesskey = R
 changes-context-menu-select-all =
     .label = সব নির্বাচন
     .accesskey = A

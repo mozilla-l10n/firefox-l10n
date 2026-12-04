@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Érvénytelen tanúsítványt kapott.  Lépjen kapcsolatba a kiszolgáló adminisztrátorával vagy e-mailes kapcsolattartójával, és adja meg a következő információkat: 
     
     A tanúsítvány a hitelesítésszolgáltató egy másik tanúsítványával megegyező sorozatszámot tartalmaz.  Szerezzen egy egyedi sorozatszámmal rendelkező új tanúsítványt.
+psmerr-mitm-detected = A kapcsolatot elfogta egy TLS proxy. Távolítsa el, ha lehetséges, vagy állítsa be úgy az eszközét, hogy megbízzon a gyökértanúsítványában.
 ssl-error-export-only-server = Nem lehet biztonságosan kommunikálni. A partner nem támogatja a magas szintű titkosítást.
 ssl-error-us-only-server = Nem lehet biztonságosan kommunikálni. A partner olyan magas szintű titkosítást kíván meg, amely nincs támogatva.
 ssl-error-no-cypher-overlap = Nem lehet biztonságosan kommunikálni a partnerrel: nincs közös titkosító algoritmus.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = A kiszolgáló egy egész szám é
 mozilla-pkix-error-empty-issuer-name = A kiszolgáló által bemutatott tanúsítványban a kibocsátó megkülönböztető neve üres.
 mozilla-pkix-error-additional-policy-constraint-failed = Egy további házirendmegszorítás lett megsértve a tanúsítvány érvényesítésekor.
 mozilla-pkix-error-self-signed-cert = A tanúsítvány nem megbízható, mert a saját kibocsátója által van aláírva.
+mozilla-pkix-error-insufficient-certificate-transparency = A kiszolgáló elégtelen tanúsítványátláthatósági információt mutatott fel. A tanúsítványa lehet, hogy nem lett nyilvánosan megosztva, és lehet, hogy hibásan állították ki.
 mozilla-pkix-error-issuer-no-longer-trusted = A tanúsítványt kibocsátó hitelesítésszolgáltató a tanúsítvány kiadása előtt nem volt megbízható.
 xp-java-remove-principal-error = Nem sikerült eltávolítani az egyszerű nevet
 xp-java-delete-privilege-error = Nem sikerült törölni a jogosultságot

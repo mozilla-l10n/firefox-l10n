@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Du har motteke eit ugyldig sertifikat. Kontakt den ansvarlige for tenaren, eller e-postmottakaren, og gje dei følgande informasjon:
     
     Sertifikatet inneheld det same serienummeret som eit anna sertifikat som er utgjeve av denne sertifikatutgjevaren. Skaff eit nytt sertifikat med unikt serienummer.
+psmerr-mitm-detected = Tilkoplinga di blir fanga opp av ein TLS-proxy. Avinstaller viss det er muleg, eller konfigurer eininga til å stole på rotsertifikatet.
 ssl-error-export-only-server = Klarte ikkje å kommunisere trygt. Motparten støttar ikkje sterk kryptering.
 ssl-error-us-only-server = Klarte ikkje å kommunisere trygt. Motparten krev ei sterk kryptering som ikkje er støtta.
 ssl-error-no-cypher-overlap = Kan ikkje kommunisere trygt med motparten: Har ingen felles krypteringsalgoritme.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Tenaren spesifiserte eit sertifika
 mozilla-pkix-error-empty-issuer-name = Serveren presenterte eit sertifikat med eit tomt unikt utskrivarnamn.
 mozilla-pkix-error-additional-policy-constraint-failed = Ei ytterlegare policy-avgrensing mislykkast ved validering av dette sertifikatet.
 mozilla-pkix-error-self-signed-cert = Sertifikatet er ikkje tiltrudd fordi det er sjølvsignert.
+mozilla-pkix-error-insufficient-certificate-transparency = Serveren presenterte utilstrekkeleg sertifikatgjennomsiktigheitsinformasjon. Sertifikatet kan ikkje ha vorte offentleggjort, og det kan ha vorte feilutskrive.
 mozilla-pkix-error-issuer-no-longer-trusted = Sertifiseringsstyresmakta som skreiv ut sertifikatet vart mistrudd før sertifikatet vart skrive ut.
 xp-java-remove-principal-error = Klarte ikkje å fjerne kontohavar
 xp-java-delete-privilege-error = Klarte ikkje å slette privilegiet

@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Tu ha recipite un certificato invalide. Contacta le administrator del servitor o le correspondente de email forniente le sequente information:
     
     Tu certificato contine le mesme numero serial que un altere certificato emittite per le autoritate de certification. Per favor obtene un nove certificato continente un numero serial unic.
+psmerr-mitm-detected = Tu connexion va ser interceptate per un proxy TLS. Disinstalla lo, si possibile, o configura tu apparato a fider su certificato de radice.
 ssl-error-export-only-server = Impossibile communicar in maniera secur. Le par non supporta cryptographia de alte nivello.
 ssl-error-us-only-server = Impossibile communicar in maniera secur. Le par require cryptographia de un alte nivello que non es supportate.
 ssl-error-no-cypher-overlap = Impossibile communicar in maniera secur con le par: nulle algorithmo cryptographic in commun.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Le servitor presentava un certific
 mozilla-pkix-error-empty-issuer-name = Le servitor presentava un certificato con un nomine distincte del emittitor vacue.
 mozilla-pkix-error-additional-policy-constraint-failed = Un altere coercition de regulamento falleva durante le validation de iste certificato.
 mozilla-pkix-error-self-signed-cert = Le certificato non es fidite per que illo es auto-signate.
+mozilla-pkix-error-insufficient-certificate-transparency = Le servitor presentava insufficiente informationes de transparentia del certificato. Su certificato pote non haber essite publicamente revelate, e illo pote haber essite mal emittite.
 mozilla-pkix-error-issuer-no-longer-trusted = Le autoritate de certification que publicava le certificato era diffidite ante que le certificato era publicate.
 xp-java-remove-principal-error = Il non se poteva remover le principal
 xp-java-delete-privilege-error = Il non se poteva deler le privilegio

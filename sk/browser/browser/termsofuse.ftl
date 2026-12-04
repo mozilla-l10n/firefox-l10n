@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Aktualizácia</strong> Zaviedli sme <a data-
 existing-user-privacy-notice-update-message = Aktualizovali sme naše <a data-l10n-name="privacy-notice-link">Vyhlásenie o ochrane osobných údajov</a>, aby odrážalo najnovšie funkcie vo { -brand-short-name(case: "loc") }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Ďalšie informácie
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Ďalšie informácie
+    .accesskey = Ď
 # Text for primary button
 existing-user-tou-accept = Prijať
 

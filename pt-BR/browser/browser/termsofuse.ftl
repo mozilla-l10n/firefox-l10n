@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Novidade:</strong> Apresentamos os <a data-l
 existing-user-privacy-notice-update-message = Atualizamos nosso <a data-l10n-name="privacy-notice-link">Aviso de privacidade</a> para refletir os recursos mais recentes do { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Saiba mais
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Saiba mais
+    .accesskey = S
 # Text for primary button
 existing-user-tou-accept = Aceitar
 

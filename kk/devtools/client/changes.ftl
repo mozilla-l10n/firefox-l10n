@@ -34,11 +34,13 @@ changes-context-menu-copy =
     .label = Көшіріп алу
     .accesskey = к
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Ережені көшіріп алу
+    .accesskey = Е
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Декларациясын көшіріп алу
+    .accesskey = Д
 changes-context-menu-select-all =
     .label = Барлығын таңдау
     .accesskey = а

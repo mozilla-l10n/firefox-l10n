@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Frissítés</strong> Bevezettük a { -brand-
 existing-user-privacy-notice-update-message = Frissítettük az <a data-l10n-name="privacy-notice-link">Adatvédelmi nyilatkozatot</a>, hogy tükrözze a { -brand-short-name } legújabb funkcióit.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = További tudnivalók
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = További tudnivalók
+    .accesskey = T
 # Text for primary button
 existing-user-tou-accept = Elfogadás
 

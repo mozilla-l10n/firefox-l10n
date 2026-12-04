@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     유효하지 않은 인증서를 받았습니다. 서버 관리자등에게 연락해서 다음 정보를 제공하세요:
     
     인증서에 인증 기관에서 발급한 다른 인증서와 같은 일련 번호가 있습니다. 고유한 일련 번호를 가진 새 인증서를 받으세요.
+psmerr-mitm-detected = 연결이 TLS 프록시로 가로채지고 있습니다. 가능하면 설치를 제거하고 기기가 루트 인증서를 신뢰하도록 설정하세요.
 ssl-error-export-only-server = 안전하게 통신을 할 수 없습니다. 피어가 높은 등급의 암호화를 지원하지 않습니다.
 ssl-error-us-only-server = 안전하게 통신을 할 수 없습니다. 피어가 지원하지 않는 높은 등급의 암호화를 요청합니다.
 ssl-error-no-cypher-overlap = 피어와 안전하게 통신을 할 수 없음: 일반 암호화 알고리즘이 없습니다.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = 서버가 유효하지 않은 정�
 mozilla-pkix-error-empty-issuer-name = 서버가 구별 이름으로 발급자가 비어있는 인증서를 사용했습니다.
 mozilla-pkix-error-additional-policy-constraint-failed = 이 인증서 검증이 추가적인 제한 정책에서 실패했습니다.
 mozilla-pkix-error-self-signed-cert = 이 인증서는 자체 서명된 인증서이므로 신뢰할 수 없습니다.
+mozilla-pkix-error-insufficient-certificate-transparency = 서버가 불충분한 인증서 투명성 정보를 제공했습니다. 인증서가 공개되지 않았거나 잘못 발급되었을 수 있습니다.
 mozilla-pkix-error-issuer-no-longer-trusted = 인증서를 발급한 인증 기관은 인증서를 발급하기 전에 불신임되었습니다.
 xp-java-remove-principal-error = 대표를 제거할 수 없음
 xp-java-delete-privilege-error = 특별 권한을 삭제할 수 없음

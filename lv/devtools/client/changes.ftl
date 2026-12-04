@@ -34,11 +34,13 @@ changes-context-menu-copy =
     .label = Ievietot starpliktuvē
     .accesskey = I
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Kopēšanas kārtula
+    .accesskey = K
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Ievietot deklarāciju starpliktuvē
+    .accesskey = e
 changes-context-menu-select-all =
     .label = Atlasīt visu
     .accesskey = A

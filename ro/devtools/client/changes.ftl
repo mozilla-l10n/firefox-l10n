@@ -34,11 +34,13 @@ changes-context-menu-copy =
     .label = Copiază
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Copiază regula
+    .accesskey = C
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Copiază declarația
+    .accesskey = C
 changes-context-menu-select-all =
     .label = Selectează tot
     .accesskey = A

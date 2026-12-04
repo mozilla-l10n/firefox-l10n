@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Þú hefur fengið rangt skilríki.  Hafið samband við vefstjóra eða póstaðila og láttu þá fá eftirfarandi upplýsingar:
     
     Skilríkið þitt inniheldur sama raðnúmer og annað skilríki útgefið af vottunarstöð.  Náðu þér í nýtt skilríki sem inniheldur einkvæmt raðnúmer.
+psmerr-mitm-detected = Verið er að grípa inn í tenginguna þína með TLS-milliþjóni. Fjarlægðu hann ef hægt er eða stilltu tækið þitt á að treysta rótarskilríki hans.
 ssl-error-export-only-server = Get ekki haft örugg samskipti. Jafningi styður ekki dulkóðum með miklum gæðum.
 ssl-error-us-only-server = Get ekki haft örugg samskipti. Jafningi þarfnast dulkóðunar með miklum gæðum sem er ekki stuðningur fyrir.
 ssl-error-no-cypher-overlap = Get ekki átt örugg samskipti við jafningja: engin sameiginleg dulritunarreiknirit.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Netþjónn sendi skilríki sem inn
 mozilla-pkix-error-empty-issuer-name = Netþjónn sendi skilríki sem var með tómt nafn útgefanda.
 mozilla-pkix-error-additional-policy-constraint-failed = Viðbótaröryggisráðstafanir mistókust við sannreyningu þessa skilríkis.
 mozilla-pkix-error-self-signed-cert = Skilríkinu er ekki treyst því það var undirritað af útgefandanum sjálfum.
+mozilla-pkix-error-insufficient-certificate-transparency = Vefþjónninn lagði fram ófullnægjandi upplýsingar um gagnsæi skilríkis. Ekki er víst að skilríki hans hafi verið birt opinberlega og það gæti hafa verið ranglega gefið út.
 mozilla-pkix-error-issuer-no-longer-trusted = Vottunarstöðin sem gaf út skilríkið missti traust áður en skilríkið var gefið út.
 xp-java-remove-principal-error = Gat ekki fjarlægt umbjóðanda
 xp-java-delete-privilege-error = Get ekki eytt sérréttindunum

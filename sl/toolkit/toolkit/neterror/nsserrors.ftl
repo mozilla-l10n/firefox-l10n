@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Prejeli ste neveljavno digitalno potrdilo. Obrnite se na skrbnika strežnika ali pošljite elektronsko pošto odgovornim, a ne pozabite dodati naslednje vsebine:
     
     Vaše digitalno potrdilo vsebuje enako serijsko številko, kot drugo digitalno potrdilo, ki ga je izdala uradna oseba. Potrebovali boste novo digitalno potrdilo z unikatno serisjko številko.
+psmerr-mitm-detected = Vašo povezavo prestreza posrednik TLS. Če je mogoče, ga odstranite ali nastavite svojo napravo na zaupanje njegovemu korenskemu potrdilu.
 ssl-error-export-only-server = Varna komunikacija ni možna. Vrstnik ne podpira visoke stopnje šifriranja.
 ssl-error-us-only-server = Varna komunikacija ni možna. Vrstnik zahteva visoko stopnjo šifriranja, ki ni na voljo.
 ssl-error-no-cypher-overlap = Varna komunikacija z vrstnikom ni mogoča: na voljo ni skupnih šifrirnih algoritmov.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Strežnik je predstavil potrdilo,k
 mozilla-pkix-error-empty-issuer-name = Strežnik uporablja digitalno potrdilo s praznim enoličnim imenom izdajatelja.
 mozilla-pkix-error-additional-policy-constraint-failed = Dodatna omejitev politike pri preverjanju digitalnega potrdila je spodletela.
 mozilla-pkix-error-self-signed-cert = Digitalno potrdilo ni vredno zaupanja, ker se je samo podpisalo.
+mozilla-pkix-error-insufficient-certificate-transparency = Strežnik ni predložil zadostnih podatkov o transparentnosti digitalnega potrdila. Njegovo potrdilo morda ni bilo javno razkrito, morda pa ni bilo pravilno izdano.
 mozilla-pkix-error-issuer-no-longer-trusted = Overitelju, ki je izdal potrdilo, je bilo pred izdajo umaknjeno zaupanje.
 xp-java-remove-principal-error = Ni možno odstraniti predstojnika
 xp-java-delete-privilege-error = Ni možno izbrisati privilegija

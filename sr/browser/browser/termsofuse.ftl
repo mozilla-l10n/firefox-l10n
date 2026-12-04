@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Ажурирање</strong> Увели см�
 existing-user-privacy-notice-update-message = Ажурирали смо нашу <a data-l10n-name="privacy-notice-link">политику приватности</a> како бисмо одразили најновије функције у програму { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Сазнајте више
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Сазнајте више
+    .accesskey = С
 # Text for primary button
 existing-user-tou-accept = Прихвати
 

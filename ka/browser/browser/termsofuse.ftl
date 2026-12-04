@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>სიახლე</strong> შესწო�
 existing-user-privacy-notice-update-message = უკვე განვაახლეთ <a data-l10n-name="privacy-notice-link">პირადულობის განაცხადი</a> იმ შესაძლებლობების ასახვისთვის, უახლესი { -brand-short-name } რომ შეიცავს.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = ვრცლად
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = ვრცლად
+    .accesskey = ვ
 # Text for primary button
 existing-user-tou-accept = მიღება
 

@@ -29,8 +29,9 @@ changes-context-menu-copy =
     .label = નકલ કરો
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = નિયમ નકલ કરો
+    .accesskey = R
 changes-context-menu-select-all =
     .label = બધું પસંદ કરો
     .accesskey = A

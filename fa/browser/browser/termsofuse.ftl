@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>به‌روزرسانی</strong> «<a data-l
 existing-user-privacy-notice-update-message = <a data-l10n-name="privacy-notice-link">اطلاعیهٔ حریم خصوصی</a> خود را به‌روز کرده‌ایم تا جدیدترین قابلیت‌های { -brand-short-name } را بازتاب دهد.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = بیش‌تر بدانید
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = بیش‌تر بدانید
+    .accesskey = ب
 # Text for primary button
 existing-user-tou-accept = پذیرش
 

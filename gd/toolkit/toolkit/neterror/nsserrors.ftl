@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Fhuair thu teisteanas neo-dhligheach.  Leig fios gu rianaire an fhrithealaiche no seòladair a’ phuist-dhealain ’s thoir dhaibh am fiosrachadh a leanas:
     
     Your certificate contains the same serial number as another certificate issued by the certificate authority.  Please get a new certificate containing a unique serial number.
+psmerr-mitm-detected = Tha an ceangal agad ’ga eadar-cheapadh le progsaidh TLS. Dì-stàlaich e mas urrainn dhut no cuir air gleus an t-uidheam agad gus nach cuir e earbsa san teisteanas root aige.
 ssl-error-export-only-server = Cha ghabh conaltradh tèarainte a dhèanamh. Chan eil an seise a’ cur taic ri sàr-chrioptachadh.
 ssl-error-us-only-server = Cha ghabh conaltradh tèarainte a dhèanamh. Feumaidh an seise sàr-chrioptachadh nach eil taic ann ris.
 ssl-error-no-cypher-overlap = Cha ghabh conaltradh tèarainte a dhèanamh: chan eil algairim(ean) crioptachaidh an cumantas ann.

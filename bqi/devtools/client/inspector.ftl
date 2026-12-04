@@ -17,3 +17,37 @@ inspector-split-orientation-side-by-side = کل یک
 # A label for the split orientation menu item that locks the panels on top of
 # each other.
 inspector-split-orientation-stacked = ٱنباشته
+
+## Context menu of the Rules and Computed views
+
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = لف گیری ز جاگه
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = لف گیری قوانین
+    .accesskey = e
+
+## Context menu of a node in the markup view of the Inspector
+
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = لف گیری
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = جا وندن
+    .accesskey = P
+markup-context-menu-expand-all =
+    .label = گۊشیڌن پوی
+    .accesskey = x
+markup-context-menu-collapse-all =
+    .label = جم کردن پوی
+    .accesskey = l
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = گۊشیڌن لینگ من بلگه نۊ
+    .accesskey = k
+markup-context-menu-copy-link-address =
+    .label = لف گیری نشۊوی لینگ
+    .accesskey = y

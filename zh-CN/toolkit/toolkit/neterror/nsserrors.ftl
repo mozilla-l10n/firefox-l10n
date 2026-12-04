@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     您收到了一个无效的证书。请与服务器管理员或者邮件联系人联系，并提供以下信息：
     
     您的证书具有与证书颁发机构颁发的另一个证书相同的序列号。请获取一个具有唯一序列号的新证书。
+psmerr-mitm-detected = 您的连接被 TLS 代理拦截。可以的话请将其卸载，或让您的设备信任其根证书。
 ssl-error-export-only-server = 无法安全通信。对等端不支持高等级加密。
 ssl-error-us-only-server = 无法安全通信。不支持对等端要求的高等级加密。
 ssl-error-no-cypher-overlap = 无法安全地与对等端通信：没有双方共用的加密算法。
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = 服务器提供的证书包含无�
 mozilla-pkix-error-empty-issuer-name = 服务器出示的证书有一个空的发行者专有名称。
 mozilla-pkix-error-additional-policy-constraint-failed = 验证此证书时，某个附加策略约束验证失败。
 mozilla-pkix-error-self-signed-cert = 此证书由于自签名而不被信任。
+mozilla-pkix-error-insufficient-certificate-transparency = 服务器提供的证书透明度信息不足。其证书可能尚未公开披露，也可能是受到错误颁发。
 mozilla-pkix-error-issuer-no-longer-trusted = 此证书的颁发机构在颁发此证书时已不受信任。
 xp-java-remove-principal-error = 无法移除 Principal
 xp-java-delete-privilege-error = 无法删除权限

@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Примили сте неисправан сертификат. Обавестите администратора сервера или надлежне о следећем:
     
     Ваш сертификат садржи исти серијски број као још неки сертификат издат од стране сертификационог тела. Набавите нови сертификат са јединственим серијским бројем.
+psmerr-mitm-detected = Вашу везу је пресрео TLS прокси. Обришите га ако можете или конфигуришите ваш уређај да верује root сертификату.
 ssl-error-export-only-server = Није могућа безбедна комуникација. Удаљени рачунар не подржава шифровање високе категорије.
 ssl-error-us-only-server = Није могућа безбедна комуникација. Удаљени рачунар захтева шифровање високе категорије које није подржано.
 ssl-error-no-cypher-overlap = Није могуће безбедна комуникација са удаљеним рачунаром: Нема заједничких алгоритама за шифровање.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Сервер је приказао
 mozilla-pkix-error-empty-issuer-name = Сервер је представио сертификат са празним именом издавача.
 mozilla-pkix-error-additional-policy-constraint-failed = При провери овог сертификата утврђено је кршење ограничења које налаже додатна политика.
 mozilla-pkix-error-self-signed-cert = Сертификат није од поверења јер је самопотписан.
+mozilla-pkix-error-insufficient-certificate-transparency = The server presented insufficient certificate transparency information. Its certificate may not have been publicly disclosed, and it may have been misissued.
 mozilla-pkix-error-issuer-no-longer-trusted = Сертификационо тело које је издало овај сертификат није било поуздано пре издавања сертификата.
 xp-java-remove-principal-error = Није могуће уклонити главну компоненту
 xp-java-delete-privilege-error = Није могуће уклонити привилегију

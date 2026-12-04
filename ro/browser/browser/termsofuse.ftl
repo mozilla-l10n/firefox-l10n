@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Actualizare</strong> Am introdus <a data-l10
 existing-user-privacy-notice-update-message = Am actualizat <a data-l10n-name="privacy-notice-link">Notificarea privind confidențialitatea</a> ca să reflecte cele mai noi funcționalități din { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Află mai multe
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Află mai multe
+    .accesskey = A
 # Text for primary button
 existing-user-tou-accept = Acceptă
 

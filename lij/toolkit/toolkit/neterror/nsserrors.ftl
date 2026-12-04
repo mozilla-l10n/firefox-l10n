@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Ti æ riçevuo un certificato invalido. Pe piaxei, contatta l'aministratô e dagghe a segoente informaçion:
     
     O teu certificato o contegne o mæximo numero che un atro rilasciou da l'aotoritæ de certificaçion. Pe piaxei pigine un atro ch'o l'agge un numero unico.
+psmerr-mitm-detected = A conescion a l'é stæta intercetâ da 'n proxy TLS. Dizinstallilo se ti peu ò configura o teu dispoxitivo in mòddo da fidase do seu certificato reixe.
 ssl-error-export-only-server = No riescio a comunicâ in mòddo seguo. O peer no sopòrta 'n'erto graddo de criptaçion.
 ssl-error-us-only-server = No riescio a comunicâ in mòddo seguo. O peer domanda 'n'erto graddo de criptaçion ch'o no l'é soprtou.
 ssl-error-no-cypher-overlap = No riescio a comunicâ in mòddo seguo co-o peer: nisciun algoritmo de criptaçion comune.

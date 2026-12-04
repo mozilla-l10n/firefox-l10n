@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Rydych wedi derbyn tystysgrif annilys.  Cysylltwch gweinyddwr y gweinydd neu gyfathrebwr e-bost a rhannu'r wybodaeth ganlynol:
     
     Mae eich tystysgrif yn cynnwys yr un rhifau cyfresol a thystysgrif arall wedi ei gyhoeddi gan yr awdurdod tystysgrifau.  Defnyddiwch dystysgrif newydd yn cynnwys rhif cyfresol unigryw.
+psmerr-mitm-detected = Mae eich cysylltiad yn cael ei ryngdorri gan ddirprwy TLS. Dadosodwch os yn bosib neu ffurfweddwch eich dyfais i ymddiried yn ei dystysgrif gwraidd.
 ssl-error-export-only-server = Methu cyfathrebu'n ddiogel. Nid yw'r cyfoed cyn cynnal amgryptiad lefel uchel.
 ssl-error-us-only-server = Methu cyfathrebu'n ddiogel. Mae'r cyfoed angen amgryptiad lefel uchel nad yw'n cael ei gynnal.
 ssl-error-no-cypher-overlap = Methu cyfathrebu'n ddiogel gyda cyfoed: dim algorithm(au) amgrypriad cyffredin.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Cyflwynodd y gweinydd dystysgrif s
 mozilla-pkix-error-empty-issuer-name = Cyflwynodd y gweinydd dystysgrif gydag enw cyhoeddwr penodol gwag.
 mozilla-pkix-error-additional-policy-constraint-failed = Methodd cyfyngiad polisi ychwanegol wrth ddilysu'r dystysgrif hon.
 mozilla-pkix-error-self-signed-cert = Nid oes modd ymddiried yn y dystysgrif am ei fod wedi ei hunanlofnodi.
+mozilla-pkix-error-insufficient-certificate-transparency = Cyflwynodd y gweinydd wybodaeth annigonol am dryloywder tystysgrif. Mae’n bosibl nad yw ei thystysgrif wedi’i datgelu’n gyhoeddus, ac efallai ei bod wedi’i chamgyhoeddi.
 mozilla-pkix-error-issuer-no-longer-trusted = Roedd diffyg ymddiriedaeth yn yr awdurdod tystysgrif a gyhoeddodd y dystysgrif cyn i'r dystysgrif gael ei chyhoeddi.
 xp-java-remove-principal-error = Methu tynnu'r prif
 xp-java-delete-privilege-error = Methu dileu'r fraint

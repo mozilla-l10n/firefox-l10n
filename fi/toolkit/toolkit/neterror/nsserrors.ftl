@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Vastaanotettiin epäkäypä varmenne. Ota yhteys palvelimen ylläpitoon ja välitä heille seuraava virheilmoitus:
     
     Your certificate contains the same serial number as another certificate issued by the certificate authority.  Please get a new certificate containing a unique serial number.
+psmerr-mitm-detected = Yhteytesi kulkee TLS-välityspalvelimen kautta. Poista sen asennus mikäli mahdollista, tai määritä laitteesi luottamaan sen juurivarmenteeseen.
 ssl-error-export-only-server = Ei voida kommunikoida suojatusti. Toinen osapuoli ei tue korkeatasoista salausta.
 ssl-error-us-only-server = Ei voida kommunikoida suojatusti. Toinen osapuoli vaatii korkeatasoista salaustyyppiä, jota ei tueta.
 ssl-error-no-cypher-overlap = Ei voida kommunikoida suojatusti: ei yhteisiä salausalgoritmeja toisen osapuolen kanssa.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Palvelin tarjosi varmenteen, joka 
 mozilla-pkix-error-empty-issuer-name = Palvelin tarjosi varmenteen, jonka myöntäjän luokiteltu nimi (DN) on tyhjä.
 mozilla-pkix-error-additional-policy-constraint-failed = Varmenteen lisäkäytäntörajoite ei täyttynyt todennettaessa varmennetta.
 mozilla-pkix-error-self-signed-cert = Varmenteeseen ei luoteta, koska se on allekirjoitettu itsellään.
+mozilla-pkix-error-insufficient-certificate-transparency = Palvelin antoi riittämättömät tiedot varmenteen läpinäkyvyydestä. Sen varmennetta ei ehkä ole julkistettu, ja se on saatettu myöntää väärin.
 mozilla-pkix-error-issuer-no-longer-trusted = Varmenteen myöntäneeseen varmentajatahoon ei luotettu ennen varmenteen myöntämistä.
 xp-java-remove-principal-error = Ei voitu poistaa päämiestä
 xp-java-delete-privilege-error = Ei voitu poistaa oikeutta

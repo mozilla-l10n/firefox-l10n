@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     קיבלת אישור אבטחה שגוי. נא ליצור קשר עם מנהל השרת או איש הקשר שצוין באישור האבטחה ולתת להם את הפרטים הבאים:
     
     אישור האבטחה שלך מכיל את אותו המספר הסידורי כמו אישור אבטחה אחר שהונפק על־ידי רשות אישורי האבטחה. נא להשיג אישור אבטחה חדש המכיל מספר סידורי ייחודי.
+psmerr-mitm-detected = החיבור שלך יורט על־ידי פרוקסי TLS. יש להסיר את ההתקנה במידת האפשר או להגדיר את המכשיר שלך לסמוך על תעודת הבסיס שלו.
 ssl-error-export-only-server = לא ניתן לתקשר בצורה מאובטחת. נקודת הקצה לא תומכת בהצפנה ברמה גבוהה.
 ssl-error-us-only-server = לא ניתן ליצור קשר בצורה מאובטחת. הצד השני דורש אבטחה ברמה גבוהה שאין בה תמיכה.
 ssl-error-no-cypher-overlap = לא ניתן ליצור קשר בצורה מאובטחת עם הצד השני: אין אלגוריתמים חופפים של הצפנה.
@@ -318,6 +319,7 @@ mozilla-pkix-error-required-tls-feature-missing = תכונת ה־TLS הנדרש�
 mozilla-pkix-error-invalid-integer-encoding = השרת הציג אישור שמכיל קידוד שגוי של מספר שלם וחיובי. הסיבות הנפוצות לכך הן מספרי סידוריים שליליים, שאריות שליליות של RSA וקידודים ארוכים מהנדרש.
 mozilla-pkix-error-additional-policy-constraint-failed = אילוץ מדיניות נוסף נכשל בעת אימות האישור הזה.
 mozilla-pkix-error-self-signed-cert = האישור אינו מהימן מכיוון שהוא נחתם עצמית.
+mozilla-pkix-error-insufficient-certificate-transparency = השרת הציג מידע בלתי מספק על שקיפות האישור. ייתכן שהאישור שלו לא נחשף בפומבי, וייתכן שהוא הונפק באופן שגוי.
 mozilla-pkix-error-issuer-no-longer-trusted = רשות האישורים שהנפיקה את אישור האבטחה הפכה לגורם בלתי אמין לפני הנפקת התעודה.
 xp-java-remove-principal-error = Couldn't remove the principal
 xp-java-delete-privilege-error = Couldn't delete the privilege

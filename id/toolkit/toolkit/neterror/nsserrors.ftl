@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Anda telah menerima sertifikat yang tidak sah. Silakan hubungi administrator sistem atau kirim email kepada yang bersangkutan dan memberitahukan informasi berikut:
     
     Sertifikat Anda mengandung nomor seri yang sama dengan sertifikat lain yang dikeluarkan otoritas sertifikat. Mohon dibuat sertifikat baru yang memiliki nomor seri yang unik.
+psmerr-mitm-detected = Sambungan Anda dicuri dengar oleh proksi TLS. Hapus instalasinya jika mungkin atau konfigurasikan perangkat Anda untuk mempercayai sertifikat akarnya.
 ssl-error-export-only-server = Gagal tersambung dengan aman. Pihak lain tidak mendukung enkripsi tingkat tinggi.
 ssl-error-us-only-server = Gagal tersambung dengan aman. Pihak lain membutuhkan enkripsi tingkat tinggi yang tidak didukung.
 ssl-error-no-cypher-overlap = Tidak tersambung dengan pihak lain dengan aman: tidak ada algoritma enkripsi yang dimiliki bersama.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Server menggunakan sertifikat yang
 mozilla-pkix-error-empty-issuer-name = Server menggunakan sertifikat dengan nama penerbit dibedakan yang kosong.
 mozilla-pkix-error-additional-policy-constraint-failed = Batasan kebijakan tambahan gagal ketika memvalidasi sertifikat ini.
 mozilla-pkix-error-self-signed-cert = Sertifikat ini tidak dipercayai karena ditandatangani sendiri.
+mozilla-pkix-error-insufficient-certificate-transparency = Server menyajikan informasi transparansi sertifikat yang tidak memadai. Sertifikatnya mungkin belum diungkapkan kepada publik, dan mungkin telah salah diterbitkan.
 mozilla-pkix-error-issuer-no-longer-trusted = Otoritas sertifikat yang menerbitkan sertifikat tidak dipercaya sebelum sertifikat diterbitkan.
 xp-java-remove-principal-error = Tidak dapat membuang prinsipal
 xp-java-delete-privilege-error = Tidak dapat menghapus privilege

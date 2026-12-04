@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Sie haben ein ungültiges Zertifikat erhalten. Bitte kontaktieren Sie den Server-Administrator oder E-Mail-Korrespondenten und geben Sie diesen die folgenden Informationen:
     
     Ihr Zertifikat enthält die gleiche Seriennummer wie ein anderes Zertifikat dieser Zertifizierungsstelle. Bitte erwerben Sie ein neues Zertifikat mit einer eindeutigen Seriennummer.
+psmerr-mitm-detected = Ihre Verbindung wird durch einen TLS-Proxy kontrolliert. Deinstallieren Sie diesen falls möglich oder richten Sie Ihr Gerät so ein, dass es dem Stammzertifikat des TLS-Proxies vertraut.
 ssl-error-export-only-server = Sichere Kommunikation ist nicht möglich. Die Gegenstelle unterstützt keine hochgradige Verschlüsselung.
 ssl-error-us-only-server = Sichere Kommunikation ist nicht möglich. Die Gegenstelle benötigt eine hochgradige Verschlüsselung, die nicht unterstützt wird.
 ssl-error-no-cypher-overlap = Sichere Kommunikation mit der Gegenstelle ist nicht möglich: Keine gemeinsamen Verschlüsselungsalgorithmen.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Der Server hat ein Zertifikat mit 
 mozilla-pkix-error-empty-issuer-name = Der Server hat ein Zertifikat vorgezeigt, dessen eindeutiger Ausstellername leer ist.
 mozilla-pkix-error-additional-policy-constraint-failed = Eine zusätzliche Regelbeschränkung ist beim Validieren dieses Zertifikats fehlgeschlagen.
 mozilla-pkix-error-self-signed-cert = Dem Zertifikat wird nicht vertraut, weil es vom Aussteller selbst signiert wurde.
+mozilla-pkix-error-insufficient-certificate-transparency = Der Server hat unzureichende Zertifikats-Transparenz-Informationen angegeben. Das Zertifikat wurde möglicherweise nicht öffentlich bekannt gegeben, und es wurde möglicherweise falsch ausgestellt.
 mozilla-pkix-error-issuer-no-longer-trusted = Der Zertifizierungsstelle, die das Zertifikat ausgestellt hat, wurde das Vertrauen entzogen, bevor das Zertifikat ausgestellt wurde.
 xp-java-remove-principal-error = Principal konnte nicht entfernt werden
 xp-java-delete-privilege-error = Privileg konnte nicht gelöscht werden

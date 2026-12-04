@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     استقبلت شهادة غير صالحة.  الرّجاء الاتّصال بمدير النّظام أو مراسل البريد الإلكتروني و إعطائهم المعلومات التّالية:
     
     تحتوي شهادتك على نفس الرّقم التسلسلي لشهادة أخرى من نفس سلطة الشّهادات.  الرّجاء الحصول على شهادة جديدة تحتوي رقمًا تسلسليًا فريدًا.
+psmerr-mitm-detected = يعترض اتصالك وسيط TLS. أزله إن أمكن أو اضبطه ليثق في شهادة جذره.
 ssl-error-export-only-server = تعذر التواصل بشكل آمن. الجهاز الند لا يدعم التعمية عالية المستوى.
 ssl-error-us-only-server = تعذر التواصل بشكل آمن. الجهاز الند يحتاج تعمية عالية المستوى وهي غير مدعومة.
 ssl-error-no-cypher-overlap = لا يمكن التواصل بشكل آمن مع الجهاز الند: لا توجد خوارزميات تعمية مشتركة.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = قدّم الخادوم شهادة
 mozilla-pkix-error-empty-issuer-name = قدّم الخادوم شهادة تحتوي اسم مُصْدِر مميز خالٍ.
 mozilla-pkix-error-additional-policy-constraint-failed = فشل قيد سياسة إضافي أثناء التحقق من الشهادة.
 mozilla-pkix-error-self-signed-cert = الشهادة غير موثوقة لأنها موقعّة ذاتيًا.
+mozilla-pkix-error-insufficient-certificate-transparency = لم يقدم الخادم معلومات كافية حول شفافية الشهادة. ربما لم يتم الكشف عن شهادته علنًا، وربما أٌصدرت بشكل خاطئ.
 mozilla-pkix-error-issuer-no-longer-trusted = كانت سُلطة الشهادات التي أصدرت الشهادة غير موثوقة قبل إصدار الشهادة.
 xp-java-remove-principal-error = تعذرت إزالة الرئيس
 xp-java-delete-privilege-error = تعذرت إزالة الامتياز

@@ -7,6 +7,9 @@
 
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Àteras informatziones
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Àteras informatziones
+    .accesskey = À
 # Text for primary button
 existing-user-tou-accept = Atzeta
 

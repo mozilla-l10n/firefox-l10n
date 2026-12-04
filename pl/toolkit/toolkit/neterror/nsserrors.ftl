@@ -2,6 +2,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+# DO NOT ADD THINGS OTHER THAN ERROR MESSAGES HERE.
+# This file gets parsed into a JS dictionary of all known error message ids in
+# gen_aboutneterror_codes.py . If we end up needing fluent attributes or
+# refactoring them in some way, the script will need updating.
+
 psmerr-ssl-disabled = Nie można nawiązać bezpiecznego połączenia, ponieważ obsługa protokołu SSL została wyłączona.
 psmerr-ssl2-disabled = Nie można nawiązać bezpiecznego połączenia, ponieważ witryna używa niebezpiecznej, przestarzałej wersji protokołu SSL.
 # This is a multi-line message.
@@ -9,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Otrzymano nieprawidłowy certyfikat. Należy skontaktować się z administratorem serwera lub osobą, od której ten certyfikat pochodzi, i przekazać jej następującą informację:
     
     Twój certyfikat zawiera taki sam numer seryjny, jak inny certyfikat wystawiony przez organ certyfikacji. Należy uzyskać nowy certyfikat zawierający unikalny numer seryjny.
+psmerr-mitm-detected = Połączenie jest przechwytywane przez proxy TLS. Odinstaluj je, jeśli to możliwe, lub skonfiguruj urządzenie, aby ufało głównemu certyfikatowi proxy.
 ssl-error-export-only-server = Nie można nawiązać bezpiecznego połączenia. Serwer nie obsługuje szyfrowania wysokiego poziomu.
 ssl-error-us-only-server = Nie można nawiązać bezpiecznego połączenia. Serwer wymaga szyfrowania wysokiego poziomu, które nie jest obsługiwane.
 ssl-error-no-cypher-overlap = Nie można nawiązać bezpiecznego połączenia: brak wspólnych algorytmów szyfrowania.
@@ -325,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Serwer przedstawił certyfikat zaw
 mozilla-pkix-error-empty-issuer-name = Serwer przedstawił certyfikat zawierający pustą nazwę DN wystawcy.
 mozilla-pkix-error-additional-policy-constraint-failed = Warunki dodatkowych zasad ograniczeń nie zostały spełnione podczas sprawdzania certyfikatu.
 mozilla-pkix-error-self-signed-cert = Certyfikat nie jest zaufany, ponieważ jest samopodpisany.
+mozilla-pkix-error-insufficient-certificate-transparency = Serwer przedstawił niewystarczające informacje o przejrzystości certyfikatu. Jego certyfikat mógł nie zostać publicznie ujawniony i mógł zostać błędnie wydany.
 mozilla-pkix-error-issuer-no-longer-trusted = Organ certyfikacji, który wydał certyfikat, utracił zaufanie jeszcze przed jego wydaniem.
 xp-java-remove-principal-error = Nie udało się usunąć podmiotu zabezpieczeń
 xp-java-delete-privilege-error = Nie udało się usunąć uprawnienia

@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Ti has retschavì in certificat nunvalid. Contactescha per plaschair l'administratur dal server u il correspundent dad e-mail e dà vinavant las suandantas infurmaziuns:
     
     Voss certificat cuntegna il medem numer da seria sco in auter certificat dal medem post da certificaziun. Cumprai per plaschair in nov certificat cun in numer da seria exact.
+psmerr-mitm-detected = Ti connexiun vegn controllada dad in proxy TLS. Al deinstallescha sche pussaivel u configurescha tes apparat uschia ch'el sa fida dal certificat da ragisch.
 ssl-error-export-only-server = Impussibel da communitgar a moda segira. La cuntrapart na sustegna nagin criptadi dad aut grad.
 ssl-error-us-only-server = Impussibel da communitgar a moda segira. La cuntrapart basegna in criptadi dad aut grad che na vegn betg sustegnì.
 ssl-error-no-cypher-overlap = Impussibel da communitgar a moda segira cun la cuntrapart: nagins algoritmus da criptadi communabels.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Il server ha preschentà in certif
 mozilla-pkix-error-empty-issuer-name = Il server ha preschentà in certificat senza in num unic dad in emettur.
 mozilla-pkix-error-additional-policy-constraint-failed = Ina restricziun da regla supplementara n'è betg reussida durant la validaziun da quest certificat.
 mozilla-pkix-error-self-signed-cert = I na vegn betg fidà al certificat, perquai ch'el è suttascrit da l'agen emettur.
+mozilla-pkix-error-insufficient-certificate-transparency = Il server n’ha betg furnì infurmaziuns suffizientas pertutgant la transparenza dal certificat. Eventualmain n’è ses certificat betg vegnì publitgà ed è vegnì emess nuncorrectamain.
 mozilla-pkix-error-issuer-no-longer-trusted = L’autoritad da certificaziun che ha emess il certificat è vegnida giuditgada sco betg fidabla avant l’emissiun dal certificat.
 xp-java-remove-principal-error = Impussibel d'allontanar 'Principal'
 xp-java-delete-privilege-error = Impussibel da stizzar il privilegi

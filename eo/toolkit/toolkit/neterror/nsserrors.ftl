@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Vi ricevis nevalidan atestilon.  Bonvolu kontakti la administranton de la servilo aŭ la sendinton de la retpoŝto kaj doni al ili la jenan informon:
     
     Via atestilo enhavas la saman serian numeron de alia atestilo eldonita de la atestila aŭtoritato.  Bonvolu akiri novan atestilon kiu enhavas unikan serian numeron.
+psmerr-mitm-detected = Via konekto estis interkaptita de peranto TLS. Malinstalu ĝin, se tio eblas, aŭ agordu vian aparaton tiel ke ĝi fidos la radikan atestilon de la peranto.
 ssl-error-export-only-server = Ne eblas komunikiĝi sekure.  La paro ne kapablas uzi altgradan ĉifradon.
 ssl-error-us-only-server = Ne eblas komunikiĝi sekure.  La paro postulas altgradan ĉifradon kiu ne estas subtenata.
 ssl-error-no-cypher-overlap = Ne eblas komunikiĝi sekure kun la paro: neniu komuna ĉifra algoritmo.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = The server presented a certificate
 mozilla-pkix-error-empty-issuer-name = The server presented a certificate with an empty issuer distinguished name.
 mozilla-pkix-error-additional-policy-constraint-failed = Aldona politika limigo malsuckesis dum validigo de tiu ĉi atestilo.
 mozilla-pkix-error-self-signed-cert = La atestilo ne estas fidata ĉar ĝi estas memsubskribita.
+mozilla-pkix-error-insufficient-certificate-transparency = La servilo prezentis nesufiĉan informon pri atestila travideblo. La atestilo povus ne esti publike diskonigita kaj ĝi povus esti malĝuste eldonita.
 mozilla-pkix-error-issuer-no-longer-trusted = La atestila aŭtoritato, kiu eldonis la atestilon, estis nefidita antaŭ la eldono.
 xp-java-remove-principal-error = Couldn't remove the principal
 xp-java-delete-privilege-error = Couldn't delete the privilege

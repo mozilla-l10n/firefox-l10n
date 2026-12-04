@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Prijali ste neplatný certifikát. Obráťte sa na správcu servera alebo odosielateľa e‑mailovej správy a poskytnite im tieto informácie:
     
     Váš certifikát obsahuje rovnaké sériové číslo ako iný certifikát vydaný certifikačnou autoritou. Je potrebné získať nový certifikát obsahujúci jedinečné sériové číslo.
+psmerr-mitm-detected = Vaše spojenie je zachytávané pomocou TLS proxy. Ak je to možné, odinštalujte ju, alebo do svojho zariadenia pridajte jej koreňový certifikát ako dôveryhodný.
 ssl-error-export-only-server = Nie je možné bezpečne sa pripojiť. Partner nepodporuje prvotriedne šifrovanie.
 ssl-error-us-only-server = Nie je možné bezpečne komunikovať. Partner vyžaduje prvotriedne šifrovanie, ktoré nie je podporované.
 ssl-error-no-cypher-overlap = S partnerom nie je možné bezpečne komunikovať: žiadny spoločný šifrovací algoritmus.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Server predložil certifikát, kto
 mozilla-pkix-error-empty-issuer-name = Server poskytol certifikát s prázdnym názvom vydavateľa.
 mozilla-pkix-error-additional-policy-constraint-failed = Pri overovaní tohto certifikátu nebolo splnené dodatočné obmedzujúce pravidlo.
 mozilla-pkix-error-self-signed-cert = Certifikát nie je dôveryhodný, pretože je podpísaný vlastným podpisom.
+mozilla-pkix-error-insufficient-certificate-transparency = Server neposkytol dostatočné informácie o transparentnosti certifikátu. Jeho osvedčenie možno nebolo zverejnené alebo mohlo byť nesprávne vydané.
 mozilla-pkix-error-issuer-no-longer-trusted = Certifikačná autorita, ktorá vydala certifikát, bola pred vydaním certifikátu nedôveryhodná.
 xp-java-remove-principal-error = Nie je možné odstrániť predstaviteľa
 xp-java-delete-privilege-error = Nie je možné odstrániť právo

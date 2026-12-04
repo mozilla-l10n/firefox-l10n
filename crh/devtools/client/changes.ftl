@@ -31,8 +31,9 @@ changes-context-menu-copy =
     .label = Kopiyala
     .accesskey = o
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Qaideni Kopiyala
+    .accesskey = Q
 changes-context-menu-select-all =
     .label = Episini Sayla
     .accesskey = e

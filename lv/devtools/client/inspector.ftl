@@ -64,3 +64,202 @@ inspector-emulation-panel-reduced-motion-no-preference = Nav priekšrocību
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Nav emulācijas
     .aria-label = Atspējot samazinātas kustības emulāciju
+
+## Context menu of the Rules and Computed views
+
+style-inspector-context-menu-copy =
+    .label = Kopēt
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopēt vietu
+    .accesskey = K
+style-inspector-context-menu-copy-rule =
+    .label = Kopēt noteikumu
+    .accesskey = K
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kopēt krāsu
+    .accesskey = R
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kopēt adresi
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kopēt attēla datu adresi
+    .accesskey = I
+style-inspector-context-menu-copy-declaration =
+    .label = Kopijas deklarācija
+    .accesskey = K
+style-inspector-context-menu-copy-property-name =
+    .label = Kopēt nosaukumu
+    .accesskey = K
+style-inspector-context-menu-copy-property-value =
+    .label = Kopēt vērtību
+    .accesskey = K
+style-inspector-context-menu-copy-selector =
+    .label = Kopēt selektoru
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Izvēlēties visu
+    .accesskey = V
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Pievienot jaunu kārtulu
+    .accesskey = k
+style-inspector-context-menu-toggle-original-sources =
+    .label = Rādīt sākotnējo kodu
+    .accesskey = O
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Labot kā HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Labot kā SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Labot kā MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Labot kā XML
+    .accesskey = E
+markup-context-menu-create-new-node =
+    .label = Izveidot jaunu mezglu
+    .accesskey = I
+markup-context-menu-duplicate-node =
+    .label = Pavairot mezglu
+    .accesskey = P
+markup-context-menu-delete-node =
+    .label = Dzēst elementu
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atribūti
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Pārtraukt kad…
+    .accesskey = P
+markup-context-menu-use-in-console =
+    .label = Izmantot konsolē
+    .accesskey = z
+markup-context-menu-show-dom-properties =
+    .label = Rādīt DOM īpašības
+    .accesskey = R
+markup-context-menu-show-accessibility-properties =
+    .label = Rādīt piekļūstamības īpašības
+    .accesskey = R
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Rādīt pielāgoto elementu
+    .accesskey = R
+markup-context-menu-change-pseudo-class =
+    .label = Mainīt pseidoklasi
+    .accesskey = M
+markup-context-menu-screenshot-node =
+    .label = Uzņemt mezgla ekrānattēlu
+    .accesskey = U
+markup-context-menu-scroll-into-view =
+    .label = Ieritināt skatu logā
+    .accesskey = R
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopēt
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Ielīmēt
+    .accesskey = e
+markup-context-menu-expand-all =
+    .label = Izvērst visu
+    .accesskey = z
+markup-context-menu-collapse-all =
+    .label = Sakļaut visu
+    .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Atvērt saiti jaunā cilnē
+    .accesskey = A
+markup-context-menu-open-in-style-editor =
+    .label = Atvērt datņu stila redaktorā
+    .accesskey = A
+markup-context-menu-open-in-debugger =
+    .label = Atvērt datni atkļūdotājā
+    .accesskey = A
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Atlasīt elementu #{ $id }
+    .accesskey = A
+markup-context-menu-copy-link-address =
+    .label = Kopēt saites adresi
+    .accesskey = K
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Iekšējais HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = Ārējais HTML
+    .accesskey = r
+markup-context-menu-copy-css-selector =
+    .label = CSS selektors
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS ceļš
+    .accesskey = C
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = Attēla datu URL
+    .accesskey = A
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Iekšējais HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = Ārējais HTML
+    .accesskey = r
+markup-context-menu-paste-before =
+    .label = Pirms
+    .accesskey = P
+markup-context-menu-paste-after =
+    .label = Pēc
+    .accesskey = C
+markup-context-menu-paste-as-first-child =
+    .label = Kā pirmo bērnu
+    .accesskey = P
+markup-context-menu-paste-as-last-child =
+    .label = Kā pēdējo bērnu
+    .accesskey = B
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Pievienot atribūtu
+    .accesskey = T
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Kopēt atribūta vērtību “{ $value }”
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Labot īpašību “{ $name }”
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Noņemt atribūtu “{ $name }”
+    .accesskey = R
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Modificē apakškoku
+markup-context-menu-break-on-attribute-modification =
+    .label = Modificē atribūtu
+markup-context-menu-break-on-node-removal =
+    .label = Noņem mezglu

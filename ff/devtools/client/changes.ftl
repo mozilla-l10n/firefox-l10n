@@ -28,8 +28,9 @@ changes-context-menu-copy =
     .label = Natto
     .accesskey = N
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Natto Kuulal
+    .accesskey = N
 changes-context-menu-select-all =
     .label = Labo Fof
     .accesskey = F

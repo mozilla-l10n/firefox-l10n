@@ -15,6 +15,9 @@ existing-user-privacy-notice-update-message =
     }
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Zjistit více
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Zjistit více
+    .accesskey = Z
 # Text for primary button
 existing-user-tou-accept = Přijmout
 

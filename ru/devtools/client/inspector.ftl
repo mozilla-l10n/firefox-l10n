@@ -64,3 +64,202 @@ inspector-emulation-panel-reduced-motion-no-preference = Нет настроек
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Без эмуляции
     .aria-label = Отключить эмуляцию замедленного движения
+
+## Context menu of the Rules and Computed views
+
+style-inspector-context-menu-copy =
+    .label = Копировать
+    .accesskey = п
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Копировать местоположение
+    .accesskey = К
+style-inspector-context-menu-copy-rule =
+    .label = Копировать правило
+    .accesskey = К
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Копировать цвет
+    .accesskey = и
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Копировать URL
+    .accesskey = в
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Копировать URL данных изображения
+    .accesskey = а
+style-inspector-context-menu-copy-declaration =
+    .label = Копировать декларацию
+    .accesskey = К
+style-inspector-context-menu-copy-property-name =
+    .label = Копировать имя свойства
+    .accesskey = К
+style-inspector-context-menu-copy-property-value =
+    .label = Копировать значение свойства
+    .accesskey = К
+style-inspector-context-menu-copy-selector =
+    .label = Копировать селектор
+    .accesskey = К
+style-inspector-context-menu-select-all =
+    .label = Выделить всё
+    .accesskey = ы
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Добавить новое правило
+    .accesskey = о
+style-inspector-context-menu-toggle-original-sources =
+    .label = Показать оригинальные исходники
+    .accesskey = з
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Редактировать как HTML
+    .accesskey = в
+markup-context-menu-edit-as-svg =
+    .label = Редактировать как SVG
+    .accesskey = в
+markup-context-menu-edit-as-mathml =
+    .label = Редактировать как MathML
+    .accesskey = в
+markup-context-menu-edit-as-xml =
+    .label = Редактировать как XML
+    .accesskey = в
+markup-context-menu-create-new-node =
+    .label = Создать новый узел
+    .accesskey = ы
+markup-context-menu-duplicate-node =
+    .label = Дубликат узла
+    .accesskey = Д
+markup-context-menu-delete-node =
+    .label = Удалить узел
+    .accesskey = з
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Атрибуты
+    .accesskey = ы
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Приостанавливаться на…
+    .accesskey = П
+markup-context-menu-use-in-console =
+    .label = Использовать в Консоли
+    .accesskey = И
+markup-context-menu-show-dom-properties =
+    .label = Показать свойства DOM
+    .accesskey = П
+markup-context-menu-show-accessibility-properties =
+    .label = Показать свойства поддержки доступности
+    .accesskey = П
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Показать свой элемент
+    .accesskey = П
+markup-context-menu-change-pseudo-class =
+    .label = Изменить псевдокласс
+    .accesskey = И
+markup-context-menu-screenshot-node =
+    .label = Скриншот узла
+    .accesskey = С
+markup-context-menu-scroll-into-view =
+    .label = Прокрутить до элемента
+    .accesskey = о
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Копировать
+    .accesskey = К
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Вставить
+    .accesskey = В
+markup-context-menu-expand-all =
+    .label = Развернуть все
+    .accesskey = Р
+markup-context-menu-collapse-all =
+    .label = Свернуть все
+    .accesskey = С
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Открыть ссылку в новой вкладке
+    .accesskey = О
+markup-context-menu-open-in-style-editor =
+    .label = Открыть файл в редакторе стилей
+    .accesskey = О
+markup-context-menu-open-in-debugger =
+    .label = Открыть файл в отладчике
+    .accesskey = О
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Выбрать элемент #{ $id }
+    .accesskey = В
+markup-context-menu-copy-link-address =
+    .label = Копировать адрес ссылки
+    .accesskey = К
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Внутренний HTML
+    .accesskey = н
+markup-context-menu-copy-outer-html =
+    .label = Внешний HTML
+    .accesskey = ш
+markup-context-menu-copy-css-selector =
+    .label = CSS-селектор
+    .accesskey = л
+markup-context-menu-copy-css-path =
+    .label = Путь к CSS
+    .accesskey = ь
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = URL данных изображения
+    .accesskey = U
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Внутренний HTML
+    .accesskey = н
+markup-context-menu-paste-outer-html =
+    .label = Внешний HTML
+    .accesskey = ш
+markup-context-menu-paste-before =
+    .label = Перед
+    .accesskey = е
+markup-context-menu-paste-after =
+    .label = После
+    .accesskey = с
+markup-context-menu-paste-as-first-child =
+    .label = Как первого потомка
+    .accesskey = м
+markup-context-menu-paste-as-last-child =
+    .label = Как последнего потомка
+    .accesskey = к
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Добавить атрибут
+    .accesskey = б
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Копировать значение атрибута «{ $value }»
+    .accesskey = и
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Изменить атрибут «{ $name }»
+    .accesskey = м
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Удалить атрибут «{ $name }»
+    .accesskey = а
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Изменении поддерева
+markup-context-menu-break-on-attribute-modification =
+    .label = Изменении атрибутов
+markup-context-menu-break-on-node-removal =
+    .label = Удалении узлов

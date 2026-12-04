@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Päivitys</strong> Olemme esitelleet { -bran
 existing-user-privacy-notice-update-message = Olemme päivittäneet <a data-l10n-name="privacy-notice-link">tietosuojakäytäntömme</a> vastaamaan { -brand-short-name }in uusimpia ominaisuuksia.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Lue lisää
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Lue lisää
+    .accesskey = L
 # Text for primary button
 existing-user-tou-accept = Hyväksy
 

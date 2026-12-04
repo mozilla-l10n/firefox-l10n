@@ -25,3 +25,202 @@ inspector-element-specific-pseudo-classes-heading = Element-specifikke pseudo-cl
 inspector-split-orientation-auto = Automatisk
 # A label for the split orientation menu item that locks the panels side by side.
 inspector-split-orientation-side-by-side = Side om side
+
+## Context menu of the Rules and Computed views
+
+style-inspector-context-menu-copy =
+    .label = Kopier
+    .accesskey = o
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopier adresse
+    .accesskey = K
+style-inspector-context-menu-copy-rule =
+    .label = Kopier regel
+    .accesskey = K
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kopier farve
+    .accesskey = f
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kopier URL
+    .accesskey = R
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kopier billedets data-URL
+    .accesskey = U
+style-inspector-context-menu-copy-declaration =
+    .label = Kopier erklæring
+    .accesskey = K
+style-inspector-context-menu-copy-property-name =
+    .label = Kopier egenskabsnavn
+    .accesskey = K
+style-inspector-context-menu-copy-property-value =
+    .label = Kopier egenskabsværdi
+    .accesskey = K
+style-inspector-context-menu-copy-selector =
+    .label = Kopier selector
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Marker alt
+    .accesskey = a
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Tilføj en ny regel
+    .accesskey = T
+style-inspector-context-menu-toggle-original-sources =
+    .label = Vis originale kildekoder
+    .accesskey = k
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Rediger som HTML
+    .accesskey = R
+markup-context-menu-edit-as-svg =
+    .label = Rediger som SVG
+    .accesskey = R
+markup-context-menu-edit-as-mathml =
+    .label = Rediger som MathML
+    .accesskey = R
+markup-context-menu-edit-as-xml =
+    .label = Rediger som XML
+    .accesskey = R
+markup-context-menu-create-new-node =
+    .label = Opret ny node
+    .accesskey = O
+markup-context-menu-duplicate-node =
+    .label = Kopier node
+    .accesskey = K
+markup-context-menu-delete-node =
+    .label = Slet node
+    .accesskey = s
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Attributter
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Afbryd på…
+    .accesskey = A
+markup-context-menu-use-in-console =
+    .label = Brug i konsol
+    .accesskey = B
+markup-context-menu-show-dom-properties =
+    .label = Vis DOM-egenskaber
+    .accesskey = V
+markup-context-menu-show-accessibility-properties =
+    .label = Vis egenskaber for tilgængelighed
+    .accesskey = V
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Vis tilpasset element
+    .accesskey = V
+markup-context-menu-change-pseudo-class =
+    .label = Skift pseudo-klasse
+    .accesskey = S
+markup-context-menu-screenshot-node =
+    .label = Tag skærmbillede af node
+    .accesskey = T
+markup-context-menu-scroll-into-view =
+    .label = Scroll til visning
+    .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopier
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Indsæt
+    .accesskey = n
+markup-context-menu-expand-all =
+    .label = Udvid alle
+    .accesskey = U
+markup-context-menu-collapse-all =
+    .label = Sammenfold alle
+    .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Åbn link i nyt faneblad
+    .accesskey = Å
+markup-context-menu-open-in-style-editor =
+    .label = Åbn fil i CSS-editor
+    .accesskey = Å
+markup-context-menu-open-in-debugger =
+    .label = Åbn fil i debuggeren
+    .accesskey = Å
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Vælg element #{ $id }
+    .accesskey = V
+markup-context-menu-copy-link-address =
+    .label = Kopier linkadresse
+    .accesskey = K
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Indre HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = Ydre HTML
+    .accesskey = Y
+markup-context-menu-copy-css-selector =
+    .label = CSS-selektor
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS-sti
+    .accesskey = t
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = Billedets data-URL
+    .accesskey = B
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Indre HTML
+    .accesskey = n
+markup-context-menu-paste-outer-html =
+    .label = Ydre HTML
+    .accesskey = d
+markup-context-menu-paste-before =
+    .label = Før
+    .accesskey = F
+markup-context-menu-paste-after =
+    .label = Efter
+    .accesskey = E
+markup-context-menu-paste-as-first-child =
+    .label = Som første barn
+    .accesskey = b
+markup-context-menu-paste-as-last-child =
+    .label = Som sidste barn
+    .accesskey = s
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Tilføj attribut
+    .accesskey = T
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Kopier attribut-værdien "{ $value }"
+    .accesskey = K
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Rediger attribut { $name }
+    .accesskey = R
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Fjern attribut { $name }
+    .accesskey = F
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Subtree-ændring
+markup-context-menu-break-on-attribute-modification =
+    .label = Attribut-ændring
+markup-context-menu-break-on-node-removal =
+    .label = Fjernelse af node
