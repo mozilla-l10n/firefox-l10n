@@ -35,8 +35,17 @@ keyboard-key-modifier-separator = +
 ## Other keys. If keyboards for your locale usually show a symbol instead of
 ## text on a key (for example “↹” for Tab), you can use that symbol.
 
+keyboard-key-up = Up Arrow
+keyboard-key-down = Down Arrow
+keyboard-key-left = Left Arrow
+keyboard-key-right = Right Arrow
+keyboard-key-page-up = Page Up
+keyboard-key-page-down = Page Down
 keyboard-key-home = নীড়
 keyboard-key-end = End
+keyboard-key-tab = Tab
+keyboard-key-backspace = Backspace
+keyboard-key-delete = Del
 keyboard-key-escape = Esc
 keyboard-key-insert = Ins
 # The Enter key, on the main keyboard or on the numeric keypad. It’s labeled
