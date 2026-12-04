@@ -7,19 +7,19 @@
 ## exposed as the localized names of the actions that can be performed on an
 ## element.
 
-a11y-action-jump = Jump
-a11y-action-press = Press
-a11y-action-check = Check
-a11y-action-uncheck = Uncheck
-a11y-action-select = Select
-a11y-action-open = Open
-a11y-action-close = Close
-a11y-action-switch = Switch
-a11y-action-click = Click
-a11y-action-collapse = Collapse
-a11y-action-expand = Expand
-a11y-action-activate = Activate
-a11y-action-cycle = Cycle
+a11y-action-jump = Pārlēkt
+a11y-action-press = Nospiest
+a11y-action-check = Atzīmēt
+a11y-action-uncheck = Noņemt atzīmi
+a11y-action-select = Atlasīt
+a11y-action-open = Atvērt
+a11y-action-close = Aizvērt
+a11y-action-switch = Pārslēgt
+a11y-action-click = Klikšķināt
+a11y-action-collapse = Sakļaut
+a11y-action-expand = Izvērst
+a11y-action-activate = Aktivēt
+a11y-action-cycle = Ciklēt
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
@@ -34,13 +34,13 @@ a11y-landmark-banner = reklāmkarogs
 a11y-landmark-complementary = papildinošs
 a11y-landmark-content-info =
     { PLATFORM() ->
-        [macos] content
+        [macos] saturs
        *[other] satura informācija
     }
-a11y-landmark-region = reģions
-a11y-landmark-main = main
-a11y-landmark-navigation = navigation
-a11y-landmark-search = search
+a11y-landmark-region = apgabals
+a11y-landmark-main = galvenais
+a11y-landmark-navigation = pārvietošanās
+a11y-landmark-search = meklēšana
 # The role description for a section footer.
 a11y-role-section-footer = sadaļas kājene
 # The role description for a section header.
@@ -49,11 +49,11 @@ a11y-role-section-header = sadaļas galvene
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 
 # The role description for the web content area.
-a11y-role-html-content = HTML Content
+a11y-role-html-content = HTML saturs
 # The role description for a web application, or for the WAI-ARIA application landmark.
-a11y-role-application = application
+a11y-role-application = lietotne
 # The role description for a tab button.
-a11y-role-tab = tab
+a11y-role-tab = cilne
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = term
 # The role description for a definition in a definition list (HTML dd element).
