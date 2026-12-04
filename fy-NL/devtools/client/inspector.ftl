@@ -193,6 +193,10 @@ markup-context-menu-paste-as-first-child =
 markup-context-menu-paste-as-last-child =
     .label = As lêste ûnderlizzende
     .accesskey = a
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Attribút tafoegje
+    .accesskey = o
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
