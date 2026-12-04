@@ -174,3 +174,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = URL del imagine
     .accesskey = U
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML interne
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = HTML externe
+    .accesskey = e
+markup-context-menu-paste-before =
+    .label = Ante
+    .accesskey = A
+markup-context-menu-paste-after =
+    .label = Post
+    .accesskey = P
+markup-context-menu-paste-as-first-child =
+    .label = Como prime infante
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = Como ultime infante
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Adder un attributo
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Copiar le valor del attributo “{ $value }”
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Modificar le attributo “{ $name }”
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Remover le attributo “{ $name }”
+    .accesskey = R
