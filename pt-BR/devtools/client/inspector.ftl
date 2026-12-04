@@ -67,6 +67,9 @@ inspector-emulation-panel-reduced-motion-none = Sem emulação
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-toggle-original-sources =
+    .label = Exibir fontes originais
+    .accesskey = o
 
 ## Context menu of a node in the markup view of the Inspector
 
