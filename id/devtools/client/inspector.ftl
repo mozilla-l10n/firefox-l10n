@@ -37,6 +37,40 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Edit Sebagai XML
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = Buat Node Baru
+    .accesskey = B
+markup-context-menu-duplicate-node =
+    .label = Gandakan Node
+    .accesskey = G
+markup-context-menu-delete-node =
+    .label = Hapus Node
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atribut
+    .accesskey = A
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Tampilkan Elemen Khusus
+    .accesskey = T
+markup-context-menu-screenshot-node =
+    .label = Tangkap Layar untuk Node
+    .accesskey = T
+markup-context-menu-scroll-into-view =
+    .label = Gulung ke Dalam Tampilan
+    .accesskey = G
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Salin
+    .accesskey = S
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Tempel
+    .accesskey = T
+markup-context-menu-collapse-all =
+    .label = Ciutkan semua
+    .accesskey = C
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Buka Tautan di Tab Baru
@@ -63,3 +97,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = Direktori CSS
     .accesskey = D
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
