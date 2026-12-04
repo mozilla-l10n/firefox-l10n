@@ -67,6 +67,20 @@ inspector-emulation-panel-reduced-motion-none = Ñeha’ã’ỹva
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Mbohasarã
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Tendaite mbohasarã
+    .accesskey = t
+style-inspector-context-menu-select-all =
+    .label = Mbosa’ypa
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Embojoaju mbojojaha pyahu
+    .accesskey = R
 
 ## Context menu of a node in the markup view of the Inspector
 
