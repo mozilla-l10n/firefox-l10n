@@ -67,9 +67,28 @@ inspector-emulation-panel-reduced-motion-none = Без эмуляции
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Копировать
+    .accesskey = п
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Копировать местоположение
+    .accesskey = К
 style-inspector-context-menu-copy-rule =
     .label = Копировать правило
     .accesskey = К
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Копировать цвет
+    .accesskey = и
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Копировать URL
+    .accesskey = в
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Копировать URL данных изображения
+    .accesskey = а
 style-inspector-context-menu-copy-declaration =
     .label = Копировать декларацию
     .accesskey = К
@@ -82,6 +101,16 @@ style-inspector-context-menu-copy-property-value =
 style-inspector-context-menu-copy-selector =
     .label = Копировать селектор
     .accesskey = К
+style-inspector-context-menu-select-all =
+    .label = Выделить всё
+    .accesskey = ы
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Добавить новое правило
+    .accesskey = о
+style-inspector-context-menu-toggle-original-sources =
+    .label = Показать оригинальные исходники
+    .accesskey = з
 
 ## Context menu of a node in the markup view of the Inspector
 
