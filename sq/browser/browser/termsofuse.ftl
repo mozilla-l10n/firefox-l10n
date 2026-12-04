@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Përditësim</strong> Kemi sjellë një { -b
 existing-user-privacy-notice-update-message = Kemi përditësuar <a data-l10n-name="privacy-notice-link">Shënimin tonë mbi Privatësinë</a> për të pasqyruar veçoritë më të reja në { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Mësoni më tepër
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Mësoni më tepër
+    .accesskey = M
 # Text for primary button
 existing-user-tou-accept = Pranojeni
 
