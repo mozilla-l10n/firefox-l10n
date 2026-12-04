@@ -70,6 +70,19 @@ inspector-emulation-panel-reduced-motion-none = 不模拟
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = 编辑 HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = 编辑 SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = 编辑 MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = 编辑 XML
+    .accesskey = E
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = 新建标签页打开链接
@@ -83,3 +96,13 @@ markup-context-menu-select-element =
 markup-context-menu-copy-link-address =
     .label = 复制链接地址
     .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = 内部 HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = 整体 HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS 选择器
+    .accesskey = S
