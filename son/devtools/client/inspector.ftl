@@ -9,6 +9,28 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Berandi
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Doo berandi
+    .accesskey = D
+style-inspector-context-menu-copy-rule =
+    .label = Ašariya berandi
+    .accesskey = A
+style-inspector-context-menu-copy-property-name =
+    .label = Mayray maa berandi
+    .accesskey = M
+style-inspector-context-menu-copy-property-value =
+    .label = Mayray hinna berandi
+    .accesskey = M
+style-inspector-context-menu-copy-selector =
+    .label = Suubakaw berandi
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = Kul suuba
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
