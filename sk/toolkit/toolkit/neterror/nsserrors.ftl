@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Prijali ste neplatný certifikát. Obráťte sa na správcu servera alebo odosielateľa e‑mailovej správy a poskytnite im tieto informácie:
     
     Váš certifikát obsahuje rovnaké sériové číslo ako iný certifikát vydaný certifikačnou autoritou. Je potrebné získať nový certifikát obsahujúci jedinečné sériové číslo.
+psmerr-mitm-detected = Vaše spojenie je zachytávané pomocou TLS proxy. Ak je to možné, odinštalujte ju, alebo do svojho zariadenia pridajte jej koreňový certifikát ako dôveryhodný.
 ssl-error-export-only-server = Nie je možné bezpečne sa pripojiť. Partner nepodporuje prvotriedne šifrovanie.
 ssl-error-us-only-server = Nie je možné bezpečne komunikovať. Partner vyžaduje prvotriedne šifrovanie, ktoré nie je podporované.
 ssl-error-no-cypher-overlap = S partnerom nie je možné bezpečne komunikovať: žiadny spoločný šifrovací algoritmus.
