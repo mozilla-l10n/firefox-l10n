@@ -93,3 +93,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = प्रतिमा डाटा-URL
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = अंतर्गत HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = बहिःस्थ HTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = आधी
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = नंतर
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = पहिले संतान म्हणून
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = शेवटचे संतान म्हणून
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = गुणधर्म समाविष्ट करा
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = गुणधर्म मूल्याची प्रत बनवा "{ $value }"
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = "{ $name }" गुणधर्म संपादित करा
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = "{ $name }" गुणधर्म काढून टाका
+    .accesskey = R
