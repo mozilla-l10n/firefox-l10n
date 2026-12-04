@@ -332,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Zerbitzariak aurkeztu duen ziurtag
 mozilla-pkix-error-empty-issuer-name = Zerbitzariak aurkeztu duen ziurtagiriak jaulkitzailearen izen goren hutsa du.
 mozilla-pkix-error-additional-policy-constraint-failed = Politika-murriztapen gehigarri batek huts egin du ziurtagiri hau balidatzean.
 mozilla-pkix-error-self-signed-cert = Ziurtagiria ez da fidagarria bere buruak sinatzen duelako.
+mozilla-pkix-error-insufficient-certificate-transparency = Zerbitzariak ez du nahikoa ziurtagiri-gardentasun informaziorik aurkeztu. Baliteke bere ziurtagiria publikoki aditzera eman gabea izatea eta oker jaulkia izan liteke.
 mozilla-pkix-error-issuer-no-longer-trusted = Ziurtagiria jaulki duen ziurtagiri-autoritatea fidagaitza zen ziurtagiria jaulki aurretik.
 xp-java-remove-principal-error = Ezin da nagusia ezabatu
 xp-java-delete-privilege-error = Ezin da eskubidea ezabatu
