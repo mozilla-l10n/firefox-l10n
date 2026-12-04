@@ -21,6 +21,19 @@ colorpicker-tooltip-alpha-slider-title = Opacity
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Eilañ
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Copy Location
+    .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Select All
+    .accesskey = A
+style-inspector-context-menu-toggle-original-sources =
+    .label = Show Original Sources
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
