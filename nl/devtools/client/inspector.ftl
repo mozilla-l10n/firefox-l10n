@@ -96,6 +96,10 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Attributen
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Afbreken bij…
+    .accesskey = A
 markup-context-menu-use-in-console =
     .label = Gebruiken in console
     .accesskey = G
@@ -133,6 +137,12 @@ markup-context-menu-collapse-all =
 markup-context-menu-open-link-in-new-tab =
     .label = Koppeling openen in nieuw tabblad
     .accesskey = K
+markup-context-menu-open-in-style-editor =
+    .label = Bestand openen in Stijleditor
+    .accesskey = B
+markup-context-menu-open-in-debugger =
+    .label = Bestand openen in Debugger
+    .accesskey = B
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
