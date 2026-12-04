@@ -174,6 +174,29 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Datuma URL de bildo
     .accesskey = D
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Ena HTML
+    .accesskey = E
+markup-context-menu-paste-outer-html =
+    .label = Ekstera HTML
+    .accesskey = k
+markup-context-menu-paste-before =
+    .label = Antaŭ
+    .accesskey = A
+markup-context-menu-paste-after =
+    .label = Post
+    .accesskey = P
+markup-context-menu-paste-as-first-child =
+    .label = Kiel unuan idon
+    .accesskey = u
+markup-context-menu-paste-as-last-child =
+    .label = Kiel lastan idon
+    .accesskey = l
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Aldoni atributon
+    .accesskey = d
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
@@ -189,3 +212,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = Forigi atributon { $name }
     .accesskey = F
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Modifo de subarbo
+markup-context-menu-break-on-attribute-modification =
+    .label = Modifo de atributo
+markup-context-menu-break-on-node-removal =
+    .label = Forigo de nodo
