@@ -166,3 +166,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = Hapus Atribut { $name }
     .accesskey = R
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Modifikasi Subpohon
+markup-context-menu-break-on-attribute-modification =
+    .label = Modifikasi Atribut
+markup-context-menu-break-on-node-removal =
+    .label = Penghapusan Node
