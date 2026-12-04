@@ -37,6 +37,29 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Ẓreg am XML
     .accesskey = Ẓ
+markup-context-menu-delete-node =
+    .label = Kkes tikerrist
+    .accesskey = K
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Imyerren
+    .accesskey = m
+markup-context-menu-scroll-into-view =
+    .label = Adrurem di tmeẓri
+    .accesskey = d
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Ldi aseɣwen deg iccer amaynut
+    .accesskey = L
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Fren aferdis #{ $id }
+    .accesskey = F
+markup-context-menu-copy-link-address =
+    .label = Nɣel tansa n useɣwen
+    .accesskey = N
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = HTML agensan
@@ -50,3 +73,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = CSS abrid
     .accesskey = a
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = S
