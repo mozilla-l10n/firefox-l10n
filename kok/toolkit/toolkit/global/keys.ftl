@@ -35,3 +35,16 @@ keyboard-key-modifier-separator = +
 ## Other keys. If keyboards for your locale usually show a symbol instead of
 ## text on a key (for example “↹” for Tab), you can use that symbol.
 
+keyboard-key-up = वयलो बाण
+keyboard-key-down = सकयलो बाण
+keyboard-key-left = दावो बाण
+keyboard-key-right = उजवो बाण
+keyboard-key-page-up = पान वयर
+keyboard-key-page-down = पान सकयल
+keyboard-key-home = घर
+keyboard-key-end = अंत
+keyboard-key-tab = टॅब
+keyboard-key-backspace = बॅकस्पेस
+keyboard-key-delete = काडून उडयात
+keyboard-key-escape = एस्केप
+keyboard-key-insert = इन्सर्ट
