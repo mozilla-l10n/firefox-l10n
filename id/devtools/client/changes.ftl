@@ -34,11 +34,13 @@ changes-context-menu-copy =
     .label = Salin
     .accesskey = S
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Salin Aturan
+    .accesskey = S
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Salin Deklarasi
+    .accesskey = S
 changes-context-menu-select-all =
     .label = Pilih Semua
     .accesskey = P
