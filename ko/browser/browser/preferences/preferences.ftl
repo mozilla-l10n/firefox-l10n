@@ -2188,6 +2188,10 @@ preferences-doh-status-item-off-reasons =
 # Variables:
 #   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
 preferences-doh-off-reason-region = 자동 DNS over HTTPS는 아직 { $region }에서 사용할 수 없습니다.
+preferences-doh-off-reason-region-unknown = { -brand-short-name }가 지역을 확인할 수 없습니다.
+preferences-doh-off-reason-user = 아래에서 끄기를 선택하셨습니다.
+preferences-doh-off-reason-manual = about:config의 설정이 자동 설정을 재정의합니다.
+preferences-doh-off-reason-pending = { -brand-short-name }가 아직 네트워크를 확인하고 있습니다.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2221,6 +2225,20 @@ preferences-doh-custom-provider-label =
     .aria-label = 사용자 지정 공급자 URL 입력
 preferences-doh-header2 =
     .heading = DNS over HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = 네트워크에서 Google 세이프서치를 강제 적용하고 있습니다.
+preferences-doh-heuristic-youtube = 네트워크에서 YouTube 제한 모드를 강제 적용하고 있습니다.
+preferences-doh-heuristic-zscaler-canary = 네트워크가 Zscaler Shift를 사용하고 있습니다.
+preferences-doh-heuristic-canary = 네트워크에서 { -brand-short-name }에 DNS over HTTPS를 사용하지 않도록 요청했습니다.
+preferences-doh-heuristic-browser-parent = 자녀 보호가 켜져 있습니다.
+preferences-doh-heuristic-policy = { -brand-short-name }는 사용자의 조직에서 관리하고 있습니다.
+preferences-doh-heuristic-vpn = VPN이 사용 중입니다.
+preferences-doh-heuristic-proxy = 프록시가 사용 중입니다.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = 시스템에 이름 확인 정책 테이블(NRPT) 규칙이 설정되어 있습니다.
 
 ## Connection and software security section
 
