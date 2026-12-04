@@ -67,6 +67,31 @@ inspector-emulation-panel-reduced-motion-none = Nav emulācijas
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopēt
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopēt vietu
+    .accesskey = K
+style-inspector-context-menu-copy-rule =
+    .label = Kopēt noteikumu
+    .accesskey = K
+style-inspector-context-menu-copy-declaration =
+    .label = Kopijas deklarācija
+    .accesskey = K
+style-inspector-context-menu-copy-property-name =
+    .label = Kopēt nosaukumu
+    .accesskey = K
+style-inspector-context-menu-copy-property-value =
+    .label = Kopēt vērtību
+    .accesskey = K
+style-inspector-context-menu-copy-selector =
+    .label = Kopēt selektoru
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Izvēlēties visu
+    .accesskey = V
 
 ## Context menu of a node in the markup view of the Inspector
 
