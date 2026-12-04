@@ -163,3 +163,18 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = URL dữ liệu hình ảnh
     .accesskey = g
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Sao chép thuộc tính “{ $value }”
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Chỉnh sửa thuộc tính "{ $name }"
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Xóa thuộc tính "{ $name }"
+    .accesskey = R
