@@ -16,6 +16,12 @@
 markup-context-menu-edit-as-html =
     .label = Cangia comme HTML
     .accesskey = C
+markup-context-menu-create-new-node =
+    .label = Crea Neuvo Groppo
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Duplica Groppo
+    .accesskey = D
 markup-context-menu-delete-node =
     .label = Scancella groppo
     .accesskey = S
@@ -23,9 +29,49 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Atributi
     .accesskey = A
+markup-context-menu-use-in-console =
+    .label = Deuvia inta consòl
+    .accesskey = D
+markup-context-menu-show-accessibility-properties =
+    .label = Mostra propietæ de acesibilitæ
+    .accesskey = M
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Fanni vedde elemento personalizou
+    .accesskey = F
+markup-context-menu-screenshot-node =
+    .label = Fòto do groppo
+    .accesskey = F
 markup-context-menu-scroll-into-view =
     .label = Scuggia inta Vista
     .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Còpia
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Incòlla
+    .accesskey = n
+markup-context-menu-expand-all =
+    .label = Espandi Tutto
+    .accesskey = E
+markup-context-menu-collapse-all =
+    .label = Amuggia tutto
+    .accesskey = A
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Arvi colegamento inte neuvo feuggio
+    .accesskey = A
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Seleçionn-a elemento #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Còpia indirisso colegamento
+    .accesskey = C
 # Items of the Copy submenu.
 markup-context-menu-copy-inner-html =
     .label = HTML Interno
