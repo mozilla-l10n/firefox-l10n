@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Érvénytelen tanúsítványt kapott.  Lépjen kapcsolatba a kiszolgáló adminisztrátorával vagy e-mailes kapcsolattartójával, és adja meg a következő információkat: 
     
     A tanúsítvány a hitelesítésszolgáltató egy másik tanúsítványával megegyező sorozatszámot tartalmaz.  Szerezzen egy egyedi sorozatszámmal rendelkező új tanúsítványt.
+psmerr-mitm-detected = A kapcsolatot elfogta egy TLS proxy. Távolítsa el, ha lehetséges, vagy állítsa be úgy az eszközét, hogy megbízzon a gyökértanúsítványában.
 ssl-error-export-only-server = Nem lehet biztonságosan kommunikálni. A partner nem támogatja a magas szintű titkosítást.
 ssl-error-us-only-server = Nem lehet biztonságosan kommunikálni. A partner olyan magas szintű titkosítást kíván meg, amely nincs támogatva.
 ssl-error-no-cypher-overlap = Nem lehet biztonságosan kommunikálni a partnerrel: nincs közös titkosító algoritmus.
