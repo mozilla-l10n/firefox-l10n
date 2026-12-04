@@ -93,3 +93,13 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = ទិន្នន័យ​ជា​រូបភាព-URL
     .accesskey = g
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = កែសម្រួល​គុណលក្ខណៈ { $name }
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = លុប​គុណលក្ខណៈ​ { $name } ចេញ
+    .accesskey = R
