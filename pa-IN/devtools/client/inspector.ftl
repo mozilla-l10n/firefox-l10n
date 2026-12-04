@@ -31,9 +31,15 @@ inspector-emulation-panel-reduced-motion-none = ਕੋਈ ਇਮੁਲੇਸ਼ਨ 
 
 ## Context menu of a node in the markup view of the Inspector
 
+markup-context-menu-delete-node =
+    .label = ਨੋਡ ਮਿਟਾਓ
+    .accesskey = D
 markup-context-menu-open-in-style-editor =
     .label = ਫਾਇਲ ਨੂੰ ਅੰਦਾਜ ਸੰਪਾਦਕ ਵਿੱਚ ਖੋਲ੍ਹੋ
     .accesskey = F
 markup-context-menu-open-in-debugger =
     .label = ਫਾਇਲ ਨੂੰ ਡੀਬੱਗਰ ਵਿੱਚ ਖੋਲ੍ਹੋ
     .accesskey = F
+markup-context-menu-copy-css-selector =
+    .label = CSS ਚੋਣਕਾਰ
+    .accesskey = S
