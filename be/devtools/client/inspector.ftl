@@ -70,6 +70,29 @@ inspector-emulation-panel-reduced-motion-none = Без эмуляцыі
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Рэдагаваць як HTML
+    .accesskey = Р
+markup-context-menu-edit-as-svg =
+    .label = Рэдагаваць як SVG
+    .accesskey = Р
+markup-context-menu-edit-as-mathml =
+    .label = Рэдагаваць як MathML
+    .accesskey = Р
+markup-context-menu-edit-as-xml =
+    .label = Рэдагаваць як XML
+    .accesskey = Р
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Унутраны HTML
+    .accesskey = У
+markup-context-menu-copy-outer-html =
+    .label = Вонкавы HTML
+    .accesskey = В
+markup-context-menu-copy-css-selector =
+    .label = CSS-селектар
+    .accesskey = S
 markup-context-menu-copy-css-path =
     .label = Шлях CSS
     .accesskey = Ш
