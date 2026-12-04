@@ -11,6 +11,28 @@ colorpicker-tooltip-eyedropper-title = पृष्ठ पर रंग चु�
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = नक़ल करें
+    .accesskey = सी
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = स्थान नक़ल करें
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = नियम नक़ल करें
+    .accesskey = e
+style-inspector-context-menu-copy-property-name =
+    .label = प्रॉपर्टी नाम नकल करें
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = प्रॉपर्टी मूल्य नकल करें
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = चयनकर्ता का नक़ल करें
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = सभी चुनें
+    .accesskey = ए
 
 ## Context menu of a node in the markup view of the Inspector
 
