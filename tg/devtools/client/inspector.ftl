@@ -24,9 +24,107 @@ colorpicker-tooltip-alpha-slider-title = Шаффофӣ
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Таҳрир кардан ҳамчун HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Таҳрир кардан ҳамчун SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Таҳрир кардан ҳамчун MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Таҳрир кардан ҳамчун XML
+    .accesskey = E
+markup-context-menu-create-new-node =
+    .label = Эҷод кардани гиреҳи нав
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Нусхаи гиреҳ
+    .accesskey = Н
+markup-context-menu-delete-node =
+    .label = Нест кардани пайванд
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Сифатҳо
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Тақсим кардан дар…
+    .accesskey = Т
+markup-context-menu-use-in-console =
+    .label = Истифода дар консол
+    .accesskey = И
+markup-context-menu-show-dom-properties =
+    .label = Намоиши хусусиятҳои DOM
+    .accesskey = Н
+markup-context-menu-show-accessibility-properties =
+    .label = Намоиши хусусиятҳои қобилияти дастрасӣ
+    .accesskey = Н
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Намоиш додани унсури фармоишӣ
+    .accesskey = Н
+markup-context-menu-change-pseudo-class =
+    .label = Иваз кардани фарзсинф
+    .accesskey = И
+markup-context-menu-screenshot-node =
+    .label = Акси экрани гиреҳ
+    .accesskey = А
+markup-context-menu-scroll-into-view =
+    .label = Ҳаракат то намоиш
+    .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Нусха бардоштан
+    .accesskey = Н
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Гузоштан
+    .accesskey = Г
+markup-context-menu-expand-all =
+    .label = Ҳамаро густариш додан
+    .accesskey = Ҳ
+markup-context-menu-collapse-all =
+    .label = Ҳамаро печондан
+    .accesskey = Ҳ
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Кушодани пайванд дар варақаи нав
+    .accesskey = К
 markup-context-menu-open-in-style-editor =
     .label = Кушодани файл дар муҳаррири услубҳо
     .accesskey = К
 markup-context-menu-open-in-debugger =
     .label = Кушодани файл дар ислоҳкунанда
     .accesskey = К
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Интихоб кардани унсури #{ $id }
+    .accesskey = И
+markup-context-menu-copy-link-address =
+    .label = Нусха бардоштани пайванди почтаи электронӣ
+    .accesskey = Н
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML-и дохилӣ
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = HTML-и берунӣ
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = Интихобкунандаи «CSS»
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = Масири «CSS»
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = Нишонии URL-и тасвир
+    .accesskey = Н
