@@ -9,6 +9,28 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = ​ចម្លង
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = ទីតាំង​ចម្លង
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = ចម្លង​ក្បួន
+    .accesskey = e
+style-inspector-context-menu-copy-property-name =
+    .label = ចម្លង​ឈ្មោះ​លក្ខណសម្បត្តិ
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = ចម្លង​តម្លៃ​លក្ខណសម្បត្តិ
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = ចម្លង​ឧបករណ៍​ជ្រើស
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = ជ្រើស​ទាំងអស់
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
