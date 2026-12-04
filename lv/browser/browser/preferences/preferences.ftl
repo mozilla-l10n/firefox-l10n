@@ -162,7 +162,7 @@ extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> ir 
 extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> pārvalda šo iestatījumu.
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
-extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> kontrolē, kā { -brand-short-name } savienojas ar internetu.
+extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> pārvalda, kā { -brand-short-name } savienojas ar internetu.
 # This string is shown to notify the user that their DNS over HTTPS settings
 # are being controlled by an extension.
 extension-controlling-doh-noicon = Paplašinājums <strong>{ $name }</strong> pārvalda jūsu DNS, izmantojot HTTPS, iestatījumus.
