@@ -35,6 +35,10 @@ keyboard-key-modifier-separator = +
 ## Other keys. If keyboards for your locale usually show a symbol instead of
 ## text on a key (for example “↹” for Tab), you can use that symbol.
 
+keyboard-key-up = Strzélka w górã
+keyboard-key-down = Strzélka w dół
+keyboard-key-left = Strzélka w lewò
+keyboard-key-right = Strzélka w prawò
 keyboard-key-page-up = strona w górã
 keyboard-key-page-down = strona w dół
 keyboard-key-home = Domôcô strona
