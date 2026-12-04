@@ -13,6 +13,47 @@ colorpicker-tooltip-alpha-slider-title = ഇരുൾ
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = പകര്‍ത്തുക
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = വിലാസം പകര്‍ത്തുക
+    .accesskey = വ
+style-inspector-context-menu-copy-rule =
+    .label = നിയമം പകര്‍ത്തുക
+    .accesskey = ന
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = നിറം പകര്‍ത്തുക
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = യുആര്‍എല്‍ പകര്‍ത്തുക
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = ഡേറ്റാ-യുആര്‍എലിനുള്ള ചിത്രം പകര്‍ത്തുക
+    .accesskey = I
+style-inspector-context-menu-copy-property-name =
+    .label = പ്രോപ്പർട്ടിയുടെ പേരു് പകര്‍ത്തുക
+    .accesskey = പ
+style-inspector-context-menu-copy-property-value =
+    .label = വിശേഷതയുടെ മൂല്യം പകര്‍ത്തുക
+    .accesskey = വ
+style-inspector-context-menu-copy-selector =
+    .label = സെലക്ടര്‍ പകര്‍ത്തുക
+    .accesskey = സ
+style-inspector-context-menu-select-all =
+    .label = എല്ലാം തെരഞ്ഞെടുക്കുക
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = പുതിയ നിയമം ചേര്‍ക്കുക
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = യഥാര്‍ത്ഥ ശ്രോതസ്സുകള്‍ കാണിയ്ക്കുക
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
