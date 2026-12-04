@@ -2155,6 +2155,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = 기본 DNS 해석기를 사용합니다.
     .label = 끄기
+preferences-doh-advanced-button-on =
+    .description = DNS over HTTPS가 켜져 있습니다.
+    .label = 고급 설정
+preferences-doh-advanced-button-off =
+    .description = DNS over HTTPS가 꺼져 있습니다.
+    .label = 고급 설정
 preferences-doh-advanced-button =
     .label = 고급 설정
 preferences-doh-advanced-section =
@@ -2176,6 +2182,12 @@ preferences-doh-fallback-label =
     .label = 보안 DNS를 사용할 수 없는 경우 항상 경고
 preferences-doh-status-item-off =
     .message = DNS over HTTPS가 꺼짐
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS over HTTPS가 꺼짐
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = 자동 DNS over HTTPS는 아직 { $region }에서 사용할 수 없습니다.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.

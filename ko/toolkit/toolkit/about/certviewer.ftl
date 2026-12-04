@@ -71,6 +71,23 @@ certificate-viewer-timestamp = 타임스탬프
 certificate-viewer-value = 값
 certificate-viewer-version = 버전
 certificate-viewer-business-category = 사업 분야
+certificate-viewer-street-address = 도로 주소
+certificate-viewer-postal-code = 우편 번호
+certificate-viewer-user-id = 사용자 ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = 도메인 구성 요소
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = 제목
+# The initials of a person's name.
+certificate-viewer-initials = 이름 약자
+certificate-viewer-pseudonym = 가명
+certificate-viewer-description = 설명
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = 디렉토리 이름
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = 등록된 ID
 certificate-viewer-subject-name = 주체 이름
 certificate-viewer-issuer-name = 발급자 이름
 certificate-viewer-validity = 유효성
