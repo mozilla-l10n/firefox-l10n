@@ -70,6 +70,19 @@ inspector-emulation-panel-reduced-motion-none = Sem emulação
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Editar como HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Editar como SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Editar como MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Editar como XML
+    .accesskey = E
 markup-context-menu-use-in-console =
     .label = Usar no console
     .accesskey = U
@@ -95,6 +108,16 @@ markup-context-menu-select-element =
 markup-context-menu-copy-link-address =
     .label = Copiar endereço do link
     .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML interno
+    .accesskey = i
+markup-context-menu-copy-outer-html =
+    .label = HTML externo
+    .accesskey = o
+markup-context-menu-copy-css-selector =
+    .label = CSS Selector
+    .accesskey = S
 markup-context-menu-copy-image-data-url =
     .label = URL de dados da imagem
     .accesskey = U
