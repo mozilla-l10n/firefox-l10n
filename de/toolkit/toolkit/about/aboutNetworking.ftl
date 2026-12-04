@@ -148,6 +148,7 @@ about-networking-ssl-tokens-protocol-not-decoded = Nicht dekodiert
 ## Table of the certificates stored for the TLS tokens, each once.
 
 about-networking-ssl-tokens-certs-heading = Zertifikate
+about-networking-ssl-tokens-cert-subject = Inhaber
 about-networking-ssl-tokens-cert-issuer = Aussteller
 # Header of the column with the end of each certificate's validity period
 about-networking-ssl-tokens-cert-not-after = Gültig bis

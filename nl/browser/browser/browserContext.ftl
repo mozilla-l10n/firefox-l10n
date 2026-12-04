@@ -252,7 +252,7 @@ main-context-menu-copy-link-simple =
     .accesskey = K
 main-context-menu-preview-link =
     .label = Voorbeeld van koppeling
-    .accesskey = r
+    .accesskey = b
 # "Copy Clean Link" means that Firefox will remove things from the link you
 # copied, like items that identify you for advertising purposes, and other items
 # sites add into URLs to help them deliver a certain browsing experience.
@@ -485,7 +485,7 @@ main-context-menu-inspect =
 # as another item's, such as "Copy Image".
 main-context-menu-inspect-a11y-properties2 =
     .label = Toegankelijkheidseigenschappen inspecteren
-    .accesskey = T
+    .accesskey = g
 main-context-menu-inspect-a11y-properties =
     .label = Toegankelijkheidseigenschappen inspecteren
 main-context-menu-eme-learn-more =
