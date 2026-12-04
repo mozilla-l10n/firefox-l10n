@@ -77,6 +77,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = رونوشت از قاعده
     .accesskey = ر
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = رونوشت از رنگ
+    .accesskey = ر
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = رونوشت از نشانی اینترنتی (URL)
+    .accesskey = ن
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = رونوشت از داده‌های نشانی تصویر (Image Data-URL)
+    .accesskey = ت
 style-inspector-context-menu-copy-declaration =
     .label = رونوشت از اعلان (Declaration)
     .accesskey = ر
@@ -92,6 +104,13 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = انتخاب همه
     .accesskey = ه
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = افزودن قاعدهٔ جدید
+    .accesskey = ق
+style-inspector-context-menu-toggle-original-sources =
+    .label = نمایش سورس‌های اصلی (Original Sources)
+    .accesskey = س
 
 ## Context menu of a node in the markup view of the Inspector
 
