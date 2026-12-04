@@ -125,6 +125,10 @@ about-webauthn-auth-option-null = 不支援
 ## Info fields correspond to the CTAP2 authenticatorGetInfo field member name and definitions found in https://fidoalliance.org/specs/fido-v2.1-ps-20210615/fido-client-to-authenticator-protocol-v2.1-ps-20210615.html#authenticatorGetInfo
 
 about-webauthn-auth-info-vendor-prototype-config-commands = 製造商 prototype 設定指令
+about-webauthn-auth-info-attestation-formats = 認證格式
+about-webauthn-auth-info-uv-count-since-last-pin-entry = 上次輸入 PIN 碼以來的使用者驗證次數
+# Whether the authenticator requires the user to touch it for several seconds before it can be reset.
+about-webauthn-auth-info-long-touch-for-reset = 長按以重設
 about-webauthn-auth-info-remaining-discoverable-credentials = 剩餘可探索的登入資訊
 about-webauthn-auth-info-certifications = 憑證
 about-webauthn-auth-info-uv-modality = 使用者驗證 modality

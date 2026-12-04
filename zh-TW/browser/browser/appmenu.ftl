@@ -232,6 +232,7 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = 對 { -brand-shorter-name } 進行效能檢測的建議預設值。
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = 於分析 { -brand-shorter-name } 在 Speedometer 等基準測試中的效能，額外負荷較低。
 profiler-popup-presets-benchmark-label =
     .label = 效能測試
 profiler-popup-presets-graphics-description = 於 { -brand-shorter-name } 診斷圖形 Bug 時的預設值。

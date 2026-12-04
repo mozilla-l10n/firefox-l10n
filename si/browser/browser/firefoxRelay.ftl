@@ -9,7 +9,7 @@
 ##   $status (Number) - HTTP status code, for example 403
 
 firefox-relay-mask-generation-failed = { -relay-brand-name } වෙතින් නව වැස්මක් උත්පාදනයට නොහැකි විය. HTTP දෝෂයේ කේතය: { $status }.
-firefox-relay-get-reusable-masks-failed = { -relay-brand-name } සඳහා යළි භාවිත කළ හැකි වැසුම් හමු නොවිණි. HTTP දෝෂයේ කේතය: { $status }.
+firefox-relay-get-reusable-masks-failed = { -relay-brand-name } සඳහා යළි භාවිත කළ හැකි වැසුම් හමු නොවුණි. HTTP දෝෂයේ කේතය: { $status }.
 
 ##
 
