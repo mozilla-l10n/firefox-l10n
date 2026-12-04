@@ -9,6 +9,20 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = નકલ કરો
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = સ્થાન નકલ કરો
+    .accesskey = t
+style-inspector-context-menu-select-all =
+    .label = બધું પસંદ કરો
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = નવો નિયમ ઉમેરો
+    .accesskey = R
 
 ## Context menu of a node in the markup view of the Inspector
 
