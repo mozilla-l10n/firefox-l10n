@@ -67,6 +67,13 @@ inspector-emulation-panel-reduced-motion-none = Sin emulación
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Copiar
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Copiar ubicación
+    .accesskey = C
 style-inspector-context-menu-copy-rule =
     .label = Copiar regla
     .accesskey = C
@@ -94,6 +101,13 @@ style-inspector-context-menu-copy-property-value =
 style-inspector-context-menu-copy-selector =
     .label = Copiar selector
     .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Seleccionar todo
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Añadir nueva regla
+    .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
     .label = Mostrar fuentes originales
     .accesskey = O
