@@ -128,3 +128,48 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Data-URL slike
     .accesskey = D
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Unutrašnji HTML
+    .accesskey = i
+markup-context-menu-paste-outer-html =
+    .label = Vanjski HTML
+    .accesskey = k
+markup-context-menu-paste-before =
+    .label = Prije
+    .accesskey = e
+markup-context-menu-paste-after =
+    .label = Poslije
+    .accesskey = P
+markup-context-menu-paste-as-first-child =
+    .label = Kao prvo dijete
+    .accesskey = d
+markup-context-menu-paste-as-last-child =
+    .label = Kao zadnje dijete
+    .accesskey = n
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Dodaj atribut
+    .accesskey = a
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Kopiraj vrijednost atributa “{ $value }”
+    .accesskey = v
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Uredi atribut “{ $name }”
+    .accesskey = e
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Ukloni atribut “{ $name }”
+    .accesskey = r
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Modifikacija podstabla
+markup-context-menu-break-on-attribute-modification =
+    .label = Modifikacija atributa
+markup-context-menu-break-on-node-removal =
+    .label = Uklanjanje čvora
