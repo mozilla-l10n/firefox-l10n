@@ -45,47 +45,47 @@ network-menu-summary-tooltip-finish =
 ## Copy Value opens a submenu of the Copy items.
 
 network-request-list-copy-value =
-    .label = Kopēt vērtību
-    .accesskey = C
+    .label = Ievietot vērtību starpliktuvē
+    .accesskey = k
 network-request-list-copy-url =
-    .label = Kopēt adresi
-    .accesskey = a
+    .label = Ievietot URL starpliktuvē
+    .accesskey = U
 network-request-list-copy-url-params =
-    .label = Kopēt adreses parametrus
-    .accesskey = p
+    .label = Ievietot URL raksturlielumus starpliktuvē
+    .accesskey = r
 # Variables:
 #   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
 network-request-list-copy-request-data =
-    .label = Kopēt { $method } datus
-    .accesskey = D
+    .label = Ievietot { $method } datus starpliktuvē
+    .accesskey = d
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =
-    .label = Kopēt kā cURL
+    .label = Ievietot starpliktuvē kā cURL
     .accesskey = c
 # Shown on Windows instead of network-request-list-copy-as-curl, together with
 # network-request-list-copy-as-curl-posix.
 network-request-list-copy-as-curl-windows =
-    .label = Kopēt kā cURL (Windows)
-    .accesskey = C
+    .label = Ievietot starpliktuvē kā cURL (Windows)
+    .accesskey = U
 network-request-list-copy-as-curl-posix =
-    .label = Kopēt kā cURL (POSIX)
-    .accesskey = P
+    .label = Ievietot starpliktuvē kā cURL (POSIX)
+    .accesskey = X
 network-request-list-copy-as-powershell =
-    .label = Kopēt kā PowerShell
+    .label = Ievietot starpliktuvē kā PowerShell
     .accesskey = S
 network-request-list-copy-as-fetch =
-    .label = Kopēt kā ienest
-    .accesskey = F
+    .label = Ievietot starpliktuvē kā nolasi
+    .accesskey = n
 network-request-list-copy-request-headers =
-    .label = Kopēt pieprasījuma galvenes
+    .label = Ievietot starpliktuvē pieprasījuma galvenes
     .accesskey = g
 network-request-list-copy-response-headers =
-    .label = Kopēt atbildes galvenes
-    .accesskey = s
+    .label = Ievietot starpliktuvē atbildes galvenes
+    .accesskey = b
 network-request-list-copy-response =
-    .label = Kopēt atbildi
-    .accesskey = k
+    .label = Ievietot atbildi starpliktuvē
+    .accesskey = a
 network-request-list-copy-image-as-data-uri =
     .label = Kopēt attēla datu adresi
     .accesskey = I

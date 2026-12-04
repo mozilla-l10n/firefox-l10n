@@ -195,8 +195,8 @@ debugger-tab-unignore-source =
     .accesskey = t
 # Pretty printing reformats minified code to make it readable.
 debugger-tab-pretty-print =
-    .label = Uzskaistināt kodu
-    .accesskey = u
+    .label = Izskaistināt kodu
+    .accesskey = s
 
 ## Context menu of an item in the Sources pane.
 ## A script override replaces the source with a local file.
@@ -218,10 +218,10 @@ debugger-source-tree-expand-all =
     .label = Izvērst visu
     .accesskey = z
 debugger-source-tree-set-directory-root =
-    .label = Iestatīt saknes direktoriju
-    .accesskey = s
+    .label = Iestatīt saknes mapi
+    .accesskey = k
 debugger-source-tree-remove-directory-root =
-    .label = Noņemt saknes direktoriju
+    .label = Noņemt saknes mapi
     .accesskey = N
 
 ## “Ignore” submenu of the Sources pane context menu.
@@ -237,20 +237,20 @@ debugger-source-tree-unignore-in-group =
     .label = Atcelt šīs kopas datņu neņemšanu vērā
     .accesskey = A
 debugger-source-tree-ignore-outside-group =
-    .label = Ignorēt datnes ārpus šīs grupas
-    .accesskey = n
+    .label = Neņemt vērā datnes ārpus šīs kopas
+    .accesskey = p
 debugger-source-tree-unignore-outside-group =
     .label = Atsaukt datņu neņemšanu vērā ārpus šīs kopas
     .accesskey = A
 debugger-source-tree-ignore-in-directory =
-    .label = Ignorēt datnes šajā direktorijā
-    .accesskey = n
+    .label = Neņemt vērā šīs mapes datnes
+    .accesskey = N
 debugger-source-tree-unignore-in-directory =
-    .label = Neignorēt datnes šajā direktorijā
-    .accesskey = N
+    .label = Atcelt šīs mapes datņu neņemšanu vērā
+    .accesskey = t
 debugger-source-tree-ignore-outside-directory =
-    .label = Ignorēt datnes ārpus šī direktorija
-    .accesskey = n
+    .label = Neņemt vērā datnes ārpus šīs mapes
+    .accesskey = p
 debugger-source-tree-unignore-outside-directory =
-    .label = Neignorēt datnes ārpus šī direktorija
-    .accesskey = N
+    .label = Atcelt datņu ārpus šīs mapes neņemšanu vērā
+    .accesskey = p
