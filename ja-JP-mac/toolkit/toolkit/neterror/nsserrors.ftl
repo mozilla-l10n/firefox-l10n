@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     無効な証明書を受信しました。サーバー管理者またはメール送信者に次の情報を知らせてください:
     
     あなたのサーバー証明書は認証局によって発行された他の証明書と同じシリアル番号を持っています。一意なシリアル番号を持つ新しい証明書を取得してください。
+psmerr-mitm-detected = TLS プロキシーがあなたの接続を傍受しています。可能なら TLS プロキシーをアンインストールするか、自身のルート証明書を信頼するようデバイスを設定してください。
 # (^^; 後回し /security/manager/chrome/pipnss/nsserrors.properties
 ssl-error-export-only-server = Unable to communicate securely. Peer does not support high-grade encryption.
 ssl-error-us-only-server = Unable to communicate securely. Peer requires high-grade encryption which is not supported.
