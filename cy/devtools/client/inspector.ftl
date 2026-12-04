@@ -174,6 +174,29 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Delwedd Data-URL
     .accesskey = D
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML Mewnol
+    .accesskey = H
+markup-context-menu-paste-outer-html =
+    .label = HTML Allanol
+    .accesskey = A
+markup-context-menu-paste-before =
+    .label = Cyn
+    .accesskey = C
+markup-context-menu-paste-after =
+    .label = Wedi
+    .accesskey = W
+markup-context-menu-paste-as-first-child =
+    .label = Fel y Plentyn Cyntaf
+    .accesskey = C
+markup-context-menu-paste-as-last-child =
+    .label = Fel y Plentyn Olaf
+    .accesskey = O
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Ychwanegu Priodwedd
+    .accesskey = Y
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
