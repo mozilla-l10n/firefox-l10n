@@ -70,6 +70,39 @@ inspector-emulation-panel-reduced-motion-none = 에뮬레이션 없음
 
 ## Context menu of a node in the markup view of the Inspector
 
+markup-context-menu-create-new-node =
+    .label = 새 노드 만들기
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = 노드 복제
+    .accesskey = N
+markup-context-menu-use-in-console =
+    .label = 콘솔에서 사용
+    .accesskey = U
+markup-context-menu-show-dom-properties =
+    .label = DOM 속성 보기
+    .accesskey = O
+markup-context-menu-show-accessibility-properties =
+    .label = 접근성 속성 보기
+    .accesskey = i
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = 사용자 설정 요소 보기
+    .accesskey = t
+markup-context-menu-screenshot-node =
+    .label = 노드 스크린샷
+    .accesskey = r
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = 복사
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = 붙이기
+    .accesskey = P
+markup-context-menu-expand-all =
+    .label = 모두 펼치기
+    .accesskey = x
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = 링크를 새 탭에서 열기
@@ -83,3 +116,6 @@ markup-context-menu-select-element =
 markup-context-menu-copy-link-address =
     .label = 링크 주소 복사
     .accesskey = y
+markup-context-menu-copy-image-data-url =
+    .label = 이미지 Data-URL
+    .accesskey = g
