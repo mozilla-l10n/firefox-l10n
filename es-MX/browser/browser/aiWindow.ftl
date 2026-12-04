@@ -379,6 +379,9 @@ aiwindow-starter-dismiss =
 ## Single-page onboarding
 
 smartwindow-onboarding-model-auto = Automático
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = Recomendado
+smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } elige el mejor modelo para tu tarea
 
 ## Smart Form Fill
 ## Generates values for form fields from one or more sources, which are tabs

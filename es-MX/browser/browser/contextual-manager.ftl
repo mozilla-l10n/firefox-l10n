@@ -184,6 +184,8 @@ contextual-manager-passwords-remove-login-card-message = No puedes deshacer esto
 contextual-manager-passwords-remove-login-card-back-message = Atrás
 # This message confirms that the user wants to remove an existing login.
 contextual-manager-passwords-remove-login-card-remove-button = Eliminar
+# This message confirms that the user wants to delete an existing login when per-device sync is enabled.
+contextual-manager-passwords-delete-login-card-delete-button = Eliminar
 # This message gives the user the option to cancel their attempt to remove a login.
 contextual-manager-passwords-remove-login-card-cancel-button = Cancelar
 contextual-manager-passwords-alert-card =
@@ -214,6 +216,9 @@ contextual-manager-passwords-create-label =
 contextual-manager-passwords-update-label =
     .label = Actualizar contraseña
 contextual-manager-passwords-remove-label =
+    .title = Eliminar contraseña
+# Tooltip for the delete button in the edit password form when per-device sync is enabled
+contextual-manager-passwords-delete-label =
     .title = Eliminar contraseña
 contextual-manager-passwords-origin-field =
     .label = Dirección de sitio web
