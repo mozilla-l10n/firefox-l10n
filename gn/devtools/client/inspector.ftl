@@ -90,6 +90,13 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Tekome’ẽ
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Oso amo…
+    .accesskey = B
+markup-context-menu-change-pseudo-class =
+    .label = Emoambue pseudo-clase
+    .accesskey = h
 markup-context-menu-scroll-into-view =
     .label = Tereho Jechaukápe
     .accesskey = S
@@ -97,6 +104,12 @@ markup-context-menu-scroll-into-view =
 markup-context-menu-open-link-in-new-tab =
     .label = Tendayke pyahu joajuhápe jeike
     .accesskey = k
+markup-context-menu-open-in-style-editor =
+    .label = Mbosako’iha marandurendápe jeike
+    .accesskey = F
+markup-context-menu-open-in-debugger =
+    .label = Eike marandurenda Mopotĩha peguápe
+    .accesskey = F
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
