@@ -34,11 +34,13 @@ changes-context-menu-copy =
     .label = Kopiraj
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Kopiraj pravilo
+    .accesskey = K
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Kopiraj izjavu
+    .accesskey = K
 changes-context-menu-select-all =
     .label = Označi sve
     .accesskey = A
