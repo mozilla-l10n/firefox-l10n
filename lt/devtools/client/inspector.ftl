@@ -21,6 +21,19 @@ colorpicker-tooltip-alpha-slider-title = Nepermatomumas
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopijuoti
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopijuoti adresą
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Pažymėti viską
+    .accesskey = v
+style-inspector-context-menu-toggle-original-sources =
+    .label = Rodyti pirminius šaltinius
+    .accesskey = P
 
 ## Context menu of a node in the markup view of the Inspector
 
