@@ -83,6 +83,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Ako XML wobźěłaś
     .accesskey = A
+markup-context-menu-create-new-node =
+    .label = Nowy suk napóraś
+    .accesskey = N
+markup-context-menu-duplicate-node =
+    .label = Suk pódwójś
+    .accesskey = S
 markup-context-menu-delete-node =
     .label = Suk lašowaś
     .accesskey = S
@@ -90,13 +96,53 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Atributy
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Pśetergnuś pla…
+    .accesskey = P
+markup-context-menu-use-in-console =
+    .label = W konsoli wužywaś
+    .accesskey = W
+markup-context-menu-show-accessibility-properties =
+    .label = Kakosći bźezbariernosći pokazaś
+    .accesskey = K
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Swójski element pokazaś
+    .accesskey = S
+markup-context-menu-change-pseudo-class =
+    .label = Pseudoklasu změniś
+    .accesskey = P
+markup-context-menu-screenshot-node =
+    .label = Suk fota wobrazowki
+    .accesskey = S
 markup-context-menu-scroll-into-view =
     .label = Do naglěda kulnuś
     .accesskey = k
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopěrowaś
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Zasajźiś
+    .accesskey = Z
+markup-context-menu-expand-all =
+    .label = Wšykne pokazaś
+    .accesskey = W
+markup-context-menu-collapse-all =
+    .label = Wše schowaś
+    .accesskey = W
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Wótkaz w nowem rejtariku wócyniś
     .accesskey = W
+markup-context-menu-open-in-style-editor =
+    .label = Dataju w stilowem editorje wócyniś
+    .accesskey = D
+markup-context-menu-open-in-debugger =
+    .label = Dataju w pytanju zmólkow wócyniś
+    .accesskey = D
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
