@@ -87,6 +87,9 @@ markup-context-menu-change-pseudo-class =
 markup-context-menu-scroll-into-view =
     .label = Derulează înspre vizualizare
     .accesskey = S
+markup-context-menu-collapse-all =
+    .label = Restrânge-le pe toate
+    .accesskey = R
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Deschide linkul într-o filă nouă
