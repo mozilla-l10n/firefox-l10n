@@ -128,8 +128,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Tugna Data-URL
     .accesskey = T
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML agensan
+    .accesskey = g
+markup-context-menu-paste-outer-html =
+    .label = HTML azɣaray
+    .accesskey = r
+markup-context-menu-paste-before =
+    .label = Send
+    .accesskey = d
+markup-context-menu-paste-after =
+    .label = Seld
+    .accesskey = d
+markup-context-menu-paste-as-first-child =
+    .label = Am tikerrist tamezwarut taqcict
+    .accesskey = k
+markup-context-menu-paste-as-last-child =
+    .label = Am tkerrist taqṛuṛt tanegarut
+    .accesskey = m
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Rnu imyerr
+    .accesskey = R
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
     .label = Nɣel imyerr Azal “{ $value }”
     .accesskey = A
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Snifel imyerr { $name }
+    .accesskey = S
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Kkes imyerr “{ $name }”
+    .accesskey = k
