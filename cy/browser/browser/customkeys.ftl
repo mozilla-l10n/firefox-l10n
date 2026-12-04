@@ -61,6 +61,14 @@ customkeys-edit-find-previous = Canfod y Blaenorol
 customkeys-edit-find-selection = Defnyddiwch Dewis ar gyfer Darganfod
 customkeys-tools-screenshot = Cymryd Llun Sgrin
 customkeys-tools-lock-windows = Cloi Ffenestri Preifat
+customkeys-category-split-view =
+    .heading = Golwg Hollt
+customkeys-split-view-add-split-view = Ychwanegu Golwg Hollt
+# Separate is a verb
+customkeys-split-view-separate-split-view = Gwahanu Golwg Hollt
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Gwrthdroi Tabiau Golwg Hollt
+customkeys-split-view-close-tabs-split-view = Cau Tabiau Golwg Hollt
 customkeys-category-navigation-2 =
     .heading = Llywio
 customkeys-caution-message = Mae'r nodwedd hon yn arbrofol ac efallai na fydd yn gweithio yn ôl y disgwyl.

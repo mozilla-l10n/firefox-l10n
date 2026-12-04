@@ -232,6 +232,9 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Y rhagosodiad a argymhellir ar gyfer proffilio { -brand-shorter-name }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = Wedi ei osod ar gyfer ymchwilio i berfformiad { -brand-shorter-name } ar feincnodau fel Speedometer, gyda gorbenion isel.
+profiler-popup-presets-benchmark-label =
+    .label = Meincnod
 profiler-popup-presets-graphics-description = Y rhagosodiad ar gyfer ymchwilio i wallau graffeg yn { -brand-shorter-name }.
 profiler-popup-presets-graphics-label =
     .label = Graffigau
@@ -324,6 +327,9 @@ appmenu-help-switch-device =
 # Menu header for combination of "Help" menu and report broken site
 appmenu-help-and-report-header =
     .title = Cymorth ac Adrodd
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = Cymorth
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

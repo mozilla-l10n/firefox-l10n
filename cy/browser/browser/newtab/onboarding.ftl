@@ -575,6 +575,20 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Ffenestr porwr sy'n dangos tabiau fel eiconau bach ar hyd ochr y sgrin, mewn bar ochr wedi'i leihau.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = Eich dewis chi bob tro yw AI
+onboarding-refresh-ai-killswitch-use-label = Defnyddiwch nodweddion AI { -brand-short-name }
+onboarding-refresh-ai-killswitch-use-body = Cyfieithiadau mewnol, help i drefnu tabiau, a mwy.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Cyfieithiadau mewnol, help i drefnu tabiau, a mwy.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Cyfieithiadau mewnol, help i drefnu tabiau, a mwy.
+onboarding-refresh-ai-killswitch-block-label = Rhwystro nodweddion AI { -brand-short-name }
+onboarding-refresh-ai-killswitch-block-body = Yn cuddio nodweddion AI a llamlenni sy'n eu hyrwyddo.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Yn cuddio nodweddion AI a llamlenni sy'n eu hyrwyddo.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Yn cuddio nodweddion AI a llamlenni sy'n eu hyrwyddo.
 
 ## Smart window switcher callout
 

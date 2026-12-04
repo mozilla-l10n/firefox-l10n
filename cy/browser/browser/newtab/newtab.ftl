@@ -326,6 +326,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } traciwr wedi'u rhwystro. Dyna gynnydd mawr tuag at breifatrwydd ar eich telerau chi.
     }
 newtab-privacy-message-milestone-total-cta = Dyma'r diogelwch
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Mae llai o dracwyr yn golygu mwy o breifatrwydd.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (100+ o dracwyr wedi'u rhwystro heddiw.) Mae llai o dracwyr yn golygu mwy o breifatrwydd.
 newtab-privacy-message-daily-cap-cta = Dyma'r diogelwch
@@ -1409,6 +1412,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Mae angen taliad neu danysgrifiad
 newtab-report-content-requires-payment-subscription-learn-more = Darllen rhagor
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Adrodd
 newtab-report-cancel = Diddymu
 newtab-report-submit = Cyflwyno
 newtab-toast-thanks-for-reporting =
