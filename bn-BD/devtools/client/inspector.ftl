@@ -19,6 +19,14 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = রুল অনুলিপি করুন
     .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = রঙ অনুলিপি করুন
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL অনুলিপি করুন
+    .accesskey = U
 # Shown for an image URL. Copies the image as a Data-URL to the clipboard.
 style-inspector-context-menu-copy-image-data-url =
     .label = ইমেজ ডাটা URI অনুলিপি করুন
