@@ -34,11 +34,13 @@ changes-context-menu-copy =
     .label = لف گیری
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = لف گیری قوانین
+    .accesskey = R
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = لف گیری اعلامیه
+    .accesskey = D
 changes-context-menu-select-all =
     .label = پسند پوی
     .accesskey = A
