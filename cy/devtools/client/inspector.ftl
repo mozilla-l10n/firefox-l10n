@@ -83,6 +83,16 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Golygu Fel XML
     .accesskey = G
+markup-context-menu-delete-node =
+    .label = Dileu Nod
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Priodweddau
+    .accesskey = P
+markup-context-menu-scroll-into-view =
+    .label = Sgrolio i Golwg
+    .accesskey = S
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Agor Dolen mewn Tab Newydd
@@ -109,3 +119,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = Llwybr CSS
     .accesskey = L
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
