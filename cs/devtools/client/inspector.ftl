@@ -67,6 +67,9 @@ inspector-emulation-panel-reduced-motion-none = Žádná emulace
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-toggle-original-sources =
+    .label = Zobrazit původní zdroje
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
