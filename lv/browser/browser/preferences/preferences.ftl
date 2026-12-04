@@ -2222,6 +2222,9 @@ preferences-doh-status-item-off-reasons =
 #   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
 preferences-doh-off-reason-region = Automātiska DNS pārsūtīšana, izmantojot HTTPS, vēl nav pieejama reģionā { $region }.
 preferences-doh-off-reason-region-unknown = { -brand-short-name } nevarēja noteikt jūsu reģionu.
+preferences-doh-off-reason-user = Jūs izvēlējāties opciju Izslēgts zemāk.
+preferences-doh-off-reason-manual = Iestatījums lapā about:config pārraksta automātisko iestatījumu.
+preferences-doh-off-reason-pending = { -brand-short-name } vēl nav pabeidzis jūsu tīkla pārbaudi.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2255,6 +2258,20 @@ preferences-doh-custom-provider-label =
     .aria-label = Ievadiet pielāgota pakalpojumu sniedzēja URL
 preferences-doh-header2 =
     .heading = DNS, izmantojot HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Jūsu tīkls nodrošina Google SafeSearch izmantošanu.
+preferences-doh-heuristic-youtube = Jūsu tīklā ir obligāti aktivizēts YouTube ierobežotais režīms.
+preferences-doh-heuristic-zscaler-canary = Jūsu tīklā tiek izmantots Zscaler Shift.
+preferences-doh-heuristic-canary = Jūsu tīkls pieprasīja, lai { -brand-short-name } neizmantotu DNS, izmantojot HTTPS.
+preferences-doh-heuristic-browser-parent = Ir aktivizēta vecāku kontrole.
+preferences-doh-heuristic-policy = Jūsu organizācija pārvalda { -brand-short-name }.
+preferences-doh-heuristic-vpn = Tiek izmantots VPN.
+preferences-doh-heuristic-proxy = Tiek izmantots starpniekserveris.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Jūsu sistēmā ir nosaukumu atrisināšanas nosacījumu tabulas kārtulas.
 
 ## Connection and software security section
 
