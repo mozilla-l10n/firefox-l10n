@@ -32,10 +32,30 @@ markup-context-menu-edit-as-xml =
 markup-context-menu-delete-node =
     .label = നോഡ് നീക്കം ചെയ്യുക
     .accesskey = D
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = പകര്‍ത്തുക
+    .accesskey = പ
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = ഒട്ടിക്കുക
+    .accesskey = ഒ
+markup-context-menu-expand-all =
+    .label = എല്ലാം വിപുലമാക്കുക
+    .accesskey = എ
+markup-context-menu-collapse-all =
+    .label = എല്ലാം ചെറുതാക്കുക
+    .accesskey = എ
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = കണ്ണി പുതിയ ടാബില്‍ തുറക്കുക
     .accesskey = ക
+markup-context-menu-open-in-style-editor =
+    .label = സ്റ്റൈല്‍-എഡിറ്ററില്‍ ഫയല്‍ ഓപ്പണ്‍ ചെയ്യുക
+    .accesskey = സ
+markup-context-menu-open-in-debugger =
+    .label = ഡീബഗ്ഗറില്‍ ഫയല്‍ തുറക്കുക
+    .accesskey = ഡ
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
