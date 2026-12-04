@@ -24,9 +24,107 @@ colorpicker-tooltip-alpha-slider-title = Opacitât
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Modifiche come HTML
+    .accesskey = M
+markup-context-menu-edit-as-svg =
+    .label = Modifiche come SVG
+    .accesskey = M
+markup-context-menu-edit-as-mathml =
+    .label = Modifiche come MathML
+    .accesskey = M
+markup-context-menu-edit-as-xml =
+    .label = Modifiche come XML
+    .accesskey = M
+markup-context-menu-create-new-node =
+    .label = Cree gnûf grop
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Dupliche il grop
+    .accesskey = D
+markup-context-menu-delete-node =
+    .label = Elimine grop
+    .accesskey = L
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atribûts
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Interomp su…
+    .accesskey = n
+markup-context-menu-use-in-console =
+    .label = Dopre te console
+    .accesskey = D
+markup-context-menu-show-dom-properties =
+    .label = Mostre proprietâts DOM
+    .accesskey = M
+markup-context-menu-show-accessibility-properties =
+    .label = Mostre proprietâts di acès facilitât
+    .accesskey = M
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Mostre element personalizât
+    .accesskey = M
+markup-context-menu-change-pseudo-class =
+    .label = Cambie pseudo-classe
+    .accesskey = C
+markup-context-menu-screenshot-node =
+    .label = Videade dal grop
+    .accesskey = V
+markup-context-menu-scroll-into-view =
+    .label = Scor te visualizazion
+    .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Copie
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Tache
+    .accesskey = T
+markup-context-menu-expand-all =
+    .label = Slargje dut
+    .accesskey = S
+markup-context-menu-collapse-all =
+    .label = Strenç dut
+    .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Vierç colegament intune gnove schede
+    .accesskey = V
 markup-context-menu-open-in-style-editor =
     .label = Vierç il file tal editôr di stîi
     .accesskey = V
 markup-context-menu-open-in-debugger =
     .label = Vierç il file tal strument pal debug
     .accesskey = V
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Selezione l'element #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Copie direzion colegament
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML interni
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = HTML esterni
+    .accesskey = E
+markup-context-menu-copy-css-selector =
+    .label = Seletôr CSS
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = Percors CSS
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = Data-URL de imagjin
+    .accesskey = D
