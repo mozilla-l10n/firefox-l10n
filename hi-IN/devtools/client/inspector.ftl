@@ -102,3 +102,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = चित्र डेटा-यूआरएल
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = आंतरिक HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = बाह्य HTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = पहले
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = बाद
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = प्रथम वंशज के रूप में
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = अंतिम वंशज के रूप में
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = विशेषता जोड़ें
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = गुण मान प्रतिलिपि “{ $value }”
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = गुण संपादन “{ $name }”
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = गुण अपनयन “{ $name }”
+    .accesskey = R
