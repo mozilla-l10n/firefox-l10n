@@ -64,3 +64,72 @@ inspector-emulation-panel-reduced-motion-no-preference = Нет настроек
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Без эмуляции
     .aria-label = Отключить эмуляцию замедленного движения
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Редактировать как HTML
+    .accesskey = в
+markup-context-menu-edit-as-svg =
+    .label = Редактировать как SVG
+    .accesskey = в
+markup-context-menu-edit-as-mathml =
+    .label = Редактировать как MathML
+    .accesskey = в
+markup-context-menu-edit-as-xml =
+    .label = Редактировать как XML
+    .accesskey = в
+markup-context-menu-create-new-node =
+    .label = Создать новый узел
+    .accesskey = ы
+markup-context-menu-duplicate-node =
+    .label = Дубликат узла
+    .accesskey = Д
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Показать свой элемент
+    .accesskey = П
+markup-context-menu-screenshot-node =
+    .label = Скриншот узла
+    .accesskey = С
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Копировать
+    .accesskey = К
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Вставить
+    .accesskey = В
+markup-context-menu-collapse-all =
+    .label = Свернуть все
+    .accesskey = С
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Открыть ссылку в новой вкладке
+    .accesskey = О
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Выбрать элемент #{ $id }
+    .accesskey = В
+markup-context-menu-copy-link-address =
+    .label = Копировать адрес ссылки
+    .accesskey = К
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Внутренний HTML
+    .accesskey = н
+markup-context-menu-copy-outer-html =
+    .label = Внешний HTML
+    .accesskey = ш
+markup-context-menu-copy-css-selector =
+    .label = CSS-селектор
+    .accesskey = л
+markup-context-menu-copy-css-path =
+    .label = Путь к CSS
+    .accesskey = ь
