@@ -64,3 +64,61 @@ inspector-emulation-panel-reduced-motion-no-preference = Žane nastajenje
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Žana emulacija
     .aria-label = Emulaciju redukowaneho pohibowanja znjemóžnić
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = &Jako HTML wobdźěłać
+    .accesskey = d
+markup-context-menu-edit-as-svg =
+    .label = Jako SVG wobdźěłać
+    .accesskey = d
+markup-context-menu-edit-as-mathml =
+    .label = Jako MathML wobdźěłać
+    .accesskey = d
+markup-context-menu-edit-as-xml =
+    .label = Jako XML wobdźěłać
+    .accesskey = d
+markup-context-menu-delete-node =
+    .label = Suk zhašeć
+    .accesskey = S
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributy
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = Do napohlada kulić
+    .accesskey = k
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Wotkaz w nowym rajtarku wočinić
+    .accesskey = W
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Element #{ $id } wubrać
+    .accesskey = E
+markup-context-menu-copy-link-address =
+    .label = Wotkazowu adresu kopěrować
+    .accesskey = W
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Nutřkowny HTML
+    .accesskey = N
+markup-context-menu-copy-outer-html =
+    .label = Wonkowny HTML
+    .accesskey = W
+markup-context-menu-copy-css-selector =
+    .label = CSS-selektor
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS-šćežka
+    .accesskey = e
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
