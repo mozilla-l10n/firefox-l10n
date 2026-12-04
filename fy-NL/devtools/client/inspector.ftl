@@ -174,6 +174,30 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Ofbyldingsgegevens-URL
     .accesskey = O
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Binnenste HTML
+    .accesskey = B
+markup-context-menu-paste-outer-html =
+    .label = Bûtenste HTML
+    .accesskey = t
+markup-context-menu-paste-before =
+    .label = Foar
+    .accesskey = F
+markup-context-menu-paste-after =
+    .label = Nei
+    .accesskey = N
+markup-context-menu-paste-as-first-child =
+    .label = As earste ûnderlizzende
+    .accesskey = e
+markup-context-menu-paste-as-last-child =
+    .label = As lêste ûnderlizzende
+    .accesskey = a
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Attribútwearde ‘{ $value }’ kopiearje
+    .accesskey = w
 # Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
@@ -184,3 +208,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = Attribút { $name } fuortsmite
     .accesskey = f
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Subtree-oanpassing
+markup-context-menu-break-on-attribute-modification =
+    .label = Attribútoanpassing
+markup-context-menu-break-on-node-removal =
+    .label = Nodefuortsmiten
