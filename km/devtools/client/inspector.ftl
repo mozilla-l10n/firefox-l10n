@@ -117,6 +117,11 @@ markup-context-menu-add-attribute =
     .label = បន្ថែម​គុណលក្ខណៈ
     .accesskey = A
 # Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = ចម្លងតម្លៃគុណលក្ខណៈ “{ $value }”
+    .accesskey = V
+# Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
     .label = កែសម្រួល​គុណលក្ខណៈ { $name }
