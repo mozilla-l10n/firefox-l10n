@@ -9,6 +9,50 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Còpia
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Còpia posixiçion
+    .accesskey = C
+style-inspector-context-menu-copy-rule =
+    .label = Còpia regola
+    .accesskey = C
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Còpia cô
+    .accesskey = i
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Còpia URL
+    .accesskey = R
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Còpia Data-URL inmagine
+    .accesskey = L
+style-inspector-context-menu-copy-declaration =
+    .label = Còpia dichiaraçion
+    .accesskey = C
+style-inspector-context-menu-copy-property-name =
+    .label = Còpia nomme propietæ
+    .accesskey = C
+style-inspector-context-menu-copy-property-value =
+    .label = Còpia valô propietæ
+    .accesskey = C
+style-inspector-context-menu-copy-selector =
+    .label = Còpia seletô
+    .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Seleçionn-a tutto
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Azonzi neuva regola
+    .accesskey = u
+style-inspector-context-menu-toggle-original-sources =
+    .label = Veddi sorgenti originali
+    .accesskey = o
 
 ## Context menu of a node in the markup view of the Inspector
 
