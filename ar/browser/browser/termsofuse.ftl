@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>تحديث</strong>: لقد أضفنا { -br
 existing-user-privacy-notice-update-message = حدثنا <a data-l10n-name="privacy-notice-link">إشعار الخصوصية</a> ليعكس أحدث ميزات { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = اعرف المزيد
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = اعرف المزيد
+    .accesskey = ا
 # Text for primary button
 existing-user-tou-accept = اقبل
 
