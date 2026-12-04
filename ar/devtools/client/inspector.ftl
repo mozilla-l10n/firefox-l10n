@@ -30,6 +30,31 @@ inspector-emulation-panel-reduced-motion-none = لا محاكاة
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = انسخ
+    .accesskey = ن
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = انسخ المكان
+    .accesskey = ا
+style-inspector-context-menu-copy-rule =
+    .label = انسخ القاعدة
+    .accesskey = ا
+style-inspector-context-menu-copy-declaration =
+    .label = انسخ التصريح
+    .accesskey = ا
+style-inspector-context-menu-copy-property-name =
+    .label = انسخ اسم الصفة
+    .accesskey = ا
+style-inspector-context-menu-copy-property-value =
+    .label = انسخ قيمة الصفة
+    .accesskey = ا
+style-inspector-context-menu-copy-selector =
+    .label = انسخ المحدد
+    .accesskey = ا
+style-inspector-context-menu-select-all =
+    .label = اختر الكل
+    .accesskey = خ
 
 ## Context menu of a node in the markup view of the Inspector
 
