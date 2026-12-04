@@ -96,10 +96,19 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Atributos
     .accesskey = A
+markup-context-menu-use-in-console =
+    .label = Usar en consola
+    .accesskey = U
+markup-context-menu-show-accessibility-properties =
+    .label = Mostrar las propiedades de Accesibilidad
+    .accesskey = M
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = Mostrar elemento personalizado
     .accesskey = M
+markup-context-menu-change-pseudo-class =
+    .label = Cambiar pseudo-clase
+    .accesskey = C
 markup-context-menu-screenshot-node =
     .label = Captura de pantalla de nodo
     .accesskey = C
@@ -114,12 +123,21 @@ markup-context-menu-copy =
 markup-context-menu-paste =
     .label = Pegar
     .accesskey = P
+markup-context-menu-expand-all =
+    .label = Expandir todo
+    .accesskey = E
 markup-context-menu-collapse-all =
     .label = Contraer todo
     .accesskey = C
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Abrir enlace en nueva pestaña
+    .accesskey = A
+markup-context-menu-open-in-style-editor =
+    .label = Abrir archivo en editor de estilos
+    .accesskey = A
+markup-context-menu-open-in-debugger =
+    .label = Abrir archivo en depurador
     .accesskey = A
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
