@@ -16,6 +16,12 @@
 markup-context-menu-edit-as-html =
     .label = Edit As HTML
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = Create New Node
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = Duplicate Node
+    .accesskey = N
 markup-context-menu-delete-node =
     .label = Delete Node
     .accesskey = D
@@ -23,9 +29,23 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Attributes
     .accesskey = A
+markup-context-menu-screenshot-node =
+    .label = Screenshot Node
+    .accesskey = r
 markup-context-menu-scroll-into-view =
     .label = Scroll Into View
     .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Copy
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = पेस्ट गर्नुहोस्
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = Collapse All
+    .accesskey = l
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Open Link in New Tab
