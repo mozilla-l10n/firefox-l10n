@@ -332,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Palvelin tarjosi varmenteen, joka 
 mozilla-pkix-error-empty-issuer-name = Palvelin tarjosi varmenteen, jonka myöntäjän luokiteltu nimi (DN) on tyhjä.
 mozilla-pkix-error-additional-policy-constraint-failed = Varmenteen lisäkäytäntörajoite ei täyttynyt todennettaessa varmennetta.
 mozilla-pkix-error-self-signed-cert = Varmenteeseen ei luoteta, koska se on allekirjoitettu itsellään.
+mozilla-pkix-error-insufficient-certificate-transparency = Palvelin antoi riittämättömät tiedot varmenteen läpinäkyvyydestä. Sen varmennetta ei ehkä ole julkistettu, ja se on saatettu myöntää väärin.
 mozilla-pkix-error-issuer-no-longer-trusted = Varmenteen myöntäneeseen varmentajatahoon ei luotettu ennen varmenteen myöntämistä.
 xp-java-remove-principal-error = Ei voitu poistaa päämiestä
 xp-java-delete-privilege-error = Ei voitu poistaa oikeutta
