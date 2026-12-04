@@ -9,6 +9,28 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = ನಕಲಿಸು
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = ಸ್ಥಳವನ್ನು ನಕಲಿಸು
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = ನಿಯಮವನ್ನು ನಕಲಿಸು
+    .accesskey = e
+style-inspector-context-menu-copy-property-name =
+    .label = ಗುಣದ ಹೆಸರನ್ನು ನಕಲಿಸು
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = ಗುಣದ ಮೌಲ್ಯವನ್ನು ನಕಲಿಸು
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = ಆಯ್ಕೆಗಾರವನ್ನು ನಕಲಿಸು
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = ಎಲ್ಲವನ್ನೂ ಆರಿಸು
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
