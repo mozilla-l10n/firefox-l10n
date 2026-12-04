@@ -128,3 +128,48 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Data-URL da imaxe
     .accesskey = D
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML interno
+    .accesskey = i
+markup-context-menu-paste-outer-html =
+    .label = HTML externo
+    .accesskey = o
+markup-context-menu-paste-before =
+    .label = Antes
+    .accesskey = A
+markup-context-menu-paste-after =
+    .label = Despois
+    .accesskey = D
+markup-context-menu-paste-as-first-child =
+    .label = Como primeiro nodo fillo
+    .accesskey = f
+markup-context-menu-paste-as-last-child =
+    .label = Como último nodo fillo
+    .accesskey = l
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Engadir atributo
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Copiar o valor do atributo «{ $value }»
+    .accesskey = v
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Editar atributo «{ $name }»
+    .accesskey = e
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Retirar atributo «{ $name }»
+    .accesskey = R
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Modificación de subárbores
+markup-context-menu-break-on-attribute-modification =
+    .label = Modificación de atributo
+markup-context-menu-break-on-node-removal =
+    .label = Eliminación de nós
