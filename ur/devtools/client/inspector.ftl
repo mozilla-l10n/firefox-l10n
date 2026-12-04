@@ -105,3 +105,26 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = نقش کا کوائف یو ار ایل
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = اندرونی HTML
+    .accesskey = ا
+markup-context-menu-paste-outer-html =
+    .label = بیرونی HTML
+    .accesskey = ب
+markup-context-menu-paste-before =
+    .label = پیلے
+    .accesskey = پ
+markup-context-menu-paste-after =
+    .label = بعد میں
+    .accesskey = ب
+markup-context-menu-paste-as-first-child =
+    .label = پیلے بچے کی طرح
+    .accesskey = پ
+markup-context-menu-paste-as-last-child =
+    .label = آکری تابع کی ظرح
+    .accesskey = آ
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = اظافہ کریں اوصاف کا
+    .accesskey = ا
