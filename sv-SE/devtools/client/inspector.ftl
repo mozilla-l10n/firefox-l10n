@@ -74,9 +74,25 @@ style-inspector-context-menu-copy =
 style-inspector-context-menu-copy-location =
     .label = Kopiera adress
     .accesskey = K
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kopiera färg
+    .accesskey = f
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kopiera URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kopiera bilddata-URL
+    .accesskey = b
 style-inspector-context-menu-select-all =
     .label = Markera allt
     .accesskey = a
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Lägg till ny regel
+    .accesskey = r
 style-inspector-context-menu-toggle-original-sources =
     .label = Visa originalkällor
     .accesskey = o
