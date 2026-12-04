@@ -33,12 +33,6 @@ changes-copy-rule-button-title = Ievietot šīs CSS kārtulas saturu starpliktuv
 changes-context-menu-copy =
     .label = Ievietot starpliktuvē
     .accesskey = I
-# Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
-    .label = Kopēšanas kārtula
-# Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
-    .label = Ievietot deklarāciju starpliktuvē
 changes-context-menu-select-all =
     .label = Atlasīt visu
     .accesskey = A
