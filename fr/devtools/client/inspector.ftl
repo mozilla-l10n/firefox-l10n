@@ -96,10 +96,17 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Attributs
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Point d’arrêt sur…
+    .accesskey = P
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = Afficher l’élément personnalisé
     .accesskey = A
+markup-context-menu-change-pseudo-class =
+    .label = Changer de pseudo-classe
+    .accesskey = C
 markup-context-menu-screenshot-node =
     .label = Prendre une capture du nœud
     .accesskey = P
