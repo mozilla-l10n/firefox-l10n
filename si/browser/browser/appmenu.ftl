@@ -20,6 +20,7 @@ appmenu-nova-update-description = ඔබගේ පටිති යළි වි�
 appmenu-nova-fxa-sign-in = පිවිසෙන්න
 appmenu-nova-switch-device-promo =
     .message = ළඟදී අලුත් උපාංගයක් ගන්නවාද? ඔබ සමඟ { -brand-short-name } රැගෙන යන්න!
+appmenu-nova-switch-device-link = ඔබගේ දත්ත සංක්‍රමණ ක්‍රියාවලිය කුමක්ද?
 appmenuitem-new-tab =
     .label = නව පටිත්ත
 appmenuitem-new-window =
