@@ -100,3 +100,31 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Data-URL inmagine
     .accesskey = D
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML Interno
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = HTML Feua
+    .accesskey = F
+markup-context-menu-paste-before =
+    .label = Primma
+    .accesskey = P
+markup-context-menu-paste-after =
+    .label = Dòppo
+    .accesskey = D
+markup-context-menu-paste-as-first-child =
+    .label = Comme Primmo Figgio
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = Comme Urtimo Figgio
+    .accesskey = U
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Azonzi Atributo
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Còpia o valô de l'atributo “{ $value }”
+    .accesskey = V
