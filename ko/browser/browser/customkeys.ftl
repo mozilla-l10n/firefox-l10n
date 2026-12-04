@@ -64,6 +64,10 @@ customkeys-tools-lock-windows = 사생활 보호 창 잠금
 customkeys-category-split-view =
     .heading = 분할 화면
 customkeys-split-view-add-split-view = 분할 화면 추가
+# Separate is a verb
+customkeys-split-view-separate-split-view = 분할 화면 종료
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = 분할 화면 탭 순서 뒤집기
 customkeys-split-view-close-tabs-split-view = 분할 화면 탭 닫기
 customkeys-category-navigation-2 =
     .heading = 탐색
