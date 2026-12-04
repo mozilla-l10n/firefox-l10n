@@ -174,3 +174,8 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Attēla datu URL
     .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Kopēt atribūta vērtību “{ $value }”
+    .accesskey = V
