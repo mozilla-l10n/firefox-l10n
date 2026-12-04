@@ -84,3 +84,26 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-image-data-url =
     .label = Image Data-URL
     .accesskey = m
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Kunahere HTML
+    .accesskey = K
+markup-context-menu-paste-outer-html =
+    .label = Tarayhere HTML
+    .accesskey = T
+markup-context-menu-paste-before =
+    .label = Jine
+    .accesskey = J
+markup-context-menu-paste-after =
+    .label = Banda
+    .accesskey = B
+markup-context-menu-paste-as-first-child =
+    .label = Sanda ize jinaw
+    .accesskey = j
+markup-context-menu-paste-as-last-child =
+    .label = Sanda ize koraw
+    .accesskey = k
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Alhaali tonton
+    .accesskey = t
