@@ -64,3 +64,74 @@ inspector-emulation-panel-reduced-motion-no-preference = Pa parapëlqim
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Pa emulim
     .aria-label = Çaktivizo emulim të reduktuar lëvizjesh
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Përpunojeni Si HTML
+    .accesskey = P
+markup-context-menu-edit-as-svg =
+    .label = Përpunojeni Si SVG
+    .accesskey = P
+markup-context-menu-edit-as-mathml =
+    .label = Përpunojeni Si MathML
+    .accesskey = P
+markup-context-menu-edit-as-xml =
+    .label = Përpunojeni Si XML
+    .accesskey = P
+markup-context-menu-delete-node =
+    .label = Fshije Nyjen
+    .accesskey = F
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atribute
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Ndalu në…
+    .accesskey = N
+markup-context-menu-change-pseudo-class =
+    .label = Ndryshoni Pseudoklasë
+    .accesskey = N
+markup-context-menu-scroll-into-view =
+    .label = Rrëshqit Te Pamja
+    .accesskey = R
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Hape Lidhjen në Skedë të Re
+    .accesskey = H
+markup-context-menu-open-in-style-editor =
+    .label = Hapeni Kartelën te Përpunuesi i Stileve
+    .accesskey = H
+markup-context-menu-open-in-debugger =
+    .label = Hapeni Kartelën te Diagnostikuesi
+    .accesskey = H
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Përzgjidhni Element #{ $id }
+    .accesskey = P
+markup-context-menu-copy-link-address =
+    .label = Kopjo Adresën e Lidhjes
+    .accesskey = K
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML Brendazi
+    .accesskey = B
+markup-context-menu-copy-outer-html =
+    .label = HTML Jashtazi
+    .accesskey = J
+markup-context-menu-copy-css-selector =
+    .label = Përzgjedhës CSS
+    .accesskey = P
+markup-context-menu-copy-css-path =
+    .label = Shteg CSS-je
+    .accesskey = g
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
