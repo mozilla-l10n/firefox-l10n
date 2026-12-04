@@ -89,6 +89,10 @@ style-inspector-context-menu-copy-image-data-url =
 style-inspector-context-menu-select-all =
     .label = 모두 선택
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = 새 규칙 추가
+    .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
     .label = 원본 소스 보기
     .accesskey = O
