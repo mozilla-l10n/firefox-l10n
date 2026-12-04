@@ -16,6 +16,12 @@
 markup-context-menu-edit-as-html =
     .label = Edit As HTML
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = Búa til nýjan hnút
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Duplicate Node
+    .accesskey = D
 markup-context-menu-delete-node =
     .label = Delete Node
     .accesskey = D
@@ -23,9 +29,23 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Attributes
     .accesskey = A
+markup-context-menu-screenshot-node =
+    .label = Skjámyndarhnútur
+    .accesskey = S
 markup-context-menu-scroll-into-view =
     .label = Scroll Into View
     .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Copy
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Paste
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = Collapse All
+    .accesskey = C
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Opna tengil í nýjum flipa
