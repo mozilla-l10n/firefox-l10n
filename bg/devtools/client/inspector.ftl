@@ -48,3 +48,6 @@ markup-context-menu-copy-outer-html =
 markup-context-menu-copy-css-selector =
     .label = Селектор на CSS
     .accesskey = С
+markup-context-menu-copy-css-path =
+    .label = Път в CSS
+    .accesskey = П
