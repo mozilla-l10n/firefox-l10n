@@ -63,6 +63,9 @@ felt-error-primary-secret =
 felt-error-sdr-token-unlock-failed =
     .heading = { -brand-short-name } kann Ihr Profil nicht entsperren
     .message = Ihr sicheres Profil konnte nicht entsperrt werden. Bitte versuchen Sie es erneut oder kontaktieren Sie Ihren Administrator, wenn das Problem weiterhin besteht.
+felt-error-invalid-login-source =
+    .heading = { -brand-short-name } lässt sich nicht starten
+    .message = Die Verbindung zur Konsole wurde verweigert, weil sie von einer falschen Seite stammt. Bitte kontaktieren Sie Ihren Administrator.
 
 ## Logout messages
 
