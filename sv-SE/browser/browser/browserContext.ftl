@@ -13,7 +13,7 @@ navbar-tooltip-instruction =
 # link's URL.
 main-context-menu-copy-selection =
     .label = Kopiera markering
-    .accesskey = K
+    .accesskey = m
 
 ## Back
 

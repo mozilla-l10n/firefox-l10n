@@ -129,7 +129,7 @@ ipprotection-holiday-promo-title-1 = Få obegränsat VPN fram till den 31 januar
 
 ## Holiday Promotion Offramp Callout
 
-ipprotection-holiday-promo-offramp-title = Obegränsat VPN-data upphör 31 januari
+ipprotection-holiday-promo-offramp-title = Obegränsad VPN-data upphör den 31 januari
 # "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
 # "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
 # Variables

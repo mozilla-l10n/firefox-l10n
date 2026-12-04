@@ -63,12 +63,12 @@ customkeys-tools-screenshot = Ta en skärmbild
 customkeys-tools-lock-windows = Lås privata fönster
 customkeys-category-split-view =
     .heading = Delad vy
-customkeys-split-view-add-split-view = Lägg till delad vy
+customkeys-split-view-add-split-view = Skapa delad vy
 # Separate is a verb
 customkeys-split-view-separate-split-view = Separera delad vy
 # Reverses the order left/right of two split view tabs
-customkeys-split-view-reverse-tabs-split-view = Omvänd delad vyflikar
-customkeys-split-view-close-tabs-split-view = Stäng delad vyflikar
+customkeys-split-view-reverse-tabs-split-view = Byt plats på flikarna i delad vy
+customkeys-split-view-close-tabs-split-view = Stäng flikar i delad vy
 customkeys-category-navigation-2 =
     .heading = Navigering
 customkeys-caution-message = Den här funktionen är experimentell och kanske inte fungerar som förväntat.
