@@ -70,6 +70,19 @@ inspector-emulation-panel-reduced-motion-none = エミュレーションなし
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = HTML として編集
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = SVG として編集
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = MathML として編集
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = XML として編集
+    .accesskey = E
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = リンクを新規タブで開く
@@ -83,3 +96,13 @@ markup-context-menu-select-element =
 markup-context-menu-copy-link-address =
     .label = リンクの URL をコピー
     .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = innerHTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = outerHTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS セレクター
+    .accesskey = S
