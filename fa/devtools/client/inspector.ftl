@@ -83,6 +83,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = ویرایش به صورت XML
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = ایجاد گره جدید
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = تکثیر گره
+    .accesskey = ت
 markup-context-menu-delete-node =
     .label = حذف گره
     .accesskey = D
@@ -94,12 +100,30 @@ markup-context-menu-attributes =
 markup-context-menu-break-on =
     .label = توقف در… (Break on)
     .accesskey = ت
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = نمایش عنصر سفارشی (Custom Element)
+    .accesskey = ن
 markup-context-menu-change-pseudo-class =
     .label = تغییر کلاس شبه‌عنصر (Pseudo-class)
     .accesskey = ت
+markup-context-menu-screenshot-node =
+    .label = اسکرین‌شات از گره
+    .accesskey = ا
 markup-context-menu-scroll-into-view =
     .label = پیمایش تا قرارگیری در دید
     .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = رونوشت
+    .accesskey = ر
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = چسباندن
+    .accesskey = چ
+markup-context-menu-collapse-all =
+    .label = جمع کردن همه
+    .accesskey = ج
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = باز کردن پیوند در زبانهٔ جدید
