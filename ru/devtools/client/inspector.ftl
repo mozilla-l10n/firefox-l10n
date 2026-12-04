@@ -100,6 +100,15 @@ markup-context-menu-attributes =
 markup-context-menu-break-on =
     .label = Приостанавливаться на…
     .accesskey = П
+markup-context-menu-use-in-console =
+    .label = Использовать в Консоли
+    .accesskey = И
+markup-context-menu-show-dom-properties =
+    .label = Показать свойства DOM
+    .accesskey = П
+markup-context-menu-show-accessibility-properties =
+    .label = Показать свойства поддержки доступности
+    .accesskey = П
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = Показать свой элемент
@@ -121,12 +130,21 @@ markup-context-menu-copy =
 markup-context-menu-paste =
     .label = Вставить
     .accesskey = В
+markup-context-menu-expand-all =
+    .label = Развернуть все
+    .accesskey = Р
 markup-context-menu-collapse-all =
     .label = Свернуть все
     .accesskey = С
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Открыть ссылку в новой вкладке
+    .accesskey = О
+markup-context-menu-open-in-style-editor =
+    .label = Открыть файл в редакторе стилей
+    .accesskey = О
+markup-context-menu-open-in-debugger =
+    .label = Открыть файл в отладчике
     .accesskey = О
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
@@ -153,3 +171,6 @@ markup-context-menu-copy-css-path =
 markup-context-menu-copy-xpath =
     .label = XPath
     .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = URL данных изображения
+    .accesskey = U
