@@ -89,6 +89,10 @@ style-inspector-context-menu-copy-image-data-url =
 style-inspector-context-menu-select-all =
     .label = Select All
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Add New Rule
+    .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
     .label = Show Original Sources
     .accesskey = O
