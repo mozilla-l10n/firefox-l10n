@@ -332,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Сертификат, получе
 mozilla-pkix-error-empty-issuer-name = В сертификате, полученном от сервера, отличительное имя издателя является пустым.
 mozilla-pkix-error-additional-policy-constraint-failed = При проверке этого сертификата выявлено нарушение ограничений, наложенных дополнительной политикой.
 mozilla-pkix-error-self-signed-cert = К сертификату нет доверия, так как он является самоподписанным.
+mozilla-pkix-error-insufficient-certificate-transparency = Сервер предоставил недостаточно информации о прозрачности сертификата. Возможно, его сертификат не был публично раскрыт или он был выдан по ошибке.
 mozilla-pkix-error-issuer-no-longer-trusted = Центру сертификации, выдавшему сертификат, не было доверия до его выдачи.
 xp-java-remove-principal-error = Не могу удалить принципала
 xp-java-delete-privilege-error = Не могу удалить привилегию
