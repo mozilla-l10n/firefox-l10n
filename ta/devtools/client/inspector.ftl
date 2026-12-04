@@ -90,3 +90,36 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = படத்தரவின் தொடுப்பு
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = உள் HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = வெளி HTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = முன்னர்
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = பின்னர்
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = முதல் சேயாக
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = கடைசி சேயாக
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = பண்பைச் சேர்
+    .accesskey = A
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = “{ $name }” பண்பைத் தொகு
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = “{ $name }” பண்பை நீக்கு
+    .accesskey = R
