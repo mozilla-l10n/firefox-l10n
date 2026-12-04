@@ -130,3 +130,13 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Data-URL ภาพ
     .accesskey = D
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = แก้ไขแอตทริบิวต์ { $name }
+    .accesskey = ก
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = เอาแอตทริบิวต์ “{ $name }” ออก
+    .accesskey = อ
