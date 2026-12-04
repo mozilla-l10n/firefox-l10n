@@ -110,3 +110,6 @@ markup-context-menu-copy-outer-html =
 markup-context-menu-copy-css-selector =
     .label = Selector CSS
     .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = Ruta CSS
+    .accesskey = P
