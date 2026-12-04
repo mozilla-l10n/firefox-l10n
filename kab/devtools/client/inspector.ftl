@@ -37,6 +37,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Ẓreg am XML
     .accesskey = Ẓ
+markup-context-menu-create-new-node =
+    .label = Rnu tikerrist tamaynut
+    .accesskey = R
+markup-context-menu-duplicate-node =
+    .label = Sleg tikerrist
+    .accesskey = S
 markup-context-menu-delete-node =
     .label = Kkes tikerrist
     .accesskey = K
@@ -44,9 +50,27 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Imyerren
     .accesskey = m
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Sken-d aferdis asganan
+    .accesskey = S
+markup-context-menu-screenshot-node =
+    .label = Tikerrist n tuṭṭfa n wegdil
+    .accesskey = T
 markup-context-menu-scroll-into-view =
     .label = Adrurem di tmeẓri
     .accesskey = d
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Nɣel
+    .accesskey = N
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Senteḍ
+    .accesskey = S
+markup-context-menu-collapse-all =
+    .label = Fneẓ akk
+    .accesskey = F
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Ldi aseɣwen deg iccer amaynut
