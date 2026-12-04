@@ -34,11 +34,13 @@ changes-context-menu-copy =
     .label = 복사
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = 규칙 복사
+    .accesskey = R
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = 선언 복사
+    .accesskey = D
 changes-context-menu-select-all =
     .label = 모두 선택
     .accesskey = A
