@@ -319,6 +319,7 @@ mozilla-pkix-error-required-tls-feature-missing = תכונת ה־TLS הנדרש�
 mozilla-pkix-error-invalid-integer-encoding = השרת הציג אישור שמכיל קידוד שגוי של מספר שלם וחיובי. הסיבות הנפוצות לכך הן מספרי סידוריים שליליים, שאריות שליליות של RSA וקידודים ארוכים מהנדרש.
 mozilla-pkix-error-additional-policy-constraint-failed = אילוץ מדיניות נוסף נכשל בעת אימות האישור הזה.
 mozilla-pkix-error-self-signed-cert = האישור אינו מהימן מכיוון שהוא נחתם עצמית.
+mozilla-pkix-error-insufficient-certificate-transparency = השרת הציג מידע בלתי מספק על שקיפות האישור. ייתכן שהאישור שלו לא נחשף בפומבי, וייתכן שהוא הונפק באופן שגוי.
 mozilla-pkix-error-issuer-no-longer-trusted = רשות האישורים שהנפיקה את אישור האבטחה הפכה לגורם בלתי אמין לפני הנפקת התעודה.
 xp-java-remove-principal-error = Couldn't remove the principal
 xp-java-delete-privilege-error = Couldn't delete the privilege
