@@ -64,3 +64,15 @@ inspector-emulation-panel-reduced-motion-no-preference = کوئی ترجیح ن�
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = کوئی ایمولیشن نہیں
     .aria-label = ریڈیوسڈ موشن ایمولیشن غیر فعال کرو
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+markup-context-menu-open-in-style-editor =
+    .label = انداز تدوین کار وِچ فائل کھولو
+    .accesskey = F
+markup-context-menu-open-in-debugger =
+    .label = ڈیبگر وِچ فائل کھولو
+    .accesskey = F
