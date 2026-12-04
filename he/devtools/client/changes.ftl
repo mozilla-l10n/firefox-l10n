@@ -33,12 +33,6 @@ changes-copy-rule-button-title = העתקת תכני כלל CSS זה ללוח ה
 changes-context-menu-copy =
     .label = העתקה
     .accesskey = ע
-# Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
-    .label = העתקת הכלל
-# Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
-    .label = העתקת הצהרה
 changes-context-menu-select-all =
     .label = בחירה בהכול
     .accesskey = ב
