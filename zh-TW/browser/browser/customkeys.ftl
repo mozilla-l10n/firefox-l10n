@@ -61,6 +61,14 @@ customkeys-edit-find-previous = 找前一個
 customkeys-edit-find-selection = 以選擇內容尋找
 customkeys-tools-screenshot = 拍攝畫面擷圖
 customkeys-tools-lock-windows = 鎖定隱私視窗
+customkeys-category-split-view =
+    .heading = 分割畫面
+customkeys-split-view-add-split-view = 新增分割畫面
+# Separate is a verb
+customkeys-split-view-separate-split-view = 分離分割畫面
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = 對調分割畫面內容
+customkeys-split-view-close-tabs-split-view = 關閉分割畫面分頁
 customkeys-category-navigation-2 =
     .heading = 導覽
 customkeys-caution-message = 此功能還在實驗中，可能無法如預期運作。

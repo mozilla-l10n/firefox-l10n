@@ -562,6 +562,20 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = 一個將分頁用小圖示在畫面側邊的最小化側邊欄顯示的瀏覽器視窗。
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = AI 功能始終由您決定
+onboarding-refresh-ai-killswitch-use-label = 使用 { -brand-short-name } 的 AI 功能
+onboarding-refresh-ai-killswitch-use-body = 內建翻譯、分頁整理協助與更多功能。
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = 內建翻譯、分頁整理協助與更多功能。
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = 內建翻譯、分頁整理協助與更多功能。
+onboarding-refresh-ai-killswitch-block-label = 封鎖 { -brand-short-name } 的 AI 功能
+onboarding-refresh-ai-killswitch-block-body = 隱藏 AI 功能及其宣傳資訊。
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = 隱藏 AI 功能及其宣傳資訊。
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = 隱藏 AI 功能及其宣傳資訊。
 
 ## Smart window switcher callout
 

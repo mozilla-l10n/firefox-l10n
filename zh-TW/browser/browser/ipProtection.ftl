@@ -152,6 +152,12 @@ site-rules-status-heading = 您的規則
 site-rules-description-exclusion = 已對此網站關閉 VPN 連線
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = 已對此網站開啟 VPN 連線
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = 已對其他網站開啟 VPN 連線
+    .aria-label = 已對其他網站開啟 VPN 連線
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = 已對其他網站關閉 VPN 連線
+    .aria-label = 已對其他網站關閉 VPN 連線
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
