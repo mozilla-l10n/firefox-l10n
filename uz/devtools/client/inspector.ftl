@@ -84,3 +84,26 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-image-data-url =
     .label = Rasm URL maʼlumotlari
     .accesskey = R
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Ichki HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = Tashqi HTML
+    .accesskey = T
+markup-context-menu-paste-before =
+    .label = Oldin
+    .accesskey = O
+markup-context-menu-paste-after =
+    .label = Keyin
+    .accesskey = K
+markup-context-menu-paste-as-first-child =
+    .label = Birinchi bola kabi
+    .accesskey = B
+markup-context-menu-paste-as-last-child =
+    .label = Oxirgi bola kabi
+    .accesskey = O
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Atribut qo‘shish
+    .accesskey = q
