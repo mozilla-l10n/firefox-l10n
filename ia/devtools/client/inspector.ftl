@@ -64,3 +64,48 @@ inspector-emulation-panel-reduced-motion-no-preference = Necun preferentia
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Necun emulation
     .aria-label = Disactivar emulation de movimento reducite
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+markup-context-menu-create-new-node =
+    .label = Crear un nodo nove
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Duplicar le nodo
+    .accesskey = D
+markup-context-menu-use-in-console =
+    .label = Usar in le consola
+    .accesskey = U
+markup-context-menu-show-accessibility-properties =
+    .label = Monstrar proprietates de accessibilitate
+    .accesskey = M
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Monstrar le elemento personalisate
+    .accesskey = M
+markup-context-menu-screenshot-node =
+    .label = Prender un captura del nodo
+    .accesskey = P
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Copiar
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Collar
+    .accesskey = C
+markup-context-menu-expand-all =
+    .label = Expander toto
+    .accesskey = E
+markup-context-menu-collapse-all =
+    .label = Collaber toto
+    .accesskey = C
+markup-context-menu-open-in-style-editor =
+    .label = Aperir le file in le editor de stilos
+    .accesskey = A
+markup-context-menu-open-in-debugger =
+    .label = Aperir le file in le depurator
+    .accesskey = A
