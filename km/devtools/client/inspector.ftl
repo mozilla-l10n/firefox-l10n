@@ -43,6 +43,10 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = ជ្រើស​ទាំងអស់
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = បន្ថែម​ក្បួន​ថ្មី
+    .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
     .label = បង្ហាញ​ប្រភព​ដើម​
     .accesskey = O
