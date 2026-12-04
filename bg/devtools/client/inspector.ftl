@@ -109,6 +109,34 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Изображение в URL за данни
     .accesskey = И
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Вътрешен HTML
+    .accesskey = В
+markup-context-menu-paste-outer-html =
+    .label = Външен HTML
+    .accesskey = н
+markup-context-menu-paste-before =
+    .label = Преди
+    .accesskey = р
+markup-context-menu-paste-after =
+    .label = След
+    .accesskey = С
+markup-context-menu-paste-as-first-child =
+    .label = Като първи наследник
+    .accesskey = п
+markup-context-menu-paste-as-last-child =
+    .label = Като последен наследник
+    .accesskey = н
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Добавяне на атрибут
+    .accesskey = Д
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Копиране на стойността „{ $value }“
+    .accesskey = к
 # Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
