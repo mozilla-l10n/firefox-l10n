@@ -1,0 +1,63 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### These strings are used inside the Inspector
+### which is available from the Browser Tools sub-menu -> 'Inspect'.
+
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Editar como HTML
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = Eliminar lo nodo
+    .accesskey = d
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributos
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = Mover dica que se veiga
+    .accesskey = M
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Ubrir o vinclo en una Nueva Pestanya
+    .accesskey = U
+markup-context-menu-open-in-style-editor =
+    .label = Ubrir fichero en o Editor d'Estilo
+    .accesskey = U
+markup-context-menu-open-in-debugger =
+    .label = Ubrir en o depurador
+    .accesskey = U
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Trigar Elemento #{ $id }
+    .accesskey = T
+markup-context-menu-copy-link-address =
+    .label = Copiar l'adreza d'o vinclo
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML interior
+    .accesskey = i
+markup-context-menu-copy-outer-html =
+    .label = HTML exterior
+    .accesskey = e
+markup-context-menu-copy-css-selector =
+    .label = Selector CSS
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = Patch CSS
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
