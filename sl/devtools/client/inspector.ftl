@@ -84,6 +84,10 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Atributi
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Zaustavi na …
+    .accesskey = Z
 markup-context-menu-use-in-console =
     .label = Uporabi v konzoli
     .accesskey = U
@@ -97,6 +101,9 @@ markup-context-menu-show-accessibility-properties =
 markup-context-menu-show-custom-element =
     .label = Prikaži element po meri
     .accesskey = P
+markup-context-menu-change-pseudo-class =
+    .label = Spremeni psevdorazred
+    .accesskey = S
 markup-context-menu-screenshot-node =
     .label = Zaslonski posnetek vozlišča
     .accesskey = Z
@@ -120,6 +127,12 @@ markup-context-menu-collapse-all =
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Odpri povezavo v novem zavihku
+    .accesskey = O
+markup-context-menu-open-in-style-editor =
+    .label = Odpri datoteko v Urejevalniku sloga
+    .accesskey = O
+markup-context-menu-open-in-debugger =
+    .label = Odpri datoteko v razhroščevalniku
     .accesskey = O
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
