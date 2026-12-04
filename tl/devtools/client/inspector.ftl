@@ -31,6 +31,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = Kopyahin ang Panuntunan
     .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kopyahin ang Kulay
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kopyahin ang URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kopyahin ang Image Data-URL
+    .accesskey = I
 style-inspector-context-menu-copy-declaration =
     .label = Kopyahin ang Declaration
     .accesskey = D
@@ -50,6 +62,9 @@ style-inspector-context-menu-select-all =
 style-inspector-context-menu-add-new-rule =
     .label = Magdagdag ng Bagong Panuntunan
     .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Ipakita ang mga Original Source
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
