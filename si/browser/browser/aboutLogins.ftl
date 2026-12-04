@@ -162,6 +162,8 @@ confirmation-dialog-dismiss-button =
     .title = අවලංගු
 # Title for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-title = මුරපදය ඉවත් කරන්නද?
+# Title for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-title2 = මුරපදය මකන්නද?
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = මෙම ක්‍රියාමාර්ගය අප්‍රතිවර්ත්‍යයි.
 about-logins-confirm-remove-dialog-confirm-button = ඉවත් කරන්න
@@ -187,6 +189,12 @@ about-logins-confirm-remove-all-dialog-checkbox-label2 =
     { $count ->
         [1] ඔව්, මුරපදය ඉවත් කරන්න
        *[other] Yes, remove passwords
+    }
+# Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-checkbox-label =
+    { $count ->
+        [1] ඔව්, මුරපදය මකන්න
+       *[other] ඔව්, මුරපද මකන්න
     }
 # Title for modal to confirm the removal of all saved passwords when user is NOT synced
 about-logins-confirm-remove-all-dialog-title2 =
