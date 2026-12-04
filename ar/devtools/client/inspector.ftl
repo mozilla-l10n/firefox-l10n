@@ -27,3 +27,65 @@ inspector-emulation-panel-reduced-motion-no-preference = لا تفضيل
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = لا محاكاة
     .aria-label = عطّل محاكاة الحركة المحدودة
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = حرّر ك‍ HTML
+    .accesskey = ح
+markup-context-menu-edit-as-svg =
+    .label = حرّر كـ SVG
+    .accesskey = ح
+markup-context-menu-edit-as-mathml =
+    .label = حرّر ك ـ‍MathML
+    .accesskey = ح
+markup-context-menu-edit-as-xml =
+    .label = حرّر كـ‍ XML
+    .accesskey = ح
+markup-context-menu-delete-node =
+    .label = احذف العقدة
+    .accesskey = ح
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = الصفات
+    .accesskey = ص
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = توقّف عند…
+    .accesskey = ت
+markup-context-menu-change-pseudo-class =
+    .label = غيّر الصنف الزائف
+    .accesskey = غ
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = افتح الرابط في لسان جديد
+    .accesskey = ا
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = حدّد العنصر #{ $id }
+    .accesskey = ح
+markup-context-menu-copy-link-address =
+    .label = انسخ عنوان الرابط
+    .accesskey = ا
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML الداخلي
+    .accesskey = د
+markup-context-menu-copy-outer-html =
+    .label = HTML الخارجي
+    .accesskey = خ
+markup-context-menu-copy-css-selector =
+    .label = مُحدّد CSS
+    .accesskey = ح
+markup-context-menu-copy-css-path =
+    .label = مسار CSS
+    .accesskey = س
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
