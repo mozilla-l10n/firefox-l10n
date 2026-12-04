@@ -70,10 +70,53 @@ inspector-emulation-panel-reduced-motion-none = Öykünüm yok
 
 ## Context menu of a node in the markup view of the Inspector
 
+markup-context-menu-create-new-node =
+    .label = Yeni düğüm oluştur
+    .accesskey = d
+markup-context-menu-duplicate-node =
+    .label = Düğümü çoğalt
+    .accesskey = D
+markup-context-menu-delete-node =
+    .label = Düğümü sil
+    .accesskey = s
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Öznitelikler
+    .accesskey = Ö
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Özel elemanı göster
+    .accesskey = Ö
+markup-context-menu-change-pseudo-class =
+    .label = Sözde sınıfı değiştir
+    .accesskey = S
+markup-context-menu-screenshot-node =
+    .label = Düğümün ekran görüntüsünü al
+    .accesskey = D
+markup-context-menu-scroll-into-view =
+    .label = Ekranda göster
+    .accesskey = E
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopyala
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Yapıştır
+    .accesskey = Y
+markup-context-menu-collapse-all =
+    .label = Tümünü daralt
+    .accesskey = T
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Bağlantıyı yeni sekmede aç
     .accesskey = B
+markup-context-menu-open-in-style-editor =
+    .label = Dosyayı stil editöründe aç
+    .accesskey = D
+markup-context-menu-open-in-debugger =
+    .label = Dosyayı hata ayıklayıcıda aç
+    .accesskey = D
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
@@ -86,3 +129,6 @@ markup-context-menu-copy-link-address =
 markup-context-menu-copy-css-path =
     .label = CSS yolu
     .accesskey = o
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
