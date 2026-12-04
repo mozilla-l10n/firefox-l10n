@@ -43,6 +43,10 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = Pilih Semua
     .accesskey = S
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Tambah Peraturan Baru
+    .accesskey = P
 style-inspector-context-menu-toggle-original-sources =
     .label = Papar Sumber Asal
     .accesskey = S
