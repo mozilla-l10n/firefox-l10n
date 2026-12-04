@@ -83,6 +83,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Golygu Fel XML
     .accesskey = G
+markup-context-menu-create-new-node =
+    .label = Creu Nod Newydd
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Nod Dyblyg
+    .accesskey = N
 markup-context-menu-delete-node =
     .label = Dileu Nod
     .accesskey = D
@@ -90,9 +96,27 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Priodweddau
     .accesskey = P
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Dangos Elfen Gyfaddas
+    .accesskey = D
+markup-context-menu-screenshot-node =
+    .label = Nod Llun Sgrin
+    .accesskey = N
 markup-context-menu-scroll-into-view =
     .label = Sgrolio i Golwg
     .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Copïo
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Gludo
+    .accesskey = G
+markup-context-menu-collapse-all =
+    .label = Cau Popeth
+    .accesskey = C
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Agor Dolen mewn Tab Newydd
