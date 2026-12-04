@@ -9,6 +9,37 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Natto
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Natto Nokkuure
+    .accesskey = N
+style-inspector-context-menu-copy-rule =
+    .label = Natto Kuulal
+    .accesskey = N
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Natto Edda
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Natto URL
+    .accesskey = U
+style-inspector-context-menu-copy-selector =
+    .label = Natto Suɓorde
+    .accesskey = N
+style-inspector-context-menu-select-all =
+    .label = Suɓo Fof
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Ɓeydu Kuulal Kesal
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Hollu iwdiiji asliyankooji
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
