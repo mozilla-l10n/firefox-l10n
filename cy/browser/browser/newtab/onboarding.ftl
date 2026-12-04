@@ -590,6 +590,13 @@ onboarding-refresh-ai-killswitch-block-tooltip =
 onboarding-refresh-ai-killswitch-block-description =
     .aria-description = Yn cuddio nodweddion AI a llamlenni sy'n eu hyrwyddo.
 onboarding-refresh-ai-killswitch-block-notice = Dyw dulliau rheoli AI ddim yn effeithio ar ganlyniadau chwilio Google na nodweddion AI ar wefannau rydych chi'n ymweld â nhw.
+onboarding-refresh-ai-killswitch-block-notice-link = Cael mwy o fanylion
+onboarding-refresh-primary-button-save-start = Cadw a dechrau pori
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Dewiswch fodel i bweru AI yn eich bar ochr
+onboarding-refresh-dont-use-model-choice = Peidiwch defnyddio AI ym mar ochr { -brand-short-name }
 
 ## Smart window switcher callout
 
