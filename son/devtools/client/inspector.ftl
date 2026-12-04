@@ -19,6 +19,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = Ašariya berandi
     .accesskey = A
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Noone berandi
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL berandi
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Bii data-URL berandi
+    .accesskey = I
 style-inspector-context-menu-copy-property-name =
     .label = Mayray maa berandi
     .accesskey = M
@@ -31,6 +43,13 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = Kul suuba
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Fondo taaga tonton
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Lasal aššil-dogey cebe
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
