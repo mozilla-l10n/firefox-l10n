@@ -21,6 +21,31 @@ colorpicker-tooltip-alpha-slider-title = Opacitat
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Copiar
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Copiar l’adreça
+    .accesskey = C
+style-inspector-context-menu-copy-rule =
+    .label = Copiar la règla
+    .accesskey = C
+style-inspector-context-menu-copy-declaration =
+    .label = Copiar la declaracion
+    .accesskey = C
+style-inspector-context-menu-copy-property-name =
+    .label = Copiar lo nom de la propietat
+    .accesskey = C
+style-inspector-context-menu-copy-property-value =
+    .label = Copiar la valor de la propietat
+    .accesskey = C
+style-inspector-context-menu-copy-selector =
+    .label = Copiar lo selector
+    .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Seleccionar tot
+    .accesskey = t
 
 ## Context menu of a node in the markup view of the Inspector
 
