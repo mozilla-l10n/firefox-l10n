@@ -44,3 +44,4 @@ changes-context-menu-copy-declaration2 =
 changes-context-menu-select-all =
     .label = Seleziona tutto
     .accesskey = S
+

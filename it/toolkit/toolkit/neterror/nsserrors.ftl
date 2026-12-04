@@ -339,3 +339,4 @@ xp-sec-fortezza-person-not-found = Identità non trovata
 xp-sec-fortezza-no-more-info = Nessuna informazione ulteriore su questa identità
 xp-sec-fortezza-bad-pin = Pin non valido
 xp-sec-fortezza-person-error = Impossibile inizializzare le identità di Fortezza.
+
