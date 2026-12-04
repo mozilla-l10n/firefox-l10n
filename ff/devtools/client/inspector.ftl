@@ -16,6 +16,12 @@
 markup-context-menu-edit-as-html =
     .label = Taƴto As HTML
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = Sos Fiɓre Hesere
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Tummbito Fiɓre
+    .accesskey = T
 markup-context-menu-delete-node =
     .label = Momtu fiɓre
     .accesskey = D
@@ -23,9 +29,27 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Joopanɗe
     .accesskey = A
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Ɗis geɗel neɗɗinangel ngel
+    .accesskey = Ɗ
+markup-context-menu-screenshot-node =
+    .label = Fiɓre Nokitol Yaynirde
+    .accesskey = F
 markup-context-menu-scroll-into-view =
     .label = Woro Nder Yiyngo
     .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Natto
+    .accesskey = N
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Ɗakku
+    .accesskey = Ɗ
+markup-context-menu-collapse-all =
+    .label = Taggu Fof
+    .accesskey = T
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Uddit Jokkol &Tabbere Hesere
