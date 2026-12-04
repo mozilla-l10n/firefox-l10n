@@ -174,3 +174,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = URL wobrazowych datow
     .accesskey = U
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Nutśkowny HTML
+    .accesskey = N
+markup-context-menu-paste-outer-html =
+    .label = Wenkowny HTML
+    .accesskey = W
+markup-context-menu-paste-before =
+    .label = Pśed
+    .accesskey = P
+markup-context-menu-paste-after =
+    .label = Za
+    .accesskey = Z
+markup-context-menu-paste-as-first-child =
+    .label = Ako prědne góle
+    .accesskey = r
+markup-context-menu-paste-as-last-child =
+    .label = Ako slědne góle
+    .accesskey = l
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Atribut pśidaś
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Atributowu gódnotu “{ $value }” kopěrowaś
+    .accesskey = g
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Atribut “{ $name }” wobźěłaś
+    .accesskey = A
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Atribut “{ $name }” wótpóraś
+    .accesskey = w
