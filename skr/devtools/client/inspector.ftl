@@ -67,6 +67,50 @@ inspector-emulation-panel-reduced-motion-none = کوئی ایمولیشن نہی
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = نقل کرو
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = محل وقوع نقل کرو
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = قاعده نقل کرو
+    .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = رنگ نقل کرو
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL نقل کرو
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = تصویری ڈیٹا-URL کاپی کرو۔
+    .accesskey = I
+style-inspector-context-menu-copy-declaration =
+    .label = اعلان نقل کرو
+    .accesskey = D
+style-inspector-context-menu-copy-property-name =
+    .label = پراپرٹی ناں نقل کرو
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = پراپرٹی قدر کاپی کرو
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = سلیکٹر کاپی کرو
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = سارے منتخب کرو
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = نواں اصول شامل کرو
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = اصل ماخذ ݙکھاؤ
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
