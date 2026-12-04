@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Tu ha recipite un certificato invalide. Contacta le administrator del servitor o le correspondente de email forniente le sequente information:
     
     Tu certificato contine le mesme numero serial que un altere certificato emittite per le autoritate de certification. Per favor obtene un nove certificato continente un numero serial unic.
+psmerr-mitm-detected = Tu connexion va ser interceptate per un proxy TLS. Disinstalla lo, si possibile, o configura tu apparato a fider su certificato de radice.
 ssl-error-export-only-server = Impossibile communicar in maniera secur. Le par non supporta cryptographia de alte nivello.
 ssl-error-us-only-server = Impossibile communicar in maniera secur. Le par require cryptographia de un alte nivello que non es supportate.
 ssl-error-no-cypher-overlap = Impossibile communicar in maniera secur con le par: nulle algorithmo cryptographic in commun.
