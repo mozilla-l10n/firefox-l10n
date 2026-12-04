@@ -89,6 +89,10 @@ style-inspector-context-menu-copy-image-data-url =
 style-inspector-context-menu-select-all =
     .label = Vybrať všetko
     .accesskey = a
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Pridať nové pravidlo
+    .accesskey = d
 style-inspector-context-menu-toggle-original-sources =
     .label = Zobraziť pôvodné zdroje
     .accesskey = o
