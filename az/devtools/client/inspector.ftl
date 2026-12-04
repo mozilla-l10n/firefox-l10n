@@ -9,3 +9,34 @@
 # A label text for the light color scheme emulation radio button option.
 inspector-emulation-panel-color-scheme-light = Açıq
     .aria-label = Açıq rəng sxeminin emulyasiyasını aktivləşdir
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributlar
+    .accesskey = A
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Köçür
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Yapışdır
+    .accesskey = Y
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Keçidi Yeni Vərəqdə Aç
+    .accesskey = K
+markup-context-menu-copy-link-address =
+    .label = Keçidin ünvanını köçür
+    .accesskey = K
+markup-context-menu-copy-css-selector =
+    .label = CSS Seçici
+    .accesskey = S
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
