@@ -1130,6 +1130,10 @@ newtab-wallpaper-firefox-wrexham = Das Wappen des Wrexham AFC auf rotem Hintergr
 
 newtab-wallpaper-firefox-seasonal-summer-light = Kit treibt tagsüber mit Sonnenbrille auf einem Schwimmreifen im Pool
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit treibt nachts mit Sonnenbrille auf einem Schwimmreifen im Pool
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit bläst in eine Partytrompete, während über der Stadtsilhouette Feuerwerk am hellen Himmel erstrahlt
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit bläst in eine Partytrompete, während ein Feuerwerk den Nachthimmel über der Stadtsilhouette erhellt
+newtab-wallpaper-firefox-seasonal-winter-light = Kit mit Strickmütze betrachtet tagsüber im Schnee einen fuchsförmigen Schneemann
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit mit Strickmütze betrachtet nachts im Schnee einen fuchsförmigen Schneemann
 
 ## Firefox
 
@@ -1897,6 +1901,14 @@ newtab-nova-customization-callout-primary-button =
 ## the summer variant in the Southern Hemisphere, where New Year’s falls in
 ## summer.
 
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Neue Hintergrundbilder für die kalte Jahreszeit
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Wählen Sie Ihren Stil für verschneite Wintertage oder einen funkelnden Jahreswechsel.
 # "A splash of summer" means a bright, cheerful bit of summer. The water image
 # isn’t important; the meaning is.
 newtab-seasonal-wallpaper-callout-summer-header = Neue Hintergrundbilder bringen einen Hauch Sommer
