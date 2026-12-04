@@ -55,6 +55,16 @@ inspector-emulation-panel-color-scheme-none = Brez emulacije
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopiraj
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopiraj mesto
+    .accesskey = K
+style-inspector-context-menu-copy-rule =
+    .label = Kopiraj pravilo
+    .accesskey = K
 # Shown when a color value was clicked.
 style-inspector-context-menu-copy-color =
     .label = Kopiraj barvo
@@ -67,6 +77,25 @@ style-inspector-context-menu-copy-url =
 style-inspector-context-menu-copy-image-data-url =
     .label = Kopiraj Data-URL slike
     .accesskey = U
+style-inspector-context-menu-copy-declaration =
+    .label = Kopiraj lastnost
+    .accesskey = K
+style-inspector-context-menu-copy-property-name =
+    .label = Kopiraj ime lastnosti
+    .accesskey = K
+style-inspector-context-menu-copy-property-value =
+    .label = Kopiraj vrednost lastnosti
+    .accesskey = K
+style-inspector-context-menu-copy-selector =
+    .label = Kopiraj izbirnik
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Izberi vse
+    .accesskey = Z
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Dodaj novo pravilo
+    .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
     .label = Prikaži izvirne vire
     .accesskey = I
