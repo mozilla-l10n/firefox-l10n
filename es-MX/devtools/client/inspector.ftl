@@ -44,3 +44,45 @@ inspector-emulation-panel-color-scheme-dark = Oscuro
 # A label text for the no color scheme emulation radio button option (uses user's preference).
 inspector-emulation-panel-color-scheme-none = Sin emulación
     .aria-label = Desactivar la emulación de esquema de color
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Editar como HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Editar como SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Editar como MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Editar como XML
+    .accesskey = E
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Abrir enlace en una nueva pestaña
+    .accesskey = A
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Seleccionar elemento #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Copiar dirección del enlace
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML interno
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = HTML externo
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = Selector CSS
+    .accesskey = S
