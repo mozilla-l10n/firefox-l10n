@@ -12,6 +12,28 @@
 ## Modifier keys. On macOS, they are displayed as the symbols printed on Apple
 ## keyboards.
 
+keyboard-key-shift =
+    { PLATFORM() ->
+        [macos] ⇧
+       *[other] Maj
+    }
+# The Command key on macOS, the Windows (or Super) key on other platforms.
+keyboard-key-command-or-win =
+    { PLATFORM() ->
+        [macos] ⌘
+       *[other] Windows
+    }
+# The Option key on macOS, the Alt key on other platforms.
+keyboard-key-alt =
+    { PLATFORM() ->
+        [macos] ⌥
+       *[other] Alt
+    }
+keyboard-key-control =
+    { PLATFORM() ->
+        [macos] ⌃
+       *[other] Ctrl
+    }
 # Displayed between the keys of a shortcut, like the "+" in "Ctrl+Shift+T".
 # Not used on macOS, where keys are displayed next to each other.
 keyboard-key-modifier-separator = +
@@ -19,3 +41,23 @@ keyboard-key-modifier-separator = +
 ## Other keys. If keyboards for your locale usually show a symbol instead of
 ## text on a key (for example “↹” for Tab), you can use that symbol.
 
+keyboard-key-up = Naut
+keyboard-key-down = Bas
+keyboard-key-left = Sageta esquèrra
+keyboard-key-right = Sageta drecha
+keyboard-key-page-up = Pagina naut
+keyboard-key-page-down = Pagina bas
+keyboard-key-home = Origina
+keyboard-key-end = Fin
+keyboard-key-tab = Tab
+keyboard-key-backspace = Retorn en arrièr
+keyboard-key-delete = Supr
+keyboard-key-escape = Escap
+keyboard-key-insert = Inser
+# The Enter key, on the main keyboard or on the numeric keypad. It’s labeled
+# Return on macOS.
+keyboard-key-return =
+    { PLATFORM() ->
+        [macos] Entrada
+       *[other] Entrada
+    }
