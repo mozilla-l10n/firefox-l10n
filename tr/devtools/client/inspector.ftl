@@ -67,6 +67,9 @@ inspector-emulation-panel-reduced-motion-none = Öykünüm yok
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-toggle-original-sources =
+    .label = Asıl kaynakları göster
+    .accesskey = ö
 
 ## Context menu of a node in the markup view of the Inspector
 
