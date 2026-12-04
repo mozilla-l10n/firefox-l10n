@@ -37,6 +37,23 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Modificar coma XML
     .accesskey = M
+markup-context-menu-delete-node =
+    .label = Suprimir lo nos
+    .accesskey = S
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributs
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Punt d’arrèst sus…
+    .accesskey = P
+markup-context-menu-change-pseudo-class =
+    .label = Cambiar de pseudo-classa
+    .accesskey = C
+markup-context-menu-scroll-into-view =
+    .label = Ajustar a la vista
+    .accesskey = u
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Dobrir lo ligam dins un onglet novèl
@@ -63,3 +80,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = Camin CSS
     .accesskey = C
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
