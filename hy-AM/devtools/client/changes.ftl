@@ -31,11 +31,13 @@ changes-context-menu-copy =
     .label = Պատճենել
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Պատճենել կանոնը
+    .accesskey = Պ
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Պատճենել հայտարարությունը
+    .accesskey = Պ
 changes-context-menu-select-all =
     .label = Նշել բոլորը
     .accesskey = A
