@@ -64,3 +64,48 @@ inspector-emulation-panel-reduced-motion-no-preference = Aucune préférence
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Pas d’émulation
     .aria-label = Désactiver l’émulation de mouvement réduit
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Modifier comme HTML
+    .accesskey = M
+markup-context-menu-edit-as-svg =
+    .label = Modifier comme SVG
+    .accesskey = M
+markup-context-menu-edit-as-mathml =
+    .label = Modifier comme MathML
+    .accesskey = M
+markup-context-menu-edit-as-xml =
+    .label = Modifier comme XML
+    .accesskey = M
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Ouvrir le lien dans un nouvel onglet
+    .accesskey = O
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Sélectionner l’élément #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Copier l’adresse du lien
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = L’intérieur du HTML
+    .accesskey = i
+markup-context-menu-copy-outer-html =
+    .label = L’extérieur du HTML
+    .accesskey = e
+markup-context-menu-copy-css-selector =
+    .label = Le sélecteur CSS
+    .accesskey = s
+markup-context-menu-copy-css-path =
+    .label = Le chemin CSS
+    .accesskey = c
