@@ -165,3 +165,13 @@ markup-context-menu-paste-as-last-child =
 markup-context-menu-add-attribute =
     .label = Додати атрибут
     .accesskey = б
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Змінити атрибут { $name }
+    .accesskey = З
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Вилучити атрибут { $name }
+    .accesskey = В
