@@ -104,3 +104,4 @@ experimental-features-resource-monitor-description = Tekintse meg a becsült mem
 # Copy Clean Link
 experimental-features-copy-clean-link =
     .label = A „Tiszta hivatkozás másolása” beállítása alapértelmezett másolási lehetőségként
+experimental-features-copy-clean-link-description = Automatikusan távolítsa el a zavaró elemeket és a nyomkövetőket a hivatkozásokból, amikor másolja azokat, így a Tiszta hivatkozás másolása lesz az alapértelmezett másolási funkció.

@@ -160,6 +160,7 @@ perftools-presets-web-developer-description = Ajánlott előbeállítás a legt�
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = Javasolt előbeállítás a { -brand-shorter-name } profilozásához.
 perftools-presets-benchmark-label = Teljesítményteszt
+perftools-presets-benchmark-description = Előbeállítás a { -brand-shorter-name } olyan teljesítményteszteken való vizsgálatához, mint a Speedometer, alacsony többletterheléssel.
 perftools-presets-graphics-label = Grafika
 perftools-presets-graphics-description = Előbeállítás a { -brand-shorter-name } grafikai hibák kivizsgálásához.
 perftools-presets-media-label = Média

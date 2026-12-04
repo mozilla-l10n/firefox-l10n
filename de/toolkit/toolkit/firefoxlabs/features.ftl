@@ -101,3 +101,7 @@ experimental-features-tab-context-menu-description = Sehen Sie ein einfacheres K
 experimental-features-resource-monitor =
     .label = Ressourcen-Monitor
 experimental-features-resource-monitor-description = Zeigen Sie die geschätzte Arbeitsspeicher- und CPU-Auslastung Ihrer geöffneten Tabs direkt in der Sidebar an und entladen Sie ungenutzte Tabs, um Ressourcen freizugeben. <a data-l10n-name="connect">Feedback geben</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = "Bereinigten Link kopieren" als Standardoption festlegen
+experimental-features-copy-clean-link-description = Entfernt beim Kopieren automatisch überflüssige Bestandteile und Elemente zur Aktivitätsverfolgung aus Links und verwendet standardmäßig die Funktion "Bereinigten Link kopieren".

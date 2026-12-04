@@ -302,7 +302,20 @@ containers-disable-alert-cancel-button = Maradjon engedélyezve
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Törli a(z) { $name } konténert?
+containers-delete-alert-msg = A { -brand-short-name } törli a konténer sütijeit és webhelyadatait. Az abban használt webhelyekről ki lesz jelentkezve.
 containers-delete-alert-ok-button = Törlés
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = A konténer böngészési előzményei a konténereken kívül maradnak, hacsak nem dönt úgy, hogy törli azokat.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Böngészési előzmények törlése is a konténerből ({ $pageCount } oldal)
+       *[other] Böngészési előzmények törlése is a konténerből ({ $pageCount } oldal)
+    }
 containers-remove-alert-title = Eltávolítja ezt a konténert?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

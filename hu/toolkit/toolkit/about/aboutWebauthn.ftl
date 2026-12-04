@@ -126,6 +126,7 @@ about-webauthn-auth-option-null = Nem támogatott
 ## Info fields correspond to the CTAP2 authenticatorGetInfo field member name and definitions found in https://fidoalliance.org/specs/fido-v2.1-ps-20210615/fido-client-to-authenticator-protocol-v2.1-ps-20210615.html#authenticatorGetInfo
 
 about-webauthn-auth-info-vendor-prototype-config-commands = Gyártó prototípus-beállítási parancsai
+about-webauthn-auth-info-attestation-formats = Igazolási formátumok
 about-webauthn-auth-info-uv-count-since-last-pin-entry = Felhasználó-ellenőrzések száma a legutóbbi PIN-bevitel óta
 # Whether the authenticator requires the user to touch it for several seconds before it can be reset.
 about-webauthn-auth-info-long-touch-for-reset = Hosszú érintés a visszaállításhoz
