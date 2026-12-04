@@ -104,6 +104,10 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = Izvēlēties visu
     .accesskey = V
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Pievienot jaunu kārtulu
+    .accesskey = k
 style-inspector-context-menu-toggle-original-sources =
     .label = Rādīt sākotnējo kodu
     .accesskey = O
