@@ -64,3 +64,92 @@ inspector-emulation-panel-reduced-motion-no-preference = Keine Einstellung
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Keine Emulation
     .aria-label = Emulation mit reduzierter Bewegung deaktivieren
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = HTML bearbeiten
+    .accesskey = b
+markup-context-menu-edit-as-svg =
+    .label = SVG bearbeiten
+    .accesskey = b
+markup-context-menu-edit-as-mathml =
+    .label = MathML bearbeiten
+    .accesskey = b
+markup-context-menu-edit-as-xml =
+    .label = XML bearbeiten
+    .accesskey = b
+markup-context-menu-create-new-node =
+    .label = Neuen Knoten einfügen
+    .accesskey = f
+markup-context-menu-duplicate-node =
+    .label = Knoten klonen
+    .accesskey = K
+markup-context-menu-delete-node =
+    .label = Knoten löschen
+    .accesskey = s
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Attribute
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Halten bei…
+    .accesskey = H
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Benutzerdefiniertes Element anzeigen
+    .accesskey = B
+markup-context-menu-change-pseudo-class =
+    .label = Pseudoklasse ändern
+    .accesskey = P
+markup-context-menu-screenshot-node =
+    .label = Bildschirmfoto von Knoten aufnehmen
+    .accesskey = B
+markup-context-menu-scroll-into-view =
+    .label = In sichtbaren Bereich verschieben
+    .accesskey = v
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopieren
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Einfügen
+    .accesskey = E
+markup-context-menu-collapse-all =
+    .label = Alle einklappen
+    .accesskey = A
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Link in neuem Tab öffnen
+    .accesskey = L
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Element #{ $id } auswählen
+    .accesskey = E
+markup-context-menu-copy-link-address =
+    .label = Link-Adresse kopieren
+    .accesskey = L
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Inneres HTML
+    .accesskey = n
+markup-context-menu-copy-outer-html =
+    .label = Äußeres HTML
+    .accesskey = u
+markup-context-menu-copy-css-selector =
+    .label = CSS-Selektor
+    .accesskey = C
+markup-context-menu-copy-css-path =
+    .label = CSS-Pfad
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
