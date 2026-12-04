@@ -9,6 +9,12 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Guxun' ni nachrun' a'ngô hiuj u
+    .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Ga'nïnj chrej e daran'anj
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
