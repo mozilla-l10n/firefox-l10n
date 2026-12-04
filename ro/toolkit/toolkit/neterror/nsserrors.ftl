@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Ai primit un certificat nevalid.  Te rugăm să contactezi administratorul serverului sau adresa corespondentă de e-mail și furnizează-le următoarele informații:
     
     Certificatul tău conține același număr de serie ca un alt certificat emis de autoritatea de certificare.  Te rugăm să obții un certificat nou cu un număr de serie unic.
+psmerr-mitm-detected = Conexiunea este interceptată de un proxy TLS. Dezinstalează-l dacă este posibil sau configurează dispozitivul să aibă încredere în certificatul său rădăcină.
 ssl-error-export-only-server = Nu se poate comunica securizat. Partenerul de conexiune nu suportă criptare de grad înalt.
 ssl-error-us-only-server = Nu se poate comunica securizat. Partenerul de conexiune necesită criptare de grad înalt care nu este suportată.
 ssl-error-no-cypher-overlap = Nu se poate comunica securizat cu partenerul: nu este suportat niciun algoritm de criptare.
