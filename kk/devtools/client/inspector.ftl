@@ -74,9 +74,28 @@ style-inspector-context-menu-copy =
 style-inspector-context-menu-copy-location =
     .label = Орналасуын көшіріп алу
     .accesskey = О
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Түсті көшіріп алу
+    .accesskey = с
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Сілтемесін көшіріп алу
+    .accesskey = т
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Суреттің Data-URL көшіріп алу
+    .accesskey = р
 style-inspector-context-menu-select-all =
     .label = Барлығын таңдау
     .accesskey = а
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Жаңа ережені қосу
+    .accesskey = е
+style-inspector-context-menu-toggle-original-sources =
+    .label = Бастапқы кодтарын көрсету
+    .accesskey = о
 
 ## Context menu of a node in the markup view of the Inspector
 
