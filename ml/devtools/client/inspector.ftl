@@ -10,3 +10,47 @@
 colorpicker-tooltip-eyedropper-title = താളിൽ നിറം തിരഞ്ഞെടുക്കുക
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = ഇരുൾ
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = HTML ആയി തിരുത്തുക
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = SVG ആയി തിരുത്തുക
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = MathML ആയി തിരുത്തുക
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = XML ആയി തിരുത്തുക
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = നോഡ് നീക്കം ചെയ്യുക
+    .accesskey = D
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = കണ്ണി പുതിയ ടാബില്‍ തുറക്കുക
+    .accesskey = ക
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = എലമെന്റ് തെരഞ്ഞെടുക്കുക #{ $id }
+    .accesskey = എ
+markup-context-menu-copy-link-address =
+    .label = കണ്ണിയുടെ വിലാസം പകര്‍ത്തുക
+    .accesskey = ക
+markup-context-menu-copy-css-selector =
+    .label = CSS സെലക്ടര്‍
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS പാത്ത്
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
