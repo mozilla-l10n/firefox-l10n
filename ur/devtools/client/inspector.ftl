@@ -17,6 +17,31 @@ colorpicker-tooltip-alpha-slider-title = ‏‏دُھندلا پن
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = نقل کریں
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = محل وقوع نقل کریں
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = قاعده نقل کریں
+    .accesskey = e
+style-inspector-context-menu-copy-declaration =
+    .label = اعلان نقل کریں
+    .accesskey = D
+style-inspector-context-menu-copy-property-name =
+    .label = خاصیت کا نام نقل کریں
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = خاصیت کی قدر نقل کریں
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = انتخاب کنندہ نقل کریں
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = تمام منتخب کریں
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
