@@ -83,9 +83,42 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Redigera som XML
     .accesskey = R
+markup-context-menu-create-new-node =
+    .label = Skapa ny nod
+    .accesskey = n
+markup-context-menu-duplicate-node =
+    .label = Duplicera nod
+    .accesskey = D
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Visa anpassat element
+    .accesskey = V
+markup-context-menu-change-pseudo-class =
+    .label = Ändra pseudoklass
+    .accesskey = Ä
+markup-context-menu-screenshot-node =
+    .label = Skärmdumpsnod
+    .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopiera
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Klistra in
+    .accesskey = K
+markup-context-menu-collapse-all =
+    .label = Fäll ihop alla
+    .accesskey = F
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Öppna länk i ny flik
+    .accesskey = Ö
+markup-context-menu-open-in-style-editor =
+    .label = Öppna fil i stileditor
+    .accesskey = Ö
+markup-context-menu-open-in-debugger =
+    .label = Öppna fil i Felsökare
     .accesskey = Ö
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
