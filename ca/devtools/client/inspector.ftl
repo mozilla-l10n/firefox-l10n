@@ -67,6 +67,31 @@ inspector-emulation-panel-reduced-motion-none = Sense emulació
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Copia
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Copia la ubicació
+    .accesskey = C
+style-inspector-context-menu-copy-rule =
+    .label = Copia la regla
+    .accesskey = C
+style-inspector-context-menu-copy-declaration =
+    .label = Copia la declaració
+    .accesskey = C
+style-inspector-context-menu-copy-property-name =
+    .label = Copia el nom de la propietat
+    .accesskey = C
+style-inspector-context-menu-copy-property-value =
+    .label = Copia el valor de la propietat
+    .accesskey = C
+style-inspector-context-menu-copy-selector =
+    .label = Copia el selector
+    .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Selecciona-ho tot
+    .accesskey = a
 style-inspector-context-menu-toggle-original-sources =
     .label = Mostra les fonts originals
     .accesskey = o
