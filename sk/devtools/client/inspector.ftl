@@ -174,6 +174,34 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Dátová URL obrázka
     .accesskey = D
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Vnútorné HTML
+    .accesskey = V
+markup-context-menu-paste-outer-html =
+    .label = Vonkajšie HTML
+    .accesskey = V
+markup-context-menu-paste-before =
+    .label = Pred
+    .accesskey = P
+markup-context-menu-paste-after =
+    .label = Za
+    .accesskey = Z
+markup-context-menu-paste-as-first-child =
+    .label = Ako prvý potomok
+    .accesskey = p
+markup-context-menu-paste-as-last-child =
+    .label = Ako posledný potomok
+    .accesskey = p
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Pridať atribút
+    .accesskey = P
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Kopírovať hodnotu atribútu “{ $value }”
+    .accesskey = v
 # Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
@@ -184,3 +212,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = Odstrániť atribút { $name }
     .accesskey = O
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Úprava podstromu
+markup-context-menu-break-on-attribute-modification =
+    .label = Úprava atribútu
+markup-context-menu-break-on-node-removal =
+    .label = Odstránenie uzla
