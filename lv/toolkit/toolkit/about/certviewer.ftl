@@ -71,6 +71,23 @@ certificate-viewer-timestamp = Laikspiedols
 certificate-viewer-value = Vērtība
 certificate-viewer-version = Versija
 certificate-viewer-business-category = Uzņēmējdarbības kategorija
+certificate-viewer-street-address = Adrese
+certificate-viewer-postal-code = Pasta indekss
+certificate-viewer-user-id = Lietotāja ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Domēna komponents
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Nosaukums
+# The initials of a person's name.
+certificate-viewer-initials = Iniciāļi
+certificate-viewer-pseudonym = Pseidonīms
+certificate-viewer-description = Apraksts
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Mapes nosaukums
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Reģistrēts ID
 certificate-viewer-subject-name = Tēmas nosaukums
 certificate-viewer-issuer-name = Izsniedzēja nosaukums
 certificate-viewer-validity = Derīgums

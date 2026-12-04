@@ -262,6 +262,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Mēģiniet mainīt URL uz 
 fp-neterror-coop-coep-why-did-this-happen-body = Dažreiz tīmekļa vietnes izveido sev aizsardzību pret nevēlamu mijiedarbību ar citām vietnēm.
 fp-learn-more-about-https-connections = Uzziniet par HTTPS savienojumiem
 fp-neterror-vpn-error-title = Nevarēja izveidot savienojumu ar VPN
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Mēģiniet izveidot savienojumu vēlreiz. Ja nav izveidots savienojums ar VPN, { $hostname } var redzēt jūsu atrašanās vietu.
 fp-neterror-vpn-error-description = Pēc dažām minūtēm jāmēģina vēlreiz.
 fp-neterror-vpn-error-continue-button = Turpināt bez VPN
     .accesskey = T
