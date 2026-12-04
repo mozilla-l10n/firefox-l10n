@@ -174,10 +174,6 @@ about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } 
 # $saved (Number) - Percentage of space saved by compression
 about-networking-ssl-tokens-summary-compression-saved = Ietaupījums % — { $saved }
 about-networking-ssl-tokens-summary-certs-term = Sertifikāti
-# Each certificate is stored once, however many tokens use it.
-# $count (Number) - Number of stored certificates
-# $bytes (Number) - Cache space taken by the stored certificates, in bytes
-about-networking-ssl-tokens-summary-certs-stored = Saglabāts ($bytes) ($count)
 # $references (Number) - Number of times tokens use a stored certificate
 about-networking-ssl-tokens-summary-certs-references =
     { $references ->
