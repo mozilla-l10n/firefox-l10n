@@ -31,11 +31,13 @@ changes-context-menu-copy =
     .label = Kopyahin
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Kopyahin ang Panuntunan
+    .accesskey = R
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Kopyahin ang Declaration
+    .accesskey = D
 changes-context-menu-select-all =
     .label = Piliin lahat
     .accesskey = A
