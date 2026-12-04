@@ -9,6 +9,21 @@
 
 ## Context menu of the Rules and Computed views
 
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Копиране на цвят
+    .accesskey = ц
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Копиране на адреса
+    .accesskey = К
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Копиране на изображението като Data-URL
+    .accesskey = з
+style-inspector-context-menu-toggle-original-sources =
+    .label = Показване на изходния код
+    .accesskey = о
 
 ## Context menu of a node in the markup view of the Inspector
 
