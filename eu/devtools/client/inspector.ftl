@@ -174,3 +174,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Irudiaren datu-URLa
     .accesskey = r
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Barneko HTMLa
+    .accesskey = B
+markup-context-menu-paste-outer-html =
+    .label = Kanpoko HTMLa
+    .accesskey = K
+markup-context-menu-paste-before =
+    .label = Aurretik
+    .accesskey = A
+markup-context-menu-paste-after =
+    .label = Ondoren
+    .accesskey = O
+markup-context-menu-paste-as-first-child =
+    .label = Lehen ume gisa
+    .accesskey = L
+markup-context-menu-paste-as-last-child =
+    .label = Azken ume gisa
+    .accesskey = A
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Gehitu atributua
+    .accesskey = G
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Kopiatu "{ $value }" atributu-balioa
+    .accesskey = a
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Editatu "{ $name }" atributua
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Kendu "{ $name }" atributua
+    .accesskey = K
