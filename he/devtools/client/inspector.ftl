@@ -169,6 +169,29 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = תמונת Data-URL
     .accesskey = ת
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML פנימי
+    .accesskey = פ
+markup-context-menu-paste-outer-html =
+    .label = HTML חיצוני
+    .accesskey = ח
+markup-context-menu-paste-before =
+    .label = לפני
+    .accesskey = ל
+markup-context-menu-paste-after =
+    .label = אחרי
+    .accesskey = א
+markup-context-menu-paste-as-first-child =
+    .label = כצאצא ראשון
+    .accesskey = ר
+markup-context-menu-paste-as-last-child =
+    .label = כצאצא אחרון
+    .accesskey = צ
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = הוספת תכונה
+    .accesskey = ת
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
@@ -184,3 +207,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = הסרת התכונה { $name }
     .accesskey = ס
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = שינוי תת־עץ
+markup-context-menu-break-on-attribute-modification =
+    .label = שינוי תכונה
+markup-context-menu-break-on-node-removal =
+    .label = הסרת צומת
