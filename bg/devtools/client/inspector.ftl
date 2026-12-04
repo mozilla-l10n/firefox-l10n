@@ -9,6 +9,16 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Копиране
+    .accesskey = К
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Копиране на адреса
+    .accesskey = К
+style-inspector-context-menu-copy-rule =
+    .label = Копиране на правилото
+    .accesskey = К
 # Shown when a color value was clicked.
 style-inspector-context-menu-copy-color =
     .label = Копиране на цвят
@@ -21,6 +31,22 @@ style-inspector-context-menu-copy-url =
 style-inspector-context-menu-copy-image-data-url =
     .label = Копиране на изображението като Data-URL
     .accesskey = з
+style-inspector-context-menu-copy-property-name =
+    .label = Копиране името на свойството
+    .accesskey = К
+style-inspector-context-menu-copy-property-value =
+    .label = Копиране стойността на свойството
+    .accesskey = К
+style-inspector-context-menu-copy-selector =
+    .label = Копиране на селектора
+    .accesskey = К
+style-inspector-context-menu-select-all =
+    .label = Избиране на всичко
+    .accesskey = в
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Добавяне на правило
+    .accesskey = п
 style-inspector-context-menu-toggle-original-sources =
     .label = Показване на изходния код
     .accesskey = о
