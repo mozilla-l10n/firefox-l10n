@@ -21,6 +21,34 @@ colorpicker-tooltip-alpha-slider-title = Keburaman
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Salin
+    .accesskey = S
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Salin Lokasi
+    .accesskey = S
+style-inspector-context-menu-copy-rule =
+    .label = Salin Rule
+    .accesskey = S
+style-inspector-context-menu-copy-declaration =
+    .label = Salin Deklarasi
+    .accesskey = S
+style-inspector-context-menu-copy-property-name =
+    .label = Salin Nama Properti
+    .accesskey = S
+style-inspector-context-menu-copy-property-value =
+    .label = Salin Nilai Properti
+    .accesskey = S
+style-inspector-context-menu-copy-selector =
+    .label = Salin Selektor
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = Pilih Semua
+    .accesskey = S
+style-inspector-context-menu-toggle-original-sources =
+    .label = Tampilkan Sumber Aslinya
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
