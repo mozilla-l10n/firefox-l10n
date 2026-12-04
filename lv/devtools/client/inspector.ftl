@@ -83,6 +83,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Labot kā XML
     .accesskey = E
+markup-context-menu-screenshot-node =
+    .label = Uzņemt mezgla ekrānattēlu
+    .accesskey = U
+markup-context-menu-collapse-all =
+    .label = Sakļaut visu
+    .accesskey = S
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Atvērt saiti jaunā cilnē
