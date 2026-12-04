@@ -128,6 +128,12 @@ markup-context-menu-collapse-all =
 markup-context-menu-open-link-in-new-tab =
     .label = Hivatkozás megnyitása új lapon
     .accesskey = H
+markup-context-menu-open-in-style-editor =
+    .label = Fájl megnyitása a stílusszerkesztőben
+    .accesskey = F
+markup-context-menu-open-in-debugger =
+    .label = Fájl megnyitása a hibakeresőben
+    .accesskey = F
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
