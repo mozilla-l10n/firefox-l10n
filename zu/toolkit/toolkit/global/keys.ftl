@@ -12,6 +12,11 @@
 ## Modifier keys. On macOS, they are displayed as the symbols printed on Apple
 ## keyboards.
 
+keyboard-key-shift =
+    { PLATFORM() ->
+        [macos] ⇧
+       *[other] Shift
+    }
 # The Option key on macOS, the Alt key on other platforms.
 keyboard-key-alt =
     { PLATFORM() ->
