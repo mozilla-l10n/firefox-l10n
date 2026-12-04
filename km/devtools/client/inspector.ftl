@@ -19,6 +19,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = ចម្លង​ក្បួន
     .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = ចម្លង​ពណ៌
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = ចម្លង URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = ចម្លង URL ទិន្នន័យ​រូបភាព
+    .accesskey = I
 style-inspector-context-menu-copy-property-name =
     .label = ចម្លង​ឈ្មោះ​លក្ខណសម្បត្តិ
     .accesskey = P
@@ -31,6 +43,9 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = ជ្រើស​ទាំងអស់
     .accesskey = A
+style-inspector-context-menu-toggle-original-sources =
+    .label = បង្ហាញ​ប្រភព​ដើម​
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
