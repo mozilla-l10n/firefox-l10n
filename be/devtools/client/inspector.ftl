@@ -174,3 +174,8 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Data-URL выявы
     .accesskey = D
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Капіяваць значэнне атрыбута “{ $value }”
+    .accesskey = К
