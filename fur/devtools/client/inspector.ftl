@@ -128,3 +128,48 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Data-URL de imagjin
     .accesskey = D
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML interni
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = HTML esterni
+    .accesskey = E
+markup-context-menu-paste-before =
+    .label = Prime
+    .accesskey = r
+markup-context-menu-paste-after =
+    .label = Dopo
+    .accesskey = D
+markup-context-menu-paste-as-first-child =
+    .label = Come prin fi
+    .accesskey = P
+markup-context-menu-paste-as-last-child =
+    .label = Come ultin fi
+    .accesskey = U
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Zonte atribût
+    .accesskey = Z
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Copie il valôr dal atribût “{ $value }”
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Modifiche l'atribût “{ $name }”
+    .accesskey = M
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Gjave l'atribût “{ $name }”
+    .accesskey = G
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Modifiche dal sot-arbul
+markup-context-menu-break-on-attribute-modification =
+    .label = Modifiche dal atribût
+markup-context-menu-break-on-node-removal =
+    .label = Rimozion dal grop
