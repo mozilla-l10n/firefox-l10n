@@ -128,6 +128,12 @@ markup-context-menu-collapse-all =
 markup-context-menu-open-link-in-new-tab =
     .label = Malfermi ligilon en nova langeto
     .accesskey = M
+markup-context-menu-open-in-style-editor =
+    .label = Malfermi dosieron en la redaktilo de stiloj
+    .accesskey = M
+markup-context-menu-open-in-debugger =
+    .label = Malfermi dosieron en erarserĉilo
+    .accesskey = M
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
