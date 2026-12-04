@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> 확장 기능은 { -brand-short-name }가 인터넷에 연결하는 방법을 제어합니다.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> 확장 기능이 DNS over HTTPS 설정을 제어하고 있습니다.
 
 ## Preferences UI Search Results
 
@@ -287,6 +290,10 @@ containers-disable-alert-ok-button = 컨테이너 탭 { $tabCount }개 닫기
 ##
 
 containers-disable-alert-cancel-button = 활성화 하기
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = { $name } 컨테이너를 삭제하시겠습니까?
 containers-remove-alert-title = 이 컨테이너를 삭제하시겠습니까?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

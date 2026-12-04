@@ -186,9 +186,27 @@ tab-group-editor-action-copy-links =
             [1] සමූහයෙහි සබැඳියේ පිටපතක්
            *[other] සමූහයෙහි සබැඳි { $linkCount } පිටපතක්
         }
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+
+## The tab groups list provides a list of all open tab groups and saved tab
+## groups in one place. When the user has no tab groups, the list instead
+## recommends that the user create a tab group.
+
+# Text for a button that, when clicked, creates a new tab group
+tab-groups-list-create-group-button = නව සමූහය
 
 ## Open/saved tab group context menu
 
+# For a tab group that is open in any window, build a shareable link for the
+# tab group and open the content sharing dialog. Share is a verb here.
+# .badge labels this menu item as a newly introduced feature.
+tab-group-context-share-group =
+    .badge = නව
+    .label = සමූහය බෙදාගන්න
 # For a tab group that is open in any window, close the tab group and
 # do not save it. For a tab group that is closed but saved by the user, clicking
 # this will forget the saved tab group.
@@ -197,9 +215,32 @@ tab-group-context-delete =
 
 ## Tab Notes
 
+tab-context-edit-note =
+    .label = සටහන සංස්කරණය
+    .accesskey = E
+tab-context-delete-note =
+    .label = සටහන මකන්න
+    .accesskey = D
+tab-note-editor-title-edit = සටහන සංස්කරණය
 tab-note-editor-button-cancel =
     .label = අවලංගු
     .accesskey = C
 tab-note-editor-button-save =
     .label = සුරකින්න
     .accesskey = S
+tab-note-editor-button-delete =
+    .aria-label = සටහන මකන්න
+    .title = සටහන මකන්න
+    .accesskey = D
+tab-note-preview-edit-icon =
+    .alt = සටහන සංස්කරණය
+# Link to show the full tab note in case it was truncated.
+tab-note-preview-expand = තව කියවන්න
+tab-note-panel-add-note-new-badge =
+    .label = නව
+
+## Split View
+
+tab-context-badge-new = නව
+# The label of a badge shown in menu items to call out features that are in beta.
+tab-context-badge-beta = බීටා
