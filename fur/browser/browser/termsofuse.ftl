@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Inzornament</strong> O vin introdot lis <a d
 existing-user-privacy-notice-update-message = O vin inzornade la nestre <a data-l10n-name="privacy-notice-link">Informative su la riservatece</a> par includi lis gnovis funzions di { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Plui informazions
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Plui informazions
+    .accesskey = P
 # Text for primary button
 existing-user-tou-accept = Acete
 
