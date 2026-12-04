@@ -31,11 +31,13 @@ changes-context-menu-copy =
     .label = Köçür
     .accesskey = C
 # Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
+changes-context-menu-copy-rule2 =
     .label = Qaydanı köçür
+    .accesskey = Q
 # Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
+changes-context-menu-copy-declaration2 =
     .label = Bəyannaməni köçür
+    .accesskey = B
 changes-context-menu-select-all =
     .label = Hamısını Seç
     .accesskey = A
