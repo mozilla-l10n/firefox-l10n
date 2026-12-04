@@ -21,6 +21,35 @@ colorpicker-tooltip-alpha-slider-title = Tebrek
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Nɣel
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Nɣel adeg
+    .accesskey = N
+style-inspector-context-menu-copy-rule =
+    .label = Nɣel alugen
+    .accesskey = N
+style-inspector-context-menu-copy-declaration =
+    .label = Nɣel taseɣrut
+    .accesskey = N
+style-inspector-context-menu-copy-property-name =
+    .label = Nɣel isem n tɣaṛa
+    .accesskey = N
+style-inspector-context-menu-copy-property-value =
+    .label = Nɣel azal n tɣaṛa
+    .accesskey = N
+style-inspector-context-menu-copy-selector =
+    .label = Nɣel amsefren
+    .accesskey = N
+style-inspector-context-menu-select-all =
+    .label = Fren imaṛṛa
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Rnu alugan amaynut
+    .accesskey = R
 
 ## Context menu of a node in the markup view of the Inspector
 
