@@ -128,3 +128,8 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Tugna Data-URL
     .accesskey = T
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Nɣel imyerr Azal “{ $value }”
+    .accesskey = A
