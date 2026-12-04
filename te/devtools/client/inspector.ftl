@@ -90,6 +90,29 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = చిత్రం యొక్క డేటా-URL
     .accesskey = g
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = లోపలి HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = వెలుపలి HTML
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = ముందలి
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = తరువాత
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = మొదటి చైల్డ్ వలె
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = ఆఖరి చైల్డ్ వలె
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = గుణాన్ని జోడించు
+    .accesskey = A
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
