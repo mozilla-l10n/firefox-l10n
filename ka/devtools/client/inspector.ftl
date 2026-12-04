@@ -198,6 +198,11 @@ markup-context-menu-add-attribute =
     .label = Add Attribute
     .accesskey = A
 # Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Copy Attribute Value “{ $value }”
+    .accesskey = V
+# Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
     .label = Edit Attribute { $name }
