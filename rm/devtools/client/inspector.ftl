@@ -18,3 +18,89 @@ colorpicker-tooltip-color-name-title = Closest to: { $colorName }
 colorpicker-tooltip-hue-slider-title = Hue
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Opacity
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Edit As HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Edit As SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Edit As MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Edit As XML
+    .accesskey = E
+markup-context-menu-create-new-node =
+    .label = Create New Node
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Duplicate Node
+    .accesskey = D
+markup-context-menu-delete-node =
+    .label = Delete Node
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Attributes
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Break on…
+    .accesskey = B
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Show Custom Element
+    .accesskey = S
+markup-context-menu-change-pseudo-class =
+    .label = Change Pseudo-class
+    .accesskey = C
+markup-context-menu-screenshot-node =
+    .label = Screenshot Node
+    .accesskey = S
+markup-context-menu-scroll-into-view =
+    .label = Scroll Into View
+    .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Copy
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Paste
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = Collapse All
+    .accesskey = C
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Open Link in New Tab
+    .accesskey = O
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Select Element #{ $id }
+    .accesskey = S
+markup-context-menu-copy-link-address =
+    .label = Copy Link Address
+    .accesskey = C
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Inner HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = Outer HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS Selector
+    .accesskey = S
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
