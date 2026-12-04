@@ -64,3 +64,22 @@ inspector-emulation-panel-reduced-motion-no-preference = Nincs beállítva
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Nincs emuláció
     .aria-label = Csökkentett mozgás emulációjának letiltása
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Hivatkozás megnyitása új lapon
+    .accesskey = H
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = { $id }. elem kijelölése
+    .accesskey = e
+markup-context-menu-copy-link-address =
+    .label = Hivatkozás címének másolása
+    .accesskey = H
