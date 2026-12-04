@@ -174,3 +174,13 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Bilddata-URL
     .accesskey = B
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Redigera attribut { $name }
+    .accesskey = e
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Ta bort attribut { $name }
+    .accesskey = T
