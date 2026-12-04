@@ -89,6 +89,13 @@ markup-context-menu-create-new-node =
 markup-context-menu-duplicate-node =
     .label = Duplicera nod
     .accesskey = D
+markup-context-menu-delete-node =
+    .label = Ta bort nod
+    .accesskey = T
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Attribut
+    .accesskey = A
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = Visa anpassat element
@@ -99,6 +106,9 @@ markup-context-menu-change-pseudo-class =
 markup-context-menu-screenshot-node =
     .label = Skärmdumpsnod
     .accesskey = S
+markup-context-menu-scroll-into-view =
+    .label = Bläddra inom synhåll
+    .accesskey = B
 # Opens a submenu of Copy items.
 markup-context-menu-copy =
     .label = Kopiera
@@ -142,3 +152,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = CSS-sökväg
     .accesskey = k
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
