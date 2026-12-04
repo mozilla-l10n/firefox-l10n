@@ -94,6 +94,12 @@ markup-context-menu-collapse-all =
 markup-context-menu-open-link-in-new-tab =
     .label = Deschide linkul într-o filă nouă
     .accesskey = D
+markup-context-menu-open-in-style-editor =
+    .label = Deschide fișierul în editorul de stil
+    .accesskey = D
+markup-context-menu-open-in-debugger =
+    .label = Deschide fișierul în depanator
+    .accesskey = D
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
