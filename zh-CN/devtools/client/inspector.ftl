@@ -83,6 +83,40 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = 编辑 XML
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = 创建新节点
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = 生成节点副本
+    .accesskey = N
+markup-context-menu-delete-node =
+    .label = 删除节点
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = 属性
+    .accesskey = A
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = 显示自定义元素
+    .accesskey = t
+markup-context-menu-screenshot-node =
+    .label = 节点截图
+    .accesskey = r
+markup-context-menu-scroll-into-view =
+    .label = 画面滚动到节点
+    .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = 复制
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = 粘贴
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = 全部折叠
+    .accesskey = l
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = 新建标签页打开链接
@@ -106,3 +140,6 @@ markup-context-menu-copy-outer-html =
 markup-context-menu-copy-css-selector =
     .label = CSS 选择器
     .accesskey = S
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
