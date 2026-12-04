@@ -21,6 +21,50 @@ colorpicker-tooltip-alpha-slider-title = Neprozirnost
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopiraj
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopiraj lokaciju
+    .accesskey = K
+style-inspector-context-menu-copy-rule =
+    .label = Kopiraj pravilo
+    .accesskey = K
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kopiraj boju
+    .accesskey = j
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kopiraj URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kopiraj Data-URL slike
+    .accesskey = i
+style-inspector-context-menu-copy-declaration =
+    .label = Kopiraj izjavu
+    .accesskey = K
+style-inspector-context-menu-copy-property-name =
+    .label = Kopiraj naziv svojstva
+    .accesskey = K
+style-inspector-context-menu-copy-property-value =
+    .label = Kopiraj vrijednost svojstva
+    .accesskey = K
+style-inspector-context-menu-copy-selector =
+    .label = Kopiraj selektor
+    .accesskey = K
+style-inspector-context-menu-select-all =
+    .label = Označi sve
+    .accesskey = O
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Dodaj novo pravilo
+    .accesskey = č
+style-inspector-context-menu-toggle-original-sources =
+    .label = Prikaži originalne izvore
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
