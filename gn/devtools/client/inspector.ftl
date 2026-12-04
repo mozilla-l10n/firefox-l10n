@@ -74,6 +74,33 @@ style-inspector-context-menu-copy =
 style-inspector-context-menu-copy-location =
     .label = Tendaite mbohasarã
     .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = Mbojojaha mbohasarã
+    .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Sa’y mbohasarã
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL mbohasarã
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = URL mba’era’ãnga mba’ekuaarã mbohasarã
+    .accesskey = I
+style-inspector-context-menu-copy-declaration =
+    .label = Emonguatia je’epy
+    .accesskey = D
+style-inspector-context-menu-copy-property-name =
+    .label = Mba’etee réra mbohasarã
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = Mba’etee repy mbohasarã
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = Poravoha mbohasarã
+    .accesskey = S
 style-inspector-context-menu-select-all =
     .label = Mbosa’ypa
     .accesskey = A
@@ -81,6 +108,9 @@ style-inspector-context-menu-select-all =
 style-inspector-context-menu-add-new-rule =
     .label = Embojoaju mbojojaha pyahu
     .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Teñoiha añetéva jehechauka
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
