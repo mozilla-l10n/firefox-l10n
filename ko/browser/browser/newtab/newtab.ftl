@@ -1829,6 +1829,15 @@ newtab-nova-customization-callout-message = 새로워진 { -brand-product-name }
 newtab-nova-customization-callout-primary-button =
     .label = 스타일 선택하기
 
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = 배경 화면 살펴보기
+
 ## Strings for the Clock widget
 
 # Context menu item: toggle the clock card off.

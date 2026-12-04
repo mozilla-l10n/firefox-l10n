@@ -126,6 +126,7 @@ about-logging-save-error = 파일을 저장하는 중 오류가 발생했습니�
 about-logging-uploaded-profile-name = { DATETIME($date, dateStyle: "short", timeStyle: "medium") } 프로필
 about-logging-uploaded-profiles-title = 업로드한 프로필
 about-logging-no-uploaded-profiles = 아직 프로필이 업로드되지 않았습니다.
+about-logging-share-uploaded-profile = 공유
 about-logging-delete-uploaded-profile = 삭제
 about-logging-view-uploaded-profile = 프로필 보기
 about-logging-delete-profile-confirm-title = 프로필 삭제

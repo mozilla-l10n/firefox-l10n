@@ -39,6 +39,9 @@ containers-site-dialog =
     .buttonlabelaccept = 저장
     .buttonaccesskeyaccept = S
 # Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = 올바른 도메인 또는 하위 도메인을 입력하세요. 예: example.com 또는 blog.example.com
+# Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = 유효하고 안전한 웹 사이트를 입력하세요
 # Shown below the website field when the typed website is already bound to a

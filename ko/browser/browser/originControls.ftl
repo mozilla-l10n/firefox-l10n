@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = 이 사이트에서 데이터 읽기 및 변경을 할 수 없음
 origin-controls-state-quarantined = 이 사이트에서 { -vendor-short-name }에 의해 허용 안 됨
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = 사용자 조직에서 이 사이트를 허용하지 않음
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = 이 사이트에서 { -vendor-short-name }에 의해 허용 안 됨
 origin-controls-state-always-on = 항상 이 사이트에서 데이터 읽기 및 변경을 할 수 있음
 origin-controls-state-when-clicked = 데이터 읽기 및 변경에 권한 필요
 origin-controls-state-hover-run-visit-only = 이번 방문에만 실행

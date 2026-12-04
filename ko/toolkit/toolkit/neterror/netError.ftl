@@ -262,6 +262,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = URL을 HTTPS로 변경해 
 fp-neterror-coop-coep-why-did-this-happen-body = 때로는 웹 사이트가 다른 사이트와의 원치 않는 상호작용으로부터 스스로를 보호하기 위한 방어 장치를 마련하기도 합니다.
 fp-learn-more-about-https-connections = HTTPS 연결에 대해 알아보기
 fp-neterror-vpn-error-title = VPN에 연결할 수 없음
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = 다시 연결해 보세요. VPN에 연결하지 않으면 { $hostname }에서 사용자 위치를 확인할 수 있습니다.
 fp-neterror-vpn-error-description = 몇 분 후 다시 시도하세요.
 fp-neterror-vpn-error-continue-button = VPN 없이 계속하기
     .accesskey = C

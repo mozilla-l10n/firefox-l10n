@@ -127,6 +127,15 @@ ipprotection-holiday-promo-primary-button = VPN 열기
 ipprotection-holiday-promo-secondary-button = 닫기
 ipprotection-holiday-promo-title-1 = 1월 31일까지 VPN 무제한 제공
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = 무제한 VPN 데이터는 1월 31일에 종료됨
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = 공용 Wi-Fi를 이용 중이거나 온라인 쇼핑 중이신가요? VPN을 사용해 탐색시 개인 정보를 보호하세요. 2월 1일부터 월 { $maxUsage } GB 데이터 한도가 다시 적용됩니다.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -249,6 +258,8 @@ ipprotection-connection-status-generic-error-try-again = 나중에 다시 시도
 ipprotection-connection-status-network-error-title-1 = 인터넷 연결 확인
     .aria-label = 인터넷 연결 확인
 ipprotection-connection-status-network-error-description = 인터넷에 연결하고, VPN을 켜보세요.
+ipprotection-connection-status-blocked-error-title-2 = VPN에 연결할 수 없음
+    .aria-label = VPN에 연결할 수 없음
 ipprotection-connection-status-blocked-error-title-1 = VPN을 사용할 수 없음
     .aria-label = VPN을 사용할 수 없음
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -285,6 +296,11 @@ ipprotection-message-body-hide-location = { -brand-product-name }에서 탐색�
 ipprotection-connection-status-generic-error-title-1 = VPN에 연결할 수 없음
     .aria-label = VPN에 연결할 수 없음
 ipprotection-connection-status-try-again-button = 다시 시도
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = VPN 끄기
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = 연결 중…
+    .aria-label = 연결 중…
 
 ## IP Protection bandwidth callouts
 
