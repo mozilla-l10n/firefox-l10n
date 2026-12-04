@@ -2,6 +2,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+# DO NOT ADD THINGS OTHER THAN ERROR MESSAGES HERE.
+# This file gets parsed into a JS dictionary of all known error message ids in
+# gen_aboutneterror_codes.py . If we end up needing fluent attributes or
+# refactoring them in some way, the script will need updating.
+
 psmerr-ssl-disabled = Nevar izveidot savienojumu drošā veidā, jo SSL protokols ir atspējots.
 psmerr-ssl2-disabled = Nevar izveidot savienojumu drošā veidā, jo vietne izmanto vecāku, nedrošu SSL protokola versiju.
 # This is a multi-line message.
@@ -9,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Ir saņemts nederīgs sertifikāts.  Lūgums sazināties ar servera pārvaldītāju vai savu e-pasta sarakstes biedru un nododot šādu informāciju:
     
     Tavs sertifikāta numurs sakrīt ar kāda cita sertifikāta sērijas numuru, ko izdevusi šī sertifikātu autoritāte. Lūgums iegūt jaunu sertifikātu ar neatkārtojošos sērijas numuru.
+psmerr-mitm-detected = Savienojumu pārtver TLS starpniekserveris. Jānoņem tas, ja iespējams, vai jākonfigurē sava ierīce, lai tā uzticētos starpniekservera saknes sertifikātam.
 ssl-error-export-only-server = Nevar sazināties droši.  Komunikācijas partneris neatbalsta augstas raudzes šifrēšanu.
 ssl-error-us-only-server = Nevar sazināties droši.  Komunikācijas partneris pieprasa augstas raudzes šifrēšanu, kas nav pieejama.
 ssl-error-no-cypher-overlap = Nevar sazināties droši ar komunikācijas partneri : nav kopīgu šifrēšanas algoritmu.
@@ -325,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Serveris piedāvāja sertifikātu,
 mozilla-pkix-error-empty-issuer-name = Serveris piedāvāja sertifikātu, ar tukšu izdevēja nosaukumu.
 mozilla-pkix-error-additional-policy-constraint-failed = Šī sertifikāta pārbaudīšanas laikā neizdevās papildu pamatnostādņu ierobežojuma pārbaude.
 mozilla-pkix-error-self-signed-cert = Šis sertifikāts nav uzticams, jo tas ir pašparakstīts.
+mozilla-pkix-error-insufficient-certificate-transparency = Serveris nesniedza pietiekamu informāciju par sertifikātu pārredzamību. Iespējams, tā sertifikāts nav publiski izpausts un, iespējams, ir nepareizi izsniegts.
 mozilla-pkix-error-issuer-no-longer-trusted = Sertifikācijas institūcija, kura izsniedza sertifikātu, bija neuzticama pirms sertifikāts tika izsniegts.
 xp-java-remove-principal-error = Nevarēja noņemt pilnvarotāju
 xp-java-delete-privilege-error = Nevar nodzēst privilēģiju
