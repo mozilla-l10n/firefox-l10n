@@ -67,6 +67,35 @@ inspector-emulation-panel-reduced-motion-none = Emulaziorik ez
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopiatu
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Kopiatu kokapena
+    .accesskey = K
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kopiatu kolorea
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Kopiatu URLa
+    .accesskey = K
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Kopiatu irudiaren datu-URLa
+    .accesskey = i
+style-inspector-context-menu-select-all =
+    .label = Hautatu dena
+    .accesskey = d
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Gehitu erregela berria
+    .accesskey = r
+style-inspector-context-menu-toggle-original-sources =
+    .label = Erakutsi jatorrizko iturburuak
+    .accesskey = j
 
 ## Context menu of a node in the markup view of the Inspector
 
