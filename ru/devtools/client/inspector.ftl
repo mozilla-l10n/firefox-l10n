@@ -67,6 +67,21 @@ inspector-emulation-panel-reduced-motion-none = Без эмуляции
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy-rule =
+    .label = Копировать правило
+    .accesskey = К
+style-inspector-context-menu-copy-declaration =
+    .label = Копировать декларацию
+    .accesskey = К
+style-inspector-context-menu-copy-property-name =
+    .label = Копировать имя свойства
+    .accesskey = К
+style-inspector-context-menu-copy-property-value =
+    .label = Копировать значение свойства
+    .accesskey = К
+style-inspector-context-menu-copy-selector =
+    .label = Копировать селектор
+    .accesskey = К
 
 ## Context menu of a node in the markup view of the Inspector
 
