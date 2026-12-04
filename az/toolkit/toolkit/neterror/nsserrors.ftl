@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Etibarsız bir sertifikat aldınız. Lütfən server idarəçisiylə əlaqə yaradın və ya qarşı tərəfə e-poçt ilə məlumat verin:
     
     Sertifikatınız, sertifikat orqanının verdiyi başqa bir sertifikat ilə eyni seriya nömrəsinə sahibdir. Lütfən təkrarsız bir seriya nömrəsi olan Sertifikat alın.
+psmerr-mitm-detected = Əlaqəniz TLS proksi tərəfindən ələ keçirilir. Əgər mümkündürsə silin və ya cihazınızı bunun root sertifikatına etibar etməsini nizamlayın.
 ssl-error-export-only-server = Təhlükəsiz əlaqə qurula bilmədi. Qarşı tərəf yüksək səviyyəli şifrələməni dəstəkləmir.
 ssl-error-us-only-server = Təhlükəsiz əlaqə qurula bilmir. Qarşı tərəf dəstəklənməyən yüksək-səviyyə şifrələmə tələb edir.
 ssl-error-no-cypher-overlap = Qarşı tərəflə təhlükəsiz bağlantı qurulmadı: ortaq bir şifrələmə yolu yoxdur.
