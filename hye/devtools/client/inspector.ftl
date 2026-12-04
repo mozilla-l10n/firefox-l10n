@@ -58,6 +58,12 @@ markup-context-menu-scroll-into-view =
 markup-context-menu-open-link-in-new-tab =
     .label = Յղումը Բացել Նոր Ներդիրում
     .accesskey = Յ
+markup-context-menu-open-in-style-editor =
+    .label = Բացել նիշքը Ոճի խմբագրիչում
+    .accesskey = Բ
+markup-context-menu-open-in-debugger =
+    .label = Բացել նիշքը Վրիպազերծիչում
+    .accesskey = Բ
 # Shown when an attribute referencing another element by id was right-clicked.
 # Variables:
 #   $id (String): The id of the referenced element.
