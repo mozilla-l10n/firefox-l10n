@@ -331,6 +331,7 @@ mozilla-pkix-error-invalid-integer-encoding = Il servidôr al à presentât un c
 mozilla-pkix-error-empty-issuer-name = Il servidôr al à presentât un certificât cuntun non distintîf de autoritât emitent vueit.
 mozilla-pkix-error-additional-policy-constraint-failed = Un vincul di politiche adizionâl al à falât cuant che si validave chest certificât.
 mozilla-pkix-error-self-signed-cert = Il certificât nol è fidât par vie che al è auto-firmât.
+mozilla-pkix-error-insufficient-certificate-transparency = Il servidôr nol à dât informazion suficientis su la trasparence dal certificât. Al è pussibil che il so certificât nol sedi stât pandût in mût public e che al sedi stât mandât fûr in mût sbaliât.
 mozilla-pkix-error-issuer-no-longer-trusted = La autoritât di certificazion che e à mandât fûr il certificât e je stade scualificade tant che atendibile ancjemò prime che il certificât al fos mandât fûr.
 xp-java-remove-principal-error = Nol è stât pussibil gjavâ il principâl
 xp-java-delete-privilege-error = Nol è stât pussibil eliminâ il privileç
