@@ -31,6 +31,10 @@ inspector-emulation-panel-reduced-motion-none = ਕੋਈ ਇਮੁਲੇਸ਼ਨ 
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = ਬਤੌਰ HTML ਸੋਧੋ
+    .accesskey = E
 markup-context-menu-create-new-node =
     .label = ਨਵੀਂ ਨੋਡ ਬਣਾਓ
     .accesskey = w
@@ -40,6 +44,9 @@ markup-context-menu-duplicate-node =
 markup-context-menu-delete-node =
     .label = ਨੋਡ ਮਿਟਾਓ
     .accesskey = D
+markup-context-menu-use-in-console =
+    .label = ਕੰਸੋਲ ਵਿੱਚ ਵਰਤੋ
+    .accesskey = U
 markup-context-menu-change-pseudo-class =
     .label = ਸੂਡੋ-ਕਲਾਸ ਬਦਲੋ
     .accesskey = h
@@ -54,15 +61,28 @@ markup-context-menu-copy =
 markup-context-menu-paste =
     .label = ਚੇਪੋ
     .accesskey = P
+markup-context-menu-expand-all =
+    .label = ਸਭ ਫੈਲਾਓ
+    .accesskey = x
 markup-context-menu-collapse-all =
     .label = ਸਭ ਸਮੇਟੋ
     .accesskey = l
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = ਲਿੰਕ ਨਵੀਂ ਟੈਬ ਵਿੱਚ ਖੋਲ੍ਹੋ
+    .accesskey = k
 markup-context-menu-open-in-style-editor =
     .label = ਫਾਇਲ ਨੂੰ ਅੰਦਾਜ ਸੰਪਾਦਕ ਵਿੱਚ ਖੋਲ੍ਹੋ
     .accesskey = F
 markup-context-menu-open-in-debugger =
     .label = ਫਾਇਲ ਨੂੰ ਡੀਬੱਗਰ ਵਿੱਚ ਖੋਲ੍ਹੋ
     .accesskey = F
+markup-context-menu-copy-link-address =
+    .label = ਲਿੰਕ ਸਿਰਨਾਵਾਂ ਕਾਪੀ ਕਰੋ
+    .accesskey = y
 markup-context-menu-copy-css-selector =
     .label = CSS ਚੋਣਕਾਰ
     .accesskey = S
+markup-context-menu-copy-image-data-url =
+    .label = ਤਸਵੀਰ ਦੀ ਡਾਟਾ-URL
+    .accesskey = g
