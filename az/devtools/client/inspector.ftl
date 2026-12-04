@@ -12,6 +12,16 @@ inspector-emulation-panel-color-scheme-light = Açıq
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Köçür
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Mövqeni köçür
+    .accesskey = M
+style-inspector-context-menu-select-all =
+    .label = Hamısını seç
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
