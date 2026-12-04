@@ -62,3 +62,24 @@ inspector-emulation-panel-reduced-motion-no-preference = ללא העדפה
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = ללא הדמייה
     .aria-label = השבתת הדמייה של הפחתת תנועה
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+markup-context-menu-use-in-console =
+    .label = שימוש במסוף
+    .accesskey = ש
+markup-context-menu-show-dom-properties =
+    .label = הצגת מאפייני DOM
+    .accesskey = ה
+markup-context-menu-show-accessibility-properties =
+    .label = הצגת מאפייני נגישות
+    .accesskey = ה
+markup-context-menu-expand-all =
+    .label = הרחבת הכול
+    .accesskey = ה
+markup-context-menu-copy-image-data-url =
+    .label = תמונת Data-URL
+    .accesskey = ת
