@@ -89,12 +89,29 @@ markup-context-menu-create-new-node =
 markup-context-menu-duplicate-node =
     .label = Duplicate Node
     .accesskey = D
+markup-context-menu-delete-node =
+    .label = Delete Node
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Attributes
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Break on…
+    .accesskey = B
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = Show Custom Element
     .accesskey = S
+markup-context-menu-change-pseudo-class =
+    .label = Change Pseudo-class
+    .accesskey = C
 markup-context-menu-screenshot-node =
     .label = Screenshot Node
+    .accesskey = S
+markup-context-menu-scroll-into-view =
+    .label = Scroll Into View
     .accesskey = S
 # Opens a submenu of Copy items.
 markup-context-menu-copy =
@@ -133,3 +150,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = CSS Path
     .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
