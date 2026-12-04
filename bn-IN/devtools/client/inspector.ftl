@@ -9,6 +9,13 @@
 
 ## Context menu of the Rules and Computed views
 
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = অবস্থান কপি করো
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = নিয়ম কপি করো
+    .accesskey = e
 # Shown when a color value was clicked.
 style-inspector-context-menu-copy-color =
     .label = রঙ কপি করুন
@@ -21,6 +28,22 @@ style-inspector-context-menu-copy-url =
 style-inspector-context-menu-copy-image-data-url =
     .label = ছবি ডেটা-URL অনুলিপি করুন
     .accesskey = I
+style-inspector-context-menu-copy-property-name =
+    .label = Property Name কপি করো
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = Property Value কপি করো
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = সিলেক্টর কপি করো
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = সমগ্র নির্বাচন করুন
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = নতুন নিয়ম যোগ করো
+    .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
     .label = আসল উৎস প্রদর্শন  করুন
     .accesskey = O
