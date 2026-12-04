@@ -67,6 +67,31 @@ inspector-emulation-panel-reduced-motion-none = エミュレーションなし
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = コピー
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = URL をコピー
+    .accesskey = t
+style-inspector-context-menu-copy-rule =
+    .label = ルールをコピー
+    .accesskey = e
+style-inspector-context-menu-copy-declaration =
+    .label = CSS 宣言をコピー
+    .accesskey = D
+style-inspector-context-menu-copy-property-name =
+    .label = プロパティ名をコピー
+    .accesskey = P
+style-inspector-context-menu-copy-property-value =
+    .label = プロパティの値をコピー
+    .accesskey = V
+style-inspector-context-menu-copy-selector =
+    .label = セレクターをコピー
+    .accesskey = S
+style-inspector-context-menu-select-all =
+    .label = すべてを選択
+    .accesskey = A
 
 ## Context menu of a node in the markup view of the Inspector
 
