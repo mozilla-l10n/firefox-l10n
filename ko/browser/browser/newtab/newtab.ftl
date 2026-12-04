@@ -1085,6 +1085,19 @@ newtab-wallpaper-firefox-sky-light = 부드러운 하늘 아래 밝은 언덕
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = 빨간색 배경 위에 있는 Wrexham AFC 로고
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = 낮에 선글라스를 끼고 수영장 튜브 위에 떠 있는 Kit
+newtab-wallpaper-firefox-seasonal-summer-dark = 밤에 선글라스를 끼고 수영장 튜브 위에 떠 있는 Kit
+newtab-wallpaper-firefox-seasonal-new-year-light = 밝은 하늘의 도시 스카이라인 위로 불꽃이 터지는 가운데 파티 나팔을 부는 Kit
+newtab-wallpaper-firefox-seasonal-new-year-dark = 도시 스카이라인 위 밤하늘을 수놓는 불꽃놀이 속에서 파티 나팔을 부는 Kit
+newtab-wallpaper-firefox-seasonal-winter-light = 낮에 눈밭에서 털모자를 쓰고 여우 모양 눈사람을 바라보는 Kit
+newtab-wallpaper-firefox-seasonal-winter-dark = 밤에 눈밭에서 털모자를 쓰고 여우 모양 눈사람을 바라보는 Kit
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1835,6 +1848,23 @@ newtab-nova-customization-callout-primary-button =
 ## the summer variant in the Southern Hemisphere, where New Year’s falls in
 ## summer.
 
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = 포근한 계절을 위한 새 배경 화면
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = 눈 내리는 겨울날이나 반짝이는 새해맞이에 어울리는 분위기를 골라보세요.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = 여름 분위기를 물씬 풍기는 새 배경 화면
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = 화창한 여름날을 즐기거나 새해맞이 분위기에 어울리는 스타일을 골라보세요.
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = 배경 화면 살펴보기
 
