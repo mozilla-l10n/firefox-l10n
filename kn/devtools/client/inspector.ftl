@@ -19,6 +19,18 @@ style-inspector-context-menu-copy-location =
 style-inspector-context-menu-copy-rule =
     .label = ನಿಯಮವನ್ನು ನಕಲಿಸು
     .accesskey = e
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = ಬಣ್ಣವನ್ನು ಪ್ರತಿ ಮಾಡು
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL ನಕಲಿಸು
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = ಚಿತ್ರ ದತ್ತಾಂಶ-URL ಅನ್ನು ಪ್ರತಿಮಾಡಿ
+    .accesskey = I
 style-inspector-context-menu-copy-property-name =
     .label = ಗುಣದ ಹೆಸರನ್ನು ನಕಲಿಸು
     .accesskey = P
@@ -31,6 +43,13 @@ style-inspector-context-menu-copy-selector =
 style-inspector-context-menu-select-all =
     .label = ಎಲ್ಲವನ್ನೂ ಆರಿಸು
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = ಹೊಸ ನಿಯಮವನ್ನು ಸೇರಿಸು
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = ಮೂಲ ಆಕರಗಳನ್ನು ತೋರಿಸು
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
