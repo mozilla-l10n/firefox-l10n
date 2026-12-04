@@ -176,3 +176,10 @@ data-collection-backlogged-crash-reports-enterprise =
     .description = Absturzberichte helfen Ihrer Organisation beim Diagnostizieren und Beheben von Problemen mit dem Browser. Die Meldungen können persönliche oder sensible Daten enthalten.
     .label = Absturzberichte automatisch senden
     .accesskey = A
+# Title of the Terms of Use modal shown at first run.
+# Variant of preonboarding-title (preonboarding.ftl).
+preonboarding-enterprise-title = Willkommen bei { -brand-short-name }
+# Subtitle of the Terms of Use modal shown at first run.
+# Variant of preonboarding-subtitle (preonboarding.ftl), without the statement
+# about sending data to Mozilla, since data collection is managed by the organization.
+preonboarding-enterprise-subtitle = Wenn Sie fortfahren, stimmen Sie den Nutzungsbedingungen von { -brand-product-name } und unserem Datenschutzhinweis zu. Weitere Informationen zu den Datenrichtlinien Ihrer Organisation erhalten Sie von Ihrer Administration.

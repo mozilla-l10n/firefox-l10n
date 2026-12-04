@@ -176,3 +176,10 @@ data-collection-backlogged-crash-reports-enterprise =
     .description = Les rapports de plantage aident votre organisation à diagnostiquer et à résoudre les problèmes du navigateur. Les rapports peuvent contenir des données personnelles ou sensibles.
     .label = Envoyer automatiquement les rapports de plantage
     .accesskey = E
+# Title of the Terms of Use modal shown at first run.
+# Variant of preonboarding-title (preonboarding.ftl).
+preonboarding-enterprise-title = Bienvenue dans { -brand-short-name }
+# Subtitle of the Terms of Use modal shown at first run.
+# Variant of preonboarding-subtitle (preonboarding.ftl), without the statement
+# about sending data to Mozilla, since data collection is managed by the organization.
+preonboarding-enterprise-subtitle = En poursuivant, vous acceptez les Conditions d’utilisation de { -brand-product-name } ainsi que notre Politique de confidentialité. Contactez votre administrateur pour en savoir plus sur les politiques de votre organisation en matière de données.

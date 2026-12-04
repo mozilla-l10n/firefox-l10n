@@ -176,3 +176,10 @@ data-collection-backlogged-crash-reports-enterprise =
     .description = Le segnalazioni di arresto anomalo aiutano la tua organizzazione a diagnosticare e risolvere problemi con il browser. Le segnalazioni possono includere dati personali o sensibili.
     .label = Invia automaticamente segnalazioni di arresto anomalo
     .accesskey = I
+# Title of the Terms of Use modal shown at first run.
+# Variant of preonboarding-title (preonboarding.ftl).
+preonboarding-enterprise-title = Benvenuti in { -brand-short-name }
+# Subtitle of the Terms of Use modal shown at first run.
+# Variant of preonboarding-subtitle (preonboarding.ftl), without the statement
+# about sending data to Mozilla, since data collection is managed by the organization.
+preonboarding-enterprise-subtitle = Continuando, accetti le condizioni di utilizzo di { -brand-product-name } e la nostra Informativa sulla privacy. Contatta l’amministratore per maggiori informazioni sulle politiche di gestione dei dati della tua organizzazione.

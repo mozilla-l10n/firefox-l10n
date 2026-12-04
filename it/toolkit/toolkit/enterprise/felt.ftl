@@ -63,6 +63,9 @@ felt-error-primary-secret =
 felt-error-sdr-token-unlock-failed =
     .heading = { -brand-short-name } non può sbloccare il tuo profilo
     .message = Non è possibile sbloccare il tuo profilo protetto. Riprova oppure contatta l’amministratore se il problema persiste.
+felt-error-invalid-login-source =
+    .heading = Impossibile avviare { -brand-short-name }
+    .message = La connessione alla console è stata rifiutata in quanto originata da una pagina errata. Contattare l’amministratore.
 
 ## Logout messages
 

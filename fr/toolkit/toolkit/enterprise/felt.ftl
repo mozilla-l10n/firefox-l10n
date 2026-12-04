@@ -63,6 +63,9 @@ felt-error-primary-secret =
 felt-error-sdr-token-unlock-failed =
     .heading = { -brand-short-name } ne peut pas déverrouiller votre profil
     .message = Votre profil sécurisé n’a pas pu être déverrouillé. Veuillez essayer à nouveau ou contactez votre administrateur si le problème persiste.
+felt-error-invalid-login-source =
+    .heading = { -brand-short-name } ne peut pas démarrer
+    .message = La connexion à la console a été refusée car le message provenait d’une page incorrecte. Veuillez contacter votre administrateur.
 
 ## Logout messages
 
