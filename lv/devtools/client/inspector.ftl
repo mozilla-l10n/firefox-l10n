@@ -174,8 +174,38 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Attēla datu URL
     .accesskey = A
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Iekšējais HTML
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = Ārējais HTML
+    .accesskey = r
+markup-context-menu-paste-before =
+    .label = Pirms
+    .accesskey = P
+markup-context-menu-paste-after =
+    .label = Pēc
+    .accesskey = C
+markup-context-menu-paste-as-first-child =
+    .label = Kā pirmo bērnu
+    .accesskey = P
+markup-context-menu-paste-as-last-child =
+    .label = Kā pēdējo bērnu
+    .accesskey = B
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Pievienot atribūtu
+    .accesskey = T
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
     .label = Kopēt atribūta vērtību “{ $value }”
     .accesskey = V
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Modificē apakškoku
+markup-context-menu-break-on-attribute-modification =
+    .label = Modificē atribūtu
+markup-context-menu-break-on-node-removal =
+    .label = Noņem mezglu
