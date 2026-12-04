@@ -12,6 +12,20 @@
 ## Modifier keys. On macOS, they are displayed as the symbols printed on Apple
 ## keyboards.
 
+# The Option key on macOS, the Alt key on other platforms.
+keyboard-key-alt =
+    { PLATFORM() ->
+        [macos] ⌥
+       *[other] Alt
+    }
+keyboard-key-control =
+    { PLATFORM() ->
+        [macos] ⌃
+       *[other] Ctrl
+    }
+# Displayed between the keys of a shortcut, like the "+" in "Ctrl+Shift+T".
+# Not used on macOS, where keys are displayed next to each other.
+keyboard-key-modifier-separator = +
 
 ## Other keys. If keyboards for your locale usually show a symbol instead of
 ## text on a key (for example “↹” for Tab), you can use that symbol.
