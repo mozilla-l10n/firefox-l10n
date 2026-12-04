@@ -16,6 +16,16 @@
 markup-context-menu-edit-as-html =
     .label = HTML వలె సరిచేయి
     .accesskey = E
+markup-context-menu-delete-node =
+    .label = నోడ్ ను తొలగించు
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = లక్షణాలు
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = వీక్షణ లోకి స్క్రోల్ చేయండి
+    .accesskey = S
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = లింకును కొత్త ట్యాబులో తెరువు
@@ -48,3 +58,6 @@ markup-context-menu-copy-css-selector =
 markup-context-menu-copy-css-path =
     .label = CSS Path
     .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
