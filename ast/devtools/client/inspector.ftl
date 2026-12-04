@@ -15,6 +15,32 @@ colorpicker-tooltip-alpha-slider-title = Opacidá
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Copiar
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Copiar l'allugamientu
+    .accesskey = C
+style-inspector-context-menu-copy-rule =
+    .label = Copiar la regla
+    .accesskey = C
+style-inspector-context-menu-copy-declaration =
+    .label = Copiar la declaración
+    .accesskey = C
+style-inspector-context-menu-copy-property-name =
+    .label = Copiar el nome de la propiedá
+    .accesskey = C
+style-inspector-context-menu-copy-selector =
+    .label = Copiar el selector
+    .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Esbillar too
+    .accesskey = t
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Amestar una regla nueva
+    .accesskey = r
 
 ## Context menu of a node in the markup view of the Inspector
 
