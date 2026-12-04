@@ -18,3 +18,68 @@ colorpicker-tooltip-color-name-title = Մաւտակայ { $colorName }֊ին
 colorpicker-tooltip-hue-slider-title = Գուներանգ
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Մգութիւն
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Խմբագրել որպէս HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Խմբագրել որպէս SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Խմբագրել որպէս MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Խմբագրել որպէս XML
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = Յեռացնել հանգոյցը
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Յատկանիշներ
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Խզել…
+    .accesskey = Խ
+markup-context-menu-change-pseudo-class =
+    .label = Փոխել կեղծ֊դասը
+    .accesskey = Փ
+markup-context-menu-scroll-into-view =
+    .label = Գլորել դիտման համար
+    .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Յղումը Բացել Նոր Ներդիրում
+    .accesskey = Յ
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Ընտրել #{ $id } տարրը
+    .accesskey = Ը
+markup-context-menu-copy-link-address =
+    .label = Պատճենել յղման հասցէն
+    .accesskey = Պ
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Ներքին HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = Արտաքին HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS ընտրիչ
+    .accesskey = Տ
+markup-context-menu-copy-css-path =
+    .label = CSS Ուղի
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
