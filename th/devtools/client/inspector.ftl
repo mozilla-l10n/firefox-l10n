@@ -39,6 +39,47 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = แก้ไขเป็น XML
     .accesskey = ก
+markup-context-menu-create-new-node =
+    .label = สร้างโหนดใหม่
+    .accesskey = ส
+markup-context-menu-duplicate-node =
+    .label = ทำสำเนาโหนด
+    .accesskey = ท
+markup-context-menu-delete-node =
+    .label = ลบโหนด
+    .accesskey = ล
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = แอตทริบิวต์
+    .accesskey = อ
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = พักเมื่อ…
+    .accesskey = พ
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = แสดงส่วนประกอบกำหนดเอง
+    .accesskey = แ
+markup-context-menu-change-pseudo-class =
+    .label = เปลี่ยนคลาสแฝง
+    .accesskey = เ
+markup-context-menu-screenshot-node =
+    .label = จับภาพหน้าจอโหนด
+    .accesskey = จ
+markup-context-menu-scroll-into-view =
+    .label = เลื่อนไปในมุมมอง
+    .accesskey = น
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = คัดลอก
+    .accesskey = ค
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = วาง
+    .accesskey = ว
+markup-context-menu-collapse-all =
+    .label = ยุบทั้งหมด
+    .accesskey = ย
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = เปิดลิงก์ในแท็บใหม่
@@ -62,3 +103,6 @@ markup-context-menu-copy-outer-html =
 markup-context-menu-copy-css-selector =
     .label = ตัวเลือก CSS
     .accesskey = ต
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
