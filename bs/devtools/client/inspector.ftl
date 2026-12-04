@@ -37,6 +37,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Uredi kao XML
     .accesskey = U
+markup-context-menu-create-new-node =
+    .label = Kreiraj novi čvor
+    .accesskey = K
+markup-context-menu-duplicate-node =
+    .label = Dupliciraj čvor
+    .accesskey = D
 markup-context-menu-delete-node =
     .label = Obriši čvor
     .accesskey = č
@@ -51,8 +57,22 @@ markup-context-menu-break-on =
 markup-context-menu-change-pseudo-class =
     .label = Promijeni pseudo-klasu
     .accesskey = P
+markup-context-menu-screenshot-node =
+    .label = Screenshot čvora
+    .accesskey = S
 markup-context-menu-scroll-into-view =
     .label = Skrolaj u prikaz
+    .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopiraj
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Zalijepi
+    .accesskey = Z
+markup-context-menu-collapse-all =
+    .label = Skupi sve
     .accesskey = S
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
