@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Du har mottagit ett ogiltigt certifikat. Kontakta serveradministratören eller e-postkorrespondenten och ge dem följande information:
     
     Ditt certifikat innehåller samma serienummer som ett annat certifikat utfärdat av certifikatutfärdaren.  Skaffa ett nytt certifikat med ett unikt serienummer.
+psmerr-mitm-detected = Din anslutning fångas upp av en TLS-proxy. Om möjligt, avinstallera den eller konfigurera din enhet att lita på dess rotcertifikat.
 ssl-error-export-only-server = Kan inte kommunicera säkert. Den andra parten stöder inte höggradig kryptering.
 ssl-error-us-only-server = Kan inte kommunicera säkert. Den andra parten kräver en höggradig kryptering som inte stöds.
 ssl-error-no-cypher-overlap = Kan inte kommunicera säkert med den andra parten: ingen gemensam krypteringsalgoritm.
@@ -331,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Servern visade ett certifikat som 
 mozilla-pkix-error-empty-issuer-name = Servern visade ett certifikat med en tom utfärdare med ett framstående namn.
 mozilla-pkix-error-additional-policy-constraint-failed = En ytterligare policybegränsning misslyckades vid validering av detta certifikat.
 mozilla-pkix-error-self-signed-cert = Certifikatet är inte betrott eftersom det är självsignerat.
+mozilla-pkix-error-insufficient-certificate-transparency = Servern visade inte tillräcklig transparensinformation för certifikat. Dess certifikat kanske inte har lämnats ut till allmänheten och det kan ha utfärdats på ett felaktigt sätt.
 mozilla-pkix-error-issuer-no-longer-trusted = Den certifikatutfärdare som utfärdade certifikatet var misstroende innan certifikatet utfärdades.
 xp-java-remove-principal-error = Kunde inte ta bort huvudpersonen
 xp-java-delete-privilege-error = Kunde inte ta bort privilegium
