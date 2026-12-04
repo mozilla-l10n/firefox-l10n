@@ -45,6 +45,10 @@ style-inspector-context-menu-copy-image-data-url =
 style-inspector-context-menu-select-all =
     .label = เลือกทั้งหมด
     .accesskey = ล
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = เพิ่มกฎใหม่
+    .accesskey = พ
 style-inspector-context-menu-toggle-original-sources =
     .label = แสดงแหล่งต้นฉบับ
     .accesskey = ส
