@@ -100,6 +100,34 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Data Imej-URL
     .accesskey = D
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Dalaman HTML
+    .accesskey = D
+markup-context-menu-paste-outer-html =
+    .label = Luaran HTML
+    .accesskey = L
+markup-context-menu-paste-before =
+    .label = Sebelum
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = Selepas
+    .accesskey = S
+markup-context-menu-paste-as-first-child =
+    .label = Sebagai Anak Pertama
+    .accesskey = P
+markup-context-menu-paste-as-last-child =
+    .label = Sebagai Anak Akhir
+    .accesskey = A
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Tambah Atribut
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Salin Nilai Atribut “{ $value }”
+    .accesskey = N
 # Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
