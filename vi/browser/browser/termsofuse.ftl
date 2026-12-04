@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Cập nhật</strong> Chúng tôi đã đưa
 existing-user-privacy-notice-update-message = Chúng tôi đã cập nhật <a data-l10n-name="privacy-notice-link">thông báo về quyền riêng tư</a> của chúng tôi để phản ánh các tính năng mới nhất trong { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Tìm hiểu thêm
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Tìm hiểu thêm
+    .accesskey = L
 # Text for primary button
 existing-user-tou-accept = Chấp nhận
 
