@@ -174,3 +174,18 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = URL данных изображения
     .accesskey = U
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Копировать значение атрибута «{ $value }»
+    .accesskey = и
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Изменить атрибут «{ $name }»
+    .accesskey = м
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Удалить атрибут «{ $name }»
+    .accesskey = а
