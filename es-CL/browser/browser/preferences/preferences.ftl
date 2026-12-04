@@ -176,7 +176,7 @@ startup-restore-windows-and-tabs =
 startup-windows-launch-on-login-profile-disabled =
     .message = Habilita esta preferencia marcando “{ profile-manager-use-selected.label }” en la ventana “Elegir perfil de usuario”.
 windows-launch-on-login =
-    .label = Abre { -brand-short-name } automáticamente cuando se inicie tu computador
+    .label = Abrir { -brand-short-name } automáticamente cuando se prenda el computador
     .accesskey = O
 windows-launch-on-login-disabled = Esta preferencia se ha deshabilitado en Windows. Para cambiar, visita <a data-l10n-name="startup-link">Aplicaciones de inicio</a> en la configuración del sistema.
 # Option to also opens a new tab, in addition to restoring previous tabs and windows
