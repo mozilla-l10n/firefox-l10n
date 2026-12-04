@@ -70,6 +70,69 @@ inspector-emulation-panel-reduced-motion-none = Žádná emulace
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Upravit jako HTML
+    .accesskey = U
+markup-context-menu-edit-as-svg =
+    .label = Upravit jako SVG
+    .accesskey = U
+markup-context-menu-edit-as-mathml =
+    .label = Upravit jako MathML
+    .accesskey = U
+markup-context-menu-edit-as-xml =
+    .label = Upravit jako XML
+    .accesskey = U
+markup-context-menu-create-new-node =
+    .label = Vytvoří nový uzel
+    .accesskey = V
+markup-context-menu-duplicate-node =
+    .label = Duplikovat uzel
+    .accesskey = D
+markup-context-menu-delete-node =
+    .label = Smazat uzel
+    .accesskey = m
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributy
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Přerušit při…
+    .accesskey = P
+markup-context-menu-use-in-console =
+    .label = Použít v konzoli
+    .accesskey = P
+markup-context-menu-show-accessibility-properties =
+    .label = Zobrazit nastavení přístupnosti
+    .accesskey = Z
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Zobrazit vlastní prvek
+    .accesskey = Z
+markup-context-menu-change-pseudo-class =
+    .label = Změnit pseudo-třídu
+    .accesskey = Z
+markup-context-menu-screenshot-node =
+    .label = Snímek uzlu
+    .accesskey = S
+markup-context-menu-scroll-into-view =
+    .label = Zobrazit prvek na stránce
+    .accesskey = s
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Kopírovat
+    .accesskey = K
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Vložit
+    .accesskey = V
+markup-context-menu-expand-all =
+    .label = Rozbalit vše
+    .accesskey = R
+markup-context-menu-collapse-all =
+    .label = Sbalit vše
+    .accesskey = S
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Otevřít odkaz v novém panelu
@@ -89,3 +152,16 @@ markup-context-menu-select-element =
 markup-context-menu-copy-link-address =
     .label = Kopírovat adresu odkazu
     .accesskey = K
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Vnitřní HTML
+    .accesskey = i
+markup-context-menu-copy-outer-html =
+    .label = Vnější HTML
+    .accesskey = n
+markup-context-menu-copy-css-selector =
+    .label = Selektor CSS
+    .accesskey = S
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
