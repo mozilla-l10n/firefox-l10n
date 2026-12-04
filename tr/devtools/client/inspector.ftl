@@ -70,6 +70,19 @@ inspector-emulation-panel-reduced-motion-none = Öykünüm yok
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = HTML olarak düzenle
+    .accesskey = z
+markup-context-menu-edit-as-svg =
+    .label = SVG olarak düzenle
+    .accesskey = z
+markup-context-menu-edit-as-mathml =
+    .label = MathML olarak düzenle
+    .accesskey = z
+markup-context-menu-edit-as-xml =
+    .label = XML olarak düzenle
+    .accesskey = z
 markup-context-menu-create-new-node =
     .label = Yeni düğüm oluştur
     .accesskey = d
@@ -83,6 +96,19 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Öznitelikler
     .accesskey = Ö
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Kesme noktası…
+    .accesskey = K
+markup-context-menu-use-in-console =
+    .label = Konsolda kullan
+    .accesskey = K
+markup-context-menu-show-dom-properties =
+    .label = DOM özelliklerini göster
+    .accesskey = D
+markup-context-menu-show-accessibility-properties =
+    .label = Erişilebilirlik özelliklerini göster
+    .accesskey = E
 # Jumps to the definition of the custom element in the Debugger.
 markup-context-menu-show-custom-element =
     .label = Özel elemanı göster
@@ -104,6 +130,9 @@ markup-context-menu-copy =
 markup-context-menu-paste =
     .label = Yapıştır
     .accesskey = Y
+markup-context-menu-expand-all =
+    .label = Tümünü genişlet
+    .accesskey = T
 markup-context-menu-collapse-all =
     .label = Tümünü daralt
     .accesskey = T
@@ -126,9 +155,22 @@ markup-context-menu-select-element =
 markup-context-menu-copy-link-address =
     .label = Bağlantı adresini kopyala
     .accesskey = B
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = İçindeki HTML
+    .accesskey = İ
+markup-context-menu-copy-outer-html =
+    .label = Dışındaki HTML
+    .accesskey = D
+markup-context-menu-copy-css-selector =
+    .label = CSS seçici
+    .accesskey = S
 markup-context-menu-copy-css-path =
     .label = CSS yolu
     .accesskey = o
 markup-context-menu-copy-xpath =
     .label = XPath
     .accesskey = X
+markup-context-menu-copy-image-data-url =
+    .label = Resim verisi URL’si
+    .accesskey = R
