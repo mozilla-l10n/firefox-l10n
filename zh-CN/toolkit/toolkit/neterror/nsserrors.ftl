@@ -332,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = 服务器提供的证书包含无�
 mozilla-pkix-error-empty-issuer-name = 服务器出示的证书有一个空的发行者专有名称。
 mozilla-pkix-error-additional-policy-constraint-failed = 验证此证书时，某个附加策略约束验证失败。
 mozilla-pkix-error-self-signed-cert = 此证书由于自签名而不被信任。
+mozilla-pkix-error-insufficient-certificate-transparency = 服务器提供的证书透明度信息不足。其证书可能尚未公开披露，也可能是受到错误颁发。
 mozilla-pkix-error-issuer-no-longer-trusted = 此证书的颁发机构在颁发此证书时已不受信任。
 xp-java-remove-principal-error = 无法移除 Principal
 xp-java-delete-privilege-error = 无法删除权限
