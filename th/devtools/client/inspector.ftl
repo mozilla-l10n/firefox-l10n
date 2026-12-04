@@ -30,9 +30,24 @@ style-inspector-context-menu-copy =
 style-inspector-context-menu-copy-location =
     .label = คัดลอกตำแหน่งที่ตั้ง
     .accesskey = ค
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = คัดลอกสี
+    .accesskey = ด
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = คัดลอก URL
+    .accesskey = อ
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = คัดลอก Data-URL ภาพ
+    .accesskey = ก
 style-inspector-context-menu-select-all =
     .label = เลือกทั้งหมด
     .accesskey = ล
+style-inspector-context-menu-toggle-original-sources =
+    .label = แสดงแหล่งต้นฉบับ
+    .accesskey = ส
 
 ## Context menu of a node in the markup view of the Inspector
 
