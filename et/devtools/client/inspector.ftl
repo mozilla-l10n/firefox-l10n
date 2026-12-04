@@ -21,6 +21,16 @@ colorpicker-tooltip-alpha-slider-title = Opacity
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Copy
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Copy Location
+    .accesskey = C
+style-inspector-context-menu-copy-rule =
+    .label = Copy Rule
+    .accesskey = C
 # Shown when a color value was clicked.
 style-inspector-context-menu-copy-color =
     .label = Copy Color
@@ -33,6 +43,25 @@ style-inspector-context-menu-copy-url =
 style-inspector-context-menu-copy-image-data-url =
     .label = Copy Image Data-URL
     .accesskey = I
+style-inspector-context-menu-copy-declaration =
+    .label = Copy Declaration
+    .accesskey = C
+style-inspector-context-menu-copy-property-name =
+    .label = Copy Property Name
+    .accesskey = C
+style-inspector-context-menu-copy-property-value =
+    .label = Copy Property Value
+    .accesskey = C
+style-inspector-context-menu-copy-selector =
+    .label = Copy Selector
+    .accesskey = C
+style-inspector-context-menu-select-all =
+    .label = Select All
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Add New Rule
+    .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
     .label = Show Original Sources
     .accesskey = O
