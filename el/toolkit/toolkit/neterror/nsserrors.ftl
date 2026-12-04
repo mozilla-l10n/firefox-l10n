@@ -331,6 +331,7 @@ mozilla-pkix-error-invalid-integer-encoding = Ο διακομιστής παρο
 mozilla-pkix-error-empty-issuer-name = Ο διακομιστής παρουσίασε ένα πιστοποιητικό με κενό επιφανές όνομα εκδότη.
 mozilla-pkix-error-additional-policy-constraint-failed = Ένας περιορισμός πρόσθετης πολιτικής απέτυχε κατά την επικύρωση αυτού του πιστοποιητικού.
 mozilla-pkix-error-self-signed-cert = Το πιστοποιητικό δεν είναι έμπιστο επειδή είναι αυτοϋπογεγραμμένο.
+mozilla-pkix-error-insufficient-certificate-transparency = Ο διακομιστής παρουσίασε ανεπαρκείς πληροφορίες για τη διαφάνεια του πιστοποιητικού. Το πιστοποιητικό του ενδέχεται να μην έχει αποκαλυφθεί δημόσια και μπορεί να έχει εκδοθεί εσφαλμένα.
 mozilla-pkix-error-issuer-no-longer-trusted = Η αρχή πιστοποίησης που εξέδωσε το πιστοποιητικό δεν θεωρούνταν αξιόπιστη πριν από την έκδοση του πιστοποιητικού.
 xp-java-remove-principal-error = Δεν ήταν δυνατή η αφαίρεση της αρχής
 xp-java-delete-privilege-error = Δεν ήταν δυνατή η διαγραφή του προνομίου
