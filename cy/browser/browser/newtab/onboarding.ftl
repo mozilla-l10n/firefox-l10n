@@ -589,6 +589,7 @@ onboarding-refresh-ai-killswitch-block-tooltip =
     .title = Yn cuddio nodweddion AI a llamlenni sy'n eu hyrwyddo.
 onboarding-refresh-ai-killswitch-block-description =
     .aria-description = Yn cuddio nodweddion AI a llamlenni sy'n eu hyrwyddo.
+onboarding-refresh-ai-killswitch-block-notice = Dyw dulliau rheoli AI ddim yn effeithio ar ganlyniadau chwilio Google na nodweddion AI ar wefannau rydych chi'n ymweld â nhw.
 
 ## Smart window switcher callout
 
