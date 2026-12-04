@@ -67,6 +67,31 @@ inspector-emulation-panel-reduced-motion-none = Geen emulatie
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Kopiëren
+    .accesskey = K
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Locatie kopiëren
+    .accesskey = L
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kleur kopiëren
+    .accesskey = l
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = URL kopiëren
+    .accesskey = U
+style-inspector-context-menu-select-all =
+    .label = Alles selecteren
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Nieuwe regel toevoegen
+    .accesskey = r
+style-inspector-context-menu-toggle-original-sources =
+    .label = Originele bronnen tonen
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
