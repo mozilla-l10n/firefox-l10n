@@ -332,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = The server presented a certificate
 mozilla-pkix-error-empty-issuer-name = The server presented a certificate with an empty issuer distinguished name.
 mozilla-pkix-error-additional-policy-constraint-failed = Aldona politika limigo malsuckesis dum validigo de tiu ĉi atestilo.
 mozilla-pkix-error-self-signed-cert = La atestilo ne estas fidata ĉar ĝi estas memsubskribita.
+mozilla-pkix-error-insufficient-certificate-transparency = La servilo prezentis nesufiĉan informon pri atestila travideblo. La atestilo povus ne esti publike diskonigita kaj ĝi povus esti malĝuste eldonita.
 mozilla-pkix-error-issuer-no-longer-trusted = La atestila aŭtoritato, kiu eldonis la atestilon, estis nefidita antaŭ la eldono.
 xp-java-remove-principal-error = Couldn't remove the principal
 xp-java-delete-privilege-error = Couldn't delete the privilege
