@@ -166,3 +166,10 @@ markup-context-menu-edit-attribute =
 markup-context-menu-remove-attribute =
     .label = Kkes imyerr “{ $name }”
     .accesskey = k
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Abeddel n useklu asnawan
+markup-context-menu-break-on-attribute-modification =
+    .label = Asnifel n yimyerr
+markup-context-menu-break-on-node-removal =
+    .label = Tukksa n tkerras
