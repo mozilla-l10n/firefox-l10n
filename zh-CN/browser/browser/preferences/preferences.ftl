@@ -307,6 +307,9 @@ containers-delete-alert-title = 确定要删除“{ $name }”身份吗？
 containers-delete-alert-msg-with-tabs = { -brand-short-name } 将关闭此身份的 { $tabCount } 个标签页，并清除其 Cookie 和网站数据。使用此身份打开的网站将被退出登录。
 containers-delete-alert-msg = { -brand-short-name } 将清除此身份的 Cookie 和网站数据。使用此身份打开的网站将被退出登录。
 containers-delete-alert-ok-button = 删除
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = 此身份的浏览历史将保留，除非您选择删除。
 # Checkbox in the dialog shown before deleting a container. When unchecked, the
 # history of the container is kept and moved outside of any container.
 # Variables:
