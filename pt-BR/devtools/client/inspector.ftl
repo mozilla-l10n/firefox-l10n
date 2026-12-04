@@ -67,6 +67,18 @@ inspector-emulation-panel-reduced-motion-none = Sem emulação
 
 ## Context menu of the Rules and Computed views
 
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Copiar cor
+    .accesskey = o
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Copiar URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Copiar URL de dados da imagem
+    .accesskey = i
 style-inspector-context-menu-toggle-original-sources =
     .label = Exibir fontes originais
     .accesskey = o
