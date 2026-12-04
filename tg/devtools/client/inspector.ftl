@@ -21,6 +21,50 @@ colorpicker-tooltip-alpha-slider-title = Шаффофӣ
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Нусха бардоштан
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Нусха бардоштани ҷойгиршавӣ
+    .accesskey = Н
+style-inspector-context-menu-copy-rule =
+    .label = Нусха бардоштани қоида
+    .accesskey = Н
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Нусха бардоштани ранг
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Нусха бардоштани нишонии URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Нусха бардоштани нишонии URL-и маълумоти тасвир
+    .accesskey = I
+style-inspector-context-menu-copy-declaration =
+    .label = Нусха бардоштани изҳорнома
+    .accesskey = Н
+style-inspector-context-menu-copy-property-name =
+    .label = Нусха бардоштани номи хусусият
+    .accesskey = Н
+style-inspector-context-menu-copy-property-value =
+    .label = Нусха бардоштани қимати хусусият
+    .accesskey = Н
+style-inspector-context-menu-copy-selector =
+    .label = Нусха бардоштани интихобкунанда
+    .accesskey = Н
+style-inspector-context-menu-select-all =
+    .label = Ҳамаро интихоб кардан
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Илова кардани қоидаи нав
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Намоиш додани манбаъҳои аслӣ
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
