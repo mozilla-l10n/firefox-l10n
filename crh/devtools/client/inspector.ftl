@@ -100,3 +100,41 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Suret Veriler-URL'si
     .accesskey = S
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Dahiliy HTML
+    .accesskey = D
+markup-context-menu-paste-outer-html =
+    .label = Hariciy HTML
+    .accesskey = H
+markup-context-menu-paste-before =
+    .label = Ögünde
+    .accesskey = n
+markup-context-menu-paste-after =
+    .label = Soñrasında
+    .accesskey = S
+markup-context-menu-paste-as-first-child =
+    .label = İlk Bala Olaraq
+    .accesskey = l
+markup-context-menu-paste-as-last-child =
+    .label = Soñ Bala Olaraq
+    .accesskey = S
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Hassa Ekle
+    .accesskey = E
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Hassanıñ “{ $value }” Qıymetini Kopiyala
+    .accesskey = m
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = “{ $name }” Hassasını Tarir Et
+    .accesskey = T
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = “{ $name }” Hassasını Çetleştir
+    .accesskey = r
