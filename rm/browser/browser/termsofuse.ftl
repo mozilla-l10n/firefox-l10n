@@ -9,6 +9,9 @@
 existing-user-tou-message = <strong>Actualisaziun</strong> Nus avain introducì <a data-l10n-name="terms-of-use-link">cundiziuns d’utilisaziun</a> per { -brand-short-name } ed actualisà nossa <a data-l10n-name="privacy-notice-link">decleraziun davart la protecziun da datas</a>. Las legia e las accepta per plaschair.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Ulteriuras infurmaziuns
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Ulteriuras infurmaziuns
+    .accesskey = U
 # Text for primary button
 existing-user-tou-accept = Acceptar
 
