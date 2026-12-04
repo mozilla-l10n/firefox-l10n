@@ -16,6 +16,12 @@
 markup-context-menu-edit-as-html =
     .label = HTML स्वरूपात संपादित करा
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = नवीन नोड बनवा
+    .accesskey = w
+markup-context-menu-duplicate-node =
+    .label = नोडची प्रतिकृती करा
+    .accesskey = N
 markup-context-menu-delete-node =
     .label = नोड नष्ट करा
     .accesskey = D
@@ -23,9 +29,23 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = गुणधर्म
     .accesskey = A
+markup-context-menu-screenshot-node =
+    .label = स्क्रीनशॉट नोड
+    .accesskey = r
 markup-context-menu-scroll-into-view =
     .label = दृश्यासाठी स्क्रोल करा
     .accesskey = S
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = प्रतिकृत करा
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = चिकटवा
+    .accesskey = P
+markup-context-menu-collapse-all =
+    .label = सर्व मिटवा
+    .accesskey = l
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = दुवा नवीन टॅबमध्ये उघडा
