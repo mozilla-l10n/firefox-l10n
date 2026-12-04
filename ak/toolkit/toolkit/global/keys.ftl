@@ -35,3 +35,16 @@ keyboard-key-modifier-separator = +
 ## Other keys. If keyboards for your locale usually show a symbol instead of
 ## text on a key (for example “↹” for Tab), you can use that symbol.
 
+keyboard-key-up = Soro Nsanhɔ
+keyboard-key-down = Famu Nsanhɔ
+keyboard-key-left = Nifa Nsanhɔ
+keyboard-key-right = Benkum Nsanhɔ
+keyboard-key-page-up = Soro Krataafa
+keyboard-key-page-down = Famu Krataafa
+keyboard-key-home = Fie
+keyboard-key-end = Ewiei
+keyboard-key-tab = Tab
+keyboard-key-backspace = Ekyiri-pepa
+keyboard-key-delete = Del
+keyboard-key-escape = Esc
+keyboard-key-insert = Ins
