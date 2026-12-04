@@ -135,3 +135,43 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Billedets data-URL
     .accesskey = B
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = Indre HTML
+    .accesskey = n
+markup-context-menu-paste-outer-html =
+    .label = Ydre HTML
+    .accesskey = d
+markup-context-menu-paste-before =
+    .label = Før
+    .accesskey = F
+markup-context-menu-paste-after =
+    .label = Efter
+    .accesskey = E
+markup-context-menu-paste-as-first-child =
+    .label = Som første barn
+    .accesskey = b
+markup-context-menu-paste-as-last-child =
+    .label = Som sidste barn
+    .accesskey = s
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Tilføj attribut
+    .accesskey = T
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Rediger attribut { $name }
+    .accesskey = R
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Fjern attribut { $name }
+    .accesskey = F
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Subtree-ændring
+markup-context-menu-break-on-attribute-modification =
+    .label = Attribut-ændring
+markup-context-menu-break-on-node-removal =
+    .label = Fjernelse af node
