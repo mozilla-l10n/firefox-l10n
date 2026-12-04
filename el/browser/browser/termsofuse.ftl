@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>Ενημέρωση:</strong> Παρουσι�
 existing-user-privacy-notice-update-message = Ενημερώσαμε τη <a data-l10n-name="privacy-notice-link">Δήλωση απορρήτου</a> ώστε να περιέχει τις πιο πρόσφατες λειτουργίες του { -brand-short-name }.
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = Μάθετε περισσότερα
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = Μάθετε περισσότερα
+    .accesskey = Μ
 # Text for primary button
 existing-user-tou-accept = Αποδοχή
 
