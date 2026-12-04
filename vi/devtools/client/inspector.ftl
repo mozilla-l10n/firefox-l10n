@@ -63,9 +63,28 @@ style-inspector-context-menu-copy =
 style-inspector-context-menu-copy-location =
     .label = Sao chép địa chỉ
     .accesskey = t
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Sao chép màu
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Sao chép URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Sao chép dữ liệu URL hình ảnh
+    .accesskey = I
 style-inspector-context-menu-select-all =
     .label = Chọn tất cả
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Thêm quy tắc mới
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Hiển thị nguồn gốc
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
