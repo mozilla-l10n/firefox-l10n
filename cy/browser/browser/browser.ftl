@@ -1023,7 +1023,7 @@ urlbar-result-search-with-engine-keywords = { $keywords } - Chwilio gyda { $engi
 # Variables:
 #   $engine (String): the current default search engine.
 urlbar-searchmode-button3 =
-    .title = { $engine } , dewiswch beiriant chwilio
+    .title = { $engine }, dewis peiriant chwilio
 urlbar-searchmode-button-no-engine2 =
     .title = Dim llwybr byr wedi'i ddewis, dewiswch lwybr byr
 # Refers to the ability to search using keywords in the address bar

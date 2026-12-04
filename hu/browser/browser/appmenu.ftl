@@ -232,6 +232,7 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Javasolt előbeállítás a { -brand-shorter-name } profilozásához.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = Előbeállítás a { -brand-shorter-name } olyan teljesítményteszteken való vizsgálatához, mint a Speedometer, alacsony többletterheléssel.
 profiler-popup-presets-benchmark-label =
     .label = Teljesítményteszt
 profiler-popup-presets-graphics-description = Előbeállítás a { -brand-shorter-name } grafikai hibáinak kivizsgálásához.
