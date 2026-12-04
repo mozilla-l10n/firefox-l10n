@@ -83,6 +83,12 @@ markup-context-menu-edit-as-mathml =
 markup-context-menu-edit-as-xml =
     .label = Editar como XML
     .accesskey = E
+markup-context-menu-create-new-node =
+    .label = Criar novo nó
+    .accesskey = C
+markup-context-menu-duplicate-node =
+    .label = Duplicar nó
+    .accesskey = D
 markup-context-menu-delete-node =
     .label = Apagar nó
     .accesskey = A
@@ -90,9 +96,43 @@ markup-context-menu-delete-node =
 markup-context-menu-attributes =
     .label = Atributos
     .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Quebrar em…
+    .accesskey = Q
+markup-context-menu-use-in-console =
+    .label = Utilizar na consola
+    .accesskey = U
+markup-context-menu-show-accessibility-properties =
+    .label = Mostrar propriedades de acessibilidade
+    .accesskey = M
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = Mostrar elemento personalizado
+    .accesskey = M
+markup-context-menu-change-pseudo-class =
+    .label = Alterar pseudo-classe
+    .accesskey = A
+markup-context-menu-screenshot-node =
+    .label = Nó de captura de ecrã
+    .accesskey = N
 markup-context-menu-scroll-into-view =
     .label = Deslocar para a vista
     .accesskey = s
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = Copiar
+    .accesskey = C
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = Colar
+    .accesskey = C
+markup-context-menu-expand-all =
+    .label = Expandir tudo
+    .accesskey = E
+markup-context-menu-collapse-all =
+    .label = Colapsar todos
+    .accesskey = C
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = Abrir ligação num novo separador
