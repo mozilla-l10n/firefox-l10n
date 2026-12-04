@@ -14,6 +14,19 @@ colorpicker-tooltip-eyedropper-title = පිටුවේ වර්ණය තෝ
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = HTML ලෙස සංස්කරණය
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = SVG ලෙස සංස්කරණය
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = MathML ලෙස සංස්කරණය
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = XML ලෙස සංස්කරණය
+    .accesskey = E
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
     .label = නව පටිත්තකින් සබැඳිය අරින්න
@@ -27,3 +40,6 @@ markup-context-menu-select-element =
 markup-context-menu-copy-link-address =
     .label = සබැඳි ලිපිනයේ පිටපතක්
     .accesskey = y
+markup-context-menu-copy-css-path =
+    .label = CSS පෙත
+    .accesskey = P
