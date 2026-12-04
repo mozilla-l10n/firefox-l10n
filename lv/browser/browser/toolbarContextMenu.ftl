@@ -32,11 +32,11 @@ toolbar-context-menu-reopen-closed-tabs =
         }
     .accesskey = A
 toolbar-context-turn-on-vertical-tabs2 =
-    .label = Ieslēgt stateniskās cilnes
-    .accesskey = e
+    .label = Ieslēgt stateniskas cilnes
+    .accesskey = n
 toolbar-context-turn-off-vertical-tabs2 =
-    .label = Izslēgt stateniskās cilnes
-    .accesskey = z
+    .label = Izslēgt stateniskas cilnes
+    .accesskey = n
 toolbar-context-customize-sidebar2 =
     .label = Pielāgot sānjoslu
     .accesskey = P

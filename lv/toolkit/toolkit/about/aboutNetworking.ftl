@@ -95,9 +95,9 @@ about-networking-ssl-tokens-built-in-root = Iebūvēta sakne
 about-networking-ssl-tokens-cert-chain = Sertifikātu ķēde ({ $count })
 # $count (Number) - Number of certs seen during the TLS handshake
 about-networking-ssl-tokens-handshake-certs = Rokasspiediena sertifikāti ({ $count })
-about-networking-refresh = Atjaunināt
-about-networking-auto-refresh = Automātiski atjaunināt katras 3 sekundes
-about-networking-hostname = Adrese
+about-networking-refresh = Atsvaidzināt
+about-networking-auto-refresh = Automātiski atsvaidzināt ik pēc 3 sekundēm
+about-networking-hostname = Saimniekdators
 about-networking-port = Ports
 about-networking-http-version = HTTP versija
 about-networking-ssl = SSL
@@ -177,7 +177,12 @@ about-networking-ssl-tokens-summary-certs-term = Sertifikāti
 # Each certificate is stored once, however many tokens use it.
 # $count (Number) - Number of stored certificates
 # $bytes (Number) - Cache space taken by the stored certificates, in bytes
-about-networking-ssl-tokens-summary-certs-stored = Saglabāto sertifikātu skaits: { $count } ({ $bytes } B)
+about-networking-ssl-tokens-summary-certs-stored =
+    { $count ->
+        [zero] { $count } saglabāti ({ $bytes } B)
+        [one] { $count } saglabāts ({ $bytes } B)
+       *[other] { $count } saglabāti ({ $bytes } B)
+    }
 # $references (Number) - Number of times tokens use a stored certificate
 about-networking-ssl-tokens-summary-certs-references =
     { $references ->

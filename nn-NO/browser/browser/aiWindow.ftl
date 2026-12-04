@@ -389,11 +389,16 @@ smartwindow-onboarding-welcome-subtitle =
     Den samarbeider med deg for å få ting gjort.
     Planlegg, samanlikn, utforsk og mykje meir.
 smartwindow-onboarding-title = La oss tilpasse han for deg
+smartwindow-onboarding-subtitle = Konfigurer { -smart-window-brand-name } slik du vil. Gjer endringar når som helst i innstillingane.
 smartwindow-onboarding-model-label = Vel KI-modell
+smartwindow-onboarding-model-description = Modellen driv chattar og handlingar i { -smart-window-brand-name }.
 smartwindow-onboarding-model-auto = Automatisk
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = Tilrådd
+smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } vel den beste modellen for oppgåva di
+smartwindow-onboarding-model-mistral-description = Bra om du chattar og surfar på fleire språk
 smartwindow-onboarding-model-gemini-description = Raske svar når du har det travelt.
+smartwindow-onboarding-memories-label = Vel korleis { -smart-window-brand-name } lærer om deg
 smartwindow-onboarding-memories-both = Chattar og surfing
 smartwindow-onboarding-memories-browsing = Berre surfing
 smartwindow-onboarding-memories-chats = Berre chattar

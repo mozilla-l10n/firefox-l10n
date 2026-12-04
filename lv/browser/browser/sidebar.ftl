@@ -196,8 +196,8 @@ sidebar-bookmarks-context-menu-delete-bookmark2 =
     .label = Izdzēst grāmatzīmi
     .accesskey = I
 sidebar-bookmarks-context-menu-delete-separator2 =
-    .label = Dzēst
-    .accesskey = D
+    .label = Izdzēst
+    .accesskey = d
 
 ## Labels for sidebar open tabs context menu items
 
@@ -223,7 +223,7 @@ sidebar-opentabs-sort-option-order2 =
     .accesskey = T
 # Sort option that lists tabs by most recent activity, newest first.
 sidebar-opentabs-sort-option-recency2 =
-    .label = Nesen aktīvi
+    .label = Nesen izmantotas
     .accesskey = N
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
@@ -396,14 +396,14 @@ sidebar-widget-expand-sidebar-without-shortcut =
     .label = Sānjoslas
     .tooltiptext = Izvērst sānjoslu
 sidebar-widget-collapse-sidebar-without-shortcut =
-    .label = Sānu joslas
-    .tooltiptext = Sakļaut sānu joslu
+    .label = Sānjoslas
+    .tooltiptext = Sakļaut sānjoslu
 sidebar-widget-show-sidebar-without-shortcut =
-    .label = Sānu joslas
-    .tooltiptext = Rādīt sānu joslu
+    .label = Sānjoslas
+    .tooltiptext = Rādīt sānjoslu
 sidebar-widget-hide-sidebar-without-shortcut =
-    .label = Sānu joslas
-    .tooltiptext = Slēpt sānu joslu
+    .label = Sānjoslas
+    .tooltiptext = Paslēpt sānjoslu
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in
 # this area to pin them.

@@ -239,11 +239,11 @@ tabbrowser-manager-closed-tab-group =
     .tooltiptext = { $tabGroupName } — Slēgts
 # .aria-description is read by screen readers after the tab group's name.
 tabbrowser-manager-current-window-tab-group-expanded =
-    .aria-description = { $tabGroupName } — Cilņu grupa
+    .aria-description = { $tabGroupName } — Cilņu kopa
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Pašreizējais logs
 tabbrowser-manager-current-window-tab-group-collapsed =
-    .aria-description = { $tabGroupName } — Sakļauta ciļņu grupa
+    .aria-description = { $tabGroupName } — Sakļauta ciļņu kopa
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Pašreizējais logs
 tabbrowser-manager-current-window-tab-group =
