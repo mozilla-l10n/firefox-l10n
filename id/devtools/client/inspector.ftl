@@ -18,3 +18,45 @@ colorpicker-tooltip-color-name-title = Terdekat dengan: { $colorName }
 colorpicker-tooltip-hue-slider-title = Rona
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Keburaman
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Edit Sebagai HTML
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Edit Sebagai SVG
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Edit Sebagai MathML
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Edit Sebagai XML
+    .accesskey = E
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Buka Tautan di Tab Baru
+    .accesskey = B
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Pilih Elemen #{ $id }
+    .accesskey = P
+markup-context-menu-copy-link-address =
+    .label = Salin Alamat Tautan
+    .accesskey = S
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Dalam HTML
+    .accesskey = D
+markup-context-menu-copy-outer-html =
+    .label = Luar HTML
+    .accesskey = L
+markup-context-menu-copy-css-selector =
+    .label = Selektor CSS
+    .accesskey = S
