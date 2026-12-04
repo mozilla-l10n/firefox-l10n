@@ -332,6 +332,7 @@ mozilla-pkix-error-invalid-integer-encoding = Il server ha preschentà in certif
 mozilla-pkix-error-empty-issuer-name = Il server ha preschentà in certificat senza in num unic dad in emettur.
 mozilla-pkix-error-additional-policy-constraint-failed = Ina restricziun da regla supplementara n'è betg reussida durant la validaziun da quest certificat.
 mozilla-pkix-error-self-signed-cert = I na vegn betg fidà al certificat, perquai ch'el è suttascrit da l'agen emettur.
+mozilla-pkix-error-insufficient-certificate-transparency = Il server n’ha betg furnì infurmaziuns suffizientas pertutgant la transparenza dal certificat. Eventualmain n’è ses certificat betg vegnì publitgà ed è vegnì emess nuncorrectamain.
 mozilla-pkix-error-issuer-no-longer-trusted = L’autoritad da certificaziun che ha emess il certificat è vegnida giuditgada sco betg fidabla avant l’emissiun dal certificat.
 xp-java-remove-principal-error = Impussibel d'allontanar 'Principal'
 xp-java-delete-privilege-error = Impussibel da stizzar il privilegi
