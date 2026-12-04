@@ -18,3 +18,15 @@ colorpicker-tooltip-color-name-title = Наздиктарин ба: { $colorName
 colorpicker-tooltip-hue-slider-title = Тобиши ҷило
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Шаффофӣ
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+markup-context-menu-open-in-style-editor =
+    .label = Кушодани файл дар муҳаррири услубҳо
+    .accesskey = К
+markup-context-menu-open-in-debugger =
+    .label = Кушодани файл дар ислоҳкунанда
+    .accesskey = К
