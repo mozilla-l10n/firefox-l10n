@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Cynhyrchedd
 experimental-features-group-newtab-widgets =
     .label = Teclynnau ar { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Preifatrwydd
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Dewiswch bapur wal neu liw cyfaddas ar gyfer Tab Newydd
@@ -99,3 +101,7 @@ experimental-features-tab-context-menu-description = Galwch weld dewislen cyd-de
 experimental-features-resource-monitor =
     .label = Monitor adnoddau
 experimental-features-resource-monitor-description = Dyma amcangyfrif o gof a defnydd CPU ar gyfer eich tabiau agored yn eich bar ochr, caewch dabiau sydd ddim yn cael eu defnyddio i ryddhau adnoddau. <a data-l10n-name="connect">Rhannu adborth</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Gosod ‘Copïo Dolen Lân’ fel yr dewis copïo arferol
+experimental-features-copy-clean-link-description = Yn sgwrio blerwch a thracwyr yn awtomatig o'ch dolenni wrth i chi eu copïo, gan wneud y nodwedd Copïo Dolen Lân y copïo arferol.

@@ -130,6 +130,10 @@ about-webauthn-auth-option-null = Heb ei gefnogi
 ## Info fields correspond to the CTAP2 authenticatorGetInfo field member name and definitions found in https://fidoalliance.org/specs/fido-v2.1-ps-20210615/fido-client-to-authenticator-protocol-v2.1-ps-20210615.html#authenticatorGetInfo
 
 about-webauthn-auth-info-vendor-prototype-config-commands = Gorchmynion ffurfweddu prototeip y gwerthwr
+about-webauthn-auth-info-attestation-formats = Fformatau ardystio
+about-webauthn-auth-info-uv-count-since-last-pin-entry = Cyfrif dilysu defnyddwyr ers y cofnod PIN diwethaf
+# Whether the authenticator requires the user to touch it for several seconds before it can be reset.
+about-webauthn-auth-info-long-touch-for-reset = Cyffyrddiad hir ar gyfer ailosod
 about-webauthn-auth-info-remaining-discoverable-credentials = Manylion personol darganfyddadwy sy'n weddill
 about-webauthn-auth-info-certifications = Ardystiadau
 about-webauthn-auth-info-uv-modality = Moddion dilysu defnyddwyr
