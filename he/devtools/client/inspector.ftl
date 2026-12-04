@@ -68,6 +68,25 @@ inspector-emulation-panel-reduced-motion-none = ללא הדמייה
 
 ## Context menu of a node in the markup view of the Inspector
 
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = עריכה בתור HTML
+    .accesskey = ע
+markup-context-menu-edit-as-svg =
+    .label = עריכה בתור SVG
+    .accesskey = ע
+markup-context-menu-edit-as-mathml =
+    .label = עריכה בתור MathML
+    .accesskey = ע
+markup-context-menu-edit-as-xml =
+    .label = עריכה בתור XML
+    .accesskey = ע
+markup-context-menu-create-new-node =
+    .label = יצירת צומת חדש
+    .accesskey = צ
+markup-context-menu-duplicate-node =
+    .label = שכפול צומת
+    .accesskey = ש
 markup-context-menu-use-in-console =
     .label = שימוש במסוף
     .accesskey = ש
@@ -77,9 +96,50 @@ markup-context-menu-show-dom-properties =
 markup-context-menu-show-accessibility-properties =
     .label = הצגת מאפייני נגישות
     .accesskey = ה
+# Jumps to the definition of the custom element in the Debugger.
+markup-context-menu-show-custom-element =
+    .label = הצגת רכיב מותאם אישית
+    .accesskey = ה
+markup-context-menu-screenshot-node =
+    .label = צילום צומת
+    .accesskey = צ
+# Opens a submenu of Copy items.
+markup-context-menu-copy =
+    .label = העתקה
+    .accesskey = ה
+# Opens a submenu of Paste items.
+markup-context-menu-paste =
+    .label = הדבקה
+    .accesskey = ה
 markup-context-menu-expand-all =
     .label = הרחבת הכול
     .accesskey = ה
+markup-context-menu-collapse-all =
+    .label = צמצום הכול
+    .accesskey = צ
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = פתיחת קישור בלשונית חדשה
+    .accesskey = פ
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = בחירת רכיב מס׳ { $id }
+    .accesskey = ב
+markup-context-menu-copy-link-address =
+    .label = העתקת כתובת הקישור
+    .accesskey = ה
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = HTML פנימי
+    .accesskey = פ
+markup-context-menu-copy-outer-html =
+    .label = HTML חיצוני
+    .accesskey = ח
+markup-context-menu-copy-css-selector =
+    .label = בורר CSS
+    .accesskey = ב
 markup-context-menu-copy-image-data-url =
     .label = תמונת Data-URL
     .accesskey = ת
