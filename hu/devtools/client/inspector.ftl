@@ -81,6 +81,10 @@ style-inspector-context-menu-copy-rule =
 style-inspector-context-menu-copy-color =
     .label = Szín másolása
     .accesskey = n
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Webcím másolása
+    .accesskey = U
 # Shown for an image URL. Copies the image as a Data-URL to the clipboard.
 style-inspector-context-menu-copy-image-data-url =
     .label = Kép adatwebcímének másolása
