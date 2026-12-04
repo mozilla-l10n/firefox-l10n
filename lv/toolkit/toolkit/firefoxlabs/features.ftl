@@ -26,7 +26,7 @@ experimental-features-group-productivity =
 experimental-features-group-newtab-widgets =
     .label = Logrīki vietnē { -firefox-home-brand-name }
 experimental-features-group-privacy =
-    .label = Konfidencialitāte
+    .label = Privātums
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Izvēlieties pielāgotu fona attēlu vai krāsu jaunai cilnei
@@ -103,5 +103,5 @@ experimental-features-resource-monitor =
 experimental-features-resource-monitor-description = Sānjoslā apskati atvērto cilņu aptuveno atmiņas un CPU lietojumu un izlādē cilnes, kuras neizmanto, lai atbrīvotu resursus! <a data-l10n-name="connect">Kopīgot atsauksmes</a>
 # Copy Clean Link
 experimental-features-copy-clean-link =
-    .label = Iestatiet “Kopēt tīru saiti” kā noklusējuma kopēšanas opciju
-experimental-features-copy-clean-link-description = Automātiski notīriet no saitēm traucējošos elementus un izsekotājus, kad tās kopējat, padarot funkciju “Kopēt tīru saiti” par noklusējuma kopiju.
+    .label = Iestati “Ievietot starpliktuvē tīru saiti” kā noklusējuma ievietošanas starpliktuvē iespēju
+experimental-features-copy-clean-link-description = Automātiski notīri no saitēm nevajadzīgās daļas un izsekotājus, kad ievieto tās starpliktuvē, padarot iespēju “Ievietot starpliktuvē tīru saiti” par noklusējumu!

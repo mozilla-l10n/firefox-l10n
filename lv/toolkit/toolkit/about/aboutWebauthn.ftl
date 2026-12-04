@@ -128,9 +128,9 @@ about-webauthn-auth-option-null = Nav atbalstīts
 
 about-webauthn-auth-info-vendor-prototype-config-commands = Pārdevēja prototipa konfigurācijas komandas
 about-webauthn-auth-info-attestation-formats = Apliecinājuma formāti
-about-webauthn-auth-info-uv-count-since-last-pin-entry = Lietotāja verifikācijas skaits kopš pēdējās PIN ievadīšanas
+about-webauthn-auth-info-uv-count-since-last-pin-entry = Lietotāja apliecinājumu skaits kopš pēdējās PIN ievadīšanas
 # Whether the authenticator requires the user to touch it for several seconds before it can be reset.
-about-webauthn-auth-info-long-touch-for-reset = Ilgi pieskaroties, lai atiestatītu
+about-webauthn-auth-info-long-touch-for-reset = Ilgi pieskarties, lai atiestatītu
 about-webauthn-auth-info-remaining-discoverable-credentials = Atlikušie atklājamie akreditācijas dati
 about-webauthn-auth-info-certifications = Sertifikāti
 about-webauthn-auth-info-uv-modality = Lietotāja apliecināšanas modalitāte
