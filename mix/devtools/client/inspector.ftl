@@ -9,6 +9,13 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Ndatava
+    .accesskey = C
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Ndatava URL
+    .accesskey = U
 
 ## Context menu of a node in the markup view of the Inspector
 
