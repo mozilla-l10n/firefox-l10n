@@ -127,6 +127,15 @@ ipprotection-holiday-promo-primary-button = Открыть VPN
 ipprotection-holiday-promo-secondary-button = Убрать
 ipprotection-holiday-promo-title-1 = Получите безлимитный VPN до 31 января
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Безлимитные данные VPN заканчиваются 31 января
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Пользуетесь общедоступным Wi-Fi или делаете покупки в интернете? VPN поможет сохранить конфиденциальность при просмотре сайтов. С 1 февраля снова действует ежемесячный лимит в { $maxUsage } ГБ.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -254,6 +263,8 @@ ipprotection-connection-status-generic-error-try-again = Подождите не
 ipprotection-connection-status-network-error-title-1 = Проверьте своё соединение с Интернетом
     .aria-label = Проверьте своё соединение с Интернетом
 ipprotection-connection-status-network-error-description = Подключитесь к Интернету, затем попробуйте включить VPN.
+ipprotection-connection-status-blocked-error-title-2 = Не удалось подключиться к VPN
+    .aria-label = Не удалось подключиться к VPN
 ipprotection-connection-status-blocked-error-title-1 = VPN недоступен
     .aria-label = VPN недоступен
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -292,6 +303,11 @@ ipprotection-message-body-hide-location = Скрывайте свое место
 ipprotection-connection-status-generic-error-title-1 = Не удалось подключиться к VPN
     .aria-label = Не удалось подключиться к VPN
 ipprotection-connection-status-try-again-button = Попробовать снова
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Отключить VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Соединение…
+    .aria-label = Соединение…
 
 ## IP Protection bandwidth callouts
 
