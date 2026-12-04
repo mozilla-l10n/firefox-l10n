@@ -484,6 +484,12 @@ newtab-carousel-previous =
 # Button that goes to the next carousel slide.
 newtab-carousel-next =
     .aria-label = ඊළඟ
+# Button that pauses autoplay on the carousel.
+newtab-carousel-pause =
+    .aria-label = ස්වයං වාදනය විරාමය
+# Button that resumes autoplay on the carousel.
+newtab-carousel-play =
+    .aria-label = ස්වයං වාදනය නැවතත්
 
 ## Error Fallback Content.
 ## This message and suggested action link are shown in each section of UI that fails to render.
@@ -508,20 +514,56 @@ newtab-custom-row-selector2 =
             [one] පේළි { $num }
            *[other] පේළි { $num }
         }
+newtab-custom-weather-toggle =
+    .description = අද අනාවැකිය කෙටියෙන්
+    .label = කාලගුණය
+newtab-custom-widget-weather-toggle =
+    .label = කාලගුණය
 newtab-custom-settings = වෙනත් සැකසුම් කළමනාකරණය
 
 ## New Tab Appearance (browser theme picker)
 
 # Title of the browser theme ("Appearance") section in the customize panel.
 newtab-custom-appearance-section-title = පෙනුම
+# Title of the full theme selection sub-panel, also used as its back button label.
+newtab-appearance-manage-title = { -brand-product-name } තේමා
+# Header for the list of the user's already-installed themes in the full theme panel.
+newtab-appearance-your-themes-header = ඔබගේ තේමා
+# Button that enables an already-installed theme.
+newtab-appearance-enable-theme-button =
+    .label = සබල කරන්න
+# Button that disables the active theme and reverts to the default.
+newtab-appearance-disable-theme-button =
+    .label = අබල කරන්න
+# Button that installs a theme.
+newtab-appearance-install-theme-button =
+    .label = තේමාව ස්ථාපනය
 
 ## New Tab Wallpapers
 
 #  (developer note): @nova-cleanup(remove-string): Remove old "Wallpapers" heading string once Nova lands. The newtab-wallpaper-toggle-title string will take over
 newtab-wallpaper-title = බිතුපත්
+#  (developer note): @nova-cleanup(remove-string): Remove string once Nova lands. Nova has no reset button; the wallpapers toggle handles reset
+newtab-wallpaper-reset = පෙරනිමියට යළි සකසන්න
+newtab-wallpaper-add-an-image = රූපයක් එක් කරන්න
 newtab-wallpaper-custom-color = වර්ණයක් තෝරන්න
 newtab-wallpaper-toggle-title =
     .label = බිතුපත්
+# Label for the grid of wallpaper categories in the customize panel
+newtab-wallpaper-category-list =
+    .aria-label = බිතුපත් ප්‍රවර්ග
+
+## "Your images" is the folder of wallpapers someone has saved. A saved wallpaper
+## can be a file they uploaded, a Picture of the Day they chose to keep, or a
+## Firefox wallpaper kept for them when it was retired.
+
+newtab-wallpaper-your-images = ඔබගේ රූප
+# Read by screen readers for a saved image that has a name of its own: a kept
+# Picture of the Day, or a Firefox wallpaper kept when it was retired. An image
+# someone added themselves is numbered instead, see the string below.
+# Variables:
+#   $name (string) - The picture's own title, or the Firefox wallpaper's name
+newtab-wallpaper-your-images-item = { $name }
 
 ## Solid Colors
 
@@ -592,6 +634,91 @@ newtab-wallpaper-feature-highlight-cta = බිතුපත තෝරන්න
 
 newtab-download-mobile-highlight-image =
     .aria-label = දුරකථනයට { -brand-product-name } බාගැනීමට QR කේතය
+
+## Strings for task / to-do list productivity widget
+
+newtab-widget-lists-menu-learn-more = තව දැනගන්න
+newtab-widget-lists-input-menu-open-link = සබැඳිය අරින්න
+newtab-widget-lists-input-menu-move-up = ඉහළට ගෙනයන්න
+newtab-widget-lists-input-menu-move-down = පහළට ගෙනයන්න
+newtab-widget-lists-input-menu-delete = මකන්න
+newtab-widget-lists-input-menu-edit = සංස්කරණය
+# Parent label for a submenu in the widget menu that reorders the widget
+# among its siblings. "Left" and "Right" appear as items inside this submenu.
+newtab-widget-menu-move = ගෙනයන්න
+# Submenu item under "Move"; moves the widget one position to the left.
+# RTL locales should translate this as "Right".
+newtab-widget-menu-move-left = වම
+# Submenu item under "Move"; moves the widget one position to the right.
+# RTL locales should translate this as "Left".
+newtab-widget-menu-move-right = දකුණ
+# Submenu item under "Move"; pins the widget to Home, the New Tab space the
+# page opens on.
+newtab-widget-menu-move-to-home = මුල
+newtab-widget-size-small = කුඩා
+newtab-widget-size-medium = මධ්‍යම
+newtab-widget-size-large = විශාල
+newtab-widget-section-menu-learn-more = තව දැනගන්න
+
+## Strings introduced by the Nova redesign of the Timer widget
+
+newtab-widget-timer-menu-notifications = දැනුම්දීම් සක්‍රිය කරන්න
+newtab-widget-timer-menu-notifications-on = දැනුම්දීම් සක්‍රිය කරන්න
+newtab-widget-timer-menu-learn-more = තව දැනගන්න
+newtab-daily-briefing-card-menu-dismiss = ඉවතලන්න
+
+## Strings introduced by the Nova redesign of the Timer widget
+
+# Variables:
+#   $minutes (number) - The currently selected timer duration in minutes
+newtab-widget-timer-spinbutton-name =
+    .aria-label =
+        { $minutes ->
+            [one] විනාඩි { $minutes }
+           *[other] විනාඩි { $minutes }
+        }
+newtab-widget-timer-decrease-min =
+    .title = විනාඩි 1ක් අඩු කරන්න
+newtab-widget-timer-increase-min =
+    .title = විනාඩි 1 ක් වැඩි කරන්න
+
+##
+
+newtab-sports-widget-menu-view-results = ප්‍රතිඵල දකින්න
+newtab-sports-widget-menu-learn-more = තව දැනගන්න
+newtab-sports-widget-follow-teams =
+    .label = කණ්ඩායම් අනුගමනය
+newtab-sports-widget-choose-wallpaper =
+    .label = බිතුපතක් තෝරන්න
+newtab-sports-widget-skip = මඟහරින්න
+newtab-sports-widget-search-country =
+    .aria-label = රට සොයන්න
+    .placeholder = රට සොයන්න
+newtab-sports-widget-cancel = අවලංගු
+newtab-sports-widget-back-button =
+    .aria-label = ආපසු
+newtab-sports-widget-done-button =
+    .label = අහවරයි
+newtab-sports-widget-view-all =
+    .label = සියල්ල දකින්න
+newtab-sports-widget-show-less =
+    .label = අඩුවෙන් පෙන්වන්න
+# Toggle that filters the list of teams the user follows
+newtab-sports-widget-followed-only-toggle =
+    .label = අනුගමනය කළ කණ්ඩායම් පමණි
+# Watch is a verb (as in watch matches online).
+newtab-sports-widget-watch =
+    .label = නරඹන්න
+    .title = සජීව නරඹන්න
+# Watch is a verb (as in watch matches online).
+newtab-sports-widget-watch-icon =
+    .aria-label = සජීව නරඹන්න
+    .title = සජීව නරඹන්න
+newtab-sports-widget-watch-dialog-close =
+    .aria-label = වසන්න
+    .title = වසන්න
+# Tag: user can watch without paying (sign-in may still be required).
+newtab-sports-widget-watch-stream-free = නොමිලේ
 
 ## World Cup wallpaper OMC messages
 ## Shown as on-screen messages promoting the World Cup wallpapers.
