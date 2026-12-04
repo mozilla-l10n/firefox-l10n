@@ -7,6 +7,9 @@
 
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = තව දැනගන්න
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = තව දැනගන්න
+    .accesskey = L
 # Text for primary button
 existing-user-tou-accept = පිළිගන්න
 
