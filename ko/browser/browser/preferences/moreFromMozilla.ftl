@@ -31,7 +31,7 @@ more-from-moz-title2 = { -vendor-short-name } 추가 제품 정보
 
 more-from-moz-firefox-relay-title = { -relay-brand-name }
 more-from-moz-firefox-relay-description = 무료 이메일 가리기로 받은 편지함과 신원을 보호하세요.
-more-from-moz-firefox-relay-button = { -relay-brand-short-name }받기
+more-from-moz-firefox-relay-button = { -relay-brand-short-name } 받기
 
 ## These strings are for the Mozilla Monitor card in about:preferences moreFromMozilla page
 

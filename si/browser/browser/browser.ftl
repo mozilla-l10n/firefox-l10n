@@ -573,6 +573,21 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = මෑත සෙවුම්
+# The header shown above trending results.
+# Variables:
+#  $engine (String): the name of the search engine providing the trending suggestions
+urlbar-group-trending =
+    .label = { $engine } හි නැඟී එන
+# The result menu labels shown next to trending results.
+urlbar-result-menu-trending-dont-show3 = නැඟී එන සෙවුම් නොපෙන්වන්න
+    .accesskey = n
+# The result menu labels shown next to trending results.
+urlbar-result-menu-trending-dont-show =
+    .label = නැඟී එන සෙවුම් නොපෙන්වන්න
+    .accesskey = D
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-trending-dismissal-acknowledgment = ඔබගේ ප්‍රතිපෝෂණයට ස්තූතියි. තවදුරටත් නැඟී එන සෙවුම් නොදකිනු ඇත.
 
 ## Reader View toolbar buttons
 

@@ -12,11 +12,11 @@
 # Do not translate "captureEvents()" or "addEventListener()".
 # Variables:
 #   $url (String) - URL of a page with more information.
-dom-deprecated-capture-events = captureEvents()는 더 이상 사용되지 않습니다. DOM 2의 addEventListener()메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.
+dom-deprecated-capture-events = captureEvents()는 더 이상 사용되지 않습니다. DOM 2의 addEventListener() 메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.
 # Do not translate "releaseEvents()" or "removeEventListener()".
 # Variables:
 #   $url (String) - URL of a page with more information.
-dom-deprecated-release-events = releaseEvents()는 더 이상 사용되지 않습니다. DOM 2의 removeEventListener()메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.
+dom-deprecated-release-events = releaseEvents()는 더 이상 사용되지 않습니다. DOM 2의 removeEventListener() 메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll()은 더 이상 사용되지 않습니다. 대신 IDBObjectStore.getAll()을 사용하세요.
 # Do not translate "accent" and "mo" (the name of a MathML element).

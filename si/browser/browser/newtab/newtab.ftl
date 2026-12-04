@@ -165,6 +165,37 @@ newtab-stocks-watchlist-empty-search =
 # Context menu item that opens the stock search (by company name or ticker symbol).
 newtab-stocks-menu-search-stocks = නමකින් හෝ සංකේතයකින් සොයන්න
 
+## Strings for the Picture of the Day widget
+
+# Button that sets the picture shown in the widget, which may be today’s or the
+# previous day’s, as the New Tab background wallpaper. The button collapses to an
+# icon when not hovered/focused, so .title is its tooltip.
+newtab-picture-set-wallpaper2 =
+    .aria-label = මෙම ඡායාරූපය ඔබගේ බිතුපත ලෙස සකසන්න
+    .label = බිතුපත සකසන්න
+    .title = බිතුපත සකසන්න
+# Context menu item that opens the New Tab customization panel.
+newtab-picture-menu-manage-wallpaper = බිතුපත කළමනාකරණය
+# Context menu item that hides the picture shown in the widget.
+newtab-picture-menu-hide-photo2 = මෙම ඡායාරූපය සඟවන්න
+# Context menu item that restores the picture after it has been hidden.
+newtab-picture-menu-show-photo2 = ඡායාරූපය පෙන්වන්න
+# Context menu item linking to more information about the widget.
+newtab-picture-menu-learn-more = තව දැනගන්න
+# Icon button shown on the widget once the picture is hidden; restores it.
+newtab-picture-show-button2 =
+    .aria-label = ඡායාරූපය පෙන්වන්න
+    .title = ඡායාරූපය පෙන්වන්න
+
+## Strings for the Search widget
+
+# Context menu item linking to more information about the widget.
+newtab-recent-searches-menu-learn-more = තව දැනගන්න
+# Tab listing the searches the user has made recently.
+newtab-recent-searches-tab-recent = මෑත සෙවුම්
+# Tab listing what is trending with the user's search engine.
+newtab-recent-searches-tab-trending = නැඟී එන
+
 ## Strings for the Travel widget
 
 # Context menu item linking to more information about the widget.
