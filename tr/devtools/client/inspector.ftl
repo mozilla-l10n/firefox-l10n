@@ -174,6 +174,34 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Resim verisi URL’si
     .accesskey = R
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = İçindeki HTML
+    .accesskey = İ
+markup-context-menu-paste-outer-html =
+    .label = Dışındaki HTML
+    .accesskey = D
+markup-context-menu-paste-before =
+    .label = Öncesine
+    .accesskey = Ö
+markup-context-menu-paste-after =
+    .label = Sonrasına
+    .accesskey = S
+markup-context-menu-paste-as-first-child =
+    .label = İlk alt olarak
+    .accesskey = a
+markup-context-menu-paste-as-last-child =
+    .label = Son alt olarak
+    .accesskey = o
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Öznitelik ekle
+    .accesskey = e
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = “{ $value }” öznitelik değerini kopyala
+    .accesskey = d
 # Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
