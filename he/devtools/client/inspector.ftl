@@ -65,6 +65,16 @@ inspector-emulation-panel-reduced-motion-none = ללא הדמייה
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = העתקה
+    .accesskey = ע
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = העתקת מיקום
+    .accesskey = ה
+style-inspector-context-menu-copy-rule =
+    .label = העתקת הכלל
+    .accesskey = ה
 # Shown when a color value was clicked.
 style-inspector-context-menu-copy-color =
     .label = העתקת צבע
@@ -77,6 +87,22 @@ style-inspector-context-menu-copy-url =
 style-inspector-context-menu-copy-image-data-url =
     .label = העתקת תמונה בתור Data-URL
     .accesskey = ת
+style-inspector-context-menu-copy-property-name =
+    .label = העתקת שם מאפיין
+    .accesskey = ה
+style-inspector-context-menu-copy-property-value =
+    .label = העתקת ערך מאפיין
+    .accesskey = ה
+style-inspector-context-menu-copy-selector =
+    .label = העתקת בורר
+    .accesskey = ה
+style-inspector-context-menu-select-all =
+    .label = בחירה בהכול
+    .accesskey = כ
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = הוספת כלל חדש
+    .accesskey = ח
 style-inspector-context-menu-toggle-original-sources =
     .label = הצגת המקורות המקוריים
     .accesskey = ק
