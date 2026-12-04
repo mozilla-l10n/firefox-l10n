@@ -18,3 +18,68 @@ colorpicker-tooltip-color-name-title = Najbliže: { $colorName }
 colorpicker-tooltip-hue-slider-title = Nijansa
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = Neprozirnost
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Uredi kao HTML
+    .accesskey = e
+markup-context-menu-edit-as-svg =
+    .label = Uredi kao SVG
+    .accesskey = e
+markup-context-menu-edit-as-mathml =
+    .label = Uredi kao MathML
+    .accesskey = e
+markup-context-menu-edit-as-xml =
+    .label = Uredi kao XML
+    .accesskey = e
+markup-context-menu-delete-node =
+    .label = Ukloni čvor
+    .accesskey = U
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributi
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = Prikini pri …
+    .accesskey = P
+markup-context-menu-change-pseudo-class =
+    .label = Promijeni pseudo-klase
+    .accesskey = P
+markup-context-menu-scroll-into-view =
+    .label = Pomakni se na prikaz
+    .accesskey = P
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = Otvori poveznicu u novoj kartici
+    .accesskey = O
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = Označi element #{ $id }
+    .accesskey = O
+markup-context-menu-copy-link-address =
+    .label = Kopiraj adresu poveznice
+    .accesskey = K
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Unutarnji HTML
+    .accesskey = i
+markup-context-menu-copy-outer-html =
+    .label = Vanjski HTML
+    .accesskey = V
+markup-context-menu-copy-css-selector =
+    .label = CSS selektor
+    .accesskey = C
+markup-context-menu-copy-css-path =
+    .label = CSS putanja
+    .accesskey = p
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
