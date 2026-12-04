@@ -64,3 +64,48 @@ inspector-emulation-panel-reduced-motion-no-preference = Hobespenik ez
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Emulaziorik ez
     .aria-label = Desgaitu mugimenduen gutxiagotzearen emulazioa
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = Editatu HTML gisa
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = Editatu SVG gisa
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = Editatu MathML gisa
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = Editatu XML gisa
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = Ezabatu nodoa
+    .accesskey = E
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = Atributuak
+    .accesskey = A
+markup-context-menu-scroll-into-view =
+    .label = Eraman bistara
+    .accesskey = r
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Barneko HTMLa
+    .accesskey = B
+markup-context-menu-copy-outer-html =
+    .label = Kanpoko HTMLa
+    .accesskey = K
+markup-context-menu-copy-css-selector =
+    .label = CSS hautatzailea
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS bidea
+    .accesskey = b
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
