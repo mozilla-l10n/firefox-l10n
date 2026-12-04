@@ -15,6 +15,7 @@ psmerr-hostreusedissuerandserial =
     Rydych wedi derbyn tystysgrif annilys.  Cysylltwch gweinyddwr y gweinydd neu gyfathrebwr e-bost a rhannu'r wybodaeth ganlynol:
     
     Mae eich tystysgrif yn cynnwys yr un rhifau cyfresol a thystysgrif arall wedi ei gyhoeddi gan yr awdurdod tystysgrifau.  Defnyddiwch dystysgrif newydd yn cynnwys rhif cyfresol unigryw.
+psmerr-mitm-detected = Mae eich cysylltiad yn cael ei ryngdorri gan ddirprwy TLS. Dadosodwch os yn bosib neu ffurfweddwch eich dyfais i ymddiried yn ei dystysgrif gwraidd.
 ssl-error-export-only-server = Methu cyfathrebu'n ddiogel. Nid yw'r cyfoed cyn cynnal amgryptiad lefel uchel.
 ssl-error-us-only-server = Methu cyfathrebu'n ddiogel. Mae'r cyfoed angen amgryptiad lefel uchel nad yw'n cael ei gynnal.
 ssl-error-no-cypher-overlap = Methu cyfathrebu'n ddiogel gyda cyfoed: dim algorithm(au) amgrypriad cyffredin.
