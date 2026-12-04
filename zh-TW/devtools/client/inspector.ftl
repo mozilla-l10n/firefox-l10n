@@ -89,6 +89,10 @@ style-inspector-context-menu-copy-image-data-url =
 style-inspector-context-menu-select-all =
     .label = 全選
     .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = 新增規則
+    .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
     .label = 顯示原始來源
     .accesskey = O
