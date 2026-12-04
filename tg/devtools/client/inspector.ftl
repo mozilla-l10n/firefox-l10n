@@ -128,3 +128,48 @@ markup-context-menu-copy-xpath =
 markup-context-menu-copy-image-data-url =
     .label = Нишонии URL-и тасвир
     .accesskey = Н
+# Items of the Paste submenu.
+markup-context-menu-paste-inner-html =
+    .label = HTML-и дохилӣ
+    .accesskey = I
+markup-context-menu-paste-outer-html =
+    .label = HTML-и берунӣ
+    .accesskey = O
+markup-context-menu-paste-before =
+    .label = Пеш аз
+    .accesskey = B
+markup-context-menu-paste-after =
+    .label = Пас аз
+    .accesskey = A
+markup-context-menu-paste-as-first-child =
+    .label = Ҳамчун шохаи аввалин
+    .accesskey = F
+markup-context-menu-paste-as-last-child =
+    .label = Ҳамчун шохаи охирин
+    .accesskey = L
+# Items of the Attributes submenu.
+markup-context-menu-add-attribute =
+    .label = Илова кардани сифат
+    .accesskey = A
+# Variables:
+#   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-copy-attribute-value =
+    .label = Нусха бардоштани қимати сифати «{ $value }»
+    .accesskey = V
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-edit-attribute =
+    .label = Таҳрир кардани сифати «{ $name }»
+    .accesskey = E
+# Variables:
+#   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
+markup-context-menu-remove-attribute =
+    .label = Тоза кардани сифати «{ $name }»
+    .accesskey = R
+# Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
+markup-context-menu-break-on-subtree-modification =
+    .label = Тағйироти зердарахт
+markup-context-menu-break-on-attribute-modification =
+    .label = Тағйироти сифат
+markup-context-menu-break-on-node-removal =
+    .label = Тозакунии гиреҳҳо
