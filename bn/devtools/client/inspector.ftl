@@ -18,3 +18,68 @@ colorpicker-tooltip-color-name-title = নিকটতম: { $colorName }
 colorpicker-tooltip-hue-slider-title = বর্ণ
 # A title text for the alpha slider in the color picker tooltip.
 colorpicker-tooltip-alpha-slider-title = অস্বচ্ছতা
+
+## Context menu of the Rules and Computed views
+
+
+## Context menu of a node in the markup view of the Inspector
+
+# Only one of the Edit As items is shown, depending on the type of the node.
+markup-context-menu-edit-as-html =
+    .label = HTML হিসেবে সম্পাদনা করুন
+    .accesskey = E
+markup-context-menu-edit-as-svg =
+    .label = SVG হিসাবে সম্পাদনা করুন
+    .accesskey = E
+markup-context-menu-edit-as-mathml =
+    .label = MathML হিসাবে সম্পাদনা করুন
+    .accesskey = E
+markup-context-menu-edit-as-xml =
+    .label = XML হিসাবে সম্পাদনা করুন
+    .accesskey = E
+markup-context-menu-delete-node =
+    .label = নোড মুছে ফেলুন
+    .accesskey = D
+# Opens a submenu of actions on the node's attributes.
+markup-context-menu-attributes =
+    .label = বৈশিষ্ট্যাবলী
+    .accesskey = A
+# Opens a submenu of DOM mutation breakpoints.
+markup-context-menu-break-on =
+    .label = বিরতি…
+    .accesskey = B
+markup-context-menu-change-pseudo-class =
+    .label = সিউডো-ক্লাস পরিবর্তন করুন
+    .accesskey = h
+markup-context-menu-scroll-into-view =
+    .label = প্রদর্শনে স্ক্রল করুন
+    .accesskey = S
+# Shown when a link in an attribute was right-clicked.
+markup-context-menu-open-link-in-new-tab =
+    .label = নতুন ট্যাবে লিঙ্ক খুলুন
+    .accesskey = k
+# Shown when an attribute referencing another element by id was right-clicked.
+# Variables:
+#   $id (String): The id of the referenced element.
+markup-context-menu-select-element =
+    .label = উপাদান নির্বাচন করুন #{ $id }
+    .accesskey = m
+markup-context-menu-copy-link-address =
+    .label = লিঙ্কের ঠিকানা অনুলিপি
+    .accesskey = y
+# Items of the Copy submenu.
+markup-context-menu-copy-inner-html =
+    .label = Inner HTML
+    .accesskey = I
+markup-context-menu-copy-outer-html =
+    .label = Outer HTML
+    .accesskey = O
+markup-context-menu-copy-css-selector =
+    .label = CSS নির্বাচক
+    .accesskey = S
+markup-context-menu-copy-css-path =
+    .label = CSS Path
+    .accesskey = P
+markup-context-menu-copy-xpath =
+    .label = XPath
+    .accesskey = X
