@@ -67,6 +67,19 @@ inspector-emulation-panel-reduced-motion-none = 에뮬레이션 없음
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = 복사
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = 위치 복사
+    .accesskey = t
+style-inspector-context-menu-select-all =
+    .label = 모두 선택
+    .accesskey = A
+style-inspector-context-menu-toggle-original-sources =
+    .label = 원본 소스 보기
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
