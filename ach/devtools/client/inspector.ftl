@@ -9,6 +9,47 @@
 
 ## Context menu of the Rules and Computed views
 
+style-inspector-context-menu-copy =
+    .label = Lok
+    .accesskey = C
+# Copies the source location of the rule.
+style-inspector-context-menu-copy-location =
+    .label = Lok kabedo
+    .accesskey = L
+style-inspector-context-menu-copy-rule =
+    .label = Lok cik
+    .accesskey = L
+# Shown when a color value was clicked.
+style-inspector-context-menu-copy-color =
+    .label = Kob Rangi
+    .accesskey = L
+# Shown for an image URL. Copies the URL to the clipboard.
+style-inspector-context-menu-copy-url =
+    .label = Lok URL
+    .accesskey = U
+# Shown for an image URL. Copies the image as a Data-URL to the clipboard.
+style-inspector-context-menu-copy-image-data-url =
+    .label = Lok cal tic me URL
+    .accesskey = I
+style-inspector-context-menu-copy-property-name =
+    .label = Lok nying me jami
+    .accesskey = L
+style-inspector-context-menu-copy-property-value =
+    .label = Lok wel me jami
+    .accesskey = L
+style-inspector-context-menu-copy-selector =
+    .label = Lok layer
+    .accesskey = L
+style-inspector-context-menu-select-all =
+    .label = Yer weng
+    .accesskey = A
+# This should match inspector.addRule.tooltip in inspector.properties.
+style-inspector-context-menu-add-new-rule =
+    .label = Med cik manyen
+    .accesskey = R
+style-inspector-context-menu-toggle-original-sources =
+    .label = Nyut kama nonge iye ma tye originol
+    .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
 
