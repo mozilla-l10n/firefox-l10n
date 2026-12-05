@@ -147,7 +147,7 @@ about-networking-ssl-tokens-protocol-not-decoded = Ej avkodad
 
 ## Table of the certificates stored for the TLS tokens, each once.
 
-about-networking-ssl-tokens-certs-heading = Certs
+about-networking-ssl-tokens-certs-heading = Certifikat
 about-networking-ssl-tokens-cert-subject = Ämne
 about-networking-ssl-tokens-cert-issuer = Utfärdare
 # Header of the column with the end of each certificate's validity period
@@ -168,8 +168,8 @@ about-networking-ssl-tokens-summary-compression-term = Komprimerad
 # $compressedLength (Number) - Total compressed size in bytes across all tokens
 about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
 # $saved (Number) - Percentage of space saved by compression
-about-networking-ssl-tokens-summary-compression-saved = { $saved }% sparat
-about-networking-ssl-tokens-summary-certs-term = Certs
+about-networking-ssl-tokens-summary-compression-saved = { $saved }% sparad
+about-networking-ssl-tokens-summary-certs-term = Certifikat
 # Each certificate is stored once, however many tokens use it.
 # $count (Number) - Number of stored certificates
 # $bytes (Number) - Cache space taken by the stored certificates, in bytes

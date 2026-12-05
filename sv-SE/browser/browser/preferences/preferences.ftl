@@ -2215,8 +2215,8 @@ preferences-doh-status-item-off-reasons =
 preferences-doh-off-reason-region = Automatisk DNS över HTTPS är ännu inte tillgänglig i { $region }.
 preferences-doh-off-reason-region-unknown = { -brand-short-name } kunde inte identifiera din region.
 preferences-doh-off-reason-user = Du valde Av här nedanför.
-preferences-doh-off-reason-manual = En inställning i about:config åsidosätter den automatiska inställningen.
-preferences-doh-off-reason-pending = { -brand-short-name } kontrollerar fortfarande ditt nätverk.
+preferences-doh-off-reason-manual = En inställning i about:config åsidosätter den automatiska konfigurationen.
+preferences-doh-off-reason-pending = { -brand-short-name } undersöker fortfarande ditt nätverk.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2254,14 +2254,14 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
-preferences-doh-heuristic-google = Ditt nätverk använder Google SafeSearch.
-preferences-doh-heuristic-youtube = Ditt nätverk tillämpar YouTube Begränsat läge.
+preferences-doh-heuristic-google = Ditt nätverk kräver att Google SafeSearch används.
+preferences-doh-heuristic-youtube = Ditt nätverk kräver att Begränsat läge används på YouTube.
 preferences-doh-heuristic-zscaler-canary = Ditt nätverk använder Zscaler Shift.
-preferences-doh-heuristic-canary = Ditt nätverk bad { -brand-short-name } att inte använda DNS över HTTPS.
+preferences-doh-heuristic-canary = Ditt nätverk har begärt att { -brand-short-name } inte ska använda DNS över HTTPS.
 preferences-doh-heuristic-browser-parent = Föräldrakontroll är på.
 preferences-doh-heuristic-policy = { -brand-short-name } hanteras av din organisation.
-preferences-doh-heuristic-vpn = Ett VPN används.
-preferences-doh-heuristic-proxy = En proxy används.
+preferences-doh-heuristic-vpn = En VPN-anslutning används.
+preferences-doh-heuristic-proxy = Anslutningen går via en proxy.
 # NRPT is the Windows Name Resolution Policy Table.
 preferences-doh-heuristic-nrpt = Ditt system har regler för Name Resolution Policy Table.
 
