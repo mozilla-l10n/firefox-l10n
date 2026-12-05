@@ -202,6 +202,9 @@ about-networking-ssl-tokens-capacity-other = Басқа токендер: { $cou
 # $count (Number) - Number of stored certificates
 # $size (Number) - Cache space taken by the stored certificates, in kilobytes
 about-networking-ssl-tokens-capacity-certs = Сертификаттар: { $count } @ { $size } КБ
+# $count (Number) - Number of expired tokens
+# $size (Number) - Cache space taken by expired tokens, in kilobytes
+about-networking-ssl-tokens-capacity-expired = Мерзімі бітті: { $count } @ { $size } КБ
 
 ## Link is intended as "network link"
 
