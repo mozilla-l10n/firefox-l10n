@@ -1125,6 +1125,7 @@ newtab-wallpaper-firefox-seasonal-summer-dark = ‏Kit צף על גלגל ים �
 newtab-wallpaper-firefox-seasonal-new-year-light = ‏Kit נושף בצופר מסיבה, כשזיקוקים מתפוצצים מעל קו הרקיע של העיר בשמיים בהירים
 newtab-wallpaper-firefox-seasonal-new-year-dark = ‏Kit נושף בצופר מסיבה, כשזיקוקים מאירים את שמי הלילה מעל קו הרקיע של העיר
 newtab-wallpaper-firefox-seasonal-winter-light = ‏Kit חובש כובע צמר ומתבונן באיש שלג בצורת שועל, בשלג במהלך היום
+newtab-wallpaper-firefox-seasonal-winter-dark = ‏Kit חובש כובע צמר ומתבונן באיש שלג בצורת שועל, בשלג בלילה
 
 ## Firefox
 
@@ -1885,6 +1886,32 @@ newtab-nova-customization-callout-header = הוספת הטאץ’ הסופי ל�
 newtab-nova-customization-callout-message = עיינו בערכות עיצוב בהירות או כהות וטפטים שיהפכו את { -brand-product-name } החדש לאישי יותר.
 newtab-nova-customization-callout-primary-button =
     .label = בחירת המראה שלך
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = תמונות רקע חדשות לעונה החמימה
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = ניתן לבחור באווירה שלך לימי חורף מושלגים או לחגיגות ראש השנה הנוצצות.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = תמונות רקע חדשות מביאות נגיעה של קיץ
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = ניתן לבחור בוייב שלך לטבילת שמש או לכבוד חגיגת השנה החדשה.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = עיון בתמונות רקע
 
 ## Strings for the Clock widget
 

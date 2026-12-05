@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = לא יכולה לקרוא ולשנות נתונים באתר זה
 origin-controls-state-quarantined = אינה מורשית על־ידי { -vendor-short-name } באתר זה
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = אינה מורשית על־ידי הארגון שלך באתר זה
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = אינה מורשית על־ידי { -vendor-short-name } באתר זה
 origin-controls-state-always-on = תמיד יכולה לקרוא ולשנות נתונים באתר זה
 origin-controls-state-when-clicked = נדרשת הרשאה כדי לקרוא ולשנות נתונים
 origin-controls-state-hover-run-visit-only = להריץ לביקור זה בלבד

@@ -39,6 +39,9 @@ containers-site-dialog =
     .buttonlabelaccept = שמירה
     .buttonaccesskeyaccept = ש
 # Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = נא להכניס כתובת מתחם או תתי מתחם תקינים, כמו example.com או blog.example.com
+# Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = נא להכניס כתובת אתר חוקית ומאובטחת
 # Shown below the website field when the typed website is already bound to a

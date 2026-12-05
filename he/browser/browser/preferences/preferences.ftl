@@ -2176,6 +2176,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = שימוש במפענח ה־DNS ברירת המחדל שלך.
     .label = כבוי
+preferences-doh-advanced-button-on =
+    .description = ‏DNS על גבי HTTPS מופעל.
+    .label = הגדרות מתקדמות
+preferences-doh-advanced-button-off =
+    .description = ‏DNS על גבי HTTPS כבוי.
+    .label = הגדרות מתקדמות
 preferences-doh-advanced-button =
     .label = הגדרות מתקדמות
 preferences-doh-advanced-section =
@@ -2197,6 +2203,16 @@ preferences-doh-fallback-label =
     .label = תמיד להזהיר אותי אם DNS מאובטח אינו זמין
 preferences-doh-status-item-off =
     .message = ‏DNS על גבי HTTPS כבוי
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = ‏DNS על גבי HTTPS כבוי
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = ‏DNS על גבי HTTPS אוטומטי אינו זמין עדיין ב{ $region }.
+preferences-doh-off-reason-region-unknown = ‏{ -brand-short-name } לא הצליח לקבוע את מיקום האזור שלך.
+preferences-doh-off-reason-user = בחרת באפשרות ״כבוי״ למטה.
+preferences-doh-off-reason-manual = העדפה ב־about:config עוקפת את ההגדרה האוטומטית.
+preferences-doh-off-reason-pending = ‏{ -brand-short-name } עדיין בודק את הרשת שלך.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2230,6 +2246,15 @@ preferences-doh-custom-provider-label =
     .aria-label = נא להכניס כתובת ספק מותאם אישית
 preferences-doh-header2 =
     .heading = ‏DNS על גבי HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = הרשת שלך אוכפת את Google SafeSearch.
+preferences-doh-heuristic-youtube = הרשת שלך אוכפת את מצב סינון תוכן של YouTube.
+preferences-doh-heuristic-zscaler-canary = הרשת שלך משתמשת ב־Zscaler Shift.
+preferences-doh-heuristic-canary = הרשת שלך ביקשה מ־{ -brand-short-name } לא להשתמש ב־DNS על גבי HTTPS.
+preferences-doh-heuristic-browser-parent = בקרת ההורים מופעלת.
 
 ## Connection and software security section
 

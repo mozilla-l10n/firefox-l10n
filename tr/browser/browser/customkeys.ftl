@@ -61,6 +61,12 @@ customkeys-edit-find-previous = Öncekini bul
 customkeys-edit-find-selection = Seçimi kullanarak bul
 customkeys-tools-screenshot = Ekran görüntüsü al
 customkeys-tools-lock-windows = Gizli pencereleri kilitle
+customkeys-category-split-view =
+    .heading = Ayrık görünüm
+customkeys-split-view-add-split-view = Ayrık görünüm ekle
+# Separate is a verb
+customkeys-split-view-separate-split-view = Ayrık görünümden çıkar
+customkeys-split-view-close-tabs-split-view = Ayrık görünüm sekmelerini kapat
 customkeys-category-navigation-2 =
     .heading = Gezinme
 customkeys-caution-message = Bu özellik deneyseldir ve beklendiği gibi çalışmayabilir.
