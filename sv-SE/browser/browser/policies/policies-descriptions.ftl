@@ -39,7 +39,7 @@ policy-ClearOnShutdown = Rensa webbläsardata när { -brand-short-name } stängs
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = Aktivera nyckelavtalet CNSA 2.0 ML-KEM-1024 för TLS.
-policy-CompressionDictionaryTransportEnabled = Aktivera eller inaktivera HTTP-komprimeringsordlistor.
+policy-CompressionDictionaryTransportEnabled = Aktivera eller inaktivera komprimeringsordlistor för HTTP.
 policy-ContentAnalysis = Aktivera eller inaktivera anslutningen till agenten för förebyggande av dataförlust.
 policy-Cookies = Tillåt eller neka webbplatser att lagra kakor
 # Containers in this context is referring to container tabs in Firefox.

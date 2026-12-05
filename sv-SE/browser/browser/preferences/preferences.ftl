@@ -165,7 +165,7 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> styr hur { -brand-short-name } ansluter till internet.
 # This string is shown to notify the user that their DNS over HTTPS settings
 # are being controlled by an extension.
-extension-controlling-doh-noicon = <strong>{ $name }</strong> styr dina DNS över HTTPS-inställningar.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> styr dina DNS-inställningar över HTTPS.
 
 ## Preferences UI Search Results
 

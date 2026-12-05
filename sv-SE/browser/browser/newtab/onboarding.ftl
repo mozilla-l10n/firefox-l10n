@@ -592,7 +592,7 @@ onboarding-refresh-primary-button-save-start = Spara och börja surfa
 
 ## Model choice screen
 
-onboarding-refresh-model-choice-title = Välj en modell för att driva AI i sidofältet
+onboarding-refresh-model-choice-title = Välj en modell för AI-funktionerna i sidofältet
 onboarding-refresh-dont-use-model-choice = Använd inte AI i sidofältet för { -brand-short-name }
 
 ## Smart window switcher callout
