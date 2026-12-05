@@ -576,9 +576,9 @@ newtab-solitaire-menu-learn-more = ვრცლად
 # Customize panel toggle, and .menu-label the screen reader label of the
 # button that opens its menu.
 newtab-custom-widget-wrexhamafc =
-    .label = Wrexham AFC
-    .menu-label = გაიხსნას მენიუ Wrexham AFC
-    .title = Wrexham AFC
+    .label = რექსჰემი
+    .menu-label = გაიხსნას რექსჰემის მენიუ
+    .title = რექსჰემი
 # Menu item opening a submenu that switches what the widget shows. “View” is a
 # noun here, as in “the view the widget shows”.
 newtab-widget-wrexhamafc-menu-view = ნახვა
@@ -1117,7 +1117,7 @@ newtab-wallpaper-firefox-sky-light = ნათელი ბორცვები
 # “Wrexham AFC” is the name of a football club. Use the name the club is known
 # by in your language, if it has one: in Welsh, “CPD Wrecsam”.
 # "crest" refers to the football club's logo (team badge).
-newtab-wallpaper-firefox-wrexham = გერბი Wrexam AFC წითელ ფონზე
+newtab-wallpaper-firefox-wrexham = რექსჰემის გერბი წითელ ფონზე
 
 ## Firefox
 
