@@ -127,6 +127,15 @@ ipprotection-holiday-promo-primary-button = VPN ашу
 ipprotection-holiday-promo-secondary-button = Елемеу
 ipprotection-holiday-promo-title-1 = 31 қаңтарға дейін шектеусіз VPN алыңыз
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Шексіз VPN деректерінің мерзімі 31 қаңтарда аяқталады
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Жалпыға ортақ Wi-Fi желісіндесіз бе немесе сауда жасайсыз ба? Шолуыңызды құпия сақтау үшін VPN пайдаланыңыз. Сіздің ай сайынғы { $maxUsage } ГБ лимитіңіз 1 ақпанда қайтарылады.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -152,6 +161,12 @@ site-rules-status-heading = Сіздің ережеңіз
 site-rules-description-exclusion = VPN бұл сайт үшін сөндірулі тұр
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = Бұл сайт үшін VPN іске қосулы тұр
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPN басқа сайттар үшін іске қосулы
+    .aria-label = VPN басқа сайттар үшін іске қосулы
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = Басқа сайттар үшін VPN сөндірулі
+    .aria-label = Басқа сайттар үшін VPN сөндірулі
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -246,6 +261,8 @@ ipprotection-connection-status-generic-error-try-again = Кейінірек қа
 ipprotection-connection-status-network-error-title-1 = Интернетпен байланысын тексеріңіз
     .aria-label = Интернетпен байланысын тексеріңіз
 ipprotection-connection-status-network-error-description = Интернетке қосылыңыз, содан кейін VPN іске қосып көріңіз.
+ipprotection-connection-status-blocked-error-title-2 = VPN-ге қосылу мүмкін болмады
+    .aria-label = VPN-ге қосылу мүмкін болмады
 ipprotection-connection-status-blocked-error-title-1 = VPN қолжетімді емес
     .aria-label = VPN қолжетімді емес
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox

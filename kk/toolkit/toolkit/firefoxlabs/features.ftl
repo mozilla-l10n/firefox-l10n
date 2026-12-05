@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Өнімділік
 experimental-features-group-newtab-widgets =
     .label = { -firefox-home-brand-name } ішіндегі виджеттер
+experimental-features-group-privacy =
+    .label = Жекелік
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Жаңа бет үшін таңдауыңызша тұсқағазды немесе түсті таңдау

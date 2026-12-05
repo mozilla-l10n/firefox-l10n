@@ -1374,6 +1374,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Төлем немесе жазылым қажет
 newtab-report-content-requires-payment-subscription-learn-more = Көбірек білу
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Шағым беру
 newtab-report-cancel = Бас тарту
 newtab-report-submit = Жіберу
 newtab-toast-thanks-for-reporting =
@@ -1877,6 +1881,12 @@ newtab-nova-customization-callout-primary-button =
 ## the summer variant in the Southern Hemisphere, where New Year’s falls in
 ## summer.
 
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Суық маусымға арналған жаңа тұсқағаздар
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Жаңа тұсқағаздар жаздың шуағын сыйлайды
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = Тұсқағаздарды шолу
 

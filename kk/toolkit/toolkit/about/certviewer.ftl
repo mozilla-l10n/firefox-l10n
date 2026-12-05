@@ -72,6 +72,22 @@ certificate-viewer-value = Мәні
 certificate-viewer-version = Нұсқасы
 certificate-viewer-business-category = Бизнес санаты
 certificate-viewer-street-address = Көше адресі
+certificate-viewer-postal-code = Пошта индексі
+certificate-viewer-user-id = Пайдаланушы ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Домен компоненті
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Лауазымы
+# The initials of a person's name.
+certificate-viewer-initials = Инициалдар
+certificate-viewer-pseudonym = Бүркеншік ат
+certificate-viewer-description = Сипаттамасы
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Каталог атауы
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Тіркелген ID
 certificate-viewer-subject-name = Субъект аты
 certificate-viewer-issuer-name = Шығарушы аты
 certificate-viewer-validity = Жарамдылық мерзімі
