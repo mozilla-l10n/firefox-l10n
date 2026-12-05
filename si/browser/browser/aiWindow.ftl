@@ -93,6 +93,17 @@ aiwindow-fullpage-more =
     .label = තව
     .title = තව
 
+## Smart Window Toggle Button (in-page)
+
+smartwindow-switch-to-smart-window = { -smart-window-brand-name } වෙත මාරු වන්න
+
+## Fullpage Footer Actions
+
+smartwindow-footer-history =
+    .aria-label = ඉතිහාසය
+    .label = ඉතිහාසය
+    .tooltiptext = ඉතිහාසය
+
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
 

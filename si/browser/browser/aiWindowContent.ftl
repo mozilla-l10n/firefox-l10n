@@ -41,6 +41,7 @@ aiwindow-delete-memory-button =
 
 smartwindow-nl-retry-tool-button =
     .label = නැවත
+smartwindow-nl-thinking = ගැළපෙන පටිති සොයමින්…
 smartwindow-nl-undo-button =
     .label = පෙරසේ
 
@@ -59,11 +60,41 @@ smart-window-closed-tabs-summary =
     }
 smart-window-closed-tabs-row-label = වැසූ පටිති
 smart-window-closed-and-restored-label = වැසූ හා ප්‍රත්‍යර්පිත පටිති
+smart-window-restored-row-label =
+    { $count ->
+        [one] පටිති { $count } ක් ප්‍රත්‍යර්පණය විය
+       *[other] පටිති { $count } ක් ප්‍රත්‍යර්පණය විය
+    }
+smart-window-restore-success-summary =
+    { $count ->
+        [one] පටිත්ත වැසිණි, පසුව ප්‍රත්‍යර්පණය විය.
+       *[other] පටිති වැසිණි, පසුව ප්‍රත්‍යර්පණය විය.
+    }
 smart-window-cancelled-label = ඉල්ලීම අවලංගු කෙරිණි.
 # Button label - "Group" is a verb (action to group tabs)
 smart-window-confirm-group-tab = සමූහය
+# Button label - "Group" is a verb (action to group tabs)
+smart-window-confirm-group-tabs =
+    { $count ->
+        [one] පටිති { $count } සමූහනය
+       *[other] පටිති { $count } සමූහනය
+    }
 # Button label - "Open" is a verb (action to open, then group, tabs)
 smart-window-confirm-open-tab = අරින්න
+# Button label - "Open" is a verb (action to open, then group, tabs)
+smart-window-confirm-open-tabs =
+    { $count ->
+        [one] පටිති { $count } අරින්න
+       *[other] පටිති { $count } අරින්න
+    }
+# Action result labels for grouped tabs
+# Variables
+#   $count (number) - Number of tabs grouped
+smart-window-grouped-tabs-label =
+    { $count ->
+        [one] පටිති { $count } සමූහනය විය
+       *[other] පටිති { $count } සමූහනය විය
+    }
 # Fallback name used in place of $label above when the model didn't provide
 # one for the tab group.
 smart-window-default-tab-group-label = පටිති සමූහය
@@ -75,6 +106,22 @@ smart-window-grouped-tabs-summary =
         [one] “{ $label }” සමූහය සාදා පටිති { $count } එක් කෙරිණි.
        *[other] “{ $label }” සමූහය සාදා පටිති { $count } එක් කෙරිණි.
     }
+smart-window-grouped-tabs-row-label = සමූහගත පටිති
+# Action result labels for opened (and grouped) tabs
+# Variables
+#   $count (number) - Number of tabs opened
+smart-window-opened-tabs-label =
+    { $count ->
+        [one] පටිති { $count } ක් විවෘතයි
+       *[other] පටිති { $count } ක් විවෘතයි
+    }
+# Variables
+#   $count (number) - Number of tabs opened
+smart-window-opened-tabs-summary-single =
+    { $count ->
+        [one] පටිති { $count } ක් විවෘතයි
+       *[other] පටිති { $count } ක් විවෘතයි
+    }
 # Variables
 #   $count (number) - Number of tabs opened
 #   $label (string) - The label of the tab group
@@ -83,5 +130,10 @@ smart-window-opened-tabs-summary-group =
        *[other] “{ $label }” සමූහය සාදා පටිති { $count } විවෘත කෙරිණි.
     }
 smart-window-opened-tabs-row-label = විවෘත පටිති
+# Action result labels for switching to a single already-open tab
+smart-window-switched-tab-label = පටිති මාරු විය
+# Variables
+#   $title (String) - Title of the tab switched to
+smart-window-switched-tab-summary = “{ $title }” වෙත මාරු විය.
 # Action result labels for ungrouped tabs
 smart-window-grouped-and-ungrouped-label = පටිති අසමූහගතයි
