@@ -194,6 +194,7 @@ profiler-popup-reveal-description-button =
     .aria-label = הצגת מידע נוסף
 profiler-popup-description-title =
     .value = הקלטה, ניתוח, שיתוף
+profiler-popup-description = אפשר לשתף פעולה סביב נושאי ביצועים על־ידי פרסום פרופילים לשיתוף עם הצוות שלך.
 profiler-popup-learn-more-button =
     .label = מידע נוסף
 profiler-popup-settings =
