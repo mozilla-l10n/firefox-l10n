@@ -238,6 +238,8 @@ ipprotection-connection-status-generic-error-try-again = Torneu-ho a provar més
 ipprotection-connection-status-network-error-title-1 = Comproveu la connexió a Internet
     .aria-label = Comproveu la connexió a Internet
 ipprotection-connection-status-network-error-description = Connecteu-vos a Internet i, a continuació, proveu d'activar la VPN.
+ipprotection-connection-status-blocked-error-title-2 = No s'ha pogut connectar a la VPN
+    .aria-label = No s'ha pogut connectar a la VPN
 ipprotection-connection-status-blocked-error-title-1 = La VPN no està disponible
     .aria-label = La VPN no està disponible
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -266,6 +268,8 @@ ipprotection-message-body-hide-location = Amagueu la vostra ubicació quan naveg
 ipprotection-connection-status-generic-error-title-1 = No s'ha pogut connectar a la VPN
     .aria-label = No s'ha pogut connectar a la VPN
 ipprotection-connection-status-try-again-button = Torna-ho a provar
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Desactiva la VPN
 
 ## IP Protection bandwidth callouts
 

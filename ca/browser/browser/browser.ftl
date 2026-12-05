@@ -909,6 +909,11 @@ urlbar-result-dates-today = { $name } · Avui
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Acaba avui
 
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+urlbar-result-sports-status-final = Final
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -1041,6 +1046,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Cerques recents
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Dreceres
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1803,6 +1813,7 @@ trustpanel-tracking-header = El { -brand-product-name } ha permès això perquè
 trustpanel-tracking-description = Sense elements de seguiment, és possible que no funcionin alguns botons, formularis o camps d’inici de sessió.
 trustpanel-insecure-section-header = La connexió no és segura
 trustpanel-insecure-description = Les dades que envieu a aquest lloc no estan xifrades. Es podrien visualitzar, robar alterar.
+trustpanel-report-broken-site-button = Informeu sobre un lloc que no funciona
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } galeta de seguiment entre llocs
@@ -1887,6 +1898,14 @@ trustpanel-blocker-section-header2 =
         [one] S'ha bloquejat <span data-l10n-name="count">{ $count }</span> element de seguiment en aquest lloc
        *[other] S'han bloquejat <span data-l10n-name="count">{ $count }</span> elements de seguiment en aquest lloc
     }
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Extensions
+trustpanel-site-issue-step-vpn = VPN integrada
+trustpanel-site-issue-step-etp = Protecció contra el seguiment millorada
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

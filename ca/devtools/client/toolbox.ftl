@@ -23,3 +23,4 @@ toolbox-meatball-menu-community-label = Comunitat…
 ## in order to suggest enabling the Local Mode and load them from https instead.
 
 toolbox-local-mode-notice-try-it-button = Proveu-ho
+toolbox-local-mode-notice-always-hide = No tornis a mostrar-ho

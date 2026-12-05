@@ -410,3 +410,24 @@ smartwindow-onboarding-default-window =
     .label = Inicia a la { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Desa i continua
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+ai-smart-form-fill-autocomplete-loading = S'està carregant
+ai-smart-form-fill-close-review-button =
+    .label = Tanca
+ai-smart-form-fill-other-tabs-heading = Altres pestanyes
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Cancel·la
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Fet
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Camp
+ai-smart-form-fill-cancel-review-button =
+    .label = Cancel·la
+ai-smart-form-fill-try-again-button =
+    .label = Torna-ho a provar

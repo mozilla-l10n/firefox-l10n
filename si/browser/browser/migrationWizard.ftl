@@ -43,6 +43,12 @@ migration-source-name-chrome = ගූගල් ක්‍රෝම්
 migration-imported-safari-reading-list = කියවීමේ ලැයිස්තුව (සෆාරි වෙතින්)
 migration-imported-edge-reading-list = කියවීමේ ලැයිස්තුව (එඩ්ගේ වෙතින්)
 
+## These strings are shown if the selected browser data directory is unreadable.
+## In practice, this tends to only occur on Linux when Firefox
+## is installed as a Snap, and on macOS 27 and later.
+
+migration-no-permissions-instructions = වෙනත් අතිරික්සුවකින් දත්ත ආයාතයට, { -brand-short-name } වෙත එහි පැතිකඩ බහාලුමට ප්‍රවේශය ලබා දෙන්න.
+
 ## These strings will be displayed based on how many resources are selected to import
 
 migration-all-available-data-label = තිබෙන සියළුම දත්ත ආයාත කරන්න

@@ -277,6 +277,7 @@ onboarding-genai-sidebar-primary-button = කතා ක්‍රමලේඛය�
 
 ## New user onboarding checklist
 
+onboarding-checklist-import = කලින් අතිරික්සුවෙන් ආයාත කරන්න
 onboarding-checklist-sign-up = ලියාපදිංචිය හෝ ගිණුමට පිවිසෙන්න
 onboarding-checklist-minimize =
     .label = හකුලන්න

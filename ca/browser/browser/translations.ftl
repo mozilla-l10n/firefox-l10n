@@ -10,7 +10,7 @@ urlbar-translations-button2 =
 # Note that here "Beta" should not be translated, as it is a reflection of the
 # un-localized BETA icon that is in the panel.
 urlbar-translations-button-intro =
-    .tooltiptext = Prova les traduccions privades en el { -brand-shorter-name } - Beta
+    .tooltiptext = Proveu les traduccions privades en el { -brand-shorter-name }
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = S'està traduint…
 translations-panel-settings-button =
     .aria-label = Gestiona els paràmetres de traducció
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Tradueix aquesta pàgina
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Proveu les traduccions privades en el { -brand-shorter-name }
 
 ## Options in the Firefox Translations settings.
 
@@ -62,7 +67,7 @@ translations-panel-translate-button-loading =
 translations-panel-translate-cancel =
     .label = Cancel·la
 translations-panel-learn-more-link = Més informació
-translations-panel-intro-header = Prova les traduccions privades en el { -brand-shorter-name } - Beta
+translations-panel-intro-header = Proveu les traduccions privades en el { -brand-shorter-name }
 translations-panel-intro-description = Per a la vostra privadesa, les traduccions no surten mai del dispositiu. Aviat hi hauran llengües noves i millores disponibles.
 translations-panel-error-translating = Hi ha hagut un problema en traduir. Torneu-ho a provar.
 translations-panel-error-load-languages = No s’han pogut carregar les llengües

@@ -286,6 +286,7 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Mantén activades
+containers-delete-alert-ok-button = Suprimeix
 containers-remove-alert-title = Voleu eliminar aquest contenidor?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -2141,6 +2142,9 @@ preferences-doh-fallback-label =
     .label = Avisa'm sempre si el DNS segur no està disponible
 preferences-doh-status-item-off =
     .message = El DNS sobre HTTPS està desactivat
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = El DNS sobre HTTPS està desactivat
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
