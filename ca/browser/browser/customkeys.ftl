@@ -60,6 +60,11 @@ customkeys-nav-toggle-mute = Silencia/no silenciïs l'àudio
 customkeys-edit-find-previous = Cerca l'anterior
 customkeys-edit-find-selection = Utilitza la selecció per a la cerca
 customkeys-tools-screenshot = Fes una captura de pantalla
+customkeys-category-split-view =
+    .heading = Vista dividida
+customkeys-split-view-add-split-view = Afegeix una vista dividida
+# Separate is a verb
+customkeys-split-view-separate-split-view = Separa la vista dividida
 customkeys-category-navigation-2 =
     .heading = Navegació
 customkeys-caution-message = Aquesta característica és experimental i és possible que no funcioni com s'espera.

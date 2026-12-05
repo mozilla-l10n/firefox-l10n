@@ -172,6 +172,9 @@ windows-launch-on-login =
 windows-launch-on-login-disabled = මෙම අභිප්‍රේතය වින්ඩෝස් හි අබල කර ඇත. සංශෝධනය සඳහා පද්ධති සැකසුම් තුළ <a data-l10n-name="startup-link">ආරම්භක යෙදුම්</a> වෙත යන්න.
 disable-extension =
     .label = දිගුව අබල කරන්න
+preferences-data-migration-group =
+    .description = වෙනත් අතිරික්සුවකින් ඔබගේ පොත්යොමු, මුරපද, ඉතිහාසය, දිගු හා ස්වයං පිරවුම් දත්ත ගෙන එන්න.
+    .label = අතිරික්සුවක දත්ත ආයාතය
 preferences-data-migration-button =
     .label = දත්ත ආයාත කරන්න
     .accesskey = m

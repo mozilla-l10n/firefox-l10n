@@ -102,6 +102,8 @@ webconsole-level-warn = Avís
 webconsole-level-info = Informació
 webconsole-level-log = Registre
 webconsole-level-debug = Depuració
+# Used for function calls logged by the JavaScript Tracer.
+webconsole-level-jstracer = Crida a funció
 webconsole-blocked-request = Blocat
 
 ## Keyboard shortcuts. Modifier names (Cmd, Ctrl, CmdOrCtrl, Shift) must not
@@ -169,6 +171,7 @@ webconsole-close-sidebar-button-tooltip = Tanca la barra lateral
 ## Variables:
 ##   $shortcut (String) - Keyboard shortcut for the action.
 
+webconsole-reverse-search-input-placeholder = Cerca en l'historial
 webconsole-reverse-search-close-button-tooltip = Tanca ({ $shortcut })
 webconsole-reverse-search-no-result = Cap resultat
 webconsole-reverse-search-previous-button-tooltip = Resultat anterior ({ $shortcut })
@@ -194,6 +197,10 @@ webconsole-editor-toolbar-pretty-print-button-tooltip = Mostra l'expressió en u
 
 ## Console input.
 
+webconsole-input-editor-onboarding-dismiss = Entesos
 # Name of the Enter key, used in the editor onboarding and in the tooltip of
 # the “Run” button.
 webconsole-enter-key = Retorn
+# Name used for the main thread of execution of the page in the evaluation
+# context selector.
+webconsole-input-selector-top = Principal

@@ -63,6 +63,7 @@ perftools-presets-web-developer-label = Desenvolupador web
 perftools-presets-web-developer-description = Preconfiguració recomanada per a depuració de la majoria d'aplicacions web, amb poca sobrecàrrega.
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = Preconfiguració recomanada per a fer anàlisis de rendiment del { -brand-shorter-name }.
+perftools-presets-benchmark-label = Test de referència
 perftools-presets-graphics-description = Preconfiguració recomanada per a investigar errors de gràfics del { -brand-shorter-name }.
 perftools-presets-media-description2 = Preconfiguració recomanada per a investigar errors d'àudio i vídeo del { -brand-shorter-name }.
 perftools-presets-ml-label = Aprenentatge automàtic

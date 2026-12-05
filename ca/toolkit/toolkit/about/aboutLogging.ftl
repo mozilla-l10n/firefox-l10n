@@ -77,6 +77,7 @@ about-logging-configured-via-url = Opció configurada mitjançant URL
 
 ## Uploaded Profiles section
 
+about-logging-share-uploaded-profile = Comparteix
 about-logging-delete-uploaded-profile = Suprimeix
 about-logging-view-uploaded-profile = Mostra el perfil
 about-logging-delete-profile-confirm-title = Suprimeix el perfil

@@ -574,6 +574,7 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Una finestra del navegador que mostra les pestanyes com a icones petites al lateral de la pantalla, en una barra lateral minimitzada.
+onboarding-refresh-primary-button-save-start = Desa i comença a navegar
 
 ## Smart window switcher callout
 

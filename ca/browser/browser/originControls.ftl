@@ -32,6 +32,9 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = No pot llegir ni canviar les dades d'aquest lloc
 origin-controls-state-quarantined = { -vendor-short-name } no en permet l'ús en aquest lloc
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = { -vendor-short-name } no en permet l'ús en aquest lloc
 origin-controls-state-always-on = Sempre pot llegir i canviar les dades d'aquest lloc
 origin-controls-state-when-clicked = Necessita permís per llegir i canviar les dades
 origin-controls-state-hover-run-visit-only = Executa-ho només per aquesta visita

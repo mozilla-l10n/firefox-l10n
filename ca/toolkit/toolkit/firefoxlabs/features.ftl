@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Productivitat
 experimental-features-group-newtab-widgets =
     .label = Ginys del { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Privadesa
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Trieu un fons de pantalla o un color personalitzat per a la pestanya nova

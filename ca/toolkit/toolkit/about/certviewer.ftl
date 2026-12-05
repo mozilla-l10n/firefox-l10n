@@ -71,6 +71,22 @@ certificate-viewer-timestamp = Marca horària
 certificate-viewer-value = Valor
 certificate-viewer-version = Versió
 certificate-viewer-business-category = Categoria empresarial
+certificate-viewer-street-address = Adreça postal
+certificate-viewer-postal-code = Codi postal
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Component del domini
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Càrrec
+# The initials of a person's name.
+certificate-viewer-initials = Inicials
+certificate-viewer-pseudonym = Pseudònim
+certificate-viewer-description = Descripció
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Nom del directori
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = ID registrat
 certificate-viewer-subject-name = Nom del subjecte
 certificate-viewer-issuer-name = Nom de l'emissor
 certificate-viewer-validity = Validesa

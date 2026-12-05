@@ -45,3 +45,33 @@ about-networking-dns-domain = Domini:
 about-networking-dns-lookup-table-column = IP
 about-networking-networkid = ID de xarxa
 about-networking-networkid-id = ID de xarxa
+
+## Headers of the per-row table listing each token.
+
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Protocol
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Compressió
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Cap
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Desconegut
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-cert-issuer = Emissor
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = No després de
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Referències
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Mida
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-compression-term = Comprimit
+about-networking-ssl-tokens-summary-capacity-term = Memòria cau
