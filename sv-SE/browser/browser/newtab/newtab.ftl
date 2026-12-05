@@ -1132,8 +1132,8 @@ newtab-wallpaper-firefox-seasonal-summer-light = Kit flyter på en badring i en 
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit flyter på en badring i en pool på natten med solglasögon på
 newtab-wallpaper-firefox-seasonal-new-year-light = Kit blåser i en partytuta medan fyrverkerier lyser upp den ljusa himlen över stadens silhuett
 newtab-wallpaper-firefox-seasonal-new-year-dark = Kit blåser i en partytuta medan fyrverkerier lyser upp natthimlen över stadens silhuett
-newtab-wallpaper-firefox-seasonal-winter-light = Sats i stickad mössa, tittar på en rävformad snögubbe i snön under dagen
-newtab-wallpaper-firefox-seasonal-winter-dark = Byggsats i stickad mössa, tittar på en rävformad snögubbe i snön på natten
+newtab-wallpaper-firefox-seasonal-winter-light = Kit i stickad mössa tittar på en rävformad snögubbe i snön på dagen
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit i stickad mössa tittar på en rävformad snögubbe i snön på natten
 
 ## Firefox
 
@@ -1903,16 +1903,16 @@ newtab-seasonal-wallpaper-callout-winter-header = Nya bakgrundsbilder för säso
 # natural equivalent or remove. "New Year’s" means the celebration at the end
 # of the calendar year. Do not refer to any other holiday, and keep winter and
 # New Year’s equally important.
-newtab-seasonal-wallpaper-callout-winter-message = Välj din känsla för snöiga vinterdagar eller glödande nyårsfirande.
+newtab-seasonal-wallpaper-callout-winter-message = Välj en stil för snöiga vinterdagar eller glittrande nyårsfirande.
 # "A splash of summer" means a bright, cheerful bit of summer. The water image
 # isn’t important; the meaning is.
-newtab-seasonal-wallpaper-callout-summer-header = Nya bakgrundsbilder ger en skvätt sommar
+newtab-seasonal-wallpaper-callout-summer-header = Nya bakgrundsbilder sprider sommarkänsla
 # "Pick your vibe" means "choose the mood or style you like." Translate to a
 # natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
 # days, and "ringing in the new year" means celebrating at the end of the
 # calendar year. Translate the meaning, not the words, and keep summer and the
 # new year equally important.
-newtab-seasonal-wallpaper-callout-summer-message = Välj din känsla för att njuta av solen eller ta det nya året in.
+newtab-seasonal-wallpaper-callout-summer-message = Välj en stil för att njuta av solen eller fira in det nya året.
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = Utforska bakgrundsbilder
 

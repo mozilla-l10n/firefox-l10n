@@ -573,13 +573,13 @@ onboarding-minimal-tabs-tooltip =
 onboarding-minimal-tabs-description =
     .aria-description = Ett webbläsarfönster som visar flikar som små ikoner längs sidan av skärmen i ett minimerat sidofält.
 # AI Killswitch screen: present users with the choice to use or block AI features
-onboarding-refresh-ai-killswitch-title = AI är alltid ditt val
+onboarding-refresh-ai-killswitch-title = Du väljer alltid om du vill använda AI
 onboarding-refresh-ai-killswitch-use-label = Använd { -brand-short-name } AI-funktioner
-onboarding-refresh-ai-killswitch-use-body = Inbyggda översättningar, hjälp med att organisera flikar och mer.
+onboarding-refresh-ai-killswitch-use-body = Inbyggd översättning, hjälp att ordna flikar och mycket mer.
 onboarding-refresh-ai-killswitch-use-tooltip =
-    .title = Inbyggda översättningar, hjälp med att organisera flikar och mer.
+    .title = Inbyggd översättning, hjälp att ordna flikar och mycket mer.
 onboarding-refresh-ai-killswitch-use-description =
-    .aria-description = Inbyggda översättningar, hjälp med att organisera flikar och mer.
+    .aria-description = Inbyggd översättning, hjälp att ordna flikar och mycket mer.
 onboarding-refresh-ai-killswitch-block-label = Blockera { -brand-short-name } AI-funktioner
 onboarding-refresh-ai-killswitch-block-body = Döljer AI-funktioner och popup-fönster som marknadsför dem.
 onboarding-refresh-ai-killswitch-block-tooltip =
