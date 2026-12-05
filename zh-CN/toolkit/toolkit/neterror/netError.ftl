@@ -258,6 +258,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = 尝试将网址改为 HTTP
 fp-neterror-coop-coep-why-did-this-happen-body = 有时网站会为自身设置保护措施，阻止与其他网站进行非预期的交互。
 fp-learn-more-about-https-connections = 了解 HTTPS 连接
 fp-neterror-vpn-error-title = 无法连接到 VPN
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = 请尝试重新连接。如果未连接到 VPN，{ $hostname } 能够看到您的位置。
 fp-neterror-vpn-error-description = 请在几分钟后重试。
 fp-neterror-vpn-error-continue-button = 不使用 VPN 继续
     .accesskey = C

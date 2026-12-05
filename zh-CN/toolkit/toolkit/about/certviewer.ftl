@@ -74,6 +74,14 @@ certificate-viewer-business-category = 业务类别
 certificate-viewer-street-address = 街道地址
 certificate-viewer-postal-code = 邮政编码
 certificate-viewer-user-id = 用户 ID
+certificate-viewer-pseudonym = 化名
+certificate-viewer-description = 描述
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = 目录名
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = 注册 ID
 certificate-viewer-subject-name = 主题名称
 certificate-viewer-issuer-name = 颁发者名称
 certificate-viewer-validity = 有效性
