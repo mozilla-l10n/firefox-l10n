@@ -575,7 +575,14 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Wokno wobhladowaka, kotrež rajtarki jako małe symbole podłu wobrazowki pokazuje, w miniměrowanej bóčnicy.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = KI přeco wašemu rozsudej přisteji
 onboarding-refresh-ai-killswitch-use-label = Funkcije KI { -brand-short-name } wužiwać
+onboarding-refresh-ai-killswitch-use-body = Zatwarjene přełožki, pomoc při organizowanju rajtarkow a wjace.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Zatwarjene přełožki, pomoc při organizowanju rajtarkow a wjace.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Zatwarjene přełožki, pomoc při organizowanju rajtarkow a wjace.
 onboarding-refresh-ai-killswitch-block-label = Funkcije KI { -brand-short-name } blokować
 onboarding-refresh-ai-killswitch-block-notice-link = Dalše podrobnosće dóstać
 onboarding-refresh-primary-button-save-start = Składować a přehladowanje započeć
