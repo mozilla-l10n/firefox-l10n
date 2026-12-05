@@ -39,6 +39,9 @@ containers-site-dialog =
     .buttonlabelaccept = Gorde
     .buttonaccesskeyaccept = S
 # Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = Idatzi baliozko domeinu edo azpidomeinua, adibidez adibidea.eus edo blog.adibidea.eus
+# Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Idatzi segurua den baliozko webgunea
 # Shown below the website field when the typed website is already bound to a

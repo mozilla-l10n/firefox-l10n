@@ -104,3 +104,4 @@ experimental-features-resource-monitor-description = Ikusi irekitako fitxen memo
 # Copy Clean Link
 experimental-features-copy-clean-link =
     .label = Ezarri 'Kopiatu lotura garbia' kopiatzeko aukera lehenetsi gisa
+experimental-features-copy-clean-link-description = Automatikoki garbitu nahas-mahasa eta jarraipen-elementuak loturetatik hauek kopiatu ahala, 'Kopiatu lotura garbia' eginbidea lehenetsiz.

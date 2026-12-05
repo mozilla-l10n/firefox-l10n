@@ -61,6 +61,14 @@ customkeys-edit-find-previous = Bilatu aurrekoa
 customkeys-edit-find-selection = Erabili hautapena bilaketarako
 customkeys-tools-screenshot = Hartu pantaila-argazkia
 customkeys-tools-lock-windows = Blokeatu leiho pribatuak
+customkeys-category-split-view =
+    .heading = Ikuspegi zatitua
+customkeys-split-view-add-split-view = Gehitu ikuspegi zatitua
+# Separate is a verb
+customkeys-split-view-separate-split-view = Banandu ikuspegi zatitua
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Alderantzikatu ikuspegi zatituko fitxak
+customkeys-split-view-close-tabs-split-view = Itxi ikuspegi zatituko fitxak
 customkeys-category-navigation-2 =
     .heading = Nabigazioa
 customkeys-caution-message = Eginbide hau esperimentala da eta baliteke behar bezala ez ibiltzea.
