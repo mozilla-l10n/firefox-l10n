@@ -72,7 +72,7 @@ style-inspector-context-menu-copy =
     .accesskey = C
 # Copies the source location of the rule.
 style-inspector-context-menu-copy-location =
-    .label = Copiar le position
+    .label = Copiar position
     .accesskey = C
 style-inspector-context-menu-copy-rule =
     .label = Copiar le regula
@@ -83,33 +83,33 @@ style-inspector-context-menu-copy-color =
     .accesskey = L
 # Shown for an image URL. Copies the URL to the clipboard.
 style-inspector-context-menu-copy-url =
-    .label = Copiar le URL
+    .label = Copiar URL
     .accesskey = U
 # Shown for an image URL. Copies the image as a Data-URL to the clipboard.
 style-inspector-context-menu-copy-image-data-url =
-    .label = Copiar le URL del imagine
+    .label = Copiar Data-URL del imagine
     .accesskey = I
 style-inspector-context-menu-copy-declaration =
-    .label = Copiar le declaration
+    .label = Copiar declaration
     .accesskey = C
 style-inspector-context-menu-copy-property-name =
-    .label = Copiar le nomine del proprietates
+    .label = Copiar nomine de proprietate
     .accesskey = C
 style-inspector-context-menu-copy-property-value =
-    .label = Copiar le valor del proprietates
+    .label = Copiar valor de proprietate
     .accesskey = C
 style-inspector-context-menu-copy-selector =
-    .label = Copiar le selector
+    .label = Copiar selector
     .accesskey = C
 style-inspector-context-menu-select-all =
     .label = Seliger toto
     .accesskey = A
 # This should match inspector.addRule.tooltip in inspector.properties.
 style-inspector-context-menu-add-new-rule =
-    .label = Adder un nove regula
+    .label = Adder nove regula
     .accesskey = R
 style-inspector-context-menu-toggle-original-sources =
-    .label = Monstrar le fontes original
+    .label = Monstrar fontes original
     .accesskey = O
 
 ## Context menu of a node in the markup view of the Inspector
@@ -119,7 +119,7 @@ markup-context-menu-edit-as-html =
     .label = Modificar como HTML
     .accesskey = E
 markup-context-menu-edit-as-svg =
-    .label = Rediger como SVG
+    .label = Modificar como SVG
     .accesskey = E
 markup-context-menu-edit-as-mathml =
     .label = Rediger como MathML

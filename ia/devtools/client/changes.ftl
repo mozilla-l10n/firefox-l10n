@@ -39,7 +39,7 @@ changes-context-menu-copy-rule2 =
     .accesskey = C
 # Copies the single CSS declaration that was right-clicked.
 changes-context-menu-copy-declaration2 =
-    .label = Copiar le declaration
+    .label = Copiar declaration
     .accesskey = C
 changes-context-menu-select-all =
     .label = Seliger toto
