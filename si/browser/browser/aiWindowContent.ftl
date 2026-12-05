@@ -140,7 +140,14 @@ smart-window-grouped-and-ungrouped-label = පටිති අසමූහගත
 
 ## Action log
 
-action-log-searched-settings = සෙවුම් සැකසුම්
+action-log-searching-tabs = පටිති සොයමින්
+# Variables
+#   $count (Number) - how many tool steps completed in the turn
+action-log-completed-steps =
+    { $count ->
+        [one] පියවර 1 ක් සම්පූර්ණයි
+       *[other] පියවර { $count } ක් සම්පූර්ණයි
+    }
 
 ## Citations
 
