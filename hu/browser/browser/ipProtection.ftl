@@ -127,6 +127,10 @@ ipprotection-holiday-promo-primary-button = VPN megnyitása
 ipprotection-holiday-promo-secondary-button = Eltüntetés
 ipprotection-holiday-promo-title-1 = Kapjon korlátlan VPN-t január 31-ig
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = A korlátlan VPN-adatforgalom január 31-én véget ér
+
 ## Panel
 
 # Also used for the callout shown in private browsing
