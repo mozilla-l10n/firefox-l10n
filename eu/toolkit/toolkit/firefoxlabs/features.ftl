@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Produktibitatea
 experimental-features-group-newtab-widgets =
     .label = { -firefox-home-brand-name }(e)ko widgetak
+experimental-features-group-privacy =
+    .label = Pribatutasuna
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Aukeratu fitxa berrirako horma-paper edo kolore pertsonalizatua
@@ -99,3 +101,6 @@ experimental-features-tab-context-menu-description = Ikusi testuinguru-menu sinp
 experimental-features-resource-monitor =
     .label = Baliabideen monitorea
 experimental-features-resource-monitor-description = Ikusi irekitako fitxen memoriaren eta PUZaren gutxi gorabeherako erabilera alboko barran bertan, eta hustu erabiltzen ez dituzun fitxak baliabideak libratzeko. <a data-l10n-name="connect">Partekatu iritzia</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Ezarri 'Kopiatu lotura garbia' kopiatzeko aukera lehenetsi gisa

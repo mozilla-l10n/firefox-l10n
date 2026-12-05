@@ -71,6 +71,23 @@ certificate-viewer-timestamp = Denbora-marka
 certificate-viewer-value = Balioa
 certificate-viewer-version = Bertsioa
 certificate-viewer-business-category = Enpresaren kategoria
+certificate-viewer-street-address = Helbidea
+certificate-viewer-postal-code = Posta-kodea
+certificate-viewer-user-id = Erabiltzailearen IDa
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Domeinuaren osagaia
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Izenburua
+# The initials of a person's name.
+certificate-viewer-initials = Inizialak
+certificate-viewer-pseudonym = Goitizena
+certificate-viewer-description = Azalpena
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URIa
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Direktorioaren izena
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Erregistratutako IDa
 certificate-viewer-subject-name = Hiritarraren izena
 certificate-viewer-issuer-name = Jaulkitzailearen izena
 certificate-viewer-validity = Balio-epea
