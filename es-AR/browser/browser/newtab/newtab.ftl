@@ -1118,6 +1118,17 @@ newtab-wallpaper-firefox-sky-light = Colinas de color claro bajo un cielo tenue
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = El escudo de Wrexham AFC sobre un fondo rojo
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit soplando una corneta de fiesta mientras estallan fuegos artificiales sobre el perfil de una ciudad bajo un cielo luminoso
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit soplando una corneta de fiesta mientras los fuegos artificiales iluminan el cielo nocturno sobre el perfil de una ciudad
+newtab-wallpaper-firefox-seasonal-winter-light = Kit con un gorro tejido mirando un muñeco de nieve con forma de zorro durante el día
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit con un gorro tejido mirando un muñeco de nieve con forma de zorro de noche
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1861,6 +1872,16 @@ newtab-nova-customization-callout-header = Dele los toques finales a { -brand-pr
 newtab-nova-customization-callout-message = Explore temas claros u oscuros y fondos de pantalla que hacen que el nuevo { -brand-product-name } se sienta más propio.
 newtab-nova-customization-callout-primary-button =
     .label = Elegir apariencia
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Nuevos fondos de pantalla para una estación fría
 
 ## Strings for the Clock widget
 
