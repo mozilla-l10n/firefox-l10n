@@ -70,7 +70,7 @@ about-processes-column-memory-resident = Atmiņa
 about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab2 = CPU
-    .title = Kopējās centrālā procesora jaudas procentuālā daļa visos kodolos. Cilnēm, kas darbojas kopā, ir redzama aptuvenā daļa.
+    .title = % no kopējā CPU jaudas visos kodolos. Cilnēm, kas darbojas kopā, ir uzrādīta aptuvena daļa.
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
 about-processes-column-memory-resident-tab2 = Atmiņa
     .title = Cilnes, kas darbojas kopā, rāda aptuveno to atmiņas daļu.
