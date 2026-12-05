@@ -1331,13 +1331,13 @@ newtab-wallpaper-feature-highlight-cta = Trieu un fons de pantalla
 
 ## Strings for download mobile highlight
 
-newtab-download-mobile-highlight-title = Baixeu el { -brand-product-name } per a mòbils
+newtab-download-mobile-highlight-title = Baixeu el { -brand-product-name } per al mòbil
 # "Scan the code" refers to scanning the QR code that appears above the body text that leads to Firefox for mobile download.
 newtab-download-mobile-highlight-body-variant-a = Escanegeu el codi per a navegar de manera segura des de qualsevol lloc.
 newtab-download-mobile-highlight-body-variant-b = Continueu des d'on ho havíeu deixat quan sincronitzeu les pestanyes, les contrasenyes i més.
 newtab-download-mobile-highlight-body-variant-c = Sabeu que us podeu endur el { -brand-product-name } a qualsevol lloc? El mateix navegador. A la butxaca.
 newtab-download-mobile-highlight-image =
-    .aria-label = Codi QR per baixar el { -brand-product-name } per a mòbils
+    .aria-label = Codi QR per a baixar el { -brand-product-name } per al mòbil
 
 ## Strings for shortcuts highlight
 

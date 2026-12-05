@@ -59,6 +59,7 @@ smart-window-closed-tabs-summary =
     }
 smart-window-closed-tabs-row-label = වැසූ පටිති
 smart-window-closed-and-restored-label = වැසූ හා ප්‍රත්‍යර්පිත පටිති
+smart-window-cancelled-label = ඉල්ලීම අවලංගු කෙරිණි.
 # Button label - "Group" is a verb (action to group tabs)
 smart-window-confirm-group-tab = සමූහය
 # Button label - "Open" is a verb (action to open, then group, tabs)
