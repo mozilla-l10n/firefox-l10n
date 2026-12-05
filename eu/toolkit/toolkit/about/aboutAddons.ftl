@@ -266,6 +266,9 @@ colorway-removal-notice-button = Eskuratu eguneratutako kolore-konbinazio itxura
 # This notice is only visible on Windows.
 forced-colors-theme-notice =
     .message = Windowseko zure kontraste-ezarpenek { -brand-short-name } itxurak baliogabetzen dituzte. Desaktibatu ezarpen hauek itxurak erabili ahal izateko { -brand-short-name }(e)n.
+# Message-bar notice shown in the about:addons themes list view after users opt in into the Smart Window mode.
+smartwindow-themes-notice =
+    .message = { -smart-window-brand-name }(e)k zure sistemaren ezarpenak errespetatzen dituzten integratutako itxura argi eta ilun propioak ditu.
 privacy-policy = Pribatutasun-politika
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:

@@ -309,7 +309,20 @@ containers-delete-alert-msg-with-tabs =
         [one] { -brand-short-name }(e)k edukiontzi honetan irekitako fitxa itxiko du eta bere cookieak eta gunearen datuak garbituko ditu. Bertan erabiltzen ari zinen guneetako saioak amaituko dira.
        *[other] { -brand-short-name }(e)k edukiontzi honetan irekitako { $tabCount } fitxak itxiko ditu eta beraien cookieak eta guneetako datuak garbituko ditu. Bertan erabiltzen ari zinen guneetako saioak amaituko dira.
     }
+containers-delete-alert-msg = { -brand-short-name }(e)k edukiontzi honetako cookieak eta guneetako datuak garbituko ditu. Bertan erabiltzen ari zinen guneetako saioak amaituko dira.
 containers-delete-alert-ok-button = Ezabatu
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Edukiontzi honetako nabigatze-historia edukiontzietatik kanpo mantenduko da, harik eta ez duzun ezabatzea aukeratzen.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Ezabatu halaber edukiontzi honetako nabigatze-historia (orri { $pageCount })
+       *[other] Ezabatu halaber edukiontzi honetako nabigatze-historia ({ $pageCount } orri)
+    }
 containers-remove-alert-title = Edukiontzi hau kendu?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
