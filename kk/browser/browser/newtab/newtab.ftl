@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } трекер бұғатталған. Бұл сіздің шарттарыңыз бойынша жекелікке қарай үлкен прогресс.
     }
 newtab-privacy-message-milestone-total-cta = Қорғаныстарды қарау
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Трекерлердің аз болуы жекеліктің көбірек болуын білдіреді.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Бүгін 100-ден астам трекер бұғатталған.) Трекерлердің аз болуы жекеліктің артуын білдіреді.
 newtab-privacy-message-daily-cap-cta = Қорғаныстарды қарау
@@ -1867,6 +1870,15 @@ newtab-nova-customization-callout-header = { -brand-product-name } өнімін 
 newtab-nova-customization-callout-message = Жаңа { -brand-product-name } өнімін өзіңізге ыңғайлы ету үшін ашық немесе қою темалар мен тұсқағаздарды шолыңыз.
 newtab-nova-customization-callout-primary-button =
     .label = Сыртқы түрін таңдаңыз
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Тұсқағаздарды шолу
 
 ## Strings for the Clock widget
 

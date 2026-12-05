@@ -126,6 +126,7 @@ about-logging-save-error = Файлды сақтау кезінде қате о�
 about-logging-uploaded-profile-name = Профиль { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Жүктеп салынған профильдер
 about-logging-no-uploaded-profiles = Профильдер әлі жүктеп салынбаған.
+about-logging-share-uploaded-profile = Бөлісу
 about-logging-delete-uploaded-profile = Өшіру
 about-logging-view-uploaded-profile = Профильді қарау
 about-logging-delete-profile-confirm-title = Профильді өшіру

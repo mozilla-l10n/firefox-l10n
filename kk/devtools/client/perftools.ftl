@@ -159,6 +159,7 @@ perftools-presets-web-developer-label = Веб-әзірлеуші
 perftools-presets-web-developer-description = Веб-қолданбалардың көбін жөндеуге арналған, қосымша шығындары аз баптаулар жиынтығы.
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = { -brand-shorter-name } профильдеу үшін ұсынылатын баптаулар жиынтығы.
+perftools-presets-benchmark-label = Өнімділікті тексеру
 perftools-presets-graphics-label = Графика
 perftools-presets-graphics-description = { -brand-shorter-name } ішінде графика ақаулықтарын зерттеуге арналған баптаулар жиынтығы.
 perftools-presets-media-label = Медиа

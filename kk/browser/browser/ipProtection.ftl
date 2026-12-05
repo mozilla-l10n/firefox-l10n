@@ -282,6 +282,11 @@ ipprotection-message-body-hide-location = Көбірек жекелік пен �
 ipprotection-connection-status-generic-error-title-1 = VPN-ге қосылу мүмкін болмады
     .aria-label = VPN-ге қосылу мүмкін болмады
 ipprotection-connection-status-try-again-button = Қайтадан көру
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = VPN сөндіру
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Байланысу…
+    .aria-label = Байланысу…
 
 ## IP Protection bandwidth callouts
 

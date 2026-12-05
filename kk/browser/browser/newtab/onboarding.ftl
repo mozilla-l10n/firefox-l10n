@@ -574,6 +574,15 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Беттерді экранның жанында кішірейтілген бүйірлік панельде кіші таңбашалар ретінде көрсететін браузер терезесі.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = ЖИ сіздің таңдауыңыз болып қала береді
+onboarding-refresh-ai-killswitch-use-label = { -brand-short-name } ЖИ мүмкіндіктерін пайдаланыңыз
+onboarding-refresh-ai-killswitch-use-body = Кіріктірілген аудармалар, беттерді ұйымдастыруға көмек және тағы басқалар.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Кіріктірілген аудармалар, беттерді ұйымдастыруға көмек және тағы басқалар.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Кіріктірілген аудармалар, беттерді ұйымдастыруға көмек және тағы басқалар.
+onboarding-refresh-ai-killswitch-block-label = { -brand-short-name } ЖИ мүмкіндіктерін бұғаттау
 
 ## Smart window switcher callout
 
