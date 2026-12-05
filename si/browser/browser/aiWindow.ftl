@@ -5,8 +5,19 @@
 
 ## Chrome
 
+main-context-menu-open-link-new-smart-window =
+    .label = නව { -smart-window-brand-name } කින් සබැඳිය අරින්න
+    .accesskey = S
+appmenuitem-new-ai-window =
+    .label = නව { -smart-window-brand-name }
+    .value = නව { -smart-window-brand-name }
+menu-file-new-ai-window =
+    .label = නව { -smart-window-brand-name }
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = නව පටිත්ත
+main-context-menu-open-link-new-smart-window-2 =
+    .label = { -smart-window-brand-name } කින් අරින්න
+    .accesskey = S
 
 ## Smart Window Toggle Button
 
@@ -31,6 +42,7 @@ aiwindow-input-cta-menu-label-chat = අසන්න
 aiwindow-input-cta-menu-label-navigate = අඩවියට යන්න
 # $searchEngineName (string) - The name of the default search engine
 aiwindow-input-cta-menu-label-search = { $searchEngineName } සමඟ සොයන්න
+aiwindow-input-cta-menu-label-search-with = මෙය සමඟ සොයන්න:
 aiwindow-input-cta-search-submenu-header = සොයන්න
 
 ## Mentions
@@ -164,8 +176,19 @@ aiwindow-feedback-reason-other = වෙනත්
 
 aiwindow-starter-browsing-compare = පටිති සසඳන්න
 
+## Conversation Starter Scroll Buttons
+## Scrolls the conversation-starter pill row toward its start/end.
+
+# Dismisses a "pick up where you left off" resume-activity suggestion pill.
+# Variables:
+#   $text (String) - The suggestion headline being dismissed
+aiwindow-starter-dismiss =
+    .aria-label = { $text } ඉවතලන්න
+    .title = { $text } ඉවතලන්න
+
 ## Single-page onboarding
 
+smartwindow-onboarding-title = ඔබගේ කරගන්න
 smartwindow-onboarding-model-auto = ස්වයං
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = නිර්දේශිතයි

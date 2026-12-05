@@ -137,3 +137,14 @@ smart-window-switched-tab-label = පටිති මාරු විය
 smart-window-switched-tab-summary = “{ $title }” වෙත මාරු විය.
 # Action result labels for ungrouped tabs
 smart-window-grouped-and-ungrouped-label = පටිති අසමූහගතයි
+
+## Action log
+
+action-log-searched-settings = සෙවුම් සැකසුම්
+
+## Citations
+
+# Label for the button that reveals overflowing citation sources.
+# Variables:
+#   $count (Number) - Number of the additional hidden sources
+smartwindow-assistant-citations-more-label = තවත් +{ $count }

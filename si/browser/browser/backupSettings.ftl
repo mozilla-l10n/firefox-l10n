@@ -37,10 +37,18 @@ settings-data-backup-last-backup-location2 =
     .label = උපස්ථ ස්ථානය
 settings-data-backup-last-backup-location-show-in-folder = බහාලුමෙහි පෙන්වන්න
 settings-data-backup-last-backup-location-edit = සංස්කරණය…
+# Variables:
+#   $fileName (String) - The file name of the last backup that was created.
+settings-data-backup-last-backup-filename = ගොනුවේ නම: { $fileName }
+settings-sensitive-data =
+    .label = සංවේදී දත්ත
 settings-data-toggle-encryption-support-link = තව දැනගන්න
+settings-data-change-password2 =
+    .label = මුරපදය වෙනස් කරන්න
 
 ## These strings are displayed in a modal when users want to turn on scheduled backups.
 
+turn-on-scheduled-backups-header = උපස්ථය සක්‍රිය කරන්න
 # "Location" refers to the save location or a folder where users want backups stored.
 turn-on-scheduled-backups-location-label = ස්ථානය
 # Variables:
@@ -58,6 +66,7 @@ turn-on-scheduled-backups-encryption-create-password-label = මුරපදය
 # Users will be prompted to re-type a password, to ensure that the password is entered correctly.
 turn-on-scheduled-backups-encryption-repeat-password-label = මුරපදය නැවතත්
 turn-on-scheduled-backups-cancel-button = අවලංගු
+turn-on-scheduled-backups-confirm-button = උපස්ථය සක්‍රිය කරන්න
 
 ## These strings are displayed in a modal when users want to turn off scheduled backups.
 
