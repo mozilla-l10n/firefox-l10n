@@ -49,7 +49,7 @@ toolbox-always-on-top-disabled2 = Ieslēgt, ka vienmēr augšpusē
 
 # Variables:
 #   $url (String): The local mode URL
-toolbox-local-mode-notice = Šo dokumentu var ielādēt arī no “{ $url }”, izmantojot DevTools “Lokālo režīmu”, ko var iespējot iestatījumu panelī.
+toolbox-local-mode-notice = Šo dokumentu var ielādēt arī no “{ $url }” ar DevTools “Vietējo režīmu”, ko var iespējot iestatījumu panelī.
 toolbox-local-mode-notice-add-to-settings-button = Pievienot iestatījumiem
 toolbox-local-mode-notice-try-it-button = Izmēģini
 toolbox-local-mode-notice-navigate-to-existing-mapping = Navigācija uz esošo kartējumu

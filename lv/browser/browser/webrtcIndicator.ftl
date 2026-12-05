@@ -141,16 +141,16 @@ webrtc-allow-share-screen-and-audio-capture = Vai atļaut { $origin } klausītie
 ## Special phrasing for sharing devices when the origin is a file url.
 
 webrtc-allow-share-audio-capture-with-file = Atļaut šai vietējai datnei klausīties šīs cilnes skaņu?
-webrtc-allow-share-camera-with-file = Vai atļaut šai lokālajai datnei izmantot jūsu kameru?
-webrtc-allow-share-microphone-with-file = Vai atļaut šai lokālajai datnei izmantot jūsu mikrofonu?
-webrtc-allow-share-screen-with-file = Vai atļaut šai lokālajai datnei redzēt jūsu ekrānu?
+webrtc-allow-share-camera-with-file = Atļaut šai vietējai datnei izmantot kameru?
+webrtc-allow-share-microphone-with-file = Atļaut šai vietējai datnei izmantot mikrofonu?
+webrtc-allow-share-screen-with-file = Atļaut šai vietējai datnei redzēt ekrānu?
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
-webrtc-allow-share-speaker-with-file = Vai atļaut šai lokālajai datnei izmantot citus skaļruņus?
-webrtc-allow-share-camera-and-microphone-with-file = Vai atļaut šai lokālajai datnei izmantot jūsu kameru un mikrofonu?
-webrtc-allow-share-camera-and-audio-capture-with-file = Vai atļaut šai lokālajai datnei izmantot jūsu kameru un klausīties šīs cilnes audio?
-webrtc-allow-share-screen-and-microphone-with-file = Vai atļaut šai lokālajai datnei izmantot jūsu mikrofonu un redzēt jūsu ekrānu?
-webrtc-allow-share-screen-and-audio-capture-with-file = Vai atļaut šai lokālajai datnei klausīties šīs cilnes audio un redzēt jūsu ekrānu?
+webrtc-allow-share-speaker-with-file = Atļaut šai vietējai datnei izmantot citus skaļruņus?
+webrtc-allow-share-camera-and-microphone-with-file = Atļaut šai vietējai datnei izmantot kameru un mikrofonu?
+webrtc-allow-share-camera-and-audio-capture-with-file = Atļaut šai vietējai datnei izmantot kameru un klausīties šīs cilnes skaņu?
+webrtc-allow-share-screen-and-microphone-with-file = Atļaut šai vietējai datnei izmantot mikrofonu un redzēt ekrānu?
+webrtc-allow-share-screen-and-audio-capture-with-file = Atļaut šai vietējai datnei klausīties šīs cilnes skaņu un redzēt ekrānu?
 
 ## Variables:
 ##   $origin (String): the first party origin.

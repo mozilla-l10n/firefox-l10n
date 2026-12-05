@@ -2242,7 +2242,7 @@ preferences-doh-status-item-active =
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
 preferences-doh-status-item-not-active-local =
-    .message = DNS pār HTTPS nedarbojas, jo, mēģinot izmantot lokālo pakalpojumu sniedzēju { $name }, radās kļūda ({ $reason }).
+    .message = DNS caur HTTPS nedarbojas, jo, mēģinot izmantot vietējo pakalpojumu sniedzēju { $name }, atgadījās kļūda ({ $reason }).
 # Variables:
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
 preferences-doh-status-item-active-local =

@@ -8,7 +8,7 @@
 ### file that are used for the profiler popup.
 
 perftools-intro-title = Profilētāja iestatījumi
-perftools-intro-description = Ieraksti atver profiler.firefox.com jaunā cilnē. Visi dati tiek glabāti lokāli, taču varat izvēlēties tos augšupielādēt koplietošanai.
+perftools-intro-description = Ieraksti atver profiler.firefox.com jaunā cilnē. Visi dati tiek glabāti vietēji, bet var izvēlēties tos augšupielādēt kopīgošanai.
 
 ## All of the headings for the various sections.
 
@@ -20,11 +20,11 @@ perftools-heading-features-disabled = Atspējotas iespējas
 perftools-heading-features-experimental = Izmēģinājuma
 perftools-heading-threads = Pavediens
 perftools-heading-threads-jvm = JVM pavedieni
-perftools-heading-local-build = Lokālais būvējums
+perftools-heading-local-build = Vietējs būvējums
 
 ##
 
-perftools-description-intro = Ieraksti palaiž <a>profiler.firefox.com</a> jaunā cilnē. Visi dati tiek glabāti lokāli, taču varat izvēlēties tos augšupielādēt koplietošanai.
+perftools-description-intro = Ieraksti palaiž <a>profiler.firefox.com</a> jaunā cilnē. Visi dati tiek glabāti vietēji, bet var izvēlēties tos augšupielādēt kopoīgošanai.
 perftools-description-local-build =
     Ja šajā datorā profilē sevis kompilētu versiju,
     lūgums zemāk esošajam sarakstam pievienot savas versijas objdir,

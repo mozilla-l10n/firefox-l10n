@@ -211,11 +211,11 @@ permissions-site-localhost-disable-desc = Tas neļaus nevienai vietnei, kas nav 
 
 permissions-site-local-network-window =
     .style = { permissions-window2.style }
-    .title = Iestatījumi — lokālā tīkla ierīces
+    .title = Iestatījumi — vietējā tīkla ierīces
 permissions-site-local-network-desc = Šīs vietnes ir pieprasījušas piekļuvi lietotnēm un pakalpojumiem ierīcēs, kas ir savienotas ar Wi-Fi vai vietējo tīklu. Vari izvēlēties atļaut vai liegt vietnēm to darīt.
 permissions-site-local-network-disable-label =
     .label = Liegt jaunus pieprasījumus, kuros tiek lūgts piekļūt ierīču, kuras ir savienotas ar Wi-Fi vai vietējo tīklu, lietotnēm un pakalpojumiem.
-permissions-site-local-network-disable-desc = Tas neļaus nevienai vietnei, kas nav uzskaitīta iepriekš, pieprasīt piekļuvi lietotnēm un pakalpojumiem ierīcēs, kas ir savienotas ar jūsu Wi-Fi vai lokālā tīkla ierīcēm. Tas var traucēt dažu vietņu funkciju darbību.
+permissions-site-local-network-disable-desc = Tas neļaus nevienai tīmekļvietnei, kas nav uzskaitīta iepriekš, pieprasīt piekļuvi lietotnēm un pakalpojumiem ierīcēs, kas ir savienotas ar pašreizējo Wi-Fi vai vietējā tīkla ierīcēm. Tas var salauzt dažu tīmekļvietņu iespējas.
 
 ## Site Permissions - Microphone
 

@@ -147,7 +147,7 @@ options-sourceeditor-keybinding-default-label = Noklusējuma
 ## Local Mode section
 
 # The heading
-options-local-mode-label = Lokālais režīms
+options-local-mode-label = Vietējais režīms
 options-local-mode-only-work-locally = Lokālais režīms darbojas tikai lokāli un ir atspējots, atkļūdojot attālos kontekstus.
 options-local-mode-behavior = Vietējais režīms ļauj ielādēt vietējās datnes ar https URL bez jebkādas ārējas atkarības. URL var ielādēt tikai no cilnēm, kurās ir atvērts DevTools.
 options-local-mode-domain-label = Pielāgots domēns:

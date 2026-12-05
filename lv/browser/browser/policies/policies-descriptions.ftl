@@ -119,7 +119,7 @@ policy-LegacySameSiteCookieBehaviorEnabledForDomainList = Noteiktajās vietnēs 
 ##
 
 policy-LocalFileLinks = Ļaut norādītajām vietnēm izveidot saites uz vietējām datnēm.
-policy-LocalNetworkAccess = Iespējot vai atspējot lokālā tīkla piekļuves pārbaudes.
+policy-LocalNetworkAccess = Iespējot vai atspējot vietējā tīkla piekļuves pārbaudes.
 policy-ManagedBookmarks = Konfigurē administratora pārvaldīto grāmatzīmju sarakstu, kuras lietotājs nevar mainīt.
 policy-ManualAppUpdateOnly = Atļaut tikai manuālus atjauninājumus un nepaziņojiet lietotājam par atjauninājumiem.
 policy-PrimaryPassword = Pieprasīt vai aizliegt izmantot galveno paroli.
