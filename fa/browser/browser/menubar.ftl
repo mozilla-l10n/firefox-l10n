@@ -243,7 +243,7 @@ menu-history-undo-window-menu =
     .label = پنجره‌های تازه بسته شده
 # "Search" is a verb, as in "Search in History"
 menu-history-search =
-    .label = در تاریخچه جستجو کنید
+    .label = در تاریخچه جست‌و‌جو کنید
 # "Search" is a verb, as in "Search in Tabs"
 menu-history-search-tabs =
     .label = جست‌وجوی زبانه‌ها
