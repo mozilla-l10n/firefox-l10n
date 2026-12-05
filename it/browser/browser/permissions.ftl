@@ -14,9 +14,14 @@ perm-geolocation-share-with-file = Consentire a questo file di accedere alla pos
 #   $host (String) - the origin of the website the user is visiting.
 #   $thirdParty (String) - the origin of the embedded website that would receive access.
 perm-geolocation-share-with-site-unsafe-delegation = Consentire a { $host } di garantire a { $thirdParty } il permesso di accedere alla posizione corrente?
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = Il sistema chiederà di garantire questo permesso a { -brand-short-name }.
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
 perm-geolocation-needs-system-setting = Verranno aperte le impostazioni di sistema relative alla posizione. Garantire a { -brand-short-name } il permesso di accedere alla posizione.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Ricorda questa scelta
 perm-geolocation-allow =
     .label = Consenti
     .accesskey = C
@@ -28,10 +33,26 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = Consentire a { $host } di accedere ai dispositivi per realtà virtuale? Questo potrebbe esporre informazioni riservate.
+perm-xr-share-with-file = Consentire a questo file di accedere ai dispositivi per realtà virtuale? Questo potrebbe esporre informazioni riservate.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Ricorda questa scelta
+perm-xr-allow =
+    .label = Consenti
+    .accesskey = C
+perm-xr-block =
+    .label = Blocca
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Ricorda questa scelta
+perm-persistent-storage-allow =
+    .label = Consenti
+    .accesskey = C
+perm-persistent-storage-block =
+    .label = Blocca
+    .accesskey = B
 speech-recognition-model-download-header = Configurare il riconoscimento vocale?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } esegue il riconoscimento vocale direttamente sul dispositivo, quindi l’audio non viene mai inviato altrove. Per configurarlo, proseguendo verrà avviato un download di ~{ $sizeMB } MB.
@@ -59,11 +80,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Consentire a { $host } di salvare dati nell’archivio permanente?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Consentire a { $host } di inviare notifiche?
+perm-web-notifications-allow =
+    .label = Consenti
+    .accesskey = C
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Blocca sempre
+    .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Blocca
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
