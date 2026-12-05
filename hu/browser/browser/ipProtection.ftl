@@ -130,6 +130,11 @@ ipprotection-holiday-promo-title-1 = Kapjon korlátlan VPN-t január 31-ig
 ## Holiday Promotion Offramp Callout
 
 ipprotection-holiday-promo-offramp-title = A korlátlan VPN-adatforgalom január 31-én véget ér
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Nyilvános Wi-Fi-n vagy vásárláskor? Használjon VPN-t, hogy bizalmasan kezelje a böngészését. A(z) { $maxUsage } GB-os havi korlát február 1-jén visszaáll.
 
 ## Panel
 
@@ -253,6 +258,8 @@ ipprotection-connection-status-generic-error-try-again = Próbálja újra késő
 ipprotection-connection-status-network-error-title-1 = Ellenőrizze internetkapcsolatát
     .aria-label = Ellenőrizze internetkapcsolatát
 ipprotection-connection-status-network-error-description = Kapcsolódjon az internethez, majd próbálja bekapcsolni a VPN-t.
+ipprotection-connection-status-blocked-error-title-2 = Nem sikerült kapcsolódni a VPN-hez
+    .aria-label = Nem sikerült kapcsolódni a VPN-hez
 ipprotection-connection-status-blocked-error-title-1 = A VPN nem érhető el
     .aria-label = A VPN nem érhető el
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -290,6 +297,11 @@ ipprotection-message-body-hide-location = Rejtse el a tartózkodási helyét a {
 ipprotection-connection-status-generic-error-title-1 = Nem sikerült kapcsolódni a VPN-hez
     .aria-label = Nem sikerült kapcsolódni a VPN-hez
 ipprotection-connection-status-try-again-button = Újrapróbálkozás
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = VPN kikapcsolása
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Kapcsolódás…
+    .aria-label = Kapcsolódás…
 
 ## IP Protection bandwidth callouts
 

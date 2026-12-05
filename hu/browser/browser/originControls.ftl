@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = Ezen az oldalon nem tud adatokat olvasni és módosítani
 origin-controls-state-quarantined = A { -vendor-short-name } nem engedélyezte ezen az oldalon
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = A szervezete nem engedélyezi ezen a webhelyen
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = A { -vendor-short-name } nem engedélyezte ezen a webhelyen
 origin-controls-state-always-on = Ezen az oldalon mindig tud adatokat olvasni és módosítani
 origin-controls-state-when-clicked = Az adatok olvasásához és módosításához engedély szükséges
 origin-controls-state-hover-run-visit-only = Futtatás csak a mostani felkereséskor
