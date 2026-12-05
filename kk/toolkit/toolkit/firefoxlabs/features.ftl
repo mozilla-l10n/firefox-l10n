@@ -101,3 +101,7 @@ experimental-features-tab-context-menu-description = Бетті оң жақпе�
 experimental-features-resource-monitor =
     .label = Ресурстарды бақылаушысы
 experimental-features-resource-monitor-description = Ашық беттеріңіз үшін жады мен процессордың болжамды пайдаланылуын бүйірлік панельден қараңыз және ресурстарды босату үшін пайдаланбайтын беттерді босатыңыз. <a data-l10n-name="connect">Пікір қалдыру</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = «Таза сілтемені көшіру» үнсіз келісім бойынша көшіру опциясы ретінде орнату
+experimental-features-copy-clean-link-description = Сілтемелерді көшірген кезде олардағы артық бөліктер мен трекерлерді автоматты түрде тазалап, «Таза сілтемені көшіру» мүмкіндігін үнсіз келісім бойынша көшіру әрекетіне айналдырады.

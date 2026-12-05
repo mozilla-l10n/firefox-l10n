@@ -67,6 +67,12 @@ about-processes-column-name = Аты
 about-processes-column-memory-resident = Жады
 about-processes-column-cpu-total = Процессор
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = Процессор
+    .title = Барлық ядролардағы жалпы CPU сыйымдылығының пайызы. Бірге жұмыс істейтін беттер шамамен үлесті көрсетеді.
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = Жедел жады
+    .title = Бірге жұмыс істейтін беттер олардың жадының шамамен үлесін көрсетеді.
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = Процессор
     .title = Барлық ядролардағы жалпы процессор сыйымдылығының пайызы
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.

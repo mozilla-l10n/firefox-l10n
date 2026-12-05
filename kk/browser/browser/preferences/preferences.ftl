@@ -298,7 +298,31 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Іске қосылған ретінде қалдыру
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = { $name } контейнерін өшіру керек пе?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } осы контейнерде ашық тұрған бетті жауып, оның cookie файлдары мен сайт деректерін тазалайды. Сіз онда пайдаланған сайттардан шығарыласыз.
+       *[other] { -brand-short-name } осы контейнерде ашық тұрған { $tabCount } бетті жауып, оның cookie файлдары мен сайт деректерін тазалайды. Сіз онда пайдаланған сайттардан шығарыласыз.
+    }
+containers-delete-alert-msg = { -brand-short-name } осы контейнердің cookie файлдары мен сайт деректерін өшіреді. Сіз сол жерде пайдаланған сайттардан шығасыз.
 containers-delete-alert-ok-button = Өшіру
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Осы контейнердегі шолу тарихы, егер оны өшіруді таңдамасаңыз, контейнерлерден тыс жерде сақталады.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Сондай-ақ, осы контейнерден шолу тарихын өшіру ({ $pageCount } бет)
+       *[other] Сондай-ақ, осы контейнерден шолу тарихын өшіру ({ $pageCount } бет)
+    }
 containers-remove-alert-title = Бұл контейнерді өшіру керек пе?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -2155,6 +2179,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Үнсіз келісім бойынша DNS шешушісін қолдану.
     .label = Сөндірулі
+preferences-doh-advanced-button-on =
+    .description = HTTPS арқылы DNS іске қосулы.
+    .label = Кеңейтілген баптаулар
+preferences-doh-advanced-button-off =
+    .description = HTTPS арқылы DNS сөндірулі.
+    .label = Кеңейтілген баптаулар
 preferences-doh-advanced-button =
     .label = Кеңейтілген баптаулар
 preferences-doh-advanced-section =
@@ -2176,6 +2206,16 @@ preferences-doh-fallback-label =
     .label = Қауіпсіз DNS қолжетімді болмаса, әрқашан мені ескерту
 preferences-doh-status-item-off =
     .message = HTTPS арқылы DNS сөндірулі
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = HTTPS арқылы DNS сөндірулі
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = HTTPS арқылы автоматты DNS қызметі { $region } аймағында әлі қолжетімді емес.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } сіздің аймағыңызды анықтай алмады.
+preferences-doh-off-reason-user = Сіз төменде «Сөндірулі» опциясын таңдадыңыз.
+preferences-doh-off-reason-manual = about:config ішіндегі параметр автоматты параметрді қайта анықтайды.
+preferences-doh-off-reason-pending = { -brand-short-name } әлі де желіңізді тексеріп жатыр.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2209,6 +2249,20 @@ preferences-doh-custom-provider-label =
     .aria-label = Таңдауыңызша провайдердің URL сілтемесін енгізу
 preferences-doh-header2 =
     .heading = HTTPS арқылы DNS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Желіңіз Google Қауіпсіз іздеу (SafeSearch) режимін мәжбүрлі түрде іске қосады.
+preferences-doh-heuristic-youtube = Желіңіз YouTube Шектеулі режимін (Restricted Mode) мәжбүрлі түрде іске қосады.
+preferences-doh-heuristic-zscaler-canary = Желіңіз Zscaler Shift пайдаланады.
+preferences-doh-heuristic-canary = Желіңіз { -brand-short-name } қызметінен HTTPS арқылы DNS пайдаланбауды сұрады.
+preferences-doh-heuristic-browser-parent = Ата-ана бақылауы іске қосулы.
+preferences-doh-heuristic-policy = { -brand-short-name } сіздің ұйымыңызбен басқарылады.
+preferences-doh-heuristic-vpn = VPN пайдаланылуда тұр.
+preferences-doh-heuristic-proxy = Прокси пайдаланылуда тұр.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Жүйеңізде Атауларды ажырату саясаты кестесінің (NRPT) ережелері бар.
 
 ## Connection and software security section
 

@@ -205,6 +205,31 @@ about-networking-ssl-tokens-capacity-certs = Сертификаттар: { $coun
 # $count (Number) - Number of expired tokens
 # $size (Number) - Cache space taken by expired tokens, in kilobytes
 about-networking-ssl-tokens-capacity-expired = Мерзімі бітті: { $count } @ { $size } КБ
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of one protocol.
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-protocol-details =
+    .title = Мерзімі аяқталмаған { $protocol } токендері: { $count }, { $bytes } Б (сыйымдылықтың { $percent }%)
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of any other or no protocol.
+# $count (Number) - Number of those unexpired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-other-details =
+    .title = Басқа мерзімі аяқталмаған токендер: { $count }, { $bytes } Б (сыйымдылықтың { $percent }%)
+# Tooltip on the cache capacity bar's certificates segment.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by those certificates, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-certs-details =
+    .title = Сертификаттар: { $count }, { $bytes } Б (сыйымдылықтың { $percent }%)
+# Tooltip on the cache capacity bar's expired tokens segment.
+# $count (Number) - Number of expired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-expired-details =
+    .title = Мерзімі аяқталған токендер: { $count }, { $bytes } Б (сыйымдылықтың { $percent }%)
 
 ## Link is intended as "network link"
 
