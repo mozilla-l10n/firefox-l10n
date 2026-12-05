@@ -63,6 +63,12 @@ about-processes-column-name = Nombre
 about-processes-column-memory-resident = Memoria
 about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = CPU
+    .title = % de la capacidad total de la CPU en todos los núcleos. Las pestañas que se ejecutan juntas muestran una parte estimada.
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Las pestañas que se ejecutan juntas muestran una parte estimada de su memoria.
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % de la capacidad total de la CPU en todos los núcleos
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
@@ -252,6 +258,20 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
+# Tooltip for a CPU or memory figure that is an estimated share of a process.
+about-processes-tab-estimate-tooltip = Estimado. Las pestañas que se ejecutan juntas solo pueden medirse como un grupo, por lo que esta cifra es aproximada.
+# As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
+    .aria-label = Estimado { about-processes-tab-cpu2 }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-total-memory-size-no-change, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-mb-estimated = ~{ about-processes-total-memory-size-no-change }
+    .aria-label = Estimado { about-processes-total-memory-size-no-change }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-tab-memory-gb, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-gb-estimated = ~{ about-processes-tab-memory-gb }
+    .aria-label = Estimado { about-processes-tab-memory-gb }
+    .title = { about-processes-tab-estimate-tooltip }
 
 ## Duration units
 

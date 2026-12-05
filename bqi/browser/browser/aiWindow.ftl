@@ -380,9 +380,15 @@ smartwindow-onboarding-save =
 ## Generates values for form fields from one or more sources, which are tabs
 ## selected by the user.
 
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = پور کردن ز بونچکا
 ai-smart-form-fill-autocomplete-loading = هونی بار اونه
+ai-smart-form-fill-autocomplete-sources-label = پور کردن ز بونچکا
 ai-smart-form-fill-close-review-button =
     .label = بستن
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = آلشت بونچکا
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = آلشت بونچکا
 ai-smart-form-fill-suggested-tabs-heading = بلگه یل پؽشنهاڌی
