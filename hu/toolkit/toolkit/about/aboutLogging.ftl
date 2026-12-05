@@ -128,6 +128,7 @@ about-logging-save-error = Hiba történt a fájl mentésekor: { $errorText }
 about-logging-uploaded-profile-name = Profil { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Feltöltött profilok
 about-logging-no-uploaded-profiles = Még egy profil sem lett feltöltve.
+about-logging-share-uploaded-profile = Megosztás
 about-logging-delete-uploaded-profile = Törlés
 about-logging-view-uploaded-profile = Profil megtekintése
 about-logging-delete-profile-confirm-title = Profil törlése

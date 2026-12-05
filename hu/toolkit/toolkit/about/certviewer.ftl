@@ -71,6 +71,23 @@ certificate-viewer-timestamp = Időbélyeg
 certificate-viewer-value = Érték
 certificate-viewer-version = Verzió
 certificate-viewer-business-category = Üzleti kategória
+certificate-viewer-street-address = Utca, házszám
+certificate-viewer-postal-code = Irányítószám
+certificate-viewer-user-id = Felhasználóazonosító
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Domainrészlet
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Cím
+# The initials of a person's name.
+certificate-viewer-initials = Monogram
+certificate-viewer-pseudonym = Álnév
+certificate-viewer-description = Leírás
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Címtárnév
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Regisztrált azonosító
 certificate-viewer-subject-name = Tárgy neve
 certificate-viewer-issuer-name = Kibocsátó neve
 certificate-viewer-validity = Érvényesség

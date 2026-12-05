@@ -262,6 +262,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Próbálja HTTPS-re cseré
 fp-neterror-coop-coep-why-did-this-happen-body = A webhelyek néha védelmet állítanak be saját maguk számára a más webhelyekkel történő nem kívánt interakciók ellen.
 fp-learn-more-about-https-connections = Tudjon meg többet a HTTPS kapcsolatokról
 fp-neterror-vpn-error-title = Nem sikerült kapcsolódni a VPN-hez
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Próbáljon meg újra csatlakozni. VPN-kapcsolat nélkül a(z) { $hostname } láthatja a tartózkodási helyét.
 fp-neterror-vpn-error-description = Próbálja újra néhány perc múlva.
 fp-neterror-vpn-error-continue-button = Folytatás VPN nélkül
     .accesskey = F
