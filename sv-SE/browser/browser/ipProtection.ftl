@@ -134,7 +134,7 @@ ipprotection-holiday-promo-offramp-title = Obegränsad VPN-data upphör den 31 j
 # "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ipprotection-holiday-promo-offramp-description = På offentligt Wi-Fi eller shopping? Använd VPN för att hålla din surfning privat. Din månatliga gräns på { $maxUsage } GB återkommer den 1 februari.
+ipprotection-holiday-promo-offramp-description = Använder du offentligt Wi-Fi eller handlar på nätet? Använd VPN för att surfa mer privat. Från den 1 februari gäller månadsgränsen på { $maxUsage } GB igen.
 
 ## Panel
 
@@ -262,8 +262,8 @@ ipprotection-connection-status-generic-error-try-again = Försök igen senare.
 ipprotection-connection-status-network-error-title-1 = Kontrollera din internetanslutning
     .aria-label = Kontrollera din internetanslutning
 ipprotection-connection-status-network-error-description = Anslut till internet och försök sedan aktivera VPN.
-ipprotection-connection-status-blocked-error-title-2 = Kunde inte ansluta till VPN
-    .aria-label = Kunde inte ansluta till VPN
+ipprotection-connection-status-blocked-error-title-2 = Det gick inte att ansluta till VPN
+    .aria-label = Det gick inte att ansluta till VPN
 ipprotection-connection-status-blocked-error-title-1 = VPN är inte tillgängligt
     .aria-label = VPN är inte tillgängligt
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox

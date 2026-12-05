@@ -300,7 +300,7 @@ newtab-privacy-message-milestone-total =
 newtab-privacy-message-milestone-total-cta = Visa skydd
 # Shown when today's blocked-tracker count reaches the display cap. The widget
 # shows the count, such as "100+", on its own next to this message.
-newtab-privacy-message-daily-cap2 = Färre spårare betyder mer integritet.
+newtab-privacy-message-daily-cap2 = Färre spårare ger bättre integritet.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (över 100 spårare blockerade idag.) Färre spårare innebär mer integritet.
 newtab-privacy-message-daily-cap-cta = Visa skydd
@@ -1128,10 +1128,10 @@ newtab-wallpaper-firefox-wrexham = Wrexham AFC:s klubbmärke mot en röd bakgrun
 ## night. Each string describes one variation.
 ## “Kit” is the name of the Firefox mascot and should not be translated.
 
-newtab-wallpaper-firefox-seasonal-summer-light = Kit flytande på en innerslang i en pool under dagen, med solglasögon
-newtab-wallpaper-firefox-seasonal-summer-dark = Kit flytande på en innerslang i en pool på natten, med solglasögon
-newtab-wallpaper-firefox-seasonal-new-year-light = Kit blåser i ett tut när fyrverkerier släpps över en stadssilhuett på en ljus himmel
-newtab-wallpaper-firefox-seasonal-new-year-dark = Kit som blåser i ett tut när fyrverkerier lyser upp en natthimmel över en stadssilhuett
+newtab-wallpaper-firefox-seasonal-summer-light = Kit flyter på en badring i en pool på dagen, med solglasögon
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit flyter på en badring i en pool på natten med solglasögon på
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit blåser i en partytuta medan fyrverkerier lyser upp den ljusa himlen över stadens silhuett
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit blåser i en partytuta medan fyrverkerier lyser upp natthimlen över stadens silhuett
 newtab-wallpaper-firefox-seasonal-winter-light = Sats i stickad mössa, tittar på en rävformad snögubbe i snön under dagen
 newtab-wallpaper-firefox-seasonal-winter-dark = Byggsats i stickad mössa, tittar på en rävformad snögubbe i snön på natten
 

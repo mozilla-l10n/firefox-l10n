@@ -5,6 +5,7 @@
 restart-required-title = යළි ආරම්භ කළ යුතුය
 restart-required-why-now-question = දැන් ඇයි?
 restart-required-more-details-heading = තව විස්තර
+restart-required-unsaved-work-question = මාගේ නොසුරැකි වැඩ අහිමි විය හැකිද?
 restart-button-label2 = යළි අරඹන්න
 # Expands the "More details" section below the buttons.
 restart-required-see-more-button = තව බලන්න
