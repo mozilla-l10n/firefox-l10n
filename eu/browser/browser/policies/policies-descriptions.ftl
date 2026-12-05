@@ -39,6 +39,7 @@ policy-ClearOnShutdown = Garbitu nabigatze-datuak { -brand-short-name } ixtean.
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = Gaitu CNSA 2.0 ML-KEM-1024 gako-hitzarmena TLSrako.
+policy-CompressionDictionaryTransportEnabled = Gaitu edo desgaitu HTTP konprimatze-hiztegiak.
 policy-ContentAnalysis = Gaitu edo desgaitu datu-galera eragozteko agenterako konexioa.
 policy-Cookies = Baimendu edo ukatu webguneei cookieak ezartzea.
 # Containers in this context is referring to container tabs in Firefox.

@@ -264,6 +264,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Saiatu URLa HTTPSra aldatz
 fp-neterror-coop-coep-why-did-this-happen-body = Batzuetan beraientzat babesak ezartzen dituzte webguneek, beste guneekin nahi ez diren interakzioetatik kanpo mantentzeko.
 fp-learn-more-about-https-connections = HTTPS konexioei buruzko argibide gehiago
 fp-neterror-vpn-error-title = Ezin da VPNra konektatu
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Saiatu berriro konektatzen. VPNra konektatu gabe, { $hostname } ostalariak zure kokapena ikus dezake.
 fp-neterror-vpn-error-description = Saiatu berriro minutu batzuk barru.
 fp-neterror-vpn-error-continue-button = Jarraitu VPNrik gabe
     .accesskey = J

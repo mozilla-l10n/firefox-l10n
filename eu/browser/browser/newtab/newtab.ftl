@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } jarraipen-elementu blokeatu dira. Hori sekulako aurrerapena da pribatutasuna zure neurrira izateko bidean.
     }
 newtab-privacy-message-milestone-total-cta = Ikusi babesak
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Jarraipen-elementu gutxiagok pribatutasun handiagoa esan nahi du.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (100+ jarraipen-elementu blokeatu dira gaur). Jarraipen-elementu gutxiagorekin, pribatutasun handiagoa da.
 newtab-privacy-message-daily-cap-cta = Ikusi babesak
@@ -1119,6 +1122,15 @@ newtab-wallpaper-firefox-sky-light = Muino more argiak zeru leunpean
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = Wrexham AFC taldearen armarria atzeko plano gorrian
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit igerilekuan egunez aire-ganbera baten gainean flotatzen, eguzkitako betaurrekoak jantzita
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit igerilekuan gauez aire-ganbera baten gainean flotatzen, eguzkitako betaurrekoak jantzita
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1372,6 +1384,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Ordainketa edo harpidetza behar du
 newtab-report-content-requires-payment-subscription-learn-more = Argibide gehiago
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Jakinarazi
 newtab-report-cancel = Utzi
 newtab-report-submit = Bidali
 newtab-toast-thanks-for-reporting =
@@ -1870,6 +1886,32 @@ newtab-nova-customization-callout-header = Eman zure ukitua { -brand-product-nam
 newtab-nova-customization-callout-message = Arakatu itxura argi edo ilunak eta horma-paperak, { -brand-product-name } berria zure erara molda dezazun.
 newtab-nova-customization-callout-primary-button =
     .label = Aukeratu zure itxura
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Horma-paper berriak urte-sasoi goxorako
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Hautatu zure aldartea neguko egun elurtuetarako edo urtezaharretako ospakizun distiratsuetarako.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Horma-paper berriek udako ukitua dakarte
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Hautatu zure aldartea eguzkitan blaitzeko edo urte berrian sartzeko.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Arakatu horma-paperak
 
 ## Strings for the Clock widget
 

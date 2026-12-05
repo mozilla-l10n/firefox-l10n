@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> hedapenak { -brand-short-name } Internetera nola konektatzen den kontrolatzen du.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> hedapenak HTTPS gaineko DNSaren zure ezarpenak kontrolatzen ditu.
 
 ## Preferences UI Search Results
 
@@ -295,6 +298,10 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Mantendu gaituta
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Ezabatu { $name } edukiontzia?
 containers-remove-alert-title = Edukiontzi hau kendu?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

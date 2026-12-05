@@ -126,6 +126,7 @@ about-logging-save-error = Errorea gertatu da profila gordetzean: { $errorText }
 about-logging-uploaded-profile-name = Profila { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Igotako profilak
 about-logging-no-uploaded-profiles = Ez da profilik igo oraindik.
+about-logging-share-uploaded-profile = Partekatu
 about-logging-delete-uploaded-profile = Ezabatu
 about-logging-view-uploaded-profile = Ikusi profila
 about-logging-delete-profile-confirm-title = Ezabatu profila
