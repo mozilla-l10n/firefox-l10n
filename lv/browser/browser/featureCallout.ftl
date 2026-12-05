@@ -110,7 +110,7 @@ start-page-callout-secondary-label = Noraidīt
 
 # Suggestion to backup passwords by signing up for Mozilla account and using sync
 fxa-adoption-passwords-title = Parole saglabāta. Dublēsim to!
-fxa-adoption-passwords-subtitle = Aizsargājiet savas paroles, sinhronizējot tās ar ierīcēm, izmantojot šifrēšanu.
+fxa-adoption-passwords-subtitle = Aizsargā savas paroles, vienādojot tās ar ierīcēm ar šifrēšanu!
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = Reģistrēties
 

@@ -39,6 +39,13 @@ neterror-search-cta-intro2 = <strong>{ $hostname }</strong> හි සේවා�
 # Heading above the list of recovery hints on the search CTA error page.
 neterror-search-cta-things-to-try = මෙම පියවර උත්සාහ කරන්න:
 neterror-search-cta-hint-check-address = අඩවියේ ලිපිනය නැවත පරීක්‍ෂා කරන්න.
+# Shown when no Search button is offered, so no specific query can be named.
+neterror-search-cta-hint-search = අඩවිය සොයා ගැනීමට අන්තර්ජාලය පිරික්සන්න
+# Shown when the Search button is offered, naming the exact query it will run.
+# $query (String) - The search query derived from the address that failed to
+# load, beginning with the site's name, for example "example best hiking
+# boots". The query and the quotation marks around it are emphasized.
+neterror-search-cta-hint-search-query = <strong>“{ $query }”</strong> සඳහා අන්තර්ජාලයේ සොයන්න
 # .tooltiptext doubles as the button's accessible description, so it explains
 # that results open in a new tab.
 neterror-search-cta-search-button =
@@ -76,6 +83,7 @@ neterror-dns-not-found-hint-firewall = { -brand-short-name } සඳහා අන
 neterror-dns-not-found-hint-check-network-2 = ඔබගේ අන්තර්ජාල සම්බන්‍ධතාව පරීක්‍ෂා කරන්න.
 neterror-dns-not-found-hint-firewall-2 = { -brand-short-name } සඳහා අන්තර්ජාල ප්‍රවේශයට අවසර තිබේදැයි බලන්න. (ඔබ සම්බන්‍ධිත නමුත් ගිනිපවුරක් පිටුපස විය හැකිය).
 neterror-dns-not-found-offline-hint-header = <strong>මේ ගැන ඔබට කුමක් කළ හැකිද?</strong>
+neterror-dns-not-found-offline-hint-reconnect = වයි-ෆයි විසන්ධි කර යළි සම්බන්‍ධ කරන්න.
 
 ## TRR-only specific messages
 ## Variables:
@@ -153,6 +161,7 @@ neterror-response-status-code = දෝෂයේ කේතය: { $responsestatus 
 fp-neterror-connection-intro = { -brand-short-name } මගින් { $hostname } හි සේවාදායකයට ආරක්‍ෂිත සම්බන්‍ධතාවක් සෑදීමට නොහැකිය.
 fp-neterror-offline-intro = { -brand-short-name } මගින් <strong>{ $hostname }</strong> හි සේවාදායකයට සම්බන්‍ධ වීමට නොහැකිය.
 fp-neterror-offline-intro-2 = { -brand-short-name } මගින් <strong>{ $hostname }</strong> හි සේවාදායකයට සම්බන්‍ධ වීමට නොහැකිය.
+fp-neterror-why-did-this-happen = මෙය සිදු වූයේ ඇයි?
 fp-learn-more-about-https-connections = HTTPS සම්බන්‍ධතා ගැන දැනගන්න
 fp-neterror-vpn-error-title = VPN වෙත සබැඳීමට නොහැකි විය
 fp-neterror-vpn-error-description = විනාඩි කිහිපයකින් උත්සාහ කරන්න

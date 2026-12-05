@@ -269,7 +269,7 @@ firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numer
 ## Message displayed in Firefox View when the user has no chat data
 
 firefoxview-chats-empty-header = Atgriezieties pie savām tērzēšanas sarunām
-firefoxview-chats-empty-description = Izmantojot { -smart-window-brand-name }, jūsu tērzēšanas sarunas tiks saglabātas šeit.
+firefoxview-chats-empty-description = { -smart-window-brand-name } izmantošanas laikā tērzēšanas tiks saglabātas šeit.
 
 ## Count displayed in fxview chat search results
 

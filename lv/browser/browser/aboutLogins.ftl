@@ -292,7 +292,7 @@ about-logins-breach-alert-link = Doties uz { $hostname }
 ## Vulnerable Password notification
 
 about-logins-vulnerable-alert-title = Neaizsargāta parole
-about-logins-vulnerable-alert-text2 = Šī parole ir izmantota citā kontā, kurā, iespējams, notika datu noplūde. Atkārtoti izmantojot akreditācijas datus, tiek apdraudēti visi jūsu konti. Mainiet šo paroli.
+about-logins-vulnerable-alert-text2 = Šī parole ir tikusi izmantota citā kontā, kas, iespējams, nonācis datu noplūdē. Atkārtota pieteikšanās datu izmantošana apdraud visus kontus. Šī parole ir jāmaina.
 # Variables:
 #   $hostname (String) - The hostname of the website associated with the login, e.g. "example.com"
 about-logins-vulnerable-alert-link = Doties uz { $hostname }
