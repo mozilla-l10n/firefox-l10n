@@ -127,6 +127,10 @@ ipprotection-holiday-promo-primary-button = Aperir VPN
 ipprotection-holiday-promo-secondary-button = Ignorar
 ipprotection-holiday-promo-title-1 = Obtene VPN illimitate usque le 31 de januario
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Le datos de VPN illimitate fini le 31 de januario
+
 ## Panel
 
 # Also used for the callout shown in private browsing

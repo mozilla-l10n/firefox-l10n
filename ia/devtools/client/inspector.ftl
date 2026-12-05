@@ -121,12 +121,12 @@ markup-context-menu-edit-as-html =
 markup-context-menu-edit-as-svg =
     .label = Modificar como SVG
     .accesskey = E
-markup-context-menu-edit-as-xml =
-    .label = Rediger como XML
+markup-context-menu-edit-as-mathml =
+    .label = Modificar como MathML
     .accesskey = E
-markup-context-menu-create-new-node =
-    .label = Crear un nodo nove
-    .accesskey = C
+markup-context-menu-edit-as-xml =
+    .label = Modificar como XML
+    .accesskey = E
 markup-context-menu-duplicate-node =
     .label = Duplicar le nodo
     .accesskey = D
@@ -241,7 +241,7 @@ markup-context-menu-add-attribute =
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
-    .label = Copiar le valor del attributo “{ $value }”
+    .label = Copiar valor del attributo “{ $value }”
     .accesskey = V
 # Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.

@@ -71,6 +71,16 @@ certificate-viewer-timestamp = Marca temporal
 certificate-viewer-value = Valor
 certificate-viewer-version = Version
 certificate-viewer-business-category = Categoria de negotio
+certificate-viewer-street-address = Adresse del strata
+certificate-viewer-postal-code = Codice postal
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Titulo
+# The initials of a person's name.
+certificate-viewer-initials = Initiales
+certificate-viewer-pseudonym = Pseudonymo
+certificate-viewer-description = Description
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
 certificate-viewer-subject-name = Nomine del subjecto
 certificate-viewer-issuer-name = Nomine del emissor
 certificate-viewer-validity = Validitate
