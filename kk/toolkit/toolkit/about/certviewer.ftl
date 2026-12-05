@@ -71,6 +71,7 @@ certificate-viewer-timestamp = Уақыт белгісі
 certificate-viewer-value = Мәні
 certificate-viewer-version = Нұсқасы
 certificate-viewer-business-category = Бизнес санаты
+certificate-viewer-street-address = Көше адресі
 certificate-viewer-subject-name = Субъект аты
 certificate-viewer-issuer-name = Шығарушы аты
 certificate-viewer-validity = Жарамдылық мерзімі
