@@ -2,6 +2,35 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+## Geolocation permission prompt
+## Variables:
+##   $host (String) - the origin of the website requesting access to the location.
+
+perm-geolocation-share-with-site = Consentire a { $host } di accedere alla posizione corrente?
+perm-geolocation-share-with-file = Consentire a questo file di accedere alla posizione corrente?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Consentire a { $host } di garantire a { $thirdParty } il permesso di accedere alla posizione corrente?
+# Shown below the prompt message when the operating system settings don’t
+# allow the browser to access the location.
+perm-geolocation-needs-system-setting = Verranno aperte le impostazioni di sistema relative alla posizione. Garantire a { -brand-short-name } il permesso di accedere alla posizione.
+perm-geolocation-allow =
+    .label = Consenti
+    .accesskey = C
+perm-geolocation-block =
+    .label = Blocca
+    .accesskey = B
+
+## Virtual reality permission prompt
+## Variables:
+##   $host (String) - the origin of the website requesting access to virtual reality devices.
+
+
+## Speech recognition model download prompt
+
 perm-persistent-storage-remember = Ricorda questa scelta
 speech-recognition-model-download-header = Configurare il riconoscimento vocale?
 # $sizeMB (Number) - the model download size in MB.
@@ -25,3 +54,85 @@ speech-recognition-model-download-failed-message = Impossibile scaricare il mode
 speech-recognition-model-download-ok =
     .label = OK
     .accesskey = O
+
+## Persistent storage permission prompt
+## Variables:
+##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
+
+
+## Web notifications permission prompt
+## Variables:
+##   $host (String) - the origin of the website asking to send notifications.
+
+
+## Fullscreen permission request warnings
+## Warnings shown in the web console when a website requests a permission
+## right before entering DOM fullscreen, or while in DOM fullscreen.
+
+perm-fullscreen-prompt-canceled = Richiesta di permessi annullata: non è possibile effettuare una richiesta di permessi prima di passare a schermo intero (DOM),
+perm-fullscreen-exited = Modalità schermo interno (DOM) terminata: non è possibile effettuare una richiesta di permessi in modalità schermo intero.
+
+## Local network access permission prompts
+## The first prompt is shown when a website tries to connect to apps and
+## services running on the user’s own device (localhost). The second one is
+## shown when it tries to connect to other devices on the user’s local network.
+## Variables:
+##   $host (String) - the origin of the website requesting access.
+
+
+## MIDI permission prompt
+## SysEx (System Exclusive) messages are MIDI messages that can be used to
+## configure a device or update its firmware.
+## Variables:
+##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
+
+perm-midi-share-with-site = Consentire a { $host } l’accesso ai dispositivi MIDI?
+perm-midi-share-with-file = Consentire a questo file l’accesso ai dispositivi MIDI?
+perm-midi-share-sysex-with-site = Consentire a { $host } l’accesso ai dispositivi MIDI e l’invio/ricezione di messaggi SysEx?
+perm-midi-share-sysex-with-file = Consentire a questo file l’accesso ai dispositivi MIDI e l’invio/ricezione di messaggi SysEx?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Ricorda questa scelta
+perm-midi-allow =
+    .label = Consenti
+    .accesskey = C
+perm-midi-block =
+    .label = Blocca
+    .accesskey = B
+
+## Serial port permission prompt
+## Variables:
+##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
+
+
+## Storage access permission prompt
+## Shown when a website embedded in the page asks to use its cookies, which
+## could be used to track the user across websites.
+## Variables:
+##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
+##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
+
+perm-storage-access-message = Consentire a { $host } di utilizzare i propri cookie su { $embeddingHost }?
+perm-storage-access-hint = È consigliabile bloccare l’accesso se non è chiaro per quale motivo { $host } abbia bisogno di questi dati.
+perm-storage-access-allow =
+    .label = Consenti
+    .accesskey = C
+perm-storage-access-block =
+    .label = Blocca
+    .accesskey = B
+
+## Canvas permission prompt
+## Shown when a website tries to read the image data of an HTML5 canvas while
+## fingerprinting resistance is enabled.
+## Variables:
+##   $host (String) - the host name of the website requesting access.
+
+perm-canvas-site-prompt = Consentire a { $host } di accedere ai dati delle immagini HTML5 canvas?
+perm-canvas-site-prompt-warning = Queste informazioni potrebbero essere utilizzate per identificare il computer in modo univoco.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Ricorda questa scelta
+perm-canvas-allow =
+    .label = Consenti
+    .accesskey = C
+perm-canvas-block =
+    .label = Blocca
+    .accesskey = B
