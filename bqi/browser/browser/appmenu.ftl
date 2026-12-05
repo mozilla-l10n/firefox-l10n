@@ -232,6 +232,8 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = سامووا پؽشنهاڌی سی وورکل پوروفایل { -brand-shorter-name }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-label =
+    .label = مهک
 profiler-popup-presets-graphics-description = پؽش سامووݩ مربۊت و واجۊری اشکالا گرافیکی من { -brand-shorter-name }.
 profiler-popup-presets-graphics-label =
     .label = گرافیک
@@ -324,6 +326,9 @@ appmenu-help-switch-device =
 # Menu header for combination of "Help" menu and report broken site
 appmenu-help-and-report-header =
     .title = هیاری وو گوزارش کردن
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = هیاری
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

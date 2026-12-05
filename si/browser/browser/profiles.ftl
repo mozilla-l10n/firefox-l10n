@@ -96,5 +96,13 @@ heart-avatar-alt =
     .alt = හදවත
 plane-avatar-alt =
     .alt = ගුවන් යානය
+shopping-avatar-alt =
+    .alt = වෙළඳ බඩුපැස
 star-avatar-alt =
     .alt = තරුව
+
+## Tooltips for default avatar icons
+
+shopping-avatar = වෙළඳ බඩුපැස
+shopping-avatar-tooltip =
+    .tooltiptext = වෙළඳ බඩුපැස ප්‍රතිරූපය යොදන්න

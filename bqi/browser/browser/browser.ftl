@@ -876,7 +876,18 @@ urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }، { $
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
 
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } ساعت { $time }
+urlbar-result-sports-status-live = زنده
 urlbar-result-sports-status-final = فینال
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = پؽشنهاڌا ورزشی
 
 ## Strings used for buttons in the urlbar
 
