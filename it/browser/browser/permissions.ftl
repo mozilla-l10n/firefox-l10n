@@ -116,6 +116,24 @@ perm-fullscreen-exited = Modalità schermo interno (DOM) terminata: non è possi
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } vuole accedere ad altre app e servizi su questo dispositivo.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Ricorda la mia scelta per questo sito
+perm-localhost-allow =
+    .label = Consenti
+    .accesskey = C
+perm-localhost-block =
+    .label = Blocca
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } vuole accedere ad app e servizi sui dispositivi connessi alla rete locale.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Ricorda la mia scelta per questo sito
+perm-local-network-allow =
+    .label = Consenti
+    .accesskey = C
+perm-local-network-block =
+    .label = Blocca
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Consentire a { $host } l’accesso alle porte seriali?
+perm-serial-share-with-file = Consentire a questo file l’accesso alle porte seriali?
+perm-serial-allow =
+    .label = Consenti
+    .accesskey = C
+perm-serial-block =
+    .label = Blocca
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
