@@ -33,10 +33,10 @@ origin-controls-option-always-on =
 origin-controls-state-no-access = Nevar lasīt un mainīt datus šajā vietnē
 origin-controls-state-quarantined = { -vendor-short-name } neatļauj šajā vietnē
 # The extension is blocked on this site by an enterprise policy.
-origin-controls-state-blocked-by-policy = Jūsu organizācija šajā vietnē nav atļāvusi
+origin-controls-state-blocked-by-policy = Tava apvienība šajā vietnē to nav atļāvusi
 # The extension is blocked on this site because it is on a list of sites
 # that only extensions approved by Mozilla may access.
-origin-controls-state-blocked-by-mozilla = Šajā vietnē nav atļauts, izmantojot { -vendor-short-name }
+origin-controls-state-blocked-by-mozilla = { -vendor-short-name } šajā vietnē to neļauj
 origin-controls-state-always-on = Vienmēr var lasīt un mainīt datus šajā vietnē
 origin-controls-state-when-clicked = Lai lasītu un mainītu datus, nepieciešama atļauja
 origin-controls-state-hover-run-visit-only = Izpildīt tikai šim apmeklējumam

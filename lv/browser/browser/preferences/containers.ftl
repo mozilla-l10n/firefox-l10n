@@ -40,7 +40,7 @@ containers-site-dialog =
     .buttonaccesskeyaccept = S
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that is not an http or https origin (for example, it has a path).
-containers-site-invalid-error2 = Ievadiet derīgu domēnu vai apakšdomēnu, piemēram, example.com vai blog.example.com
+containers-site-invalid-error2 = Ievadi derīgu domēnu vai apakšdomēnu, piemēram, example.com vai emuars.example.com
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Jāievada derīga, droša tīmekļvietne

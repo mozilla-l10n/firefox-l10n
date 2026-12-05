@@ -1917,7 +1917,7 @@ newtab-seasonal-wallpaper-callout-winter-header = Jaunas ekrāntapetes mājīgam
 # natural equivalent or remove. "New Year’s" means the celebration at the end
 # of the calendar year. Do not refer to any other holiday, and keep winter and
 # New Year’s equally important.
-newtab-seasonal-wallpaper-callout-winter-message = Izvēlies savu noskaņu sniegotām ziemas dienām vai mirdzošām Jaungada svinībām.
+newtab-seasonal-wallpaper-callout-winter-message = Izvēlies savu noskaņu sniegotām ziemas dienām vai mirdzošām Jaungada svinībām!
 # "A splash of summer" means a bright, cheerful bit of summer. The water image
 # isn’t important; the meaning is.
 newtab-seasonal-wallpaper-callout-summer-header = Jaunas ekrāntapetes ienes vasaras noskaņu
@@ -1926,7 +1926,7 @@ newtab-seasonal-wallpaper-callout-summer-header = Jaunas ekrāntapetes ienes vas
 # days, and "ringing in the new year" means celebrating at the end of the
 # calendar year. Translate the meaning, not the words, and keep summer and the
 # new year equally important.
-newtab-seasonal-wallpaper-callout-summer-message = Izvēlies savu noskaņojumu saules baudīšanai vai Jaunā gada sagaidīšanai.
+newtab-seasonal-wallpaper-callout-summer-message = Izvēlies savu noskaņojumu saules baudīšanai vai Jaunā gada sagaidīšanai!
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = Izpētīt ekrāntapetes
 

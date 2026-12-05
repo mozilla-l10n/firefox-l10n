@@ -68,49 +68,49 @@ inspector-emulation-panel-reduced-motion-none = Nav emulācijas
 ## Context menu of the Rules and Computed views
 
 style-inspector-context-menu-copy =
-    .label = Kopēt
-    .accesskey = K
+    .label = Ievietot starpliktuvē
+    .accesskey = I
 # Copies the source location of the rule.
 style-inspector-context-menu-copy-location =
-    .label = Kopēt vietu
+    .label = Ievietot atrašanās vietu starpliktuvē
     .accesskey = K
 style-inspector-context-menu-copy-rule =
-    .label = Kopēt noteikumu
-    .accesskey = K
+    .label = Ievietot kārtulu starpliktuvē
+    .accesskey = I
 # Shown when a color value was clicked.
 style-inspector-context-menu-copy-color =
-    .label = Kopēt krāsu
-    .accesskey = R
+    .label = Ievietot krāsu starpliktuvē
+    .accesskey = r
 # Shown for an image URL. Copies the URL to the clipboard.
 style-inspector-context-menu-copy-url =
-    .label = Kopēt adresi
+    .label = Ievietot URL starpliktuvē
     .accesskey = U
 # Shown for an image URL. Copies the image as a Data-URL to the clipboard.
 style-inspector-context-menu-copy-image-data-url =
-    .label = Kopēt attēla datu adresi
+    .label = Ievietot starpliktuvē attēla datu URL
     .accesskey = I
 style-inspector-context-menu-copy-declaration =
-    .label = Kopijas deklarācija
-    .accesskey = K
+    .label = Ievietot deklarāciju starpliktuvē
+    .accesskey = k
 style-inspector-context-menu-copy-property-name =
-    .label = Kopēt nosaukumu
-    .accesskey = K
+    .label = Ievietot īpašības nosaukumu starpliktuvē
+    .accesskey = p
 style-inspector-context-menu-copy-property-value =
-    .label = Kopēt vērtību
-    .accesskey = K
+    .label = Ievietot īpašības vērtību starpliktuvē
+    .accesskey = v
 style-inspector-context-menu-copy-selector =
-    .label = Kopēt selektoru
-    .accesskey = K
+    .label = Ievietot atlasītāju starpliktuvē
+    .accesskey = s
 style-inspector-context-menu-select-all =
-    .label = Izvēlēties visu
-    .accesskey = V
+    .label = Atlasīt visu
+    .accesskey = v
 # This should match inspector.addRule.tooltip in inspector.properties.
 style-inspector-context-menu-add-new-rule =
     .label = Pievienot jaunu kārtulu
     .accesskey = k
 style-inspector-context-menu-toggle-original-sources =
-    .label = Rādīt sākotnējo kodu
-    .accesskey = O
+    .label = Rādīt sākotnējos avotus
+    .accesskey = o
 
 ## Context menu of a node in the markup view of the Inspector
 

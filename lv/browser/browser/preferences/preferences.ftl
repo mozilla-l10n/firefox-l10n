@@ -2189,10 +2189,10 @@ preferences-doh-overview-off =
     .description = Izmantojiet savu noklusējuma DNS risinātāju.
     .label = Izslēgts
 preferences-doh-advanced-button-on =
-    .description = DNS protokols, izmantojot HTTPS, ir ieslēgts.
+    .description = DNS caur HTTPS ir ieslēgts.
     .label = Paplašinātie iestatījumi
 preferences-doh-advanced-button-off =
-    .description = DNS protokols pār HTTPS ir atspējots.
+    .description = DNS caur HTTPS ir izslēgts.
     .label = Paplašinātie iestatījumi
 preferences-doh-advanced-button =
     .label = Paplašinātie iestatījumi
@@ -2217,14 +2217,14 @@ preferences-doh-status-item-off =
     .message = DNS pār HTTPS ir izslēgts
 # The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
 preferences-doh-status-item-off-reasons =
-    .heading = DNS protokols pār HTTPS ir atspējots.
+    .heading = DNS caur HTTPS ir izslēgts.
 # Variables:
 #   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
-preferences-doh-off-reason-region = Automātiska DNS pārsūtīšana, izmantojot HTTPS, vēl nav pieejama reģionā { $region }.
-preferences-doh-off-reason-region-unknown = { -brand-short-name } nevarēja noteikt jūsu reģionu.
-preferences-doh-off-reason-user = Jūs izvēlējāties opciju Izslēgts zemāk.
-preferences-doh-off-reason-manual = Iestatījums lapā about:config pārraksta automātisko iestatījumu.
-preferences-doh-off-reason-pending = { -brand-short-name } vēl nav pabeidzis jūsu tīkla pārbaudi.
+preferences-doh-off-reason-region = Automātisks DNS caur HTTPS vēl nav pieejams { $region }.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } nevarēja noteikt Tavu apgabalu.
+preferences-doh-off-reason-user = Tu zemāk atlasīji “Izslēgts”.
+preferences-doh-off-reason-manual = Izvēle lapā about:config pārraksta automātisko iestatījumu.
+preferences-doh-off-reason-pending = { -brand-short-name } joprojām pārbauda tīklu.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2262,16 +2262,16 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
-preferences-doh-heuristic-google = Jūsu tīkls nodrošina Google SafeSearch izmantošanu.
-preferences-doh-heuristic-youtube = Jūsu tīklā ir obligāti aktivizēts YouTube ierobežotais režīms.
-preferences-doh-heuristic-zscaler-canary = Jūsu tīklā tiek izmantots Zscaler Shift.
-preferences-doh-heuristic-canary = Jūsu tīkls pieprasīja, lai { -brand-short-name } neizmantotu DNS, izmantojot HTTPS.
-preferences-doh-heuristic-browser-parent = Ir aktivizēta vecāku kontrole.
-preferences-doh-heuristic-policy = Jūsu organizācija pārvalda { -brand-short-name }.
+preferences-doh-heuristic-google = Pašreizējais tīkls uzspiež Google SafeSearch.
+preferences-doh-heuristic-youtube = Pašreizējā tīklā ir uzspiests YouTube ierobežotais režīms.
+preferences-doh-heuristic-zscaler-canary = Pašreizējais tīkls izmanto Zscaler Shift.
+preferences-doh-heuristic-canary = Pašreizējais tīkls vaicāja { -brand-short-name } neizmantot DNS caur HTTPS.
+preferences-doh-heuristic-browser-parent = Vecāku vadīklas ir ieslēgtas.
+preferences-doh-heuristic-policy = { -brand-short-name } pārvalda apvienība.
 preferences-doh-heuristic-vpn = Tiek izmantots VPN.
 preferences-doh-heuristic-proxy = Tiek izmantots starpniekserveris.
 # NRPT is the Windows Name Resolution Policy Table.
-preferences-doh-heuristic-nrpt = Jūsu sistēmā ir nosaukumu atrisināšanas nosacījumu tabulas kārtulas.
+preferences-doh-heuristic-nrpt = Sistēmā ir nosaukumu atrisināšanas nosacījumu tabulas kārtulas.
 
 ## Connection and software security section
 
