@@ -104,6 +104,11 @@ smartwindow-footer-history =
     .label = ඉතිහාසය
     .tooltiptext = ඉතිහාසය
 
+## Disclaimer
+## Text displayed to user to warn user about potential mistakes.
+
+smartwindow-disclaimer = AI වලට වැරදි විය හැකිය.
+
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
 
@@ -161,6 +166,11 @@ aiwindow-starter-browsing-compare = පටිති සසඳන්න
 
 ## Single-page onboarding
 
+smartwindow-onboarding-model-auto = ස්වයං
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = නිර්දේශිතයි
+smartwindow-onboarding-memories-browsing = පිරික්සුම පමණි
+smartwindow-onboarding-memories-none = ක්‍රියාකාරකම් වලින් ඉගෙන නොගන්න
 smartwindow-onboarding-save =
     .label = සුරකින්න සහ ඉදිරියට
 
@@ -168,6 +178,31 @@ smartwindow-onboarding-save =
 ## Generates values for form fields from one or more sources, which are tabs
 ## selected by the user.
 
+ai-smart-form-fill-autocomplete-loading = පූරණය වෙමින්
+ai-smart-form-fill-autocomplete-sources-label = මූලාශ්‍රවලින් පුරවන්න
+ai-smart-form-fill-close-review-button =
+    .label = වසන්න
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] පටිති { $tabs }
+       *[other] පටිති { $tabs }
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = මූලාශ්‍ර සංස්කරණය
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = මූලාශ්‍ර සංස්කරණය
+ai-smart-form-fill-suggested-tabs-heading = යෝජිත පටිති
+ai-smart-form-fill-other-tabs-heading = වෙනත් පටිති
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = අවලංගු
+ai-smart-form-fill-accept-tab-select-button =
+    .label = අහවරයි
+ai-smart-form-fill-fill-form-button =
+    .label = ආකෘතිපත්‍රය පුරවන්න
+ai-smart-form-fill-cancel-review-button =
+    .label = අවලංගු
 ai-smart-form-fill-error-try-again-description = යමක් වැරදී ඇත. නැවත යෝජනා එක් කර බලන්න.
 ai-smart-form-fill-error-description = යමක් වැරදී ඇත. ආකෘතිපත්‍ර ක්‍ෂේත්‍රයක් තෝරා මූලාශ්‍රවලින් පුරවන්න තේරීමෙන් නැවත උත්සාහ කළ හැකිය.
 ai-smart-form-fill-try-again-button =
