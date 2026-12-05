@@ -988,6 +988,8 @@ urlbar-view-context-menu-open-in-private-window2 = گۊشیڌن من نیمدر�
     .accesskey = P
 urlbar-view-context-menu-search-in-tab = پیتینیڌن من بلگه نۊ
     .accesskey = پ
+urlbar-view-context-menu-search-in-window = پیتینیڌن من نیمدری نۊ
+    .accesskey = پ
 # A checkable menu item that controls whether pressing the Tab key while
 # navigating the address bar results stops on each result's menu button. When
 # checked, the Tab key moves straight from one result to the next, skipping the
