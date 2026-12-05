@@ -313,15 +313,15 @@ containers-delete-alert-msg = { -brand-short-name } rensar den här behållarens
 containers-delete-alert-ok-button = Ta bort
 # Shown after the message of the dialog shown before deleting a container, when
 # the container has browsing history.
-containers-delete-alert-history-kept = Webbhistorik från den här behållaren kommer att sparas utanför behållare om du inte väljer att ta bort den.
+containers-delete-alert-history-kept = Surfhistoriken från den här behållaren sparas utanför behållarna om du inte väljer att ta bort den.
 # Checkbox in the dialog shown before deleting a container. When unchecked, the
 # history of the container is kept and moved outside of any container.
 # Variables:
 #   $pageCount (number) - Number of pages visited in the container.
 containers-delete-alert-history-checkbox =
     { $pageCount ->
-        [one] Ta också bort webbhistorik från den här behållaren ({ $pageCount } sida)
-       *[other] Ta också bort webbhistorik från den här behållaren ({ $pageCount } sidor)
+        [one] Ta även bort surfhistoriken från den här behållaren ({ $pageCount } sida)
+       *[other] Ta även bort surfhistoriken från den här behållaren ({ $pageCount } sidor)
     }
 containers-remove-alert-title = Ta bort denna behållare?
 # Variables:
@@ -2212,9 +2212,9 @@ preferences-doh-status-item-off-reasons =
     .heading = DNS över HTTPS är avstängt
 # Variables:
 #   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
-preferences-doh-off-reason-region = Automatisk DNS över HTTPS är inte tillgängligt i { $region } ännu.
-preferences-doh-off-reason-region-unknown = { -brand-short-name } kunde inte bestämma din region.
-preferences-doh-off-reason-user = Du valde Av nedan.
+preferences-doh-off-reason-region = Automatisk DNS över HTTPS är ännu inte tillgänglig i { $region }.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } kunde inte identifiera din region.
+preferences-doh-off-reason-user = Du valde Av här nedanför.
 preferences-doh-off-reason-manual = En inställning i about:config åsidosätter den automatiska inställningen.
 preferences-doh-off-reason-pending = { -brand-short-name } kontrollerar fortfarande ditt nätverk.
 # Variables:

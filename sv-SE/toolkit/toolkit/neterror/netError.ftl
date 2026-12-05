@@ -264,7 +264,7 @@ fp-learn-more-about-https-connections = Läs mer om HTTPS-anslutningar
 fp-neterror-vpn-error-title = Det gick inte att ansluta till VPN
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
-fp-neterror-vpn-error-description-1 = Försök ansluta igen. Utan VPN ansluten kan { $hostname } se din plats.
+fp-neterror-vpn-error-description-1 = Försök ansluta på nytt. Om VPN inte är anslutet kan { $hostname } se var du befinner dig.
 fp-neterror-vpn-error-description = Försök igen om några minuter.
 fp-neterror-vpn-error-continue-button = Fortsätt utan VPN
     .accesskey = F

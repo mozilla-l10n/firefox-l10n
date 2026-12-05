@@ -198,7 +198,7 @@ about-networking-ssl-tokens-summary-capacity-percent = { $percent }% använt
 about-networking-ssl-tokens-capacity-protocol = { $protocol }: { $count } @ { $size } kB
 # $count (Number) - Number of unexpired tokens of any other or no protocol
 # $size (Number) - Cache space taken by those tokens, in kilobytes
-about-networking-ssl-tokens-capacity-other = Andra tecken: { $count } @ { $size } kB
+about-networking-ssl-tokens-capacity-other = Andra tokens: { $count } @ { $size } kB
 # $count (Number) - Number of stored certificates
 # $size (Number) - Cache space taken by the stored certificates, in kilobytes
 about-networking-ssl-tokens-capacity-certs = Certifikat: { $count } @ { $size } kB

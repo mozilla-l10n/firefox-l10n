@@ -103,5 +103,5 @@ experimental-features-resource-monitor =
 experimental-features-resource-monitor-description = Se uppskattad minnes- och processoranvändning för dina öppna flikar direkt i sidofältet och inaktivera flikar du inte använder för att frigöra resurser. <a data-l10n-name="connect">Lämna feedback</a>
 # Copy Clean Link
 experimental-features-copy-clean-link =
-    .label = Ställ in ‘Copy Clean Link’ som standardalternativ för kopiering
-experimental-features-copy-clean-link-description = Skrubba automatiskt röran och spårare från dina länkar när du kopierar dem, vilket gör funktionen Kopiera ren länk till standardkopia.
+    .label = Ange ”Kopiera ren länk” som standardalternativ för kopiering
+experimental-features-copy-clean-link-description = Rensa automatiskt bort onödiga parametrar och spårare från länkar när du kopierar dem, så att Kopiera ren länk används som standard.
