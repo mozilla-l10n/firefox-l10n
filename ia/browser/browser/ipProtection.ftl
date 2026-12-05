@@ -249,6 +249,8 @@ ipprotection-connection-status-generic-error-try-again = Retenta plus tarde.
 ipprotection-connection-status-network-error-title-1 = Controla tu connexion a internet
     .aria-label = Controla tu connexion a internet
 ipprotection-connection-status-network-error-description = Connecte te a internet, pois tenta activar VPN.
+ipprotection-connection-status-blocked-error-title-2 = Impossibile connecter se al VPN
+    .aria-label = Impossibile connecter se al VPN
 ipprotection-connection-status-blocked-error-title-1 = Le VPN es indisponibile
     .aria-label = Le VPN es indisponibile
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -286,6 +288,11 @@ ipprotection-message-body-hide-location = Cela tu position quando tu naviga in {
 ipprotection-connection-status-generic-error-title-1 = Impossibile connecter se al VPN
     .aria-label = Impossibile connecter se al VPN
 ipprotection-connection-status-try-again-button = Retentar
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Disactivar VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Connexion…
+    .aria-label = Connexion…
 
 ## IP Protection bandwidth callouts
 
