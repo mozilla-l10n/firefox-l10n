@@ -73,6 +73,9 @@ certificate-viewer-version = Version
 certificate-viewer-business-category = Categoria de negotio
 certificate-viewer-street-address = Adresse del strata
 certificate-viewer-postal-code = Codice postal
+certificate-viewer-user-id = ID de usator
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Componente de dominio
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = Titulo
 # The initials of a person's name.
@@ -81,6 +84,10 @@ certificate-viewer-pseudonym = Pseudonymo
 certificate-viewer-description = Description
 # URI (Uniform Resource Identifier) is a technical term, usually not translated.
 certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Nomine de directorio
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = ID registrate
 certificate-viewer-subject-name = Nomine del subjecto
 certificate-viewer-issuer-name = Nomine del emissor
 certificate-viewer-validity = Validitate

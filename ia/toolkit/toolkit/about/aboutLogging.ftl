@@ -126,6 +126,7 @@ about-logging-save-error = Un error ha occurrite durante le salvamento del file:
 about-logging-uploaded-profile-name = Profilo { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Profilos cargate
 about-logging-no-uploaded-profiles = Necun profilo ha essite cargate ancora.
+about-logging-share-uploaded-profile = Condivider
 about-logging-delete-uploaded-profile = Deler
 about-logging-view-uploaded-profile = Vider le profilo
 about-logging-delete-profile-confirm-title = Deler profilo

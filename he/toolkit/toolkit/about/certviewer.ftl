@@ -62,6 +62,23 @@ certificate-viewer-timestamp = חותמת זמן
 certificate-viewer-value = ערך
 certificate-viewer-version = גרסה
 certificate-viewer-business-category = קטגוריית עסקים
+certificate-viewer-street-address = כתובת רחוב
+certificate-viewer-postal-code = מיקוד
+certificate-viewer-user-id = מזהה משתמש
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = רכיב המתחם
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = כותרת
+# The initials of a person's name.
+certificate-viewer-initials = ראשי תיבות
+certificate-viewer-pseudonym = שם בדוי
+certificate-viewer-description = תיאור
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = שם ספרייה
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = מזהה רשום
 certificate-viewer-issuer-name = שם המנפיק
 certificate-viewer-public-key-info = מידע מפתח ציבורי
 certificate-viewer-miscellaneous = שונות
