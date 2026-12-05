@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = Бұл сайттағы деректерді оқи және өзгерте алмайды
 origin-controls-state-quarantined = { -vendor-short-name } бұл сайтта рұқсат етпеген
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = Бұл сайтта сіздің ұйымыңыз рұқсат етпеген
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = { -vendor-short-name } бұл сайтта рұқсат етпеген
 origin-controls-state-always-on = Бұл сайттағы деректерді оқи және өзгерте алады
 origin-controls-state-when-clicked = Деректерді оқу және өзгерту үшін рұқсат керек
 origin-controls-state-hover-run-visit-only = Тек осы реттік шолу үшін орындау

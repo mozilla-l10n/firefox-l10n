@@ -39,6 +39,7 @@ policy-ClearOnShutdown = { -brand-short-name } жабылған кезде шо�
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = TLS үшін CNSA 2.0 ML-KEM-1024 кілт келісімін іске қосу.
+policy-CompressionDictionaryTransportEnabled = HTTP сығу сөздіктерін іске қосу немесе сөндіру.
 policy-ContentAnalysis = Деректердің жоғалуының алдын алу агентіне (DLP) байланысуды іске қосу немесе сөндіру.
 policy-Cookies = Веб-сайттарға cookies файлдарын орнатуды рұқсат ету немесе тыйым салу.
 # Containers in this context is referring to container tabs in Firefox.

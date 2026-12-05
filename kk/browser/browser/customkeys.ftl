@@ -66,6 +66,9 @@ customkeys-category-split-view =
 customkeys-split-view-add-split-view = Бөлінген көріністі қосу
 # Separate is a verb
 customkeys-split-view-separate-split-view = Бөлінген көріністі ажырату
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Бөлінген көрініс беттерінің орнын ауыстыру
+customkeys-split-view-close-tabs-split-view = Бөлінген көрініс беттерін жабу
 customkeys-category-navigation-2 =
     .heading = Навигация
 customkeys-caution-message = Бұл функция эксперименталды болып табылады және күткендегідей жұмыс істемеуі мүмкін.

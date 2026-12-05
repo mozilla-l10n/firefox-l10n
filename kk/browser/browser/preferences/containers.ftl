@@ -39,6 +39,9 @@ containers-site-dialog =
     .buttonlabelaccept = Сақтау
     .buttonaccesskeyaccept = с
 # Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = example.com немесе blog.example.com сияқты жарамды домен немесе ішкі доменді енгізіңіз
+# Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Жарамды, қауіпсіз веб-сайтты енгізіңіз
 # Shown below the website field when the typed website is already bound to a

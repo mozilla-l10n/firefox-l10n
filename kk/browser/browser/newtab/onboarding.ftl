@@ -583,6 +583,19 @@ onboarding-refresh-ai-killswitch-use-tooltip =
 onboarding-refresh-ai-killswitch-use-description =
     .aria-description = Кіріктірілген аудармалар, беттерді ұйымдастыруға көмек және тағы басқалар.
 onboarding-refresh-ai-killswitch-block-label = { -brand-short-name } ЖИ мүмкіндіктерін бұғаттау
+onboarding-refresh-ai-killswitch-block-body = ЖИ мүмкіндіктерін және оларды жарнамалайтын қалқымалы терезелерді жасырады.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = ЖИ мүмкіндіктерін және оларды жарнамалайтын қалқымалы терезелерді жасырады.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = ЖИ мүмкіндіктерін және оларды жарнамалайтын қалқымалы терезелерді жасырады.
+onboarding-refresh-ai-killswitch-block-notice = ЖИ басқару элементтері сіз кіретін сайттардағы Google іздеу нәтижелеріне немесе ЖИ мүмкіндіктеріне әсер етпейді.
+onboarding-refresh-ai-killswitch-block-notice-link = Көбірек ақпарат алу
+onboarding-refresh-primary-button-save-start = Сақтау және шолуды бастау
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Бүйірлік тақтаңызда ЖИ қуаттайтын модельді таңдаңыз
+onboarding-refresh-dont-use-model-choice = { -brand-short-name } бүйірлік панелінде ЖИ қолданбау
 
 ## Smart window switcher callout
 

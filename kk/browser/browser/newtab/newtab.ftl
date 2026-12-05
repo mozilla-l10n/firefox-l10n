@@ -1121,6 +1121,19 @@ newtab-wallpaper-firefox-sky-light = Тынық аспан астындағы ж
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = Қызыл фондағы Wrexham AFC эмблемасы
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Күндізгі уақытта күннен қорғайтын көзілдірік тағып, бассейнде үрмелі шеңбердің үстінде қалқып жүрген Kit
+newtab-wallpaper-firefox-seasonal-summer-dark = Түн ішінде күннен қорғайтын көзілдірік тағып, бассейнде үрмелі шеңбердің үстінде қалқып жүрген Kit
+newtab-wallpaper-firefox-seasonal-new-year-light = Жарық аспанда қала көкжиегінің үстінде отшашулар атылып жатқанда, мерекелік ысқырықты үрлеп тұрған Kit
+newtab-wallpaper-firefox-seasonal-new-year-dark = Түнгі аспанда қала көкжиегінің үстінде отшашулар жарқырап жатқанда, мерекелік ысқырықты үрлеп тұрған Kit
+newtab-wallpaper-firefox-seasonal-winter-light = Күндізгі уақытта қардың ішінде түлкі пішінді аққалаға қарап тұрған, тоқыма бас киім киген Кит
+newtab-wallpaper-firefox-seasonal-winter-dark = Түн ішінде қардың ішінде түлкі пішінді аққалаға қарап тұрған, тоқыма бас киім киген Кит
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1884,9 +1897,20 @@ newtab-nova-customization-callout-primary-button =
 # "Cozy season" means the cold months, when people enjoy staying warm and
 # comfortable at home. Do not refer to any specific holiday.
 newtab-seasonal-wallpaper-callout-winter-header = Суық маусымға арналған жаңа тұсқағаздар
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Қарлы қысқы күндерге немесе жарқыраған Жаңа жыл мерекелеріне арналған көңіл күйіңізді таңдаңыз.
 # "A splash of summer" means a bright, cheerful bit of summer. The water image
 # isn’t important; the meaning is.
 newtab-seasonal-wallpaper-callout-summer-header = Жаңа тұсқағаздар жаздың шуағын сыйлайды
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Күн шуағына бөленуге немесе Жаңа жылды қарсы алуға арналған көңіл күйіңізді таңдаңыз.
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = Тұсқағаздарды шолу
 

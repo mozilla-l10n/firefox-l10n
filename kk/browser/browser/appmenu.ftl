@@ -232,6 +232,7 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = { -brand-shorter-name } профильдеу үшін ұсынылатын баптаулар жиынтығы.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = Speedometer сияқты бенчмарктерде { -brand-shorter-name } өнімділігін аз үстеме шығынмен зерттеуге арналған алдын ала орнату.
 profiler-popup-presets-benchmark-label =
     .label = Өнімділікті тексеру
 profiler-popup-presets-graphics-description = { -brand-shorter-name } ішінде графика ақаулықтарын зерттеуге арналған баптаулар жиынтығы.
