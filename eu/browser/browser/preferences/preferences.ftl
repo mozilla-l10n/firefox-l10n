@@ -302,6 +302,14 @@ containers-disable-alert-cancel-button = Mantendu gaituta
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Ezabatu { $name } edukiontzia?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name }(e)k edukiontzi honetan irekitako fitxa itxiko du eta bere cookieak eta gunearen datuak garbituko ditu. Bertan erabiltzen ari zinen guneetako saioak amaituko dira.
+       *[other] { -brand-short-name }(e)k edukiontzi honetan irekitako { $tabCount } fitxak itxiko ditu eta beraien cookieak eta guneetako datuak garbituko ditu. Bertan erabiltzen ari zinen guneetako saioak amaituko dira.
+    }
+containers-delete-alert-ok-button = Ezabatu
 containers-remove-alert-title = Edukiontzi hau kendu?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -2159,6 +2167,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Erabili zure DNS ebazle lehenetsia.
     .label = Desaktibatuta
+preferences-doh-advanced-button-on =
+    .description = HTTPS gaineko DNSa aktibatuta dago.
+    .label = Ezarpen aurreratuak
+preferences-doh-advanced-button-off =
+    .description = HTTPS gaineko DNSa desaktibatuta dago.
+    .label = Ezarpen aurreratuak
 preferences-doh-advanced-button =
     .label = Ezarpen aurreratuak
 preferences-doh-advanced-section =
@@ -2180,6 +2194,16 @@ preferences-doh-fallback-label =
     .label = Abisatu beti DNS segurua ez badago erabilgarri
 preferences-doh-status-item-off =
     .message = HTTPS gaineko DNSa desaktibatuta dago
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = HTTPS gaineko DNSa desaktibatuta dago
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = HTTPS gaineko DNS automatikoa oraingoz ez dago erabilgarri { $region } eskualdean.
+preferences-doh-off-reason-region-unknown = { -brand-short-name }(e)k ezin izan du zure eskualdea antzeman.
+preferences-doh-off-reason-user = Desaktibatzea aukeratu duzu azpian.
+preferences-doh-off-reason-manual = about:config orrian ezarritako hobespenak ezarpen automatikoa baliogabetzen du.
+preferences-doh-off-reason-pending = { -brand-short-name } zure sarea egiaztatzen ari da oraindik.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2213,6 +2237,20 @@ preferences-doh-custom-provider-label =
     .aria-label = Idatzi hornitzailearen URL pertsonalizatua
 preferences-doh-header2 =
     .heading = HTTPS gaineko DNSa
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Zure sareak Google SafeSearch derrigortzen du.
+preferences-doh-heuristic-youtube = Zure sareak YouTuberen murriztutako modua derrigortzen du.
+preferences-doh-heuristic-zscaler-canary = Zure sareak Zscaler Shift darabil.
+preferences-doh-heuristic-canary = Zure sareak { -brand-short-name }(r)i eskatu dio HTTPS gaineko DNSa ez erabiltzeko.
+preferences-doh-heuristic-browser-parent = Gurasoen kontrolak aktibatuta daude.
+preferences-doh-heuristic-policy = { -brand-short-name } zure erakundeak kudeatzen du.
+preferences-doh-heuristic-vpn = VPNa erabilpenean dago.
+preferences-doh-heuristic-proxy = Proxya erabilpenean dago.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Zure sistemak Name Resolution Policy Table erregelak ditu.
 
 ## Connection and software security section
 

@@ -1130,6 +1130,10 @@ newtab-wallpaper-firefox-wrexham = Wrexham AFC taldearen armarria atzeko plano g
 
 newtab-wallpaper-firefox-seasonal-summer-light = Kit igerilekuan egunez aire-ganbera baten gainean flotatzen, eguzkitako betaurrekoak jantzita
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit igerilekuan gauez aire-ganbera baten gainean flotatzen, eguzkitako betaurrekoak jantzita
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit festa bateko turuta joz su artifizialak hiriaren zeruertzean doazela zeru argian
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit festa bateko turuta joz su artifizialek gaueko zerua pizten dutela hiriaren zeruertzean
+newtab-wallpaper-firefox-seasonal-winter-light = Kit puntuan egindako txapel batekin, elurretan dagoen eta azeri forma duen elurretako panpinari begira egunean zehar
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit puntuan egindako txapel batekin, elurretan dagoen eta azeri forma duen elurretako panpinari begira gauez
 
 ## Firefox
 
