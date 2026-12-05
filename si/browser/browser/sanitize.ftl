@@ -69,6 +69,8 @@ item-cookies-site-data-with-size =
 item-cookies-site-data =
     .label = දත්තකඩ හා අඩවි දත්ත
     .accesskey = e
+# Description for the "Cookies and site data" item, which can be selected for deletion
+item-cookies-site-data-description2 = ඔබව නික්මවන අතර වෙළඳ බඩුපැස හිස් විය හැකිය.
 item-cookies-site-data-description = ඔබව අඩවි වලින් නික්මවනු ඇත හෝ වෙළඳ බඩුපැස හිස් විය හැකිය
 item-active-logins =
     .label = සක්‍රිය පිවිසුම්
