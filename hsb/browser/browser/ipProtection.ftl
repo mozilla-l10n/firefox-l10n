@@ -127,6 +127,10 @@ ipprotection-holiday-promo-primary-button = VPN wočinić
 ipprotection-holiday-promo-secondary-button = Zaćisnyć
 ipprotection-holiday-promo-title-1 = Dóstańće njewobmjezowany VPN hač do 31. januara
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Njewobmjezowane daty VPN so 31. januara skónča
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -255,6 +259,8 @@ ipprotection-connection-status-generic-error-try-again = Prošu spytaj pozdźiš
 ipprotection-connection-status-network-error-title-1 = Přepruwujće swój internetny zwisk
     .aria-label = Přepruwujće swój internetny zwisk
 ipprotection-connection-status-network-error-description = Zwjazajće z internetom a spytajće potom VPN zmóžnić.
+ipprotection-connection-status-blocked-error-title-2 = Zwisk z VPN móžny njeje
+    .aria-label = Zwisk z VPN móžny njeje
 ipprotection-connection-status-blocked-error-title-1 = VPN k dispoziciji njeje
     .aria-label = VPN k dispoziciji njeje
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -294,6 +300,11 @@ ipprotection-message-body-hide-location = Schowajće swoje stejnišćo, hdyž z 
 ipprotection-connection-status-generic-error-title-1 = Zwisk z VPN móžny njeje
     .aria-label = Zwisk z VPN móžny njeje
 ipprotection-connection-status-try-again-button = Hišće raz spytać
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = VPN znjemóžnić
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Zwjazuje so…
+    .aria-label = Zwjazuje so…
 
 ## IP Protection bandwidth callouts
 

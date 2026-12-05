@@ -71,6 +71,23 @@ certificate-viewer-timestamp = Časowy kołk
 certificate-viewer-value = Hódnota
 certificate-viewer-version = Wersija
 certificate-viewer-business-category = Wobchodniska kategorija
+certificate-viewer-street-address = Dróhowa adresa
+certificate-viewer-postal-code = PWČ
+certificate-viewer-user-id = Wužiwarski ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Domenowa komponenta
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Titul
+# The initials of a person's name.
+certificate-viewer-initials = Iniciale
+certificate-viewer-pseudonym = Pseudonym
+certificate-viewer-description = Wopisanje
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Zapisowe mjeno
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Zregistrowany ID
 certificate-viewer-subject-name = Subjektne mjeno
 certificate-viewer-issuer-name = Mjeno wudawarja
 certificate-viewer-validity = Płaćiwosć
