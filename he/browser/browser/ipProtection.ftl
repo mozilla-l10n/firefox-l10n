@@ -126,6 +126,15 @@ ipprotection-holiday-promo-primary-button = פתיחת VPN
 ipprotection-holiday-promo-secondary-button = סגירה
 ipprotection-holiday-promo-title-1 = קבלת VPN ללא הגבלה עד ה־31 בינואר
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = נתוני VPN ללא הגבלה מסתיימים ב־31 בינואר
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = ברשת Wi-Fi ציבורית או בקניות ברשת? כדאי להשתמש ב־VPN כדי לשמור על פרטיות הגלישה שלך. החל מ־1 בפברואר תחול שוב מכסת השימוש החודשית שלך, { $maxUsage } ג״ב.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -248,6 +257,8 @@ ipprotection-connection-status-generic-error-try-again = נא לנסות שוב 
 ipprotection-connection-status-network-error-title-1 = יש לבדוק את חיבור האינטרנט שלך
     .aria-label = יש לבדוק את חיבור האינטרנט שלך
 ipprotection-connection-status-network-error-description = יש התחבר לאינטרנט, ולאחר מכן לנסות להפעיל את ה־VPN.
+ipprotection-connection-status-blocked-error-title-2 = לא ניתן היה להתחבר ל־VPN
+    .aria-label = לא ניתן היה להתחבר ל־VPN
 ipprotection-connection-status-blocked-error-title-1 = ה־VPN אינו זמין
     .aria-label = ה־VPN אינו זמין
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -285,6 +296,11 @@ ipprotection-message-body-hide-location = ניתן להסתיר את המיקו�
 ipprotection-connection-status-generic-error-title-1 = לא ניתן היה להתחבר ל־VPN
     .aria-label = לא ניתן היה להתחבר ל־VPN
 ipprotection-connection-status-try-again-button = ניסיון חוזר
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = כיבוי VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = בתהליך התחברות…
+    .aria-label = בתהליך התחברות…
 
 ## IP Protection bandwidth callouts
 
