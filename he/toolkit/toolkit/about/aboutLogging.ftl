@@ -124,6 +124,7 @@ about-logging-save-error = אירעה שגיאה בעת שמירת הקובץ: {
 about-logging-uploaded-profile-name = פרופיל { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = פרופילים שהועלו
 about-logging-no-uploaded-profiles = עדיין לא הועלו פרופילים.
+about-logging-share-uploaded-profile = שיתוף
 about-logging-delete-uploaded-profile = מחיקה
 about-logging-view-uploaded-profile = צפייה בפרופיל
 about-logging-delete-profile-confirm-title = מחיקת פרופיל

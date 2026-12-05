@@ -295,6 +295,7 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Vazgeç
+containers-delete-alert-ok-button = Sil
 containers-remove-alert-title = Bu kapsayıcı silinsin mi?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -2152,6 +2153,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Varsayılan DNS çözümleyiciniz kullanılır.
     .label = Kapalı
+preferences-doh-advanced-button-on =
+    .description = HTTPS üzerinden DNS açık.
+    .label = Gelişmiş ayarlar
+preferences-doh-advanced-button-off =
+    .description = HTTPS üzerinden DNS kapalı.
+    .label = Gelişmiş ayarlar
 preferences-doh-advanced-button =
     .label = Gelişmiş ayarlar
 preferences-doh-advanced-section =
@@ -2173,6 +2180,11 @@ preferences-doh-fallback-label =
     .label = Güvenli DNS kullanılamazsa beni her zaman uyar
 preferences-doh-status-item-off =
     .message = HTTPS üzerinden DNS kapalı
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = HTTPS üzerinden DNS kapalı
+preferences-doh-off-reason-region-unknown = { -brand-short-name } bulunduğunuz bölgeyi belirleyemedi.
+preferences-doh-off-reason-pending = { -brand-short-name } ağınızı kontrol etmeye devam ediyor.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.

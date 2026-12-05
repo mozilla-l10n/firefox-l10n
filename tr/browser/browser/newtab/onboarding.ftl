@@ -575,6 +575,8 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Sekmeleri ekranın kenarındaki daraltılmış kenar çubuğunda küçük simgeler olarak gösteren bir tarayıcı penceresi.
+onboarding-refresh-ai-killswitch-use-label = { -brand-short-name } yapay zekâ özelliklerini kullan
+onboarding-refresh-ai-killswitch-block-label = { -brand-short-name } yapay zekâ özelliklerini engelle
 
 ## Smart window switcher callout
 

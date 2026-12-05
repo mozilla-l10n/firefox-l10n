@@ -128,6 +128,7 @@ about-logging-save-error = Dosya kaydedilirken bir hata oluştu: { $errorText }
 about-logging-uploaded-profile-name = Profil { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Yüklenen profiller
 about-logging-no-uploaded-profiles = Henüz hiç profil yüklenmedi.
+about-logging-share-uploaded-profile = Paylaş
 about-logging-delete-uploaded-profile = Sil
 about-logging-view-uploaded-profile = Profili görüntüle
 about-logging-delete-profile-confirm-title = Profili sil

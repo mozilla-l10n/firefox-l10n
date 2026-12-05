@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } takip kodu engellendi. Gizliliğin kontrolünü elinize alma yolunda büyük bir adım.
     }
 newtab-privacy-message-milestone-total-cta = Korumaları göster
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Daha az takip kodu daha fazla gizlilik demektir.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Bugün 100’den fazla takip kodu engellendi.) Takip kodları azaldıkça gizliliğiniz artar.
 newtab-privacy-message-daily-cap-cta = Korumaları göster
@@ -1372,6 +1375,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Ödeme veya abonelik gerektirir
 newtab-report-content-requires-payment-subscription-learn-more = Daha fazla bilgi alın
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Raporla
 newtab-report-cancel = Vazgeç
 newtab-report-submit = Gönder
 newtab-toast-thanks-for-reporting =
@@ -1870,6 +1877,32 @@ newtab-nova-customization-callout-header = { -brand-product-name } tarayıcını
 newtab-nova-customization-callout-message = Yeni { -brand-product-name } tarayıcınızı size özel kılacak temaları ve duvar kâğıtlarını keşfedin.
 newtab-nova-customization-callout-primary-button =
     .label = Tarzınızı seçin
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Soğuk günlere özel yeni duvar kâğıtları
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Karlı kış günlerine veya ışıl ışıl yeni yıl kutlamalarına uygun tarzınızı seçin.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Yeni duvar kâğıtları yaz neşesi getiriyor
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Yaz güneşinin tadını çıkarırken veya yeni yılı kutlarken size uygun tarzı seçin.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Duvar kâğıtlarını keşfet
 
 ## Strings for the Clock widget
 

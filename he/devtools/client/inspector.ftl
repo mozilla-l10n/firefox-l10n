@@ -87,6 +87,9 @@ style-inspector-context-menu-copy-url =
 style-inspector-context-menu-copy-image-data-url =
     .label = העתקת תמונה בתור Data-URL
     .accesskey = ת
+style-inspector-context-menu-copy-declaration =
+    .label = העתקת הצהרה
+    .accesskey = ה
 style-inspector-context-menu-copy-property-name =
     .label = העתקת שם מאפיין
     .accesskey = ה
@@ -152,6 +155,9 @@ markup-context-menu-show-accessibility-properties =
 markup-context-menu-show-custom-element =
     .label = הצגת רכיב מותאם אישית
     .accesskey = ה
+markup-context-menu-change-pseudo-class =
+    .label = שינוי מחלקה מדומה
+    .accesskey = ש
 markup-context-menu-screenshot-node =
     .label = צילום צומת
     .accesskey = צ
@@ -170,7 +176,7 @@ markup-context-menu-expand-all =
     .label = הרחבת הכול
     .accesskey = ה
 markup-context-menu-collapse-all =
-    .label = צמצום הכול
+    .label = כיווץ הכול
     .accesskey = צ
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
@@ -236,17 +242,17 @@ markup-context-menu-add-attribute =
 # Variables:
 #   $value (String): The value of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-copy-attribute-value =
-    .label = העתקת ערך התכונה “{ $value }”
+    .label = העתקת ערך התכונה ״{ $value }״
     .accesskey = ר
 # Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-edit-attribute =
-    .label = עריכת תכונה { $name }
+    .label = עריכת התכונה ״{ $name }״
     .accesskey = ע
 # Variables:
 #   $name (String): The name of the right-clicked attribute, or an empty string if no attribute was right-clicked.
 markup-context-menu-remove-attribute =
-    .label = הסרת התכונה { $name }
+    .label = הסרת התכונה ״{ $name }״
     .accesskey = ס
 # Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
 markup-context-menu-break-on-subtree-modification =

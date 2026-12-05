@@ -2255,6 +2255,10 @@ preferences-doh-heuristic-youtube = הרשת שלך אוכפת את מצב סי�
 preferences-doh-heuristic-zscaler-canary = הרשת שלך משתמשת ב־Zscaler Shift.
 preferences-doh-heuristic-canary = הרשת שלך ביקשה מ־{ -brand-short-name } לא להשתמש ב־DNS על גבי HTTPS.
 preferences-doh-heuristic-browser-parent = בקרת ההורים מופעלת.
+preferences-doh-heuristic-policy = ‏{ -brand-short-name } מנוהל על־ידי הארגון שלך.
+preferences-doh-heuristic-proxy = שרת מתווך כלשהו נמצא בשימוש.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = למערכת שלך יש חוקי Name Resolution Policy Table.
 
 ## Connection and software security section
 
