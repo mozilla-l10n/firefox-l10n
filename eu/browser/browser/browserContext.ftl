@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Ekarri behera historia erakusteko
            *[other] Egin eskuin-klika edo ekarri behera historia erakusteko
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Kopiatu hautapena
+    .accesskey = K
 
 ## Back
 

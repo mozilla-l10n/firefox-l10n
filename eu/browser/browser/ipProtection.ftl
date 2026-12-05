@@ -127,6 +127,15 @@ ipprotection-holiday-promo-primary-button = Ireki VPNa
 ipprotection-holiday-promo-secondary-button = Baztertu
 ipprotection-holiday-promo-title-1 = Eskuratu VPN mugagabea urtarrilaren 31ra arte
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = VPN datu mugagabeak urtarrilaren 31an amaitzen dira
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Wi-Fi publikoan edo erosketak egiten zaude? Erabili VPNa zure nabigazioa pribatu mantentzen laguntzeko. Hileko zure { $maxUsage } GBko muga otsailaren 1ean itzuliko da.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -152,6 +161,12 @@ site-rules-status-heading = Zure araua
 site-rules-description-exclusion = VPNa inaktibo dago gune honetarako
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = VPNa aktibo dago gune honetarako
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPNa aktibo dago beste guneetarako
+    .aria-label = VPNa aktibo dago beste guneetarako
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = VPNa inaktibo dago beste guneetarako
+    .aria-label = VPNa inaktibo dago beste guneetarako
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -243,6 +258,8 @@ ipprotection-connection-status-generic-error-try-again = Saiatu berriro geroago.
 ipprotection-connection-status-network-error-title-1 = Egiaztatu zure Interneterako konexioa
     .aria-label = Egiaztatu zure Interneterako konexioa
 ipprotection-connection-status-network-error-description = Konektatu Internetera, gero saiatu VPNa aktibatzen.
+ipprotection-connection-status-blocked-error-title-2 = Ezin da VPNra konektatu
+    .aria-label = Ezin da VPNra konektatu
 ipprotection-connection-status-blocked-error-title-1 = VPNa ez dago erabilgarri
     .aria-label = VPNa ez dago erabilgarri
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -280,6 +297,11 @@ ipprotection-message-body-hide-location = Ezkutatu zure kokapena { -brand-produc
 ipprotection-connection-status-generic-error-title-1 = Ezin da VPNra konektatu
     .aria-label = Ezin da VPNra konektatu
 ipprotection-connection-status-try-again-button = Saiatu berriro
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Desaktibatu VPNa
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Konektatzen…
+    .aria-label = Konektatzen…
 
 ## IP Protection bandwidth callouts
 

@@ -232,6 +232,9 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = { -brand-shorter-name }(r)en profila egiteko gomendatutako aurrezarpena.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = { -brand-shorter-name }(r)en errendimendua ikertzeko aurrezarpena, Speedometer-en gisako erreferentzia-puntuak erabiliz, zeharkako eragin txikiarekin.
+profiler-popup-presets-benchmark-label =
+    .label = Erreferentzia-puntua
 profiler-popup-presets-graphics-description = { -brand-shorter-name }(r)en programa-errore grafikoak ikertzeko aurrezarpena.
 profiler-popup-presets-graphics-label =
     .label = Grafikoak
@@ -324,6 +327,9 @@ appmenu-help-switch-device =
 # Menu header for combination of "Help" menu and report broken site
 appmenu-help-and-report-header =
     .title = Laguntza eta berriematea
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = Laguntza
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

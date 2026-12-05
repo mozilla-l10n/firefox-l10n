@@ -575,6 +575,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Nabigatzaile-leihoa fitxak ikono txikien modura bistaratzen, pantailaren albo batean, minimizatutako alboko barran.Nabigatzaile-leihoa fitxak ikono txikien modura bistaratzen, pantailaren albo batean, minimizatutako alboko barran.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = AA zure aukera da beti
+onboarding-refresh-ai-killswitch-use-label = Erabili { -brand-short-name }(r)en AA eginbideak
+onboarding-refresh-ai-killswitch-use-body = Integratutako itzulpenak, fitxak antolatzeko laguntza, eta gehiago.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Integratutako itzulpenak, fitxak antolatzeko laguntza, eta gehiago.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Integratutako itzulpenak, fitxak antolatzeko laguntza, eta gehiago.
+onboarding-refresh-ai-killswitch-block-label = Blokeatu { -brand-short-name }(r)en AA eginbideak
+onboarding-refresh-ai-killswitch-block-body = AA eginbideak eta hauek sustatzeko laster-leihoak ezkutatzen ditu.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = AA eginbideak eta hauek sustatzeko laster-leihoak ezkutatzen ditu.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = AA eginbideak eta hauek sustatzeko laster-leihoak ezkutatzen ditu.
+onboarding-refresh-ai-killswitch-block-notice = AA kontrolek ez die eragiten Googleren bilaketa-emaitzei edo bisitatzen dituzun guneetako AA eginbideei.
+onboarding-refresh-ai-killswitch-block-notice-link = Lortu xehetasun gehiago
+onboarding-refresh-primary-button-save-start = Gorde eta hasi nabigatzen
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Aukeratu eredua zure alboko barrako AA hornitzeko
+onboarding-refresh-dont-use-model-choice = Ez erabili AA { -brand-short-name }(r)en alboko barran
 
 ## Smart window switcher callout
 
