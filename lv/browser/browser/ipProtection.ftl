@@ -129,12 +129,12 @@ ipprotection-holiday-promo-title-1 = Iegūsti neierobežotu VPN līdz 31. janvā
 
 ## Holiday Promotion Offramp Callout
 
-ipprotection-holiday-promo-offramp-title = Neierobežots VPN datu apjoms beidzas 31. janvārī
+ipprotection-holiday-promo-offramp-title = Neierobežots VPN datu apjoms beigsies 31. janvārī
 # "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
 # "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ipprotection-holiday-promo-offramp-description = Izmantojat publisko Wi-Fi vai iepērkaties tiešsaistē? Lietojiet VPN, lai palīdzētu saglabāt pārlūkošanas privātumu. No 1. februāra atkal būs spēkā { $maxUsage } GB mēneša limits.
+ipprotection-holiday-promo-offramp-description = Publiskā Wi-Fi vai iepērcies? Izmanto VPN, lai palīdzētu saglabāt pārlūkošanas privātumu! No 1. februāra atkal būs spēkā { $maxUsage } GB mēneša ierobežojums.
 
 ## Panel
 

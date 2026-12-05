@@ -148,7 +148,7 @@ options-sourceeditor-keybinding-default-label = Noklusējuma
 
 # The heading
 options-local-mode-label = Vietējais režīms
-options-local-mode-only-work-locally = Lokālais režīms darbojas tikai lokāli un ir atspējots, atkļūdojot attālos kontekstus.
+options-local-mode-only-work-locally = Vietējais režīms darbojas tikai vietēji un ir atspējots, kad atkļūdo attālos kontekstus.
 options-local-mode-behavior = Vietējais režīms ļauj ielādēt vietējās datnes ar https URL bez jebkādas ārējas atkarības. URL var ielādēt tikai no cilnēm, kurās ir atvērts DevTools.
 options-local-mode-domain-label = Pielāgots domēns:
 options-local-mode-origin-input =
@@ -156,18 +156,18 @@ options-local-mode-origin-input =
 # Errors shown when the origin input has an error
 options-local-mode-origin-conflict = Šī izcelsme konfliktē ar citu esošu kartējumu
 options-local-mode-origin-invalid = Šī izcelsme nav derīga
-options-local-mode-folder-label = Lokālā mape:
+options-local-mode-folder-label = Vietējā mape:
 options-local-mode-choose-folder = Pārlūkot...
-    .title = Izvēlieties lokālo mapi, kurā rādīt šo kartējumu
+    .title = Izvēlies vietējo mapi, kurā rādīt šo kartējumu
 # Dialog's title when picking a folder for a mapping
 # Variables:
 #   $url (String): The url for the mapping being configured
-options-local-mode-choose-folder-picker-title = Izvēlieties lokālā režīma mapi: { $url }
+options-local-mode-choose-folder-picker-title = Izvēlies vietējā režīma mapi: { $url }
 # Error shown when the folder is invalid
 # (can easily be triggered when using about:config and changing underlying mappings prefs)
 options-local-mode-folder-invalid = Šī mape neeksistē vai ir nederīga.
 options-local-mode-toggle =
-    .title = Pārslēgt šo lokālo kartējumu
+    .title = Pārslēgt šo vietējo kartējumu
 options-local-mode-toggle-enable = Iespējot
 options-local-mode-toggle-disable = Atslēgts
 options-local-mode-navigate-to =
@@ -176,7 +176,7 @@ options-local-mode-navigate-to =
 # Variables:
 #   $mappingOrigin (String): The origin for the mapping
 options-local-mode-confirm-deletion = Vai vēlaties noņemt “{ $mappingOrigin }” kartējumu?
-options-local-mode-new-mapping = Pievienot jaunu lokālo kartējumu
+options-local-mode-new-mapping = Pievienot jaunu vietējo kartējumu
 
 ## Advanced section
 

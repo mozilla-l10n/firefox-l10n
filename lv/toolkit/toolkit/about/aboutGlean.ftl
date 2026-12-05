@@ -24,7 +24,7 @@ about-glean-category-about-data = Par datiem
 about-glean-category-metrics-table = Metriku tabula
 about-glean-upload-enabled = Datu augšupielāde ir iespējota.
 about-glean-upload-disabled = Datu augšupielāde ir atspējota.
-about-glean-upload-enabled-local = Datu augšupielāde ir iespējota tikai nosūtīšanai uz lokālo serveri.
+about-glean-upload-enabled-local = Datu augšupielāde ir iespējota tikai nosūtīšanai uz vietēju serveri.
 about-glean-upload-fake-enabled =
     Datu augšupielāde ir atspējota,
     bet mēs melojam un sakām { glean-sdk-brand-name }, ka tā ir iespējota,

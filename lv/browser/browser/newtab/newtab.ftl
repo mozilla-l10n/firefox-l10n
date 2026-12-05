@@ -1138,12 +1138,12 @@ newtab-wallpaper-firefox-wrexham = Wrexham AFC ģerbonis uz sarkana fona
 ## night. Each string describes one variation.
 ## “Kit” is the name of the Firefox mascot and should not be translated.
 
-newtab-wallpaper-firefox-seasonal-summer-light = Kits dienā peld baseinā uz peldriņķa ar saulesbrillēm
-newtab-wallpaper-firefox-seasonal-summer-dark = Kits naktī peld baseinā uz piepūšamā riņķa ar saulesbrillēm
+newtab-wallpaper-firefox-seasonal-summer-light = Kits ar saulesbrillēm dienas laikā peld baseinā uz peldriņķa
+newtab-wallpaper-firefox-seasonal-summer-dark = Kits  ar saulesbrillēm nakts laikā peld baseinā uz peldriņķa
 newtab-wallpaper-firefox-seasonal-new-year-light = Kits pūš svētku taurītē, kamēr gaišajās debesīs virs pilsētas panorāmas uzplaiksnī uguņošana
-newtab-wallpaper-firefox-seasonal-new-year-dark = Kits pūš ballītes tauri, kamēr uguņošana izgaismo nakts debesis virs pilsētas panorāmas.
-newtab-wallpaper-firefox-seasonal-winter-light = Kits adītā cepurē dienas laikā skatās uz lapsas formas sniegavīru sniegā
-newtab-wallpaper-firefox-seasonal-winter-dark = Kits adītā cepurē naktī skatās uz lapsas formas sniegavīru sniegā
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kits pūš svētku taurīti, kamēr uguņošana izgaismo nakts debesis virs pilsētas panorāmas.
+newtab-wallpaper-firefox-seasonal-winter-light = Kits adītā cepurē dienas laikā skatās uz sniegavīru lapsas veidolā sniegā
+newtab-wallpaper-firefox-seasonal-winter-dark = Kits adītā cepurē naktī skatās uz sniegavīru lapsas veidolā sniegā
 
 ## Firefox
 
@@ -1912,7 +1912,7 @@ newtab-nova-customization-callout-primary-button =
 
 # "Cozy season" means the cold months, when people enjoy staying warm and
 # comfortable at home. Do not refer to any specific holiday.
-newtab-seasonal-wallpaper-callout-winter-header = Jaunas tapetes mājīgai sezonai
+newtab-seasonal-wallpaper-callout-winter-header = Jaunas ekrāntapetes mājīgam gadalaikam
 # "Pick your vibe" means "choose the mood or style you like." Translate to a
 # natural equivalent or remove. "New Year’s" means the celebration at the end
 # of the calendar year. Do not refer to any other holiday, and keep winter and
@@ -1920,13 +1920,13 @@ newtab-seasonal-wallpaper-callout-winter-header = Jaunas tapetes mājīgai sezon
 newtab-seasonal-wallpaper-callout-winter-message = Izvēlies savu noskaņu sniegotām ziemas dienām vai mirdzošām Jaungada svinībām.
 # "A splash of summer" means a bright, cheerful bit of summer. The water image
 # isn’t important; the meaning is.
-newtab-seasonal-wallpaper-callout-summer-header = Jaunas tapetes ienes vasaras noskaņu
+newtab-seasonal-wallpaper-callout-summer-header = Jaunas ekrāntapetes ienes vasaras noskaņu
 # "Pick your vibe" means "choose the mood or style you like." Translate to a
 # natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
 # days, and "ringing in the new year" means celebrating at the end of the
 # calendar year. Translate the meaning, not the words, and keep summer and the
 # new year equally important.
-newtab-seasonal-wallpaper-callout-summer-message = Izvēlies savu noskaņojumu saules baudīšanai vai jaunā gada sagaidīšanai.
+newtab-seasonal-wallpaper-callout-summer-message = Izvēlies savu noskaņojumu saules baudīšanai vai Jaunā gada sagaidīšanai.
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = Izpētīt ekrāntapetes
 

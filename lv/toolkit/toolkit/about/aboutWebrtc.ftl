@@ -47,9 +47,9 @@ about-webrtc-data-channels-closed-label = Datu kanāli slēgti:
 ## See http://wikipedia.org/wiki/Session_Description_Protocol
 
 about-webrtc-sdp-heading = SDP
-about-webrtc-local-sdp-heading = Lokālā SDP
-about-webrtc-local-sdp-heading-offer = Lokālā SDP (Piedāvājums)
-about-webrtc-local-sdp-heading-answer = Lokālā SDP (Atbilde)
+about-webrtc-local-sdp-heading = Vietējs SDP
+about-webrtc-local-sdp-heading-offer = Vietējs SDP (piedāvājums)
+about-webrtc-local-sdp-heading-answer = Vietējs SDP (atbilde)
 about-webrtc-remote-sdp-heading = Attālinātā SDP
 about-webrtc-remote-sdp-heading-offer = Attālinātā SDP (Piedāvājums)
 about-webrtc-remote-sdp-heading-answer = Attālinātā SDP (Atbilde)
@@ -79,7 +79,7 @@ about-webrtc-ice-component-id = Sastāvdaļas ID
 ## connection. The data represents either the local or remote end of the
 ## connection.
 
-about-webrtc-type-local = Lokālais
+about-webrtc-type-local = Vietējs
 about-webrtc-type-remote = Attālinātais
 
 ##
@@ -126,10 +126,10 @@ about-webrtc-short-receive-direction = Saņemt: { $codecs }
 
 ##
 
-about-webrtc-local-candidate = Lokālais kandidāts
+about-webrtc-local-candidate = Vietējs kandidāts
 about-webrtc-remote-candidate = Attālinātais kandidāts
 about-webrtc-raw-candidates-heading = Visi neapstrādātie kandidāti
-about-webrtc-raw-local-candidate = Neapstrādāti lokālie kandidāti
+about-webrtc-raw-local-candidate = Neapstrādāti vietēji kandidāti
 about-webrtc-raw-remote-candidate = Neapstrādāti attālinātie kandidāti
 about-webrtc-raw-cand-section-show-msg = Rādīt neapstrādātos kandidātus
     .title = Klikšķiniet, lai izvērstu šo daļu
@@ -273,7 +273,7 @@ about-webrtc-trickle-caption-msg = Kavējošie kandidāti (kas ierodas pēc atbi
 # This is used as a header for local SDP.
 # Variables:
 #  $timestamp (Number) - The Unix Epoch time at which the SDP was set.
-about-webrtc-sdp-set-at-timestamp-local = Iestatīt lokālo SDP pie laika zīmoga { NUMBER($timestamp, useGrouping: "false") }
+about-webrtc-sdp-set-at-timestamp-local = Iestatīt vietēju SDP laikspiedolā { NUMBER($timestamp, useGrouping: "false") }
 # This is used as a header for remote SDP.
 # Variables:
 #  $timestamp (Number) - The Unix Epoch time at which the SDP was set.
