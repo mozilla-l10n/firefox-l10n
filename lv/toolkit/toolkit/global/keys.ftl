@@ -58,6 +58,6 @@ keyboard-key-insert = Ins
 # Return on macOS.
 keyboard-key-return =
     { PLATFORM() ->
-        [macos] Enter
+        [macos] Return
        *[other] Enter
     }

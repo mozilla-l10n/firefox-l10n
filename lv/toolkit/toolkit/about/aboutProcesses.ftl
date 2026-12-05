@@ -73,7 +73,7 @@ about-processes-column-cpu-total-tab2 = CPU
     .title = % no kopējā CPU jaudas visos kodolos. Cilnēm, kas darbojas kopā, ir uzrādīta aptuvena daļa.
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
 about-processes-column-memory-resident-tab2 = Atmiņa
-    .title = Cilnes, kas darbojas kopā, rāda aptuveno to atmiņas daļu.
+    .title = Cilnēm, kas darbojas kopā, rāda aptuveno to atmiņas daļu.
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % no kopējās CPU jaudas visos kodolos
@@ -274,18 +274,18 @@ about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDi
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
 # Tooltip for a CPU or memory figure that is an estimated share of a process.
-about-processes-tab-estimate-tooltip = Aptuvenais rādītājs. Cilnes, kas atrodas kopā, var izmērīt tikai kā grupu, tāpēc šis skaitlis ir aptuvens.
+about-processes-tab-estimate-tooltip = Aptuveni. Cilnes, kas darbojas kopā, var izmērīt tikai kā kopu, tāpēc šis skaitlis ir aptuvens.
 # As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
 about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
-    .aria-label = Aptuvenā summa: { about-processes-tab-cpu2 }
+    .aria-label = Aptuveni { about-processes-tab-cpu2 }
     .title = { about-processes-tab-estimate-tooltip }
 # As about-processes-total-memory-size-no-change, for an estimated share. The leading "~" marks it as approximate.
 about-processes-tab-memory-mb-estimated = ~{ about-processes-total-memory-size-no-change }
-    .aria-label = Aptuvenā summa: { about-processes-total-memory-size-no-change }
+    .aria-label = Aptuveni { about-processes-total-memory-size-no-change }
     .title = { about-processes-tab-estimate-tooltip }
 # As about-processes-tab-memory-gb, for an estimated share. The leading "~" marks it as approximate.
 about-processes-tab-memory-gb-estimated = ~{ about-processes-tab-memory-gb }
-    .aria-label = Aptuvenā summa: { about-processes-tab-memory-gb }
+    .aria-label = Aptuveni { about-processes-tab-memory-gb }
     .title = { about-processes-tab-estimate-tooltip }
 
 ## Duration units

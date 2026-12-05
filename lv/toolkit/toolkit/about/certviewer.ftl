@@ -75,12 +75,12 @@ certificate-viewer-street-address = Adrese
 certificate-viewer-postal-code = Pasta indekss
 certificate-viewer-user-id = Lietotāja ID
 # A component of an internet domain name, e.g. "example" or "com" in "example.com".
-certificate-viewer-domain-component = Domēna komponents
+certificate-viewer-domain-component = Domēna sastāvdaļa
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = Nosaukums
 # The initials of a person's name.
 certificate-viewer-initials = Iniciāļi
-certificate-viewer-pseudonym = Pseidonīms
+certificate-viewer-pseudonym = Aizstājvārds
 certificate-viewer-description = Apraksts
 # URI (Uniform Resource Identifier) is a technical term, usually not translated.
 certificate-viewer-uri = URI
