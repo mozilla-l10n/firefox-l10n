@@ -23,6 +23,9 @@ ip-protection-site-rules-empty = ඔබ සකසන නීති මෙහි �
 ip-protection-edit-site-rule-dialog =
     .buttonlabelaccept = සුරකින්න
     .buttonaccesskeyaccept = S
+# Shown at the top of the dialog when the rule could not be saved.
+ip-protection-site-rule-save-error =
+    .message = නීතිය සෑදීමේ දී දෝෂයක් සිදු විය. නැවත උත්සාහ කරන්න.
 ip-protection-delete-site-rule-retry =
     .label = නැවත
 

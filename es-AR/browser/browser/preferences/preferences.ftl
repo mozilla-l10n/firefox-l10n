@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> controla cómo { -brand-short-name } se conecta a internet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> controla la configuración de DNS sobre HTTPS.
 
 ## Preferences UI Search Results
 
@@ -295,6 +298,31 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Mantener habilitadas
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = ¿Borrar contenedor { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } cerrará la pestaña abierta en este contenedor y borrará sus cookies y datos del sitio. Se cerrará la sesión en los sitios que se estaban usando ahí.
+       *[other] { -brand-short-name } cerrará las { $tabCount } pestañas abiertas en este contenedor y borrará sus cookies y datos del sitio. Se cerrará la sesión en los sitios que se estaban usando ahí.
+    }
+containers-delete-alert-msg = { -brand-short-name } borrará las cookies y los datos del sitio de este contenedor. Se cerrará la sesión en los sitios que se estaban usando ahí.
+containers-delete-alert-ok-button = Borrar
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = El historial de navegación de este contenedor se mantendrá fuera de los contenedores a menos que elija borrarlo.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Borrar también el historial de navegación de este contenedor ({ $pageCount } página)
+       *[other] Borrar también el historial de navegación de este contenedor ({ $pageCount } páginas)
+    }
 containers-remove-alert-title = ¿Eliminar este contenedor?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -2199,6 +2227,16 @@ preferences-doh-custom-provider-label =
     .aria-label = Ingresar una URL de proveedor personalizada
 preferences-doh-header2 =
     .heading = DNS sobre HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-zscaler-canary = La red usa Zscaler Shift.
+preferences-doh-heuristic-canary = La red le pidió a { -brand-short-name } que no use DNS sobre HTTPS.
+preferences-doh-heuristic-browser-parent = Los controles parentales están activados.
+preferences-doh-heuristic-policy = { -brand-short-name } es administrado por su organización.
+preferences-doh-heuristic-vpn = Una VPN está en uso.
+preferences-doh-heuristic-proxy = Un proxy está en uso.
 
 ## Connection and software security section
 

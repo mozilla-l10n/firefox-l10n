@@ -17,6 +17,9 @@ smart-window-context-chips-tag-count =
 
 smartwindow-assistant-error-generic-header = යමක් වැරදී ඇත. නැවත උත්සාහ කරන්න.
 smartwindow-assistant-error-account-header = { -smart-window-brand-name } භාවිතයට, ඔබ පිවිසිය යුතුය.
+# Variables:
+#   $status (Number) - HTTP status code returned by the inference back-end
+smartwindow-assistant-error-http-header = සේවාදායකයේ දෝෂයකි (HTTP { $status }). නැවත උත්සාහ කරන්න.
 smartwindow-retry-btn = නැවත
 smartwindow-signin-btn = පිවිසෙන්න
 

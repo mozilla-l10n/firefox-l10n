@@ -92,6 +92,7 @@ neterror-redirect-loop = මෙම ගැටලුව සමහර විට ද
 neterror-not-cached-intro = ඉල්ලූ ලේඛනය { -brand-short-name } නිහිතය තුළ නැත.
 neterror-not-cached-sensitive = ආරක්‍ෂණ ක්‍රමවේදයක් ලෙස, { -brand-short-name } සංවේදී දත්ත සහිත ලේඛන ස්වයංක්‍රියව නැවත ඉල්ලන්නේ නැත.
 neterror-not-cached-try-again = අඩවියෙන් ලේඛනය යළි ඉල්ලීමට නැවත උත්සාහ කරන්න මත ඔබන්න.
+neterror-net-offline = මාර්ගගත ප්‍රකාරයට මාරු වී පිටුව යළි පූරණයට “නැවත” බොත්තම ඔබන්න.
 neterror-proxy-resolve-failure-settings = ප්‍රතියුක්ත සැකසුම් නිවැරදි දැයි තහවුරු කර ගන්න.
 neterror-proxy-resolve-failure-connection = පරිගණකයට සක්‍රිය ජාල සම්බන්‍ධතාවක් තිබේදැයි තහවුරු කර ගන්න.
 neterror-proxy-resolve-failure-firewall = පරිගණකය හෝ ජාලය ගිනිපවුරකින් හෝ ප්‍රතියුක්තයකින් ආරක්‍ෂා කර ඇත්නම්, { -brand-short-name } සඳහා වියමන වෙත ප්‍රවේශ වීමට අවසර තිබේදැයි බලන්න.

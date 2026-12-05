@@ -413,3 +413,11 @@ permissions-data-addon-button = අවසර හා දත්ත
 ## "styles" refers to Firefox themes.
 
 find-more-addons-promo-open-amo-button = දිගු හා තේමා ගවේෂණය කරන්න
+
+## Enable/disable/install buttons on each theme card inside the theme picker.
+
+# Shown when a Nova theme fails to be downloaded, installed, enabled, or
+# disabled (e.g. no network access to reach the AMO-hosted theme, or a
+# local install/disk failure).
+aboutaddons-themes-picker-error-message =
+    .message = ඔබගේ තේමාව යාවත්කාලීන නොවිණි. ඔබගේ සම්බන්‍ධතාව පරීක්‍ෂා කර නැවත උත්සාහ කරන්න.

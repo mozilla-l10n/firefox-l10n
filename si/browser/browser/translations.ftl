@@ -188,6 +188,8 @@ select-translations-panel-try-again-button =
     .label = නැවත
 # Text displayed as a placeholder when the panel is actively translating.
 select-translations-panel-translating-placeholder-text = පරිවර්තනය වෙමින්…
+select-translations-panel-init-failure-message =
+    .message = භාෂා පූරණය නොවිණි. ඔබගේ අන්තර්ජාල සම්බන්‍ධතාව පරීක්‍ෂා කර නැවත උත්සාහ කරන්න.
 # Text displayed when the translation fails to complete.
 select-translations-panel-translation-failure-message =
     .message = පරිවර්තන ගැටලුවක් මතු විය. නැවත උත්සාහ කරන්න.

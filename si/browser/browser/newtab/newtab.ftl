@@ -467,6 +467,7 @@ newtab-empty-section-highlights = පිරික්සීම අරඹන්න
 newtab-discovery-empty-section-topstories-content = තවත් කතා සඳහා පසුව බලන්න.
 newtab-discovery-empty-section-topstories-try-again-button = නැවත
 newtab-discovery-empty-section-topstories-loading = පූරණය වෙමින්…
+newtab-discovery-empty-section-topstories-unavailable-body = ඔබගේ සම්බන්‍ධතාව පරීක්‍ෂා කරන්න හෝ පසුව උත්සාහ කරන්න.
 # Displays when a layout in a section took too long to fetch articles.
 newtab-discovery-empty-section-topstories-timed-out = අපොයි! මෙම කොටස මුළුමනින්ම පාහේ පූරණය වී ඇත, නමුත් හරියටම නොවේ.
 
