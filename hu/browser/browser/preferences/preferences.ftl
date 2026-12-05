@@ -2180,6 +2180,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Az alapértelmezett DNS-feloldó használata.
     .label = Ki
+preferences-doh-advanced-button-on =
+    .description = A HTTPS feletti DNS be van kapcsolva.
+    .label = Speciális beállítások
+preferences-doh-advanced-button-off =
+    .description = A HTTPS feletti DNS ki van kapcsolva.
+    .label = Speciális beállítások
 preferences-doh-advanced-button =
     .label = Speciális beállítások
 preferences-doh-advanced-section =
@@ -2201,6 +2207,16 @@ preferences-doh-fallback-label =
     .label = Figyelmeztetés mindig, ha a biztonságos DNS nem érhető el
 preferences-doh-status-item-off =
     .message = A HTTPS feletti DNS ki van kapcsolva
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = A HTTPS feletti DNS ki van kapcsolva
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Az automatikus HTTPS feletti DNS még nem érhető el itt: { $region }.
+preferences-doh-off-reason-region-unknown = A { -brand-short-name } nem tudta meghatározni a régióját.
+preferences-doh-off-reason-user = A lenti Ki lehetőséget választotta.
+preferences-doh-off-reason-manual = Az about:config egy beállítása felülbírálja az automatikus beállítást.
+preferences-doh-off-reason-pending = A { -brand-short-name } még mindig ellenőrzi a hálózatát.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2234,6 +2250,20 @@ preferences-doh-custom-provider-label =
     .aria-label = Adjon meg egy egyéni szolgáltatói webcímet
 preferences-doh-header2 =
     .heading = HTTPS feletti DNS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = A hálózata kényszeríti a Google SafeSearch használatát.
+preferences-doh-heuristic-youtube = A hálózata kényszeríti a YouTube korlátozott módját.
+preferences-doh-heuristic-zscaler-canary = A hálózata Zscaler Shift szolgáltatást használ.
+preferences-doh-heuristic-canary = A hálózata megkérte a { -brand-short-name }ot, hogy ne használjon HTTPS feletti DNS-t.
+preferences-doh-heuristic-browser-parent = A szülői felügyelet be van kapcsolva.
+preferences-doh-heuristic-policy = A { -brand-short-name }ot a szervezete kezeli.
+preferences-doh-heuristic-vpn = VPN-kapcsolat van használatban.
+preferences-doh-heuristic-proxy = Proxy van használatban.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = A rendszerén névfeloldási házirendtábla-szabályok vannak.
 
 ## Connection and software security section
 
