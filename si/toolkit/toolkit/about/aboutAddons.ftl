@@ -107,6 +107,8 @@ addon-restart-now =
 disabled-unsigned-heading =
     .value = ඇතැම් එක්කහු අබල කර ඇත
 disabled-unsigned-description = { -brand-short-name } හි භාවිතයට පහත එක්කහු සත්‍යාපනය කර නැත. <label data-l10n-name="find-addons">ආදේශකයක් සොයා ගන්න</label> හෝ ඒවා සත්‍යාපනය කරන ලෙස සංවර්ධකයාට දන්වන්න.
+aboutaddons-sidebar =
+    .heading = එක්කහු
 addon-category-discover = නිර්දේශ
 addon-category-discover-title =
     .title = නිර්දේශ
@@ -196,6 +198,9 @@ shortcuts-no-addons = ඔබට කිසිදු දිගුවක් සබ�
 shortcuts-no-commands = පහත දිගු සඳහා කෙටිමං නැත:
 shortcuts-input =
     .placeholder = කෙටිමඟක් ලියන්න
+# Accessible name for a trashcan icon button that removes an existent shortcut
+shortcuts-remove-button =
+    .aria-label = කෙටිමඟ ඉවත් කරන්න
 shortcuts-browserAction2 = මෙවලම් තීරුව බොත්තම සක්‍රිය කරන්න
 shortcuts-pageAction = පිටු ක්‍රියාමාර්ග සක්‍රිය කරන්න
 shortcuts-sidebarAction = පැති තීරුව
@@ -226,7 +231,12 @@ header-back-button =
 discopane-notice-recommendations2 =
     .message = මෙම නිර්දේශවලින් ඇතැම් දෑ පුද්ගලීකරණය කර ඇත. ඒවා ඔබ ස්ථාපනය කර තිබෙන වෙනත් දිගු, පැතිකඩ අභිප්‍රේත සහ භාවිත සංඛ්‍යාලේඛන මත පදනම් වේ.
 discopane-notice-learn-more = තව දැනගන්න
+colorway-removal-notice-learn-more = තව දැනගන්න
 privacy-policy = රහස්‍යතා ප්‍රතිපත්තිය
+# Refers to the author of an add-on, shown below the name of the add-on.
+# Variables:
+#   $author (string) - The name of the add-on developer.
+created-by-author = <a data-l10n-name="author">{ $author }</a> විසින්
 # Shows the number of daily users of the add-on.
 # Variables:
 #   $dailyUsers (number) - The number of daily users.
@@ -263,6 +273,8 @@ release-notes-addon-button = නිකුතු සටහන්
 permissions-addon-button = අවසර
 extension-enabled-heading = සබල කර ඇත
 extension-disabled-heading = අබල කර ඇත
+theme-enabled-heading2 =
+    .heading = සක්‍රිය තේමාව
 theme-disabled-heading3 =
     .heading = සුරැකි තේමා
 theme-enabled-heading = සබල කර ඇත
@@ -351,7 +363,15 @@ available-updates-heading = තිබෙන යාවත්කාල
 recent-updates-heading = මෑත යාවත්කාල
 release-notes-loading = පූරණය වෙමින්…
 release-notes-error = කණගාටුයි, නිකුතු සටහන් පූරණය කිරීමේදී දෝෂයකි.
+addon-permissions-heading = අවසර
+addon-permissions-empty2 = මෙම දිගුවට කිසිදු අවසරයක් වුවමනා නොවේ
+addon-permissions-required-label = වුවමනාය:
+addon-permissions-optional-label = විකල්පයකි:
 addon-permissions-learnmore = අවසර ගැන තව දැනගන්න
+# Shown above the permissions list when one or more permissions for this
+# extension are controlled by an enterprise policy and cannot be changed by
+# the user.
+addon-permissions-managed-by-policy = ඔබගේ සංවිධානය ඇතැම් අවසර කළමනාකරණය කරයි.
 recommended-extensions-heading = නිර්දේශිත දිගු
 recommended-themes-card-heading =
     .heading = නිර්දේශිත තේමා
@@ -377,6 +397,9 @@ shortcuts-heading = දිගු කෙටිමං කළමනාකරණය
 default-heading-search-label = තවත් එක්කහු සොයාගන්න
 addons-heading-search-input =
     .placeholder = addons.mozilla.org සොයන්න
+addons-heading-search-button =
+    .aria-label = addons.mozilla.org හි සොයන්න
+    .title = addons.mozilla.org හි සොයන්න
 addon-page-options-button =
     .title = සියළුම එක්කහු සඳහා මෙවලම්
 
@@ -392,6 +415,8 @@ details-notification-unsigned-and-disabled2 =
     .message = { -brand-short-name } හි භාවිතය සඳහා { $name } සත්‍යාපනය කළ නොහැකි බැවින් අබල කර ඇත.
 details-notification-unsigned2 =
     .message = { -brand-short-name } හි භාවිතයට { $name } සත්‍යාපනය කළ නොහැකිය. ප්‍රවේශම්ව ඉදිරියට යන්න.
+details-notification-blocked-link2 = විස්තර බලන්න
+details-notification-softblocked-link2 = විස්තර බලන්න
 details-notification-gmp-pending2 =
     .message = { $name } මොහොතකින් ස්ථාපනය වනු ඇත.
 
@@ -405,6 +430,13 @@ plugins-gmp-privacy-info = පෞද්ගලිකත්‍ව තොරතු�
 
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = අවසර හා දත්ත
+addon-permissions-data-collection-heading = දත්ත රැස් කිරීම
+addon-data-collection-learnmore = දත්ත රැස් කිරීම ගැන තව දැනගන්න
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = ගොනුවේ ප්‍රමාණය
 
 ## Promo footer shown in the about:addons recommendations view when
 ## Project Nova styles are enabled.
@@ -413,6 +445,14 @@ permissions-data-addon-button = අවසර හා දත්ත
 ## "styles" refers to Firefox themes.
 
 find-more-addons-promo-open-amo-button = දිගු හා තේමා ගවේෂණය කරන්න
+
+## Promo footer shown in the about:addons themes list view when
+## Project Nova styles are enabled.
+## "Find more fresh looks" refers to the user looking for more Firefox themes.
+
+find-more-themes-promo =
+    .heading = තව නැවුම් පෙනුමක් සොයාගන්න
+    .message = { -brand-product-name } සඳහා අලංකාර ශෛලියක් තෝරාගන්න.
 
 ## Themes Mode segmented control shown at the top of the about:addons themes list view
 ## when Project Nova is enabled.
