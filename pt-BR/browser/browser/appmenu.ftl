@@ -232,6 +232,7 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Ajuste prévio recomendado para gravação de profile do { -brand-shorter-name }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = Ajuste prévio para investigar o desempenho do { -brand-shorter-name } em benchmarks como o Speedometer, com baixa sobrecarga.
 profiler-popup-presets-graphics-description = Ajuste prévio para investigar bugs gráficos no { -brand-shorter-name }.
 profiler-popup-presets-graphics-label =
     .label = Gráficos
