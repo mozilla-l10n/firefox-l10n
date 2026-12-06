@@ -156,6 +156,8 @@ extensions-warning-update-security2 =
     .message = එක්කහු යාවත්කාල ආරක්‍ෂණ පරීක්‍ෂාව අබල කර ඇත. යාවත්කාල මගින් බිඳ හෙළීමකට ලක් විය හැකිය.
 extensions-warning-update-security-button = සබල කරන්න
     .title = එක්කහු යාවත්කාල ආරක්‍ෂණ පරීක්‍ෂාව සබල කරන්න
+extensions-warning-imported-addons2 =
+    .message = කරුණාකර { -brand-short-name } වෙත ආයාත කරන ලද දිගු ස්ථාපනය අවසන් කරන්න.
 extensions-warning-imported-addons-button = දිගු ස්ථාපනය කරන්න
 
 ## Strings connected to add-on updates
@@ -264,6 +266,11 @@ find-more-themes = තවත් තේමා සොයාගන්න
 # used for screen readers.
 addon-options-button =
     .aria-label = තවත් විකල්ප
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+# We hard code "Firefox" because we do not want to imply that a Firefox fork is
+# making this recommendation.
+discopane-intro3 = දිගු සහ තේමා ඔබට { -brand-product-name } අභිරුචිකරණයට ඉඩ සලසයි. මෙම නවෝත්පාදන පෞද්ගලිකත්‍වය, ඵලදායිතාව, මාධ්‍ය ගුණත්‍වය, { -brand-product-name } පෙනුම හා තවත් බොහෝ දේ සඳහා ප්‍රයෝජනවත් වේ. බහුතරයක් තෙවන පාර්ශ්ව මෙම කුඩා මෘදුකාංග වැඩසටහන් සංවර්ධනය කරයි. පහත විශිෂ්ට ආරක්‍ෂාවක්, කාර්ය සාධනයක් හා ක්‍රියාකාරිත්‍වයක් සඳහා ෆයර්ෆොක්ස් වෙතින් <a data-l10n-name="learn-more-trigger">නිර්දේශ</a> තේරීමක් ඇත.
 
 ## Add-on actions
 
@@ -451,6 +458,9 @@ addon-data-collection-learnmore = දත්ත රැස් කිරීම ග�
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = ඉවත් කරන්න
 # Label for the aggregated value of all files for a model
 mlmodel-addon-detail-totalsize-label = ගොනුවේ ප්‍රමාණය
 mlmodel-addon-detail-last-used-label = අවසාන භාවිතය
