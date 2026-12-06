@@ -530,6 +530,12 @@ urlbar-result-action-copy-to-clipboard = පිටපතක්
 # The sub title of an add-on suggestion in the urlbar.
 urlbar-result-addons-subtitle = { -brand-product-name } දිගුව
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = ඔබ { -vendor-short-name } සමඟ සෙවුම් විමසුම් දත්ත බෙදාගන්නා විට අපගේ හවුල්කරුවන්ගෙන් වෙළඳපළ යාවත්කාලීන සහ තවත් දේ පෙන්වන්න. <a data-l10n-name="learn-more-link">තව දැනගන්න</a>
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
