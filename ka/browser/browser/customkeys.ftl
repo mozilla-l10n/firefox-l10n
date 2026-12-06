@@ -61,6 +61,14 @@ customkeys-edit-find-previous = წინას პოვნა
 customkeys-edit-find-selection = მონიშნულის პოვნა
 customkeys-tools-screenshot = ეკრანის ანაბეჭდის აღება
 customkeys-tools-lock-windows = პირადი ფანჯრების ჩაკეტვა
+customkeys-category-split-view =
+    .heading = გაყოფილი ხედი
+customkeys-split-view-add-split-view = გაყოფილი ხედის დამატება
+# Separate is a verb
+customkeys-split-view-separate-split-view = გაყოფილი ხედის გაცალკევება
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = გაყოფილი ხედის ჩანართების შებრუნება
+customkeys-split-view-close-tabs-split-view = გაყოფილი ხედის ჩანართების დახურვა
 customkeys-category-navigation-2 =
     .heading = გადაადგილება
 customkeys-caution-message = ეს შესაძლებლობა საცდელია და შესაძლოა სათანადოდ ვერ იმუშაოს.
