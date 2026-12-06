@@ -127,6 +127,10 @@ ipprotection-holiday-promo-primary-button = VPN wócyniś
 ipprotection-holiday-promo-secondary-button = Zachyśiś
 ipprotection-holiday-promo-title-1 = Dostańśo njewobgranicowany VPN až do 31. januara
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Njewobgranicowane daty VPN se 31. januara skóńcyju
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -152,6 +156,12 @@ site-rules-status-heading = Wašo pšawidło
 site-rules-description-exclusion = VPN jo za toś to sedło znjemóžnjony
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = VPN jo za toś to sedło zmóžnjony
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPN jo za druge sedła zmóžnjony
+    .aria-label = VPN jo za druge sedła zmóžnjony
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = VPN jo za druge sedła znjemóžnjony
+    .aria-label = VPN jo za druge sedła znjemóžnjony
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -249,6 +259,8 @@ ipprotection-connection-status-generic-error-try-again = Wopytajśo pšosym póz
 ipprotection-connection-status-network-error-title-1 = Pśeglědujśo swój internetny zwisk
     .aria-label = Pśeglědujśo swój internetny zwisk
 ipprotection-connection-status-network-error-description = Zwěžćo z internetom a wopytajśo pón VPN zmóžniś.
+ipprotection-connection-status-blocked-error-title-2 = Zwisk z VPN njejo móžny
+    .aria-label = Zwisk z VPN njejo móžny
 ipprotection-connection-status-blocked-error-title-1 = VPN njejo k dispoziciji
     .aria-label = VPN njejo k dispoziciji
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -288,6 +300,11 @@ ipprotection-message-body-hide-location = Schowajśo swójo stojnišćo, gaž z 
 ipprotection-connection-status-generic-error-title-1 = Zwisk z VPN njejo móžny
     .aria-label = Zwisk z VPN njejo móžny
 ipprotection-connection-status-try-again-button = Hyšći raz wopytaś
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = VPN znjemóžniś
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Zwězujo se…
+    .aria-label = Zwězujo se…
 
 ## IP Protection bandwidth callouts
 

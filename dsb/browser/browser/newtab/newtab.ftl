@@ -1392,6 +1392,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Pomina se płaśenje abo abonement
 newtab-report-content-requires-payment-subscription-learn-more = Dalšne informacije
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = K wěsći daś
 newtab-report-cancel = Pśetergnuś
 newtab-report-submit = Wótpósłaś
 newtab-toast-thanks-for-reporting =
@@ -1896,6 +1900,21 @@ newtab-nova-customization-callout-header = Pśiměŕśo { -brand-product-name } 
 newtab-nova-customization-callout-message = Wuslěźćo swětłe abo śamne drastwy a slězynowe wobraze, kótarež wam zmóžnjaju, { -brand-product-name } pó wašych žycenjach wugótowaś.
 newtab-nova-customization-callout-primary-button =
     .label = Wubjeŕśo swój wenkowny naglěd
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Nowe slězynowe wobraze za pśijazny lětny cas
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Nowe slězynowe wobraze pitśitśku lěśa pśinjasu
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Slězynowe wobraze wuslěźiś
 
 ## Strings for the Clock widget
 

@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Śěgniśo dołoj, aby historiju pokazał
            *[other] Klikniśo z pšawej tastu abo śěgniśo dołoj, aby historiju pokazał
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Wuběrk kopěrowaś
+    .accesskey = b
 
 ## Back
 
@@ -411,6 +417,13 @@ main-context-menu-manage-passwords =
 main-context-menu-add-engine =
     .label = Pytnicu pśidaś
     .accesskey = P
+# Only shown on macOS. Opens the system dictionary popover for the selected
+# text. "Look Up" is the name macOS uses for this command, so it should match
+# the macOS translation of "Look Up “…”" where possible.
+# Variables
+#   $text (String) - The selected text, shortened if it is long.
+main-context-menu-look-up =
+    .label = „{ $text }“ namakaś
 # Actions menu that appears when selecting text with actions like Ask AI, Search, or Copy.
 main-context-menu-turn-on-actions-menu =
     .label = Meni akcijow zmóžniś

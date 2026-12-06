@@ -575,6 +575,10 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Wokno wobglědowaka, kótarež rejtariki ako małe symbole spóromje wobrazowki pokazujo, w miniměrowanej bocnicy.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = KI pśecej wašomu rozsudoju pśistoj
+onboarding-refresh-ai-killswitch-use-label = Funkcije KI { -brand-short-name } wužywaś
+onboarding-refresh-ai-killswitch-use-body = Zatwarjone pśełožki, pomoc pśi organizěrowanju rejtarikow a wěcej.
 
 ## Smart window switcher callout
 

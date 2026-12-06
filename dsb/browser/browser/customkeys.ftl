@@ -61,6 +61,11 @@ customkeys-edit-find-previous = Pjerwjejšny pytaś
 customkeys-edit-find-selection = Wuběrk za pytanje wužywaś
 customkeys-tools-screenshot = Foto wobrazowki gótowaś
 customkeys-tools-lock-windows = Priwatne wokna zastajiś
+customkeys-category-split-view =
+    .heading = Rozdźělony naglěd
+customkeys-split-view-add-split-view = Rozdźělony naglěd pśidaś
+# Separate is a verb
+customkeys-split-view-separate-split-view = Rozdźělony naglěd wótźěliś
 customkeys-category-navigation-2 =
     .heading = Nawigacija
 customkeys-caution-message = Toś ta funkcija jo eksperimentelna a njeźěła snaź kaž wócakane.
