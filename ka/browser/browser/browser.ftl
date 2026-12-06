@@ -909,6 +909,20 @@ urlbar-result-dates-today = { $name } · დღეს
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · სრულდება დღეს
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = აღარ გამოჩნდეს ფრენების შესახებ შემოთავაზებები
+    .accesskey = რ
+urlbar-result-flight-status-status-arrived = ჩამოსული
+urlbar-result-flight-status-status-cancelled = გაუქმებული
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = გადაიდო { $departureEstimatedTime }
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
