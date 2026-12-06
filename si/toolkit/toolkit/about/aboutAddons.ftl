@@ -107,6 +107,9 @@ addon-restart-now =
 disabled-unsigned-heading =
     .value = ඇතැම් එක්කහු අබල කර ඇත
 disabled-unsigned-description = { -brand-short-name } හි භාවිතයට පහත එක්කහු සත්‍යාපනය කර නැත. <label data-l10n-name="find-addons">ආදේශකයක් සොයා ගන්න</label> හෝ ඒවා සත්‍යාපනය කරන ලෙස සංවර්ධකයාට දන්වන්න.
+legacy-warning-show-legacy = පැරණි දිගු පෙන්වන්න
+legacy-extensions =
+    .value = පැරණි දිගු
 aboutaddons-sidebar =
     .heading = එක්කහු
 addon-category-discover = නිර්දේශ
@@ -261,6 +264,8 @@ addon-options-button =
 
 report-addon-button = වාර්තා
 remove-addon-button = ඉවත් කරන්න
+# The link will always be shown after the other text.
+remove-addon-disabled-button = ඉවත් කළ නොහැකිය <a data-l10n-name="link">ඇයි?</a>
 disable-addon-button = අබල කරන්න
 enable-addon-button = සබල කරන්න
 # This is used for the toggle on the extension card, it's a checkbox and this
@@ -435,6 +440,8 @@ plugins-gmp-privacy-info = පෞද්ගලිකත්‍ව තොරතු�
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = අවසර හා දත්ත
 addon-permissions-data-collection-heading = දත්ත රැස් කිරීම
+addon-permissions-data-collection-empty = මෙම දිගුවට දත්ත රැස් කිරීම වුවමනා නොවන බව සංවර්ධකයා පවසයි.
+addon-data-collection-provided = දිගුවේ සංවර්ධකයා දුන් තොරතුරු
 addon-data-collection-learnmore = දත්ත රැස් කිරීම ගැන තව දැනගන්න
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
@@ -442,6 +449,8 @@ addon-data-collection-learnmore = දත්ත රැස් කිරීම ග�
 # Label for the aggregated value of all files for a model
 mlmodel-addon-detail-totalsize-label = ගොනුවේ ප්‍රමාණය
 mlmodel-addon-detail-last-used-label = අවසාන භාවිතය
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = හගින් ෆේස් හි බලන්න
 
 ## Promo footer shown in the about:addons recommendations view when
 ## Project Nova styles are enabled.
@@ -466,6 +475,11 @@ find-more-themes-promo =
     .message = { -brand-product-name } සඳහා අලංකාර ශෛලියක් තෝරාගන්න.
 find-more-themes-promo-open-amo-button = තේමා ගවේෂණය
 
+## Promo shown in about:addons extensions list view when no extension is yet installed
+## and Project Nova is enabled.
+
+list-empty-get-extensions-promo-button = ඔබගේ පළමු දිගුව සොයාගන්න
+
 ## Themes Mode segmented control shown at the top of the about:addons themes list view
 ## when Project Nova is enabled.
 
@@ -483,6 +497,11 @@ themes-mode =
 # Heading for the in-product themes picker section in about:addons
 aboutaddons-themes-picker-heading =
     .heading = { -brand-product-name } තේමා
+# Heading for the section of the themes picker listing the classic themes
+# (a selection of official Firefox themes from previous Firefox releases,
+# for users who prefer a gradient-free look).
+aboutaddons-classic-themes-heading =
+    .heading = පැරණි තේමා
 # Show more / show less button at the bottom of the themes picker
 aboutaddons-themes-picker-see-more = තව පෙන්වන්න
 aboutaddons-themes-picker-see-less = අඩුවෙන් පෙන්වන්න
