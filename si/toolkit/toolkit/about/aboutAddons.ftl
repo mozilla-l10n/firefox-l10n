@@ -481,6 +481,9 @@ find-more-themes-promo-open-amo-button = තේමා ගවේෂණය
 ## Promo shown in about:addons extensions list view when no extension is yet installed
 ## and Project Nova is enabled.
 
+list-empty-get-extensions-promo =
+    .heading = දිගු කිහිපයකින් පුළුල් බලපෑමක්
+    .message = ඔබගේ අවධානය, පෞද්ගලිකත්‍වය සහ තවත් දේ සඳහා උපකාරී නිර්දේශ ෆයර්ෆොක්ස් සතුව ඇත.
 list-empty-get-extensions-promo-button = පළමු දිගුව සොයාගන්න
 
 ## Themes Mode segmented control shown at the top of the about:addons themes list view
