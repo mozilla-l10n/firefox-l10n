@@ -184,6 +184,10 @@ addon-updates-manual-updates-found = තිබෙන යාවත්කාල �
 
 addon-install-from-file = ගොනුවකින් එක්කහුවක් ස්ථාපනය…
     .accesskey = I
+# Like `addon-install-from-file` but used when the `extensions.webextensions.prefer-update-over-install-for-existing-addon`
+# pref is set.
+addon-install-or-update-from-file = ගොනුවකින් එක්කහුවක් ස්ථාපනය හෝ යාවත්කාලය…
+    .accesskey = I
 addon-install-from-file-dialog-title = ස්ථාපනයට එක්කහුවක් තෝරන්න
 addon-install-from-file-filter-name = එක්කහු
 addon-open-about-debugging = එක්කහු නිදොස්කරණය
@@ -437,6 +441,7 @@ addon-data-collection-learnmore = දත්ත රැස් කිරීම ග�
 
 # Label for the aggregated value of all files for a model
 mlmodel-addon-detail-totalsize-label = ගොනුවේ ප්‍රමාණය
+mlmodel-addon-detail-last-used-label = අවසාන භාවිතය
 
 ## Promo footer shown in the about:addons recommendations view when
 ## Project Nova styles are enabled.
@@ -446,6 +451,12 @@ mlmodel-addon-detail-totalsize-label = ගොනුවේ ප්‍රමාණ�
 
 find-more-addons-promo-open-amo-button = දිගු හා තේමා ගවේෂණය කරන්න
 
+## Promo footer shown in the about:addons extensions list view when
+## Project Nova styles are enabled.
+## In the message, "tools" refers to Firefox extensions.
+
+find-more-extensions-promo-open-amo-button = දිගු ගවේෂණය
+
 ## Promo footer shown in the about:addons themes list view when
 ## Project Nova styles are enabled.
 ## "Find more fresh looks" refers to the user looking for more Firefox themes.
@@ -453,17 +464,44 @@ find-more-addons-promo-open-amo-button = දිගු හා තේමා ගව
 find-more-themes-promo =
     .heading = තව නැවුම් පෙනුමක් සොයාගන්න
     .message = { -brand-product-name } සඳහා අලංකාර ශෛලියක් තෝරාගන්න.
+find-more-themes-promo-open-amo-button = තේමා ගවේෂණය
 
 ## Themes Mode segmented control shown at the top of the about:addons themes list view
 ## when Project Nova is enabled.
 
+themes-mode-light =
+    .label = දීප්ත
+themes-mode-dark =
+    .label = අඳුරු
+# "Device" refers to the mode that makes the Firefox active theme's selected color scheme
+# update based on the color scheme mode currently chosen by the operating system.
+themes-mode-device =
+    .label = උපාංගය
+# Accessible name for the group of light/dark/device buttons.
+themes-mode =
+    .aria-label = පෙනුම
+# Heading for the in-product themes picker section in about:addons
+aboutaddons-themes-picker-heading =
+    .heading = { -brand-product-name } තේමා
 # Show more / show less button at the bottom of the themes picker
 aboutaddons-themes-picker-see-more = තව පෙන්වන්න
+aboutaddons-themes-picker-see-less = අඩුවෙන් පෙන්වන්න
 
 ## Enable/disable/install buttons on each theme card inside the theme picker.
 
+aboutaddons-themes-picker-enable-button =
+    .label = සබල කරන්න
+aboutaddons-themes-picker-disable-button =
+    .label = අබල කරන්න
+aboutaddons-themes-picker-install-button =
+    .label = ස්ථාපනය
 # Shown when a Nova theme fails to be downloaded, installed, enabled, or
 # disabled (e.g. no network access to reach the AMO-hosted theme, or a
 # local install/disk failure).
 aboutaddons-themes-picker-error-message =
     .message = ඔබගේ තේමාව යාවත්කාලීන නොවිණි. ඔබගේ සම්බන්‍ධතාව පරීක්‍ෂා කර නැවත උත්සාහ කරන්න.
+# Checkbox shown inside the enabled default theme's addon-card, on Linux
+# only, to opt-in/opt-out matching the GTK/system theme colors instead of
+# the built-in default theme colors.
+aboutaddons-linux-theme-colors-checkbox-label =
+    .label = ලිනක්ස් පද්ධතියේ තේමාව භාවිතා කරන්න
