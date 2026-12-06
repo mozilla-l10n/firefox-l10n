@@ -97,16 +97,16 @@ info-known-breaches-resolved =
 # your localization, because it would result in the number showing twice.
 info-exposed-passwords-found =
     { $count ->
-        [one] සියළුම උල්ලංඝන වලිින් නිරාවරණය වූ මුරපද
-       *[other] සියළුම උල්ලංඝන වලිින් නිරාවරණය වූ මුරපද
+        [one] සියළුම උල්ලංඝන වලිින් හෙළි වූ මුරපද
+       *[other] සියළුම උල්ලංඝන වලිින් හෙළි වූ මුරපද
     }
 # This string is displayed after a large numeral that indicates the total number
 # of exposed passwords that are marked as resolved by the user. Don’t add $count
 # to your localization, because it would result in the number showing twice.
 info-exposed-passwords-resolved =
     { $count ->
-        [one] නොවිසඳුණු උල්ලංඝන වලිින් නිරාවරණය වූ මුරපද
-       *[other] නොවිසඳුණු උල්ලංඝන වලිින් නිරාවරණය වූ මුරපද
+        [one] නොවිසඳුණු උල්ලංඝන වලිින් හෙළි වූ මුරපද
+       *[other] නොවිසඳුණු උල්ලංඝන වලිින් හෙළි වූ මුරපද
     }
 monitor-no-breaches-title = ශුභාරංචියකි!
 monitor-no-breaches-description = ඔබ දන්නා උල්ලංඝන කිසිවක් නැත. වෙනස් වුවහොත්, අපි ඔබට දන්වන්නෙමු.
