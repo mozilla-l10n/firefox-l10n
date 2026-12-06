@@ -239,6 +239,9 @@ discopane-notice-recommendations2 =
     .message = මෙම නිර්දේශවලින් ඇතැම් දෑ පුද්ගලීකරණය කර ඇත. ඒවා ඔබ ස්ථාපනය කර තිබෙන වෙනත් දිගු, පැතිකඩ අභිප්‍රේත සහ භාවිත සංඛ්‍යාලේඛන මත පදනම් වේ.
 discopane-notice-learn-more = තව දැනගන්න
 colorway-removal-notice-learn-more = තව දැනගන්න
+# Message-bar notice shown in the about:addons themes list view after users opt in into the Smart Window mode.
+smartwindow-themes-notice =
+    .message = ඔබගේ පද්ධතියේ සැකසුම් අනුගමනය කරන තිළෑලි දීප්ත සහ අඳුරු තේමා { -smart-window-brand-name } සතුව ඇත.
 privacy-policy = රහස්‍යතා ප්‍රතිපත්තිය
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -478,7 +481,7 @@ find-more-themes-promo-open-amo-button = තේමා ගවේෂණය
 ## Promo shown in about:addons extensions list view when no extension is yet installed
 ## and Project Nova is enabled.
 
-list-empty-get-extensions-promo-button = ඔබගේ පළමු දිගුව සොයාගන්න
+list-empty-get-extensions-promo-button = පළමු දිගුව සොයාගන්න
 
 ## Themes Mode segmented control shown at the top of the about:addons themes list view
 ## when Project Nova is enabled.
