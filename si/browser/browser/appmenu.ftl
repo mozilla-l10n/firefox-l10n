@@ -92,8 +92,8 @@ appmenu-remote-tabs-turn-on-sync =
     .label = සමමුහුර්තය සක්‍රිය කරන්න...
 # This is shown after the tabs list if we can display more tabs by clicking on the button
 appmenu-remote-tabs-showmore =
-    .label = තවත් පටිති පෙන්වන්න
-    .tooltiptext = මෙම උපාංගයෙන් බොහෝ පටිති පෙන්වන්න
+    .label = තව පටිති පෙන්වන්න
+    .tooltiptext = මෙම උපාංගයෙන් තව පටිති පෙන්වන්න
 # This is shown as the label for an element to show inactive tabs from this device.
 appmenu-remote-tabs-show-inactive-tabs =
     .label = අක්‍රිය පටිති

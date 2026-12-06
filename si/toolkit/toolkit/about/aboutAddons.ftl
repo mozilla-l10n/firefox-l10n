@@ -40,7 +40,7 @@ detail-version =
     .label = අනුවාදය
 detail-last-updated =
     .label = අවසන යාවත්කාල කළේ
-addon-detail-description-expand = තවත් පෙන්වන්න
+addon-detail-description-expand = තව පෙන්වන්න
 addon-detail-description-collapse = අඩුවෙන් පෙන්වන්න
 detail-contributions-description = මෙම එක්කහුවෙහි සංවර්ධකයා එහි අඛණ්ඩ සංවර්ධනය වෙනුවෙන් ඔබගෙන් ස්වල්ප දායකත්‍වයක් ඉල්ලා සිටියි.
 detail-contributions-button = දායකවන්න
@@ -214,7 +214,7 @@ shortcuts-exists = දැනටමත් { $addon } සඳහා භාවිත
 #   $numberToShow (number) - Number of other elements available to show
 shortcuts-card-expand-button =
     { $numberToShow ->
-       *[other] තවත් { $numberToShow } ක් පෙන්වන්න
+       *[other] තව { $numberToShow } ක් පෙන්වන්න
     }
 shortcuts-card-collapse-button = අඩුවෙන් පෙන්වන්න
 header-back-button =
@@ -413,6 +413,12 @@ permissions-data-addon-button = අවසර හා දත්ත
 ## "styles" refers to Firefox themes.
 
 find-more-addons-promo-open-amo-button = දිගු හා තේමා ගවේෂණය කරන්න
+
+## Themes Mode segmented control shown at the top of the about:addons themes list view
+## when Project Nova is enabled.
+
+# Show more / show less button at the bottom of the themes picker
+aboutaddons-themes-picker-see-more = තව පෙන්වන්න
 
 ## Enable/disable/install buttons on each theme card inside the theme picker.
 
