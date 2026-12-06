@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = Chats recientes
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Nueva pestaña
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Abrir en Nueva { -smart-window-brand-name }
+    .accesskey = S
 
 ## Smart Window Toggle Button
 
@@ -121,10 +124,25 @@ aiwindow-input-model-select-button-label-fast = Rápido
 aiwindow-input-model-select-button-label-allpurpose = Flexible
 aiwindow-input-model-select-button-label-personal = Personal
 aiwindow-input-model-select-button-label-custom = Personalizado
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Auto
 aiwindow-input-model-select-default-badge =
     .label = Predeterminado
     .title = El modelo predeterminado seleccionado
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Recomendado
+    .title = El modelo recomendado
 aiwindow-input-model-select-settings-link = Ajustes del modelo
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } elige el mejor modelo para tu tarea
+aiwindow-input-model-select-fast-description = Respuestas rápidas cuando te mueves con rapidez
+aiwindow-input-model-select-flexible-description = Preparado para una variedad de tareas
+aiwindow-input-model-select-personal-description = Es bueno si chateas y navegas en varios idiomas
 
 ## Firstrun memories onboarding
 
@@ -363,3 +381,73 @@ aiwindow-starter-scroll-end =
 aiwindow-starter-dismiss =
     .aria-label = Descartar { $text }
     .title = Descartar { $text }
+
+## Single-page onboarding
+
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    Trabaja contigo para ayudarte a lograr tus objetivos.
+    Planifica, compara, explora y mucho más.
+smartwindow-onboarding-model-auto = Auto
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = Recomendado
+smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } elige el mejor modelo para tu tarea
+smartwindow-onboarding-model-mistral-description = Es bueno si chateas y navegas en varios idiomas
+smartwindow-onboarding-model-gemini-description = Respuestas rápidas cuando te mueves con rapidez
+smartwindow-onboarding-memories-label = Elige cómo { -smart-window-brand-name } aprende acerca de ti
+smartwindow-onboarding-memories-chats = Solo chats
+smartwindow-onboarding-memories-none = No aprender de la actividad
+smartwindow-onboarding-memories-both-description = Chateando en { -smart-window-brand-name }, navegando por { -brand-short-name }
+smartwindow-onboarding-memories-browsing-description = Navegando por { -brand-short-name }
+smartwindow-onboarding-memories-chats-description = Chateando en { -smart-window-brand-name }
+smartwindow-onboarding-memories-none-description = Verás menos sugerencias personalizadas y es posible que tengas que repetir detalles en diferentes chats.
+smartwindow-onboarding-save =
+    .label = Guardar e ir
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Completar desde fuentes
+ai-smart-form-fill-autocomplete-loading = Cargando
+ai-smart-form-fill-autocomplete-sources-label = Completar desde fuentes
+ai-smart-form-fill-close-review-button =
+    .label = Cerrar
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } pestaña
+       *[other] { $tabs } pestañas
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Editar fuentes
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Editar fuentes
+ai-smart-form-fill-suggested-tabs-heading = Pestañas sugeridas
+ai-smart-form-fill-other-tabs-heading = Otras pestañas
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Cancelar
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Hecho
+ai-smart-form-fill-fill-form-button =
+    .label = Rellenar formulario
+ai-smart-form-fill-review-heading = Revisar sugerencias
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Campo
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Ir al final de las sugerencias
+    .tooltiptext = Ir al final
+ai-smart-form-fill-finding-suggestions = Buscar sugerencias
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Deja de buscar sugerencias
+ai-smart-form-fill-success-heading = Sugerencias añadidas al formulario
+ai-smart-form-fill-success-description = Revisa el formulario y completa los campos restantes antes de enviarlo.
+ai-smart-form-fill-no-changes-heading = No se ha añadido nada al formulario
+ai-smart-form-fill-no-suggestions-heading = No se encontraron sugerencias
