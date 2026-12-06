@@ -68,6 +68,12 @@ about-processes-column-name = სახელი
 about-processes-column-memory-resident = მეხსიერება
 about-processes-column-cpu-total = პროცესორი
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = პროც.
+    .title = % წილი პროცესორის დატვირთვიდან ყველა ბირთვზე. ერთად გაშვებული ჩანართები აჩვენებს დატვირთვის სავარაუდო წილს.
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = მეხს.
+    .title = ერთად გაშვებული ჩანართები აჩვენებს მეხსიერების სავარაუდო წილს.
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = პროც.
     .title = პროცესორის საერთო მოცულობის % ყველა ბირთვით
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
@@ -261,6 +267,20 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
+# Tooltip for a CPU or memory figure that is an estimated share of a process.
+about-processes-tab-estimate-tooltip = სავარაუდო. ერთად გაშვებული ჩანართები შესაძლებელია გაიზომოს მხოლოდ ჯგუფებად, ასე რომ ეს მაჩვენებელი მიახლოებითია.
+# As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
+    .aria-label = მიახლოებით { about-processes-tab-cpu2 }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-total-memory-size-no-change, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-mb-estimated = ~{ about-processes-total-memory-size-no-change }
+    .aria-label = მიახლოებით { about-processes-total-memory-size-no-change }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-tab-memory-gb, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-gb-estimated = ~{ about-processes-tab-memory-gb }
+    .aria-label = მიახლოებით { about-processes-tab-memory-gb }
+    .title = { about-processes-tab-estimate-tooltip }
 
 ## Duration units
 

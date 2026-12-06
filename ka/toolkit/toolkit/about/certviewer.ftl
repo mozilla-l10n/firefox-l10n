@@ -71,6 +71,23 @@ certificate-viewer-timestamp = დროის ნიშნული
 certificate-viewer-value = მნიშვნელობა
 certificate-viewer-version = ვერსია
 certificate-viewer-business-category = ბიზნესის კატეგორია
+certificate-viewer-street-address = ქუჩის მისამართი
+certificate-viewer-postal-code = საფოსტო ინდექსი
+certificate-viewer-user-id = მომხმარებლის ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = მისამართის დაბოლოება
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = სათაური
+# The initials of a person's name.
+certificate-viewer-initials = ინიციალები
+certificate-viewer-pseudonym = ფსევდონიმი
+certificate-viewer-description = აღწერილობა
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = დირექტორიის სახელი
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = დამოწმების ID
 certificate-viewer-subject-name = წარმდგენის დასახელება
 certificate-viewer-issuer-name = გამომცემის დასახელება
 certificate-viewer-validity = ძალამოსილობა

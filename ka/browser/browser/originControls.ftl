@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = არ შეეძლება მონაცემების წაკითხვა და შეცვლა ამ საიტზე
 origin-controls-state-quarantined = ნებას არ რთავს { -vendor-short-name } ამ საიტზე
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = ნებართვას არ იძლევა თქვენი დაწესებულება ამ საიტზე
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = ნებართვას არ იძლევა { -vendor-short-name } ამ საიტზე
 origin-controls-state-always-on = ყოველთვის შეეძლება მონაცემების წაკითხვა და შეცვლა ამ საიტზე
 origin-controls-state-when-clicked = საჭიროა ნებართვა მონაცემთა წაკითხვისა და შეცვლისთვის
 origin-controls-state-hover-run-visit-only = გაეშვას მხოლოდ ამ სტუმრობისას

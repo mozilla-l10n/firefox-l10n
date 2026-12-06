@@ -40,6 +40,10 @@ report-broken-site-panel-instructions-optional = დაწვრილები�
 report-broken-site-panel-instructions-other-optional = აღწერეთ ხარვეზი დაწვრილებით, რაც დაგვეხმარება საკითხის გამოკვლევაში. (არასავალდებულო)
 report-broken-site-panel-description2 =
     .placeholder = რა მოხდა? და რა შედეგს ელოდით? გთხოვთ, მიუთითოთ ხარვეზის გამომწვევი ნაბიჯები, რომ ჩვენც შევძლოთ გამეორება შესამოწმებლად.
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = მონაცემების გასაგზავნად გაიხსნას { $website }
 report-broken-site-panel-send-more-info-button =
     .label = დაწვრილებით მონაცემების გაგზავნა
 report-broken-site-panel-button-cancel =
@@ -66,6 +70,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = თვალთვალისგან დაცვისას შეზღუდულთა სიის გადაგზავნა
 report-broken-site-panel-url-input-label =
     .aria-label = მოხსენებული იქნება გვერდის URL-ბმული
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = შესამოწმებელი მონაცემების ნახვა
 report-broken-site-panel-preview-button =
     .label = მოხსენების შეთვალიერება
 report-broken-site-panel-preview-header2 =

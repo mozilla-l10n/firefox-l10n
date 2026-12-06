@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = სარგებლიანობა
 experimental-features-group-newtab-widgets =
     .label = ჩანამატები – { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = პირადულობა
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = აირჩიეთ სასურველი ფონი ან ფერი ახალი ჩანართისთვის

@@ -51,3 +51,21 @@ dom-form-validation-step-mismatch-one-value = გთხოვთ, აირჩ�
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = გთხოვთ, მიუთითოთ მნიშვნელობა, { $minimum } — { $maximum } შუალედში.
 dom-form-validation-bad-input-number = გთხოვთ, შეიყვანოთ რიცხვი.
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long =
+    { $maxLength ->
+        [one] გთხოვთ, შეამციროთ ტექსტი { $maxLengthText } ასონიშნამდე (მიმდინარე სიგრძე: { $textLength }).
+       *[other] გთხოვთ, შეამციროთ ტექსტი { $maxLengthText } ასონიშნამდე (მიმდინარე სიგრძე: { $textLength }).
+    }
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] გთხოვთ გამოიყენოთ არანაკლებ { $minLengthText } ასონიშანი (მიმდინარე სიგრძე: { $textLength }).
+       *[other] გთხოვთ გამოიყენოთ არანაკლებ { $minLengthText } ასონიშანი (მიმდინარე სიგრძე: { $textLength }).
+    }
