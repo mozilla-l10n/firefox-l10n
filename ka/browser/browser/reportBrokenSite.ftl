@@ -6,8 +6,11 @@ report-broken-site-mainview-title = არეული საიტის მო
 report-broken-site-panel-header =
     .label = არეული საიტის მოხსენება
     .title = არეული საიტის მოხსენება
+report-broken-site-panel-intro-text2 = თქვენი მოხსენება გვეხმარება გავაუმჯობესოთ { -brand-product-name } ყველასთვის.
 report-broken-site-panel-intro-text = თქვენი მოხსენება გვეხმარება ხარვეზების გამოვლენაში, რომ გამოვასწოროთ { -brand-product-name } და გავხადოთ უკეთესი ყველასთვის.
 report-broken-site-panel-learn-more-link = ვრცლად
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = საიტის მისამართი
 report-broken-site-panel-url-label = არეული საიტის ბმული
 report-broken-site-panel-reason-intro-text = რა არ მუშაობს?
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,6 +35,8 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = სხვა
 report-broken-site-panel-instructions-other = აღწერეთ ხარვეზი დაწვრილებით, რაც დაგვეხმარება საკითხის გამოკვლევაში.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = დაწვრილებით აღწერეთ ხარვეზი (არასავალდებულო)
 report-broken-site-panel-instructions-other-optional = აღწერეთ ხარვეზი დაწვრილებით, რაც დაგვეხმარება საკითხის გამოკვლევაში. (არასავალდებულო)
 report-broken-site-panel-description2 =
     .placeholder = რა მოხდა? და რა შედეგს ელოდით? გთხოვთ, მიუთითოთ ხარვეზის გამომწვევი ნაბიჯები, რომ ჩვენც შევძლოთ გამეორება შესამოწმებლად.
