@@ -32,9 +32,15 @@ ai-window-smart-cursor-in-smart-window =
 smart-window-model-section =
     .description = Elige un modelo basado en lo que te importa.
     .label = Modelo del asistente
+smart-window-model-section-v2 =
+    .description = Los modelos son lo que permite las conversaciones y las acciones.
+    .label = Modelo
 smart-window-model-radio-group =
     .aria-label = Modelo del asistente
 smart-window-model-learn-link = Aprender sobre los modelos
+smart-window-model-auto =
+    .description = { -smart-window-brand-name } elige el mejor modelo para tu tarea
+    .label = Modelo automático
 
 ## Full name indicates the full version name of the model currently listed along with its publisher
 ##   $shortName (string) - The display name of the model collection
@@ -59,6 +65,9 @@ smart-window-model-custom-save =
 smart-window-model-custom-save-confirmation = Detalles de modelo guardados. Empieza un nuevo chat para probar.
 ai-window-memories-section =
     .description = { -brand-short-name } puede aprender de tu actividad para crear recuerdos. Estos son usados para ayudar a personalizar las respuestas y son almacenados de forma local en este dispositivo.
+    .label = Recuerdos
+ai-window-memories-section-v2 =
+    .description = { -brand-short-name } pueden aprender de tu actividad para crear recuerdos. Se utilizan para personalizar tu experiencia y se almacenan localmente en tu dispositivo.
     .label = Recuerdos
 ai-window-learn-from-chat-activity =
     .label = Aprender de los chats en { -smart-window-brand-name }
