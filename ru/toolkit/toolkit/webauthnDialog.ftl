@@ -6,12 +6,12 @@
 #  $retriesLeft (Number): number of tries left
 webauthn-pin-invalid-long-prompt =
     { $retriesLeft ->
-        [one] Неверный PIN-код. У вас осталось { $retriesLeft } попытка, прежде чем вы навсегда потеряете доступ к учётным данным на этом устройстве.
-        [few] Неверный PIN-код. У вас осталось { $retriesLeft } попытки, прежде чем вы навсегда потеряете доступ к учётным данным на этом устройстве.
-       *[many] Неверный PIN-код. У вас осталось { $retriesLeft } попыток, прежде чем вы навсегда потеряете доступ к учётным данным на этом устройстве.
+        [one] Неверный ПИН-код. У вас осталась { $retriesLeft } попытка, прежде чем вы навсегда потеряете доступ к учётным данным на этом устройстве.
+        [few] Неверный ПИН-код. У вас осталось { $retriesLeft } попытки, прежде чем вы навсегда потеряете доступ к учётным данным на этом устройстве.
+       *[many] Неверный ПИН-код. У вас осталось { $retriesLeft } попыток, прежде чем вы навсегда потеряете доступ к учётным данным на этом устройстве.
     }
-webauthn-pin-invalid-short-prompt = Неверный PIN-код. Попробуйте снова.
-webauthn-pin-required-prompt = Пожалуйста, введите PIN-код для вашего устройства.
+webauthn-pin-invalid-short-prompt = Неверный ПИН-код. Попробуйте снова.
+webauthn-pin-required-prompt = Пожалуйста, введите ПИН-код для вашего устройства.
 webauthn-select-sign-result-unknown-account = Неизвестный аккаунт
 webauthn-a-passkey-label = Используйте ключ доступа
 webauthn-another-passkey-label = Используйте другой ключ доступа
@@ -53,13 +53,13 @@ webauthn-select-sign-result-prompt = Для { $hostname } найдено нес�
 webauthn-select-device-prompt = Для { $hostname } найдено несколько устройств. Пожалуйста, выберите устройство.
 # Variables:
 #  $hostname (String): the origin (website) for which user verification failed.
-webauthn-device-blocked-prompt = Ошибка проверки пользователя на { $hostname }. Попыток не осталось и ваше устройство заблокировано, так как слишком много раз вводился неверный PIN-код. Устройству требуется сброс.
+webauthn-device-blocked-prompt = Ошибка проверки пользователя на { $hostname }. Попыток не осталось и ваше устройство заблокировано, так как слишком много раз вводился неверный ПИН-код. Устройству требуется сброс.
 # Variables:
 #  $hostname (String): the origin (website) for which user verification failed.
-webauthn-pin-auth-blocked-prompt = Ошибка проверки пользователя на { $hostname }. Слишком много неудачных попыток произошло подряд и аутентификация с помощью PIN-кода была временно заблокирована. Ваше устройство нужно переподключить (отключить и снова подключить).
+webauthn-pin-auth-blocked-prompt = Ошибка проверки пользователя на { $hostname }. Слишком много неудачных попыток произошло подряд и аутентификация с помощью ПИН-кода была временно заблокирована. Ваше устройство нужно переподключить (отключить и снова подключить).
 # Variables:
 #  $hostname (String): the origin (website) for which user verification failed.
-webauthn-pin-not-set-prompt = Ошибка проверки пользователя на { $hostname }. Возможно, вам потребуется установить PIN-код на вашем устройстве.
+webauthn-pin-not-set-prompt = Ошибка проверки пользователя на { $hostname }. Возможно, вам потребуется установить ПИН-код на вашем устройстве.
 # Variables:
 #  $hostname (String): the origin (website) for which user verification failed.
 webauthn-uv-blocked-prompt = Ошибка проверки пользователя на { $hostname }. Было слишком много неудачных попыток, и встроенный метод проверки пользователя был заблокирован.

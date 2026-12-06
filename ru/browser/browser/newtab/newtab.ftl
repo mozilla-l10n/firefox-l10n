@@ -1953,14 +1953,14 @@ newtab-clock-widget-search-location-input2 =
 # Variables:
 #   $count (number) - How many more characters the nickname can have.
 newtab-clock-widget-input-nickname2 =
-    .aria-label = Ник (необязательно)
+    .aria-label = Псевдоним (необязательно)
     .description =
         { $count ->
-            [one] остался { $count } символ
-            [few] осталось { $count } символа
-           *[many] осталось { $count } символов
+            [one] Остался { $count } символ
+            [few] Осталось { $count } символа
+           *[many] Осталось { $count } символов
         }
-    .label = Ник (необязательно)
+    .label = Псевдоним (необязательно)
     .placeholder = Добавить псевдоним
 newtab-clock-widget-search-location-input =
     .aria-label = Поиск города

@@ -14,9 +14,9 @@ about-webauthn-page-title = Об WebAuthn
 about-webauthn-info-section-title = Информация об устройстве
 about-webauthn-info-subsection-title = Информация об Authenticator
 about-webauthn-options-subsection-title = Параметры Authenticator
-about-webauthn-pin-section-title = Управление PIN-кодами
+about-webauthn-pin-section-title = Управление ПИН-кодами
 about-webauthn-credential-management-section-title = Управление учётными данными
-about-webauthn-pin-required-section-title = Требуется PIN-код
+about-webauthn-pin-required-section-title = Требуется ПИН-код
 about-webauthn-confirm-deletion-section-title = Подтвердить удаление
 # Section showing a log of the messages exchanged with a security token (CTAP protocol).
 about-webauthn-logging-section-title = Ведение журнала
@@ -45,24 +45,24 @@ about-webauthn-results-general-error = Ошибка!
 #  $retriesLeft (Number): number of tries left
 about-webauthn-results-pin-invalid-error =
     { $retriesLeft ->
-        [0] Ошибка: неправильный PIN-код. Попробуйте ещё раз.
-        [one] Ошибка: неправильный PIN-код. Попробуйте ещё раз. У вас осталось { $retriesLeft } попытка.
-        [few] Ошибка: неправильный PIN-код. Попробуйте ещё раз. У вас осталось { $retriesLeft } попытки.
-       *[many] Ошибка: неправильный PIN-код. Попробуйте ещё раз. У вас осталось { $retriesLeft } попыток.
+        [0] Ошибка: неправильный ПИН-код. Попробуйте ещё раз.
+        [one] Ошибка: неправильный ПИН-код. Попробуйте ещё раз. У вас осталось { $retriesLeft } попытка.
+        [few] Ошибка: неправильный ПИН-код. Попробуйте ещё раз. У вас осталось { $retriesLeft } попытки.
+       *[many] Ошибка: неправильный ПИН-код. Попробуйте ещё раз. У вас осталось { $retriesLeft } попыток.
     }
-about-webauthn-results-pin-blocked-error = Ошибка: попыток не осталось, и ваше устройство заблокировано, поскольку слишком много раз был указан неправильный PIN-код. Необходимо сбросить устройство.
-about-webauthn-results-pin-not-set-error = Ошибка: PIN-код не установлен. Этой операции необходима защита PIN-кодом.
-about-webauthn-results-pin-too-short-error = Ошибка: указанный PIN-код слишком короткий.
-about-webauthn-results-pin-too-long-error = Ошибка: указанный PIN-код слишком длинный.
-about-webauthn-results-pin-auth-blocked-error = Ошибка: было слишком много неудачных попыток подряд, и аутентификация по PIN-коду временно заблокирована. Ваше устройство необходимо отключить и снова включить (вынуть и снова вставить).
+about-webauthn-results-pin-blocked-error = Ошибка: попыток не осталось, и ваше устройство заблокировано, поскольку слишком много раз был указан неправильный ПИН-код. Необходимо сбросить устройство.
+about-webauthn-results-pin-not-set-error = Ошибка: ПИН-код не установлен. Этой операции необходима защита ПИН-кодом.
+about-webauthn-results-pin-too-short-error = Ошибка: указанный ПИН-код слишком короткий.
+about-webauthn-results-pin-too-long-error = Ошибка: указанный ПИН-код слишком длинный.
+about-webauthn-results-pin-auth-blocked-error = Ошибка: было слишком много неудачных попыток подряд, и аутентификация по ПИН-коду временно заблокирована. Ваше устройство необходимо отключить и снова включить (вынуть и снова вставить).
 about-webauthn-results-cancelled-by-user-error = Ошибка: операция отменена пользователем.
 
 ## Labels
 
-about-webauthn-new-pin-label = Новый PIN-код:
-about-webauthn-repeat-pin-label = Повторите новый PIN-код:
-about-webauthn-current-pin-label = Текущий PIN-код:
-about-webauthn-pin-required-label = Пожалуйста, введите свой PIN-код:
+about-webauthn-new-pin-label = Новый ПИН-код:
+about-webauthn-repeat-pin-label = Повторите новый ПИН-код:
+about-webauthn-current-pin-label = Текущий ПИН-код:
+about-webauthn-pin-required-label = Пожалуйста, введите свой ПИН-код:
 about-webauthn-credential-list-subsection-title = Параметры входа:
 about-webauthn-enrollment-name-label = Имя регистрации (необязательно):
 about-webauthn-enrollment-list-empty = На устройстве не найдено ни одной регистрации.
@@ -71,8 +71,8 @@ about-webauthn-confirm-deletion-label = Вы собираетесь удалит
 
 ## Buttons
 
-about-webauthn-current-set-pin-button = Установить PIN-код
-about-webauthn-current-change-pin-button = Изменить PIN-код
+about-webauthn-current-set-pin-button = Задать ПИН-код
+about-webauthn-current-change-pin-button = Изменить ПИН-код
 # List is a verb, as in "Show list of credentials"
 about-webauthn-list-credentials-button = Показать список учётных данных
 # List is a verb, as in "Show list of all enrollments"
@@ -95,13 +95,13 @@ about-webauthn-update-button = Обновить
 
 about-webauthn-auth-option-uv = Проверка пользователя
 about-webauthn-auth-option-up = Присутствие пользователя
-about-webauthn-auth-option-clientpin = PIN-код клиента
+about-webauthn-auth-option-clientpin = ПИН-код клиента
 about-webauthn-auth-option-rk = Резидентский ключ
 about-webauthn-auth-option-plat = Устройство платформы
 # pinUvAuthToken should not be translated.
 about-webauthn-auth-option-pinuvauthtoken = Разрешения для команд (pinUvAuthToken)
 # MakeCredential and GetAssertion should not be translated.
-about-webauthn-auth-option-nomcgapermissionswithclientpin = Нет разрешений MakeCredential/GetAssertion с PIN-кодом клиента
+about-webauthn-auth-option-nomcgapermissionswithclientpin = Нет разрешений MakeCredential/GetAssertion с ПИН-кодом клиента
 about-webauthn-auth-option-largeblobs = Большие blobs
 about-webauthn-auth-option-ep = Аттестация предприятия
 about-webauthn-auth-option-bioenroll = Биометрическая регистрация
@@ -112,7 +112,7 @@ about-webauthn-auth-option-authnrcfg = Конфигурация Authenticator
 about-webauthn-auth-option-uvacfg = Разрешение конфигурации Authenticator
 about-webauthn-auth-option-credmgmt = Управление учётными данными
 about-webauthn-auth-option-credentialmgmtpreview = Прототип управления учётными данными
-about-webauthn-auth-option-setminpinlength = Установить минимальную длину PIN-кода
+about-webauthn-auth-option-setminpinlength = Установить минимальную длину ПИН-кода
 # MakeCredential should not be translated.
 about-webauthn-auth-option-makecreduvnotrqd = MakeCredential без проверки пользователя
 about-webauthn-auth-option-alwaysuv = Всегда требовать проверки пользователя
@@ -128,24 +128,24 @@ about-webauthn-auth-option-null = Не поддерживается
 
 about-webauthn-auth-info-vendor-prototype-config-commands = Команды конфигурации прототипа поставщика
 about-webauthn-auth-info-attestation-formats = Форматы аттестации
-about-webauthn-auth-info-uv-count-since-last-pin-entry = Число проверок пользователя с момента последнего ввода PIN-кода
+about-webauthn-auth-info-uv-count-since-last-pin-entry = Число проверок пользователя с момента последнего ввода ПИН-кода
 # Whether the authenticator requires the user to touch it for several seconds before it can be reset.
 about-webauthn-auth-info-long-touch-for-reset = Долгое нажатие для сброса
 about-webauthn-auth-info-remaining-discoverable-credentials = Остальные доступные для обнаружения учётные данные
 about-webauthn-auth-info-certifications = Сертификации
 about-webauthn-auth-info-uv-modality = Способ проверки пользователя
 about-webauthn-auth-info-preferred-platform-uv-attempts = Попытки проверки предпочтительного пользователя платформы
-about-webauthn-auth-info-max-rpids-for-set-min-pin-length = Максимальное количество ID проверяющей стороны для установки минимальной длины PIN-кода
+about-webauthn-auth-info-max-rpids-for-set-min-pin-length = Максимальное количество ID проверяющей стороны для установки минимальной длины ПИН-кода
 about-webauthn-auth-info-max-cred-blob-length = Максимальная длина blob учётных данных
 about-webauthn-auth-info-firmware-version = Версия прошивки
-about-webauthn-auth-info-min-pin-length = Минимальная длина PIN-кода
-about-webauthn-auth-info-force-pin-change = Принудительное изменение PIN-кода
+about-webauthn-auth-info-min-pin-length = Минимальная длина ПИН-кода
+about-webauthn-auth-info-force-pin-change = Принудительное изменение ПИН-кода
 about-webauthn-auth-info-max-ser-large-blob-array = Максимальный размер большого массива blob-объектов
 about-webauthn-auth-info-algorithms = Алгоритмы
 about-webauthn-auth-info-transports = Транспорты
 about-webauthn-auth-info-max-credential-id-length = Максимальная длина ID учётных данных
 about-webauthn-auth-info-max-credential-count-in-list = Максимальное количество учётных данных в списке
-about-webauthn-auth-info-pin-protocols = PIN-протоколы
+about-webauthn-auth-info-pin-protocols = ПИН-протоколы
 about-webauthn-auth-info-max-msg-size = Максимальный размер сообщения
 # AAGUID should not be translated.
 about-webauthn-auth-info-aaguid = AAGUID
