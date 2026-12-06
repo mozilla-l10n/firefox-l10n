@@ -101,3 +101,7 @@ experimental-features-tab-context-menu-description = იხილეთ მე�
 experimental-features-resource-monitor =
     .label = დატვირთვის მეთვალყურეობა
 experimental-features-resource-monitor-description = იხილეთ მეხსიერებისა და პროცესორის დატვირთვის მიახლოებითი მაჩვენებლები გახსნილი ჩანართებისთვის პირდაპირ გვერდით ზოლზე და განტვირთეთ გამოუყენებელი ჩანართები რესურსების გამოსათავისუფლებლად. <a data-l10n-name="connect">გამოგვეხმაურეთ</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = დააყენეთ „ბმულის სუფთა ასლის“ აღება ნაგულისხმევად
+experimental-features-copy-clean-link-description = თავისთავად გაასუფთავებს ზედმეტობასა და მეთვალყურეებს ბმულების ასლის აღებისას, მიეთითება რა „ბმულის სუფთა ასლი“ ნაგულისხმევად.
