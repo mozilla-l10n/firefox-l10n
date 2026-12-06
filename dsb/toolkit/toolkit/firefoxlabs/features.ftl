@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Produktiwita
 experimental-features-group-newtab-widgets =
     .label = Asistenty w { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Priwatnosć
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Wubjeŕśo swójski slězynowy wobraz abo swójsku barwu za bok nowego rejtarika

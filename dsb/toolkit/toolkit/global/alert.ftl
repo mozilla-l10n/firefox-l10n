@@ -10,3 +10,6 @@ alert-settings-title =
 ## Reminder Notifications
 
 notification-default-dismiss = Zachyśiś
+# Item in the "..." menu of a Windows notification. Opens the notification
+# settings of the browser, to tell it apart from the Windows settings item.
+notification-settings-with-brand = Nastajenja powěźeńkow { -brand-short-name }

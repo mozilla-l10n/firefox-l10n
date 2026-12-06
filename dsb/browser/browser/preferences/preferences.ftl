@@ -302,6 +302,11 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Zmóžnjone wóstajiś
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Kontejner { $name } lašowaś?
+containers-delete-alert-ok-button = Lašowaś
 containers-remove-alert-title = Toś ten kontejner wótwónoźeś?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -2165,6 +2170,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Wužywajśo swój standardny resolwer DNS.
     .label = Znjemóžnjony
+preferences-doh-advanced-button-on =
+    .description = DNS pśez HTTPS jo zmóžnjony.
+    .label = Rozšyrjone nastajenja
+preferences-doh-advanced-button-off =
+    .description = DNS pśez HTTPS jo znjemóžnjony.
+    .label = Rozšyrjone nastajenja
 preferences-doh-advanced-button =
     .label = Rozšyrjone nastajenja
 preferences-doh-advanced-section =
@@ -2186,6 +2197,9 @@ preferences-doh-fallback-label =
     .label = Pśecej warnowaś, jolic wěsty DNS njejo k dispoziciji
 preferences-doh-status-item-off =
     .message = DNS pśez HTTPS jo znjemóžnjony
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS pśez HTTPS jo znjemóžnjony
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
