@@ -574,6 +574,26 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Uma janela do navegador com abas exibidas como pequenos ícones na lateral da tela, em um painel lateral minimizado.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = Usar inteligência artificial é sempre escolha sua
+onboarding-refresh-ai-killswitch-use-label = Usar recursos de inteligência artificial do { -brand-short-name }
+onboarding-refresh-ai-killswitch-use-body = Tradução integrada, ajuda na organização de abas e muito mais.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Tradução integrada, ajuda na organização de abas e muito mais.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Tradução integrada, ajuda na organização de abas e muito mais.
+onboarding-refresh-ai-killswitch-block-label = Bloquear recursos de inteligência artificial do { -brand-short-name }
+onboarding-refresh-ai-killswitch-block-body = Oculta recursos de inteligência artificial e avisos que oferecem usar.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Oculta recursos de inteligência artificial e avisos que oferecem usar.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Oculta recursos de inteligência artificial e avisos que oferecem usar.
+onboarding-refresh-ai-killswitch-block-notice-link = Mostrar mais detalhes
+onboarding-refresh-primary-button-save-start = Salvar e iniciar navegação
+
+## Model choice screen
+
+onboarding-refresh-dont-use-model-choice = Não usar inteligência artificial no painel do { -brand-short-name }
 
 ## Smart window switcher callout
 
