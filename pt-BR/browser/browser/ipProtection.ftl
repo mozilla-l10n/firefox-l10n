@@ -127,6 +127,10 @@ ipprotection-holiday-promo-primary-button = Abrir VPN
 ipprotection-holiday-promo-secondary-button = Descartar
 ipprotection-holiday-promo-title-1 = Tenha VPN ilimitada até 31 de janeiro
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Dados ilimitados de VPN terminam em 31 de janeiro
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -152,6 +156,12 @@ site-rules-status-heading = Regra personalizada
 site-rules-description-exclusion = A VPN está desativada neste site
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = A VPN está ativada neste site
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = A VPN está ativada em outros sites
+    .aria-label = A VPN está ativada em outros sites
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = A VPN está desativada em outros sites
+    .aria-label = A VPN está desativada em outros sites
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -243,6 +253,8 @@ ipprotection-connection-status-generic-error-try-again = Tente novamente mais ta
 ipprotection-connection-status-network-error-title-1 = Verifique sua conexão com a internet
     .aria-label = Verifique sua conexão com a internet
 ipprotection-connection-status-network-error-description = Conecte-se à internet, depois tente ativar a VPN.
+ipprotection-connection-status-blocked-error-title-2 = Não foi possível conectar na VPN
+    .aria-label = Não foi possível conectar na VPN
 ipprotection-connection-status-blocked-error-title-1 = A VPN não está disponível
     .aria-label = A VPN não está disponível
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -280,6 +292,11 @@ ipprotection-message-body-hide-location = Oculte sua localização ao navegar no
 ipprotection-connection-status-generic-error-title-1 = Não foi possível conectar com a VPN
     .aria-label = Não foi possível conectar com a VPN
 ipprotection-connection-status-try-again-button = Tentar novamente
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Desativar VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Conectando…
+    .aria-label = Conectando…
 
 ## IP Protection bandwidth callouts
 

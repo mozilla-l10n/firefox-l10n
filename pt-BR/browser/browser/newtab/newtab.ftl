@@ -302,6 +302,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } rastreadores bloqueados. Um grande avanço para sua privacidade, sempre sob seu controle.
     }
 newtab-privacy-message-milestone-total-cta = Ver proteções
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Menos rastreadores significa mais privacidade.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (mais de 100 rastreadores bloqueados hoje). Menos rastreadores significa mais privacidade.
 newtab-privacy-message-daily-cap-cta = Ver proteções
@@ -1376,6 +1379,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Requer pagamento ou assinatura
 newtab-report-content-requires-payment-subscription-learn-more = Saiba mais
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Relatar
 newtab-report-cancel = Cancelar
 newtab-report-submit = Enviar
 newtab-toast-thanks-for-reporting =
