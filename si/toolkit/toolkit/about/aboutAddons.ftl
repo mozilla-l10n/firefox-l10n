@@ -108,6 +108,7 @@ disabled-unsigned-heading =
     .value = ඇතැම් එක්කහු අබල කර ඇත
 disabled-unsigned-description = { -brand-short-name } හි භාවිතයට පහත එක්කහු සත්‍යාපනය කර නැත. <label data-l10n-name="find-addons">ආදේශකයක් සොයා ගන්න</label> හෝ ඒවා සත්‍යාපනය කරන ලෙස සංවර්ධකයාට දන්වන්න.
 disabled-unsigned-learn-more = ඔබගේ මාර්ගගත ආරක්‍ෂාව සඳහා අපගේ කැපවීම පිළිබඳ දැනගන්න.
+plugin-deprecation-description = යමක් නැද්ද? ඇතැම් පේනු සඳහා { -brand-short-name } තවදුරටත් සහාය නොදක්වයි. <label data-l10n-name="learn-more">තව දැනගන්න.</label>
 legacy-warning-show-legacy = පැරණි දිගු පෙන්වන්න
 legacy-extensions =
     .value = පැරණි දිගු

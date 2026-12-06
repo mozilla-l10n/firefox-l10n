@@ -95,7 +95,7 @@ mr1-onboarding-theme-description-alpenglow =
         බොත්තම්, වට්ටෝරු හා කවුළු සඳහා
         අහඹු, වර්ණවත් තේමාවක් යොදා ගන්න.
 # Selector description for default themes
-mr2-onboarding-default-theme-label = පෙරනිමි තේමා ගවේශනය.
+mr2-onboarding-default-theme-label = පෙරනිමි තේමා ගවේෂණය.
 
 ## Strings for Thank You page
 
