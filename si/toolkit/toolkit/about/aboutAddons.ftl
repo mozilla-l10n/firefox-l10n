@@ -107,6 +107,7 @@ addon-restart-now =
 disabled-unsigned-heading =
     .value = ඇතැම් එක්කහු අබල කර ඇත
 disabled-unsigned-description = { -brand-short-name } හි භාවිතයට පහත එක්කහු සත්‍යාපනය කර නැත. <label data-l10n-name="find-addons">ආදේශකයක් සොයා ගන්න</label> හෝ ඒවා සත්‍යාපනය කරන ලෙස සංවර්ධකයාට දන්වන්න.
+disabled-unsigned-learn-more = ඔබගේ මාර්ගගත ආරක්‍ෂාව සඳහා අපගේ කැපවීම පිළිබඳ දැනගන්න.
 legacy-warning-show-legacy = පැරණි දිගු පෙන්වන්න
 legacy-extensions =
     .value = පැරණි දිගු
@@ -461,7 +462,10 @@ mlmodel-addon-detail-model-card-link-label = හගින් ෆේස් හි
 ## install. In the message, "tools" refers to Firefox extensions and
 ## "styles" refers to Firefox themes.
 
-find-more-addons-promo-open-amo-button = දිගු හා තේමා ගවේෂණය කරන්න
+find-more-addons-promo =
+    .heading = ඔබගේ ක්‍රමයට { -brand-product-name } හැඩගස්වන්න.
+    .message = ඔබගේ වුවමනා හා රුචිකත්‍ව සඳහා ගැළපෙන මෙවලම් හා ශෛලි එක් කරන්න.
+find-more-addons-promo-open-amo-button = දිගු හා තේමා ගවේෂණය
 
 ## Promo footer shown in the about:addons extensions list view when
 ## Project Nova styles are enabled.
