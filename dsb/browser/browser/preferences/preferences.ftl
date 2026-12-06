@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> wóźi, kak { -brand-short-name } z internetom zwězujo.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> waše nastajenja DNS pśez HTTPS wóźi.
 
 ## Preferences UI Search Results
 

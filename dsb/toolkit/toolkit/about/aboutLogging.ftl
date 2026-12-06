@@ -126,6 +126,7 @@ about-logging-save-error = Pśi składowanju dataje jo zmólka nastała: { $erro
 about-logging-uploaded-profile-name = Profil { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Nagrate profile
 about-logging-no-uploaded-profiles = Profile hyšći njejsu se nagrali.
+about-logging-share-uploaded-profile = Źěliś
 about-logging-delete-uploaded-profile = Lašowaś
 about-logging-view-uploaded-profile = Profil pokazaś
 about-logging-delete-profile-confirm-title = Profil wulašowaś

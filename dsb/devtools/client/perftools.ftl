@@ -158,6 +158,7 @@ perftools-presets-web-developer-label = Webwuwijaŕ
 perftools-presets-web-developer-description = Dopórucone pśednastajenje za pytanje zmólkow za nejwecej webnałoženjow z mało zastojańskimi datami.
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = Dopórucone pśednastajenje za profilěrowanje { -brand-shorter-name }
+perftools-presets-benchmark-label = Benchmark
 perftools-presets-graphics-label = Grafika
 perftools-presets-graphics-description = Pśednastajenje za wuslěźenje zmólkow grafiki w { -brand-shorter-name }.
 perftools-presets-media-label = Medije

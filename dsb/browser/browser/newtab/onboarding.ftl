@@ -579,6 +579,17 @@ onboarding-minimal-tabs-description =
 onboarding-refresh-ai-killswitch-title = KI pśecej wašomu rozsudoju pśistoj
 onboarding-refresh-ai-killswitch-use-label = Funkcije KI { -brand-short-name } wužywaś
 onboarding-refresh-ai-killswitch-use-body = Zatwarjone pśełožki, pomoc pśi organizěrowanju rejtarikow a wěcej.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Zatwarjone pśełožki, pomoc pśi organizěrowanju rejtarikow a wěcej.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Zatwarjone pśełožki, pomoc pśi organizěrowanju rejtarikow a wěcej.
+onboarding-refresh-ai-killswitch-block-label = Funkcije KI { -brand-short-name } blokěrowaś
+onboarding-refresh-ai-killswitch-block-notice-link = Dalšne drobnostki dostaś
+onboarding-refresh-primary-button-save-start = Składowaś a pśeglědowanje zachopiś
+
+## Model choice screen
+
+onboarding-refresh-dont-use-model-choice = KI w bocnicy { -brand-short-name } njewužywaś
 
 ## Smart window switcher callout
 
