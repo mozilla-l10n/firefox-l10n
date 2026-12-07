@@ -71,6 +71,11 @@ certificate-viewer-timestamp = Tijdstempel
 certificate-viewer-value = Waarde
 certificate-viewer-version = Versie
 certificate-viewer-business-category = Bedrijfscategorie
+certificate-viewer-street-address = Adres
+certificate-viewer-postal-code = Postcode
+certificate-viewer-user-id = Gebruikers-ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Domeincomponent
 certificate-viewer-subject-name = Naam houder
 certificate-viewer-issuer-name = Naam uitgever
 certificate-viewer-validity = Geldigheid

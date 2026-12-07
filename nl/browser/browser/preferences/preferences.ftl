@@ -2180,6 +2180,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Uw standaard-DNS-resolver gebruiken.
     .label = Uit
+preferences-doh-advanced-button-on =
+    .description = DNS over HTTPS is ingeschakeld.
+    .label = Geavanceerde instellingen
+preferences-doh-advanced-button-off =
+    .description = DNS over HTTPS is uitgeschakeld.
+    .label = Geavanceerde instellingen
 preferences-doh-advanced-button =
     .label = Geavanceerde instellingen
 preferences-doh-advanced-section =
@@ -2201,6 +2207,16 @@ preferences-doh-fallback-label =
     .label = Mij altijd waarschuwen als beveiligde DNS niet beschikbaar is
 preferences-doh-status-item-off =
     .message = DNS over HTTPS is uitgeschakeld
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS over HTTPS is uitgeschakeld
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Automatische DNS over HTTPS is nog niet beschikbaar in { $region }.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } kan uw regio niet bepalen.
+preferences-doh-off-reason-user = U hebt hieronder Uit geselecteerd.
+preferences-doh-off-reason-manual = Een voorkeur in about:config heeft voorrang op de automatische instelling.
+preferences-doh-off-reason-pending = { -brand-short-name } is nog steeds uw netwerk aan het controleren.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2234,6 +2250,20 @@ preferences-doh-custom-provider-label =
     .aria-label = Voer een aangepaste provider-URL in
 preferences-doh-header2 =
     .heading = DNS over HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Uw netwerk dwingt Google SafeSearch af.
+preferences-doh-heuristic-youtube = Uw netwerk dwingt de beperkte modus van YouTube af.
+preferences-doh-heuristic-zscaler-canary = Uw netwerk gebruikt Zscaler Shift.
+preferences-doh-heuristic-canary = Uw netwerk heeft { -brand-short-name } gevraagd om DNS over HTTPS niet te gebruiken.
+preferences-doh-heuristic-browser-parent = Ouderlijk toezicht is ingeschakeld.
+preferences-doh-heuristic-policy = { -brand-short-name } wordt beheerd door uw organisatie.
+preferences-doh-heuristic-vpn = Er is een VPN in gebruik.
+preferences-doh-heuristic-proxy = Er is een proxy in gebruik.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Uw systeem bevat regels in de Name Resolution Policy Table.
 
 ## Connection and software security section
 

@@ -128,6 +128,7 @@ about-logging-save-error = Er is een fout opgetreden bij het opslaan van het bes
 about-logging-uploaded-profile-name = Profiel { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Geüploade profielen
 about-logging-no-uploaded-profiles = Er zijn nog geen profielen geüpload.
+about-logging-share-uploaded-profile = Delen
 about-logging-delete-uploaded-profile = Verwijderen
 about-logging-view-uploaded-profile = Profiel bekijken
 about-logging-delete-profile-confirm-title = Profiel verwijderen

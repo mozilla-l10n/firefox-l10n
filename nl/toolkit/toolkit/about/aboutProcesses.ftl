@@ -68,6 +68,12 @@ about-processes-column-name = Naam
 about-processes-column-memory-resident = Geheugen
 about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = CPU
+    .title = % van totale CPU-capaciteit voor alle kernen. Samengevoegde tabbladen tonen een geschat aandeel.
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Samengevoegde tabbladen tonen een geschat deel van hun geheugen.
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % van totale CPU-capaciteit voor alle kernen
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
@@ -261,6 +267,16 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
+# Tooltip for a CPU or memory figure that is an estimated share of a process.
+about-processes-tab-estimate-tooltip = Geschat. Samengevoegde tabbladen kunnen alleen als een groep worden gemeten, dus dit getal is een benadering.
+# As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-cpu-estimated = ± { about-processes-tab-cpu2 }
+    .aria-label = Geschat { about-processes-tab-cpu2 }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-total-memory-size-no-change, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-mb-estimated = ± { about-processes-total-memory-size-no-change }
+    .aria-label = Geschat { about-processes-total-memory-size-no-change }
+    .title = { about-processes-tab-estimate-tooltip }
 
 ## Duration units
 

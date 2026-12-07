@@ -39,6 +39,9 @@ containers-site-dialog =
     .buttonlabelaccept = Opslaan
     .buttonaccesskeyaccept = S
 # Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = Voer een geldig domein of subdomein in, zoals voorbeeld.com of blog.voorbeeld.com
+# Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Voer een geldige, beveiligde website in
 # Shown below the website field when the typed website is already bound to a
