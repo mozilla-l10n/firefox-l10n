@@ -39,6 +39,9 @@ containers-site-dialog =
     .buttonlabelaccept = Bewarje
     .buttonaccesskeyaccept = S
 # Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = Fier in jildich domein of subdomein yn, lykas foarbyld.com of blog.foarbyld.com
+# Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Fier in jildige, befeilige website yn
 # Shown below the website field when the typed website is already bound to a

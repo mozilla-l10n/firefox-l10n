@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = Kin gegevens op dizze side net lêze en wizigje
 origin-controls-state-quarantined = Net tastien troch { -vendor-short-name } op dizze website
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = Net tastien troch jo organisaasje op dizze website
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = Net tastien troch { -vendor-short-name } op dizze website
 origin-controls-state-always-on = Kin altyd gegevens op dizze website lêze en wizigje
 origin-controls-state-when-clicked = Tastimming nedich om gegevens te lêzen en te wizigjen
 origin-controls-state-hover-run-visit-only = Allinnich foar dit besyk útfiere

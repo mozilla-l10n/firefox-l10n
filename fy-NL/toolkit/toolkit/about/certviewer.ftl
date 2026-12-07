@@ -71,6 +71,13 @@ certificate-viewer-timestamp = Tiidstimpel
 certificate-viewer-value = Wearde
 certificate-viewer-version = Ferzje
 certificate-viewer-business-category = Bedriuwskategory
+certificate-viewer-street-address = Adres
+certificate-viewer-postal-code = Postkoade
+certificate-viewer-user-id = Brûkers-ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Domeinkomponint
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Titel
 certificate-viewer-subject-name = Underwerpnamme
 certificate-viewer-issuer-name = Namme útjouwer
 certificate-viewer-validity = Jildichheid

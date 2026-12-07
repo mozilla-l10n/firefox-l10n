@@ -68,6 +68,12 @@ about-processes-column-name = Namme
 about-processes-column-memory-resident = Unthâld
 about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = CPU
+    .title = % fan totale CPU-kapasiteit oer alle kearnen. Gearfoege ljepblêden toane in skat oandiel.
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Gearfoege ljepblêden toane in skat oandiel fan harren ûnthâld.
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % fan totale CPU-kapasiteit oer alle kearnen
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
@@ -261,6 +267,20 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
+# Tooltip for a CPU or memory figure that is an estimated share of a process.
+about-processes-tab-estimate-tooltip = Skat. Gearfoege ljepblêden kinne allinnich as in groep mjitten wurde, dus dit sifer is in skatting.
+# As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-cpu-estimated = ± { about-processes-tab-cpu2 }
+    .aria-label = Skat { about-processes-tab-cpu2 }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-total-memory-size-no-change, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-mb-estimated = ± { about-processes-total-memory-size-no-change }
+    .aria-label = Skat { about-processes-total-memory-size-no-change }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-tab-memory-gb, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-gb-estimated = ~{ about-processes-tab-memory-gb }
+    .aria-label = Skat { about-processes-tab-memory-gb }
+    .title = { about-processes-tab-estimate-tooltip }
 
 ## Duration units
 

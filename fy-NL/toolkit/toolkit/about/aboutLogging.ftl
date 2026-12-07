@@ -126,6 +126,7 @@ about-logging-save-error = Der is in flater bard by it bewarjen fan it bestân: 
 about-logging-uploaded-profile-name = Profyl { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Opladen profilen
 about-logging-no-uploaded-profiles = Der binne noch gjin profilen oplaad.
+about-logging-share-uploaded-profile = Diele
 about-logging-delete-uploaded-profile = Fuortsmite
 about-logging-view-uploaded-profile = Profyl besjen
 about-logging-delete-profile-confirm-title = Profyl fuortsmite
