@@ -260,7 +260,7 @@ fp-learn-more-about-https-connections = 了解 HTTPS 连接
 fp-neterror-vpn-error-title = 无法连接到 VPN
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
-fp-neterror-vpn-error-description-1 = 请尝试重新连接。如果未连接到 VPN，{ $hostname } 能够看到您的位置。
+fp-neterror-vpn-error-description-1 = 请尝试重新连接。如果未连接 VPN，{ $hostname } 将能够获知您的位置。
 fp-neterror-vpn-error-description = 请在几分钟后重试。
 fp-neterror-vpn-error-continue-button = 不使用 VPN 继续
     .accesskey = C
