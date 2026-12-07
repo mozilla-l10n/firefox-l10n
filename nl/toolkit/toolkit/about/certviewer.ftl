@@ -76,6 +76,18 @@ certificate-viewer-postal-code = Postcode
 certificate-viewer-user-id = Gebruikers-ID
 # A component of an internet domain name, e.g. "example" or "com" in "example.com".
 certificate-viewer-domain-component = Domeincomponent
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Titel
+# The initials of a person's name.
+certificate-viewer-initials = Initialen
+certificate-viewer-pseudonym = Pseudoniem
+certificate-viewer-description = Beschrijving
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Mapnaam
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Geregistreerde ID
 certificate-viewer-subject-name = Naam houder
 certificate-viewer-issuer-name = Naam uitgever
 certificate-viewer-validity = Geldigheid
