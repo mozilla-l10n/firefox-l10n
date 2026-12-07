@@ -41,6 +41,10 @@ a11y-landmark-region = regiune
 a11y-landmark-main = principal
 a11y-landmark-navigation = navigare
 a11y-landmark-search = căutare
+# The role description for a section footer.
+a11y-role-section-footer = subsol secțiune
+# The role description for a section header.
+a11y-role-section-header = antet secțiune
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver).
 

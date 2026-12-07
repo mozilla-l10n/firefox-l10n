@@ -53,6 +53,19 @@ about-networking-ssl-tokens-partition-key = Cheie de partiție
 about-networking-ssl-tokens-tokens-column = Jetoane
 about-networking-ssl-tokens-expires = Data expirării
 about-networking-ssl-tokens-certificate = Certificat
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } jeton
+        [few] { $count } jetoane
+       *[other] { $count } de jetoane
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } B ({ $saved }% economisiți)
+    .title = Jetoane: { $tokenLength } B. Codificate: { $decompressedLength } → { $compressedLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -114,9 +127,33 @@ about-networking-networkid = ID rețea
 about-networking-networkid-id = ID rețea
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Pagina a fost mutată la <a data-l10n-name="about-logging-url">about:logging</a>.
+about-networking-ssl-tokens-show-expired =
+    .label = Afișează jetoanele expirate
+about-networking-ssl-tokens-expand-tokens =
+    .label = Extinde toate jetoanele
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = Jeton
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Protocol
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Compresie
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Niciuna
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Necunoscut
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = Nedecodificat
 
 ## Table of the certificates stored for the TLS tokens, each once.
 
+about-networking-ssl-tokens-certs-heading = Certificate
+about-networking-ssl-tokens-cert-subject = Subiect
+about-networking-ssl-tokens-cert-issuer = Emitent
 # Header of the column with the end of each certificate's validity period
 about-networking-ssl-tokens-cert-not-after = Nu după
 # Header of the column with the number of times tokens use each certificate

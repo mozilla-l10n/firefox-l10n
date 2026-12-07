@@ -66,6 +66,11 @@ about-logging-preset-gfx-description = Module de jurnalizare pentru diagnosticar
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Module de jurnalizare pentru diagnosticarea problemelor specifice Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Metodă de introducere
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Module de jurnalizare pentru diagnosticarea problemelor de tastatură, inclusiv Editorul de metode de introducere a datelor (IME)
 about-logging-preset-custom-label = Personalizat
 about-logging-preset-custom-description = Module de jurnal selectate manual
 # Error handling
@@ -121,6 +126,7 @@ about-logging-save-error = A apărut o eroare la salvarea fișierului: { $errorT
 about-logging-uploaded-profile-name = Profil { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Profiluri încărcate
 about-logging-no-uploaded-profiles = Încă nu a fost încărcat niciun profil.
+about-logging-share-uploaded-profile = Partajează
 about-logging-delete-uploaded-profile = Șterge
 about-logging-view-uploaded-profile = Vezi profilul
 about-logging-delete-profile-confirm-title = Șterge profilul

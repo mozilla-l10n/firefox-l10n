@@ -161,6 +161,7 @@ neterror-unsafe-content-type = Te rugăm să contactezi proprietarii site-ului w
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } nu are încredere în { $hostname } deoarece conexiunea nu este securizată. Încearcă să schimbi adresa URL în HTTPS.
+neterror-http-auth-scheme-disabled = Dacă trebuie să te autentifici pe site, contactează administratorul de sistem.
 neterror-nss-failure-not-verified = Pagina pe care încerci să o vezi nu poate fi afișată deoarece nu s-a putut verifica autenticitatea datelor primite.
 neterror-nss-failure-contact-website = Te rugăm să contactezi proprietarii site-ului web pentru a-i informa despre această problemă
 # Variables:

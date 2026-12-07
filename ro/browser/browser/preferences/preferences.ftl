@@ -312,6 +312,21 @@ containers-delete-alert-msg-with-tabs =
         [few] { -brand-short-name } va închide cele{ $tabCount } file deschise în acest container și le va șterge cookie-urile și datele de pe site-uri. Vei ieși din conturile de pe site-urile pe care le foloseai acolo.
        *[other] { -brand-short-name } va închide cele{ $tabCount } de file deschise în acest container și le va șterge cookie-urile și datele de pe site-uri. Vei ieși din conturile de pe site-urile pe care le foloseai acolo.
     }
+containers-delete-alert-msg = { -brand-short-name } va șterge cookie-urile și datele site-urilor din acest container. Vei ieși din conturile de pe toate site-urile pe care le foloseai acolo.
+containers-delete-alert-ok-button = Șterge
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Istoricul de navigare din acest container va fi păstrat în afara containerelor, cu excepția cazului în care alegi să îl ștergi.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Șterge și istoricul de navigare din container ({ $pageCount } pagină)
+        [few] Șterge și istoricul de navigare din container ({ $pageCount } pagini)
+       *[other] Șterge și istoricul de navigare din container ({ $pageCount } de pagini)
+    }
 containers-remove-alert-title = Elimini acest container?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -2172,6 +2187,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Folosește rezolverul DNS implicit.
     .label = Dezactivat
+preferences-doh-advanced-button-on =
+    .description = DNS prin HTTPS este activat.
+    .label = Setări avansate
+preferences-doh-advanced-button-off =
+    .description = DNS prin HTTPS este dezactivat.
+    .label = Setări avansate
 preferences-doh-advanced-button =
     .label = Setări avansate
 preferences-doh-advanced-section =
@@ -2193,6 +2214,16 @@ preferences-doh-fallback-label =
     .label = Avertizează-mă întotdeauna dacă nu este disponibil DNS securizat
 preferences-doh-status-item-off =
     .message = DNS prin HTTPS este dezactivat
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS prin HTTPS este dezactivat
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = DNS prin HTTPS automat nu este încă disponibil în { $region }.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } nu a reușit să îți afle regiunea.
+preferences-doh-off-reason-user = Ai selectat „Dezactivat” mai jos.
+preferences-doh-off-reason-manual = O preferință din about:config suprascrie setarea automată.
+preferences-doh-off-reason-pending = { -brand-short-name } încă îți verifică rețeaua.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2226,6 +2257,20 @@ preferences-doh-custom-provider-label =
     .aria-label = Introdu o adresă URL personalizată a furnizorului
 preferences-doh-header2 =
     .heading = DNS prin HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Rețeaua impune Google SafeSearch.
+preferences-doh-heuristic-youtube = Rețeaua impune Modul restricționat YouTube.
+preferences-doh-heuristic-zscaler-canary = Rețeaua folosește Zscaler Shift.
+preferences-doh-heuristic-canary = Rețeaua i-a cerut { -brand-short-name } să nu utilizeze DNS prin HTTPS.
+preferences-doh-heuristic-browser-parent = Controlul parental este activat.
+preferences-doh-heuristic-policy = { -brand-short-name } este gestionat de organizația ta.
+preferences-doh-heuristic-vpn = Este activ un VPN.
+preferences-doh-heuristic-proxy = Este activ un proxy.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Sistemul tău are reguli în tabelul de politici privind rezolvarea numelor.
 
 ## Connection and software security section
 

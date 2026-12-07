@@ -51,3 +51,23 @@ dom-form-validation-step-mismatch-one-value = Te rugăm să selectezi o valoare 
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = Te rugăm să selectezi o valoare între { $minimum } și { $maximum }.
 dom-form-validation-bad-input-number = Te rugăm să introduci un număr.
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long =
+    { $maxLength ->
+        [one] Te rugăm să reduci textul la { $maxLengthText } caracter sau mai puțin (lungime actuală: { $textLength })
+        [few] Te rugăm să reduci textul la { $maxLengthText } caractere sau mai puține (lungime actuală: { $textLength })
+       *[other] Te rugăm să reduci textul la { $maxLengthText } de caractere sau mai puține (lungime actuală: { $textLength })
+    }
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] Te rugăm să folosești cel puțin { $minLengthText } caracter (lungime actuală: { $textLength }).
+        [few] Te rugăm să folosești cel puțin { $minLengthText } caractere (lungime actuală: { $textLength }).
+       *[other] Te rugăm să folosești cel puțin { $minLengthText } de caractere (lungime actuală: { $textLength }).
+    }
