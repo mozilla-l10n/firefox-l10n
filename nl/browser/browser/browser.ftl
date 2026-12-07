@@ -261,7 +261,7 @@ urlbar-split-view-button =
 ## URLbar context menu
 
 urlbar-menuitem-paste-and-go =
-    .label = Plakken & Gaan
+    .label = Plakken en gaan
     .accesskey = P
 urlbar-menuitem-paste-and-search =
     .label = Plakken en zoeken
