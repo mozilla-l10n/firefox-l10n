@@ -112,7 +112,7 @@ mr1-onboarding-theme-description-alpenglow =
         Použije dynamickú, farebnú tému
         pre tlačidlá, ponuky a okná.
 # Selector description for default themes
-mr2-onboarding-default-theme-label = Pozrite sa predvolené témy vzhľadu
+mr2-onboarding-default-theme-label = Preskúmajte predvolené témy.
 
 ## Strings for Thank You page
 
@@ -131,7 +131,7 @@ mr2-onboarding-start-browsing-button-label = Začať prehliadanie
 
 onboarding-live-language-header = Vyberte si svoj jazyk
 mr2022-onboarding-live-language-text = { -brand-short-name } hovorí vaším jazykom
-mr2022-language-mismatch-subtitle = Vďaka našej komunite je { -brand-short-name } preložený do viac ako 90 jazykov. Zdá sa, že váš systém používa jazyk { $systemLanguage }, zatiaľčo { -brand-short-name } používa jazyk { $appLanguage }.
+mr2022-language-mismatch-subtitle = Vďaka našej komunite je { -brand-short-name } preložený do viac ako 90 jazykov. Zdá sa, že váš systém používa jazyk { $systemLanguage }, zatiaľ čo { -brand-short-name } používa jazyk { $appLanguage }.
 onboarding-live-language-button-label-downloading = Sťahuje sa jazykový balík { $negotiatedLanguage }…
 onboarding-live-language-waiting-button = Získavajú sa dostupné jazyky…
 onboarding-live-language-installing = Inštaluje sa jazykový balík { $negotiatedLanguage }…
@@ -589,7 +589,7 @@ smartwindow-existing-user-fx-tou-go-back = Prejsť naspäť
 
 ## Smart Window about:welcome screen
 
-smartwindow-onboarding-title = Urobte si { -smart-window-brand-name(case: "acc") } svojim obľúbeným nástrojom
+smartwindow-onboarding-title = Urobte si { -smart-window-brand-name(case: "acc") } svojím obľúbeným nástrojom
 smartwindow-onboarding-subtitle = Vytvárajte súhrny, porovnajte a pýtajte sa bez zaváhania.
 smartwindow-onboarding-primary-button = Pokračovať
 # Kit is referring to the Firefox mascot
