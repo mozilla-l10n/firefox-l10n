@@ -32,6 +32,8 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = Bu sitedeki verileri okuyamaz ve değiştiremez
 origin-controls-state-quarantined = { -vendor-short-name } bu sitede izin vermiyor
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = Kuruluşunuz bu sitede kullanılmasına izin vermiyor
 origin-controls-state-always-on = Bu sitedeki verileri her zaman okuyabilir ve değiştirebilir
 origin-controls-state-when-clicked = Verileri okumak ve değiştirmek için izin gerekli
 origin-controls-state-hover-run-visit-only = Yalnızca bu ziyaret boyunca çalıştır

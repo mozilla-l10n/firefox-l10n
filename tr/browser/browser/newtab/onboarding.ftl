@@ -577,6 +577,7 @@ onboarding-minimal-tabs-description =
     .aria-description = Sekmeleri ekranın kenarındaki daraltılmış kenar çubuğunda küçük simgeler olarak gösteren bir tarayıcı penceresi.
 onboarding-refresh-ai-killswitch-use-label = { -brand-short-name } yapay zekâ özelliklerini kullan
 onboarding-refresh-ai-killswitch-block-label = { -brand-short-name } yapay zekâ özelliklerini engelle
+onboarding-refresh-primary-button-save-start = Kaydet ve gezinmeye başla
 
 ## Smart window switcher callout
 

@@ -112,6 +112,33 @@ about-networking-networkid-id = Ağ Kimliği
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Bu sayfa <a data-l10n-name="about-logging-url">about:logging</a>’e taşındı.
 
+## Headers of the per-row table listing each token.
+
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Protokol
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Sıkıştırma
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Yok
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Bilinmiyor
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = Sertifikalar
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Boyut
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-compression-term = Sıkıştırılmış
+about-networking-ssl-tokens-summary-certs-term = Sertifikalar
+about-networking-ssl-tokens-summary-capacity-term = Önbellek
+
 ## Link is intended as "network link"
 
 about-networking-networkid-is-up = Bağlantı çalışıyor

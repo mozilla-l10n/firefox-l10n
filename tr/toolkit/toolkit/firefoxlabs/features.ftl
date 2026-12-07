@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Verimlilik
 experimental-features-group-newtab-widgets =
     .label = { -firefox-home-brand-name } araçları
+experimental-features-group-privacy =
+    .label = Gizlilik
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Yeni Sekme için duvar kâğıdı veya renk seç
