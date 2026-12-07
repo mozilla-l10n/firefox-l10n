@@ -29,6 +29,8 @@ experimental-features-group-productivity =
     .label = Produktivita
 experimental-features-group-newtab-widgets =
     .label = Widgety na { -firefox-home-brand-name(case: "loc") }
+experimental-features-group-privacy =
+    .label = Soukromí
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Vyberte vlastní tapetu nebo barvu nového panelu

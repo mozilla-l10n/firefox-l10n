@@ -137,6 +137,19 @@ about-networking-ssl-tokens-compression-column = Komprese
 ## Table of the certificates stored for the TLS tokens, each once.
 
 about-networking-ssl-tokens-certs-heading = Certifikáty
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Velikost
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = Tokeny
+about-networking-ssl-tokens-summary-certs-term = Certifikáty
+about-networking-ssl-tokens-summary-capacity-term = Mezipaměť
+# $percent (Number) - Percentage of the cache capacity currently in use
+about-networking-ssl-tokens-summary-capacity-percent = { $percent }% využito
 
 ## Link is intended as "network link"
 

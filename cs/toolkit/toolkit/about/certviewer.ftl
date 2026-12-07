@@ -71,6 +71,10 @@ certificate-viewer-timestamp = Časové razítko
 certificate-viewer-value = Hodnota
 certificate-viewer-version = Verze
 certificate-viewer-business-category = Druh společnosti
+certificate-viewer-postal-code = PSČ
+certificate-viewer-user-id = ID uživatele
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
 certificate-viewer-subject-name = Jméno subjektu
 certificate-viewer-issuer-name = Jméno vydavatele
 certificate-viewer-validity = Platnost

@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Při dlouhém stisku zobrazí historii
            *[other] Při dlouhém stisku či po klepnutí pravým tlačítkem zobrazí historii
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Kopírovat výběr
+    .accesskey = K
 
 ## Back
 
