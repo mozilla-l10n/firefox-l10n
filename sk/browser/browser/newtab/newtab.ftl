@@ -445,7 +445,7 @@ newtab-stocks-search-error = Momentálne sa nepodarilo vyhľadávať. Skúste to
 #   $limit (Number) - the maximum number of stocks the watchlist can hold.
 newtab-stocks-watchlist-full =
     { $limit ->
-        [one] Môžete pridať maximálne { $limit } akciu. Ak chcete pridať ďalšiu, musíte jednu obstrániť.
+        [one] Môžete pridať maximálne { $limit } akciu. Ak chcete pridať ďalšiu, musíte jednu odstrániť.
         [few] Môžete pridať maximálne { $limit } akcie. Ak chcete pridať ďalšiu, musíte jednu odstrániť.
        *[other] Môžete pridať maximálne { $limit } akcií. Ak chcete pridať ďalšiu, musíte jednu odstrániť.
     }
@@ -1351,7 +1351,7 @@ newtab-wallpaper-feature-highlight-cta = Vyberte si tapetu
 newtab-download-mobile-highlight-title = Stiahnite si { -brand-product-name } pre mobilné zariadenia
 # "Scan the code" refers to scanning the QR code that appears above the body text that leads to Firefox for mobile download.
 newtab-download-mobile-highlight-body-variant-a = Naskenujte kód a bezpečne prehliadajte na cestách.
-newtab-download-mobile-highlight-body-variant-b = Pokračujte tam, kde ste prestali. Synchronizujete svoje karty, heslá a ďalšie položky.
+newtab-download-mobile-highlight-body-variant-b = Pokračujte tam, kde ste prestali. Synchronizujte svoje karty, heslá a ďalšie položky.
 newtab-download-mobile-highlight-body-variant-c = Vedeli ste, že { -brand-product-name } si môžete vziať na cesty? Rovnaký prehliadač. Vo vrecku.
 newtab-download-mobile-highlight-image =
     .aria-label = QR kód na stiahnutie { -brand-product-name(case: "gen") } pre mobilné zariadenia

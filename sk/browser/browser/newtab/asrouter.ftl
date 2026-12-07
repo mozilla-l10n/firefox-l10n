@@ -203,7 +203,7 @@ set-default-pdf-handler-primary = Rozumiem
 # translate this alternative string: "Add your signature anywhere!"
 annotations-default-pdf-handler-headline = Podpíšte sa na bodkovanú čiaru – alebo kdekoľvek inde!
 # “Go-to” is an idiomatic English expression referring to something that is used often.
-annotations-default-pdf-handler-body = Nakreslite, napíšte alebo nahrajte svoj podpis a potom ho umiestnite presne tam, kam chcete. Uložte si svoje obľúbené podpisy na nabudúce použitie.
+annotations-default-pdf-handler-body = Nakreslite, napíšte alebo nahrajte svoj podpis a potom ho umiestnite presne tam, kam chcete. Uložte si svoje obľúbené podpisy na budúce použitie.
 annotations-make-default-pdf-handler-title = Nastaviť { -brand-short-name(case: "acc") } ako predvolený editor PDF?
 annotations-make-default-pdf-handler-subtitle = K našim nástrojom budete mať prístup vždy, keď otvoríte PDF súbor.
 annotations-make-default-pdf-primary-cta-label = Nastaviť ako predvolený
@@ -318,7 +318,7 @@ root-certificate-succession-infobar-secondary-button =
 ## Root Certificate Succession Windows Background Notification
 
 root-certificate-windows-background-notification-title = Zmeškali ste dôležitú aktualizáciu { -brand-short-name(case: "gen") }
-root-certificate-windows-background-notification-subtitle = Ak neaktualizujete, časti prehliadača čoskoro prestanú fungovať. Teraz je skvelý čas získať naše najnovšiu ochranu a funkcie.
+root-certificate-windows-background-notification-subtitle = Ak si prehliadač neaktualizujete, niektoré jeho časti čoskoro prestanú fungovať. Teraz je vhodný čas získať naše najnovšie ochrany a funkcie.
 root-certificate-windows-background-notification-learn-more-button = Ďalšie informácie
 root-certificate-windows-background-notification-update-button = Aktualizovať { -brand-short-name(case: "acc") }
 

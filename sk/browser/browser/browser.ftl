@@ -1136,7 +1136,7 @@ urlbar-result-menu-trending-dont-show =
     .accesskey = N
 # A message that replaces a result when the user dismisses all suggestions of a
 # particular type.
-urlbar-trending-dismissal-acknowledgment = Ďakujem za spätnú väzbu. Už sa vám nebudú zobrazovať populárne vyhľadávania.
+urlbar-trending-dismissal-acknowledgment = Ďakujeme za vašu spätnú väzbu. Už sa vám nebudú zobrazovať populárne vyhľadávania.
 
 ## Reader View toolbar buttons
 
@@ -1842,7 +1842,7 @@ trustpanel-etp-toggle-on =
 trustpanel-etp-toggle-off =
     .aria-label = Rozšírená ochrana pred sledovaním: vypnutá pre { $host }
 trustpanel-etp-description-enabled = Ak sa niečo na tejto stránke javí ako nefunkčné, skúste vypnúť ochranu.
-trustpanel-etp-description-disabled = { -brand-product-name } si myslí, že spoločnosti by vás mali menej sledovať. Keď zapnete ochranu, zablokujeme čo najviac sledovacích zariadení.
+trustpanel-etp-description-disabled = { -brand-product-name } si myslí, že spoločnosti by vás mali menej sledovať. Keď zapnete ochranu, zablokujeme čo najviac sledovacích prvkov.
 trustpanel-trackercount-label = Zobrazovať počet zablokovaných sledovacích prvkov v paneli s adresou
 trustpanel-trackercount-toggle =
     .aria-label = Zobrazovať počet zablokovaných sledovacích prvkov v paneli s adresou

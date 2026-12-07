@@ -290,6 +290,9 @@ ipprotection-message-body-hide-location = Skryte svoju polohu pri prehliadaní v
 ipprotection-connection-status-generic-error-title-1 = Nepodarilo sa pripojiť k VPN
     .aria-label = Nepodarilo sa pripojiť k VPN
 ipprotection-connection-status-try-again-button = Skúsiť znova
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Pripája sa…
+    .aria-label = Pripája sa…
 
 ## IP Protection bandwidth callouts
 

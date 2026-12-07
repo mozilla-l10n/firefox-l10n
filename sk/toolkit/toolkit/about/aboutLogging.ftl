@@ -92,7 +92,7 @@ about-logging-configured-via-url = Možnosť nakonfigurovaná prostredníctvom a
 ## The upload interface is shown only with the preference toolkit.aboutLogging.uploadProfileToCloud
 ## set to true. It is false by default, except on Android.
 
-about-logging-upload-question = Údaje profilu boli zaznamenané. Chcete ho uložiť alebo nahrať?
+about-logging-upload-question = Údaje profilu boli zaznamenané. Chcete ich uložiť alebo nahrať?
 about-logging-save-button = Uložiť
 about-logging-upload-button = Nahrať
 # Variables:

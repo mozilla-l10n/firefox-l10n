@@ -131,7 +131,7 @@ webconsole-logpoint-title = Body záznamu z ladenia
 webconsole-blocked-request = Zablokované
 webconsole-disabled-icon-title = Táto správa už nie je aktívna, podrobnosti správy nie sú k dispozícii
 webconsole-command-title = Vyhodnotený kód
-webconsole-result-title = Výsledok hodnotenia
+webconsole-result-title = Výsledok vyhodnotenia
 
 ## Keyboard shortcuts. Modifier names (Cmd, Ctrl, CmdOrCtrl, Shift) must not
 ## be translated.

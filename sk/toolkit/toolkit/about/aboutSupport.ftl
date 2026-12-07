@@ -182,7 +182,7 @@ media-device-vendor = Spoločnosť
 media-device-state = Stav
 media-device-preferred = Preferované
 media-device-format = Formát
-media-device-channels = Kanále
+media-device-channels = Kanály
 media-device-rate = Miera
 media-device-latency = Oneskorenie
 media-capabilities-title = Podpora médií
@@ -263,7 +263,7 @@ crashes-time-minutes =
 # $hours (integer) - Number of hours since crash
 crashes-time-hours =
     { $hours ->
-        [one] pre hodinou
+        [one] pred hodinou
         [few] pred { $hours } hodinami
        *[other] pred { $hours } hodinami
     }
@@ -378,7 +378,7 @@ startup-cache-title = Vyrovnávacia pamäť spustenia
 startup-cache-disk-cache-path = Cesta k vyrovnávacej pamäti na disku
 startup-cache-ignore-disk-cache = Ignorovať vyrovnávaciu pamäť disku
 startup-cache-found-disk-cache-on-init = Vyrovnávacia pamäť na disku nájdená počas inicializácie
-startup-cache-wrote-to-disk-cache = Zapísané do vyrovnávacej pamäti na disku
+startup-cache-wrote-to-disk-cache = Zapísané do vyrovnávacej pamäte na disku
 launcher-process-status-0 = Povolený
 launcher-process-status-1 = Zakázaný kvôli chybe
 launcher-process-status-2 = Vynútene zakázaný

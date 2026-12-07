@@ -118,6 +118,14 @@ about-networking-networkid-id = ID siete
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Táto stránka bola presunutá na stránku <a data-l10n-name="about-logging-url">about:logging</a>.
 
+## Headers of the per-row table listing each token.
+
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Protokol
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Kompresia
+
 ## Link is intended as "network link"
 
 about-networking-networkid-is-up = Spojenie je aktívne

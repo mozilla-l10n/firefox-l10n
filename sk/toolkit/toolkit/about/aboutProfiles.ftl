@@ -26,7 +26,7 @@ profiles-rootdir = Koreňový priečinok
 # In case localDir and rootDir are equal, localDir is not shown.
 profiles-localdir = Lokálny priečinok
 profiles-current-profile = Tento profil sa používa a nedá sa odstrániť.
-profiles-in-use-profile = Tento profil je používaní inou aplikáciou a nemôže byť odstránený.
+profiles-in-use-profile = Tento profil sa používa v inej aplikácii a nemožno ho odstrániť.
 profiles-cannot-delete-profile = Profil, ktorý je prepojený s inými profilmi, nie je možné odstrániť.
 profiles-rename = Premenovať
 profiles-remove = Odstrániť
