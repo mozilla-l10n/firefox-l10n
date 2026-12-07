@@ -2219,6 +2219,13 @@ preferences-doh-custom-provider-label =
 preferences-doh-header2 =
     .heading = HTTPS üzerinden DNS
 
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-browser-parent = Ebeveyn denetimleri etkin.
+preferences-doh-heuristic-vpn = VPN kullanılıyor.
+preferences-doh-heuristic-proxy = Vekil sunucu kullanılıyor.
+
 ## Connection and software security section
 
 preferences-connection-header =

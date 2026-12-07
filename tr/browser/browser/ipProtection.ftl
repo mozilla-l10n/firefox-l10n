@@ -152,6 +152,12 @@ site-rules-status-heading = Kuralınız
 site-rules-description-exclusion = Bu sitede VPN kapalı
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = Bu sitede VPN açık
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPN diğer sitelerde açık
+    .aria-label = VPN diğer sitelerde açık
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = VPN diğer sitelerde kapalı
+    .aria-label = VPN diğer sitelerde kapalı
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
