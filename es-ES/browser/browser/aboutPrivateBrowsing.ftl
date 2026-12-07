@@ -85,21 +85,21 @@ about-private-browsing-nova-info-subheader2 = Eliminaremos todas las búsquedas 
 
 ## Strings for the Private Window basics spotlight
 
-about-private-browsing-spotlight-basics-title = Aspectos básicos de las ventanas privadas
-about-private-browsing-spotlight-basics-subtitle = Las ventanas privadas ayudan a mantener su navegación privada frente a otras personas que usen este dispositivo. No le hacen anónimo ni borran todos sus datos.
+about-private-browsing-spotlight-basics-title = Introducción a las ventanas privadas
+about-private-browsing-spotlight-basics-subtitle = Las ventanas privadas ayudan a mantener su navegación privada frente a otras personas que usen este dispositivo. No le hacen anónimo ni limpian la totalidad de sus datos.
 # This is a section header in the Private Window basics spotlight dialog,
 # introducing information about what users should know about Private Windows.
 about-private-browsing-spotlight-basics-what-to-know = Lo que debe saber
-about-private-browsing-spotlight-basics-activity-seen = Es posible que los sitios, los buscadores, los proveedores de internet o su empresa sigan viendo parte de su actividad.
+about-private-browsing-spotlight-basics-activity-seen = Es posible que parte de su actividad esté expuesta a sitios, buscadores, proveedores de internet o empleadores.
 about-private-browsing-spotlight-basics-bookmarks-downloads = Los marcadores y las descargas permanecen en su dispositivo y pueden aparecer en la barra de direcciones.
 # This is a section header in the Private Window basics spotlight dialog,
 # introducing additional privacy protection features available in { -brand-short-name }.
 about-private-browsing-spotlight-basics-more-privacy = Más protecciones de privacidad
 about-private-browsing-spotlight-basics-malware-alerts = { -brand-short-name } le avisa automáticamente sobre software malicioso y sitios engañosos.
 # "Participating sites" refers to websites that honor Global Privacy Control (GPC) signals, either voluntarily or where legally required.
-about-private-browsing-spotlight-basics-no-sell-data = { -brand-short-name } pide automáticamente a los sitios participantes que no vendan ni compartan sus datos personales.
+about-private-browsing-spotlight-basics-no-sell-data = { -brand-short-name } solicita automáticamente a los sitios web participantes que no vendan ni compartan sus datos personales.
 about-private-browsing-spotlight-basics-vpn = Use la VPN integrada para que su ubicación sea más difícil de rastrear.
 # "Strict" refers to the Strict level of Enhanced Tracking Protection settings.
 # Translations should be consistent with the existing "Strict" string in about:preferences.
-about-private-browsing-spotlight-basics-strict-tracking = Cambie a Estricto en los ajustes para obtener una mayor protección contra el rastreo.
+about-private-browsing-spotlight-basics-strict-tracking = Seleccione el nivel Estricto en los ajustes para obtener una mayor protección contra el rastreo.
 about-private-browsing-spotlight-basics-learn-more = Saber más

@@ -3,11 +3,11 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 restart-required-title = Reinicio requerido
-restart-required-heading2 = Lo sentimos, { -brand-short-name } necesita reiniciarse rápidamente
-restart-required-intro2 = { -brand-short-name } necesita terminar una actualización. Reinicie para que todo siga funcionando de forma segura y fluida.
+restart-required-heading2 = Lo sentimos, { -brand-short-name } necesita reiniciarse. Tomará solo un segundo.
+restart-required-intro2 = { -brand-short-name } necesita terminar una actualización. Reinicie para que todo funcione de forma segura y fluida.
 window-restoration-info2 = Volveremos a abrir todas las ventanas y pestañas, excepto las privadas.
 restart-required-why-now-question = ¿Por qué ahora?
-restart-required-why-now-answer = Esto puede ocurrir cuando se actualiza otro perfil o instancia de { -brand-short-name }, o cuando una actualización no puede esperar hasta el próximo reinicio.
+restart-required-why-now-answer = Esto puede ocurrir cuando se actualiza otro perfil o instancia de { -brand-short-name }, o cuando la actualización no puede esperar hasta el próximo reinicio.
 restart-required-more-details-heading = Más detalles
 restart-required-multiple-instances-question = ¿Por qué puede ocurrir esto con varios perfiles o instancias de { -brand-short-name }?
 restart-required-multiple-instances-answer = Si un perfil o instancia se actualiza mientras otro sigue abierto, el que está abierto puede quedarse en una versión anterior. Al reiniciar, todo se mantiene en la misma versión.

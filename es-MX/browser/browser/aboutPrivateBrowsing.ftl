@@ -76,7 +76,7 @@ about-private-browsing-felt-privacy-v1-info-link = ¿Quién podría ver mi activ
 about-private-browsing-nova-info-body = Al cerrar todas tus ventanas privadas se eliminarán tus cookies, historial y datos de sitios.
 about-private-browsing-nova-info-link = ¿Quién podría seguir viendo mi actividad?
 about-private-browsing-private-window-basics-link = Conceptos básicos de Ventanas Privadas
-about-private-browsing-private-window-redesign-subheader = { -brand-short-name } está diseñado para proteger tu privacidad mientras navegas, con protecciones de seguimiento integradas. Al cerrar esta ventana, se borran el historial, las cookies y los datos del sitio para mantener tu navegación privada frente a otros usuarios de este dispositivo.
+about-private-browsing-private-window-redesign-subheader = { -brand-short-name } está diseñado para proteger tu privacidad mientras navegas, con protecciones de seguimiento integradas. Al cerrar esta ventana, se borran el historial, las cookies y los datos del sitio para mantener tu navegación privada de otros usuarios de este dispositivo.
 # "You're off the record" is an English idiom meant to communicate that you
 # are not being recorded. If there is not a comparable phrase in the locale,
 # fall back to "Your browsing will be deleted"
