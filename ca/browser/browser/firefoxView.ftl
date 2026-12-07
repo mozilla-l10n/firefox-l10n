@@ -25,8 +25,8 @@ firefoxview-syncedtabs-adddevice-header-2 = Recupereu les pestanyes de qualsevol
 firefoxview-syncedtabs-adddevice-description-2 = Inicieu la sessió al { -brand-product-name } des del telèfon o des d'un altre ordinador per veure'n les pestanyes aquí. Obteniu informació sobre com <a data-l10n-name="url">connectar dispositius addicionals</a>.
 firefoxview-syncedtabs-adddevice-primarybutton = Prova el { -brand-product-name } per al mòbil
 # "Your tabs called" - this is playful messaging indicating that a user can find their synced tabs on their phone.
-firefoxview-syncedtabs-adddevice-header-3 = Les vostres pestanyes s'han enviat al telèfon.
-firefoxview-syncedtabs-adddevice-description-3 = Escanegeu el codi QR per a obtenir { -brand-product-name } per al mòbil i comenceu a sincronitzar les pestanyes obertes i més. Apreneu com connectar <a data-l10n-name="url">dispositius addicionals</a>.
+firefoxview-syncedtabs-adddevice-header-3 = Les vostres pestanyes us han trucat. Són al telèfon.
+firefoxview-syncedtabs-adddevice-description-3 = Escanegeu el codi QR per a obtenir el { -brand-product-name } per al mòbil i comenceu a sincronitzar les pestanyes obertes i més. Apreneu com connectar <a data-l10n-name="url">dispositius addicionals</a>.
 firefoxview-tabpickup-synctabs-primarybutton = Sincronitza les pestanyes obertes
 firefoxview-tabpickup-synctabs-primarybutton-2 = Activeu la sincronització de pestanyes
 firefoxview-syncedtabs-synctabs-header = Actualitzeu la configuració de sincronització
