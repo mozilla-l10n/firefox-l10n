@@ -127,6 +127,15 @@ ipprotection-holiday-promo-primary-button = Agor y VPN
 ipprotection-holiday-promo-secondary-button = Cau
 ipprotection-holiday-promo-title-1 = Cael VPN diderfyn tan Ionawr 31
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Mae data VPN diderfyn yn dod i ben ar Ionawr 31
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Ar Wi-Fi cyhoeddus neu'n siopa? Defnyddiwch VPN i helpu i gadw'ch pori'n breifat. Mae eich terfyn misol o { $maxUsage } GB yn dychwelyd ar Chwefror 1.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -249,6 +258,8 @@ ipprotection-connection-status-generic-error-try-again = Ceisiwch eto'n ddiwedda
 ipprotection-connection-status-network-error-title-1 = Gwiriwch eich cysylltiad rhyngrwyd
     .aria-label = Gwiriwch eich cysylltiad rhyngrwyd
 ipprotection-connection-status-network-error-description = Cysylltwch â'r rhyngrwyd, yna ceisio troi'r VPN ymlaen.
+ipprotection-connection-status-blocked-error-title-2 = Methu cysylltu â'r VPN
+    .aria-label = Methu cysylltu â'r VPN
 ipprotection-connection-status-blocked-error-title-1 = Dyw VPN ddim ar gael
     .aria-label = Dyw VPN ddim ar gael
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -290,6 +301,11 @@ ipprotection-message-body-hide-location = Cuddiwch eich lleoliad pan fyddwch yn 
 ipprotection-connection-status-generic-error-title-1 = Methu cysylltu â'r VPN
     .aria-label = Methu cysylltu â'r VPN
 ipprotection-connection-status-try-again-button = Ceisio eto
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Diffodd y VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Yn cysylltu…
+    .aria-label = Yn cysylltu…
 
 ## IP Protection bandwidth callouts
 

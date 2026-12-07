@@ -584,6 +584,7 @@ onboarding-refresh-ai-killswitch-use-tooltip =
 onboarding-refresh-ai-killswitch-use-description =
     .aria-description = Zatwarjene přełožki, pomoc při organizowanju rajtarkow a wjace.
 onboarding-refresh-ai-killswitch-block-label = Funkcije KI { -brand-short-name } blokować
+onboarding-refresh-ai-killswitch-block-notice = Wodźenske elementy KI na pytanske wuslědki Google abo funkcije KI na sydłach, kotrež wopytujeće, wliw nimaja.
 onboarding-refresh-ai-killswitch-block-notice-link = Dalše podrobnosće dóstać
 onboarding-refresh-primary-button-save-start = Składować a přehladowanje započeć
 

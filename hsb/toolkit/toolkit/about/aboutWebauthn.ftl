@@ -129,6 +129,7 @@ about-webauthn-auth-option-null = Njepodpěrany
 
 about-webauthn-auth-info-vendor-prototype-config-commands = Přikazy konfiguracije prototypa dodawarja
 about-webauthn-auth-info-attestation-formats = Formaty atestowanja
+about-webauthn-auth-info-uv-count-since-last-pin-entry = Ličba wužiwarskich přepruwowanjow wot poslednjeho zapodaća PIN
 # Whether the authenticator requires the user to touch it for several seconds before it can be reset.
 about-webauthn-auth-info-long-touch-for-reset = Dołhi dótk za wróćostajenje
 about-webauthn-auth-info-remaining-discoverable-credentials = Zbytne spóznajomne přizjewjenske daty

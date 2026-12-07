@@ -1162,6 +1162,19 @@ newtab-wallpaper-firefox-sky-light = Bryniau golau o dan awyr feddal
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = Arfbais Clwb Pêl-droed Wrecsam ar gefndir coch
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit yn arnofio ar diwb mewnol mewn pwll yn ystod y dydd, yn gwisgo sbectol haul
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit yn arnofio ar diwb mewnol mewn pwll yn y nos, yn gwisgo sbectol haul
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit yn chwythu corn parti wrth i dân gwyllt fflachio dros ddinas mewn awyr lachar
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit yn chwythu corn parti wrth i dân gwyllt oleuo awyr y nos dros orwel dinas
+newtab-wallpaper-firefox-seasonal-winter-light = Kit mewn het weu, yn edrych ar ddyn eira siâp llwynog yn yr eira yn ystod y dydd
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit mewn het weu, yn edrych ar ddyn eira siâp llwynog yn yr eira yn ystod y dydd
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1929,6 +1942,16 @@ newtab-nova-customization-callout-header = Rhowch eich cyffyrddiad olaf i { -bra
 newtab-nova-customization-callout-message = Archwiliwch themâu golau neu dywyll a phapurau wal sy'n gwneud i'r { -brand-product-name } newydd deimlo'n debycach i'ch un chi.
 newtab-nova-customization-callout-primary-button =
     .label = Dewiswch eich golwg
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Papurau wal newydd ar gyfer y tymor clyd
 
 ## Strings for the Clock widget
 
