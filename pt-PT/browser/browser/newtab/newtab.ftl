@@ -1132,6 +1132,8 @@ newtab-wallpaper-firefox-seasonal-summer-light = Kit a flutuar numa boia numa pi
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit a navegar numa câmara de ar à noite, a usar óculos de sol
 newtab-wallpaper-firefox-seasonal-new-year-light = Kit a soprar uma gaita "língua da sogra" enquanto o fogo de artifício ilumina o céu claro sobre a silhueta da cidade
 newtab-wallpaper-firefox-seasonal-new-year-dark = Kit a soprar uma gaita "língua da sogra" enquanto o fogo de artifício ilumina o céu noturno sobre a silhueta da cidade
+newtab-wallpaper-firefox-seasonal-winter-light = Kit com um gorro de malha, a olhar para um boneco de neve em forma de raposa durante o dia
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit com um gorro de malha, a olhar para um boneco de neve em forma de raposa, na neve, à noite
 
 ## Firefox
 
@@ -1888,6 +1890,16 @@ newtab-nova-customization-callout-header = Dê o seu toque pessoal ao { -brand-p
 newtab-nova-customization-callout-message = Explore temas e fundos claros ou escuros que fazem o novo { -brand-product-name } parecer mais seu.
 newtab-nova-customization-callout-primary-button =
     .label = Escolha o seu visual
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Novas imagens de fundo para os dias frios
 
 ## Strings for the Clock widget
 
