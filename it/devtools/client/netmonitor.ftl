@@ -60,21 +60,21 @@ network-request-list-copy-request-data =
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =
-    .label = Copia con cURL
+    .label = Copia come cURL
     .accesskey = U
 # Shown on Windows instead of network-request-list-copy-as-curl, together with
 # network-request-list-copy-as-curl-posix.
 network-request-list-copy-as-curl-windows =
-    .label = Copia con cURL (Windows)
+    .label = Copia come cURL (Windows)
     .accesskey = W
 network-request-list-copy-as-curl-posix =
-    .label = Copia con cURL (POSIX)
+    .label = Copia come cURL (POSIX)
     .accesskey = P
 network-request-list-copy-as-powershell =
     .label = Copia come PowerShell
     .accesskey = S
 network-request-list-copy-as-fetch =
-    .label = Copia con Fetch
+    .label = Copia come Fetch
     .accesskey = F
 network-request-list-copy-request-headers =
     .label = Copia header richiesta

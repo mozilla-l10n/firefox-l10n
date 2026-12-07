@@ -24,7 +24,7 @@ animation-inspector-tooltip-duration = Durata: { $duration }
 animation-inspector-tooltip-delay = Ritardo: { $delay }
 # Variables:
 #   $endDelay (String) - The end delay of the animation.
-animation-inspector-tooltip-end-delay = Fine ritardo: { $endDelay }
+animation-inspector-tooltip-end-delay = Ritardo finale: { $endDelay }
 # Variables:
 #   $rate (Number) - The playback rate of the animation (e.g. 2).
 animation-inspector-tooltip-playback-rate = Velocità di riproduzione: { $rate }
@@ -69,9 +69,9 @@ animation-inspector-some-properties-on-compositor = Alcune animazioni delle prop
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
-animation-inspector-css-animation-name = { $name } – Animazione CSS
-animation-inspector-css-transition-name = { $name } – Transizione CSS
-animation-inspector-script-animation-name = { $name } – Animazione script
+animation-inspector-css-animation-name = { $name } — Animazione CSS
+animation-inspector-css-transition-name = { $name } — Transizione CSS
+animation-inspector-script-animation-name = { $name } — Animazione script
 animation-inspector-script-animation-unnamed = Animazione script
 
 ##
