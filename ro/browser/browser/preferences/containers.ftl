@@ -39,6 +39,9 @@ containers-site-dialog =
     .buttonlabelaccept = Salvează
     .buttonaccesskeyaccept = S
 # Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = Introdu un domeniu sau un subdomeniu valid, cum ar fi exemplu.com sau blog.exemplu.com
+# Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Introdu un site web valid și securizat
 # Shown below the website field when the typed website is already bound to a

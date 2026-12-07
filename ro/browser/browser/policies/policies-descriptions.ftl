@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Permite ferestre de dialog pentru selectarea 
 policy-AppAutoUpdate = Activează sau dezactivează actualizarea automată a aplicației.
 policy-AppUpdatePin = Împiedică actualizarea { -brand-short-name } peste versiunea specificată.
 policy-AppUpdateURL = Setează un URL personalizat de actualizare a aplicației.
+policy-Authentication2 = Configurează autentificarea integrată pentru site-urile web care o acceptă și ce scheme de autentificare HTTP sunt dezactivate.
 policy-Authentication = Configurează autentificarea integrată pentru site-urile web care o acceptă.
 policy-AutofillAddressEnabled = Activează completarea automată pentru adrese.
 policy-AutofillCreditCardEnabled = Activează completarea automată pentru metodele de plată.
@@ -38,6 +39,7 @@ policy-ClearOnShutdown = Șterge datele de navigare când închid { -brand-short
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = Activează acordul de chei CNSA 2.0 ML-KEM-1024 pentru TLS.
+policy-CompressionDictionaryTransportEnabled = Activează sau dezactivează dicționarele de compresie HTTP.
 policy-ContentAnalysis = Activează sau dezactivează conexiunea la agentul de prevenire a pierderilor de date.
 policy-Cookies = Permite sau blochează setarea de cookie-uri de către site-urile web.
 # Containers in this context is referring to container tabs in Firefox.

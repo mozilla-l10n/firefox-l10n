@@ -575,6 +575,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = O fereastră de browser cu file afișate ca pictograme mici pe marginea ecranului, într-o bară laterală restrânsă.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = Tu alegi întotdeauna dacă folosești AI
+onboarding-refresh-ai-killswitch-use-label = Folosește funcționalitățile AI din { -brand-short-name }
+onboarding-refresh-ai-killswitch-use-body = Traduceri integrate, ajutor pentru organizarea filelor și multe altele.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Traduceri integrate, ajutor pentru organizarea filelor și multe altele.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Traduceri integrate, ajutor pentru organizarea filelor și multe altele.
+onboarding-refresh-ai-killswitch-block-label = Blochează funcționalitățile AI din { -brand-short-name }
+onboarding-refresh-ai-killswitch-block-body = Ascunde funcționalitățile AI și ferestrele pop-up care le promovează.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Ascunde funcționalitățile AI și ferestrele pop-up care le promovează.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Ascunde funcționalitățile AI și ferestrele pop-up care le promovează.
+onboarding-refresh-ai-killswitch-block-notice = Comenzile AI nu afectează rezultatele căutării Google sau funcționalitățile AI de pe site-urile pe care intri.
+onboarding-refresh-ai-killswitch-block-notice-link = Obține mai multe detalii
+onboarding-refresh-primary-button-save-start = Salvează și începe navigarea
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Alege un model AI în bara laterală
+onboarding-refresh-dont-use-model-choice = Nu folosi AI în bara laterală { -brand-short-name }
 
 ## Smart window switcher callout
 

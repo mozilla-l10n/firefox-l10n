@@ -17,6 +17,12 @@ non-technical-privacy-heading =
 preferences-privacy-relay-available =
     .description = Îți ascunde adresa reală pentru a-ți proteja căsuța poștală de spam.
     .label = Recomandă măști de e-mail { -relay-brand-name }
+preferences-window-lock-macos =
+    .description = { -brand-short-name } îți va cere parola sau cheia de acces a dispozitivului după ce calculatorul este blocat, intră în hibernare sau pornește economizorul de ecran.
+    .label = Blochează automat ferestrele private
+preferences-window-lock-windows =
+    .description = { -brand-short-name } îți va cere parola sau cheia de acces a dispozitivului după blocarea calculatorului.
+    .label = Blochează automat ferestrele private
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -157,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> controlează cum se conectează { -brand-short-name } la internet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> îți controlează setările DNS prin HTTPS.
 
 ## Preferences UI Search Results
 
@@ -241,6 +250,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = Întreabă-mă înainte de a închide mai multe file
     .accesskey = m
+ask-on-close-multiple-tabs-pbmode =
+    .label = Întreabă înainte de a închide mai multe file în ferestre private
+    .accesskey = v
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -288,6 +300,10 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Păstrează activat
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Ștergi containerul { $name }?
 containers-remove-alert-title = Elimini acest container?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

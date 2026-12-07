@@ -1141,6 +1141,9 @@ newtab-wallpaper-firefox-wrexham = Stema Wrexham AFC pe fundal roșu
 newtab-wallpaper-firefox-seasonal-summer-light = Kit, plutind pe un colac într-o piscină, ziua, purtând ochelari de soare
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit, plutind pe un colac într-o piscină, noaptea, purtând ochelari de soare
 newtab-wallpaper-firefox-seasonal-new-year-light = Kit suflând într-o trompetă de petrecere în timp ce explodează artificii deasupra orizontului orașului pe un cer senin
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit suflând într-o trompetă de petrecere în timp ce artificii luminează cerul nocturn deasupra orizontului orașului
+newtab-wallpaper-firefox-seasonal-winter-light = Kit, purtând o căciulă tricotată, privind un om de zăpadă în formă de vulpe, ziua
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit, purtând o căciulă tricotată, privind un om de zăpadă în formă de vulpe, noaptea
 
 ## Firefox
 
@@ -1395,6 +1398,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Necesită plată sau abonament
 newtab-report-content-requires-payment-subscription-learn-more = Află mai multe
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Raportează
 newtab-report-cancel = Anulează
 newtab-report-submit = Trimite
 newtab-toast-thanks-for-reporting =
@@ -1896,6 +1903,32 @@ newtab-nova-customization-callout-header = Personalizează { -brand-product-name
 newtab-nova-customization-callout-message = Explorează teme și imagini de fundal luminoase sau întunecate pentru personalizarea { -brand-product-name }.
 newtab-nova-customization-callout-primary-button =
     .label = Alege-ți stilul
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Imagini de fundal noi pentru sezonul rece
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Alege-ți atmosfera pentru zilele înzăpezite de iarnă sau pentru petrecerile sclipitoare de Anul Nou.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Noile imagini de fundal aduc o notă de vară
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Alege-ți atmosfera pentru a te bucura de soare sau pentru a întâmpina noul an.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Explorează imaginile de fundal
 
 ## Strings for the Clock widget
 
