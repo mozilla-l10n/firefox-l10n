@@ -86,6 +86,8 @@ certificate-viewer-description = Disgrifiad
 certificate-viewer-uri = URI
 # A name in an X.500 directory, used as an alternative name of the certificate subject.
 certificate-viewer-directory-name = Enw Cyfeiriadur
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = ID cofrestredig
 certificate-viewer-subject-name = Enw'r Pwnc
 certificate-viewer-issuer-name = Enw Cyhoeddwr
 certificate-viewer-validity = Dilysrwydd

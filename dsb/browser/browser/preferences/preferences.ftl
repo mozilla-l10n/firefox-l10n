@@ -306,6 +306,15 @@ containers-disable-alert-cancel-button = Zmóžnjone wóstajiś
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Kontejner { $name } lašowaś?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } { $tabCount } rejtarik zacynijo, kótaryž jo w toś tom kontejnerje wócynjony, a wulašujo jogo cookieje a sedłowe daty. Wótzjawiju was wót sedłow, kótarež sćo tam wužywał.
+        [two] { -brand-short-name } { $tabCount } rejtarika zacynijo, kótaryž jo w toś tom kontejnerje wócynjony, a wulašujo jogo cookieje a sedłowe daty. Wótzjawiju was wót sedłow, kótarež sćo tam wužywał.
+        [few] { -brand-short-name } { $tabCount } rejtariki zacynijo, kótaryž jo w toś tom kontejnerje wócynjony, a wulašujo jogo cookieje a sedłowe daty. Wótzjawiju was wót sedłow, kótarež sćo tam wužywał.
+       *[other] { -brand-short-name } { $tabCount } rejtarikow zacynijo, kótaryž jo w toś tom kontejnerje wócynjony, a wulašujo jogo cookieje a sedłowe daty. Wótzjawiju was wót sedłow, kótarež sćo tam wužywał.
+    }
 containers-delete-alert-ok-button = Lašowaś
 # Checkbox in the dialog shown before deleting a container. When unchecked, the
 # history of the container is kept and moved outside of any container.
