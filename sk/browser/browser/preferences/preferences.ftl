@@ -137,7 +137,7 @@ extension-controlling-proxy-config = <img data-l10n-name ="icon"/> <strong>{ $na
 #
 # <img data-l10n-name="addons-icon"/> will be replaced with Add-ons icon
 # <img data-l10n-name="menu-icon"/> will be replaced with Menu icon
-extension-controlled-enable = Ak chcete toto rozšírenie povoliť, prejdite do sekcie <img data-l10n-name="addons-icon"/> Doplnky v ponuku <img data-l10n-name="menu-icon"/>.
+extension-controlled-enable = Ak chcete toto rozšírenie povoliť, prejdite do sekcie <img data-l10n-name="addons-icon"/> Doplnky v  <img data-l10n-name="menu-icon"/> ponuke.
 extension-controlled-enable-2 = Ak chcete toto rozšírenie znova povoliť, navštívte stránku <a data-l10n-name="addons-link">Rozšírenia a témy</a>.
 # This string is shown to notify the user that their home page or new tab preferences
 # are being controlled by an extension.
@@ -210,7 +210,7 @@ preferences-profiles-settings-button =
     .label = Nastavenia
 # This string labels the entire copy profile section in the profiles sub-pane.
 preferences-copy-profile-header =
-    .description = Do nového profilu sa skopírujú vaše nastavenia, doplnky, históriu a uložené údaje, ako sú záložky a heslá – ale nie váš účet ani synchronizačné informácie.
+    .description = Do nového profilu sa skopírujú vaše nastavenia, doplnky, história a uložené údaje, ako sú záložky a heslá – ale nie váš účet ani synchronizačné informácie.
     .label = Kopírovať existujúci profil
 # This string sits next to the copy controls, both the copy-profile-select
 # drop-down and the copy-profile-button, so that the user understands they
@@ -1796,7 +1796,7 @@ content-blocking-fingerprinters = Snímanie digitálneho odtlačku
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Známe a podozrivé čítačky digitálnych odtlačkov
 # "Contains" here means "isolates", "limits".
-content-blocking-etp-standard-tcp-rollout-description = Úplná ochrana súborov cookie izoluje súbory cookie pre konkrétnu webovú stránku, takže sledovači ich nemôžu použiť na to, aby vás sledovali medzi webmi.
+content-blocking-etp-standard-tcp-rollout-description = Úplná ochrana súborov cookie izoluje súbory cookie pre konkrétnu webovú stránku, takže sledovacie prvky ich nemôžu použiť na to, aby vás sledovali medzi webmi.
 content-blocking-etp-standard-tcp-rollout-learn-more = Ďalšie informácie
 content-blocking-etp-standard-tcp-title = Zahŕňa Úplnú ochranu súborov cookie, našu najvýkonnejšiu funkciu ochrany súkromia vôbec
 content-blocking-warning-title-2 = Niektoré stránky nemusia fungovať správne s prísnou ochranou pred sledovaním
