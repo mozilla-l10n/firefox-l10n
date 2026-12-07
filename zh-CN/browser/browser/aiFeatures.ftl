@@ -67,7 +67,7 @@ ai-window-memories-section =
     .description = { -brand-short-name } 可从您的活动中学习，以形成记忆。此类数据有助于提供个性化的回复，且将存储在此设备本地。
     .label = 记忆
 ai-window-memories-section-v2 =
-    .description = { -brand-short-name } 可从您的活动中学习，从而创建记忆。记忆存储在您设备本地，帮助提供为您优化的体验。
+    .description = { -brand-short-name } 可从您的活动中学习，从而形成记忆。记忆存储在您设备本地，帮助提供为您优化的体验。
     .label = 记忆
 ai-window-learn-from-chat-activity =
     .label = 从{ -smart-window-brand-name }内的聊天学习
@@ -89,7 +89,7 @@ ai-window-delete-all-memories-button =
 ai-window-delete-all-memories-title = 确定要删除所有记忆吗？
 # “Learn from…” refers to two different options in settings that start with "Learn from"
 # (ai-window-learn-from-chat-activity and ai-window-learn-from-browsing-activity)
-ai-window-delete-all-memories-message = 将删除现有记忆。若不希望再创建新记忆，请在{ -smart-window-brand-name }设置中取消勾选“学习“选项。
+ai-window-delete-all-memories-message = 将删除现有记忆。若不希望再形成新记忆，请在{ -smart-window-brand-name }设置中取消勾选“学习“选项。
 ai-window-delete-all-memories-confirm = 删除
 ai-window-delete-all-memories-cancel = 取消
 # Variables:

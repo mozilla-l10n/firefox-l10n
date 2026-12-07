@@ -1905,6 +1905,17 @@ newtab-seasonal-wallpaper-callout-winter-header = Nove fundos pro render agradab
 # of the calendar year. Do not refer to any other holiday, and keep winter and
 # New Year’s equally important.
 newtab-seasonal-wallpaper-callout-winter-message = Elige tu stilo preferite pro le dies hibernal nivose o le celebrationes scintillante del anno nove.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Nove revestimentos parietal apporta un tocco de estate
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Elige tu stilo preferite pro immerger te in le sol o resonar in le anno nove.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Explorar fundos
 
 ## Strings for the Clock widget
 

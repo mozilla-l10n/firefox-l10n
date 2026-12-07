@@ -68,6 +68,12 @@ about-processes-column-name = Nomine
 about-processes-column-memory-resident = Memoria
 about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = CPU
+    .title = % de amonta de capacitate de CPU trans tote le nucleos. Schedas que functiona insimul monstra un condivision estimate.
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Le schedas que functiona insimul monstra un condivision estimate de lor memoria.
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % de amonta del capacitate de CPU a transverso tote le nucleos
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
@@ -261,6 +267,8 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
+# Tooltip for a CPU or memory figure that is an estimated share of a process.
+about-processes-tab-estimate-tooltip = Estimate. Le schedas que functiona insimul pote solo esser mesurate como gruppo, assi iste figura es approximative.
 # As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
 about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
     .aria-label = Estimate { about-processes-tab-cpu2 }

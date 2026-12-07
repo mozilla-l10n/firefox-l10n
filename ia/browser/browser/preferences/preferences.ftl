@@ -2180,6 +2180,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Usar tu resolutor de DNS predefinite.
     .label = Disactivate
+preferences-doh-advanced-button-on =
+    .description = DNS sur HTTPS es active.
+    .label = Configurationes avantiate
+preferences-doh-advanced-button-off =
+    .description = DNS sur HTTPS es disactivate.
+    .label = Configurationes avantiate
 preferences-doh-advanced-button =
     .label = Parametros avantiate
 preferences-doh-advanced-section =
@@ -2201,6 +2207,16 @@ preferences-doh-fallback-label =
     .label = Sempre adverter me si le DNS secur non es disponibile
 preferences-doh-status-item-off =
     .message = DNS super HTTPS es inactive
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS sur HTTPS es disactivate
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = DNS automatic super HTTPS non es disponibile in { $region } ancora.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } non poteva determinar tu region.
+preferences-doh-off-reason-user = Tu seligeva Disactivate infra.
+preferences-doh-off-reason-manual = Un preferentia in circa:config substitue le configuration automatic.
+preferences-doh-off-reason-pending = { -brand-short-name } ancora controla tu rete.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2234,6 +2250,20 @@ preferences-doh-custom-provider-label =
     .aria-label = Insere un URL de fornitor personalisate
 preferences-doh-header2 =
     .heading = DNS super HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Tu rete applica Google SafeSearch.
+preferences-doh-heuristic-youtube = Tu rete applica le modalitate limitate de YouTube.
+preferences-doh-heuristic-zscaler-canary = Tu rete usa Zscaler Shift.
+preferences-doh-heuristic-canary = Tu rete demandava a { -brand-short-name } non usar DNS sur HTTPS.
+preferences-doh-heuristic-browser-parent = Le controlos de genitores es active.
+preferences-doh-heuristic-policy = { -brand-short-name } es gerite per tu organisation.
+preferences-doh-heuristic-vpn = Un VPN es in uso.
+preferences-doh-heuristic-proxy = Un proxy es in uso.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Tu systema ha regulas in le tabella de directivas de resolution del nomines.
 
 ## Connection and software security section
 
