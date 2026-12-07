@@ -305,6 +305,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } de elemente de urmărire blocate. E un progres major către confidențialitate, în condițiile tale.
     }
 newtab-privacy-message-milestone-total-cta = Vezi protecțiile
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Mai puține elemente de urmărire înseamnă mai multă confidențialitate.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (100+ de elemente de urmărire blocate azi.) Mai puține elemente de urmărire, confidențialitate mai mare.
 newtab-privacy-message-daily-cap-cta = Vezi protecțiile
@@ -1128,6 +1131,15 @@ newtab-wallpaper-firefox-sky-light = Dealuri luminoase sub un cer senin
 # by in your language, if it has one: in Welsh, “CPD Wrecsam”.
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = Stema Wrexham AFC pe fundal roșu
+
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit, plutind pe un colac într-o piscină, ziua, purtând ochelari de soare
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit, plutind pe un colac într-o piscină, noaptea, purtând ochelari de soare
 
 ## Firefox
 
