@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = Translation in progress
 translations-panel-settings-button =
     .aria-label = Manage translation settings
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Translate this page
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Try private translations in { -brand-shorter-name }
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Translate this page?
 translations-panel-translate-button =
     .label = Translate
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Instant translations in split view
+    .tooltiptext = Instant translations in split view
 translations-panel-translate-button-loading =
     .label = Please wait…
 translations-panel-translate-cancel =
@@ -186,6 +195,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = Translate Link Text to { $language }
     .accesskey = n
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = Translate Page…
+    .accesskey = l
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = Translate Page to { $language }
+    .accesskey = l
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Translation
 # Text displayed above the from-language dropdown menu.

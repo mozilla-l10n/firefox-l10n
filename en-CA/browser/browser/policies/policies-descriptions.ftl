@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Allow file selection dialogs.
 policy-AppAutoUpdate = Enable or disable automatic application update.
 policy-AppUpdatePin = Prevent { -brand-short-name } from being updated beyond the specified version.
 policy-AppUpdateURL = Set custom app update URL.
+policy-Authentication2 = Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.
 policy-Authentication = Configure integrated authentication for websites that support it.
 policy-AutofillAddressEnabled = Enable autofill for addresses.
 policy-AutofillCreditCardEnabled = Enable autofill for payment methods.
@@ -38,6 +39,7 @@ policy-ClearOnShutdown = Clear browsing data when { -brand-short-name } closes.
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = Enable the CNSA 2.0 ML-KEM-1024 key agreement for TLS.
+policy-CompressionDictionaryTransportEnabled = Enable or disable HTTP compression dictionaries.
 policy-ContentAnalysis = Enable or disable connection to data-loss-prevention agent.
 policy-Cookies = Allow or deny websites to set cookies.
 # Containers in this context is referring to container tabs in Firefox.

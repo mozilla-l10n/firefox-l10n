@@ -66,6 +66,11 @@ about-logging-preset-gfx-description = Log modules to diagnose graphics issues
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Log modules to diagnose issues specific to Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Input Method
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Log modules to diagnose keyboard issues, including Input Method Editor (IME)
 about-logging-preset-custom-label = Custom
 about-logging-preset-custom-description = Log modules manually selected
 # Error handling
@@ -121,6 +126,7 @@ about-logging-save-error = An error happened while saving the file: { $errorText
 about-logging-uploaded-profile-name = Profile { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Uploaded Profiles
 about-logging-no-uploaded-profiles = No profiles have been uploaded yet.
+about-logging-share-uploaded-profile = Share
 about-logging-delete-uploaded-profile = Delete
 about-logging-view-uploaded-profile = View Profile
 about-logging-delete-profile-confirm-title = Delete Profile

@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } trackers blocked. That’s major progress towards privacy on your terms.
     }
 newtab-privacy-message-milestone-total-cta = View protections
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Fewer trackers means more privacy.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (100+ trackers blocked today.) Fewer trackers means more privacy.
 newtab-privacy-message-daily-cap-cta = View protections
@@ -1119,6 +1122,18 @@ newtab-wallpaper-firefox-sky-light = Light hills under a soft sky
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = The Wrexham AFC crest on a red background
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+newtab-wallpaper-firefox-seasonal-summer-light = Kit floating on an inner tube in a pool during the day, wearing sunglasses
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit floating on an inner tube in a pool at night, wearing sunglasses
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit blowing a party horn as fireworks go off over a city skyline in a bright sky
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit blowing a party horn as fireworks light up a night sky over a city skyline
+newtab-wallpaper-firefox-seasonal-winter-light = Kit in a knit hat, looking at a fox-shaped snowman in the snow during the day
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit in a knit hat, looking at a fox-shaped snowman in the snow at night
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1372,6 +1387,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Requires payment or subscription
 newtab-report-content-requires-payment-subscription-learn-more = Learn more
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Report
 newtab-report-cancel = Cancel
 newtab-report-submit = Submit
 newtab-toast-thanks-for-reporting =
@@ -1868,6 +1887,31 @@ newtab-nova-customization-callout-header = Put your finishing touch on { -brand-
 newtab-nova-customization-callout-message = Explore light or dark themes and wallpapers that make the new { -brand-product-name } feel more like yours.
 newtab-nova-customization-callout-primary-button =
     .label = Choose your look
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = New wallpapers for cozy season
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Pick your vibe for snowy winter days or sparkly New Year’s celebrations.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = New wallpapers bring a splash of summer
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Pick your vibe for soaking up the sun or ringing in the new year.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Explore wallpapers
 
 ## Strings for the Clock widget
 

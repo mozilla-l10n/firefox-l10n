@@ -17,6 +17,12 @@ non-technical-privacy-heading =
 preferences-privacy-relay-available =
     .description = Hides your real email address to protect your inbox from spam.
     .label = Suggest { -relay-brand-name } email masks
+preferences-window-lock-macos =
+    .label = Lock Private Windows automatically
+    .description = { -brand-short-name } will ask for your device password or passkey after your computer locks, goes to sleep, or starts the screen saver.
+preferences-window-lock-windows =
+    .label = Lock Private Windows automatically
+    .description = { -brand-short-name } will ask for your device password or passkey after your computer locks.
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -157,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> controls how { -brand-short-name } connects to the internet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> controls your DNS over HTTPS settings.
 
 ## Preferences UI Search Results
 
@@ -241,6 +250,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = Ask before closing multiple tabs
     .accesskey = m
+ask-on-close-multiple-tabs-pbmode =
+    .label = Ask before closing multiple tabs in private windows
+    .accesskey = v
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -286,6 +298,31 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Keep enabled
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Delete { $name } container?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } will close the tab open in this container and clear its cookies and site data. You’ll be signed out of sites you were using there.
+       *[other] { -brand-short-name } will close the { $tabCount } tabs open in this container and clear its cookies and site data. You’ll be signed out of sites you were using there.
+    }
+containers-delete-alert-msg = { -brand-short-name } will clear the cookies and site data of this container. You’ll be signed out of sites you were using there.
+containers-delete-alert-ok-button = Delete
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Browsing history from this container will be kept outside of containers unless you choose to delete it.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Also delete browsing history from this container ({ $pageCount } page)
+       *[other] Also delete browsing history from this container ({ $pageCount } pages)
+    }
 containers-remove-alert-title = Remove This Container?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -2143,6 +2180,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Use your default DNS resolver.
     .label = Off
+preferences-doh-advanced-button-on =
+    .label = Advanced settings
+    .description = DNS over HTTPS is on.
+preferences-doh-advanced-button-off =
+    .label = Advanced settings
+    .description = DNS over HTTPS is off.
 preferences-doh-advanced-button =
     .label = Advanced settings
 preferences-doh-advanced-section =
@@ -2164,6 +2207,16 @@ preferences-doh-fallback-label =
     .label = Always warn me if secure DNS isn’t available
 preferences-doh-status-item-off =
     .message = DNS over HTTPS is off
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS over HTTPS is off
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Automatic DNS over HTTPS isn’t available in { $region } yet.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } couldn’t determine your region.
+preferences-doh-off-reason-user = You selected Off below.
+preferences-doh-off-reason-manual = A preference in about:config overrides the automatic setting.
+preferences-doh-off-reason-pending = { -brand-short-name } is still checking your network.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2197,6 +2250,19 @@ preferences-doh-custom-provider-label =
     .aria-label = Enter a custom provider URL
 preferences-doh-header2 =
     .heading = DNS over HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+preferences-doh-heuristic-google = Your network enforces Google SafeSearch.
+preferences-doh-heuristic-youtube = Your network enforces YouTube Restricted Mode.
+preferences-doh-heuristic-zscaler-canary = Your network uses Zscaler Shift.
+preferences-doh-heuristic-canary = Your network asked { -brand-short-name } not to use DNS over HTTPS.
+preferences-doh-heuristic-browser-parent = Parental controls are on.
+preferences-doh-heuristic-policy = { -brand-short-name } is managed by your organization.
+preferences-doh-heuristic-vpn = A VPN is in use.
+preferences-doh-heuristic-proxy = A proxy is in use.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Your system has Name Resolution Policy Table rules.
 
 ## Connection and software security section
 

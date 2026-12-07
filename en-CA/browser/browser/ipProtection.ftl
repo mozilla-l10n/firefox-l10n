@@ -127,6 +127,14 @@ ipprotection-holiday-promo-primary-button = Open VPN
 ipprotection-holiday-promo-secondary-button = Dismiss
 ipprotection-holiday-promo-title-1 = Get unlimited VPN until January 31
 
+## Holiday Promotion Offramp Callout
+ipprotection-holiday-promo-offramp-title = Unlimited VPN data ends January 31
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = On public Wi-Fi or shopping? Use VPN to help keep your browsing private. Your { $maxUsage } GB monthly limit returns February 1.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -152,6 +160,12 @@ site-rules-status-heading = Your rule
 site-rules-description-exclusion = VPN is off for this site
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = VPN is on for this site
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPN is on for other sites
+    .aria-label = VPN is on for other sites
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = VPN is off for other sites
+    .aria-label = VPN is off for other sites
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -247,6 +261,8 @@ ipprotection-connection-status-generic-error-try-again = Please try again later.
 ipprotection-connection-status-network-error-title-1 = Check your internet connection
     .aria-label = Check your internet connection
 ipprotection-connection-status-network-error-description = Connect to the internet, then try turning VPN on.
+ipprotection-connection-status-blocked-error-title-2 = Couldn’t connect to VPN
+    .aria-label = Couldn’t connect to VPN
 ipprotection-connection-status-blocked-error-title-1 = VPN is unavailable
     .aria-label = VPN is unavailable
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -283,6 +299,12 @@ ipprotection-come-back-title = Come back to try built-in VPN
 ipprotection-message-body-hide-location = Hide your location when you browse in { -brand-product-name } for more privacy and control.
 ipprotection-connection-status-generic-error-title-1 = Couldn’t connect to VPN
     .aria-label = Couldn’t connect to VPN
+ipprotection-connection-status-try-again-button = Try again
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Turn off VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Connecting…
+    .aria-label = Connecting…
 
 ## IP Protection bandwidth callouts
 

@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Pull down to show history
            *[other] Right-click or pull down to show history
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Copy Selection
+    .accesskey = C
 
 ## Back
 
@@ -165,6 +171,30 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Edit Bookmark…
     .tooltiptext = Edit bookmark ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = Open
+    .accesskey = O
+main-context-menu-open-link-new-tab-2 =
+    .label = Open in New Tab
+    .accesskey = T
+main-context-menu-open-link-split-view-2 =
+    .label = Open in Split View
+    .accesskey = M
+main-context-menu-open-link-container-tab-2 =
+    .label = Open in New Container Tab
+    .accesskey = w
+main-context-menu-open-link-new-window-2 =
+    .label = Open in New Window
+    .accesskey = d
+main-context-menu-open-link-mini-window =
+    .label = Open in Mini Window
+    .accesskey = M
+main-context-menu-open-link-new-private-window-2 =
+    .label = Open in New Private Window
+    .accesskey = P
+main-context-menu-bookmark-link-3 =
+    .label = Bookmark…
+    .accesskey = B
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -387,10 +417,20 @@ main-context-menu-manage-passwords =
 main-context-menu-add-engine =
     .label = Add Search Engine
     .accesskey = S
+# Only shown on macOS. Opens the system dictionary popover for the selected
+# text. "Look Up" is the name macOS uses for this command, so it should match
+# the macOS translation of "Look Up “…”" where possible.
+# Variables
+#   $text (String) - The selected text, shortened if it is long.
+main-context-menu-look-up =
+    .label = Look Up “{ $text }”
 # Actions menu that appears when selecting text with actions like Ask AI, Search, or Copy.
 main-context-menu-turn-on-actions-menu =
     .label = Turn On Actions Menu
     .accesskey = A
+main-context-menu-link-send-to-your-devices =
+    .label = Send to Your Devices
+    .accesskey = n
 main-context-menu-link-send-to-device =
     .label = Send Link to Device
     .accesskey = n
@@ -458,6 +498,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = Learn more about DRM…
     .accesskey = D
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Open in New { $containerName } Tab
+    .accesskey = T
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =
