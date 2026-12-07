@@ -312,6 +312,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } přesćěhowakow je so zablokowało. To je wjetši pokrok w směrje k priwatnosći pod wašimi wuměnjenjemi.
     }
 newtab-privacy-message-milestone-total-cta = Škity pokazać
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Mjenje přesćěhowakow wjace priwatnosće rěka.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Přez 100 přesćěhowakow dźensa zablokowanych. ) Mjenje přesćěhowakow wjace priwatnosće rěka.
 newtab-privacy-message-daily-cap-cta = Škity pokazać

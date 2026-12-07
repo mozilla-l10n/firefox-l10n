@@ -589,6 +589,7 @@ onboarding-refresh-primary-button-save-start = Składować a přehladowanje zapo
 
 ## Model choice screen
 
+onboarding-refresh-model-choice-title = Wubjerće model za KI w swojej bóčnicy
 onboarding-refresh-dont-use-model-choice = KI w bóčnicy { -brand-short-name } njewužiwać
 
 ## Smart window switcher callout
