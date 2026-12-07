@@ -39,6 +39,9 @@ containers-site-dialog =
     .buttonlabelaccept = Cadw
     .buttonaccesskeyaccept = C
 # Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = Rhowch barth neu is-barth dilys, er enghraifft.com neu blog.example.com
+# Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Rhowch wefan ddiogel, ddilys
 # Shown below the website field when the typed website is already bound to a

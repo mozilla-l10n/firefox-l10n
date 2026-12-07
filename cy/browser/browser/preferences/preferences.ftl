@@ -2208,6 +2208,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Defnyddiwch eich datrysydd rhagosodedig.
     .label = I Ffwrdd
+preferences-doh-advanced-button-on =
+    .description = Mae DNS dros HTTPS ymlaen.
+    .label = Gosodiadau uwch
+preferences-doh-advanced-button-off =
+    .description = Mae DNS dros HTTPS i ffwrdd.
+    .label = Gosodiadau uwch
 preferences-doh-advanced-button =
     .label = Gosodiadau uwch
 preferences-doh-advanced-section =
@@ -2229,6 +2235,16 @@ preferences-doh-fallback-label =
     .label = Rhybuddio bob tro os nad yw DNS diogel ar gael
 preferences-doh-status-item-off =
     .message = Mae DNS dros HTTPS i ffwrdd
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = Mae DNS dros HTTPS i ffwrdd
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Dyw DNS awtomatig dros HTTPS ddim ar gael yn { $region } eto.
+preferences-doh-off-reason-region-unknown = Dyw { -brand-short-name } ddim yn gallu pennu eich rhanbarth.
+preferences-doh-off-reason-user = Rydych wedi dewis I ffwrdd isod.
+preferences-doh-off-reason-manual = Mae dewis yn about:config yn diystyru'r gosodiad awtomatig.
+preferences-doh-off-reason-pending = Mae { -brand-short-name } yn dal i wirio'ch rhwydwaith.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2262,6 +2278,16 @@ preferences-doh-custom-provider-label =
     .aria-label = Rhowch URL darparwr cyfaddas
 preferences-doh-header2 =
     .heading = DNS Dros HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Mae eich rhwydwaith yn gorfodi Google SafeSearch.
+preferences-doh-heuristic-youtube = Mae eich rhwydwaith yn gorfodi Modd Cyfyngedig YouTube.
+preferences-doh-heuristic-zscaler-canary = Mae eich rhwydwaith yn defnyddio Zscaler Shift.
+preferences-doh-heuristic-canary = Gofynnodd eich rhwydwaith i { -brand-short-name } beidio â defnyddio DNS dros HTTPS.
+preferences-doh-heuristic-browser-parent = Mae rheolaethau rhieni ymlaen.
+preferences-doh-heuristic-policy = Mae { -brand-short-name } yn cael ei reoli gan eich sefydliad.
 
 ## Connection and software security section
 
