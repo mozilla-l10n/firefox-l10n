@@ -19,7 +19,7 @@ cert-error-trust-expired-issuer = Ziurtagiria ez da fidagarria jaulkitzaile-ziur
 cert-error-trust-self-signed = Ziurtagiria ez da fidagarria bere buruak sinatzen duelako.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
-cert-error-trust-certificate-transparency = { -brand-short-name } ez da { $hostname } ostalariaz fidatzen ezin duelako frogatu ziurtagiri publikoen gardentasun-eskakizunak betetzen dituela.
+cert-error-trust-certificate-transparency = { -brand-short-name } ez da { $hostname } ostalariaz fio ezin duelako frogatu ziurtagiri publikoen gardentasun-eskakizunak betetzen dituenik.
 cert-error-untrusted-default = Ziurtagiria ez dator jatorri fidagarri batetatik.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -117,7 +117,7 @@ fp-datetime = { DATETIME($datetime, day: "numeric", month: "short", year: "numer
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 # Variables:
 #   $hostname (String) - Hostname of the website to which the user was trying to connect.
-fp-certerror-transparency-why-dangerous-body = { -brand-short-name } ez da { $hostname } ostalariaz fidatzen ezin duelako frogatu ziurtagiri publikoen gardentasun-eskakizunak betetzen dituela.
+fp-certerror-transparency-why-dangerous-body = { -brand-short-name } ez da { $hostname } ostalariaz fio ezin duelako frogatu ziurtagiri publikoen gardentasun-eskakizunak betetzen dituenik.
 # This string appears after the following string: "What can you do about it?" (fp-certerror-what-can-you-do)
 fp-certerror-transparency-what-can-you-do-body = Ziurrenik ezer ez, litekeena baita gunearekin berarekin arazo bat dagoela.
 fp-learn-more-about-secure-connection-failures = Konexio seguruen hutsegiteei buruzko argibide gehiago
