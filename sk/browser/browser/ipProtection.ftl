@@ -127,6 +127,10 @@ ipprotection-holiday-promo-primary-button = Otvoriť VPN
 ipprotection-holiday-promo-secondary-button = Zavrieť
 ipprotection-holiday-promo-title-1 = Užívajte si neobmedzenú VPN až do 31. januára
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Neobmedzený objem dát cez VPN platí do 31. januára
+
 ## Panel
 
 # Also used for the callout shown in private browsing

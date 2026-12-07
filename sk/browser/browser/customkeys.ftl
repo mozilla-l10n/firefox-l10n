@@ -61,6 +61,12 @@ customkeys-edit-find-previous = Hľadať predchádzajúce
 customkeys-edit-find-selection = Použiť označený text na vyhľadávanie
 customkeys-tools-screenshot = Urobiť snímku obrazovky
 customkeys-tools-lock-windows = Uzamknúť súkromné okná
+customkeys-category-split-view =
+    .heading = Rozdelené zobrazenie
+customkeys-split-view-add-split-view = Pridať rozdelené zobrazenie
+# Separate is a verb
+customkeys-split-view-separate-split-view = Rozpojiť rozdelené zobrazenie
+customkeys-split-view-close-tabs-split-view = Zavrieť karty v rozdelenom zobrazení
 customkeys-category-navigation-2 =
     .heading = Navigácia
 customkeys-caution-message = Táto funkcia je experimentálna a nemusí fungovať podľa očakávaní.

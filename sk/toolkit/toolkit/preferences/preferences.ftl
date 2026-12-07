@@ -5,7 +5,7 @@
 failed-pp-change = Nebolo možné zmeniť hlavné heslo.
 incorrect-pp = Aktuálne hlavné heslo nebolo zadané správne. Skúste to znova.
 pp-change-ok = Hlavné heslo bolo úspešne zmenené.
-settings-pp-erased-ok = Odstránili ste svoje primárne heslo. Uložené heslá a súkromné kľúče certifikátov spravované { -brand-short-name(case: "ins") } nebudú chránené.
+settings-pp-erased-ok = Odstránili ste svoje hlavné heslo. Uložené heslá a súkromné kľúče certifikátov spravované { -brand-short-name(case: "ins") } nebudú chránené.
 pp-change2empty-in-fips-mode = Momentálne sa používa režim FIPS. Režim FIPS vyžaduje nastavenie hlavného hesla.
 pw-change-success-title = Zmena hesla bola úspešná.
 pw-change-failed-title = Zmena hesla zlyhala

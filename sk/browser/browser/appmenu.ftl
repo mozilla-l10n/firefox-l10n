@@ -232,6 +232,9 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Odporúčaná predvoľba pre profilovanie { -brand-shorter-name(case: "gen") }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = Predvoľba na analýzu výkonu aplikácie { -brand-shorter-name } vo výkonnostných testoch, ako je Speedometer, s nízkou réžiou.
+profiler-popup-presets-benchmark-label =
+    .label = Výkonnostný test
 profiler-popup-presets-graphics-description = Predvoľba na diagnostiku grafických chýb v prehliadači { -brand-shorter-name }.
 profiler-popup-presets-graphics-label =
     .label = Grafika
@@ -324,6 +327,9 @@ appmenu-help-switch-device =
 # Menu header for combination of "Help" menu and report broken site
 appmenu-help-and-report-header =
     .title = Pomoc a hlásenia
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = Pomocník
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

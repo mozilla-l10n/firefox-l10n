@@ -13,24 +13,24 @@ findbar-find-button-close =
     .tooltiptext = Zavrie panel vyhľadávania
 findbar-highlight-all2 =
     .label = Zvýrazniť všetky výskyty
+    .tooltiptext = Zvýrazní všetky výskyty hľadaného reťazca
     .accesskey =
         { PLATFORM() ->
             [macos] r
            *[other] a
         }
-    .tooltiptext = Zvýrazní všetky výskyty hľadaného reťazca
 findbar-case-sensitive =
     .label = Rozlišovať veľkosť písmen
-    .accesskey = R
     .tooltiptext = Vyhľadáva s rozlišovaním malých a veľkých písmen
+    .accesskey = R
 findbar-match-diacritics =
     .label = Rozlišovať diakritiku
+    .tooltiptext = Zohľadní rozdiely medzi písmenami s diakritickými znamienkami a bez nich (napríklad pri hľadaní slova “diéta” nebude ponúknuté slovo “dieťa”).
     .accesskey = i
-    .tooltiptext = Zohľadní rozdiely medzi písmenami s diakritickými znamienkami a bez nich (napríklad pri hľadaní slova “diéta” nebude ponúknuté slovo “dieťa”.
 findbar-entire-word =
     .label = Celé slová
-    .accesskey = C
     .tooltiptext = Vyhľadáva len celé slová
+    .accesskey = C
 findbar-not-found = Reťazec nebol nájdený
 findbar-wrapped-to-top = Dosiahnutý koniec stránky, pokračuje sa od začiatku
 findbar-wrapped-to-bottom = Dosiahnutý začiatok stránky, pokračuje sa od konca
