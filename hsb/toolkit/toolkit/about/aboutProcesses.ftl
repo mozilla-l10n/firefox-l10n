@@ -69,6 +69,9 @@ about-processes-search-no-results = Žane rajtarki, kotrež { $query }” wotpow
 about-processes-column-name = Mjeno
 about-processes-column-memory-resident = Skład
 about-processes-column-cpu-total = CPU
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Rajtarki, kotrež so hromadźe wuwjedu, trochowany dźěl swojeho składa pokazuja.
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % cyłkowneje kapacity CPU přez wšě jadra
@@ -273,6 +276,8 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) } { $totalUnit }
+# Tooltip for a CPU or memory figure that is an estimated share of a process.
+about-processes-tab-estimate-tooltip = Trochowany. Rajtarki, kotrež so hromadźe wuwjedu, dadźa so jenož jako skupina měrić, tohodla je tuta hódnota jenož přibližna.
 # As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
 about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
     .aria-label = Trochowany { about-processes-tab-cpu2 }
