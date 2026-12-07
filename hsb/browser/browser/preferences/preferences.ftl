@@ -2170,6 +2170,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Wužiwajće swój standardny resolver DNS.
     .label = Znjemóžnjeny
+preferences-doh-advanced-button-on =
+    .description = DNS přez HTTPS je zmóžnjeny.
+    .label = Rozšěrjene nastajenja
+preferences-doh-advanced-button-off =
+    .description = DNS přez HTTPS je znjemóžnjeny.
+    .label = Rozšěrjene nastajenja
 preferences-doh-advanced-button =
     .label = Rozšěrjene nastajenja
 preferences-doh-advanced-section =
@@ -2191,6 +2197,15 @@ preferences-doh-fallback-label =
     .label = Přeco warnować, jeli wěsty DNS k dispoziciji njeje
 preferences-doh-status-item-off =
     .message = DNS přez HTTPS je znjemóžnjeny
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS přez HTTPS je znjemóžnjeny
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Awtomatiski DNS přez HTTPS hišće w { $region } k dispoziciji njeje.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } njemóžeše waš region zwěsćić.
+preferences-doh-off-reason-user = Sće deleka Znjemóžnjeny wubrał.
+preferences-doh-off-reason-pending = { -brand-short-name } hišće wašu syć přepruwuje.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2224,6 +2239,11 @@ preferences-doh-custom-provider-label =
     .aria-label = Zapodajće swójski URL poskićowarja
 preferences-doh-header2 =
     .heading = DNS přez HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-canary = Waša syć je { -brand-short-name } prosyła, DNS přez HTTPS njewužiwać.
 
 ## Connection and software security section
 
