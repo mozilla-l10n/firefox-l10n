@@ -2257,6 +2257,7 @@ preferences-doh-header2 =
 
 preferences-doh-heuristic-google = Waša syć Google SafeSearch wunuzuje.
 preferences-doh-heuristic-youtube = Waša syć wobmjezowany modus YouTube wunuzuje.
+preferences-doh-heuristic-zscaler-canary = Waša syć Zscaler Shift wužiwa.
 preferences-doh-heuristic-canary = Waša syć je { -brand-short-name } prosyła, DNS přez HTTPS njewužiwać.
 preferences-doh-heuristic-browser-parent = Škitne připrawy za dźěći su zmóžnjene.
 preferences-doh-heuristic-policy = { -brand-short-name } so přez wašu organizaciju rjaduje.

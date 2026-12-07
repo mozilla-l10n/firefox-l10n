@@ -69,6 +69,9 @@ about-processes-search-no-results = Žane rajtarki, kotrež { $query }” wotpow
 about-processes-column-name = Mjeno
 about-processes-column-memory-resident = Skład
 about-processes-column-cpu-total = CPU
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = CPU
+    .title = % cyłkowneje kapacity přez wšě jadra. Rajtarki, kotrež so hromadźe wuwjedu, trochowany podźěl pokazuja.
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
 about-processes-column-memory-resident-tab2 = RAM
     .title = Rajtarki, kotrež so hromadźe wuwjedu, trochowany dźěl swojeho składa pokazuja.
