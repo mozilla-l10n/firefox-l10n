@@ -307,6 +307,17 @@ containers-disable-alert-cancel-button = Zmóžnjene wostajić
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Kontejner { $name } zhašeć?
 containers-delete-alert-ok-button = Zhašeć
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Tež historiju přehladowanja z tutoho kontejnera zhašeć ({ $pageCount } strona)
+        [two] Tež historiju přehladowanja z tutoho kontejnera zhašeć ({ $pageCount } stronje)
+        [few] Tež historiju přehladowanja z tutoho kontejnera zhašeć ({ $pageCount } strony)
+       *[other] Tež historiju přehladowanja z tutoho kontejnera zhašeć ({ $pageCount } stronow)
+    }
 containers-remove-alert-title = Tutón kontejner wotstronić?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -2205,6 +2216,7 @@ preferences-doh-status-item-off-reasons =
 preferences-doh-off-reason-region = Awtomatiski DNS přez HTTPS hišće w { $region } k dispoziciji njeje.
 preferences-doh-off-reason-region-unknown = { -brand-short-name } njemóžeše waš region zwěsćić.
 preferences-doh-off-reason-user = Sće deleka Znjemóžnjeny wubrał.
+preferences-doh-off-reason-manual = Nastajenje w about:config awtomatiske nastajenje přepisuje.
 preferences-doh-off-reason-pending = { -brand-short-name } hišće wašu syć přepruwuje.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
@@ -2243,6 +2255,8 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
+preferences-doh-heuristic-google = Waša syć Google SafeSearch wunuzuje.
+preferences-doh-heuristic-youtube = Waša syć wobmjezowany modus YouTube wunuzuje.
 preferences-doh-heuristic-canary = Waša syć je { -brand-short-name } prosyła, DNS přez HTTPS njewužiwać.
 preferences-doh-heuristic-browser-parent = Škitne připrawy za dźěći su zmóžnjene.
 preferences-doh-heuristic-policy = { -brand-short-name } so přez wašu organizaciju rjaduje.

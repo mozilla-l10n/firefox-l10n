@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = Daty njedadźa so na tutym sydle čitać a změnić
 origin-controls-state-quarantined = Wot { -vendor-short-name } na tutym sydle njedowoleny
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = Wot wašeje organizacije na tutym sydle zakazane
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = Wot { -vendor-short-name } na tutym sydle njedowoleny
 origin-controls-state-always-on = Daty dadźa so přeco na tutym sydle čitać a změnić
 origin-controls-state-when-clicked = Prawo trěbne, zo byšće móhł daty čitać a změnić
 origin-controls-state-hover-run-visit-only = Jenož za tutón wopyt wuwjesć
