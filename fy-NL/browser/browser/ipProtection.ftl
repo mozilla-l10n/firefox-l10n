@@ -127,6 +127,15 @@ ipprotection-holiday-promo-primary-button = VPN iepenje
 ipprotection-holiday-promo-secondary-button = Slute
 ipprotection-holiday-promo-title-1 = Untfang oant 31 jannewaris ûnbeheinde VPN
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Unbeheinde VPN-data einiget op 31 jannewaris
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Op iepenbiere wifi of winkelje? Brûk VPN om jo navigaasje privee te hâlden. Jo moanlikse limyt fan { $maxUsage } GB keart werom op 1 febrewaris.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -249,6 +258,8 @@ ipprotection-connection-status-generic-error-try-again = Probearje it letter noc
 ipprotection-connection-status-network-error-title-1 = Kontrolearje jo ynternetferbining
     .aria-label = Kontrolearje jo ynternetferbining
 ipprotection-connection-status-network-error-description = Meitsje ferbining mei it ynternet en probearje dêrnei VPN yn te skeakeljen.
+ipprotection-connection-status-blocked-error-title-2 = Kin net ferbine mei VPN
+    .aria-label = Kin net ferbine mei VPN
 ipprotection-connection-status-blocked-error-title-1 = VPN is net beskikber
     .aria-label = VPN is net beskikber
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -286,6 +297,11 @@ ipprotection-message-body-hide-location = Ferbergje jo lokaasje as jo navigearje
 ipprotection-connection-status-generic-error-title-1 = Kin net ferbine mei VPN
     .aria-label = Kin net ferbine mei VPN
 ipprotection-connection-status-try-again-button = Opnij probearje
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = VPN útskeakelje
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Ferbine…
+    .aria-label = Ferbine…
 
 ## IP Protection bandwidth callouts
 
