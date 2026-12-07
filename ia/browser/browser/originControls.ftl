@@ -32,6 +32,8 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = Non pote leger e modificar datos sur iste sito
 origin-controls-state-quarantined = Non permittite per { -vendor-short-name } in iste sito
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = Non permittite per tu organisation in iste sito
 origin-controls-state-always-on = Pote sempre leger e modificar datos sur iste sito
 origin-controls-state-when-clicked = Permission necessari pro leger e modificar datos
 origin-controls-state-hover-run-visit-only = Exequer solo pro iste visita

@@ -1891,6 +1891,21 @@ newtab-nova-customization-callout-message = Explora le themas clar o obscur e le
 newtab-nova-customization-callout-primary-button =
     .label = Elige tu apparentia
 
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Nove fundos pro render agradabile le saison
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Elige tu stilo preferite pro le dies hibernal nivose o le celebrationes scintillante del anno nove.
+
 ## Strings for the Clock widget
 
 # Context menu item: toggle the clock card off.
