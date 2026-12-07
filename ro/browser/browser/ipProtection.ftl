@@ -263,6 +263,12 @@ ipprotection-come-back-title = Revino să încerci VPN-ul încorporat
 ipprotection-message-body-hide-location = Ascunde-ți locația când navighezi în { -brand-product-name } pentru mai multă confidențialitate și control.
 ipprotection-connection-status-generic-error-title-1 = Nu s-a putut conecta la VPN
     .aria-label = Nu s-a putut conecta la VPN
+ipprotection-connection-status-try-again-button = Încearcă din nou
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Dezactivează VPN-ul
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Se conectează…
+    .aria-label = Se conectează…
 
 ## IP Protection bandwidth callouts
 
