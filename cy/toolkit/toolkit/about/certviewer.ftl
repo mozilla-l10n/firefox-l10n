@@ -78,6 +78,14 @@ certificate-viewer-user-id = ID Defnyddiwr
 certificate-viewer-domain-component = Cydran Parth
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = Teitl
+# The initials of a person's name.
+certificate-viewer-initials = Llythrennau blaen
+certificate-viewer-pseudonym = Ffugenw
+certificate-viewer-description = Disgrifiad
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Enw Cyfeiriadur
 certificate-viewer-subject-name = Enw'r Pwnc
 certificate-viewer-issuer-name = Enw Cyhoeddwr
 certificate-viewer-validity = Dilysrwydd

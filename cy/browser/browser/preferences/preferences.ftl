@@ -251,8 +251,8 @@ ask-on-close-multiple-tabs =
     .label = Gofyn cyn cau tabiau niferus
     .accesskey = G
 ask-on-close-multiple-tabs-pbmode =
-    .label = Gofyn cyn cau tabiau lluosog mewn ffenestri preifat
-    .accesskey = G
+    .label = Gofyn cyn cau tabiau niferus mewn ffenestri preifat
+    .accesskey = o
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted

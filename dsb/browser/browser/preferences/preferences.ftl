@@ -307,6 +307,17 @@ containers-disable-alert-cancel-button = Zmóžnjone wóstajiś
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Kontejner { $name } lašowaś?
 containers-delete-alert-ok-button = Lašowaś
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Teke historiju pśeglědowanja z toś togo kontejnera lašowaś ({ $pageCount } bok)
+        [two] Teke historiju pśeglědowanja z toś togo kontejnera lašowaś ({ $pageCount } boka)
+        [few] Teke historiju pśeglědowanja z toś togo kontejnera lašowaś ({ $pageCount } boki)
+       *[other] Teke historiju pśeglědowanja z toś togo kontejnera lašowaś ({ $pageCount } bokow)
+    }
 containers-remove-alert-title = Toś ten kontejner wótwónoźeś?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -2245,6 +2256,10 @@ preferences-doh-header2 =
 ## preferences-doh-status-item-off-reasons.
 
 preferences-doh-heuristic-google = Waša seś Google SafeSearch wunuźijo.
+preferences-doh-heuristic-youtube = Waša seś wobgranicowany modus YouTube wunuźijo.
+preferences-doh-heuristic-zscaler-canary = Waša seś Zscaler Shift wužywa.
+preferences-doh-heuristic-canary = Waša seść jo { -brand-short-name } pšosyła, DNS pśez HTTPS njewužywaś.
+preferences-doh-heuristic-policy = { -brand-short-name } se pśez wašu organizaciju zastoj.
 preferences-doh-heuristic-vpn = VPN se wužywa.
 preferences-doh-heuristic-proxy = Proksy se wužywa.
 

@@ -66,6 +66,9 @@ customkeys-category-split-view =
 customkeys-split-view-add-split-view = Rozdźělony naglěd pśidaś
 # Separate is a verb
 customkeys-split-view-separate-split-view = Rozdźělony naglěd wótźěliś
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Rejtariki w rozdźělonem naglěźe wuměniś
+customkeys-split-view-close-tabs-split-view = Rejtariki w rozdźělonem naglěźe zacyniś
 customkeys-category-navigation-2 =
     .heading = Nawigacija
 customkeys-caution-message = Toś ta funkcija jo eksperimentelna a njeźěła snaź kaž wócakane.

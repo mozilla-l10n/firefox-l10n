@@ -584,11 +584,13 @@ onboarding-refresh-ai-killswitch-use-tooltip =
 onboarding-refresh-ai-killswitch-use-description =
     .aria-description = Zatwarjone pśełožki, pomoc pśi organizěrowanju rejtarikow a wěcej.
 onboarding-refresh-ai-killswitch-block-label = Funkcije KI { -brand-short-name } blokěrowaś
+onboarding-refresh-ai-killswitch-block-notice = Wóźeńske elementy KI na pytańske wuslědki Google abo funkcije KI na sedłach, ku kótarymž se woglědujośo, wliw njamaju.
 onboarding-refresh-ai-killswitch-block-notice-link = Dalšne drobnostki dostaś
 onboarding-refresh-primary-button-save-start = Składowaś a pśeglědowanje zachopiś
 
 ## Model choice screen
 
+onboarding-refresh-model-choice-title = Wubjeŕśo model za KI w swójej bocnicy
 onboarding-refresh-dont-use-model-choice = KI w bocnicy { -brand-short-name } njewužywaś
 
 ## Smart window switcher callout
