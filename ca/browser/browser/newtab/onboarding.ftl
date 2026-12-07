@@ -225,8 +225,8 @@ mr2022-onboarding-import-primary-button-label-no-attribution = Importa del naveg
 
 ## MR2022 Multistage Mobile Download screen strings
 
-mr2022-onboarding-mobile-download-cta-text = Escanegeu el codi QR per instal·lar el { -brand-product-name } per al mòbil o <a data-l10n-name="download-label">envieu-vos un enllaç per baixar-lo.</a>
-mr2022-onboarding-no-mobile-download-cta-text = Escanegeu el codi QR per instal·lar el { -brand-product-name } per al mòbil.
+mr2022-onboarding-mobile-download-cta-text = Escanegeu el codi QR per a instal·lar el { -brand-product-name } per al mòbil o <a data-l10n-name="download-label">envieu-vos un enllaç per a baixar-lo.</a>
+mr2022-onboarding-no-mobile-download-cta-text = Escanegeu el codi QR per a instal·lar el { -brand-product-name } per al mòbil.
 
 ## MR2022 Upgrade Dialog screens
 ## Pin private window screen shown only for users who don't have Firefox private pinned

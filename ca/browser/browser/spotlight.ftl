@@ -4,8 +4,8 @@
 
 # Dialog close button
 spotlight-dialog-close-button =
-    .title = Tanca
     .aria-label = Tanca
+    .title = Tanca
 
 ## Mobile download button strings
 
@@ -17,6 +17,6 @@ spotlight-ios-marketplace-button =
 ## Firefox Focus promo message strings
 
 spotlight-focus-promo-title = Instal·leu el { -focus-brand-name }
-spotlight-focus-promo-subtitle = Escanegeu el codi QR per baixar-lo.
+spotlight-focus-promo-subtitle = Escanegeu el codi QR per a baixar-lo.
 spotlight-focus-promo-qr-code =
-    .alt = Escanegeu el codi QR per baixar el { -focus-brand-name }
+    .alt = Escanegeu el codi QR per a baixar el { -focus-brand-name }

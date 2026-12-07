@@ -67,7 +67,7 @@ more-from-moz-new-products-button = Vegeu els nous productes
 ## moz-promo, moz-fieldset (.label/.description), and moz-box-link (.label).
 
 more-from-moz-firefox-mobile-qr-promo =
-    .message = Escanegeu amb el telèfon o càmera de tauleta per aconseguir l'app. Toqueu l'enllaç quan aparegui.
+    .message = Escanegeu amb la càmera del telèfon o tauleta per a obtenir l'aplicació. Toqueu l'enllaç quan aparegui.
 more-from-moz-firefox-mobile-email-link = Envieu per correu electrònic l'enllaç de baixada al mòbil
 
 ## Product card strings for the config-based path. Each entry provides both

@@ -106,7 +106,7 @@ ipprotection-location-selection-callout-secondary-button = Descarta
 ## VPN for Android promo callout
 
 ipprotection-android-promo-callout-title = Emporteu-vos la VPN integrada a l'Android
-ipprotection-android-promo-callout-description = Escanegeu el codi QR per obtenir el { -brand-product-name } per a Android i activeu la VPN integrada per a més privadesa allà on sigueu. Aviat estarà disponible per a iOS.
+ipprotection-android-promo-callout-description = Escanegeu el codi QR per a obtenir el { -brand-product-name } per a l'Android i activeu la VPN integrada per a més privadesa allà on sigueu. Aviat estarà disponible per a l'iOS.
 ipprotection-android-promo-callout-primary-button = Entesos
 
 ## Feature discovery callout message advertising a feature where the user can turn on the VPN for specific sites only
