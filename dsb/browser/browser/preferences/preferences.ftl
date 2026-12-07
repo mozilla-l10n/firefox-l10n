@@ -2268,6 +2268,7 @@ preferences-doh-heuristic-google = Waša seś Google SafeSearch wunuźijo.
 preferences-doh-heuristic-youtube = Waša seś wobgranicowany modus YouTube wunuźijo.
 preferences-doh-heuristic-zscaler-canary = Waša seś Zscaler Shift wužywa.
 preferences-doh-heuristic-canary = Waša seść jo { -brand-short-name } pšosyła, DNS pśez HTTPS njewužywaś.
+preferences-doh-heuristic-browser-parent = Źiśece šćitne zareglowanje jo zmóžnjone.
 preferences-doh-heuristic-policy = { -brand-short-name } se pśez wašu organizaciju zastoj.
 preferences-doh-heuristic-vpn = VPN se wužywa.
 preferences-doh-heuristic-proxy = Proksy se wužywa.

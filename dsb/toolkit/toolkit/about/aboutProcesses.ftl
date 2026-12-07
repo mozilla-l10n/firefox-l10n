@@ -70,6 +70,12 @@ about-processes-column-name = Mě
 about-processes-column-memory-resident = Skład
 about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = CPU
+    .title = % cełkowneje kapacity pśez wšykne jědra. Rejtariki, kótarež se gromaźe wuwjeduju, pówoblicony późěl pokazuju.
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Rejtariki, kótarež se gromaźe wuwjeduju, pówoblicony późěl wašogo składa pokazuju.
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % cełkowneje kapacity CPU pśez wšykne jědra
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
@@ -273,6 +279,8 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
+# Tooltip for a CPU or memory figure that is an estimated share of a process.
+about-processes-tab-estimate-tooltip = Pówoblicony. Rejtariki, kótarež se gromaźe wuwjeduju, daju se jano ako kupka měriś, togodla jo toś ta gódnota jano pśibližna.
 # As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
 about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
     .aria-label = Pówoblicone { about-processes-tab-cpu2 }

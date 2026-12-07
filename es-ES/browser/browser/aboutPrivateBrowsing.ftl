@@ -54,7 +54,7 @@ about-private-browsing-pin-promo-title = Sin cookies guardadas ni historial, dir
 
 ## Strings used in a promotion message for Firefox Relay
 
-about-private-browsing-relay-promo-header = Ayude a proteger su bandeja de entrada del spam con máscaras de correo electrónico
+about-private-browsing-relay-promo-header = Reduzca los correos no deseados usando máscaras de correo electrónico
 about-private-browsing-relay-promo-title = Oculte su dirección real con una máscara de correo electrónico cuando se registre, compre o la comparta en línea.
 about-private-browsing-relay-promo-link-text = Probar las máscaras de correo electrónico
 

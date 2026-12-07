@@ -74,7 +74,7 @@ about-processes-column-cpu-total-tab2 = CPU
     .title = % cyłkowneje kapacity přez wšě jadra. Rajtarki, kotrež so hromadźe wuwjedu, trochowany podźěl pokazuja.
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
 about-processes-column-memory-resident-tab2 = RAM
-    .title = Rajtarki, kotrež so hromadźe wuwjedu, trochowany dźěl swojeho składa pokazuja.
+    .title = Rajtarki, kotrež so hromadźe wuwjedu, trochowany dźěl wašeho składa pokazuja.
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % cyłkowneje kapacity CPU přez wšě jadra
