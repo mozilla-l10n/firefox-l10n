@@ -247,6 +247,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } nu a încărcat pagina deoar
 fp-neterror-blocked-by-policy-intro = Organizația ta a blocat accesul la această pagină sau site web.
 fp-neterror-http-auth-disabled-intro = Cineva care pretinde a fi site-ul ar putea încerca să fure ceva, cum ar fi numele de utilizator, parola sau adresa de e-mail.
 fp-neterror-http-auth-disabled-secure-connection = Site-ul necesită o conexiune securizată și nu poți adăuga o excepție ca să intri pe el.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> ți-a cerut să te autentifici folosind o metodă care este dezactivată în setările de conectare.
 fp-neterror-why-did-this-happen = De ce s-a întâmplat asta?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Se pare că acest site folosește software vechi cu probleme de securitate cunoscute.
@@ -259,5 +262,10 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Încearcă să schimbi adr
 fp-neterror-coop-coep-why-did-this-happen-body = Uneori, site-urile web configurează protecții pentru ele însele împotriva interacțiunilor nedorite cu alte site-uri.
 fp-learn-more-about-https-connections = Află mai multe despre conexiunile HTTPS
 fp-neterror-vpn-error-title = Nu s-a putut conecta la VPN
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Încearcă să te conectezi din nou. Fără VPN activat, { $hostname } îți poate vedea locația.
 fp-neterror-vpn-error-description = Încearcă din nou în câteva minute.
+fp-neterror-vpn-error-continue-button = Continuă fără VPN
+    .accesskey = C
 fp-neterror-denied-port-access = Această adresă folosește un port de rețea care în mod normal este utilizat în alte scopuri decât pentru navigarea pe web. Pentru protecția dumneavoastră, { -brand-short-name } a oprit această cerere.
