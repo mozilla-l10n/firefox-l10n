@@ -78,6 +78,16 @@ certificate-viewer-user-id = Brûkers-ID
 certificate-viewer-domain-component = Domeinkomponint
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = Titel
+# The initials of a person's name.
+certificate-viewer-initials = Inisjalen
+certificate-viewer-pseudonym = Pseudonym
+certificate-viewer-description = Beskriuwing
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Mapnamme
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Registrearre ID
 certificate-viewer-subject-name = Underwerpnamme
 certificate-viewer-issuer-name = Namme útjouwer
 certificate-viewer-validity = Jildichheid

@@ -262,6 +262,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Probearje de URL nei HTTPS
 fp-neterror-coop-coep-why-did-this-happen-body = Somtiden stelle websites beskerming foar harsels yn tsjin net-winske ynteraksjes mei oare websites.
 fp-learn-more-about-https-connections = Mear ynfo oer HTTPS-ferbiningen
 fp-neterror-vpn-error-title = Kin net ferbine mei VPN
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Probearje opnij te ferbinen. Sûnder VPN-ferbining kin { $hostname } jo lokaasje sjen.
 fp-neterror-vpn-error-description = Probearje it oer in pear minuten opnij.
 fp-neterror-vpn-error-continue-button = Trochgean sûnder VPN
     .accesskey = T
