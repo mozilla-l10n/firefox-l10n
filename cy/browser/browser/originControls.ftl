@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = Methu darllen na newid data ar y wefan hon
 origin-controls-state-quarantined = Dim caniatâd gan { -vendor-short-name } ar y wefan hon
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = Does dim caniatâd gan eich sefydliad ar gyfer y wefan hon
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = Does dim caniatâd gan { -vendor-short-name } ar y wefan hon
 origin-controls-state-always-on = Yn gallu darllen a newid data ar y wefan hon bob tro
 origin-controls-state-when-clicked = Mae angen caniatâd i ddarllen a newid data
 origin-controls-state-hover-run-visit-only = Rhedeg ar gyfer yr ymweliad hwn yn unig

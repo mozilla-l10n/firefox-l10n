@@ -351,3 +351,10 @@ aiwindow-starter-scroll-end =
 aiwindow-starter-dismiss =
     .aria-label = ปิด { $text }
     .title = ปิด { $text }
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+ai-smart-form-fill-accept-tab-select-button =
+    .label = เสร็จสิ้น

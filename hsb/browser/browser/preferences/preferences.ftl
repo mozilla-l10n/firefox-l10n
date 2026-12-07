@@ -306,6 +306,15 @@ containers-disable-alert-cancel-button = Zmóžnjene wostajić
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Kontejner { $name } zhašeć?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } { $tabCount } rajtark začini, kotryž je w tutym kontejnerje wočinjeny, a zhaša jeho placki a sydłowe daty. Wotzjewja was wot sydłow, kotrež sće tam wužiwał.
+        [two] { -brand-short-name } { $tabCount } rajtarkaj začini, kotryž je w tutym kontejnerje wočinjeny, a zhaša jeho placki a sydłowe daty. Wotzjewja was wot sydłow, kotrež sće tam wužiwał.
+        [few] { -brand-short-name } { $tabCount } rajtarki začini, kotryž je w tutym kontejnerje wočinjeny, a zhaša jeho placki a sydłowe daty. Wotzjewja was wot sydłow, kotrež sće tam wužiwał.
+       *[other] { -brand-short-name } { $tabCount } rajtarkow začini, kotryž je w tutym kontejnerje wočinjeny, a zhaša jeho placki a sydłowe daty. Wotzjewja was wot sydłow, kotrež sće tam wužiwał.
+    }
 containers-delete-alert-ok-button = Zhašeć
 # Checkbox in the dialog shown before deleting a container. When unchecked, the
 # history of the container is kept and moved outside of any container.
