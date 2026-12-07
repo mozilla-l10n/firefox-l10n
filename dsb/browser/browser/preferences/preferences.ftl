@@ -2201,6 +2201,13 @@ preferences-doh-status-item-off =
 preferences-doh-status-item-off-reasons =
     .heading = DNS pśez HTTPS jo znjemóžnjony
 # Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Awtomatiski DNS pśez HTTPS hyšći njejo w { $region } k dispoziciji.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } njejo mógł waš region zwěsćiś.
+preferences-doh-off-reason-user = Sćo dołojce wubrał Znjemóžnjony.
+preferences-doh-off-reason-manual = Nastajenje w about:config awtomatiske nastajenje pśepisujo.
+preferences-doh-off-reason-pending = { -brand-short-name } hyšći wašu seś pśeglědujo.
+# Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
 preferences-doh-status-item-not-active =
@@ -2233,6 +2240,13 @@ preferences-doh-custom-provider-label =
     .aria-label = Zapódajśo swójski URL póbitowarja
 preferences-doh-header2 =
     .heading = DNS pśez HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Waša seś Google SafeSearch wunuźijo.
+preferences-doh-heuristic-vpn = VPN se wužywa.
+preferences-doh-heuristic-proxy = Proksy se wužywa.
 
 ## Connection and software security section
 

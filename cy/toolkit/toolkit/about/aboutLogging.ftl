@@ -126,6 +126,7 @@ about-logging-save-error = Digwyddodd gwall wrth gadw'r ffeil: { $errorText }
 about-logging-uploaded-profile-name = Proffil { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Proffiliau Wedi'u Llwytho
 about-logging-no-uploaded-profiles = Heb lwytho unrhyw broffiliau eto.
+about-logging-share-uploaded-profile = Rhannu
 about-logging-delete-uploaded-profile = Dileu
 about-logging-view-uploaded-profile = Gweld Proffil
 about-logging-delete-profile-confirm-title = Dileu Proffil

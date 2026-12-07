@@ -72,6 +72,8 @@ certificate-viewer-value = Gódnota
 certificate-viewer-version = Wersija
 certificate-viewer-business-category = Wobchodowa kategorija
 certificate-viewer-street-address = Adresa drogi
+certificate-viewer-postal-code = Postowa licba
+certificate-viewer-user-id = Wužywaŕski ID
 # A component of an internet domain name, e.g. "example" or "com" in "example.com".
 certificate-viewer-domain-component = Komponenta domeny
 # The title of a person within their organization, e.g. "Manager".

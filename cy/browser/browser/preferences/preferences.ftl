@@ -2288,6 +2288,10 @@ preferences-doh-heuristic-zscaler-canary = Mae eich rhwydwaith yn defnyddio Zsca
 preferences-doh-heuristic-canary = Gofynnodd eich rhwydwaith i { -brand-short-name } beidio â defnyddio DNS dros HTTPS.
 preferences-doh-heuristic-browser-parent = Mae rheolaethau rhieni ymlaen.
 preferences-doh-heuristic-policy = Mae { -brand-short-name } yn cael ei reoli gan eich sefydliad.
+preferences-doh-heuristic-vpn = Mae VPN yn cael ei ddefnyddio.
+preferences-doh-heuristic-proxy = Mae dirprwy'n cael ei ddefnyddio.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Mae gan eich system reolau Tabl Polisi Datrys Enw.
 
 ## Connection and software security section
 

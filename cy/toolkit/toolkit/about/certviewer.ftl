@@ -71,6 +71,13 @@ certificate-viewer-timestamp = Stamp Amser
 certificate-viewer-value = Gwerth
 certificate-viewer-version = Fersiwn
 certificate-viewer-business-category = Categori Busnes
+certificate-viewer-street-address = Cyfeiriad Stryd
+certificate-viewer-postal-code = Cod Post
+certificate-viewer-user-id = ID Defnyddiwr
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Cydran Parth
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Teitl
 certificate-viewer-subject-name = Enw'r Pwnc
 certificate-viewer-issuer-name = Enw Cyhoeddwr
 certificate-viewer-validity = Dilysrwydd
