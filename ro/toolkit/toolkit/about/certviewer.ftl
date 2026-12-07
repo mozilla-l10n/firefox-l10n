@@ -71,6 +71,23 @@ certificate-viewer-timestamp = Marcaj temporal
 certificate-viewer-value = Valoare
 certificate-viewer-version = Versiune
 certificate-viewer-business-category = Categorie comercială
+certificate-viewer-street-address = Adresă stradă
+certificate-viewer-postal-code = Cod poștal
+certificate-viewer-user-id = ID utilizator
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Componentă de domeniu
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Titlu
+# The initials of a person's name.
+certificate-viewer-initials = Inițiale
+certificate-viewer-pseudonym = Pseudonim
+certificate-viewer-description = Descriere
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Nume director
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = ID înregistrat
 certificate-viewer-subject-name = Denumire subiect
 certificate-viewer-issuer-name = Denumire emitent
 certificate-viewer-validity = Valabilitate

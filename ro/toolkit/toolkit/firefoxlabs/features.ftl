@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Productivitate
 experimental-features-group-newtab-widgets =
     .label = Widgeturi pe { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Confidențialitate
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Alege o imagine de fundal sau o culoare personalizată pentru Fila nouă
@@ -99,3 +101,7 @@ experimental-features-tab-context-menu-description = Vezi un meniu contextual ma
 experimental-features-resource-monitor =
     .label = Monitor de resurse
 experimental-features-resource-monitor-description = Vezi estimări de utilizare CPU și a memoriei pentru filele deschise chiar în bara laterală și descarci filele pe care nu le folosești pentru eliberarea resurselor. <a data-l10n-name="connect">Dă-ne feedback</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Setează „Copiază linkul curat” ca opțiune implicită de copiere
+experimental-features-copy-clean-link-description = Elimină automat elementele inutile și de urmărire din linkuri când le copiezi, folosind implicit funcția „Copiază linkul curat”.

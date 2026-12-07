@@ -99,3 +99,5 @@ user-context-icon-circle =
     .label = Punct
 user-context-icon-fence =
     .label = Gard
+user-context-icon-robot =
+    .label = Robot

@@ -304,6 +304,14 @@ containers-disable-alert-cancel-button = Păstrează activat
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Ștergi containerul { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } va închide fila deschisă în acest container și îi va șterge cookie-urile și datele de pe site. Vei ieși din conturile de pe site-urile pe care le foloseai acolo.
+        [few] { -brand-short-name } va închide cele{ $tabCount } file deschise în acest container și le va șterge cookie-urile și datele de pe site-uri. Vei ieși din conturile de pe site-urile pe care le foloseai acolo.
+       *[other] { -brand-short-name } va închide cele{ $tabCount } de file deschise în acest container și le va șterge cookie-urile și datele de pe site-uri. Vei ieși din conturile de pe site-urile pe care le foloseai acolo.
+    }
 containers-remove-alert-title = Elimini acest container?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

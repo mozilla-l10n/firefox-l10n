@@ -7,6 +7,9 @@ about-translations-title = Traduceri { -brand-short-name }
 # The brief description of the Translations functionality on the page.
 about-translations-description = Traduceri instant care îți respectă confidențialitatea.
 about-translations-learn-more-link = Află mai multe
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = Închide traducerile { -brand-short-name }
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = Traducerea nu este disponibilă pe acest dispozitiv

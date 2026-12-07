@@ -35,6 +35,9 @@ unknowncontenttype-choose-handler =
 unknowncontenttype-save-file =
     .label = Salvează fișierul
     .accesskey = S
+# Label of the accept button, used when saving the file is the only option.
+unknowncontenttype-accept-save-file =
+    .label = Salvează fișierul
 unknowncontenttype-remember-choice =
     .label = Fă la fel în mod automat pentru fișiere ca acesta de acum înainte.
     .accesskey = a

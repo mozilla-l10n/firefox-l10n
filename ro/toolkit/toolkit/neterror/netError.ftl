@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Server negăsit
 neterror-malformed-uri-page-title = URL nevalid
 general-body-title = Ai grijă. Ceva nu pare în regulă.
 problem-with-this-site-title = Se pare că e o problemă cu acest site
+neterror-http-auth-scheme-disabled-title = Metoda de autentificare a site-ului este dezactivată
 
 ## Error page actions
 
