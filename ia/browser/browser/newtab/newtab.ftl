@@ -1132,6 +1132,8 @@ newtab-wallpaper-firefox-seasonal-summer-light = Kit flottante sur un camera de 
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit flottante sur un camera de area in un piscina al nocte, portante berillos de sol
 newtab-wallpaper-firefox-seasonal-new-year-light = Kit sufflante un trompetta de festa dum focos de artificio explode super un linea de horizonte urban in un celo brillante
 newtab-wallpaper-firefox-seasonal-new-year-dark = Kit sufflante un trompetta de festa dum focos de artificio illumina un celo nocturne super un linea de horizonte urban
+newtab-wallpaper-firefox-seasonal-winter-light = Kit in un cappello de tricot, reguardante un pupa de nive con forma de vulpe in le nive durante le die
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit in un cappello de tricot, reguardante un pupa de nive con forma de vulpe in le al nocte
 
 ## Firefox
 
