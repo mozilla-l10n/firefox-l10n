@@ -2244,6 +2244,10 @@ preferences-doh-header2 =
 ## preferences-doh-status-item-off-reasons.
 
 preferences-doh-heuristic-canary = Waša syć je { -brand-short-name } prosyła, DNS přez HTTPS njewužiwać.
+preferences-doh-heuristic-browser-parent = Škitne připrawy za dźěći su zmóžnjene.
+preferences-doh-heuristic-policy = { -brand-short-name } so přez wašu organizaciju rjaduje.
+preferences-doh-heuristic-vpn = VPN so wužiwa.
+preferences-doh-heuristic-proxy = Proksy so wužiwa.
 
 ## Connection and software security section
 

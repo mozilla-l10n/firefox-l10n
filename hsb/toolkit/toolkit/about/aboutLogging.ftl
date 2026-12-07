@@ -126,6 +126,7 @@ about-logging-save-error = Při składowanju dataje je zmylk nastał: { $errorTe
 about-logging-uploaded-profile-name = Profil { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Nahrate profile
 about-logging-no-uploaded-profiles = Hišće njejsu so profile nahrali.
+about-logging-share-uploaded-profile = Dźělić
 about-logging-delete-uploaded-profile = Zhašeć
 about-logging-view-uploaded-profile = Profil pokazać
 about-logging-delete-profile-confirm-title = Profil zhašeć
