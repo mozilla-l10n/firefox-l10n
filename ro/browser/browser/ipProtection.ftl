@@ -127,6 +127,15 @@ ipprotection-holiday-promo-primary-button = Deschide VPN-ul
 ipprotection-holiday-promo-secondary-button = Închide
 ipprotection-holiday-promo-title-1 = Obține VPN nelimitat până pe 31 ianuarie
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Traficul VPN nelimitat expiră pe 31 ianuarie
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Folosești o rețea Wi-Fi publică sau faci cumpărături? Folosește VPN pentru a-ți păstra navigarea privată. Limita lunară de { $maxUsage } GB revine pe 1 februarie.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -152,6 +161,12 @@ site-rules-status-heading = Regula ta
 site-rules-description-exclusion = VPN-ul este dezactivat pentru acest site
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = VPN-ul este activat pentru acest site
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPN-ul este activat pentru alte site-uri
+    .aria-label = VPN-ul este activat pentru alte site-uri
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = VPN-ul este dezactivat pentru alte site-uri
+    .aria-label = VPN-ul este dezactivat pentru alte site-uri
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -184,6 +199,13 @@ ipprotection-connection-status-connecting-1 = VPN-ul se conectează…
     .aria-label = VPN-ul se conectează…
 # Button to turn off the VPN
 ipprotection-button-turn-vpn-off-1 = Dezactivează
+
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
+# Variables
+#   $endDate (date) - The date the promotion ends, formatted as month and day (e.g. "January 31")
+ipprotection-unlimited-bandwidth-promo = Trafic nelimitat până pe { DATETIME($endDate, day: "numeric", month: "long") }
+ipprotection-unlimited-bandwidth-upgraded = Lățime de bandă nelimitată
 
 ## Location controls
 
@@ -236,6 +258,8 @@ ipprotection-connection-status-generic-error-try-again = Te rugăm să încerci 
 ipprotection-connection-status-network-error-title-1 = Verifică conexiunea la internet
     .aria-label = Verifică conexiunea la internet
 ipprotection-connection-status-network-error-description = Conectează-te la internet, apoi încearcă să activezi VPN-ul.
+ipprotection-connection-status-blocked-error-title-2 = Nu s-a putut conecta la VPN
+    .aria-label = Nu s-a putut conecta la VPN
 ipprotection-connection-status-blocked-error-title-1 = VPN-ul este indisponibil
     .aria-label = VPN-ul este indisponibil
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -253,6 +277,16 @@ ipprotection-message-bandwidth-warning =
 ipprotection-message-bandwidth-warning-mb =
     .heading = Te apropii de limita VPN
     .message = Mai ai { $usageLeft } MB din { $maxUsage } GB luna aceasta.
+# Variables
+#   $additionalLocationsCount (number) - The number of additional VPN locations now available
+ipprotection-message-default-browser-confirmation =
+    .heading =
+        { $additionalLocationsCount ->
+            [one] Ai cu { $additionalLocationsCount } mai multe locații VPN
+            [few] Ai cu { $additionalLocationsCount } mai multe locații VPN
+           *[other] Ai cu { $additionalLocationsCount } mai multe locații VPN
+        }
+    .message = Îți mulțumim că ai setat { -brand-short-name } ca implicit. Am adăugat mai multe locații.
 ipprotection-message-continuous-onboarding-intro = Activează VPN-ul pentru a-ți ascunde locația și a adăuga criptare suplimentară navigării.
 ipprotection-message-continuous-onboarding-autostart = <a data-l10n-name="setting-link">Setează VPN-ul să se activeze</a> de fiecare dată când deschizi { -brand-short-name } pentru un nivel suplimentar de protecție.
 ipprotection-message-continuous-onboarding-site-settings = { -brand-short-name } va reține site-urile web pe care le-ai configurat să utilizeze VPN. Poți actualiza oricând opțiunile din <a data-l10n-name="setting-link">setări</a>.

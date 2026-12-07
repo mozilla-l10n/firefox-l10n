@@ -1140,6 +1140,7 @@ newtab-wallpaper-firefox-wrexham = Stema Wrexham AFC pe fundal roșu
 
 newtab-wallpaper-firefox-seasonal-summer-light = Kit, plutind pe un colac într-o piscină, ziua, purtând ochelari de soare
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit, plutind pe un colac într-o piscină, noaptea, purtând ochelari de soare
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit suflând într-o trompetă de petrecere în timp ce explodează artificii deasupra orizontului orașului pe un cer senin
 
 ## Firefox
 
