@@ -10,3 +10,6 @@ alert-settings-title =
 ## Reminder Notifications
 
 notification-default-dismiss = 知道了
+# Item in the "..." menu of a Windows notification. Opens the notification
+# settings of the browser, to tell it apart from the Windows settings item.
+notification-settings-with-brand = { -brand-short-name } 通知设置
