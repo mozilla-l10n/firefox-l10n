@@ -127,6 +127,15 @@ ipprotection-holiday-promo-primary-button = Abrir VPN
 ipprotection-holiday-promo-secondary-button = Dispensar
 ipprotection-holiday-promo-title-1 = Obtenha VPN ilimitada até 31 de janeiro
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Os dados ilimitados da VPN terminam a 31 de janeiro
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Está numa rede Wi-Fi pública ou a fazer compras online? Use a VPN para ajudar a manter a sua navegação privada. O limite mensal de { $maxUsage } GB volta a aplicar-se a 1 de fevereiro.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -249,6 +258,8 @@ ipprotection-connection-status-generic-error-try-again = Tente mais tarde.
 ipprotection-connection-status-network-error-title-1 = Verifique a sua ligação à Internet
     .aria-label = Verifique a sua ligação à Internet
 ipprotection-connection-status-network-error-description = Ligue-se à Internet e tente ligar a VPN.
+ipprotection-connection-status-blocked-error-title-2 = Não foi possível ligar à VPN
+    .aria-label = Não foi possível ligar à VPN
 ipprotection-connection-status-blocked-error-title-1 = A VPN está indisponível
     .aria-label = A VPN está indisponível
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -286,6 +297,11 @@ ipprotection-message-body-hide-location = Esconda a sua localização ao navegar
 ipprotection-connection-status-generic-error-title-1 = Não foi possível ligar à VPN
     .aria-label = Não foi possível ligar à VPN
 ipprotection-connection-status-try-again-button = Tentar novamente
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Desligar a VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = A ligar…
+    .aria-label = A ligar…
 
 ## IP Protection bandwidth callouts
 
