@@ -12,7 +12,7 @@ callout-primary-complete-button-label = Sapratu.
 # "Tab pickup" refers to the section in Firefox View that displays open
 # tabs from other devices
 callout-firefox-view-tab-pickup-title = Pārleciet starp ierīcēm ar cilņu paņemšanu
-callout-firefox-view-tab-pickup-subtitle = Ātri paņemiet tālrunī atvērtās cilnes un atveriet tās šeit, lai ātri pārslēgtos.
+callout-firefox-view-tab-pickup-subtitle = Ātri iegūsti tālrunī atvērtās cilnes un atver tās šeit, lai ātri pārslēgtos!
 callout-firefox-view-recently-closed-title = Vienā mirklī atgūstiet aizvērtās cilnes
 callout-firefox-view-recently-closed-subtitle = Šeit parādīsies visas jūsu aizvērtās cilnes. Jums vairs nebūs jāuztraucas par nejaušu vietnes aizvēršanu.
 
@@ -135,7 +135,7 @@ taskbar-tabs-value-prop-callout-subtitle = Palaidiet to atsevišķā logā un vi
 
 # Treatment B changes only the title for chat; the subtitle is unchanged from
 # treatment A, so this variant reuses taskbar-tabs-chat-callout-subtitle.
-taskbar-tabs-chat-callout-title-v3 = Sazinieties ar mums, izmantojot uzdevumjoslu
+taskbar-tabs-chat-callout-title-v3 = Uzturi saiknes no uzdevumjoslas
 taskbar-tabs-email-callout-title-v3 = Saglabājiet iesūtni uzdevumjoslā
 taskbar-tabs-email-callout-subtitle-v3 = Palaidiet savas sociālās vietnes kā lietotni vienkāršotā logā, ko aizsargā { -brand-short-name }.
 taskbar-tabs-media-callout-title-v3 = Saglabājiet straumēšanu uzdevumjoslā

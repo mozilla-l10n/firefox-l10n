@@ -30,13 +30,13 @@ default-browser-prompt-button-secondary = Ne tagad
 default-browser-guidance-notification-title = Pabeigt iestatīt { -brand-short-name } kā noklusējuma
 # Quoted text are keywords to look for in the Windows Settings app.
 default-browser-guidance-notification-body-instruction-win10 =
-    1. solis: atveriet sadaļu Iestatījumi > Noklusējuma lietotnes
-    2. solis: ritiniet uz leju līdz “Tīmekļa pārlūks”
-    3. solis: atlasiet un izvēlieties { -brand-short-name }
+    1. solis: jādodas uz sadaļu Iestatījumi > Noklusējuma lietotnes
+    2. solis: jāritina uz leju līdz “Tīmekļa pārlūks”
+    3. solis: jāatlasa un jāizvēlas { -brand-short-name }
 # Quoted text are keywords to look for in the Windows Settings app.
 default-browser-guidance-notification-body-instruction-win11 =
-    1. solis: atveriet sadaļu Iestatījumi > Noklusējuma lietotnes
-    2. solis: atlasiet “Iestatīt noklusējumu” vienumam { -brand-short-name }
+    1. solis: jādodas uz Iestatījumi > Noklusējuma lietotnes
+    2. solis: { -brand-short-name } jāatlasa “Iestatīt noklusējumu”
 default-browser-guidance-notification-info-page = Rādīt vairāk
 default-browser-guidance-notification-dismiss = Gatavs
 default-browser-guidance-notification-v2-title = Pabeidziet { -brand-short-name } iestatīšanu par savu noklusējuma pārlūkprogrammu
