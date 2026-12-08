@@ -30,6 +30,7 @@
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-exited = Oot o DOM halescreen: permeesion requests shouldnae be gied oot while in DOM halescreen.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -45,6 +46,18 @@
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Alloo { $host } tae access yer MIDI devices?
+perm-midi-share-with-file = Alloo this local file tae access yer MIDI devices?
+perm-midi-share-sysex-with-site = Alloo { $host } tae access yer MIDI devices and send/receive SysEx messages?
+perm-midi-share-sysex-with-file = Alloo this local file tae access yer MIDI devices and send/receive SysEx messages?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Mind this deceesion
+perm-midi-allow =
+    .label = Alloo
+    .accesskey = A
+perm-midi-block =
+    .label = Block
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
