@@ -22,11 +22,20 @@ memory-toolbar-diff-snapshots-button =
     .title = Comparar le instantaneos
 memory-toolbar-import-snapshot-button =
     .title = Importar…
+memory-toolbar-record-call-stacks = Registrar pilas de appellos
+memory-toolbar-record-call-stacks-tooltip =
+    .title = Activar/disactivar le registration del pila de appella de quando un objecto era allocate. Le successive instantaneos potera regruppar e etiquettar objectos appellante pilas, ma solo con ille objectos create post commutar iste option. Registrar pilas de appellos genera un supercarga de prestationes.
 # Label of the selector used to switch between the Tree Map, Aggregate and
 # Dominators views.
 memory-toolbar-view = Vider:
 memory-toolbar-view-tooltip =
     .title = Cambiar le vista del instantaneo
+memory-toolbar-view-tree-map = Mappa a arbore
+    .title = Visualisar le uso del memoria: blocos major conta promajor percentage de memoria usate
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Aggregar
+    .title = Vider un summario del contento del instantaneo per aggregar le objectos in gruppos
 # The Dominators view shows the dominator tree of the snapshot: an object
 # dominates another one if every path from the garbage collector roots to the
 # latter goes through the former.

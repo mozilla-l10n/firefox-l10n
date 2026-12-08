@@ -2025,6 +2025,18 @@ notifications-option-never =
 notifications-option-allow =
     .label = Permitter
 
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } stabilir a Sempre
+notifications-announce-allow = { $site } stabilir a Permitter
+notifications-announce-when-open = { $site } stabilir a Quando { -brand-short-name } es aperte
+notifications-announce-never = { $site } stabilir a Jammais
+notifications-announce-removed = { $site } removite
+
 ## Privacy Section - Data Collection
 
 backup-multi-profile-warning-message =

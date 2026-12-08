@@ -195,6 +195,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = Traducer testo del ligamine in { $language }
     .accesskey = d
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = Traducer pagina…
+    .accesskey = T
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = Traducer oagina a { $language }
+    .accesskey = l
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Traduction
 # Text displayed above the from-language dropdown menu.
