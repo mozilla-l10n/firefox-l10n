@@ -116,6 +116,24 @@ perm-fullscreen-exited = Выход из полноэкранного режим
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } хочет получить доступ к другим приложениям и службам на этом устройстве.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Запомнить мой выбор для этого сайта
+perm-localhost-allow =
+    .label = Разрешить
+    .accesskey = A
+perm-localhost-block =
+    .label = Блокировать
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } хочет получить доступ к приложениям и службам на устройствах, подключённых к вашей локальной сети.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Запомнить мой выбор для этого сайта
+perm-local-network-allow =
+    .label = Разрешить
+    .accesskey = A
+perm-local-network-block =
+    .label = Блокировать
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -129,6 +147,9 @@ perm-midi-share-sysex-with-site = Разрешить { $host } доступ к �
 perm-midi-share-sysex-with-file = Разрешить этому локальному файлу доступ к вашим MIDI-устройствам и отправку/получение SysEx-сообщений?
 # Label of the checkbox used to make the user’s choice permanent.
 perm-midi-remember = Запомнить это решение
+perm-midi-allow =
+    .label = Разрешить
+    .accesskey = Р
 perm-midi-block =
     .label = Блокировать
     .accesskey = Б
@@ -137,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Разрешить { $host } доступ к вашим последовательным портам?
+perm-serial-share-with-file = Разрешить этому локальному файлу доступ к вашим последовательным портам?
+perm-serial-allow =
+    .label = Разрешить
+    .accesskey = Ф
+perm-serial-block =
+    .label = Блокировать
+    .accesskey = И
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
