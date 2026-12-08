@@ -286,6 +286,7 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Behald aktivert
+containers-delete-alert-ok-button = Slett
 containers-remove-alert-title = Fjerne denne behaldaren?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1933,6 +1934,12 @@ notifications-list-header-state = Tillat varsel
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Nettstadar
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Fjern { $site }
+    .title = Fjern
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1969,6 +1976,14 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Tillat
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-removed = { $site } fjerna
 
 ## Privacy Section - Data Collection
 
@@ -2157,6 +2172,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Bruk standard DNS-oppslagsteneste.
     .label = Av
+preferences-doh-advanced-button-on =
+    .description = DNS over HTTPS er på.
+    .label = Avanserte innstillingar
+preferences-doh-advanced-button-off =
+    .description = DNS over HTTPS er av.
+    .label = Avanserte innstillingar
 preferences-doh-advanced-button =
     .label = Avanserte innstillingar
 preferences-doh-advanced-section =
@@ -2178,6 +2199,9 @@ preferences-doh-fallback-label =
     .label = Varsle meg alltid dersom sikker DNS ikkje er tilgjengeleg
 preferences-doh-status-item-off =
     .message = DNS-over-HTTPS er av
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS-over-HTTPS er av
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.

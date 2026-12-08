@@ -218,6 +218,7 @@ ipprotection-locations-subview-promo =
     .heading = Ta vernet vidare med { -mozilla-vpn-brand-name }
     .message = Vel mellom over 300 stadar og vern alle appane dine på opptil 5 einingar.
 ipprotection-locations-subview-promo-button = Få { -mozilla-vpn-brand-name }
+ipprotection-locations-subview-set-default-promo-button = Opne lenker med { -brand-short-name }
 
 ## VPN paused state
 
@@ -237,6 +238,8 @@ ipprotection-connection-status-generic-error-try-again = Prøv igjen seinare.
 ipprotection-connection-status-network-error-title-1 = Sjekk internettilkoplinga di
     .aria-label = Sjekk internettilkoplinga di
 ipprotection-connection-status-network-error-description = Kople til internett, og prøv deretter å slå på VPN.
+ipprotection-connection-status-blocked-error-title-2 = Klarte ikkje å kople til VPN
+    .aria-label = Klarte ikkje å kople til VPN
 ipprotection-connection-status-blocked-error-title-1 = VPN er ikkje tilgjengeleg
     .aria-label = VPN er ikkje tilgjengeleg
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
