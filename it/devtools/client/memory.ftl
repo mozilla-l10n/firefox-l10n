@@ -183,11 +183,3 @@ memory-tree-item-root = (radice)
 
 memory-shortest-paths-header = Percorsi di contenimento (da radici Garbage Collector)
 memory-shortest-paths-select-node = Selezionare un elemento per visualizzarne i relativi percorsi di contenimento
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-
