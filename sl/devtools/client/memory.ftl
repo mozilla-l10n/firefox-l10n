@@ -80,28 +80,90 @@ memory-snapshot-file-filter = Posnetki kopice { -brand-product-name }a
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Shranjevanje podatkov …
+memory-snapshot-state-saving-full = Shranjevanje podatkov …
+memory-snapshot-state-importing = Uvoz posnetka ...
+memory-snapshot-state-reading = Branje podatkov …
+memory-snapshot-state-reading-full = Branje podatkov …
+memory-snapshot-state-saving-census = Shranjevanje popisa …
+memory-snapshot-state-saving-census-full = Shranjevanje popisa …
+memory-snapshot-state-saving-tree-map = Shranjevanje drevesnega pogleda …
+memory-snapshot-state-saving-tree-map-full = Shranjevanje drevesnega pogleda …
+memory-snapshot-state-error = Napaka
+memory-snapshot-state-error-full = Med obdelavo podatkov je prišlo do napake.
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = Osnovni posnetek
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Primerjava
+memory-diffing-prompt-select-baseline = Izberite osnovni posnetek
+memory-diffing-prompt-select-comparison = Izberite posnetek za primerjavo z osnovnim
+memory-diffing-state-error = Napaka
+memory-diffing-state-error-full = Med primerjavo posnetkov se je pojavila napaka
+memory-diffing-state-taking-diff = Računanje razlike ...
+memory-diffing-state-taking-diff-full = Računanje razlike ...
+memory-diffing-state-selecting = Izberite dva posnetka za primerjavo
+memory-diffing-state-selecting-full = Izberite dva posnetka za primerjavo
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = Računanje dominatorjev …
+memory-dominator-tree-state-computing-full = Računanje drevesa dominatorjev …
+memory-dominator-tree-state-fetching = Računanje velikosti …
+memory-dominator-tree-state-fetching-full = Računanje pridržanih velikosti …
+memory-dominator-tree-state-incremental-fetching = Pridobivanje …
+memory-dominator-tree-state-incremental-fetching-full = Pridobivanje poddrevesa …
+memory-dominator-tree-state-error = Napaka
+memory-dominator-tree-state-error-full = Med obdelavo drevesa dominatorjev je prišlo do napake
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Napaka
+memory-individuals-state-error-full = Med pridobivanje posameznikov v skupini je prišlo do napake
+memory-individuals-state-fetching = Pridobivanje …
+memory-individuals-state-fetching-full = Pridobivanje posameznikov v skupini …
 
 ## Heap view
 
 memory-heap-take-snapshot = Zajemi podatke
+memory-heap-no-difference = Ni razlik med osnovnim posnetkom in primerjavo.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Ni zadetkov.
+memory-heap-empty = Prazno.
+memory-heap-no-allocation-stacks = Ni skladov dodelitev. Zabeležiti jih morate pred zajemom podatkov kopice.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = Bajti
+    .title = Število bajtov te skupine brez podskupin
+memory-heap-field-count = Število
+    .title = Število dosegljivih objektov v tej skupini brez podskupin
+memory-heap-field-total-bytes = Skupaj bajtov
+    .title = Število bajtov te skupine vključno s podskupinami
+memory-heap-field-total-count = Skupno število
+    .title = Število dosegljivih predmetov v tej skupini vključno s podskupinami
+memory-heap-field-name = Ime
+    .title = Ime te skupine
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Pridržana velikost (v bajtih)
+    .title = Vsota velikosti objekta in velikosti drugih objektov, ki jih ta objekt ohranja pri življenju
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Plitka velikost (v bajtih)
+    .title = Velikost objekta
+memory-dominator-tree-field-label = Oznaka
+    .title = Oznaka objekta v kopici
+memory-individuals-field-node = Vozlišče
+    .title = Posamezno vozlišče v posnetku
 
 ## Tree items
 
 
 ## Retaining paths
 
+memory-shortest-paths-header = Pridržane poti iz korenov GC
+memory-shortest-paths-select-node = Izberite vozlišče za ogled njegovih pridržanih poti
 
 ## Tree map
 
