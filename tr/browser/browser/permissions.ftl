@@ -111,6 +111,18 @@ perm-fullscreen-exited = DOM tam ekrandan çıkıldı: İzin istekleri DOM tam e
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = { $host } MIDI cihazlarınıza erişebilsin mi?
+perm-midi-share-with-file = Bu yerel dosya MIDI cihazlarınıza erişebilsin mi?
+perm-midi-share-sysex-with-site = { $host } MIDI cihazlarınıza erişebilsin ve SysEx mesajları alıp gönderebilsin mi?
+perm-midi-share-sysex-with-file = Bu yerel dosya MIDI cihazlarınıza erişebilsin ve SysEx mesajları alıp gönderebilsin mi?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Bu kararı hatırla
+perm-midi-allow =
+    .label = İzin ver
+    .accesskey = z
+perm-midi-block =
+    .label = Engelle
+    .accesskey = E
 
 ## Serial port permission prompt
 ## Variables:
@@ -126,6 +138,12 @@ perm-fullscreen-exited = DOM tam ekrandan çıkıldı: İzin istekleri DOM tam e
 
 perm-storage-access-message = { $host }, çerezlerini { $embeddingHost } sitesinde kullanabilsin mi?
 perm-storage-access-hint = { $host } sitesinin bu veriye neden ihtiyaç duyduğunu bilmiyorsanız erişimi engelleyebilirsiniz.
+perm-storage-access-allow =
+    .label = İzin ver
+    .accesskey = z
+perm-storage-access-block =
+    .label = Engelle
+    .accesskey = E
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
