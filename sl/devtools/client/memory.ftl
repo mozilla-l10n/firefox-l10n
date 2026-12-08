@@ -14,8 +14,14 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Izbriši vse posnetke
 memory-toolbar-take-snapshot-button =
     .title = Zajemi podatke
+memory-toolbar-diff-snapshots-button =
+    .title = Primerjaj posnetke
+memory-toolbar-import-snapshot-button =
+    .title = Uvozi …
 memory-toolbar-record-call-stacks = Beleži sklade dodelitev
 memory-toolbar-record-call-stacks-tooltip =
     .title = Preklopi beleženje skladov dodelitev. Poznejši posnetki kopice bodo lahko označevali in združevali objekte, ki jih je ustvaril njihov sklad dodelitev, ko je beleženje skladov dodelitev dejavno. Beleženje skladov dodelitev vpliva na zmogljivost delovanja.
@@ -57,6 +63,9 @@ memory-label-display-call-stack =
     .title = Označi objekte po skladu JavaScript, ki je bil zabeležen od dodelitvi
 memory-tree-map-display-type =
     .title = Označi objekte po razširjeni kategoriji, v katero spadajo
+memory-toolbar-filter =
+    .placeholder = Filter
+    .title = Filtriraj vsebino posnetka kopice
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -67,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Pogled posameznikov v skupini
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Obdelava ...
+memory-snapshot-save = Shrani
 memory-snapshot-delete-button =
     .title = Izbriši
 # Title of the file picker used to save a snapshot to disk.
@@ -159,6 +169,15 @@ memory-individuals-field-node = Vozlišče
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Prikaži posamezna vozlišča v tej skupini in njihove pridržane poti
+memory-tree-item-load-more = Naloži več …
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = Koreni GC
+memory-tree-item-no-stack = (ni skladov)
+memory-tree-item-no-filename = (ni imen datotek)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (koren)
 
 ## Retaining paths
 
