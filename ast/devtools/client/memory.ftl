@@ -31,19 +31,36 @@ memory-toolbar-pop-view = ←
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Guardando la captura…
+memory-snapshot-state-saving-full = Guardando la captura…
+memory-snapshot-state-importing = Importando la captura…
+memory-snapshot-state-reading = Lleendo la captura…
+memory-snapshot-state-saving-census = Guardando l'informe…
+memory-snapshot-state-error = Fallu
 
 ## Comparing snapshots
 
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Comparanza
+memory-diffing-state-error = Fallu
+memory-diffing-state-error-full = Hebo un fallu mentanto se comparaben les captures.
+memory-diffing-state-taking-diff = Calculando la diferencia…
+memory-diffing-state-taking-diff-full = Calculando la diferencia…
 
 ## Dominator tree states
 
+memory-dominator-tree-state-fetching = Calculando los tamaños…
+memory-dominator-tree-state-error = Fallu
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Fallu
 
 ## Heap view
 
 memory-heap-take-snapshot = Facer una captura
+# Displayed when no objects match the filter.
+memory-heap-none-match = Nun hai coincidencies.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
