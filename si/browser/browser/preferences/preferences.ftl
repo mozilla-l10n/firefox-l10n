@@ -597,6 +597,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = පිරික්සීම
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = ප්‍රවේශ්‍යතාව
 preferences-default-zoom-select =
@@ -604,6 +607,9 @@ preferences-default-zoom-select =
 preferences-fonts-family =
     .label = රුවකුරු පවුල
     .accesskey = D
+
+## General Section - Proxy
+
 
 ## Home Section
 
@@ -683,6 +689,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = ({ $extension }) දිගුව
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = අභිරුචි මුල් පිටුව
 home-custom-homepage-subpage =
     .heading = අභිරුචි මුල් පිටුව
@@ -698,6 +707,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = ඔබ සුරකින හෝ ගොඩවදින අඩවි
 home-prefs-shortcuts-by-option-sponsored =
     .label = අනුග්‍රහය ලද කෙටිමං
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = නිර්දේශිත කතා
 
@@ -857,6 +869,11 @@ sync-manage-account2 =
 
 sync-signedin-unverified = { $email } සත්‍යාපනය කර නැත
 sync-signedin-login-failure = නැවත සබැඳීමට පිවිසෙන්න { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1043,6 +1060,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = තව දැනගන්න
 forms-windows-sso-desc = ඔබගේ උපාංග සැකසුම් තුළ ගිණුම් කළමනාකරණය
 windows-passkey-settings-label = පද්ධතියේ සැකසුම් තුළ මුරයතුරු කළමනාකරණය කරන්න
+
+## Privacy Panel Settings
+
 
 ## OS Authentication dialog
 
@@ -1274,6 +1294,9 @@ content-blocking-fingerprinters = ඇඟිලි සටහන්
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = දන්නා සහ සැක සහිත ඇඟිලි සටහන්
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = පූර්ණ දත්තකඩ රැකවරණය ඔබ සිටින අඩවියෙහි දත්තකඩ හුදකලා කරන බැවින් ලුහුබඳින්නන්ට අඩවි අතරින් ඔබව හඹා ඒමට භාවිතා කිරීමට නොහැකිය.
 content-blocking-etp-standard-tcp-rollout-learn-more = තව දැනගන්න
@@ -1360,6 +1383,28 @@ notifications-state-always = සැමවිට
 # column headed "Allow notifications". "Allow" is used where notifications
 # cannot be delivered while Firefox is closed.
 notifications-state-allow = ඉඩ දෙන්න
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications at any time, even while the browser is
+# closed.
+notifications-option-always =
+    .label = සැමවිට
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = ඉඩ දෙන්න
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -1506,6 +1551,13 @@ preferences-doh-radio-off =
 preferences-doh-select-resolver-label =
     .label = ප්‍රතිපාදකය තෝරන්න:
 
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+
+## Connection and software security section
+
+
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = වැඩතලය
@@ -1542,3 +1594,9 @@ preferences-etp-custom-cookies-enabled =
     .label = දත්තකඩ
 preferences-etp-custom-cookie-behavior =
     .aria-label = දත්තකඩ
+
+## Warnings section
+
+
+## Referrals Section
+
