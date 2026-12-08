@@ -17,6 +17,7 @@ about-unloads-intro =
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = برای کسب اطّلاعات بیشتر در مورد این قابلیت، <a data-l10n-name="doc-link">پیاده کردن زبانه</a> را ببینید.
+about-unloads-last-updated2 = آخرین به‌روز رسانی: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
 about-unloads-last-updated = آخرین به‌روز رسانی: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
 about-unloads-button-unload = پیاده کردن
     .title = پیاده کردن زبانه با بالاترین اولویت
@@ -32,6 +33,10 @@ about-unloads-column-memory = حافظه
     .title = تخمین میزان مصرف حافظه در زبانه
 about-unloads-column-processes = شناسهٔ پردازش
     .title = شناسهٔ پردازش‌های محتوای زبانهٔ میزبان
+about-unloads-last-accessed2 = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
+about-unloads-memory-in-mb2 = { NUMBER($mem, maximumFractionDigits: 2) } مگابایت
+about-unloads-memory-in-mb-tooltip2 =
+    .title = { NUMBER($mem, maximumFractionDigits: 2) } مگابایت
 about-unloads-last-accessed = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
 about-unloads-memory-in-mb = { NUMBER($mem, maxFractionalUnits: 2) } مگابایت
 about-unloads-memory-in-mb-tooltip =
