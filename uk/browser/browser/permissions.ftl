@@ -116,6 +116,24 @@ perm-fullscreen-exited = Повноекранний режим DOM заверш�
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } хоче отримати доступ до інших програм і служб на цьому пристрої.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Запам'ятати мій вибір для цього сайту
+perm-localhost-allow =
+    .label = Дозволити
+    .accesskey = о
+perm-localhost-block =
+    .label = Блокувати
+    .accesskey = л
+perm-local-network-allow-with-site = { $host } хоче отримати доступ до програм і служб на пристроях, під'єднаних до вашої локальної мережі.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Запам'ятати мій вибір для цього сайту
+perm-local-network-allow =
+    .label = Дозволити
+    .accesskey = З
+perm-local-network-block =
+    .label = Блокувати
+    .accesskey = Б
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
