@@ -36,6 +36,12 @@ perm-xr-block =
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Se souvenir de cette décision
+perm-persistent-storage-allow =
+    .label = Autoriser
+    .accesskey = A
+perm-persistent-storage-block =
+    .label = Bloquer
+    .accesskey = B
 speech-recognition-model-download-header = Configurer la reconnaissance vocale ?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } effectue la reconnaissance vocale en local, afin que l’audio ne quitte jamais votre appareil. Pour l’activer, un téléchargement d’environ { $sizeMB } Mo démarrera lorsque vous continuerez.
@@ -63,11 +69,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Autoriser { $host } à conserver des données dans le stockage persistant ?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Autoriser { $host } à envoyer des notifications ?
+perm-web-notifications-allow =
+    .label = Autoriser
+    .accesskey = A
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Toujours bloquer
+    .accesskey = b
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Bloquer
+    .accesskey = b
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
