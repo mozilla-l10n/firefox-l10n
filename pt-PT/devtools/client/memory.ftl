@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Apagar todas as capturas
+memory-toolbar-take-snapshot-button =
+    .title = Capturar estado
+memory-toolbar-diff-snapshots-button =
+    .title = Comparar capturas
+memory-toolbar-import-snapshot-button =
+    .title = Importar…
 memory-toolbar-record-call-stacks = Gravar call stacks
 memory-toolbar-record-call-stacks-tooltip =
     .title = Alterna a gravação da call stack quando um objeto foi alocado. Capturas subsequentes irão poder agrupar e etiquetar objetos como call stacks, mas apenas quando esses objetos criados depois de alternar esta opção. A gravação de call stacks tem uma sobrecarga no desempenho.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Vista:
+memory-toolbar-view-tooltip =
+    .title = Alterar a vista da captura
+memory-toolbar-view-tree-map = Mapa em árvore
+    .title = Visualizar utilização de memória: blocos maiores contam para uma percentagem maior de utilização de memória
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Agregar
+    .title = Ver um sumário dos conteúdos capturados ao agregar objetos em grupos
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominadores
+    .title = Ver a árvore dominadora e a superfície das maiores estruturas na captura
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Agrupar por:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Etiqueta por:
+memory-toolbar-label-by-tooltip =
+    .title = Alterar como os objetos são etiquetados
+memory-label-display-type =
+    .title = Etiquetar objetos pelas categorias genéricas nos quais eles se inserem
+memory-label-display-call-stack =
+    .title = Etiquetar objetos pela stack de JavaScript gravada quando foi alocada
+memory-tree-map-display-type =
+    .title = Etiquetar objetos pelas categorias genéricas nos quais eles se inserem
+memory-toolbar-filter =
+    .placeholder = Filtrar
+    .title = Filtrar os conteúdos da captura
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = A obter indivíduos em grupo…
 
 ## Heap view
 
+memory-heap-take-snapshot = Capturar estado
 memory-heap-no-difference = Sem diferenças entre a linha de base e a comparação.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Sem correspondências.
@@ -132,6 +168,15 @@ memory-individuals-field-node = Nó
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Ver nós individuais neste grupo e os seus caminhos retidos
+memory-tree-item-load-more = Carregar mais…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = Raízes de GC
+memory-tree-item-no-stack = (nenhuma stack disponível)
+memory-tree-item-no-filename = (nenhum nome de ficheiro disponível)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (raiz)
 
 ## Retaining paths
 
