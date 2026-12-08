@@ -9,9 +9,19 @@
 
 perm-geolocation-share-with-site = { $host } にあなたの位置情報へのアクセスを許可しますか？
 perm-geolocation-share-with-file = このローカルファイルにあなたの位置情報へのアクセスを許可しますか？
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = { $host } から { $thirdParty } にあなたの位置情報へのアクセスを許可しますか？
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = { -brand-short-name } によるアクセスの許可をシステムに求められます。
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
 perm-geolocation-needs-system-setting = システムの位置情報設定を開きます。{ -brand-short-name } に位置情報へのアクセスを許可してください。
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = このサイトでは今後も同様に処理する
 perm-geolocation-allow =
     .label = 許可
     .accesskey = A
@@ -96,6 +106,8 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = 保留中の権限の要求がキャンセルされました: DOM フルスクリーンモードに入る前は権限の要求が通知されません。
+perm-fullscreen-exited = DOM フルスクリーンモードを終了しました: DOM フルスクリーンモード中は権限の要求が通知されません。
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -111,6 +123,18 @@ perm-web-notifications-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = MIDI デバイスに { $host } へのアクセスを許可しますか？
+perm-midi-share-with-file = MIDI デバイスにローカルファイルへのアクセスを許可しますか？
+perm-midi-share-sysex-with-site = MIDI デバイスに { $host } へのアクセスと SysEx メッセージの送受信を許可しますか？
+perm-midi-share-sysex-with-file = MIDI デバイスにローカルファイルへのアクセスと SysEx メッセージの送受信を許可しますか？
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = この選択を記憶する
+perm-midi-allow =
+    .label = 許可
+    .accesskey = A
+perm-midi-block =
+    .label = ブロック
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
@@ -124,6 +148,8 @@ perm-web-notifications-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = { $embeddingHost } で Cookie の利用を { $host } に許可しますか？
+perm-storage-access-hint = { $host } がこのデータを利用する理由が不明な場合は、アクセスのブロックをおすすめします。
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
@@ -131,3 +157,13 @@ perm-web-notifications-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = { $host } の HTML5 canvas 画像データの使用を許可しますか？
+perm-canvas-site-prompt-warning = 許可すると、あなたのコンピューターの識別に利用される可能性があります。
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = 今後も同様に処理する
+perm-canvas-allow =
+    .label = 許可
+    .accesskey = A
+perm-canvas-block =
+    .label = ブロック
+    .accesskey = B
