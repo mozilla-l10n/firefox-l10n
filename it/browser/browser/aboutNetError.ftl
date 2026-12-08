@@ -8,6 +8,7 @@
 ## which other applications use.
 
 browser-neterror-short-desc-redirect-loop = { -brand-short-name } ha rilevato che il server sta reindirizzando la richiesta per questa pagina in modo che non possa mai essere completata.
+browser-neterror-short-desc-net-offline = { -brand-short-name } è in modalità non in linea, quindi non è possibile navigare.
 browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } è configurato per utilizzare un server proxy che non risulta raggiungibile.
 browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } è configurato per utilizzare un server proxy che sta rifiutando le connessioni.
 

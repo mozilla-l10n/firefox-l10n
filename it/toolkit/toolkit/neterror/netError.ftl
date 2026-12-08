@@ -81,9 +81,13 @@ neterror-sslkeylogging-warning =
 
 ## Short descriptions of page load errors
 
+neterror-short-desc-not-cached = Questo documento non è più disponibile.
+neterror-short-desc-net-offline = Non è possibile visualizzare questo documento mentre si è in modalità non in linea. Per tornare in linea disattivare l’opzione Lavora non in linea dal menu File.
+neterror-short-desc-is-printing = Il documento non può essere modificato durante la stampa o l’anteprima.
 neterror-short-desc-proxy-resolve-failure = Impossibile stabilire una connessione con il server proxy configurato. Verificare le impostazioni e riprovare.
 neterror-short-desc-proxy-connect-failure = La connessione è stata rifiutata tentando di contattare il proxy impostato. Controllare la configurazione del proxy e riprovare.
 neterror-short-desc-unsafe-content-type = La pagina che si sta cercando di visualizzare non può essere mostrata poiché è contenuta in un tipo di file non sicuro da aprire. Contattare il proprietario del sito web per informarlo del problema.
+neterror-short-desc-denied-port-access = L’accesso alla porta indicata è stato disattivato per motivi di sicurezza.
 
 ## Short descriptions of page load errors
 ## Variables:
