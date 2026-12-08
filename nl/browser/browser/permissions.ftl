@@ -64,6 +64,8 @@ speech-recognition-model-download-ok =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Geannuleerde wachtende machtigingsaanvragen: machtigingsaanvragen mogen niet worden toegekend voor het openen van DOM in de modus volledig scherm.
+perm-fullscreen-exited = DOM-modus in volledig scherm afgesloten: machtigingsaanvragen mogen niet worden toegekend terwijl DOM in volledig scherm wordt uitgevoerd.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -79,6 +81,18 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Toegang tot uw MIDI-apparaten door { $host } toestaan?
+perm-midi-share-with-file = Toegang tot uw MIDI-apparaten door dit lokale bestand toestaan?
+perm-midi-share-sysex-with-site = Toegang tot uw MIDI-apparaten en het verzenden/ontvangen van SysEx-berichten door { $host } toestaan?
+perm-midi-share-sysex-with-file = Toegang tot uw MIDI-apparaten en het verzenden/ontvangen van SysEx-berichten door dit lokale bestand toestaan?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Deze beslissing onthouden
+perm-midi-allow =
+    .label = Toestaan
+    .accesskey = T
+perm-midi-block =
+    .label = Blokkeren
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
