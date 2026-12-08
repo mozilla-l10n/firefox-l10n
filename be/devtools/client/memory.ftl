@@ -22,6 +22,9 @@ memory-toolbar-diff-snapshots-button =
     .title = Параўнаць здымкі
 memory-toolbar-import-snapshot-button =
     .title = Імпартаваць…
+memory-toolbar-record-call-stacks = Запісваць стэкі выклікаў
+memory-toolbar-record-call-stacks-tooltip =
+    .title = Пераключэнне запісу стэкаў выклікаў, калі аб'ект быў размешчаны. Наступныя здымкі змогуць групаваць і пазначаць аб'екты па стэках выклікаў, але толькі з тымі аб'ектамі, якія былі створаны пасля пераключэння гэтай налады. Запіс стэкаў выклікаў прыводзіць да страты прадукцыйнасці.
 # Label of the selector used to switch between the Tree Map, Aggregate and
 # Dominators views.
 memory-toolbar-view = Прагляд:
@@ -38,6 +41,20 @@ memory-toolbar-view-census = Агрэгаваць
 # latter goes through the former.
 memory-toolbar-view-dominators = Дамінатары
     .title = Паглядзець дрэва дамінатара і выяўленне самых буйных структур у здымку
+# Label of the selector used to choose how objects are grouped in the
+# Aggregate view.
+memory-toolbar-group-by = Групаваць па:
+memory-toolbar-group-by-tooltip =
+    .title = Змена спосабу групоўкі аб'ектаў
+memory-census-display-type =
+    .title = Групаваць элементы па іх тыпу
+memory-census-display-call-stack =
+    .title = Групаваць элементы па стэку JavaScript, запісаным пры размяшчэнні аб'екта
+memory-census-display-inverted-call-stack =
+    .title = Групаваць элементы па інвертаванаму стэку выкліку JavaScript, запісаным пры стварэнні аб'екта
+# Label of the selector used to choose how objects are labeled in the
+# Dominators view.
+memory-toolbar-label-by = Пазначаць па:
 memory-toolbar-label-by-tooltip =
     .title = Змена спосабу пазнакі аб'ектаў
 memory-label-display-type =
@@ -49,9 +66,25 @@ memory-tree-map-display-type =
 memory-toolbar-filter =
     .placeholder = Фільтр
     .title = Фільтр змесціва здымка
+# Button used to go back from the list of individual objects in a group to the
+# Aggregate view. The arrow should point backwards in right-to-left languages.
+memory-toolbar-pop-view = ←
+memory-toolbar-pop-view-label = Вярнуцца да вынікаў
+memory-toolbar-viewing-individuals = ⁂ Прагляд асобных ў групе
 
 ## Snapshot list
 
+# Displayed instead of the time a snapshot was taken, while it’s being processed.
+memory-snapshot-title-loading = Апрацоўка…
+memory-snapshot-save = Захаваць
+memory-snapshot-delete-button =
+    .title = Выдаліць
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = Захаваць здымак
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = Імпарт здымка
+# Name of the file type filter (*.fxsnapshot) in the file pickers.
+memory-snapshot-file-filter = Здымкі { -brand-product-name }
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
