@@ -19,6 +19,7 @@ about-unloads-intro =
 about-unloads-learn-more =
     ดูที่ <a data-l10n-name="doc-link">Tab Unloading</a> เพื่อเรียนรู้เพิ่มเติม
     เกี่ยวกับคุณลักษณะและหน้านี้
+about-unloads-last-updated2 = วันที่อัปเดตล่าสุด: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
 about-unloads-last-updated = วันที่อัปเดตล่าสุด: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
 about-unloads-button-unload = เลิกโหลด
     .title = เลิกโหลดแท็บที่มีลำดับความสำคัญสูงที่สุด
