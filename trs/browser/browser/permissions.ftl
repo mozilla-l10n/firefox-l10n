@@ -36,6 +36,7 @@ perm-persistent-storage-allow =
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
 perm-fullscreen-prompt-canceled = Giyichin’ nej sa achín nì’iát: si ga’ue gachìnj nì’iát asìj gàchin gatūt riña si DOM riña nahuin gachrà’ riña aga’a.
+perm-fullscreen-exited = Gahuit riña nahuin gachrà’ riña aga’a DOM: nitāj si da’uît gàchinj nì’iát sisī nunt riña DOM gachrà’ riña aga’a.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -51,6 +52,8 @@ perm-fullscreen-prompt-canceled = Giyichin’ nej sa achín nì’iát: si ga’
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Nanu ruhuât sa ganï ruhuât
 
 ## Serial port permission prompt
 ## Variables:
