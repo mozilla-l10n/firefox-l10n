@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Afficher les nœuds individuels du grou
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Traitement…
+memory-snapshot-save = Enregistrer
 memory-snapshot-delete-button =
     .title = Supprimer
 # Title of the file picker used to save a snapshot to disk.
