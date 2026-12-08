@@ -95,6 +95,14 @@ perm-fullscreen-exited = DOM skramm leun tennet: ar goulennoù aoter ne rankont 
 
 perm-midi-share-with-file = Aotren a reot ar restr lec’hel-mañ da haeziñ ouzh ho trobarzhelloù MIDI?
 perm-midi-share-sysex-with-file = Aotren ar restr lec’hel-mañ da haeziñ ouzh ho trobarzhelloù MIDI ha kas/degemer kemennadennoù SysEx?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Derc'hel soñj en diviz-mañ
+perm-midi-allow =
+    .label = Aotren
+    .accesskey = A
+perm-midi-block =
+    .label = Stankañ
+    .accesskey = S
 
 ## Serial port permission prompt
 ## Variables:
