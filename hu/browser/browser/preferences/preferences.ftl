@@ -1973,6 +1973,18 @@ notifications-list-header-state = Értesítések engedélyezése
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Webhelyek
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Értesítések ehhez: { $site }
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = { $site } eltávolítása
+    .title = Eltávolítás
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
