@@ -116,6 +116,24 @@ perm-fullscreen-exited = Se salió de la pantalla completa DOM: no se deben emit
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } quiere acceder a otras aplicaciones y servicios en este dispositivo.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Recordar mi elección para este sitio
+perm-localhost-allow =
+    .label = Permitir
+    .accesskey = P
+perm-localhost-block =
+    .label = Bloquear
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } quiere acceder a aplicaciones y servicios en dispositivos conectados a la red local.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Recordar mi elección para este sitio
+perm-local-network-allow =
+    .label = Permitir
+    .accesskey = P
+perm-local-network-block =
+    .label = Bloquear
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = ¿Permitir que { $host } acceda a los puertos serie?
+perm-serial-share-with-file = ¿Permitir que este archivo local acceda a los puertos serie?
+perm-serial-allow =
+    .label = Permitir
+    .accesskey = A
+perm-serial-block =
+    .label = Bloquear
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
@@ -149,6 +175,7 @@ perm-midi-block =
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
 perm-storage-access-message = ¿Quiere permitir que { $host } utilice sus cookies en { $embeddingHost }?
+perm-storage-access-hint = Puede que quiera bloquear el acceso si no está claro por qué { $host } necesita estos datos.
 perm-storage-access-allow =
     .label = Permitir
     .accesskey = P
