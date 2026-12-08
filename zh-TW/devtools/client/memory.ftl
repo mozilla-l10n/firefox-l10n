@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = 刪除所有快照
+memory-toolbar-take-snapshot-button =
+    .title = 拍攝快照
+memory-toolbar-diff-snapshots-button =
+    .title = 比較快照
+memory-toolbar-import-snapshot-button =
+    .title = 匯入…
 memory-toolbar-record-call-stacks = 記錄配置堆疊
 memory-toolbar-record-call-stacks-tooltip =
     .title = 切換記錄配置堆疊。之後的 heap 快照將能幫助標示並分組記錄過程中，由配置堆疊產生的物件。記錄配置堆疊會造成效能變差。
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = 檢視:
+memory-toolbar-view-tooltip =
+    .title = 變更 heap 快照的畫面
+memory-toolbar-view-tree-map = Tree Map
+    .title = 視覺化記憶體使用量: 較大的區塊表示使用了較多記憶體
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = 集合
+    .title = 將物件加總分組，檢視 Heap 快照的內容摘要
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominators
+    .title = 檢視 heap 快照的 dominator tree 並將最大的結構放到表面
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = 分類依照:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = 標籤依照:
+memory-toolbar-label-by-tooltip =
+    .title = 調整物件的標籤方式
+memory-label-display-type =
+    .title = 依照符合的大分類標示物件
+memory-label-display-call-stack =
+    .title = 依照物件分配時記錄到的 JavaScript 堆疊標示
+memory-tree-map-display-type =
+    .title = 依照符合的大分類標示物件
+memory-toolbar-filter =
+    .placeholder = 篩選條件
+    .title = 過濾 heap 快照內容
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = 正在取回群組中的單一節點…
 
 ## Heap view
 
+memory-heap-take-snapshot = 拍攝快照
 memory-heap-no-difference = 基礎快照與比較的快照沒有差異。
 # Displayed when no objects match the filter.
 memory-heap-none-match = 沒有符合字串
@@ -126,6 +162,15 @@ memory-individuals-field-node = 節點
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = 檢視此群組中的單一節點，以及其保留路徑
+memory-tree-item-load-more = 載入更多…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = GC Roots
+memory-tree-item-no-stack = （無堆疊）
+memory-tree-item-no-filename = （無檔案名稱）
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (root)
 
 ## Retaining paths
 
