@@ -80,6 +80,7 @@ speech-recognition-model-download-ok =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = ਬਾਕੀ ਰਹਿੰਦੀਆਂ ਇਜਾਜ਼ਤ ਬੇਨਤੀਆਂ ਰੱਦ ਕੀਤੀਆਂ: DOM ਪੂਰੀ ਸਕਰੀਨ ਉੱਤੇ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਇਜ਼ਾਜ਼ਤ ਬੇਨਤੀਆਂ ਜਾਰੀ ਨਹੀਂ ਕੀਤੀਆਂ ਜਾਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ।
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
