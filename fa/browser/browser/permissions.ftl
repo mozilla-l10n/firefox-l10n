@@ -174,6 +174,8 @@ perm-serial-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = به { $host } اجازه می‌دهید از کلوچک‌های خود در { $embeddingHost } استفاده کند؟
+perm-storage-access-hint = اگر مشخص نیست چرا { $host } به این داده‌ها نیاز دارد، ممکن است بخواهید دسترسی‌اش را مسدود کنید.
 perm-storage-access-allow =
     .label = اجازه دادن
     .accesskey = ا
