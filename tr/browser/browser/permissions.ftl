@@ -86,9 +86,21 @@ perm-persistent-storage-allow-with-site = { $host } kalıcı depolama alanında 
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = { $host } bildirim gönderebilsin mi?
 perm-web-notifications-allow =
     .label = İzin ver
     .accesskey = z
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Her zaman engelle
+    .accesskey = H
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Engelle
+    .accesskey = E
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -104,6 +116,24 @@ perm-fullscreen-exited = DOM tam ekrandan çıkıldı: İzin istekleri DOM tam e
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } bu cihazdaki diğer uygulama ve hizmetlere erişmek istiyor.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Bu sitedeki seçimimi hatırla
+perm-localhost-allow =
+    .label = İzin ver
+    .accesskey = z
+perm-localhost-block =
+    .label = Engelle
+    .accesskey = E
+perm-local-network-allow-with-site = { $host } yerel ağınıza bağlı cihazlardaki uygulama ve hizmetlere erişmek istiyor.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Bu sitedeki seçimimi hatırla
+perm-local-network-allow =
+    .label = İzin ver
+    .accesskey = z
+perm-local-network-block =
+    .label = Engelle
+    .accesskey = E
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -128,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = { $host } seri bağlantı noktalarınıza erişebilsin mi?
+perm-serial-share-with-file = Bu yerel dosya seri bağlantı noktalarınıza erişebilsin mi?
+perm-serial-allow =
+    .label = İzin ver
+    .accesskey = z
+perm-serial-block =
+    .label = Engelle
+    .accesskey = E
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
