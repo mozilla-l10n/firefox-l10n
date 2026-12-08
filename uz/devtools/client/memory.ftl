@@ -39,6 +39,7 @@ memory-toolbar-viewing-individuals = ⁂ Alohidalar guruhda ko‘rmoqda
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Amalga oshirilmoqda…
+memory-snapshot-save = Saqlash
 memory-snapshot-delete-button =
     .title = O‘chirish
 # Title of the file picker used to save a snapshot to disk.
