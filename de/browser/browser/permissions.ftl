@@ -7,6 +7,17 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = { $host } erlauben, auf Ihren Standort zuzugreifen?
+perm-geolocation-share-with-file = Dieser lokalen Datei erlauben, auf Ihren Standort zuzugreifen?
+# Shown below the prompt message when the operating system settings don’t
+# allow the browser to access the location.
+perm-geolocation-needs-system-setting = Dies öffnet die Systemstandorteinstellungen. Bitte geben Sie { -brand-short-name } die Standortberechtigung.
+perm-geolocation-allow =
+    .label = Erlauben
+    .accesskey = E
+perm-geolocation-block =
+    .label = Blockieren
+    .accesskey = B
 
 ## Virtual reality permission prompt
 ## Variables:
@@ -70,6 +81,10 @@ perm-fullscreen-exited = DOM-Vollbildmodus beendet: Anfrage für Berechtigung wu
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = { $host } erlauben, auf die MIDI-Geräte zuzugreifen?
+perm-midi-share-with-file = Dieser lokalen Datei erlauben, auf die MIDI-Geräte zuzugreifen?
+perm-midi-share-sysex-with-site = { $host } erlauben, auf die MIDI-Geräte zuzugreifen und SysEx-Nachrichten zu empfangen und versenden?
+perm-midi-share-sysex-with-file = Dieser lokalen Datei erlauben, auf die MIDI-Geräte zuzugreifen und SysEx-Nachrichten zu empfangen und versenden?
 # Label of the checkbox used to make the user’s choice permanent.
 perm-midi-remember = Entscheidung merken
 perm-midi-allow =
@@ -91,6 +106,14 @@ perm-midi-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = { $host } erlauben, seine Cookies auf { $embeddingHost } zu verwenden?
+perm-storage-access-hint = Möglicherweise möchten Sie den Zugriff blockieren, wenn nicht klar ist, warum { $host } diese Daten benötigt.
+perm-storage-access-allow =
+    .label = Erlauben
+    .accesskey = E
+perm-storage-access-block =
+    .label = Blockieren
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
