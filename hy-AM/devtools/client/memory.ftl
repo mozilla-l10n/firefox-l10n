@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Ջնջել բոլոր ճեպապատկերները
+memory-toolbar-take-snapshot-button =
+    .title = Ստանալ էկրանի պատկերը
+memory-toolbar-diff-snapshots-button =
+    .title = Ստանալ ճեպապատկերները
+memory-toolbar-import-snapshot-button =
+    .title = Ներմուծում…
 memory-toolbar-record-call-stacks = Խմբավորել ըստ՝
 memory-toolbar-record-call-stacks-tooltip =
     .title = Միացրեք զանգի ձայնագրությունը այն ժամանակ, երբ առարկան հատկացվել է։ Հետագայ նկարահանումները կկարողանան խմբագրել և պիտակաւորել առարկաները զանգի պաստառներով, բայց միայն այն տարբերակներով, որոնք ստեղծուել են այս տարբերակն անցնելուց յետոյ։ Զանգի փորագրերը ձայնագրելու գործընթացն ունի գերակատարում։
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Տեսք.
+memory-toolbar-view-tooltip =
+    .title = Փոխանակել դիտելով ճեպապատկերը
+memory-toolbar-view-tree-map = Ծառերի քարտեզ
+    .title = Տեսանելի հիշողության օգտագործումը․ հաշվի ավելի մեծ արգելափակումը ավելի մեծ հիշողության օգտագործման տոկոսի համար
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Ագրեգացված
+    .title = Դիտեք ճեպապատկերի բովանդակությունների՝ ամփոփագիրը առարկաները խմբերում կուտակելով
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Տիրապետողներ
+    .title = Դիտեք գերիշխող ծառը և մակերևույթից վերցրեք լուսանկարների ամենամեծ կառույցները
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Խմբավորել ըստ.
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Պիտակավորել ըստ՝
+memory-toolbar-label-by-tooltip =
+    .title = Փոխել առարկաների պիտակավորման եղանակը
+memory-label-display-type =
+    .title = Նշեք առարկաները ըստ իրենց տեղակայված լայն անվանակարգերի
+memory-label-display-call-stack =
+    .title = JavaScript֊ի գրասալիկի պիտակի առարկաները պիտակելիս գրանցվել է, երբ այն հատկացվել է
+memory-tree-map-display-type =
+    .title = Պիտակավորեք առարկաները ըստ իրենց տեղակայված լայն կարգերի
+memory-toolbar-filter =
+    .placeholder = Ֆիլտր
+    .title = Զտեք նկարագրության բովանդակությունը
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -95,6 +130,7 @@ memory-individuals-state-fetching-full = Անհատների ստացում խմ�
 
 ## Heap view
 
+memory-heap-take-snapshot = Ստանալ էկրանի պատկերը
 memory-heap-no-difference = Եզրակացության և համեմատության միջև տարբերություն չկա։
 # Displayed when no objects match the filter.
 memory-heap-none-match = Համընկումներ չկան:
@@ -126,6 +162,12 @@ memory-individuals-field-node = Հանգույց
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Դիտեք այս խմբի անհատական հանգույցները և դրանց պահման ուղիները
+memory-tree-item-load-more = Իմանալ ավելին...
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = GC արմատները
+memory-tree-item-no-stack = (ոչ մի բեռ չկա)
 
 ## Retaining paths
 
