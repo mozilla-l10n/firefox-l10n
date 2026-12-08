@@ -95,6 +95,15 @@ perm-web-notifications-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow =
+    .label = Permite
+    .accesskey = P
+perm-localhost-block =
+    .label = Bloca
+    .accesskey = B
+perm-local-network-allow =
+    .label = Permite
+    .accesskey = P
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -119,6 +128,12 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-allow =
+    .label = Permite
+    .accesskey = P
+perm-serial-block =
+    .label = Bloca
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
@@ -127,6 +142,13 @@ perm-midi-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Boles permìtere a { $host } de impreare is testimòngios suos in { $embeddingHost }?
+perm-storage-access-allow =
+    .label = Permite
+    .accesskey = P
+perm-storage-access-block =
+    .label = Bloca
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
@@ -134,3 +156,13 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Boles permìtere a { $host } de impreare is datos de is immàgines de telas HTML5 tuos?
+perm-canvas-site-prompt-warning = Custu podet èssere impreadu pro identificare in manera inecuìvoca s’elaboradore tuo.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Regorda custa detzisione
+perm-canvas-allow =
+    .label = Permite
+    .accesskey = P
+perm-canvas-block =
+    .label = Bloca
+    .accesskey = B
