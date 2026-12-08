@@ -23,11 +23,15 @@ memory-toolbar-diff-snapshots-button =
 memory-toolbar-import-snapshot-button =
     .title = Uvoz…
 memory-toolbar-record-call-stacks = Snimi skupove poziva
+memory-toolbar-record-call-stacks-tooltip =
+    .title = Uključite / isključite snimku niza poziva kada je objekt dodijeljen. Naknadne snimke moći će grupirati i označavati objekte po snopovima poziva, ali samo s onim objektima stvorenim nakon prebacivanja ove opcije. Snimanje nizova poziva ima opterećenje na performanse.
 # Label of the selector used to switch between the Tree Map, Aggregate and
 # Dominators views.
 memory-toolbar-view = Prikaz:
 memory-toolbar-view-tooltip =
     .title = Promijeni prikaz snimke
+memory-toolbar-view-tree-map = Stablasti prikaz
+    .title = Vizualiziraj korištenje memorije: veći blokovi prikazuju veći postotak korištenja memorije
 # The Aggregate view groups objects together, for example by their type or by
 # the call stack that allocated them.
 memory-toolbar-view-census = Skupi
@@ -86,6 +90,17 @@ memory-snapshot-file-filter = Snimke { -brand-product-name }a
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Spremanje snimka…
+memory-snapshot-state-saving-full = Spremanje snimke…
+memory-snapshot-state-importing = Uvoz snimke…
+memory-snapshot-state-reading = Čitanje snimke…
+memory-snapshot-state-reading-full = Čitanje snimke…
+memory-snapshot-state-saving-census = Spremanje izvještaja …
+memory-snapshot-state-saving-census-full = Izrada zbirnog izvještaja …
+memory-snapshot-state-saving-tree-map = Spremanje stablastog prikaza …
+memory-snapshot-state-saving-tree-map-full = Spremanje stablastog prikaza …
+memory-snapshot-state-error = Greška
+memory-snapshot-state-error-full = Došlo je do greške prilikom obrade ove snimke.
 
 ## Comparing snapshots
 
@@ -104,18 +119,53 @@ memory-diffing-state-selecting-full = Odaberi dvije snimke za usporedbu
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = Generiranje izvještaja o dominatorima …
 memory-dominator-tree-state-computing-full = Generiranje izvještaja o dominatorima ...
 memory-dominator-tree-state-fetching = Računanje veličina…
+memory-dominator-tree-state-fetching-full = Računanje zadržanih veličina dominatora …
+memory-dominator-tree-state-incremental-fetching = Dohvaćanje …
+memory-dominator-tree-state-incremental-fetching-full = Dohvaćanje više …
+memory-dominator-tree-state-error = Greška
+memory-dominator-tree-state-error-full = Došlo je do greške pri obradi stabla dominatora
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Greška
+memory-individuals-state-error-full = Došlo je do greške prilikom dohvaćanja pojedinaca u grupi
+memory-individuals-state-fetching = Dohvaćanje …
+memory-individuals-state-fetching-full = Dohvaćanje pojedinačnih u grupi …
 
 ## Heap view
 
 memory-heap-take-snapshot = Snimi snimku
+memory-heap-no-difference = Nema razlike između osnovice i usporedbe.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Nema podudaranja.
+memory-heap-empty = Prazno.
+memory-heap-no-allocation-stacks = Nisu pronađeni skupovi poziva. Snimi skupove poziva prije izrade snimke.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = Bajtova
+    .title = Broj bajtova koje ova grupa zauzima, isključujući podgrupe
+memory-heap-field-count = Zbroj
+    .title = Broj dohvatljivih objekata u ovoj grupi, isključujući podgrupe
+memory-heap-field-total-bytes = Ukupno bajtova
+    .title = Broj bajtova koje ova grupa zauzima, uključujući podgrupe
+memory-heap-field-total-count = Ukupan zbroj
+    .title = Broj dohvatljivih objekata u ovoj grupi, uključujući podgrupe
+memory-heap-field-name = Grupa
+    .title = Ime ove grupe
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Zadržana veličina (bajtova)
+    .title = Zbroj veličine sâmog objekta i veličine ostalih objekata koje drži aktivnima
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Površna veličina (bajtova)
+    .title = Veličina sâmog objekta
+memory-dominator-tree-field-label = Dominator
+    .title = Oznaka za objekt u memoriji
+memory-individuals-field-node = Čvor
+    .title = Pojedinačni čvor u snimci
 
 ## Tree items
 
@@ -131,6 +181,8 @@ memory-tree-item-root = (root)
 
 ## Retaining paths
 
+memory-shortest-paths-header = Zadržavanje staza (od korijena sakupljača smeća)
+memory-shortest-paths-select-node = Odaberi stavku za prikaz njezine zadržavajuće staze
 
 ## Tree map
 
