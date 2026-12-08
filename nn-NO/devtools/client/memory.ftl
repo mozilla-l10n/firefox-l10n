@@ -14,6 +14,7 @@
 
 ## Toolbar
 
+memory-toolbar-record-call-stacks = Record allocation stacks
 memory-toolbar-record-call-stacks-tooltip =
     .title = Toggle the recording of allocation stacks. Subsequent heap snapshots will be able to label and group objects created when allocation stack recording is active by their allocation stack. Recording allocation stacks has a performance overhead.
 # Label of the selector used to choose how objects are grouped in the
@@ -38,32 +39,104 @@ memory-toolbar-viewing-individuals = ⁂ Viewing individuals in group
 
 ## Snapshot list
 
+# Displayed instead of the time a snapshot was taken, while it’s being processed.
+memory-snapshot-title-loading = Processing…
+memory-snapshot-delete-button =
+    .title = Slett
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = Save Heap Snapshot
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = Import Heap Snapshot
+# Name of the file type filter (*.fxsnapshot) in the file pickers.
+memory-snapshot-file-filter = { -brand-product-name } Snapshots
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Saving snapshot…
+memory-snapshot-state-saving-full = Saving snapshot…
+memory-snapshot-state-importing = Importing snapshot…
+memory-snapshot-state-reading = Reading snapshot…
+memory-snapshot-state-reading-full = Reading snapshot…
+memory-snapshot-state-saving-census = Saving census…
+memory-snapshot-state-saving-census-full = Generating aggregate report…
+memory-snapshot-state-saving-tree-map = Saving tree map…
+memory-snapshot-state-saving-tree-map-full = Saving tree map…
+memory-snapshot-state-error = Error
+memory-snapshot-state-error-full = There was an error processing this snapshot.
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = Baseline
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Comparison
+memory-diffing-prompt-select-baseline = Select the baseline snapshot
+memory-diffing-prompt-select-comparison = Select the snapshot to compare to the baseline
+memory-diffing-state-error = Error
+memory-diffing-state-error-full = There was an error while comparing snapshots.
+memory-diffing-state-taking-diff = Computing difference…
+memory-diffing-state-taking-diff-full = Computing difference…
+memory-diffing-state-selecting = Select two snapshots to compare
+memory-diffing-state-selecting-full = Select two snapshots to compare
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = Computing dominators…
+memory-dominator-tree-state-computing-full = Computing dominator tree…
+memory-dominator-tree-state-fetching = Computing sizes…
+memory-dominator-tree-state-fetching-full = Computing retained sizes…
+memory-dominator-tree-state-incremental-fetching = Fetching…
+memory-dominator-tree-state-incremental-fetching-full = Fetching subtree…
+memory-dominator-tree-state-error = Error
+memory-dominator-tree-state-error-full = There was an error while processing the dominator tree
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Error
+memory-individuals-state-error-full = There was an error while fetching individuals in the group
+memory-individuals-state-fetching = Fetching…
+memory-individuals-state-fetching-full = Fetching individuals in group…
 
 ## Heap view
 
+memory-heap-no-difference = No difference between the baseline and comparison.
+# Displayed when no objects match the filter.
+memory-heap-none-match = No matches.
+memory-heap-empty = Empty.
+memory-heap-no-allocation-stacks = No allocation stacks found. Record allocation stacks before taking a heap snapshot.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = Bytes
+    .title = The number of bytes consumed by this group, excluding subgroups
+memory-heap-field-count = Count
+    .title = The number of reachable objects in this group, excluding subgroups
+memory-heap-field-total-bytes = Total Bytes
+    .title = The number of bytes consumed by this group, including subgroups
+memory-heap-field-total-count = Total Count
+    .title = The number of reachable objects in this group, including subgroups
+memory-heap-field-name = Name
+    .title = The name of this group
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Retained Size (Bytes)
+    .title = The sum of the size of the object itself, and the sizes of all the other objects kept alive by it
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Shallow Size (Bytes)
+    .title = The size of the object itself
+memory-dominator-tree-field-label = Label
+    .title = The label for an object in the heap
+memory-individuals-field-node = Node
+    .title = The individual node in the snapshot
 
 ## Tree items
 
 
 ## Retaining paths
 
+memory-shortest-paths-header = Retaining Paths (from Garbage Collector Roots)
+memory-shortest-paths-select-node = Select a node to view its retaining paths
 
 ## Tree map
 
