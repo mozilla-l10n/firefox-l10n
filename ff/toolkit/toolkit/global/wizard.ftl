@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Haaytu
 wizard-win-button-cancel =
     .label = Haaytu
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = A jaɓɓaama e { $title }
+wizard-default-last-title = Nana jokkita { $title }
+wizard-macos-default-first-title = Naatirka
+wizard-macos-default-last-title = Tonngirka
