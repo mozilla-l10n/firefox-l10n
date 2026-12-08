@@ -11,7 +11,6 @@ wizard-linux-button-back =
 wizard-win-button-back =
     .label = < Буц
     .accesskey = Б
-
 wizard-macos-button-next =
     .label = Үргэлжлүүл
     .accesskey = Ү
@@ -21,17 +20,24 @@ wizard-linux-button-next =
 wizard-win-button-next =
     .label = Дараах >
     .accesskey = а
-
 wizard-macos-button-finish =
     .label = Гүйцсэн
 wizard-linux-button-finish =
     .label = Дуусга
 wizard-win-button-finish =
     .label = Дуусга
-
 wizard-macos-button-cancel =
     .label = Цуцал
 wizard-linux-button-cancel =
     .label = Цуцал
 wizard-win-button-cancel =
     .label = Цуцал
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = { $title } тавтай морилно уу
+wizard-default-last-title = { $title } гүйцээж байна
+wizard-macos-default-first-title = Танилцуулга
+wizard-macos-default-last-title = Танилцуулга

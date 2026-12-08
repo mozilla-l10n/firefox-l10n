@@ -777,6 +777,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = 瀏覽
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = 輔助功能
 preferences-default-zoom-select =
@@ -891,6 +894,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = 擴充套件（{ $extension }）
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = 自訂首頁
 home-custom-homepage-subpage =
     .heading = 自訂首頁
@@ -906,6 +912,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = 您儲存或造訪過的網站
 home-prefs-shortcuts-by-option-sponsored =
     .label = 贊助捷徑
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = 推薦的文章
 home-prefs-recommended-by-description-generic = 由 { -brand-product-name } 產品家族精選的內容文章
@@ -1170,6 +1179,11 @@ sync-signedin-login-failure = 請登入以重新連線 { $email }
 sync-signedin-login-failure2 =
     .description = 重新登入後即可重新連線，並且同步您的資料。
     .label = 您已登出 { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1439,6 +1453,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = 了解更多
 forms-windows-sso-desc = 可到您的裝置設定畫面管理帳號
 windows-passkey-settings-label = 到系統設定中管理密碼金鑰
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = 使用 { -brand-short-name } 時，獲得保護您線上個人資訊的協助。
     .label = 隱私權面板設定
@@ -1799,6 +1816,9 @@ content-blocking-fingerprinters = 數位指紋追蹤程式
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = 已知與疑似的數位指紋追蹤程式
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = 全方位 Cookie 保護功能會將 Cookie 限制於您所在的網站當中，這樣追蹤器就無法透過 Cookie 在不同網站間追蹤您。
 content-blocking-etp-standard-tcp-rollout-learn-more = 了解更多
@@ -1971,6 +1991,30 @@ notifications-empty-message =
 # Shown as a row under the list header when a search matches no website.
 notifications-no-results-message =
     .label = 沒有任何符合您搜尋條件的網站通知。
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications at any time, even while the browser is
+# closed.
+notifications-option-always =
+    .label = 總是
+notifications-option-never =
+    .label = 永不
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = 允許
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -2213,6 +2257,10 @@ preferences-doh-custom-provider-label =
     .aria-label = 輸入自訂提供者網址
 preferences-doh-header2 =
     .heading = DNS over HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
 
 ## Connection and software security section
 

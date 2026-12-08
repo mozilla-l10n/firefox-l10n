@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Hủy bỏ
 wizard-win-button-cancel =
     .label = Hủy bỏ
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Chào mừng đến với { $title }
+wizard-default-last-title = Đang hoàn tất { $title }
+wizard-macos-default-first-title = Giới thiệu
+wizard-macos-default-last-title = Kết thúc

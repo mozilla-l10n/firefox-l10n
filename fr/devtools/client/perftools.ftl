@@ -35,6 +35,7 @@ perftools-pick-local-build-directory = Choisir le répertoire de compilation
 ## The controls for the interval at which the profiler samples the code.
 
 perftools-range-interval-label = Intervalle d’échantillonnage :
+perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } ms
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } ms
 
 ## Generic memory units that can be used in various places, eg for the buffer size.
@@ -57,6 +58,24 @@ perftools-memory-unit-eib = { NUMBER($num, maxFractionalUnits: 2) } Eio
 perftools-memory-unit-zib = { NUMBER($num, maxFractionalUnits: 2) } Zio
 # Yobibyte
 perftools-memory-unit-yib = { NUMBER($num, maxFractionalUnits: 2) } Yio
+# Byte
+perftools-memory-unit-b2 = { NUMBER($num, maximumFractionDigits: 2) } o
+# Kibibyte
+perftools-memory-unit-kib2 = { NUMBER($num, maximumFractionDigits: 2) } Kio
+# Mebibyte
+perftools-memory-unit-mib2 = { NUMBER($num, maximumFractionDigits: 2) } Mio
+# Gibibyte
+perftools-memory-unit-gib2 = { NUMBER($num, maximumFractionDigits: 2) } Gio
+# Tebibyte
+perftools-memory-unit-tib2 = { NUMBER($num, maximumFractionDigits: 2) } Tio
+# Pebibyte
+perftools-memory-unit-pib2 = { NUMBER($num, maximumFractionDigits: 2) } Pio
+# Exbibyte
+perftools-memory-unit-eib2 = { NUMBER($num, maximumFractionDigits: 2) } Eio
+# Zebibyte
+perftools-memory-unit-zib2 = { NUMBER($num, maximumFractionDigits: 2) } Zio
+# Yobibyte
+perftools-memory-unit-yib2 = { NUMBER($num, maximumFractionDigits: 2) } Yio
 
 ##
 
@@ -152,6 +171,16 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
+# The same labels and descriptions are also defined in appmenu.ftl.
+
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.sys.mjs
+# The same labels and descriptions are also defined in appmenu.ftl.
+
 perftools-presets-web-developer-label = Développement web
 perftools-presets-web-developer-description = Réglage recommandé pour le débogage de la plupart des applications web, avec une surcharge faible.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -176,3 +205,6 @@ perftools-presets-debug-description = Réglage conçu pour le débogage dans { -
 perftools-presets-web-compat-label = Compatibilité web
 perftools-presets-web-compat-description = Réglage recommandé pour déboguer les problèmes de compatibilité web avec les sites web, plutôt que pour le suivi des performances.
 perftools-presets-custom-label = Personnalisé
+
+##
+

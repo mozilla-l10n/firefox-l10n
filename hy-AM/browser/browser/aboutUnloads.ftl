@@ -16,6 +16,7 @@ about-unloads-intro =
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = Ավելին իմանալու համար դիտարկեք <a data-l10n-name="doc-link">Ներդիրի ապաբեռնում</a>:
+about-unloads-last-updated2 = Վերջին թարմացումը՝ { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-last-updated = Վերջին թարմացումը՝ { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-button-unload = Ապաբեռնել
     .title = Ապաբեռնել ներդիրը ամենաառաջնային առաջնահերթությամբ
@@ -31,6 +32,10 @@ about-unloads-column-memory = Հիշողություն
     .title = Ներդիրի մոտավոր հիշողության օգտագործումը
 about-unloads-column-processes = Գործընթացի ID-ներ
     .title = Ներդիրի բովանդակությունը հյուրընկալող գործընթացների ID-ներ
+about-unloads-last-accessed2 = { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
+about-unloads-memory-in-mb2 = { NUMBER($mem, maximumFractionDigits: 2) } ՄԲ
+about-unloads-memory-in-mb-tooltip2 =
+    .title = { NUMBER($mem, maximumFractionDigits: 2) } ՄԲ
 about-unloads-last-accessed = { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-memory-in-mb = { NUMBER($mem, maxFractionalUnits: 2) } ՄԲ
 about-unloads-memory-in-mb-tooltip =

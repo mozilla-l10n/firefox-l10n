@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = ຍົກເລີກ
 wizard-win-button-cancel =
     .label = ຍົກເລີກ
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = ຍິນດີຕ້ອນຮັບສູ່ { $title }
+wizard-default-last-title = ສີ້ນສຸດການ { $title }
+wizard-macos-default-first-title = ແນະນຳ
+wizard-macos-default-last-title = ສະຫລຸບ

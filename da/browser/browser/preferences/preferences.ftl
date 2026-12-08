@@ -730,6 +730,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Browsing
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Tilgængelighed
 preferences-default-zoom-select =
@@ -838,6 +841,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Udvidelse ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Tilpasset startside
 home-custom-homepage-subpage =
     .heading = Tilpasset startside
@@ -853,6 +859,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Gemte eller besøgte websteder
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponsorerede genveje
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Anbefalede historier
 home-prefs-recommended-by-description-generic = Interessant indhold udvalgt af { -brand-product-name }-holdet
@@ -1111,6 +1120,11 @@ sync-signedin-login-failure = Log ind for at synkronisere { $email }
 sync-signedin-login-failure2 =
     .description = Log ind igen for at genoprette forbindelsen og synkronisere dine data.
     .label = Du er logget ud fra { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1365,6 +1379,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Læs mere
 forms-windows-sso-desc = Håndter konti i dine enhedsindstillinger
 windows-passkey-settings-label = Håndter adgangsnøgler i operativsystemets indstillinger
+
+## Privacy Panel Settings
+
 
 ## OS Authentication dialog
 
@@ -1715,6 +1732,9 @@ content-blocking-fingerprinters = Fingerprinters
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Kendte og formodede fingerprinters
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Komplet Cookiebeskyttelse begrænser cookies til det websted, du befinder dig på. Så kan sporingsmekanismer ikke følge dig på tværs af websteder.
 content-blocking-etp-standard-tcp-rollout-learn-more = Læs mere
@@ -1888,6 +1908,30 @@ notifications-empty-message =
 # Shown as a row under the list header when a search matches no website.
 notifications-no-results-message =
     .label = Ingen websteds-beskeder matcher din søgning.
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications at any time, even while the browser is
+# closed.
+notifications-option-always =
+    .label = Altid
+notifications-option-never =
+    .label = Aldrig
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = Tillad
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -2094,6 +2138,10 @@ connection-dns-over-https-url-item =
     .tooltiptext = Brug denne udbyder til DNS-opslag over HTTPS
 preferences-doh-header2 =
     .heading = DNS via HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
 
 ## Connection and software security section
 

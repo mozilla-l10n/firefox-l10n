@@ -37,7 +37,11 @@ perftools-description-local-build =
 ## The controls for the interval at which the profiler samples the code.
 
 perftools-range-interval-label = Sampling interval:
+perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } ms
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } ms
+
+## Generic memory units that can be used in various places, eg for the buffer size.
+
 
 ##
 
@@ -131,6 +135,16 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
+# The same labels and descriptions are also defined in appmenu.ftl.
+
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.sys.mjs
+# The same labels and descriptions are also defined in appmenu.ftl.
+
 perftools-presets-web-developer-label = Web Developer
 perftools-presets-web-developer-description = Recommended preset for most web app debugging, with low overhead.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -149,3 +163,6 @@ perftools-presets-power-description = Preset for investigating power use bugs in
 perftools-presets-debug-label = Debug
 perftools-presets-debug-description = Preset for debugging in { -brand-shorter-name }. High overhead, do not use for performance work but use for focusing on understanding browser behavior.
 perftools-presets-custom-label = Custom
+
+##
+

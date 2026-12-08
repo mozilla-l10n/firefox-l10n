@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Fortryd
 wizard-win-button-cancel =
     .label = Fortryd
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Velkommen til { $title }
+wizard-default-last-title = Færdiggør { $title }
+wizard-macos-default-first-title = Introduktion
+wizard-macos-default-last-title = Konklusion

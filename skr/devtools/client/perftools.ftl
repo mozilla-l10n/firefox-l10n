@@ -38,6 +38,7 @@ perftools-pick-local-build-directory = بلڈ ڈائریکٹری چݨو
 ## The controls for the interval at which the profiler samples the code.
 
 perftools-range-interval-label = نمونے گھنݨ دا وقفہ:
+perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } ms
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } ms
 
 ## Generic memory units that can be used in various places, eg for the buffer size.
@@ -60,6 +61,24 @@ perftools-memory-unit-eib = ای آئی بی { NUMBER($num, maxFractionalUnits: 
 perftools-memory-unit-zib = زی آئی بی { NUMBER($num, maxFractionalUnits: 2) }
 # Yobibyte
 perftools-memory-unit-yib = وائی آئی بی { NUMBER($num, maxFractionalUnits: 2) }
+# Byte
+perftools-memory-unit-b2 = بائٹ { NUMBER($num, maximumFractionDigits: 2) }
+# Kibibyte
+perftools-memory-unit-kib2 = کے آئی بی { NUMBER($num, maximumFractionDigits: 2) }
+# Mebibyte
+perftools-memory-unit-mib2 = ایم آئی بی { NUMBER($num, maximumFractionDigits: 2) }
+# Gibibyte
+perftools-memory-unit-gib2 = جی آئی بی { NUMBER($num, maximumFractionDigits: 2) }
+# Tebibyte
+perftools-memory-unit-tib2 = ٹی آئی بی { NUMBER($num, maximumFractionDigits: 2) }
+# Pebibyte
+perftools-memory-unit-pib2 = پی آئی بی { NUMBER($num, maximumFractionDigits: 2) }
+# Exbibyte
+perftools-memory-unit-eib2 = ای آئی بی { NUMBER($num, maximumFractionDigits: 2) }
+# Zebibyte
+perftools-memory-unit-zib2 = زی آئی بی { NUMBER($num, maximumFractionDigits: 2) }
+# Yobibyte
+perftools-memory-unit-yib2 = وائی آئی بی { NUMBER($num, maximumFractionDigits: 2) }
 
 ##
 
@@ -155,6 +174,16 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
+# The same labels and descriptions are also defined in appmenu.ftl.
+
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.sys.mjs
+# The same labels and descriptions are also defined in appmenu.ftl.
+
 perftools-presets-web-developer-label = ویب تکمیل کار
 perftools-presets-web-developer-description = گھٹ اوور ہیڈ دے نال، زیادہ تر ویب ایپ ڈیبگنگ کیتے تجویز کردہ اوور ہیڈ۔
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -177,3 +206,6 @@ perftools-presets-debug-description = { -brand-shorter-name } وچ ڈی بگنگ
 perftools-presets-web-compat-label = ویب مطابقت
 perftools-presets-web-compat-description = ویب سائٹس وچ ویب کمپیٹیبیلٹی دے مسئلے ڈی بگ کرن کیتے تجویز کردہ پیش سیٹ، کارکردگی کوں ٹریک کرن دی بجائے۔
 perftools-presets-custom-label = مخصوص
+
+##
+

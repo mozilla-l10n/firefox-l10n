@@ -34,6 +34,7 @@ perftools-pick-local-build-directory = Интихоб кардани феҳри�
 ## The controls for the interval at which the profiler samples the code.
 
 perftools-range-interval-label = Фосилаи намунагирӣ:
+perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } мс
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } мс
 
 ## Generic memory units that can be used in various places, eg for the buffer size.
@@ -56,6 +57,24 @@ perftools-memory-unit-eib = { NUMBER($num, maxFractionalUnits: 2) } ЭиБ
 perftools-memory-unit-zib = { NUMBER($num, maxFractionalUnits: 2) } ЗиБ
 # Yobibyte
 perftools-memory-unit-yib = { NUMBER($num, maxFractionalUnits: 2) } ЙиБ
+# Byte
+perftools-memory-unit-b2 = { NUMBER($num, maximumFractionDigits: 2) } Б
+# Kibibyte
+perftools-memory-unit-kib2 = { NUMBER($num, maximumFractionDigits: 2) } КиБ
+# Mebibyte
+perftools-memory-unit-mib2 = { NUMBER($num, maximumFractionDigits: 2) } МиБ
+# Gibibyte
+perftools-memory-unit-gib2 = { NUMBER($num, maximumFractionDigits: 2) } ГиБ
+# Tebibyte
+perftools-memory-unit-tib2 = { NUMBER($num, maximumFractionDigits: 2) } ТиБ
+# Pebibyte
+perftools-memory-unit-pib2 = { NUMBER($num, maximumFractionDigits: 2) } ПиБ
+# Exbibyte
+perftools-memory-unit-eib2 = { NUMBER($num, maximumFractionDigits: 2) } ЭиБ
+# Zebibyte
+perftools-memory-unit-zib2 = { NUMBER($num, maximumFractionDigits: 2) } ЗиБ
+# Yobibyte
+perftools-memory-unit-yib2 = { NUMBER($num, maximumFractionDigits: 2) } ЙиБ
 
 ##
 
@@ -149,6 +168,16 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
+# The same labels and descriptions are also defined in appmenu.ftl.
+
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.sys.mjs
+# The same labels and descriptions are also defined in appmenu.ftl.
+
 perftools-presets-web-developer-label = Барномарезии сомонаҳо
 perftools-presets-web-developer-description = Танзимоти тавсияшуда барои ислоҳи нуқсонҳои аксари барномаҳои веб бо хароҷоти иловагии паст.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -171,3 +200,6 @@ perftools-presets-debug-description = Танзими пешбинишуда ба
 perftools-presets-web-compat-label = Мутобиқати веб
 perftools-presets-web-compat-description = Пешниҳоди танзими тавсияшуда барои ислоҳ кардани хатоҳои мутобиқати веб дар сомонаҳо, ба ҷойи пайгирии самаранокӣ.
 perftools-presets-custom-label = Фармоишӣ
+
+##
+

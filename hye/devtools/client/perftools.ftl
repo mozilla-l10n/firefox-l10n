@@ -36,7 +36,11 @@ perftools-description-local-build =
 ## The controls for the interval at which the profiler samples the code.
 
 perftools-range-interval-label = Նմուշառման միջակայք;
+perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } մվ
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } մվ
+
+## Generic memory units that can be used in various places, eg for the buffer size.
+
 
 ##
 
@@ -67,6 +71,9 @@ perftools-button-restart = Վերամեկնարկել
 perftools-button-add-directory = Աւելացնել գրացուցակ
 perftools-button-remove-directory = Հեռացնել ընտրուածը
 perftools-button-edit-settings = Խմբագրել կարգաւորումները…
+
+## More actions menu
+
 
 ## These messages are descriptions of the threads that can be enabled for the profiler.
 
@@ -108,6 +115,16 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
+# The same labels and descriptions are also defined in appmenu.ftl.
+
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.sys.mjs
+# The same labels and descriptions are also defined in appmenu.ftl.
+
 perftools-presets-web-developer-label = Ցանցային ծրագրաւորող
 perftools-presets-web-developer-description = Առաջարկուող թոյլ վերադրով նախատեղադրում, կայքերի վրիպազերծման համար։
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -119,3 +136,6 @@ perftools-presets-media-description2 = { -brand-shorter-name }-ի ձայնայի
 perftools-presets-networking-label = Ցանց
 perftools-presets-networking-description = { -brand-shorter-name }-ի ցանցային սխալների յայտնաբերման նախատեղադրում։
 perftools-presets-custom-label = Յարմարեցուած
+
+##
+

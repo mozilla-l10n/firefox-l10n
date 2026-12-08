@@ -11,7 +11,6 @@ wizard-linux-button-back =
 wizard-win-button-back =
     .label = < ekyiri
     .accesskey = e
-
 wizard-macos-button-next =
     .label = Toa so
     .accesskey = s
@@ -21,17 +20,24 @@ wizard-linux-button-next =
 wizard-win-button-next =
     .label = ndiso>
     .accesskey = n
-
 wizard-macos-button-finish =
     .label = Ewie
 wizard-linux-button-finish =
     .label = Wie
 wizard-win-button-finish =
     .label = wie
-
 wizard-macos-button-cancel =
     .label = Twa-mu
 wizard-linux-button-cancel =
     .label = Twa-mu
 wizard-win-button-cancel =
     .label = twa-mu
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Akwaaba ɛba { $title }
+wizard-default-last-title = Ɛrewie { $title } no
+wizard-macos-default-first-title = Nfitiaseɛ
+wizard-macos-default-last-title = Ntwatoɔ

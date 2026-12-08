@@ -36,7 +36,11 @@ perftools-description-local-build = Se perfilatz una version qu’avètz compila
 ## The controls for the interval at which the profiler samples the code.
 
 perftools-range-interval-label = Interval de mòstra :
+perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } ms
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } ms
+
+## Generic memory units that can be used in various places, eg for the buffer size.
+
 
 ##
 
@@ -67,6 +71,9 @@ perftools-button-restart = Reaviar
 perftools-button-add-directory = Apondre un repertòri
 perftools-button-remove-directory = Suprimir la seleccion
 perftools-button-edit-settings = Modificar los paramètres…
+
+## More actions menu
+
 
 ## These messages are descriptions of the threads that can be enabled for the profiler.
 
@@ -122,6 +129,16 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
+# The same labels and descriptions are also defined in appmenu.ftl.
+
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.sys.mjs
+# The same labels and descriptions are also defined in appmenu.ftl.
+
 perftools-presets-web-developer-label = Desvolopaire web
 perftools-presets-web-developer-description = Reglatge recomandat pel desbugatge de la màger part de las aplicacions amb pauca subrecarga.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -136,3 +153,6 @@ perftools-presets-networking-description = Preconfiguracion per analisar los bug
 perftools-presets-power-label = Energia
 perftools-presets-power-description = Preconfiguracion per analisar las avarias ligada a la consomacion energetica dins { -brand-shorter-name }, amb una subrecarga febla.
 perftools-presets-custom-label = Personalizat
+
+##
+

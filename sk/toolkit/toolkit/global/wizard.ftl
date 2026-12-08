@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Zrušiť
 wizard-win-button-cancel =
     .label = Zrušiť
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Víta vás { $title }
+wizard-default-last-title = Dokončuje sa { $title }
+wizard-macos-default-first-title = Úvod
+wizard-macos-default-last-title = Záver

@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Nullañ
 wizard-win-button-cancel =
     .label = Nullañ
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Donemat war { $title }
+wizard-default-last-title = Oc'h echuiñ { $title }
+wizard-macos-default-first-title = Rakskrid
+wizard-macos-default-last-title = Klozadenn

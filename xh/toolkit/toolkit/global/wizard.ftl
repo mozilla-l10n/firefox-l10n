@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Rhoxisa
 wizard-win-button-cancel =
     .label = Rhoxisa
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Wamkelekile kwi-{ $title }
+wizard-default-last-title = Kugqitywa i-{ $title }
+wizard-macos-default-first-title = Intshayelelo
+wizard-macos-default-last-title = Isiphelo

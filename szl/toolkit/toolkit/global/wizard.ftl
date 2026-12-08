@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Pociep
 wizard-win-button-cancel =
     .label = Pociep
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = { $title } - Witej
+wizard-default-last-title = { $title } - kōńczynie
+wizard-macos-default-first-title = Wstymp
+wizard-macos-default-last-title = Zakōńczynie

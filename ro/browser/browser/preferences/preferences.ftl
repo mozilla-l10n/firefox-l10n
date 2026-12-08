@@ -802,6 +802,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Navigare
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Accesibilitate
 preferences-default-zoom-select =
@@ -916,6 +919,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Extensie ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Pagină de start personalizată
 home-custom-homepage-subpage =
     .heading = Pagină de start personalizată
@@ -931,6 +937,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Site-uri pe care le salvezi sau le vizitezi
 home-prefs-shortcuts-by-option-sponsored =
     .label = Comenzi rapide sponsorizate
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Articole recomandate
 home-prefs-recommended-by-description-generic = Conținut excepțional, selecționat de familia { -brand-product-name }
@@ -1196,6 +1205,11 @@ sync-signedin-login-failure = Te rugăm să te autentifici pentru reconectare { 
 sync-signedin-login-failure2 =
     .description = Intră din nou în cont pentru reconectare și ca să începi sincronizarea datelor.
     .label = Nu ești autentificat(ă) în { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1465,6 +1479,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Află mai multe
 forms-windows-sso-desc = Gestionează conturile în setările dispozitivului
 windows-passkey-settings-label = Gestionează cheile de acces în setările de sistem
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Obține ajutor la protejarea informațiilor tale online în { -brand-short-name }.
     .label = Setările panoului de confidențialitate
@@ -1825,6 +1842,9 @@ content-blocking-fingerprinters = Detectoare de amprente digitale
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Detectoare cunoscute și suspectate de amprente digitale
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Protecția totală a cookie-urilor izolează cookie-urile către site-ul pe care te afli, astfel încât elementele de urmărire nu le pot folosi pentru a te urmări între site-uri.
 content-blocking-etp-standard-tcp-rollout-learn-more = Află mai multe
@@ -1999,6 +2019,30 @@ notifications-empty-message =
 # Shown as a row under the list header when a search matches no website.
 notifications-no-results-message =
     .label = Nicio notificare de la site-uri nu se potrivește cu căutarea ta.
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications at any time, even while the browser is
+# closed.
+notifications-option-always =
+    .label = Întotdeauna
+notifications-option-never =
+    .label = Niciodată
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = Permite
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 

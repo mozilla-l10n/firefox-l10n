@@ -11,7 +11,6 @@ wizard-linux-button-back =
 wizard-win-button-back =
     .label = < পূর্ববর্তী
     .accesskey = B
-
 wizard-macos-button-next =
     .label = পরবর্তী
     .accesskey = C
@@ -21,17 +20,24 @@ wizard-linux-button-next =
 wizard-win-button-next =
     .label = পরবর্তী >
     .accesskey = N
-
 wizard-macos-button-finish =
     .label = সমাপ্ত
 wizard-linux-button-finish =
     .label = সমাপ্ত
 wizard-win-button-finish =
     .label = সমাপ্ত
-
 wizard-macos-button-cancel =
     .label = বাতিল
 wizard-linux-button-cancel =
     .label = বাতিল
 wizard-win-button-cancel =
     .label = বাতিল
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = { $title }-এ আপনাকে স্বাগতম
+wizard-default-last-title = { $title } সমাপ্ত করা হচ্ছে
+wizard-macos-default-first-title = ভূমিকা
+wizard-macos-default-last-title = সমাপ্তি

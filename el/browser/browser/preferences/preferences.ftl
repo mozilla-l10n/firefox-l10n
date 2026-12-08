@@ -769,6 +769,9 @@ browsing-cfr-features =
     .accesskey = λ
 browsing-group =
     .label = Περιήγηση
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Προσβασιμότητα
 preferences-default-zoom-select =
@@ -883,6 +886,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Επέκταση ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Προσαρμοσμένη αρχική σελίδα
 home-custom-homepage-subpage =
     .heading = Προσαρμοσμένη αρχική σελίδα
@@ -898,6 +904,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Ιστότοποι από σελιδοδείκτες ή ιστορικό
 home-prefs-shortcuts-by-option-sponsored =
     .label = Χορηγούμενες συντομεύσεις
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Προτεινόμενα άρθρα
 home-prefs-recommended-by-description-generic = Εξαιρετικό περιεχόμενο από την οικογένεια του { -brand-product-name }
@@ -1162,6 +1171,11 @@ sync-signedin-login-failure = Συνδεθείτε ξανά για επανασ�
 sync-signedin-login-failure2 =
     .description = Συνδεθείτε ξανά για να ξεκινήσετε τον συγχρονισμό των δεδομένων σας.
     .label = Έχετε αποσυνδεθεί από το { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1431,6 +1445,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Μάθετε περισσότερα
 forms-windows-sso-desc = Διαχειριστείτε τους λογαριασμούς σας στις ρυθμίσεις συσκευής
 windows-passkey-settings-label = Διαχείριση κλειδιών πρόσβασης στις ρυθμίσεις συστήματος
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Λάβετε βοήθεια με την προστασία των πληροφοριών σας στο { -brand-short-name }.
     .label = Ρυθμίσεις πίνακα απορρήτου
@@ -1791,6 +1808,9 @@ content-blocking-fingerprinters = Fingerprinter
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Γνωστά και πιθανά fingerprinter
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Η Ολική προστασία cookie περιορίζει τα cookie στον ιστότοπο που βρίσκεστε, ώστε να μην μπορούν να χρησιμοποιηθούν από ιχνηλάτες για την καταγραφή της δραστηριότητάς σας.
 content-blocking-etp-standard-tcp-rollout-learn-more = Μάθετε περισσότερα
@@ -1964,6 +1984,30 @@ notifications-empty-message =
 # Shown as a row under the list header when a search matches no website.
 notifications-no-results-message =
     .label = Δεν βρέθηκαν ειδοποιήσεις ιστοτόπων που να αντιστοιχούν στην αναζήτησή σας.
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications at any time, even while the browser is
+# closed.
+notifications-option-always =
+    .label = Πάντα
+notifications-option-never =
+    .label = Ποτέ
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = Αποδοχή
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -2206,6 +2250,10 @@ preferences-doh-custom-provider-label =
     .aria-label = Εισαγάγετε ένα προσαρμοσμένο URL παρόχου
 preferences-doh-header2 =
     .heading = DNS μέσω HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
 
 ## Connection and software security section
 

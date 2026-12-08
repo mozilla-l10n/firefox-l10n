@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Sefsex
 wizard-win-button-cancel =
     .label = Sefsex
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Ansuf yis-k ɣeṛ { $title }
+wizard-default-last-title = { $title } - Immed
+wizard-macos-default-first-title = Tazwart
+wizard-macos-default-last-title = Tagrayt

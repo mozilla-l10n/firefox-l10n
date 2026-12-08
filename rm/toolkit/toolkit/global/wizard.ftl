@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Interrumper
 wizard-win-button-cancel =
     .label = Interrumper
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = { $title } - Bainvegni
+wizard-default-last-title = { $title } - Terminar
+wizard-macos-default-first-title = Entschatta
+wizard-macos-default-last-title = Finiziun

@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Naŋ
 wizard-win-button-cancel =
     .label = Naŋ
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Kubayni { $title } do
+wizard-default-last-title = { $title } benandi
+wizard-macos-default-first-title = Šintin daara
+wizard-macos-default-last-title = Kunga

@@ -753,6 +753,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Kundaha
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Jeikekuaa
 preferences-default-zoom-select =
@@ -867,6 +870,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Jepysokue ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Emboava kuatiarogue ñepyrũgua
 home-custom-homepage-subpage =
     .heading = Emboava kuatiarogue ñepyrũgua
@@ -882,6 +888,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Tenda eñongatúva térã eikeha
 home-prefs-shortcuts-by-option-sponsored =
     .label = Jeike pya’eha jehepyme’ẽpyre
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Tembiasakue momba’epyre
 home-prefs-recommended-by-description-generic = Tetepy oiporavóva { -brand-product-name } reheguáva
@@ -1139,6 +1148,11 @@ sync-signedin-login-failure = Eñepyrũ tembiapo eikejey hag̃ua { $email }
 sync-signedin-login-failure2 =
     .description = Eike jey ikatu hag̃ua embojuaju ne mba’ekuaarãita.
     .label = Embotýma nde jeike { $email }-pegua
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1373,6 +1387,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Kuaave
 forms-windows-sso-desc = Eñangareko mba’ete mba’e’oka ñembohekópe
 windows-passkey-settings-label = Eñangareko jeikeha mba’eñemíre apopyvusu ñembohekópe
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Ehupyty pytyvõ eñangareko hag̃ua ne marandu ñandutipegua { -brand-short-name }-pe.
     .label = Tekoñemi rupa ñemoĩporã
@@ -1729,6 +1746,9 @@ content-blocking-fingerprinters = Fingerprinters
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Kuãhũ japyhyha ojekuaáva ha ivaikuaáva
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Ñemo’ãmbaite kookie rovake oreko kookie tenda reimehápe g̃uarã, avei tapykuehoha ndojeporukuaái ohapykueho hag̃ua tendakuéra pa’ũme.
 content-blocking-etp-standard-tcp-rollout-learn-more = Kuaave
@@ -1894,6 +1914,30 @@ notifications-state-never = Araka’eve
 # notification decision.
 notifications-empty-message =
     .label = Noñembojuajúi marandu’i ñanduti rogue rehegua.
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications at any time, even while the browser is
+# closed.
+notifications-option-always =
+    .label = Tapiaite
+notifications-option-never =
+    .label = Araka’eve
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = Emoneĩ
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -2136,6 +2180,10 @@ preferences-doh-custom-provider-label =
     .aria-label = Emoinge URL me’ẽhára mboavapyréva
 preferences-doh-header2 =
     .heading = DNS HTTPS rehegua
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
 
 ## Connection and software security section
 
