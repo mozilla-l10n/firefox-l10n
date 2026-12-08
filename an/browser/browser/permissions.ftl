@@ -37,6 +37,8 @@ perm-persistent-storage-allow =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Demandas de permiso en espera canceladas: las demandas de permiso no se pueden emitir antes de dentrar en modo DOM pantalla completa.
+perm-fullscreen-exited = S'ha saliu de DOM pantalla completa: las demandas de permiso no se pueden emitir mientras se ye en modo DOM pantalla completa.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -52,6 +54,8 @@ perm-persistent-storage-allow =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Acordar-se d'esta decisión
 
 ## Serial port permission prompt
 ## Variables:
