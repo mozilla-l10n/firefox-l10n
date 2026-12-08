@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Показване на отделни�
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Обработка…
+memory-snapshot-save = Запазване
 memory-snapshot-delete-button =
     .title = Изтриване
 # Title of the file picker used to save a snapshot to disk.
