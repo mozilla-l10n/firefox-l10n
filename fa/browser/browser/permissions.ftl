@@ -106,6 +106,8 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = درخواست‌های مجوزِ در انتظار لغو شدند: درخواست‌های مجوز نباید قبل از ورود به حالت تمام صفحه DOM صادر شوند.
+perm-fullscreen-exited = از حالت تمام صفحه DOM خارج شد: درخواست‌های مجوز نباید در حالت تمام صفحه DOM صادر شوند.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -139,11 +141,31 @@ perm-local-network-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = به { $host } اجازه می‌دهید به دستگاه MIDI شما دسترسی پیدا کند؟
+perm-midi-share-with-file = به این پروندهٔ محلی اجازه دسترسی به دستگاه MIDI را می‌دهید؟
+perm-midi-share-sysex-with-site = آیا به { $host } اجازهٔ دسترسی به دستگاه‌های MIDI خود و ارسال/دریافت پیام‌های SysEx را می‌دهید؟
+perm-midi-share-sysex-with-file = آیا به این پروندهٔ محلی اجازهٔ دسترسی به دستگاه‌های MIDI خود و ارسال/دریافت پیام‌های SysEx را می‌دهید؟
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = این تصمیم بخاطر سپرده شود
+perm-midi-allow =
+    .label = اجازه دادن
+    .accesskey = ا
+perm-midi-block =
+    .label = مسدود کردن
+    .accesskey = م
 
 ## Serial port permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = آیا به { $host } اجازه دسترسی به پورت‌های سریال شما داده شود؟
+perm-serial-share-with-file = آیا به این فایل محلی اجازه دسترسی به پورت‌های سریال شما داده شود؟
+perm-serial-allow =
+    .label = اجازه دادن
+    .accesskey = آ
+perm-serial-block =
+    .label = مسدود کردن
+    .accesskey = ب
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
@@ -152,6 +174,12 @@ perm-local-network-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-allow =
+    .label = اجازه دادن
+    .accesskey = ا
+perm-storage-access-block =
+    .label = مسدود کردن
+    .accesskey = م
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
