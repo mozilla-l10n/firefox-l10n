@@ -41,4 +41,3 @@ wizard-default-first-title = Ti diamo il benvenuto in { $title }
 wizard-default-last-title = Conclusione - { $title }
 wizard-macos-default-first-title = Introduzione
 wizard-macos-default-last-title = Conclusione
-
