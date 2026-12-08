@@ -5,7 +5,6 @@
 wizard-linux-button-back =
     .label = Morago
     .accesskey = M
-
 wizard-macos-button-next =
     .label = Tswelela pele
     .accesskey = T
@@ -13,3 +12,11 @@ wizard-linux-button-next =
     .label = Latelang
     .accesskey = L
 
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = O amogelesegile mo { $title }
+wizard-default-last-title = E feleletsa { $title }
+wizard-macos-default-first-title = Matseno
+wizard-macos-default-last-title = Bokhutlo
