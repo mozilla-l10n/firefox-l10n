@@ -71,6 +71,11 @@ perm-web-notifications-always-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = یہ فیصلہ یاد رکھیں
+perm-midi-allow =
+    .label = اجازت دیں
+    .accesskey = A
 
 ## Serial port permission prompt
 ## Variables:
