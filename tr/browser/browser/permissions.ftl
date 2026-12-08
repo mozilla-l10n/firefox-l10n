@@ -133,3 +133,13 @@ perm-storage-access-hint = { $host } sitesinin bu veriye neden ihtiyaç duyduğu
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = { $host } HTML5 canvas görsel verilerinizi kullanabilsin mi?
+perm-canvas-site-prompt-warning = Bu izin, bilgisayarınızı benzersiz bir şekilde tanımlamak için kullanılabilir.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Bu kararı hatırla
+perm-canvas-allow =
+    .label = İzin ver
+    .accesskey = z
+perm-canvas-block =
+    .label = Engelle
+    .accesskey = E
