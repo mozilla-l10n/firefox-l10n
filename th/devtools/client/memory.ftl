@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ ดูแต่ละรายการ
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = กำลังประมวลผล…
+memory-snapshot-save = บันทึก
 memory-snapshot-delete-button =
     .title = ลบ
 # Title of the file picker used to save a snapshot to disk.
