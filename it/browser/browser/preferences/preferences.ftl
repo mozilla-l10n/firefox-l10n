@@ -1973,6 +1973,12 @@ notifications-list-header-state = Consenti notifiche
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Siti web
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Notifiche da { $site }
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2002,6 +2008,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Sempre
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Quando { -brand-short-name } è aperto
 notifications-option-never =
     .label = Mai
 # The website can send notifications. Used when notifications cannot be
@@ -2009,6 +2018,17 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Consenti
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } impostato su Sempre
+notifications-announce-allow = { $site } impostato su Consenti
+notifications-announce-when-open = { $site } impostato su Quando { -brand-short-name } è aperto
+notifications-announce-never = { $site } impostato su Mai
 
 ## Privacy Section - Data Collection
 
