@@ -18,6 +18,7 @@ about-unloads-intro =
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = Lihat <a data-l10n-name="doc-link">Nyahmuat Tab</a> untuk mengetahui selanjutnya tentang ciri ini dan halaman ini.
+about-unloads-last-updated2 = Kali terakhir dikemas kini: { DATETIME($date, day: "numeric", hour: "numeric", year: "numeric", month: "numeric", hourCycle: "h23", minute: "numeric", second: "numeric") }
 about-unloads-last-updated = Kali terakhir dikemas kini: { DATETIME($date, day: "numeric", hour: "numeric", year: "numeric", month: "numeric", hour12: "false", minute: "numeric", second: "numeric") }
 about-unloads-button-unload = Nyahmuat
     .title = Nyahmuat tab dengan keutamaan tertinggi
@@ -33,6 +34,10 @@ about-unloads-column-memory = Memori
     .title = Anggaran penggunaan memori tab
 about-unloads-column-processes = ID Proses
     .title = ID proses yang mengehoskan kandungan tab
+about-unloads-last-accessed2 = { DATETIME($date, day: "numeric", hour: "numeric", year: "numeric", month: "numeric", hourCycle: "h23", minute: "numeric", second: "numeric") }
+about-unloads-memory-in-mb2 = { NUMBER($mem, maximumFractionDigits: 2) } MB
+about-unloads-memory-in-mb-tooltip2 =
+    .title = { NUMBER($mem, maximumFractionDigits: 2) } MB
 about-unloads-last-accessed = { DATETIME($date, day: "numeric", hour: "numeric", year: "numeric", month: "numeric", hour12: "false", minute: "numeric", second: "numeric") }
 about-unloads-memory-in-mb = { NUMBER($mem, maxFractionalUnits: 2) } MB
 about-unloads-memory-in-mb-tooltip =
