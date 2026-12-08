@@ -22,6 +22,12 @@ perm-geolocation-system-will-request-permission = System poprosi o udzielenie t
 perm-geolocation-needs-system-setting = Spowoduje to otwarcie systemowych ustawień położenia. Udziel przeglądarce { -brand-short-name } uprawnienie do korzystania z informacji o położeniu.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-geolocation-remember = Pamiętaj tę decyzję
+perm-geolocation-allow =
+    .label = Udostępnij
+    .accesskey = U
+perm-geolocation-block =
+    .label = Nie udostępniaj
+    .accesskey = N
 
 ## Virtual reality permission prompt
 ## Variables:
@@ -110,6 +116,24 @@ perm-fullscreen-exited = Wyłączono tryb pełnoekranowy DOM: żądania uprawnie
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = „{ $host }” prosi o dostęp do innych aplikacji i usług na tym urządzeniu.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Zapamiętaj wybór dla tej witryny
+perm-localhost-allow =
+    .label = Zezwól
+    .accesskey = Z
+perm-localhost-block =
+    .label = Zablokuj
+    .accesskey = b
+perm-local-network-allow-with-site = „{ $host }” prosi o dostęp do aplikacji i usług na urządzeniach podłączonych do lokalnej sieci.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Zapamiętaj wybór dla tej witryny
+perm-local-network-allow =
+    .label = Zezwól
+    .accesskey = Z
+perm-local-network-block =
+    .label = Zablokuj
+    .accesskey = b
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -134,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Czy zezwolić witrynie „{ $host }” na dostęp do portów szeregowych?
+perm-serial-share-with-file = Czy zezwolić na dostęp do portów szeregowych temu lokalnemu plikowi?
+perm-serial-allow =
+    .label = Zezwól
+    .accesskey = Z
+perm-serial-block =
+    .label = Zablokuj
+    .accesskey = b
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
