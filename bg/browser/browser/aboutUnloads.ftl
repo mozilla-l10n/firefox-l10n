@@ -11,6 +11,7 @@ about-unloads-intro = { -brand-short-name } има способността ав
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = Посетете <a data-l10n-name="doc-link">Tab Unloading</a>, за да научите повече за функцията и за тази страница.
+about-unloads-last-updated2 = Последно обновяване: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
 about-unloads-last-updated = Последно обновяване: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
 about-unloads-button-unload = Освобождаване на памет
     .title = Освобождава памет от раздела с най-голям приоритет
