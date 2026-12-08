@@ -54,27 +54,89 @@ memory-snapshot-file-filter = { -brand-product-name } Snapshots
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Menyimpan snapshot…
+memory-snapshot-state-saving-full = Menyimpan snapshot…
+memory-snapshot-state-importing = Mengimpor jepretan…
+memory-snapshot-state-reading = Membaca snapshot…
+memory-snapshot-state-reading-full = Membaca snapshot…
+memory-snapshot-state-saving-census = Menyimpan laporan…
+memory-snapshot-state-saving-census-full = Menghasilkan laporan agregat…
+memory-snapshot-state-saving-tree-map = Menyimpan peta pohon…
+memory-snapshot-state-saving-tree-map-full = Menyimpan peta pohon…
+memory-snapshot-state-error = Galat
+memory-snapshot-state-error-full = Terjadi kesalahan saat memroses snapshot ini.
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = Baseline
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Perbandingan
+memory-diffing-prompt-select-baseline = Pilih snapshot baseline
+memory-diffing-prompt-select-comparison = Pilih snapshot untuk dibandingkan dengan baseline
+memory-diffing-state-error = Galat
+memory-diffing-state-error-full = Terjadi kesalahan saat membanding snapshot.
+memory-diffing-state-taking-diff = Menghitung perbedaan…
+memory-diffing-state-taking-diff-full = Menghitung perbedaan…
+memory-diffing-state-selecting = Pilih dua snapshot untuk dibandingkan
+memory-diffing-state-selecting-full = Pilih dua snapshot untuk dibandingkan
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = Menghasilkan laporan dominator…
+memory-dominator-tree-state-computing-full = Menghasilkan laporan dominator…
+memory-dominator-tree-state-fetching = Menghitung ukuran…
+memory-dominator-tree-state-fetching-full = Menghitung ukuran bertahan dominator…
+memory-dominator-tree-state-incremental-fetching = Mengambil…
+memory-dominator-tree-state-incremental-fetching-full = Mengambil lebih banyak…
+memory-dominator-tree-state-error = Galat
+memory-dominator-tree-state-error-full = Terjadi kesalahan saat memroses pohon dominator
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Galat
+memory-individuals-state-error-full = Ada kesalahan ketika mengambil individu dalam grup
+memory-individuals-state-fetching = Mengambil…
+memory-individuals-state-fetching-full = Mengambil individu dalam grup…
 
 ## Heap view
 
+memory-heap-no-difference = Tidak ada perbedaan antara berkas dasar dan pembanding.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Tak ada yang cocok.
+memory-heap-empty = Kosong.
+memory-heap-no-allocation-stacks = Tidak ada panggilan stack ditemukan. Rekam panggilan stack sebelum mengambil snapshot.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = Byte
+    .title = Jumlah bit yang dikonsumsi kelompok ini, tanpa subkelompok
+memory-heap-field-count = Cacah
+    .title = Jumlah objek yang dijangkau pada kelompok ini, tanpa subkelompok
+memory-heap-field-total-bytes = Total Byte
+    .title = Jumlah bit yang dikonsumsi kelompok ini, termasuk subkelompok
+memory-heap-field-total-count = Total Cacah
+    .title = Jumlah objek yang dijangkau pada kelompok ini, termasuk subkelompok
+memory-heap-field-name = Kelompok
+    .title = Nama kelompok ini
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Ukuran Sisa (Byte)
+    .title = Jumlah ukuran objeknya sendiri dan ukuran objek lainnya yang tetap hidup karena objek tersebut
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Ukuran Dangkal (Byte)
+    .title = Ukuran objeknya sendiri
+memory-dominator-tree-field-label = Dominator
+    .title = Label untuk objek di memori
+memory-individuals-field-node = Node
+    .title = Node individual dalam snapshot
 
 ## Tree items
 
 
 ## Retaining paths
 
+memory-shortest-paths-header = Mempertahankan Jalur (dari Akar Pengumpul Sampah)
+memory-shortest-paths-select-node = Pilih item untuk melihat jalur yang dipertahankan
 
 ## Tree map
 
