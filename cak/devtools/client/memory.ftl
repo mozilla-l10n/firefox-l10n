@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Tiyuj el ronojel ri chapoj taq ruwa kematz'ib'
+memory-toolbar-take-snapshot-button =
+    .title = Telesäx ajchanin
+memory-toolbar-diff-snapshots-button =
+    .title = Kejunamäx taq chapoj
+memory-toolbar-import-snapshot-button =
+    .title = Tijik' pe…
 memory-toolbar-record-call-stacks = Kitzob'axik kitz'ib'axik taq oyonïk
 memory-toolbar-record-call-stacks-tooltip =
     .title = Titzij chuqa' tichup ri ruyakik kitzob'axik taq oyonïk, toq nijach jun wachinäq. Ri ch'aqa' chik taq ajchanin xketikïr xkikitzob'ajij taq wachinäq chuqa' taq yaketal chi tzob'aj taq oyonïk, xa xe kik'in ri taq wachinäq xenuk' chi rij xk'ul re cha'oj re'. Kiyakik taq kitzob'axik taq oyonïk k'o jun ruwi' rusamajixik rub'eyal nisamäj.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Tz'etb'äl:
+memory-toolbar-view-tooltip =
+    .title = Tijal ri rutz'etik ri ajchanin
+memory-toolbar-view-tree-map = Ruwäch setul che'el
+    .title = Titzu' ri rokisaxik rupam rujolom: k'ïy q'atoj ütz chi ke ri k'ïy rupalem rokisaxik rupam rujolom
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Titz'aqatisäx
+    .title = Titz'et jun kich'utitzijol kipam ri taq ajchanin rik'in kitz'aqatisaxik taq wachinäq pa molaj
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Chakonela'
+    .title = Titz'et ri ruxe'el che'el chuqa' ri kulewal ri nima'q taq ch'akulal pa ajchanin
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Tzub'ajin ruma:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Etal ruma:
+memory-toolbar-label-by-tooltip =
+    .title = Tijal rub'eyal niya' ketal ri taq wachinäq
+memory-label-display-type =
+    .title = Tiya' ketal ri taq wachinäq kuma ri nima'q taq ruwäch, akuchi' nikitz'äj ki'
+memory-label-display-call-stack =
+    .title = Tiya' ketal ri taq wachib'äl ruma ri JavaScript tzub'aj toq xjach
+memory-tree-map-display-type =
+    .title = Tiya' ketal ri taq wachinäq kuma ri nima'q taq ruwäch, akuchi' nikitz'äj ki'
+memory-toolbar-filter =
+    .placeholder = Chayub'äl
+    .title = Kechayüx ri taq rupam ajchanin
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = Tajin ye'ichinäx ri winaqi' e k'o pa m
 
 ## Heap view
 
+memory-heap-take-snapshot = Telesäx ajchanin
 memory-heap-no-difference = Majun jaloj chi kikojol ri ruxe'el k'amab'ey chuqa' ri junamanïk.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Majun nikik'äm ki'.
@@ -132,6 +168,15 @@ memory-individuals-field-node = Wiqoj
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Ketz'et yonil taq ruwiqoj re molaj re' chuqa' ri chapoj taq rub'ey
+memory-tree-item-load-more = Tetamäx ch'aqa' chik…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = GC taq xe'el
+memory-tree-item-no-stack = (majun tzub'aj wachel)
+memory-tree-item-no-filename = (man wachel ta ri rub'i' yakb'äl)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (ruxe'el)
 
 ## Retaining paths
 
