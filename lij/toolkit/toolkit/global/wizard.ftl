@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Anulla
 wizard-win-button-cancel =
     .label = Anulla
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Benvegnuo into { $title }
+wizard-default-last-title = Finiscio o { $title }
+wizard-macos-default-first-title = Introduçion
+wizard-macos-default-last-title = Fin
