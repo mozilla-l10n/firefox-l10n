@@ -51,6 +51,8 @@ perm-persistent-storage-allow =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Aregòrda sta decixon
 
 ## Serial port permission prompt
 ## Variables:
