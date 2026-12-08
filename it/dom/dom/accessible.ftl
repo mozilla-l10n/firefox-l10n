@@ -46,7 +46,8 @@ a11y-role-section-footer = piè di pagina di sezione
 # The role description for a section header.
 a11y-role-section-header = intestazione di sezione
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Contenuto HTML
@@ -94,3 +95,20 @@ a11y-role-summary = sommario
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% rosso { $green }% verde { $blue }% blu
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = barra dei menu
+a11y-android-role-scrollbar = barra di scorrimento
+a11y-android-role-outline = struttura ad albero
+a11y-android-role-outlineitem = elemento struttura ad albero
+a11y-android-role-definitionlist = elenco definizioni
+a11y-android-role-subscript = pedice
+a11y-android-role-superscript = apice
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = titolo di livello { $level }
