@@ -116,6 +116,24 @@ perm-fullscreen-exited = DOM толық экран режимінен шығу: 
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } осы құрылғыдағы басқа қолданбалар мен қызметтерге қол жеткізгісі келеді.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Бұл сайт үшін таңдауымды есте сақтау
+perm-localhost-allow =
+    .label = Рұқсат ету
+    .accesskey = А
+perm-localhost-block =
+    .label = Блоктау
+    .accesskey = Б
+perm-local-network-allow-with-site = { $host } жергілікті желіге қосылған құрылғылардағы қолданбалар мен қызметтерге қол жеткізгісі келеді.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Бұл сайт үшін таңдауымды есте сақтау
+perm-local-network-allow =
+    .label = Рұқсат ету
+    .accesskey = а
+perm-local-network-block =
+    .label = Блоктау
+    .accesskey = Б
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = { $host } үшін тізбекті порттарыңызға қол жеткізуді рұқсат ету керек пе?
+perm-serial-share-with-file = Бұл жергілікті файл үшін тізбекті порттарыңызға қол жеткізуді рұқсат ету керек пе?
+perm-serial-allow =
+    .label = Рұқсат ету
+    .accesskey = А
+perm-serial-block =
+    .label = Блоктау
+    .accesskey = Б
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
