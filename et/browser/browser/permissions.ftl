@@ -94,6 +94,18 @@ perm-fullscreen-exited = Täisekraanirežiimist väljuti: õigustetaotlust ei to
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Kas lubad saidil { $host } ligi pääseda oma MIDI-seadmetele?
+perm-midi-share-with-file = Kas lubad sellel kohalikul failil ligi pääseda oma MIDI-seadmetele?
+perm-midi-share-sysex-with-site = Kas lubad saidil { $host } ligi pääseda oma MIDI-seadmetele ja saata ning võtta vastu SysEx sõnumeid?
+perm-midi-share-sysex-with-file = Kas lubad saidil %S ligi pääseda oma MIDI-seadmetele ja saata ning võtta vastu SysEx sõnumeid?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = See otsus peetakse meeles
+perm-midi-allow =
+    .label = Luba
+    .accesskey = L
+perm-midi-block =
+    .label = Bloki
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
