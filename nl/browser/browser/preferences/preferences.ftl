@@ -1973,6 +1973,12 @@ notifications-list-header-state = Notificaties toestaan
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Websites
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Meldingen voor { $site }
 # Removes the website's stored decision, so it may ask again on a future visit.
 # Variables:
 #   $site (string) - Host of the website to remove, e.g. "example.com".
@@ -2008,6 +2014,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Altijd
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Wanneer { -brand-short-name } geopend is
 notifications-option-never =
     .label = Nooit
 # The website can send notifications. Used when notifications cannot be
@@ -2022,6 +2031,10 @@ notifications-option-allow =
 ## Variables:
 ##   $site (string) - Host of the website that changed, e.g. "example.com".
 
+notifications-announce-always = { $site } ingesteld op Altijd
+notifications-announce-allow = { $site } is ingesteld op Toestaan
+notifications-announce-when-open = { $site } ingesteld op Wanneer { -brand-short-name } geopend is
+notifications-announce-never = { $site } ingesteld op Nooit
 notifications-announce-removed = { $site } verwijderd
 
 ## Privacy Section - Data Collection

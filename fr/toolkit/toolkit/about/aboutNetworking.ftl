@@ -65,7 +65,7 @@ about-networking-ssl-tokens-unexpired-count =
 # $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
 # $compressedLength (Number) - Total size in bytes of this row's tokens after compression
 # $saved (Number) - Percentage of space saved by compression
-about-networking-ssl-tokens-tokens-size = { $compressedLength } G ({ $saved } % d’économies)
+about-networking-ssl-tokens-tokens-size = { $compressedLength } o ({ $saved } % d’économies)
     .title = Jetons : { $tokenLength } o. Encodage : { $decompressedLength } → { $compressedLength } o.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
@@ -130,7 +130,7 @@ about-networking-moved-about-logging = Cette page a été déplacée vers <a dat
 about-networking-ssl-tokens-show-expired =
     .label = Afficher les jetons expirés
 about-networking-ssl-tokens-expand-tokens =
-    .label = Développer tous les jetons
+    .label = Afficher tous les jetons
 
 ## Headers of the per-row table listing each token.
 
@@ -142,7 +142,7 @@ about-networking-ssl-tokens-protocol-column = Protocole
 about-networking-ssl-tokens-compression-column = Compression
 # Shown in the Protocol column for a token whose connection negotiated no
 # application protocol (ALPN)
-about-networking-ssl-tokens-protocol-none = Aucune
+about-networking-ssl-tokens-protocol-none = Aucun
 # Shown in the Protocol column for a token whose application protocol (ALPN)
 # couldn't be read
 about-networking-ssl-tokens-protocol-unknown = Inconnu
@@ -161,7 +161,7 @@ about-networking-ssl-tokens-cert-references = Références
 # Header of the column with the cache space each certificate takes
 about-networking-ssl-tokens-cert-size-column = Taille
 # $size (Number) - Cache space taken by the certificate, in bytes
-about-networking-ssl-tokens-cert-size = { $size } G
+about-networking-ssl-tokens-cert-size = { $size } o
 
 ## Summary above the TLS tokens table: each "-term" message labels the
 ## messages that follow it.
@@ -170,7 +170,7 @@ about-networking-ssl-tokens-summary-tokens-term = Jetons
 about-networking-ssl-tokens-summary-compression-term = Compressé
 # $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
 # $compressedLength (Number) - Total compressed size in bytes across all tokens
-about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } G
+about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } o
 # $saved (Number) - Percentage of space saved by compression
 about-networking-ssl-tokens-summary-compression-saved = { $saved } % économisé
 about-networking-ssl-tokens-summary-certs-term = Certificats

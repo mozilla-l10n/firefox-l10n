@@ -1128,12 +1128,12 @@ newtab-wallpaper-firefox-wrexham = Le blason du Wrexham AFC sur fond rouge
 ## night. Each string describes one variation.
 ## “Kit” is the name of the Firefox mascot and should not be translated.
 
-newtab-wallpaper-firefox-seasonal-summer-light = Trousse flottant sur une bouée à l’eau dans une étang pendant la journée, portant des lunettes de soleil
-newtab-wallpaper-firefox-seasonal-summer-dark = Trousse flottant sur une chambre à coucher dans une mare la nuit, portant des lunettes de soleil
-newtab-wallpaper-firefox-seasonal-new-year-light = Kit sonnant d’un klaxon alors qu’un feu d’Artifice part au-dessus d’une ville dans un ciel éclatant
-newtab-wallpaper-firefox-seasonal-new-year-dark = Kit sonnant d’un klaxon pendant la fête pendant que des feux d’Artifice illuminent le ciel de la ville
-newtab-wallpaper-firefox-seasonal-winter-light = Trousse dans un bonnet, regardant un bonhomme de neige en forme de renard dans la neige pendant la journée
-newtab-wallpaper-firefox-seasonal-winter-dark = Trousse avec un bonnet, regardant un bonhomme de neige en forme de renard dans la neige la nuit
+newtab-wallpaper-firefox-seasonal-summer-light = Kit flotte sur une bouée dans une piscine en journée, avec des lunettes de soleil
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit flotte sur une bouée dans une piscine, la nuit, avec des lunettes de soleil
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit souffle dans une langue de belle-mère tandis que des feux d’artifice éclatent au-dessus des gratte-ciel sous un ciel lumineux
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit souffle dans une langue de belle-mère tandis que des feux d’artifice illuminent le ciel nocturne au-dessus des gratte-ciel de la ville
+newtab-wallpaper-firefox-seasonal-winter-light = Kit, coiffé d’un bonnet en tricot, regarde en plein jour un bonhomme de neige en forme de renard
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit, coiffé d’un bonnet en tricot, regarde un bonhomme de neige en forme de renard dans la neige, la nuit
 
 ## Firefox
 
@@ -1899,7 +1899,7 @@ newtab-nova-customization-callout-primary-button =
 
 # "Cozy season" means the cold months, when people enjoy staying warm and
 # comfortable at home. Do not refer to any specific holiday.
-newtab-seasonal-wallpaper-callout-winter-header = De nouveaux fonds d’écran pour la saison agréable
+newtab-seasonal-wallpaper-callout-winter-header = De nouveaux fonds d’écran pour un hiver douillet
 # "Pick your vibe" means "choose the mood or style you like." Translate to a
 # natural equivalent or remove. "New Year’s" means the celebration at the end
 # of the calendar year. Do not refer to any other holiday, and keep winter and

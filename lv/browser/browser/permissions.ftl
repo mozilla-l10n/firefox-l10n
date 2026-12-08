@@ -27,13 +27,13 @@ perm-geolocation-allow =
     .accesskey = A
 perm-geolocation-block =
     .label = Liegt
-    .accesskey = B
+    .accesskey = L
 
 ## Virtual reality permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
-perm-xr-share-with-site = Vai atļaut { $host } piekļūt virtuālās realitātes ierīcēm? Tas var atklāt sensitīvu informāciju.
+perm-xr-share-with-site = Vai atļaut { $host } piekļūt virtuālās realitātes ierīcēm? Tas var atklāt jūtīgu informāciju.
 perm-xr-share-with-file = Atļaut šai vietējai datnei piekļūt virtuālās īstenības ierīcēm? Tas var atklāt jūtīgu informāciju.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-xr-remember = Atcerēties šo izvēli
@@ -42,7 +42,7 @@ perm-xr-allow =
     .accesskey = A
 perm-xr-block =
     .label = Liegt
-    .accesskey = B
+    .accesskey = L
 
 ## Speech recognition model download prompt
 
@@ -53,7 +53,7 @@ perm-persistent-storage-allow =
     .accesskey = A
 perm-persistent-storage-block =
     .label = Liegt
-    .accesskey = B
+    .accesskey = L
 speech-recognition-model-download-header = Iestatīt runas atpazīšanu?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } izpilda runas atpazīšanu vietēji, tādējādi skaņa nekad nenokļūst ārpus ierīces. Lai to iestatītu, pēc turpināšanas sāksies ~{ $sizeMB } MB lejupielāde.
@@ -96,19 +96,19 @@ perm-web-notifications-allow =
 # can use the same access key.
 perm-web-notifications-always-block =
     .label = Vienmēr liegt
-    .accesskey = B
+    .accesskey = l
 # “Block” is shown in private windows, where the choice only lasts for the
 # session.
 perm-web-notifications-block =
     .label = Liegt
-    .accesskey = B
+    .accesskey = L
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
-perm-fullscreen-prompt-canceled = Atcelti neapstiprinātie atļauju pieprasījumi: atļauju pieprasījumus nevajadzētu izsniegt, pirms tiek atvērts DOM pilnekrāna režīms.
-perm-fullscreen-exited = Iziets no DOM pilnekrāna: atļauju pieprasījumus nedrīkst izsniegt, kamēr ir DOM pilnekrāna režīms.
+perm-fullscreen-prompt-canceled = Atcelti neapstiprinātie atļauju pieprasījumi: atļauju pieprasījumus nevajadzētu izsniegt, pirms tiek atvērts DOM pilnekrānā.
+perm-fullscreen-exited = Iziets no DOM pilnekrāna: atļauju pieprasījumus nedrīkst izsniegt, kamēr ir DOM pilnekrānā.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -125,7 +125,7 @@ perm-localhost-allow =
     .accesskey = A
 perm-localhost-block =
     .label = Liegt
-    .accesskey = B
+    .accesskey = L
 perm-local-network-allow-with-site = { $host } vēlas piekļūt lietotnēm un pakalpojumiem ierīcēs, kas ir savienotas ar pašreizējo vietējo tīklu.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-local-network-remember = Atcerēties manu izvēli šai vietnei
@@ -134,7 +134,7 @@ perm-local-network-allow =
     .accesskey = A
 perm-local-network-block =
     .label = Liegt
-    .accesskey = B
+    .accesskey = L
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -142,7 +142,7 @@ perm-local-network-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
-perm-midi-share-with-site = Vai atļaut { $host } piekļūt jūsu MIDI ierīcēm?
+perm-midi-share-with-site = Vai atļaut { $host } piekļūt MIDI ierīcēm?
 perm-midi-share-with-file = Atļaut šai vietējai datnei piekļūt MIDI ierīcēm?
 perm-midi-share-sysex-with-site = Atļaut { $host } piekļūt MIDI ierīcēm un nosūtīt/saņemt SysEx ziņojumus?
 perm-midi-share-sysex-with-file = Atļaut šai vietējai datnei piekļūt MIDI ierīcēm un nosūtīt/saņemt SysEx ziņojumus?
@@ -153,20 +153,20 @@ perm-midi-allow =
     .accesskey = A
 perm-midi-block =
     .label = Liegt
-    .accesskey = B
+    .accesskey = L
 
 ## Serial port permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
-perm-serial-share-with-site = Vai atļaut { $host } piekļūt jūsu seriālajiem portiem?
+perm-serial-share-with-site = Vai atļaut { $host } piekļūt seriālajiem portiem?
 perm-serial-share-with-file = Atļaut šai vietējai datnei piekļūt seriālajiem portiem?
 perm-serial-allow =
     .label = Atļaut
     .accesskey = A
 perm-serial-block =
     .label = Liegt
-    .accesskey = B
+    .accesskey = L
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
@@ -175,14 +175,14 @@ perm-serial-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
-perm-storage-access-message = Vai atļaut { $host } izmantot savas sīkdatnes vietnē { $embeddingHost }?
+perm-storage-access-message = Vai atļaut { $host } izmantot savas sīkdatnes { $embeddingHost }?
 perm-storage-access-hint = Tu varētu vēlēties liegt piekļuvi, ja nav skaidrs, kāpēc { $host } šie dati ir nepieciešami.
 perm-storage-access-allow =
     .label = Atļaut
     .accesskey = A
 perm-storage-access-block =
     .label = Liegt
-    .accesskey = B
+    .accesskey = L
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
@@ -199,4 +199,4 @@ perm-canvas-allow =
     .accesskey = A
 perm-canvas-block =
     .label = Liegt
-    .accesskey = B
+    .accesskey = L

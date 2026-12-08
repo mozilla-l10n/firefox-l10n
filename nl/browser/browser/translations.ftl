@@ -200,6 +200,14 @@ main-context-menu-translate-link-text-to-language =
 main-context-menu-translate-page =
     .label = Pagina vertalen…
     .accesskey = P
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = Pagina vertalen naar het { $language }
+    .accesskey = l
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Vertaling
 # Text displayed above the from-language dropdown menu.
