@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Tapichakuéra atyguáva jehecha
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Mbohekoite…
+memory-snapshot-save = Ñongatu
 memory-snapshot-delete-button =
     .title = Mboguete
 # Title of the file picker used to save a snapshot to disk.
