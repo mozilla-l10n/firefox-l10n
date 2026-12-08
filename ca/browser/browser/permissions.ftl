@@ -176,6 +176,12 @@ perm-serial-block =
 
 perm-storage-access-message = Voleu permetre que { $host } utilitzi llurs galetes en { $embeddingHost }?
 perm-storage-access-hint = Si no teniu clar per què { $host } necessita aquestes dades, podeu blocar l'accés.
+perm-storage-access-allow =
+    .label = Permet
+    .accesskey = P
+perm-storage-access-block =
+    .label = Bloca
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
