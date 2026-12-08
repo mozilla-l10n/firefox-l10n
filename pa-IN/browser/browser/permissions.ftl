@@ -9,9 +9,19 @@
 
 perm-geolocation-share-with-site = ਕੀ { $host } ਨੂੰ ਤੁਹਾਡੇ ਟਿਕਾਣੇ ਲਈ ਪਹੁੰਚ ਦੀ ਮਨਜ਼ੂਰੀ ਦੇਣੀ ਹੈ?
 perm-geolocation-share-with-file = ਕੀ ਇਸ ਲੋਕਲ ਫਾਇਲ ਨੂੰ ਤੁਹਾਡੇ ਟਿਕਾਣੇ ਲਈ ਪਹੁੰਚ ਦੀ ਮਨਜ਼ੂਰੀ ਦੇਣੀ ਹੈ?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = ਕੀ { $host } ਨੂੰ ਤੁਹਾਡੇ ਟਿਕਾਣੇ ਲਈ ਪਹੁੰਚ ਕਰਨ ਵਾਸਤੇ { $thirdParty } ਇਜਾਜ਼ਤ ਦੇਣੀ ਹੈ?
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = ਸਿਸਤਮ ਤੁਹਾਨੂੰ { -brand-short-name } ਨੂੰ ਇਹ ਮਨਜ਼ੂਰੀ ਦੇਣ ਲਈ ਪੁੱਛੇਗਾ।
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
 perm-geolocation-needs-system-setting = ਇਹ ਸਿਸਟਮ ਟਿਕਾਣਾ ਸੈਟਿੰਗਾਂ ਨੂੰ ਖੋਲ੍ਹੇਗਾ। { -brand-short-name } ਨੂੰ ਟਿਕਾਣਾ ਵਰਤਣ ਦੀ ਮਨਜ਼ੂਰੀ ਦਿਓ।
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = ਇਹ ਫੈਸਲਾ ਯਾਦ ਰੱਖੋ
 perm-geolocation-allow =
     .label = ਮਨਜ਼ੂਰ
     .accesskey = A
@@ -23,6 +33,12 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-allow =
+    .label = ਮਨਜ਼ੂਰ
+    .accesskey = A
+perm-xr-block =
+    .label = ਪਾਬੰਦੀ
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
@@ -92,6 +108,14 @@ speech-recognition-model-download-ok =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = { $host } ਨੂੰ { $embeddingHost } ਉੱਤੇ ਆਪਣੇ ਕੂਕੀਜ਼ ਵਰਤਣ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣੀ ਹੈ?
+perm-storage-access-hint = ਜੇ ਤੁਹਾਨੂੰ ਸਪਸ਼ਟ ਨਹੀਂ ਕਿ { $host } ਨੂੰ ਇਹ ਡਾਟਾ ਕਿਉਂ ਚਾਹੀਦਾ ਹੈ ਤਾਂ ਤੁਸੀਂ ਪਾਬੰਦੀ ਲਾਉਣਾ ਚਾਹੋਗੇ।
+perm-storage-access-allow =
+    .label = ਮਨਜ਼ੂਰ
+    .accesskey = A
+perm-storage-access-block =
+    .label = ਪਾਬੰਦੀ
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
@@ -99,3 +123,13 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = { $host } ਨੂੰ ਤੁਹਾਡੇ HTML5 ਕੈਨਵਸ ਚਿੱਤਰ ਡਾਟੇ ਨੂੰ ਵਰਤਣ ਲਈ ਸਹਿਮਤੀ ਦੇਣੀ ਹੈ?
+perm-canvas-site-prompt-warning = ਇਹ ਤੁਹਾਡੇ ਕੰਪਿਊਤਰ ਨੂੰ ਵਿਲੱਖਣ ਤੌਰ ਉੱਤੇ ਪਛਾਣ ਲਈ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ।
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = ਇਹ ਫ਼ੈਸਲੇ ਨੂੰ ਯਾਦ ਰੱਖੋ
+perm-canvas-allow =
+    .label = ਮਨਜ਼ੂਰ
+    .accesskey = A
+perm-canvas-block =
+    .label = ਪਾਬੰਦੀ
+    .accesskey = B
