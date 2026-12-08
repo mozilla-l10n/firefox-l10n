@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Encaboxar
 wizard-win-button-cancel =
     .label = Encaboxar
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Afáyate en { $title }
+wizard-default-last-title = Completando'l { $title }
+wizard-macos-default-first-title = Introducción
+wizard-macos-default-last-title = Conclusión
