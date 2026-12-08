@@ -116,6 +116,24 @@ perm-fullscreen-exited = DOM გამოსულია სრული ეკ�
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } ითხოვს წვდომას სხვა პროგრამებსა თუ მომსახურებებთან ამ მოწყობილობაზე.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = არჩევანის დამახსოვრება ამ საიტისთვის
+perm-localhost-allow =
+    .label = ნებართვა
+    .accesskey = ნ
+perm-localhost-block =
+    .label = აკრძალვა
+    .accesskey = ა
+perm-local-network-allow-with-site = { $host } ითხოვს წვდომას სხვა პროგრამებსა თუ მომსახურებებთან შიდა ქსელში ჩართულ მოწყობილობებზე.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = არჩევანის დამახსოვრება ამ საიტისთვის
+perm-local-network-allow =
+    .label = ნებართვა
+    .accesskey = ნ
+perm-local-network-block =
+    .label = აკრძალვა
+    .accesskey = ა
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = მიეცეს საიტს { $host } თქვენს მიმდევრობით საერთებლებთან წვდომის უფლება?
+perm-serial-share-with-file = მიეცეს ამ ადგილობრივ ფაილს თქვენს მიმდევრობით საერთებლებთან წვდომის უფლება?
+perm-serial-allow =
+    .label = ნებართვა
+    .accesskey = ნ
+perm-serial-block =
+    .label = აკრძალვა
+    .accesskey = ა
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
