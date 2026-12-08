@@ -9,9 +9,19 @@
 
 perm-geolocation-share-with-site = { $host } erlauben, auf Ihren Standort zuzugreifen?
 perm-geolocation-share-with-file = Dieser lokalen Datei erlauben, auf Ihren Standort zuzugreifen?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = { $host } erlauben, die Berechtigung für den Zugriff auf Ihren Standort an { $thirdParty } weiterzugeben?
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = Das System wird Sie bitten, { -brand-short-name } diese Berechtigung zu erteilen.
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
 perm-geolocation-needs-system-setting = Dies öffnet die Systemstandorteinstellungen. Bitte geben Sie { -brand-short-name } die Standortberechtigung.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Entscheidung merken
 perm-geolocation-allow =
     .label = Erlauben
     .accesskey = E
@@ -23,10 +33,26 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = { $host } erlauben, auf Ihre VR-Geräte (Virtuelle Realität) zuzugreifen? Dies könnte vertrauliche Informationen zugänglich machen.
+perm-xr-share-with-file = Dieser lokalen Datei erlauben, auf Ihre VR-Geräte (Virtuelle Realität) zuzugreifen? Dies könnte vertrauliche Informationen zugänglich machen.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Diese Entscheidung merken
+perm-xr-allow =
+    .label = Erlauben
+    .accesskey = E
+perm-xr-block =
+    .label = Blockieren
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Diese Entscheidung merken
+perm-persistent-storage-allow =
+    .label = Erlauben
+    .accesskey = E
+perm-persistent-storage-block =
+    .label = Blockieren
+    .accesskey = B
 speech-recognition-model-download-header = Spracherkennung einrichten?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } verarbeitet die Spracherkennung direkt auf Ihrem Gerät, sodass keine Audiodaten übertragen werden. Wenn Sie fortfahren, wird zur Einrichtung ein Download von etwa { $sizeMB } MB gestartet.
@@ -54,11 +80,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = { $host } erlauben, Daten im dauerhaften Speicher zu speichern?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = { $host } erlauben, Benachrichtigungen zu senden?
+perm-web-notifications-allow =
+    .label = Erlauben
+    .accesskey = E
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Immer blockieren
+    .accesskey = b
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Blockieren
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
