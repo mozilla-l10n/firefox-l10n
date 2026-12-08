@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ 그룹 안의 개별 항목 보기
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = 처리 중…
+memory-snapshot-save = 저장
 memory-snapshot-delete-button =
     .title = 삭제
 # Title of the file picker used to save a snapshot to disk.
@@ -89,10 +90,17 @@ memory-snapshot-file-filter = { -brand-product-name } 스냅샷
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = 스냅샷 저장 중…
 memory-snapshot-state-saving-full = 스냅샷 저장 중…
+memory-snapshot-state-importing = 스냅샷 가져오는 중…
+memory-snapshot-state-reading = 스냅샷 읽는 중…
 memory-snapshot-state-reading-full = 스냅샷 읽는 중…
+memory-snapshot-state-saving-census = 조사 저장 중…
 memory-snapshot-state-saving-census-full = 조사 저장 중…
+memory-snapshot-state-saving-tree-map = 트리맵 저장 중…
 memory-snapshot-state-saving-tree-map-full = 트리맵 저장 중…
+memory-snapshot-state-error = 오류
+memory-snapshot-state-error-full = 스냅샷을 처리하는 데 오류가 발생했습니다.
 
 ## Comparing snapshots
 
@@ -122,13 +130,42 @@ memory-dominator-tree-state-error-full = 도미네이터 트리를 처리하는 
 
 ## Individual objects in a group
 
+memory-individuals-state-error = 오류
+memory-individuals-state-error-full = 이 그룹 안의 각각을 적용하는 데 오류가 발생함
+memory-individuals-state-fetching = 붙이는 중…
+memory-individuals-state-fetching-full = 그룹의 각각을 붙이는 중…
 
 ## Heap view
 
 memory-heap-take-snapshot = 스냅샷 만들기
+memory-heap-no-difference = 기준점과 비교사이에 차이가 없습니다.
+# Displayed when no objects match the filter.
+memory-heap-none-match = 일치하는 것이 없습니다.
+memory-heap-empty = 비어있습니다.
+memory-heap-no-allocation-stacks = 할당된 스택이 없습니다. 스냅샷을 만들기 전에 할당된 스택을 기록하세요.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = 바이트
+    .title = 하위 그룹을 제외하고 그룹에 의해서 소모된 바이트 수
+memory-heap-field-count = 수
+    .title = 하위 그룹을 제외하고 그룹 안에 있는 도달할 수 있는 객체의 수
+memory-heap-field-total-bytes = 전체 바이트
+    .title = 하위 그룹을 포함하고 그룹에 의해서 소모된 바이트 수
+memory-heap-field-total-count = 전체 횟수
+    .title = 하위 그룹을 포함하고 그룹 안에 있는 도달할 수 있는 객체의 수
+memory-heap-field-name = 이름
+    .title = 이 그룹의 이름
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = 유지된 크기 (바이트)
+    .title = 객체 자체의 크기의 합과 이로 인해 남아있는 다른 모든 객체의 크기
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = 얕은 크기 (바이트)
+    .title = 객체 자체의 크기
+memory-dominator-tree-field-label = 라벨
+    .title = 힙에 있는 객체의 이름
+memory-individuals-field-node = 노드
+    .title = 스냅샷의 개별 노드
 
 ## Tree items
 
@@ -144,6 +181,8 @@ memory-tree-item-root = (루트)
 
 ## Retaining paths
 
+memory-shortest-paths-header = GC Root로 부터의 경로 유지
+memory-shortest-paths-select-node = 유지된 경로를 보기 위해서 노드 선택
 
 ## Tree map
 
