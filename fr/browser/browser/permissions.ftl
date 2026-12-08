@@ -17,6 +17,12 @@ perm-geolocation-share-with-site-unsafe-delegation = Autoriser { $host } à donn
 perm-geolocation-system-will-request-permission = Le système vous demandera d’accorder cette autorisation à { -brand-short-name }.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-geolocation-remember = Se souvenir de cette décision
+perm-geolocation-allow =
+    .label = Autoriser
+    .accesskey = A
+perm-geolocation-block =
+    .label = Bloquer
+    .accesskey = B
 
 ## Virtual reality permission prompt
 ## Variables:
@@ -112,6 +118,18 @@ perm-fullscreen-exited = Sortie du mode DOM plein écran : les demandes d’aut
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Autoriser { $host } à accéder à vos appareils MIDI ?
+perm-midi-share-with-file = Autoriser ce fichier local à accéder à vos appareils MIDI ?
+perm-midi-share-sysex-with-site = Autoriser { $host } à accéder à vos appareils MIDI et à envoyer/recevoir des messages SysEx ?
+perm-midi-share-sysex-with-file = Autoriser ce fichier local à accéder à vos appareils MIDI et à envoyer/recevoir des messages SysEx ?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Se souvenir de cette décision
+perm-midi-allow =
+    .label = Autoriser
+    .accesskey = A
+perm-midi-block =
+    .label = Bloquer
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
