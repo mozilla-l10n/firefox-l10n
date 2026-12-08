@@ -18,7 +18,7 @@ browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } è con
 ## Variables:
 ##   $url (String) - The address that could not be loaded.
 
-browser-neterror-short-desc-file-not-found = Impossibile trovare il file { $url }.
+browser-neterror-short-desc-file-not-found = { -brand-short-name } non riesce a trovare il file all’indirizzo { $url }.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -38,4 +38,4 @@ browser-neterror-short-desc-net-interrupt = La connessione con { $hostAndPort } 
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
-browser-neterror-short-desc-unknown-protocol-found = Impossibile aprire questo indirizzo: uno dei seguenti protocolli ({ $protocols }) non è associato ad alcun programma oppure non è consentito in questo contesto.
+browser-neterror-short-desc-unknown-protocol-found = { -brand-short-name } non sa come aprire questo indirizzo in quanto uno dei seguenti protocolli ({ $protocols }) non è associato ad alcun programma o non è consentito in questo contesto.
