@@ -54,27 +54,89 @@ memory-snapshot-file-filter = Snapshots do { -brand-product-name }
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Salvando snapshot…
+memory-snapshot-state-saving-full = Salvando snapshot…
+memory-snapshot-state-importing = Importando snapshot…
+memory-snapshot-state-reading = Lendo snapshot…
+memory-snapshot-state-reading-full = Lendo snapshot…
+memory-snapshot-state-saving-census = Salvando relatório…
+memory-snapshot-state-saving-census-full = Gerando relatório de agregação…
+memory-snapshot-state-saving-tree-map = Salvando mapa de árvore…
+memory-snapshot-state-saving-tree-map-full = Salvando mapa de árvore…
+memory-snapshot-state-error = Erro
+memory-snapshot-state-error-full = Houve um erro ao processar este snapshot.
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = Referência
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Comparação
+memory-diffing-prompt-select-baseline = Selecione o snapshot de referência
+memory-diffing-prompt-select-comparison = Selecione o snapshot a comparar com o de referência
+memory-diffing-state-error = Erro
+memory-diffing-state-error-full = Houve um erro ao comparar os snapshots.
+memory-diffing-state-taking-diff = Calculando as diferenças…
+memory-diffing-state-taking-diff-full = Calculando as diferenças…
+memory-diffing-state-selecting = Selecione dois snapshots a comparar
+memory-diffing-state-selecting-full = Selecione dois snapshots a comparar
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = Gerando relatório de dominação…
+memory-dominator-tree-state-computing-full = Gerando relatório de dominação…
+memory-dominator-tree-state-fetching = Calculando tamanhos…
+memory-dominator-tree-state-fetching-full = Calculando tamanhos de retenção de dominação…
+memory-dominator-tree-state-incremental-fetching = Obtendo…
+memory-dominator-tree-state-incremental-fetching-full = Obtendo mais…
+memory-dominator-tree-state-error = Erro
+memory-dominator-tree-state-error-full = Houve um erro ao processar a árvore de dominação
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Erro
+memory-individuals-state-error-full = Houve um erro ao obter indivíduos no grupo
+memory-individuals-state-fetching = Obtendo…
+memory-individuals-state-fetching-full = Obtendo indivíduos no grupo…
 
 ## Heap view
 
+memory-heap-no-difference = Nenhuma diferença entre a referência e a comparação.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Nada encontrado.
+memory-heap-empty = Vazio.
+memory-heap-no-allocation-stacks = Nenhuma pilha de chamadas encontrada. Grave pilhas de chamadas antes de obter um snapshot.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = Bytes
+    .title = O número de bytes usados por este grupo, excluindo subgrupos
+memory-heap-field-count = Itens
+    .title = O número de objetos alcançáveis neste grupo, excluindo subgrupos
+memory-heap-field-total-bytes = Total de bytes
+    .title = O número de bytes usados por este grupo, incluindo subgrupos
+memory-heap-field-total-count = Total de itens
+    .title = O número de objetos alcançáveis neste grupo, incluindo subgrupos
+memory-heap-field-name = Grupo
+    .title = O nome deste grupo
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Tamanho de retenção (bytes)
+    .title = Soma do tamanho do próprio objeto e de todos os outros objetos mantidos vivos por ele
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Tamanho superficial (bytes)
+    .title = Tamanho do próprio objeto
+memory-dominator-tree-field-label = Dominação
+    .title = Rótulo de um objeto em memória
+memory-individuals-field-node = Node
+    .title = O node individual no snapshot
 
 ## Tree items
 
 
 ## Retaining paths
 
+memory-shortest-paths-header = Caminhos de retenção (de raízes do Garbage Collector)
+memory-shortest-paths-select-node = Selecione um item para ver seus caminhos de retenção
 
 ## Tree map
 
