@@ -39,8 +39,6 @@ memory-snapshot-delete-button =
 memory-snapshot-save-window-title = සැණරුව සුරකින්න
 # Title of the file picker used to import a snapshot from disk.
 memory-snapshot-import-window-title = සැණරුව ආයාත කරන්න
-# Name of the file type filter (*.fxsnapshot) in the file pickers.
-memory-snapshot-file-filter = ෆයර්ෆොක්ස් සැණරූ
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full

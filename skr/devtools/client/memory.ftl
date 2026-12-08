@@ -83,8 +83,6 @@ memory-snapshot-delete-button =
 memory-snapshot-save-window-title = سنیپ شاٹ ہتھیکڑا کرو
 # Title of the file picker used to import a snapshot from disk.
 memory-snapshot-import-window-title = سنیپ شاٹ درآمد کرو
-# Name of the file type filter (*.fxsnapshot) in the file pickers.
-memory-snapshot-file-filter = فائر فاکس سنیپ شاٹس
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full

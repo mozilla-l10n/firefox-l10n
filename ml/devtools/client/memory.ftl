@@ -39,8 +39,6 @@ memory-snapshot-delete-button =
     .title = ഒഴിവാക്കുക
 # Title of the file picker used to save a snapshot to disk.
 memory-snapshot-save-window-title = സ്നാപ്പ്ഷോട്ട് സൂക്ഷിക്കുക
-# Name of the file type filter (*.fxsnapshot) in the file pickers.
-memory-snapshot-file-filter = ഫയര്‍ഫോക്സ് സ്നാപ്പ്ഷോട്ടുകള്‍
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full

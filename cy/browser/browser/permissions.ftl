@@ -34,7 +34,6 @@ perm-geolocation-block =
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
 perm-xr-share-with-site = Caniatáu i { $host } gael mynediad at ddyfeisiau rhithrealaeth? Gall hyn ddatgelu gwybodaeth sensitif.
-perm-xr-share-with-file = Caniatáu i %S gael mynediad at ddyfeisiau rhithrealaeth? Gall hyn ddatgelu gwybodaeth sensitif.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-xr-remember = Cofio'r penderfyniad yma
 perm-xr-allow =

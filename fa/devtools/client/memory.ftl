@@ -83,8 +83,6 @@ memory-snapshot-delete-button =
 memory-snapshot-save-window-title = ذخیره‌ی عکس لحظه
 # Title of the file picker used to import a snapshot from disk.
 memory-snapshot-import-window-title = وارد‌کردن عکس لحظه‌ای
-# Name of the file type filter (*.fxsnapshot) in the file pickers.
-memory-snapshot-file-filter = عکس لحظه‌ای فایرفاکس
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full

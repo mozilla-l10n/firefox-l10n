@@ -37,7 +37,5 @@ wizard-win-button-cancel =
 ## Variables:
 ##   $title (String) - The title of the wizard window.
 
-wizard-default-first-title = Tervetuloa
-wizard-default-last-title = Viimeistely
 wizard-macos-default-first-title = Esittely
 wizard-macos-default-last-title = Viimeistely

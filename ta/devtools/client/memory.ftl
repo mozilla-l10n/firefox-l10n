@@ -46,8 +46,6 @@ memory-snapshot-delete-button =
 memory-snapshot-save-window-title = திரைப்பிடிப்பைச் சேமி
 # Title of the file picker used to import a snapshot from disk.
 memory-snapshot-import-window-title = திரைபிடிப்பை இறக்கு
-# Name of the file type filter (*.fxsnapshot) in the file pickers.
-memory-snapshot-file-filter = பய்ர்பாக்ஸ் திரைபிடிப்புகள்
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
