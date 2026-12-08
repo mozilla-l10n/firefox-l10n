@@ -15,6 +15,27 @@
 ## Toolbar
 
 memory-toolbar-record-call-stacks = 할당된 스택 기록
+memory-toolbar-record-call-stacks-tooltip =
+    .title = 할당된 스택의 기록을 전환합니다. 다음 스냅샷은 할당된 스택 기록이 할당된 스택에 의에서 활성화되면 생성된 객체에 이름을 붙이거나 그룹화 할 수 있게 됩니다. 할당된 스택 기록은 성능에 영향을 미칩니다.
+# Label of the selector used to choose how objects are grouped in the
+# Aggregate view.
+memory-toolbar-group-by = 그룹화:
+memory-toolbar-group-by-tooltip =
+    .title = 객체가 그룹화 되는 방법 변경
+memory-census-display-type =
+    .title = 타입에 따라 그룹화
+memory-census-display-call-stack =
+    .title = 객체가 할당되었을 때 기록된 JavaScript 스택에 따라 그룹화
+memory-census-display-inverted-call-stack =
+    .title = 객체가 생성되었을 때 기록된 JavaScript 콜 스택의 역순으로 그룹화
+# Label of the selector used to choose how objects are labeled in the
+# Dominators view.
+memory-toolbar-label-by = 이름:
+# Button used to go back from the list of individual objects in a group to the
+# Aggregate view. The arrow should point backwards in right-to-left languages.
+memory-toolbar-pop-view = ←
+memory-toolbar-pop-view-label = 집합체로 가기
+memory-toolbar-viewing-individuals = ⁂ 그룹 안의 개별 항목 보기
 
 ## Snapshot list
 
