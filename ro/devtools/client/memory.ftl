@@ -14,15 +14,55 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Șterge toate instantaneele
+memory-toolbar-take-snapshot-button =
+    .title = Realizează un instantaneu
+memory-toolbar-diff-snapshots-button =
+    .title = Compară instantanee
+memory-toolbar-import-snapshot-button =
+    .title = Importă…
+memory-toolbar-record-call-stacks = Înregistrează stivele de apeluri
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Vizualizare:
+memory-toolbar-view-tooltip =
+    .title = Schimbă vizualizarea instantaneului
+memory-toolbar-view-tree-map = Hartă de tip arbore
+    .title = Vizualizează utilizarea memoriei: blocuri mai mari reprezintă un procent mai mare de utilizare a memoriei
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Agregate
+    .title = Vezi un rezumat al conținuturilor instantaneului prin agregarea obiectelor în grupuri
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominante
+    .title = Vezi arborele de dominante și adu la suprafață cele mai mari structuri în instantaneu
+memory-toolbar-label-by-tooltip =
+    .title = Schimbă modul în care sunt etichetate obiectele
+memory-label-display-type =
+    .title = Etichetează obiectele după categoriile largi în care se încadrează
+memory-label-display-call-stack =
+    .title = Etichetează obiectele după stiva JavaScript înregistrată la alocare
+memory-tree-map-display-type =
+    .title = Etichetează obiectele după categoriile largi în care se încadrează
+memory-toolbar-filter =
+    .placeholder = Filtru
+    .title = Filtrează conținuturile instantaneului
 
 ## Snapshot list
 
+# Displayed instead of the time a snapshot was taken, while it’s being processed.
+memory-snapshot-title-loading = Se procesează…
 memory-snapshot-delete-button =
     .title = Șterge
 # Title of the file picker used to save a snapshot to disk.
 memory-snapshot-save-window-title = Salvează instantaneul
 # Title of the file picker used to import a snapshot from disk.
 memory-snapshot-import-window-title = Importă instantaneul
+# Name of the file type filter (*.fxsnapshot) in the file pickers.
+memory-snapshot-file-filter = Instantanee { -brand-product-name }
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
@@ -75,6 +115,7 @@ memory-individuals-state-fetching-full = Se obțin elementele individuale din gr
 
 ## Heap view
 
+memory-heap-take-snapshot = Realizează un instantaneu
 memory-heap-no-difference = Nu există diferență între linia de bază și comparație.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Nici o potrivire.
@@ -106,6 +147,15 @@ memory-individuals-field-node = Nod
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Vezi noduri individuale din acest grup și căile lor de retenție
+memory-tree-item-load-more = Încarcă mai multe…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = Rădăcini GC
+memory-tree-item-no-stack = (nicio stivă disponibilă)
+memory-tree-item-no-filename = (nicio denumire de fișier disponibilă)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (rădăcină)
 
 ## Retaining paths
 
