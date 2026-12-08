@@ -116,6 +116,24 @@ perm-fullscreen-exited = Fino de plenekrana DOM: peto pri permesoj ne devus okaz
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } volas aliri aliajn programojn kaj servojn en tiu ĉi aparato.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Memori mian elekton por tiu ĉi retejo
+perm-localhost-allow =
+    .label = Permesi
+    .accesskey = P
+perm-localhost-block =
+    .label = Bloki
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } volas aliri aliajn programojn kaj servojn en aparatoj konektitaj al via loka reto.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Memori mian elekton por tiu ĉi retejo
+perm-local-network-allow =
+    .label = Permesi
+    .accesskey = P
+perm-local-network-block =
+    .label = Bloki
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Ĉu permesi al { $host } aliri viajn seriajn konektojn?
+perm-serial-share-with-file = Ĉu permesi al tiu ĉi loka dosiero aliri viajn seriajn konektojn?
+perm-serial-allow =
+    .label = Permesi
+    .accesskey = P
+perm-serial-block =
+    .label = Bloki
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
