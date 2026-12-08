@@ -7,9 +7,19 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = Chcete serveru { $host } povolit přístup k údajům o vaší poloze?
+perm-geolocation-share-with-file = Chcete povolit tomuto místnímu souboru přistupovat k údajům o vaší poloze?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Chcete serveru { $host } povolit, aby umožnil { $thirdParty } přístup k údajům o vaší poloze?
 # Shown below the prompt message when the operating system will display its
 # own permission dialog after the user clicks Allow.
 perm-geolocation-system-will-request-permission = Systém vás požádá o udělení tohoto oprávnění pro { -brand-short-name }.
+# Shown below the prompt message when the operating system settings don’t
+# allow the browser to access the location.
+perm-geolocation-needs-system-setting = Otevře se nastavení systému pro zjišťování polohy. Povolte prosím aplikaci { -brand-short-name } přístup k údajům o poloze.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-geolocation-remember = Zapamatovat si toto rozhodnutí
 perm-geolocation-allow =
@@ -106,6 +116,24 @@ perm-fullscreen-exited = Režim celé obrazovky ukončen: nová oprávnění by 
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } chce přistupovat k ostatním aplikacím a službám na tomto zařízení.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Pamatovat si mou volbu pro tento web
+perm-localhost-allow =
+    .label = Povolit
+    .accesskey = P
+perm-localhost-block =
+    .label = Blokovat
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } žádá o přístup k aplikacím a službám na zařízeních připojených k vaší místní síti.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Pamatovat si mou volbu pro tento web
+perm-local-network-allow =
+    .label = Povolit
+    .accesskey = P
+perm-local-network-block =
+    .label = Blokovat
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -130,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Chcete serveru { $host } povolit přístup k sériovým portům?
+perm-serial-share-with-file = Povolit tomuto místnímu souboru přístup k sériovým portům?
+perm-serial-allow =
+    .label = Povolit
+    .accesskey = P
+perm-serial-block =
+    .label = Blokovat
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
