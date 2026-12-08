@@ -116,6 +116,24 @@ perm-fullscreen-exited = U dol nga DOM sa-krejt-ekrani: kërkesat për leje s’
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } dëshiron të përdorë aplikacione dhe shërbime të tjera në këtë pajisje.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Mbaje mend zgjedhjen time për këtë sajt
+perm-localhost-allow =
+    .label = Lejoje
+    .accesskey = L
+perm-localhost-block =
+    .label = Bllokoje
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } dëshiron të përdorë aplikacione dhe shërbime në pajisje të lidhura te rrjeti juaj vendor.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Mbaje mend zgjedhjen time për këtë sajt
+perm-local-network-allow =
+    .label = Lejoje
+    .accesskey = L
+perm-local-network-block =
+    .label = Bllokoje
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Të lejohet { $host } të përdorë portat tuaja seriale?
+perm-serial-share-with-file = Të lejohet kjo kartelë vendore të përdorë portat tuaja seriale?
+perm-serial-allow =
+    .label = Lejoje
+    .accesskey = L
+perm-serial-block =
+    .label = Bllokoje
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
