@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Dileu pob ciplun
+memory-toolbar-take-snapshot-button =
+    .title = Cymryd ciplun
+memory-toolbar-diff-snapshots-button =
+    .title = Cymharu cipluniau
+memory-toolbar-import-snapshot-button =
+    .title = Mewnforio…
 memory-toolbar-record-call-stacks = Cofnodi galwadau stac
 memory-toolbar-record-call-stacks-tooltip =
     .title = Toglwch y recordiad o'r alwad pentwr o pan gafodd y gwrthrych ei ddyrannu. Bydd cipluniau dilynol yn gallu grwpio a labelu gwrthrychau drwy staciau galwad, ond dim ond gyda rhai gwrthrychau a grëwyd ar ôl toglo'r dewis hwn. Mae staciau galwadau yn achosi traul ar y perfformaid.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Dangos:
+memory-toolbar-view-tooltip =
+    .title = Newid golwg y ciplun
+memory-toolbar-view-tree-map = Map Coeden
+    .title = Defnydd y cof gweledol: mae blociau mwy yn cyfrif fel y canran fwyaf o'r defnydd o'r cof
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Casglu
+    .title = Gweld crynodeb o gynnwys ciplun pentwr drwy grynhoi gwrthrychau i grwpiau
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Goruchafwyr
+    .title = Gweld y goeden dominyddu ac arwyneb y strwythur mwyaf yn y ciplun gwres
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Grwpio yn ôl:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Label gan:
+memory-toolbar-label-by-tooltip =
+    .title = Newid sut mae gwrthrychau'n cael eu labelu
+memory-label-display-type =
+    .title = Labelu gwrthrychau yn ôl y categorïau cyffredinol maen nhw'n ffitio iddynt
+memory-label-display-call-stack =
+    .title = Labelu eitemau yn ôl y cofnod pentwr JavaScript pan gafodd y gwrthrych ei ddyrannu
+memory-tree-map-display-type =
+    .title = Labelu gwrthrychau yn ôl y categorïau cyffredinol maen nhw'n ffitio iddynt
+memory-toolbar-filter =
+    .placeholder = Hidlo
+    .title = Hidlo cynnwys y ciplun
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = Estyn unigolion mewn grŵp…
 
 ## Heap view
 
+memory-heap-take-snapshot = Cymryd ciplun
 memory-heap-no-difference = Dim gwahaniaeth rhwng y llinell sail a'r gymhariaeth.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Dim cydweddu.
@@ -132,6 +168,15 @@ memory-individuals-field-node = Nod
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Gweld nodau unigol o'r grŵp a'u llwybrau cadw
+memory-tree-item-load-more = Llwytho rhagor…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = Gwreiddiau GC
+memory-tree-item-no-stack = (dim stac i'w dangos)
+memory-tree-item-no-filename = (dim enw ffeil ar gael)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (gwraidd)
 
 ## Retaining paths
 
