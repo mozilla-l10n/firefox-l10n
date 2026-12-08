@@ -77,6 +77,8 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Սպասուող թոյլտուութեան հարցումները չեղարկուել են. թոյլտուութեան հարցումները չպէտք է ուղարկուեն DOM լիեկրան անցնելուց առաջ։
+perm-fullscreen-exited = Ելք DOM լիեկրանից․ թոյլտուութեան հարցումները չպէտք է ուղարկուեն, երբ DOM լիեկրան աշխատակերպում էք։
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -92,6 +94,18 @@ perm-web-notifications-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Թոյղատրե՞լ { $host }-ին ստանալ հասանելիութիւն MIDI սարքերին։
+perm-midi-share-with-file = Թոյղատրե՞լ այս տեղային նիշին ստանալ հասանելիութիւն MIDI սարքերին։
+perm-midi-share-sysex-with-site = Թոյղատրե՞լ { $host }-ին ստանալ հասանելիութիւն MIDI սարքերին եւ ուղարկել/ստանալ SysEx հաղորդագրութիւններ։
+perm-midi-share-sysex-with-file = Թոյղատրե՞լ այս տեղային նիշին ստանալ հասանելիութիւն MIDI սարքերին եւ ուղարկել/ստանալ SysEx հաղորդագրութիւններ։
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Յիշել այս որոշումը
+perm-midi-allow =
+    .label = Թոյղատրել
+    .accesskey = A
+perm-midi-block =
+    .label = Արգելափակել
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
@@ -120,3 +134,13 @@ perm-storage-access-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Թոյլատրե՞լ { $host }-ին աւգտագործել HTML5 կտաւի նկարի տուեալները
+perm-canvas-site-prompt-warning = Սա կարող է գործածուել համակարգի յուրովի ճանաչման համար:
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Յիշել որոշումը
+perm-canvas-allow =
+    .label = Թոյլատրել
+    .accesskey = A
+perm-canvas-block =
+    .label = Արգելափակել
+    .accesskey = B
