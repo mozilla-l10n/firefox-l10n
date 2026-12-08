@@ -151,7 +151,14 @@ perm-serial-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Permitir que { $host } utilize os seus cookies em { $embeddingHost }?
 perm-storage-access-hint = Pode bloquear o acesso se não for claro porque { $host } precisa destes dados.
+perm-storage-access-allow =
+    .label = Permitir
+    .accesskey = P
+perm-storage-access-block =
+    .label = Bloquear
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
