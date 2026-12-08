@@ -189,3 +189,13 @@ perm-storage-access-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = به{ $host } اجازه می‌دهید تا از اطلاعات تصویر HTML5 canvas شما استفاده کند؟
+perm-canvas-site-prompt-warning = اینکار ممکن است برای شناسایی منحصر به فرد رایانه شما استفاده شود.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = این تصمیم را به خاطر بسپار
+perm-canvas-allow =
+    .label = اجازه دادن
+    .accesskey = ا
+perm-canvas-block =
+    .label = مسدود کردن
+    .accesskey = م
