@@ -14,9 +14,14 @@ perm-geolocation-share-with-file = Tillate denne lokale fila å bruke plassering
 #   $host (String) - the origin of the website the user is visiting.
 #   $thirdParty (String) - the origin of the embedded website that would receive access.
 perm-geolocation-share-with-site-unsafe-delegation = Tillat { $host } å gi { $thirdParty } løyve til å få tilgang til plasseringa di?
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = Systemet vil be deg om å gi dette løyvet til { -brand-short-name }.
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
 perm-geolocation-needs-system-setting = Dette vil opne systemplasserings-innstillingane. Ver vennleg og gi plasseringsløyve til { -brand-short-name }.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Hugs dette valet
 perm-geolocation-allow =
     .label = Tillat
     .accesskey = T
@@ -28,10 +33,26 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = Tillate { $host } tilgang til virtuell røyndom-einingane? Dette kan avsløre kjenslevar informasjon.
+perm-xr-share-with-file = Tillate denne lokale fila tilgang til virtuell røyndom-einingane? Dette kan avsløre kjenslevar informasjon.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Hugs dette valet
+perm-xr-allow =
+    .label = Tillat
+    .accesskey = T
+perm-xr-block =
+    .label = Blokker
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Hugs dette valet
+perm-persistent-storage-allow =
+    .label = Tillat
+    .accesskey = T
+perm-persistent-storage-block =
+    .label = Blokker
+    .accesskey = B
 speech-recognition-model-download-header = Setje opp taleattkjenning?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } køyrer taleattkjenning lokalt, slik at lyden aldri forlèt eininga di. For å konfigurere dette startar ei nedlasting på rundt { $sizeMB } MB når du held fram.
@@ -59,11 +80,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Tillate { $host } å lagre data i vedvarande lagring?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Tillate { $host } å sende varsel?
+perm-web-notifications-allow =
+    .label = Tillat
+    .accesskey = T
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Blokker alltid
+    .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Blokker
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
