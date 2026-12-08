@@ -2025,6 +2025,18 @@ notifications-option-never =
 notifications-option-allow =
     .label = Baimendu
 
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } beti gisa ezarrita
+notifications-announce-allow = { $site } baimentzeko ezarrita
+notifications-announce-when-open = { $site } { -brand-short-name } ixten denerako ezarrita
+notifications-announce-never = { $site } inoiz ez gisa ezarrita
+notifications-announce-removed = { $site } kenduta
+
 ## Privacy Section - Data Collection
 
 backup-multi-profile-warning-message =
