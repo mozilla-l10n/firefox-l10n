@@ -76,6 +76,12 @@ memory-toolbar-viewing-individuals = ⁂ Ver individuales en grupo
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Procesando…
+memory-snapshot-delete-button =
+    .title = Eliminar
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = Guardar captura de pila
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = Importar captura de pila
 # Name of the file type filter (*.fxsnapshot) in the file pickers.
 memory-snapshot-file-filter = Capturas de pila de { -brand-product-name }
 
