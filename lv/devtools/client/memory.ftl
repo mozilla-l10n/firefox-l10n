@@ -44,6 +44,18 @@ memory-snapshot-file-filter = { -brand-product-name } momentuzņēmumi
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = Bāzes līnija
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Salīdzināšana
+memory-diffing-prompt-select-baseline = Izvēlieties bāzes momentuzņēmumu
+memory-diffing-prompt-select-comparison = Izvēlieties momentuzņēmumu, ko salīdzināt ar bāzes versju
+memory-diffing-state-error = Kļūda
+memory-diffing-state-error-full = Salīdzinot momentuzņēmumus notikusi kļūda.
+memory-diffing-state-taking-diff = Aprēķina atšķirību…
+memory-diffing-state-taking-diff-full = Aprēķina atšķirību…
+memory-diffing-state-selecting = Izvēlieties divus momentuzņēmumus ko salīdzināt
+memory-diffing-state-selecting-full = Izvēlieties divus momentuzņēmumus ko salīdzināt
 
 ## Dominator tree states
 
