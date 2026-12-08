@@ -32,3 +32,4 @@ wizard-linux-button-cancel =
     .label = Cancel
 wizard-win-button-cancel =
     .label = Cancel
+

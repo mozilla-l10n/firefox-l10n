@@ -29,3 +29,4 @@ speech-recognition-model-download-failed-message = Speech recognition model down
 speech-recognition-model-download-ok =
     .label = OK
     .accesskey = O
+

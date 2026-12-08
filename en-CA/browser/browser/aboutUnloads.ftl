@@ -39,3 +39,4 @@ about-unloads-last-accessed = { DATETIME($date, day: "numeric", hour: "numeric",
 about-unloads-memory-in-mb = { NUMBER($mem, maxFractionalUnits: 2) } MB
 about-unloads-memory-in-mb-tooltip =
     .title = { NUMBER($mem, maxFractionalUnits: 2) } MB
+

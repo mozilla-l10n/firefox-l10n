@@ -183,3 +183,4 @@ memory-tree-item-root = (root)
 
 memory-shortest-paths-header = Retaining Paths (from Garbage Collector Roots)
 memory-shortest-paths-select-node = Select an item to view its retaining paths
+

@@ -179,3 +179,4 @@ perftools-presets-debug-description = Preset for debugging in { -brand-shorter-n
 perftools-presets-web-compat-label = Web Compat
 perftools-presets-web-compat-description = Recommended preset for debugging web compatibility issues in websites, rather than tracking performance.
 perftools-presets-custom-label = Custom
+

@@ -16,3 +16,4 @@ notification-settings-with-brand = Impostazioni delle notifiche di { -brand-shor
 # Item in the "..." menu of a Windows notification that arrived while the
 # browser was closed. Turns off notifications while the browser is closed.
 notification-disable-when-closed = Non mostrare notifiche quando { -brand-short-name } è chiuso
+

@@ -200,3 +200,4 @@ perm-canvas-allow =
 perm-canvas-block =
     .label = Blocca
     .accesskey = B
+
