@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = ลบสแนปช็อตทั้งหมด
+memory-toolbar-take-snapshot-button =
+    .title = ถ่ายสแนปช็อต
+memory-toolbar-diff-snapshots-button =
+    .title = เปรียบเทียบสแนปช็อต
+memory-toolbar-import-snapshot-button =
+    .title = นำเข้า…
 memory-toolbar-record-call-stacks = อัดบันทึกสแตกการเรียก
 memory-toolbar-record-call-stacks-tooltip =
     .title = เปิด/ปิดการอัดบันทึกสแตกการเรียกเมื่อวัตถุถูกจัดสรร สแนปช็อตต่อไปจะสามารถจัดกลุ่มและกำหนดป้ายกำกับให้กับวัตถุตามสแตกการเรียก โดยจะดำเนินการกับวัตถุที่สร้างหลังจากเปิด/ปิดตัวเลือกนี้เท่านั้น การอัดบันทึกสแตกการเรียกต้องใช้ประสิทธิภาพมาก
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = มุมมอง:
+memory-toolbar-view-tooltip =
+    .title = เปลี่ยนมุมมองของสแนปช็อต
+memory-toolbar-view-tree-map = แผนที่ต้นไม้
+    .title = แสดงภาพการใช้หน่วยความจำ: บล็อกที่มีขนาดใหญ่หมายถึงมีเปอร์เซ็นต์การใช้หน่วยความจำมาก
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = ค่ารวม
+    .title = ดูสรุปเนื้อหาของสแนปช็อตโดยรวมวัตถุเป็นกลุ่ม
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = ตัวควบคุม
+    .title = ดูต้นไม้ตัวควบคุมและทำโครงสร้างที่ใหญ่ที่สุดในสแนปช็อตให้มีขนาดเท่ากัน
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = จัดกลุ่มตาม:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = ติดป้ายโดย:
+memory-toolbar-label-by-tooltip =
+    .title = เปลี่ยนวิธีติดป้ายกำกับวัตถุ
+memory-label-display-type =
+    .title = กำหนดป้ายกำกับให้กับวัตถุตามหมวดหมู่กว้าง ๆ ที่มีขนาดพอดี
+memory-label-display-call-stack =
+    .title = กำหนดป้ายกำกับให้กับวัตถุตามสแตก JavaScript ที่อัดบันทึกเมื่อถูกจัดสรร
+memory-tree-map-display-type =
+    .title = กำหนดป้ายกำกับให้กับวัตถุตามหมวดหมู่กว้าง ๆ ที่มีขนาดพอดี
+memory-toolbar-filter =
+    .placeholder = ตัวกรอง
+    .title = กรองเนื้อหาของสแนปช็อต
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = กำลังดึงข้อมู
 
 ## Heap view
 
+memory-heap-take-snapshot = ถ่ายสแนปช็อต
 memory-heap-no-difference = ไม่มีความแตกต่างระหว่างสแนปช็อตขั้นต้นกับสแนปช็อตที่นำมาเปรียบเทียบ
 # Displayed when no objects match the filter.
 memory-heap-none-match = ไม่มีที่ตรงกัน
@@ -132,6 +168,15 @@ memory-individuals-field-node = โหนด
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = ดูแต่ละโหนดที่อยู่ในกลุ่มนี้และเส้นทางการเก็บข้อมูลของแต่ละโหนด
+memory-tree-item-load-more = โหลดเพิ่มเติม…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = ราก GC
+memory-tree-item-no-stack = (ไม่มีสแตก)
+memory-tree-item-no-filename = (ไม่มีชื่อไฟล์)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (ราก)
 
 ## Retaining paths
 
