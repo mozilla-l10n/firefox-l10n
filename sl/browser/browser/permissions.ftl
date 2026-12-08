@@ -2,7 +2,41 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+## Geolocation permission prompt
+## Variables:
+##   $host (String) - the origin of the website requesting access to the location.
+
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = Sistem vas bo prosil za dodelitev tega dovoljenja { -brand-short-name }u.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Zapomni si to odločitev
+
+## Virtual reality permission prompt
+## Variables:
+##   $host (String) - the origin of the website requesting access to virtual reality devices.
+
+perm-xr-share-with-site = Dovolite strani { $host } dostop do naprav navidezne resničnosti? To lahko izpostavi občutljive podatke.
+perm-xr-share-with-file = Dovolite tej krajevni datoteki dostop do naprav navidezne resničnosti? To lahko izpostavi občutljive podatke.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Zapomni si to odločitev
+perm-xr-allow =
+    .label = Dovoli
+    .accesskey = D
+perm-xr-block =
+    .label = Zavrni
+    .accesskey = Z
+
+## Speech recognition model download prompt
+
 perm-persistent-storage-remember = Zapomni si to odločitev
+perm-persistent-storage-allow =
+    .label = Dovoli
+    .accesskey = D
+perm-persistent-storage-block =
+    .label = Zavrni
+    .accesskey = Z
 speech-recognition-model-download-header = Ali želite nastaviti prepoznavanje govora?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = V { -brand-short-name(sklon: "mestnik") } prepoznavanje govora poteka na napravi, ki je zvok v nobenem trenutku ne zapusti. Ob nadaljevanju se bo v ta namen na napravo preneslo ~{ $sizeMB } MB podatkov.
@@ -25,3 +59,69 @@ speech-recognition-model-download-failed-message = Prenos modela za prepoznavanj
 speech-recognition-model-download-ok =
     .label = V redu
     .accesskey = V
+
+## Persistent storage permission prompt
+## Variables:
+##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
+
+perm-persistent-storage-allow-with-site = Dovolite strani { $host } shranjevanje podatkov v trajno shrambo?
+
+## Web notifications permission prompt
+## Variables:
+##   $host (String) - the origin of the website asking to send notifications.
+
+perm-web-notifications-receive-from-site = Dovolite strani { $host } pošiljanje obvestil?
+perm-web-notifications-allow =
+    .label = Dovoli
+    .accesskey = D
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Vedno zavrni
+    .accesskey = V
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Zavrni
+    .accesskey = Z
+
+## Fullscreen permission request warnings
+## Warnings shown in the web console when a website requests a permission
+## right before entering DOM fullscreen, or while in DOM fullscreen.
+
+
+## Local network access permission prompts
+## The first prompt is shown when a website tries to connect to apps and
+## services running on the user’s own device (localhost). The second one is
+## shown when it tries to connect to other devices on the user’s local network.
+## Variables:
+##   $host (String) - the origin of the website requesting access.
+
+
+## MIDI permission prompt
+## SysEx (System Exclusive) messages are MIDI messages that can be used to
+## configure a device or update its firmware.
+## Variables:
+##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
+
+
+## Serial port permission prompt
+## Variables:
+##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
+
+
+## Storage access permission prompt
+## Shown when a website embedded in the page asks to use its cookies, which
+## could be used to track the user across websites.
+## Variables:
+##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
+##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
+
+
+## Canvas permission prompt
+## Shown when a website tries to read the image data of an HTML5 canvas while
+## fingerprinting resistance is enabled.
+## Variables:
+##   $host (String) - the host name of the website requesting access.
+
