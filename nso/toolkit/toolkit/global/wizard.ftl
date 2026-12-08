@@ -40,3 +40,4 @@ wizard-win-button-cancel =
 wizard-default-first-title = O amogetšwe go { $title }
 wizard-default-last-title = Feleletša { $title }
 wizard-macos-default-first-title = Matseno
+wizard-macos-default-last-title = Sephetho
