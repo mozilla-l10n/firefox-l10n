@@ -16,7 +16,7 @@ perm-geolocation-share-with-file = Vai atļaut šai vietējai datnei piekļūt a
 perm-geolocation-share-with-site-unsafe-delegation = Vai atļaut { $host } piešķirt { $thirdParty } atļauju piekļūt atrašanās vietai?
 # Shown below the prompt message when the operating system will display its
 # own permission dialog after the user clicks Allow.
-perm-geolocation-system-will-request-permission = Sistēma lūgs jums piešķirt šo atļauju lietotājam { -brand-short-name }.
+perm-geolocation-system-will-request-permission = Sistēma vaicās piešķirt šo atļauju { -brand-short-name }.
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
 perm-geolocation-needs-system-setting = Tas atvērs sistēmas atrašanās vietas iestatījumus. Lūdzu, piešķiriet atrašanās vietas atļauju pakalpojumam { -brand-short-name }.

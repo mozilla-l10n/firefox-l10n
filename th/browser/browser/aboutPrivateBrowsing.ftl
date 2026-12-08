@@ -92,3 +92,4 @@ about-private-browsing-spotlight-basics-subtitle = หน้าต่างส�
 about-private-browsing-spotlight-basics-what-to-know = สิ่งที่ควรรู้
 about-private-browsing-spotlight-basics-activity-seen = บางกิจกรรมอาจยังคงปรากฏให้เห็นแก่เว็บไซต์ เครื่องมือค้นหา ผู้ให้บริการอินเทอร์เน็ต หรือนายจ้างของคุณ
 about-private-browsing-spotlight-basics-bookmarks-downloads = ที่คั่นหน้าและไฟล์ที่ดาวน์โหลดจะไม่ถูกลบและอาจปรากฏในแถบที่อยู่
+about-private-browsing-spotlight-basics-learn-more = เรียนรู้เพิ่มเติม

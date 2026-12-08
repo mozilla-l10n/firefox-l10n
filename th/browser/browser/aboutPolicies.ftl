@@ -22,3 +22,6 @@ inactive-message = บริการนโยบายองค์กรไม�
 policy-name = ชื่อนโยบาย
 policy-value = ค่านโยบาย
 policy-errors = ข้อผิดพลาดนโยบาย
+# Shown under the name of a policy in the Active list when at least one of the
+# operations of that policy failed to apply. The Errors tab has the details.
+policy-not-fully-applied = ยังไม่ได้นำไปใช้อย่างเต็มที่
