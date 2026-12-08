@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ មើល​មួយ​ម្ដង​
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = កំពុង​ដំណើរការ...
+memory-snapshot-save = រក្សាទុក
 memory-snapshot-delete-button =
     .title = ​លុប​​
 # Title of the file picker used to save a snapshot to disk.
