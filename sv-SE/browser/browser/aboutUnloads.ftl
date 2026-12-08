@@ -19,6 +19,7 @@ about-unloads-intro =
 about-unloads-learn-more =
     Se <a data-l10n-name="doc-link">Frigör flik</a> om du vill veta mer om
     funktionen och den här sidan.
+about-unloads-last-updated2 = Senast uppdaterad: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
 about-unloads-last-updated = Senast uppdaterad: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
 about-unloads-button-unload = Frigör
     .title = Frigör fliken med högsta prioritet
