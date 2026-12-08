@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Emboguete opaite ta’ãnga
+memory-toolbar-take-snapshot-button =
+    .title = Ta’ãnga ñenohẽ
+memory-toolbar-diff-snapshots-button =
+    .title = Ta’ãnga moñondive
+memory-toolbar-import-snapshot-button =
+    .title = Mba’ereru…
 memory-toolbar-record-call-stacks = Ñehenói rembiasakue
 memory-toolbar-record-call-stacks-tooltip =
     .title = Emoambue ñehenói hetahague ñeñongatuete oñemboherakuévo upe mba’e. Uperiregua ñemoha’ãnga ijaty ha heramoĩta mba’ekuéra ñehenói hetahague rupi, hákatu umi mba’e heñóiva iñambue rire ko porãvopyrã. Ñehenói hetahague ñeñongatuete oguereko apopyre henyhẽrasáva.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Hecha:
+memory-toolbar-view-tooltip =
+    .title = Emoambue ta’ãnga jehechaha
+memory-toolbar-view-tree-map = Yvyra ra’ãnga
+    .title = Ehecha mandu’arenda jeporu: umi mbotyreko tuichavéva ohechauka hetaveha mandu’arenda jeporu
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Mbojoaju
+    .title = Ehecha tetepy mombyky moha’ãngáva emoĩvévo mba’ekuéra atýpe
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominators
+    .title = Ehecha ybyra ipu’akapáva ha pe tuichavéva renda moha’ãngápe
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Mbo’aty:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Teramoĩ:
+memory-toolbar-label-by-tooltip =
+    .title = Emoambue mba’éichapa oñembyaty umi mba’e
+memory-label-display-type =
+    .title = Mba’e reramoĩ tuichavéva ojokua pegua rehegua
+memory-label-display-call-stack =
+    .title = Mba’e reramoĩ JavaScript ñehenói heta ikuatiáva oñembohéravo pe mba’e.
+memory-tree-map-display-type =
+    .title = Mba’e reramoĩ tuichavéva ojokua pegua rehegua
+memory-toolbar-filter =
+    .placeholder = Mbogua
+    .title = Embogua kuaarã ta’ãnga rehegua
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = Tapichakuéra atyguáva jehecha…
 
 ## Heap view
 
+memory-heap-take-snapshot = Ta’ãnga ñenohẽ
 memory-heap-no-difference = Ndaipóri ojuavyha tairenda guapyha ha moñondive.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Ojuehegua’ỹva meme.
@@ -132,6 +168,15 @@ memory-individuals-field-node = Mohendaha
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Ehecha mohendaha ko aty pegua ha umi jokoha rape
+memory-tree-item-load-more = Ehechaukave...
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = GC Roots
+memory-tree-item-no-stack = (ndaipóri mbojo’apyre)
+memory-tree-item-no-filename = (Marandurenda hera’ỹva ojeporukuaáva)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (rapo)
 
 ## Retaining paths
 
