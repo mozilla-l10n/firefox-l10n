@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Xóa tất cả các snapshot
+memory-toolbar-take-snapshot-button =
+    .title = Tạo snapshot
+memory-toolbar-diff-snapshots-button =
+    .title = So sánh các snapshot
+memory-toolbar-import-snapshot-button =
+    .title = Nhập…
 memory-toolbar-record-call-stacks = Ghi lại
 memory-toolbar-record-call-stacks-tooltip =
     .title = Chuyển đổi bản ghi của ngăn xếp cuộc gọi khi một đối tượng được phân bổ. Ảnh chụp nhanh sau đó sẽ có thể nhóm và gắn nhãn các đối tượng bằng các ngăn xếp lệnh gọi, nhưng chỉ với các đối tượng được tạo sau khi bật tùy chọn này. Bản ghi ngăn xếp lệnh gọi có ảnh hưởng đến hiệu suất.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Xem:
+memory-toolbar-view-tooltip =
+    .title = Thay đổi cách hiển thị snapshot
+memory-toolbar-view-tree-map = Bản đồ hình cây
+    .title = Trực quan hóa việc sử dụng bộ nhớ: các khối lớn hơn chiếm tỷ lệ sử dụng bộ nhớ lớn hơn
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Tổng hợp
+    .title = Xem tóm tắt nội dung snapshot bằng cách tổng hợp các đối tượng thành các nhóm
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Thống đốc
+    .title = Xem cây thống trị và bề mặt các cấu trúc lớn nhất trong snapshot
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Nhóm theo:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Dán nhãn bởi:
+memory-toolbar-label-by-tooltip =
+    .title = Thay đổi cách các đối tượng được dán nhãn
+memory-label-display-type =
+    .title = Dán nhãn các đối tượng theo các danh mục mà chúng phù hợp
+memory-label-display-call-stack =
+    .title = Dán nhãn các đối tượng theo JavaScript stack được ghi lại khi nó được phân bổ
+memory-tree-map-display-type =
+    .title = Dán nhãn các đối tượng theo các danh mục mà chúng phù hợp
+memory-toolbar-filter =
+    .placeholder = Bộ lọc
+    .title = Lọc nội dung của snapshot
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = Đang nạp các cá nhân trong nhóm�
 
 ## Heap view
 
+memory-heap-take-snapshot = Tạo snapshot
 memory-heap-no-difference = Không có sự khác biệt giữa baseline và so sánh.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Không tìm thấy chuỗi giống.
@@ -132,6 +168,15 @@ memory-individuals-field-node = Node
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Xem các nút riêng lẻ trong nhóm này và các đường dẫn duy trì của chúng
+memory-tree-item-load-more = Xem thêm…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = GC Roots
+memory-tree-item-no-stack = (không có stack có sẵn)
+memory-tree-item-no-filename = (không có tên tập tin nào)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (gốc)
 
 ## Retaining paths
 
