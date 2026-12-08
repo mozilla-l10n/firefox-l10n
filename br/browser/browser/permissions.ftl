@@ -7,14 +7,45 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = Aotren { $host } da haeziñ ho lec’hiadur?
+perm-geolocation-share-with-file = Aotren ar restr lec'hel-mañ da haeziñ ouzh ho lec'hiadur?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Aotren { $host } da reiñ an aotre da { $thirdParty } da haeziñ ho lec’hiadur?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Derc'hel soñj en diviz-mañ
+perm-geolocation-allow =
+    .label = Aotren
+    .accesskey = A
+perm-geolocation-block =
+    .label = Stankañ
+    .accesskey = S
 
 ## Virtual reality permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = Aotren { $host } da vont betek ho trevnadoù gwirvoud galloudel? Titouroù pouezus a c’hallfe bezañ lakaet en arvar.
+perm-xr-share-with-file = Aotren ar restr lec'hel-mañ da vont betek ho trevnadoù gwirvoud galloudel? Titouroù pouezus a c'hallfe bezañ lakaet en arvar.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Derc'hel soñj en diviz-mañ
+perm-xr-allow =
+    .label = Aotren
+    .accesskey = A
+perm-xr-block =
+    .label = Stankañ
+    .accesskey = S
 
 ## Speech recognition model download prompt
 
+perm-persistent-storage-allow =
+    .label = Aotren
+    .accesskey = A
+perm-persistent-storage-block =
+    .label = Stankañ
+    .accesskey = S
 
 ## Persistent storage permission prompt
 ## Variables:
@@ -25,6 +56,21 @@
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Aotren { $host } da gas rebuzadurioù deoc’h?
+perm-web-notifications-allow =
+    .label = Aotren
+    .accesskey = A
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Stankañ bepred
+    .accesskey = b
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Stankañ
+    .accesskey = S
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
