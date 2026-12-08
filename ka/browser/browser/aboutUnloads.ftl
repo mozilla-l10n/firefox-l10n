@@ -19,6 +19,7 @@ about-unloads-intro =
 about-unloads-learn-more =
     იხილეთ <a data-l10n-name="doc-link">ჩანართის განტვირთვის</a> შესახებ, რომ
     ვრცლად გაეცნოთ ამ შესაძლებლობას.
+about-unloads-last-updated2 = ბოლოს განახლებული: { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-last-updated = ბოლოს განახლებული: { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-button-unload = განტვირთვა
     .title = განსატვირთი ჩანართი, მაღალი უპირატესობით
