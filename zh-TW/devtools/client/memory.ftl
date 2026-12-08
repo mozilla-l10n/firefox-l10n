@@ -54,21 +54,75 @@ memory-snapshot-file-filter = { -brand-product-name } Heap 快照
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = 正在儲存快照…
+memory-snapshot-state-saving-full = 正在儲存快照…
+memory-snapshot-state-importing = 正在匯入快照…
+memory-snapshot-state-reading = 正在讀取快照…
+memory-snapshot-state-reading-full = 正在讀取快照…
+memory-snapshot-state-saving-census = 正在儲存記憶體普查資料…
+memory-snapshot-state-saving-census-full = 正在儲存記憶體普查資料…
+memory-snapshot-state-saving-tree-map = 正在儲存 tree map…
+memory-snapshot-state-saving-tree-map-full = 正在儲存 tree map…
+memory-snapshot-state-error = 錯誤
+memory-snapshot-state-error-full = 儲存此快照時發生錯誤。
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = 基礎
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = 對照
+memory-diffing-prompt-select-baseline = 選擇基礎快照
+memory-diffing-prompt-select-comparison = 選擇要與基礎快照相比較的快照
+memory-diffing-state-error = 錯誤
+memory-diffing-state-error-full = 比較快照時發生錯誤
+memory-diffing-state-taking-diff = 正在計算差異…
+memory-diffing-state-taking-diff-full = 正在計算差異…
+memory-diffing-state-selecting = 選擇兩個快照進行比較
+memory-diffing-state-selecting-full = 選擇兩個快照進行比較
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = 正在產生 dominators 報告…
+memory-dominator-tree-state-computing-full = 正在產生 dominators 報告…
+memory-dominator-tree-state-fetching = 正在計算大小…
+memory-dominator-tree-state-fetching-full = 正在計算保留大小…
+memory-dominator-tree-state-incremental-fetching = 正在取回…
+memory-dominator-tree-state-incremental-fetching-full = 正在取回 subtree…
+memory-dominator-tree-state-error = 錯誤
+memory-dominator-tree-state-error-full = 處理 dominator tree 時發生錯誤
 
 ## Individual objects in a group
 
+memory-individuals-state-error = 錯誤
+memory-individuals-state-error-full = 取得群組中的單一節點時發生錯誤
+memory-individuals-state-fetching = 正在取回…
+memory-individuals-state-fetching-full = 正在取回群組中的單一節點…
 
 ## Heap view
 
+memory-heap-no-difference = 基礎快照與比較的快照沒有差異。
+# Displayed when no objects match the filter.
+memory-heap-none-match = 沒有符合字串
+memory-heap-empty = 空白。
+memory-heap-no-allocation-stacks = 找不到配置堆疊。請在拍攝 heap 的快照時先記錄好配置堆疊。
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = 位元組
+    .title = 此群組消耗的位元組數量，排除子群組
+memory-heap-field-count = 數量
+    .title = 此群組中可接觸到的物件數量，排除子群組
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = 保留大小（位元組）
+    .title = 物件自己的大小，以及其他所有相關的存活物件的大小
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Shallow Size (Bytes)
+    .title = 物件自己的大小
+memory-dominator-tree-field-label = 標籤
+    .title = heap 中的物件標籤
+memory-individuals-field-node = 節點
+    .title = 快照中的單一節點
 
 ## Tree items
 
