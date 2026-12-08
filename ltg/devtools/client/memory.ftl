@@ -89,22 +89,82 @@ memory-snapshot-file-filter = { -brand-product-name } Snapshots
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Sagloboj stuovūkli…
+memory-snapshot-state-saving-full = Sagloboj stuovūkli…
+memory-snapshot-state-importing = Nūteik importeišona…
+memory-snapshot-state-reading = Skaita stuovūkli…
+memory-snapshot-state-reading-full = Skaita stuovūkli…
+memory-snapshot-state-saving-census = Sagloboj ziņuojumu…
+memory-snapshot-state-saving-census-full = Generating aggregate report…
+memory-snapshot-state-saving-tree-map = Saving tree map…
+memory-snapshot-state-saving-tree-map-full = Saving tree map…
+memory-snapshot-state-error = Klaida
+memory-snapshot-state-error-full = Nūtykusi klaida apstruodojūt stuovūkli.
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = Baseline
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Comparison
+memory-diffing-prompt-select-baseline = Izavielit bāzes momentuzjiemums
+memory-diffing-prompt-select-comparison = Select the snapshot to compare to the baseline
+memory-diffing-state-error = Klaida
+memory-diffing-state-error-full = There was an error while comparing snapshots.
+memory-diffing-state-taking-diff = Computing difference…
+memory-diffing-state-taking-diff-full = Computing difference…
+memory-diffing-state-selecting = Select two snapshots to compare
+memory-diffing-state-selecting-full = Select two snapshots to compare
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = Generating dominators report…
+memory-dominator-tree-state-computing-full = Generating dominators report…
+memory-dominator-tree-state-fetching = Apriekina izmārus…
+memory-dominator-tree-state-fetching-full = Computing dominator’s retained sizes…
+memory-dominator-tree-state-incremental-fetching = Fetching…
+memory-dominator-tree-state-incremental-fetching-full = Fetching more…
+memory-dominator-tree-state-error = Klaida
+memory-dominator-tree-state-error-full = There was an error while processing the dominator tree
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Klaida
+memory-individuals-state-error-full = There was an error while fetching individuals in the group
+memory-individuals-state-fetching = Fetching…
+memory-individuals-state-fetching-full = Fetching individuals in group…
 
 ## Heap view
 
 memory-heap-take-snapshot = Īraksteit stuovūkli
+memory-heap-no-difference = No difference between the baseline and comparison.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Nikas naatbilst.
+memory-heap-empty = Tukšs.
+memory-heap-no-allocation-stacks = No call stacks found. Record call stacks before taking a snapshot.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = Baiti
+    .title = The number of bytes taken up by this group, excluding subgroups
+memory-heap-field-count = Skaits
+    .title = The number of reachable objects in this group, excluding subgroups
+memory-heap-field-total-bytes = Kūpā baiti
+    .title = The number of bytes taken up by this group, including subgroups
+memory-heap-field-total-count = Kūpā skaits
+    .title = The number of reachable objects in this group, including subgroups
+memory-heap-field-name = Grupa
+    .title = Grupys nūsaukums
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Saglobuotais izmārs (bitūs)
+    .title = The sum of the size of the object itself, and the sizes of all the other objects kept alive by it
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Shallow Size (Bytes)
+    .title = Objekts izmārs
+memory-dominator-tree-field-label = Dominator
+    .title = The label for an object in memory
+memory-individuals-field-node = Elements
+    .title = The individual node in the snapshot
 
 ## Tree items
 
@@ -120,6 +180,8 @@ memory-tree-item-root = (root)
 
 ## Retaining paths
 
+memory-shortest-paths-header = Retaining Paths (from Garbage Collector Roots)
+memory-shortest-paths-select-node = Select an item to view its retaining paths
 
 ## Tree map
 
