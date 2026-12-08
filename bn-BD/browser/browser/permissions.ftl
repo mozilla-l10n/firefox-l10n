@@ -50,6 +50,8 @@ perm-persistent-storage-allow =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = এই সিদ্ধান্ত মনে রাখা হবে
 
 ## Serial port permission prompt
 ## Variables:
