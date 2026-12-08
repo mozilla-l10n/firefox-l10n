@@ -116,6 +116,24 @@ perm-fullscreen-exited = Połnowobrazowka DOM spušćona: Napšašowanja wó pš
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } co pśistup k drugim nałoženjam a słužbam na toś tom rěźe.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Móju wólbu za toś to sedło se spomnjeś
+perm-localhost-allow =
+    .label = Dowóliś
+    .accesskey = D
+perm-localhost-block =
+    .label = Blokěrowaś
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } co pśistup k nałoženjam a słužbam na rědach, kótarež su z wašeju lokalneju seśu zwězane.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Móju wólbu za toś to sedło se spomnjeś
+perm-local-network-allow =
+    .label = Dowóliś
+    .accesskey = D
+perm-local-network-block =
+    .label = Blokěrowaś
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Cośo { $host } pśistup k swójim serijowym portam dowóliś?
+perm-serial-share-with-file = Cośo toś tej lokalnej dataji pśistup k swójim serijowym portam dowóliś?
+perm-serial-allow =
+    .label = Dowóliś
+    .accesskey = D
+perm-serial-block =
+    .label = Blokěrowaś
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
