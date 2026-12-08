@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Ize fowey guna margaroo ra
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Goo ma goy…
+memory-snapshot-save = Gaabu
 memory-snapshot-delete-button =
     .title = Tuusu
 # Title of the file picker used to save a snapshot to disk.
