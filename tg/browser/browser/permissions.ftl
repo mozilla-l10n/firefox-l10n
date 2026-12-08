@@ -94,6 +94,24 @@ perm-fullscreen-exited = Баромад аз реҷаи экрани пурра�
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = «{ $host }» мехоҳад, ки дар ин дастгоҳ ба барномаҳо ва хизматҳои дигар дастрасӣ пайдо кунад.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Интихоби ман барои ин сомона дар хотир дошта шавад
+perm-localhost-allow =
+    .label = Иҷозат додан
+    .accesskey = И
+perm-localhost-block =
+    .label = Манъ кардан
+    .accesskey = М
+perm-local-network-allow-with-site = «{ $host }» мехоҳад, ки дар дастгоҳҳои пайвастшуда ба шабакаи маҳаллии шумо ба барномаҳо ва хизматҳо дастрасӣ пайдо кунад.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Интихоби ман барои ин сомона дар хотир дошта шавад
+perm-local-network-allow =
+    .label = Иҷозат додан
+    .accesskey = И
+perm-local-network-block =
+    .label = Манъ кардан
+    .accesskey = М
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -118,6 +136,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Ба { $host } барои пайдо кардани дастрасӣ ба портҳои силсилавии шумо иҷозат медиҳед?
+perm-serial-share-with-file = Ба ин файли маҳаллӣ барои пайдо кардани дастрасӣ ба портҳои силсилавии шумо иҷозат медиҳед?
+perm-serial-allow =
+    .label = Иҷозат додан
+    .accesskey = И
+perm-serial-block =
+    .label = Манъ кардан
+    .accesskey = М
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
