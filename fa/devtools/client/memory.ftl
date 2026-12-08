@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ نمایش افراد در گروه
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = در حال پردازش …
+memory-snapshot-save = ذخیره
 memory-snapshot-delete-button =
     .title = حذف
 # Title of the file picker used to save a snapshot to disk.
