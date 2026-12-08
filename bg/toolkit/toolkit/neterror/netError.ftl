@@ -41,6 +41,9 @@ neterror-load-error-firewall = Ако компютърът или мрежата
 neterror-http-error-page = Уверете се, че сте въвели правилно адреса на уеб сайта.
 neterror-http-empty-response = Уверете се, че сте въвели правилно адреса на уеб сайта и опитайте отново след малко.
 neterror-captive-portal = Трябва да се впишете в тази мрежа, за да получите достъп до интернет.
+# Variables:
+# $hostAndPath (String) - a suggested site (e.g. "www.example.com") that the user may have meant instead.
+neterror-dns-not-found-with-suggestion = Имахте предвид да посетите <a data-l10n-name="website">{ $hostAndPath }</a>?
 neterror-dns-not-found-hint-header = <strong>Ако сте въвели верен адрес, следвайте стъпките по-долу:</strong>
 neterror-dns-not-found-hint-try-again = Опитайте отново по-късно
 neterror-dns-not-found-hint-check-network = Проверете мрежовата си връзка

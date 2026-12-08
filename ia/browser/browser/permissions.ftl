@@ -17,6 +17,9 @@ perm-geolocation-share-with-site-unsafe-delegation = Permitter que { $host } for
 # Shown below the prompt message when the operating system will display its
 # own permission dialog after the user clicks Allow.
 perm-geolocation-system-will-request-permission = Le systema te demandara de conceder iste permisso a { -brand-short-name }.
+# Shown below the prompt message when the operating system settings don’t
+# allow the browser to access the location.
+perm-geolocation-needs-system-setting = Isto aperira le configuration de position del systema. Concede le accesso al position a { -brand-short-name }.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-geolocation-remember = Recordar iste decision
 perm-geolocation-allow =
@@ -30,7 +33,8 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
-perm-xr-share-with-file = Permitter que iste file local accede a apparatos de realitate virtual? Isto pote exponer informationes sensibile.
+perm-xr-share-with-site = Permitter a { $host } de acceder a apparatos de realitate virtual? Isto pote exponer datos sensibile.
+perm-xr-share-with-file = Permitte tu que iste file local accede apparatos de realitate virtual? Isto pote exponer informationes sensibile.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-xr-remember = Recordar iste decision
 perm-xr-allow =
