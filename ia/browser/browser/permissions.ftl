@@ -14,9 +14,14 @@ perm-geolocation-share-with-file = Permitter que iste file local accede a tu pos
 #   $host (String) - the origin of the website the user is visiting.
 #   $thirdParty (String) - the origin of the embedded website that would receive access.
 perm-geolocation-share-with-site-unsafe-delegation = Permitter que { $host } concede a { $thirdParty } le permission de acceder a tu position geographic?
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = Le systema te demandara de conceder iste permission a { -brand-short-name }.
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
 perm-geolocation-needs-system-setting = Isto aperira le parametros de systema del position. Per favor concede a { -brand-short-name } le accesso al position.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Memorisar iste decision
 perm-geolocation-allow =
     .label = Permitter
     .accesskey = P
@@ -28,10 +33,26 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = Permitter que { $host } accede a apparatos de realitate virtual? Isto pote exponer informationes sensibile.
+perm-xr-share-with-file = Permitter que iste file local accede a apparatos de realitate virtual? Isto pote exponer informationes sensibile.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Memorisar iste decision
+perm-xr-allow =
+    .label = Permitter
+    .accesskey = P
+perm-xr-block =
+    .label = Blocar
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Memorar iste decision
+perm-persistent-storage-allow =
+    .label = Permitter
+    .accesskey = P
+perm-persistent-storage-block =
+    .label = Blocar
+    .accesskey = B
 speech-recognition-model-download-header = Configurar recognition vocal?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } exeque le recognition vocal localmente, assi que le audio jammais lassa tu apparato. Pro configurar lo, un discargamento de ~{ $sizeMB } MB comenciara quando tu continua.
@@ -59,11 +80,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Permitter que { $host } immagazina datos in le immagazinage persistente?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Permitter que { $host } invia notificationes?
+perm-web-notifications-allow =
+    .label = Permitter
+    .accesskey = P
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Blocar sempre
+    .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Blocar
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -79,6 +116,24 @@ perm-fullscreen-exited = Le modo DOM a plen schermo ha terminate: le requestas d
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } vole acceder a altere applicationes e servicios sur iste apparato.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Rememorar mi election pro iste sito
+perm-localhost-allow =
+    .label = Permitter
+    .accesskey = P
+perm-localhost-block =
+    .label = Blocar
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } vole acceder a applicationes e servicios sur apparatos connexe a tu rete local.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Rememorar mi election pro iste sito
+perm-local-network-allow =
+    .label = Permitter
+    .accesskey = P
+perm-local-network-block =
+    .label = Blocar
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -103,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Permitte tu que { $host } accede a tu portas serial?
+perm-serial-share-with-file = Permitte tu que iste file local accede a tu portas serial?
+perm-serial-allow =
+    .label = Permitter
+    .accesskey = P
+perm-serial-block =
+    .label = Blocar
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
