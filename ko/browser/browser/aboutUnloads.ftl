@@ -20,6 +20,7 @@ about-unloads-intro =
 about-unloads-learn-more =
     이 기능과 이 페이지에 대해 더 알아보려면 
     <a data-l10n-name="doc-link">탭 언로드</a>를 참고하세요.
+about-unloads-last-updated2 = 최근 업데이트: { DATETIME($date, day: "numeric", hour: "numeric", year: "numeric", month: "numeric", hourCycle: "h23", minute: "numeric", second: "numeric") }
 about-unloads-last-updated = 최근 업데이트: { DATETIME($date, day: "numeric", hour: "numeric", year: "numeric", month: "numeric", hour12: "false", minute: "numeric", second: "numeric") }
 about-unloads-button-unload = 언로드
     .title = 가장 높은 우선 순위를 가진 탭 언로드
