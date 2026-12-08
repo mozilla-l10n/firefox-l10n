@@ -116,6 +116,18 @@ perm-fullscreen-exited = Hætti DOM á öllum skjánum: ekki ætti að gefa út 
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow =
+    .label = Leyfa
+    .accesskey = A
+perm-localhost-block =
+    .label = Loka á
+    .accesskey = B
+perm-local-network-allow =
+    .label = Leyfa
+    .accesskey = A
+perm-local-network-block =
+    .label = Loka á
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
