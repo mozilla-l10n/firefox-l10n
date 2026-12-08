@@ -7,6 +7,17 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = Թույլատրե՞լ { $host }-ին մատչել ձեր տեղադրությունը:
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Թույլատրե՞լ { $host }-ին տալ { $thirdParty }-ին թույլտվություն մատչել ձե րտեղադրություն:
+# Shown below the prompt message when the operating system settings don’t
+# allow the browser to access the location.
+perm-geolocation-needs-system-setting = Սա կբացի համակարգի տեղորոշման կարգավորումները։ Տեղորոշման թույլտվություն տրամադրեք { -brand-short-name }-ին։
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Հիշել այս որոշումը
 perm-geolocation-allow =
     .label = Թույլատրել
     .accesskey = A
@@ -18,10 +29,24 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Հիշել այս որոշումը
+perm-xr-allow =
+    .label = Թույլատրել
+    .accesskey = A
+perm-xr-block =
+    .label = Արգելափակել
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Հիշել այս որոշումը
+perm-persistent-storage-allow =
+    .label = Թույլատրել
+    .accesskey = A
+perm-persistent-storage-block =
+    .label = Արգելափակել
+    .accesskey = B
 speech-recognition-model-download-allow =
     .label = Շարունակել
     .accesskey = Շ
@@ -44,11 +69,22 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Թույլատրե՞լ { $host }-ին պահել տվյալներ մշտական պահեստում:
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Թույլատրե՞լ { $host }-ին ծանուցումներ ուղարկել:
+perm-web-notifications-allow =
+    .label = Թույլատրել
+    .accesskey = A
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Միշտ արգելափակել
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -64,6 +100,18 @@ perm-fullscreen-exited = DOM-ի ամբողջ էկրանից դուրս ելած�
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host }-ը ցանկանում է մատչել այս սարքի այլ հավելվածներ և ծառայություններ։
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Հիշել իմ ընտրությունը այս կայքի համար
+perm-local-network-allow-with-site = { $host }-ը ցանկանում է մատչել ձեր տեղային ցանցին միացված սարքերի հավելվածներին և ծառայություններին։
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Հիշել իմ ընտրությունը այս կայքի համար
+perm-local-network-allow =
+    .label = Թույլատրել
+    .accesskey = A
+perm-local-network-block =
+    .label = Արգելափակել
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -105,3 +153,11 @@ perm-storage-access-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Հիշել այս որոշումը
+perm-canvas-allow =
+    .label = Թույլատրել
+    .accesskey = A
+perm-canvas-block =
+    .label = Արգելել
+    .accesskey = B
