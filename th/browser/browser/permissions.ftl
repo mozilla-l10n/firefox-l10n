@@ -94,6 +94,24 @@ perm-fullscreen-exited = ออกจากโหมดเต็มจอขอ�
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } ต้องการเข้าถึงแอปและบริการอื่น ๆ บนอุปกรณ์นี้
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = จดจำตัวเลือกของฉันสำหรับไซต์นี้
+perm-localhost-allow =
+    .label = อนุญาต
+    .accesskey = อ
+perm-localhost-block =
+    .label = ปิดกั้น
+    .accesskey = ป
+perm-local-network-allow-with-site = { $host } ต้องการเข้าถึงแอปและบริการบนอุปกรณ์ที่เชื่อมต่อกับเครือข่ายเฉพาะที่ของคุณ
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = จดจำตัวเลือกของฉันสำหรับไซต์นี้
+perm-local-network-allow =
+    .label = อนุญาต
+    .accesskey = อ
+perm-local-network-block =
+    .label = ปิดกั้น
+    .accesskey = ป
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -118,6 +136,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = อนุญาตให้ { $host } เข้าถึงพอร์ตซีเรียลของคุณหรือไม่?
+perm-serial-share-with-file = อนุญาตให้ไฟล์ในเครื่องนี้เข้าถึงพอร์ตซีเรียลของคุณหรือไม่?
+perm-serial-allow =
+    .label = อนุญาต
+    .accesskey = อ
+perm-serial-block =
+    .label = ปิดกั้น
+    .accesskey = ป
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
