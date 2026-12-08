@@ -66,6 +66,7 @@ memory-toolbar-viewing-individuals = ⁂ Po shihen individë në grup
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Po përpunohet…
+memory-snapshot-save = Ruaje
 memory-snapshot-delete-button =
     .title = Fshije
 # Title of the file picker used to save a snapshot to disk.
