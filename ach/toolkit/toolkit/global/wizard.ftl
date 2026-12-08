@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Juki
 wizard-win-button-cancel =
     .label = Juki
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Wajoli i { $title }
+wizard-default-last-title = Tyeko { $title }
+wizard-macos-default-first-title = Nyute
+wizard-macos-default-last-title = Dolo tere
