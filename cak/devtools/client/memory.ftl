@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Kitz'etik winaqi' pa molaj
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Tajin niq'axan…
+memory-snapshot-save = Tiyak
 memory-snapshot-delete-button =
     .title = Tiyuj
 # Title of the file picker used to save a snapshot to disk.
