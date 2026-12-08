@@ -30,6 +30,7 @@ perftools-pick-local-build-directory = בחירת ספריית בנייה
 ## The controls for the interval at which the profiler samples the code.
 
 perftools-range-interval-label = מרווח דגימה:
+perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } מ״ש
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } מ״ש
 
 ## Generic memory units that can be used in various places, eg for the buffer size.
@@ -52,6 +53,24 @@ perftools-memory-unit-eib = { NUMBER($num, maxFractionalUnits: 2) } EiB
 perftools-memory-unit-zib = { NUMBER($num, maxFractionalUnits: 2) } ZiB
 # Yobibyte
 perftools-memory-unit-yib = { NUMBER($num, maxFractionalUnits: 2) } YiB
+# Byte
+perftools-memory-unit-b2 = { NUMBER($num, maximumFractionDigits: 2) } B
+# Kibibyte
+perftools-memory-unit-kib2 = { NUMBER($num, maximumFractionDigits: 2) } KiB
+# Mebibyte
+perftools-memory-unit-mib2 = { NUMBER($num, maximumFractionDigits: 2) } MiB
+# Gibibyte
+perftools-memory-unit-gib2 = { NUMBER($num, maximumFractionDigits: 2) } GiB
+# Tebibyte
+perftools-memory-unit-tib2 = { NUMBER($num, maximumFractionDigits: 2) } TiB
+# Pebibyte
+perftools-memory-unit-pib2 = { NUMBER($num, maximumFractionDigits: 2) } PiB
+# Exbibyte
+perftools-memory-unit-eib2 = { NUMBER($num, maximumFractionDigits: 2) } EiB
+# Zebibyte
+perftools-memory-unit-zib2 = { NUMBER($num, maximumFractionDigits: 2) } ZiB
+# Yobibyte
+perftools-memory-unit-yib2 = { NUMBER($num, maximumFractionDigits: 2) } YiB
 
 ##
 
@@ -114,6 +133,16 @@ perftools-onboarding-message = <b>חדש</b>: { -profiler-brand-name } משול�
 
 ## Profiler presets
 
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
+# The same labels and descriptions are also defined in appmenu.ftl.
+
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.sys.mjs
+# The same labels and descriptions are also defined in appmenu.ftl.
+
 perftools-presets-web-developer-label = Web Developer
 perftools-presets-web-developer-description = ערכה מומלצת עבור רוב ניפויי השגיאות של יישומוני רשת, עם תקורה נמוכה.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -138,3 +167,6 @@ perftools-presets-debug-description = ערכה לניפוי שגיאות ב־{ -
 perftools-presets-web-compat-label = תאימות לאתרים
 perftools-presets-web-compat-description = ערכה מומלצת לאיתור בעיות בתאימות לאתרי אינטרנט.
 perftools-presets-custom-label = התאמה אישית
+
+##
+
