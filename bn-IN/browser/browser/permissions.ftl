@@ -7,6 +7,8 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = এই সিদ্ধান্ত মনে রাখুন
 
 ## Virtual reality permission prompt
 ## Variables:
