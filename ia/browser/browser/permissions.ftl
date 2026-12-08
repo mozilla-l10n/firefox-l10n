@@ -17,6 +17,12 @@ perm-geolocation-share-with-site-unsafe-delegation = Permitter que { $host } con
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
 perm-geolocation-needs-system-setting = Isto aperira le parametros de systema del position. Per favor concede a { -brand-short-name } le accesso al position.
+perm-geolocation-allow =
+    .label = Permitter
+    .accesskey = P
+perm-geolocation-block =
+    .label = Blocar
+    .accesskey = B
 
 ## Virtual reality permission prompt
 ## Variables:
@@ -63,6 +69,8 @@ speech-recognition-model-download-ok =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Le requestas de permission pendente ha essite cancellate: le requestas de permission non debe esser emittite ante de entrar in modo DOM a plen schermo.
+perm-fullscreen-exited = Le modo DOM a plen schermo ha terminate: le requestas de permission non debe esser emittite in modo DOM a plen schermo.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -78,6 +86,18 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Permitter que { $host } accede tu apparatos MIDI?
+perm-midi-share-with-file = Permitter que iste file local accede a tu apparatos MIDI?
+perm-midi-share-sysex-with-site = Permitter que { $host } accede tu apparatos MIDI e invia/recipe messages SysEx?
+perm-midi-share-sysex-with-file = Permitter que iste file local accede tu apparatos MIDI e invia/recipe messages SysEx?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Rememorar iste decision
+perm-midi-allow =
+    .label = Permitter
+    .accesskey = P
+perm-midi-block =
+    .label = Blocar
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
@@ -92,6 +112,7 @@ speech-recognition-model-download-ok =
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
 perm-storage-access-message = Permitter que { $host } usa su cookies sur { $embeddingHost }?
+perm-storage-access-hint = Es un bon idea blocar le accesso si non es clar proque { $host } require iste datos.
 perm-storage-access-allow =
     .label = Permitter
     .accesskey = P
