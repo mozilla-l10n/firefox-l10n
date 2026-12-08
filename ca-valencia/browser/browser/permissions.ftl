@@ -7,24 +7,71 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = Voleu permetre que { $host } accedisca a la vostra ubicació?
+perm-geolocation-share-with-file = Voleu permetre que este fitxer local accedisca a la vostra ubicació?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Voleu permetre que { $host } doni permís a { $thirdParty } per a accedir a la vostra ubicació?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Recorda esta decisió
+perm-geolocation-allow =
+    .label = Permet
+    .accesskey = P
+perm-geolocation-block =
+    .label = Bloca
+    .accesskey = B
 
 ## Virtual reality permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = Voleu permetre que { $host } accedisca als dispositius de realitat virtual? Això podria exposar informació confidencial.
+perm-xr-share-with-file = Voleu permetre que este fitxer local accedisca als dispositius de realitat virtual? Això podria exposar informació confidencial.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Recorda esta decisió
+perm-xr-allow =
+    .label = Permet
+    .accesskey = P
+perm-xr-block =
+    .label = Bloca
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
+perm-persistent-storage-allow =
+    .label = Permet
+    .accesskey = P
+perm-persistent-storage-block =
+    .label = Bloca
+    .accesskey = B
 
 ## Persistent storage permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Voleu permetre que { $host } guarde dades en l'emmagatzematge persistent?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Voleu permetre que { $host } envie notificacions?
+perm-web-notifications-allow =
+    .label = Permet
+    .accesskey = P
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Bloca sempre
+    .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Bloca
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -87,3 +134,13 @@ perm-storage-access-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Voleu permetre que { $host } utilitze les vostres dades d'imatge de llenç HTML5?
+perm-canvas-site-prompt-warning = Esta informació es podria utilitzar per identificar inequívocament el vostre ordinador.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Recorda esta decisió
+perm-canvas-allow =
+    .label = Permet
+    .accesskey = P
+perm-canvas-block =
+    .label = Bloca
+    .accesskey = B
