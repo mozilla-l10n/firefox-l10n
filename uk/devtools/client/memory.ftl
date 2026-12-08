@@ -68,22 +68,74 @@ memory-snapshot-file-filter = Знімки { -brand-product-name }
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Збереження знімку…
+memory-snapshot-state-saving-full = Збереження знімку…
+memory-snapshot-state-importing = Імпорт знімку…
+memory-snapshot-state-reading = Читання знімку…
+memory-snapshot-state-reading-full = Читання знімку…
+memory-snapshot-state-saving-census = Збереження перепису…
+memory-snapshot-state-saving-census-full = Збереження перепису…
+memory-snapshot-state-saving-tree-map = Збереження карти дерева…
+memory-snapshot-state-saving-tree-map-full = Збереження карти дерева…
+memory-snapshot-state-error = Помилка
+memory-snapshot-state-error-full = Виникла помилка при обробці цього знімку.
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = Основна лінія
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Порівняння
+memory-diffing-prompt-select-baseline = Виберіть знімок основної лінії
+memory-diffing-prompt-select-comparison = Оберіть знімок для порівняння з основною лінією
+memory-diffing-state-error = Помилка
+memory-diffing-state-error-full = Сталася помилка під час порівняння знімків
+memory-diffing-state-taking-diff = Обчислення різниці…
+memory-diffing-state-taking-diff-full = Обчислення різниці…
+memory-diffing-state-selecting = Оберіть два знімки для порівняння
+memory-diffing-state-selecting-full = Виберіть два знімки для порівняння
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = Обчислення домінаторів…
+memory-dominator-tree-state-computing-full = Обчислення дерев домінаторів…
+memory-dominator-tree-state-fetching = Обчислення розміру…
+memory-dominator-tree-state-fetching-full = Обчислення збережених розмірів…
+memory-dominator-tree-state-incremental-fetching = Отримання…
+memory-dominator-tree-state-incremental-fetching-full = Отримання піддерева…
+memory-dominator-tree-state-error = Помилка
+memory-dominator-tree-state-error-full = Виникла помилка при обробці домінаторного дерева
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Помилка
+memory-individuals-state-error-full = Виникла помилка при отриманні окремих вузлів у групі
+memory-individuals-state-fetching = Отримання…
+memory-individuals-state-fetching-full = Отримання окремих в групі…
 
 ## Heap view
 
 memory-heap-take-snapshot = Зробити знімок
+memory-heap-no-difference = Немає відмінностей між основним і порівнюваним.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Немає збігів.
+memory-heap-empty = Порожньо.
+memory-heap-no-allocation-stacks = Не знайдено алокації стеків. Запис алокації стеків перед створенням знімку купи.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = Байтів
+    .title = Кількість байтів, які споживає ця група, за винятком підгруп
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Нерозподілений розмір (байт)
+    .title = Сума об'єму пам'яті власне об'єкту, а також об'ємів пам'яті всіх інших підтримуваних ним об'єктів
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Малий розмір (байт)
+    .title = Об'єм пам'яті власне об'єкту
+memory-dominator-tree-field-label = Мітка
+    .title = Мітка для об'єкту в купі
+memory-individuals-field-node = Вузол
+    .title = Окремий вузол в знімку
 
 ## Tree items
 
