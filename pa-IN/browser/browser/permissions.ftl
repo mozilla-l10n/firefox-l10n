@@ -81,6 +81,7 @@ speech-recognition-model-download-ok =
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
 perm-fullscreen-prompt-canceled = ਬਾਕੀ ਰਹਿੰਦੀਆਂ ਇਜਾਜ਼ਤ ਬੇਨਤੀਆਂ ਰੱਦ ਕੀਤੀਆਂ: DOM ਪੂਰੀ ਸਕਰੀਨ ਉੱਤੇ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਇਜ਼ਾਜ਼ਤ ਬੇਨਤੀਆਂ ਜਾਰੀ ਨਹੀਂ ਕੀਤੀਆਂ ਜਾਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ।
+perm-fullscreen-exited = ਬੰਦ ਕੀਤੀ DOM ਪੂਰੀ ਸਕਰੀਨ: DOM ਪੂਰੀ ਸਕਰੀਨ ਉੱਤੇ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਇਜਾਜ਼ਤ ਬੇਨਤੀਆਂ
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -96,6 +97,18 @@ perm-fullscreen-prompt-canceled = ਬਾਕੀ ਰਹਿੰਦੀਆਂ ਇਜ�
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = ਕੀ { $host } ਨੂੰ ਤੁਹਾਡੇ MIDI ਡਿਵਾਈਸਾਂ ਲਈ ਪਹੁੰਚ ਦੀ ਮਨਜ਼ੂਰੀ ਦੇਣੀ ਹੈ?
+perm-midi-share-with-file = ਕੀ ਇਸ ਲੋਕਲ ਫਾਇਲ ਨੂੰ ਤੁਹਾਡੇ MIDI ਡਿਵਾਈਸਾਂ ਲਈ ਪਹੁੰਚ ਦੀ ਮਨਜ਼ੂਰੀ ਦੇਣੀ ਹੈ?
+perm-midi-share-sysex-with-site = ਕੀ { $host } ਨੂੰ ਆਪਣੇ MIDI ਡਿਵਾਈਸਾਂ ਤੱਕ ਪਹੁੰਚਣ ਅਤੇ SysEx ਸੁਨੇਹੇ ਭੇਜਣ/ਲੈਣ ਦੀ ਮਨਜ਼ੂਰੀ ਦੇਣੀ ਹੈ?
+perm-midi-share-sysex-with-file = ਕੀ ਇਸ ਲੋਕਲ ਫਾਈਲ ਨੂੰ ਆਪਣੇ MIDI ਡਿਵਾਈਸ ਤੱਕ ਪਹੁੰਚਣ ਅਤੇ SysEx ਸੁਨੇਹੇ ਭੇਜਣ/ਲੈਣ ਦੀ ਮਨਜ਼ੂਰੀ ਦੇਣੀ ਹੈ?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = ਇਹ ਫ਼ੈਸਲਾ ਯਾਦ ਰੱਖੋ
+perm-midi-allow =
+    .label = ਮਨਜ਼ੂਰ
+    .accesskey = A
+perm-midi-block =
+    .label = ਪਾਬੰਦੀ
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
