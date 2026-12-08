@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Gruptaki bireyler görüntüleniyor
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = İşleniyor…
+memory-snapshot-save = Kaydet
 memory-snapshot-delete-button =
     .title = Sil
 # Title of the file picker used to save a snapshot to disk.
