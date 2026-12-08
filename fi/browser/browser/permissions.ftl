@@ -123,6 +123,18 @@ perm-fullscreen-exited = Exited DOM fullscreen: permission requests should not b
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Saako { $host } käyttää MIDI-laitteita?
+perm-midi-share-with-file = Saako tämä paikallinen tiedosto käyttää MIDI-laitteita?
+perm-midi-share-sysex-with-site = Saako { $host } käyttää MIDI-laitteita ja lähettää/vastaanottaa SysEx-viestejä?
+perm-midi-share-sysex-with-file = Saako tämä paikallinen tiedosto käyttää MIDI-laitteita ja lähettää/vastaanottaa SysEx-viestejä?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Muista valinta
+perm-midi-allow =
+    .label = Salli
+    .accesskey = S
+perm-midi-block =
+    .label = Estä
+    .accesskey = E
 
 ## Serial port permission prompt
 ## Variables:
@@ -136,6 +148,14 @@ perm-fullscreen-exited = Exited DOM fullscreen: permission requests should not b
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Saako { $host } käyttää evästeitään sivustolla { $embeddingHost }?
+perm-storage-access-hint = Haluat ehkä estää käytön, jos ei ole selvää, miksi { $host } tarvitsee nämä tiedot.
+perm-storage-access-allow =
+    .label = Salli
+    .accesskey = S
+perm-storage-access-block =
+    .label = Estä
+    .accesskey = E
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
