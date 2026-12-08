@@ -9,9 +9,19 @@
 
 perm-geolocation-share-with-site = 要允许 { $host } 获取您的位置吗？
 perm-geolocation-share-with-file = 要允许此本地文件获取您的位置吗？
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = 要允许 { $host } 授权 { $thirdParty } 获取您的位置吗？
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = 系统将询问是否向 { -brand-short-name } 授予此权限。
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
 perm-geolocation-needs-system-setting = 此操作将打开系统位置设置，请向 { -brand-short-name } 授予位置权限。
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = 记住此决定
 perm-geolocation-allow =
     .label = 允许
     .accesskey = A
@@ -23,10 +33,26 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = 要允许 { $host } 访问 VR 设备吗？这可能会泄露敏感信息。
+perm-xr-share-with-file = 要允许本地文件访问 VR 设备吗？这可能会泄露敏感信息。
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = 记住此决定
+perm-xr-allow =
+    .label = 允许
+    .accesskey = A
+perm-xr-block =
+    .label = 阻止
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = 记住此决定
+perm-persistent-storage-allow =
+    .label = 允许
+    .accesskey = A
+perm-persistent-storage-block =
+    .label = 阻止
+    .accesskey = B
 speech-recognition-model-download-header = 要设置语音识别吗？
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } 在本地进行语音识别，因此音频不会离开您的设备。继续后，将下载约 { $sizeMB } MB 数据以完成设置。
@@ -54,11 +80,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = 要允许 { $host } 在持久存储中存储数据吗？
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = 要允许 { $host } 发送通知吗？
+perm-web-notifications-allow =
+    .label = 允许
+    .accesskey = A
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = 一律阻止
+    .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = 阻止
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -81,9 +123,18 @@ perm-fullscreen-exited = 已退出 DOM 全屏：不应在 DOM 全屏时发出权
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = 要允许 { $host } 访问您的 MIDI 设备吗？
+perm-midi-share-with-file = 要允许此本地文件访问您的 MIDI 设备吗？
+perm-midi-share-sysex-with-site = 要允许 { $host } 访问您的 MIDI 设备，并收发 SysEx 消息吗？
+perm-midi-share-sysex-with-file = 要允许此本地文件访问您的 MIDI 设备，并收发 SysEx 消息吗？
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = 记住此决定
 perm-midi-allow =
     .label = 允许
     .accesskey = A
+perm-midi-block =
+    .label = 阻止
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
@@ -104,3 +155,13 @@ perm-midi-allow =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = 要允许 { $host } 使用您的 HTML5 canvas 图像数据吗？
+perm-canvas-site-prompt-warning = 这可用于唯一标识您的计算机。
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = 记住此决定
+perm-canvas-allow =
+    .label = 允许
+    .accesskey = A
+perm-canvas-block =
+    .label = 阻止
+    .accesskey = B
