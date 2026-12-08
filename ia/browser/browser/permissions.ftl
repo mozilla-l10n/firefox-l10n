@@ -17,6 +17,8 @@ perm-geolocation-share-with-site-unsafe-delegation = Permitter que { $host } for
 # Shown below the prompt message when the operating system will display its
 # own permission dialog after the user clicks Allow.
 perm-geolocation-system-will-request-permission = Le systema te demandara de conceder iste permisso a { -brand-short-name }.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Recordar iste decision
 perm-geolocation-allow =
     .label = Permitter
     .accesskey = P
@@ -29,6 +31,8 @@ perm-geolocation-block =
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
 perm-xr-share-with-file = Permitter que iste file local accede a apparatos de realitate virtual? Isto pote exponer informationes sensibile.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Recordar iste decision
 perm-xr-allow =
     .label = Permitter
     .accesskey = P
@@ -117,8 +121,6 @@ perm-localhost-block =
     .label = Blocar
     .accesskey = B
 perm-local-network-allow-with-site = { $host } vole acceder a applicationes e servicios sur apparatos connexe a tu rete local.
-# Label of the checkbox used to make the user’s choice permanent.
-perm-local-network-remember = Rememorar mi election pro iste sito
 perm-local-network-allow =
     .label = Permitter
     .accesskey = P
@@ -136,6 +138,8 @@ perm-midi-share-with-site = Permitter que { $host } accede tu apparatos MIDI?
 perm-midi-share-with-file = Permitter que iste file local accede a tu apparatos MIDI?
 perm-midi-share-sysex-with-site = Permitter que { $host } accede tu apparatos MIDI e invia/recipe messages SysEx?
 perm-midi-share-sysex-with-file = Permitter que iste file local accede tu apparatos MIDI e invia/recipe messages SysEx?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Recordar iste decision
 perm-midi-allow =
     .label = Permitter
     .accesskey = P
@@ -178,6 +182,8 @@ perm-storage-access-block =
 
 perm-canvas-site-prompt = Permitter que { $host } usa tu datos de imagine de canevas HTML5?
 perm-canvas-site-prompt-warning = Isto pote esser usate pro univocamente identificar tu computator.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Recordar iste decision
 perm-canvas-allow =
     .label = Permitter
     .accesskey = A
