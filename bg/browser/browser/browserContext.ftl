@@ -165,6 +165,9 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Промяна на отметката…
     .tooltiptext = Променя отметката ({ $shortcut })
+main-context-menu-open-link-split-view-2 =
+    .label = Отваряне в разделен изглед
+    .accesskey = О
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =

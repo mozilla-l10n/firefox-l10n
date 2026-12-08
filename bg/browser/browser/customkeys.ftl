@@ -38,6 +38,11 @@ customkeys-nav-select-last-tab = Към последния раздел
 customkeys-nav-toggle-mute = Изключване/Включване на звука
 customkeys-edit-find-previous = Търсене на предишен
 customkeys-tools-screenshot = Снимка на екрана
+customkeys-category-split-view =
+    .heading = Разделен изглед
+customkeys-split-view-add-split-view = Добавяне на разделен изглед
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Обръщане на разделени изгледи
 customkeys-category-navigation-2 =
     .heading = Навигация
 customkeys-caution-message = Тази възможност е експериментална и може да не работи според очакванията.
