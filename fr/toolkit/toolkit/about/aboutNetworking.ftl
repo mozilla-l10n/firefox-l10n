@@ -181,7 +181,7 @@ about-networking-ssl-tokens-summary-certs-stored = { $count } de données ({ $by
 # $references (Number) - Number of times tokens use a stored certificate
 about-networking-ssl-tokens-summary-certs-references =
     { $references ->
-        [one] Référence { $references }
+        [one] { $references } référence
        *[other] { $references } références
     }
 about-networking-ssl-tokens-summary-capacity-term = Cache

@@ -1973,6 +1973,12 @@ notifications-list-header-state = Benachrichtigungen erlauben
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Websites
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = { $site } entfernen
+    .title = Entfernen
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2002,6 +2008,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Immer
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Wenn { -brand-short-name } geöffnet ist
 notifications-option-never =
     .label = Nie
 # The website can send notifications. Used when notifications cannot be

@@ -1973,6 +1973,12 @@ notifications-list-header-state = Notifikaasjes tastean
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Websites
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Notifikaasjes foar { $site }
 # Removes the website's stored decision, so it may ask again on a future visit.
 # Variables:
 #   $site (string) - Host of the website to remove, e.g. "example.com".
