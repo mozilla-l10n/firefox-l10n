@@ -48,6 +48,18 @@ perm-fullscreen-exited = Keluar dari layar penuh DOM: permintaan izin tidak bole
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Izinkan { $host } mengakses perangkat MIDI Anda?
+perm-midi-share-with-file = Izinkan berkas lokal ini untuk mengakses perangkat MIDI Anda?
+perm-midi-share-sysex-with-site = Izinkan { $host } untuk mengakses perangkat MIDI Anda dan mengirim/menerima pesan SysEx?
+perm-midi-share-sysex-with-file = Izinkan berkas lokal ini untuk mengakses perangkat MIDI Anda dan mengirim/menerima pesan SysEx?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Ingat keputusan ini
+perm-midi-allow =
+    .label = Izinkan
+    .accesskey = I
+perm-midi-block =
+    .label = Blokir
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
