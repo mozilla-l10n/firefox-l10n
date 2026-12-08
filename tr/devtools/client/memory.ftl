@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Tüm snapshot’ları sil
+memory-toolbar-take-snapshot-button =
+    .title = Snapshot al
+memory-toolbar-diff-snapshots-button =
+    .title = Snapshot’ları karşılaştır
+memory-toolbar-import-snapshot-button =
+    .title = İçe aktar…
 memory-toolbar-record-call-stacks = Çağrı yığınlarını kaydet
 memory-toolbar-record-call-stacks-tooltip =
     .title = Nesne dağıtıldığındaki çağrı yığın kaydını değiştir. Birbirini izleyen snapshot’lar gruplanabilecek ve nesneleri çağrı yığınına göre etiketleyebilecek; ama buna sadece bu seçeneği değiştirdikten sonra yaratılan nesneler dahil olacak. Çağrı yığınlarını kaydetmek performans ihtiyacı doğurur.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Görünüm:
+memory-toolbar-view-tooltip =
+    .title = Snapshot’ın görünümünü değiştir
+memory-toolbar-view-tree-map = Ağaç haritası
+    .title = Bellek kullanımını görselleştir: Daha geniş bloklar daha fazla bellek kullanımını ifade eder
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Kümelenmiş
+    .title = Nesneleri gruplarda kümelendirerek snapshot içeriğinin özetini gör
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominator’lar
+    .title = Dominator ağacını göster ve snapshot’taki en büyük yapıları yüzeye çıkar
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Buna göre grupla:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Etiketle:
+memory-toolbar-label-by-tooltip =
+    .title = Nesnelerin nasıl etiketlendiğini değiştir
+memory-label-display-type =
+    .title = Nesneleri sığdıkları geniş kategorilerle etiketle
+memory-label-display-call-stack =
+    .title = Nesneleri dağıtıldıkları JavaScript yığın kaydına göre etiketle
+memory-tree-map-display-type =
+    .title = Nesneleri sığdıkları geniş kategorilerle etiketle
+memory-toolbar-filter =
+    .placeholder = Filtrele
+    .title = Snapshot’ın içeriklerini filtrele
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = Gruptaki bireyler çekiliyor…
 
 ## Heap view
 
+memory-heap-take-snapshot = Snapshot al
 memory-heap-no-difference = Asıl ile karşılaştırma arasında fark yok.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Eşleme yok.
@@ -132,6 +168,15 @@ memory-individuals-field-node = Düğüm
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Bu gruptaki ayrı düğümleri ve tutulan yollarını göster
+memory-tree-item-load-more = Daha fazla yükle…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = Çöp toplama (GC) kökleri
+memory-tree-item-no-stack = (hiç yığın yok)
+memory-tree-item-no-filename = (dosya adı mevcut değil)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (kök)
 
 ## Retaining paths
 
