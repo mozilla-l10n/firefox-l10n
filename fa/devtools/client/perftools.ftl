@@ -38,6 +38,7 @@ perftools-pick-local-build-directory = انتخاب پوشهٔ بیلد
 ## The controls for the interval at which the profiler samples the code.
 
 perftools-range-interval-label = بازهٔ نمونه‌برداری:
+perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } میلی‌ثانیه
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } میلی‌ثانیه
 
 ## Generic memory units that can be used in various places, eg for the buffer size.
@@ -60,6 +61,24 @@ perftools-memory-unit-eib = { NUMBER($num, maxFractionalUnits: 2) } اگزا‌�
 perftools-memory-unit-zib = { NUMBER($num, maxFractionalUnits: 2) } زتابایت
 # Yobibyte
 perftools-memory-unit-yib = { NUMBER($num, maxFractionalUnits: 2) } یوتابایت
+# Byte
+perftools-memory-unit-b2 = { NUMBER($num, maximumFractionDigits: 2) } بایت
+# Kibibyte
+perftools-memory-unit-kib2 = { NUMBER($num, maximumFractionDigits: 2) } کیلوبایت
+# Mebibyte
+perftools-memory-unit-mib2 = { NUMBER($num, maximumFractionDigits: 2) } مگابایت
+# Gibibyte
+perftools-memory-unit-gib2 = { NUMBER($num, maximumFractionDigits: 2) } گیگابایت
+# Tebibyte
+perftools-memory-unit-tib2 = { NUMBER($num, maximumFractionDigits: 2) } ترابایت
+# Pebibyte
+perftools-memory-unit-pib2 = { NUMBER($num, maximumFractionDigits: 2) } پتابایت
+# Exbibyte
+perftools-memory-unit-eib2 = { NUMBER($num, maximumFractionDigits: 2) } اگزا‌بایت
+# Zebibyte
+perftools-memory-unit-zib2 = { NUMBER($num, maximumFractionDigits: 2) } زتابایت
+# Yobibyte
+perftools-memory-unit-yib2 = { NUMBER($num, maximumFractionDigits: 2) } یوتابایت
 
 ##
 
@@ -155,6 +174,16 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
+# The same labels and descriptions are also defined in appmenu.ftl.
+
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.sys.mjs
+# The same labels and descriptions are also defined in appmenu.ftl.
+
 perftools-presets-web-developer-label = توسعه‌دهندهٔ وب
 perftools-presets-web-developer-description = پیش‌تنظیم پیشنهادی برای اشکال‌زدایی بیشتر برنامه‌های تحت وب، با بار پردازشی اندک.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -179,3 +208,6 @@ perftools-presets-debug-description = پیش‌تنظیم مخصوص دیباگ 
 perftools-presets-web-compat-label = سازگاری وب
 perftools-presets-web-compat-description = پیش‌تنظیم پیشنهادی برای دیباگ مشکلات سازگاری وب در سایت‌ها، به جای بررسی عملکرد.
 perftools-presets-custom-label = سفارشی
+
+##
+
