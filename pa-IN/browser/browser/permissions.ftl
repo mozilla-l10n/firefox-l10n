@@ -33,6 +33,10 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = { $host } ਨੂੰ ਵਰਚੁਅਲ ਰਿਐਲਟੀ ਡਿਵਾਈਸਾਂ ਲਈ ਪਹੁੰਚ ਦੀ ਮਨਜ਼ੂਰੀ ਦੇਣੀ ਹੈ? ਇਹ ਨਾਲ ਸੰਵੇਦਨਸ਼ੀਲ ਜਾਣਕਾਰੀ ਪ੍ਰਗਟ ਹੋ ਸਕਦੀ ਹੈ।
+perm-xr-share-with-file = ਕੀ ਇਸ ਲੋਕਲ ਫਾਇਲ ਨੂੰ ਮਵਰਚੁਅਲ ਰਿਐਲਟੀ ਡਿਵਾਈਸਾਂ ਲਈ ਪਹੁੰਚ ਦੀ ਮਨਜ਼ੂਰੀ ਦੇਣੀ ਹੈ? ਇਹ ਨਾਲ ਸੰਵੇਦਨਸ਼ੀਲ ਜਾਣਕਾਰੀ ਪ੍ਰਗਟ ਹੋ ਸਕਦੀ ਹੈ।
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = ਇਹ ਫ਼ੈਸਲਾ ਯਾਦ ਰੱਖੋ
 perm-xr-allow =
     .label = ਮਨਜ਼ੂਰ
     .accesskey = A
@@ -43,6 +47,12 @@ perm-xr-block =
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = ਇਸ ਫ਼ੈਸਲਾ ਨੂੰ ਯਾਦ ਰੱਖੋ
+perm-persistent-storage-allow =
+    .label = ਮਨਜ਼ੂਰ
+    .accesskey = A
+perm-persistent-storage-block =
+    .label = ਪਾਬੰਦੀ
+    .accesskey = B
 speech-recognition-model-download-header = ਬੋਲੀ ਪਛਾਣ ਨੂੰ ਸੈੱਟ ਅੱਪ ਕਰਨਾ ਹੈ?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } ਬੋਲੀ ਪਛਾਣ ਨੂੰ ਲੋਕਲ ਰੂਪ ਵਿੱਚ ਚਲਾਉਂਦਾ ਹੈ ਤਾਂ ਕਿ ਆਡੀਓ ਕਦੇ ਵੀ ਤੁਹਾਡੇ ਡਿਵਾਈਸ ਤੋਂ ਬਾਹਰ ਨਾਲ ਭੇਜੀ ਜਾਵੇ। ਇਸ ਨੂੰ ਸੈਟਅੱਪ ਕਰਨ ਲਈ ਜਦੋਂ ਵੀ ਤੁਸੀਂ ਜਾਰੀ ਰੱਖਿਆ ਤਾਂ ~{ $sizeMB } MB ਡਾਊਨਲੋਡ ਸ਼ੁਰੂ ਕੀਤਾ ਜਾਵੇਗਾ।
@@ -70,11 +80,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = ਕੀ { $host } ਨੂੰ ਪੱਕੀ ਸਟੋਰੇਜ਼ ਵਿੱਚ ਡਾਟਾ ਸਟੋਰ ਕਰਨ ਦੀ ਸਹਿਮਤੀ ਦੇਣੀ ਹੈ?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = { $host } ਨੂੰ ਸੂਚਨਾਵਾਂ ਭੇਜਣ ਦੀ ਸਹਿਮਤੀ ਦੇਣੀ ਹੈ?
+perm-web-notifications-allow =
+    .label = ਮਨਜ਼ੂਰ
+    .accesskey = A
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = ਹਮੇਸ਼ਾਂ ਪਾਬੰਦੀ ਲਾਓ
+    .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = ਪਾਬੰਦੀ
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -90,6 +116,24 @@ perm-fullscreen-exited = ਬੰਦ ਕੀਤੀ DOM ਪੂਰੀ ਸਕਰੀਨ
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਹੋਰ ਐਪਾਂ ਅਤੇ ਸਰਵਿਸਾਂ ਲਈ ਪਹੁੰਚ ਚਾਹੁੰਦੀ ਹੈ।
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = ਇਸ ਸਾਈਟ ਲਈ ਮੇਰੀ ਚੋਣ ਨੂੰ ਯਾਦ ਰੱਖੋ
+perm-localhost-allow =
+    .label = ਮਨਜ਼ੂਰ
+    .accesskey = A
+perm-localhost-block =
+    .label = ਪਾਬੰਦੀ
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } ਤੁਹਾਡੇ ਲੋਕਲ ਨੈੱਟਵਰਕ ਉੱਤੇ ਕਨੈਕਟ ਹੋਏ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਐਪਾਂ ਅਤੇ ਸੇਵਾਵਾਂ ਲਈ ਪਹੁੰਚ ਚਾਹੁੰਦੀ ਹੈ।
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = ਇਸ ਸਾਈਟ ਲਈ ਮੇਰੀ ਚੋਣ ਨੂੰ ਯਾਦ ਰੱਖੋ
+perm-local-network-allow =
+    .label = ਮਨਜ਼ੂਰ
+    .accesskey = A
+perm-local-network-block =
+    .label = ਪਾਬੰਦੀ
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -114,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = ਕੀ { $host } ਨੂੰ ਤੁਹਾਡੀਆਂ ਸੀਰੀਅਲ ਪੋਰਟਾਂ ਨੂੰ ਵਰਤਣ ਦੇਣਾ ਹੈ?
+perm-serial-share-with-file = ਕੀ ਇਸ ਲੋਕਲ ਫਾਇਲ ਨੂੰ ਤੁਹਾਡੀਆਂ ਸੀਰੀਅਲ ਪੋਰਟਾਂ ਨੂੰ ਵਰਤਣ ਦੇਣਾ ਹੈ?
+perm-serial-allow =
+    .label = ਮਨਜ਼ੂਰ
+    .accesskey = A
+perm-serial-block =
+    .label = ਪਾਬੰਦੀ
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
