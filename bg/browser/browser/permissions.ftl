@@ -7,14 +7,28 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = Разрешавате ли на { $host } достъп до местоположението ви?
+perm-geolocation-share-with-file = Разрешавате ли на този местен файл достъп до местоположението ви?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Разрешавате ли на { $host } да даде на { $thirdParty } разрешение за достъп до местоположението ви?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Запомняне на решението
 
 ## Virtual reality permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Запомняне на това решение
 
 ## Speech recognition model download prompt
 
+perm-persistent-storage-allow =
+    .label = Разрешаване
+    .accesskey = р
 
 ## Persistent storage permission prompt
 ## Variables:
@@ -25,6 +39,7 @@
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Разрешавате ли на { $host } да ви изпраща известия?
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -60,6 +75,9 @@ perm-midi-remember = Запомняне на решението
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-block =
+    .label = Забраняване
+    .accesskey = З
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
