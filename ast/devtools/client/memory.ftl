@@ -26,6 +26,9 @@ memory-toolbar-pop-view = ←
 
 ## Snapshot list
 
+# Displayed instead of the time a snapshot was taken, while it’s being processed.
+memory-snapshot-title-loading = Procesando…
+memory-snapshot-save = Guardar
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
