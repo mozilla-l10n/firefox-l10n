@@ -61,6 +61,24 @@ perftools-memory-unit-eib = { NUMBER($num, maxFractionalUnits: 2) } ЭиБ
 perftools-memory-unit-zib = { NUMBER($num, maxFractionalUnits: 2) } ЗиБ
 # Yobibyte
 perftools-memory-unit-yib = { NUMBER($num, maxFractionalUnits: 2) } ЙиБ
+# Byte
+perftools-memory-unit-b2 = { NUMBER($num, maximumFractionDigits: 2) } Б
+# Kibibyte
+perftools-memory-unit-kib2 = { NUMBER($num, maximumFractionDigits: 2) } КиБ
+# Mebibyte
+perftools-memory-unit-mib2 = { NUMBER($num, maximumFractionDigits: 2) } МиБ
+# Gibibyte
+perftools-memory-unit-gib2 = { NUMBER($num, maximumFractionDigits: 2) } ГиБ
+# Tebibyte
+perftools-memory-unit-tib2 = { NUMBER($num, maximumFractionDigits: 2) } ТиБ
+# Pebibyte
+perftools-memory-unit-pib2 = { NUMBER($num, maximumFractionDigits: 2) } ПиБ
+# Exbibyte
+perftools-memory-unit-eib2 = { NUMBER($num, maximumFractionDigits: 2) } ЭиБ
+# Zebibyte
+perftools-memory-unit-zib2 = { NUMBER($num, maximumFractionDigits: 2) } ЗиБ
+# Yobibyte
+perftools-memory-unit-yib2 = { NUMBER($num, maximumFractionDigits: 2) } ЙиБ
 
 ##
 
