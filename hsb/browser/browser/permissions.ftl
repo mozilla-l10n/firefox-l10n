@@ -116,6 +116,24 @@ perm-fullscreen-exited = Połnowobrazowka DOM wopušćena: Naprašowanja wo praw
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } chce přistup k druhim nałoženjam a słužbam na tutym graće.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Moju wólbu za tute sydło sej spomjatkować
+perm-localhost-allow =
+    .label = Dowolić
+    .accesskey = D
+perm-localhost-block =
+    .label = Blokować
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } chce přistup k nałoženjam a słužbam na gratach, kotrež su z wašej lokalnej syću zwjazane.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Moju wólbu za tute sydło sej spomjatkować
+perm-local-network-allow =
+    .label = Dowolić
+    .accesskey = D
+perm-local-network-block =
+    .label = Blokować
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Chceće { $host } přistup k swojim serijowym portam dowolić?
+perm-serial-share-with-file = Chceće tutej lokalnej dataji přistup k swojim serijowym portam dowolić?
+perm-serial-allow =
+    .label = Dowolić
+    .accesskey = D
+perm-serial-block =
+    .label = Blokować
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
