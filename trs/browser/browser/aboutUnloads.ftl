@@ -11,6 +11,7 @@ about-unloads-intro = { -brand-short-name } nīka ‘ngō sa rugûñū’ūnj na
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = Nānà’huì riña <a data-l10n-name="doc-link"> nādunïnj rakïj ñanj </a> da’ gini’în doj dàj hua rayi’î pajinâ nan.
+about-unloads-last-updated2 = Sa nahuin nākà rūkù nïn’ïn: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
 about-unloads-last-updated = Sa nahuin nākà rūkù nïn’ïn: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
 about-unloads-button-unload = Nādunï̄nj
     .title = Nādunï̄nj rakïj ñanj ngà sa ña’ān doj
@@ -26,6 +27,7 @@ about-unloads-column-memory = Memôria
     .title = Diû arâjsunt rakïj ñanj
 about-unloads-column-processes = Dàj nikò' dugui' nej IDs
     .title = Si ID rakïj ñanj nata’ dàj  nikò’ dugui’ nej suun
+about-unloads-last-accessed2 = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
 about-unloads-memory-in-mb2 = { NUMBER($mem, maximumFractionDigits: 2) } MB
 about-unloads-memory-in-mb-tooltip2 =
     .title = { NUMBER($mem, maximumFractionDigits: 2) } MB
