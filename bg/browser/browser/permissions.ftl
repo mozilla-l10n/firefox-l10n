@@ -53,6 +53,8 @@ perm-web-notifications-receive-from-site = Разрешавате ли на { $h
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } иска достъп до други приложения и услуги на това устройство.
+perm-local-network-allow-with-site = { $host } иска достъп до приложения и услуги на устройства, свързани към вашата локална мрежа.
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -85,3 +87,11 @@ perm-storage-access-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Запомняне на това решение
+perm-canvas-allow =
+    .label = Разрешаване
+    .accesskey = А
+perm-canvas-block =
+    .label = Блокиране
+    .accesskey = Б
