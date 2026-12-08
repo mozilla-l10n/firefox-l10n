@@ -126,6 +126,14 @@ perm-midi-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Izinkan { $host } untuk menggunakan kukinya pada { $embeddingHost }?
+perm-storage-access-hint = Anda mungkin ingin memblokir akses jika tidak jelas mengapa { $host } membutuhkan data ini.
+perm-storage-access-allow =
+    .label = Izinkan
+    .accesskey = A
+perm-storage-access-block =
+    .label = Blokir
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
@@ -133,3 +141,13 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Izinkan { $host } untuk menggunakan data gambar canvas HTML5?
+perm-canvas-site-prompt-warning = Ini dapat digunakan untuk mengidentifikasi komputer Anda secara unik.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Ingat pilihan ini
+perm-canvas-allow =
+    .label = Izinkan
+    .accesskey = I
+perm-canvas-block =
+    .label = Blokir
+    .accesskey = B
