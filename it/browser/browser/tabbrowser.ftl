@@ -154,6 +154,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = Chiudere le schede duplicate
 tabbrowser-confirm-close-all-duplicate-tabs-text = Le schede duplicate in questa finestra verranno chiuse. La scheda con attività più recente rimarrà aperta.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Chiudi schede
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Per visualizzare questa pagina { -brand-short-name } deve ritrasmettere le informazioni già inviate. Questa operazione ripeterà qualsiasi azione eseguita in precedenza, ad esempio una ricerca o una conferma d’ordine.
+tabbrowser-confirm-repost-resend-button = Ritrasmetti
+
 ##
 
 # Variables:
