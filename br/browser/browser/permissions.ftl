@@ -76,6 +76,8 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Goulennoù aotre war gortoz bet nullet: ar goulennoù aotre ne rankont ket bezañ skignet a-raok bezañ en DOM skramm leun.
+perm-fullscreen-exited = DOM skramm leun tennet: ar goulennoù aoter ne rankont ket bezañ skignet en DOM skramm leun.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -91,6 +93,7 @@ perm-web-notifications-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-sysex-with-file = Aotren ar restr lec’hel-mañ da haeziñ ouzh ho trobarzhelloù MIDI ha kas/degemer kemennadennoù SysEx?
 
 ## Serial port permission prompt
 ## Variables:
@@ -104,6 +107,12 @@ perm-web-notifications-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-allow =
+    .label = Aotren
+    .accesskey = A
+perm-storage-access-block =
+    .label = Stankañ
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
