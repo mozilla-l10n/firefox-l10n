@@ -3,3 +3,5 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 opentabs-page-title = Изберете раздел, който да добавите към разделен изглед
+opentabs-search-text-box =
+    .placeholder = Търсене в разделите

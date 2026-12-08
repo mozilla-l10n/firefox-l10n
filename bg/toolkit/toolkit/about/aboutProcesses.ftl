@@ -9,6 +9,11 @@ about-processes-shutdown-process =
     .title = Освобождаване на памет и прекъсване на процеси
 about-processes-shutdown-tab =
     .title = Затваряне на раздела
+# Search field above the tab list, filtering tabs by title or site. The
+# placeholder is shown inside the empty field.
+about-processes-search-tabs =
+    .aria-label = Търсене в разделите
+    .placeholder = Търсене в разделите
 
 ## Process names
 ## Variables:
