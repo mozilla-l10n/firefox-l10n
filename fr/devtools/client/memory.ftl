@@ -25,8 +25,22 @@ memory-toolbar-import-snapshot-button =
 memory-toolbar-record-call-stacks = Enregistrer les piles d’allocations
 memory-toolbar-record-call-stacks-tooltip =
     .title = Activer/Désactiver l’enregistrement des piles d’allocations. Les prochains instantanés de tas pourront nommer et regrouper par pile d’allocations les objets créés (lorsque l’enregistrement des piles d’allocations est actif). L’enregistrement des piles d’allocations a un impact négatif sur les performances.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Afficher :
+memory-toolbar-view-tooltip =
+    .title = Modifier l’affichage de l’instantané du tas
 memory-toolbar-view-tree-map = Carte proportionnelle
     .title = Visualiser la consommation mémoire : les blocs les plus grands représentent un pourcentage de consommation plus élevé
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Agrégats
+    .title = Afficher un résumé du contenu de l’instantané du tas en regroupant les objets
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominants
+    .title = Afficher l’arbre des dominants et faire ressortir les structures les plus importantes de l’instantané du tas
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Regrouper selon :
@@ -41,6 +55,14 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Nommer selon :
+memory-toolbar-label-by-tooltip =
+    .title = Changer la façon de nommer les objets
+memory-label-display-type =
+    .title = Regrouper les éléments selon les grandes catégories auxquelles ils appartiennent
+memory-label-display-call-stack =
+    .title = Nommer les objets selon la pile JavaScript enregistrée lors de leur allocation
+memory-tree-map-display-type =
+    .title = Regrouper les éléments selon les grandes catégories auxquelles ils appartiennent
 memory-toolbar-filter =
     .placeholder = Filtrer
     .title = Filtrer le contenu de la capture du tas
