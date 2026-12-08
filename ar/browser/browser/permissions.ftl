@@ -37,6 +37,8 @@ perm-persistent-storage-remember = تذكّر هذا القرار
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = أُلغيت طلبات التصريح المرجأة: لا يمكن إرسال طلبات التصريح قبل دخول شجرة DOM لوضع ملء الشاشة.
+perm-fullscreen-exited = خرجتُ من وضع ملء شجرة DOM للشاشة: لا يجب طلب التصاريح وأنت في وضع ملء DOM للشاشة.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -52,6 +54,18 @@ perm-persistent-storage-remember = تذكّر هذا القرار
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = أتسمح بأن يرى { $host } أجهزة MIDI لديك؟
+perm-midi-share-with-file = أتسمح بأن يرى هذا الملف المحلي أجهزة MIDI لديك؟
+perm-midi-share-sysex-with-site = أتسمح بأن يرى { $host } أجهزة MIDI لديك ويُرسل أو يستلم رسائل SynEx؟
+perm-midi-share-sysex-with-file = أتسمح بأن يرى هذا الملف المحلي أجهزة MIDI لديك ويُرسل أو يستلم رسائل SynEx؟
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = تذكّر هذا القرار
+perm-midi-allow =
+    .label = اسمح
+    .accesskey = س
+perm-midi-block =
+    .label = امنع
+    .accesskey = م
 
 ## Serial port permission prompt
 ## Variables:
@@ -72,3 +86,13 @@ perm-persistent-storage-remember = تذكّر هذا القرار
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = أتسمح بأن يستعمل { $host } بيانات الصور من لوحة رسم HTML5؟
+perm-canvas-site-prompt-warning = يمكن استعمال هذا لتعريف حاسوبك عن غيره تعريفًا فريدًا.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = تذكّر هذا القرار
+perm-canvas-allow =
+    .label = اسمح
+    .accesskey = س
+perm-canvas-block =
+    .label = امنع
+    .accesskey = م
