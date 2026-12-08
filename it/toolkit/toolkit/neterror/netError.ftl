@@ -82,18 +82,24 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Verificare che l’indirizzo sia valido e riprovare.
+neterror-short-desc-redirect-loop = Impossibile caricare la pagina richiesta in quanto è stato raggiunto il limite massimo di reindirizzamenti per questo URL. Questo potrebbe essere dovuto al blocco dei cookie.
+neterror-short-desc-client-socket-misconfiguration = Il client non è configurato correttamente e non è in grado di comunicare con il server.
+neterror-short-desc-net-reset = Il documento non contiene dati.
 neterror-short-desc-not-cached = Questo documento non è più disponibile.
 neterror-short-desc-net-offline = Non è possibile visualizzare questo documento mentre si è in modalità non in linea. Per tornare in linea disattivare l’opzione Lavora non in linea dal menu File.
 neterror-short-desc-is-printing = Il documento non può essere modificato durante la stampa o l’anteprima.
 neterror-short-desc-proxy-resolve-failure = Impossibile stabilire una connessione con il server proxy configurato. Verificare le impostazioni e riprovare.
 neterror-short-desc-proxy-connect-failure = La connessione è stata rifiutata tentando di contattare il proxy impostato. Controllare la configurazione del proxy e riprovare.
 neterror-short-desc-unsafe-content-type = La pagina che si sta cercando di visualizzare non può essere mostrata poiché è contenuta in un tipo di file non sicuro da aprire. Contattare il proprietario del sito web per informarlo del problema.
+neterror-short-desc-addon-blocked = Sito bloccato per la tua sicurezza.
 neterror-short-desc-csp-blocked = Questa pagina include un criterio sulla sicurezza dei contenuti che ne impedisce il caricamento con questa modalità.
 neterror-short-desc-xfo-blocked = Questa pagina include un criterio X-Frame-Options che ne impedisce il caricamento in questo contesto.
 neterror-short-desc-inadequate-security = Tentativo da parte del sito web di negoziare un livello di sicurezza inadeguato.
 neterror-short-desc-network-protocol-error = { -brand-short-name } ha riscontrato una violazione del protocollo di rete che non può essere corretta.
+neterror-short-desc-http-auth-scheme-disabled = Il metodo di autenticazione richiesto dal sito è disattivato nelle impostazioni di connessione.
 neterror-short-desc-basic-http-auth-disabled = Un soggetto che finge di essere il sito potrebbe cercare di rubare le tue informazioni. È anche possibile che le impostazioni di connessione siano configurate in modo errato.
 neterror-short-desc-denied-port-access = L’accesso alla porta indicata è stato disattivato per motivi di sicurezza.
+neterror-short-desc-coop-coep = Questa pagina non è stata caricata in quanto sembra che la configurazione di sicurezza non corrisponda alla pagina precedente.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -101,8 +107,10 @@ neterror-short-desc-denied-port-access = L’accesso alla porta indicata è stat
 
 neterror-short-desc-file-not-found = Non è possibile trovare { $url }. Controllare il percorso e riprovare.
 neterror-short-desc-file-access-denied = Il file { $url } non è leggibile.
+neterror-short-desc-http-error-page = { $url } ha restituito un errore.
 neterror-short-desc-server-error = È possibile che { $url } stia riscontrando un problema temporaneo oppure sia stato spostato.
 neterror-short-desc-corrupted-content = Durante la connessione con { $url } si è verificata una violazione dei protocolli di rete impossibile da risolvere.
+neterror-short-desc-invalid-header-value = { $url } ha restituito un header con caratteri vuoti. Questo non è consentito in base agli standard di sicurezza web.
 
 ## Short descriptions of page load errors
 ## Variables:
