@@ -106,6 +106,8 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Čakanje na zahteve za dovoljenje je preklicano: zahtev za dovoljenje ne smete izdati pred vstopom v celozaslonski način DOM.
+perm-fullscreen-exited = Celoten zaslon DOM končan: zahtev za dovoljenje ne bi smeli izdajati, ko ste v celotnem zaslonu DOM.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -121,6 +123,18 @@ perm-web-notifications-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Dovolite strani { $host } dostop do vaših naprav MIDI?
+perm-midi-share-with-file = Dovolite lokalni datoteki dostop do vaših naprav MIDI?
+perm-midi-share-sysex-with-site = Dovolite strani { $host } dostop do vaših naprav MIDI in pošiljanje/prejemanje sporočil SysEx?
+perm-midi-share-sysex-with-file = Dovolite lokalni datoteki dostop do vaših naprav MIDI in pošiljanje/prejemanje sporočil SysEx?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Zapomni si to odločitev
+perm-midi-allow =
+    .label = Dovoli
+    .accesskey = D
+perm-midi-block =
+    .label = Zavrni
+    .accesskey = Z
 
 ## Serial port permission prompt
 ## Variables:
