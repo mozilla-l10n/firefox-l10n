@@ -18,6 +18,7 @@ about-unloads-intro =
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = এই পাতাটি ও বৈশিষ্ট্যটি সম্পর্কে আরও জানতে <a data-l10n-name="doc-link">ট্যাব আনলোড করা</a> দেখুন।
+about-unloads-last-updated2 = সর্বশেষ হালনাগাদ: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
 about-unloads-last-updated = সর্বশেষ হালনাগাদ: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
 about-unloads-button-unload = আনলোড করুন
     .title = সর্বোচ্চ অগ্রাধিকার সহকারে ট্যাব আনলোড করুন
