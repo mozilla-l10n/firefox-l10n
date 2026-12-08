@@ -34,6 +34,7 @@ memory-toolbar-pop-view = ←
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = പ്രവര്‍ത്തനത്തില്‍…
+memory-snapshot-save = സേവ് ചെയ്യുക
 memory-snapshot-delete-button =
     .title = ഒഴിവാക്കുക
 # Title of the file picker used to save a snapshot to disk.
