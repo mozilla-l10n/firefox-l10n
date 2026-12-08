@@ -141,6 +141,18 @@ perm-local-network-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Дозволити { $host } да приступа вашим MIDI уређајима?
+perm-midi-share-with-file = Дозволити овој локалној датотеци да приступа вашим MIDI уређајима?
+perm-midi-share-sysex-with-site = Дозволити { $host } да приступа вашим MIDI уређајима и да шаље и прима SysEx поруке?
+perm-midi-share-sysex-with-file = Дозволити овој локалној датотеци да приступа вашим MIDI уређајима и да шаље и прима SysEx поруке?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Запамти ову одлуку
+perm-midi-allow =
+    .label = Дозволи
+    .accesskey = Д
+perm-midi-block =
+    .label = Блокирај
+    .accesskey = Б
 
 ## Serial port permission prompt
 ## Variables:
@@ -154,6 +166,13 @@ perm-local-network-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Дозволити { $host } да користи своје колачиће на { $embeddingHost }?
+perm-storage-access-allow =
+    .label = Дозволи
+    .accesskey = Д
+perm-storage-access-block =
+    .label = Блокирај
+    .accesskey = Б
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
@@ -161,3 +180,13 @@ perm-local-network-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Дозволити да { $host } користи податке из HTML5 елемента canvas?
+perm-canvas-site-prompt-warning = Може се користити за јединствену идентификацију рачунара.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Запамти ову одлуку
+perm-canvas-allow =
+    .label = Дозволи
+    .accesskey = Д
+perm-canvas-block =
+    .label = Блокирај
+    .accesskey = Б
