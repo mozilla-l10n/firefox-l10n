@@ -167,6 +167,7 @@ perm-midi-block =
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
 perm-storage-access-message = Дозволити { $host } да користи своје колачиће на { $embeddingHost }?
+perm-storage-access-hint = Можете блокирати приступ ако није јасно зашто { $host } треба ове податке.
 perm-storage-access-allow =
     .label = Дозволи
     .accesskey = Д
