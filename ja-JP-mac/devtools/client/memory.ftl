@@ -76,6 +76,13 @@ memory-toolbar-viewing-individuals = ⁂ グループ内を個別に表示
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = 処理中...
+memory-snapshot-save = 保存
+memory-snapshot-delete-button =
+    .title = 削除
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = スナップショットを保存
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = スナップショットを読み込む
 # Name of the file type filter (*.fxsnapshot) in the file pickers.
 memory-snapshot-file-filter = { -brand-product-name } スナップショット
 
@@ -83,22 +90,82 @@ memory-snapshot-file-filter = { -brand-product-name } スナップショット
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = スナップショットの保存中...
+memory-snapshot-state-saving-full = スナップショットを保存しています...
+memory-snapshot-state-importing = スナップショットの読み込み中...
+memory-snapshot-state-reading = スナップショットの読み込み中...
+memory-snapshot-state-reading-full = スナップショットを読み込んでいます...
+memory-snapshot-state-saving-census = レポートの保存中...
+memory-snapshot-state-saving-census-full = 総計レポートを生成しています...
+memory-snapshot-state-saving-tree-map = ツリーマップの保存中...
+memory-snapshot-state-saving-tree-map-full = ツリーマップを保存しています...
+memory-snapshot-state-error = エラー
+memory-snapshot-state-error-full = スナップショットの処理中にエラーが発生しました。
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = ベースライン
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = 比較
+memory-diffing-prompt-select-baseline = ベースラインスナップショットを選択してください
+memory-diffing-prompt-select-comparison = ベースラインと比較するスナップショットを選択してください
+memory-diffing-state-error = エラー
+memory-diffing-state-error-full = スナップショットの比較中にエラーが発生しました。
+memory-diffing-state-taking-diff = 差分を計算中...
+memory-diffing-state-taking-diff-full = 差分を計算しています...
+memory-diffing-state-selecting = 比較する 2 つのスナップショットを選択
+memory-diffing-state-selecting-full = 比較する 2 つのスナップショットを選択してください
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = ドミネーターレポートの生成中...
+memory-dominator-tree-state-computing-full = ドミネーターツリーを生成しています...
+memory-dominator-tree-state-fetching = サイズの計算中...
+memory-dominator-tree-state-fetching-full = ドミネーターの保持サイズを計算しています...
+memory-dominator-tree-state-incremental-fetching = 取得中...
+memory-dominator-tree-state-incremental-fetching-full = 続きを取得しています...
+memory-dominator-tree-state-error = エラー
+memory-dominator-tree-state-error-full = ドミネーターツリーの処理中にエラーが発生しました。
 
 ## Individual objects in a group
 
+memory-individuals-state-error = エラー
+memory-individuals-state-error-full = グループ内の個別のノードの取得中にエラーが発生しました
+memory-individuals-state-fetching = 取得中...
+memory-individuals-state-fetching-full = グループ内の個別のノードを取得しています...
 
 ## Heap view
 
 memory-heap-take-snapshot = スナップショットを採取
+memory-heap-no-difference = ベースラインとの比較で違いがありません。
+# Displayed when no objects match the filter.
+memory-heap-none-match = 一致なし。
+memory-heap-empty = レポートなし。
+memory-heap-no-allocation-stacks = コールスタックが見つかりませんでした。スナップショットを採取する前にコールスタックを記録してください。
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = バイト
+    .title = このグループに占有されているバイト数です。サブグループは含みません
+memory-heap-field-count = 個数
+    .title = このグループの到達可能オブジェクトの数です。サブグループは含みません
+memory-heap-field-total-bytes = 合計バイト
+    .title = このグループに占有されているバイト数です。サブグループを含みます
+memory-heap-field-total-count = 合計数
+    .title = このグループの到達可能オブジェクトの数です。サブグループを含みます
+memory-heap-field-name = グループ
+    .title = このグループの名前です
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = 保持サイズ (バイト)
+    .title = オブジェクト自身のサイズの合計です。このオブジェクトに関連する他の生存オブジェクトすべてのサイズを含みます
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = シャローサイズ (バイト)
+    .title = オブジェクト自身のサイズです
+memory-dominator-tree-field-label = ドミネーター
+    .title = メモリー内のオブジェクトのラベルです
+memory-individuals-field-node = ノード
+    .title = スナップショット内の個別のノード
 
 ## Tree items
 
@@ -114,6 +181,8 @@ memory-tree-item-root = (ルート)
 
 ## Retaining paths
 
+memory-shortest-paths-header = 保持パス (Garbage Collector ルートから)
+memory-shortest-paths-select-node = 保持パスを表示するアイテムを選択してください
 
 ## Tree map
 
