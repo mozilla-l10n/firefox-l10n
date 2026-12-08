@@ -121,6 +121,9 @@ perm-midi-block =
 
 perm-storage-access-message = Sireg { $host } ad isseqdec inagan-is n tuqqna ɣef { $embeddingHost }?
 perm-storage-access-hint = Ahat tebɣiḍ ad tesweḥleḍ anekcum ma yella ur d-iban ara ayɣer { $host } yesra isefka-a.
+perm-storage-access-allow =
+    .label = Sireg
+    .accesskey = A
 perm-storage-access-block =
     .label = Sewḥel
     .accesskey = B
@@ -131,3 +134,13 @@ perm-storage-access-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Eǧǧ { $host } ad iseqdec Isefka-inek·inem n tugna n ubeckil HTML5?
+perm-canvas-site-prompt-warning = Aya yezmer ad yettuseqdac deg usulu n uselkim-inek·inem s wudem asuf.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Cfu ɣef ugemmen-agi
+perm-canvas-allow =
+    .label = Sireg
+    .accesskey = A
+perm-canvas-block =
+    .label = Sewḥel
+    .accesskey = B
