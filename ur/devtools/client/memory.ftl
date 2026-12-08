@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ گروپ میں افراد کا نظا�
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = عمل کاری
+memory-snapshot-save = محفوظ کریں
 memory-snapshot-delete-button =
     .title = حذف کریں
 # Title of the file picker used to save a snapshot to disk.
@@ -89,7 +90,17 @@ memory-snapshot-file-filter = { -brand-product-name } سنیپشاٹ
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = سنیپپشاٹ… مجفوظ کر رہے ہیں
 memory-snapshot-state-saving-full = تصویر محفوظ کر رہا ہے ...
+memory-snapshot-state-importing = سنیپشاٹ… درآمد کر رہے ہیں
+memory-snapshot-state-reading = سنیپشاٹ… پڑھ رہے ہیں
+memory-snapshot-state-reading-full = تصویر پڑھ رہا ہے۔۔۔
+memory-snapshot-state-saving-census = رپورٹ محفوظ کر رہا ہے ...
+memory-snapshot-state-saving-census-full = مجموعی رپورٹ پیدا کر رہا ہے۔۔۔
+memory-snapshot-state-saving-tree-map = درخت کے نقشے محفوظ کر رہا ہے ...
+memory-snapshot-state-saving-tree-map-full = درخت کے نقشے محفوظ کر رہا ہے ...
+memory-snapshot-state-error = error
+memory-snapshot-state-error-full = اس تصویر کارروائی کرنے میں ایک خامی تھی.
 
 ## Comparing snapshots
 
@@ -119,13 +130,42 @@ memory-dominator-tree-state-error-full = مسلط درخت پر کاروائی �
 
 ## Individual objects in a group
 
+memory-individuals-state-error = نقص
+memory-individuals-state-error-full = گروپ میں افراد حاصل کرتے وقت ایک خامی تھی
+memory-individuals-state-fetching = بازیافت کر رہے ہیں…
+memory-individuals-state-fetching-full = گروپ میں افراد کی بازیافت ہو رہی ...
 
 ## Heap view
 
 memory-heap-take-snapshot = فوری تصویر  لے لو
+memory-heap-no-difference = بنیادی اور مقابلے میں کوئی فرق نہیں.
+# Displayed when no objects match the filter.
+memory-heap-none-match = کوئی مشابہ نہیں
+memory-heap-empty = خالی
+memory-heap-no-allocation-stacks = کوئی کال اسٹیک نہیں ملا۔ کال  اسٹیک کو سکرینشاٹ لینے سے پہلے ریکارڈ کریں۔
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = بائٹس
+    .title = بائٹس کی تعداد اس گروپ کی طرف سے لیا، چھوڑ ذیلی گروہ
+memory-heap-field-count = شمار
+    .title = اس گروپ میں لگ اشیاء، کو چھوڑ کر ذیلی گروہ کی تعداد
+memory-heap-field-total-bytes = کل بائٹس
+    .title = بائٹس کی تعداد اس گروپ، ذیلی گرو سمیت کی طرف سے لیا
+memory-heap-field-total-count = کل شمار
+    .title = ذیلی گروپ سمیت اس گروپ میں لگ اشیاء کی تعداد،
+memory-heap-field-name = گروپ
+    .title = اس گروپ کا نام
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = برقرار رکھا سائز (بائٹس)
+    .title = اعتراض خود، اور تمام دیگر اشیاء کی سائز کے سائز کی رقم اس کی طرف سے زندہ رکھا
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = اتلی سائز (بائٹس)
+    .title = اعتراض خود کا سائز
+memory-dominator-tree-field-label = مسلط
+    .title = میموری میں آبجیکٹ کے لیئے لیبل
+memory-individuals-field-node = نوڈ
+    .title = سنیبشاٹ میں انفرادی نوڈ
 
 ## Tree items
 
@@ -141,6 +181,8 @@ memory-tree-item-root = (جڑ)
 
 ## Retaining paths
 
+memory-shortest-paths-header = برقرار رکھنے کے راستے (کوڑا کرکٹ جمع کا جڑوں سے)
+memory-shortest-paths-select-node = اس کے برقرار رکھنے کی راہیں دیکھنے کے لئے ایک آئٹم کو منتخب کریں
 
 ## Tree map
 
