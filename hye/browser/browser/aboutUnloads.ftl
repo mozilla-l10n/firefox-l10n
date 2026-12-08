@@ -27,6 +27,7 @@ about-unloads-column-memory = Յիշողութիւն
     .title = Ներդիրի սահմանուած յիշողութեան չարաշահումը․
 about-unloads-column-processes = IDs գործոընթաց
     .title = IDs ՝ գործընթացի գլխաւորողի ներդիրի տուեալները․
+about-unloads-last-accessed2 = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
 about-unloads-memory-in-mb2 = { NUMBER($mem, maximumFractionDigits: 2) } MB
 about-unloads-memory-in-mb-tooltip2 =
     .title = { NUMBER($mem, maximumFractionDigits: 2) } MB
