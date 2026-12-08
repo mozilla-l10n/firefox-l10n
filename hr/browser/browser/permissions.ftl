@@ -116,6 +116,24 @@ perm-fullscreen-exited = Prekinut je DOM prikaz preko cijelog ekrana: zahtjevi z
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } želi pristupiti drugim aplikacijama i uslugama na ovom uređaju.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Zapamti moj izbor za ovu web-stranicu
+perm-localhost-allow =
+    .label = Dozvoli
+    .accesskey = D
+perm-localhost-block =
+    .label = Blokiraj
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } želi pristupiti aplikacijama i uslugama na uređajima koji su spojeni na tvoju lokalnu mrežu.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Zapamti moj izbor za ovu stranicu
+perm-local-network-allow =
+    .label = Dozvoli
+    .accesskey = D
+perm-local-network-block =
+    .label = Blokiraj
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Dopustiti da { $host } pristupi tvojem serijskom portu?
+perm-serial-share-with-file = Dopustiti ovoj lokalnoj datoteci pristup tvojim serijskim portovima?
+perm-serial-allow =
+    .label = Dozvoli
+    .accesskey = D
+perm-serial-block =
+    .label = Blokiraj
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
@@ -149,6 +175,7 @@ perm-midi-block =
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
 perm-storage-access-message = Dopusti { $host } da koristi svoje kolačiće na { $embeddingHost }?
+perm-storage-access-hint = Vjerojatno ćeš htjeti blokirati pristup ukoliko nije jasno zašto { $host } treba ove podatke.
 perm-storage-access-allow =
     .label = Dopusti
     .accesskey = D
@@ -162,3 +189,13 @@ perm-storage-access-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Dopustiti da { $host } koristi tvoje podatke slike HTML5 platna?
+perm-canvas-site-prompt-warning = Ovo se može koristiti za jedinstvenu identifikaciju tvog računala.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Zapamti ovu odluku
+perm-canvas-allow =
+    .label = Dopusti
+    .accesskey = D
+perm-canvas-block =
+    .label = Blokiraj
+    .accesskey = B
