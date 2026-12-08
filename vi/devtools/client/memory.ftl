@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Xem các cá nhân trong nhóm
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Đang xử lý…
+memory-snapshot-save = Lưu
 memory-snapshot-delete-button =
     .title = Xóa
 # Title of the file picker used to save a snapshot to disk.
