@@ -2019,6 +2019,18 @@ notifications-option-never =
 notifications-option-allow =
     .label = Erlauben
 
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } auf "Immer" gesetzt
+notifications-announce-allow = { $site } wurde auf "Erlauben" gesetzt
+notifications-announce-when-open = { $site } wurde auf "Wenn { -brand-short-name } geöffnet ist" gesetzt
+notifications-announce-never = { $site } wurde auf "Nie" gesetzt
+notifications-announce-removed = { $site } wurde entfernt
+
 ## Privacy Section - Data Collection
 
 backup-multi-profile-warning-message =
