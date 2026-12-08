@@ -89,22 +89,82 @@ memory-snapshot-file-filter = Snímky haldy prohlížeče { -brand-product-name 
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Ukládání snímku…
+memory-snapshot-state-saving-full = Ukládání snímku…
+memory-snapshot-state-importing = Probíhá import snímku…
+memory-snapshot-state-reading = Čtení snímku…
+memory-snapshot-state-reading-full = Čtení snímku…
+memory-snapshot-state-saving-census = Ukládání censu…
+memory-snapshot-state-saving-census-full = Ukládání censu…
+memory-snapshot-state-saving-tree-map = Ukládání mapy stromu…
+memory-snapshot-state-saving-tree-map-full = Ukládání mapy stromu…
+memory-snapshot-state-error = Chyba
+memory-snapshot-state-error-full = Při zpracování tohoto snímku došlo k chybě.
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = Základní
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Porovnání
+memory-diffing-prompt-select-baseline = Vyberte základní snímek
+memory-diffing-prompt-select-comparison = Vyberte snímek pro porovnání se základním
+memory-diffing-state-error = Chyba
+memory-diffing-state-error-full = Během porovnávání snímků nastala chyba.
+memory-diffing-state-taking-diff = Výpočet rozdílu…
+memory-diffing-state-taking-diff-full = Výpočet rozdílu…
+memory-diffing-state-selecting = Vyberte dva snímky k porovnání
+memory-diffing-state-selecting-full = Vyberte dva snímky k porovnání
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = Výpočet dominátorů…
+memory-dominator-tree-state-computing-full = Výpočet dominátorů…
+memory-dominator-tree-state-fetching = Výpočet velikostí…
+memory-dominator-tree-state-fetching-full = Výpočet retained sizes…
+memory-dominator-tree-state-incremental-fetching = Načítání…
+memory-dominator-tree-state-incremental-fetching-full = Načítání podstromu…
+memory-dominator-tree-state-error = Chyba
+memory-dominator-tree-state-error-full = Při zpracování stromu dominátoru došlo k chybě.
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Chyba
+memory-individuals-state-error-full = Během načítání jednotlivců ve skupině došlo k chybě
+memory-individuals-state-fetching = Načítání…
+memory-individuals-state-fetching-full = Načítání jednotlivců ve skupině…
 
 ## Heap view
 
 memory-heap-take-snapshot = Pořídit snímek
+memory-heap-no-difference = Žádný rozdíl mezi výchozím stavem a srovnáním.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Žádná shody.
+memory-heap-empty = Prázdné.
+memory-heap-no-allocation-stacks = Nebyly nalezeny žádné alokace na zásobníku. Nahrávat alokace na zásobníku před pořízením snímku haldy.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = Bajty
+    .title = Počet bajtů spotřebovaných touto skupinou, s výjimkou podskupiny
+memory-heap-field-count = Počet
+    .title = Počet dosažitelných objektů v této skupině, s výjimkou podskupin
+memory-heap-field-total-bytes = Celkem bajtů
+    .title = Počet bajtů spotřebovaných v této skupině, včetně podskupin
+memory-heap-field-total-count = Celkový počet
+    .title = Počet dosažitelných objektů v této skupině, včetně podskupin
+memory-heap-field-name = Skupina
+    .title = Název této skupiny
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Retained Size (bajty)
+    .title = Součet velikostí samotného objektu a velikostí všech ostatních objektů udržovaných jím naživu
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Shallow Size (bajty)
+    .title = Velikost samotných objektů
+memory-dominator-tree-field-label = Označení
+    .title = Označení pro objekty v haldě
+memory-individuals-field-node = Uzel
+    .title = Jednotlivý uzel ve snímku
 
 ## Tree items
 
@@ -120,6 +180,8 @@ memory-tree-item-root = (kořen)
 
 ## Retaining paths
 
+memory-shortest-paths-header = Záchytné cesty z GC kořenů
+memory-shortest-paths-select-node = Vyberte uzel pro zobrazení jeho záchytné cesty
 
 ## Tree map
 
