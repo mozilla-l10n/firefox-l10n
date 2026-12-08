@@ -1983,6 +1983,18 @@ notifications-list-header-state = Powěźeńki dowóliś
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Websedła
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Powěźeńki za { $site }
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = { $site } wótwónoźeś
+    .title = Wótwónoźeś
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2012,6 +2024,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Pśecej
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Gaž { -brand-short-name } jo wócynjony
 notifications-option-never =
     .label = Nigda
 # The website can send notifications. Used when notifications cannot be
@@ -2019,6 +2034,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Dowóliś
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } na Pśecej stajone
+notifications-announce-allow = { $site } na Dowóliś stajone
+notifications-announce-when-open = { $site } na Gaž { -brand-short-name } jo wócynjony stajone
+notifications-announce-never = { $site } na Nigda stajone
+notifications-announce-removed = { $site } jo se wótwónoźeło
 
 ## Privacy Section - Data Collection
 

@@ -195,6 +195,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = Wótkazowy tekst do rěcy { $language } pśełožowaś
     .accesskey = k
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = Bok pśełožyś…
+    .accesskey = B
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = Bok do rěcy { $language } pśełožowaś
+    .accesskey = r
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Pśełožk
 # Text displayed above the from-language dropdown menu.
