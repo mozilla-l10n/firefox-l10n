@@ -38,6 +38,12 @@ memory-toolbar-viewing-individuals = ⁂ Zobrazujú sa jednotlivci v skupine
 
 ## Snapshot list
 
+memory-snapshot-delete-button =
+    .title = Odstrániť
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = Uložiť záznam pamäťovej haldy
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = Importovať záznam pamäťovej haldy
 # Name of the file type filter (*.fxsnapshot) in the file pickers.
 memory-snapshot-file-filter = Záznam pamäťovej haldy { -brand-product-name }u
 
