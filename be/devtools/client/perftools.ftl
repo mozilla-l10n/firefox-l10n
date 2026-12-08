@@ -38,6 +38,7 @@ perftools-pick-local-build-directory = Выберыце каталог збор�
 ## The controls for the interval at which the profiler samples the code.
 
 perftools-range-interval-label = Інтэрвал выбаркі:
+perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } мс
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } мс
 
 ## Generic memory units that can be used in various places, eg for the buffer size.
@@ -60,6 +61,24 @@ perftools-memory-unit-eib = { NUMBER($num, maxFractionalUnits: 2) } ЕіБ
 perftools-memory-unit-zib = { NUMBER($num, maxFractionalUnits: 2) } ЗіБ
 # Yobibyte
 perftools-memory-unit-yib = { NUMBER($num, maxFractionalUnits: 2) } ЁіБ
+# Byte
+perftools-memory-unit-b2 = { NUMBER($num, maximumFractionDigits: 2) } Б
+# Kibibyte
+perftools-memory-unit-kib2 = { NUMBER($num, maximumFractionDigits: 2) } КіБ
+# Mebibyte
+perftools-memory-unit-mib2 = { NUMBER($num, maximumFractionDigits: 2) } МіБ
+# Gibibyte
+perftools-memory-unit-gib2 = { NUMBER($num, maximumFractionDigits: 2) } ГіБ
+# Tebibyte
+perftools-memory-unit-tib2 = { NUMBER($num, maximumFractionDigits: 2) } ТіБ
+# Pebibyte
+perftools-memory-unit-pib2 = { NUMBER($num, maximumFractionDigits: 2) } ПіБ
+# Exbibyte
+perftools-memory-unit-eib2 = { NUMBER($num, maximumFractionDigits: 2) } ЕіБ
+# Zebibyte
+perftools-memory-unit-zib2 = { NUMBER($num, maximumFractionDigits: 2) } ЗіБ
+# Yobibyte
+perftools-memory-unit-yib2 = { NUMBER($num, maximumFractionDigits: 2) } ЁіБ
 
 ##
 
@@ -155,6 +174,16 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
+# The same labels and descriptions are also defined in appmenu.ftl.
+
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.sys.mjs
+# The same labels and descriptions are also defined in appmenu.ftl.
+
 perftools-presets-web-developer-label = Вэб-распрацоўка
 perftools-presets-web-developer-description = Рэкамендаваныя папярэднія налады для адладкі большасці вэб-прыкладанняў, з невялікімі выдаткамі.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -177,3 +206,6 @@ perftools-presets-debug-description = Папярэднія налады для �
 perftools-presets-web-compat-label = Вэб-сумяшчальнасць
 perftools-presets-web-compat-description = Рэкамендаваныя папярэднія налады для адладкі праблем сумяшчальнасці ў сайтах, а не для сачэння за хуткадзейнасцю.
 perftools-presets-custom-label = Адмысловыя
+
+##
+
