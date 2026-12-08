@@ -145,7 +145,7 @@ perm-local-network-block =
 perm-midi-share-with-site = Permitter que { $host } accede tu apparatos MIDI?
 perm-midi-share-with-file = Permitter que iste file local accede a tu apparatos MIDI?
 perm-midi-share-sysex-with-site = Permitter que { $host } accede tu apparatos MIDI e invia/recipe messages SysEx?
-perm-midi-share-sysex-with-file = Permitter que iste file local accede tu apparatos MIDI e invia/recipe messages SysEx?
+perm-midi-share-sysex-with-file = Permitte tu que { $host } accede a tu apparatos MIDI e invia/recipe messages SysEx?
 # Label of the checkbox used to make the user’s choice permanent.
 perm-midi-remember = Recordar iste decision
 perm-midi-allow =
@@ -159,6 +159,8 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Permitte tu a { $host } de acceder a tu portas serial?
+perm-serial-share-with-file = Permitte tu que iste file local accede a tu portas serial?
 perm-serial-allow =
     .label = Permitter
     .accesskey = P
