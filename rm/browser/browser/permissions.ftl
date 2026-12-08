@@ -94,6 +94,22 @@ perm-fullscreen-exited = Terminà il modus da maletg entir DOM: dumondas d'autor
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Memorisar mia decisiun per questa website
+perm-localhost-allow =
+    .label = Permetter
+    .accesskey = P
+perm-localhost-block =
+    .label = Bloccar
+    .accesskey = B
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Memorisar mia decisiun per questa website
+perm-local-network-allow =
+    .label = Permetter
+    .accesskey = P
+perm-local-network-block =
+    .label = Bloccar
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
