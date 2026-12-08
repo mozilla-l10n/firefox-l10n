@@ -39,6 +39,7 @@ memory-toolbar-viewing-individuals = ⁂ குழுவில் நபர்�
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = செயலாக்குகிறது…
+memory-snapshot-save = சேமி
 memory-snapshot-delete-button =
     .title = அழி
 # Title of the file picker used to save a snapshot to disk.
