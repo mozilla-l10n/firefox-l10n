@@ -22,6 +22,7 @@ browser-neterror-short-desc-file-not-found = Impossibile trovare il file { $url 
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+browser-neterror-short-desc-dns-not-found = Non è possibile contattare il server { $hostname }.
 browser-neterror-short-desc-net-timeout = Il server { $hostname } sta impiegando troppo tempo a rispondere.
 
 ## Short descriptions of page load errors
@@ -35,3 +36,4 @@ browser-neterror-short-desc-net-interrupt = La connessione con { $hostAndPort } 
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+browser-neterror-short-desc-unknown-protocol-found = Impossibile aprire questo indirizzo: uno dei seguenti protocolli ({ $protocols }) non è associato ad alcun programma oppure non è consentito in questo contesto.

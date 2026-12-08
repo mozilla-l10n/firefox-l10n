@@ -81,35 +81,51 @@ neterror-sslkeylogging-warning =
 
 ## Short descriptions of page load errors
 
+neterror-short-desc-malformed-uri = Verificare che l’indirizzo sia valido e riprovare.
 neterror-short-desc-not-cached = Questo documento non è più disponibile.
 neterror-short-desc-net-offline = Non è possibile visualizzare questo documento mentre si è in modalità non in linea. Per tornare in linea disattivare l’opzione Lavora non in linea dal menu File.
 neterror-short-desc-is-printing = Il documento non può essere modificato durante la stampa o l’anteprima.
 neterror-short-desc-proxy-resolve-failure = Impossibile stabilire una connessione con il server proxy configurato. Verificare le impostazioni e riprovare.
 neterror-short-desc-proxy-connect-failure = La connessione è stata rifiutata tentando di contattare il proxy impostato. Controllare la configurazione del proxy e riprovare.
 neterror-short-desc-unsafe-content-type = La pagina che si sta cercando di visualizzare non può essere mostrata poiché è contenuta in un tipo di file non sicuro da aprire. Contattare il proprietario del sito web per informarlo del problema.
+neterror-short-desc-csp-blocked = Questa pagina include un criterio sulla sicurezza dei contenuti che ne impedisce il caricamento con questa modalità.
+neterror-short-desc-xfo-blocked = Questa pagina include un criterio X-Frame-Options che ne impedisce il caricamento in questo contesto.
+neterror-short-desc-inadequate-security = Tentativo da parte del sito web di negoziare un livello di sicurezza inadeguato.
+neterror-short-desc-network-protocol-error = { -brand-short-name } ha riscontrato una violazione del protocollo di rete che non può essere corretta.
+neterror-short-desc-basic-http-auth-disabled = Un soggetto che finge di essere il sito potrebbe cercare di rubare le tue informazioni. È anche possibile che le impostazioni di connessione siano configurate in modo errato.
 neterror-short-desc-denied-port-access = L’accesso alla porta indicata è stato disattivato per motivi di sicurezza.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $url (String) - The address that could not be loaded.
 
+neterror-short-desc-file-not-found = Non è possibile trovare { $url }. Controllare il percorso e riprovare.
+neterror-short-desc-file-access-denied = Il file { $url } non è leggibile.
+neterror-short-desc-corrupted-content = Durante la connessione con { $url } si è verificata una violazione dei protocolli di rete impossibile da risolvere.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = Impossibile stabilire una connessione con { $hostname }. Verificare il nome e riprovare.
+neterror-short-desc-net-timeout = Il tempo concesso all’operazione è scaduto durante il tentativo di connessione a { $hostname }.
 neterror-short-desc-malware-blocked = Il sito web { $hostname } è stato segnalato come sito web malevolo ed è stato bloccato sulla base delle impostazioni di sicurezza.
+neterror-short-desc-harmful-blocked = Il sito web { $hostname } è stato segnalato come sito web potenzialmente pericoloso ed è stato bloccato sulla base delle impostazioni di sicurezza.
+neterror-short-desc-unwanted-blocked = Il sito web { $hostname } è stato segnalato come un sito contenente software indesiderato ed è stato bloccato sulla base delle impostazioni di sicurezza.
+neterror-short-desc-deceptive-blocked = Il sito web { $hostname } è stato segnalato come sito ingannevole ed è stato bloccato sulla base delle impostazioni di sicurezza.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
 neterror-short-desc-connection-failure = La connessione è stata rifiutata durante il tentativo di connessione a { $hostAndPort }.
+neterror-short-desc-net-interrupt = La connessione con { $hostAndPort } è stata terminata in modo imprevisto. Può essere stata trasferita parte dei dati.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = Uno dei seguenti protocolli ({ $protocols }) non è registrato oppure non è consentito in questo contesto.
 
 ## Specific error messages
 
