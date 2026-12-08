@@ -14,8 +14,32 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Odstráni všetky snímky
+memory-toolbar-take-snapshot-button =
+    .title = Urobiť záznam
+memory-toolbar-diff-snapshots-button =
+    .title = Porovnať záznamy
+memory-toolbar-import-snapshot-button =
+    .title = Importovať…
 memory-toolbar-record-call-stacks-tooltip =
     .title = Prepne nahrávanie alokácií na zásobníku. Následné haldy snímok budú môcť označovať a zoskupovať vytvorené objekty, keď je nahrávanie alokácií na zásobníku aktívne podľa ich alokácií na zásobníku. Nahrávanie alokácií na zásobníku má výkonnostnú réžiu.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Zobrazenie:
+memory-toolbar-view-tooltip =
+    .title = Zmení zobrazenie haldy snímok
+memory-toolbar-view-tree-map = Mapa stromu
+    .title = Vizualizácia využitia pamäte: väčšie bloky zodpovedajú za väčšie využitie pamäte
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Agregovať
+    .title = Zobrazí súhrn obsahu haldy snímok podľa agregácie objektov do skupín
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominátory
+    .title = Zobrazí strom dominátorov a povrchovo najväčšie štruktúry v halde snímok
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Zoskupiť podľa:
@@ -30,6 +54,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Označenie podľa:
+memory-toolbar-label-by-tooltip =
+    .title = Zmení spôsob, akým sú objekty označené
+memory-label-display-type =
+    .title = Označí objekty podľa rozšírenej kategórie, do ktorej spadajú
+memory-label-display-call-stack =
+    .title = Označí objekty podľa zásobníka JavaScriptu nahraného, keď bol objekt pridelený
+memory-tree-map-display-type =
+    .title = Označí objekty podľa kategórie, do ktorej spadajú
+memory-toolbar-filter =
+    .placeholder = Filter
+    .title = Filtruje obsah haldy snímok
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -98,6 +133,7 @@ memory-individuals-state-fetching-full = Získavajú sa jednotlivci v skupine…
 
 ## Heap view
 
+memory-heap-take-snapshot = Urobiť záznam
 memory-heap-no-difference = Bez rozdielu medzi základným a porovnávaným.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Žiadna zhoda.
@@ -129,6 +165,15 @@ memory-individuals-field-node = Uzol
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Zobraziť jednotlivé uzly v tejto skupine a ich uchované cesty
+memory-tree-item-load-more = Načítať ďalšie…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = Koreň GC
+memory-tree-item-no-stack = (žiadny zásobník nie je k dispozícii)
+memory-tree-item-no-filename = (názov súboru nie je dostupný)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (root)
 
 ## Retaining paths
 
