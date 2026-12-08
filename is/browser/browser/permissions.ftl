@@ -106,6 +106,8 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Hætt við heimildarbeiðnir sem bíða: ekki ætti að gefa út heimildarbeiðnir meðan verið er í DOM á fullum skjá.
+perm-fullscreen-exited = Hætti DOM á öllum skjánum: ekki ætti að gefa út heimildarbeiðnir meðan verið er í DOM á fullum skjá.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -121,6 +123,18 @@ perm-web-notifications-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Leyfa { $host } að fá aðgang að MIDI-tækjum?
+perm-midi-share-with-file = Leyfa þessari staðbundnu skrá að fá aðgang að MIDI-tækjum?
+perm-midi-share-sysex-with-site = Leyfa { $host } að fá aðgang að MIDI-tækjum og senda/móttaka SysEx skilaboð?
+perm-midi-share-sysex-with-file = Leyfa þessari staðbundnu skrá að fá aðgang að MIDI-tækjum og senda/móttaka SysEx skilaboð?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Muna þessa ákvörðun
+perm-midi-allow =
+    .label = Leyfa
+    .accesskey = A
+perm-midi-block =
+    .label = Loka á
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
@@ -134,6 +148,14 @@ perm-web-notifications-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Leyfa { $host } að nota vefkökur sínar á { $embeddingHost }?
+perm-storage-access-hint = Þú gætir viljað loka fyrir aðgang ef það er ekki ljóst hvers vegna { $host } þarfnast þessara gagna.
+perm-storage-access-allow =
+    .label = Leyfa
+    .accesskey = A
+perm-storage-access-block =
+    .label = Loka á
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
