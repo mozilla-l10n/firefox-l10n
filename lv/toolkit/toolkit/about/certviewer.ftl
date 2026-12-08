@@ -42,7 +42,7 @@ certificate-viewer-log-name = Žurnāla nosaukums
 certificate-viewer-logid = Žurnāla ID
 certificate-viewer-method = Metode
 certificate-viewer-modulus = Modulis
-certificate-viewer-name = Vārds
+certificate-viewer-name = Nosaukums
 certificate-viewer-surname = Uzvārds
 # See https://datatracker.ietf.org/doc/html/rfc4519#section-2.12
 # Contains name strings that are the part of a person's name that is not their surname.

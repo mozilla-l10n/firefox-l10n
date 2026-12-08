@@ -89,7 +89,7 @@ show-dir-label =
        *[other] Atvērt mapi
     }
 environment-variables-title = Vides mainīgie
-environment-variables-name = Vārds
+environment-variables-name = Nosaukums
 environment-variables-value = Vērtība
 modified-key-prefs-title = Svarīgas mainītās izvēles
 modified-prefs-name = Nosaukums
@@ -423,7 +423,7 @@ support-printing-title = Drukāšana
 support-printing-troubleshoot = Problēmu novēršana
 support-printing-clear-settings-button = Notīrīt saglabātos drukas iestatījumus
 support-printing-modified-settings = Mainīti drukas iestatījumi
-support-printing-prefs-name = Vārds
+support-printing-prefs-name = Nosaukums
 support-printing-prefs-value = Vērtība
 
 ## Remote Settings sections
@@ -443,11 +443,11 @@ support-remote-settings-sync-history-infos = Informācija
 ## Normandy sections
 
 support-remote-experiments-title = Attālinātie eksperimenti
-support-remote-experiments-name = Vārds
+support-remote-experiments-name = Nosaukums
 support-remote-experiments-branch = Eksperimenta variants
 support-remote-experiments-see-about-studies = Plašāku informāciju, tostarp par to, kā atspējot atsevišķus eksperimentus vai atspējot { -brand-short-name } šāda veida eksperimentu veikšanu nākotnē, skatiet sadaļā <a data-l10n-name="support-about-studies-link">about:studies</a>.
 support-remote-features-title = Tālvadības funkcijas
-support-remote-features-name = Vārds
+support-remote-features-name = Nosaukums
 support-remote-features-status = Statuss
 
 ## Pointing devices

@@ -253,8 +253,8 @@ tabbrowser-manager-current-window-tab-group =
 ##
 
 tab-group-editor-title-create = Izveidot ciļņu grupu
-tab-group-editor-title-edit = Pārvaldīt ciļņu grupu
-tab-group-editor-name-label = Vārds
+tab-group-editor-title-edit = Pārvaldīt ciļņu kopu
+tab-group-editor-name-label = Nosaukums
 tab-group-editor-name-field =
     .placeholder = Piemērs: Iepirkšanās
 tab-group-editor-cancel =
@@ -289,8 +289,8 @@ tab-group-label-tooltip-expanded = { $tabGroupName } — Izvērsts
 tab-group-preview-name =
     .aria-label = Cilnes sakļautā grupā
 tab-context-unnamed-group =
-    .label = Nenosaukta grupa
-tab-group-name-default = Nenosaukta grupa
+    .label = Kopa bez nosaukuma
+tab-group-name-default = Kopa bez nosaukuma
 
 ## Tab Groups
 ## Variables:
@@ -374,7 +374,7 @@ tab-group-editor-action-save =
 tab-group-editor-action-ungroup =
     .label = Atgrupēt cilnes
 tab-group-editor-action-delete =
-    .label = Dzēst grupu
+    .label = Izdzēst kopu
 tab-group-editor-done =
     .label = Gatavs (D)
     .accessKey = D
@@ -440,7 +440,7 @@ tab-group-context-share-group =
 # do not save it. For a tab group that is closed but saved by the user, clicking
 # this will forget the saved tab group.
 tab-group-context-delete =
-    .label = Dzēst grupu
+    .label = Izdzēst kopu
 # For a saved tab group that is not open in any window, open the tab group
 # in the user's current window.
 tab-group-context-open-saved-group-in-this-window =

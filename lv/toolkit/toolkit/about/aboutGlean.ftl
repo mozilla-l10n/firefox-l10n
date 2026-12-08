@@ -120,7 +120,7 @@ about-glean-metrics-table-header = Visi rādītāji
 # This message refers to the category in which a given metric is recorded.
 about-glean-metrics-table-header-category = Kategorija
 # This message refers to the name of a given metric.
-about-glean-metrics-table-header-name = Vārds
+about-glean-metrics-table-header-name = Nosaukums
 # This message refers to a given metric's metric type.
 about-glean-metrics-table-header-type = Tips
 # This message refers to the underlying value of a given metric.
