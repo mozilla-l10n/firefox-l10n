@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = रद्द करा
 wizard-win-button-cancel =
     .label = रद्द करा
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = { $title } वर आपले स्वागत आहे
+wizard-default-last-title = { $title } पूर्ण करत आहे
+wizard-macos-default-first-title = प्रस्तावना
+wizard-macos-default-last-title = निष्कर्ष
