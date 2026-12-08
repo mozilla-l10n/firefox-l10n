@@ -14,9 +14,77 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Kkes akk tuṭfiwin n igdilen
+memory-toolbar-take-snapshot-button =
+    .title = Ṭtef agdil
+memory-toolbar-diff-snapshots-button =
+    .title = Snemhel tuṭṭfiwin n ugdil
+memory-toolbar-import-snapshot-button =
+    .title = Kter…
+memory-toolbar-record-call-stacks = Sekles tinebdanin n usiwel
+memory-toolbar-record-call-stacks-tooltip =
+    .title = Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option. Recording call stacks has a performance overhead.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Sken:
+memory-toolbar-view-tooltip =
+    .title = Snifel timeẓri n tuṭṭfa n ugdil
+memory-toolbar-view-tree-map = Tree Map
+    .title = Visualize memory usage: larger blocks account for a larger percent of memory usage
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Aggregate
+    .title = View a summary of the snapshot’s contents by aggregating objects into groups
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominators
+    .title = View the dominator tree and surface the largest structures in the snapshot
+# Label of the selector used to choose how objects are grouped in the
+# Aggregate view.
+memory-toolbar-group-by = Iddukel s:
+memory-toolbar-group-by-tooltip =
+    .title = Snifel amek dduklent tɣawsiwin
+memory-census-display-type =
+    .title = Sdukel iferdisen s wanaw
+memory-census-display-call-stack =
+    .title = Group items by the JavaScript stack recorded when the object was allocated
+memory-census-display-inverted-call-stack =
+    .title = Group items by the inverted JavaScript call stack recorded when the object was created
+# Label of the selector used to choose how objects are labeled in the
+# Dominators view.
+memory-toolbar-label-by = Label by:
+memory-toolbar-label-by-tooltip =
+    .title = Snifel amek ttusemmint tɣawsiwin
+memory-label-display-type =
+    .title = Label objects by the broad categories they fit in
+memory-label-display-call-stack =
+    .title = Label objects by the JavaScript stack recorded when it was allocated
+memory-tree-map-display-type =
+    .title = Label objects by the broad categories they fit in
+memory-toolbar-filter =
+    .placeholder = Zizdeg
+    .title = Zizdeg igburen n tuṭṭfa n ugdil
+# Button used to go back from the list of individual objects in a group to the
+# Aggregate view. The arrow should point backwards in right-to-left languages.
+memory-toolbar-pop-view = ←
+memory-toolbar-pop-view-label = Go back to aggregates
+memory-toolbar-viewing-individuals = ⁂ Viewing individuals in group
 
 ## Snapshot list
 
+# Displayed instead of the time a snapshot was taken, while it’s being processed.
+memory-snapshot-title-loading = Asesfer…
+memory-snapshot-save = Kles
+memory-snapshot-delete-button =
+    .title = Kkes
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = Sekles tuṭṭfa n ugdil
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = Kter tuṭṭfa n ugdil
+# Name of the file type filter (*.fxsnapshot) in the file pickers.
+memory-snapshot-file-filter = Tuṭṭfiwin n ugdil n { -brand-product-name }
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
@@ -69,6 +137,7 @@ memory-individuals-state-fetching-full = Anadi n udmawen deg wegraw
 
 ## Heap view
 
+memory-heap-take-snapshot = Ṭtef agdil
 memory-heap-no-difference = Ulac amagrad gar ujjerid azadur d usnemhel
 # Displayed when no objects match the filter.
 memory-heap-none-match = Ulac meɣṛu
@@ -100,6 +169,15 @@ memory-individuals-field-node = Tikerrist
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Wali tikerrisin tisufin deg ugraw-agi akked iberdan i tent-igebren
+memory-tree-item-load-more = Sali-d ugar…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = Izuwran GC
+memory-tree-item-no-stack = (ulac tanebdant)
+memory-tree-item-no-filename = (ulac isem n ufaylu)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (aẓaṛ)
 
 ## Retaining paths
 
