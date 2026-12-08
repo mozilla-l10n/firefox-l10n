@@ -12,9 +12,23 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = ఈ నిర్ణయాన్ని గుర్తుంచుకో
+perm-xr-allow =
+    .label = అనుమతించు
+    .accesskey = A
+perm-xr-block =
+    .label = నిరోధించు
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
+perm-persistent-storage-allow =
+    .label = అనుమతించు
+    .accesskey = A
+perm-persistent-storage-block =
+    .label = నిరోధించు
+    .accesskey = B
 
 ## Persistent storage permission prompt
 ## Variables:
@@ -25,6 +39,20 @@
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-allow =
+    .label = అనుమతించు
+    .accesskey = A
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = ఎల్లప్పుడూ నిరోధించు
+    .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = నిరోధించు
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -45,6 +73,14 @@
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = ఈ నిర్ణయాన్ని గుర్తుంచుకో
+perm-midi-allow =
+    .label = అనుమతించు
+    .accesskey = A
+perm-midi-block =
+    .label = నిరోధించు
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
@@ -58,6 +94,12 @@
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-allow =
+    .label = అనుమతించు
+    .accesskey = A
+perm-storage-access-block =
+    .label = నిరోధించు
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
