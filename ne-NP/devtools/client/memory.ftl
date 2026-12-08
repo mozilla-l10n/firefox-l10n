@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Viewing individuals in group
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = प्रोसेसिङ्ग हुँदैछ…
+memory-snapshot-save = सेभ गर्नुहोस्
 memory-snapshot-delete-button =
     .title = हटाउनुहोस्
 # Title of the file picker used to save a snapshot to disk.
