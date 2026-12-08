@@ -7,6 +7,8 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Bu seçimi yadda saxla
 
 ## Virtual reality permission prompt
 ## Variables:
@@ -16,6 +18,9 @@
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Bu seçimi yadda saxla
+perm-persistent-storage-allow =
+    .label = İcazə ver
+    .accesskey = A
 speech-recognition-model-download-header = Nitq tanıma quraşdırılsın?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } nitq tanımanı yerli olaraq icra edir, buna görə də audio heç vaxt cihazınızı tərk etmir. Bunu quraşdırmaq üçün davam etdikdə ~{ $sizeMB } MB endirmə başlayacaq.
