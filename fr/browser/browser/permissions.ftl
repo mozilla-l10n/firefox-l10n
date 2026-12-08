@@ -7,6 +7,8 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = Autoriser { $host } à accéder à votre localisation ?
+perm-geolocation-share-with-file = Autoriser ce fichier local à accéder à votre localisation ?
 # Shown when a website embedded in another one asks for the location.
 # Variables:
 #   $host (String) - the origin of the website the user is visiting.
@@ -15,6 +17,9 @@ perm-geolocation-share-with-site-unsafe-delegation = Autoriser { $host } à donn
 # Shown below the prompt message when the operating system will display its
 # own permission dialog after the user clicks Allow.
 perm-geolocation-system-will-request-permission = Le système vous demandera d’accorder cette autorisation à { -brand-short-name }.
+# Shown below the prompt message when the operating system settings don’t
+# allow the browser to access the location.
+perm-geolocation-needs-system-setting = Les paramètres système relatifs à la localisation vont s’ouvrir. Veuillez accorder à { -brand-short-name } l’accès à la localisation.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-geolocation-remember = Se souvenir de cette décision
 perm-geolocation-allow =
