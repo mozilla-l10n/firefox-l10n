@@ -15,6 +15,20 @@
 ## Toolbar
 
 memory-toolbar-record-call-stacks = Snimi skupove poziva
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Prikaz:
+memory-toolbar-view-tooltip =
+    .title = Promijeni prikaz snimke
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Skupi
+    .title = Prikaži sažetak sadržaja heap snimke agregiranjem objekata u grupe
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominatori
+    .title = Pogledajte stablo dominatora i prikažite najveće strukture na snimci
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Grupiraj prema:
@@ -29,6 +43,14 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Označi prema:
+memory-toolbar-label-by-tooltip =
+    .title = Promijeni način obilježavanja objekata
+memory-label-display-type =
+    .title = Označi objekte općim kategorijama kojima odgovaraju
+memory-label-display-call-stack =
+    .title = Obilježi objekte prema JavaScript skupu, koji je snimljen za vrijeme alokacije
+memory-tree-map-display-type =
+    .title = Označi objekte općim kategorijama kojima odgovaraju
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
