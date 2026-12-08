@@ -94,6 +94,24 @@ perm-fullscreen-exited = Keluar dari layar penuh DOM: permintaan izin tidak bole
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } ingin mengakses aplikasi dan layanan lain di perangkat ini.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Ingat pilihan saya untuk situs ini
+perm-localhost-allow =
+    .label = Izinkan
+    .accesskey = A
+perm-localhost-block =
+    .label = Blokir
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } ingin mengakses aplikasi dan layanan pada perangkat yang terhubung ke jaringan lokal Anda.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Ingat pilihan saya untuk situs ini
+perm-local-network-allow =
+    .label = Izinkan
+    .accesskey = A
+perm-local-network-block =
+    .label = Blokir
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -118,6 +136,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Izinkan { $host } untuk mengakses port serial Anda?
+perm-serial-share-with-file = Izinkan berkas lokal ini mengakses port serial Anda?
+perm-serial-allow =
+    .label = Izinkan
+    .accesskey = A
+perm-serial-block =
+    .label = Blokir
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
