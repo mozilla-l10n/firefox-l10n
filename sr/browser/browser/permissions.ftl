@@ -106,6 +106,8 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Захтев за одобрење је отказан: захтеве за дозволе не треба издавати пре уласка у DOM приказ преко целог екрана.
+perm-fullscreen-exited = Прекинут је DOM приказ преко целог екрана: захтеве за дозволе не треба подносити у режиму DOM приказа преко целог екрана.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
