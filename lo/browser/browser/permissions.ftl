@@ -77,6 +77,8 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = ຍົກເລີກການຮ້ອງຂໍການອະນຸຍາດທີ່ຍັງຄ້າງຢູ່: ການຮ້ອງຂໍການອະນຸຍາດບໍ່ຄວນຖືກອອກກ່ອນທີ່ຈະເຂົ້າໄປໃນ DOM ເຕັມຈໍ.
+perm-fullscreen-exited = ອອກຈາກ DOM ແບບເຕັມຈໍ: ການຮ້ອງຂໍການອະນຸຍາດບໍ່ຄວນຖືກອອກໃນຂະນະທີ່ຢູ່ໃນ DOM ເຕັມຈໍ.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -92,6 +94,18 @@ perm-web-notifications-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = ອະນຸຍາດໃຫ້ { $host } ເຂົ້າເຖິງອຸປະກອນ MIDI ຂອງທ່ານບໍ?
+perm-midi-share-with-file = ອະນຸຍາດໃຫ້ໄຟລ໌ທ້ອງຖິ່ນນີ້ເຂົ້າເຖິງອຸປະກອນ MIDI ຂອງທ່ານບໍ?
+perm-midi-share-sysex-with-site = ອະນຸຍາດໃຫ້ { $host } ເຂົ້າເຖິງອຸປະກອນ MIDI ຂອງທ່ານແລະສົ່ງ/ຮັບຂໍ້ຄວາມ SysEx ບໍ?
+perm-midi-share-sysex-with-file = ອະນຸຍາດໃຫ້ໄຟລ໌ທ້ອງຖິ່ນນີ້ເຂົ້າເຖິງອຸປະກອນ MIDI ຂອງທ່ານແລະສົ່ງ/ຮັບຂໍ້ຄວາມ SysEx ບໍ?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = ຈື່ຈຳການຕັດສິນໃຈນີ້
+perm-midi-allow =
+    .label = ອະນຸຍາດ
+    .accesskey = A
+perm-midi-block =
+    .label = ບັອກ
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
@@ -105,6 +119,14 @@ perm-web-notifications-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = ອະນຸຍາດໃຫ້ { $host } ໃຊ້ຄຸກກີ້ຂອງມັນຢູ່ໃນ { $embeddingHost } ບໍ?
+perm-storage-access-hint = ທ່ານອາດຈະຕ້ອງການບລັອກການເຂົ້າເຖິງ ຖ້າມັນບໍ່ຈະແຈ້ງວ່າເປັນຫຍັງ { $host } ຕ້ອງການຂໍ້ມູນນີ້.
+perm-storage-access-allow =
+    .label = ອະນຸຍາດ
+    .accesskey = A
+perm-storage-access-block =
+    .label = ບັອກ
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
