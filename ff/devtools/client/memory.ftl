@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂Yiyde keeriiɗe e fedde
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Nana golla…
+memory-snapshot-save = Danndu
 memory-snapshot-delete-button =
     .title = Momtu
 # Title of the file picker used to save a snapshot to disk.
