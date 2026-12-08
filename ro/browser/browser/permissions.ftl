@@ -70,9 +70,16 @@ perm-fullscreen-exited = S-a ieșit din DOM pe ecran complet: cererile de permis
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Permiți { $host } să îți acceseze dispozitivele MIDI?
+perm-midi-share-with-file = Permiți acestui fișier local să îți acceseze dispozitivele MIDI?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Ține minte această decizie
 perm-midi-allow =
     .label = Permite
     .accesskey = A
+perm-midi-block =
+    .label = Blochează
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
