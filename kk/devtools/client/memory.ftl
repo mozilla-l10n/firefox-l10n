@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Барлық снапшоттарды өшіру
+memory-toolbar-take-snapshot-button =
+    .title = Снапшотты түсіру
+memory-toolbar-diff-snapshots-button =
+    .title = Снапшоттарды салыстыру
+memory-toolbar-import-snapshot-button =
+    .title = Импорттау…
 memory-toolbar-record-call-stacks = Шақырулар стектерін жазып отыру
 memory-toolbar-record-call-stacks-tooltip =
     .title = Объект бөлінген кезде шақырулар стегін жазуды іске қосу/сөндіру. Қатар снапшоттар объекттерді шақырулар стектері бойынша топтап, белгілей алатын болады, бірақ, бұл опция іске қосылғаннан кейін ғана жасалған объекттер үшін іске асады. Шақырулар стектерін жазып отыру өнімділікке кері әсерін тигізеді.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Көрініс:
+memory-toolbar-view-tooltip =
+    .title = Снапшот көрінісін өзгерту
+memory-toolbar-view-tree-map = Бұтақтар картасы
+    .title = Жадыны қолдануды бейнелеу: үлкенірек блоктар жадыны қолданудың үлкенірек пайызды сипаттайды
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Шоғырлау
+    .title = Снапшот құрамасының қорытынды түрін объекттерді топтарға біріктіру арқылы қарау
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Доминаторлар
+    .title = Доминанттар ағашын қарау және соңғы құрылымдарды снапшотқа шығару
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Бойынша топтау:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Бойынша белгілеу:
+memory-toolbar-label-by-tooltip =
+    .title = Объекттер қалай белгіленетінін өзгерту
+memory-label-display-type =
+    .title = Объекттерді олар жататын кең санаттар бойынша белгілеу
+memory-label-display-call-stack =
+    .title = Объекттерді ол бөлінген кезде жазылған JavaScript стегі бойынша топтау
+memory-tree-map-display-type =
+    .title = Объекттерді олар жататын кең санаттар бойынша белгілеу
+memory-toolbar-filter =
+    .placeholder = Сүзгі
+    .title = Снапшот құрамасын сүзгілеу
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = Топтың бөлек бұтақта�
 
 ## Heap view
 
+memory-heap-take-snapshot = Снапшотты түсіру
 memory-heap-no-difference = Негізгі және салыстырылатын снапшоттар арасында айырмашылық жоқ.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Сәйкестіктер жоқ.
@@ -132,6 +168,15 @@ memory-individuals-field-node = Торап
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Бұл топтағы бөлек бұтақтарды және олардың сақталған жолдарды қарау
+memory-tree-item-load-more = Көбірек жүктеу…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = GC түбірлері
+memory-tree-item-no-stack = (стек қолжетімсіз)
+memory-tree-item-no-filename = (файл атауы қолжетімсіз)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (түбірі)
 
 ## Retaining paths
 
