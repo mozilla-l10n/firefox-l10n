@@ -106,6 +106,8 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = S'han cancel·lat les sol·licituds de permís pendents: no es poden emetre sol·licituds de permís abans d'entrar en la pantalla completa de DOM.
+perm-fullscreen-exited = S'ha sortit de la pantalla completa de DOM: no es poden emetre sol·licituds de permís mentre estigueu en la pantalla completa de DOM.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -172,6 +174,8 @@ perm-serial-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Voleu permetre que { $host } utilitzi llurs galetes en { $embeddingHost }?
+perm-storage-access-hint = Si no teniu clar per què { $host } necessita aquestes dades, podeu blocar l'accés.
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
