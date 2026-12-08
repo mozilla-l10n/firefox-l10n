@@ -89,22 +89,82 @@ memory-snapshot-file-filter = { -brand-product-name } Snapshots
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Menyimpan snapsyot…
+memory-snapshot-state-saving-full = Menyimpan snapsyot…
+memory-snapshot-state-importing = Mengimport snapshot…
+memory-snapshot-state-reading = Membaca snapshot…
+memory-snapshot-state-reading-full = Membaca snapshot…
+memory-snapshot-state-saving-census = Membaca laporan…
+memory-snapshot-state-saving-census-full = Menjana laporan agregat…
+memory-snapshot-state-saving-tree-map = Menyimpan peta pepohon…
+memory-snapshot-state-saving-tree-map-full = Menyimpan peta pepohon…
+memory-snapshot-state-error = Ralat
+memory-snapshot-state-error-full = Ada ralat semasa memproses snapshot ini.
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = Garis asas
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Perbandingan
+memory-diffing-prompt-select-baseline = Pilih snapshot asas
+memory-diffing-prompt-select-comparison = Pilih snapshot untuk dibandingkan dengan snapshot asas
+memory-diffing-state-error = Ralat
+memory-diffing-state-error-full = Ada ralat semasa membandingkan snapshots.
+memory-diffing-state-taking-diff = Mengira perbezaan…
+memory-diffing-state-taking-diff-full = Mengira perbezaan…
+memory-diffing-state-selecting = Pilih dua snapshots untuk dibandingkan
+memory-diffing-state-selecting-full = Pilih dua snapshots untuk dibandingkan
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = Menjana laporan dominator…
+memory-dominator-tree-state-computing-full = Menjana laporan dominator…
+memory-dominator-tree-state-fetching = Mengira saiz…
+memory-dominator-tree-state-fetching-full = Mengira saiz dominator yang dikekalkan…
+memory-dominator-tree-state-incremental-fetching = Mengambil…
+memory-dominator-tree-state-incremental-fetching-full = Mengambil selanjutnya…
+memory-dominator-tree-state-error = Ralat
+memory-dominator-tree-state-error-full = Ada ralat semasa memproses pepohon dominator
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Ralat
+memory-individuals-state-error-full = Ada ralat semasa mengambil individu dalam kumpulan
+memory-individuals-state-fetching = Mengambil…
+memory-individuals-state-fetching-full = Mengambil individu dalam kumpulan…
 
 ## Heap view
 
 memory-heap-take-snapshot = Ambil snapshot
+memory-heap-no-difference = Tiada perbezaan antara asas dengan perbandingan.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Tiada padanan.
+memory-heap-empty = Kosong.
+memory-heap-no-allocation-stacks = Tiada susunan panggilan ditemukan. Rekod susunan panggilan sebelum membuat snapshot.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = Bait
+    .title = Jumlah bait yang digunakan oleh kumpulan ini, tidak termasuk sub-kumpulan
+memory-heap-field-count = Kiraan
+    .title = Jumlah bait yang dicapai oleh kumpulan ini, tidak termasuk sub-kumpulan
+memory-heap-field-total-bytes = Jumlah Bait
+    .title = Jumlah bait yang digunakan oleh kumpulan ini, termasuk sub-kumpulan
+memory-heap-field-total-count = Jumlah Kiraan
+    .title = Jumlah bait yang dicapai oleh kumpulan ini, termasuk sub-kumpulan
+memory-heap-field-name = Kumpulan
+    .title = Nama kumpulan ini
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Saiz Dikekalkan (Bait)
+    .title = Jumlah saiz objek itu sendiri, dan saiz semua objek lain yang diteruskan hidup olehnya
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Saiz Shallow (Bait)
+    .title = Saiz objek itu sendiri
+memory-dominator-tree-field-label = Dominator
+    .title = Label bagi objek dalam memori
+memory-individuals-field-node = Nod
+    .title = Nod individu dalam snapshot
 
 ## Tree items
 
@@ -120,6 +180,8 @@ memory-tree-item-root = (root)
 
 ## Retaining paths
 
+memory-shortest-paths-header = Mengekalkan Laluan (dari Garbage Collector Roots)
+memory-shortest-paths-select-node = Pilih satu item untuk melihat laluan yang dikekalkan olehnya
 
 ## Tree map
 
