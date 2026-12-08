@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Viser individer i en gruppe
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Behandler…
+memory-snapshot-save = Gem
 memory-snapshot-delete-button =
     .title = Slet
 # Title of the file picker used to save a snapshot to disk.
