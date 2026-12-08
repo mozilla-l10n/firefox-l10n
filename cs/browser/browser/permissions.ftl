@@ -7,6 +7,12 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-allow =
+    .label = Povolit
+    .accesskey = P
+perm-geolocation-block =
+    .label = Blokovat
+    .accesskey = B
 
 ## Virtual reality permission prompt
 ## Variables:
