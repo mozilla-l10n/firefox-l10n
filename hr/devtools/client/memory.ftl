@@ -14,6 +14,14 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Izbriši sve snimke
+memory-toolbar-take-snapshot-button =
+    .title = Snimi snimku
+memory-toolbar-diff-snapshots-button =
+    .title = Usporedi snimke
+memory-toolbar-import-snapshot-button =
+    .title = Uvoz…
 memory-toolbar-record-call-stacks = Snimi skupove poziva
 # Label of the selector used to switch between the Tree Map, Aggregate and
 # Dominators views.
@@ -51,6 +59,9 @@ memory-label-display-call-stack =
     .title = Obilježi objekte prema JavaScript skupu, koji je snimljen za vrijeme alokacije
 memory-tree-map-display-type =
     .title = Označi objekte općim kategorijama kojima odgovaraju
+memory-toolbar-filter =
+    .placeholder = Filter
+    .title = Filtriraj sadržaj snimke
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -61,6 +72,7 @@ memory-toolbar-viewing-individuals = ⁂ Prikazivanje pojedinih čvorova u grupi
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Obrada…
+memory-snapshot-save = Spremi
 memory-snapshot-delete-button =
     .title = Izbriši
 # Title of the file picker used to save a snapshot to disk.
@@ -92,18 +104,30 @@ memory-diffing-state-selecting-full = Odaberi dvije snimke za usporedbu
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing-full = Generiranje izvještaja o dominatorima ...
+memory-dominator-tree-state-fetching = Računanje veličina…
 
 ## Individual objects in a group
 
 
 ## Heap view
 
+memory-heap-take-snapshot = Snimi snimku
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Prikaži pojedinačne čvorove u ovoj grupi i njihove zadržane staze
+memory-tree-item-load-more = Učitaj više…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = GC korijeni
+memory-tree-item-no-stack = (nema dostupnog skupa)
+memory-tree-item-no-filename = (ime datoteke nije dostupno)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (root)
 
 ## Retaining paths
 
