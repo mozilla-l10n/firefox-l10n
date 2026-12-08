@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ 正在檢視群組中的單一節點
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = 處理中…
+memory-snapshot-save = 儲存
 memory-snapshot-delete-button =
     .title = 刪除
 # Title of the file picker used to save a snapshot to disk.
@@ -149,6 +150,12 @@ memory-heap-field-bytes = 位元組
     .title = 此群組消耗的位元組數量，排除子群組
 memory-heap-field-count = 數量
     .title = 此群組中可接觸到的物件數量，排除子群組
+memory-heap-field-total-bytes = 總計位元組
+    .title = 此群組消耗的位元組數量，包含子群組
+memory-heap-field-total-count = 總計次數
+    .title = 此群組中可接觸到的物件數量，包含子群組
+memory-heap-field-name = 群組
+    .title = 此群組的名稱
 # The retained size of an object includes the objects it keeps alive.
 memory-heap-field-retained-size = 保留大小（位元組）
     .title = 物件自己的大小，以及其他所有相關的存活物件的大小
@@ -174,6 +181,8 @@ memory-tree-item-root = (root)
 
 ## Retaining paths
 
+memory-shortest-paths-header = 保留自 GC Roots 的路徑
+memory-shortest-paths-select-node = 選擇節點以檢視其保留路徑
 
 ## Tree map
 
