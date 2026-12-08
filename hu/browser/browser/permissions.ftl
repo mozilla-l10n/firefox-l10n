@@ -7,6 +7,21 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = Engedélyezi, hogy a(z) { $host } elérje a tartózkodási helyét?
+perm-geolocation-share-with-file = Engedélyezi ennek a helyi fájlnak, hogy elérje a tartózkodási helyét?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Engedélyezi, hogy a(z) { $host } megengedje a(z) { $thirdParty } oldalnak, hogy elérje a tartózkodási helyét?
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = A rendszer kérni fogja, hogy adja meg ezt az engedélyt a { -brand-short-name } számára.
+# Shown below the prompt message when the operating system settings don’t
+# allow the browser to access the location.
+perm-geolocation-needs-system-setting = Ez megnyitja a rendszer helybeállításait. Adja meg a helymeghatározási engedélyt a { -brand-short-name } számára.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = A döntés megjegyzése
 perm-geolocation-allow =
     .label = Engedélyezés
     .accesskey = E
@@ -18,10 +33,26 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = Engedélyezi a(z) { $host } számára a virtuális valóság eszközeinek elérését? Ez érzékeny információkat szivárogtathat ki.
+perm-xr-share-with-file = Engedélyezi e helyi fájl számára a virtuális valóság eszközeinek elérését? Ez érzékeny információkat szivárogtathat ki.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = A döntés megjegyzése
+perm-xr-allow =
+    .label = Engedélyezés
+    .accesskey = E
+perm-xr-block =
+    .label = Tiltás
+    .accesskey = T
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = A döntés megjegyzése
+perm-persistent-storage-allow =
+    .label = Engedélyezés
+    .accesskey = E
+perm-persistent-storage-block =
+    .label = Tiltás
+    .accesskey = T
 speech-recognition-model-download-header = Beállítja a beszédfelismerést?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = A { -brand-short-name } helyben futtatja a beszédfelismerést, így a hang sosem hagyja el az eszközt. A beállításhoz egy ~{ $sizeMB } MB-os letöltés indul el, ha folytatja.
@@ -49,11 +80,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Engedélyezi, hogy a(z) { $host } adatokat tároljon az állandó tárolóban?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Engedélyezi, hogy a(z) { $host } értesítéseket küldjön?
+perm-web-notifications-allow =
+    .label = Engedélyezés
+    .accesskey = E
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Tiltás mindig
+    .accesskey = T
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Tiltás
+    .accesskey = T
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -101,6 +148,14 @@ perm-midi-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Engedélyezi, hogy a(z) { $host } használja a sütijeit a(z) { $embeddingHost } webhelyen?
+perm-storage-access-hint = Érdemes lehet letiltani a hozzáférést, ha nem világos, hogy a(z) { $host } webhelynek miért van szüksége ezekre az adatokra.
+perm-storage-access-allow =
+    .label = Engedélyezés
+    .accesskey = E
+perm-storage-access-block =
+    .label = Tiltás
+    .accesskey = T
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
@@ -108,3 +163,13 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Engedélyezi, hogy a(z) { $host } használja a HTML5 vászon képadatait?
+perm-canvas-site-prompt-warning = Ez arra is használható, hogy egyedileg azonosítsák a számítógépét.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Döntés megjegyzése
+perm-canvas-allow =
+    .label = Engedélyezés
+    .accesskey = E
+perm-canvas-block =
+    .label = Tiltás
+    .accesskey = T
