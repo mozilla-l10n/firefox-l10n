@@ -23,6 +23,8 @@ memory-toolbar-diff-snapshots-button =
 memory-toolbar-import-snapshot-button =
     .title = Імпортувати…
 memory-toolbar-record-call-stacks = Записувати стеки викликів
+memory-toolbar-record-call-stacks-tooltip =
+    .title = Перемикання запису стеків викликів, коли об'єкт розміщено. Наступні знімки зможуть групувати й позначати об'єкти за стеками викликів, але лише якщо ці об'єкти створено після перемикання цього параметра. Запис стеків викликів впливає на продуктивність.
 # Label of the selector used to switch between the Tree Map, Aggregate and
 # Dominators views.
 memory-toolbar-view = Перегляд:
@@ -39,6 +41,20 @@ memory-toolbar-view-census = Агрегат
 # latter goes through the former.
 memory-toolbar-view-dominators = Домінатори
     .title = Переглянути дерево домінатора і виявлення найбільших структур в знімку купи
+# Label of the selector used to choose how objects are grouped in the
+# Aggregate view.
+memory-toolbar-group-by = Групувати за:
+memory-toolbar-group-by-tooltip =
+    .title = Змінити спосіб групування об'єктів
+memory-census-display-type =
+    .title = Групувати елементи за їхнім типом
+memory-census-display-call-stack =
+    .title = Групувати елементи за стеком JavaScript, записаним під час розміщення об'єкту
+memory-census-display-inverted-call-stack =
+    .title = Групувати елементи за інвертованим стеком виклику JavaScript, записаним під час створення об'єкту
+# Label of the selector used to choose how objects are labeled in the
+# Dominators view.
+memory-toolbar-label-by = Позначено:
 memory-toolbar-label-by-tooltip =
     .title = Зміна способу відміток об'єктів
 memory-label-display-type =
@@ -50,11 +66,17 @@ memory-tree-map-display-type =
 memory-toolbar-filter =
     .placeholder = Фільтр
     .title = Фільтр вмісту знімку купи
+# Button used to go back from the list of individual objects in a group to the
+# Aggregate view. The arrow should point backwards in right-to-left languages.
+memory-toolbar-pop-view = ←
+memory-toolbar-pop-view-label = Повернутися до підсумків
+memory-toolbar-viewing-individuals = ⁂ Перегляд окремих в групі
 
 ## Snapshot list
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Обробка…
+memory-snapshot-save = Зберегти
 memory-snapshot-delete-button =
     .title = Видалити
 # Title of the file picker used to save a snapshot to disk.
@@ -126,6 +148,14 @@ memory-heap-no-allocation-stacks = Не знайдено алокації сте
 
 memory-heap-field-bytes = Байтів
     .title = Кількість байтів, які споживає ця група, за винятком підгруп
+memory-heap-field-count = Кількість
+    .title = Кількість досяжних об'єктів у цій групі, за винятком підгруп
+memory-heap-field-total-bytes = Всього байтів
+    .title = Кількість байтів, які споживає ця група, включаючи підгрупи
+memory-heap-field-total-count = Загальне число
+    .title = Кількість досяжних об'єктів у цій групі, включаючи підгрупи
+memory-heap-field-name = Ім'я
+    .title = Назва цієї групи
 # The retained size of an object includes the objects it keeps alive.
 memory-heap-field-retained-size = Нерозподілений розмір (байт)
     .title = Сума об'єму пам'яті власне об'єкту, а також об'ємів пам'яті всіх інших підтримуваних ним об'єктів
@@ -151,6 +181,8 @@ memory-tree-item-root = (корінь)
 
 ## Retaining paths
 
+memory-shortest-paths-header = Утримання шляхів з коренів GC
+memory-shortest-paths-select-node = Виберіть вузол для перегляду утримання його шляхів
 
 ## Tree map
 
