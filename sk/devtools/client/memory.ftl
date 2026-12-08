@@ -22,6 +22,7 @@ memory-toolbar-diff-snapshots-button =
     .title = Porovnať záznamy
 memory-toolbar-import-snapshot-button =
     .title = Importovať…
+memory-toolbar-record-call-stacks = Zaznamenávať alokácie na zásobníku
 memory-toolbar-record-call-stacks-tooltip =
     .title = Prepne nahrávanie alokácií na zásobníku. Následné haldy snímok budú môcť označovať a zoskupovať vytvorené objekty, keď je nahrávanie alokácií na zásobníku aktívne podľa ich alokácií na zásobníku. Nahrávanie alokácií na zásobníku má výkonnostnú réžiu.
 # Label of the selector used to switch between the Tree Map, Aggregate and
@@ -73,6 +74,9 @@ memory-toolbar-viewing-individuals = ⁂ Zobrazujú sa jednotlivci v skupine
 
 ## Snapshot list
 
+# Displayed instead of the time a snapshot was taken, while it’s being processed.
+memory-snapshot-title-loading = Spracováva sa…
+memory-snapshot-save = Uložiť
 memory-snapshot-delete-button =
     .title = Odstrániť
 # Title of the file picker used to save a snapshot to disk.
