@@ -7,9 +7,19 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = Dovolite { $host } dostop do vaše lokacije?
+perm-geolocation-share-with-file = Dovolite tej krajevni datoteki dostop do vaše lokacije?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Dovolite { $host }, da { $thirdParty } omogoči dostop do vaše lokacije?
 # Shown below the prompt message when the operating system will display its
 # own permission dialog after the user clicks Allow.
 perm-geolocation-system-will-request-permission = Sistem vas bo prosil za dodelitev tega dovoljenja { -brand-short-name }u.
+# Shown below the prompt message when the operating system settings don’t
+# allow the browser to access the location.
+perm-geolocation-needs-system-setting = To bo odprlo sistemske nastavitve lokacije. Podelite { -brand-short-name }u dovoljenje za uporabo lokacije.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-geolocation-remember = Zapomni si to odločitev
 
@@ -118,6 +128,14 @@ perm-web-notifications-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Ali dovolite { $host } uporabo svojih piškotkov na { $embeddingHost }?
+perm-storage-access-hint = Če ni jasno, zakaj { $host } potrebuje te podatke, lahko zavrnete dostop.
+perm-storage-access-allow =
+    .label = Dovoli
+    .accesskey = D
+perm-storage-access-block =
+    .label = Zavrni
+    .accesskey = Z
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
@@ -125,3 +143,13 @@ perm-web-notifications-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Dovolite { $host }, da uporablja vaše slikovne podatke HTML5 canvas?
+perm-canvas-site-prompt-warning = Ta podatek se lahko uporabi za enolično prepoznavo vašega računalnika.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Zapomni si to odločitev
+perm-canvas-allow =
+    .label = Dovoli
+    .accesskey = D
+perm-canvas-block =
+    .label = Zavrni
+    .accesskey = Z
