@@ -22,6 +22,14 @@
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = සැණරුව සුරැකෙමින්…
+memory-snapshot-state-saving-full = සැණරුව සුරැකෙමින්…
+memory-snapshot-state-importing = සැණරුව ආයාත වෙමින්…
+memory-snapshot-state-reading = සැණරුව කියවමින්…
+memory-snapshot-state-reading-full = සැණරුව කියවෙමින්…
+memory-snapshot-state-saving-census = වාර්තාව සුරැකෙමින්…
+memory-snapshot-state-error = දෝෂය
+memory-snapshot-state-error-full = මෙම සැණරුව සැකසීමේදී දෝෂයක් මතු විය.
 
 ## Comparing snapshots
 
@@ -38,15 +46,24 @@ memory-diffing-state-selecting-full = සැසඳීමට සැණරූ ද�
 
 memory-dominator-tree-state-fetching = ප්‍රමාණ ගණනය කරමින්…
 memory-dominator-tree-state-incremental-fetching = ලබා ගනිමින්…
+memory-dominator-tree-state-incremental-fetching-full = තවත් ලබා ගනිමින්…
+memory-dominator-tree-state-error = දෝෂය
 
 ## Individual objects in a group
 
+memory-individuals-state-error = දෝෂය
+memory-individuals-state-fetching = ලබා ගනිමින්…
 
 ## Heap view
 
+# Displayed when no objects match the filter.
+memory-heap-none-match = ගැලපීම් නැත.
+memory-heap-empty = හිස්.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-name = සමුහය
+    .title = මෙම සමූහයේ නම
 
 ## Tree items
 
