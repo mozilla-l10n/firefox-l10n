@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Alle momintopnamen fuortsmite
+memory-toolbar-take-snapshot-button =
+    .title = Momintopname meitsje
+memory-toolbar-diff-snapshots-button =
+    .title = Momintopnamen fergelykje
+memory-toolbar-import-snapshot-button =
+    .title = Ymportearje…
 memory-toolbar-record-call-stacks = Oanropstacks opnimme
 memory-toolbar-record-call-stacks-tooltip =
     .title = It opnimmen fan de oanropstack fan wannear in object tawezen is yn-/útskeakelje. Opfolgjende momintopnamen kinne objekten groepearje en labelje op oanropstacks, mar allinnich mei dy objekten dy’t nei omskeakeljen fan dizze opsje makke binne. It opnimmen fan oanropstacks hat in prestaasjeoerhead.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Werjefte:
+memory-toolbar-view-tooltip =
+    .title = De werjefte fan de momintopname wizigje
+memory-toolbar-view-tree-map = Struktuermap
+    .title = Unthâldgebrûk fisualisearje: gruttere blokken stean foar in grutter persintaazje oan ûnthâldgebrûk
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Kumulatyf
+    .title = In garfetting fan de ynhâld fan de momintopname werjaan troch objekten tegearre ta te foegjen yn groepen
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominators
+    .title = De dominatorstruktuer werjaan en de grutste struktueren yn de momintopname oanjaan
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Groepearjen op:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Labelje op:
+memory-toolbar-label-by-tooltip =
+    .title = Wizigje hoe’t objekten labele wurde
+memory-label-display-type =
+    .title = Objekten labelje op de brede kategoryen wêryn se passe
+memory-label-display-call-stack =
+    .title = Objekten labelje op de opnommen JavaScript-stack doe’t dizze tawezen waard
+memory-tree-map-display-type =
+    .title = Objekten labelje op de brede kategoryen wêryn se passe
+memory-toolbar-filter =
+    .placeholder = Filter
+    .title = De ynhâld fan de momintopname filterje
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = Yndividuelen yn groep ophelje…
 
 ## Heap view
 
+memory-heap-take-snapshot = Momintopname meitsje
 memory-heap-no-difference = Gjin ferskil tusken de basisline en fergeliking.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Gjin oerienkomsten.
@@ -132,6 +168,15 @@ memory-individuals-field-node = Noade
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Yndividuele noades yn dizze groep en harren behâldende paden werjaan
+memory-tree-item-load-more = Mear lade…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = GC-roots
+memory-tree-item-no-stack = (gjin stack beskikber)
+memory-tree-item-no-filename = (gjin bestânsnamme beskikber)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (root)
 
 ## Retaining paths
 
