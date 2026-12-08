@@ -2,6 +2,19 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+## Geolocation permission prompt
+## Variables:
+##   $host (String) - the origin of the website requesting access to the location.
+
+
+## Virtual reality permission prompt
+## Variables:
+##   $host (String) - the origin of the website requesting access to virtual reality devices.
+
+
+## Speech recognition model download prompt
+
 perm-persistent-storage-remember = Zapamatovat si toto rozhodnutí
 speech-recognition-model-download-header = Nastavit rozpoznávání řeči?
 # $sizeMB (Number) - the model download size in MB.
@@ -25,3 +38,85 @@ speech-recognition-model-download-failed-message = Model pro rozpoznávání ře
 speech-recognition-model-download-ok =
     .label = OK
     .accesskey = O
+
+## Persistent storage permission prompt
+## Variables:
+##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
+
+
+## Web notifications permission prompt
+## Variables:
+##   $host (String) - the origin of the website asking to send notifications.
+
+
+## Fullscreen permission request warnings
+## Warnings shown in the web console when a website requests a permission
+## right before entering DOM fullscreen, or while in DOM fullscreen.
+
+perm-fullscreen-prompt-canceled = Čekající požadavek na nová oprávnění byl zrušen: nová oprávnění by neměla být požadována před spuštěním režimu celé obrazovky.
+perm-fullscreen-exited = Režim celé obrazovky ukončen: nová oprávnění by neměla být požadována v režimu celé obrazovky.
+
+## Local network access permission prompts
+## The first prompt is shown when a website tries to connect to apps and
+## services running on the user’s own device (localhost). The second one is
+## shown when it tries to connect to other devices on the user’s local network.
+## Variables:
+##   $host (String) - the origin of the website requesting access.
+
+
+## MIDI permission prompt
+## SysEx (System Exclusive) messages are MIDI messages that can be used to
+## configure a device or update its firmware.
+## Variables:
+##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
+
+perm-midi-share-with-site = Chcete { $host } přístup k vašim kontaktům?
+perm-midi-share-with-file = Chcete povolit tomuto místnímu souboru přistupovat k vašim MIDI zařízením?
+perm-midi-share-sysex-with-site = Chcete serveru { $host } povolit přístup k vašim MIDI zařízením a posílat nebo přijímat SysEx zprávy?
+perm-midi-share-sysex-with-file = Chcete povolit tomuto místnímu souboru přistupovat k vašim MIDI zařízením a posílat nebo přijímat SysEx zprávy?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Zapamatovat si toto rozhodnutí
+perm-midi-allow =
+    .label = Povolit
+    .accesskey = P
+perm-midi-block =
+    .label = Blokovat
+    .accesskey = B
+
+## Serial port permission prompt
+## Variables:
+##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
+
+
+## Storage access permission prompt
+## Shown when a website embedded in the page asks to use its cookies, which
+## could be used to track the user across websites.
+## Variables:
+##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
+##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
+
+perm-storage-access-message = Povolit serveru { $host } používat své cookies také na serveru { $embeddingHost }?
+perm-storage-access-hint = Pokud není jasné, proč server { $host } tato data potřebuje, nejspíše můžete jeho požadavek zablokovat.
+perm-storage-access-allow =
+    .label = Povolit
+    .accesskey = P
+perm-storage-access-block =
+    .label = Blokovat
+    .accesskey = B
+
+## Canvas permission prompt
+## Shown when a website tries to read the image data of an HTML5 canvas while
+## fingerprinting resistance is enabled.
+## Variables:
+##   $host (String) - the host name of the website requesting access.
+
+perm-canvas-site-prompt = Chcete serveru { $host } povolit používat obrazová data HTML5 canvasu?
+perm-canvas-site-prompt-warning = To může být použito k unikátní identifikaci vašeho počítače.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Zapamatovat si toto rozhodnutí
+perm-canvas-allow =
+    .label = Povolit
+    .accesskey = P
+perm-canvas-block =
+    .label = Blokovat
+    .accesskey = B
