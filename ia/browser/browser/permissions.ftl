@@ -175,7 +175,6 @@ perm-serial-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
-perm-storage-access-message = Permitter que { $host } usa su cookies sur { $embeddingHost }?
 perm-storage-access-hint = Es un bon idea blocar le accesso si non es clar proque { $host } require iste datos.
 perm-storage-access-allow =
     .label = Permitter

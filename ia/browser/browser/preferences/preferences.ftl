@@ -1973,6 +1973,12 @@ notifications-list-header-state = Permitter avisos
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Sitos web
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Avisos pro { $site }
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.

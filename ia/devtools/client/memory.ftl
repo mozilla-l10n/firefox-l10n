@@ -22,7 +22,6 @@ memory-toolbar-diff-snapshots-button =
     .title = Comparar le instantaneos
 memory-toolbar-import-snapshot-button =
     .title = Importar…
-memory-toolbar-record-call-stacks = Registrar quadros de appellos
 memory-toolbar-record-call-stacks-tooltip =
     .title = Activar/disactivar le registration del pila de appellos al momento de allocation de un objecto. Le instantaneos facite posteriormente potera gruppar e etiquettar objectos per pila de appellos, ma solmente pro le objectos create post activar iste option. Le registration de pilas de appellos pote relentar le systema.
 # Label of the selector used to switch between the Tree Map, Aggregate and
