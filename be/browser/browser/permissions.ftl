@@ -116,6 +116,24 @@ perm-fullscreen-exited = Поўнаэкранны рэжым DOM выключа�
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } хоча атрымаць доступ да іншых праграм і службаў на гэтай прыладзе.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Запомніць мой выбар для гэтага сайта
+perm-localhost-allow =
+    .label = Дазволіць
+    .accesskey = Д
+perm-localhost-block =
+    .label = Блакаваць
+    .accesskey = Б
+perm-local-network-allow-with-site = { $host } хоча атрымаць доступ да праграм і службаў на прыладах, падлучаных да вашай лакальнай сеткі.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Запомніць мой выбар для гэтага сайта
+perm-local-network-allow =
+    .label = Дазволіць
+    .accesskey = Д
+perm-local-network-block =
+    .label = Блакаваць
+    .accesskey = Б
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Дазволіць { $host } доступ да вашых паслядоўных партоў?
+perm-serial-share-with-file = Дазволіць гэтаму лакальнаму файлу доступ да вашых паслядоўных партоў?
+perm-serial-allow =
+    .label = Дазволіць
+    .accesskey = Д
+perm-serial-block =
+    .label = Блакаваць
+    .accesskey = Б
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
