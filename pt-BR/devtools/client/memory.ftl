@@ -15,11 +15,38 @@
 ## Toolbar
 
 memory-toolbar-record-call-stacks = Gravar pilhas de chamadas
+memory-toolbar-record-call-stacks-tooltip =
+    .title = Alterna a gravação da pilha de chamadas de quando um objeto foi alocado. Os snapshots subsequentes poderão agrupar e rotular objetos por pilhas de chamadas, mas apenas com os objetos criados após alternar essa opção. Gravar pilhas de chamadas tem uma sobrecarga de desempenho.
+# Label of the selector used to choose how objects are grouped in the
+# Aggregate view.
+memory-toolbar-group-by = Agrupar por:
+memory-toolbar-group-by-tooltip =
+    .title = Alterar como os objetos são agrupados
+memory-census-display-type =
+    .title = Agrupar itens por seus tipos
+memory-census-display-call-stack =
+    .title = Agrupar itens pela pilha JavaScript gravada quando o objeto foi alocado
+memory-census-display-inverted-call-stack =
+    .title = Agrupar itens pela pilha invertida de chamadas JavaScript gravada quando o objeto foi criado
+# Label of the selector used to choose how objects are labeled in the
+# Dominators view.
+memory-toolbar-label-by = Rotular por:
+# Button used to go back from the list of individual objects in a group to the
+# Aggregate view. The arrow should point backwards in right-to-left languages.
+memory-toolbar-pop-view = ←
+memory-toolbar-pop-view-label = Voltar para agregação
+memory-toolbar-viewing-individuals = ⁂ Visão de indivíduos em grupo
 
 ## Snapshot list
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Processando…
+memory-snapshot-delete-button =
+    .title = Excluir
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = Salvar snapshot
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = Importar snapshot
 # Name of the file type filter (*.fxsnapshot) in the file pickers.
 memory-snapshot-file-filter = Snapshots do { -brand-product-name }
 
