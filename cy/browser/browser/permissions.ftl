@@ -116,6 +116,24 @@ perm-fullscreen-exited = Sgrin lawn DOM wedi'u Gadael: peidiwch cyhoeddi ceisiad
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = Mae { $host } eisiau cael mynediad i apiau a gwasanaethau eraill ar y ddyfais hon.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Cofio fy newis ar gyfer y wefan hon
+perm-localhost-allow =
+    .label = Caniatáu
+    .accesskey = C
+perm-localhost-block =
+    .label = Rhwystro
+    .accesskey = R
+perm-local-network-allow-with-site = Mae { $host } eisiau cael mynediad i apiau a gwasanaethau eraill ar ddyfeisiau eraill ar eich rhwydwaith leol.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Cofio fy newis ar gyfer y wefan hon
+perm-local-network-allow =
+    .label = Caniatáu
+    .accesskey = C
+perm-local-network-block =
+    .label = Rhwystro
+    .accesskey = R
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Caniatáu i { $host } gael mynediad i'ch pyrth cyfresol?
+perm-serial-share-with-file = Caniatáu i'r ffeil leol hon gael mynediad i'ch pyrth cyfresol?
+perm-serial-allow =
+    .label = Caniatáu
+    .accesskey = C
+perm-serial-block =
+    .label = Rhwystro
+    .accesskey = R
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
