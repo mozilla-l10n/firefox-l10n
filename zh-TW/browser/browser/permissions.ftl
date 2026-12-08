@@ -106,6 +106,7 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = 已取消請求權限：不應於進入 DOM 全螢幕前發出權限請求。
 perm-fullscreen-exited = 已離開 DOM 全螢幕模式: 不應於進入 DOM 全螢幕模式時發出權限請求。
 
 ## Local network access permission prompts
@@ -115,6 +116,24 @@ perm-fullscreen-exited = 已離開 DOM 全螢幕模式: 不應於進入 DOM 全�
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } 想存取此裝置上的其他應用程式與服務。
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = 對此網站記住我的選擇
+perm-localhost-allow =
+    .label = 允許
+    .accesskey = A
+perm-localhost-block =
+    .label = 封鎖
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } 想存取連線到您區域網路上的應用程式與服務。
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = 對此網站記住我的選擇
+perm-local-network-allow =
+    .label = 允許
+    .accesskey = A
+perm-local-network-block =
+    .label = 封鎖
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -139,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = 要允許 { $host } 存取您的序列埠嗎？
+perm-serial-share-with-file = 要允許這個本機檔案存取您的序列埠嗎？
+perm-serial-allow =
+    .label = 允許
+    .accesskey = A
+perm-serial-block =
+    .label = 封鎖
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
