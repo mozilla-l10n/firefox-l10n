@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Peru
 wizard-win-button-cancel =
     .label = Peruuta
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Tervetuloa
+wizard-default-last-title = Viimeistely
+wizard-macos-default-first-title = Esittely
+wizard-macos-default-last-title = Viimeistely
