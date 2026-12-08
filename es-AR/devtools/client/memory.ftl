@@ -90,6 +90,17 @@ memory-snapshot-file-filter = Capturas de pila de { -brand-product-name }
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Guardando captura…
+memory-snapshot-state-saving-full = Guardando captura…
+memory-snapshot-state-importing = Importando captura…
+memory-snapshot-state-reading = Leyendo captura…
+memory-snapshot-state-reading-full = Leyendo captura…
+memory-snapshot-state-saving-census = Guardando censo…
+memory-snapshot-state-saving-census-full = Guardando censo…
+memory-snapshot-state-saving-tree-map = Guardando mapa de árbol…
+memory-snapshot-state-saving-tree-map-full = Guardando mapa de árbol…
+memory-snapshot-state-error = Error
+memory-snapshot-state-error-full = Hubo un error procesando esta captura.
 
 ## Comparing snapshots
 
@@ -100,16 +111,38 @@ memory-diffing-comparison = Comparación
 memory-diffing-prompt-select-baseline = Seleccione la captura base
 memory-diffing-prompt-select-comparison = Seleccione la captura para comparar con la base
 memory-diffing-state-error = Error
+memory-diffing-state-error-full = Hubo un error al comparar capturas.
+memory-diffing-state-taking-diff = Calculando diferencia…
+memory-diffing-state-taking-diff-full = Calculando diferencia…
+memory-diffing-state-selecting = Seleccione dos capturas para comparar
+memory-diffing-state-selecting-full = Seleccione dos capturas para comparar
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = Calculando dominators…
+memory-dominator-tree-state-computing-full = Calculando árbol dominator…
+memory-dominator-tree-state-fetching = Calculando tamaños…
+memory-dominator-tree-state-fetching-full = Calculando tamaños retenidos…
+memory-dominator-tree-state-incremental-fetching = Recuperando…
+memory-dominator-tree-state-incremental-fetching-full = Recuperando subárbol…
+memory-dominator-tree-state-error = Error
+memory-dominator-tree-state-error-full = Hubo un error al procesar el árbol dominator
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Error
+memory-individuals-state-error-full = Hubo un error al recuperar individuales en el grupo
+memory-individuals-state-fetching = Recuperando…
+memory-individuals-state-fetching-full = Recuperando individuales en el grupo…
 
 ## Heap view
 
 memory-heap-take-snapshot = Tomar captura
+memory-heap-no-difference = No hay diferencia entre la base y la comparación.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Sin coincidencia.
+memory-heap-empty = Vacío.
+memory-heap-no-allocation-stacks = No se encontraron pilas de asignación. Registre pilas de asignación antes de tomar una captura de pila.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
@@ -123,8 +156,16 @@ memory-heap-field-total-count = Total
     .title = El número de objetos alcanzables en este grupo incluyendo subgrupos
 memory-heap-field-name = Grupo
     .title = El nombre de este grupo
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Tamaño retenido (Bytes)
+    .title = La suma del tamaño del objeto en sí mismo y los tamaños de todos los objetos que mantiene vivos
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Tamaño superficial (Bytes)
+    .title = El tamaño del objeto en sí mismo
 memory-dominator-tree-field-label = Etiqueta
     .title = La etiqueta para un objeto en la pila
+memory-individuals-field-node = Nodo
+    .title = El nodo individual en la captura
 
 ## Tree items
 
