@@ -19,7 +19,7 @@ perm-geolocation-share-with-site-unsafe-delegation = Vai atļaut { $host } pieš
 perm-geolocation-system-will-request-permission = Sistēma vaicās piešķirt šo atļauju { -brand-short-name }.
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
-perm-geolocation-needs-system-setting = Tas atvērs sistēmas atrašanās vietas iestatījumus. Lūdzu, piešķiriet atrašanās vietas atļauju pakalpojumam { -brand-short-name }.
+perm-geolocation-needs-system-setting = Tas atvērs sistēmas atrašanās vietas iestatījumus. Lūgums { -brand-short-name } piešķirt atrašanās vietas atļauju.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-geolocation-remember = Atcerēties šo izvēli
 perm-geolocation-allow =
