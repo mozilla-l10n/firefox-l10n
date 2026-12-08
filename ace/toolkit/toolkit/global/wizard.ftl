@@ -8,3 +8,9 @@ wizard-linux-button-cancel =
     .label = Bateuë
 wizard-win-button-cancel =
     .label = Bateuë
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Kruë seumangat, ka trôk neuteuka bak { $title }
