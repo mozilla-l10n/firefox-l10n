@@ -79,6 +79,30 @@ neterror-sslkeylogging-warning =
     .heading = La connessione potrebbe non essere privata
     .message = Un’app o un servizio potrebbe visualizzare il tuo traffico crittato da questo sito.
 
+## Short descriptions of page load errors
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = La connessione è stata rifiutata durante il tentativo di connessione a { $hostAndPort }.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = Per qualche motivo { -brand-short-name } non è in grado di caricare questa pagina.
