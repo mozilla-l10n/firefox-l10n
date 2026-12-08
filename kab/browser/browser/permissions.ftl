@@ -38,6 +38,7 @@ perm-geolocation-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-exited = Tuffɣa seg uskar DOM n ugdil aččuran: tuuriwin n tsiregt ur laqent ara ad ffɣent seg uskar DOM n ugdil aččuran.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
