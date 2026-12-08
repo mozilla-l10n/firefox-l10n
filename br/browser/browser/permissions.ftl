@@ -93,6 +93,7 @@ perm-fullscreen-exited = DOM skramm leun tennet: ar goulennoù aoter ne rankont 
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-file = Aotren a reot ar restr lec’hel-mañ da haeziñ ouzh ho trobarzhelloù MIDI?
 perm-midi-share-sysex-with-file = Aotren ar restr lec’hel-mañ da haeziñ ouzh ho trobarzhelloù MIDI ha kas/degemer kemennadennoù SysEx?
 
 ## Serial port permission prompt
