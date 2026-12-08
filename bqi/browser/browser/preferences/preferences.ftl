@@ -187,6 +187,10 @@ browser-containers-learn-more = قلوه دووسته بۊین
 startup-group =
     .label = ره وندن
 
+## Variables:
+##   $tabCount (number) - Number of tabs
+
+
 ##
 
 containers-disable-alert-cancel-button = فعال بمهنه
@@ -427,6 +431,9 @@ support-get-help =
 support-share-ideas =
     .label = یک رسۊوی ایده یل وو منشڌا
 
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = قلوه دووسته بۊین
@@ -450,6 +457,9 @@ recommendations-group =
     .label = پؽشنهاڌا
 browsing-group =
     .label = گشتن
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = دسرسی پزیری
 preferences-default-zoom-select =
@@ -457,6 +467,9 @@ preferences-default-zoom-select =
 preferences-fonts-advanced-settings =
     .label = سامووا پؽش رئڌه
     .accesskey = A
+
+## General Section - Proxy
+
 
 ## Home Section
 
@@ -525,6 +538,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = وردنی ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = سفارشی کردن بلگه هووه
 home-custom-homepage-subpage =
     .heading = سفارشی کردن بلگه هووه
@@ -538,6 +554,9 @@ home-prefs-shortcuts-header =
     .label = ره نهنگا
 home-prefs-shortcuts-by-option-sponsored =
     .label = ره نهنگا هؽزگرووݩ
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-stories-header =
     .label = داستانا
 
@@ -675,6 +694,11 @@ sync-manage-account2 =
 ## $name (string) - Name used for Firefox account
 
 sync-signedin-unverified = { $email } تاییڌ نوابیڌه.
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -769,6 +793,9 @@ sync-connect-another-device = منپیز ی دسگا دیر
 sync-connect-another-device-2 =
     .label = منپیز ی دسگا دیر
 
+## Privacy Section
+
+
 ## Privacy Panel Settings
 
 # "Logins" is the former term for "Passwords". Users should find password settings
@@ -799,6 +826,9 @@ forms-primary-pw-learn-more-link = قلوه دووسته بۊین
 forms-master-pw-fips-desc = آلشت رزم شکست خرد
 forms-windows-sso-learn-more-link = قلوه دووسته بۊین
 forms-windows-sso-desc = هساوا ن من سامووا دسگا خوتووݩ دؽوۉداری کۊنین
+
+## Privacy Panel Settings
+
 
 ## OS Authentication dialog
 
@@ -960,6 +990,9 @@ content-blocking-fingerprinters = کلک نگارا
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = جا کلکا نشناخته وو مشکۊک
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 content-blocking-etp-standard-tcp-rollout-learn-more = قلوه دووسته بۊین
 content-blocking-warning-learn-how = قلوه دووسته بۊین
 content-blocking-baseline-uncheck-warning-dialog-ok-button = کۊر کردن رفع اشکالا
@@ -1040,6 +1073,30 @@ notifications-state-allow = هشتن
 # notifications.
 notifications-state-never = هرگشت
 
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications at any time, even while the browser is
+# closed.
+notifications-option-always =
+    .label = هی
+notifications-option-never =
+    .label = هرگشت
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = هشتن
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+
 ## Privacy Section - Data Collection
 
 settings-redesign-promo-dismiss-button =
@@ -1105,6 +1162,10 @@ preferences-doh-manage-exceptions =
 preferences-doh-advanced-button =
     .label = سامووا پؽش رئڌه
 
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+
 ## Connection and software security section
 
 preferences-connection-link-button =
@@ -1114,6 +1175,9 @@ preferences-connection-link-button =
 
 desktop-folder-name = ری میزی
 downloads-folder-name = دانلودا
+
+## Appearance page
+
 
 ## AI controls page
 
@@ -1179,3 +1243,9 @@ preferences-etp-custom-suspect-fingerprinting-protection-enabled =
     .label = جا کلکا مشکۊک
 preferences-etp-custom-suspect-fingerprinting-protection-enabled-context =
     .aria-label = جا کلکا مشکۊک
+
+## Warnings section
+
+
+## Referrals Section
+
