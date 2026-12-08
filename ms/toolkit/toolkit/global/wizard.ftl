@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Batal
 wizard-win-button-cancel =
     .label = Batal
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Selamat Datang ke { $title }
+wizard-default-last-title = Menyelesaikan { $title }
+wizard-macos-default-first-title = Pengenalan
+wizard-macos-default-last-title = Rumusan
