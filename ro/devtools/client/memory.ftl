@@ -23,6 +23,8 @@ memory-toolbar-diff-snapshots-button =
 memory-toolbar-import-snapshot-button =
     .title = Importă…
 memory-toolbar-record-call-stacks = Înregistrează stivele de apeluri
+memory-toolbar-record-call-stacks-tooltip =
+    .title = Activează/dezactivează înregistrarea stivei de apeluri la alocarea unui obiect. Instantaneele ulterioare vor putea grupa și eticheta obiectele în stive de apeluri, dar numai cu obiectele create după comutarea acestei opțiuni. Înregistrarea stivelor de apeluri are un impact negativ asupra performanței.
 # Label of the selector used to switch between the Tree Map, Aggregate and
 # Dominators views.
 memory-toolbar-view = Vizualizare:
@@ -39,6 +41,20 @@ memory-toolbar-view-census = Agregate
 # latter goes through the former.
 memory-toolbar-view-dominators = Dominante
     .title = Vezi arborele de dominante și adu la suprafață cele mai mari structuri în instantaneu
+# Label of the selector used to choose how objects are grouped in the
+# Aggregate view.
+memory-toolbar-group-by = Grupează după:
+memory-toolbar-group-by-tooltip =
+    .title = Schimbă modul în care sunt grupate obiectele
+memory-census-display-type =
+    .title = Grupează elementele după tip
+memory-census-display-call-stack =
+    .title = Grupează elementele după stiva JavaScript înregistrată la alocarea obiectului
+memory-census-display-inverted-call-stack =
+    .title = Grupează elementele după stiva de apeluri JavaScript inversată înregistrată la crearea obiectului
+# Label of the selector used to choose how objects are labeled in the
+# Dominators view.
+memory-toolbar-label-by = Etichetate după:
 memory-toolbar-label-by-tooltip =
     .title = Schimbă modul în care sunt etichetate obiectele
 memory-label-display-type =
@@ -50,11 +66,17 @@ memory-tree-map-display-type =
 memory-toolbar-filter =
     .placeholder = Filtru
     .title = Filtrează conținuturile instantaneului
+# Button used to go back from the list of individual objects in a group to the
+# Aggregate view. The arrow should point backwards in right-to-left languages.
+memory-toolbar-pop-view = ←
+memory-toolbar-pop-view-label = Mergi înapoi la agregate
+memory-toolbar-viewing-individuals = ⁂ Se vizualizează elementele individuale din grup
 
 ## Snapshot list
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Se procesează…
+memory-snapshot-save = Salvează
 memory-snapshot-delete-button =
     .title = Șterge
 # Title of the file picker used to save a snapshot to disk.
