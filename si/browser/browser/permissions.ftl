@@ -7,11 +7,27 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = { $host } සඳහා ඔබගේ ස්ථානයට ප්‍රවේශයට ඉඩ දෙන්නද?
+perm-geolocation-share-with-file = මෙම ස්ථානීය ගොනුවට ඔබගේ ස්ථානයට ප්‍රවේශයට ඉඩ දෙන්නද?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = තීරණය මතක තබාගන්න
+perm-geolocation-allow =
+    .label = ඉඩ දෙන්න
+    .accesskey = A
+perm-geolocation-block =
+    .label = අවහිර
+    .accesskey = B
 
 ## Virtual reality permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-allow =
+    .label = ඉඩ දෙන්න
+    .accesskey = A
+perm-xr-block =
+    .label = අවහිර
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
@@ -58,6 +74,18 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = { $host } සඳහා MIDI උපාංග වෙත ප්‍රවේශයට ඉඩ දෙන්නද?
+perm-midi-share-with-file = මෙම ස්ථානීය ගොනුවට MIDI උපාංග වෙත ප්‍රවේශයට ඉඩ දෙන්නද?
+perm-midi-share-sysex-with-site = { $host } සඳහා MIDI උපාංග වෙත ප්‍රවේශයට හා SysEx පණිවිඩ යැවීමට/ලැබීමට ඉඩ දෙන්නද?
+perm-midi-share-sysex-with-file = මෙම ස්ථානීය ගොනුවට MIDI උපාංග වෙත ප්‍රවේශයට හා SysEx පණිවිඩ යැවීමට/ලැබීමට ඉඩ දෙන්නද?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = තීරණය මතක තබාගන්න
+perm-midi-allow =
+    .label = ඉඩ දෙන්න
+    .accesskey = A
+perm-midi-block =
+    .label = අවහිර
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
@@ -71,6 +99,14 @@ speech-recognition-model-download-ok =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = { $host } සඳහා එහි දත්තකඩ { $embeddingHost } හි භාවිතයට ඉඩ දෙන්නද?
+perm-storage-access-hint = { $host } වෙත මෙම දත්ත අවශ්‍ය වන්නේ මන්දැයි අපැහැදිලි නම් ඔබට ප්‍රවේශය අවහිර කිරීමට අවශ්‍ය විය හැකිය.
+perm-storage-access-allow =
+    .label = ඉඩ දෙන්න
+    .accesskey = A
+perm-storage-access-block =
+    .label = අවහිර
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
