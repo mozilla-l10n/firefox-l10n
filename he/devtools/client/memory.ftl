@@ -51,21 +51,74 @@ memory-snapshot-file-filter = תמונות מצב של { -brand-product-name }
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = שמירת תמונת מצב…
+memory-snapshot-state-saving-full = תמונת מצב נשמרת…
+memory-snapshot-state-importing = יבוא תמונת מצב…
+memory-snapshot-state-reading = קריאת תמונת מצב…
+memory-snapshot-state-reading-full = תמונת מצב נקראת…
+memory-snapshot-state-saving-census = הדיווח נשמר…
+memory-snapshot-state-saving-census-full = מופק דוח צבירה…
+memory-snapshot-state-saving-tree-map = מפת העץ נשמרת…
+memory-snapshot-state-saving-tree-map-full = מפת העץ נשמרת…
+memory-snapshot-state-error = שגיאה
+memory-snapshot-state-error-full = אירעה שגיאה בעיבוד תמונת מצב זו.
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = קו בסיס
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = השוואה
+memory-diffing-prompt-select-baseline = יש לבחור בתמונת המצב ההתחלתית
+memory-diffing-prompt-select-comparison = בחירת תמונת המצב להשוואה עם מצב הבסיס
+memory-diffing-state-error = שגיאה
+memory-diffing-state-error-full = אירעה שגיאה במהלך השוואת תמונות המצב.
+memory-diffing-state-taking-diff = חישוב הבדלים…
+memory-diffing-state-taking-diff-full = חישוב הבדלים…
+memory-diffing-state-selecting = יש לבחור שתי תמונות מצב להשוואה
+memory-diffing-state-selecting-full = יש לבחור שתי תמונות מצב להשוואה
 
 ## Dominator tree states
 
+memory-dominator-tree-state-fetching = הגדלים מחושבים…
+memory-dominator-tree-state-incremental-fetching = מתקבל…
+memory-dominator-tree-state-incremental-fetching-full = מתקבלים עוד…
+memory-dominator-tree-state-error = שגיאה
 
 ## Individual objects in a group
 
+memory-individuals-state-error = שגיאה
+memory-individuals-state-error-full = אירעה שגיאה בעת אחזור הפריטים הבודדים בקבוצה
+memory-individuals-state-fetching = מתקבל…
+memory-individuals-state-fetching-full = מתקבלים הפריטים הבודדים בקבוצה…
 
 ## Heap view
 
+memory-heap-no-difference = אין הבדל בין שורת הבסיס לבין ההשוואה.
+# Displayed when no objects match the filter.
+memory-heap-none-match = אין התאמות.
+memory-heap-empty = ריק.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = בתים
+    .title = מספר הבתים שנתפסים על־ידי קבוצה זו, ללא תת־קבוצות
+memory-heap-field-count = כמות
+    .title = מספר העצמים הנגישים בקבוצה זו, ללא תת־קבוצות
+memory-heap-field-total-bytes = סה״כ בתים
+    .title = מספר הבתים שנתפסים על־ידי קבוצה זו, כולל תת־קבוצות
+memory-heap-field-total-count = ספירה כוללת
+    .title = מספר העצמים הנגישים בקבוצה זו, כולל תת־קבוצות
+memory-heap-field-name = קבוצה
+    .title = שם קבוצה זו
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = גודל שימור (בתים)
+    .title = סכום הגודל של הפריט עצמו והגדלים של כל שאר הפריטים שנשארו בחיים בעקבותיו
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = גודל שטחי (בתים)
+    .title = גודל האובייקט עצמו
+memory-dominator-tree-field-label = תווית
+    .title = התווית לעצם בזיכרון
 
 ## Tree items
 
