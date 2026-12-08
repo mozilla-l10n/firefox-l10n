@@ -22,6 +22,9 @@ memory-toolbar-diff-snapshots-button =
     .title = Confronta inmagini
 memory-toolbar-import-snapshot-button =
     .title = Inpòrta…
+memory-toolbar-record-call-stacks = Registra stack de alocaçion
+memory-toolbar-record-call-stacks-tooltip =
+    .title = Cangia a registraçion de ciamæ do stack da quande i ògetti vegnan alocæ. Dòppo e inmagini do heap se porian amugiâ e etichetâ pe ciamâ do stack ma solo con quelli ògetti che en creæ dòppo che ti cangi sta òpçion. A registraçion de ciamæ peuan pegiorâ e prestaçioin.
 # Label of the selector used to switch between the Tree Map, Aggregate and
 # Dominators views.
 memory-toolbar-view = Vista:
@@ -38,6 +41,20 @@ memory-toolbar-view-census = Agregou
 # latter goes through the former.
 memory-toolbar-view-dominators = Dominatô
     .title = Amia l'ervo do dominatô e-a superficce de ciù larghe strutue de catue
+# Label of the selector used to choose how objects are grouped in the
+# Aggregate view.
+memory-toolbar-group-by = Gruppo de:
+memory-toolbar-group-by-tooltip =
+    .title = Cangia o mòddo de amugiâ i ògetti
+memory-census-display-type =
+    .title = Amuggia elementi pe tipo
+memory-census-display-call-stack =
+    .title = Amuggia i elementi pe-o stack JavaScript registròu quande i ogetti vegnan alocæ
+memory-census-display-inverted-call-stack =
+    .title = Amuggia i elementi do stack de ciamæ JavaScript invertie registræ quande i ogetti vegnan creæ
+# Label of the selector used to choose how objects are labeled in the
+# Dominators view.
+memory-toolbar-label-by = Etichetou da:
 memory-toolbar-label-by-tooltip =
     .title = Cangia comme son etichettæ i ogetti
 memory-label-display-type =
@@ -49,9 +66,25 @@ memory-tree-map-display-type =
 memory-toolbar-filter =
     .placeholder = Filtro
     .title = Filtra o contegnuo inmagine
+# Button used to go back from the list of individual objects in a group to the
+# Aggregate view. The arrow should point backwards in right-to-left languages.
+memory-toolbar-pop-view = ←
+memory-toolbar-pop-view-label = Vanni inderê a-i agregæ
+memory-toolbar-viewing-individuals = ⁂ Amia i senci in gruppi
 
 ## Snapshot list
 
+# Displayed instead of the time a snapshot was taken, while it’s being processed.
+memory-snapshot-title-loading = Elaboraçion…
+memory-snapshot-save = Sarva
+memory-snapshot-delete-button =
+    .title = Scancella
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = Sarvo inmagine heap
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = Inportaçion inmagine heap
+# Name of the file type filter (*.fxsnapshot) in the file pickers.
+memory-snapshot-file-filter = inmagini heap de { -brand-product-name }
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
