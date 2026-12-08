@@ -17,8 +17,6 @@ perm-geolocation-share-with-site-unsafe-delegation = Permitter que { $host } con
 # Shown below the prompt message when the operating system will display its
 # own permission dialog after the user clicks Allow.
 perm-geolocation-system-will-request-permission = Le systema te demandara de conceder iste permission a { -brand-short-name }.
-# Label of the checkbox used to make the user’s choice permanent.
-perm-geolocation-remember = Memorisar iste decision
 perm-geolocation-allow =
     .label = Permitter
     .accesskey = P
@@ -30,10 +28,7 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
-perm-xr-share-with-site = Permitter que { $host } accede a apparatos de realitate virtual? Isto pote exponer informationes sensibile.
 perm-xr-share-with-file = Permitter que iste file local accede a apparatos de realitate virtual? Isto pote exponer informationes sensibile.
-# Label of the checkbox used to make the user’s choice permanent.
-perm-xr-remember = Memorisar iste decision
 perm-xr-allow =
     .label = Permitter
     .accesskey = P
@@ -115,8 +110,6 @@ perm-fullscreen-exited = Le modo DOM a plen schermo ha terminate: le requestas d
 ##   $host (String) - the origin of the website requesting access.
 
 perm-localhost-allow-with-site = { $host } vole acceder a altere applicationes e servicios sur iste apparato.
-# Label of the checkbox used to make the user’s choice permanent.
-perm-localhost-remember = Rememorar mi election pro iste sito
 perm-localhost-allow =
     .label = Permitter
     .accesskey = P
@@ -143,8 +136,6 @@ perm-midi-share-with-site = Permitter que { $host } accede tu apparatos MIDI?
 perm-midi-share-with-file = Permitter que iste file local accede a tu apparatos MIDI?
 perm-midi-share-sysex-with-site = Permitter que { $host } accede tu apparatos MIDI e invia/recipe messages SysEx?
 perm-midi-share-sysex-with-file = Permitter que iste file local accede tu apparatos MIDI e invia/recipe messages SysEx?
-# Label of the checkbox used to make the user’s choice permanent.
-perm-midi-remember = Rememorar iste decision
 perm-midi-allow =
     .label = Permitter
     .accesskey = P
@@ -156,8 +147,6 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
-perm-serial-share-with-site = Permitte tu que { $host } accede a tu portas serial?
-perm-serial-share-with-file = Permitte tu que iste file local accede a tu portas serial?
 perm-serial-allow =
     .label = Permitter
     .accesskey = P
@@ -189,8 +178,6 @@ perm-storage-access-block =
 
 perm-canvas-site-prompt = Permitter que { $host } usa tu datos de imagine de canevas HTML5?
 perm-canvas-site-prompt-warning = Isto pote esser usate pro univocamente identificar tu computator.
-# Label of the checkbox used to make the user’s choice permanent.
-perm-canvas-remember = Memorisar iste decision
 perm-canvas-allow =
     .label = Permitter
     .accesskey = A
