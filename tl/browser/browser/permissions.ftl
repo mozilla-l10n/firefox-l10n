@@ -7,14 +7,21 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Tandaan ang desisyon na ito
 
 ## Virtual reality permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Tandaan ang desisyon na ito
 
 ## Speech recognition model download prompt
 
+perm-persistent-storage-allow =
+    .label = Payagan
+    .accesskey = A
 
 ## Persistent storage permission prompt
 ## Variables:
@@ -47,6 +54,14 @@ perm-fullscreen-exited = Lumabas sa DOM fullscreen: ang mga permission request a
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Tandaan ang desisyon na ito
+perm-midi-allow =
+    .label = Payagan
+    .accesskey = A
+perm-midi-block =
+    .label = Harangin
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
