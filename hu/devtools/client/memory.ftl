@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Egyedek megtekintése a csoportban
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Feldolgozás…
+memory-snapshot-save = Mentés
 memory-snapshot-delete-button =
     .title = Törlés
 # Title of the file picker used to save a snapshot to disk.
