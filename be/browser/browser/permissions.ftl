@@ -150,6 +150,9 @@ perm-midi-block =
 
 perm-storage-access-message = Дазволiць { $host } выкарыстоўваць свае кукi на { $embeddingHost }?
 perm-storage-access-hint = Вы можаце заблакаваць доступ, калі няясна, навошта { $host } патрэбны гэтыя дадзеныя.
+perm-storage-access-allow =
+    .label = Дазволiць
+    .accesskey = Д
 perm-storage-access-block =
     .label = Блакаваць
     .accesskey = Б
