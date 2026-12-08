@@ -7,14 +7,30 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = یہ فیصلہ یاد رکھیں
+perm-geolocation-allow =
+    .label = اجازت دیں
+    .accesskey = A
+perm-geolocation-block =
+    .label = بلاک کریں
+    .accesskey = B
 
 ## Virtual reality permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = یہ فیصلہ یاد رکھیں
+perm-xr-allow =
+    .label = اجازت دیں
+    .accesskey = A
 
 ## Speech recognition model download prompt
 
+perm-persistent-storage-allow =
+    .label = اجازت دیں
+    .accesskey = A
 
 ## Persistent storage permission prompt
 ## Variables:
@@ -25,6 +41,16 @@
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = { $host } کو اطلاعات بھیجنے کی اجازت دیں؟
+perm-web-notifications-allow =
+    .label = اجازت دیں
+    .accesskey = A
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = ہمیشہ بلاک کریں
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
