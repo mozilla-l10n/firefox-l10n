@@ -691,6 +691,9 @@ support-get-help =
 support-share-ideas =
     .label = Dijeli ideje i povratne informacije
 
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = Saznaj više
@@ -772,6 +775,9 @@ browsing-cfr-features =
     .accesskey = m
 browsing-group =
     .label = Pregledavanje
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Pristupačnost
 preferences-default-zoom-select =
@@ -886,6 +892,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Dodatak ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Prilagođena početna stranica
 home-custom-homepage-subpage =
     .heading = Prilagođena početna stranica
@@ -901,6 +910,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Stranice koje spremiš ili posjetiš
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponzorirani prečaci
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Preporučene priče
 home-prefs-recommended-by-description-generic = Izniman sadržaj koji je pripremila { -brand-product-name } obitelj
@@ -1166,6 +1178,11 @@ sync-signedin-login-failure = Prijavi se za ponovno povezivanje s { $email }
 sync-signedin-login-failure2 =
     .description = Ponovo se prijavi da opet počneš sinkronizirati svoje podatke.
     .label = Odjavljen/a si iz računa { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1435,6 +1452,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Saznaj više
 forms-windows-sso-desc = Upravljaj računima u postavkama uređaja
 windows-passkey-settings-label = Upravljajte pristupnim ključevima u postavkama sustava
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Zatražite pomoć u zaštiti svojih podataka na mreži u { -brand-short-name }u.
     .label = Postavke ploče privatnosti
@@ -1775,6 +1795,9 @@ content-blocking-fingerprinters = Prikupljači digitalnih otisaka
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Poznati i sumnjivi prikupljač digitalnih otisaka
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Potpuna zaštita kolačića izolira kolačiće na stranicu koja ih je postavila, tako da ih programi za praćenje ne mogu koristiti da te prate po stranicama koje posjećuješ.
 content-blocking-etp-standard-tcp-rollout-learn-more = Saznaj više
@@ -1949,6 +1972,30 @@ notifications-empty-message =
 # Shown as a row under the list header when a search matches no website.
 notifications-no-results-message =
     .label = Nijedna web obavijest se ne podudara s tvojom pretragom.
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications at any time, even while the browser is
+# closed.
+notifications-option-always =
+    .label = Uvijek
+notifications-option-never =
+    .label = Nikad
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = Dopusti
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -2191,6 +2238,10 @@ preferences-doh-custom-provider-label =
     .aria-label = Unesi URL prilagođenog pružatelja usluga
 preferences-doh-header2 =
     .heading = DNS preko HTTPS-a
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
 
 ## Connection and software security section
 
