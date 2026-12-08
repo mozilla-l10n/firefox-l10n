@@ -107,6 +107,18 @@ perm-fullscreen-exited = Se salió de la pantalla completa DOM: no se deben emit
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = ¿Permitir a { $host } acceder a tus dispositivos MIDI?
+perm-midi-share-with-file = ¿Permitir que este archivo local acceda a tus dispositivos MIDI?
+perm-midi-share-sysex-with-site = ¿Permitir a { $host } acceder a tus dispositivos MIDI y enviar/recibir mensajes SysEx?
+perm-midi-share-sysex-with-file = ¿Permitir a este archivo local acceder a tus dispositivos MIDI y enviar/recibir mensajes SysEx?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Recordar esta decisión
+perm-midi-allow =
+    .label = Permitir
+    .accesskey = P
+perm-midi-block =
+    .label = Bloquear
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
@@ -120,7 +132,14 @@ perm-fullscreen-exited = Se salió de la pantalla completa DOM: no se deben emit
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = ¿Permitir que { $host } use sus cookies en { $embeddingHost }?
 perm-storage-access-hint = Puede que quieras bloquear el acceso si no está claro por qué { $host } necesita estos datos.
+perm-storage-access-allow =
+    .label = Permitir
+    .accesskey = A
+perm-storage-access-block =
+    .label = Bloquear
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
