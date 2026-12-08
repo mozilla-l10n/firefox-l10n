@@ -103,6 +103,7 @@ a11y-android-role-menubar = barra dei menu
 a11y-android-role-scrollbar = barra di scorrimento
 a11y-android-role-outline = struttura ad albero
 a11y-android-role-outlineitem = elemento struttura ad albero
+a11y-android-role-propertypage = pagina proprietà
 a11y-android-role-definitionlist = elenco definizioni
 a11y-android-role-subscript = pedice
 a11y-android-role-superscript = apice
