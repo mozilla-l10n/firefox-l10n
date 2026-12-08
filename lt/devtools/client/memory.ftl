@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Peržiūrimi grupės elementai
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Apdorojama…
+memory-snapshot-save = Įrašyti į failą
 memory-snapshot-delete-button =
     .title = Trinti
 # Title of the file picker used to save a snapshot to disk.
