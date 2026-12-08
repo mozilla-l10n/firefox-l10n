@@ -119,6 +119,8 @@ perm-midi-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = A bheil thu airson leigeil le { $host } na briosgaidean aice a chleachadh air { $embeddingHost }?
+perm-storage-access-hint = Dh’fhaoidte gum b’ fheàirrde dhut an t-inntrigeadh a bhacadh mur eil thu cinnteach carson a dh’fheumas { $host } an dàta seo.
 perm-storage-access-allow =
     .label = Ceadaich
     .accesskey = A
