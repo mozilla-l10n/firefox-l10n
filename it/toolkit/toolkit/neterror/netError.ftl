@@ -101,6 +101,7 @@ neterror-short-desc-denied-port-access = L’accesso alla porta indicata è stat
 
 neterror-short-desc-file-not-found = Non è possibile trovare { $url }. Controllare il percorso e riprovare.
 neterror-short-desc-file-access-denied = Il file { $url } non è leggibile.
+neterror-short-desc-server-error = È possibile che { $url } stia riscontrando un problema temporaneo oppure sia stato spostato.
 neterror-short-desc-corrupted-content = Durante la connessione con { $url } si è verificata una violazione dei protocolli di rete impossibile da risolvere.
 
 ## Short descriptions of page load errors
