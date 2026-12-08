@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Delete all snapshots
+memory-toolbar-take-snapshot-button =
+    .title = Take snapshot
+memory-toolbar-diff-snapshots-button =
+    .title = Compare snapshots
+memory-toolbar-import-snapshot-button =
+    .title = Import…
 memory-toolbar-record-call-stacks = Record allocation stacks
 memory-toolbar-record-call-stacks-tooltip =
     .title = Toggle the recording of allocation stacks. Subsequent heap snapshots will be able to label and group objects created when allocation stack recording is active by their allocation stack. Recording allocation stacks has a performance overhead.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = View:
+memory-toolbar-view-tooltip =
+    .title = Change the view of the heap snapshot
+memory-toolbar-view-tree-map = Tree Map
+    .title = Visualize memory usage: larger blocks account for a larger percent of memory usage
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Aggregate
+    .title = View a summary of the heap snapshot's contents by aggregating objects into groups
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominators
+    .title = View the dominator tree and surface the largest structures in the heap snapshot
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Group by:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Label by:
+memory-toolbar-label-by-tooltip =
+    .title = Change how objects are labeled
+memory-label-display-type =
+    .title = Label objects by the broad categories they fit in
+memory-label-display-call-stack =
+    .title = Label objects by the JavaScript stack recorded when it was allocated
+memory-tree-map-display-type =
+    .title = Label objects by the broad categories they fit in
+memory-toolbar-filter =
+    .placeholder = Filter
+    .title = Filter the contents of the heap snapshot
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = Fetching individuals in group…
 
 ## Heap view
 
+memory-heap-take-snapshot = Take snapshot
 memory-heap-no-difference = No difference between the baseline and comparison.
 # Displayed when no objects match the filter.
 memory-heap-none-match = No matches.
@@ -132,6 +168,15 @@ memory-individuals-field-node = Node
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = View individual nodes in this group and their retaining paths
+memory-tree-item-load-more = Load more…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = GC Roots
+memory-tree-item-no-stack = (no stack available)
+memory-tree-item-no-filename = (no filename available)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (root)
 
 ## Retaining paths
 
