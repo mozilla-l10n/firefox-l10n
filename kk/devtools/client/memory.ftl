@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Бөлек бұтақтарды топ�
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Өңдеуде…
+memory-snapshot-save = Сақтау
 memory-snapshot-delete-button =
     .title = Өшіру
 # Title of the file picker used to save a snapshot to disk.
