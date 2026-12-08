@@ -30,6 +30,8 @@
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Otkazani zahtjevi za dozvole na čekanju: zahtjevi za dozvole ne bi trebali biti izdani prije ulaska u DOM cijeli ekran.
+perm-fullscreen-exited = Izašli ste iz DOM cijelog ekrana: zahtjevi za dozvole ne bi trebali biti izdavani dok ste u DOM cijelom ekranu.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
