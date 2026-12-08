@@ -43,7 +43,7 @@ perm-xr-block =
 ## Speech recognition model download prompt
 
 # Label of the checkbox used to make the user’s choice permanent.
-perm-persistent-storage-remember = Memorar iste decision
+perm-persistent-storage-remember = Recordar iste decision
 perm-persistent-storage-allow =
     .label = Permitter
     .accesskey = P
@@ -114,6 +114,8 @@ perm-fullscreen-exited = Le modo DOM a plen schermo ha terminate: le requestas d
 ##   $host (String) - the origin of the website requesting access.
 
 perm-localhost-allow-with-site = { $host } vole acceder a altere applicationes e servicios sur iste apparato.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Recordar mi election pro iste sito
 perm-localhost-allow =
     .label = Permitter
     .accesskey = P
@@ -121,6 +123,8 @@ perm-localhost-block =
     .label = Blocar
     .accesskey = B
 perm-local-network-allow-with-site = { $host } vole acceder a applicationes e servicios sur apparatos connexe a tu rete local.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Recordar mi election pro iste sito
 perm-local-network-allow =
     .label = Permitter
     .accesskey = P

@@ -1621,6 +1621,12 @@ history-custom-description4 =
 history-private-browsing-permanent =
     .label = Sempre usar le modo de navigation private
     .accesskey = p
+history-remember-browser-option =
+    .label = Recordar chronologia de navigation e discargamento
+    .accesskey = n
+history-remember-search-option =
+    .label = Recordar chronologia de recercas e formularios
+    .accesskey = R
 history-clear-on-close-option =
     .label = Vacuar le chronologia quando { -brand-short-name } se claude
     .accesskey = r
@@ -1647,6 +1653,8 @@ history-group =
     .label = Chronologia
 history-mode-radio-group =
     .aria-label = Chronologia
+history-remember-option-all2 =
+    .label = Recordar chronologia
 
 ## Privacy Section - Site Data
 
