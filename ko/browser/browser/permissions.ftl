@@ -116,6 +116,24 @@ perm-fullscreen-exited = 종료된 DOM 전체 화면: DOM 전체 화면에서 �
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } 사이트가 이 기기의 다른 앱과 서비스에 접근하려고 합니다.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = 이 사이트에 대해 내 선택 기억하기
+perm-localhost-allow =
+    .label = 허용
+    .accesskey = A
+perm-localhost-block =
+    .label = 차단
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } 사이트가 로컬 네트워크에 연결된 기기의 앱과 서비스에 접근하려고 합니다.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = 이 사이트에 대해 내 선택 기억하기
+perm-local-network-allow =
+    .label = 허용
+    .accesskey = A
+perm-local-network-block =
+    .label = 차단
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = { $host } 사이트가 직렬 포트에 접근하도록 허용하시겠습니까?
+perm-serial-share-with-file = 이 로컬 파일이 직렬 포트에 접근하도록 허용하시겠습니까?
+perm-serial-allow =
+    .label = 허용
+    .accesskey = A
+perm-serial-block =
+    .label = 차단
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
@@ -164,3 +190,12 @@ perm-storage-access-block =
 ##   $host (String) - the host name of the website requesting access.
 
 perm-canvas-site-prompt = { $host } 사이트가 HTML5 캔버스 이미지 데이터를 사용하도록 허용하시겠습니까?
+perm-canvas-site-prompt-warning = 컴퓨터를 고유하게 식별하는 데 사용될 수 있습니다.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = 이 선택 기억하기
+perm-canvas-allow =
+    .label = 허용
+    .accesskey = A
+perm-canvas-block =
+    .label = 차단
+    .accesskey = B
