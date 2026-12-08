@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = అన్ని స్నాప్షాట్లు తొలగించు
+memory-toolbar-take-snapshot-button =
+    .title = స్నాప్‌షాటు తీయి
+memory-toolbar-diff-snapshots-button =
+    .title = స్నాప్షాట్లు సరిపోల్చు
+memory-toolbar-import-snapshot-button =
+    .title = దిగుమతి చేయి…
 memory-toolbar-record-call-stacks = కాల్ స్టాక్స్ ను రికార్డ్ చేయి
 memory-toolbar-record-call-stacks-tooltip =
     .title = ఒక వస్తువు కేటాయించినప్పుడు దాని యొక్క కాల్ స్టాక్ రికార్డింగ్ ను మార్చు. తదుపరి స్నాప్షాట్లు కాల్ స్టాక్స్ సమూహం మరియు లేబుల్ వస్తువులు చెయ్యగలరు, కానీ ఈ ఎంపికను మార్చుటకు తర్వాత రూపొందించిన ఆ వస్తువులతో సాధ్యమవుతుంది. కాల్ స్టాక్స్ రికార్డింగ్ ఒక పనితన భారమవుతుంది.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = వీక్షణ:
+memory-toolbar-view-tooltip =
+    .title = స్నాప్షాట్ వీక్షణా రీతీని మార్చు
+memory-toolbar-view-tree-map = ట్రీ మ్యాప్
+    .title = మెమరీ వాడుక దృశ్యమానం: పెద్ద బ్లాక్స్ మెమరీ వాడుక యొక్క పెద్ద శాతం
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = అగ్రిగేట్
+    .title = ఆబ్జెక్టులను సమూహాలుగా కలపడం ద్వారా స్నాప్‌షాట్ లోని విషయాల సారాంశం చూడండి
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = డామినేటర్లు
+    .title = స్నాప్‌షాటు లోని పెద్ద నిర్మాణాలను కనుగొనడానికి డామినేటర్ ట్రీని చూడండి
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = సమూహ ఆధారం:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = లేబుల్:
+memory-toolbar-label-by-tooltip =
+    .title = ఎలా వస్తువులు లేబుల్ చేస్తారో మార్చండి
+memory-label-display-type =
+    .title = సరిపోయే విస్తృత విభాగాలుగా వస్తువులను లేబుల్ చేయి
+memory-label-display-call-stack =
+    .title = ఆబ్జెక్ట్ కేటాయించినప్పుడు JavaScript స్టాక్ ద్వారా అంశాలను సమూహము చేయి
+memory-tree-map-display-type =
+    .title = సరిపోయే విస్తృత విభాగాలుగా వస్తువులను లేబుల్ చేయి
+memory-toolbar-filter =
+    .placeholder = వడపోత
+    .title = స్నాప్షాట్ యొక్క కంటెంట్లను ఫిల్టర్ చేయి
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = గ్రూప్ లో వ్యక�
 
 ## Heap view
 
+memory-heap-take-snapshot = స్నాప్‌షాటు తీయి
 memory-heap-no-difference = ప్రామాణికం మరియు పోలిక మధ్య ఎటువంటి తేడా లేదు.
 # Displayed when no objects match the filter.
 memory-heap-none-match = సరిపోలికలు లేవు.
@@ -132,6 +168,15 @@ memory-individuals-field-node = నోడ్
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = ఈ గుంపులో వ్యక్తిగత నోడ్లను మరియు వాటి నిలబెట్టుకొను మార్గాలు చూడండి
+memory-tree-item-load-more = మరిన్ని లోడ్‌చేయి...
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = GC రూట్లు
+memory-tree-item-no-stack = (ఏ దత్తాంశం అందుబాటులో లేదు)
+memory-tree-item-no-filename = (ఏ ఫైల్ పేరు అందుబాటులో లేదు)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (root)
 
 ## Retaining paths
 
