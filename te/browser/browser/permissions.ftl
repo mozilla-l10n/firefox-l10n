@@ -74,6 +74,18 @@ perm-web-notifications-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow =
+    .label = అనుమతించు
+    .accesskey = A
+perm-localhost-block =
+    .label = నిరోధించు
+    .accesskey = B
+perm-local-network-allow =
+    .label = అనుమతించు
+    .accesskey = A
+perm-local-network-block =
+    .label = నిరోధించు
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
