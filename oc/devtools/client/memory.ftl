@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Suprimir totes los instantanèus
+memory-toolbar-take-snapshot-button =
+    .title = Prendre un instantanèu
+memory-toolbar-diff-snapshots-button =
+    .title = Comparar los instantanèus
+memory-toolbar-import-snapshot-button =
+    .title = Importar…
 memory-toolbar-record-call-stacks = Enregistrar las pilas d’afectacion
 memory-toolbar-record-call-stacks-tooltip =
     .title = Activar/Desactivar l’enregistrament de las pilas d’afectacions. Los instantanèus venents seràn capables de far de grops e de noms per pilas d’afectacions, mas sonque amb los objèctes creats après l'activacion d'aquesta opcion. L’enregistrament de las pilas d’afectacions a un impacte negatiu sus las performanças.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Veire :
+memory-toolbar-view-tooltip =
+    .title = Cambiar la vista de l'instantanèu
+memory-toolbar-view-tree-map = Mapa de l'arbre
+    .title = Visualizar l'usatge de la memòria : los blòcs mai grands comptan per un percentatge d'utilizacion mai grand
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Agregar
+    .title = Afichar un resumit dels contenguts de l'instantanèu amb los objèctes agragats en grops
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominators
+    .title = Afichar l’arbre dels dominators e las estructuras mai grandas de l’instantanèu
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Gropar segon :
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Etiquetar segon :
+memory-toolbar-label-by-tooltip =
+    .title = Cambiar lo biais d'etiquetar los objèctes
+memory-label-display-type =
+    .title = Etiquetar los objèctes segon las categorias generala que los conten
+memory-label-display-call-stack =
+    .title = Etiquetar los objèctes segon la pila JavaScript enregistrada pendent lor afectacion
+memory-tree-map-display-type =
+    .title = Etiquetar los objèctes segon las categorias generala que los conten
+memory-toolbar-filter =
+    .placeholder = Filtrar
+    .title = Filtrar los contenguts de l'instantanèu
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = Recuperacion dels individus del grop…
 
 ## Heap view
 
+memory-heap-take-snapshot = Prendre un instantanèu
 memory-heap-no-difference = I a pas cap de diferéncia entre la linha de basa e la comparason.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Pas cap de correspondéncia.
@@ -132,6 +168,15 @@ memory-individuals-field-node = Nos
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Afichar los noses individuals dins aqueste grop e lors camins de restenca
+memory-tree-item-load-more = N'afichar mai…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = Raices GC
+memory-tree-item-no-stack = (cap de pila pas disponibla)
+memory-tree-item-no-filename = (cap de nom de fichièr pas disponible)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (raiç)
 
 ## Retaining paths
 
