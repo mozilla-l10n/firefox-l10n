@@ -22,6 +22,10 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = { $host } සඳහා අතථ්‍ය යථාර්ථ උපාංග වෙත ප්‍රවේශ වීමට ඉඩ දෙන්නද? මෙයින් සංවේදී තොරතුරු හෙළි විය හැකිය.
+perm-xr-share-with-file = මෙම ස්ථානීය ගොනුවට අතථ්‍ය යථාර්ථ උපාංග වෙත ප්‍රවේශ වීමට ඉඩ දෙන්නද? මෙයින් සංවේදී තොරතුරු හෙළි විය හැකිය.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = මෙම තීරණය මතක තබාගන්න
 perm-xr-allow =
     .label = ඉඩ දෙන්න
     .accesskey = A
@@ -32,6 +36,12 @@ perm-xr-block =
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = තීරණය මතක තබාගන්න
+perm-persistent-storage-allow =
+    .label = ඉඩ දෙන්න
+    .accesskey = A
+perm-persistent-storage-block =
+    .label = අවහිර
+    .accesskey = B
 speech-recognition-model-download-allow =
     .label = ඉදිරියට
     .accesskey = C
@@ -49,11 +59,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = { $host } වෙත අනවරත ආචයනයේ දත්ත ගබඩා කිරීමට ඉඩ දෙන්නද?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = { $host } සඳහා දැනුම්දීම් යැවීමට ඉඩ දෙන්නද?
+perm-web-notifications-allow =
+    .label = ඉඩ දෙන්න
+    .accesskey = A
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = සෑමවිට අවහිර
+    .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = අවහිර
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
