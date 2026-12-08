@@ -81,6 +81,9 @@ neterror-sslkeylogging-warning =
 
 ## Short descriptions of page load errors
 
+neterror-short-desc-proxy-resolve-failure = Impossibile stabilire una connessione con il server proxy configurato. Verificare le impostazioni e riprovare.
+neterror-short-desc-proxy-connect-failure = La connessione è stata rifiutata tentando di contattare il proxy impostato. Controllare la configurazione del proxy e riprovare.
+neterror-short-desc-unsafe-content-type = La pagina che si sta cercando di visualizzare non può essere mostrata poiché è contenuta in un tipo di file non sicuro da aprire. Contattare il proprietario del sito web per informarlo del problema.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -91,6 +94,7 @@ neterror-sslkeylogging-warning =
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-malware-blocked = Il sito web { $hostname } è stato segnalato come sito web malevolo ed è stato bloccato sulla base delle impostazioni di sicurezza.
 
 ## Short descriptions of page load errors
 ## Variables:

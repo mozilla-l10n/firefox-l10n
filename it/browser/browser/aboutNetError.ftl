@@ -7,11 +7,15 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
+browser-neterror-short-desc-redirect-loop = { -brand-short-name } ha rilevato che il server sta reindirizzando la richiesta per questa pagina in modo che non possa mai essere completata.
+browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } è configurato per utilizzare un server proxy che non risulta raggiungibile.
+browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } è configurato per utilizzare un server proxy che sta rifiutando le connessioni.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $url (String) - The address that could not be loaded.
 
+browser-neterror-short-desc-file-not-found = Impossibile trovare il file { $url }.
 
 ## Short descriptions of page load errors
 ## Variables:
