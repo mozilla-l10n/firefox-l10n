@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = සියළුම සැණරූ මකන්න
+memory-toolbar-take-snapshot-button =
+    .title = සැණරුවක් ගන්න
+memory-toolbar-diff-snapshots-button =
+    .title = සැණරූ සසඳන්න
+memory-toolbar-import-snapshot-button =
+    .title = ආයාතය…
+memory-toolbar-view-tooltip =
+    .title = සැණරුවේ දැක්ම වෙනස් කරන්න
+# Button used to go back from the list of individual objects in a group to the
+# Aggregate view. The arrow should point backwards in right-to-left languages.
+memory-toolbar-pop-view = ←
 
 ## Snapshot list
 
+# Displayed instead of the time a snapshot was taken, while it’s being processed.
+memory-snapshot-title-loading = සැකසෙමින්…
+memory-snapshot-save = සුරකින්න
+memory-snapshot-delete-button =
+    .title = මකන්න
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = සැණරුව සුරකින්න
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = සැණරුව ආයාත කරන්න
+# Name of the file type filter (*.fxsnapshot) in the file pickers.
+memory-snapshot-file-filter = ෆයර්ෆොක්ස් සැණරූ
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
@@ -56,6 +80,7 @@ memory-individuals-state-fetching = ලබා ගනිමින්…
 
 ## Heap view
 
+memory-heap-take-snapshot = සැණරුවක් ගන්න
 # Displayed when no objects match the filter.
 memory-heap-none-match = ගැලපීම් නැත.
 memory-heap-empty = හිස්.
@@ -67,6 +92,9 @@ memory-heap-field-name = සමුහය
 
 ## Tree items
 
+memory-tree-item-load-more = තවත් පූරණය…
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (මූලය)
 
 ## Retaining paths
 
