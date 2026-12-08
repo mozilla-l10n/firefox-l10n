@@ -82,3 +82,9 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-allow =
+    .label = Payagan
+    .accesskey = A
+perm-canvas-block =
+    .label = Harangin
+    .accesskey = B
