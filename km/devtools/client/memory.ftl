@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = លុប​រូប​ទាំងអស់
+memory-toolbar-take-snapshot-button =
+    .title = ថត​រូប
+memory-toolbar-diff-snapshots-button =
+    .title = ប្រៀបធៀប​រូបថត
+memory-toolbar-import-snapshot-button =
+    .title = នាំចូល…​
 memory-toolbar-record-call-stacks = ថត​​ជង់​ការ​ហៅ
 memory-toolbar-record-call-stacks-tooltip =
     .title = បិទ/បើក​កំណត់ត្រា​បណ្ដុំ​ការ​ហៅ​​នៅ​ពេល​វត្ថុ​ណា​មួយ​ត្រូវ​បាន​​​​បម្រុងទុក។ រូបថត​​ជា​បន្ត​បន្ទាប់​នឹង​​អាច​ដាក់​​ជា​ក្រុម និង​ដាក់​ស្លាក​វត្ថុ​តាម​បណ្ដុំ​ការ​ហៅ ប៉ុន្តែ​មាន​តែ​វត្ថុ​ដែល​បាន​បង្កើត​​ទាំងនោះ​ទេ​បាន​បង្កើត​ បន្ទាប់​ពី​បិទ/បើក​ជម្រើស​នេះ។ ការ​កត់ត្រា​បណ្ដុំ​ការ​ហៅ​​មាន​ការ​ប្រើប្រាស់​​ខាង​លើ។
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = មើល៖
+memory-toolbar-view-tooltip =
+    .title = ប្ដូរ​ការ​មើល​រូបថត
+memory-toolbar-view-tree-map = ប្លង់​មែកធាង
+    .title = ការ​ប្រើប្រាស់​អង្គចងចាំ​ដែល​មើល​ឃើញ៖ បិទ​គណនី​ទ្រង់ទ្រាយ​ធំ​​ពេល​មាន​​​​​ភាគរយ​ការ​ប្រើប្រាស់​អង្គចងចាំ​​​​ធំធេង​
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = ប្រមូលផ្ដុំ
+    .title = មើល​សេចក្ដី​សង្ខេប​នៃ​មាតិកា​របស់​រូបថត​ដោយ​ដាក់​បញ្ចូល​វត្ថុ​ចូលគ្នា​ជា​ក្រុម
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = អ្នក​មាន​អំណាច​លើ
+    .title = មើល​មែកធាង​អ្នក​មាន​អំណាចលើ និង​ផ្ទៃ​រាបស្មើ​នៃ​រចនាសម្ព័ន្ធ​ធំ​បំផុត​នៅ​ក្នុង​រូបថត
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = ដាក់ជា​ក្រុម​តាម៖
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = ដាក់​ស្លាក​តាម៖
+memory-toolbar-label-by-tooltip =
+    .title = ប្ដូរ​របៀប​ដាក់​ស្លាក​វត្ថុ
+memory-label-display-type =
+    .title = ដាក់​ស្លាក់​វត្ថុ​តាម​ប្រភេទ​ទូលំទូលាយ​ដែល​ពួកវា​ត្រូវគ្នា
+memory-label-display-call-stack =
+    .title = ដាក់​ស្លាក​វត្ថុ​តាម​ក្រុម JavaScript ដែល​បាន​ថត​នៅ​ពេល​វា​ត្រូវ​បាន​បម្រុងទុក
+memory-tree-map-display-type =
+    .title = ដាក់​ស្លាក់​វត្ថុ​តាម​ប្រភេទ​ទូលំទូលាយ​ដែល​ពួកវា​ត្រូវគ្នា​
+memory-toolbar-filter =
+    .placeholder = ​តម្រង​
+    .title = ច្រោះ​មាតិកា​នៃ​រូបថត
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = កំពុង​ប្រមូល​
 
 ## Heap view
 
+memory-heap-take-snapshot = ថត​រូប
 memory-heap-no-difference = មិន​មាន​ភាព​ខុសគ្នា​រវាង​បន្ទាត់​មូលដ្ឋាន និង​ការ​ប្រៀបធៀប។
 # Displayed when no objects match the filter.
 memory-heap-none-match = មិន​ផ្គូផ្គង។
@@ -116,6 +152,15 @@ memory-individuals-field-node = ថ្នាំង
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = មើល​ថ្នាំង​នីមួយៗ​នៅ​ក្នុង​ក្រុម​នេះ និង​​​គន្លង​រក្សាទុក​របស់​វា
+memory-tree-item-load-more = ផ្ទុក​ទៀត...
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = ឫស GC
+memory-tree-item-no-stack = (មិន​មាន​ជង់​​អាច​ប្រើ​បាន​ទេ)
+memory-tree-item-no-filename = (មិន​មាន​ឈ្មោះ​ឯកសារ​​អាច​ប្រើ​បាន​ទេ)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (ឫស)
 
 ## Retaining paths
 
