@@ -14,7 +14,22 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = מחיקת כל תמונות המצב
+memory-toolbar-take-snapshot-button =
+    .title = לקיחת תמונת מצב
+memory-toolbar-diff-snapshots-button =
+    .title = השוואת תמונות מצב
+memory-toolbar-import-snapshot-button =
+    .title = ייבוא…
 memory-toolbar-record-call-stacks = הקלטת מחסניות קריאות
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = תצוגה:
+memory-toolbar-view-tooltip =
+    .title = שינוי תצוגת תמונת המצב
+memory-toolbar-view-tree-map = מפת עץ
+    .title = הצגה חזותית של השימוש בזיכרון: מקטעים גדולים יותר מציינים אחוז גדול יותר של שימוש בזיכרון
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = קיבוץ לפי:
@@ -29,6 +44,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = סימון לפי:
+memory-toolbar-label-by-tooltip =
+    .title = שינוי אופן סימון הפריטים
+memory-label-display-type =
+    .title = סימון רכיבים לפי הקטגוריות הרחבות שהם מתאימים להן
+memory-label-display-call-stack =
+    .title = סימון רכיבים לפי מחסנית ה־JavaScript שנרשמה בעת ההקצאה
+memory-tree-map-display-type =
+    .title = סימון רכיבים לפי הקטגוריות הרחבות שהם מתאימים להן
+memory-toolbar-filter =
+    .placeholder = סינון
+    .title = סינון התכנים של תמונת המצב
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = →
@@ -94,6 +120,7 @@ memory-individuals-state-fetching-full = מתקבלים הפריטים הבוד�
 
 ## Heap view
 
+memory-heap-take-snapshot = לקיחת תמונת מצב
 memory-heap-no-difference = אין הבדל בין שורת הבסיס לבין ההשוואה.
 # Displayed when no objects match the filter.
 memory-heap-none-match = אין התאמות.
@@ -122,6 +149,11 @@ memory-dominator-tree-field-label = תווית
 
 ## Tree items
 
+memory-tree-item-load-more = מידע נוסף…
+memory-tree-item-no-stack = (אין מחסנית זמינה)
+memory-tree-item-no-filename = (אין שם קובץ זמין)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (שורש)
 
 ## Retaining paths
 
