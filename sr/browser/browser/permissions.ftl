@@ -158,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Дозволити страници { $host } приступ вашим серијским портовима?
+perm-serial-share-with-file = Дозволити овој локалној датотеци приступ вашим серијским портовима?
+perm-serial-allow =
+    .label = Дозволи
+    .accesskey = Д
+perm-serial-block =
+    .label = Блокирај
+    .accesskey = Б
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
