@@ -35,6 +35,7 @@ perm-persistent-storage-allow =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = សំណើសុំការអនុញ្ញាតដែលកំពុងរង់ចាំត្រូវបានលុបចោល៖ សំណើសុំការអនុញ្ញាតមិនគួរត្រូវបានចេញមុនពេលចូលអេក្រង់ពេញ DOM ទេ។
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -50,6 +51,8 @@ perm-persistent-storage-allow =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = ចងចាំ​ការ​សម្រេចចិត្ត​នេះ
 
 ## Serial port permission prompt
 ## Variables:
