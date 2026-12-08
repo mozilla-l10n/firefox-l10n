@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Individuelle Knoten der Gruppe werden a
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Wird verarbeitet…
+memory-snapshot-save = Speichern
 memory-snapshot-delete-button =
     .title = Löschen
 # Title of the file picker used to save a snapshot to disk.
