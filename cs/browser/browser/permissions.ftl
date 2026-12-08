@@ -7,6 +7,11 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = Systém vás požádá o udělení tohoto oprávnění pro { -brand-short-name }.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Zapamatovat si toto rozhodnutí
 perm-geolocation-allow =
     .label = Povolit
     .accesskey = P
@@ -18,10 +23,26 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = Chcete serveru { $host } povolit přístup k vašim zařízením pro virtuální realitu? Může tím dojít k odhalení citlivých informací.
+perm-xr-share-with-file = Chcete povolit tomuto místnímu souboru přistupovat k vašim zařízením pro virtuální realitu? Může tím dojít k odhalení citlivých informací.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Zapamatovat si toto rozhodnutí
+perm-xr-allow =
+    .label = Povolit
+    .accesskey = P
+perm-xr-block =
+    .label = Blokovat
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Zapamatovat si toto rozhodnutí
+perm-persistent-storage-allow =
+    .label = Povolit
+    .accesskey = P
+perm-persistent-storage-block =
+    .label = Blokovat
+    .accesskey = B
 speech-recognition-model-download-header = Nastavit rozpoznávání řeči?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } provádí rozpoznávání řeči přímo ve vašem zařízení, takže zvuková data zůstávají v něm. Až budete pokračovat, zahájí se stahování přibližně { $sizeMB } MB dat potřebných k nastavení.
@@ -49,11 +70,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Chcete povolit serveru { $host } ukládat data natrvalo?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Chcete serveru { $host } povolit zasílat vám oznámení?
+perm-web-notifications-allow =
+    .label = Povolit
+    .accesskey = P
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Vždy blokovat
+    .accesskey = V
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Blokovat
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
