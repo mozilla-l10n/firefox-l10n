@@ -116,6 +116,24 @@ perm-fullscreen-exited = DOM 全画面表示モードを終了しました: DOM 
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } が端末上の他のアプリとサービスへのアクセス許可を求めています。
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = このサイトでの選択を記憶する
+perm-localhost-allow =
+    .label = 許可
+    .accesskey = A
+perm-localhost-block =
+    .label = ブロック
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } がローカルネットワークに接続されている端末上のアプリとサービスへのアクセス許可を求めています。
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = このサイトでの選択を記憶する
+perm-local-network-allow =
+    .label = 許可
+    .accesskey = A
+perm-local-network-block =
+    .label = ブロック
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = { $host } にシリアルポートへのアクセスを許可しますか？
+perm-serial-share-with-file = このローカルファイルにシリアルポートへのアクセスを許可しますか？
+perm-serial-allow =
+    .label = 許可
+    .accesskey = A
+perm-serial-block =
+    .label = ブロック
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
@@ -150,6 +176,12 @@ perm-midi-block =
 
 perm-storage-access-message = { $embeddingHost } で Cookie の利用を { $host } に許可しますか？
 perm-storage-access-hint = { $host } がこのデータを利用する理由が不明な場合は、アクセスのブロックをおすすめします。
+perm-storage-access-allow =
+    .label = 許可
+    .accesskey = A
+perm-storage-access-block =
+    .label = ブロック
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
