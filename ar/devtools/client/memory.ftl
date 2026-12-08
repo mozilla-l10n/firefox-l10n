@@ -14,6 +14,19 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = احذف كل اللقطات
+memory-toolbar-take-snapshot-button =
+    .title = خُذ لقطة
+memory-toolbar-diff-snapshots-button =
+    .title = قارِن اللقطات
+memory-toolbar-import-snapshot-button =
+    .title = استورد…
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = منظور:
+memory-toolbar-view-tooltip =
+    .title = غيّر منظور اللقطة
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = جمِّع حسب:
@@ -21,6 +34,8 @@ memory-toolbar-group-by-tooltip =
     .title = غيِّر طريقة تجميع الكائنات
 memory-census-display-type =
     .title = جمّع العناصر حسب نوعها
+memory-toolbar-label-by-tooltip =
+    .title = غيّر طريقة تسمية الكائنات
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = →
@@ -73,6 +88,7 @@ memory-individuals-state-fetching = يجلب…
 
 ## Heap view
 
+memory-heap-take-snapshot = خُذ لقطة
 # Displayed when no objects match the filter.
 memory-heap-none-match = لا تطابقات.
 
