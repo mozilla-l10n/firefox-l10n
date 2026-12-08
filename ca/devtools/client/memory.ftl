@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ S'estan mostrant els individus d'un gru
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = S'està processant…
+memory-snapshot-save = Desa
 memory-snapshot-delete-button =
     .title = Suprimeix
 # Title of the file picker used to save a snapshot to disk.
