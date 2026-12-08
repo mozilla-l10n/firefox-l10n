@@ -116,6 +116,24 @@ perm-fullscreen-exited = DOM فل سکرین کنوں ٻاہر نکھتا: DOM �
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } ایں ڈیوائس تے بیاں ایپس تے سروساں تائیں رسائی چاہندا ہے۔
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = ایں سائٹ کیتے میݙی پسند یاد رکھو
+perm-localhost-allow =
+    .label = اجازت ڈیو
+    .accesskey = A
+perm-localhost-block =
+    .label = بلاک کرو
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } تہاݙے مقامی نیٹ ورک نال جڑے ڈیوائساں تے ایپس تے سروساں تائیں رسائی چاہندا ہے۔
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = ایں سانٹ کیٹے میݙی پسند یاد رکھو
+perm-local-network-allow =
+    .label = اجازت ڈیو
+    .accesskey = A
+perm-local-network-block =
+    .label = بلاک کرو
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,9 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = کیا { $host } کوں تہاݙے سیریل پورٹس تک رسائی ݙتی ونڄے؟
+perm-serial-share-with-file = کیا ایں مقامی فائل کوں تہاݙے سیریل پورٹس تک رسائی ݙتی ونڄے؟
 perm-serial-allow =
     .label = اجازت ڈیو
     .accesskey = A
+perm-serial-block =
+    .label = بلاک کرو
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
