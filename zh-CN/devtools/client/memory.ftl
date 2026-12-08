@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = 删除所有快照
+memory-toolbar-take-snapshot-button =
+    .title = 拍摄快照
+memory-toolbar-diff-snapshots-button =
+    .title = 比较快照
+memory-toolbar-import-snapshot-button =
+    .title = 导入…
 memory-toolbar-record-call-stacks = 记录调用堆栈
 memory-toolbar-record-call-stacks-tooltip =
     .title = 切换分配堆的记录。当分配堆的记录已被激活时，堆(heap)快照将以标签和组对象的形式创建。记录分配堆存在性能开销。
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = 视图：
+memory-toolbar-view-tooltip =
+    .title = 更改堆(heap)快照的视图
+memory-toolbar-view-tree-map = 树状图
+    .title = 可视化内存占用：较大的块表示占用了较多内存（百分比）
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = 聚合
+    .title = 聚合对象到组以查看堆快照内容的摘要
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = 关联性
+    .title = 查看堆(heap)快照中支配树和表面的最大结构
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = 分组：
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = 标签为：
+memory-toolbar-label-by-tooltip =
+    .title = 更改对象的标签方式
+memory-label-display-type =
+    .title = 按它们适合的大类标签对象
+memory-label-display-call-stack =
+    .title = 按它被分配时被记录的 JavaScript 栈标签对象
+memory-tree-map-display-type =
+    .title = 按它们适合的大类标签对象
+memory-toolbar-filter =
+    .placeholder = 过滤器
+    .title = 过滤堆(heap)快照的内容
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -41,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ 在组中查看单项
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = 正在处理…
+memory-snapshot-save = 保存
 memory-snapshot-delete-button =
     .title = 删除
 # Title of the file picker used to save a snapshot to disk.
@@ -101,6 +137,7 @@ memory-individuals-state-fetching-full = 正在获取组中单项…
 
 ## Heap view
 
+memory-heap-take-snapshot = 拍摄快照
 memory-heap-no-difference = 在基准与比较之间没有区别。
 # Displayed when no objects match the filter.
 memory-heap-none-match = 没有匹配的结果。
@@ -132,6 +169,15 @@ memory-individuals-field-node = 节点
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = 查看此组及其依赖路径中的单个节点
+memory-tree-item-load-more = 加载更多…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = GC 根
+memory-tree-item-no-stack = (无可用堆栈)
+memory-tree-item-no-filename = (没有可用的文件名)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (根)
 
 ## Retaining paths
 
