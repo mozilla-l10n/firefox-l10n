@@ -6,6 +6,9 @@
 ### Strings used in about:unloads, allowing users to manage the "tab unloading"
 ### feature.
 
+about-unloads-memory-in-mb2 = { NUMBER($mem, maximumFractionDigits: 2) } MB
+about-unloads-memory-in-mb-tooltip2 =
+    .title = { NUMBER($mem, maximumFractionDigits: 2) } MB
 about-unloads-memory-in-mb = { NUMBER($mem, maxFractionalUnits: 2) } MB
 about-unloads-memory-in-mb-tooltip =
     .title = { NUMBER($mem, maxFractionalUnits: 2) } MB
