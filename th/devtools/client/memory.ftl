@@ -54,27 +54,89 @@ memory-snapshot-file-filter = { -brand-product-name } Snapshots
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = กำลังบันทึกสแนปช็อต…
+memory-snapshot-state-saving-full = กำลังบันทึกสแนปช็อต…
+memory-snapshot-state-importing = กำลังนำเข้าสแนปช็อต…
+memory-snapshot-state-reading = กำลังอ่านสแนปช็อต…
+memory-snapshot-state-reading-full = กำลังอ่านสแนปช็อต…
+memory-snapshot-state-saving-census = กำลังบันทึกรายงาน…
+memory-snapshot-state-saving-census-full = กำลังสร้างรายงานค่ารวม…
+memory-snapshot-state-saving-tree-map = กำลังบันทึกแผนที่ต้นไม้…
+memory-snapshot-state-saving-tree-map-full = กำลังบันทึกแผนที่ต้นไม้…
+memory-snapshot-state-error = ข้อผิดพลาด
+memory-snapshot-state-error-full = เกิดข้อผิดพลาดในการประมวลผลสแนปช็อตนี้
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = ขั้นต้น
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = การเปรียบเทียบ
+memory-diffing-prompt-select-baseline = เลือกสแนปช็อตขั้นต้น
+memory-diffing-prompt-select-comparison = เลือกสแนปช็อตเพื่อเปรียบเทียบกับสแนปช็อตขั้นต้น
+memory-diffing-state-error = ข้อผิดพลาด
+memory-diffing-state-error-full = มีข้อผิดพลาดขณะเปรียบเทียบสแนปช็อต
+memory-diffing-state-taking-diff = กำลังคำนวณความแตกต่าง…
+memory-diffing-state-taking-diff-full = กำลังคำนวณความแตกต่าง…
+memory-diffing-state-selecting = เลือก 2 สแนปช็อตที่จะเปรียบเทียบ
+memory-diffing-state-selecting-full = เลือก 2 สแนปช็อตที่จะเปรียบเทียบ
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = กำลังสร้างรายงานตัวควบคุม…
+memory-dominator-tree-state-computing-full = กำลังสร้างรายงานตัวควบคุม…
+memory-dominator-tree-state-fetching = กำลังคำนวณขนาด…
+memory-dominator-tree-state-fetching-full = กำลังคำนวณขนาดสะสมของตัวควบคุม…
+memory-dominator-tree-state-incremental-fetching = กำลังดึงข้อมูล…
+memory-dominator-tree-state-incremental-fetching-full = กำลังดึงข้อมูลเพิ่มเติม…
+memory-dominator-tree-state-error = ข้อผิดพลาด
+memory-dominator-tree-state-error-full = เกิดข้อผิดพลาดขณะประมวลผลทรีตัวควบคุม
 
 ## Individual objects in a group
 
+memory-individuals-state-error = ข้อผิดพลาด
+memory-individuals-state-error-full = มีข้อผิดพลาดขณะดึงข้อมูลของแต่ละรายการที่อยู่ในกลุ่ม
+memory-individuals-state-fetching = กำลังดึงข้อมูล…
+memory-individuals-state-fetching-full = กำลังดึงข้อมูลของแต่ละรายการที่อยู่ในกลุ่ม…
 
 ## Heap view
 
+memory-heap-no-difference = ไม่มีความแตกต่างระหว่างสแนปช็อตขั้นต้นกับสแนปช็อตที่นำมาเปรียบเทียบ
+# Displayed when no objects match the filter.
+memory-heap-none-match = ไม่มีที่ตรงกัน
+memory-heap-empty = ว่างเปล่า
+memory-heap-no-allocation-stacks = ไม่พบสแตกการเรียก อัดบันทึกสแตกการเรียกก่อนที่จะถ่ายสแนปช็อต
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = ไบต์
+    .title = จำนวนไบต์ที่ใช้ไปโดยกลุ่มนี้ ไม่รวมถึงกลุ่มย่อย
+memory-heap-field-count = จำนวน
+    .title = จำนวนวัตถุที่เข้าถึงได้ที่อยู่ในกลุ่มนี้ ไม่รวมถึงกลุ่มย่อย
+memory-heap-field-total-bytes = จำนวนไบต์รวม
+    .title = จำนวนไบต์ที่ใช้ไปโดยกลุ่มนี้ รวมถึงกลุ่มย่อย
+memory-heap-field-total-count = จำนวนรวม
+    .title = จำนวนวัตถุที่เข้าถึงได้ที่อยู่ในกลุ่มนี้ รวมถึงกลุ่มย่อย
+memory-heap-field-name = กลุ่ม
+    .title = ชื่อของกลุ่ม
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = ขนาดที่เก็บ (ไบต์)
+    .title = ผลรวมของขนาดของวัตถุเองและขนาดของวัตถุอื่นทั้งหมดที่เกี่ยวข้อง
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = ขนาดโครงสร้างข้อมูลหลัก (ไบต์)
+    .title = ขนาดของวัตถุเอง
+memory-dominator-tree-field-label = ตัวควบคุม
+    .title = ป้ายกำกับสำหรับวัตถุที่อยู่ในหน่วยความจำ
+memory-individuals-field-node = โหนด
+    .title = แต่ละโหนดที่อยู่ในสแนปช็อต
 
 ## Tree items
 
 
 ## Retaining paths
 
+memory-shortest-paths-header = เส้นทางการเก็บข้อมูล (จากรากตัวรวบรวมขยะ)
+memory-shortest-paths-select-node = เลือกรายการเพื่อดูเส้นทางการเก็บข้อมูล
 
 ## Tree map
 
