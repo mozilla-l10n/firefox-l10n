@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ individuaj nodoj montrataj
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Procezo…
+memory-snapshot-save = Konservi
 memory-snapshot-delete-button =
     .title = Forigi
 # Title of the file picker used to save a snapshot to disk.
