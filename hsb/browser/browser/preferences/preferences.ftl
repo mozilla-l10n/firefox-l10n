@@ -2043,6 +2043,9 @@ notifications-option-allow =
 
 notifications-announce-always = { $site } na Přeco stajene
 notifications-announce-allow = { $site } na Dowolić stajene
+notifications-announce-when-open = { $site } na Hdyž { -brand-short-name } je wočinjeny stajene
+notifications-announce-never = { $site } na Ženje stajene
+notifications-announce-removed = { $site } je so wotstroniło
 
 ## Privacy Section - Data Collection
 
