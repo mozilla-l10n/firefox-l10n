@@ -22,6 +22,9 @@ memory-toolbar-diff-snapshots-button =
     .title = Comparar capturas
 memory-toolbar-import-snapshot-button =
     .title = Importar…
+memory-toolbar-record-call-stacks = Grabar pilas de ubicación
+memory-toolbar-record-call-stacks-tooltip =
+    .title = Alterna la grabación de pilas de ubicación. Las capturas de pila subsecuentes serán capaces de etiquetar y agrupar objetos creados cuando la grabación de pilas de ubicación está activa según su pila de ubicación. Grabar pilas de ubicación tiene repercusiones en el rendimiento.
 # Label of the selector used to switch between the Tree Map, Aggregate and
 # Dominators views.
 memory-toolbar-view = Vista:
@@ -38,6 +41,20 @@ memory-toolbar-view-census = Agregar
 # latter goes through the former.
 memory-toolbar-view-dominators = Dominadores
     .title = Ver el árbol de dominadores y mostrar las estructuras más largas en la captura de pila
+# Label of the selector used to choose how objects are grouped in the
+# Aggregate view.
+memory-toolbar-group-by = Agrupar por:
+memory-toolbar-group-by-tooltip =
+    .title = Cambia la forma en que se agrupan los objetos
+memory-census-display-type =
+    .title = Agrupar elementos por su tipo
+memory-census-display-call-stack =
+    .title = Agrupar elementos por la pila JavaScript de cuando el elemento fue ubicado
+memory-census-display-inverted-call-stack =
+    .title = Agrupar elementos por la pila de llamada JavaScript invertida de cuando el objeto fue creado
+# Label of the selector used to choose how objects are labeled in the
+# Dominators view.
+memory-toolbar-label-by = Etiquetar por:
 memory-toolbar-label-by-tooltip =
     .title = Cambia cómo se etiquetan los objetos
 memory-label-display-type =
@@ -49,9 +66,25 @@ memory-tree-map-display-type =
 memory-toolbar-filter =
     .placeholder = Filtrar
     .title = Filtra los contenidos de la captura de pila
+# Button used to go back from the list of individual objects in a group to the
+# Aggregate view. The arrow should point backwards in right-to-left languages.
+memory-toolbar-pop-view = ←
+memory-toolbar-pop-view-label = Regresar a agregados
+memory-toolbar-viewing-individuals = ⁂ Viendo individuales agrupados
 
 ## Snapshot list
 
+# Displayed instead of the time a snapshot was taken, while it’s being processed.
+memory-snapshot-title-loading = Procesando…
+memory-snapshot-save = Guardar
+memory-snapshot-delete-button =
+    .title = Eliminar
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = Guardar pila de capturas
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = Importar pila de capturas
+# Name of the file type filter (*.fxsnapshot) in the file pickers.
+memory-snapshot-file-filter = Pila de capturas de { -brand-product-name }
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
