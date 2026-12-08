@@ -11,6 +11,7 @@ about-unloads-intro = { -brand-short-name } dispón dunha funcionalidade que des
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = Consulte <a data-l10n-name="doc-link">Descarga de lapelas</a> para obter máis información sobre esta función e esta páxina.
+about-unloads-last-updated2 = Last updated: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
 about-unloads-last-updated = Last updated: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
 about-unloads-button-unload = Descargar
     .title = Descargar a lapela que teña a prioridade máis alta
