@@ -183,3 +183,24 @@ memory-tree-item-root = (Wurzel)
 
 memory-shortest-paths-header = Verbleibende Pfade von GC-Wurzeln
 memory-shortest-paths-select-node = Zur Anzeige der verbleibenden Pfade einen Knoten auswählen
+
+## Tree map
+
+# Number of items in a block of the tree map. Items can be objects, strings,
+# scripts or other entries of the heap.
+# Variables:
+#   $count (Number) - Number of items.
+memory-tree-map-item-count =
+    { $count ->
+        [one] { NUMBER($count, useGrouping: "false") } Element
+       *[other] { NUMBER($count, useGrouping: "false") } Elemente
+    }
+
+## Sizes displayed in a block of the tree map.
+## Variables:
+##   $size (Number) - Size in the given unit, rounded down.
+
+memory-tree-map-size-b = { NUMBER($size, useGrouping: "false") } B
+memory-tree-map-size-kib = { NUMBER($size, useGrouping: "false") } KB
+memory-tree-map-size-mib = { NUMBER($size, useGrouping: "false") } MB
+memory-tree-map-size-gib = { NUMBER($size, useGrouping: "false") } GB
