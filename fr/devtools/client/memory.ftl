@@ -200,7 +200,7 @@ memory-tree-map-item-count =
 ## Variables:
 ##   $size (Number) - Size in the given unit, rounded down.
 
-memory-tree-map-size-b = { NUMBER($size, useGrouping: "false") } G
+memory-tree-map-size-b = { NUMBER($size, useGrouping: "false") } o
 memory-tree-map-size-kib = { NUMBER($size, useGrouping: "false") } Kio
-memory-tree-map-size-mib = { NUMBER($size, useGrouping: "false") } MiO
-memory-tree-map-size-gib = { NUMBER($size, useGrouping: "false") } GiO
+memory-tree-map-size-mib = { NUMBER($size, useGrouping: "false") } Mio
+memory-tree-map-size-gib = { NUMBER($size, useGrouping: "false") } Gio

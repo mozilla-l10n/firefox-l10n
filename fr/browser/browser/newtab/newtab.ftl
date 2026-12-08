@@ -1904,16 +1904,16 @@ newtab-seasonal-wallpaper-callout-winter-header = De nouveaux fonds d’écran p
 # natural equivalent or remove. "New Year’s" means the celebration at the end
 # of the calendar year. Do not refer to any other holiday, and keep winter and
 # New Year’s equally important.
-newtab-seasonal-wallpaper-callout-winter-message = Choisissez votre ambiance pour les journées d’hiver enneigées ou pour les fêtes du Nouvel An.
+newtab-seasonal-wallpaper-callout-winter-message = Choisissez l’ambiance qui vous ressemble pour les journées d’hiver enneigées ou les célébrations scintillantes du Nouvel An.
 # "A splash of summer" means a bright, cheerful bit of summer. The water image
 # isn’t important; the meaning is.
-newtab-seasonal-wallpaper-callout-summer-header = De nouveaux fonds d’écran apportent une touche d’été
+newtab-seasonal-wallpaper-callout-summer-header = De nouveaux fonds d’écran aux couleurs de l’été
 # "Pick your vibe" means "choose the mood or style you like." Translate to a
 # natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
 # days, and "ringing in the new year" means celebrating at the end of the
 # calendar year. Translate the meaning, not the words, and keep summer and the
 # new year equally important.
-newtab-seasonal-wallpaper-callout-summer-message = Choisissez une ambiance pour profiter du soleil ou pour célébrer la nouvelle année.
+newtab-seasonal-wallpaper-callout-summer-message = Choisissez l’ambiance idéale pour profiter du soleil ou fêter la nouvelle année.
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = Découvrir les fonds d’écran
 
