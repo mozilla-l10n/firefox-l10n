@@ -7,15 +7,52 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = Leyfa { $host } að nota staðsetninguna þína?
+perm-geolocation-share-with-file = Leyfa þessari staðbundnu skrá aðgang að staðsetningunni þinni?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Leyfa { $host } að gefa { $thirdParty } heimild til að fá aðgang að staðsetningunni þinni?
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = Kerfið mun biðja þig um að veita { -brand-short-name } þessa heimild.
+# Shown below the prompt message when the operating system settings don’t
+# allow the browser to access the location.
+perm-geolocation-needs-system-setting = Þetta mun opna staðsetningarstillingar kerfisins. Veittu { -brand-short-name } heimild til að nota staðsetningar.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Muna eftir þessu vali
+perm-geolocation-allow =
+    .label = Leyfa
+    .accesskey = A
+perm-geolocation-block =
+    .label = Loka á
+    .accesskey = B
 
 ## Virtual reality permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = Leyfa { $host } aðgang að sýndarveruleikatækjum? Þetta gæti afhjúpað viðkvæmar upplýsingar.
+perm-xr-share-with-file = Leyfa þessari staðbundnu skrá aðgang að sýndarveruleikatækjum? Þetta gæti afhjúpað viðkvæmar upplýsingar.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Muna þessa ákvörðun
+perm-xr-allow =
+    .label = Leyfa
+    .accesskey = A
+perm-xr-block =
+    .label = Loka á
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Muna eftir þessu vali
+perm-persistent-storage-allow =
+    .label = Leyfa
+    .accesskey = L
+perm-persistent-storage-block =
+    .label = Loka á
+    .accesskey = B
 speech-recognition-model-download-header = Setja upp talgreiningu?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } keyrir talgreiningu staðbundið, þannig að hljóðið fer aldrei úr tækinu þínu. Til að setja þetta upp hefst niðurhal á ~{ $sizeMB } MB þegar þú heldur áfram.
@@ -43,11 +80,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Leyfa { $host } að geyma gögn í varanlegri geymslu?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Leyfa { $host } að senda tilkynningar?
+perm-web-notifications-allow =
+    .label = Leyfa
+    .accesskey = A
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Alltaf loka á
+    .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Loka á
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
