@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ సమూహంలో వ్యక్�
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = ప్రాసెస్ చేస్తోంది...
+memory-snapshot-save = భద్రపరచు
 memory-snapshot-delete-button =
     .title = తొలగించు
 # Title of the file picker used to save a snapshot to disk.
