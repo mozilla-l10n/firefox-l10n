@@ -183,3 +183,24 @@ memory-tree-item-root = (racine)
 
 memory-shortest-paths-header = Chemins de rétention des racines GC
 memory-shortest-paths-select-node = Sélectionnez un nœud pour afficher ses chemins de rétention
+
+## Tree map
+
+# Number of items in a block of the tree map. Items can be objects, strings,
+# scripts or other entries of the heap.
+# Variables:
+#   $count (Number) - Number of items.
+memory-tree-map-item-count =
+    { $count ->
+        [one] { NUMBER($count, useGrouping: "false") } élément
+       *[other] { NUMBER($count, useGrouping: "false") } éléments
+    }
+
+## Sizes displayed in a block of the tree map.
+## Variables:
+##   $size (Number) - Size in the given unit, rounded down.
+
+memory-tree-map-size-b = { NUMBER($size, useGrouping: "false") } G
+memory-tree-map-size-kib = { NUMBER($size, useGrouping: "false") } Kio
+memory-tree-map-size-mib = { NUMBER($size, useGrouping: "false") } MiO
+memory-tree-map-size-gib = { NUMBER($size, useGrouping: "false") } GiO
