@@ -9,9 +9,19 @@
 
 perm-geolocation-share-with-site = Saako { $host } käyttää sijaintiasi?
 perm-geolocation-share-with-file = Saako tämä paikallinen tiedosto käyttää sijaintiasi?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Saako { $host } antaa sivustolle { $thirdParty } oikeuden käyttää sijaintiasi?
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = Järjestelmä pyytää sinua myöntämään tämän luvan { -brand-short-name }ille.
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
 perm-geolocation-needs-system-setting = Tämä avaa järjestelmän sijaintiasetukset. Anna { -brand-short-name }ille oikeus käyttää sijaintia.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Muista valinta
 perm-geolocation-allow =
     .label = Salli
     .accesskey = S
@@ -23,10 +33,26 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = Saako { $host } käyttää virtuaalitodellisuuslaitteita? Tämä voi paljastaa henkilökohtaisia tietoja.
+perm-xr-share-with-file = Saako tämä paikallinen tiedosto käyttää virtuaalitodellisuuslaitteita? Tämä voi paljastaa henkilökohtaisia tietoja.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Muista valinta
+perm-xr-allow =
+    .label = Salli
+    .accesskey = S
+perm-xr-block =
+    .label = Estä
+    .accesskey = E
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Muista valinta
+perm-persistent-storage-allow =
+    .label = Salli
+    .accesskey = S
+perm-persistent-storage-block =
+    .label = Estä
+    .accesskey = E
 speech-recognition-model-download-header = Määritetäänkö puheentunnistus?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } suorittaa puheentunnistuksen paikallisesti, joten ääni ei koskaan poistu laitteeltasi. Tämän määrittämiseksi ~{ $sizeMB } Mt:n lataus alkaa, kun jatkat.
@@ -54,16 +80,34 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Saako { $host } tallettaa tietoja pysyvään tallennustilaan?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Saako { $host } lähettää ilmoituksia?
+perm-web-notifications-allow =
+    .label = Salli
+    .accesskey = S
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Estä aina
+    .accesskey = E
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Estä
+    .accesskey = E
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Canceled pending permission requests: permission requests should not be issued before entering DOM fullscreen.
+perm-fullscreen-exited = Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -99,3 +143,13 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Saako { $host } käyttää HTML5-kanvaksen kuvadataa?
+perm-canvas-site-prompt-warning = Tätä voidaan käyttää tietokoneesi yksilöimiseen.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Muista valinta
+perm-canvas-allow =
+    .label = Salli
+    .accesskey = S
+perm-canvas-block =
+    .label = Estä
+    .accesskey = E
