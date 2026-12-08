@@ -106,6 +106,8 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Se cancelaron las solicitudes de permisos pendientes: las solicitudes de permisos no deben emitirse antes de entrar en DOM a pantalla completa.
+perm-fullscreen-exited = Se salió de la pantalla completa DOM: no se deben emitir solicitudes de permiso mientras se está en pantalla completa DOM.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -121,6 +123,18 @@ perm-web-notifications-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = ¿Permitir que { $host } acceda a sus dispositivos MIDI?
+perm-midi-share-with-file = ¿Permitir que este archivo local acceda a sus dispositivos MIDI?
+perm-midi-share-sysex-with-site = ¿Permitir que { $host } acceda a sus dispositivos MIDI y envíe/reciba mensajes de SysEx?
+perm-midi-share-sysex-with-file = ¿Permitir que este archivo local acceda a sus dispositivos MIDI y envíe/reciba mensajes de SysEx?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Recordar esta decisión
+perm-midi-allow =
+    .label = Permitir
+    .accesskey = A
+perm-midi-block =
+    .label = Bloquear
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
