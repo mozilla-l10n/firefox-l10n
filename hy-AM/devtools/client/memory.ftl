@@ -76,6 +76,13 @@ memory-toolbar-viewing-individuals = ⁂ Խմբում անհատների դիտ�
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Ընթացքում է...
+memory-snapshot-save = Պահել
+memory-snapshot-delete-button =
+    .title = Ջնջել
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = Պահել էկրանի պատկերը
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = Ներմուծել ճեպապատկերը
 # Name of the file type filter (*.fxsnapshot) in the file pickers.
 memory-snapshot-file-filter = { -brand-product-name }-ի ճեպապատկերներ
 
@@ -168,6 +175,9 @@ memory-tree-item-load-more = Իմանալ ավելին...
 # Root of the dominator tree. GC stands for garbage collector.
 memory-tree-item-gc-roots = GC արմատները
 memory-tree-item-no-stack = (ոչ մի բեռ չկա)
+memory-tree-item-no-filename = (ֆայլի հասանելի անուն չկա)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (արմատ)
 
 ## Retaining paths
 
