@@ -11,7 +11,6 @@ wizard-linux-button-back =
 wizard-win-button-back =
     .label = < Paş
     .accesskey = a
-
 wizard-macos-button-next =
     .label = Bidomîne
     .accesskey = B
@@ -21,17 +20,24 @@ wizard-linux-button-next =
 wizard-win-button-next =
     .label = Pêş >
     .accesskey = P
-
 wizard-macos-button-finish =
     .label = Bi dawî bû
 wizard-linux-button-finish =
     .label = Dawî
 wizard-win-button-finish =
     .label = Dawî
-
 wizard-macos-button-cancel =
     .label = Betal
 wizard-linux-button-cancel =
     .label = Betal
 wizard-win-button-cancel =
     .label = Betal
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Bi xêr hatî { $title } 'ê
+wizard-default-last-title = { $title } Tê qedandin
+wizard-macos-default-first-title = Danasîn
+wizard-macos-default-last-title = Encam
