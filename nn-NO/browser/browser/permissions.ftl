@@ -9,6 +9,11 @@
 
 perm-geolocation-share-with-site = Tillate { $host } å bruke plasseringa di?
 perm-geolocation-share-with-file = Tillate denne lokale fila å bruke plasseringa di?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Tillat { $host } å gi { $thirdParty } løyve til å få tilgang til plasseringa di?
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
 perm-geolocation-needs-system-setting = Dette vil opne systemplasserings-innstillingane. Ver vennleg og gi plasseringsløyve til { -brand-short-name }.
@@ -64,6 +69,8 @@ speech-recognition-model-download-ok =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Avbrotne ventande løyveførespurnadar: Løyveførespurnadar bør ikkje skrivast ut før du går inn i DOM-fullskjerm.
+perm-fullscreen-exited = Avslutta DOM-fullskjerm: Løyveførspurnadar skal ikkje skrivast ut medan du er i DOM-fullskjerm.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -79,6 +86,18 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Tillate { $host } å få tilgang til MIDI-einingane dine?
+perm-midi-share-with-file = Tillate denne lokale fila å få tilgang til MIDI-einingane dine?
+perm-midi-share-sysex-with-site = Tillate { $host } å få tilgang til MIDI-einingane dine og sende/motta SysEx-meldingar?
+perm-midi-share-sysex-with-file = Tillate denne lokale fila å få tilgang til MIDI-einingane dine og sende/motta SysEx-meldingar?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Hugs dette valet
+perm-midi-allow =
+    .label = Tillat
+    .accesskey = T
+perm-midi-block =
+    .label = Blokker
+    .accesskey = B
 
 ## Serial port permission prompt
 ## Variables:
@@ -92,6 +111,14 @@ speech-recognition-model-download-ok =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Vil du tillate { $host } å bruke infokapslane sinepå { $embeddingHost }?
+perm-storage-access-hint = Det kan vere lurt å blokkere tilgang viss det ikkje er klart kvifor { $host } treng desse dataa.
+perm-storage-access-allow =
+    .label = Tillat
+    .accesskey = T
+perm-storage-access-block =
+    .label = Blokker
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
@@ -99,3 +126,13 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Tillate { $host } å bruke HTML5-canvas-bildedataa dine?
+perm-canvas-site-prompt-warning = Dette kan brukast til å unikt identifisere datamaskina di.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Hugs dette valet
+perm-canvas-allow =
+    .label = Tillat
+    .accesskey = T
+perm-canvas-block =
+    .label = Blokker
+    .accesskey = B
