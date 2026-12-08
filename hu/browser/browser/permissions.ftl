@@ -116,6 +116,24 @@ perm-fullscreen-exited = Kilépés a teljes képernyős DOM-ból: az engedélyk�
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = A(z) { $host } más alkalmazásokat és szolgáltatásokat akar elérni ezen az eszközön.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Választás megjegyzése ehhez az oldalhoz
+perm-localhost-allow =
+    .label = Engedélyezés
+    .accesskey = E
+perm-localhost-block =
+    .label = Tiltás
+    .accesskey = T
+perm-local-network-allow-with-site = A(z) { $host } a helyi hálózatra csatlakozó eszközök alkalmazásait és szolgáltatásait akarja elérni.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Választás megjegyzése ehhez az oldalhoz
+perm-local-network-allow =
+    .label = Engedélyezés
+    .accesskey = E
+perm-local-network-block =
+    .label = Tiltás
+    .accesskey = T
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Engedélyezi, hogy a(z) { $host } elérje a soros portjait?
+perm-serial-share-with-file = Engedélyezi ennek a helyi fájlnak, hogy elérje a soros portjait?
+perm-serial-allow =
+    .label = Engedélyezés
+    .accesskey = E
+perm-serial-block =
+    .label = Tiltás
+    .accesskey = T
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
