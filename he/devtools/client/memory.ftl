@@ -64,6 +64,7 @@ memory-toolbar-viewing-individuals = ⁂ הצגת יחידים בקבוצה
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = מעבד…
+memory-snapshot-save = שמירה
 memory-snapshot-delete-button =
     .title = מחיקה
 # Title of the file picker used to save a snapshot to disk.
