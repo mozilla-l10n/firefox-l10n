@@ -7,11 +7,21 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = Baimendu { $host } guneak zure kokapena erabiltzea?
+perm-geolocation-share-with-file = Baimendu fitxategi lokal honi zure kokapena erabiltzea?
 # Shown when a website embedded in another one asks for the location.
 # Variables:
 #   $host (String) - the origin of the website the user is visiting.
 #   $thirdParty (String) - the origin of the embedded website that would receive access.
 perm-geolocation-share-with-site-unsafe-delegation = Baimendu { $host } guneak { $thirdParty } guneari zure kokapenaren sarbidea izateko baimena ematea?
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = Sistemak baimen hau { -brand-short-name } aplikazioari emateko galdetuko dizu.
+# Shown below the prompt message when the operating system settings don’t
+# allow the browser to access the location.
+perm-geolocation-needs-system-setting = Sistemaren kokaleku-ezarpenak irekiko ditu honek. Eman mesedez kokalekuaren baimenak { -brand-short-name } aplikazioari.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Gogoratu erabakia
 perm-geolocation-allow =
     .label = Baimendu
     .accesskey = a
@@ -23,10 +33,26 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = Baimendu { $host } guneak errealitate birtualeko gailuetarako sarbidea izatea? Honek kontuzko informazioa argitara eman lezake.
+perm-xr-share-with-file = Baimendu fitxategi lokal honek errealitate birtualeko gailuetarako sarbidea izatea? Honek kontuzko informazioa argitara eman lezake.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Gogoratu erabaki hau
+perm-xr-allow =
+    .label = Baimendu
+    .accesskey = a
+perm-xr-block =
+    .label = Blokeatu
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Gogoratu erabakia
+perm-persistent-storage-allow =
+    .label = Baimendu
+    .accesskey = B
+perm-persistent-storage-block =
+    .label = Blokeatu
+    .accesskey = B
 speech-recognition-model-download-header = Konfiguratu hizketa-ezagutzea?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name }(e)k hizketa-ezagutza modu lokalean exekutatzen du, beraz audioak inoiz ez du zure gailua uzten. Hau konfiguratzeko, { $sizeMB } MB inguruko deskarga bat hasiko da jarraitzen duzunean.
@@ -54,11 +80,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Baimendu { $host } guneak datuak biltegiratze iraunkorrean gordetzea?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Baimendu { $host } guneari jakinarazpenak bidaltzea?
+perm-web-notifications-allow =
+    .label = Baimendu
+    .accesskey = a
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Blokeatu beti
+    .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Blokeatu
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -74,6 +116,24 @@ perm-fullscreen-exited = DOMeko pantaila osoa irten da: baimenen eskaerak ez dir
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host }(e)k beste aplikazio eta zerbitzuetarako sarbidea nahi du gailu honetan.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Gogoratu nire aukera gune honetarako
+perm-localhost-allow =
+    .label = Baimendu
+    .accesskey = B
+perm-localhost-block =
+    .label = Blokeatu
+    .accesskey = k
+perm-local-network-allow-with-site = { $host }(e)k beste aplikazio eta zerbitzuetarako sarbidea nahi du zure sare lokalean konektatutako gailuetan.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Gogoratu nire aukera gune honetarako
+perm-local-network-allow =
+    .label = Baimendu
+    .accesskey = B
+perm-local-network-block =
+    .label = Blokeatu
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -98,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Baimendu { $host } guneak zure serieko atakak atzitzea?
+perm-serial-share-with-file = Baimendu fitxategi lokal honi zure serieko atakak erabiltzea?
+perm-serial-allow =
+    .label = Baimendu
+    .accesskey = a
+perm-serial-block =
+    .label = Blokeatu
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
