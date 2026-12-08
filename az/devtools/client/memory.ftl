@@ -36,6 +36,7 @@ memory-toolbar-pop-view = ←
 
 ## Snapshot list
 
+memory-snapshot-save = Saxla
 memory-snapshot-delete-button =
     .title = Sil
 # Name of the file type filter (*.fxsnapshot) in the file pickers.
