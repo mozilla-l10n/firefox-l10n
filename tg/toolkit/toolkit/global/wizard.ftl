@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Бекор кардан
 wizard-win-button-cancel =
     .label = Бекор кардан
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Хуш омадед ба «{ $title }»
+wizard-default-last-title = Ба анҷом расонидани амали { $title }
+wizard-macos-default-first-title = Муқаддима
+wizard-macos-default-last-title = Хотима
