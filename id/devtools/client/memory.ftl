@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Hapuse semua snapshot
+memory-toolbar-take-snapshot-button =
+    .title = Ambil snapshot
+memory-toolbar-diff-snapshots-button =
+    .title = Bandingkan snapshot
+memory-toolbar-import-snapshot-button =
+    .title = Impor…
 memory-toolbar-record-call-stacks = Rekam susunan panggilan
 memory-toolbar-record-call-stacks-tooltip =
     .title = Alihkan rekaman dari tumpukan panggilan yang menunjukkan kapan sebuah obyek dialokasikan. Cuplikan berikutnya akan mampu mengelompokkan dan menandai obyek berdasarkan tumpukan panggilan, namun hanya dengan obyek yang dibuat setelah mengalihkan pilihan ini. Merekam tumpukan panggilan menimbulkan biaya kinerja.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Tampilan:
+memory-toolbar-view-tooltip =
+    .title = Ubah tampilan snapshot
+memory-toolbar-view-tree-map = Peta Pohon
+    .title = Visualisasikan penggunaan memori: blok akun lebih besar untuk persentase penggunaan memori yang lebih besar
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Agregat
+    .title = Tampilkan ringkasan isi snapshot heap dengan mengelompokkan objek
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominator
+    .title = Tampilkan pohon dominator dan ratakan struktur terbesar pada snapshot
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Dikelompokkan berdasarkan:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Dilabeli berdasarkan:
+memory-toolbar-label-by-tooltip =
+    .title = Ubah cara pelabelan objek
+memory-label-display-type =
+    .title = Beri label objek berdasarkan cakupan kategori yang cocok
+memory-label-display-call-stack =
+    .title = Beri label objek berdasarkan stack JavaScript yang direkam ketika dialokasikan
+memory-tree-map-display-type =
+    .title = Beri label objek berdasarkan cakupan kategori yang cocok
+memory-toolbar-filter =
+    .placeholder = Filter
+    .title = Filter isi snapshot
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = Mengambil individu dalam grup…
 
 ## Heap view
 
+memory-heap-take-snapshot = Ambil snapshot
 memory-heap-no-difference = Tidak ada perbedaan antara berkas dasar dan pembanding.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Tak ada yang cocok.
@@ -132,6 +168,15 @@ memory-individuals-field-node = Node
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Tampilkan node individu dalam grup ini dan jalur pertahanan mereka
+memory-tree-item-load-more = Muat yang lain…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = Akar GC
+memory-tree-item-no-stack = (tidak ada stack tersedia)
+memory-tree-item-no-filename = (tidak ada nama berkas tersedia)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (akar)
 
 ## Retaining paths
 
