@@ -7,6 +7,8 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = Tillad { $host } at anvende din position?
+perm-geolocation-share-with-file = Tillad denne lokale fil at få adgang til din position?
 # Shown when a website embedded in another one asks for the location.
 # Variables:
 #   $host (String) - the origin of the website the user is visiting.
@@ -15,6 +17,9 @@ perm-geolocation-share-with-site-unsafe-delegation = Tillad { $host } at give { 
 # Shown below the prompt message when the operating system will display its
 # own permission dialog after the user clicks Allow.
 perm-geolocation-system-will-request-permission = Systemet vil spørge dig om at give denne tilladelse til { -brand-short-name }.
+# Shown below the prompt message when the operating system settings don’t
+# allow the browser to access the location.
+perm-geolocation-needs-system-setting = Dette åbner systemets indstillinger for position. Giv { -brand-short-name } tilladelse til at se din position.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-geolocation-remember = Husk dette valg
 perm-geolocation-allow =
