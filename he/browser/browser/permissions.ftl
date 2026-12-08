@@ -114,6 +114,24 @@ perm-web-notifications-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = האתר { $host } רוצה לגשת ליישומים ושירותים במכשיר זה.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = שמירת הבחירה שלי עבור אתר זה
+perm-localhost-allow =
+    .label = לאפשר
+    .accesskey = א
+perm-localhost-block =
+    .label = לחסום
+    .accesskey = ח
+perm-local-network-allow-with-site = האתר { $host } רוצה לגשת ליישומים ושירותים במכשירים המחוברים לרשת המקומית שלך.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = שמירת הבחירה שלי עבור אתר זה
+perm-local-network-allow =
+    .label = לאפשר
+    .accesskey = א
+perm-local-network-block =
+    .label = לחסום
+    .accesskey = ח
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -138,6 +156,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = לאפשר ל־{ $host } לגשת ליציאות הטוריות שלך?
+perm-serial-share-with-file = לאפשר לקובץ מקומי זה לגשת ליציאות הטוריות שלך?
+perm-serial-allow =
+    .label = לאפשר
+    .accesskey = א
+perm-serial-block =
+    .label = לחסום
+    .accesskey = ח
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
