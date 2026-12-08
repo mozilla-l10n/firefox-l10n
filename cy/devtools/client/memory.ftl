@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Edrych ar unigolion mewn grŵp
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Prosesu…
+memory-snapshot-save = Cadw
 memory-snapshot-delete-button =
     .title = Dileu
 # Title of the file picker used to save a snapshot to disk.
