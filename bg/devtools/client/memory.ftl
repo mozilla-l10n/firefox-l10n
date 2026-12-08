@@ -89,22 +89,82 @@ memory-snapshot-file-filter = Снимки на паметта на { -brand-pro
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Запазване на снимка…
+memory-snapshot-state-saving-full = Запазване на снимка…
+memory-snapshot-state-importing = Внасяне на снимка на паметта…
+memory-snapshot-state-reading = Прочитане на снимка на системата…
+memory-snapshot-state-reading-full = Прочитане на снимка на системата…
+memory-snapshot-state-saving-census = Запазване на доклада…
+memory-snapshot-state-saving-census-full = Генериране на агрегиран доклад…
+memory-snapshot-state-saving-tree-map = Запазване на дървовидната карта…
+memory-snapshot-state-saving-tree-map-full = Запазване на дървовидната карта…
+memory-snapshot-state-error = Грешка
+memory-snapshot-state-error-full = Получи се грешка при обработката на тази снимка на паметта.
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = Основна снимка
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Сравняване
+memory-diffing-prompt-select-baseline = Избиране на основната снимка на памет
+memory-diffing-prompt-select-comparison = Изберете снимка за сравняване с основната снимка
+memory-diffing-state-error = Грешка
+memory-diffing-state-error-full = Получи се грешка при сравняване на снимките.
+memory-diffing-state-taking-diff = Изчисляване на разликите…
+memory-diffing-state-taking-diff-full = Изчисляване на разликите…
+memory-diffing-state-selecting = Изберете две снимки за сравняване
+memory-diffing-state-selecting-full = Изберете две снимки за сравняване
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = Генериране на доклад за доминаторите…
+memory-dominator-tree-state-computing-full = Генериране на доклад за доминаторите…
+memory-dominator-tree-state-fetching = Изчисляване на големините…
+memory-dominator-tree-state-fetching-full = Изчисляване на запазената големина на доминатора…
+memory-dominator-tree-state-incremental-fetching = Зареждане…
+memory-dominator-tree-state-incremental-fetching-full = Извличане на още…
+memory-dominator-tree-state-error = Грешка
+memory-dominator-tree-state-error-full = Получи се грешка при обработката на дървото с доминатори
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Грешка
+memory-individuals-state-error-full = Получи се грешка при извличане на отделните елементи от групата
+memory-individuals-state-fetching = Зареждане…
+memory-individuals-state-fetching-full = Извличане на отделните елементи от група…
 
 ## Heap view
 
 memory-heap-take-snapshot = Взимане на снимка на паметта
+memory-heap-no-difference = Няма разлика между основната моментна снимка и тази за сравнение.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Няма съвпадения.
+memory-heap-empty = Празно.
+memory-heap-no-allocation-stacks = Не са намерени стекове с извиквания. Запишете стекове с извиквания преди да направите моментна снимка.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = Байтове
+    .title = Броят байтове, заемани от тази група, изключвайки подгрупите
+memory-heap-field-count = Брой
+    .title = Броят обекти, достижими от тази група, изключвайки подгрупите
+memory-heap-field-total-bytes = Общо байтове
+    .title = Броят байтове, заемани от тази група, включително в подгрупите
+memory-heap-field-total-count = Общ брой
+    .title = Броят обекти, достижими от тази група, включително в подгрупите
+memory-heap-field-name = Група
+    .title = Името на тази група
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Задържана големина (байтове)
+    .title = Сумата от големината на самия обект и от големините на всички обекти, които зависят от него
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Повърхностна големина (байтове)
+    .title = Големината на самия обект
+memory-dominator-tree-field-label = Доминатор
+    .title = Етикетът за обект в паметта
+memory-individuals-field-node = Възел
+    .title = Отделният възел в моментната снимка
 
 ## Tree items
 
@@ -120,6 +180,8 @@ memory-tree-item-root = (корен)
 
 ## Retaining paths
 
+memory-shortest-paths-header = Запазени пътища (от корена на събирането на отпадъци)
+memory-shortest-paths-select-node = Изберете елемент, на който да се покажат запазените пътища
 
 ## Tree map
 
