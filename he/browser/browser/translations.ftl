@@ -195,6 +195,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = תרגום טקסט הקישור ל{ $language }
     .accesskey = ת
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = תרגום הדף…
+    .accesskey = ת
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = תרגום הדף ל{ $language }
+    .accesskey = ת
 # Text displayed in the select translations panel header.
 select-translations-panel-header = תרגום
 # Text displayed above the from-language dropdown menu.
