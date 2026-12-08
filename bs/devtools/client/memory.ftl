@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Prikazivanje pojedinaca u grupi
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Obrađujem…
+memory-snapshot-save = Spasi
 memory-snapshot-delete-button =
     .title = Izbriši
 # Title of the file picker used to save a snapshot to disk.
