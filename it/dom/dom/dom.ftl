@@ -34,3 +34,4 @@ dom-svg-reference-chain-length-exceeded = Una catena di riferimenti SVG <{ $tagN
 ##   $url (String) - The URL of the connection.
 
 dom-connection-failure = La connessione è stata rifiutata durante il tentativo di connessione a { $url }.
+dom-connection-interrupted = La connessione con { $url } è stata terminata in modo imprevisto. Può essere stata trasferita parte dei dati.
