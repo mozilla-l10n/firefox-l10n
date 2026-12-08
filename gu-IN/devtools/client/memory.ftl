@@ -14,9 +14,33 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = બધા સ્નેપશોટ કાઢી નાખો
+memory-toolbar-take-snapshot-button =
+    .title = સ્નેપશોટ લો
+memory-toolbar-diff-snapshots-button =
+    .title = સ્નેપશોટની સરખામણી કરો
+memory-toolbar-import-snapshot-button =
+    .title = આયાત કરો…
 memory-toolbar-record-call-stacks = કોલ સ્ટેક્સ નોંધ કરો
 memory-toolbar-record-call-stacks-tooltip =
     .title = ઑબ્જેક્ટ ફાળવવામાં આવે ત્યારે કૉલ સ્ટેકની રેકોર્ડીંગને ટૉગલ કરો. અનુગામી સ્નેપશોટ્સ કોલ સ્ટેક્સ દ્વારા જૂથ અને લેબલ ઑબ્જેક્ટ્સ સમક્ષ રજુ કરવાનો પ્રયત્ન કરશે, પરંતુ આ ઑપ્શન્સને ટૉગલ કર્યા પછી બનાવેલા ઑબ્જેક્ટ્સ સાથે જ. રેકોર્ડિંગ કોલ સ્ટેક્સમાં પ્રભાવ ઓવરહેડ છે.
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = જુઓ:
+memory-toolbar-view-tooltip =
+    .title = સ્નેપશોટનો દેખાવ બદલો
+memory-toolbar-view-tree-map = શાખાનો નકશો
+    .title = મેમરી વપરાશનું કલ્પના કરો: મોટા બ્લોક્સ, મેમરી વપરાશના મોટા ટકા જેટલો હિસ્સો ધરાવે છે
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = કુલ
+    .title = જૂથોમાં ઑબ્જેક્ટને એકત્રિત કરીને સ્નેપશોટની સામગ્રીઓનો સારાંશ જુઓ
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = ડોમિનેટર્સ
+    .title = શાસક શાખા જુઓ અને સ્નેપશોટમાં સૌથી મોટું માળખું જુઓ
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = દ્વારા જૂથ:
@@ -31,6 +55,17 @@ memory-census-display-inverted-call-stack =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = આના દ્વારા લેબલ કરો:
+memory-toolbar-label-by-tooltip =
+    .title = વસ્તુઓને કેવી રીતે લેબલ કરવામાં આવે છે તે બદલો
+memory-label-display-type =
+    .title = વ્યાપક શ્રેણીઓ દ્વારા ઑબ્જેક્ટ લેબલ કરો જેમાં તેઓ યોગ્ય છે
+memory-label-display-call-stack =
+    .title = JavaScript સ્ટેક દ્વારા ઑબ્જેક્ટ્સને લેબલ કરો જ્યારે તેને ફાળવવામાં આવ્યો હતો
+memory-tree-map-display-type =
+    .title = વ્યાપક શ્રેણીઓ દ્વારા ઑબ્જેક્ટ લેબલ કરો જેમાં તેઓ યોગ્ય છે
+memory-toolbar-filter =
+    .placeholder = ફિલ્ટર
+    .title = સ્નેપશોટની સામગ્રી ફિલ્ટર કરો
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -101,6 +136,7 @@ memory-individuals-state-fetching-full = જૂથમાં વ્યક્ત�
 
 ## Heap view
 
+memory-heap-take-snapshot = સ્નેપશોટ લો
 memory-heap-no-difference = આધારરેખા અને સરખામણી વચ્ચે કોઈ તફાવત નથી.
 # Displayed when no objects match the filter.
 memory-heap-none-match = કોઈ મેળ નથી.
@@ -132,6 +168,15 @@ memory-individuals-field-node = નોડ
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = આ સમૂહમાં વ્યક્તિગત ગાંઠો અને તેમના જાળવવા રસ્તો જુઓ
+memory-tree-item-load-more = વધુ લોડ કરો…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = GC રૂટ્સ
+memory-tree-item-no-stack = (કોઈ સ્ટેક ઉપલબ્ધ નથી)
+memory-tree-item-no-filename = (કોઈ ફાઇલનામ ઉપલબ્ધ નથી)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (રુટ)
 
 ## Retaining paths
 
