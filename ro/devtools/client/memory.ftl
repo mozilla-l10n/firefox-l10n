@@ -1,0 +1,121 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### These strings are used inside the Memory panel, which is available from
+### Browser Tools > Memory.
+###
+### The correct localization of this file might be to keep it in English, or another
+### language commonly spoken among web developers. You want to make that choice consistent
+### across the developer tools. A good criteria is the language in which you'd find the
+### best documentation on web development on the web.
+
+
+## Toolbar
+
+
+## Snapshot list
+
+memory-snapshot-delete-button =
+    .title = Șterge
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = Salvează instantaneul
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = Importă instantaneul
+
+## Snapshot states
+## Short messages are displayed in the snapshot list, messages ending in -full
+## are displayed in the main view.
+
+memory-snapshot-state-saving = Se salvează instantaneul…
+memory-snapshot-state-saving-full = Se salvează instantaneul…
+memory-snapshot-state-importing = Se importă instantaneul…
+memory-snapshot-state-reading = Se citește instantaneul…
+memory-snapshot-state-reading-full = Se citește instantaneul…
+memory-snapshot-state-saving-census = Se salvează raportul…
+memory-snapshot-state-saving-census-full = Se generează raportul de agregate…
+memory-snapshot-state-saving-tree-map = Se salvează harta de tip arbore…
+memory-snapshot-state-saving-tree-map-full = Se salvează harta de tip arbore…
+memory-snapshot-state-error = Eroare
+memory-snapshot-state-error-full = S-a produs o eroare în procesarea acestui instantaneu.
+
+## Comparing snapshots
+
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = Linie de bază
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Comparație
+memory-diffing-prompt-select-baseline = Selectează instantaneul liniei de bază
+memory-diffing-prompt-select-comparison = Selectează instantaneul pentru comparație cu linia de bază
+memory-diffing-state-error = Eroare
+memory-diffing-state-error-full = A apărut o eroare la compararea instantaneelor.
+memory-diffing-state-taking-diff = Diferență de calcul…
+memory-diffing-state-taking-diff-full = Diferență de calcul…
+memory-diffing-state-selecting = Selectează două instantanee pentru comparație
+memory-diffing-state-selecting-full = Selectează două instantanee pentru comparație
+
+## Dominator tree states
+
+memory-dominator-tree-state-computing = Se generează raportul despre dominante…
+memory-dominator-tree-state-computing-full = Se generează raportul despre dominante…
+memory-dominator-tree-state-fetching = Se calculează mărimile…
+memory-dominator-tree-state-fetching-full = Se calculează mărimile reținute ale dominantelor…
+memory-dominator-tree-state-incremental-fetching = Se obțin datele…
+memory-dominator-tree-state-incremental-fetching-full = Se obțin mai multe date…
+memory-dominator-tree-state-error = Eroare
+memory-dominator-tree-state-error-full = A apărut o eroare la procesarea arborelui dominantelor
+
+## Individual objects in a group
+
+memory-individuals-state-error = Eroare
+memory-individuals-state-error-full = A apărut o eroare la obținerea elementelor individuale din grup
+memory-individuals-state-fetching = Se obțin datele…
+memory-individuals-state-fetching-full = Se obțin elementele individuale din grup…
+
+## Heap view
+
+memory-heap-no-difference = Nu există diferență între linia de bază și comparație.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Nici o potrivire.
+memory-heap-empty = Gol.
+memory-heap-no-allocation-stacks = Nu s-a găsit nicio stivă. Înregistrează stivele de apeluri înainte de a realiza un instantaneu.
+
+## Column headers of the Aggregate, Dominators and individual objects views
+
+memory-heap-field-bytes = Byți
+    .title = Numărul de byți utilizat de grup; cu excepția subgrupelor
+memory-heap-field-count = Numărătoare
+    .title = Numărul de obiecte accesibile din grup, cu excepția subgrupelor
+memory-heap-field-total-bytes = Byți totali
+    .title = Numărul de byți utilizat de grup, inclusiv subgrupe
+memory-heap-field-total-count = Număr total
+    .title = Numărul de obiecte accesibile din grup, inclusiv subgrupe
+memory-heap-field-name = Grup
+    .title = Numele grupului
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Mărime reținută (byți)
+    .title = Suma mărimii obiectului în sine și a mărimii tuturor celorlalte obiecte pe care le menține active
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Mărime superficială (byți)
+    .title = Mărimea obiectului propriu-zis
+memory-dominator-tree-field-label = Dominantă
+    .title = Eticheta unui obiect din memorie
+memory-individuals-field-node = Nod
+    .title = Nod individual din instantaneu
+
+## Tree items
+
+
+## Retaining paths
+
+memory-shortest-paths-header = Căi de retenție (de la rădăcinile colectorului de reziduuri)
+memory-shortest-paths-select-node = Selectează un element pentru a-i vizualiza căile de retenție
+
+## Tree map
+
+
+## Sizes displayed in a block of the tree map.
+## Variables:
+##   $size (Number) - Size in the given unit, rounded down.
+
