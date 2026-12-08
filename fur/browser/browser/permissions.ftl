@@ -94,6 +94,24 @@ perm-fullscreen-exited = Jessût de modalitât plen visôr DOM: no si varès di 
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } al vûl rivâ a acedi a altris aplicazions e servizis su chest dispositîf.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Visiti la mê sielte par chest sît
+perm-localhost-allow =
+    .label = Permet
+    .accesskey = P
+perm-localhost-block =
+    .label = Bloche
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } al vûl rivâ a acedi aes aplicazions e ai servizis sui dispositîfs conetûts te tô rêt locâl.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Visiti la mê sielte par chest sît
+perm-local-network-allow =
+    .label = Permet
+    .accesskey = P
+perm-local-network-block =
+    .label = Bloche
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
