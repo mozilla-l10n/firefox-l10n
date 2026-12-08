@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Sazaamu
 wizard-win-button-cancel =
     .label = Sazaamu
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Tukwaniriza ku { $title }
+wizard-default-last-title = Kuwendde { $title }
+wizard-macos-default-first-title = Enyajjula
+wizard-macos-default-last-title = Obufuuze
