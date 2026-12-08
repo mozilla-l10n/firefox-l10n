@@ -183,3 +183,13 @@ perm-storage-access-hint = Si no teniu clar per què { $host } necessita aqueste
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Voleu permetre que { $host } utilitzi les vostres dades d'imatge de llenç HTML5?
+perm-canvas-site-prompt-warning = Aquesta informació es podria utilitzar per identificar inequívocament el vostre ordinador.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Recorda aquesta decisió
+perm-canvas-allow =
+    .label = Permet
+    .accesskey = P
+perm-canvas-block =
+    .label = Bloca
+    .accesskey = B
