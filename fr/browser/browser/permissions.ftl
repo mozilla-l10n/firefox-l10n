@@ -150,3 +150,13 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Autoriser { $host } à utiliser vos données d’image de canevas HTML5 ?
+perm-canvas-site-prompt-warning = Ceci peut être utilisé pour identifier votre ordinateur de manière unique.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Se souvenir de cette décision
+perm-canvas-allow =
+    .label = Autoriser
+    .accesskey = A
+perm-canvas-block =
+    .label = Bloquer
+    .accesskey = B
