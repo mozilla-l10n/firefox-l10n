@@ -22,6 +22,12 @@ perm-geolocation-system-will-request-permission = Sistem vas bo prosil za dodeli
 perm-geolocation-needs-system-setting = To bo odprlo sistemske nastavitve lokacije. Podelite { -brand-short-name }u dovoljenje za uporabo lokacije.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-geolocation-remember = Zapomni si to odločitev
+perm-geolocation-allow =
+    .label = Dovoli
+    .accesskey = D
+perm-geolocation-block =
+    .label = Zavrni
+    .accesskey = Z
 
 ## Virtual reality permission prompt
 ## Variables:
