@@ -183,11 +183,3 @@ memory-tree-item-root = (šakninis)
 
 memory-shortest-paths-header = Išlaikyti keliai (iš GCR)
 memory-shortest-paths-select-node = Pasirinkite elementą, norėdami peržiūrėti jo išlaikytus kelius
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

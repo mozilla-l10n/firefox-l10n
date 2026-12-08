@@ -141,9 +141,6 @@ perftools-thread-jvm-nimbus =
 perftools-thread-jvm-glean =
     .title = Luồng chính cho Glean telemetry SDK
 
-##
-
-
 ## Onboarding UI labels. These labels are displayed in the new performance panel UI, when
 ## devtools.performance.new-panel-onboarding preference is true.
 
@@ -152,16 +149,6 @@ perftools-onboarding-close-button =
     .aria-label = Đóng thông báo giới thiệu
 
 ## Profiler presets
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.jsm.js
-# The same labels and descriptions are also defined in appmenu.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.sys.mjs
-# The same labels and descriptions are also defined in appmenu.ftl.
 
 perftools-presets-web-developer-label = Nhà phát triển Web
 perftools-presets-web-developer-description = Giá trị đặt trước được đề xuất tải thấp để gỡ lỗi các ứng dụng web phổ biến.
@@ -187,6 +174,3 @@ perftools-presets-debug-description = Giá trị đặt trước để gỡ lỗ
 perftools-presets-web-compat-label = Web Compat
 perftools-presets-web-compat-description = Giá trị đặt trước được đề xuất để gỡ lỗi các sự cố tương thích web, thay vì theo dõi hiệu suất.
 perftools-presets-custom-label = Tùy chọn
-
-##
-

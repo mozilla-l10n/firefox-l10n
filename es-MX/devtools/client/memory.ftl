@@ -183,11 +183,3 @@ memory-tree-item-root = (raíz)
 
 memory-shortest-paths-header = Rutas retenidas desde las raíces del GC
 memory-shortest-paths-select-node = Selecciona un nodo para ver sus rutas retenidas
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

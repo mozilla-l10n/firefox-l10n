@@ -183,11 +183,3 @@ memory-tree-item-root = (root)
 
 memory-shortest-paths-header = Behoudende paden (van Garbage Collector-roots)
 memory-shortest-paths-select-node = Selecteer een node om de behoudende paden ervan weer te geven
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

@@ -183,11 +183,3 @@ memory-tree-item-root = (raiç)
 
 memory-shortest-paths-header = Camins de retenguda de las raices GC (de las racinas del collector d'escobilhas)
 memory-shortest-paths-select-node = Causir un element per veire sos camins de retenguda
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

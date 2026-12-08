@@ -98,14 +98,3 @@ memory-tree-item-load-more = ਹੋਰ ਲੋਡ ਕਰੋ...
 memory-tree-item-no-filename = (ਕੋਈ ਜਿਲਦ-ਨਾਂਅ ਉਪਲਬਧ ਨਹੀਂ)
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (ਜੜ੍ਹ)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

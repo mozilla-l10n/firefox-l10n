@@ -183,11 +183,3 @@ memory-tree-item-root = (корень)
 
 memory-shortest-paths-header = Кратчайшие Пути (от Корней Сборщика Мусора)
 memory-shortest-paths-select-node = Выберите элемент, чтобы увидеть его кратчайшие пути
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

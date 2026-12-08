@@ -183,11 +183,3 @@ memory-tree-item-root = (root)
 
 memory-shortest-paths-header = Διαδρομές διατήρησης (από τις ρίζες συλλογής απορριμάτων)
 memory-shortest-paths-select-node = Επιλέξτε ένα στοιχείο για να δείτε τις διαδρομές διατήρησης του
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

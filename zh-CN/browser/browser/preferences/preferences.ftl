@@ -785,9 +785,6 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = 浏览
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = 无障碍
 preferences-default-zoom-select =
@@ -902,9 +899,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = 扩展（{ $extension }）
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = 自定义主页
 home-custom-homepage-subpage =
     .heading = 自定义主页
@@ -920,9 +914,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = 您保存或访问过的网站
 home-prefs-shortcuts-by-option-sponsored =
     .label = 赞助商网站
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = 推荐文章
 home-prefs-recommended-by-description-generic = 由 { -brand-product-name } 系列产品推荐的精选内容
@@ -1180,11 +1171,6 @@ sync-signedin-login-failure = 请登录以重新绑定 { $email }
 sync-signedin-login-failure2 =
     .description = 再次登录以重新连接并开始同步您的数据。
     .label = 您已退出登录 { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1454,9 +1440,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = 详细了解
 forms-windows-sso-desc = 在您的设备设置中管理账户
 windows-passkey-settings-label = 在系统设置中管理通行密钥
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = { -brand-short-name } 可帮助您在上网时保护个人信息。
     .label = 隐私面板设置
@@ -1817,9 +1800,6 @@ content-blocking-fingerprinters = 数字指纹跟踪程序
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = 已知的和存疑的数字指纹跟踪程序
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = “全方位 Cookie 保护”能够完全隔离每个网站的 Cookie，阻止跟踪器借其跨站跟踪您。
 content-blocking-etp-standard-tcp-rollout-learn-more = 详细了解
@@ -2009,13 +1989,6 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = 允许
-
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
 
 ## Privacy Section - Data Collection
 
@@ -2258,10 +2231,6 @@ preferences-doh-custom-provider-label =
     .aria-label = 输入自定义提供方的网址
 preferences-doh-header2 =
     .heading = 基于 HTTPS 的 DNS
-
-## Network conditions that keep DNS over HTTPS off, shown in the message of
-## preferences-doh-status-item-off-reasons.
-
 
 ## Connection and software security section
 

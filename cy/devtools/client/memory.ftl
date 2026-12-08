@@ -183,11 +183,3 @@ memory-tree-item-root = (gwraidd)
 
 memory-shortest-paths-header = Llwybrau cadw (o Wraidd y Casglwr Sbwriel)
 memory-shortest-paths-select-node = Dewiswch eitem i weld ei llwybrau cadw
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

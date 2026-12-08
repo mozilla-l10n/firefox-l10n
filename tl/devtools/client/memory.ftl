@@ -183,11 +183,3 @@ memory-tree-item-root = (root)
 
 memory-shortest-paths-header = Mga Retaining Path (mula sa mga Garbage Collector Root)
 memory-shortest-paths-select-node = Pumili ng item para matingnan ang mga retaining path nito
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

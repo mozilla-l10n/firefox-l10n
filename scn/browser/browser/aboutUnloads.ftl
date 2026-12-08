@@ -11,7 +11,7 @@ about-unloads-intro = { -brand-short-name } àvi na funzioni chi scàrrica i sch
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = Vidi u <a data-l10n-name="doc-link">Scarricamentu dî schedi</a> pi sapìrinni cchiù assai ncapu a sta funzioni e a sta pàggina.
-about-unloads-last-updated = Ùrtimu attualizzu: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-updated = Ùrtimu attualizzu: { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-button-unload = Scàrrica
     .title = Scàrrica a scheda câ priurità cchiù auta
 about-unloads-no-unloadable-tab = Nun cci sunnu schedi chi si ponnu scarricari.
@@ -26,7 +26,7 @@ about-unloads-column-memory = Mimoria
     .title = Stima di l’usu dâ mimoria dâ scheda
 about-unloads-column-processes = ID dî prucessi
     .title = ID dî prucessi chi òspitanu u cuntinutu dâ scheda
-about-unloads-last-accessed = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-accessed = { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-memory-in-mb = { NUMBER($mem, maxFractionalUnits: 2) } MB
 about-unloads-memory-in-mb-tooltip =
     .title = { NUMBER($mem, maxFractionalUnits: 2) } MB

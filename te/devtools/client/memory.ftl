@@ -183,11 +183,3 @@ memory-tree-item-root = (root)
 
 memory-shortest-paths-header = దారులు నిలబెట్టుకోవడం (చెత్త కలెక్టర్ రూట్స్ నుండి)
 memory-shortest-paths-select-node = నిలబెట్టుకొను మార్గాలను వీక్షించడానికి అంశాన్ని ఎంచుకోండి
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

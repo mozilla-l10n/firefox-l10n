@@ -183,11 +183,3 @@ memory-tree-item-root = (radice)
 
 memory-shortest-paths-header = Percursos retenite (ab le radices del recuperator de memoria)
 memory-shortest-paths-select-node = Eliger un elemento pro vider su percursos retenite
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

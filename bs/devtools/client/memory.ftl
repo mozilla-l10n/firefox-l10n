@@ -183,11 +183,3 @@ memory-tree-item-root = (korijen)
 
 memory-shortest-paths-header = Retaining putanje (iz Garbage Collector Roots)
 memory-shortest-paths-select-node = Izaberite stavku da vidite njene retaining putanje
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

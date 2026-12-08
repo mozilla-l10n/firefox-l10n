@@ -174,16 +174,6 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.jsm.js
-# The same labels and descriptions are also defined in appmenu.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.sys.mjs
-# The same labels and descriptions are also defined in appmenu.ftl.
-
 perftools-presets-web-developer-label = ویب تکمیل کار
 perftools-presets-web-developer-description = گھٹ اوور ہیڈ دے نال، زیادہ تر ویب ایپ ڈیبگنگ کیتے تجویز کردہ اوور ہیڈ۔
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -206,6 +196,3 @@ perftools-presets-debug-description = { -brand-shorter-name } وچ ڈی بگنگ
 perftools-presets-web-compat-label = ویب مطابقت
 perftools-presets-web-compat-description = ویب سائٹس وچ ویب کمپیٹیبیلٹی دے مسئلے ڈی بگ کرن کیتے تجویز کردہ پیش سیٹ، کارکردگی کوں ٹریک کرن دی بجائے۔
 perftools-presets-custom-label = مخصوص
-
-##
-

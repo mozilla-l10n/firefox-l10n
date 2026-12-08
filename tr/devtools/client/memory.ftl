@@ -183,11 +183,3 @@ memory-tree-item-root = (kök)
 
 memory-shortest-paths-header = Tutulan yollar (çöp toplayıcı köklerinden)
 memory-shortest-paths-select-node = Tutulan yollarını görmek için bir öğe seçin
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

@@ -183,11 +183,3 @@ memory-tree-item-root = (түбірі)
 
 memory-shortest-paths-header = Сақталған жолдар (қоқыс жинаушының түбірінен)
 memory-shortest-paths-select-node = Қалған арналарды қарау үшін нәрсені таңдаңыз
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

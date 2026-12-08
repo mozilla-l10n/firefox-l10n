@@ -51,20 +51,6 @@ memory-individuals-state-error = Mishanter
 
 memory-heap-empty = Tuim.
 
-## Column headers of the Aggregate, Dominators and individual objects views
-
-
 ## Tree items
 
 memory-tree-item-load-more = Load mair…
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

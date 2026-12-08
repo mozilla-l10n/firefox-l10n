@@ -156,14 +156,3 @@ memory-tree-item-no-stack = (s’ka instancë të gatshme)
 memory-tree-item-no-filename = (s’ka emër kartele të gatshëm)
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (rrënjë)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

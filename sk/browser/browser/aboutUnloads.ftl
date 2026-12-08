@@ -17,8 +17,8 @@ about-unloads-intro =
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = Ďalšie informácie o funkcii a tejto stránke nájdete v časti <a data-l10n-name="doc-link">Uvoľňovanie kariet</a>.
-about-unloads-last-updated2 = Naposledy aktualizované: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
-about-unloads-last-updated = Naposledy aktualizované: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-updated2 = Naposledy aktualizované: { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
+about-unloads-last-updated = Naposledy aktualizované: { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-button-unload = Uvoľniť
     .title = Uvoľní kartu s najvyššou prioritou
 about-unloads-no-unloadable-tab = Momentálne nie sú žiadne karty, ktoré je možné uvoľniť.
@@ -33,11 +33,11 @@ about-unloads-column-memory = Pamäť
     .title = Odhadovaná spotreba pamäte kartou
 about-unloads-column-processes = Identifikátor procesu
     .title = Identifikátor procesu, v ktorom beží obsah karty
-about-unloads-last-accessed2 = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
+about-unloads-last-accessed2 = { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-memory-in-mb2 = { NUMBER($mem, maximumFractionDigits: 2) } MB
 about-unloads-memory-in-mb-tooltip2 =
     .title = { NUMBER($mem, maximumFractionDigits: 2) } MB
-about-unloads-last-accessed = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-accessed = { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-memory-in-mb = { NUMBER($mem, maxFractionalUnits: 2) } MB
 about-unloads-memory-in-mb-tooltip =
     .title = { NUMBER($mem, maxFractionalUnits: 2) } MB

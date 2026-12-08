@@ -183,11 +183,3 @@ memory-tree-item-root = (rapo)
 
 memory-shortest-paths-header = Tape jejokoha (yty mbyatyha rapo rehegua)
 memory-shortest-paths-select-node = Eiporavo mba’eporu ehecha hag̃ua nde rape jejokoha
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

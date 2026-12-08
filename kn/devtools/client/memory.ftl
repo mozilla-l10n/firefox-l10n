@@ -147,14 +147,3 @@ memory-tree-item-no-stack = (ಸ್ಟ್ಯಾಕ್ ಲಭ್ಯವಿಲ್�
 memory-tree-item-no-filename = (ಕಡತದ ಹೆಸರು ಲಭ್ಯವಿಲ್ಲ)
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (ರೂಟ್)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

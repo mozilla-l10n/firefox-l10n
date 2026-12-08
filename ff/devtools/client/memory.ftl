@@ -183,11 +183,3 @@ memory-tree-item-root = (ɗaɗol)
 
 memory-shortest-paths-header = Boli nanngooji (e Ɗaɗi Ɓoftoowo Kurjuru)
 memory-shortest-paths-select-node = Suɓo temre ngam yiyde boli mum nanngooji
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

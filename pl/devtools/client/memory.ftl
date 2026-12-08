@@ -183,11 +183,3 @@ memory-tree-item-root = (główny)
 
 memory-shortest-paths-header = Przetrzymywane ścieżki (z głównego GC)
 memory-shortest-paths-select-node = Wybierz pozycję, aby wyświetlić przetrzymywane ścieżki
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

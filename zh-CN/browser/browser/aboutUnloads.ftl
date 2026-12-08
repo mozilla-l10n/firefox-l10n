@@ -11,8 +11,8 @@ about-unloads-intro = { -brand-short-name } 提供自动卸载标签页的功能
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = 欲详细了解此功能，请参阅 <a data-l10n-name="doc-link">Tab Unloading</a> 一文。
-about-unloads-last-updated2 = 最后更新：{ DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
-about-unloads-last-updated = 最后更新：{ DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-updated2 = 最后更新：{ DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
+about-unloads-last-updated = 最后更新：{ DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-button-unload = 卸载
     .title = 卸载最高优先级的标签页
 about-unloads-no-unloadable-tab = 无可卸载的标签页。
@@ -27,11 +27,11 @@ about-unloads-column-memory = 内存
     .title = 标签页的内存估计用量
 about-unloads-column-processes = 进程 ID
     .title = 处理标签页内容的进程 ID
-about-unloads-last-accessed2 = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
+about-unloads-last-accessed2 = { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-memory-in-mb2 = { NUMBER($mem, maximumFractionDigits: 2) } MB
 about-unloads-memory-in-mb-tooltip2 =
     .title = { NUMBER($mem, maximumFractionDigits: 2) } MB
-about-unloads-last-accessed = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-accessed = { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-memory-in-mb = { NUMBER($mem, maxFractionalUnits: 2) } MB
 about-unloads-memory-in-mb-tooltip =
     .title = { NUMBER($mem, maxFractionalUnits: 2) } MB

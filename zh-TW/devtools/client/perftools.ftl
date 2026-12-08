@@ -167,16 +167,6 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.jsm.js
-# The same labels and descriptions are also defined in appmenu.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.sys.mjs
-# The same labels and descriptions are also defined in appmenu.ftl.
-
 perftools-presets-web-developer-label = 網頁開發者
 perftools-presets-web-developer-description = 推薦於對大部分網頁應用程式除錯時使用，額外負荷較低。
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -201,6 +191,3 @@ perftools-presets-debug-description = { -brand-shorter-name } 的預設除錯選
 perftools-presets-web-compat-label = Web Compat
 perftools-presets-web-compat-description = 對網站相容性進行除錯，而非效能監控的建議預設值。
 perftools-presets-custom-label = 自訂
-
-##
-

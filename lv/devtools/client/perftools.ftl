@@ -170,16 +170,6 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.jsm.js
-# The same labels and descriptions are also defined in appmenu.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.sys.mjs
-# The same labels and descriptions are also defined in appmenu.ftl.
-
 perftools-presets-web-developer-label = Izstrādātāju rīki
 perftools-presets-web-developer-description = Ieteicamais priekšiestatījums lielākās tīmekļa lietotņu daļas atkļūdošanai ar mazu virstēriņu.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -204,6 +194,3 @@ perftools-presets-debug-description = Sākotnējais iestatījums atkļūdošanai
 perftools-presets-web-compat-label = Tīmekļa saderība
 perftools-presets-web-compat-description = Ieteicamais iestatījums vietņu saderības problēmu atkļūdošanai, nevis veiktspējas izsekošanai.
 perftools-presets-custom-label = Pielāgots
-
-##
-

@@ -183,11 +183,3 @@ memory-tree-item-root = (root)
 
 memory-shortest-paths-header = Záchytné cesty z GC Roots
 memory-shortest-paths-select-node = Vyberte uzol pre zobrazenie jeho záchytnej cesty
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

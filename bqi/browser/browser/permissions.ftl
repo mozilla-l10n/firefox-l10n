@@ -27,6 +27,7 @@ perm-xr-block =
 
 ## Speech recognition model download prompt
 
+# Label of the checkbox used to make the user’s choice permanent.
 perm-persistent-storage-remember = ای تسمیم ن و ویرت بۊوه
 perm-persistent-storage-allow =
     .label = هشتن
@@ -37,11 +38,6 @@ perm-persistent-storage-block =
 speech-recognition-model-download-ok =
     .label = خا
     .accesskey = خ
-
-## Persistent storage permission prompt
-## Variables:
-##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
-
 
 ## Web notifications permission prompt
 ## Variables:
@@ -62,11 +58,6 @@ perm-web-notifications-always-block =
 perm-web-notifications-block =
     .label = مسدۊد کردن
     .accesskey = م
-
-## Fullscreen permission request warnings
-## Warnings shown in the web console when a website requests a permission
-## right before entering DOM fullscreen, or while in DOM fullscreen.
-
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and

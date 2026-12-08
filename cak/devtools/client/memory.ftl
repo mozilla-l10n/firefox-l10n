@@ -183,11 +183,3 @@ memory-tree-item-root = (ruxe'el)
 
 memory-shortest-paths-header = Taq ruk'amab'ey chapoj (xetikirisäx pa kixe'el rumolöy seq')
 memory-shortest-paths-select-node = Tacha' jun cholna'oj richin ye'atz'ët ri taq rub'ey eq'aton
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

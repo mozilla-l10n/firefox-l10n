@@ -39,9 +39,6 @@ perftools-range-interval-label = Interval pengambilan sampel:
 perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } md
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } md
 
-## Generic memory units that can be used in various places, eg for the buffer size.
-
-
 ##
 
 # The size of the memory buffer used to store things in the profiler.
@@ -134,16 +131,6 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.jsm.js
-# The same labels and descriptions are also defined in appmenu.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.sys.mjs
-# The same labels and descriptions are also defined in appmenu.ftl.
-
 perftools-presets-web-developer-label = Pengembang Web
 perftools-presets-web-developer-description = Prasetel yang direkomendasikan untuk sebagian besar debugging aplikasi web, dengan overhead yang rendah.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -160,6 +147,3 @@ perftools-presets-power-description = Prasetel untuk menyelidiki bug penggunaan 
 perftools-presets-debug-label = Debug
 perftools-presets-debug-description = Prasetel untuk debugging di { -brand-shorter-name }. Profiler ini memiliki overhead tinggi, jangan gunakan untuk pekerjaan kinerja tetapi gunakan untuk fokus pada pemahaman perilaku peramban.
 perftools-presets-custom-label = Khusus
-
-##
-

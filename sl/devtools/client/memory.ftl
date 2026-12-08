@@ -183,11 +183,3 @@ memory-tree-item-root = (koren)
 
 memory-shortest-paths-header = Pridržane poti iz korenov GC
 memory-shortest-paths-select-node = Izberite vozlišče za ogled njegovih pridržanih poti
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

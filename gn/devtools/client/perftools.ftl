@@ -172,16 +172,6 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.jsm.js
-# The same labels and descriptions are also defined in appmenu.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.sys.mjs
-# The same labels and descriptions are also defined in appmenu.ftl.
-
 perftools-presets-web-developer-label = Ñanduti Mboguatahára
 perftools-presets-web-developer-description = Ñemboheko iporãva emopotĩ hag̃ua ñanduti tembiporu’i, nahenyhẽrasáiva.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -203,6 +193,3 @@ perftools-presets-debug-description = Oĩva oñemopotĩ hag̃uáicha { -brand-sh
 perftools-presets-web-compat-label = Ñandutirogue jokupyty
 perftools-presets-web-compat-description = Moĩporã ypygua oñemopotĩ hag̃ua ñanduti jokupytyha apañuái ñanduti roguépe, ehapykuehorangue hembiapo rapykuere.
 perftools-presets-custom-label = Mboavapyre
-
-##
-

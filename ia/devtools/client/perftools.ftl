@@ -174,16 +174,6 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.jsm.js
-# The same labels and descriptions are also defined in appmenu.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.sys.mjs
-# The same labels and descriptions are also defined in appmenu.ftl.
-
 perftools-presets-web-developer-label = Disveloppamento web
 perftools-presets-web-developer-description = Pre-configuration recommendate pro le depuration del major parte de applicationes web, con poc supercarga.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -208,6 +198,3 @@ perftools-presets-debug-description = Predefinir pro depuration in { -brand-shor
 perftools-presets-web-compat-label = Compatibilitate web
 perftools-presets-web-compat-description = Pre-configuration recommendate pro depurar problemas de compatibilitate web in sitos web, plus tosto que traciar prestationes.
 perftools-presets-custom-label = Personalisate
-
-##
-

@@ -183,11 +183,3 @@ memory-tree-item-root = (root)
 
 memory-shortest-paths-header = Behållande sökväg (från sophämtningsrötter)
 memory-shortest-paths-select-node = Välj en nod för att visa dess behållande sökvägar
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

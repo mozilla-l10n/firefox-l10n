@@ -46,6 +46,7 @@ perm-xr-block =
 
 ## Speech recognition model download prompt
 
+# Label of the checkbox used to make the user’s choice permanent.
 perm-persistent-storage-remember = ایں فیصلے کوں یاد رکھو
 perm-persistent-storage-allow =
     .label = اجازت ݙیوو

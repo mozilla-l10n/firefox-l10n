@@ -183,11 +183,3 @@ memory-tree-item-root = (gyökér)
 
 memory-shortest-paths-header = Megtartó útvonalak (a szemétgyűjtő gyökerektől)
 memory-shortest-paths-select-node = Válasszon egy elemet az azt megtartó útvonalak megjelenítéséhez
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

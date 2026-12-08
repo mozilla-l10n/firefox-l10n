@@ -183,11 +183,3 @@ memory-tree-item-root = (radiko)
 
 memory-shortest-paths-header = Vivtenaj vojoj el la radikoj de GC
 memory-shortest-paths-select-node = Elekti nodon por vidi ĝiajn vivtenajn vojojn
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

@@ -183,11 +183,3 @@ memory-tree-item-root = (fréamh)
 
 memory-shortest-paths-header = Conairí (ó Fhréamhacha sa Bhailitheoir Dramhaíola)
 memory-shortest-paths-select-node = Roghnaigh nód lena gcosáin chaomhnaithe a fheiceáil
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

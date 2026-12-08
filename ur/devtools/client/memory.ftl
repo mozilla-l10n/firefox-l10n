@@ -183,11 +183,3 @@ memory-tree-item-root = (جڑ)
 
 memory-shortest-paths-header = برقرار رکھنے کے راستے (کوڑا کرکٹ جمع کا جڑوں سے)
 memory-shortest-paths-select-node = اس کے برقرار رکھنے کی راہیں دیکھنے کے لئے ایک آئٹم کو منتخب کریں
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

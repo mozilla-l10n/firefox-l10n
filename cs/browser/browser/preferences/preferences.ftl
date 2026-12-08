@@ -870,9 +870,6 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Prohlížení
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Přístupnost
 preferences-default-zoom-select =
@@ -987,9 +984,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Rozšíření ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Vlastní domovskou stránku
 home-custom-homepage-subpage =
     .heading = Vlastní domovskou stránku
@@ -1005,9 +999,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Uložené nebo navštěvované stránky
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponzorované zkratky
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Doporučené příběhy
 home-prefs-recommended-by-description-generic = Výjimečný obsah od rodiny { -brand-product-name(case: "gen") }
@@ -1285,11 +1276,6 @@ sync-signedin-login-failure = Pro opětovné připojení účtem { $email } se p
 sync-signedin-login-failure2 =
     .description = Znovu se přihlaste, abyste se znovu připojili a začali synchronizovat svá data.
     .label = Jste odhlášeni z { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1559,9 +1545,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Zjistit více
 forms-windows-sso-desc = Účty můžete spravovat v nastavení svého zařízení
 windows-passkey-settings-label = Správa přístupových klíčů v nastavení systému
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Získejte pomoc s ochranou svých údajů na internetu v aplikaci { -brand-short-name }.
     .label = Nastavení panelu ochrany osobních údajů
@@ -1938,9 +1921,6 @@ content-blocking-fingerprinters = Vytváření otisku prohlížeče
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Známé a předpokládané vytváření otisku prohlížeče
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Úplná ochrana před cookies omezuje cookies na web, na němž se nacházíte, aby vás sledující subjekty nemohly sledovat napříč stránkami.
 content-blocking-etp-standard-tcp-rollout-learn-more = Zjistit více
@@ -2136,13 +2116,6 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Povolit
-
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
 
 ## Privacy Section - Data Collection
 
@@ -2441,10 +2414,6 @@ preferences-doh-custom-provider-label =
     .aria-label = Zadejte URL vlastního poskytovatele
 preferences-doh-header2 =
     .heading = DNS over HTTPS
-
-## Network conditions that keep DNS over HTTPS off, shown in the message of
-## preferences-doh-status-item-off-reasons.
-
 
 ## Connection and software security section
 

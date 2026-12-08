@@ -11,8 +11,8 @@ about-unloads-intro = «{ -brand-short-name }» дорои хусусияте м
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = Барои гирифтани маълумоти бештар оид ба хусусият ва ин саҳифа, ба <a data-l10n-name="doc-link">Холикунии варақаҳо</a> нигаред.
-about-unloads-last-updated2 = Навсозии охирин: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
-about-unloads-last-updated = Навсозии охирин: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-updated2 = Навсозии охирин: { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
+about-unloads-last-updated = Навсозии охирин: { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-button-unload = Холӣ кардан
     .title = Варақаҳоро аз рӯи афзалияти баланд холӣ мекунад
 about-unloads-no-unloadable-tab = Ягон варақаи холишаванда нест.
@@ -27,11 +27,11 @@ about-unloads-column-memory = Ҳофиза
     .title = Ҳисоби тахминии истифодабарии ҳофизаи варақа
 about-unloads-column-processes = Нишондиҳандаҳои раванд
     .title = Нишондиҳандаҳои раванде, ки муҳтавои варақаҳоро дар бар мегирад
-about-unloads-last-accessed2 = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
+about-unloads-last-accessed2 = { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-memory-in-mb2 = { NUMBER($mem, maximumFractionDigits: 2) } МБ
 about-unloads-memory-in-mb-tooltip2 =
     .title = { NUMBER($mem, maximumFractionDigits: 2) } МБ
-about-unloads-last-accessed = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-accessed = { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-memory-in-mb = { NUMBER($mem, maxFractionalUnits: 2) } МБ
 about-unloads-memory-in-mb-tooltip =
     .title = { NUMBER($mem, maxFractionalUnits: 2) } МБ

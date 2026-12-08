@@ -44,24 +44,7 @@ memory-dominator-tree-state-error = Gahui a'nanj
 
 memory-individuals-state-error = Gahui a'naj
 
-## Heap view
-
-
 ## Column headers of the Aggregate, Dominators and individual objects views
 
 memory-heap-field-name = Yi'nïn'ïn
     .title = Si yugui yi'nïn' nan
-
-## Tree items
-
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

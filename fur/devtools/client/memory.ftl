@@ -183,11 +183,3 @@ memory-tree-item-root = (lidrîs)
 
 memory-shortest-paths-header = Percors di contigniment (partint da lis lidrîs dal racueidôr des scovacis - Garbage Collector)
 memory-shortest-paths-select-node = Selezione un element par visualizâ i siei percors di contigniment
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

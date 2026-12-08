@@ -183,11 +183,3 @@ memory-tree-item-root = (मूळ)
 
 memory-shortest-paths-header = एकेरी मार्ग (गार्बेज कलेक्टर रूट पासून)
 memory-shortest-paths-select-node = नोडचा एकेरी मार्ग पाहण्यासाठी नोड निवडा
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

@@ -183,11 +183,3 @@ memory-tree-item-root = (linji)
 
 memory-shortest-paths-header = Fondawey gaabu (ka hun žiibi kuunakaw aššiley do)
 memory-shortest-paths-select-node = Haya-ize foo suuba ka dii nga fondo diyantey
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

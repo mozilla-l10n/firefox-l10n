@@ -183,11 +183,3 @@ memory-tree-item-root = (reixe)
 
 memory-shortest-paths-header = Strazetto de conservaçion (da Garbage Collector Roots)
 memory-shortest-paths-select-node = Seleçionn-a 'n elemento pe veddighe o strazetto de conservaçion
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

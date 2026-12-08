@@ -183,11 +183,3 @@ memory-tree-item-root = (루트)
 
 memory-shortest-paths-header = GC Root로 부터의 경로 유지
 memory-shortest-paths-select-node = 유지된 경로를 보기 위해서 노드 선택
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

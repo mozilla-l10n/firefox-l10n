@@ -24,11 +24,6 @@ perm-persistent-storage-allow =
     .label = Ceadaigh
     .accesskey = A
 
-## Persistent storage permission prompt
-## Variables:
-##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
-
-
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
@@ -37,19 +32,6 @@ perm-web-notifications-receive-from-site = Lig do { $host } fógraí a sheoladh?
 perm-web-notifications-allow =
     .label = Ceadaigh
     .accesskey = A
-
-## Fullscreen permission request warnings
-## Warnings shown in the web console when a website requests a permission
-## right before entering DOM fullscreen, or while in DOM fullscreen.
-
-
-## Local network access permission prompts
-## The first prompt is shown when a website tries to connect to apps and
-## services running on the user’s own device (localhost). The second one is
-## shown when it tries to connect to other devices on the user’s local network.
-## Variables:
-##   $host (String) - the origin of the website requesting access.
-
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -62,11 +44,6 @@ perm-midi-remember = Meabhraigh an cinneadh seo
 perm-midi-allow =
     .label = Ceadaigh
     .accesskey = A
-
-## Serial port permission prompt
-## Variables:
-##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
-
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
@@ -81,10 +58,3 @@ perm-storage-access-allow =
 perm-storage-access-block =
     .label = Coisc
     .accesskey = B
-
-## Canvas permission prompt
-## Shown when a website tries to read the image data of an HTML5 canvas while
-## fingerprinting resistance is enabled.
-## Variables:
-##   $host (String) - the host name of the website requesting access.
-

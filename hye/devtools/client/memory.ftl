@@ -183,11 +183,3 @@ memory-tree-item-root = (արմատ)
 
 memory-shortest-paths-header = Պահպանման ուղիներ (Աղբի Հաւաքական Արմատներից)
 memory-shortest-paths-select-node = Պահպանման ուղիները դիտելու համար ընտրեք մի տարր
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

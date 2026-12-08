@@ -802,9 +802,6 @@ browsing-cfr-features =
     .accesskey = ф
 browsing-group =
     .label = Просмотр сети
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Поддержка доступности
 preferences-default-zoom-select =
@@ -919,9 +916,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Расширение ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Настраиваемая домашняя страница
 home-custom-homepage-subpage =
     .heading = Настраиваемая домашняя страница
@@ -937,9 +931,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Сохранённые или посещаемые сайты
 home-prefs-shortcuts-by-option-sponsored =
     .label = Спонсируемые ярлыки
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Рекомендуемые истории
 home-prefs-recommended-by-description-generic = Исключительный контент, курируемый семейством { -brand-product-name }
@@ -1205,11 +1196,6 @@ sync-signedin-login-failure = Войдите для повтора соедин�
 sync-signedin-login-failure2 =
     .description = Войдите снова, чтобы переподключиться и начать синхронизацию ваших данных.
     .label = Вы вышли из { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1479,9 +1465,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Подробнее
 forms-windows-sso-desc = Управление аккаунтами в настройках вашего устройства
 windows-passkey-settings-label = Управление ключами доступа в системных настройках
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Получите помощь по защите вашей информации онлайн в { -brand-short-name }.
     .label = Настройки панели приватности
@@ -1842,9 +1825,6 @@ content-blocking-fingerprinters = Сборщики цифровых отпеча
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Известные и предполагаемые сборщики цифровых отпечатков
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Полная защита от кук ограничивает работу кук сайтом, на котором вы находитесь, чтобы трекеры не могли использовать их для слежки за вами от сайта к сайту.
 content-blocking-etp-standard-tcp-rollout-learn-more = Подробнее
@@ -2036,13 +2016,6 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Разрешить
-
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
 
 ## Privacy Section - Data Collection
 

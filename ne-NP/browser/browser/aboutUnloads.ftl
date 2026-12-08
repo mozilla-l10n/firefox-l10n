@@ -19,8 +19,8 @@ about-unloads-intro =
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = यो सुविधा र पृष्ठ बारे थप जान्न <a data-l10n-name="doc-link">ट्याब अनलोडिङ</a> हेर्नुहोस्।
-about-unloads-last-updated2 = पछिल्लो पटक अद्यावधिक गरिएको: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
-about-unloads-last-updated = पछिल्लो पटक अद्यावधिक गरिएको: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-updated2 = पछिल्लो पटक अद्यावधिक गरिएको: { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
+about-unloads-last-updated = पछिल्लो पटक अद्यावधिक गरिएको: { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-button-unload = अनलोड गर्नुहोस्
     .title = उच्चतम प्राथमिकताको ट्याब अनलोड गर्नुहोस्
 about-unloads-no-unloadable-tab = यहाँ कुनै अनलोड गर्न मिल्ने ट्याबहरू छैनन्।
@@ -35,11 +35,11 @@ about-unloads-column-memory = मेमोरी
     .title = ट्याबको अनुमानित मेमोरी उपयोग
 about-unloads-column-processes = प्रक्रिया आईडीहरू
     .title = ट्याबको सामग्री होस्ट गर्ने प्रक्रियाहरूको आईडीहरू
-about-unloads-last-accessed2 = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
+about-unloads-last-accessed2 = { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-memory-in-mb2 = { NUMBER($mem, maximumFractionDigits: 2) } MB
 about-unloads-memory-in-mb-tooltip2 =
     .title = { NUMBER($mem, maximumFractionDigits: 2) } MB
-about-unloads-last-accessed = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-accessed = { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-memory-in-mb = { NUMBER($mem, maxFractionalUnits: 2) } MB
 about-unloads-memory-in-mb-tooltip =
     .title = { NUMBER($mem, maxFractionalUnits: 2) } MB

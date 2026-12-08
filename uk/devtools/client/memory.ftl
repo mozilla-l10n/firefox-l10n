@@ -183,11 +183,3 @@ memory-tree-item-root = (корінь)
 
 memory-shortest-paths-header = Утримання шляхів з коренів GC
 memory-shortest-paths-select-node = Виберіть вузол для перегляду утримання його шляхів
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

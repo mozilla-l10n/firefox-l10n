@@ -183,11 +183,3 @@ memory-tree-item-root = (ราก)
 
 memory-shortest-paths-header = เส้นทางการเก็บข้อมูล (จากรากตัวรวบรวมขยะ)
 memory-shortest-paths-select-node = เลือกรายการเพื่อดูเส้นทางการเก็บข้อมูล
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

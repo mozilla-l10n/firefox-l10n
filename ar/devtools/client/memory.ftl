@@ -96,23 +96,9 @@ memory-heap-take-snapshot = خُذ لقطة
 # Displayed when no objects match the filter.
 memory-heap-none-match = لا تطابقات.
 
-## Column headers of the Aggregate, Dominators and individual objects views
-
-
 ## Tree items
 
 memory-tree-item-load-more = حمّل المزيد…
 memory-tree-item-no-filename = (ما من اسم ملف)
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (الجذر)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

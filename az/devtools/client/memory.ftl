@@ -72,20 +72,6 @@ memory-heap-no-difference = Əsli ilə qarşılaşdırılan arasında fərq yoxd
 memory-heap-none-match = Uyğunluq tapılmadı.
 memory-heap-empty = Boş.
 
-## Column headers of the Aggregate, Dominators and individual objects views
-
-
 ## Tree items
 
 memory-tree-item-load-more = Daha çox yüklə…
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

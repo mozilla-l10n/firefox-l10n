@@ -183,11 +183,3 @@ memory-tree-item-root = (રુટ)
 
 memory-shortest-paths-header = પાથ જાળવો (કચરાના સંકલનકાર મૂળમાંથી)
 memory-shortest-paths-select-node = તે જાળવવા પાથને જોવા માટે આઇટમ પસંદ કરો
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

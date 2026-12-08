@@ -183,11 +183,3 @@ memory-tree-item-root = (gốc)
 
 memory-shortest-paths-header = Đường dẫn duy trì (từ Garbage Collector Roots)
 memory-shortest-paths-select-node = Chọn một mục để xem các đường dẫn duy trì của nó
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

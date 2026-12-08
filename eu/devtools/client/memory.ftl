@@ -183,11 +183,3 @@ memory-tree-item-root = (erroa)
 
 memory-shortest-paths-header = Bide eustarriak (zabor biltzailearen erroetatik)
 memory-shortest-paths-select-node = Hautatu nodoa bere bide eustarriak ikusteko
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

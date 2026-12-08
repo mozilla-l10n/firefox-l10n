@@ -180,11 +180,3 @@ memory-tree-item-root = (kōrzyń)
 
 memory-shortest-paths-header = Chycōne cesty (z GC kōrzynia)
 memory-shortest-paths-select-node = Ôbier ôbiekt, coby pokozać jego chycōne cesty
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

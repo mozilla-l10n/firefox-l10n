@@ -100,14 +100,3 @@ memory-tree-item-no-stack = (dur mo pe tye)
 memory-tree-item-no-filename = (nying pwail pe tye)
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (root)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

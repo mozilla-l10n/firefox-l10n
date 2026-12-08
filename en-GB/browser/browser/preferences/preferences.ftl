@@ -797,9 +797,6 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Browsing
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Accessibility
 preferences-default-zoom-select =
@@ -914,9 +911,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Extension ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Custom Homepage
 home-custom-homepage-subpage =
     .heading = Custom Homepage
@@ -932,9 +926,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sites you save or visit
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponsored shortcuts
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Recommended stories
 home-prefs-recommended-by-description-generic = Exceptional content curated by the { -brand-product-name } family
@@ -1199,11 +1190,6 @@ sync-signedin-login-failure = Please sign in to reconnect { $email }
 sync-signedin-login-failure2 =
     .description = Sign back in to reconnect and start synchronising your data.
     .label = You’re signed out of { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1473,9 +1459,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Learn more
 forms-windows-sso-desc = Manage accounts in your device settings
 windows-passkey-settings-label = Manage passkeys in system settings
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Get help protecting your info online in { -brand-short-name }.
     .label = Privacy panel settings
@@ -1836,9 +1819,6 @@ content-blocking-fingerprinters = Fingerprinters
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Known and suspected fingerprinters
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Total Cookie Protection contains cookies to the site you’re on, so trackers can’t use them to follow you between sites.
 content-blocking-etp-standard-tcp-rollout-learn-more = Learn more
@@ -2029,13 +2009,6 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Allow
-
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
 
 ## Privacy Section - Data Collection
 

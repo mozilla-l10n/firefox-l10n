@@ -7,8 +7,8 @@
 ### feature.
 
 about-unloads-page-title = ടാബ് തിരയുതിർക്കൽ
-about-unloads-last-updated2 = ഒടുവിൽ പുതുച്ചതു് : { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
-about-unloads-last-updated = ഒടുവിൽ പുതുച്ചതു് : { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-updated2 = ഒടുവിൽ പുതുച്ചതു് : { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
+about-unloads-last-updated = ഒടുവിൽ പുതുച്ചതു് : { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-no-unloadable-tab = ഇറക്കാവുന്ന ടാബുകളൊന്നുമില്ല.
 about-unloads-column-priority = മുന്‍ഗണന
 about-unloads-column-last-accessed = അവസാനം ഉപയോഗിച്ചതു്
@@ -18,11 +18,11 @@ about-unloads-column-memory = ഓർമ്മ
     .title = ടാബിന്റെ അളവെടുത്ത ഓർമ്മ ഉപയോഗം
 about-unloads-column-processes = നടപടി തിരിച്ചറിയൽസഹായികൾ
     .title = ടാബുള്ളടക്കം ചിട്ടിപ്പിക്കുന്ന നടപടികളുടെ തിരിച്ചറിയൽസഹായികൾ
-about-unloads-last-accessed2 = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
+about-unloads-last-accessed2 = { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-memory-in-mb2 = { NUMBER($mem, maximumFractionDigits: 2) } MB
 about-unloads-memory-in-mb-tooltip2 =
     .title = { NUMBER($mem, maximumFractionDigits: 2) } MB
-about-unloads-last-accessed = { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-accessed = { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-memory-in-mb = { NUMBER($mem, maxFractionalUnits: 2) } MB
 about-unloads-memory-in-mb-tooltip =
     .title = { NUMBER($mem, maxFractionalUnits: 2) } MB

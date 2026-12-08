@@ -40,9 +40,6 @@ perftools-range-interval-label = Sampling interval:
 perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } ms
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } ms
 
-## Generic memory units that can be used in various places, eg for the buffer size.
-
-
 ##
 
 # The size of the memory buffer used to store things in the profiler.
@@ -72,9 +69,6 @@ perftools-button-restart = Restart
 perftools-button-add-directory = Add a directory
 perftools-button-remove-directory = Remove selected
 perftools-button-edit-settings = Edit Settings…
-
-## More actions menu
-
 
 ## These messages are descriptions of the threads that can be enabled for the profiler.
 
@@ -130,16 +124,6 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.jsm.js
-# The same labels and descriptions are also defined in appmenu.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.sys.mjs
-# The same labels and descriptions are also defined in appmenu.ftl.
-
 perftools-presets-web-developer-label = Web Developer
 perftools-presets-web-developer-description = Recommended preset for most web app debugging, with low overhead.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -151,6 +135,3 @@ perftools-presets-media-description2 = Preset for investigating audio and video 
 perftools-presets-networking-label = Networking
 perftools-presets-networking-description = Preset for investigating networking bugs in { -brand-shorter-name }.
 perftools-presets-custom-label = Custom
-
-##
-

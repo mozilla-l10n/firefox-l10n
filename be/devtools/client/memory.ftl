@@ -183,11 +183,3 @@ memory-tree-item-root = (корань)
 
 memory-shortest-paths-header = Самыя кароткія шляхі (ад каранёў GC)
 memory-shortest-paths-select-node = Выберыце элемент, каб убачыць яго самыя кароткія шляхі
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

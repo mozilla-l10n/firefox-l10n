@@ -139,14 +139,3 @@ memory-tree-item-no-stack = (ບໍ່ມີ stack)
 memory-tree-item-no-filename = (ບໍ່ມີຊື່ໄຟລ໌)
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (ຮາກ)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

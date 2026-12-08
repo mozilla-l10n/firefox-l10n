@@ -65,20 +65,6 @@ memory-heap-take-snapshot = Facer una captura
 # Displayed when no objects match the filter.
 memory-heap-none-match = Nun hai coincidencies.
 
-## Column headers of the Aggregate, Dominators and individual objects views
-
-
 ## Tree items
 
 memory-tree-item-load-more = Cargar más…
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

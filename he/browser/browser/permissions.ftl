@@ -46,6 +46,7 @@ perm-xr-block =
 
 ## Speech recognition model download prompt
 
+# Label of the checkbox used to make the user’s choice permanent.
 perm-persistent-storage-remember = לזכור בחירה זו
 perm-persistent-storage-allow =
     .label = לאפשר
@@ -101,11 +102,6 @@ perm-web-notifications-always-block =
 perm-web-notifications-block =
     .label = לחסום
     .accesskey = ח
-
-## Fullscreen permission request warnings
-## Warnings shown in the web console when a website requests a permission
-## right before entering DOM fullscreen, or while in DOM fullscreen.
-
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and

@@ -155,14 +155,3 @@ memory-tree-item-no-stack = (אין מחסנית זמינה)
 memory-tree-item-no-filename = (אין שם קובץ זמין)
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (שורש)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

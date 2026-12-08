@@ -183,11 +183,3 @@ memory-tree-item-root = (پاڑ)
 
 memory-shortest-paths-header = برقرار رکھݨ والے رستے (گاربیج کولیکٹر روٹس کنوں)
 memory-shortest-paths-select-node = ہک چیز کوں اوندے برقرار رکھݨ کیتے رستے ݙیکھݨ کیتے منتخب کرو۔
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

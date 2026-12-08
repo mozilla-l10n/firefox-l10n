@@ -183,11 +183,3 @@ memory-tree-item-root = (akar)
 
 memory-shortest-paths-header = Mempertahankan Jalur (dari Akar Pengumpul Sampah)
 memory-shortest-paths-select-node = Pilih item untuk melihat jalur yang dipertahankan
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

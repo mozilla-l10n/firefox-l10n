@@ -183,11 +183,3 @@ memory-tree-item-root = (rădăcină)
 
 memory-shortest-paths-header = Căi de retenție (de la rădăcinile colectorului de reziduuri)
 memory-shortest-paths-select-node = Selectează un element pentru a-i vizualiza căile de retenție
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

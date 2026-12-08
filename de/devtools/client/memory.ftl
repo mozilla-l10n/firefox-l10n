@@ -183,11 +183,3 @@ memory-tree-item-root = (Wurzel)
 
 memory-shortest-paths-header = Verbleibende Pfade von GC-Wurzeln
 memory-shortest-paths-select-node = Zur Anzeige der verbleibenden Pfade einen Knoten auswählen
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

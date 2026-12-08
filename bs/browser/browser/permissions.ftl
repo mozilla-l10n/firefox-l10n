@@ -86,14 +86,6 @@ perm-web-notifications-block =
 perm-fullscreen-prompt-canceled = Otkazani zahtjevi za dozvole na čekanju: zahtjevi za dozvole ne bi trebali biti izdani prije ulaska u DOM cijeli ekran.
 perm-fullscreen-exited = Izašli ste iz DOM cijelog ekrana: zahtjevi za dozvole ne bi trebali biti izdavani dok ste u DOM cijelom ekranu.
 
-## Local network access permission prompts
-## The first prompt is shown when a website tries to connect to apps and
-## services running on the user’s own device (localhost). The second one is
-## shown when it tries to connect to other devices on the user’s local network.
-## Variables:
-##   $host (String) - the origin of the website requesting access.
-
-
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
 ## configure a device or update its firmware.
@@ -112,11 +104,6 @@ perm-midi-allow =
 perm-midi-block =
     .label = Blokiraj
     .accesskey = B
-
-## Serial port permission prompt
-## Variables:
-##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
-
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which

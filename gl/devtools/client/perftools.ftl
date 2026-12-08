@@ -40,9 +40,6 @@ perftools-range-interval-label = Intervalo de mostraxe:
 perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } ms
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } ms
 
-## Generic memory units that can be used in various places, eg for the buffer size.
-
-
 ##
 
 # The size of the memory buffer used to store things in the profiler.
@@ -137,16 +134,6 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.jsm.js
-# The same labels and descriptions are also defined in appmenu.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.sys.mjs
-# The same labels and descriptions are also defined in appmenu.ftl.
-
 perftools-presets-web-developer-label = Desenvolvedores web
 perftools-presets-web-developer-description = Predefinición recomendada para a maioría da depuración de aplicacións web, con sobrecarga baixa.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -165,6 +152,3 @@ perftools-presets-power-description = Predefinición para investigar erros de us
 perftools-presets-debug-label = Depurar
 perftools-presets-debug-description = Predefinido para a depuración en { -brand-shorter-name }. Alta sobrecarga, non o uses para traballos de rendemento, senón para centrarte na comprensión do comportamento do navegador.
 perftools-presets-custom-label = Personalizado
-
-##
-

@@ -356,23 +356,23 @@ tab-context-move-split-view-to-group =
 tab-context-move-tab-to-group-saved-groups =
     .label = Slēgtas grupas
 tab-group-editor-action-new-tab =
-    .label = Jauna cilne grupā
+    .label = Jauna cilne kopā
 tab-group-editor-action-new-window =
-    .label = Pārvietot grupu uz jaunu logu
+    .label = Pārvietot kopu uz jaunu logu
 # Variables:
 #  $linkCount (Number): the number of shareable links in the group.
 tab-group-editor-action-copy-links =
     .label =
         { $linkCount ->
-            [1] Kopēt saiti grupā
-            [zero] Kopēt { $linkCount } saites grupā
-            [one] Kopēt { $linkCount } saiti grupā
-           *[other] Kopēt { $linkCount } saites grupā
+            [1] Ievietot starpliktuvē kopā esošo saiti
+            [zero] Ievietot { $linkCount } kopas saišu starpliktuvē
+            [one] Ievietot { $linkCount } kopas saiti starpliktuvē
+           *[other] Ievietot { $linkCount } kopas saites starpliktuvē
         }
 tab-group-editor-action-save =
-    .label = Saglabāt un aizvērt grupu
+    .label = Saglabāt un aizvērt kopu
 tab-group-editor-action-ungroup =
-    .label = Atgrupēt cilnes
+    .label = Izņemt cilnes no kopas
 tab-group-editor-action-delete =
     .label = Izdzēst kopu
 tab-group-editor-done =
@@ -424,12 +424,12 @@ tab-groups-list-create-group-button = Jauna grupa
 # For a tab group open in any window, clicking this will create a new
 # window and move this tab group to that new window.
 tab-group-context-move-to-new-window =
-    .label = Pārvietot grupu uz jaunu logu
+    .label = Pārvietot kopu uz jaunu logu
 # For a tab group open in a different window from the one that the
 # user is using to access the tab group menu, move that tab group into the
 # user's current window.
 tab-group-context-move-to-this-window =
-    .label = Pārvietot grupu uz šo logu
+    .label = Pārvietot kopu uz šo logu
 # For a tab group that is open in any window, build a shareable link for the
 # tab group and open the content sharing dialog. Share is a verb here.
 # .badge labels this menu item as a newly introduced feature.

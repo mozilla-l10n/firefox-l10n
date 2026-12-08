@@ -98,14 +98,3 @@ memory-heap-field-name = குழு
 memory-tree-item-load-more = மேலும் காட்டு…
 memory-tree-item-no-stack = (எந்த அடுக்குகளும் இல்லை)
 memory-tree-item-no-filename = (கோப்புப் பெயர் எதுவும் இல்லை)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

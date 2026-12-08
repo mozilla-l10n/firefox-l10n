@@ -183,11 +183,3 @@ memory-tree-item-root = (rod)
 
 memory-shortest-paths-header = Bevarende stier fra GC-rødder
 memory-shortest-paths-select-node = Vælg en node for at se dens bevarende stier
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

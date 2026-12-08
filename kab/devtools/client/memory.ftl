@@ -183,11 +183,3 @@ memory-tree-item-root = (aẓaṛ)
 
 memory-shortest-paths-header = Iberdan n trekkabin (seg iẓuṛan n ulqaḍ n iḍumman)
 memory-shortest-paths-select-node = Fren aferdis iwakken ad teẓreḍ abrid ittwaṭṭfen
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

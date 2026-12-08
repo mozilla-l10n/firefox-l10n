@@ -183,11 +183,3 @@ memory-tree-item-root = (raiz)
 
 memory-shortest-paths-header = Caminhos retidos (de raízes de recolha de lixo)
 memory-shortest-paths-select-node = Selecione um item para ver os seus caminhos retidos
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

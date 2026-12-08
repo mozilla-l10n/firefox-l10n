@@ -56,14 +56,3 @@ memory-heap-field-name = हानजा
 
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (रुट)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

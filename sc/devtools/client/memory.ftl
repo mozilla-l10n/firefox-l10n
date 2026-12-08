@@ -93,9 +93,6 @@ memory-individuals-state-error = Faddina
 memory-heap-take-snapshot = Faghe una catura
 memory-heap-empty = Bòidu.
 
-## Column headers of the Aggregate, Dominators and individual objects views
-
-
 ## Tree items
 
 memory-tree-item-view-individuals-button =
@@ -104,14 +101,3 @@ memory-tree-item-load-more = Càrriga·nde de prus…
 memory-tree-item-no-filename = (nissunu nòmine de archìviu a disponimentu)
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (raighina)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

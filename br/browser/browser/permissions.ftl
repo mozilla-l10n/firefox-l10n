@@ -47,11 +47,6 @@ perm-persistent-storage-block =
     .label = Stankañ
     .accesskey = S
 
-## Persistent storage permission prompt
-## Variables:
-##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
-
-
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
@@ -79,14 +74,6 @@ perm-web-notifications-block =
 perm-fullscreen-prompt-canceled = Goulennoù aotre war gortoz bet nullet: ar goulennoù aotre ne rankont ket bezañ skignet a-raok bezañ en DOM skramm leun.
 perm-fullscreen-exited = DOM skramm leun tennet: ar goulennoù aoter ne rankont ket bezañ skignet en DOM skramm leun.
 
-## Local network access permission prompts
-## The first prompt is shown when a website tries to connect to apps and
-## services running on the user’s own device (localhost). The second one is
-## shown when it tries to connect to other devices on the user’s local network.
-## Variables:
-##   $host (String) - the origin of the website requesting access.
-
-
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
 ## configure a device or update its firmware.
@@ -103,11 +90,6 @@ perm-midi-allow =
 perm-midi-block =
     .label = Stankañ
     .accesskey = S
-
-## Serial port permission prompt
-## Variables:
-##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
-
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which

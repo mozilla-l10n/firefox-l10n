@@ -23,37 +23,3 @@ memory-toolbar-pop-view = ←
 memory-snapshot-save = Chuva´a
 memory-snapshot-delete-button =
     .title = Xita
-
-## Snapshot states
-## Short messages are displayed in the snapshot list, messages ending in -full
-## are displayed in the main view.
-
-
-## Comparing snapshots
-
-
-## Dominator tree states
-
-
-## Individual objects in a group
-
-
-## Heap view
-
-
-## Column headers of the Aggregate, Dominators and individual objects views
-
-
-## Tree items
-
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

@@ -20,16 +20,10 @@ perftools-heading-features-experimental = تجرباتی
 perftools-heading-threads = تھریڈز
 perftools-heading-local-build = مقامی تعمیر
 
-##
-
-
 ## The controls for the interval at which the profiler samples the code.
 
 perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } ms
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } ms
-
-## Generic memory units that can be used in various places, eg for the buffer size.
-
 
 ##
 
@@ -38,9 +32,6 @@ perftools-range-entries-label = بفر کا ماپ :
 perftools-devtools-interval-label = وقفہ
 perftools-devtools-threads-label = تھریڈز
 perftools-devtools-settings-label = سیٹنگز
-
-## Various statuses that affect the current state of profiling, not typically displayed.
-
 
 ## These are shown briefly when the user is waiting for the profiler to respond.
 
@@ -55,30 +46,7 @@ perftools-button-restart = دوبارہ شروع کریں
 perftools-button-remove-directory = نبتخب شدہ ہٹائیں
 perftools-button-edit-settings = سیٹنگز میں تدوین کریں…
 
-## More actions menu
-
-
-## These messages are descriptions of the threads that can be enabled for the profiler.
-
-
-##
-
-
-## Onboarding UI labels. These labels are displayed in the new performance panel UI, when
-## devtools.performance.new-panel-onboarding preference is true.
-
-
 ## Profiler presets
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.jsm.js
-# The same labels and descriptions are also defined in appmenu.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.sys.mjs
-# The same labels and descriptions are also defined in appmenu.ftl.
 
 perftools-presets-web-developer-label = ویب تکمیل کار
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -86,6 +54,3 @@ perftools-presets-graphics-label = گرافکس
 perftools-presets-media-label = میڈیا
 perftools-presets-networking-label = نیٹورکنگ
 perftools-presets-custom-label = مخصوص
-
-##
-

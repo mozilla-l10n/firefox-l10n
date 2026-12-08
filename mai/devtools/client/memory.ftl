@@ -35,35 +35,12 @@ memory-snapshot-state-reading = स्नैपशॉट पढि़ रहल 
 memory-snapshot-state-reading-full = स्नैपशॉट पढि़ रहल छी
 memory-snapshot-state-error-full = स्नैपशॉट बनेबा मे किछु त्रुटि छल
 
-## Comparing snapshots
-
-
-## Dominator tree states
-
-
-## Individual objects in a group
-
-
 ## Heap view
 
 memory-heap-take-snapshot = स्नैपशॉट सहेजू
-
-## Column headers of the Aggregate, Dominators and individual objects views
-
 
 ## Tree items
 
 memory-tree-item-no-stack = (कोनो ढ़ेर उपलब्ध न‍हि अछि)
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (root)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

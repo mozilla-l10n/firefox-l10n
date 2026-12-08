@@ -183,11 +183,3 @@ memory-tree-item-root = (racine)
 
 memory-shortest-paths-header = Chemins de rétention des racines GC
 memory-shortest-paths-select-node = Sélectionnez un nœud pour afficher ses chemins de rétention
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

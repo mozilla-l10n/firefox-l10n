@@ -10,8 +10,8 @@ about-unloads-page-title = ట్యాబ్ అన్‌లోడింగ్
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = ఈ సదుపాయం గురించి, ఈ పేజీ గురించి మరింత తెలుసుకోడానికి <a data-l10n-name="doc-link">టాబ్ ఆన్లోడింగ్</a>ని  చూడండి.
-about-unloads-last-updated2 = చివరి తాజాకరణ:  { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
-about-unloads-last-updated = చివరి తాజాకరణ:  { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
+about-unloads-last-updated2 = చివరి తాజాకరణ:  { DATETIME($date, day: "numeric", hour: "numeric", hourCycle: "h23", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
+about-unloads-last-updated = చివరి తాజాకరణ:  { DATETIME($date, day: "numeric", hour: "numeric", hour12: "false", minute: "numeric", month: "numeric", second: "numeric", year: "numeric") }
 about-unloads-button-unload = ఖాళీచేయి
     .title = అత్యధిక ప్రాధాన్యతగల ట్యాబుని ఖాళీచేయండి
 about-unloads-no-unloadable-tab = అన్లోడ్ చేయదగ్గ ట్యాబులేమీ లేవు.

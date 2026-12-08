@@ -12,46 +12,12 @@
 ### best documentation on web development on the web.
 
 
-## Toolbar
-
-
 ## Snapshot list
 
 memory-snapshot-save = Sarba
 memory-snapshot-delete-button =
     .title = Scancella
 
-## Snapshot states
-## Short messages are displayed in the snapshot list, messages ending in -full
-## are displayed in the main view.
-
-
-## Comparing snapshots
-
-
-## Dominator tree states
-
-
-## Individual objects in a group
-
-
-## Heap view
-
-
-## Column headers of the Aggregate, Dominators and individual objects views
-
-
 ## Tree items
 
 memory-tree-item-load-more = Càrrica cchiù assai…
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

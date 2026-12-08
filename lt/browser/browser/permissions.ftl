@@ -80,14 +80,6 @@ perm-web-notifications-block =
 perm-fullscreen-prompt-canceled = Laukiantys leidimų prašymai buvo atšaukti: leidimų prašymai neturėtų būti teikiami prieš pereinant į viso ekrano DOM veikseną.
 perm-fullscreen-exited = Išeita iš viso ekrano DOM veiksenos: leidimų prašymai neturėtų būti teikiami esant viso ekrano DOM veiksenoje.
 
-## Local network access permission prompts
-## The first prompt is shown when a website tries to connect to apps and
-## services running on the user’s own device (localhost). The second one is
-## shown when it tries to connect to other devices on the user’s local network.
-## Variables:
-##   $host (String) - the origin of the website requesting access.
-
-
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
 ## configure a device or update its firmware.
@@ -106,11 +98,6 @@ perm-midi-allow =
 perm-midi-block =
     .label = Neleisti
     .accesskey = N
-
-## Serial port permission prompt
-## Variables:
-##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
-
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which

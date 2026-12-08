@@ -30,21 +30,11 @@ perm-persistent-storage-allow =
     .label = Разрешаване
     .accesskey = р
 
-## Persistent storage permission prompt
-## Variables:
-##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
-
-
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
 perm-web-notifications-receive-from-site = Разрешавате ли на { $host } да ви изпраща известия?
-
-## Fullscreen permission request warnings
-## Warnings shown in the web console when a website requests a permission
-## right before entering DOM fullscreen, or while in DOM fullscreen.
-
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -64,11 +54,6 @@ perm-local-network-allow-with-site = { $host } иска достъп до при
 
 # Label of the checkbox used to make the user’s choice permanent.
 perm-midi-remember = Запомняне на решението
-
-## Serial port permission prompt
-## Variables:
-##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
-
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which

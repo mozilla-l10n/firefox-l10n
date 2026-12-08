@@ -18,9 +18,6 @@
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
 
-## Snapshot list
-
-
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
@@ -58,14 +55,3 @@ memory-tree-item-no-stack = (هیچ پوشته ای من دسرس نؽ)
 memory-tree-item-no-filename = (هیچ نوم فایلی من دسرس نؽ)
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (بونچک)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

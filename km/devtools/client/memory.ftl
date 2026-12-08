@@ -162,14 +162,3 @@ memory-tree-item-no-stack = (មិន​មាន​ជង់​​អាច​
 memory-tree-item-no-filename = (មិន​មាន​ឈ្មោះ​ឯកសារ​​អាច​ប្រើ​បាន​ទេ)
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (ឫស)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

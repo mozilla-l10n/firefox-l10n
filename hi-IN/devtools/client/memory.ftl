@@ -183,11 +183,3 @@ memory-tree-item-root = (रूट)
 
 memory-shortest-paths-header = पथ प्रतिधारित किये जा रहे हैं (निरर्थक वस्तु संग्राहक मूल से)
 memory-shortest-paths-select-node = एक वस्तु को उसके प्रतिधारित पथ देखने के लिए चुनें
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

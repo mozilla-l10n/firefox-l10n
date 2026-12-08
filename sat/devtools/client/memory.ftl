@@ -183,11 +183,3 @@ memory-tree-item-root = (ᱨᱮᱦᱮᱫ)
 
 memory-shortest-paths-header = ᱦᱚᱨ ᱠᱚ ᱫᱚᱦᱚ (ᱚᱧᱡᱽᱨᱟ ᱡᱟᱣᱨᱟ ᱨᱮᱦᱮᱫ ᱠᱷᱚᱱ)
 memory-shortest-paths-select-node = ᱫᱚᱦᱚ ᱦᱚᱨᱠᱚ ᱧᱮᱞ ᱞᱟᱹᱜᱤᱫᱛᱮ ᱢᱤᱫᱴᱟᱝ ᱡᱤᱱᱤᱥ ᱵᱟᱪᱷᱟᱣ ᱢᱮ
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

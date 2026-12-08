@@ -183,11 +183,3 @@ memory-tree-item-root = (根)
 
 memory-shortest-paths-header = 取自垃圾收集（GC）根的保留路径
 memory-shortest-paths-select-node = 选择一个节点以查看其保留路径
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

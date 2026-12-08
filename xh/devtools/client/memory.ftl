@@ -183,11 +183,3 @@ memory-tree-item-root = (iruti)
 
 memory-shortest-paths-header = Igcine Indlela (ukususela kwiiNgcambu zoMqokeleli weNkunkuma)
 memory-shortest-paths-select-node = Khetha iayithem ukuze ujonge iindlela zayo eziqhubekayo
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

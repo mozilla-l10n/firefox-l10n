@@ -183,11 +183,3 @@ memory-tree-item-root = (korjeń)
 
 memory-shortest-paths-header = Nejkrotše sćažki (z kórjenjow Garbage Collector)
 memory-shortest-paths-select-node = Wubjeŕśo zapisk, aby se jogo nejkrotše sćažki woglědał
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

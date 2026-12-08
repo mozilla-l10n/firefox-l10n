@@ -40,9 +40,6 @@ perftools-range-interval-label = Rukojol etal:
 perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } ms
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } ms
 
-## Generic memory units that can be used in various places, eg for the buffer size.
-
-
 ##
 
 # The size of the memory buffer used to store things in the profiler.
@@ -72,9 +69,6 @@ perftools-button-restart = Titikirisäx chik
 perftools-button-add-directory = Titz'aqatisäx jun cholb'äl
 perftools-button-remove-directory = Tiyuj ri cha'oj
 perftools-button-edit-settings = Tinuk' ri Runuk'ulem…
-
-## More actions menu
-
 
 ## These messages are descriptions of the threads that can be enabled for the profiler.
 
@@ -114,16 +108,6 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.jsm.js
-# The same labels and descriptions are also defined in appmenu.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/shared/background.sys.mjs
-# The same labels and descriptions are also defined in appmenu.ftl.
-
 perftools-presets-web-developer-label = Nuk'unel ajk'amaya'l
 perftools-presets-web-developer-description = Chilab'en runuk'ulem richin yesamajïx b'ama konojel ri taq ruchokoy okik'amaya'l, rik'in jub'a' uchuq'ab'il.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -138,6 +122,3 @@ perftools-presets-networking-description = Runuk'ulem richin yekanöx sachoj taq
 perftools-presets-power-label = Uchuq'a'
 perftools-presets-power-description = Runuk'ulem richin yekanöx sachoj rokisaxik uchuq'a' pa { -brand-shorter-name }, rik'in jub'a' rokisaxik.
 perftools-presets-custom-label = Ichinan
-
-##
-

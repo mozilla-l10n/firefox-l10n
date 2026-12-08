@@ -183,11 +183,3 @@ memory-tree-item-root = (arrel)
 
 memory-shortest-paths-header = Camins de contenció (de les arrels de recollida de deixalles)
 memory-shortest-paths-select-node = Seleccioneu un element per veure'n els camins de contenció
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

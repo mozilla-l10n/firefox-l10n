@@ -46,6 +46,7 @@ perm-xr-block =
 
 ## Speech recognition model download prompt
 
+# Label of the checkbox used to make the user’s choice permanent.
 perm-persistent-storage-remember = Запам'ятати це рішення
 perm-persistent-storage-allow =
     .label = Дозволити
@@ -153,11 +154,6 @@ perm-midi-allow =
 perm-midi-block =
     .label = Блокувати
     .accesskey = Б
-
-## Serial port permission prompt
-## Variables:
-##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
-
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which

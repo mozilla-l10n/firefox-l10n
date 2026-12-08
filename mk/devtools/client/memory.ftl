@@ -51,20 +51,3 @@ memory-individuals-state-error = Грешка
 ## Heap view
 
 memory-heap-empty = Празно.
-
-## Column headers of the Aggregate, Dominators and individual objects views
-
-
-## Tree items
-
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

@@ -183,11 +183,3 @@ memory-tree-item-root = (tamır)
 
 memory-shortest-paths-header = Alıqoyucı Yolaqlar (Çöp Toplama Tamırlarından)
 memory-shortest-paths-select-node = Alıqoyucı yolaqlarını körmek içün bir unsur saylañız
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

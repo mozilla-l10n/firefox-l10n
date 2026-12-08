@@ -95,14 +95,3 @@ memory-heap-field-name = සමුහය
 memory-tree-item-load-more = තවත් පූරණය…
 # Root of the tree when the Aggregate view is inverted.
 memory-tree-item-root = (මූලය)
-
-## Retaining paths
-
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

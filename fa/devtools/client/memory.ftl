@@ -183,11 +183,3 @@ memory-tree-item-root = (ریشه)
 
 memory-shortest-paths-header = نگهداری مسیرها‌( از ریشه‌های نگه‌دارنده زباله)
 memory-shortest-paths-select-node = انتخاب یک گزینه برای نمایش مسیر حفظ کردن خودش
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

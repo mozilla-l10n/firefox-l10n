@@ -183,11 +183,3 @@ memory-tree-item-root = (root)
 
 memory-shortest-paths-header = Behâlden paden (fan Garbage Collector-roots)
 memory-shortest-paths-select-node = Selektearje ien noade om de behâldene paden derfan wer te jaan
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

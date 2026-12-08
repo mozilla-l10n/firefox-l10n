@@ -183,11 +183,3 @@ memory-tree-item-root = (raiz)
 
 memory-shortest-paths-header = Caminhos de retenção (de raízes do Garbage Collector)
 memory-shortest-paths-select-node = Selecione um item para ver seus caminhos de retenção
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

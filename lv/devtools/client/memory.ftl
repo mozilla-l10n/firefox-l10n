@@ -183,11 +183,3 @@ memory-tree-item-root = (root)
 
 memory-shortest-paths-header = Saglabātie ceļi (atkritumu apkopes saknēm)
 memory-shortest-paths-select-node = Izvēlieties elementu, lai aplūkotu saglabātos ceļus
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-

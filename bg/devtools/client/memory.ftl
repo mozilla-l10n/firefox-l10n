@@ -183,11 +183,3 @@ memory-tree-item-root = (корен)
 
 memory-shortest-paths-header = Запазени пътища (от корена на събирането на отпадъци)
 memory-shortest-paths-select-node = Изберете елемент, на който да се покажат запазените пътища
-
-## Tree map
-
-
-## Sizes displayed in a block of the tree map.
-## Variables:
-##   $size (Number) - Size in the given unit, rounded down.
-
