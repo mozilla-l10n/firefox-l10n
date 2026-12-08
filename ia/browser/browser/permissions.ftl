@@ -13,10 +13,10 @@ perm-geolocation-share-with-file = Permitter que iste file local accede a tu pos
 # Variables:
 #   $host (String) - the origin of the website the user is visiting.
 #   $thirdParty (String) - the origin of the embedded website that would receive access.
-perm-geolocation-share-with-site-unsafe-delegation = Permitter que { $host } concede a { $thirdParty } le permisso de acceder a tu position geographic?
+perm-geolocation-share-with-site-unsafe-delegation = Permitter que { $host } forni a { $thirdParty } permisso de accesso a tu position?
 # Shown below the prompt message when the operating system will display its
 # own permission dialog after the user clicks Allow.
-perm-geolocation-system-will-request-permission = Le systema te demandara de conceder iste permission a { -brand-short-name }.
+perm-geolocation-system-will-request-permission = Le systema te demandara de conceder iste permisso a { -brand-short-name }.
 perm-geolocation-allow =
     .label = Permitter
     .accesskey = P
