@@ -31,6 +31,7 @@ perftools-pick-local-build-directory = Escolha o diretório de compilação
 ## The controls for the interval at which the profiler samples the code.
 
 perftools-range-interval-label = Intervalo de amostragem:
+perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } ms
 perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } ms
 
 ## Generic memory units that can be used in various places, eg for the buffer size.
@@ -53,6 +54,24 @@ perftools-memory-unit-eib = { NUMBER($num, maxFractionalUnits: 2) } EiB
 perftools-memory-unit-zib = { NUMBER($num, maxFractionalUnits: 2) } ZiB
 # Yobibyte
 perftools-memory-unit-yib = { NUMBER($num, maxFractionalUnits: 2) } YiB
+# Byte
+perftools-memory-unit-b2 = { NUMBER($num, maximumFractionDigits: 2) } B
+# Kibibyte
+perftools-memory-unit-kib2 = { NUMBER($num, maximumFractionDigits: 2) } KiB
+# Mebibyte
+perftools-memory-unit-mib2 = { NUMBER($num, maximumFractionDigits: 2) } MiB
+# Gibibyte
+perftools-memory-unit-gib2 = { NUMBER($num, maximumFractionDigits: 2) } GiB
+# Tebibyte
+perftools-memory-unit-tib2 = { NUMBER($num, maximumFractionDigits: 2) } TiB
+# Pebibyte
+perftools-memory-unit-pib2 = { NUMBER($num, maximumFractionDigits: 2) } PiB
+# Exbibyte
+perftools-memory-unit-eib2 = { NUMBER($num, maximumFractionDigits: 2) } EiB
+# Zebibyte
+perftools-memory-unit-zib2 = { NUMBER($num, maximumFractionDigits: 2) } ZiB
+# Yobibyte
+perftools-memory-unit-yib2 = { NUMBER($num, maximumFractionDigits: 2) } YiB
 
 ##
 
@@ -148,6 +167,16 @@ perftools-onboarding-close-button =
 
 ## Profiler presets
 
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
+# The same labels and descriptions are also defined in appmenu.ftl.
+
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.sys.mjs
+# The same labels and descriptions are also defined in appmenu.ftl.
+
 perftools-presets-web-developer-label = Desenvolvimento web
 perftools-presets-web-developer-description = Ajuste prévio recomendado para depuração da maioria dos aplicativos web, com pouca sobrecarga.
 perftools-presets-firefox-label = { -brand-shorter-name }
@@ -170,3 +199,6 @@ perftools-presets-debug-description = Configuração prévia de depuração no {
 perftools-presets-web-compat-label = Compatibilidade web
 perftools-presets-web-compat-description = Ajuste prévio recomendado para depurar problemas de compatibilidade na web em sites, em vez de acompanhar desempenho.
 perftools-presets-custom-label = Personalizado
+
+##
+
