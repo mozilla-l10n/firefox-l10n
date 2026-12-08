@@ -14,6 +14,41 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Eliminar todas las capturas
+memory-toolbar-take-snapshot-button =
+    .title = Tomar captura
+memory-toolbar-diff-snapshots-button =
+    .title = Comparar capturas
+memory-toolbar-import-snapshot-button =
+    .title = Importar…
+# Label of the selector used to switch between the Tree Map, Aggregate and
+# Dominators views.
+memory-toolbar-view = Vista:
+memory-toolbar-view-tooltip =
+    .title = Cambia la vista de la captura de pila
+memory-toolbar-view-tree-map = Mapa de árbol
+    .title = Visualizar uso de memoria: los bloques más grandes se traducen en un mayor porcentaje de uso de memoria
+# The Aggregate view groups objects together, for example by their type or by
+# the call stack that allocated them.
+memory-toolbar-view-census = Agregar
+    .title = Ver un sumario de los contenidos de la captura de pila agregando los objetos en grupos
+# The Dominators view shows the dominator tree of the snapshot: an object
+# dominates another one if every path from the garbage collector roots to the
+# latter goes through the former.
+memory-toolbar-view-dominators = Dominadores
+    .title = Ver el árbol de dominadores y mostrar las estructuras más largas en la captura de pila
+memory-toolbar-label-by-tooltip =
+    .title = Cambia cómo se etiquetan los objetos
+memory-label-display-type =
+    .title = Etiquetar objetos según las amplias categorías en las que calcen
+memory-label-display-call-stack =
+    .title = Etiquetar los objetos por pilas JavaScript grabadas cuando el objeto fue ubicado
+memory-tree-map-display-type =
+    .title = Etiquetar objetos según las amplias categorías en las que calcen
+memory-toolbar-filter =
+    .placeholder = Filtrar
+    .title = Filtra los contenidos de la captura de pila
 
 ## Snapshot list
 
@@ -69,6 +104,7 @@ memory-individuals-state-fetching-full = Obteniendo individuales en el grupo…
 
 ## Heap view
 
+memory-heap-take-snapshot = Tomar captura
 memory-heap-no-difference = No hay diferencia entre la línea base y la comparación.
 # Displayed when no objects match the filter.
 memory-heap-none-match = Sin coincidencias.
@@ -100,6 +136,15 @@ memory-individuals-field-node = Nodo
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Ver nodos individuales en este grupo y suscaminos de retención
+memory-tree-item-load-more = Cargar más…
+# Root of the dominator tree. GC stands for garbage collector.
+memory-tree-item-gc-roots = Raíces GC
+memory-tree-item-no-stack = (no hay pilas disponibles)
+memory-tree-item-no-filename = (no hay nombre de archivo disponible)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (raíz)
 
 ## Retaining paths
 
