@@ -14,9 +14,15 @@ perm-geolocation-remember = Meabhraigh an cinneadh seo
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-block =
+    .label = Coisc
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
+perm-persistent-storage-allow =
+    .label = Ceadaigh
+    .accesskey = A
 
 ## Persistent storage permission prompt
 ## Variables:
@@ -27,6 +33,10 @@ perm-geolocation-remember = Meabhraigh an cinneadh seo
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Lig do { $host } fógraí a sheoladh?
+perm-web-notifications-allow =
+    .label = Ceadaigh
+    .accesskey = A
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
