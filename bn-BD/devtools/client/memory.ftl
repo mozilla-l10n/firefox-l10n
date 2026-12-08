@@ -176,6 +176,8 @@ memory-tree-item-load-more = আরও লোড করুন...
 memory-tree-item-gc-roots = GC Roots
 memory-tree-item-no-stack = (স্ট্যাক নেই)
 memory-tree-item-no-filename = (ফাইলের নাম পাওয়া যাচ্ছে না)
+# Root of the tree when the Aggregate view is inverted.
+memory-tree-item-root = (root)
 
 ## Retaining paths
 
