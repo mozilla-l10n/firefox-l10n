@@ -32,3 +32,12 @@ wizard-linux-button-cancel =
     .label = Neenal
 wizard-win-button-cancel =
     .label = Neenal
+
+## Default headers for the first and last page of a wizard.
+## Variables:
+##   $title (String) - The title of the wizard window.
+
+wizard-default-first-title = Dalal jamm ci { $title }
+wizard-default-last-title = { $title } - Jeexal bi
+wizard-macos-default-first-title = Ubbite
+wizard-macos-default-last-title = Daaneel bi
