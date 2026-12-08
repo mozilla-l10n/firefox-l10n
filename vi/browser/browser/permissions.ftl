@@ -86,9 +86,21 @@ perm-persistent-storage-allow-with-site = Cho phép { $host } lưu trữ dữ li
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Cho phép { $host } gửi thông báo?
 perm-web-notifications-allow =
     .label = Cho phép
     .accesskey = A
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Luôn chặn
+    .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Chặn
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -104,6 +116,24 @@ perm-fullscreen-exited = Toàn màn hình DOM đã thoát: không nên đưa ra 
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = { $host } muốn truy cập các ứng dụng và dịch vụ khác trên thiết bị này.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Ghi nhớ lựa chọn của tôi cho trang web này
+perm-localhost-allow =
+    .label = Cho phép
+    .accesskey = A
+perm-localhost-block =
+    .label = Chặn
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } muốn truy cập các ứng dụng và dịch vụ trên các thiết bị được kết nối với mạng cục bộ của bạn.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Ghi nhớ lựa chọn của tôi cho trang web này
+perm-local-network-allow =
+    .label = Cho phép
+    .accesskey = A
+perm-local-network-block =
+    .label = Chặn
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -128,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Cho phép { $host } truy cập vào cổng nối tiếp của bạn?
+perm-serial-share-with-file = Cho phép tập tin cục bộ này truy cập vào cổng nối tiếp của bạn?
+perm-serial-allow =
+    .label = Cho phép
+    .accesskey = A
+perm-serial-block =
+    .label = Chặn
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
