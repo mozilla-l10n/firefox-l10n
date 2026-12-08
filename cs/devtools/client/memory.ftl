@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Zobrazování jednotlivce ve skupině
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Zpracování…
+memory-snapshot-save = Uložit
 memory-snapshot-delete-button =
     .title = Smazat
 # Title of the file picker used to save a snapshot to disk.
