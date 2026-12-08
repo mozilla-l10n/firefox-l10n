@@ -7,25 +7,78 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-share-with-site = Izinkan { $host } untuk mengakses lokasi Anda?
+perm-geolocation-share-with-file = Izinkan berkas lokal ini untuk mengakses lokasi Anda?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Izinkan { $host } untuk memberi akses kepada { $thirdParty } untuk mengakses lokasi Anda?
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = Sistem akan meminta Anda untuk memberikan izin ini kepada { -brand-short-name }.
+# Shown below the prompt message when the operating system settings don’t
+# allow the browser to access the location.
+perm-geolocation-needs-system-setting = Ini akan membuka pengaturan lokasi sistem. Berikan izin lokasi kepada { -brand-short-name }.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Ingat pilihan ini
+perm-geolocation-allow =
+    .label = Izinkan
+    .accesskey = I
+perm-geolocation-block =
+    .label = Blokir
+    .accesskey = B
 
 ## Virtual reality permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = Izinkan { $host } untuk mengakses perangkat realitas virtual? Ini bisa memaparkan informasi rahasia.
+perm-xr-share-with-file = Izinkan berkas lokal ini untuk mengakses perangkat realitas virtual? Ini bisa memaparkan informasi rahasia.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Ingat pilihan ini
+perm-xr-allow =
+    .label = Izinkan
+    .accesskey = I
+perm-xr-block =
+    .label = Blokir
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Ingat pilihan ini
+perm-persistent-storage-allow =
+    .label = Izinkan
+    .accesskey = I
+perm-persistent-storage-block =
+    .label = Blokir
+    .accesskey = B
 
 ## Persistent storage permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Izinkan { $host } untuk menyimpan data di penyimpanan persisten?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Izinkan { $host } untuk mengirim pemberitahuan?
+perm-web-notifications-allow =
+    .label = Izinkan
+    .accesskey = I
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Selalu Blokir
+    .accesskey = S
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Blokir
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
