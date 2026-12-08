@@ -126,6 +126,14 @@ perm-midi-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Permetter a { $host } dad utilisar ses cookies sin { $embeddingHost }?
+perm-storage-access-hint = Ti pos bloccar l'access sch'i n'è betg cler pertge che { $host } dovra questas datas.
+perm-storage-access-allow =
+    .label = Permetter
+    .accesskey = P
+perm-storage-access-block =
+    .label = Bloccar
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
