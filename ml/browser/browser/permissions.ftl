@@ -7,14 +7,36 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = ഈ തീരുമാനം ഓർത്തുവക്കുക
+perm-geolocation-allow =
+    .label = അനുവദിക്കുക
+    .accesskey = അ
+perm-geolocation-block =
+    .label = തടയുക
+    .accesskey = ബ
 
 ## Virtual reality permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = ഈ തീരുമാനം ഓൎത്തുവയ്ക്കുക
+perm-xr-allow =
+    .label = അനുവദിക്കുക
+    .accesskey = അ
+perm-xr-block =
+    .label = തടയുക
+    .accesskey = ബ
 
 ## Speech recognition model download prompt
 
+perm-persistent-storage-allow =
+    .label = അനുവദിക്കുക
+    .accesskey = A
+perm-persistent-storage-block =
+    .label = തടയുക
+    .accesskey = ബ
 
 ## Persistent storage permission prompt
 ## Variables:
