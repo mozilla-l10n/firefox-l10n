@@ -22,6 +22,9 @@ memory-toolbar-diff-snapshots-button =
     .title = Comparar le instantaneos
 memory-toolbar-import-snapshot-button =
     .title = Importar…
+memory-toolbar-record-call-stacks = Registrar quadros de appellos
+memory-toolbar-record-call-stacks-tooltip =
+    .title = Activar/disactivar le registration del pila de appellos al momento de allocation de un objecto. Le instantaneos facite posteriormente potera gruppar e etiquettar objectos per pila de appellos, ma solmente pro le objectos create post activar iste option. Le registration de pilas de appellos pote relentar le systema.
 # Label of the selector used to switch between the Tree Map, Aggregate and
 # Dominators views.
 memory-toolbar-view = Vider:
@@ -38,6 +41,20 @@ memory-toolbar-view-census = Aggregar
 # latter goes through the former.
 memory-toolbar-view-dominators = Dominatores
     .title = Vider arbore dominator et evidentiar le structuras major in le instantaneo
+# Label of the selector used to choose how objects are grouped in the
+# Aggregate view.
+memory-toolbar-group-by = Regruppar per:
+memory-toolbar-group-by-tooltip =
+    .title = Cambia como le objectos es regruppate
+memory-census-display-type =
+    .title = Regruppar le elementos par typo
+memory-census-display-call-stack =
+    .title = Gruppar elementos per le pila JavaScript registrate quando le objecto ha essite allocate
+memory-census-display-inverted-call-stack =
+    .title = Gruppar elementos per le pila JavaScript invertite registrate quando le objecto era create
+# Label of the selector used to choose how objects are labeled in the
+# Dominators view.
+memory-toolbar-label-by = Etiquetta per:
 memory-toolbar-label-by-tooltip =
     .title = Cambia como le objectos es etiquettate
 memory-label-display-type =
@@ -49,9 +66,25 @@ memory-tree-map-display-type =
 memory-toolbar-filter =
     .placeholder = Filtro
     .title = Filtrar le contento del instantaneo
+# Button used to go back from the list of individual objects in a group to the
+# Aggregate view. The arrow should point backwards in right-to-left languages.
+memory-toolbar-pop-view = ←
+memory-toolbar-pop-view-label = Retornar al aggregatos
+memory-toolbar-viewing-individuals = ⁂ Vider le nodos individual in un grouppo
 
 ## Snapshot list
 
+# Displayed instead of the time a snapshot was taken, while it’s being processed.
+memory-snapshot-title-loading = Processante…
+memory-snapshot-save = Salvar
+memory-snapshot-delete-button =
+    .title = Deler
+# Title of the file picker used to save a snapshot to disk.
+memory-snapshot-save-window-title = Salvar le instantaneo
+# Title of the file picker used to import a snapshot from disk.
+memory-snapshot-import-window-title = Importar le instantaneo
+# Name of the file type filter (*.fxsnapshot) in the file pickers.
+memory-snapshot-file-filter = Instantaneos de { -brand-product-name }
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
