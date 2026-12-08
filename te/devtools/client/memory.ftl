@@ -54,27 +54,89 @@ memory-snapshot-file-filter = { -brand-product-name } స్నాప్ షా�
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = స్నాప్‌షాట్ భద్రపరచబడుతోంది…
+memory-snapshot-state-saving-full = స్నాప్‌షాట్ భద్రపరచబడుతోంది…
+memory-snapshot-state-importing = స్నాప్‌షాట్ దిగుమతి చేయబడుతోంది…
+memory-snapshot-state-reading = స్నాప్‌షాట్ చదువబడుతోంది…
+memory-snapshot-state-reading-full = స్నాప్‌షాట్ చదువబడుతోంది…
+memory-snapshot-state-saving-census = నివేదికన భద్రపరచబడుతోంది…
+memory-snapshot-state-saving-census-full = అగ్రిగేట్ నివేదిక రూపొందిస్తోంది…
+memory-snapshot-state-saving-tree-map = ట్రీ మాప్ భద్రపరచబడుతోంది…
+memory-snapshot-state-saving-tree-map-full = ట్రీ మాప భద్రపరచబడుతున్నది…
+memory-snapshot-state-error = లోపం
+memory-snapshot-state-error-full = ఈ స్నాప్షాట్ ప్రాసెస్ చేయడంలో ఒక లోపం ఉంది.
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = ఆధారరేఖ
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = పోలిక
+memory-diffing-prompt-select-baseline = ఆధార స్నాప్షాట్ ఎంచుకోండి
+memory-diffing-prompt-select-comparison = ఆధారరేఖ పోల్చడానికి స్నాప్షాట్ ఎంచుకోండి
+memory-diffing-state-error = దోషం
+memory-diffing-state-error-full = స్నాప్షాట్లు పోలుస్తున్నప్పుడు ఒక లోపం కలిగినది.
+memory-diffing-state-taking-diff = కంప్యూటింగ్ తేడా…
+memory-diffing-state-taking-diff-full = కంప్యూటింగ్ తేడా…
+memory-diffing-state-selecting = సరిపోల్చడానికి రెండు స్నాప్షాట్లు ఎంచుకోండి
+memory-diffing-state-selecting-full = సరిపోల్చడానికి రెండు స్నాప్షాట్లు ఎంచుకోండి
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = డామినేటర్లు నివేదిక రూపొందిస్తోంది…
+memory-dominator-tree-state-computing-full = డామినేటర్లు నివేదిక రూపొందిస్తోంది…
+memory-dominator-tree-state-fetching = పరిమాణాల గణణ...
+memory-dominator-tree-state-fetching-full = డామినేటర్ యొక్క మిగతా పరిమాణాన్ని లెక్కిస్తోంది…
+memory-dominator-tree-state-incremental-fetching = ప్రాప్తిస్తోంది...
+memory-dominator-tree-state-incremental-fetching-full = మరింత తెస్తోంది…
+memory-dominator-tree-state-error = లోపం
+memory-dominator-tree-state-error-full = డామినేటర్ చెట్టు ప్రాసెస్ చేసే సమయంలో ఒక దోషం ఏర్పడింది
 
 ## Individual objects in a group
 
+memory-individuals-state-error = లోపం
+memory-individuals-state-error-full = గ్రూప్ లో వ్యక్తులను పొందడంలో ఒక లోపం ఉంది
+memory-individuals-state-fetching = తెస్తోంది...
+memory-individuals-state-fetching-full = గ్రూప్ లో వ్యక్తులకుతెస్తోంది…
 
 ## Heap view
 
+memory-heap-no-difference = ప్రామాణికం మరియు పోలిక మధ్య ఎటువంటి తేడా లేదు.
+# Displayed when no objects match the filter.
+memory-heap-none-match = సరిపోలికలు లేవు.
+memory-heap-empty = ఖాళీ.
+memory-heap-no-allocation-stacks = ఎటువంటి కాల్ స్టాక్స్ దొరకలేదు. ఒక స్నాప్షాట్ తీసుకునే ముందు కాల్ స్టాక్స్ రికార్డ్ చేయాలి.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = బైట్లు
+    .title = ఈ గుంపులో చేరుకొబడిన బైట్ల సంఖ్య ఉపవిభాగాలు మినహాయించి
+memory-heap-field-count = లెక్క
+    .title = ఈ గుంపులో ఉపవిభాగాలు మినహాయించి చేరుకొనబడిన ఆబ్జెక్టులు సంఖ్య
+memory-heap-field-total-bytes = మొత్తం బైట్లు
+    .title = ఈ గుంపులో చేరుకొనబడిన ఆబ్జెక్టులు, ఉపవిభాగాలు కలిపి తీసుకొన్న బైట్ల సంఖ్య
+memory-heap-field-total-count = మొత్తం లెక్క
+    .title = ఈ గుంపులో చేరుకొనబడిన ఆబ్జెక్టులు, ఉపవిభాగాలు కలిపిన సంఖ్య
+memory-heap-field-name = సమూహం
+    .title = ఈ గుంపు యొక్క పేరు
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = నిలబెట్టుకున్న పరిమాణము (బైట్లు)
+    .title = వస్తువు మరియు అన్ని ఇతర వస్తువుల పరిమాణాలు మొత్తం ఇది సజీవంగా ఉంచింది
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = షాలో సైజు (Bytes)
+    .title = ఆబ్జెక్ట్ యొక్క పరిమాణం
+memory-dominator-tree-field-label = డామినేటర్
+    .title = మెమరీలో ఒక ఆబ్జెక్ట్ యొక్క లేబుల్
+memory-individuals-field-node = నోడ్
+    .title = స్నాప్షాట్ లో వ్యక్తిగత నోడ్
 
 ## Tree items
 
 
 ## Retaining paths
 
+memory-shortest-paths-header = దారులు నిలబెట్టుకోవడం (చెత్త కలెక్టర్ రూట్స్ నుండి)
+memory-shortest-paths-select-node = నిలబెట్టుకొను మార్గాలను వీక్షించడానికి అంశాన్ని ఎంచుకోండి
 
 ## Tree map
 
