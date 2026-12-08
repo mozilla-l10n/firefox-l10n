@@ -183,3 +183,20 @@ memory-tree-item-root = (루트)
 
 memory-shortest-paths-header = GC Root로 부터의 경로 유지
 memory-shortest-paths-select-node = 유지된 경로를 보기 위해서 노드 선택
+
+## Tree map
+
+# Number of items in a block of the tree map. Items can be objects, strings,
+# scripts or other entries of the heap.
+# Variables:
+#   $count (Number) - Number of items.
+memory-tree-map-item-count = { NUMBER($count, useGrouping: "false") } 항목
+
+## Sizes displayed in a block of the tree map.
+## Variables:
+##   $size (Number) - Size in the given unit, rounded down.
+
+memory-tree-map-size-b = { NUMBER($size, useGrouping: "false") } B
+memory-tree-map-size-kib = { NUMBER($size, useGrouping: "false") } KiB
+memory-tree-map-size-mib = { NUMBER($size, useGrouping: "false") } MiB
+memory-tree-map-size-gib = { NUMBER($size, useGrouping: "false") } GiB

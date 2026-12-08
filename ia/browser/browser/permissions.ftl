@@ -144,7 +144,7 @@ perm-local-network-block =
 
 perm-midi-share-with-site = Permitter que { $host } accede tu apparatos MIDI?
 perm-midi-share-with-file = Permitter que iste file local accede a tu apparatos MIDI?
-perm-midi-share-sysex-with-site = Permitter que { $host } accede tu apparatos MIDI e invia/recipe messages SysEx?
+perm-midi-share-sysex-with-site = Permitte tu que { $host } accede a tu apparatos MIDI e invia/recipe messages SysEx?
 perm-midi-share-sysex-with-file = Permitte tu que { $host } accede a tu apparatos MIDI e invia/recipe messages SysEx?
 # Label of the checkbox used to make the user’s choice permanent.
 perm-midi-remember = Recordar iste decision
@@ -175,6 +175,7 @@ perm-serial-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Permitte tu que { $host } usa su cookies sur { $embeddingHost }?
 perm-storage-access-hint = Es un bon idea blocar le accesso si non es clar proque { $host } require iste datos.
 perm-storage-access-allow =
     .label = Permitter
@@ -189,7 +190,7 @@ perm-storage-access-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
-perm-canvas-site-prompt = Permitter que { $host } usa tu datos de imagine de canevas HTML5?
+perm-canvas-site-prompt = Permitte tu que { $host } usa tu datos de imagine de canevas HTML5?
 perm-canvas-site-prompt-warning = Isto pote esser usate pro univocamente identificar tu computator.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-canvas-remember = Recordar iste decision

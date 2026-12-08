@@ -22,19 +22,11 @@ memory-toolbar-diff-snapshots-button =
     .title = Comparar le instantaneos
 memory-toolbar-import-snapshot-button =
     .title = Importar…
-memory-toolbar-record-call-stacks-tooltip =
-    .title = Activar/disactivar le registration del pila de appellos al momento de allocation de un objecto. Le instantaneos facite posteriormente potera gruppar e etiquettar objectos per pila de appellos, ma solmente pro le objectos create post activar iste option. Le registration de pilas de appellos pote relentar le systema.
 # Label of the selector used to switch between the Tree Map, Aggregate and
 # Dominators views.
 memory-toolbar-view = Vider:
 memory-toolbar-view-tooltip =
     .title = Cambiar le vista del instantaneo
-memory-toolbar-view-tree-map = Mappa a arbore
-    .title = Visualisar le uso del memoria: blocos major conta major percentage de memoria usate
-# The Aggregate view groups objects together, for example by their type or by
-# the call stack that allocated them.
-memory-toolbar-view-census = Aggregar
-    .title = Vider un summario del contento del instantaneo per aggregar le objectos in gruppos
 # The Dominators view shows the dominator tree of the snapshot: an object
 # dominates another one if every path from the garbage collector roots to the
 # latter goes through the former.
@@ -46,7 +38,7 @@ memory-toolbar-group-by = Regruppar per:
 memory-toolbar-group-by-tooltip =
     .title = Cambia como le objectos es regruppate
 memory-census-display-type =
-    .title = Regruppar le elementos par typo
+    .title = Regruppar le elementos per typo
 memory-census-display-call-stack =
     .title = Gruppar elementos per le pila JavaScript registrate quando le objecto ha essite allocate
 memory-census-display-inverted-call-stack =

@@ -195,6 +195,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = 링크 텍스트를 { $language }로 번역
     .accesskey = n
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = 페이지 번역…
+    .accesskey = I
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = 페이지를 { $language } 언어로 번역
+    .accesskey = I
 # Text displayed in the select translations panel header.
 select-translations-panel-header = 번역
 # Text displayed above the from-language dropdown menu.

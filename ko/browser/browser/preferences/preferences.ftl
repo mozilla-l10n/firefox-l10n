@@ -1948,6 +1948,18 @@ notifications-list-header-state = 알림 허용
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = 웹 사이트
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = { $site } 알림
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = { $site } 제거
+    .title = 제거
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1977,6 +1989,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = 항상
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = { -brand-short-name }가 열려 있을 때
 notifications-option-never =
     .label = 안 함
 # The website can send notifications. Used when notifications cannot be
@@ -1984,6 +1999,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = 허용
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } 사이트가 항상으로 설정됨
+notifications-announce-allow = { $site } 사이트가 허용으로 설정됨
+notifications-announce-when-open = { $site } 사이트는 { -brand-short-name }가 열려 있을 때로 설정됨
+notifications-announce-never = { $site } 사이트가 안 함으로 설정됨
+notifications-announce-removed = { $site } 제거됨
 
 ## Privacy Section - Data Collection
 

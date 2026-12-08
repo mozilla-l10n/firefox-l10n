@@ -1979,6 +1979,12 @@ notifications-list-header-empty =
 #   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
 notifications-site-select =
     .aria-label = Avisos pro { $site }
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Remover { $site }
+    .title = Remover
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2008,6 +2014,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Sempre
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Quando { -brand-short-name } es aperte
 notifications-option-never =
     .label = Jammais
 # The website can send notifications. Used when notifications cannot be

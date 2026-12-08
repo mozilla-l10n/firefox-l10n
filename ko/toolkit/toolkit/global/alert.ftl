@@ -13,3 +13,6 @@ notification-default-dismiss = 닫기
 # Item in the "..." menu of a Windows notification. Opens the notification
 # settings of the browser, to tell it apart from the Windows settings item.
 notification-settings-with-brand = { -brand-short-name } 알림 설정
+# Item in the "..." menu of a Windows notification that arrived while the
+# browser was closed. Turns off notifications while the browser is closed.
+notification-disable-when-closed = { -brand-short-name }가 닫힐 때 알리지 않음
