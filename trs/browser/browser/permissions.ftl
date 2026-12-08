@@ -35,6 +35,7 @@ perm-persistent-storage-allow =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Giyichin’ nej sa achín nì’iát: si ga’ue gachìnj nì’iát asìj gàchin gatūt riña si DOM riña nahuin gachrà’ riña aga’a.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
