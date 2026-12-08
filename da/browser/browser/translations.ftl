@@ -195,6 +195,11 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = Oversæt linktekst til { $language }
     .accesskey = e
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = Oversæt side…
+    .accesskey = O
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Oversættelse
 # Text displayed above the from-language dropdown menu.
