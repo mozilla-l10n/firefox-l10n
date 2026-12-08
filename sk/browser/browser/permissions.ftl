@@ -7,6 +7,12 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-allow =
+    .label = Povoliť
+    .accesskey = P
+perm-geolocation-block =
+    .label = Zakázať
+    .accesskey = Z
 
 ## Virtual reality permission prompt
 ## Variables:
@@ -98,3 +104,13 @@ perm-storage-access-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Povoliť stránke { $host } používať údaje z canvasu HTML5?
+perm-canvas-site-prompt-warning = Môže byť použité na jednoznačnú identifikáciu vášho počítača.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Zapamätať si toto rozhodnutie
+perm-canvas-allow =
+    .label = Povoliť
+    .accesskey = P
+perm-canvas-block =
+    .label = Zakázať
+    .accesskey = Z
