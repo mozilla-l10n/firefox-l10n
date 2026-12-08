@@ -7,6 +7,12 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
+perm-geolocation-allow =
+    .label = Tillad
+    .accesskey = T
+perm-geolocation-block =
+    .label = Bloker
+    .accesskey = B
 
 ## Virtual reality permission prompt
 ## Variables:
@@ -95,6 +101,13 @@ perm-midi-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
+perm-storage-access-message = Tillad { $host } at bruge sine cookies på { $embeddingHost }?
+perm-storage-access-allow =
+    .label = Tillad
+    .accesskey = T
+perm-storage-access-block =
+    .label = Bloker
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
@@ -102,3 +115,13 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
+perm-canvas-site-prompt = Tillad { $host } at bruge dine data for HTML 5-canvas-image?
+perm-canvas-site-prompt-warning = Dette kan bruges til at identificere din computer.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-canvas-remember = Husk dette valg
+perm-canvas-allow =
+    .label = Tillad
+    .accesskey = T
+perm-canvas-block =
+    .label = Bloker
+    .accesskey = B
