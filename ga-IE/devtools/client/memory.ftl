@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Nóid aonair á dtaispeáint mar ghrúp
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Á Phróiseáil…
+memory-snapshot-save = Sábháil
 memory-snapshot-delete-button =
     .title = Scrios
 # Title of the file picker used to save a snapshot to disk.
