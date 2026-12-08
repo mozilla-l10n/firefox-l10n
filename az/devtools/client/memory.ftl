@@ -14,6 +14,12 @@
 
 ## Toolbar
 
+memory-toolbar-clear-snapshots-button =
+    .title = Bütün snapshot-ları sil
+memory-toolbar-diff-snapshots-button =
+    .title = Snapshot-ları qarşılaşdır
+memory-toolbar-import-snapshot-button =
+    .title = İdxal et…
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Qruplaşdır:
@@ -22,6 +28,8 @@ memory-toolbar-group-by-tooltip =
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Etiketlə:
+memory-toolbar-label-by-tooltip =
+    .title = Obyektlərin necə etiketləndiklərini dəyişdir
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
@@ -37,24 +45,38 @@ memory-snapshot-file-filter = { -brand-product-name } Snapshot-ları
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-error = Xəta
 
 ## Comparing snapshots
 
+memory-diffing-state-error = Xəta
+memory-diffing-state-error-full = Snapshot-ları qarşılaşdırarkən xəta baş verdi.
+memory-diffing-state-taking-diff = Fərqlər hesablanır…
+memory-diffing-state-taking-diff-full = Fərqlər hesablanır…
+memory-diffing-state-selecting = Qarşılaşdırmaq üçün iki snapshot seçin
+memory-diffing-state-selecting-full = Qarşılaşdırmaq üçün iki snapshot seçin
 
 ## Dominator tree states
 
+memory-dominator-tree-state-error = Xəta
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Xəta
 
 ## Heap view
 
+memory-heap-no-difference = Əsli ilə qarşılaşdırılan arasında fərq yoxdur.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Uyğunluq tapılmadı.
+memory-heap-empty = Boş.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
 
 ## Tree items
 
+memory-tree-item-load-more = Daha çox yüklə…
 
 ## Retaining paths
 
