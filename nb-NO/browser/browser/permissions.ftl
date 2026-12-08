@@ -123,7 +123,10 @@ perm-fullscreen-exited = Avsluttet DOM-fullskjerm: tillatelsesforespørsler skal
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Tillate { $host } å få tilgang til MIDI-enhetene dine?
 perm-midi-share-with-file = Tillat denne lokale filen å få tilgang til MIDI-enhetene dine?
+perm-midi-share-sysex-with-site = Tillat { $host } å få tilgang til MIDI-enhetene dine og sende/motta SysEx-meldinger?
+perm-midi-share-sysex-with-file = Tillate denne lokale filen å få tilgang til MIDI-enhetene dine og sende/motta SysEx-meldinger?
 # Label of the checkbox used to make the user’s choice permanent.
 perm-midi-remember = Husk dette valget
 perm-midi-allow =
