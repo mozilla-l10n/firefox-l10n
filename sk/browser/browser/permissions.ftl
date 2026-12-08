@@ -76,6 +76,18 @@ perm-fullscreen-exited = Ukončený režim na celú obrazovku: žiadosti o povol
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Povoliť stránke { $host } pristupovať k MIDI zariadeniam?
+perm-midi-share-with-file = Chcete tomuto lokálnemu súboru povoliť prístup k MIDI zariadeniam?
+perm-midi-share-sysex-with-site = Chcete stránke { $host } povoliť prístup k MIDI zariadeniam a k odosielaniu/prijímaniu správ SysEx?
+perm-midi-share-sysex-with-file = Chcete tomuto lokálnemu súboru povoliť prístup k MIDI zariadeniam a k odosielaniu/prijímaniu správ SysEx?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = Zapamätať si toto rozhodnutie
+perm-midi-allow =
+    .label = Povoliť
+    .accesskey = P
+perm-midi-block =
+    .label = Zakázať
+    .accesskey = Z
 
 ## Serial port permission prompt
 ## Variables:
