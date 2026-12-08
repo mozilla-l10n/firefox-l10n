@@ -59,6 +59,8 @@ speech-recognition-model-download-ok =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Prekinuti su čekajući zahtjevi za dozvolom: zahtjevi za dozvolom se ne bi trebali izdavati prije ulaska u DOM prikaz preko cijelog ekrana.
+perm-fullscreen-exited = Prekinut je DOM prikaz preko cijelog ekrana: zahtjevi za dozvolom se ne bi trebali izdavati za vrijeme rada u DOM prikazu preko cijelog ekrana.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
