@@ -1987,6 +1987,12 @@ notifications-list-header-empty =
 #   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
 notifications-site-select =
     .aria-label = { $site } paziņojumi
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Noņemt { $site }
+    .title = Noņemt
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2016,6 +2022,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Vienmēr
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Kamēr { -brand-short-name } ir palaists
 notifications-option-never =
     .label = Nekad
 # The website can send notifications. Used when notifications cannot be
@@ -2023,6 +2032,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Atļaut
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } iestatīts uz Vienmēr
+notifications-announce-allow = { $site } iestatīts uz Atļaut
+notifications-announce-when-open = { $site } iestatīts uz Kad { -brand-short-name } ir palaists
+notifications-announce-never = { $site } iestatīts uz Nekad
+notifications-announce-removed = Vietne { $site } ir noņemta
 
 ## Privacy Section - Data Collection
 
