@@ -19,6 +19,7 @@ about-unloads-intro =
 about-unloads-learn-more =
     Докладніше про функцію <a data-l10n-name="doc-link">Вивантаження вкладок</a>
     і цю сторінку.
+about-unloads-last-updated2 = Востаннє оновлено: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23") }
 about-unloads-last-updated = Востаннє оновлено: { DATETIME($date, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric", hour12: "false") }
 about-unloads-button-unload = Вивантажити
     .title = Вивантажити вкладку з найвищим пріоритетом
