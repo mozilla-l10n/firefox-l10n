@@ -2014,6 +2014,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Mindig
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Ha a { -brand-short-name } meg van nyitva
 notifications-option-never =
     .label = Soha
 # The website can send notifications. Used when notifications cannot be
@@ -2021,6 +2024,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Engedélyezés
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } beállítása: Mindig
+notifications-announce-allow = { $site } beállítása: Engedélyezés
+notifications-announce-when-open = { $site } beállítása: Ha a { -brand-short-name } meg van nyitva
+notifications-announce-never = { $site } beállítása: Soha
+notifications-announce-removed = { $site } eltávolítva
 
 ## Privacy Section - Data Collection
 
