@@ -76,6 +76,7 @@ memory-toolbar-viewing-individuals = ⁂ Menampilkan individu dalam grup
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
 memory-snapshot-title-loading = Memroses…
+memory-snapshot-save = Simpan
 memory-snapshot-delete-button =
     .title = Hapus
 # Title of the file picker used to save a snapshot to disk.
