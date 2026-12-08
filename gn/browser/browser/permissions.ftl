@@ -114,6 +114,24 @@ perm-fullscreen-exited = Osẽma DOM mba’erechaha tuichavévagui: nosẽiva’
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = ¿Emoneĩ { $host } toike ambue tembiporu’i ha mba’eporurã ko mba’e’okápe?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Nemandu’ápa che poravo ko tenda rehegua
+perm-localhost-allow =
+    .label = Moneĩ
+    .accesskey = A
+perm-localhost-block =
+    .label = Joko
+    .accesskey = B
+perm-local-network-allow-with-site = { $host } oikese tembiporu’i ha mba’eporurã mba’e’okaita ojuajúva ñanduti upepeguávare.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Nemandu’ápa che poravo ko tenda rehegua
+perm-local-network-allow =
+    .label = Moneĩ
+    .accesskey = A
+perm-local-network-block =
+    .label = Joko
+    .accesskey = B
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -138,6 +156,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = ¿Emoneĩ { $host } toike ne mbojuajuhaitépe?
+perm-serial-share-with-file = ¿Emoneĩ ko marandurenda toike ne mbojuajuhaitépe?
+perm-serial-allow =
+    .label = Moneĩ
+    .accesskey = A
+perm-serial-block =
+    .label = Joko
+    .accesskey = B
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
