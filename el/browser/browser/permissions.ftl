@@ -116,6 +116,24 @@ perm-fullscreen-exited = Έγινε έξοδος από την πλήρη οθό
 ## Variables:
 ##   $host (String) - the origin of the website requesting access.
 
+perm-localhost-allow-with-site = Το { $host } ζητά πρόσβαση σε άλλες εφαρμογές και υπηρεσίες αυτής της συσκευής.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-localhost-remember = Απομνημόνευση επιλογής για αυτόν τον ιστότοπο
+perm-localhost-allow =
+    .label = Αποδοχή
+    .accesskey = Α
+perm-localhost-block =
+    .label = Φραγή
+    .accesskey = Φ
+perm-local-network-allow-with-site = Το { $host } ζητά πρόσβαση σε εφαρμογές και υπηρεσίες συσκευών συνδεδεμένων στο τοπικό σας δίκτυο.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-local-network-remember = Απομνημόνευση επιλογής για αυτόν τον ιστότοπο
+perm-local-network-allow =
+    .label = Αποδοχή
+    .accesskey = Α
+perm-local-network-block =
+    .label = Φραγή
+    .accesskey = Φ
 
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
@@ -140,6 +158,14 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
+perm-serial-share-with-site = Να επιτραπεί στο { $host } η πρόσβαση στις σειριακές σας θύρες;
+perm-serial-share-with-file = Να επιτρέπεται σε αυτό το τοπικό αρχείο η πρόσβαση στις σειριακές θύρες σας;
+perm-serial-allow =
+    .label = Αποδοχή
+    .accesskey = Α
+perm-serial-block =
+    .label = Φραγή
+    .accesskey = Φ
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
