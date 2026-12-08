@@ -89,22 +89,82 @@ memory-snapshot-file-filter = Capturas de pila de { -brand-product-name }
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
+memory-snapshot-state-saving = Guardando instantánea…
+memory-snapshot-state-saving-full = Guardando instantánea…
+memory-snapshot-state-importing = Importando capturas...
+memory-snapshot-state-reading = Leyendo instantánea…
+memory-snapshot-state-reading-full = Leyendo instantánea…
+memory-snapshot-state-saving-census = Guardando censo…
+memory-snapshot-state-saving-census-full = Guardando censo…
+memory-snapshot-state-saving-tree-map = Guardando mapa de árbol…
+memory-snapshot-state-saving-tree-map-full = Guardando mapa de árbol…
+memory-snapshot-state-error = Error
+memory-snapshot-state-error-full = Ocurrió un error procesando esta instantánea.
 
 ## Comparing snapshots
 
+# Name of the first snapshot selected when comparing two snapshots.
+memory-diffing-baseline = Línea base
+# Name of the second snapshot selected when comparing two snapshots.
+memory-diffing-comparison = Comparación
+memory-diffing-prompt-select-baseline = Seleccionar la captura de línea base
+memory-diffing-prompt-select-comparison = Selecciona la captura para comparar con la línea base
+memory-diffing-state-error = Error
+memory-diffing-state-error-full = Hubo un error mientras se comparaban las capturas.
+memory-diffing-state-taking-diff = Calculando las diferencias...
+memory-diffing-state-taking-diff-full = Calculando las diferencias...
+memory-diffing-state-selecting = Selecciona dos capturas para comparar
+memory-diffing-state-selecting-full = Selecciona dos capturas para comparar
 
 ## Dominator tree states
 
+memory-dominator-tree-state-computing = Trabajando dominadores…
+memory-dominator-tree-state-computing-full = Trabajando árbol dominador…
+memory-dominator-tree-state-fetching = Trabajando tamaños…
+memory-dominator-tree-state-fetching-full = Trabajando tamaños retenidos…
+memory-dominator-tree-state-incremental-fetching = Obteniendo…
+memory-dominator-tree-state-incremental-fetching-full = Obteniendo subárbol…
+memory-dominator-tree-state-error = Error
+memory-dominator-tree-state-error-full = Hubo un errores mientras se procesaba el árbol dominador
 
 ## Individual objects in a group
 
+memory-individuals-state-error = Error
+memory-individuals-state-error-full = Hubo un error al obtener los individuales del grupo
+memory-individuals-state-fetching = Obteniendo…
+memory-individuals-state-fetching-full = Obteniendo individuales en el grupo…
 
 ## Heap view
 
 memory-heap-take-snapshot = Tomar instantánea
+memory-heap-no-difference = No hay diferencia entre la línea base y la comparación.
+# Displayed when no objects match the filter.
+memory-heap-none-match = Sin coincidencias.
+memory-heap-empty = Vacío.
+memory-heap-no-allocation-stacks = No se encontraron ubicaciones de pilas. Graba la ubicación de las pilas antes de tomar una instantánea.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 
+memory-heap-field-bytes = Bytes
+    .title = El número de bytes consumidos por este grupo, excluyendo los subgrupos
+memory-heap-field-count = Contar
+    .title = El número de objetos accesibles en este grupo, excluyendo subgrupos
+memory-heap-field-total-bytes = Total de bytes
+    .title = El número de bytes consumidos por este grupo, incluyendo los subgrupos
+memory-heap-field-total-count = Total de la cuenta
+    .title = El número de objetos accesibles en este grupo, incluyendo subgrupos
+memory-heap-field-name = Nombre
+    .title = El nombre de este grupo
+# The retained size of an object includes the objects it keeps alive.
+memory-heap-field-retained-size = Tamaño retenido (Bytes)
+    .title = La suma del tamaño del objeto en sí mismo, y los tamaños de todos los demás objetos mantenidos vivos por él
+# The shallow size of an object only includes the object itself.
+memory-heap-field-shallow-size = Permitir tamaño (Bytes)
+    .title = El tamaño del objeto en sí mismo
+memory-dominator-tree-field-label = Etiqueta
+    .title = La etiqueta de un objeto en la pila
+memory-individuals-field-node = Nodo
+    .title = El nodo individual en la captura
 
 ## Tree items
 
@@ -120,6 +180,8 @@ memory-tree-item-root = (raíz)
 
 ## Retaining paths
 
+memory-shortest-paths-header = Rutas retenidas desde las raíces del GC
+memory-shortest-paths-select-node = Selecciona un nodo para ver sus rutas retenidas
 
 ## Tree map
 
