@@ -9,9 +9,19 @@
 
 perm-geolocation-share-with-site = Dopustiti da { $host } pristupi tvom mjestu?
 perm-geolocation-share-with-file = Dopustiti ovoj lokalnoj datoteci da pristupi tvom mjestu?
+# Shown when a website embedded in another one asks for the location.
+# Variables:
+#   $host (String) - the origin of the website the user is visiting.
+#   $thirdParty (String) - the origin of the embedded website that would receive access.
+perm-geolocation-share-with-site-unsafe-delegation = Dopustiti { $host } da dopusti { $thirdParty } pristup tvom mjestu?
+# Shown below the prompt message when the operating system will display its
+# own permission dialog after the user clicks Allow.
+perm-geolocation-system-will-request-permission = Sustav će od vas tražiti da date dopuštenje { -brand-short-name }u.
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
 perm-geolocation-needs-system-setting = Ovo će otvoriti postavke lokacije sustava. Dajte dozvolu za lokaciju { -brand-short-name }u.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-geolocation-remember = Zapamti moju odluku
 perm-geolocation-allow =
     .label = Dopusti
     .accesskey = D
@@ -23,10 +33,26 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
+perm-xr-share-with-site = Dopustiti stranici { $host } pristup uređajima virtualne stvarnosti? Ovo može izložiti osjetljive informacije.
+perm-xr-share-with-file = Dopustiti ovoj lokalnoj datoteci pristup uređajima virtualne stvarnosti? Ovo može izložiti osjetljive informacije.
+# Label of the checkbox used to make the user’s choice permanent.
+perm-xr-remember = Zapamti ovu odluku
+perm-xr-allow =
+    .label = Dopusti
+    .accesskey = D
+perm-xr-block =
+    .label = Blokiraj
+    .accesskey = B
 
 ## Speech recognition model download prompt
 
 perm-persistent-storage-remember = Zapamti ovu odluku
+perm-persistent-storage-allow =
+    .label = Dozvoli
+    .accesskey = D
+perm-persistent-storage-block =
+    .label = Blokiraj
+    .accesskey = B
 speech-recognition-model-download-header = Postaviti prepoznavanje govora?
 # $sizeMB (Number) - the model download size in MB.
 speech-recognition-model-download-message = { -brand-short-name } pokreće prepoznavanje govora lokalno, tako da audio snimka nikada ne napušta tvoj uređaj. Za postavljanje će preuzimanje od ~{ $sizeMB } MB započeti kada nastaviš.
@@ -54,11 +80,27 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
+perm-persistent-storage-allow-with-site = Dopustiti stranici { $host } spremanje podataka u trajnu pohranu?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
+perm-web-notifications-receive-from-site = Dopustiti { $host } da šalje obavijesti?
+perm-web-notifications-allow =
+    .label = Dopusti
+    .accesskey = D
+# “Always Block” is shown in normal windows, where the choice is permanent.
+# It’s never shown at the same time as perm-web-notifications-block, so they
+# can use the same access key.
+perm-web-notifications-always-block =
+    .label = Uvijek blokiraj
+    .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Blokiraj
+    .accesskey = B
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -107,6 +149,12 @@ perm-midi-block =
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
 perm-storage-access-message = Dopusti { $host } da koristi svoje kolačiće na { $embeddingHost }?
+perm-storage-access-allow =
+    .label = Dopusti
+    .accesskey = D
+perm-storage-access-block =
+    .label = Blokiraj
+    .accesskey = B
 
 ## Canvas permission prompt
 ## Shown when a website tries to read the image data of an HTML5 canvas while
