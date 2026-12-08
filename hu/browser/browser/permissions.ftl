@@ -59,6 +59,8 @@ speech-recognition-model-download-ok =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Függőben lévő engedélykérelem megszakítva: az engedélykéréseket nem szabad azelőtt kiadni, hogy a DOM teljes képernyősre vált.
+perm-fullscreen-exited = Kilépés a teljes képernyős DOM-ból: az engedélykéréseket nem szabad kiadni, ha a DOM teljes képernyős.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -74,6 +76,18 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
+perm-midi-share-with-site = Engedélyezi, hogy a(z) { $host } elérje a MIDI eszközeit?
+perm-midi-share-with-file = Engedélyezi ennek a helyi fájlnak, hogy elérje a MIDI eszközeit?
+perm-midi-share-sysex-with-site = Engedélyezi, hogy a(z) { $host } elérje a MIDI eszközeit és hogy SysEx üzeneteket küldjön/fogadjon?
+perm-midi-share-sysex-with-file = Engedélyezi ennek a helyi fájlnak, hogy elérje a MIDI eszközeit és hogy SysEx üzeneteket küldjön/fogadjon?
+# Label of the checkbox used to make the user’s choice permanent.
+perm-midi-remember = A döntés megjegyzése
+perm-midi-allow =
+    .label = Engedélyezés
+    .accesskey = E
+perm-midi-block =
+    .label = Tiltás
+    .accesskey = T
 
 ## Serial port permission prompt
 ## Variables:
