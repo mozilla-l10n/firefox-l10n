@@ -64,6 +64,8 @@ speech-recognition-model-download-ok =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
+perm-fullscreen-prompt-canceled = Запити очікування дозволів скасовано: запити дозволів не повинні видаватися перед входом у повноекранний режим DOM.
+perm-fullscreen-exited = Повноекранний режим DOM завершено: запити дозволів не повинні видаватися під час повноекранного режиму DOM.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -85,6 +87,9 @@ perm-midi-share-sysex-with-site = Дозволити { $host } доступ до
 perm-midi-share-sysex-with-file = Дозволити цьому локальному файлу доступ до ваших MIDI пристроїв та надсилати/отримувати SysEx повідомлення?
 # Label of the checkbox used to make the user’s choice permanent.
 perm-midi-remember = Запам'ятати це рішення
+perm-midi-allow =
+    .label = Дозволити
+    .accesskey = з
 perm-midi-block =
     .label = Блокувати
     .accesskey = Б
