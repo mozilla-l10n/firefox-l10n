@@ -151,6 +151,10 @@ ipprotection-holiday-promo-primary-button = Otevřít VPN
 ipprotection-holiday-promo-secondary-button = Zavřít
 ipprotection-holiday-promo-title-1 = Získejte neomezenou VPN do 31. ledna
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Neomezená data VPN končí 31. ledna
+
 ## Panel
 
 # Also used for the callout shown in private browsing

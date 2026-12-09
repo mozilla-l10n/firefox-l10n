@@ -179,6 +179,7 @@ perftools-presets-firefox-description =
         [with-cases] Doporučené nastavení pro profilování { -brand-shorter-name(case: "gen") }.
        *[no-cases] Doporučené nastavení pro profilování aplikace { -brand-shorter-name }.
     }
+perftools-presets-benchmark-label = Výkonnostní test
 perftools-presets-graphics-label = Grafika
 perftools-presets-graphics-description =
     { -brand-shorter-name.case-status ->

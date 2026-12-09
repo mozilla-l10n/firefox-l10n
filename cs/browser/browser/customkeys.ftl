@@ -64,6 +64,11 @@ customkeys-tools-lock-windows = Uzamknout anonymní okna
 customkeys-category-split-view =
     .heading = Rozdělené zobrazení
 customkeys-split-view-add-split-view = Přidat rozdělené zobrazení
+# Separate is a verb
+customkeys-split-view-separate-split-view = Oddělit rozdělené zobrazení
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Prohodit panely rozděleného zobrazení
+customkeys-split-view-close-tabs-split-view = Zavřít panely rozděleného zobrazení
 customkeys-category-navigation-2 =
     .heading = Navigace
 customkeys-caution-message = Tato funkce je experimentální a nemusí fungovat podle očekávání.

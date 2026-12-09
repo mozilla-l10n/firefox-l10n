@@ -345,6 +345,11 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Nechat povolené
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Smazat kontejner { $name }?
+containers-delete-alert-ok-button = Smazat
 containers-remove-alert-title = Odstranit tento kontejner?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -2080,6 +2085,12 @@ notifications-list-header-state = Povolit oznámení
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Webové stránky
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Odebrat { $site }
+    .title = Odebrat
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2360,6 +2371,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Bude použit váš výchozí překladač DNS.
     .label = Zakázáno
+preferences-doh-advanced-button-on =
+    .description = DNS over HTTPS je zapnuto.
+    .label = Pokročilé nastavení
+preferences-doh-advanced-button-off =
+    .description = DNS over HTTPS je vypnuto.
+    .label = Pokročilé nastavení
 preferences-doh-advanced-button =
     .label = Pokročilé nastavení
 preferences-doh-advanced-section =
@@ -2381,6 +2398,9 @@ preferences-doh-fallback-label =
     .label = Vždy mě upozornit, pokud není zabezpečené DNS dostupné
 preferences-doh-status-item-off =
     .message = DNS over HTTPS je vypnuté
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS over HTTPS je vypnuto
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2414,6 +2434,14 @@ preferences-doh-custom-provider-label =
     .aria-label = Zadejte URL vlastního poskytovatele
 preferences-doh-header2 =
     .heading = DNS over HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-zscaler-canary = Vaše síť používá Zscaler Shift.
+preferences-doh-heuristic-browser-parent = Rodičovská kontrola je zapnuta.
+preferences-doh-heuristic-vpn = Je používána síť VPN.
+preferences-doh-heuristic-proxy = Používá se proxy server.
 
 ## Connection and software security section
 

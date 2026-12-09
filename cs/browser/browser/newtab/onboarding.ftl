@@ -806,6 +806,10 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Okno prohlížeče zobrazující panely jako malé ikony po stranách obrazovky v minimalizované postranní liště.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = AI je vždy vaší volbou
+onboarding-refresh-ai-killswitch-block-notice-link = Získat více informací
+onboarding-refresh-primary-button-save-start = Uložit a začít prohlížet
 
 ## Smart window switcher callout
 
