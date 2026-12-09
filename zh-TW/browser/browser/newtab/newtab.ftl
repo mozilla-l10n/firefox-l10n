@@ -1090,6 +1090,19 @@ newtab-wallpaper-firefox-sky-light = 柔和天空下的明亮山丘
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = 紅色背景上的雷克斯漢姆足球俱樂部隊徽
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = 白天，Kit 戴著太陽眼鏡，坐在泳池的游泳圈上漂浮
+newtab-wallpaper-firefox-seasonal-summer-dark = 夜晚，Kit 戴著太陽眼鏡，坐在泳池的泳圈上漂浮
+newtab-wallpaper-firefox-seasonal-new-year-light = 明亮天空下，Kit 吹著派對吹笛，城市天際線上方綻放著煙火
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit 吹著派對吹笛，煙火照亮城市天際線上方的夜空
+newtab-wallpaper-firefox-seasonal-winter-light = 白天的雪地裡，戴著毛線帽的 Kit 望著狐狸造型的雪人
+newtab-wallpaper-firefox-seasonal-winter-dark = 夜晚的雪地裡，戴著毛線帽的 Kit 望著狐狸造型的雪人
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1833,6 +1846,16 @@ newtab-nova-customization-callout-header = 為 { -brand-product-name } 加上您
 newtab-nova-customization-callout-message = 探索亮色或暗色佈景主題與背景圖，讓全新的 { -brand-product-name } 更有您的風格。
 newtab-nova-customization-callout-primary-button =
     .label = 挑選您喜愛的風格
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = 暖心季節的新背景圖
 
 ## Strings for the Clock widget
 

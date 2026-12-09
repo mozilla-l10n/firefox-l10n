@@ -127,6 +127,15 @@ ipprotection-holiday-promo-primary-button = 開啟 VPN
 ipprotection-holiday-promo-secondary-button = 知道了！
 ipprotection-holiday-promo-title-1 = 1 月 31 日前可無限流量使用 VPN
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = VPN 無限流量將於 1 月 31 日截止
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = 使用公共 Wi-Fi 上網，或進行線上購物嗎？透過 VPN 瀏覽可協助保護您的上網隱私。自 2 月 1 日起將恢復適用每月 { $maxUsage } GB 的流量限制。
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -249,6 +258,8 @@ ipprotection-connection-status-generic-error-try-again = 請稍候再試。
 ipprotection-connection-status-network-error-title-1 = 請檢查您的網際網路連線是否正常
     .aria-label = 請檢查您的網際網路連線是否正常
 ipprotection-connection-status-network-error-description = 請連線到網際網路，再嘗試開啟 VPN。
+ipprotection-connection-status-blocked-error-title-2 = 無法連線至 VPN
+    .aria-label = 無法連線至 VPN
 ipprotection-connection-status-blocked-error-title-1 = 無法使用 VPN
     .aria-label = 無法使用 VPN
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -285,6 +296,11 @@ ipprotection-message-body-hide-location = 在 { -brand-product-name } 上網時�
 ipprotection-connection-status-generic-error-title-1 = 無法連線至 VPN
     .aria-label = 無法連線至 VPN
 ipprotection-connection-status-try-again-button = 重試
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = 關閉 VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = 連線中…
+    .aria-label = 連線中…
 
 ## IP Protection bandwidth callouts
 
