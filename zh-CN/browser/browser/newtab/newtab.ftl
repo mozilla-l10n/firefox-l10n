@@ -1082,6 +1082,17 @@ newtab-wallpaper-firefox-sky-light = 柔和天空下的明亮山峦
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = 红色背景上的雷克瑟姆队队徽
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit 头戴太阳镜，套着游泳圈在白天的泳池中漂浮
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit 头戴太阳镜，套着游泳圈在夜晚的泳池中漂浮
+newtab-wallpaper-firefox-seasonal-new-year-light = 明亮的天空下，Kit 吹着派对号角，烟花在城市天际线上空绽放
+newtab-wallpaper-firefox-seasonal-new-year-dark = 夜晚的星空下，Kit 吹着派对号角，烟花在城市天际线上空绽放
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
