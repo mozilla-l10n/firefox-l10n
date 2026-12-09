@@ -23,6 +23,12 @@ perm-geolocation-remember = Запомняне на решението
 
 # Label of the checkbox used to make the user’s choice permanent.
 perm-xr-remember = Запомняне на това решение
+perm-xr-allow =
+    .label = Разрешаване
+    .accesskey = Р
+perm-xr-block =
+    .label = Забраняване
+    .accesskey = З
 
 ## Speech recognition model download prompt
 
