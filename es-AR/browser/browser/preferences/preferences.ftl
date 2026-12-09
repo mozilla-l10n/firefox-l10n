@@ -2005,6 +2005,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Siempre
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Cuando { -brand-short-name } esté abierto
 notifications-option-never =
     .label = Nunca
 # The website can send notifications. Used when notifications cannot be
@@ -2012,6 +2015,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Permitir
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } configurado como Siempre
+notifications-announce-allow = { $site } configurado como Permitir
+notifications-announce-when-open = { $site } configurado como Cuando { -brand-short-name } esté abierto
+notifications-announce-never = { $site } configurado como Nunca
+notifications-announce-removed = { $site } eliminado
 
 ## Privacy Section - Data Collection
 
@@ -2196,6 +2211,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Usar el resolvedor de DNS predeterminado.
     .label = Desactivado
+preferences-doh-advanced-button-on =
+    .description = DNS sobre HTTPS está activado.
+    .label = Opciones avanzadas
+preferences-doh-advanced-button-off =
+    .description = DNS sobre HTTPS está desactivado.
+    .label = Opciones avanzadas
 preferences-doh-advanced-button =
     .label = Opciones avanzadas
 preferences-doh-advanced-section =
@@ -2217,6 +2238,16 @@ preferences-doh-fallback-label =
     .label = Avisarme siempre si el DNS seguro no está disponible
 preferences-doh-status-item-off =
     .message = DNS sobre HTTPS está desactivado
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS sobre HTTPS está desactivado
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = DNS sobre HTTPS automático aún no está disponible en { $region }.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } no pudo determinar su región.
+preferences-doh-off-reason-user = Seleccionó Desactivado debajo.
+preferences-doh-off-reason-manual = Una preferencia en about:config anula la configuración automática.
+preferences-doh-off-reason-pending = { -brand-short-name } todavía está comprobando la red.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.

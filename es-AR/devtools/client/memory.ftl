@@ -183,3 +183,11 @@ memory-tree-item-root = (raíz)
 
 memory-shortest-paths-header = Retaining Paths from GC Roots
 memory-shortest-paths-select-node = Select a node to view its retaining paths
+
+## Sizes displayed in a block of the tree map.
+## Variables:
+##   $size (Number) - Size in the given unit, rounded down.
+
+memory-tree-map-size-kib = { NUMBER($size, useGrouping: "false") } KiB
+memory-tree-map-size-mib = { NUMBER($size, useGrouping: "false") } MiB
+memory-tree-map-size-gib = { NUMBER($size, useGrouping: "false") } GiB
