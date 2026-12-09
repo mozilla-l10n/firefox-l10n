@@ -6,7 +6,7 @@
 ## Default button labels for <dialog> elements
 
 dialog-button-accept =
-    .label = OК
+    .label = OK
 dialog-button-cancel =
     .label = Скасувати
 dialog-button-disclosure =

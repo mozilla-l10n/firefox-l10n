@@ -111,7 +111,7 @@ controls-button-label-verbose = Застосувати налаштування 
 about-glean-feedback-settings-only =
     .message = Налаштування застосовано!
 about-glean-feedback-settings-and-ping =
-    .message = Налаштування застосовано та сигнал відправлено!
+    .message = Налаштування застосовано та пінг надіслано!
 about-glean-about-data-header = Про дані
 about-glean-about-data-description =
     Є декілька різних інструментів, які можна використовувати для перегляду даних
@@ -190,6 +190,10 @@ about-glean-no-data-to-display = Немає даних для показу.
 # Do not translate strings between <code> </code> tags.
 about-glean-dual-labeled-metric-warning = Показники <code>DualLabeledCounter</code> ще не підтримуються у поданні <code>about:glean</code>.
 about-glean-unknown-metric-type-warning = Невідомий тип показника.
+# Label for selection drop-down list containing Pings for selection
+about-glean-store-submitted-pings-select-label = Пінг:
+# Header for a section that shows Ping information
+about-glean-submitted-ping-ping-info-title = Інформація про пінг
 
 ## These labels are displayed to organize the different ping types within the dropdown.
 

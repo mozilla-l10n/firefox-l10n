@@ -252,6 +252,8 @@ profiler-popup-presets-firefox-description =
     }
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-label =
+    .label = Výkonnostní test
 profiler-popup-presets-graphics-description =
     { -brand-shorter-name.case-status ->
         [with-cases] Doporučené nastavení pro ladění grafických chyb ve { -brand-shorter-name(case: "loc") }.

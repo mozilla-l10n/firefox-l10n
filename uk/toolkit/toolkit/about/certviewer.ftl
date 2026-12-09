@@ -20,7 +20,7 @@ certificate-viewer-email-address = Адреса е-пошти
 #   $firstCertName (String) - Common Name for the displayed certificate
 certificate-viewer-tab-title = Сертифікат для { $firstCertName }
 # Inc. means Incorporated, e.g GitHub is incorporated in Delaware
-certificate-viewer-inc-country = Країна
+certificate-viewer-inc-country = Країна реєстрації
 certificate-viewer-country = Країна
 certificate-viewer-curve = Крива
 certificate-viewer-distribution-point = Адреса розповсюдження

@@ -227,4 +227,4 @@ link-preview-onboarding-close = Закрити
 # Title for the first-time setup modal
 link-preview-first-time-setup-title = Початкові налаштування
 # Message for the first-time setup modal
-link-preview-first-time-setup-message = Це може потребувати трохи часу. Наступного разу ви побачите ключові пункти швидше.
+link-preview-first-time-setup-message = Це може тривати деякий час. Наступного разу ви побачите ключові тези швидше.

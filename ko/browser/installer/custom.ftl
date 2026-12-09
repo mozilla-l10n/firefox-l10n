@@ -29,8 +29,8 @@ options-page-title = 설치 유형
 options-page-subtitle = 설치 옵션을 선택하세요
 shortcuts-page-title = 바로 가기 설정
 shortcuts-page-subtitle = 프로그램 아이콘을 만듭니다
-components-page-title = 선택적 구성 요소 설정
-components-page-subtitle = 추천하는 선택적 구성 요소입니다.
+components-page-title = 선택 구성 요소 설정
+components-page-subtitle = 권장 선택 구성 요소입니다
 optional-components-desc = 유지 관리 서비스를 사용하면 백그라운드에서 { $BrandShortName }를 자동으로 업데이트할 수 있습니다.
 maintenance-service-checkbox-desc = 유지 관리 서비스 설치
     .accesskey = M
@@ -46,7 +46,7 @@ launch-text = { $BrandShortName } 바로 실행
 create-icons-desc = { $BrandShortName } 아이콘 만들기:
 icons-desktop = 바탕 화면
     .accesskey = D
-icons-startmenu = 시작 메뉴의 프로그램 폴더
+icons-startmenu = 시작 메뉴 프로그램 폴더
     .accesskey = S
 icons-taskbar = 작업 표시줄
     .accesskey = T
@@ -90,7 +90,7 @@ un-refresh-learn-more = 더 알아보기
     .accesskey = L
 un-refresh-button = { $BrandShortName } 새로 설정
     .accesskey = R
-banner-check-existing = 기존 설치 여부 확인 중…
+banner-check-existing = 기존 설치 확인 중…
 status-install-app = { $BrandShortName } 설치 중…
 status-uninstall-main = { $BrandShortName } 제거 중…
 status-cleanup = 작업 중…
@@ -98,7 +98,7 @@ un-survey-checkbox-label = { $BrandShortName }를 제거한 이유를 Mozilla에
 # This string should fit in one line (approximately 65 characters).
 options-summary = 원하는 설치 유형을 선택하고 다음을 누르세요.
 # This string should fit in one line (approximately 65 characters).
-option-standard-desc = 기본적인 옵션으로 { $BrandShortName }를 설치합니다.
+option-standard-desc = 기본 옵션으로 { $BrandShortName }를 설치합니다.
 option-standard-radio = 기본
     .accesskey = S
 # This string should fit in two lines (approximately 65 characters per line).

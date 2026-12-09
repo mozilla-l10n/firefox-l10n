@@ -917,7 +917,12 @@ urlbar-result-menu-dont-show-flight-status = Ikkje vis flystatusforslag
     .accesskey = k
 urlbar-result-flight-status-status-ontime = I rute
 urlbar-result-flight-status-status-inflight = I lufta
+urlbar-result-flight-status-status-arrived = Framkome
 urlbar-result-flight-status-status-cancelled = Kansellert
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = { $timeLeft } att
 # Example: Los Angeles (LAX)
 # Variables:
 #   $city (string) - The city of the airport.
@@ -1834,6 +1839,10 @@ trustpanel-clear-cookies-header-redesign =
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Tilkoplingsvern for { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Tilkoplingsinformasjon for { $host }
 trustpanel-siteinformation-morelink = Meir informasjon om nettstaden
 trustpanel-blocker-see-all = Vis alle
 trustpanel-blocker-see-trackers-button = Sjå sporarar
