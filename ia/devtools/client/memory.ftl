@@ -182,6 +182,18 @@ memory-tree-item-root = (radice)
 memory-shortest-paths-header = Percursos retenite (ab le radices del recuperator de memoria)
 memory-shortest-paths-select-node = Eliger un elemento pro vider su percursos retenite
 
+## Tree map
+
+# Number of items in a block of the tree map. Items can be objects, strings,
+# scripts or other entries of the heap.
+# Variables:
+#   $count (Number) - Number of items.
+memory-tree-map-item-count =
+    { $count ->
+        [one] { NUMBER($count, useGrouping: "false") } elemento
+       *[other] { NUMBER($count, useGrouping: "false") } elementos
+    }
+
 ## Sizes displayed in a block of the tree map.
 ## Variables:
 ##   $size (Number) - Size in the given unit, rounded down.
