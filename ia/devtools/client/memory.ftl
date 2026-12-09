@@ -181,3 +181,12 @@ memory-tree-item-root = (radice)
 
 memory-shortest-paths-header = Percursos retenite (ab le radices del recuperator de memoria)
 memory-shortest-paths-select-node = Eliger un elemento pro vider su percursos retenite
+
+## Sizes displayed in a block of the tree map.
+## Variables:
+##   $size (Number) - Size in the given unit, rounded down.
+
+memory-tree-map-size-b = { NUMBER($size, useGrouping: "false") } B
+memory-tree-map-size-kib = { NUMBER($size, useGrouping: "false") } KB
+memory-tree-map-size-mib = { NUMBER($size, useGrouping: "false") } MB
+memory-tree-map-size-gib = { NUMBER($size, useGrouping: "false") } GB
