@@ -12,6 +12,8 @@
 
 # The default option, which disables throttling.
 network-throttling-no-throttling = Nessun limite
+# Makes the browser behave as if there was no network connection available.
+network-throttling-offline = Non in linea
 
 ## Menu items for the predefined throttling profiles: the label of each item,
 ## and the tooltip shown when hovering it.
