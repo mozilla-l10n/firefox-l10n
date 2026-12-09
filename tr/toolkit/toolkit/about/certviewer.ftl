@@ -75,6 +75,7 @@ certificate-viewer-street-address = Sokak adresi
 certificate-viewer-postal-code = Posta kodu
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = Unvan
+certificate-viewer-description = Açıklama
 # URI (Uniform Resource Identifier) is a technical term, usually not translated.
 certificate-viewer-uri = URI
 # A name in an X.500 directory, used as an alternative name of the certificate subject.

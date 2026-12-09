@@ -575,9 +575,21 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Sekmeleri ekranın kenarındaki daraltılmış kenar çubuğunda küçük simgeler olarak gösteren bir tarayıcı penceresi.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = Yapay zekâ her zaman sizin tercihiniz
 onboarding-refresh-ai-killswitch-use-label = { -brand-short-name } yapay zekâ özelliklerini kullan
 onboarding-refresh-ai-killswitch-block-label = { -brand-short-name } yapay zekâ özelliklerini engelle
+onboarding-refresh-ai-killswitch-block-body = Yapay zekâ özelliklerini ve tanıtımlarını gizler.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Yapay zekâ özelliklerini ve tanıtımlarını gizler.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Yapay zekâ özelliklerini ve tanıtımlarını gizler.
+onboarding-refresh-ai-killswitch-block-notice-link = Ayrıntılı bilgi alın
 onboarding-refresh-primary-button-save-start = Kaydet ve gezinmeye başla
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Kenar çubuğunuzdaki yapay zekâya güç verecek bir model seçin
 
 ## Smart window switcher callout
 
