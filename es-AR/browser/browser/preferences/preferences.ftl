@@ -1970,6 +1970,12 @@ notifications-list-header-state = Permitir notificaciones
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Sitios web
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Eliminar { $site }
+    .title = Eliminar
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
