@@ -2285,6 +2285,8 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
+preferences-doh-heuristic-google = La red exige el uso de Google SafeSearch.
+preferences-doh-heuristic-youtube = La red exige usar el modo restringido de YouTube.
 preferences-doh-heuristic-zscaler-canary = La red usa Zscaler Shift.
 preferences-doh-heuristic-canary = La red le pidió a { -brand-short-name } que no use DNS sobre HTTPS.
 preferences-doh-heuristic-browser-parent = Los controles parentales están activados.
