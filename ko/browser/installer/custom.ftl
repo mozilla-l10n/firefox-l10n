@@ -28,7 +28,7 @@ context-safe-mode = { $BrandShortName } 안전 모드
 options-page-title = 설치 유형
 options-page-subtitle = 설치 옵션을 선택하세요
 shortcuts-page-title = 바로 가기 설정
-shortcuts-page-subtitle = 프로그램 바로 가기를 만듭니다.
+shortcuts-page-subtitle = 프로그램 아이콘을 만듭니다
 components-page-title = 선택적 구성 요소 설정
 components-page-subtitle = 추천하는 선택적 구성 요소입니다.
 optional-components-desc = 유지 관리 서비스를 사용하면 백그라운드에서 { $BrandShortName }를 자동으로 업데이트할 수 있습니다.
@@ -43,7 +43,7 @@ summary-install-click = 계속하려면 설치를 누르세요.
 summary-upgrade-click = 계속하려면 업그레이드를 누르세요.
 launch-text = { $BrandShortName } 바로 실행
     .accesskey = L
-create-icons-desc = { $BrandShortName } 바로 가기를 만들 항목 선택:
+create-icons-desc = { $BrandShortName } 아이콘 만들기:
 icons-desktop = 바탕 화면
     .accesskey = D
 icons-startmenu = 시작 메뉴의 프로그램 폴더
@@ -102,7 +102,7 @@ option-standard-desc = 기본적인 옵션으로 { $BrandShortName }를 설치�
 option-standard-radio = 기본
     .accesskey = S
 # This string should fit in two lines (approximately 65 characters per line).
-option-custom-desc = 개별 옵션을 선택할 수 있습니다. 숙련된 사용자에게 권장됩니다.
+option-custom-desc = 개별 옵션을 선택할 수 있습니다. 숙련된 사용자에게 권장합니다.
 option-custom-radio = 사용자 지정
     .accesskey = C
 # This text replaces the Install button text on the summary page.

@@ -272,7 +272,7 @@ main-context-menu-media-loop =
 ## because the two context-menu items are mutually exclusive.
 
 main-context-menu-media-show-controls =
-    .label = Показати керувальники
+    .label = Показати елементи керування
     .accesskey = к
 main-context-menu-media-hide-controls =
     .label = Сховати елементи керування
