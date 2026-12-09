@@ -195,6 +195,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = 將鏈結文字翻譯為{ $language }
     .accesskey = n
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = 翻譯頁面…
+    .accesskey = l
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = 將頁面翻譯為 { $language }
+    .accesskey = l
 # Text displayed in the select translations panel header.
 select-translations-panel-header = 翻譯
 # Text displayed above the from-language dropdown menu.

@@ -126,6 +126,7 @@ about-logging-save-error = 儲存檔案時發生錯誤：{ $errorText }
 about-logging-uploaded-profile-name = 檢測檔 { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = 已上傳的檢測檔
 about-logging-no-uploaded-profiles = 尚未上傳任何檢測檔。
+about-logging-share-uploaded-profile = 分享
 about-logging-delete-uploaded-profile = 刪除
 about-logging-view-uploaded-profile = 檢視檢測檔
 about-logging-delete-profile-confirm-title = 刪除檢測檔

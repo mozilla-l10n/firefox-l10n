@@ -71,6 +71,23 @@ certificate-viewer-timestamp = 時間戳記
 certificate-viewer-value = 值
 certificate-viewer-version = 版本
 certificate-viewer-business-category = 業務類別
+certificate-viewer-street-address = 街道地址
+certificate-viewer-postal-code = 郵遞區號
+certificate-viewer-user-id = 使用者 ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = 網域名稱組成部分
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = 頭銜
+# The initials of a person's name.
+certificate-viewer-initials = 姓名縮寫
+certificate-viewer-pseudonym = 化名
+certificate-viewer-description = 描述
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = 目錄名稱
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = 註冊 ID
 certificate-viewer-subject-name = 主體名稱
 certificate-viewer-issuer-name = 簽發者名稱
 certificate-viewer-validity = 有效期

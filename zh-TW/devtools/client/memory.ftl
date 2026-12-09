@@ -183,3 +183,24 @@ memory-tree-item-root = (root)
 
 memory-shortest-paths-header = 保留自 GC Roots 的路徑
 memory-shortest-paths-select-node = 選擇節點以檢視其保留路徑
+
+## Tree map
+
+# Number of items in a block of the tree map. Items can be objects, strings,
+# scripts or other entries of the heap.
+# Variables:
+#   $count (Number) - Number of items.
+memory-tree-map-item-count =
+    { $count ->
+        [one] { NUMBER($count, useGrouping: "false") } 個項目
+       *[other] { NUMBER($count, useGrouping: "false") } 個項目
+    }
+
+## Sizes displayed in a block of the tree map.
+## Variables:
+##   $size (Number) - Size in the given unit, rounded down.
+
+memory-tree-map-size-b = { NUMBER($size, useGrouping: "false") } 位元組
+memory-tree-map-size-kib = { NUMBER($size, useGrouping: "false") } KiB
+memory-tree-map-size-mib = { NUMBER($size, useGrouping: "false") } MiB
+memory-tree-map-size-gib = { NUMBER($size, useGrouping: "false") } GiB

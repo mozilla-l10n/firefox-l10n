@@ -2238,6 +2238,8 @@ preferences-doh-status-item-off-reasons =
 preferences-doh-off-reason-region = 目前尚不支援於 { $region } 自動使用 DNS over HTTPS。
 preferences-doh-off-reason-region-unknown = { -brand-short-name } 無法判斷您所在的地區。
 preferences-doh-off-reason-user = 您在下方選擇「關閉」。
+preferences-doh-off-reason-manual = about:config 中的偏好設定已覆蓋自動設定。
+preferences-doh-off-reason-pending = { -brand-short-name } 仍在檢查您的網路連線。
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2271,6 +2273,18 @@ preferences-doh-custom-provider-label =
     .aria-label = 輸入自訂提供者網址
 preferences-doh-header2 =
     .heading = DNS over HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = 您的網路已強制啟用 Google 安全搜尋。
+preferences-doh-heuristic-youtube = 您的網路已強制啟用 YouTube 限制模式。
+preferences-doh-heuristic-zscaler-canary = 您的網路使用 Zscaler Shift。
+preferences-doh-heuristic-canary = 您的網路要求 { -brand-short-name } 不使用 DNS over HTTPS。
+preferences-doh-heuristic-browser-parent = 已開啟家長監護功能。
+preferences-doh-heuristic-policy = 您的 { -brand-short-name } 受到組織管理。
+preferences-doh-heuristic-vpn = VPN 使用中。
+preferences-doh-heuristic-proxy = 代理伺服器使用中。
 
 ## Connection and software security section
 
