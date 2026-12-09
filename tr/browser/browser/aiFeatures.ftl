@@ -113,5 +113,5 @@ smart-window-model-mistral =
     .description = Farklı dillerde yazışanlar ve web’de gezinenler için ideal. Tam adı: { $model }, { $ownerName }
     .label = { $shortName }
 smart-window-model-gemini =
-    .description = Vaktiniz kısıtlıysa hızlı cevaplar verir. Tam adı: { $model }, { $ownerName }
+    .description = Zamanınız kısıtlıysa hızlı cevaplar verir. Tam adı: { $model }, { $ownerName }
     .label = { $shortName }
