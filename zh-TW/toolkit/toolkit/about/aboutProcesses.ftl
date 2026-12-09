@@ -67,6 +67,12 @@ about-processes-column-name = 名稱
 about-processes-column-memory-resident = 記憶體
 about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = CPU
+    .title = 佔所有核心 CPU 負荷的百分比。一起開啟的分頁將會依照估計比例顯示。
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = 一起開啟的分頁將會依照其記憶體估計比例顯示。
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = 佔 CPU 所有核心總容量的百分比
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
@@ -246,6 +252,8 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
+# Tooltip for a CPU or memory figure that is an estimated share of a process.
+about-processes-tab-estimate-tooltip = 估計值。同時執行的分頁必須合併測量，所以此數值僅為估計值。
 # As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
 about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
     .aria-label = 估計 { about-processes-tab-cpu2 }

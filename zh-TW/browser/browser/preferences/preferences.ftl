@@ -2285,6 +2285,8 @@ preferences-doh-heuristic-browser-parent = 已開啟家長監護功能。
 preferences-doh-heuristic-policy = 您的 { -brand-short-name } 受到組織管理。
 preferences-doh-heuristic-vpn = VPN 使用中。
 preferences-doh-heuristic-proxy = 代理伺服器使用中。
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = 您的系統已設定「名稱解析原則表」規則。
 
 ## Connection and software security section
 
