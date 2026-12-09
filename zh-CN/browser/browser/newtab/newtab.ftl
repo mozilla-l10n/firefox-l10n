@@ -1092,6 +1092,8 @@ newtab-wallpaper-firefox-seasonal-summer-light = Kit 头戴太阳镜，套着游
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit 头戴太阳镜，套着游泳圈在夜晚的泳池中漂浮
 newtab-wallpaper-firefox-seasonal-new-year-light = 明亮的天空下，Kit 吹着派对号角，烟花在城市天际线上空绽放
 newtab-wallpaper-firefox-seasonal-new-year-dark = 夜晚的星空下，Kit 吹着派对号角，烟花在城市天际线上空绽放
+newtab-wallpaper-firefox-seasonal-winter-light = 白天，戴着针织帽的 Kit 看着雪地里狐狸造型的雪人
+newtab-wallpaper-firefox-seasonal-winter-dark = 夜晚，戴着针织帽的 Kit 看着雪地里狐狸造型的雪人
 
 ## Firefox
 
