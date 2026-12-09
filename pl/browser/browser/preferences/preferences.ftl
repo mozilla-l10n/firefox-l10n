@@ -1476,7 +1476,7 @@ autofill-payment-methods-manage-payments-button =
     .accesskey = d
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-payment-methods-require-device-sign-in-checkbox =
-    .label = Wymagaj zalogowania się na urządzeniu przed automatycznym wypełnieniem
+    .label = Wymagaj zalogowania się na urządzeniu przed automatycznym wypełnieniem.
     .accesskey = W
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox-2 =
