@@ -127,6 +127,10 @@ ipprotection-holiday-promo-primary-button = VPN’i aç
 ipprotection-holiday-promo-secondary-button = Kapat
 ipprotection-holiday-promo-title-1 = 31 Ocak’a kadar sınırsız VPN’den yararlanın
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Sınırsız VPN kotası 31 Ocak’ta sona eriyor
+
 ## Panel
 
 # Also used for the callout shown in private browsing

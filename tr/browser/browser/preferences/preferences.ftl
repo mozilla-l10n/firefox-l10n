@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = Bu ayarı 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = { -brand-short-name } tarayıcınızın internete nasıl bağlanacağını <strong>{ $name }</strong> kontrol ediyor.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = HTTPS üzerinden DNS ayarlarınızı <strong>{ $name }</strong> yönetiyor.
 
 ## Preferences UI Search Results
 
@@ -295,6 +298,10 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Vazgeç
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = { $name } kapsayıcısı silinsin mi?
 containers-delete-alert-ok-button = Sil
 containers-remove-alert-title = Bu kapsayıcı silinsin mi?
 # Variables:
@@ -1946,6 +1953,12 @@ notifications-list-header-state = Bildirimlere izin ver
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Web siteleri
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = { $site } bildirimleri
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1982,6 +1995,14 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = İzin ver
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-removed = { $site } kaldırıldı
 
 ## Privacy Section - Data Collection
 
