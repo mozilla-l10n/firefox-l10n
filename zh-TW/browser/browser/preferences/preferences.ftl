@@ -1952,6 +1952,18 @@ notifications-list-header-state = 允許通知
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = 網站
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = { $site } 的通知
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = 移除 { $site }
+    .title = 移除
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1981,6 +1993,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = 總是
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = 當 { -brand-short-name } 啟動時
 notifications-option-never =
     .label = 永不
 # The website can send notifications. Used when notifications cannot be
@@ -1988,6 +2003,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = 允許
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = 已將 { $site } 設為「總是」
+notifications-announce-allow = 已將 { $site } 設為「允許」
+notifications-announce-when-open = 已將 { $site } 設為「當 { -brand-short-name } 啟動時」
+notifications-announce-never = 已將 { $site } 設為「永不」
+notifications-announce-removed = 已移除 { $site }
 
 ## Privacy Section - Data Collection
 
@@ -2176,6 +2203,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = 使用您的預設 DNS 解析器。
     .label = 關閉
+preferences-doh-advanced-button-on =
+    .description = 已開啟 DNS over HTTPS。
+    .label = 進階設定
+preferences-doh-advanced-button-off =
+    .description = 已關閉 DNS over HTTPS。
+    .label = 進階設定
 preferences-doh-advanced-button =
     .label = 進階設定
 preferences-doh-advanced-section =
@@ -2197,6 +2230,14 @@ preferences-doh-fallback-label =
     .label = 無法使用安全 DNS 時，總是警告我
 preferences-doh-status-item-off =
     .message = DNS over HTTPS 已關閉
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS over HTTPS 已關閉
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = 目前尚不支援於 { $region } 自動使用 DNS over HTTPS。
+preferences-doh-off-reason-region-unknown = { -brand-short-name } 無法判斷您所在的地區。
+preferences-doh-off-reason-user = 您在下方選擇「關閉」。
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.

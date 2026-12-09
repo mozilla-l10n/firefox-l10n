@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = 無法對此網站讀取或變更資料
 origin-controls-state-quarantined = { -vendor-short-name } 不允許於此網站使用
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = 您的組織不允許在此網站使用此擴充套件
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = { -vendor-short-name } 不允許於此網站使用
 origin-controls-state-always-on = 總是可以對此網站讀取或變更資料
 origin-controls-state-when-clicked = 需要點擊授權才可讀取或變更資料
 origin-controls-state-hover-run-visit-only = 只對此次造訪執行
