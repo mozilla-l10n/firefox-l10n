@@ -45,6 +45,60 @@ neterror-search-cta-error-code = Xəta kodu: { $error }
 
 neterror-pref-reset = Şəbəkə təhlükəsizliyi tənzimləmələri buna səbəb ola bilər. Standart tənzimləməri geri yükləmək istəyirsinizmi?
 
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Lütfən, URL ünvanının doğru olduğuna əmin olun və təkrar yoxlayın.
+neterror-short-desc-redirect-loop = Bu URL üçün yönləndirmə limiti aşıldı. İstənən səhifə yüklənə bilinmir. Bu bloklanan çərəzlərlə bağlı ola bilər.
+neterror-short-desc-net-reset = Bu sənəddə məlumat yoxdur.
+neterror-short-desc-not-cached = Bu sənəd artıq mövcud deyil.
+neterror-short-desc-net-offline = Bu sənəd oflayn olaraq göstərilə bilməz. Onlayn olmaq üçün Fayl menyusundakı Oflayn rejimə keç əmrindən işarəni götürün.
+neterror-short-desc-is-printing = Çap zamanı və ya çapa önbaxış edərkən sənəddə dəyişiklik edilə bilməz.
+neterror-short-desc-proxy-resolve-failure = Nizamladığınız proxy-server tapıla bilmir. Lütfən proxy-server nizamlarınızı yoxlayın.
+neterror-short-desc-proxy-connect-failure = Nizamladığınız proxy-serverə daxil olma zamanı bağlantı rədd edildi. Proxy-server nizamlarınızı yoxlayıb təkrar cəhd edin.
+neterror-short-desc-unsafe-content-type = Baxmaq istədiyiniz səhifə açılması təhlükəsiz olmayan bir fayl formatında saxlandığına görə göstərilə bilmir. Lütfən sayt sahibləri ilə əlaqə yaradıb bu problemi onlara bildirin.
+neterror-short-desc-csp-blocked = Bu səhifədə bu şəkildə yükləməyi qadağan edən məzmun təhlükəsizlik qaydası var.
+neterror-short-desc-xfo-blocked = Bu səhifədə bu məzmunda yükləməyi qadağan edən X-Frame-Options siyasəti var.
+neterror-short-desc-inadequate-security = Sayt tələblərə cavab verməyən təhlükəsizlik səviyyəsində əlaqə qurmağa çalışdı.
+neterror-short-desc-network-protocol-error = { -brand-short-name } düzəldilə bilməyən şəbəkə protokolu pozuntusu aşkarladı.
+neterror-short-desc-denied-port-access = Təhlükəsizlik səbəblərinə görə verilən port nömrəsinə giriş bağlıdır.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } faylı tapılmadı. Lütfən ünvanı yoxlayın və təkrar cəhd edin.
+neterror-short-desc-file-access-denied = { $url } ünvanındakı fayl oxunaqlı deyil.
+neterror-short-desc-corrupted-content = { $url } ünvanındakı sayt düzəldilə bilməyən şəbəkə protokolu pozuntusu göstərir.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } tapıla bilmir. Lütfən ünvanı yoxlayın və təkrar cəhd edin.
+neterror-short-desc-net-timeout = { $hostname } ilə bağlantının vaxtı bitdi.
+neterror-short-desc-malware-blocked = { $hostname } ünvanlı sayt hücum saytı olduğu işarətlənib və təhlükəsizliklə bağlı seçimlərinizi əsas tutaraq bloklandı.
+neterror-short-desc-harmful-blocked = { $hostname } ünvanlı saytın potensial təhlükəli sayt olduğu xəbər verilib və təhlükəsizliklə bağlı seçimlərinizi əsas tutaraq bloklandı.
+neterror-short-desc-unwanted-blocked = { $hostname } ünvanlı saytın istənməyən proqram yaydığı xəbər edilib və təhlükəsizlik nizamlamalarınıza əsasən bloklandı.
+neterror-short-desc-deceptive-blocked = { $hostname } ünvanlı saytın aldadıcı olduğu xəbər edilib və təhlükəsizliklə bağlı nizamlamalarınıza əsasən bloklandı.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort } ilə bağlantı qurmaq istəyi rədd edildi.
+neterror-short-desc-net-interrupt = { $hostAndPort } ilə bağlantı kəsildi. Bəzi məlumatların ötürülməsi baş tutdu.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Bu protokollardan biri ({ $protocols }) qeydiyyatda deyil və ya bu konteksdə ona icazə verilmir.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } bəzi səbəblərə görə bu səhifəni yükləyə bilmir.
@@ -59,6 +113,18 @@ neterror-dns-not-found-hint-firewall = { -brand-short-name } səyyahının inter
 neterror-dns-not-found-hint-check-network-2 = Şəbəkə bağlantınızı yoxlayın.
 neterror-dns-not-found-hint-firewall-2 = { -brand-short-name } səyyahının internetə çıxış icazəsinin olduğunu yoxlayın (internetə qoruyucu divar (firewall) arxasından qoşulmuş ola bilərsiniz).
 neterror-dns-not-found-offline-hint-header = <strong>Bununla bağlı nə edə bilərsiz?</strong>
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -118,6 +184,9 @@ certerror-bad-cert-domain-what-can-you-do-about-it = Böyük ehtimalla bu saytı
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> saytının HTTP Strict Transport Security (HSTS) adlı təhlükəsizlik siyasəti var, bu deməkdir ki, { -brand-short-name } bununla ancaq təhlükəsiz əlaqə qura bilər. Bu sayta istisna verə bilməzsiz.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
