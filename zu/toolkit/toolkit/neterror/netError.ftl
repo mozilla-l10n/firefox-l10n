@@ -9,9 +9,11 @@ neterror-page-title = Kune nkinga ekulayisheni ikhasi
 
 ## Error page actions
 
+
 ## Search call-to-action shown on the online dnsNotFound error page when
 ## browser.netError.searchCTA.enabled is true. Offers a one-click web search
 ## derived from the address that failed to resolve.
+
 
 ##
 
@@ -20,6 +22,35 @@ neterror-page-title = Kune nkinga ekulayisheni ikhasi
 ## environment variable is set, which causes { -brand-short-name } to log TLS
 ## session keys that can be used to decrypt encrypted network traffic.
 
+
+## Short descriptions of page load errors
+
+neterror-short-desc-redirect-loop = Ukuqondisa kwenye indawo futhi le-URL sekweqe izinga elifanele. Ayikwazi ukulayisha ikhasi eliceliwe. Lokhu kungase kubangelwe amakukizi avimbile.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Ifayela { $url } alitholakali. Sicela uhlole indawo elikuyo uphinde uzame.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-net-timeout = Loku kusebenza kuphelelwe isikhathi lapho uzama ukuthinta u-{ $hostname }.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Ukuxhuma kwenqatshiwe lapho uzama ukuthintana no-{ $hostAndPort }.
+neterror-short-desc-net-interrupt = Ukuxhumana no-{ $hostAndPort } kuphele kungalindelekile. Kungenzeka okunye ukwaziswa kudlulisiwe.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } alikwazi ukulayisha leli khasi ngenxa yesizathu esithile.
@@ -27,14 +58,15 @@ neterror-load-error-try-again = Kungenzeka ukuthi le ngosi ayitholakali okwesikh
 neterror-load-error-connection = Uma ungakwazi ukulayisha amakhasi athile, hlola ukuthi ikhompyutha  yakho ixhumekile kunethiwekhi.
 neterror-load-error-firewall = Uma ikhompyutha yakho noma inethiwekhi ivikelwe isivikeli noma i-proxy, qiniseka ukuthi { -brand-short-name } ivunyelwe ukungena kuwebhu.
 
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
 ## TRR-only specific messages
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
-## Native fallback specific messages
-## Variables:
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
 
