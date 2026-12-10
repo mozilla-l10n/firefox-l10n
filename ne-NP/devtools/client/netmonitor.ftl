@@ -94,3 +94,4 @@ network-request-list-start-performance-analysis =
 ## data.
 
 network-har-request-bodies-not-included = Request bodies are not included.
+network-har-response-bodies-not-included = Response bodies are not included.
