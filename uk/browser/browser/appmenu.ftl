@@ -226,7 +226,7 @@ profiler-button-dropmarker =
 ## Profiler presets
 ## They are shown in the popup's select box.
 
-profiler-popup-presets-web-developer-description = Рекомендовані задані параметри з низьким споживанням ресурсів для налагодження більшості вебпрограм.
+profiler-popup-presets-web-developer-description = Рекомендований набір параметрів для налагодження більшості вебпрограм із низьким навантаженням.
 profiler-popup-presets-web-developer-label =
     .label = Веброзробник
 profiler-popup-presets-firefox-description = Рекомендовані задані параметри для профілювання { -brand-shorter-name }.
@@ -251,7 +251,7 @@ profiler-popup-presets-power-description = Задані параметри з н
 # "Power" is used in the sense of energy (electricity used by the computer).
 profiler-popup-presets-power-label =
     .label = Потужність
-profiler-popup-presets-debug-description = Задані параметри для налагодження у { -brand-shorter-name }. Високе споживання ресурсів. Не використовуйте для високопродуктивних завдань, а щоб зрозуміти поведінку браузера.
+profiler-popup-presets-debug-description = Набір параметрів для налагодження в { -brand-shorter-name }. Високе навантаження; не використовуйте для роботи з продуктивністю, а лише для розуміння поведінки браузера.
 profiler-popup-presets-debug-label =
     .label = Налагодження
 profiler-popup-presets-web-compat-description = Рекомендований заданий параметр для налагодження проблем сумісності вебсайтів, а не для відстеження продуктивності.
