@@ -151,6 +151,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     activa permanecerá aberta.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Pechar pestanas
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Para amosar esta páxina, { -brand-short-name } debe enviar información que repetirá calquera acción (tal como unha busca ou unha confirmación de solicitude) que xa se executara antes.
+tabbrowser-confirm-repost-resend-button = Enviar de novo
+
 ##
 
 # Variables:
@@ -247,6 +253,16 @@ tab-context-unnamed-group =
     .label = Grupo sen nome
 tab-group-name-default = Grupo sen nome
 
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+
+## When collapsed, the tab group label's aria-description will indicate
+## whether the hover menu is open or closed.
+
+
 ##
 
 tab-context-move-tab-to-new-group =
@@ -303,6 +319,11 @@ tab-group-overflow-count-tooltip =
        *[other] { $tabCount } pestanas máis
     }
 
+## The tab groups list provides a list of all open tab groups and saved tab
+## groups in one place. When the user has no tab groups, the list instead
+## recommends that the user create a tab group.
+
+
 ## Open/saved tab group context menu
 
 # For a tab group open in any window, clicking this will create a new
@@ -332,3 +353,9 @@ tab-group-context-open-saved-group-in-new-window =
 
 tab-note-panel-add-note-new-badge =
     .label = Novo
+
+## Split View
+
+
+## Manage Split View (icon in the address bar & three-dot menu in the footer)
+
