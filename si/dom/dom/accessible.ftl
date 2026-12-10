@@ -23,11 +23,13 @@ a11y-action-activate = සක්‍රිය කරන්න
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-region = කලාපය
 a11y-landmark-main = ප්‍රධාන
 a11y-landmark-navigation = යාත්‍රණය
 a11y-landmark-search = සෙවුම
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML අන්තර්ගතය
@@ -56,3 +58,21 @@ a11y-role-highlight = උද්දීපනය
 a11y-role-details = විස්තර
 # The role description for the HTML summary element.
 a11y-role-summary = සාරාංශය
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = ශ්‍රීර්ෂයේ මට්ටම { $level }
+a11y-android-state-required = අවශ්‍යයි
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
