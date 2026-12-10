@@ -24,3 +24,10 @@ dom-svg-reference-loop = SVG <{ $tagName }> бо муайянкунандаи «
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Занҷири истинодҳои SVG <{ $tagName }>, ки аз ҳад дароз мебошад, дар унсур бо муайянкунандаи «{ $id }» лағв карда шуд.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Ҳангоми кӯшиши алоқабандӣ бо { $url } пайвастшавӣ рад карда шуд.
+dom-connection-interrupted = Пайвастшавӣ бо { $url } ногаҳон қатъ карда шуд. Эҳтимол, баъзе маълумот интиқол дода шуд.
