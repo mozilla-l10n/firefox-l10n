@@ -107,6 +107,7 @@ a11y-android-role-superscript = uwchysgrif
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = lefel pennyn { $level }
+a11y-android-state-required = angenrheidiol
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
