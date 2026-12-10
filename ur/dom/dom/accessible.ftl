@@ -76,9 +76,16 @@ a11y-role-summary = خلاصہ
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = جڑ
+a11y-android-role-mathmlsquareroot = مربع اساس
+a11y-android-role-subscript = زیر نوشت
+a11y-android-role-superscript = بالا نوشت
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = { $level } سطح کی سرخی
 a11y-android-state-required = مطلوب
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
