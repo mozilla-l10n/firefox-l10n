@@ -7,3 +7,10 @@
 
 dom-get-element-by-id-empty-param = इलेमॅंट बील्ड() मेळोवपाक रिकामी स्ट्रींग सारली.
 dom-document-write-ignored = असिंक्रोनसली-लोडेड भायल्या लिपीतल्यान document.write() केल्ल्या कॉलाकडेन दुर्लक्ष केले.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = { $url } कडेन संपर्क करपाचो यत्न करतना जुळणी न्हयकारली.
+dom-connection-interrupted = { $url } ची जोडणी अनपेक्षित तरेन काडल्या. काय डेटा हस्तांतर जाला आसत.
