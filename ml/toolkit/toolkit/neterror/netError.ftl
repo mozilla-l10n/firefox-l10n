@@ -27,9 +27,68 @@ neterror-add-exception-button = ഈ സൈറ്റിനായി എപ്പ�
 neterror-settings-button = ഡി.എൻ.എസ് ക്രമീകരണങ്ങൾ മാറ്റുക
 neterror-view-certificate-link = പ്രമാണപത്രം കാണുക
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = ഇതിനു കാരണം നെറ്റ്‍വർക്ക് സുരക്ഷ ക്രമീകരണങ്ങളാണെന്നു തോന്നുന്നു. സ്ഥിരസ്ഥിതി ക്രമീകരണങ്ങൾ പുനഃസ്ഥാപിക്കേണ്ടതുണ്ടോ?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = ദയവായി URL ശരിയാണോ എന്ന് പരിശോധിച്ചതിന് ശേഷം വീണ്ടും ശ്രമിക്കുക.
+neterror-short-desc-redirect-loop = ഈ URL-നുള്ള തിരിച്ചു വിടുവാനുള്ള പരിധി അതിക്രമിച്ചിരിക്കുന്നു. ആവശ്യപ്പെട്ട താള്‍ ലഭ്യമാക്കുവാന്‍ സാധ്യമായില്ല. അനുവദിച്ചിട്ടില്ലാത്ത കുക്കികള്‍ കാരണമാകാം ഇത്.
+neterror-short-desc-net-reset = രേഖയില്‍ ഡേറ്റാ ലഭ്യമല്ല.
+neterror-short-desc-not-cached = ഈ രേഖ ഇനി ലഭ്യമല്ല.
+neterror-short-desc-net-offline = ഓഫ് ലൈന്‍ ആകുമ്പോള്‍ ഈ രേഖ പ്രദര്‍ശിപ്പിക്കുവാന്‍ സാധ്യമല്ല.  ഓണ്‍ ലൈന്‍ ആകുന്നതിനായി, ഫയല്‍ മെനുവില്‍ നിന്നും ഓഫ് ലൈന്‍ ആയി പ്രവര്‍ത്തിപ്പിക്കുക എന്നത് അണ്‍ചെക്ക് ചെയ്യുക.
+neterror-short-desc-is-printing = അച്ചടിക്കുമ്പോഴും അച്ചടിപ്പുമുൻകാഴ്ചയിലും രേഖയെ മാറ്റാൻ ഒക്കത്തില്ല.
+neterror-short-desc-proxy-resolve-failure = നിങ്ങള്‍  ക്രമികരിച്ച പ്രോക്സി സര്‍വര്‍ ലഭ്യമായില്ല. ദയവായി നിങ്ങളുടെ പ്രോക്സി ക്രമികരണങ്ങള്‍ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.
+neterror-short-desc-proxy-connect-failure = നിങ്ങള്‍  ക്രമികരിച്ച പ്രോക്സി സര്‍വറുമായി ബന്ധപ്പെടുവാനുള്ള ശ്രമത്തിനിടയില്‍ കണക്ഷന്‍ നിഷേദിക്കപ്പെട്ടിരിക്കുന്നു. ദയവായി നിങ്ങളുടെ പ്രോക്സി ക്രമികരണങ്ങള്‍ പരിശോധിച്ചു് വീണ്ടും ശ്രമിക്കുക.
+neterror-short-desc-unsafe-content-type = നിങ്ങള്‍ കാണിക്കുവാന്‍ ശ്രമിക്കുന്ന താള്‍ ലഭ്യമല്ല കാരണം ഇതു് അടങ്ങുന്ന ഫയല്‍ തുറക്കുന്നതു് സുരക്ഷിതമല്ല. ദയവായി ഈ വിവരം വെബ്സൈറ്റിന്റെ ഉടമസ്ഥരെ അറിയിക്കുക.
+neterror-short-desc-addon-blocked = താങ്ങളുടെ സുരക്ഷയ്ക്കായി വെബ്ബിടം തടഞ്ഞിരിക്കുന്നു.
+neterror-short-desc-csp-blocked = സുരക്ഷാക്രമീകരണങ്ങളനുസരിച്ച് ഈ രീതിയിൽ ലോഡ് ചെയ്യാനനുവദിക്കാനാവാത്ത തരത്തിലുള്ള ഉള്ളടക്കമാണ് ഈ പേജിലുള്ളത്.
+neterror-short-desc-inadequate-security = ഈ വെബ്ബിടം മതിയാകാത്ത ഒരു സുരക്ഷാ നില ചോദിച്ചു.
+neterror-short-desc-denied-port-access = സുരക്ഷാ സംബന്ധിതമായ കാരണങ്ങളാല്‍ നല്‍കിയിരിക്കുന്ന പോര്‍ട്ട് നംബറിലേക്കുള്ള പ്രവേശനം  നിര്‍ജ്ജീവമാക്കിയിരിക്കുന്നു.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } എന്ന ഫയല്‍ ലഭ്യമല്ല. ദയവായി സ്ഥലം ഉറപ്പ് വരുത്തിയ ശേഷം വീണ്ടും ശ്രമിക്കുക.
+neterror-short-desc-file-access-denied = { $url } ലുള്ള ഫയൽ വായിക്കാന്‍ സാധ്യമല്ല.
+neterror-short-desc-http-error-page = { $url } ഒരു പിഴവു് തിരിച്ചയച്ചു.
+neterror-short-desc-server-error = { $url }-ൽ ഒരു താല്ക്കാലിക കുഴപ്പമുണ്ടായിരിക്കും അല്ലെങ്കിൽ അതു് മാറിക്കാണും.
+neterror-short-desc-corrupted-content = { $url } ലെ സൈറ്റ് ഒരു നെറ്റ്‍വർക്ക് പ്രോട്ടോക്കോൾ ലംഘനം നടത്തിയതിനാൽ അത് ശരിയാക്കാനായില്ല.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } കണ്ടെത്താൻ സാധിച്ചില്ല. ദയവായി പേര് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.
+neterror-short-desc-net-timeout = { $hostname }-മായി ബന്ധപ്പെടുന്നതിനുള്ള ശ്രമത്തിനിടയില്‍ പ്രക്രിയയ്ക്കുള്ള സമയം കഴിഞ്ഞിരിക്കുന്നു.
+neterror-short-desc-malware-blocked = { $hostname }-ലുള്ള സൈറ്റില്‍ വെബ് തട്ടിപ്പ് നടന്നതായി രേഖപ്പെടുത്തിയിരിക്കുന്നു. അതിനാല്‍ സുരക്ഷ കാരണങ്ങളാല്‍ ഈ സൈറ്റ് ബ്ലോക്ക് ചെയ്തിരിക്കുന്നു.
+neterror-short-desc-unwanted-blocked = { $hostname }-ലുള്ള സൈറ്റില്‍ വെബ് തട്ടിപ്പ് നടന്നതായി രേഖപ്പെടുത്തിയിരിക്കുന്നു. അതിനാല്‍ നിങ്ങളുടെ സുരക്ഷാക്രമീകരണങ്ങളനുസരിച്ച് ഈ സൈറ്റ് ബ്ലോക്ക് ചെയ്തിരിക്കുന്നു.
+neterror-short-desc-deceptive-blocked = { $hostname } ലെ ഈ വെബ്പേജ് വഞ്ചനാ സൈറ്റായി റിപ്പോർട്ടുചെയ്തിട്ടുള്ളതിനാൽ നിങ്ങളുടെ സുരക്ഷാ മുൻഗണനകൾ അടിസ്ഥാനമാക്കി തടഞ്ഞിരിക്കുന്നു.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort }-മായി ബന്ധപ്പെടുവാനുള്ള ശ്രമത്തിനിടയില്‍ കണക്ഷന്‍ ലഭ്യമായില്ല.
+neterror-short-desc-net-interrupt = { $hostAndPort }-ലേക്കുള്ള കണക്ഷന്‍ അപ്രതീക്ഷിതമായി  അവസാനിച്ചിരിക്കുന്നു. ചില ഡേറ്റാ ഒരു പക്ഷേ നീക്കം ചെയ്തിരിക്കാം.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = താഴെ പറഞ്ഞിരിയ്ക്കുന്നതില്‍ ഒന്നു് ({ $protocols }) രജിസ്ടര്‍ ചെയ്തിട്ടില്ലാത്ത സമ്പ്രദായമാണു്, അല്ലെങ്കില്‍ ഈ സാഹചര്യത്തില്‍ ഇതു് അനുവദിയ്ക്കുന്നില്ല.
 
 ## Specific error messages
 
@@ -42,6 +101,12 @@ neterror-captive-portal = ഇന്റർനെറ്റ് ആക്സസ് �
 neterror-dns-not-found-hint-header = <strong>താങ്ങൾ ശരിയായ വിലാസം നൽകിയതാണെങ്കിൽ താങ്ങൾക്കു് : </strong>
 neterror-dns-not-found-hint-try-again = പിന്നീട് വീണ്ടും ശ്രമിക്കുക
 neterror-dns-not-found-hint-check-network = ഗോളാന്തരവല സമ്പൎക്കം പരിശോധിച്ചുനോക്കുക
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -86,6 +151,9 @@ certerror-what-can-you-do-about-it-title = അതിനെപ്പറ്റി 
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = പിശകുസങ്കേതം: { $responsestatus } { $responsestatustext }
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
