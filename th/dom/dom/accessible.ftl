@@ -42,7 +42,8 @@ a11y-landmark-main = ส่วนหลัก
 a11y-landmark-navigation = การนำทาง
 a11y-landmark-search = ค้นหา
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = เนื้อหา HTML
@@ -90,3 +91,19 @@ a11y-role-summary = สรุป
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = แดง { $red }% เขียว { $green }% น้ำเงิน { $blue }%
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-subscript = ตัวห้อย
+a11y-android-role-superscript = ตัวยก
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = ระดับหัวเรื่อง { $level }
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
