@@ -161,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = 開くまたはファイルを削除
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = 詳細情報を表示
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = ファイルを開く
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = 詳細情報を表示
 # Displayed when hovering a complete download, indicates that it's possible to
