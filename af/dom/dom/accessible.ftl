@@ -43,7 +43,10 @@ a11y-role-tab = oortjie
 a11y-role-term = term
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = definisie
+a11y-role-dialog = dialoog
 a11y-role-document = dokument
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = opskrif
 a11y-role-separator = skeier
 
 ## Values reported to accessibility clients.
@@ -52,6 +55,19 @@ a11y-role-separator = skeier
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = kieslysbalk
+a11y-android-role-scrollbar = rolbalk
+a11y-android-role-toolbar = nutsbalk
+a11y-android-role-statusbar = statusbalk
+a11y-android-role-link = skakel
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animasie
+a11y-android-role-buttonmenu = knoppiekieslys
+a11y-android-role-whitespace = wit spasie
+a11y-android-role-pagetablist = oortjielys
+a11y-android-role-caption = byskrif
+a11y-android-role-imagemap = beeldkaart
+a11y-android-role-definitionlist = definisielys
 
 ## Object descriptions and states announced by TalkBack on Android.
 
