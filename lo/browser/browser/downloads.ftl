@@ -50,6 +50,12 @@ downloads-file-deleted = ລຶບໄຟລ໌ແລ້ວ
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = ບໍ່ຮູ້ຂະໜາດ
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = ລອງດາວໂຫຼດໃໝ່
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ຍົກເລີກການດາວໂຫລດ
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -94,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] ສະແດງຢູ່ໃນໂຟນເດີ
            *[other] ສະແດງຢູ່ໃນໂຟນເດີ
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] ສະແດງໃນ Finder
+       *[other] ສະແດງໃນ Finder
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -180,6 +191,12 @@ downloading-file-opens-in-some-time-2 =
     .value = ກຳລັງເປີດເມື່ອສຳເລັດ...
 downloading-file-click-to-open =
     .value = ເປີດເມື່ອສໍາເລັດ
+downloading-file-opens-in-hours-and-minutes-3 = ເປີດໃນ { $hours }h { $minutes }m…
+downloading-file-opens-in-minutes-3 = ເປີດໃນ { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = ເປີດໃນ { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = ກຳລັງເປີດໃນ { $seconds }s…
+downloading-file-opens-in-some-time-3 = ກຳລັງເປີດເມື່ອສຳເລັດ...
+downloading-file-click-to-open-2 = ເປີດເມື່ອສໍາເລັດ
 
 ##
 
