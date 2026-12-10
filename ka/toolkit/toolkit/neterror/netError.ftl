@@ -97,7 +97,7 @@ neterror-short-desc-inadequate-security = ვებსაიტმა დაც�
 neterror-short-desc-network-protocol-error = { -brand-short-name } გადააწყდა ქსელის ოქმის დარღვევას, რომლის გასწორებაც შეუძლებელია.
 neterror-short-desc-basic-http-auth-disabled = ვიღაც მოჩვენებითი საიტით შეიძლება ცდილობდეს მოიპაროს თქვენი მონაცემები. ამას გარდა, შესაძლოა, თქვენი კავშირის პარამეტრები იყოს გაუმართავი.
 neterror-short-desc-denied-port-access = უსაფრთხოების მიზნით მოცემული ნომრის პორტთან წვდომა შეზღუდულია.
-neterror-short-desc-coop-coep = გვერდი აღარ ჩაიტვირთა, ვინაიდან ჩანს, რომ გამართული უსაფრთხოება შეუსაბამოა წინა გვერდთან.
+neterror-short-desc-coop-coep = გვერდი აღარ ჩაიტვირთა, ვინაიდან ჩანს, რომ უსაფრთხოება არაა გამართული წინა გვერდის შესაბამისად.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -297,10 +297,10 @@ fp-neterror-http-error-intro = სერვერი <strong>{ $hostname }</stro
 #   $hostname (String) - Hostname of the website to which the user was trying to connect.
 fp-neterror-invalid-header-value-intro = <strong>{ $hostname }</strong> აბრუნებს თავსართს ცარიელი ასონიშნებით, რაც არაა ნებადართული უსაფრთხოების ვებსტანდარტებით.
 fp-neterror-content-encoding-intro = გვერდი, რომლის ნახვაც გსურთ, ვერ გამოჩნდება, რადგან გაუმართავი ან მხარდაუჭერელი სახის შეკუმშვითაა.
-fp-neterror-coop-coep-intro = { -brand-short-name } არ ჩატვირთავს ამ გვერდს, ვინაიდან ჩანს, უსაფრთხოება გამართვა არ ემთხვევა წინა გვერდისას.
+fp-neterror-coop-coep-intro = { -brand-short-name } არ ჩატვირთავს ამ გვერდს, ვინაიდან ჩანს, რომ უსაფრთხოება არაა გამართული წინა გვერდის შესაბამისად.
 fp-neterror-blocked-by-policy-intro = თქვენს დაწესებულებას შეზღუდული აქვს ამ გვერდთან ან ვებსაიტთან წვდომა.
 fp-neterror-http-auth-disabled-intro = ვიღაც მოჩვენებითი საიტით შეიძლება ცდილობდეს მოიპაროს თქვენი მონაცემები, როგორიცაა მომხმარებლის სახელი, პაროლი ან ელფოსტა.
-fp-neterror-http-auth-disabled-secure-connection = ეს საიტი დაცულ კავშირს საჭიროებს და გამონაკლისად ვერ მიუთითებთ, რომ მოინახულოთ.
+fp-neterror-http-auth-disabled-secure-connection = ეს საიტი დაცულ კავშირს საჭიროებს და გამონაკლისად ვერ მიუთითებთ მოსანახულებლად.
 fp-neterror-why-did-this-happen = რატომ მოხდა ეს?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = ჩანს, საიტი იყენებს ძველ პროგრამას უსაფრთხოების გამოვლენილი ხარვეზებით.
