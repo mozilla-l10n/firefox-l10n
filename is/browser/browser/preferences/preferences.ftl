@@ -697,6 +697,8 @@ browsing-cfr-features =
     .accesskey = S
 browsing-group =
     .label = Leit
+preferences-accessibility-header =
+    .heading = Auðveldað aðgengi
 
 ## Home Section
 
@@ -968,6 +970,11 @@ sync-engine-bookmarks =
 sync-engine-history =
     .label = Ferill
     .accesskey = r
+# This string is a modified noun (i.e. tabs that are open)
+sync-engine-tabs2 =
+    .label = Opna flipa
+    .tooltiptext = Opna flipa úr öðrum tækjum þínum
+    .accesskey = O
 sync-engine-tabs =
     .label = Opna flipa
     .tooltiptext = Listi yfir hvað er opið á öllum samstilltum tækjum
@@ -1058,6 +1065,9 @@ relay-integration-learn-more-link = Kanna nánar
 forms-fill-usernames-and-passwords =
     .label = Fylla út notendanöfn og lykilorð sjálfkrafa
     .accesskey = F
+forms-fill-usernames-and-passwords-2 =
+    .label = Vista og fylla sjálfkrafa út notendanöfn og lykilorð
+    .accesskey = f
 forms-saved-passwords =
     .label = Vistuð lykilorð
     .accesskey = i
@@ -1111,11 +1121,18 @@ autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
 autofill-payment-methods-header =
     .aria-label = Greiðslumátar
+autofill-payment-methods-checkbox-message-2 =
+    .label = Vista og fylla sjálfkrafa út í greiðsluupplýsingar
+    .accesskey = p
 autofill-payment-methods-manage-payments-title =
     .heading = Sýsla með greiðslumáta
 autofill-payment-methods-manage-payments-button =
     .label = Sýsla með greiðslumáta
     .accesskey = m
+# This operation requires the user to authenticate with the operating system (device sign-in)
+autofill-payment-methods-require-device-sign-in-checkbox =
+    .label = Krefjast innskráningar á tæki til að fylla út sjálfkrafa
+    .accesskey = K
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox-2 =
     .label = Krefjast innskráningar tækis til að fylla út sjálfvirkt og hafa umsjón með greiðslumátum
@@ -1124,11 +1141,16 @@ autofill-payment-methods-add-button = Bæta við nýjum greiðslumáta
 payments-list-header =
     .label = Greiðslumátar
 payments-delete-payment-prompt-title = Eyða þessum greiðslumáta?
+autofill-addresses-checkbox-message =
+    .label = Vista og fylla sjálfkrafa út heimilisföng
+    .accesskey = s
 autofill-addresses-manage-addresses-button =
     .label = Sýsla með heimilisföng og fleira
     .accesskey = m
 autofill-addresses-manage-addresses-title =
     .heading = Sýsla með heimilisföng og fleira
+autofill-personal-info-checkbox-message =
+    .label = Vista og fylla sjálfkrafa út í persónuupplýsingar
 pane-passwords-autofill-title2 = Lykilorð og sjálfvirk útfylling
     .title = Lykilorð og sjálfvirk útfylling
 preferences-passwords-autofill-header =
@@ -1407,10 +1429,15 @@ data-collection-usage-ping =
 ## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 security-header = Öryggi
+browsing-protection-group2 =
+    .description = Hættuleg vefsvæði og niðurhal geta sett gögnin þín og tækið í hættu. { -brand-short-name } lokar sjálfkrafa fyrir þau og varar þig við áhættusömum eða óæskilegum hugbúnaði.
+    .label = Vörn gegn svikaefni og hættulegum hugbúnaði
 security-enable-safe-browsing =
     .label = Loka fyrir hættulegt og villandi efni
     .accesskey = L
 security-enable-safe-browsing-link = Kanna nánar
+security-safe-browsing-warning =
+    .message = Að slökkva á þessu dregur úr vörnum gegn svikum, skaðlegum vefsvæðum og hættulegum skrám.
 security-block-downloads =
     .label = Loka á hættuleg niðurhöl
     .accesskey = ö
@@ -1503,6 +1530,30 @@ preferences-doh-manage-exceptions =
 
 desktop-folder-name = Skjáborð
 downloads-folder-name = Niðurhal
+
+## Appearance page
+
+preferences-appearance-header =
+    .heading = Útlit
+appearance-window-density-group =
+    .description = Stilltu bilið í kringum gluggaeiningar eins og verkfærastiku, flipa og hliðarstiku.
+    .label = Þéttleiki glugga
+related-settings-accessibility-link =
+    .label = Sérsníða aðdráttar- og leturstillingar í Auðveldað aðgengi
+
+## AI controls page
+
+preferences-ai-controls-block-ai =
+    .label = { preferences-ai-controls-block-ai-label }
+preferences-ai-controls-blocked-message =
+    .message = Lokað er sjálfkrafa á nýjar og núverandi endurbætur með gervigreind. Til að opna fyrir tiltekna eiginleika skaltu nota stjórntækin hér að neðan.
+preferences-ai-controls-header3 =
+    .heading = Gervigreindarstýringar
+
+## Enhanced Tracking Protection (ETP) status section
+
+preferences-etp-reload-tabs-hint-button =
+    .label = Endurnýja alla flipa
 
 ## Warnings section
 
