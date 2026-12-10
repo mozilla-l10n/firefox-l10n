@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = 웹 사이트 추가
+containers-site-window-edit =
+    .title = 웹 사이트 편집
 containers-site-label =
     .label = 웹 사이트
     .placeholder = example.com
 containers-site-container-label =
     .label = 컨테이너
+containers-site-include-subdomains =
+    .description = 예: blog.mozilla.org
+    .label = 하위 도메인 포함
 containers-site-dialog =
     .buttonlabelaccept = 저장
     .buttonaccesskeyaccept = S
