@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = Laay
 downloads-panel =
     .aria-label = Laay
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = Laay
 
 ##
 
@@ -21,6 +26,12 @@ downloads-cmd-pause =
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 
+## Displayed in the downloads context menu for files that can be opened.
+## Variables:
+##   $handler (String) - The name of the mime type's default file handler.
+##   Example: "Notepad", "Acrobat Reader DC", "7-Zip File Manager"
+
+
 ##
 
 downloads-cmd-clear-downloads =
@@ -31,6 +42,15 @@ downloads-cmd-clear-downloads =
 downloads-open-file =
     .value = Xhal yets ndedizh
 
+## Displayed when the user clicked on a download in process. Indicates that the
+## downloading file will be opened after certain amount of time using an app
+## available in the system.
+## Variables:
+##   $hours (number) - Amount of hours left till the file opens.
+##   $seconds (number) - Amount of seconds left till the file opens.
+##   $minutes (number) - Amount of minutes till the file opens.
+
+
 ##
 
 # This string is shown at the bottom of the Downloads Panel when all the
@@ -39,6 +59,15 @@ downloads-open-file =
 downloads-history =
     .label = Mb-lòɁ ré tá kó b-là=l
     .accesskey = t
+
+## These strings are displayed in the private browsing view of the downloads panel
+
+
+## Displayed when a site attempts to automatically download many files.
+## Variables:
+##   $num (number) - Number of blocked downloads.
+##   $url (string) - The url of the suspicious site, stripped of http, https and www prefix.
+
 
 ##
 
@@ -57,6 +86,23 @@ downloads-error-alert-title = Na blat niy
 downloads-state-starting = Tòlô...
 downloads-state-paused = Bleet
 downloads-state-canceled = B-láɁ=y
+
+## These strings are shown in the status line and in the details sub-panel
+## for some types of blocked downloads.
+
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
+
+## These strings are displayed in the dialog shown when the user asks a blocked
+## download to be unblocked, and in the details sub-panel of the Downloads
+## Panel. The severity of the threat is expressed in descending order by the
+## downloads-unblock-type-* strings, it is higher for files detected as malware
+## and lower for uncommon downloads.
+
 
 ## These strings define templates for the separation of different elements in
 ## the status line of a download item. As a separator, by default we use the
