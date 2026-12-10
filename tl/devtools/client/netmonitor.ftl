@@ -125,3 +125,4 @@ network-request-list-use-as-fetch-in-console =
 ## data.
 
 network-har-request-bodies-not-included = Mga hiling sa katawan ay hindi kasama.
+network-har-response-bodies-not-included = Hindi kasama ang mga response body.
