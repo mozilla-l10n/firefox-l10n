@@ -32,6 +32,9 @@ downloads-cmd-cancel-panel =
 #   $size (String) - The size number, for example "1.5".
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = B'an unpajte ti' teq'ol ku'tzan
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
