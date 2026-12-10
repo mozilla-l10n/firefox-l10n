@@ -26,6 +26,8 @@ a11y-action-cycle = পুনরাবৃত্ত
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = ব্যানার
+a11y-landmark-complementary = সম্পূরক
 a11y-landmark-main = প্রধান
 a11y-landmark-navigation = ন্যাভিগেশন
 a11y-landmark-search = অনুসন্ধান করুন
@@ -77,6 +79,7 @@ a11y-android-role-caption = ক্যাপশন
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+a11y-android-state-required = আবশ্যকীয়
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
