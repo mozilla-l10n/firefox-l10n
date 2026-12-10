@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = Sćehnjenja
 downloads-panel =
     .aria-label = Sćehnjenja
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = Sćehnjenja
 
 ##
 
