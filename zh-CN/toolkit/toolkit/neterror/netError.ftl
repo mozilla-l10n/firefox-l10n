@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = 连接可能不私密
     .message = 应用或服务可能可以窥探来自此网站的加密流量。
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = 请检查网址是否正确，然后重试。
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = 无法找到 { $url }。请检查网址再重试。
+neterror-short-desc-file-access-denied = 无法读取 { $url } 上的该文件。
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } 因某些不明原因无法加载此页面。
