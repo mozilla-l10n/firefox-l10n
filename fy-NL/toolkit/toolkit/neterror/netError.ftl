@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = Jo ferbining is mooglik net privee
     .message = In app of service kin mooglik jo fersifere ferkear fan dizze website út sjen.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Kontrolearje oft de URL krekt is en probearje it opnij.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = It bestân { $url } kin net fûn wurde. Kontrolearje de lokaasje en probearje it opnij.
+neterror-short-desc-file-access-denied = It bestân op { $url } is net te lêzen.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } kin om ien of oare reden dizze side net lade.
