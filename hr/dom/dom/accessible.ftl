@@ -42,7 +42,8 @@ a11y-landmark-main = glavni
 a11y-landmark-navigation = navigacija
 a11y-landmark-search = traži
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML sadržaj
@@ -90,3 +91,16 @@ a11y-role-summary = sažetak
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red } % crvena { $green } % zelena { $blue } % plava
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-subscript = indeks
+a11y-android-role-superscript = eksponent
+
+## Object descriptions and states announced by TalkBack on Android.
+
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
