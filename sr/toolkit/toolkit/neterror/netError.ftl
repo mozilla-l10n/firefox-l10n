@@ -78,6 +78,62 @@ neterror-sslkeylogging-warning =
     .heading = Ваша веза можда није приватна
     .message = Програм или услуга може да види ваш шифровани саобраћај са ове странице.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Проверите да ли је URL исправан и покушајте поново.
+neterror-short-desc-redirect-loop = Ограничење за преусмерење за ову адресу је премашено. Не могу да учитам тражену страницу. Узрок могу бити блокирани колачићи.
+neterror-short-desc-client-socket-misconfiguration = Клијент је погрешно подешен и не зна како да комуницира са сервером.
+neterror-short-desc-net-reset = Документ не садржи податке.
+neterror-short-desc-not-cached = Овај документ више није доступан.
+neterror-short-desc-net-offline = Овај документ не може бити приказан док радите ван мреже. Да бисте се повезали, из менија „Датотека‟ одбележите поље „Рад ван мреже‟.
+neterror-short-desc-is-printing = За време штампе или прегледа странице пре штампе документ не може бити измењен.
+neterror-short-desc-proxy-resolve-failure = Прокси који сте подесили није пронађен. Проверите подешавања проксија и покушајте поново.
+neterror-short-desc-proxy-connect-failure = Веза је одбијена при повезивању са прокси сервером који сте подесили. Проверите његова подешавања и покушајте поново.
+neterror-short-desc-unsafe-content-type = Страница коју покушавате да погледате није могла бити приказана јер је садржана у врсти датотека које нису безбедне за отварање. Обавестите власнике сајта о овом проблему.
+neterror-short-desc-addon-blocked = Веб сајт је блокиран ради ваше безбедности.
+neterror-short-desc-csp-blocked = Ова страница има полису безбедности садржаја која је спречава да буде учитана на овакав начин.
+neterror-short-desc-xfo-blocked = Ова страница има X-Frame-Options политику која спречава да буде учитана на овакав начин.
+neterror-short-desc-inadequate-security = Веб сајт је покушао да преговара користећи неадекватан ниво безбедности.
+neterror-short-desc-network-protocol-error = { -brand-short-name } је доживео повреду мрежног протокола која се не може поправити.
+neterror-short-desc-basic-http-auth-disabled = Неко ко се претвара да је овај веб сајт може покушати да украде ваше податке. Ваша подешавања везе такође могу бити погрешно постављена.
+neterror-short-desc-denied-port-access = Приступ задатом порту је искључен из безбедносних разлога.
+neterror-short-desc-coop-coep = Ова страница није учитана јер изгледа да се безбедносна подешавања не поклапају са претходном страницом.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Датотека { $url } не може да се пронађе. Проверите локацију и покушајте поново.
+neterror-short-desc-file-access-denied = Датотека { $url } се не може прочитати.
+neterror-short-desc-http-error-page = { $url } је вратио грешку.
+neterror-short-desc-server-error = { $url } можда има привремени проблем или је можда премештен.
+neterror-short-desc-corrupted-content = На сајту { $url } је дошло до прекршаја мрежног протокола који не може да се обнови.
+neterror-short-desc-invalid-header-value = { $url } је вратио заглавље са празним знаковима који нису дозвољени веб безбедносним стандардима.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Нисам могао да нађем { $hostname }. Проверите име и пробајте поново.
+neterror-short-desc-net-timeout = Операција је истекла при контактирању са { $hostname }.
+neterror-short-desc-malware-blocked = Сајт { $hostname } је пријављен као злонамеран сајт и блокиран је на основу безбедносних подешавања.
+neterror-short-desc-harmful-blocked = Страница { $hostname } је пријављена као потенцијално опасна и блокирана је на основу ваших сигурносних подешавања.
+neterror-short-desc-unwanted-blocked = Сајт { $hostname } је пријављен као нежељени софтвер и блокиран је на основу безбедносних подешавања.
+neterror-short-desc-deceptive-blocked = Сајт { $hostname } је пријављен као обманљив сајт и блокиран је на основу безбедносних подешавања.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Веза је одбијена при контактирању са { $hostAndPort }.
+neterror-short-desc-net-interrupt = Веза са { $hostAndPort } је неочекивано прекинута. Неки подаци су можда пренети.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Један од следећих ({ $protocols }) није регистрован протокол или није дозвољен у овом контексту.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } из неког разлога не може да учита ову страницу.
@@ -105,6 +161,12 @@ neterror-dns-not-found-offline-hint-header = <strong>Шта можете учи�
 neterror-dns-not-found-offline-hint-different-device = Покушајте да се повежете на другом уређају.
 neterror-dns-not-found-offline-hint-modem = Проверите свој модем или рутер.
 neterror-dns-not-found-offline-hint-reconnect = Прекините везу и поново се повежите на бежичну мрежу.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
