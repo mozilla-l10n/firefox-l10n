@@ -27,3 +27,17 @@ boxmodel-properties-show-label = Ammustra
 boxmodel-offset-parent = adatamentu
 # Tooltip for the boxmodel-offset-parent label.
 boxmodel-offset-parent-title = Adatamentu de s'elementu babbu de su seletzionadu
+# Dimensions of the selected element, e.g. 100×200.
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+boxmodel-dimensions = { $width }×{ $height }
+
+## Labels read by screen readers, to communicate the visual information of the
+## box model in a more explicit form.
+
+# Label of each value of the box model that can be clicked for editing.
+# Variables:
+#   $property (String): The CSS property, e.g. margin-left.
+#   $value (String): The value displayed in the box model, e.g. 0.
+boxmodel-editable-label = { $property }: { $value }
