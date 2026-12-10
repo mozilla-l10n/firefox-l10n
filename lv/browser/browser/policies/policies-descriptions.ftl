@@ -91,6 +91,9 @@ policy-EnableTrackingProtection = Iespējot vai atspējot satura aizturēšanu u
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Ieslēgt vai izslēgt šifrētos multivides paplašinājumus un pēc izvēles tos noslēgt.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Izslēgt brīdinājumus, kuru pamatā ir datņu paplašinājumi noteiktiem datņu tipiem domēnos.
+policy-ExtensionInstallAllowlist = To paplašinājumu ID, uz kuriem neattiecas visu paplašinājumu bloķēšana, paplašinājumu instalēšanas bloķēšanas sarakstā izmantojot “*”.
+policy-ExtensionInstallBlocklist = To paplašinājumu ID, kurus nedrīkst instalēt. Izmantojiet “*”, lai bloķētu visus paplašinājumus.
+policy-ExtensionInstallForcelist = Automātiski instalējamo paplašinājumu ID, kurus nevar atspējot vai noņemt.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

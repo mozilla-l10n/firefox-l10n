@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Pievienot tīmekļvietni
+containers-site-window-edit =
+    .title = Mainīt tīmekļa vietni
 containers-site-label =
     .label = Tīmekļvietne
     .placeholder = Tīmekļvietne
 containers-site-container-label =
     .label = Konteiners
+containers-site-include-subdomains =
+    .description = Piemērs: blog.mozilla.org
+    .label = Iekļaut apakšdomēnus
 containers-site-dialog =
     .buttonlabelaccept = Saglabāt
     .buttonaccesskeyaccept = S
