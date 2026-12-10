@@ -143,3 +143,4 @@ network-request-list-use-as-fetch-in-console =
 ## data.
 
 network-har-request-bodies-not-included = Os corpos das respostas non están incluídos.
+network-har-response-bodies-not-included = Os corpos das respostas non están incluídos.
