@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = File eliminate (Blocate)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Mărime necunoscută
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Reîncearcă descărcarea
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Anulează descărcarea
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -188,6 +194,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Deschidere când este gata...
 downloading-file-click-to-open =
     .value = Deschide când este gata
+downloading-file-opens-in-hours-and-minutes-3 = Deschidere în { $hours } ore și { $minutes } min...
+downloading-file-opens-in-minutes-3 = Deschidere în { $minutes } min...
+downloading-file-opens-in-minutes-and-seconds-3 = Deschidere în { $minutes } min și { $seconds } sec...
+downloading-file-opens-in-seconds-3 = Deschidere în { $seconds } sec...
+downloading-file-opens-in-some-time-3 = Deschidere când este gata...
+downloading-file-click-to-open-2 = Deschide când este gata
 
 ##
 
