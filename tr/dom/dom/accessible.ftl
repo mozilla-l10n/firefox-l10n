@@ -109,6 +109,7 @@ a11y-android-role-superscript = üst karakter
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = başlık düzeyi { $level }
+a11y-android-state-required = gerekli
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
