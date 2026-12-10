@@ -25,3 +25,12 @@ boxmodel-properties-show-label = دکھائیں
 # Short label displayed next to the position property of a positioned element,
 # in front of the DOM node that is its offset parent.
 boxmodel-offset-parent = آفسٹ
+
+## Labels read by screen readers, to communicate the visual information of the
+## box model in a more explicit form.
+
+# Label of each value of the box model that can be clicked for editing.
+# Variables:
+#   $property (String): The CSS property, e.g. margin-left.
+#   $value (String): The value displayed in the box model, e.g. 0.
+boxmodel-editable-label = { $property }: { $value }
