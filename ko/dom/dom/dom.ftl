@@ -28,3 +28,10 @@ dom-svg-reference-loop = “{ $tagName }” ID인 SVG <{ $id }>에 순환 참조
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = ID가 “{ $tagName }”인 요소에서 너무 긴 SVG <{ $id }> 참조 사슬이 무시되었습니다.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = { $url }에 접속하려고 할 때 연결이 거부되었습니다.
+dom-connection-interrupted = { $url }에 대한 연결이 예기치 않게 종료되었습니다. 일부 데이터가 전송되었을 수 있습니다.
