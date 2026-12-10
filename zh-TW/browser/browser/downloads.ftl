@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = 已捨棄檔案（已封鎖）
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = 檔案大小未知
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = 重試下載
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = 取消下載
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] 於 Finder 顯示
            *[other] 於資料夾顯示
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] 於 Finder 顯示
+       *[other] 於資料夾顯示
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -150,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = 開啟或移除檔案
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = 顯示更多資訊
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = 開啟檔案
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = 顯示更多資訊
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -177,6 +194,12 @@ downloading-file-opens-in-some-time-2 =
     .value = 將於下載完成時開啟…
 downloading-file-click-to-open =
     .value = 於下載完成時開啟
+downloading-file-opens-in-hours-and-minutes-3 = 將於 { $hours } 時 { $minutes } 分後開啟…
+downloading-file-opens-in-minutes-3 = 將於 { $minutes } 分後開啟…
+downloading-file-opens-in-minutes-and-seconds-3 = 將於 { $minutes } 分 { $seconds } 秒後開啟…
+downloading-file-opens-in-seconds-3 = 將於 { $seconds } 秒後開啟…
+downloading-file-opens-in-some-time-3 = 將於下載完成時開啟…
+downloading-file-click-to-open-2 = 於下載完成時開啟
 
 ##
 
