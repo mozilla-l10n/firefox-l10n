@@ -177,6 +177,8 @@ downloading-file-opens-in-some-time-2 =
     .value = Ouverture lorsque le téléchargement sera terminé…
 downloading-file-click-to-open =
     .value = Ouvrir lorsque le téléchargement sera terminé
+downloading-file-opens-in-some-time-3 = Ouverture lorsque le téléchargement sera terminé…
+downloading-file-click-to-open-2 = Ouvrir lorsque le téléchargement sera terminé
 
 ##
 
