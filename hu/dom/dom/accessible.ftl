@@ -99,6 +99,43 @@ a11y-input-color-value = { $red }% vörös { $green }% zöld { $blue }% kék
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = menüsor
+a11y-android-role-scrollbar = görgetősáv
+a11y-android-role-menupopup = felugró menü
+a11y-android-role-pane = ablaktábla
+a11y-android-role-toolbar = eszköztár
+a11y-android-role-statusbar = állapotsor
+a11y-android-role-columnheader = oszlopfejléc
+a11y-android-role-rowheader = sorfejléc
+a11y-android-role-link = hivatkozás
+a11y-android-role-outline = körvonal
+a11y-android-role-outlineitem = körvonalelem
+a11y-android-role-propertypage = tulajdonságlap
+a11y-android-role-combobox = legördülő lista
+a11y-android-role-spinbutton = léptetőgomb
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animáció
+a11y-android-role-buttonmenu = gombmenü
+a11y-android-role-whitespace = üres hely
+a11y-android-role-pagetablist = oldallap-lista
+a11y-android-role-canvas = vászon
+a11y-android-role-checkmenuitem = jelölő menüpont
+a11y-android-role-radiomenuitem = választó menüpont
+a11y-android-role-textcontainer = szövegtároló
+a11y-android-role-togglebutton = kapcsológomb
+a11y-android-role-treetable = fatáblázat
+a11y-android-role-caption = képaláírás
+a11y-android-role-comboboxlist = legördülő lista
+a11y-android-role-comboboxoption = legördülő lista elem
+a11y-android-role-imagemap = hivatkozásokra osztott kép
+a11y-android-role-listboxoption = listamező elem
+a11y-android-role-listbox = lista
+a11y-android-role-flatequation = egyszerű egyenlet
+a11y-android-role-definitionlist = definíciós lista
+a11y-android-role-mathmltable = matematikai táblázat
+a11y-android-role-mathmlcell = cella
+a11y-android-role-mathmlenclosed = körbezárt
+a11y-android-role-mathmlfraction = tört
 a11y-android-role-mathmlroot = gyök
 a11y-android-role-mathmlsquareroot = négyzetgyök
 a11y-android-role-subscript = alsó index
@@ -110,6 +147,7 @@ a11y-android-role-superscript = felső index
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = { $level } fejlécszint
 a11y-android-state-required = szükséges
+a11y-android-state-partially-checked = részlegesen bejelölve
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
