@@ -26,6 +26,8 @@ a11y-action-cycle = Zivirîn
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = temamker
 a11y-landmark-main = bingehîn
 a11y-landmark-navigation = navîgasyon
 a11y-landmark-search = lêgerîn
@@ -55,6 +57,10 @@ a11y-android-role-imagemap = nexşeya wêneyan
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = asta sernivîsê { $level }
+a11y-android-state-required = pêwîst
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
