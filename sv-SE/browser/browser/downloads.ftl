@@ -150,6 +150,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Öppna eller ta bort fil
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Visa mer information
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Öppna fil
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Visa mer information
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -177,6 +183,11 @@ downloading-file-opens-in-some-time-2 =
     .value = Öppnar när det är klart…
 downloading-file-click-to-open =
     .value = Öppna när den är klar
+downloading-file-opens-in-hours-and-minutes-3 = Öppnar om { $hours }t { $minutes }m…
+downloading-file-opens-in-minutes-3 = Öppnar om { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = Öppnar om { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = Öppnar om { $seconds }s…
+downloading-file-opens-in-some-time-3 = Öppnar när det är klart…
 
 ##
 
