@@ -113,3 +113,10 @@ network-request-list-open-in-style-editor =
 network-request-list-start-performance-analysis =
     .label = प्रदर्शन विश्लेषण शुरू करें…
     .accesskey = A
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = प्रतिक्रिया बॉडी नहीं शामिल किया गया
+network-har-response-bodies-not-included = प्रतिक्रिया बॉडी नहीं शामिल किया गया
