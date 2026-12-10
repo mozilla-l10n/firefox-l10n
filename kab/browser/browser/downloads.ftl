@@ -50,6 +50,12 @@ downloads-file-deleted = Afaylu yettwakkes
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Teɣzi tarussint
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Ɛreḍ i tikelt-nniḍen azdam
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Sefsex azdam
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -94,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Sken deg ukaram
            *[other] Sken deg ukaram
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Sken deg ukaram
+       *[other] Sken deg ukaram
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -147,6 +158,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Ldi neɣ kkes afaylu
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Sken ugar n telɣut
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Ldi afaylu
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Sken ugar n telɣut
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -174,6 +191,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Tawaledyawt mi ara yemmed…
 downloading-file-click-to-open =
     .value = Ldi mi ara yemmed
+downloading-file-opens-in-hours-and-minutes-3 = Tawaledyawt deg { $hours }h { $minutes }m…
+downloading-file-opens-in-minutes-3 = Tawaledyawt deg { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = Tawaledayawt deg { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = Tawaledyawt deg { $seconds }s…
+downloading-file-opens-in-some-time-3 = Tawaledyawt mi ara yemmed…
+downloading-file-click-to-open-2 = Ldi mi ara yemmed
 
 ##
 
