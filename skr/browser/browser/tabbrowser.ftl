@@ -161,6 +161,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     ٹیب کھلی راہسی۔
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = ٹیباں بند کرو
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = ایں ورقے کوں ظاہر کرݨ کیتے، { -brand-short-name } کوں اینجھاں معلومات بھیڄݨیاں ہوسن جیڑھیاں پہلے کیتی ڳئی کہیں وی کارروائی (جیویں ڳول یا آرڈر دی تصدیق) کوں دوہریسن۔
+tabbrowser-confirm-repost-resend-button = دوبارہ بھیڄو
+
 ##
 
 # Variables:
