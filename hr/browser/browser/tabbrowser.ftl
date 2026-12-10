@@ -174,6 +174,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     kartica će ostati otvorena.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Zatvori kartice
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Za prikaz ove stranice, { -brand-short-name } mora ponovo poslati informacije koje će ponoviti prethodne postupke (poput traženja ili potvrde narudžbe).
+tabbrowser-confirm-repost-resend-button = U redu
+
 ##
 
 # Variables:
