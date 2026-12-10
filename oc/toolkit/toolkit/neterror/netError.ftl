@@ -45,6 +45,61 @@ neterror-search-cta-search-button =
 
 neterror-pref-reset = Sembla que la configuracion actuala de seguretat del ret a provocat aquesta error. Restablir los paramètres per defaut ?
 
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Verificatz que l’URL es corrècta puèi tornatz ensajar.
+neterror-short-desc-redirect-loop = Lo limit de redireccion d’aquesta URL es estada despassada. Cargament arrestat. Aquò pòt venir dels cookies blocats.
+neterror-short-desc-net-reset = Lo document conten pas cap de donadas.
+neterror-short-desc-not-cached = Aqueste document es pas mai disponible.
+neterror-short-desc-net-offline = Aqueste document pòt pas èsser afichat en essent fòra connexion. Per vos connectar, desmarcatz Trabalhar fòra connexion a partir del menú Fichièr.
+neterror-short-desc-is-printing = The document cannot change while Printing or in Print Preview.
+neterror-short-desc-proxy-resolve-failure = The proxy server you have configured could not be found. Please check your proxy settings and try again.
+neterror-short-desc-proxy-connect-failure = The connection was refused when attempting to contact the proxy server you have configured. Please check your proxy settings and try again.
+neterror-short-desc-unsafe-content-type = La pagina qu'ensajatz de veire pòt pas èsser afichada perque conten un tipe de fichièr que la dobertura pòt èsser pas segura. Contactatz los proprietaris del site Web per los assabentar d'aqueste problèma.
+neterror-short-desc-csp-blocked = Aquesta pagina a una politica de seguretat del contengut que l'empacha d'èsser integrada d'aqueste biais.
+neterror-short-desc-xfo-blocked = Aquesta pagina a una estrategia de seguretat X-Frame-Options que l’empacha d'èsser cargada dins aqueste contèxt.
+neterror-short-desc-inadequate-security = Lo site web a ensajat d’accedir a un nivèl de seguretat inadeqüat.
+neterror-short-desc-network-protocol-error = { -brand-short-name } a conegut una violacion del protocòl ret qu’òm pòt pas corregir.
+neterror-short-desc-denied-port-access = L'accès al nemèro de pòrt indicat es estat desactivat per motius de seguretat.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Impossible de trobar lo fichièr { $url }. Verificatz son emplaçament e ensajatz tornarmai.
+neterror-short-desc-file-access-denied = Impossible de legir lo fichièr a l’adreça { $url }.
+neterror-short-desc-server-error = Se podiá que { $url } aja un problèma temporari o aja mudat.
+neterror-short-desc-corrupted-content = Lo site a l’adreça { $url } a patit d'una violacion de protocòl ret que se pòt pas corrigir.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } es pas trobat. Verificatz lo nom e ensajatz de nòu.
+neterror-short-desc-net-timeout = Relambi de connexion despassat en ensajat de contactar { $hostname }.
+neterror-short-desc-malware-blocked = Lo site a l'adreça { $hostname } es estat senhalat coma comportant de logicials indesirables e es estat blocat segon vòstras preferéncias de seguretat.
+neterror-short-desc-harmful-blocked = Lo site en { $hostname } es estat senhalat coma un site probablament malfasent e es estat blocat segon vòstras preferéncias de seguretat.
+neterror-short-desc-unwanted-blocked = Lo site a l'adreça { $hostname } es estat senhalat coma comportant de logicials indesirables e es estat blocat segon vòstras preferéncias de seguretat.
+neterror-short-desc-deceptive-blocked = La pagina web a l'adreça { $hostname } es estada senhalada coma comportant de logicials indesirables e es estada blocada segon vòstras preferéncias de seguretat.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Conexion refusada en ensajat de contactar { $hostAndPort }.
+neterror-short-desc-net-interrupt = The connection to { $hostAndPort } has terminated unexpectedly. Some data may have been transferred.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Un dels protocòls seguents ({ $protocols }) es pas un protocòl reconegut o es pas autorizat dins aqueste contèxte.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } pòt pas cargar aquesta pagina.
@@ -62,6 +117,12 @@ neterror-dns-not-found-hint-try-again = Tornar ensajar mai tard
 neterror-dns-not-found-hint-check-network = Verificar la connexion Internet
 neterror-dns-not-found-hint-firewall = Verificar que { -brand-short-name } a l’autorizacion d’accedir al Web (vòstra connexion poiriá èsser efectiva, mas protegida per un parafuòc)
 neterror-dns-not-found-offline-hint-header = <strong>Qué podètz far ?</strong>
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -147,6 +208,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Se coneissètz pas <b>{ $mi
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> utiliza una estrategia de seguretat HTTP Strict Transport Security (HSTS), valent a dire que { -brand-short-name } per i accedir sonque amb una connexion securizada. Podètz pas apondre d’excepcion per consultar aqueste site.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
