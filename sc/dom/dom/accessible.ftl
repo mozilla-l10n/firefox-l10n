@@ -89,6 +89,37 @@ a11y-role-summary = resumu
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = barra de menù
+a11y-android-role-scrollbar = barra de iscurrimentu
+a11y-android-role-menupopup = menù a cumparsa
+a11y-android-role-pane = pannellu
+a11y-android-role-toolbar = barra de ainas
+a11y-android-role-statusbar = barra de istadu
+a11y-android-role-columnheader = intestatzione de colunna
+a11y-android-role-rowheader = intestatzione de lìnia
+a11y-android-role-link = ligòngiu
+a11y-android-role-outline = ischema
+a11y-android-role-outlineitem = elementu de s'ischema
+a11y-android-role-propertypage = pàgina de propiedades
+a11y-android-role-combobox = càscia de cumbinatziones
+a11y-android-role-diagram = diagramma
+a11y-android-role-animation = animatzione
+a11y-android-role-buttonmenu = butone de menù
+a11y-android-role-whitespace = ispàtziu biancu
+a11y-android-role-pagetablist = lista de ischedas
+a11y-android-role-canvas = telas
+a11y-android-role-checkmenuitem = elementu de su menù de seletzione
+a11y-android-role-textcontainer = cuntenidore de testu
+a11y-android-role-togglebutton = interrutore
+a11y-android-role-treetable = tabella a mata
+a11y-android-role-caption = didascalia
+a11y-android-role-imagemap = mapa immàgine
+a11y-android-role-listboxoption = optzione
+a11y-android-role-definitionlist = lista de definitziones
+a11y-android-role-mathmltable = tabella de matemàticas
+a11y-android-role-mathmlcell = tzella
+a11y-android-role-mathmlenclosed = intre parèntesis
+a11y-android-role-mathmlfraction = fratzione
 a11y-android-role-mathmlroot = raighina
 a11y-android-role-mathmlsquareroot = raighina cuadrada
 
