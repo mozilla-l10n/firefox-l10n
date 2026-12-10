@@ -1087,6 +1087,13 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = 新增網站
     .accesskey = w
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = 包含子網域
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = 編輯 { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.

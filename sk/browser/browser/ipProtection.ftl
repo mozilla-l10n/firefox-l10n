@@ -128,6 +128,11 @@ ipprotection-holiday-promo-title-1 = Užívajte si neobmedzenú VPN až do 31. 
 ## Holiday Promotion Offramp Callout
 
 ipprotection-holiday-promo-offramp-title = Neobmedzený objem dát cez VPN platí do 31. januára
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Ste na verejnej Wi‑Fi alebo nakupujete online? VPN vám pomôže chrániť súkromie pri prehliadaní. Mesačný limit { $maxUsage } GB začne opäť platiť 1. februára.
 
 ## Panel
 
@@ -154,6 +159,12 @@ site-rules-status-heading = Vaše pravidlo
 site-rules-description-exclusion = VPN je pre túto stránku vypnutá
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = VPN je pre túto stránku zapnutá
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = Na ostatných stránkach je VPN zapnutá
+    .aria-label = Na ostatných stránkach je VPN zapnutá
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = Na ostatných stránkach je VPN vypnutá
+    .aria-label = Na ostatných stránkach je VPN vypnutá
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -250,6 +261,8 @@ ipprotection-connection-status-generic-error-try-again = Skúste to znova neskô
 ipprotection-connection-status-network-error-title-1 = Skontrolujte svoje internetové pripojenie
     .aria-label = Skontrolujte svoje internetové pripojenie
 ipprotection-connection-status-network-error-description = Pripojte sa na internet a potom skúste zapnúť VPN.
+ipprotection-connection-status-blocked-error-title-2 = Nepodarilo sa pripojiť k VPN
+    .aria-label = Nepodarilo sa pripojiť k VPN
 ipprotection-connection-status-blocked-error-title-1 = VPN nie je k dispozícii
     .aria-label = VPN nie je k dispozícii
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -288,6 +301,8 @@ ipprotection-message-body-hide-location = Skryte svoju polohu pri prehliadaní v
 ipprotection-connection-status-generic-error-title-1 = Nepodarilo sa pripojiť k VPN
     .aria-label = Nepodarilo sa pripojiť k VPN
 ipprotection-connection-status-try-again-button = Skúsiť znova
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Vypnúť VPN
 # Shown in place of the error title while the VPN tries to connect again
 ipprotection-connection-status-trying-again-title-1 = Pripája sa…
     .aria-label = Pripája sa…

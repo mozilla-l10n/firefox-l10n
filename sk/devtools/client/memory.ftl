@@ -183,3 +183,25 @@ memory-tree-item-root = (root)
 
 memory-shortest-paths-header = Záchytné cesty z GC Roots
 memory-shortest-paths-select-node = Vyberte uzol pre zobrazenie jeho záchytnej cesty
+
+## Tree map
+
+# Number of items in a block of the tree map. Items can be objects, strings,
+# scripts or other entries of the heap.
+# Variables:
+#   $count (Number) - Number of items.
+memory-tree-map-item-count =
+    { $count ->
+        [one] { NUMBER($count, useGrouping: "false") } položka
+        [few] { NUMBER($count, useGrouping: "false") } položky
+       *[other] { NUMBER($count, useGrouping: "false") } položiek
+    }
+
+## Sizes displayed in a block of the tree map.
+## Variables:
+##   $size (Number) - Size in the given unit, rounded down.
+
+memory-tree-map-size-b = { NUMBER($size, useGrouping: "false") } B
+memory-tree-map-size-kib = { NUMBER($size, useGrouping: "false") } KiB
+memory-tree-map-size-mib = { NUMBER($size, useGrouping: "false") } MiB
+memory-tree-map-size-gib = { NUMBER($size, useGrouping: "false") } GiB

@@ -575,6 +575,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Okno prehliadača s kartami zobrazenými ako malé ikony na okraji obrazovky v minimalizovanom bočnom paneli.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = O využívaní umelej inteligencie rozhodujete vy
+onboarding-refresh-ai-killswitch-use-label = Využívať funkcie umelej inteligencie v prehliadači { -brand-short-name }
+onboarding-refresh-ai-killswitch-use-body = Vstavané preklady, pomoc s usporiadaním kariet a ďalšie funkcie.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Vstavané preklady, pomoc s usporiadaním kariet a ďalšie funkcie.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Vstavané preklady, pomoc s usporiadaním kariet a ďalšie funkcie.
+onboarding-refresh-ai-killswitch-block-label = Blokovať funkcie umelej inteligencie v prehliadači { -brand-short-name }
+onboarding-refresh-ai-killswitch-block-body = Skryje funkcie umelej inteligencie aj vyskakovacie okná, ktoré ich propagujú.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Skryje funkcie umelej inteligencie aj vyskakovacie okná, ktoré ich propagujú.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Skryje funkcie umelej inteligencie aj vyskakovacie okná, ktoré ich propagujú.
+onboarding-refresh-ai-killswitch-block-notice = Nastavenia pre umelú inteligenciu neovplyvňujú výsledky vyhľadávania Google ani funkcie umelej inteligencie na navštívených stránkach.
+onboarding-refresh-ai-killswitch-block-notice-link = Zobraziť viac informácií
+onboarding-refresh-primary-button-save-start = Uložiť a začať prehliadať
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Vyberte model umelej inteligencie pre bočný panel
+onboarding-refresh-dont-use-model-choice = Nepoužívať umelú inteligenciu v bočnom paneli { -brand-short-name(case: "gen") }
 
 ## Smart window switcher callout
 

@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = Nemôže čítať a meniť údaje na tejto stránke
 origin-controls-state-quarantined = Nie je povolené { -vendor-short-name(case: "ins") } na tejto stránke
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = Vaša organizácia toto rozšírenie na tejto stránke nepovoľuje
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = Na tejto stránke nepovolené organizáciou { -vendor-short-name }
 origin-controls-state-always-on = Vždy môže čítať a meniť údaje na tejto stránke
 origin-controls-state-when-clicked = Je potrebné oprávnenie na čítanie a zmenu údajov
 origin-controls-state-hover-run-visit-only = Povoliť len pre túto návštevu

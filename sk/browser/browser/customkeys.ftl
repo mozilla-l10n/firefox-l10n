@@ -66,6 +66,8 @@ customkeys-category-split-view =
 customkeys-split-view-add-split-view = Pridať rozdelené zobrazenie
 # Separate is a verb
 customkeys-split-view-separate-split-view = Rozpojiť rozdelené zobrazenie
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Obrátiť poradie kariet v rozdelenom zobrazení
 customkeys-split-view-close-tabs-split-view = Zavrieť karty v rozdelenom zobrazení
 customkeys-category-navigation-2 =
     .heading = Navigácia
