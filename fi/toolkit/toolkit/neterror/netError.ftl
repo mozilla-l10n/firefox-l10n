@@ -78,6 +78,32 @@ neterror-sslkeylogging-warning =
     .heading = Yhteytesi ei välttämättä ole suojattu
     .message = Sovellus tai palvelu saattaa nähdä salatun liikenteesi tältä sivustolta.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Tarkista, että osoite on oikea ja yritä uudestaan.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Tiedostoa { $url } ei löytynyt. Tarkista sen sijainti ja yritä uudelleen.
+neterror-short-desc-file-access-denied = Tiedosto { $url } ei ole luettavissa.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } ei kykene lataamaan sivua jostain syystä.
