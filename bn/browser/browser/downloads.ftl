@@ -50,6 +50,12 @@ downloads-file-deleted = ফাইল মুছে ফেলা হয়েছ�
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = আকার অজানা
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = পুনরায় ডাউনলোড করুন
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ডাউনলোড বাতিল করুন
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -180,6 +186,12 @@ downloading-file-opens-in-some-time-2 =
     .value = সম্পূর্ণ হলে খোলা হচ্ছে...
 downloading-file-click-to-open =
     .value = সম্পূর্ণ হলে খুলুন
+downloading-file-opens-in-hours-and-minutes-3 = { $hours }ঘণ্টা { $minutes }মি মধ্যে খোলা হচ্ছে...
+downloading-file-opens-in-minutes-3 = { $minutes } মিনিটের মধ্যে খুলছে...
+downloading-file-opens-in-minutes-and-seconds-3 = { $minutes }m { $seconds }s মধ্যে খুলছে...
+downloading-file-opens-in-seconds-3 = { $seconds } সেকেন্ডে খুলছে...
+downloading-file-opens-in-some-time-3 = সম্পূর্ণ হলে খোলা হচ্ছে...
+downloading-file-click-to-open-2 = সম্পূর্ণ হলে খুলুন
 
 ##
 
