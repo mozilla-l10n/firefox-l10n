@@ -38,6 +38,12 @@ downloads-file-deleted = បានលុបឯកសារ
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = មិន​ស្គាល់
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = ព្យាយាម​ទាញយក​ម្ដងទៀត
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = បោះបង់​ការទាញយក
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
