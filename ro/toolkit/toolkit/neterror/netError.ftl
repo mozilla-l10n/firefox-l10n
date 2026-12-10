@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = Conexiunea este posibil să nu fie privată
     .message = O aplicație sau un serviciu ți-ar putea vedea traficul criptat de pe acest site.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Te rugăm să verifici dacă URL-ul este corect și să încerci din nou.
+neterror-short-desc-redirect-loop = S-a depășit limita redirecționărilor pentru acest URL. Nu se poate încărca pagina cerută. S-ar putea ca niște cookie-uri blocate să fie cauza.
+neterror-short-desc-client-socket-misconfiguration = Clientul nu este configurat corect și nu știe cum să comunice cu serverul.
+neterror-short-desc-net-reset = Documentul nu conține date.
+neterror-short-desc-not-cached = Acest document nu mai este disponibil.
+neterror-short-desc-net-offline = Acest document nu poate fi afișat în modul offline. Pentru a intra online, debifează Lucrează offline din meniul Fișier.
+neterror-short-desc-is-printing = Documentul nu poate fi modificat în timp ce este scos la imprimantă sau previzualizat pentru printare.
+neterror-short-desc-proxy-resolve-failure = Serverul proxy pe care l-ai configurat nu a putut fi găsit. Te rugăm să verifici setările proxy și să încerci din nou.
+neterror-short-desc-proxy-connect-failure = Conexiunea a fost refuzată la încercarea de contactare a serverului proxy pe care l-ai configurat. Te rugăm să verifici setările proxy și să încerci din nou.
+neterror-short-desc-unsafe-content-type = Pagina pe care încerci să o vezi nu poate fi afișată deoarece se află într-un tip de fișier care ți-ar putea compromite siguranța. Te rugăm să contactezi proprietarii site-ului web pentru a-i informa despre această problemă.
+neterror-short-desc-addon-blocked = Site blocat pentru siguranța ta.
+neterror-short-desc-csp-blocked = Această pagină are o politică de securitate asupra conținutului care împiedică încărcarea în acest fel.
+neterror-short-desc-xfo-blocked = Această pagină are o politică de opțiuni X-Frame care o împiedică să se încarce în acest context.
+neterror-short-desc-inadequate-security = Site-ul web a încercat să negocieze un nivel inadecvat de securitate.
+neterror-short-desc-network-protocol-error = { -brand-short-name } a suferit o încălcare a protocolului de rețea, care nu poate fi reparată.
+neterror-short-desc-http-auth-scheme-disabled = Metoda de autentificare solicitată de site a fost dezactivată de setările conexiunii.
+neterror-short-desc-basic-http-auth-disabled = Cineva care se preface a fi site-ul ar putea încerca să îți fure informațiile. În plus, setările de conexiune ar putea fi configurate incorect.
+neterror-short-desc-denied-port-access = Accesul la portul specificat a fost oprit din motive de securitate.
+neterror-short-desc-coop-coep = Această pagină nu a fost încărcată deoarece se pare că configurația de securitate nu corespunde cu pagina anterioară.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Fișierul { $url } nu a fost găsit. Te rugăm să verifici locul fișierului și să încerci din nou.
+neterror-short-desc-file-access-denied = Fișierul de la { $url } nu poate fi citit.
+neterror-short-desc-http-error-page = { $url } a returnat o eroare.
+neterror-short-desc-server-error = Este posibil ca { $url } să aibă o problemă temporară sau a fost mutat.
+neterror-short-desc-corrupted-content = Site-ul de la { $url } a suferit o încălcare a protocolului de rețea, care nu poate fi reparată.
+neterror-short-desc-invalid-header-value = { $url } a trimis înapoi un antet cu caractere goale, nepermise de standardele de securitate web.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } nu a putut fi găsit. Te rugăm să verifici numele și să încerci din nou.
+neterror-short-desc-net-timeout = Timpul prestabilit pentru accesarea { $hostname } a expirat.
+neterror-short-desc-malware-blocked = Site-ul de la { $hostname } a fost raportat ca fiind un site de atac și a fost blocat pe baza preferințelor de securitate.
+neterror-short-desc-harmful-blocked = Site-ul de laq { $hostname } a fost raportat ca potențial dăunător și a fost blocat în baza preferințelor tale de securitate.
+neterror-short-desc-unwanted-blocked = Site-ul de la { $hostname } a fost raportat ca oferind programe nedorite și a fost blocat pe baza preferințelor de securitate.
+neterror-short-desc-deceptive-blocked = Această pagină web de la { $hostname } a fost raportată ca fiind un site înșelător și a fost blocată pe baza preferințelor de securitate.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Conexiunea a fost refuzată la încercarea de contactare { $hostAndPort }.
+neterror-short-desc-net-interrupt = Conexiunea cu { $hostAndPort } s-a întrerupt. Este posibil să se fi transferat ceva date.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Unul din următoarele ({ $protocols }) nu este un protocol înregistrat sau nu este permis în acest context.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } nu poate încărca această pagină dintr-un motiv oarecare.
