@@ -83,6 +83,8 @@ a11y-role-summary = ամփոփում
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = արմատ
+a11y-android-role-mathmlsquareroot = քառակուսի արմատ
 a11y-android-role-subscript = վարգիր
 a11y-android-role-superscript = վերգիր
 
