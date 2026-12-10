@@ -56,6 +56,35 @@ neterror-sslkeylogging-warning =
     .heading = Tvoja veza možda nije privatna
     .message = Aplikacija ili usluga možda može vidjeti tvoj šifrirani promet s ove stranice.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Provjeri ispravnost URL-a i pokušaj ponovo.
+neterror-short-desc-basic-http-auth-disabled = Netko tko se pretvara da je ta stranica mogao bi ukrasti tvoje podatke. Moguće je i da su tvoje mrežne postavke krivo postavljene.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Nije moguće pronaći datoteku { $url }. Provjeri adresu i pokušaj ponovo.
+neterror-short-desc-file-access-denied = Datoteka { $url } nije čitljiva.
+neterror-short-desc-server-error = { $url } možda privremeno ne radi ili je možda premješten.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Nije bilo moguće pronaći { $hostname }. Provjeri ime i pokušaj ponovo.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } iz nekog razloga ne može učitati ovu stranicu.
@@ -77,6 +106,12 @@ neterror-dns-not-found-offline-hint-header = <strong>Što možeš učiniti po to
 neterror-dns-not-found-offline-hint-different-device = Pokušaj se spojiti na jednom.drugom uređaju.
 neterror-dns-not-found-offline-hint-modem = Provjeri svoj modem ili ruter.
 neterror-dns-not-found-offline-hint-reconnect = Odspoji se te se ponovo spoji na Wi-Fi.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
