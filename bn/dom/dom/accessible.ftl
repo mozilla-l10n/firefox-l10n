@@ -73,9 +73,16 @@ a11y-role-highlight = হাইলাইট
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = মূল
+a11y-android-role-mathmlsquareroot = বর্গমূল
+a11y-android-role-subscript = সাবস্ক্রিপ্ট
+a11y-android-role-superscript = সুপারস্ক্রিপ্ট
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = শিরোনাম স্তর { $level }
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
