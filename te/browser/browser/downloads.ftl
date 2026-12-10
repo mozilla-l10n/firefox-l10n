@@ -80,6 +80,11 @@ downloads-cmd-show-panel-2 =
             [macos] ఫైండర్‌లో చూపించు
            *[other] సంచయంలో చూపించు
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] ఫైండర్‌లో చూపించు
+       *[other] సంచయంలో చూపించు
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
