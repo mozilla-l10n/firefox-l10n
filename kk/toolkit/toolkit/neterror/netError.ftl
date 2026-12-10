@@ -82,6 +82,24 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = URL дұрыстығын тексеріп, қайталап көріңіз.
+neterror-short-desc-redirect-loop = Бұл URL үшін қайта бағдарлаулар шегі бітті. Сұралған парақты жүктеу мүмкін емес. Бұл бұғатталатын cookies файлдары салдарынан болуы мүмкін.
+neterror-short-desc-client-socket-misconfiguration = Клиент дұрыс бапталмаған және бұл серверге қалай қосылатынын білмейді.
+neterror-short-desc-net-reset = Құжаттың құрамында ақпарат жоқ.
+neterror-short-desc-not-cached = Бұл құжат қолжетімсіз.
+neterror-short-desc-net-offline = Дербес режимде жұмыс істеген кезде парақтар көрсетілмейді. Одан шығу үшін, «Файл» мәзіріндегі «Дербес жұмыс істеу» жалаушасын алып тастаңыз.
+neterror-short-desc-is-printing = Принтерге шығару кезінде немесе баспаның алдында қарап шығу режимінде құжатты өзгерте алмайсыз.
+neterror-short-desc-proxy-resolve-failure = Сіз баптаған прокси-сервер табылмады. Прокси баптауларын тексеріп, қайталап көріңіз.
+neterror-short-desc-proxy-connect-failure = Сіз баптаған прокси-сервермен байланыс орнату кезінде байланыс үзілген. Прокси баптауларын тексеріп, қайталап көріңіз.
+neterror-short-desc-unsafe-content-type = Сіз сұраған бет көрсетілмейді, өйткені оның құрамында ашуға қауіпті файл түрі бар. Веб-сайттың иесімен осы мәселе жайында хабарласыңыз.
+neterror-short-desc-addon-blocked = Бұл сайт сіздің қауіпсіздігіңіз үшін бұғатталған.
+neterror-short-desc-csp-blocked = Бұл парақ құрамасының оны осы түрде жүктелуге тыйым салатын қауісіздік саясаты бар.
+neterror-short-desc-xfo-blocked = Бұл парақ құрамасының оны осы контекстте жүктелуге тыйым салатын X-Frame-Options саясаты бар.
+neterror-short-desc-inadequate-security = Вебсайт қауіпсіздіктің жарамсыз деңгейін қолдануды ұсынып көрді.
+neterror-short-desc-network-protocol-error = { -brand-short-name } желілік хаттамасының жөнделмейтін бұзылуын кездестірді.
+neterror-short-desc-http-auth-scheme-disabled = Сайт сұраған аутентификация әдісі қосылым баптауларыңызда сөндірілген.
+neterror-short-desc-basic-http-auth-disabled = Өзін осы сайт сияқты көрсететін біреу ақпаратыңызды ұрлауға тырысуы мүмкін. Сондай-ақ, қосылу баптауларыңыз қате орнатылған болуы мүмкін.
+neterror-short-desc-denied-port-access = Берілген портпен байланыс қауіпсіздік мақсатында үзілген.
+neterror-short-desc-coop-coep = Бұл бет жүктелмеді, себебі қауіпсіздік баптамасы алдыңғы бетке сәйкес келмейтін сияқты.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -89,21 +107,34 @@ neterror-short-desc-malformed-uri = URL дұрыстығын тексеріп, �
 
 neterror-short-desc-file-not-found = { $url } файлы табылмаған. Оның бар-жоғын тексергеннен кейін қайталап көріңіз.
 neterror-short-desc-file-access-denied = { $url } файлын оқу мүмкін емес.
+neterror-short-desc-http-error-page = { $url } қате қайтарды.
+neterror-short-desc-server-error = { $url }-де уақытша мәселе болуы мүмкін немесе ол жылжытылған болуы мүмкін.
+neterror-short-desc-corrupted-content = { $url } сайты желілік хаттамасының жөнделмейтін бұзылуын кездестірді.
+neterror-short-desc-invalid-header-value = { $url } веб қауіпсіздігі стандарттарына сай келмейтін бос таңбалары бар тақырып жіберді.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = { $hostname } табу мүмкін емес. Атауының дұрыстығын тексеріп, қайталап көріңіз.
+neterror-short-desc-net-timeout = { $hostname } адресімен байланысты орнату уақыты аяқталды.
+neterror-short-desc-malware-blocked = { $hostname } сайты пайдаланушыларға шабуыл жасау үшін қолданылытыны туралы ақпарат бар, сондықтан қауіпсіздік баптауларыңызға сәйкес ол блокталды.
+neterror-short-desc-harmful-blocked = { $hostname } сайты зиянкес болу мүмкіншілігі туралы ақпарат бар, сондықтан қауіпсіздік баптауларыңызға сәйкес ол блокталды.
+neterror-short-desc-unwanted-blocked = { $hostname } сайты ұнамсыз бағдарламалық қамтаманы тарататыны туралы ақпарат бар, сондықтан қауіпсіздік баптауларыңызға сәйкес ол блокталды.
+neterror-short-desc-deceptive-blocked = { $hostname } сайты фишингті сайт екені туралы ақпарат бар, сондықтан қауіпсіздік баптауларыңызға сәйкес ол блокталды.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = { $hostAndPort } адресімен байланысу кезінде байланыс үзілді.
+neterror-short-desc-net-interrupt = { $hostAndPort } адресімен байланыс күтпегенде үзілген. Кейбір мәлімет тасымалданбаған болуы мүмкін.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = Келесі элементтердің біреуі ({ $protocols }) тіркелген хаттама емес немесе бұл жағдайда рұқсат етілмеген.
 
 ## Specific error messages
 
