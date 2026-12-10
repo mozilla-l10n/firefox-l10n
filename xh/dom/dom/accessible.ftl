@@ -49,8 +49,13 @@ a11y-role-definition = inkcazelo
 a11y-role-search-text-field = khangela indawo yombhalo
 a11y-role-alert = lumka
 a11y-role-alert-dialog = Ingxoxo yesilumkiso
+a11y-role-dialog = ingxoxo
 a11y-role-article = inqaku
 a11y-role-document = uxwebhu
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = inani
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = Isihloko
 a11y-role-log = I-log
 a11y-role-marquee = i-marquee
 a11y-role-math = i-math
@@ -67,6 +72,43 @@ a11y-role-tab-panel = ithebhu yephaneli
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = umgca wemenyu
+a11y-android-role-scrollbar = umgca wokuhlisa usenyusa
+a11y-android-role-menupopup = imenyu ezivelelayo
+a11y-android-role-pane = ipheyini
+a11y-android-role-toolbar = ithulbha
+a11y-android-role-statusbar = umgca wobume
+a11y-android-role-columnheader = isihloko sekholam
+a11y-android-role-rowheader = isihloko serowu
+a11y-android-role-link = ikhonkco
+a11y-android-role-outline = isishwankathelo
+a11y-android-role-outlineitem = iayithem yesishwankathelo
+a11y-android-role-propertypage = iphepha lepropati
+a11y-android-role-combobox = ibhokisi yekhombo
+a11y-android-role-spinbutton = iqhosa lokujikelezisa
+a11y-android-role-diagram = idayagram
+a11y-android-role-animation = umhombiso
+a11y-android-role-buttonmenu = imenyu yeqhosha
+a11y-android-role-whitespace = indawo emhlophe
+a11y-android-role-pagetablist = uluhlu lwethebhu
+a11y-android-role-canvas = ikhanvasi
+a11y-android-role-checkmenuitem = khangela i-ayithem yemenyu
+a11y-android-role-radiomenuitem = iayithem yemenyu kanomathotholo
+a11y-android-role-textcontainer = ikhonteyina yombhalo
+a11y-android-role-togglebutton = iqhosha elilayita licime kwikhibhodi
+a11y-android-role-treetable = itheyibhile yomthi
+a11y-android-role-caption = ikhepshini
+a11y-android-role-comboboxlist = uluhlu lweebhokisi zekhombo
+a11y-android-role-comboboxoption = ukhetho kwibhokisi yekhombo
+a11y-android-role-imagemap = imephu yomfanekiso
+a11y-android-role-listboxoption = ukhetho
+a11y-android-role-listbox = ibhokisi yoluhlu
+a11y-android-role-flatequation = ulingano olusicaba
+a11y-android-role-definitionlist = uluhlu lwenkcazelo
+a11y-android-role-mathmltable = itheyibhuli yezibalo
+a11y-android-role-mathmlcell = iseli
+a11y-android-role-mathmlenclosed = evaliweyo
+a11y-android-role-mathmlfraction = iqhezu
 a11y-android-role-mathmlroot = iruti
 a11y-android-role-mathmlsquareroot = iskwe ruti
 a11y-android-role-subscript = isabskripti
