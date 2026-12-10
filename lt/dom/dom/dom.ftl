@@ -24,3 +24,10 @@ dom-svg-reference-loop = SVG <{ $tagName }> su ID „{ $id }“ turi ciklinę nu
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> nuorodų grandinė, kuri yra per ilga, buvo nutraukta ties elementu su ID „{ $id }“.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Programai nepavyko užmegzti ryšio su serveriu { $url }.
+dom-connection-interrupted = Įkeliant tinklalapį buvo nutrauktas ryšys su { $url }.
