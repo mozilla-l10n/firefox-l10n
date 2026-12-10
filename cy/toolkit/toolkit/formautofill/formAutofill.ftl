@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = dileu manylion dulliau talu wed
 autofill-delete-payment-method-os-prompt-windows = Mae { -brand-short-name } yn ceisio dileu manylion dulliau talu wedi'u cadw. Cadarnhewch fynediad i'r cyfrif Windows hwn, isod.
 autofill-delete-payment-method-os-prompt-other = Mae { -brand-short-name } yn ceisio dileu manylion dulliau talu wedi'u cadw.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Dewisiadau Awtolanw Ffurflenni
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Dewisiadau Awtolanw Ffurflenni
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = Peidio byth a chadw cardiau
     .accessKey = P
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Diweddaru'r cerdyn?
 credit-card-update-doorhanger-description = Cerdyn i'w ddiweddaru:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = Mae { -brand-short-name
 credit-card-capture-dismiss-button =
     .label = Cau
     .accessKey = C
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =
