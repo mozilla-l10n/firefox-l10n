@@ -46,7 +46,8 @@ a11y-role-section-footer = განყოფილების ბოლოს�
 # The role description for a section header.
 a11y-role-section-header = განყოფილების თავსართი
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML შიგთავსი
@@ -94,3 +95,15 @@ a11y-role-summary = შეჯამება
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% წითელი { $green }% მწვანე { $blue }% ლურჯი
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+
+## Object descriptions and states announced by TalkBack on Android.
+
+a11y-android-state-required = სავალდებულო
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
