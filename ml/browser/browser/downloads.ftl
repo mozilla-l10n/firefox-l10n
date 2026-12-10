@@ -91,6 +91,11 @@ downloads-cmd-show-panel-2 =
             [macos] അറയിൽ കാണിക്കുക
            *[other] അറയിൽ കാണിക്കുക
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] അറയിൽ കാണിക്കുക
+       *[other] അറയിൽ കാണിക്കുക
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
