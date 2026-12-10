@@ -38,6 +38,12 @@ downloads-cmd-cancel-panel =
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = অজ্ঞাত আকাৰ
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = ডাউনল'ড পুনঃচেষ্টা কৰক
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ডাউনল'ড বাতিল কৰক
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -99,6 +105,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = ফাইল খোলক বা আঁতৰাওক
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = অধিক তথ্য দেখুৱাওক
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = ফাইল খোলক
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = অধিক তথ্য দেখুৱাওক
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -124,6 +136,11 @@ downloading-file-opens-in-seconds-2 =
     .value = { $seconds }ছেঃ পাছত খোল খাব…
 downloading-file-opens-in-some-time-2 =
     .value = শেষ হ'লে খোল খাব…
+downloading-file-opens-in-hours-and-minutes-3 = { $hours }ঘঃ { $minutes }মিঃ পাছত খোল খাব…
+downloading-file-opens-in-minutes-3 = { $minutes }মিঃ পাছত খোল খাব…
+downloading-file-opens-in-minutes-and-seconds-3 = { $minutes }মিঃ { $seconds }ছেঃ পাছত খোল খাব…
+downloading-file-opens-in-seconds-3 = { $seconds }ছেঃ পাছত খোল খাব…
+downloading-file-opens-in-some-time-3 = শেষ হ'লে খোল খাব…
 
 ##
 
