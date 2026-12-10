@@ -88,6 +88,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Na'nin' nej si nadure'
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Ni'io' dos nuguan'an
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Na'nïn' chrû ñanj
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Ni'io' dos nuguan'an
 # Displayed when hovering a complete download, indicates that it's possible to
