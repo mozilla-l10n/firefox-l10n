@@ -31,9 +31,45 @@ neterror-add-exception-button = Continuar siempre para este sitio
 neterror-settings-button = Cambiar los ajustes de DNS
 neterror-view-certificate-link = Ver certificado
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Parece que la configuración de seguridad de tu red podría estar causando este problema. ¿Quieres que se restablezcan las configuraciones predeterminadas?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Por favor, revisa que la URL está correcta y vuelve a intentarlo.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = No se encontró el archivo { $url }. Revisa la ubicación e intenta nuevamente.
+neterror-short-desc-file-access-denied = El archivo en { $url } no se puede leer.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
 
 ## Specific error messages
 
@@ -62,6 +98,12 @@ neterror-dns-not-found-offline-hint-header = <strong>¿Qué puedes hacer al resp
 neterror-dns-not-found-offline-hint-different-device = Intenta conectarte desde un dispositivo diferente.
 neterror-dns-not-found-offline-hint-modem = Revisa el módem o router.
 neterror-dns-not-found-offline-hint-reconnect = Desconectarse y volver a conectarse a Wi-Fi.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
