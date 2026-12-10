@@ -42,7 +42,8 @@ a11y-landmark-main = основна област
 a11y-landmark-navigation = навигация
 a11y-landmark-search = търсене
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML съдържание
@@ -90,3 +91,15 @@ a11y-role-summary = обобщение
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% червено { $green }% зелено { $blue }% синьо
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+
+## Object descriptions and states announced by TalkBack on Android.
+
+a11y-android-state-required = изискано
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
