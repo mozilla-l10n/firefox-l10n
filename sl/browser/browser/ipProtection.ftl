@@ -225,6 +225,12 @@ ip-protection-autostart-private-checkbox =
 ip-protection-exceptions-dialog-window =
     .title = Nastavitve spletnih mest
 ip-protection-exclusions-desc = VPN naj se uporablja na vseh spletnih mestih, razen na navedenih. Spletno mesto dodate na seznam tukaj ali prek VPN.
+# Shown in place of the delete confirmation when deleting a rule fails.
+ip-protection-delete-site-rule-error = Pravila ni bilo mogoče izbrisati
+# Shown in place of the delete confirmation when deleting all rules fails.
+ip-protection-delete-all-site-rules-error = Pravil ni bilo mogoče izbrisati
+ip-protection-delete-site-rule-retry =
+    .label = Poskusi znova
 
 ## IP Protection Bandwidth
 
