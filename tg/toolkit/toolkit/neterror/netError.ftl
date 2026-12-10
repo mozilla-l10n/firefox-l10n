@@ -48,6 +48,23 @@ neterror-pref-reset = Чунин ба назар мерасад, ки сабаб
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Лутфан, дуруст будани нишонии URL-ро санҷед ва аз нав кӯшиш кунед.
+neterror-short-desc-redirect-loop = Шумораи интиқолҳо ба ин нишонии URL аз меъёр зиёд шуд. Саҳифаи дархостшуда бор карда нашуд. Мумкин аст, ки ин мушкилӣ ба сабаби кукиҳои басташуда ба миён омад.
+neterror-short-desc-client-socket-misconfiguration = Муштарӣ ба таври нодуруст танзим шудааст ва намедонад, ки чӣ тавр бояд бо сервер пайваст шавад.
+neterror-short-desc-net-reset = Ҳуҷҷат ягон маълумот надорад.
+neterror-short-desc-not-cached = Ин ҳуҷҷат дигар дастнорас аст.
+neterror-short-desc-net-offline = Ин ҳуҷҷат дар реҷаи офлайн намоиш дода намешавад. Барои гузариш ба реҷаи онлайн, имкони «Дар офлайн кор кардан»-ро аз менюи «Файл» бекор кунед.
+neterror-short-desc-is-printing = Ҳангоми чопкунӣ ё пешнамоиши чоп, ҳуҷҷат иваз карда намешавад.
+neterror-short-desc-proxy-resolve-failure = Сервери проксие, ки шумо танзим кардед, ёфт нашуд. Лутфан, танзимоти проксии худро санҷед ва аз нав кӯшиш намоед.
+neterror-short-desc-proxy-connect-failure = Ҳангоми кӯшиши алоқабандӣ бо сервери проксие, ки шумо танзим кардед, пайвастшавӣ рад карда шуд. Лутфан, танзимоти проксии худро санҷед ва аз нав кӯшиш намоед.
+neterror-short-desc-unsafe-content-type = Саҳифае, ки шумо мехоҳед аз назар гузаронед, намоиш дода намешавад, зеро ки он дар дохили навъи файле мебошад, ки кушодани он метавонад бехатар набошад. Лутфан, бо соҳибони сомона дар тамос шавед ва дар бораи ин мушкилӣ ба онҳо хабар диҳед.
+neterror-short-desc-addon-blocked = Сомона барои бехатарии шумо манъ шудааст.
+neterror-short-desc-csp-blocked = Ин саҳифа дорои сиёсати амнияти муҳтаво мебошад, ки ҳамин тарзи боркунии муҳтаворо манъ мекунад.
+neterror-short-desc-xfo-blocked = Ин саҳифа дорои сиёсати «X-Frame-Options» мебошад, ки ҳамин тарзи боркунии муҳтаворо манъ мекунад.
+neterror-short-desc-inadequate-security = Сомона кӯшиш кард, ки дараҷаи амнияти номуносибро дуруст кунад.
+neterror-short-desc-network-protocol-error = { -brand-short-name } бо вайроншавии протоколи шабакае, ки ислоҳ карда намешавад, дучор шуд.
+neterror-short-desc-basic-http-auth-disabled = Касе, ки худро дар ин сомона вонамуд мекунад, метавонад маълумоти шахсии шуморо дуздӣ кунад. Эҳтимол аст, ки танзимоти пайвасти шумо низ нодуруст танзим карда шудааст.
+neterror-short-desc-denied-port-access = Бо мақсадҳои бехатарӣ, дастрасӣ ба рақами порти додашуда ғайрифаъол карда шуд.
+neterror-short-desc-coop-coep = Ин саҳифа бор карда нашуд, зеро ба назар мерасад, ки танзимоти амниятӣ ба саҳифаи қаблӣ мувофиқат намекунад.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -55,21 +72,34 @@ neterror-short-desc-malformed-uri = Лутфан, дуруст будани ни
 
 neterror-short-desc-file-not-found = Файли { $url } ёфт нашуд. Лутфан, ҷойгиршавиро санҷед ва аз нав кӯшиш кунед.
 neterror-short-desc-file-access-denied = Файл дар { $url } хонда намешавад.
+neterror-short-desc-http-error-page = { $url } хаторо баргардонид.
+neterror-short-desc-server-error = Эҳтимол аст, ки «{ $url }» дорои мушкилии муваққатӣ мебошад ё ин ки он ба ҷойи дигар интиқол дода шудааст.
+neterror-short-desc-corrupted-content = Сомона дар { $url } бо вайроншавии протоколи шабакае, ки ислоҳ карда намешавад, дучор шуд.
+neterror-short-desc-invalid-header-value = «{ $url }» сарлавҳаеро бо аломатҳои холӣ баргардонд, ки бо стандартҳои амнияти сомона иҷоза дода намешаванд.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = { $hostname } ёфт нашуд. Лутфан, номро санҷед ва аз нав кӯшиш кунед.
+neterror-short-desc-net-timeout = Ҳангоми кӯшиши алоқабандӣ бо { $hostname } вақти иҷрои амал ба анҷом расид.
+neterror-short-desc-malware-blocked = Сомона дар { $hostname }S ҳамчун cомонаи ҳамлакунанда гузориш дода шудааст ва дар асоси бартариҳои амниятии шумо баста шудааст.
+neterror-short-desc-harmful-blocked = Сомона дар { $hostname } ҳамчун cомона бо қобилияти зарароварӣ гузориш дода шудааст ва дар асоси бартариҳои амниятии шумо баста шудааст.
+neterror-short-desc-unwanted-blocked = Сомона дар { $hostname } ҳамчун cомонаи паҳнкунандаи нармафзори зараровар гузориш дода шудааст ва дар асоси бартариҳои амниятии шумо баста шудааст.
+neterror-short-desc-deceptive-blocked = Ин саҳифаи сомона дар { $hostname } ҳамчун сомонаи қалбакӣ гузориш дода шудааст ва дар асоси бартариҳои амниятии шумо баста шудааст.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = Ҳангоми кӯшиши алоқабандӣ бо { $hostAndPort } пайвастшавӣ рад карда шуд.
+neterror-short-desc-net-interrupt = Пайвастшавӣ бо { $hostAndPort } ногаҳон қатъ карда шуд. Эҳтимол, баъзе маълумот интиқол дода шуд.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = Яке аз протоколҳои зерин ({ $protocols }) протоколи қайдшуда намебошад ё дар ҳудуди ин муҳтаво иҷозат дода нашудааст.
 
 ## Specific error messages
 

@@ -8,6 +8,11 @@
 ## which other applications use.
 
 browser-neterror-short-desc-redirect-loop = { -brand-short-name } муайян кард, ки сервер дархости ин нишониро тавре равона мекунад, ки раванд ҳеҷ гоҳ ба анҷом намерасад.
+browser-neterror-short-desc-client-socket-misconfiguration = Браузери «{ -brand-short-name }» намедонад, ки чӣ тавр бояд бо сервер пайваст шавад.
+browser-neterror-short-desc-net-reset = Ҳангоми боркунии саҳифа пайвастшавӣ бо сервер аз нав барқарор карда шуд.
+browser-neterror-short-desc-net-offline = Айни замон { -brand-short-name } дар реҷаи офлайн мебошад ва наметавонад дар Интернет бо сомонаҳо кор кунад.
+browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } танзимоти сервери проксиро истифода мебарад, ки ёфтани он ғайриимкон аст.
+browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } сервери проксиро истифода мебарад, ки пайвастҳоро рад мекунад.
 
 ## Short descriptions of page load errors
 ## Variables:
