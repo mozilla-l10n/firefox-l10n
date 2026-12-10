@@ -93,6 +93,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Arvi ò scancella schedaio
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Fanni vedde ciù informaçioin
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Arvi schedaio
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Fanni vedde ciù informaçioin
 # Displayed when hovering a complete download, indicates that it's possible to
