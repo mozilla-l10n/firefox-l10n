@@ -161,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Opne eller slett fil
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Vis meir informasjon
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Opne fil
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Vis meir informasjon
 # Displayed when hovering a complete download, indicates that it's possible to
