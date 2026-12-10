@@ -50,6 +50,12 @@ downloads-file-deleted = Dilamet eo bet ar restr
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Ment dianav
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Adklask ar bellgargañ
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Nullañ ar bellgargañ
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -94,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Diskouez e Finder
            *[other] Diskouez en teuliad
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Diskouez e Finder
+       *[other] Diskouez en teuliad
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -184,6 +195,8 @@ downloading-file-opens-in-hours-and-minutes-3 = Digeriñ a raio a-benn { $hours 
 downloading-file-opens-in-minutes-3 = Digeriñ a raio a-benn { $minutes }m…
 downloading-file-opens-in-minutes-and-seconds-3 = Digeriñ a raio a-benn { $minutes }e { $seconds }m…
 downloading-file-opens-in-seconds-3 = Digeriñ a raio a-benn { $seconds }eil…
+downloading-file-opens-in-some-time-3 = Digeriñ pa vo leuniet…
+downloading-file-click-to-open-2 = Digeriñ pa vo echuet
 
 ##
 
