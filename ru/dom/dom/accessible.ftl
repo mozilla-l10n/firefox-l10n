@@ -46,7 +46,8 @@ a11y-role-section-footer = нижний колонтитул раздела
 # The role description for a section header.
 a11y-role-section-header = заголовок раздела
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Содержимое HTML
@@ -94,3 +95,22 @@ a11y-role-summary = сводка
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% красный { $green }% зелёный { $blue }% синий
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-mathmlroot = корень
+a11y-android-role-mathmlsquareroot = квадратный корень
+a11y-android-role-subscript = нижний индекс
+a11y-android-role-superscript = верхний индекс
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = уровень заголовка { $level }
+a11y-android-state-required = требуется
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
