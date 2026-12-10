@@ -78,6 +78,32 @@ neterror-sslkeylogging-warning =
     .heading = تہاݙا کنکشن شاید نجی نہ ہووے
     .message = کوئی ایپ یا سروس ایں سائٹ توں تہاݙی انکرپٹڈ ٹریفک ݙیکھ سڳدی ہے۔
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = براہ مہربانی چیک کرو جو URL  درست ہے تے ولدا کوشش کرو
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = فائل { $url } نہیں مل سڳدی۔ براہ مہربانی مقام چیک کرو تے ولدا کوشش کرو۔
+neterror-short-desc-file-access-denied = { $url } تے فائل پڑھݨ دے قابل کائنی
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } کہیں وجہ توں ایں ورقہ کوں لوڈ نہیں کر سڳدا۔
