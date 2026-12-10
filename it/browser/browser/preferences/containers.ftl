@@ -56,3 +56,4 @@ containers-panel-create-button =
 containers-panel-cancel-button =
     .label = Annulla
 
+

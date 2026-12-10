@@ -504,3 +504,4 @@ split-view-menuitem-reverse-tabs =
 split-view-menuitem-close-both-tabs =
     .label = Chiudi entrambe le schede
 
+
