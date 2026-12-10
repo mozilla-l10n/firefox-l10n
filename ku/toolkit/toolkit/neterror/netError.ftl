@@ -26,6 +26,8 @@ neterror-learn-more-link = Bêtir bizane…
 
 ## Short descriptions of page load errors
 
+neterror-short-desc-net-reset = Di vî pelî de dane tune ye.
+neterror-short-desc-unsafe-content-type = Cureyê Naverokê yê Neewle.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -37,6 +39,7 @@ neterror-short-desc-file-not-found = Pela { $url } nayê dîtin. Ji kerema xwe c
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-malware-blocked = Malpera li ser { $hostname }'ê wekî malpereke êrîşkan hate raporkirin û di çarçoveya vebijêrkên te yên ewlekariyê hate astengkirin.
 
 ## Short descriptions of page load errors
 ## Variables:
