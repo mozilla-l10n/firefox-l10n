@@ -30,7 +30,8 @@ a11y-landmark-main = boŋ
 a11y-landmark-navigation = naaruyan
 a11y-landmark-search = ceeci
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML gundekuna
@@ -57,3 +58,22 @@ a11y-role-timer = waatidiikaw
 a11y-role-tooltip = goyjinay yaamar
 a11y-role-separator = fayari
 a11y-role-tab-panel = kanji feddi
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-subscript = beenešigira
+a11y-android-role-superscript = beenešigira
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = dunbumaa adadu { $level }
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
