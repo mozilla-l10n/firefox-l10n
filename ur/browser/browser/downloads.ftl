@@ -67,6 +67,11 @@ downloads-cmd-show-panel-2 =
             [macos] فولڈر میں دکھائیں
            *[other] فولڈر میں دکھائیں
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] فولڈر میں دکھائیں
+       *[other] فولڈر میں دکھائیں
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
