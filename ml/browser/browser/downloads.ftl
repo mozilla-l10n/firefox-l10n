@@ -47,6 +47,12 @@ downloads-file-moved-or-missing = ഫയൽ ഇവിടുന്നു മാ�
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = അപരിചിതമായ വ്യാപ്തി
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = ഇറക്കിവയ്ക്കാൻ വീണ്ടും ശ്രമിക്കുക
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ഇറക്കിവയ്ക്കുന്നതു് റദ്ദാക്കുക
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -187,6 +193,7 @@ downloading-file-opens-in-minutes-3 = { $minutes } മിനിറ്റിൽ �
 downloading-file-opens-in-minutes-and-seconds-3 = { $minutes } മിനിറ്റു് { $seconds } സെക്കണ്ടിൽ തുറക്കും
 downloading-file-opens-in-seconds-3 = { $seconds } നിമിഷങ്ങളിൽ തുറക്കും...
 downloading-file-opens-in-some-time-3 = പൂർത്തിയാകുമ്പോൾ തുറക്കും...
+downloading-file-click-to-open-2 = തീരുമ്പോൾ തുറക്കുക
 
 ##
 
