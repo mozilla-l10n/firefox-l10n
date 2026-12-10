@@ -29,9 +29,68 @@ neterror-try-again-button-2 = Klask en-dro
 neterror-add-exception-button = Bepred kenderc’hel evit al lec’hienn-mañ
 neterror-view-certificate-link = Gwelout an testeni
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Gallout a ra hoc'h arventennoù rouedad bezañ kaoz eus kement-se. Fellout a ra deoc'h assav an arventennoù dre ziouer?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Gwiriekait eo reizh an URL ha klaskit en-dro.
+neterror-short-desc-redirect-loop = Dinoet eo bet gant Firefox emañ an dafariad o treuzhentañ an azgoulenn evit ar chomlec'h-mañ gant un doare na vo biken echuet.
+neterror-short-desc-net-reset = Adderaouekaet eo bet ar c'hennaskañ e-pad ma oa ar bajennad o vezañ karget.
+neterror-short-desc-not-cached = N'eo ket mui hegerz an teul-mañ.
+neterror-short-desc-net-offline = Emañ Firefox en e vod digennasket ha n'hall ket merdeiñ war internet.
+neterror-short-desc-is-printing = N'hall ket bezañ kemmet an teul e-pad ar moullañ pe gant an alberz moullañ.
+neterror-short-desc-proxy-resolve-failure = Kefluniet eo Firefox evit arverañ un dafariad proksi n'hall ket bezañ kavet.
+neterror-short-desc-proxy-connect-failure = Kefluniet eo Firefox evit arverañ un dafariad proksi o nac'hañ ar c'hennaskadurioù.
+neterror-short-desc-unsafe-content-type = Ar bajennad emaoc'h o klask gwelout n'hall ket bezañ diskouezet rak enni ez eus ur rizh restr a vefe arvarus da zigeriñ. Kit e darempred gant perc'henned al lec'hienn evit kas keloù dezho a-zivout ar gudenn-mañ.
+neterror-short-desc-csp-blocked = Ar bajennad-mañ he deus ur reolenn diogelroez a-fet endalc'hadoù a vir anezhi ouzh bezañ enframmet gant an doare-mañ.
+neterror-short-desc-xfo-blocked = Ur reolenn X-Frame-Options a zo gant ar bajenn a vir anezhi da vezañ karget er c'hemperzh-mañ.
+neterror-short-desc-inadequate-security = Ul live direizh a ziogelroez a zo bet klasket da gevraouiñ gant al lec'hienn.
+neterror-short-desc-network-protocol-error = Arnodet ez eus bet ur gwallerezh komenad rouedad gant FIrefox ha n'hall ket bezañ ratreet.
+neterror-short-desc-denied-port-access = Ar chomlec'h-mañ a ra gant ur porzh rouedad hag a vez arveret ent boaz evit palioù all eget merdeiñ war internet. Dilezet eo bet an azgoulenn gant Firefox evit ho kwarez.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { -brand-short-name } n'eo ket evit kavout ar restr e { $url }.
+neterror-short-desc-file-access-denied = N'haller ket lenn ar restr e { $url }.
+neterror-short-desc-corrupted-content = Un dagadenn komenad rouedad a zo bet gant al lec'hienn e { $url } ha n'hall ket bezañ ratreet.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { -brand-short-name } n'eo ket evit kavout an dafariad e { $hostname }.
+neterror-short-desc-net-timeout = Re hir eo an dafariad e { $hostname } evit respont.
+neterror-short-desc-malware-blocked = Marilhet eo bet al lec'hienn e { $hostname } evel ul lec'hienn dagus ha skoilhet eo bet hervez ho kwellvezioù a-fet diogelroez.
+neterror-short-desc-harmful-blocked = Danevellet eo bet al lec'hienn e { $hostname } evel ul lec'hienn a c'hell bezañ arvarus ha stanket eo bet hervez ho dibaboù diogelroez.
+neterror-short-desc-unwanted-blocked = Marilhet eo bet al lec'hienn e { $hostname } evel ul lec'hienn o kinnig meziantoù dic'hoantaet ha skoilhet eo bet hervez ho kwellvezioù a-fet diogelroez.
+neterror-short-desc-deceptive-blocked = Marilhet eo bet ar bajenn-mañ e { $hostname } evel ur bajenn dagus ha harzet eo bet gant ho kwellvezioù diogelroez.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = N'hall ket { -brand-short-name } sevel ur c'hennask ouzh an dafariad e { $hostAndPort }.
+neterror-short-desc-net-interrupt = Troc'het eo bet ar c'hennask ouzh { $hostAndPort } e-pad ma oa ar bajennad o vezañ karget.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Unan eus ar c'homenadoù da-heul ({ $protocols }) n'eo ket ur c'homenad marilhet pe n'eo ket aotreet e-barzh ar c'hemperzh-mañ.
 
 ## Specific error messages
 
@@ -47,6 +106,12 @@ neterror-dns-not-found-hint-header = <strong>M’ho peus skrivet ar chomlec’h 
 neterror-dns-not-found-hint-try-again = Klask en-dro diwezhatoc'h
 neterror-dns-not-found-hint-check-network = Gweredekait hag-eñ oc’h kennasket mat ouzh ar rouedad
 neterror-dns-not-found-hint-firewall = Gweredekait en deus { -brand-short-name } an aotre da vont war ar web (kennasket e c’hallfec’h bezañ, met a-dreñv ur maltouter)
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -129,6 +194,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Ma n'anavezit ket <b>{ $mit
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> a zo gantañ ur politikerezh surentez anvet HTTP Strict Transport Security (HSTS), ar pezh a dalvez { -brand-short-name } a c'hall kennaskañ outañ en un doare sur. N'hallit ket ouzhpennañ un nemedenn ebet evit gweladenniñ al lec'hienn-mañ.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
