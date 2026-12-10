@@ -26,12 +26,15 @@ a11y-action-cycle = Kelc'hiad
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banniel
+a11y-landmark-complementary = klokaus
 a11y-landmark-region = bro
 a11y-landmark-main = pennañ
 a11y-landmark-navigation = merdeiñ
 a11y-landmark-search = klask
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Endalc'had HTML
@@ -69,3 +72,23 @@ a11y-role-highlight = sklerijennañ
 a11y-role-details = munudoù
 # The role description for the HTML summary element.
 a11y-role-summary = diverradenn
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-subscript = subscript
+a11y-android-role-superscript = superscript
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = live titl { $level }
+a11y-android-state-required = azgoulennet
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
