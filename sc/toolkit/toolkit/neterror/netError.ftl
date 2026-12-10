@@ -67,6 +67,61 @@ neterror-search-cta-learn-more = Àteras informatziones
 
 neterror-pref-reset = Podet dare chi sa cunfiguratzione de seguresa de rete tua siat sa càusa. Boles recuperare sa cunfiguratzione predefinida?
 
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Assegura·ti chi s’URL siat curretu e torra a nche proare.
+neterror-short-desc-net-reset = Custu documentu non cuntenet datos.
+neterror-short-desc-not-cached = Custu documentu no est prus a disponimentu.
+neterror-short-desc-net-offline = Custu documentu non podet èssere cunfiguradu in foras de lìnia. Pro ti connètere, disativa s'optzione "Traballa in foras de lìnia" dae su menù Archìviu.
+neterror-short-desc-is-printing = Su documentu non podet èssere modificadu durante s'imprenta o sa previsualizatzione de imprenta.
+neterror-short-desc-proxy-resolve-failure = Impossìbile agatare su serbidore intermediàriu chi as cunfiguradu. Controlla is cunfiguratziones de su serbidore intermediàriu e torra a proare.
+neterror-short-desc-proxy-connect-failure = Sa connessione est istada refudada cando at proadu a cuntatare su serbidore intermediàriu chi tenes cunfiguradu. Controlla sa cunfiguratzione de su serbidore intermediàriu tuo e torra a proare.
+neterror-short-desc-unsafe-content-type = Non si podet ammustrare sa pàgina chi ses proende a bìdere ca est cuntènnida in una genia de archìviu chi diat pòdere no èssere segura de abèrrere. Cuntata is meres de su situ web pro informare de custu problema.
+neterror-short-desc-csp-blocked = Custa pàgina tenet una polìtica de seguresa de cuntenutos chi èvitat chi siat carrigada in custa manera.
+neterror-short-desc-xfo-blocked = Custa pàgina tenet una polìtica X-Frame-Options chi èvitat chi siat carrigada in custu cuntestu.
+neterror-short-desc-inadequate-security = Custu situ web at tentadu de negotziare unu livellu de seguresa inadeguadu.
+neterror-short-desc-network-protocol-error = Una violatzione de su protocollu de rete est acontèssida in { -brand-short-name } e non si podet acontzare.
+neterror-short-desc-denied-port-access = S'atzessu a su nùmeru de sa ghenna est istadu disativadu pro resones de seguresa.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Impossìbile agatare s’archìviu { $url }. Controlla su percursu e torra a nche proare.
+neterror-short-desc-file-access-denied = Impossìbile lèghere s'archìviu { $url }.
+neterror-short-desc-http-error-page = { $url } at torradu una faddina.
+neterror-short-desc-server-error = Podet èssere chi { $url } tèngiat unu problema temporale o chi siat istadu tramudadu.
+neterror-short-desc-corrupted-content = Est acontèssida in su situ { $url } una violatzione de su protocollu de rete chi non si podet acontzare.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Impossìbile agatare s’archìviu { $hostname }. Controlla su nòmine e torra a nche proare.
+neterror-short-desc-net-timeout = Su tempus pro s'operatzione durante s'intentu de connessione cun { $hostname } est iscadidu.
+neterror-short-desc-malware-blocked = Ant sinnaladu su situ { $hostname } comente situ de atacu e est istadu blocadu de acordu cun is preferèntzias de seguresa tuas.
+neterror-short-desc-harmful-blocked = Ant sinnaladu su situ { $hostname } comente perigulosu e est istadu blocadu de acordu cun is preferèntzias de seguresa tuas.
+neterror-short-desc-unwanted-blocked = Ant sinnaladu su situ { $hostname } comente cuntenidore de programmas non disigiados e est istadu blocadu de acordu cun is preferèntzias de seguresa tuas.
+neterror-short-desc-deceptive-blocked = Ant sinnaladu sa pàgina web in s'indiritzu { $hostname } comente ingannosa e est istada blocada de acordu cun is preferèntzias de seguresa tuas.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Sa connessione est istada refudada durante s'intentu de connessione cun { $hostAndPort }.
+neterror-short-desc-net-interrupt = Sa connessione cun { $hostAndPort } s'est firmada in manera disabetada. Podet dare chi datos ispetzìficos siant istados tramudados.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Unu de is protocollos imbenientes ({ $protocols }) no est registradu o no est permìtidu in custu cuntestu.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } non podet carrigare custa pàgina pro calicuna resone.
@@ -85,6 +140,12 @@ neterror-dns-not-found-offline-hint-header = <strong>Ite nche podes fàghere?</s
 neterror-dns-not-found-offline-hint-different-device = Proa a ti connètere dae un’àteru dispositivu.
 neterror-dns-not-found-offline-hint-modem = Controlla su modem o su router tuos.
 neterror-dns-not-found-offline-hint-reconnect = Disconnete e torra a connètere su Wi-Fi.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -155,6 +216,9 @@ certerror-unknown-issuer-what-can-you-do-about-it-contact-admin = Si ses in una 
 # $now (Date) - The current datetime, to be formatted as a date
 certerror-expired-cert-what-can-you-do-about-it-clock = De acordu cun su rellògiu de s’elaboradore tuo, sa data e s'ora atuales sunt: { DATETIME($now, dateStyle: "medium") }. Assegura·ti chi s’elaboradore tuo tèngiat sa data, s’ora e sa zona orària curretas in is cunfiguratziones de su sistema. Pustis atualiza <b>{ $hostname }</b>.
 certerror-mitm-what-can-you-do-about-it-corporate = Si ses in una rete aziendale, podes cuntatare su servìtziu informàticu.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
