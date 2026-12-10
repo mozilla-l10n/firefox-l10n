@@ -42,6 +42,7 @@ neterror-pref-reset = আপনার নেটওয়ার্কের সু�
 neterror-short-desc-not-cached = এই নথিটি আর বিদ্যমান নেই
 neterror-short-desc-net-offline = অফলাইন অবস্থায় নথিটি প্রদর্শন করা যাবে না। অনলাইন হওয়ার জন্য, ফাইল মেনু থেকে "অফলাইনে কাজ" এর পাশ থেকে টিক চিহ্নটি উঠিয়ে দিন।
 neterror-short-desc-is-printing = মুদ্রণ করার সময় বা মুদ্রণ প্রাকদর্শনের সময় নথিতে কোনো পরিবর্তন করা যাবে না।
+neterror-short-desc-inadequate-security = ওয়েবসাইটটি একটি অপর্যাপ্ত স্তরের নিরাপত্তা মধ্যস্ততা করার চেষ্টা করেছে।
 neterror-short-desc-denied-port-access = নিরাপত্তাজনিত কারণে উল্লেখিত পোর্ট নম্বর ব্যবহারের অনুমতি নিষ্ক্রিয় করা হয়েছে।
 
 ## Short descriptions of page load errors
@@ -49,22 +50,28 @@ neterror-short-desc-denied-port-access = নিরাপত্তাজনিত
 ##   $url (String) - The address that could not be loaded.
 
 neterror-short-desc-file-not-found = { $url } ফাইলটি খুঁজে পাওয়া যায়নি। অনুগ্রহ করে অবস্থানটি পরীক্ষা করে পুনরায় চেষ্টা করুন।
+neterror-short-desc-file-access-denied = { $url } এর ফাইলটি পড়া যাবে না।
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
 neterror-short-desc-net-timeout = { $hostname } এর সাথে সংযোগ করার নির্ধারিত সময়সীমা পার হয়ে গেছে।
+neterror-short-desc-unwanted-blocked = { $hostname } এর সাইটটি একটি আক্রমনকারী সাইট হিসেবে চিহ্নিত এবং আপনার নিরাপত্তা সংক্রান্ত পছন্দসমূহ অনুযায়ী এটি ব্লক করা হয়েছে।
+neterror-short-desc-deceptive-blocked = { $hostname } এ বিদ্যমান সাইটটি একটি আক্রমণকারী সাইট হিসেবে চিহ্নিত করা হয়েছে এবং আপনার নির্ধারিত নিরাপত্তা পছন্দসমূহের বৈশিষ্ট্যের উপর ভিত্তি করে এর প্রদর্শন রোধ করা হয়েছে।
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = { $hostAndPort } এর সাথে যোগাযোগ করার সময় সংযোগ প্রত্যাখ্যান করা হয়েছে।
+neterror-short-desc-net-interrupt = { $hostAndPort } এর সাথে সংযোগটি অপ্রত্যাশিতভাবে বিচ্ছিন্ন করা হয়েছে। সম্ভবত কিছু তথ্য আদান-প্রদান হয়েছে।
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = নিম্নলিখিতগুলির মধ্যে ({ $protocols }) একটি রেজিস্টার্ড প্রোটোকল নয় বা এই প্রেক্ষাপটে অনুমোদিত নয়।
 
 ## Specific error messages
 
