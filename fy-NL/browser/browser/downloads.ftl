@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = Bestân fuortsmiten (Blokkearre)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Unbekende grutte
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Downloaden opnij probearje
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Download annulearje
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Toane yn Finder
            *[other] Yn map toane
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Toane yn Finder
+       *[other] Yn map toane
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -177,6 +188,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Wurdt iepene by foltôgjen…
 downloading-file-click-to-open =
     .value = Iepenje by foltôgjen
+downloading-file-opens-in-hours-and-minutes-3 = Wurdt iepene oer { $hours } o { $minutes } m…
+downloading-file-opens-in-minutes-3 = Wurdt iepene oer { $minutes } m…
+downloading-file-opens-in-minutes-and-seconds-3 = Wurdt iepene oer { $minutes } m { $seconds } s…
+downloading-file-opens-in-seconds-3 = Wurdt iepene oer { $seconds } s…
+downloading-file-opens-in-some-time-3 = Wurdt iepene by foltôgjen…
+downloading-file-click-to-open-2 = Iepenje by foltôgjen
 
 ##
 
