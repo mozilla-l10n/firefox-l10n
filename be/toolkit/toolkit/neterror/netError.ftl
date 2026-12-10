@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = Ваша злучэнне можа быць непрыватным
     .message = Праграма або служба могуць бачыць ваш зашыфраваны трафік з гэтага сайта.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Калі ласка, праверце, што URL сапраўдны, і паспрабуйце ізноў.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Немагчыма знайсці файл { $url }. Праверце, калі ласка, яго месцазнаходжанне і паспрабуйце зноў.
+neterror-short-desc-file-access-denied = Файл па адрасе { $url } нечытальны.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } не можа загрузіць гэтую старонку з невядомай прычыны.
