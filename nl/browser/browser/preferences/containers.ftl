@@ -30,6 +30,8 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Website toevoegen
+containers-site-window-edit =
+    .title = Website bewerken
 containers-site-label =
     .label = Website
     .placeholder = example.com
