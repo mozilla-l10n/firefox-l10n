@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = Ֆայլը մերժվեց (արգելափա
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Անհայտ չափ
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Կրկնել ներբեռնումը
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Չեղարկել ներբեռնումը
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Ցուցադրել որոնիչում
            *[other] Ցուցադրել պանակում
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Ցուցադրել որոնիչում
+       *[other] Ցուցադրել պանակում
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -177,6 +188,10 @@ downloading-file-opens-in-some-time-2 =
     .value = Կբացվի ներբեռնելուց հետո…
 downloading-file-click-to-open =
     .value = Բացել ներբեռնելուց հետո
+downloading-file-opens-in-hours-and-minutes-3 = Կբացվի { $hours } ժ. { $minutes } ր.-ից...
+downloading-file-opens-in-minutes-3 = Կբացվի { $minutes } ր-ից...
+downloading-file-opens-in-some-time-3 = Կբացվի ներբեռնելուց հետո…
+downloading-file-click-to-open-2 = Բացել ներբեռնելուց հետո
 
 ##
 
