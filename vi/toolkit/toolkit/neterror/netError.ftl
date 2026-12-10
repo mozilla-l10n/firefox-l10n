@@ -82,6 +82,24 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Vui lòng kiểm tra lại URL đã chính xác hay chưa và thử lại lần nữa.
+neterror-short-desc-redirect-loop = Vượt quá giới hạn chuyển hướng của URL này. Không thể mở trang được yêu cầu. Điều này có thể do cookie bị chặn.
+neterror-short-desc-client-socket-misconfiguration = Máy khách (client) bị cấu hình sai và không biết cách giao tiếp với máy chủ.
+neterror-short-desc-net-reset = Tài liệu không chứa dữ liệu.
+neterror-short-desc-not-cached = Tài liệu này không còn hiện hữu.
+neterror-short-desc-net-offline = Không thể hiển thị tài liệu này khi đang ngoại tuyến. Để kết nối trực tuyến, bỏ chọn Làm việc ngoại tuyến trên menu Tập tin.
+neterror-short-desc-is-printing = Không thể chỉnh sửa tài liệu trong khi đang in hoặc ở chế độ xem trước.
+neterror-short-desc-proxy-resolve-failure = Không thể tìm thấy máy chủ proxy mà bạn đã cấu hình. Vui lòng kiểm tra thiết lập proxy và thử lại.
+neterror-short-desc-proxy-connect-failure = Đã thử kết nối tới máy chủ proxy bạn thiết lập nhưng bị từ chối. Vui lòng kiểm tra thiết lập proxy và thử lại.
+neterror-short-desc-unsafe-content-type = Không thể hiển thị trang bạn muốn xem vì nó nằm trong một kiểu tập tin không an toàn. Vui lòng liên hệ người quản lí trang web để báo cho họ vấn đề này.
+neterror-short-desc-addon-blocked = Trang web bị chặn để đảm bảo an toàn cho bạn.
+neterror-short-desc-csp-blocked = Trang này có một chính sách bảo mật nội dung không cho phép nó được tải theo cách này.
+neterror-short-desc-xfo-blocked = Trang này có chính sách X-Frame-Options để ngăn không cho nó được tải trong ngữ cảnh này.
+neterror-short-desc-inadequate-security = Trang web đã cố gắng giao tiếp ở mức độ bảo mật thấp.
+neterror-short-desc-network-protocol-error = { -brand-short-name } đã phát hiện một vi phạm giao thức mạng mà không thể sửa chữa được.
+neterror-short-desc-http-auth-scheme-disabled = Phương thức xác thực mà trang web yêu cầu đã bị vô hiệu hóa bởi cài đặt kết nối của bạn.
+neterror-short-desc-basic-http-auth-disabled = Ai đó giả vờ là trang web có thể cố gắng đánh cắp thông tin của bạn. Cài đặt kết nối của bạn cũng có thể được thiết lập không chính xác.
+neterror-short-desc-denied-port-access = Truy cập tới cổng này đã bị vô hiệu hóa vì lí do bảo mật.
+neterror-short-desc-coop-coep = Trang web này không được tải vì có vẻ như cấu hình bảo mật không khớp với trang trước.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -89,21 +107,34 @@ neterror-short-desc-malformed-uri = Vui lòng kiểm tra lại URL đã chính x
 
 neterror-short-desc-file-not-found = Không tìm thấy tập tin { $url }. Vui lòng kiểm tra vị trí và thử lại.
 neterror-short-desc-file-access-denied = Tập tin { $url } không thể đọc được.
+neterror-short-desc-http-error-page = { $url } gửi lại một lỗi.
+neterror-short-desc-server-error = { $url } có thể có vấn đề tạm thời hoặc đã chuyển sang trang web khác.
+neterror-short-desc-corrupted-content = Trang tại { $url } đã bị vi phạm giao thức truyền thông mà không cho phép sửa.
+neterror-short-desc-invalid-header-value = { $url } gửi lại header có các ký tự trống không được phép theo tiêu chuẩn bảo mật web.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = Không tìm thấy { $hostname }. Vui lòng kiểm tra tên và thử lại.
+neterror-short-desc-net-timeout = Kết nối tới { $hostname } đã đứt do chờ quá lâu.
+neterror-short-desc-malware-blocked = Trang web tại { $hostname } bị báo cáo là trang web ác ý và đã bị chặn dựa trên tùy chỉnh bảo mật của bạn.
+neterror-short-desc-harmful-blocked = Trang web { $hostname } được báo cáo là một trang web có khả năng gây hại và đã bị chặn dựa trên cấu hình bảo mật của bạn.
+neterror-short-desc-unwanted-blocked = Trang web tại { $hostname } bị báo cáo là có cài đặt phần mềm không mong muốn và đã bị chặn dựa trên tùy chỉnh bảo mật của bạn.
+neterror-short-desc-deceptive-blocked = Trang web tại { $hostname } bị báo cáo là trang web lừa đảo và đã bị chặn dựa trên tùy chỉnh bảo mật của bạn.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = Đã thử kết nối tới { $hostAndPort } và bị từ chối.
+neterror-short-desc-net-interrupt = Kết nối tới { $hostAndPort } đã bị ngắt đột ngột. Tuy nhiên, một số dữ liệu có thể đã được truyền tải xong.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = Một trong số các giao thức sau ({ $protocols }) chưa được đăng ký hoặc không được cho phép trong trường hợp này.
 
 ## Specific error messages
 
