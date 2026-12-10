@@ -11,7 +11,7 @@ support-addons-id = ID
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-url = URL
 

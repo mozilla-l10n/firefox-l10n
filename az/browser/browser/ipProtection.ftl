@@ -30,14 +30,12 @@ ipprotection-feature-introduction-title-privacy = Başqa bir məxfilik qatı əl
 ipprotection-feature-introduction-title-privacy-1 = Daxili VPN ilə başqa bir məxfilik qatı əlavə edin
 ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">{ -brand-product-name } daxili VPN-i</a> səyahətinizi qorumağa kömək edir. Səyahət etdiyiniz yeri daha məxfi saxlamaq üçün bir neçə məkan arasından seçin.
 ipprotection-feature-introduction-link-text-privacy-3 = Səyahət etdiyiniz yeri gizlətmək üçün bir neçə məkan arasından seçim edərək <a data-l10n-name="learn-more-vpn">əlavə məxfilik</a> əldə edin.
-# Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = Səyahət edərkən <a data-l10n-name="learn-more-vpn">əlavə məxfilik</a> üçün məkanınızı gizlətməyə kömək edin. Müəyyən saytlar üçün VPN-i açıq və ya sönülü təyin edin.
 ipprotection-feature-introduction-text-summer-promo-1 = Səyahətinizi daha məxfi saxlamaq üçün onu açın. <a data-l10n-name="summer-promo-link">Limitsiz trafik</a> və səyahət üçün daha çox məkan əldə edin. İndidən 31 avqusta qədər.
 ipprotection-feature-introduction-title-summer-promo = Səyahət planlarınız var? Məxfiliyi də özünüzlə aparın.
 ipprotection-feature-introduction-description-summer-promo = { -brand-product-name } daxili VPN-i ilə daha uzağa gedin: daha çox məkan, limitsiz trafik. İndidən 31 avqusta qədər.
 ipprotection-feature-introduction-link-text-private-browsing-2 = Hətta Məxfi Pəncərədə olduqda belə məkanınızı gizlətmək və məlumatlarınızı qorumaq üçün yeni <a data-l10n-name="learn-more-vpn">daxili VPN</a>-imizdən istifadə edin.
 ipprotection-feature-introduction-description-private-browsing = Hətta Məxfi Pəncərədə olduqda belə məkanınızı gizlədərək əlavə qoruma ilə səyahət edin.
-# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
 ipprotection-feature-introduction-description-private-browsing-3 = Səyahət edərkən məkanınızı gizlətməyə kömək edin. <a data-l10n-name="learn-more-vpn">Əlavə məxfilik</a> və ya məkana əsaslanan səyahət istədikdə VPN-i açmaq, istəmədikdə isə söndürmək üçün qaydalar təyin edin.
 ipprotection-feature-introduction-title-captive-portal = İctimai Wi-Fi şəbəkəsindəsiniz? { -brand-product-name } daxili VPN-ini sınayın.
 ipprotection-feature-introduction-description-captive-portal = Hətta ictimai Wi-Fi-da belə məkanınızı gizlədərək əlavə qoruma ilə səyahət edin.

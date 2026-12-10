@@ -144,7 +144,3 @@ a11y-android-role-superscript = jehai jo’a
 a11y-android-heading-level = moakãha { $level } rehegua
 a11y-android-state-required = oñeikotevẽva
 a11y-android-state-partially-checked = vore ñembosa’y
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

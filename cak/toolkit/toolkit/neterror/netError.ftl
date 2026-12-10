@@ -26,19 +26,9 @@ neterror-return-to-previous-page-recommended-button = Titzolïx (Chilab'en)
 neterror-settings-button = Kejal taq DNS Nuk'ulem
 neterror-view-certificate-link = Titz'et iqitzijib'äl
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Achi'el ta chi ja ri runuk'ulem rujikomal k'amab'ey, ri nib'ano re re'. ¿La nawajo' chi nitzolïx ri runuk'ulem kan k'o wi?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -96,12 +86,6 @@ neterror-load-error-try-again = Wakami rik'in jub'a' man wachel ta re ruxaq k'am
 neterror-load-error-connection = We man yatikïr ta yatok pa majun ruxaq, tanik'oj ri awokem pa ruk'amab'ey ri akematz'ib'.
 neterror-load-error-firewall = We ri asamajib'al o k'amab'ey tajin nichajïx ruma jun firewall o proxi, tajikib'a' chi ri { -brand-short-name } ya'on q'ij chi re chi nok pa k'amaya'l.
 neterror-captive-portal = K'o chi natikirsaj molojri'ïl pa re k'amab'ey re' chuwäch yatok pa k'amaya'l.
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
 
 ## TRR-only specific messages
 ## Variables:
@@ -180,9 +164,6 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = We man ruk'ulun ta chawe ri
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b>k'o jun runa'ojil jikomal b'ina'am HTTP Jikïl Ruk'waxik Jikomal (HSTS), ri nuq'ajuj chi ri { -brand-short-name } xa xe nitikïr nok pa ütz jikomal. Man yatikïr ta natz'aqatisaj jun man relik ta richin natz'ët re ruxaq re'.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

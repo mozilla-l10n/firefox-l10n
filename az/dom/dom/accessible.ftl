@@ -69,9 +69,6 @@ a11y-role-tab-panel = vərəq paneli
 # The role description for the HTML mark element.
 a11y-role-highlight = vurğulama
 
-## Values reported to accessibility clients.
-
-
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
@@ -123,7 +120,3 @@ a11y-android-role-superscript = üst skript
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = başlıq səviyyəsi { $level }
 a11y-android-state-required = lazımlı
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

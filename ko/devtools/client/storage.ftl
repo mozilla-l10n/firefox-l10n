@@ -10,22 +10,22 @@ storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
 storage-table-empty-text = 선택한 호스트에 데이터 없음
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = 호스트를 선택하여 쿠키를 보고 편집하세요. <a data-l10n-name="learn-more-link">더 알아보기</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = 호스트를 선택하여 로컬 저장소를 보고 편집하세요. <a data-l10n-name="learn-more-link">더 알아보기</a>
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = 호스트를 선택하여 세션 저장소를 보고 편집하세요. <a data-l10n-name="learn-more-link">더 알아보기</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = 데이터베이스를 선택하여 IndexedDB를 보고 삭제하세요. <a data-l10n-name="learn-more-link">더 알아보기</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = 저장소를 선택하여 캐시 저장소를 보고 삭제하세요. <a data-l10n-name="learn-more-link">더 알아보기</a>
 # Hint shown when the extension storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = 호스트를 선택하여 확장 기능 저장소를 보고 편집하세요. <a data-l10n-name="learn-more-link">더 알아보기</a>
 # Placeholder for the searchbox that allows you to filter the table items
 storage-search-box =

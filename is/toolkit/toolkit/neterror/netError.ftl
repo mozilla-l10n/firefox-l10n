@@ -28,19 +28,9 @@ neterror-add-exception-button = Alltaf halda áfram fyrir þetta vefsvæði
 neterror-settings-button = Breyta DNS-stillingum
 neterror-view-certificate-link = Skoða skilríki
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Svo virðist sem netöryggisstillingar gætu valdið þessu. Viltu endurheimta sjálfgefnar stillingar?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -113,12 +103,6 @@ neterror-dns-not-found-hint-header = <strong>Ef þú settir inn rétt veffang, �
 neterror-dns-not-found-hint-try-again = Reynt aftur síðar
 neterror-dns-not-found-hint-check-network = Athugað nettenginguna þína
 neterror-dns-not-found-hint-firewall = Athugað hvort { -brand-short-name } hafi heimild til að nota vefinn (þú gætir verið með tengingu en á bak við eldvegg)
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
 
 ## TRR-only specific messages
 ## Variables:
@@ -216,9 +200,6 @@ certerror-coep-learn-more = Frekari upplýsingar um Cross Origin Embedder Polici
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = Villukóði: { $responsestatus } { $responsestatustext }
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

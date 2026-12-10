@@ -10,22 +10,22 @@ storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
 storage-table-empty-text = Pre aktuálnu stránku nie sú dostupné žiadne údaje
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = Súbory cookie môžete zobraziť a upraviť zvolením servera. <a data-l10n-name="learn-more-link">Ďalšie informácie</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = Miestne úložisko môžete zobraziť a upraviť zvolením servera. <a data-l10n-name="learn-more-link"> Ďalšie informácie </a>
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = Úložisko relácie môžete zobraziť a upraviť zvolením servera. <a data-l10n-name="learn-more-link">Ďalšie informácie</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = Položky IndexedDB môžete zobraziť a odstrániť zvolením databázy. <a data-l10n-name="learn-more-link">Ďalšie informácie</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = Položky ukladacieho priestoru vyrovnávacej pamäte môžete zobraziť a odstrániť zvolením úložiska. <a data-l10n-name="learn-more-link">Ďalšie informácie</a>
 # Hint shown when the extension storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = Úložisko rozšírení môžete zobraziť a upraviť výberom servera. <a data-l10n-name="learn-more-link">Ďalšie informácie</a>
 # Placeholder for the searchbox that allows you to filter the table items
 storage-search-box =

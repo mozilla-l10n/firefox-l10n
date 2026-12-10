@@ -30,14 +30,12 @@ ipprotection-feature-introduction-title-privacy = Agrega otra capa de privacidad
 ipprotection-feature-introduction-title-privacy-1 = Refuerza tu privacidad con la VPN integrada
 ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">La VPN integrada de { -brand-product-name }</a> ayuda a proteger tu navegación. Elige entre varias ubicaciones para mantener una mayor privacidad al navegar.
 ipprotection-feature-introduction-link-text-privacy-3 = Obtén <a data-l10n-name="learn-more-vpn">mayor privacidad</a> eligiendo entre múltiples ubicaciones para ocultar el lugar donde navegas.
-# Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = Oculta tu ubicación para <a data-l10n-name="learn-more-vpn">mayor privacidad</a> mientras navegas. Configura la VPN para que se active o desactive automáticamente según el sitio que visitas.
 ipprotection-feature-introduction-text-summer-promo-1 = Actívala para mayor privacidad al navegar. <a data-l10n-name="summer-promo-link">Obtén ancho de banda ilimitado</a> y más opciones de ubicación virtual para navegar. Disponible hasta el 31 de agosto.
 ipprotection-feature-introduction-title-summer-promo = ¿Tienes planes de viaje? Viaja con privacidad.
 ipprotection-feature-introduction-description-summer-promo = No te quedes atrás. La VPN integrada de { -brand-product-name } te da más ubicaciones virtuales y ancho de banda ilimitado hasta el 31 de agosto.
 ipprotection-feature-introduction-link-text-private-browsing-2 = Utiliza nuestra nueva <a data-l10n-name="learn-more-vpn">VPN integrada</a> para ocultar tu ubicación y proteger tus datos, incluso si estás en una ventana privada.
 ipprotection-feature-introduction-description-private-browsing = Navega con protección extra ocultando tu ubicación, incluso cuando estés en una ventana privada.
-# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
 ipprotection-feature-introduction-description-private-browsing-3 = Oculta mejor tu ubicación mientras navegas. Configura reglas para activar automáticamente la VPN en sitios donde quieras <a data-l10n-name="learn-more-vpn">mayor privacidad</a> o una experiencia basada en otra ubicación, y desactivarla donde no la necesites.
 ipprotection-feature-introduction-title-captive-portal = ¿Estás en una red Wi-Fi pública? Prueba la VPN integrada de { -brand-product-name }.
 ipprotection-feature-introduction-description-captive-portal = Navega con protección extra ocultando tu ubicación, incluso en redes Wi-Fi públicas.

@@ -25,19 +25,9 @@ neterror-return-to-previous-page-button = Keri Bar
 neterror-return-to-previous-page-recommended-button = Keri Bar (Tevsiyeli)
 neterror-view-certificate-link = Şeadetnameni Köster
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Bunıñ müsebbibi şebeke emniyeti ayarları olabilir kibi körüne. Ögbelgilengen ayarlarnıñ keri tiklenmesini isteysiñizmi?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -93,18 +83,6 @@ neterror-load-error-try-again = Sayt muvaqqat olaraq faydalanışsız ya da fazl
 neterror-load-error-connection = İç bir saifeni açalmay iseñiz, bilgisayarıñıznıñ şebeke bağlantısını teşkeriñiz.
 neterror-load-error-firewall = Bilgisayarıñız ya da şebekeñiz ateş-divarı ya da proksi tarafından qoruna ise, { -brand-short-name } uyğulamasına Ağğa irişmege ruhsetniñ berilgen olğanından emin oluñız.
 neterror-captive-portal = İnternet'ke irişebilmezden evvel bu şebekege içeri imzalanmalısıñız.
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
 
 ##
 
@@ -176,9 +154,6 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = <b>{ $mitm }</b> ile tanı�
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b>, HTTP Sıqı Naqliye Emniyeti (HSNE; HSTS) dengen bir emniyet siyasetine saiptir ki, { -brand-short-name } oña faqat emniyetlice bağlanabilir demek. Bu saytnı ziyaret etmek içün bir istisna ekleyalmaysıñız.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

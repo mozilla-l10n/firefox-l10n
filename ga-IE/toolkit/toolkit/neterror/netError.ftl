@@ -16,19 +16,9 @@ neterror-open-portal-login-page-button = Logáil Isteach i Líonra
 neterror-pref-reset-button = Athchóirigh na réamhshocruithe
 neterror-return-to-previous-page-button = Siar
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = De réir cosúlachta, is éard atá cúis leis seo ná do chuid socruithe slándála líonra. An bhfuil fonn ort filleadh ar na réamhshocruithe?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -82,18 +72,6 @@ neterror-load-error-connection = Mura bhfuil tú in ann leathanach ar bith a ló
 neterror-load-error-firewall = Má tá do ríomhaire nó do líonra á chosaint ag balla dóiteáin nó seachfhreastalaí, cinntigh go bhfuil cead ag { -brand-short-name } an Gréasán a rochtain.
 neterror-captive-portal = Caithfidh tú logáil isteach sa líonra sular féidir leat teacht ar an Idirlíon.
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-file-not-found-filename = Scrúdaigh an t-ainm comhaid le haghaidh botúin chlóscríofa sna litreacha móra srl.
@@ -123,9 +101,6 @@ neterror-sslv3-used = Ardeolas: SSL_ERROR_UNSUPPORTED_VERSION
 neterror-inadequate-security-intro = Úsáideann <b>{ $hostname }</b> teicneolaíocht slándála atá as dáta agus leochaileach ar ionsaithe. D'fhéadfadh ionsaitheoir eolas a nochtadh áit ar shíl tú go raibh sé slán. Beidh ar riarthóir an tsuímh gréasáin an freastalaí a dheisiú sula mbeidh tú ábalta cuairt a thabhairt ar an suíomh.
 # Do not translate "NS_ERROR_NET_INADEQUATE_SECURITY".
 neterror-inadequate-security-code = Cód Earráide: NS_ERROR_NET_INADEQUATE_SECURITY
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

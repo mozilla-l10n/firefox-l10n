@@ -9,10 +9,6 @@
 # Header of the collapsible Box Model section.
 boxmodel-title = बॉक्स मॉडल
 
-## Accessible labels for the button that collapses or expands the list of
-## properties, depending on its current state.
-
-
 ##
 
 # Dimensions of the selected element, e.g. 100×200.
@@ -20,7 +16,3 @@ boxmodel-title = बॉक्स मॉडल
 #   $width (String): The width of the selected element.
 #   $height (String): The height of the selected element.
 boxmodel-dimensions = { $width }×{ $height }
-
-## Labels read by screen readers, to communicate the visual information of the
-## box model in a more explicit form.
-

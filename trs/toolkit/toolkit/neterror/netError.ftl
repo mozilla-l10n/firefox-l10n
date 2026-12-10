@@ -25,19 +25,9 @@ neterror-return-to-previous-page-button = Nanikàj rukù
 neterror-return-to-previous-page-recommended-button = Nanikàj ruku' (Sa sā' huin)
 neterror-view-certificate-link = Ni'io' sertifikado
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Rû’ huaj sisī konfigurasiûn si seguridâ internet ‘iaj hua sa huā dànanj. Ruhuât nanìka dàj rû’ hua niñanj ‘naj da’ nahuin sà’aj aj?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -95,18 +85,6 @@ neterror-load-error-try-again = Hua chruj riña sitiô nan asi giyichin' man si 
 neterror-load-error-connection = Sisi na'ue nayi'nïn ngà' si 'ngo pâjina, ni'iaj si hua koneksiûn.
 neterror-load-error-firewall = Sisi hua rán rayi'î si aga't 'iaj proxi, ni'iaj sisi nan { -brand-short-name } ga'nïn gatut riña Web.
 neterror-captive-portal = Da'uit gayi'ìt sesiôn asij gachrin gatut riña internet.
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
 
 ##
 
@@ -178,9 +156,6 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Sisī nitāj si râj sun y�
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> hua 'ngo sa dugumin ma gu'naj ma HTTP Strict Transport Security (HSTS), sa gata ruaj huin si { -brand-short-name } man 'nga na gi'iaj sunj. Si ga'ue ahuin si gataj gà gatut riña sitio na.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

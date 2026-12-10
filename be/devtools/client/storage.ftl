@@ -10,22 +10,22 @@ storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
 storage-table-empty-text = Для вылучанага хаста адсутнічаюць дадзеныя
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = Праглядайце і рэдагуйце кукі, выбраўшы хост. <a data-l10n-name="learn-more-link">Падрабязней</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = Праглядайце і рэдагуйце лакальнае сховішча, выбраўшы хост. <a data-l10n-name="learn-more-link">Падрабязней</a>
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = Праглядайце і рэдагуйце сеансавае сховішча, выбраўшы хост. <a data-l10n-name="learn-more-link">Падрабязней</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = Праглядайце і выдаляйце запісы IndexedDB, выбраўшы базу дадзеных. <a data-l10n-name="learn-more-link">Падрабязней</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = Праглядайце і выдаляйце запісы сховішча кэша, выбраўшы сховішча. <a data-l10n-name="learn-more-link">Падрабязней</a>
 # Hint shown when the extension storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = Праглядайце і рэдагуйце сховішча пашырэнняў, выбраўшы хост. <a data-l10n-name="learn-more-link">Падрабязней</a>
 # Placeholder for the searchbox that allows you to filter the table items
 storage-search-box =

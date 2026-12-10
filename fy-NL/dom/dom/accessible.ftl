@@ -148,7 +148,3 @@ a11y-android-role-superscript = superscript
 a11y-android-heading-level = kopnivo { $level }
 a11y-android-state-required = fereaske
 a11y-android-state-partially-checked = foar in part oanfinkt
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

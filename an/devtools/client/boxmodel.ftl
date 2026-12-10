@@ -14,10 +14,6 @@ boxmodel-geometry-button-title = Editar posición
 # Header of the expandable list of properties displayed below the box model.
 boxmodel-properties-label = Propiedat d'o modelo de caixa
 
-## Accessible labels for the button that collapses or expands the list of
-## properties, depending on its current state.
-
-
 ##
 
 # Short label displayed next to the position property of a positioned element,
@@ -28,7 +24,3 @@ boxmodel-offset-parent = desplazamiento
 #   $width (String): The width of the selected element.
 #   $height (String): The height of the selected element.
 boxmodel-dimensions = { $width }×{ $height }
-
-## Labels read by screen readers, to communicate the visual information of the
-## box model in a more explicit form.
-

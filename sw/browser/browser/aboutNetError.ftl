@@ -31,8 +31,3 @@ browser-neterror-short-desc-net-timeout = Sava ya { $hostname } inachukua muda m
 
 browser-neterror-short-desc-connection-failure = { -brand-short-name } haiwazi kuanzisha muungano kwa sava kwa { $hostAndPort }.
 browser-neterror-short-desc-net-interrupt = Muungano na { $hostAndPort } ulikatizwa wakati ukurasa ulikuwa ukipakiwa.
-
-## Short descriptions of page load errors
-## Variables:
-##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
-

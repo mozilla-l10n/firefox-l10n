@@ -49,9 +49,6 @@ a11y-role-document = dokument
 a11y-role-heading = opskrif
 a11y-role-separator = skeier
 
-## Values reported to accessibility clients.
-
-
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
@@ -75,7 +72,3 @@ a11y-android-role-definitionlist = definisielys
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = opskrif vlak { $level }
 a11y-android-state-required = benodig
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

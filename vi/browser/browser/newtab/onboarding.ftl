@@ -406,7 +406,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Tìm các nhóm m
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = Mở lại nhóm thẻ của bạn từ menu Liệt kê tất cả thẻ bất cứ lúc nào.
 tab-groups-onboarding-dismiss = OK
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = Các nhóm thẻ được lưu tự động. Hãy tìm chúng ở đây.
 
 ## Multi Profiles feature onboarding messages

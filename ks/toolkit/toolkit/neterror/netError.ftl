@@ -11,19 +11,6 @@ neterror-page-title = صفحئ لوڈ كرنس منز دقت
 
 neterror-learn-more-link = مزید  زٲنیو۔ ۔ ۔
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
-##
-
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
-
 ## Short descriptions of page load errors
 
 neterror-short-desc-redirect-loop = یتھ یو آر ایلس باپت  ریڈاریکشن لیمییٹ گو پار۔ ہیوک نْہ لوڈ کْرتھ درخواست کرنْہ آمُت پیج۔ یہ ہیکہ کوکیو سْیت گْژھیتھ یم ذن بُلاک چِھ۔
@@ -62,21 +49,6 @@ neterror-short-desc-net-interrupt = { $hostAndPort } کُن کنیکشن چُھ 
 
 neterror-short-desc-unknown-protocol-found = یمو منز اکھ  ({ $protocols })  چھ نْہ اکھ رجسٹر کرنْہ آمْژ پروٹوکال یا چُھس نْہ اجازت یتھ کنٹیکْسٹس منز۔
 
-## Specific error messages
-
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-file-not-found-filename = چک کْریو فایل ناو کیپٹیلایزیشن یا بدل ٹایپینگ ایرر باپت۔
@@ -98,9 +70,6 @@ neterror-nss-failure-not-verified = یہ پیج یوس توہیہ ویو کرن�
 neterror-nss-failure-contact-website = مہربأنی کْرتھ کْریو کنٹیکٹْہ ویب سایِٹ مألک تِمن انفارم کرنْہ باپت یہ پرابلیم۔
 neterror-corrupted-content-intro = یہ پیج یوس توہیہ ویو کرنْچ کوشش کران چھیو  ہیکو نْہ ہأوِتھ کیازِ کِہ ڈاٹا ٹرانسمیشنس منز آو اکھ ایرر۔
 neterror-corrupted-content-contact-website = مہربأنی کْرتھ کْریو کنٹیکٹْہ ویب سایِٹ مألک تِمن انفارم کرنْہ باپت یہ پرابلیم۔
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

@@ -251,16 +251,6 @@ tab-context-unnamed-group =
     .label = Grupu chene nòmine
 tab-group-name-default = Grupu chene nòmine
 
-## Tab Groups
-## Variables:
-##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
-##                          used when the group's name is empty.
-
-
-## When collapsed, the tab group label's aria-description will indicate
-## whether the hover menu is open or closed.
-
-
 ##
 
 tab-context-move-tab-to-new-group =
@@ -369,6 +359,3 @@ tab-context-separate-split-view =
     .label = Serra s’ischermu partzidu
     .accesskey = S
 tab-context-badge-new = Nou
-
-## Manage Split View (icon in the address bar & three-dot menu in the footer)
-

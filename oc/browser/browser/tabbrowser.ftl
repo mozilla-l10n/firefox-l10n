@@ -59,9 +59,6 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Legir lo son de { $tabCount } onglets
         }
 
-## Tooltips for tab audio control
-
-
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -93,10 +90,6 @@ tabbrowser-confirm-close-tabs-with-key-button = Quitar { -brand-short-name }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-ask-close-tabs-with-key-checkbox = Demandar abans de quitar amb { $quitKey }
-
-## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
-## and browser.warnOnQuitShortcut is true.
-
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -204,16 +197,6 @@ tab-context-unnamed-group =
     .label = Grop sens nom
 tab-group-name-default = Grop sens nom
 
-## Tab Groups
-## Variables:
-##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
-##                          used when the group's name is empty.
-
-
-## When collapsed, the tab group label's aria-description will indicate
-## whether the hover menu is open or closed.
-
-
 ##
 
 tab-context-move-tab-to-new-group =
@@ -260,17 +243,6 @@ tab-context-ungroup-tab =
         }
     .accesskey = T
 
-## The tab groups list provides a list of all open tab groups and saved tab
-## groups in one place. When the user has no tab groups, the list instead
-## recommends that the user create a tab group.
-
-
-## Open/saved tab group context menu
-
-
-## Tab Notes
-
-
 ## Split View
 
 # Open a new tab next to the current tab and display their contents side by side
@@ -298,6 +270,3 @@ tabbrowser-tab-label-tab-split-view-left = { $label }, vista dividida a esquèrr
 # Variables:
 #   $label (String): the text label of the tab visible in the tab strip
 tabbrowser-tab-label-tab-split-view-right = { $label }, vista dividida a drecha
-
-## Manage Split View (icon in the address bar & three-dot menu in the footer)
-

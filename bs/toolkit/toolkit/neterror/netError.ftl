@@ -29,19 +29,9 @@ neterror-add-exception-button = Uvijek nastavi za ovu stranicu
 neterror-settings-button = Promijenite postavke DNS-a
 neterror-view-certificate-link = Prikaži certifikat
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Izgleda da vaše postavke sigurnosti mreže uzrokuju ovo. Želite li vratiti na početne postavke?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -118,12 +108,6 @@ neterror-dns-not-found-offline-hint-header = <strong>Šta možete učiniti povod
 neterror-dns-not-found-offline-hint-different-device = Pokušajte se povezati na drugom uređaju.
 neterror-dns-not-found-offline-hint-modem = Provjerite svoj modem ili ruter.
 neterror-dns-not-found-offline-hint-reconnect = Isključite se i ponovo se povežite na Wi-Fi.
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
 
 ## TRR-only specific messages
 ## Variables:
@@ -221,9 +205,6 @@ certerror-coep-learn-more = Saznajte više o pravilima za ugrađivanje u druge i
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = Kod greške: { $responsestatus } { $responsestatustext }
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

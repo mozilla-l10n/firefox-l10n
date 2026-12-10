@@ -10,22 +10,22 @@ storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
 storage-table-empty-text = Nema prisutnih podataka za izabrani host
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = Pregledajte i uredite kolačiće odabirom hosta. <a data-l10n-name="learn-more-link">Saznajte više</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = Pregledajte i uredite lokalnu pohranu odabirom hosta. <a data-l10n-name="learn-more-link">Saznajte više</a>
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = Pregledajte i uredite pohranu sesije odabirom hosta. <a data-l10n-name="learn-more-link">Saznajte više</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = Pregledajte i izbrišite unose u IndexedDB odabirom baze podataka. <a data-l10n-name="learn-more-link">Saznajte više</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = Pregledajte i izbrišite unose u predmemoriji odabirom prostora za pohranu. <a data-l10n-name="learn-more-link">Saznajte više</a>
 # Hint shown when the extension storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = Pregledajte i uredite pohranu ekstenzije odabirom hosta. <a data-l10n-name="learn-more-link">Saznajte više</a>
 # Placeholder for the searchbox that allows you to filter the table items
 storage-search-box =

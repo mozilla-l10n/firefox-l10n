@@ -45,11 +45,6 @@ neterror-search-cta-search-button =
 
 neterror-pref-reset = Sembla que la configuracion actuala de seguretat del ret a provocat aquesta error. Restablir los paramètres per defaut ?
 
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
-
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Verificatz que l’URL es corrècta puèi tornatz ensajar.
@@ -117,12 +112,6 @@ neterror-dns-not-found-hint-try-again = Tornar ensajar mai tard
 neterror-dns-not-found-hint-check-network = Verificar la connexion Internet
 neterror-dns-not-found-hint-firewall = Verificar que { -brand-short-name } a l’autorizacion d’accedir al Web (vòstra connexion poiriá èsser efectiva, mas protegida per un parafuòc)
 neterror-dns-not-found-offline-hint-header = <strong>Qué podètz far ?</strong>
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
 
 ## TRR-only specific messages
 ## Variables:
@@ -208,9 +197,6 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Se coneissètz pas <b>{ $mi
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> utiliza una estrategia de seguretat HTTP Strict Transport Security (HSTS), valent a dire que { -brand-short-name } per i accedir sonque amb una connexion securizada. Podètz pas apondre d’excepcion per consultar aqueste site.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

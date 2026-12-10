@@ -72,9 +72,6 @@ a11y-role-details = وردەکاری
 # The role description for the HTML summary element.
 a11y-role-summary = کورتە
 
-## Values reported to accessibility clients.
-
-
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
@@ -121,7 +118,3 @@ a11y-android-role-mathmlsquareroot = ڕەگی دووجا
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = ئاستی سەرەوە { $level }
 a11y-android-state-required = پێویست
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

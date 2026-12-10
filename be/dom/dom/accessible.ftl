@@ -148,7 +148,3 @@ a11y-android-role-superscript = верхні індэкс
 a11y-android-heading-level = загаловак узроўню { $level }
 a11y-android-state-required = патрэбны
 a11y-android-state-partially-checked = часткова адзначана
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

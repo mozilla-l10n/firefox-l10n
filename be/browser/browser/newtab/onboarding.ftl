@@ -406,7 +406,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Знайдзіц�
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = Вы можаце ў любы час зноў адкрыць групы картак з меню «Пералічыць усе карткі».
 tab-groups-onboarding-dismiss = Добра
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = Групы картак захоўваюцца аўтаматычна. Іх можна знайсці тут.
 
 ## Multi Profiles feature onboarding messages

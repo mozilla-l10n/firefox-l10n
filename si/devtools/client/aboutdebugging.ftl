@@ -73,7 +73,7 @@ about-debugging-sidebar-runtime-item-name =
 about-debugging-sidebar-runtime-item-name-no-device =
     .title = { $displayName }
 # Text to show in the footer of the sidebar that links to a help page
-# (currently: https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/)
+# (currently: https://source.firefox.dev/docs/devtools-user/about_colon_debugging/)
 about-debugging-sidebar-support = නිදොස්කරණ සහාය
 # Text to show as the ALT attribute of a help icon that accompanies the help about
 # debugging link in the footer of the sidebar
@@ -113,13 +113,13 @@ about-debugging-setup-usb-step-enable-debug-firefox2 = ඇන්ඩ්‍රො�
 # USB section step by step guide
 about-debugging-setup-usb-step-plug-device = ඇන්ඩ්‍රොයිඩ් උපාංගය පරිගණකයට සම්බන්ධ කරන්න.
 # Text shown in the USB section of the setup page with a link to troubleshoot connection errors.
-# The link goes to https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/index.html#connecting-to-a-remote-device
+# The link goes to https://source.firefox.dev/docs/devtools-user/about_colon_debugging/index.html#connecting-to-a-remote-device
 about-debugging-setup-usb-troubleshoot = USB උපාංගයට සම්බන්ධ වීමේ ගැටළු තිබේද? <a>දෝෂ සෙවීම</a>
 # Network section of the Setup page
 about-debugging-setup-network =
     .title = ජාලයේ ස්ථානය
 # Text shown in the Network section of the setup page with a link to troubleshoot connection errors.
-# The link goes to https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/index.html#connecting-over-the-network
+# The link goes to https://source.firefox.dev/docs/devtools-user/about_colon_debugging/index.html#connecting-over-the-network
 about-debugging-setup-network-troubleshoot = ජාල ස්ථානය හරහා සම්බන්ධ වීමේ ගැටළු තිබේද? <a>දෝෂ සෙවීම</a>
 # Text of a button displayed after the network locations "Host" input.
 # Clicking on it will add the new network location to the list.
@@ -174,10 +174,10 @@ about-debugging-runtime-processes =
 about-debugging-runtime-profile-button2 = පැතිකඩ ක්‍රියාකාරිත්‍වය
 # This string is displayed in the runtime page if the current configuration of the
 # target runtime is incompatible with service workers. "Learn more" points to:
-# https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/index.html#service-workers-not-compatible
+# https://source.firefox.dev/docs/devtools-user/about_colon_debugging/index.html#service-workers-not-compatible
 about-debugging-runtime-service-workers-not-compatible = ඔබගේ අතිරික්සුව වින්‍යාසය සේවා ක්‍රියාකාරක සමඟ නොගැළපේ. <a>තව දැනගන්න</a>
 # This string is displayed in the runtime page if the remote browser version is too old.
-# "Troubleshooting" link points to https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/
+# "Troubleshooting" link points to https://source.firefox.dev/docs/devtools-user/about_colon_debugging/
 # { $runtimeVersion } is the version of the remote browser (for instance "67.0a1")
 # { $minVersion } is the minimum version that is compatible with the current Firefox instance (same format)
 about-debugging-browser-version-too-old = සම්බන්ධිත අතිරික්සුව පරණ අනුවාදයකි ({ $runtimeVersion }). සහාය දක්වන අවම අනුවාදය ({ $minVersion }) වේ. මෙය සහාය නොදක්වන පිහිටුවීමක් වන අතර සංවර්ධන මෙවලම් ගැටළු වලට හේතු විය හැකිය. සම්බන්ධිත අතිරික්සුව යාවත්කාල කරන්න. <a>දෝෂ සෙවීම</a>

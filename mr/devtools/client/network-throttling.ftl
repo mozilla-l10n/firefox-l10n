@@ -12,14 +12,3 @@
 
 # The default option, which disables throttling.
 network-throttling-no-throttling = थ्रॉटलिंग नाही
-
-## Menu items for the predefined throttling profiles: the label of each item,
-## and the tooltip shown when hovering it.
-## Variables:
-##   $name (String): The name of the profile, e.g. "Regular 3G".
-##   $downloadValue (String): The download speed.
-##   $downloadUnit (String): The unit of the download speed, "Kbps" or "Mbps".
-##   $uploadValue (String): The upload speed.
-##   $uploadUnit (String): The unit of the upload speed, "Kbps" or "Mbps".
-##   $latency (String): The latency, in milliseconds.
-

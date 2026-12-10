@@ -232,7 +232,7 @@ intl-regional-prefs = Regionalne nastajenja
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = Zdalone pytanje zmólkow (protokol Chromium)
 remote-debugging-accepting-connections = Zwiski so akceptěruju

@@ -183,7 +183,7 @@ intl-regional-prefs = Roghainnean roinneil
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = Dì-bhugachadh aig astar (pròtacal Chromium)
 remote-debugging-accepting-connections = A’ gabhail ri ceanglaichean

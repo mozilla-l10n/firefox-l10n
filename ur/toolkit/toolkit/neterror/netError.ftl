@@ -24,19 +24,9 @@ neterror-return-to-previous-page-button = واپس جائیں
 neterror-return-to-previous-page-recommended-button = واپس جائیں (تجویز شدہ)
 neterror-view-certificate-link = تصدیق نامہ دیکھیں
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = ایسا لگتا ہے کہ اس کی وجہ آپ کی نیٹ ورک سلامتی کی سیٹنگز ہو سکتی ہے۔ کیا آپ طےشدہ سیٹنگز بحال کرناچاہتے ہیں؟
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -95,18 +85,6 @@ neterror-load-error-connection = اگر آپ کوئی بھی صفحے نہیں �
 neterror-load-error-firewall = اگر آپ کا کمپیوٹر یا نیٹورک فصیل یا پراکسی کے ذریعے محفوظ ہے تو پڑتال کریں کہ { -brand-short-name } ویب تک رسائی کی اجازت ہے
 neterror-captive-portal = انٹرنیٹ رسائی حاصل کرنے کے لئے اپکو پہلے اس نیٹورک پر لاگ ان کرنا ہوگا۔
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-file-not-found-filename = مسل نام کو کیپیٹل یا دوسرے ٹائپنگ نقص کے لیے چیک کریں
@@ -138,9 +116,6 @@ neterror-inadequate-security-intro = <b>{ $hostname }</b> سیکورٹی ٹیک�
 neterror-inadequate-security-code = خرابی کا کوڈ: NS_ERROR_NET_INADEQUATE_SECURITY
 certerror-what-can-you-do-about-it-title = آپ اس بارے میں کیا کر سکتے ہیں؟
 certerror-mitm-what-can-you-do-about-it-corporate = اگر آپ کارپوریٹ نیٹ ورک پر ہیں تو ، آپ اپنے آئی ٹی ڈیپارٹمنٹ سے رابطہ کرسکتے ہیں۔
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

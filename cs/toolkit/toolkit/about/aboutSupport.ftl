@@ -241,7 +241,7 @@ intl-regional-prefs = Předvolby regionu
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = Vzdálené ladění (protokol Chromia)
 remote-debugging-accepting-connections = Přijímá spojení

@@ -11,19 +11,6 @@ neterror-page-title = পৃষ্ঠা ল'ড কৰোঁতে সমস্
 
 neterror-learn-more-link = অধিক জানক…
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
-##
-
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
-
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = অনুগ্ৰহ কৰি URL শুদ্ধ বুলি নিশ্চিত কৰি পুনৰ চেষ্টা কৰক।
@@ -80,18 +67,6 @@ neterror-load-error-try-again = এই ছাইটতো অস্থায়ী�
 neterror-load-error-connection = যদি কোনো পৃষ্ঠা তুলিব পৰা নাই, আপোনাৰ কমপিউটাৰৰ নেটৱাৰ্ক সংযোগ পৰীক্ষা কৰক।
 neterror-load-error-firewall = যদি আপোনাৰ কমপিউটাৰ বা নেটৱাৰ্ক ফায়াৰ্ৱাল বা প্ৰক্সিৰে সংৰক্ষিত, { -brand-short-name } এ ৱেব অভিগম কৰিব পৰাৰ আজ্ঞা থকাটো নিশ্চিত কৰক।
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-file-not-found-filename = ডাঙৰ হাতৰ আখৰ বা লিখাৰ ত্ৰুটিৰ বাবে ফাইলৰ নাম পৰীক্ষা কৰক।
@@ -113,9 +88,6 @@ neterror-nss-failure-not-verified = প্ৰাপ্ত কৰা তথ্য
 neterror-nss-failure-contact-website = এই সমস্যাৰ কথা জনাবলৈ ৱেব ছাইটৰ গৰাকীসকলৰ সৈতে যোগাযোগ কৰক।
 neterror-corrupted-content-intro = আপুনি দৰ্শন কৰিব বিচৰা পৃষ্ঠা দেখাব নোৱাৰি কাৰণ তথ্য পৰিৱহনত এটা ত্ৰুটি দেখা গৈছিল।
 neterror-corrupted-content-contact-website = এই সমস্যাৰ বিষয়ে জনাবলে অনুগ্ৰহ কৰি ৱেবছাইট গৰাকীসমূহৰ সৈতে যোগাযোগ কৰক।
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

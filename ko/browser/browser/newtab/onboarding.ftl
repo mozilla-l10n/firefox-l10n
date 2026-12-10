@@ -406,7 +406,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = 주소 표시줄�
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = 탭 전체 목록 메뉴에서 언제든지 탭 그룹을 다시열 수 있습니다.
 tab-groups-onboarding-dismiss = 확인
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = 탭 그룹은 자동으로 저장됩니다. 여기에서 찾으세요.
 
 ## Multi Profiles feature onboarding messages

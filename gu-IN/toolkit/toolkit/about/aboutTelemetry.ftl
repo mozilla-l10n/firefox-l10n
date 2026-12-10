@@ -74,7 +74,7 @@ about-telemetry-settings-explanation = ટેલીમેટ્રી { about-te
 about-telemetry-ping-details = દરેક ભાગની માહિતીને “<a data-l10n-name="ping-link">પિંગ્સ</a>” માં મોકલવામાં આવે છે. તમે { $name }, { $timestamp } પિંગ જોઈ રહ્યાં છો.
 # string used as a placeholder for the search field
 # More info about it can be found here:
-# https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/main-ping.html
+# https://source.firefox.dev/docs/toolkit/components/telemetry/telemetry/data/main-ping.html
 # Variables:
 #   $selectedTitle (string) - The section name from the structure of the ping.
 about-telemetry-filter-placeholder =
@@ -84,7 +84,7 @@ about-telemetry-filter-all-placeholder =
 # Variables:
 #   $searchTerms (string) - The searched terms
 about-telemetry-results-for-search = “{ $searchTerms }” માટે પરિણામો
-# More info about it can be found here: https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/main-ping.html
+# More info about it can be found here: https://source.firefox.dev/docs/toolkit/components/telemetry/telemetry/data/main-ping.html
 # Variables:
 #   $sectionName (string) - The section name from the structure of the ping.
 #   $currentSearchText (string) - The current text in the search input

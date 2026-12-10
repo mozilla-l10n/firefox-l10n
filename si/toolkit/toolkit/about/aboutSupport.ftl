@@ -129,7 +129,7 @@ intl-os-title = මෙහෙයුම් පද්ධතිය
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = දුරස්ථ නිදොස්කරණය (ක්‍රෝමියම් කෙටුම්පත)
 remote-debugging-accepting-connections = සම්බන්ධතා පිළිගැනීම

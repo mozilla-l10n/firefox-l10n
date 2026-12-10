@@ -30,13 +30,11 @@ ipprotection-feature-introduction-title-privacy = הוספת שכבה נוספת
 ipprotection-feature-introduction-title-privacy-1 = הוספת שכבה נוספת של פרטיות עם VPN מובנה
 ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">ה־VPN המובנה של { -brand-product-name }</a> מסייע להגן על הגלישה שלך. ניתן לבחור מבין מספר מיקומים כדי לשמור על פרטיות המיקום שממנו מתבצעת הגלישה.
 ipprotection-feature-introduction-link-text-privacy-3 = ניתן לקבל <a data-l10n-name="learn-more-vpn">פרטיות מוגברת</a> על־ידי בחירה מבין מספר מיקומים להסתרת המקום שממנו מתבצעת הגלישה.
-# Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = ניתן להסתיר את המיקום שלך לקבלת <a data-l10n-name="learn-more-vpn">פרטיות מוגברת</a> תוך כדי הגלישה. אפשר להפעיל או לכבות את ה־VPN עבור אתרים מסויימים.
 ipprotection-feature-introduction-text-summer-promo-1 = ניתן להפעיל אותו כדי לגלוש בפרטיות רבה יותר. <a data-l10n-name="summer-promo-link">קבלו רוחב פס בלתי מוגבל</a> ויותר מיקומים לגלישה מהם. מעכשיו ועד 31 באוגוסט.
 ipprotection-feature-introduction-title-summer-promo = מתכננים לטייל? קחו את הפרטיות שלכם איתכם.
 ipprotection-feature-introduction-link-text-private-browsing-2 = ניתן להשתמש ב־<a data-l10n-name="learn-more-vpn">VPN המובנה</a> החדש שלנו כדי להסתיר את המיקום שלך ולהגן על הנתונים שלך, אפילו כשנמצאים בחלון פרטי.
 ipprotection-feature-introduction-description-private-browsing = גלישה עם הגנה נוספת על־ידי הסתרת המיקום שלך, גם כשנמצאים בחלון פרטי.
-# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
 ipprotection-feature-introduction-description-private-browsing-3 = סיוע בהסתרת המיקום שלך בזמן הגלישה. הגדרת כללים להפעלת VPN כשרוצים <a data-l10n-name="learn-more-vpn">פרטיות מוגברת</a> או גלישה מבוססת מיקום, וכיבוי ה־VPN כשאין בו צורך.
 ipprotection-feature-introduction-title-captive-portal = התחברת ל־Wi-Fi ציבורי? ניתן לנסות את ה־VPN המובנה של { -brand-product-name }.
 ipprotection-feature-introduction-description-captive-portal = גלישה עם הגנה נוספת על־ידי הסתרת המיקום שלך, גם כשמחוברים ל־Wi-Fi ציבורי.

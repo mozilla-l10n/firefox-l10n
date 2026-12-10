@@ -49,7 +49,7 @@ about-telemetry-upload-type =
 about-telemetry-page-subtitle = ടെലിമെട്രി ശേഖരിയ്ക്കുന്ന പ്രവര്‍ത്തനം, ഹാര്‍ഡ്‌വെയര്‍, ഉപയോഗം, യഥേഷ്ടമുള്ളവ എന്നിങ്ങനെയുള്ള വിവരങ്ങള്‍ ഈ താള്‍ കാണിയ്ക്കുന്നു. ഈ വിവരം { $telemetryServerOwner }-ലേക്കു് സമര്‍പ്പിയ്ക്കുന്നു, ഇതു് { -brand-full-name } മെച്ചപ്പെടുത്തുന്നതിനായി സഹായിയ്ക്കുന്നു.
 # string used as a placeholder for the search field
 # More info about it can be found here:
-# https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/main-ping.html
+# https://source.firefox.dev/docs/toolkit/components/telemetry/telemetry/data/main-ping.html
 # Variables:
 #   $selectedTitle (string) - The section name from the structure of the ping.
 about-telemetry-filter-placeholder =
@@ -59,7 +59,7 @@ about-telemetry-filter-all-placeholder =
 # Variables:
 #   $searchTerms (string) - The searched terms
 about-telemetry-results-for-search = “{ $searchTerms }” എന്നതിനായുള്ള ഫലങ്ങൾ
-# More info about it can be found here: https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/main-ping.html
+# More info about it can be found here: https://source.firefox.dev/docs/toolkit/components/telemetry/telemetry/data/main-ping.html
 # Variables:
 #   $sectionName (string) - The section name from the structure of the ping.
 #   $currentSearchText (string) - The current text in the search input

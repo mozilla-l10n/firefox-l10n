@@ -80,7 +80,7 @@ about-telemetry-ping-details = Kement titour a zo paket ha kaset e “<a data-l1
 about-telemetry-data-details-current = Kement titour a vez paket ha kaset e-barzh pingoù “<a data-l10n-name="ping-link"></a>“. Emaoc'h o sellout ouzh ar roadennoù a-vremañ.
 # string used as a placeholder for the search field
 # More info about it can be found here:
-# https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/main-ping.html
+# https://source.firefox.dev/docs/toolkit/components/telemetry/telemetry/data/main-ping.html
 # Variables:
 #   $selectedTitle (string) - The section name from the structure of the ping.
 about-telemetry-filter-placeholder =
@@ -90,7 +90,7 @@ about-telemetry-filter-all-placeholder =
 # Variables:
 #   $searchTerms (string) - The searched terms
 about-telemetry-results-for-search = Disoc'hoù evit “{ $searchTerms }”
-# More info about it can be found here: https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/main-ping.html
+# More info about it can be found here: https://source.firefox.dev/docs/toolkit/components/telemetry/telemetry/data/main-ping.html
 # Variables:
 #   $sectionName (string) - The section name from the structure of the ping.
 #   $currentSearchText (string) - The current text in the search input

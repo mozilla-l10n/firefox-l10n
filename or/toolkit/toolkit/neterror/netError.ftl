@@ -11,19 +11,6 @@ neterror-page-title = ପୃଷ୍ଠା ଧାରଣ କରିବାରେ ସ�
 
 neterror-learn-more-link = ଅଧିକ ଜ୍ଞାନ ଆହରଣ କରନ୍ତୁ…
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
-##
-
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
-
 ## Short descriptions of page load errors
 
 neterror-short-desc-redirect-loop = ଏହି URL ପାଇଁ ପୁନଃ ପ୍ରେରଣ ସୀମା ଅତିକ୍ରମ ହୋଇସାରିଛି।  ଅନୁରୋଧ ପୃଷ୍ଠାକୁ ଧାରଣ କରିବାରେ ଅସମର୍ଥ।  ଏହା ଅଟକାଯାଇଥିବା କୁକିମାନଙ୍କ ଦ୍ୱାରା ଘଟିଥାଇପାରେ।
@@ -69,18 +56,6 @@ neterror-load-error-try-again = ସାଇଟଟି ଅସ୍ଥାୟୀ ଭା�
 neterror-load-error-connection = ପୃଷ୍ଠାଟିଏ ଲୋଡ଼ କରିନପାରିଲେ ନିଜ କମ୍ପୁଟରର ନେଟୱାର୍କ ସଂଯୋଗ ପରଖିନିଅନ୍ତୁ ।
 neterror-load-error-firewall = ନିଜ କମ୍ପୁଟର କିମ୍ବା ନେଟୱାର୍କ ଫାୟାରୱାଲ କିମ୍ବା ପ୍ରକ୍ସି ଦ୍ୱାରା ସୁରକ୍ଷିତ ଥିଲେ{ -brand-short-name } ୱେବରେ ଖୋଲିବା ପାଇଁ ଅନୁମୋଦିତ କି ନାଁ ନିଶ୍ଚିତ କରନ୍ତୁ ।
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-file-not-found-filename = ଅକ୍ଷର ପ୍ରକାର କିମ୍ବା ଅନ୍ୟାନ୍ୟ ଟାଇପ ତ୍ରୁଟିଗୁଡ଼ିକୁ ଯାଞ୍ଚ କରିବା ପାଇଁ ଫାଇଲନାମକୁ ଯାଞ୍ଚ କରନ୍ତୁ
@@ -102,9 +77,6 @@ neterror-nss-failure-not-verified = ଆପଣ ଦେଖିବାକୁ ଚାହ
 neterror-nss-failure-contact-website = ଏହି ସମସ୍ୟା ବିଷୟରେ ଅଗଚର କରାଇବା ପାଇଁ ଦୟାକରି ୱେବସାଇଟ ମାଲିକଙ୍କ ସହିତ ସମ୍ପର୍କ କରନ୍ତୁ।
 neterror-corrupted-content-intro = ଆପଣ ଦେଖିବାକୁ ଇଚ୍ଛାକରୁଥିବା ପୃଷ୍ଠାକୁ ଦର୍ଶାଯାଇପାରିବ ନାହିଁ କାରଣ ତଥ୍ୟ ପରିବହନରେ ଗୋଟିଏ ତ୍ରୁଟି ଦେଖାଦେଇଛି।
 neterror-corrupted-content-contact-website = ଏହି ସମସ୍ୟା ବିଷୟରେ ଅଗଚର କରାଇବା ପାଇଁ ଦୟାକରି ୱେବସାଇଟ ମାଲିକଙ୍କ ସହିତ ଯୋଗାଯୋଗ କରନ୍ତୁ।
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

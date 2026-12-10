@@ -407,7 +407,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = گروه‌های
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = هر زمان خواستید گروه‌های زبانه‌های خود را از منوی «فهرست همهٔ زبانه‌ها» دوباره باز کنید.
 tab-groups-onboarding-dismiss = تأیید
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = گروه‌های زبانه به‌طور خودکار ذخیره می‌شوند. آن‌ها را اینجا پیدا کنید.
 
 ## Multi Profiles feature onboarding messages

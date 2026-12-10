@@ -10,16 +10,16 @@ storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
 storage-table-empty-text = Nun hai datos presentes del agospiador esbilláu
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = Mira y edita les cookies esbillando un agospiador. <a data-l10n-name="learn-more-link">Saber más</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = Mira y edita l'almacenamientu llocal esbillando un agospiador. <a data-l10n-name="learn-more-link">Saber más</a>
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = Mira y edita l'almacenamientu de la sesión esbillando un agospiador. <a data-l10n-name="learn-more-link">Saber más</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = Mira y edita les entraes de la base de datos indizada esbillando una base de datos. <a data-l10n-name="learn-more-link">Saber más</a>
 # Placeholder for the searchbox that allows you to filter the table items
 storage-search-box =

@@ -29,19 +29,9 @@ neterror-try-again-button-2 = Klask en-dro
 neterror-add-exception-button = Bepred kenderc’hel evit al lec’hienn-mañ
 neterror-view-certificate-link = Gwelout an testeni
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Gallout a ra hoc'h arventennoù rouedad bezañ kaoz eus kement-se. Fellout a ra deoc'h assav an arventennoù dre ziouer?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -106,12 +96,6 @@ neterror-dns-not-found-hint-header = <strong>M’ho peus skrivet ar chomlec’h 
 neterror-dns-not-found-hint-try-again = Klask en-dro diwezhatoc'h
 neterror-dns-not-found-hint-check-network = Gweredekait hag-eñ oc’h kennasket mat ouzh ar rouedad
 neterror-dns-not-found-hint-firewall = Gweredekait en deus { -brand-short-name } an aotre da vont war ar web (kennasket e c’hallfec’h bezañ, met a-dreñv ur maltouter)
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
 
 ## TRR-only specific messages
 ## Variables:
@@ -194,9 +178,6 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Ma n'anavezit ket <b>{ $mit
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> a zo gantañ ur politikerezh surentez anvet HTTP Strict Transport Security (HSTS), ar pezh a dalvez { -brand-short-name } a c'hall kennaskañ outañ en un doare sur. N'hallit ket ouzhpennañ un nemedenn ebet evit gweladenniñ al lec'hienn-mañ.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

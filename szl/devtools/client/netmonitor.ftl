@@ -41,10 +41,6 @@ network-menu-summary-finish = Fertich za { $formattedTime }
 network-menu-summary-tooltip-finish =
     .title = Cołki czas potrzebny, coby zaladować wszyskie prośby
 
-## Context menu of a request in the request list of the DevTools Network Panel.
-## Copy Value opens a submenu of the Copy items.
-
-
 ## Comments added to the HAR files exported by the DevTools Network Panel,
 ## when the HTTP request or response bodies are not included in the exported
 ## data.

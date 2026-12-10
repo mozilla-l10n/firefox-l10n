@@ -30,14 +30,12 @@ ipprotection-feature-introduction-title-privacy = Προσθέστε ένα ακ
 ipprotection-feature-introduction-title-privacy-1 = Προσθέστε ακόμα ένα επίπεδο ιδιωτικότητας με το ενσωματωμένο VPN
 ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">Το ενσωματωμένο VPN του { -brand-product-name }</a> προστατεύει την περιήγησή σας. Επιλέξτε μία από τις πολλαπλές τοποθεσίες για να διατηρήσετε την περιήγησή σας πιο ιδιωτική.
 ipprotection-feature-introduction-link-text-privacy-3 = Απολαύστε <a data-l10n-name="learn-more-vpn">επιπλέον απόρρητο</a> επιλέγοντας ανάμεσα σε πολλαπλές τοποθεσίες για να αποκρύψετε το μέρος απ' όπου περιηγείστε.
-# Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = Αποκρύψτε την τοποθεσία σας για <a data-l10n-name="learn-more-vpn">επιπλέον ιδιωτικότητα</a> κατά την περιήγηση. Ενεργοποιήστε ή απενεργοποιήστε το VPN για συγκεκριμένους ιστοτόπους.
 ipprotection-feature-introduction-text-summer-promo-1 = Ενεργοποιήστε το για να κάνετε την περιήγησή σας πιο ιδιωτική. <a data-l10n-name="summer-promo-link">Επωφεληθείτε από απεριόριστο εύρος ζώνης</a> και περιηγηθείτε μέσω περισσότερων τοποθεσιών από σήμερα έως τις 31 Αυγούστου.
 ipprotection-feature-introduction-title-summer-promo = Έχετε ταξιδιωτικά σχέδια; Πάρτε το απόρρητο μαζί σας.
 ipprotection-feature-introduction-description-summer-promo = Κάντε περισσότερα με το ενσωματωμένο VPN του { -brand-product-name }: περισσότερες τοποθεσίες, απεριόριστο εύρος ζώνης. Έως τις 31 Αυγούστου.
 ipprotection-feature-introduction-link-text-private-browsing-2 = Χρησιμοποιήστε το νέο μας <a data-l10n-name="learn-more-vpn">ενσωματωμένο VPN</a> για να αποκρύψετε την τοποθεσία σας και να προστατέψετε τα δεδομένα σας, ακόμα και σε ιδιωτικά παράθυρα.
 ipprotection-feature-introduction-description-private-browsing = Περιηγηθείτε με επιπλέον προστασία κρύβοντας την τοποθεσία σας, ακόμα κι όταν βρίσκεστε σε ιδιωτικό παράθυρο.
-# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
 ipprotection-feature-introduction-description-private-browsing-3 = Βοηθήστε στην απόκρυψη της τοποθεσίας σας κατά την περιήγησή σας. Ορίστε κανόνες για ενεργοποίηση του VPN όταν θέλετε <a data-l10n-name="learn-more-vpn">επιπλέον διωτικότητα</a> ή περιήγηση βάσει τοποθεσίας και απενεργοποιήστε το όταν δεν θέλετε.
 ipprotection-feature-introduction-title-captive-portal = Συνδεθήκατε σε δημόσιο Wi-Fi; Δοκιμάστε το ενσωματωμένο VPN του { -brand-product-name }.
 ipprotection-feature-introduction-description-captive-portal = Περιηγηθείτε με επιπλέον προστασία κρύβοντας την τοποθεσία σας, ακόμα και σε δημόσια Wi-Fi.

@@ -44,9 +44,6 @@ a11y-role-term = k'amarhukukua
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = arhikakua
 
-## Values reported to accessibility clients.
-
-
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
@@ -60,7 +57,3 @@ a11y-android-role-checkmenuitem = ma erakutaraku
 ## Object descriptions and states announced by TalkBack on Android.
 
 a11y-android-state-required = required
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

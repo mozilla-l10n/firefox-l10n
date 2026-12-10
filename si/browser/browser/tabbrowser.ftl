@@ -108,10 +108,6 @@ tabbrowser-confirm-close-tabs-with-key-button = { -brand-short-name } න් ඉ
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-ask-close-tabs-with-key-checkbox = { $quitKey } මඟින් ඉවත් වීමට පෙර අසන්න.
 
-## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
-## and browser.warnOnQuitShortcut is true.
-
-
 ## Confirmation dialog when opening multiple tabs simultaneously
 
 tabbrowser-confirm-open-multiple-tabs-title = විවෘත කිරීම තහවුරුව
@@ -122,9 +118,6 @@ tabbrowser-confirm-open-multiple-tabs-message =
        *[other] ඔබ පටිති { $tabCount } ක් විවෘත කිරීමට සූදානම්ය. පිටු පූරණය අතරතුර { -brand-short-name } මන්දගාමී වීමට හැකිය. ඉදිරියට යාමට වුවමනා ද?
     }
 tabbrowser-confirm-open-multiple-tabs-button = පටිති අරින්න
-
-## Confirmation dialog for enabling caret browsing
-
 
 ## Confirmation dialog for closing all duplicate tabs
 
@@ -161,9 +154,6 @@ tabbrowser-context-mute-selected-tabs =
 tabbrowser-context-unmute-selected-tabs =
     .label = පටිති නොනිහඬ
     .accesskey = m
-
-## Ctrl-Tab dialog
-
 
 ## Tab manager menu buttons
 ## Variables:
@@ -214,10 +204,6 @@ tab-group-name-default = නම් නොකළ සමූහය
 
 # Title placed over a list of all of the user's tab groups
 tab-groups-list-title = පටිති සමූහ
-
-## When collapsed, the tab group label's aria-description will indicate
-## whether the hover menu is open or closed.
-
 
 ##
 
@@ -316,6 +302,3 @@ tab-note-panel-add-note-new-badge =
 tab-context-badge-new = නව
 # The label of a badge shown in menu items to call out features that are in beta.
 tab-context-badge-beta = බීටා
-
-## Manage Split View (icon in the address bar & three-dot menu in the footer)
-

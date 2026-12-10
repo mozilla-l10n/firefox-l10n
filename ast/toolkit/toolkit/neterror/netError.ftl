@@ -24,19 +24,6 @@ neterror-return-to-previous-page-button = Dir p'atrás
 neterror-return-to-previous-page-recommended-button = Dir p'atrás (aconséyase)
 neterror-view-certificate-link = Ver el certificáu
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
-##
-
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
-
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Comprueba que la URL seya correuta y volvi tentalo, por favor.
@@ -91,18 +78,6 @@ neterror-short-desc-unknown-protocol-found = Unu de los protocolos de darréu ({
 neterror-generic-error = { -brand-short-name } nun pue cargar esta páxina por dalgún motivu.
 neterror-captive-portal = Has aniciar sesión nesta rede enantes de poder acceder a internet.
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-unknown-protocol = Quiciabes tengas d'instalar otru software p'abrir esta direición.
@@ -137,9 +112,6 @@ certerror-mitm-what-can-you-do-about-it-corporate = Si tas nuna rede corporativa
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> tien una política de seguranza llamada HSTS (HTTP Strict Transport Security), lo que significa que { -brand-short-name } namás pue conectase al agospiador de mou seguru. Nun pues amestar nenguna esceición pa visitar esti sitiu.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

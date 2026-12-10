@@ -23,19 +23,9 @@ neterror-return-to-previous-page-button = मागे जा
 neterror-return-to-previous-page-recommended-button = मागे जा (शिफारसीय)
 neterror-view-certificate-link = प्रमाणपत्र पहा
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = असे दिसते की आपल्या नेटवर्क सुरक्षा सेटिंग्ज या साठी कारणीभूत असू शकते.आपण पूर्वनिर्धारित सेटिंग्ज पुनर्संचयित करू इच्छिता का?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -92,18 +82,6 @@ neterror-load-error-connection = कुठलेही पृष्ठ दाख
 neterror-load-error-firewall = फायरवॉल किंवा प्रॉक्सी द्वारे आपले संगणक संरक्षित असल्यास, { -brand-short-name } ला वेब प्रवेश मिळेल याची खात्री करा.
 neterror-captive-portal = इंटरनेट वापरण्याआधी आपण या नेटवर्क मध्ये लॉग इन करावयास हवे.
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-file-not-found-filename = ठकळपणा किंवा इतर टायपिंग त्रूटी करता फाइलचे नाव तपासा.
@@ -134,9 +112,6 @@ neterror-inadequate-security-intro = <b>{ $hostname }</b> कालबाह्�
 # Do not translate "NS_ERROR_NET_INADEQUATE_SECURITY".
 neterror-inadequate-security-code = त्रुटी कोड: NS_ERROR_NET_INADEQUATE_SECURITY
 certerror-what-can-you-do-about-it-title = आपण याबद्दल काय करू शकता?
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

@@ -143,7 +143,7 @@ intl-regional-prefs = আঞ্চলিক পছন্দসমূহ
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = রিমোট ডিবাগিং (ক্রোমিয়াম প্রোটোকল)
 remote-debugging-accepting-connections = সংযোগ গ্রহণ করা হচ্ছে

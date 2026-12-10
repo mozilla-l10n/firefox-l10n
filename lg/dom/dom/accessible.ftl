@@ -42,17 +42,7 @@ a11y-role-term = ekigambo
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = okunnyonnyola
 
-## Values reported to accessibility clients.
-
-
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
 a11y-android-role-link = akagata
-
-## Object descriptions and states announced by TalkBack on Android.
-
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

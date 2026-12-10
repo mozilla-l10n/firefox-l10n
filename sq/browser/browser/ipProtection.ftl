@@ -30,14 +30,12 @@ ipprotection-feature-introduction-title-privacy = Shtoni një tjetër shtresë p
 ipprotection-feature-introduction-title-privacy-1 = Shtoni një tjetër shtesë privatësie, me VPN të brendshme
 ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">VPN-ja e brendshme e { -brand-product-name }-it</a> ndihmon të mbrohet shfletimi juaj. Zgjidhni nga një sërë vendndodhjesh të ndryshme, për ta mbajtur më privat faktin se ku shfletoni.
 ipprotection-feature-introduction-link-text-privacy-3 = Merrni <a data-l10n-name="learn-more-vpn">privatësi ekstra</a>, duke zgjedhur nga një shumicë vendndodhjesh për të fshehur se ku shfletoni.
-# Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = Ndihmoni të fshihet vendndodhja juaj, për <a data-l10n-name="learn-more-vpn">privatësi shtesë</a>, teksa shfletoni. Aktivizoni, ose çaktivizoni VPN-në për sajte të caktuar.
 ipprotection-feature-introduction-text-summer-promo-1 = Aktivizojeni, për ta mbajtur shfletimin tuaj më privat. <a data-l10n-name="summer-promo-link">Merrni sasi të pakufizuar trafiku</a> dhe më tepër vendndodhje prej nga të shfletoni. Tani deri më 31 gusht.
 ipprotection-feature-introduction-title-summer-promo = Keni në plan për të udhëtuar? Merreni privatësinë me vete.
 ipprotection-feature-introduction-description-summer-promo = Shkoni më tej, me VPN-në e brendshme të { -brand-product-name }-it: më tepër vendndodhje, sasi e pakufizuar trafiku. Tani deri më 31 gusht.
 ipprotection-feature-introduction-link-text-private-browsing-2 = Përdorni <a data-l10n-name="learn-more-vpn">VPN-në tonë të brendshme</a> që të fshihni vendndodhjen tuaj dhe të mbroni të dhënat tuaja, edhe kur gjendeni në një Dritare Private.
 ipprotection-feature-introduction-description-private-browsing = Shfletoni me mbrojtje shtesë, duke fshehur vendndodhjen tuaj, madje edhe kur gjendeni në një Dritare Private.
-# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
 ipprotection-feature-introduction-description-private-browsing-3 = Ndihmoni në fshehjen e vendndodhjes tuaj teksa shfletoni. Caktoni rregulla për aktivizim të VPN-së, kur doni <a data-l10n-name="learn-more-vpn">privatësi shtesë</a>, ose shfletim me bazë vendndodhjen, dhe çaktivizojeni, kur s’doni.
 ipprotection-feature-introduction-title-captive-portal = Në Wi-Fi publik? Provoni VPN-në e brendshme të { -brand-product-name }-it.
 ipprotection-feature-introduction-description-captive-portal = Shfletoni me mbrojtje shtesë, duke fshehur vendndodhjen tuaj, madje edhe në Wi-Fi publik.

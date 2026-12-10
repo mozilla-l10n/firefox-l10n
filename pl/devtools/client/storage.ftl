@@ -10,22 +10,22 @@ storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
 storage-table-empty-text = Brak danych dla wybranego hosta
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = Wyświetl i modyfikuj ciasteczka, wybierając hosta. <a data-l10n-name="learn-more-link">Więcej informacji</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = Wyświetl i modyfikuj lokalną pamięć, wybierając hosta. <a data-l10n-name="learn-more-link">Więcej informacji</a>
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = Wyświetl i modyfikuj pamięć sesji, wybierając hosta. <a data-l10n-name="learn-more-link">Więcej informacji</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = Wyświetl i usuwaj wpisy IndexedDB, wybierając bazę danych. <a data-l10n-name="learn-more-link">Więcej informacji</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = Wyświetl i usuwaj wpisy pamięci podręcznej, wybierając pamięć. <a data-l10n-name="learn-more-link">Więcej informacji</a>
 # Hint shown when the extension storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = Wyświetl i modyfikuj pamięć rozszerzeń, wybierając hosta. <a data-l10n-name="learn-more-link">Więcej informacji</a>
 # Placeholder for the searchbox that allows you to filter the table items
 storage-search-box =

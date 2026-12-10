@@ -232,7 +232,7 @@ intl-regional-prefs = 지역 설정
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = 원격 디버깅 (Chromium 프로토콜)
 remote-debugging-accepting-connections = 연결 수락

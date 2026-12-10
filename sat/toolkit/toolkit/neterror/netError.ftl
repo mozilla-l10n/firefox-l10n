@@ -27,19 +27,9 @@ neterror-add-exception-button = ᱱᱚᱶᱟ ᱥᱟᱭᱤᱴ ᱞᱟᱹᱜᱤᱫ 
 neterror-settings-button = DNS ᱥᱟᱡᱟᱣᱠᱚ ᱵᱚᱫᱚᱞ ᱢᱮ
 neterror-view-certificate-link = ᱯᱚᱨᱢᱟᱱ ᱥᱟᱠᱟᱢ ᱧᱮᱞ ᱢᱮ
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = ᱱᱚᱠᱟ ᱵᱩᱡᱷᱟᱹᱣᱜ ᱠᱟᱱᱟ ᱟᱢᱟᱜ ᱱᱮᱴᱣᱟᱨᱠ ᱥᱟᱡᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱱᱚᱠᱟ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾ ᱟᱢ ᱫᱚ ᱢᱩᱞ ᱥᱟᱡᱟᱣ ᱞᱮᱠᱷᱟᱛᱮ ᱫᱩᱦᱲᱟᱹ ᱫᱚᱦᱚ ᱥᱟᱱᱟᱢ ᱠᱟᱱᱟ ᱥᱮ ?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -104,12 +94,6 @@ neterror-dns-not-found-hint-header = <strong>ᱡᱩᱫᱤ ᱟᱢ ᱴᱷᱤᱠ �
 neterror-dns-not-found-hint-try-again = ᱛᱟᱭᱚᱢ ᱛᱮ ᱫᱩᱦᱲᱟᱹ ᱠᱩᱨᱩᱢᱩᱴᱩᱭ ᱢᱮ
 neterror-dns-not-found-hint-check-network = ᱟᱢᱟᱜ ᱱᱮᱴᱣᱟᱤᱠ ᱡᱚᱱᱚᱲᱟᱣ ᱧᱮᱞ ᱵᱤᱲᱟᱣ ᱢᱮ
 neterror-dns-not-found-hint-firewall = ᱧᱮᱞ ᱢᱮ ᱡᱮ { -brand-short-name } ᱴᱷᱮᱱ ᱣᱮᱵᱽ (ᱟᱢ ᱡᱩᱲᱟᱹᱣ ᱠᱚᱜᱼᱟᱢ ᱢᱮᱱᱠᱷᱟᱱ ᱯᱷᱟᱭᱟᱨᱣᱟᱞ ᱛᱟᱭᱚᱢ ᱨᱮ) ᱟᱫᱮᱨ ᱞᱟᱹᱜᱤᱫ ᱫᱚᱨᱠᱟᱨ ᱦᱚᱠ ᱢᱮᱱᱟᱜᱼᱟ ᱥᱮ ᱵᱟᱝᱟ
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
 
 ## TRR-only specific messages
 ## Variables:
@@ -198,9 +182,6 @@ certerror-mitm-what-can-you-do-about-it-attack-sts =
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> ᱴᱷᱮᱱ ᱫᱚ ᱢᱤᱫ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱱᱤᱛᱤ ᱱᱤᱭᱚᱢ ᱢᱮᱱᱟᱜᱼᱟ ᱡᱟᱦᱟᱸ ᱫᱚ HTTP ᱥᱴᱨᱤᱠᱴ ᱴᱨᱟᱱᱥᱯᱚᱴ ᱥᱮᱠᱭᱚᱨᱤᱴᱤ (HSTS) ᱢᱮᱱᱛᱮ ᱠᱚ ᱢᱮᱱᱟ, ᱡᱟᱦᱟᱸ ᱢᱮᱱ ᱫᱚ { -brand-short-name } ᱜᱟᱱ ᱜᱮ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱥᱟᱹᱦᱤᱡ ᱠᱚ ᱡᱩᱲᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾ ᱱᱚᱶᱟ ᱥᱟᱭᱤᱴ ᱨᱮ ᱪᱟᱞᱟᱣ ᱞᱟᱹᱛᱤᱫ ᱪᱷᱟᱰ ᱵᱟᱝ ᱥᱮᱞᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

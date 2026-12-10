@@ -31,8 +31,3 @@ browser-neterror-short-desc-net-timeout = Engabi ku { $hostname } etutte obudde 
 
 browser-neterror-short-desc-connection-failure = { -brand-short-name } tesobodde kutekawo ennyungano ku ngabizi ku { $hostAndPort }.
 browser-neterror-short-desc-net-interrupt = Okunnyunga ku { $hostAndPort } kwataaganyiziddwa nga omuko gubadde gutikka.
-
-## Short descriptions of page load errors
-## Variables:
-##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
-

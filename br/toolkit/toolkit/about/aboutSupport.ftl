@@ -167,7 +167,7 @@ intl-regional-prefs = Gwellvezioù rannvroel
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = Diveugañ a-bell (Komenad Chromium)
 remote-debugging-accepting-connections = Oc'h asantiñ kennaskadennoù

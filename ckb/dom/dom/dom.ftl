@@ -3,9 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Messages reported to the Web Console by DOM code.
-
-
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:
 ##   $url (String) - The URL of the connection.

@@ -30,19 +30,9 @@ neterror-try-again-button-2 = Կրկին փորձել
 neterror-settings-button = Փոխել DNS-ի կարգավորումները
 neterror-view-certificate-link = Տեսնել արտոնագիրը
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Կարծես՝ ձեր ցանցի անվտանգության կարգավորումները առաջացնել սա: Վերականգնե՞լ հիմնական կարգավորումները:
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -111,12 +101,6 @@ neterror-dns-not-found-hint-check-network-2 = Ստուգեք կապակցում�
 neterror-dns-not-found-hint-firewall-2 = Ստուգեք, որ { -brand-short-name }-ին թույլատրված է մատչել վեբը  (հնարավոր է՝ կապակցված եք, գտնվում եք firewall-ի հետևում):
 neterror-dns-not-found-offline-hint-header = <strong>Ի՞նչ կարող եք անել։</strong>
 neterror-dns-not-found-offline-hint-different-device = Փորձեք կապակցվել այլ սարքից։
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
 
 ## TRR-only specific messages
 ## Variables:
@@ -197,9 +181,6 @@ certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> ու�
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = Սխալի կոդ՝ { $responsestatus } { $responsestatustext }
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

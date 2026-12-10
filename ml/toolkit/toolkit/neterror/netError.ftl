@@ -27,19 +27,9 @@ neterror-add-exception-button = ഈ സൈറ്റിനായി എപ്പ�
 neterror-settings-button = ഡി.എൻ.എസ് ക്രമീകരണങ്ങൾ മാറ്റുക
 neterror-view-certificate-link = പ്രമാണപത്രം കാണുക
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = ഇതിനു കാരണം നെറ്റ്‍വർക്ക് സുരക്ഷ ക്രമീകരണങ്ങളാണെന്നു തോന്നുന്നു. സ്ഥിരസ്ഥിതി ക്രമീകരണങ്ങൾ പുനഃസ്ഥാപിക്കേണ്ടതുണ്ടോ?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -102,12 +92,6 @@ neterror-dns-not-found-hint-header = <strong>താങ്ങൾ ശരിയാ�
 neterror-dns-not-found-hint-try-again = പിന്നീട് വീണ്ടും ശ്രമിക്കുക
 neterror-dns-not-found-hint-check-network = ഗോളാന്തരവല സമ്പൎക്കം പരിശോധിച്ചുനോക്കുക
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
 ## TRR-only specific messages
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
@@ -151,9 +135,6 @@ certerror-what-can-you-do-about-it-title = അതിനെപ്പറ്റി 
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = പിശകുസങ്കേതം: { $responsestatus } { $responsestatustext }
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

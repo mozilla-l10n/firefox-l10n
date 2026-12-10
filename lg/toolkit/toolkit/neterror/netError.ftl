@@ -7,22 +7,6 @@
 
 neterror-page-title = Obuzibu mukutikka omuko
 
-## Error page actions
-
-
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
-##
-
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
-
 ## Short descriptions of page load errors
 
 neterror-short-desc-redirect-loop = Ekiseera ky'okukyusa  bu  URL kyayiseeko. Okutikka omuko ogusabidwa tekisobose. Kino kyandiba nga kiretedwa bukuki obuzibikiddwa.
@@ -55,29 +39,12 @@ neterror-short-desc-malware-blocked = Ekibanja ku { $hostname } ebingabiddwa nga
 neterror-short-desc-connection-failure = Okugatibwaako kwagaana nga tugezaako okweyunga ku { $hostAndPort }.
 neterror-short-desc-net-interrupt = Enkwanaganya ku { $hostAndPort } kulekedde awo nga tetutegedde. Ebiwandiiko  ebimu byandiba nga byawerezeddwa.
 
-## Short descriptions of page load errors
-## Variables:
-##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
-
-
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } terisobola kutikka muko guno olw'ensonga ezimu.
 neterror-load-error-try-again = Omutimbo guyinza okumala akaseera nga teguliiko oba gwandiba nga gukozesebwa nnyo. Gezaako nate  mu kaseera akomumaaso.
 neterror-load-error-connection = Bw'obeera olemeddwa okuttikka entimbe, kebera kenkwasaganya  yo'mukutu ku Kompyuta yo.
 neterror-load-error-firewall = Bw'eba nga kompyuta yo oba empuliziganya ekumiddwa fgguluggulu oba kompyuta enkozi poxi, gezaako okulaba  nti { -brand-short-name } ekkirizibwa okweyambisa omutimbagano.
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
 
 ##
 
@@ -98,9 +65,6 @@ neterror-content-encoding-error = Osabidwa okwebuuza ku bannanyini b'ekibanja ob
 neterror-unsafe-content-type = Osabidwa okwebuuza ku bannanyini b'ekibanja obabuulire ku buzibu bwo.
 neterror-corrupted-content-intro = Omuko gw'ogezaako okulaba tegusobola kulagibwa kubanga gukozesa ennyiga yo lugo etewagiddwa oba tekkirizidwa.
 neterror-corrupted-content-contact-website = Bambi tegeeza bannannyini mukutu gw'ekyapa obabuulire obuzibu buno.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

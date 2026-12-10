@@ -20,29 +20,10 @@ tabbrowser-close-tabs-button =
            *[other] { $tabCount } ടാബുകളെ അടയ്ക്കുക
         }
 
-## Tooltips for tab audio control
-## Variables:
-##   $tabCount (Number): The number of tabs that will be affected.
-
-
-## Tooltips for tab audio control
-
-
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
 tabbrowser-confirm-close-tabs-button = റ്റാബുകള്‍ അടയ്ക്കുക
-
-## Confirmation dialog when quitting using the menu and multiple windows are open.
-
-
-## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
-## Windows does not show a prompt on quit when using the keyboard shortcut by default.
-
-
-## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
-## and browser.warnOnQuitShortcut is true.
-
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -140,16 +121,6 @@ tab-context-unnamed-group =
     .label = പേരില്ലാത്ത കൂട്ടം
 tab-group-name-default = പേരില്ലാത്ത കൂട്ടം
 
-## Tab Groups
-## Variables:
-##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
-##                          used when the group's name is empty.
-
-
-## When collapsed, the tab group label's aria-description will indicate
-## whether the hover menu is open or closed.
-
-
 ##
 
 tab-context-move-tab-to-new-group =
@@ -194,11 +165,6 @@ tab-context-ungroup-tab =
         }
     .accesskey = മ
 
-## The tab groups list provides a list of all open tab groups and saved tab
-## groups in one place. When the user has no tab groups, the list instead
-## recommends that the user create a tab group.
-
-
 ## Open/saved tab group context menu
 
 # For a tab group open in any window, clicking this will create a new
@@ -231,9 +197,3 @@ tab-note-editor-button-cancel =
     .accesskey = റ
 tab-note-panel-add-note-new-badge =
     .label = പുതിയതു്
-
-## Split View
-
-
-## Manage Split View (icon in the address bar & three-dot menu in the footer)
-

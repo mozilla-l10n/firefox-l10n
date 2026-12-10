@@ -31,8 +31,3 @@ browser-neterror-short-desc-net-timeout = Serwëër bi ci màkkaan { $hostname }
 
 browser-neterror-short-desc-connection-failure = { -brand-short-name } mënula jokkoo ak serwëër bi ci makkaan { $hostAndPort }.
 browser-neterror-short-desc-net-interrupt = Jokkoo ak { $hostAndPort } dafa taxaw bi ñuy yeb xët wi.
-
-## Short descriptions of page load errors
-## Variables:
-##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
-

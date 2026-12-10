@@ -25,19 +25,9 @@ neterror-return-to-previous-page-button = Ir enta zaga
 neterror-return-to-previous-page-recommended-button = Tornar enta zaga (recomendau)
 neterror-view-certificate-link = Amostrar lo certificau
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Pareix que los suyos achustes de seguranza de ret sigan la causa d'isto. Quiere restaurar los achustes por defecto?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -95,18 +85,6 @@ neterror-load-error-try-again = Lo puesto podría estar temporalment no disponib
 neterror-load-error-connection = Si no puede cargar garra pachina, comprebe a connexión de ret d'o suyo equipo.
 neterror-load-error-firewall = Si o suyo equipo u ret son protechius por un tallafuegos u proxy, asegure-se que o { -brand-short-name } tiene permiso ta accedir ta la web.
 neterror-captive-portal = Has d'iniciar sesión en iste ret antes d'acceder a internet.
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
 
 ##
 
@@ -178,9 +156,6 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Si no yes familiar con <b>{
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> tiene una politica de seguranza clamada HTTP Strict Transport Security (HSTS), que significa que { -brand-short-name } nomás puede connectar-se a ell de traza segura. No puetz anyadir una excepción pa vesitar este puesto.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

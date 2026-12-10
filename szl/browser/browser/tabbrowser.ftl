@@ -64,24 +64,10 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[many] Puść klang na { $tabCount } kartach
         }
 
-## Tooltips for tab audio control
-
-
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
 tabbrowser-confirm-close-tabs-button = Zawrzij karty
-
-## Confirmation dialog when quitting using the menu and multiple windows are open.
-
-
-## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
-## Windows does not show a prompt on quit when using the keyboard shortcut by default.
-
-
-## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
-## and browser.warnOnQuitShortcut is true.
-
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -100,9 +86,6 @@ tabbrowser-confirm-open-multiple-tabs-checkbox = Dowej znać, jak skuli ôtwiyra
 tabbrowser-confirm-caretbrowsing-title = Przeglōndanie z kursorym
 tabbrowser-confirm-caretbrowsing-message = Jak prziciśniesz F7, to załōnczosz i wyłōnczosz przeglōndanie z kursorym. Ta funkcyjo pokazuje na strōnach ruchōmy kursōr, bez co idzie ôbiyrać tekst tastaturōm. Załōnczyć przeglōndanie z kursorym?
 tabbrowser-confirm-caretbrowsing-checkbox = Niy pokazuj mi zaś tego dialogowego ôkna.
-
-## Confirmation dialog for closing all duplicate tabs
-
 
 ## Confirmation dialog when reloading a page that was the result of a form
 ## submission.
@@ -147,25 +130,6 @@ tabbrowser-ctrl-tab-list-all-tabs =
            *[many] Dej wykoz ze wszyskimi { $tabCount } kartami
         }
 
-## Tab manager menu buttons
-## Variables:
-##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
-##                          used when the group's name is empty.
-
-
-##
-
-
-## Tab Groups
-## Variables:
-##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
-##                          used when the group's name is empty.
-
-
-## When collapsed, the tab group label's aria-description will indicate
-## whether the hover menu is open or closed.
-
-
 ##
 
 tab-context-move-tab-to-new-group =
@@ -182,11 +146,6 @@ tab-group-editor-action-new-tab =
 tab-group-editor-action-new-window =
     .label = Przeniyś grupa do nowego ôkna
 
-## The tab groups list provides a list of all open tab groups and saved tab
-## groups in one place. When the user has no tab groups, the list instead
-## recommends that the user create a tab group.
-
-
 ## Open/saved tab group context menu
 
 # For a tab group open in any window, clicking this will create a new
@@ -197,12 +156,3 @@ tab-group-context-move-to-new-window =
 # open the tab group in that window.
 tab-group-context-open-saved-group-in-new-window =
     .label = Ôtwōrz grupa w nowym ôknie
-
-## Tab Notes
-
-
-## Split View
-
-
-## Manage Split View (icon in the address bar & three-dot menu in the footer)
-

@@ -10,22 +10,22 @@ storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
 storage-table-empty-text = Таңдалған хост үшін деректер жоқ
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = Хостты таңдау арқылы cookie файлдарын қарау және түзету. <a data-l10n-name="learn-more-link">Көбірек білу</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = Хостты таңдау арқылы жергілікті қойманы қарау және түзету. <a data-l10n-name="learn-more-link">Көбірек білу</a>
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = Хостты таңдау арқылы сессия қоймасын қарау және түзету. <a data-l10n-name="learn-more-link">Көбірек білу</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = Дерекқорды таңдау арқылы IndexedDB жазбаларын қарау және өшіру. <a data-l10n-name="learn-more-link">Көбірек білу</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = Қойманы таңдау арқылы кэш қоймасының элементтерін қарау және өшіру. <a data-l10n-name="learn-more-link">Көбірек білу</a>
 # Hint shown when the extension storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = Хостты таңдау арқылы кеңейтулер қоймасын қарау және түзету. <a data-l10n-name="learn-more-link">Көбірек білу</a>
 # Placeholder for the searchbox that allows you to filter the table items
 storage-search-box =

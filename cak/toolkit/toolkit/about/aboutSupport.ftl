@@ -177,7 +177,7 @@ intl-regional-prefs = Aj wawe' taq Ajowab'äl
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = Näj Ruchojmirisanem (Chromium Rub'eyal Samaj)
 remote-debugging-accepting-connections = Kek'ul taq okem

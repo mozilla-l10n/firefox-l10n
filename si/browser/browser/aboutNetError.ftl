@@ -32,8 +32,3 @@ browser-neterror-short-desc-net-timeout = { $hostname } සේවාදායක
 
 browser-neterror-short-desc-connection-failure = මෙහි සේවාදායකයට ෆයර්ෆොක්ස් මගින් සම්බන්‍ධතාවක් පිහිටුවීමට නොහැකිය. වසම: { $hostAndPort }
 browser-neterror-short-desc-net-interrupt = පිටුව පූරණය වන අතරතුර { $hostAndPort } වෙත සම්බන්ධතාවට බාධා විය.
-
-## Short descriptions of page load errors
-## Variables:
-##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
-

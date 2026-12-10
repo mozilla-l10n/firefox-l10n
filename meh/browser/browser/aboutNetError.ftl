@@ -3,28 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Short descriptions of page load errors. In Firefox, these replace the
-## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
-## which other applications use.
-
-
-## Short descriptions of page load errors
-## Variables:
-##   $url (String) - The address that could not be loaded.
-
-
-## Short descriptions of page load errors
-## Variables:
-##   $hostname (String) - The host name of the server, e.g. "example.com".
-
-
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
 browser-neterror-short-desc-connection-failure = { -brand-short-name } ntu nkuvi ka´an ji ka̱a̱ servidor nuu { $hostAndPort }.
-
-## Short descriptions of page load errors
-## Variables:
-##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
-

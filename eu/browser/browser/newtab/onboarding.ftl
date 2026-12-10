@@ -407,7 +407,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Aurkitu itxitako 
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = Ireki berriro zure fitxa-taldeak edonoiz 'Zerrendatu fitxa guztiak' menu-aukeran.
 tab-groups-onboarding-dismiss = Ados
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = Fitxa-taldeak automatikoki gordetzen dira. Hemen aurkituko dituzu.
 
 ## Multi Profiles feature onboarding messages

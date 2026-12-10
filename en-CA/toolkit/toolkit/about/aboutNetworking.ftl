@@ -129,6 +129,7 @@ about-networking-ssl-tokens-expand-tokens =
     .label = Expand all tokens
 
 ## Headers of the per-row table listing each token.
+
 about-networking-ssl-tokens-token-column = Token
 # Header of the column with the application protocol (such as h2 or h3) of the
 # connection each token is from
@@ -145,6 +146,7 @@ about-networking-ssl-tokens-protocol-unknown = Unknown
 about-networking-ssl-tokens-protocol-not-decoded = Not decoded
 
 ## Table of the certificates stored for the TLS tokens, each once.
+
 about-networking-ssl-tokens-certs-heading = Certs
 about-networking-ssl-tokens-cert-subject = Subject
 about-networking-ssl-tokens-cert-issuer = Issuer
@@ -159,6 +161,7 @@ about-networking-ssl-tokens-cert-size = { $size } B
 
 ## Summary above the TLS tokens table: each "-term" message labels the
 ## messages that follow it.
+
 about-networking-ssl-tokens-summary-tokens-term = Tokens
 about-networking-ssl-tokens-summary-compression-term = Compressed
 # $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
@@ -188,6 +191,7 @@ about-networking-ssl-tokens-summary-capacity-percent = { $percent }% used
 ## once, however many tokens use it, so the tokens' cache space excludes their
 ## certificates. In the legend, "@" joins a number of items and the cache space
 ## they take.
+
 # $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
 # $count (Number) - Number of unexpired tokens of that protocol
 # $size (Number) - Cache space taken by those tokens, in kilobytes

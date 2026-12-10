@@ -9,23 +9,3 @@
 
 browser-neterror-short-desc-redirect-loop = Dinuktalan ti { -brand-short-name } nga ipatpatudo ti serbidor dagiti dawat gapo kadaytoy a pagtaengan babaen ti wagas a saanto malpas uray saan kaanoman.
 browser-neterror-short-desc-proxy-connect-failure = Naituding ti { -brand-short-name } nga agarmat iti proxy nga agpappaay iti panilpo.
-
-## Short descriptions of page load errors
-## Variables:
-##   $url (String) - The address that could not be loaded.
-
-
-## Short descriptions of page load errors
-## Variables:
-##   $hostname (String) - The host name of the server, e.g. "example.com".
-
-
-## Short descriptions of page load errors
-## Variables:
-##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
-
-
-## Short descriptions of page load errors
-## Variables:
-##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
-

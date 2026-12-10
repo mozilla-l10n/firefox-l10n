@@ -148,7 +148,3 @@ a11y-android-role-superscript = superscript
 a11y-android-heading-level = kopniveau { $level }
 a11y-android-state-required = vereist
 a11y-android-state-partially-checked = gedeeltelijk aangevinkt
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

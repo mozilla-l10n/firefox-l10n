@@ -59,9 +59,6 @@ a11y-role-math = கணிதம்
 a11y-role-note = குறிப்பு
 a11y-role-separator = பிரிப்பி
 
-## Values reported to accessibility clients.
-
-
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
@@ -111,7 +108,3 @@ a11y-android-role-mathmlsquareroot = வர்க்க மூலம்
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = தலைப்பு நிலை { $level }
 a11y-android-state-required = அவசியம்
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

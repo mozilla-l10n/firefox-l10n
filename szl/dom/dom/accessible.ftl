@@ -73,9 +73,6 @@ a11y-role-details = detajle
 # The role description for the HTML summary element.
 a11y-role-summary = podsumowanie
 
-## Values reported to accessibility clients.
-
-
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
@@ -127,7 +124,3 @@ a11y-android-role-superscript = superscript
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = nogōwek poziōm { $level }
 a11y-android-state-required = potrzebne
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

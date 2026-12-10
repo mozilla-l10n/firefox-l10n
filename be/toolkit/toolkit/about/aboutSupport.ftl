@@ -235,7 +235,7 @@ intl-regional-prefs = Рэгіянальныя налады
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = Аддаленая адладка (пратакол Chromium)
 remote-debugging-accepting-connections = Прыём злучэнняў

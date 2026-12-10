@@ -10,22 +10,22 @@ storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
 storage-table-empty-text = Dim data'n bresennol ar gyfer y gwesteiwr hwn
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = Gweld a golygu cwcis trwy ddewis gwesteiwr. <a data-l10n-name="learn-more-link">Rhagor</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = Gweld a golygu'r storio lleol trwy ddewis gwesteiwr. <a data-l10n-name="learn-more-link">Rhagor</a>
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = Gweld a golygu storio'r sesiwn trwy ddewis gwesteiwr. <a data-l10n-name="learn-more-link">Rhagor</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = Gweld a dileu cofnodion IndexedDB trwy ddewis cronfa ddata. <a data-l10n-name="learn-more-link">Rhagor</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = Gweld a dileu'r cofnodion storio storfa trwy ddewis storfa. <a data-l10n-name="learn-more-link">Rhagor</a>
 # Hint shown when the extension storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = Gweld a golygu storfa'r estyniad trwy ddewis gwesteiwr. <a data-l10n-name="learn-more-link">Rhagor</a>
 # Placeholder for the searchbox that allows you to filter the table items
 storage-search-box =

@@ -46,9 +46,6 @@ a11y-role-definition = ufafanuzi
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
 a11y-role-figure = umbo
 
-## Values reported to accessibility clients.
-
-
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
@@ -61,7 +58,3 @@ a11y-android-role-imagemap = ramani ya picha
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = kiwango cha kijajuu { $level }
 a11y-android-state-required = inahitajika
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

@@ -31,7 +31,7 @@ about-debugging-sidebar-runtime-item-name =
 about-debugging-sidebar-runtime-item-name-no-device =
     .title = { $displayName }
 # Text to show in the footer of the sidebar that links to a help page
-# (currently: https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/)
+# (currently: https://source.firefox.dev/docs/devtools-user/about_colon_debugging/)
 about-debugging-sidebar-support = డీబగ్గింగ్ తోడ్పాటు
 # Text to show as the ALT attribute of a help icon that accompanies the help about
 # debugging link in the footer of the sidebar

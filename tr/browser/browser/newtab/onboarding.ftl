@@ -407,7 +407,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Kapattığınız 
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = İstediğiniz zaman “Tüm sekmeleri listele” menüsünden sekme gruplarınızı yeniden açabilirsiniz.
 tab-groups-onboarding-dismiss = Tamam
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = Sekme grupları otomatik kaydedilir. Onlara buradan ulaşabilirsiniz.
 
 ## Multi Profiles feature onboarding messages

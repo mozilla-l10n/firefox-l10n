@@ -25,19 +25,9 @@ neterror-return-to-previous-page-button = Bumalik
 neterror-return-to-previous-page-recommended-button = Bumalik (Inirerekomenda)
 neterror-view-certificate-link = Ipakita ang Certificate
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Mukhang ang iyong mga setting ng seguridad sa network ay maaaring magdulot nito. Nais mo bang maibalik ang mga default na setting?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -96,18 +86,6 @@ neterror-load-error-connection = Kung hindi ka nakakapag-load ng kahit anong mga
 neterror-load-error-firewall = Kung ang iyong computer o network ay pinoprotektahan ng isang firewall o proxy, siguruhing pinapayagan ang { -brand-short-name } na makakonekta sa Web.
 neterror-captive-portal = Kailangan mo munang mag-log in sa network na ito bago mo maaccess ang Internet.
 neterror-dns-not-found-hint-header = <strong>Kung tama ang address na iyong inilagay, maaari kang:</strong>
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
 
 ##
 
@@ -179,9 +157,6 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Kung hindi ka pamilyar sa <
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = Ang <b>{ $hostname }</b> ay may security policy na tinatawag na HTTP Strict Transport Security (HSTS), na ang ibig sabihin ay magko-connect lang ang { -brand-short-name } dito sa isang ligtas na paraan. Hindi ka maaaring magdagdag ng exception para mabisita ang site na ito.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

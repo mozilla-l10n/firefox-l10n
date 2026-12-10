@@ -25,19 +25,9 @@ neterror-return-to-previous-page-button = Vés arrere
 neterror-return-to-previous-page-recommended-button = Vés arrere (recomanat)
 neterror-view-certificate-link = Mostra el certificat
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Pareix que la configuració actual de seguretat a la xarxa està causant este error. Voleu utilitzar la configuració per defecte?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -95,18 +85,6 @@ neterror-load-error-try-again = El lloc web podria estar temporalment no disponi
 neterror-load-error-connection = Si no podeu carregar cap pàgina, comproveu la connexió a la xarxa del vostre ordinador.
 neterror-load-error-firewall = Si el vostre ordinador o la vostra xarxa estan protegits per un tallafoc o per un servidor intermediari, assegureu-vos que el { -brand-short-name } tinga permís per accedir al web.
 neterror-captive-portal = Heu d'iniciar la sessió en esta xarxa per poder accedir a Internet.
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
 
 ##
 
@@ -178,9 +156,6 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Si no coneixeu <b>{ $mitm }
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> té una política de seguretat anomenada «HTTP Strict Transport Security» (Seguretat estricta de transport HTTP, o HSTS), que vol dir que el { -brand-short-name } només pot connectar-s'hi de forma segura. No podeu afegir cap excepció per visitar este lloc.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

@@ -7,22 +7,6 @@
 
 neterror-page-title = Tatizo katika kupakia ukurasa
 
-## Error page actions
-
-
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
-##
-
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
-
 ## Short descriptions of page load errors
 
 neterror-short-desc-redirect-loop = Kikomo cha kuelekeza tena URL hii kimekiukwa.  Imeshindwa kupakia ukurasa ulioombwa.  Hii yaweza kuwa imesababishwa na vidakuzi vilivyozuiliwa.
@@ -55,29 +39,12 @@ neterror-short-desc-malware-blocked = Tuvuti kwa { $hostname } imeripotiwa kuwa 
 neterror-short-desc-connection-failure = Muungano ulikataliwa wakati wa kujaribu kuwasiliana na { $hostAndPort }.
 neterror-short-desc-net-interrupt = Muungano kwa { $hostAndPort } ulikatizwa bila kutarajiwa. Data nyingine huenda imehamishwa.
 
-## Short descriptions of page load errors
-## Variables:
-##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
-
-
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } haiwezi kupakia ukurasa huu kwa sababu fulani.
 neterror-load-error-try-again = Tovuti yaweza kuwa haipatikani kwa muda ama inashuguli sana. Jaribu tena katika dakika chache.
 neterror-load-error-connection = Kama umeshindwa kupakia kurasa zozote, kagua muungano mtandao wa tarakilish yako.
 neterror-load-error-firewall = Kama tarakilishi au mtandao wako umelindwa na ngome au mbadala, hakikisha kuwa { -brand-short-name } imeruhusiwa kufikia Wavuti.
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
 
 ##
 
@@ -98,9 +65,6 @@ neterror-content-encoding-error = Tafadhali wasiliana na wamiliki wa tovuti kuwa
 neterror-unsafe-content-type = Tafadhali wasililiana na wamiliki wa tovuti kuwajulisha kuhusu shida hii.
 neterror-corrupted-content-intro = Ukurasa unaojaribu kuangalia hauwezi kuonyeswha kwa sababu unatumia mfanyizo batili au usioauniwa.
 neterror-corrupted-content-contact-website = Tafadhali wasiliana na wamiliki wa wavuti kuwajulisha kuhusu shida hii.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

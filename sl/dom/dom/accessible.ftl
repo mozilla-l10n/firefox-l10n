@@ -148,7 +148,3 @@ a11y-android-role-superscript = nadpisano
 a11y-android-heading-level = naslovna raven { $level }
 a11y-android-state-required = obvezno
 a11y-android-state-partially-checked = delno potrjeno
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

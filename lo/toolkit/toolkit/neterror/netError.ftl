@@ -22,19 +22,6 @@ neterror-return-to-previous-page-button = ກັບຄືນ
 neterror-add-exception-button = ສືບຕໍ່ສໍາລັບເວັບໄຊທ໌ນີ້
 neterror-settings-button = ປ່ຽນການຕັ້ງຄ່າ DNS
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
-##
-
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
-
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = ກະລຸນາກວດສອບເບິງວ່າ URL ແມ່ນຖືກຕ້ອງແລ້ວ ແລະ ລອງໃຫມ່ອີກຄັ້ງ.
@@ -76,18 +63,6 @@ neterror-short-desc-unknown-protocol-found = ຫນຶ່ງໃນດັ່ງ�
 neterror-generic-error = { -brand-short-name } ບໍ່ສາມາດໂຫລດຫນ້າເວັບນີ້ໄດ້ດ້ວຍບາງເຫດຜົນ.
 neterror-captive-portal = ທ່ານຕ້ອງໄດ້ເຂົ້າສູ່ລະບົບເຄືອຂ່າຍນີ້ກ່ອນທີ່ທ່ານຈະເຂົ້າເຖິງອິນເຕີເນັດ.
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-file-not-found-filename = ກວດເບິງຊື່ໄຟລ໌ສຳລັບຕົວພີມໃຫຍ່ ຫລື ການພີມຜິດອື່ນໆ.
@@ -101,9 +76,6 @@ neterror-content-encoding-error = ກະລຸນາຕິດຕໍ່ຫາເ�
 neterror-unsafe-content-type = ກະລຸນາຕິດຕໍ່ຫາເຈົ້າຂອງເວັບໄຊທ໌ນີ້ເພື່ອແຈ້ງບັນຫານີ້.
 # Do not translate "SSL_ERROR_UNSUPPORTED_VERSION".
 neterror-sslv3-used = ຂໍ້ມູນຂັ້ນສູງ: SSL_ERROR_UNSUPPORTED_VERSION
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

@@ -407,7 +407,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Finden Sie Ihre g
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = Öffnen Sie Ihre Tab-Gruppen jederzeit aus dem Menü "Alle Tabs auflisten" wieder.
 tab-groups-onboarding-dismiss = OK
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = Tab-Gruppen werden automatisch gespeichert. Sie finden sie hier.
 
 ## Multi Profiles feature onboarding messages

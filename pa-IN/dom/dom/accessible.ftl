@@ -148,7 +148,3 @@ a11y-android-role-superscript = ਘਾਤ
 a11y-android-heading-level = ਹੈਡਿੰਗ ਪੱਧਰ { $level }
 a11y-android-state-required = ਲੋੜੀਂਦਾ
 a11y-android-state-partially-checked = ਅਧੂਰਾ ਚੁਣਿਆ
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

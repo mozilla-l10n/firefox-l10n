@@ -7,22 +7,6 @@
 
 neterror-page-title = Jumte ci yebum xët wi
 
-## Error page actions
-
-
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
-##
-
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
-
 ## Short descriptions of page load errors
 
 neterror-short-desc-redirect-loop = Diirub jubalaat URL bii weesu na. Fat mi taxaw na. Loolu nakk mën na nekk ab kuki bu boloke.
@@ -55,29 +39,12 @@ neterror-short-desc-malware-blocked = Dal bi ne ci { $hostname } wone nañu ni a
 neterror-short-desc-connection-failure = Jokkoo bañ nañu ko bi ñuy jéema duggante ak { $hostAndPort }.
 neterror-short-desc-net-interrupt = Jokkoo bi ci { $hostAndPort } dafa dog. Xëyna am na ay rootaan yu ñu yonnee.
 
-## Short descriptions of page load errors
-## Variables:
-##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
-
-
 ## Specific error messages
 
 neterror-generic-error = xamu ñu lu tax, { -brand-short-name } mënula yeb xët wi
 neterror-load-error-try-again = Dal bi mën na nekk kenn mënu cee jot walla mu bari liggéey jeemaaatal ci kanam
 neterror-load-error-connection = Su fekkee mënuloo joow ci benn dal, seetal sa jokkoo ordinatëër ak lëkkale gi.
 neterror-load-error-firewall = Su fekkee sa ordinatëër walla sa lëkkale danu leen aar ak paarfë walla benn proxy seetal ndax { -brand-short-name } am ndigal agg ci Web bi.
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
 
 ##
 
@@ -95,9 +62,6 @@ neterror-proxy-connect-failure-settings = Seetal ndax paraameetaru proxy bi jaar
 neterror-proxy-connect-failure-contact-admin = Jokkool ak sa saytukatu lëkkale ngir xam ndax serwëër proxy baa ngiy dox .
 neterror-content-encoding-error = Jéemal wax ak boroom dalub web bi ngir biral ko jafe jafe bi.
 neterror-unsafe-content-type = Jéemal wax ak boroom dalub web bi ngir biral ko jafe jafe bi.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

@@ -407,7 +407,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Găsești grupuri
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = Redeschide grupurile de file în orice moment din meniul Listează toate filele.
 tab-groups-onboarding-dismiss = OK
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = Grupurile de file sunt salvate automat. Le găsești aici.
 
 ## Multi Profiles feature onboarding messages

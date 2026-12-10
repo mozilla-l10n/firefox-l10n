@@ -148,7 +148,3 @@ a11y-android-role-superscript = goi-indizea
 a11y-android-heading-level = { $level } izenburu-maila
 a11y-android-state-required = beharrezkoa
 a11y-android-state-partially-checked = erdizka markatuta
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

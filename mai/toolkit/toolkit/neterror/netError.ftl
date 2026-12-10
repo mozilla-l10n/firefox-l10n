@@ -11,19 +11,6 @@ neterror-page-title = पृष्ठक लोडिंगमे समस्�
 
 neterror-learn-more-link = आओर जानू…
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
-##
-
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
-
 ## Short descriptions of page load errors
 
 neterror-short-desc-redirect-loop = ई URL क लेल पुनर्निर्देशन सीमा  बेसी  हो गेल. आग्रहित पृष्ठ क अपलोड मे असमर्थ. ई कुकीज़ क कारण हो सकैत  अछि  जे रोके गए  अछि .
@@ -71,18 +58,6 @@ neterror-load-error-try-again = साइट अस्थायी रूपस�
 neterror-load-error-connection = जों अहाँ केकरो पृष्ठ कए लोड करबामे असमर्थ छी,  अपन कंप्यूटर सँजाल संयोजनक जाँच करू.
 neterror-load-error-firewall = जों अहाँक कंप्यूटर वा सँजाल केकरो फायरवाल वा प्राक्सीस संरक्षित अछि , सुनिश्चित करू जे { -brand-short-name } वेबक पहुँचबाक लेल अनुमति प्राप्त अछि.
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-file-not-found-filename = कैपिटलाइजेशन अथवा दूसरी टाइपिंग त्रुटि क लेल फाइल नाम जाँचू.
@@ -102,9 +77,6 @@ neterror-content-encoding-error = कृपया वेबसाइट मा�
 neterror-unsafe-content-type = कृपया वेबसाइट मालिक सँ हुनका एहि समस्याक संबंधमे बताबैक लेल संपर्क करू.
 neterror-nss-failure-not-verified = पृष्ठ जेकरा अहाँ देखबाक कोशिश कए रहल छी नहि देखाओल जाए सकैत अछि किएक प्राप्त आंकड़ा क प्रमाणिकता जांचल नहि जाए सकल.
 neterror-nss-failure-contact-website = कृपया वेब साइट मालिक कए एहि समस्याक संबंध मे सूचित करबाक लेल संपर्क करू.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

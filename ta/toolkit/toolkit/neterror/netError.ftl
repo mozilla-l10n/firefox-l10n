@@ -19,19 +19,9 @@ neterror-open-portal-login-page-button = பிணையப் புகுப�
 neterror-pref-reset-button = முன்னிருப்பு அமைவுகளை மீட்டுவை
 neterror-return-to-previous-page-button = பின்செல்
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = உங்கள் பிணையப் பாதுகாப்பு அமைவுகள் இதற்குக் காரணமாக இருக்கலாம். முன்னிருப்பை மீட்டு வைக்கவா?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -86,18 +76,6 @@ neterror-load-error-connection = பக்கத்தை ஏற்ற இயல
 neterror-load-error-firewall = உங்களின் கணினி (அ) பிணைய தீச்சுவர் (அ) பதிலாளால் தடுக்கப்பட்டிருப்பின் அதைச் சரிப்படுத்தி { -brand-short-name } உலாவிக்கு இணையத்தை கிடைக்கச் செய்யவும்.
 neterror-captive-portal = இணையத்தை அணுகுவதற்கு முன் இந்தப் பிணைத்தில் நீங்கள் கட்டாயமாக உள்நுழைய வேண்டும்.
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-file-not-found-filename = தவறாக (அ) பெரிய எழுத்ததுடன் உள்ளிட்டிருந்தால் அதைச் சரிச் செய்யவும்.
@@ -127,9 +105,6 @@ neterror-sslv3-used = கூடுதல் தகவல்: SSL_ERROR_UNSUPPORT
 neterror-inadequate-security-intro = <b>{ $hostname }</b> பழமையான பாதுகாப்பு தொழில்நுட்பத்தைக் கொண்டிருப்பதால் பாதிப்பு ஏற்படும். இணைய திருடர்கள் பாதுகாப்பற்ற தரவுகளை வெளியாக்கலாம். நீங்கள் தளத்தைப் பார்வையிடும் முன் இந்தச் சேவகனை நிர்வகிப்பவர் தளத்தைச் சரி செய்தல் வேண்டும்.
 # Do not translate "NS_ERROR_NET_INADEQUATE_SECURITY".
 neterror-inadequate-security-code = பிழைக் குறியீடு: NS_ERROR_NET_INADEQUATE_SECURITY
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

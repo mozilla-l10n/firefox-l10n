@@ -29,7 +29,6 @@ ipprotection-feature-introduction-link-text-2 = Користите наш нов
 ipprotection-feature-introduction-title-privacy = Додајте још један слој приватности
 ipprotection-feature-introduction-link-text-privacy-1 = Уграђени ВПН услуге <a data-l10n-name="learn-more-vpn">{ -brand-product-name }</a> помаже у заштити вашег прегледања. Изаберите једну од неколико локација како бисте заштитили приватност прегледања.
 ipprotection-feature-introduction-link-text-privacy-3 = Остварите <a data-l10n-name="learn-more-vpn">додатну приватност</a> избором једне од више локација како бисте сакрили то што прегледате.
-# Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = Помаже у скривању ваше локације за <a data-l10n-name="learn-more-vpn">додатну приватност</a> током прегледања. Подесите ВПН на укључено или искључено за одређене странице.
 ipprotection-feature-introduction-text-summer-promo-1 = Укључите га како бисте своје прегледање учинили приватнијим. <a data-l10n-name="summer-promo-link">Остварите неограничен проток</a> и више локација за прегледање. Сада до 31. августа.
 ipprotection-feature-introduction-title-summer-promo = Планирате путовање? Понесите приватност са собом.

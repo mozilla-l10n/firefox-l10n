@@ -38,7 +38,6 @@ ipprotection-feature-introduction-link-text-privacy-1 =
        *[no-cases] <a data-l10n-name="learn-more-vpn">Vestavěná síť VPN aplikace { -brand-product-name }</a> pomáhá chránit vaše prohlížení. Vyberte si z několika umístění, aby bylo vaše prohlížení více v soukromí.
     }
 ipprotection-feature-introduction-link-text-privacy-3 = Získejte <a data-l10n-name="learn-more-vpn">větší soukromí</a> tím, že si vyberete z několika umístění a skryjete tak místo, odkud surfujete.
-# Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = Pomozte skrýt svou polohu a získejte při prohlížení <a data-l10n-name="learn-more-vpn">větší soukromí</a>. Pro vybrané weby můžete VPN zapnout nebo vypnout.
 ipprotection-feature-introduction-text-summer-promo-1 = Zapněte tuto funkci a zajistěte si větší soukromí při prohlížení webu. <a data-l10n-name="summer-promo-link">Získejte neomezenou šířku pásma</a> a více umístění, ze kterých můžete surfovat. Platí do 31. srpna.
 ipprotection-feature-introduction-title-summer-promo = Máte nějaké cestovatelské plány? Vezměte si soukromí s sebou.
@@ -49,7 +48,6 @@ ipprotection-feature-introduction-description-summer-promo =
     }
 ipprotection-feature-introduction-link-text-private-browsing-2 = Použijte naši novou <a data-l10n-name="learn-more-vpn">vestavěnou VPN</a>, skryjte svou polohu a chraňte svá data, i když jste v anonymním okně.
 ipprotection-feature-introduction-description-private-browsing = Procházejte internet s větší ochranou díky skrytí vaší polohy, a to i v anonymním okně.
-# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
 ipprotection-feature-introduction-description-private-browsing-3 = Skryjte při prohlížení svou polohu. Nastavte si pravidla, která VPN zapnou, když chcete <a data-l10n-name="learn-more-vpn">více soukromí</a> nebo procházet web podle své polohy, a vypnou, když ji nepotřebujete.
 ipprotection-feature-introduction-title-captive-portal =
     { -brand-product-name.case-status ->

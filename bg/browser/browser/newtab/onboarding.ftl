@@ -275,7 +275,8 @@ onboarding-checklist-remove-2 = Премахване на списъка със 
 
 ## Tab Groups feature onboarding strings
 
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = Групите раздели се запазват автоматично. Намерете ги тук.
 
 ## Multi Profiles feature onboarding messages

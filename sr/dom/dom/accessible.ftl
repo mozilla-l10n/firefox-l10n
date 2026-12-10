@@ -144,7 +144,3 @@ a11y-android-role-superscript = експонент
 a11y-android-heading-level = ниво угнежђивања { $level }
 a11y-android-state-required = обавезно
 a11y-android-state-partially-checked = делимично проверено
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

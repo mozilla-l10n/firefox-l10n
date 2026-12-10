@@ -3,11 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Actions provided to accessibility clients such as screen readers. They are
-## exposed as the localized names of the actions that can be performed on an
-## element.
-
-
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
 ## users might want to navigate quickly. See this page for more information:
@@ -37,9 +32,6 @@ a11y-role-figure = siqisnchasqa
 a11y-role-heading = Umanchay
 a11y-role-note = Yuyachikuq
 a11y-role-separator = Taqana, Rakina, Taqataqa
-
-## Values reported to accessibility clients.
-
 
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
@@ -92,7 +84,3 @@ a11y-android-role-superscript = wasapaq qawachiq
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = { $level } nisqapa umanchan
 a11y-android-state-required = mañasqa
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

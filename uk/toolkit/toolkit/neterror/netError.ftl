@@ -29,19 +29,9 @@ neterror-add-exception-button = Завжди продовжувати для ц�
 neterror-settings-button = Змінити налаштування DNS
 neterror-view-certificate-link = Переглянути сертифікат
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Схоже, що це можуть спричиняти ваші налаштування безпеки мережі. Чи хочете ви, щоб були відновлені типові налаштування?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -124,12 +114,6 @@ neterror-dns-not-found-offline-hint-header = <strong>Що ви можете зр
 neterror-dns-not-found-offline-hint-different-device = Спробуйте встановити з'єднання на іншому пристрої.
 neterror-dns-not-found-offline-hint-modem = Перевірте свій модем або маршрутизатор.
 neterror-dns-not-found-offline-hint-reconnect = Повторно під'єднайтеся до Wi-Fi.
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
 
 ## TRR-only specific messages
 ## Variables:

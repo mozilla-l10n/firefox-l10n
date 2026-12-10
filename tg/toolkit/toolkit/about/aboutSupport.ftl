@@ -226,7 +226,7 @@ intl-regional-prefs = Танзимоти минтақавӣ
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = Ислоҳи нуқсонҳо ба таври дурдаст (Протоколи «Chromium»)
 remote-debugging-accepting-connections = Пайвастҳои қабулшаванда

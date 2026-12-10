@@ -29,19 +29,9 @@ neterror-add-exception-button = Yal ass ttkemmil i usmel-a
 neterror-settings-button = Beddel iɣewwaṛen DNS
 neterror-view-certificate-link = Sken aselkin
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Akken nettwali, d iɣewwaṛen n tɣellist n uzeṭṭa-inek i d-yewwin ugur-a. Tebɣiḍ ad terreḍ iɣewwaṛen imezwar?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -111,12 +101,6 @@ neterror-dns-not-found-offline-hint-header = <strong>Acu i tzemreḍ ad txedme�
 neterror-dns-not-found-offline-hint-different-device = Ɛreḍ tuqqna ɣef yibenk nniḍen.
 neterror-dns-not-found-offline-hint-modem = Senqed anajkas neɣ ameglay inek.
 neterror-dns-not-found-offline-hint-reconnect = Senser tuqqna sakin qqen ar Wi-Fi tikkelt-nniḍen.
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
 
 ## TRR-only specific messages
 ## Variables:
@@ -207,9 +191,6 @@ certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> ɣur-
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = Tangalt n tuccḍa: { $responsestatus } { $responsestatustext }
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

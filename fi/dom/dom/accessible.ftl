@@ -139,7 +139,3 @@ a11y-android-role-superscript = yläindeksi
 a11y-android-heading-level = otsikkotaso { $level }
 a11y-android-state-required = vaadittu
 a11y-android-state-partially-checked = osittain valittu
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

@@ -25,19 +25,9 @@ neterror-return-to-previous-page-button = Nazod
 neterror-return-to-previous-page-recommended-button = Nazod (Doradzane)
 neterror-view-certificate-link = Pokoż certyfikat
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Zdo sie, co może to być skuli nasztalowań bezpieczyństwa twojigo neca. Wrōcić bazowe nasztalowania?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -102,18 +92,6 @@ neterror-dns-not-found-hint-header = <strong>Jak to je dobro adresa, to idzie:</
 neterror-dns-not-found-hint-try-again = Sprōbuj zaś niyskorzij
 neterror-dns-not-found-hint-check-network = Badnij na swoje połōnczynie z necym
 neterror-dns-not-found-hint-firewall = Badnij jeźli aplikacyjo { -brand-short-name } mo zgoda na połōnczynie z necym (może być szperowano ôd firewalla)
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
 
 ##
 
@@ -183,9 +161,6 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Jak niy poznowosz <b>{ $mit
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = Serwer <b>{ $hostname }</b> mo polityka bezpieczyństwa HTTP Strict Transport Security (HSTS), bez co aplikacyjo { -brand-short-name } poradzi sie ś nim połōnczyć ino bezpiecznie. Niy idzie przidać wyjōntku, coby nawiydzić ta strōna.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

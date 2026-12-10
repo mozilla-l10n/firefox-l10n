@@ -25,19 +25,9 @@ neterror-return-to-previous-page-button = Vanni inderê
 neterror-return-to-previous-page-recommended-button = Vanni inderê (Racomandou)
 neterror-view-certificate-link = Amia certificato
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Pâ che segian e teu inpostaçioin de seguessa a caozâ questo. Ti veu repigiâ e inpostaçioin predefinie?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -93,18 +83,6 @@ neterror-load-error-connection = Se no ti riesci a caregâ nisciunn-a pagina, pr
 neterror-load-error-firewall = Se o teu computer ò a teu conescion en protezui da 'n firewall ò proxy, açertite che { -brand-short-name } o l'agge o permisso de acede a-a Ræ.
 neterror-captive-portal = Ti devi intrâ in sta ræ prima che ti pòsse acede a l'internet.
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-access-denied = O peu ese stæto scancelou,mesciou, ò i permissi de acesso a-i file peuan proibine l'acesso.
@@ -134,9 +112,6 @@ certerror-what-can-you-do-about-it-title = E aloa cöse ti peu fâ?
 certerror-unknown-issuer-what-can-you-do-about-it-website = O problema o l'é corpa do scito e no ti ghe peu fâ ninte.
 certerror-unknown-issuer-what-can-you-do-about-it-contact-admin = Se t'ê inte na ræ aziendale ò ti deuvi 'n software anti-viros, ti peu vedde se l'ascistensa peu agiutate. Ti peu anche informâ i aministratoî do scito che gh'é sto problema chi.
 certerror-bad-cert-domain-what-can-you-do-about-it = Me sa che sto problema o l'é do scito e ti no ti ghe peu fâninte. Diggou a l'aministratô do scito che ti gh'æ sto problema.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

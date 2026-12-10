@@ -73,7 +73,7 @@ about-debugging-sidebar-runtime-item-name =
 about-debugging-sidebar-runtime-item-name-no-device =
     .title = { $displayName }
 # Text to show in the footer of the sidebar that links to a help page
-# (currently: https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/)
+# (currently: https://source.firefox.dev/docs/devtools-user/about_colon_debugging/)
 about-debugging-sidebar-support = Վրիպազերծման աջակցութիւն
 # Text to show as the ALT attribute of a help icon that accompanies the help about
 # debugging link in the footer of the sidebar
@@ -115,13 +115,13 @@ about-debugging-setup-usb-step-enable-debug-firefox2 = Միացնել USB կար
 # USB section step by step guide
 about-debugging-setup-usb-step-plug-device = Միացրեք Android սարքը Ձեր համակարգչին։
 # Text shown in the USB section of the setup page with a link to troubleshoot connection errors.
-# The link goes to https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/index.html#connecting-to-a-remote-device
+# The link goes to https://source.firefox.dev/docs/devtools-user/about_colon_debugging/index.html#connecting-to-a-remote-device
 about-debugging-setup-usb-troubleshoot = USB սարքին միացնելիս խնդիրներ են առաջացել։ <a>Խափանաշտկել</a>
 # Network section of the Setup page
 about-debugging-setup-network =
     .title = Ցանցի գտնուելու վայրը
 # Text shown in the Network section of the setup page with a link to troubleshoot connection errors.
-# The link goes to https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/index.html#connecting-over-the-network
+# The link goes to https://source.firefox.dev/docs/devtools-user/about_colon_debugging/index.html#connecting-over-the-network
 about-debugging-setup-network-troubleshoot = Ցանցի գտնուելու վայրի հետ կապուած խնդիրներ։<a>Խափանաշտկում</a>
 # Text of a button displayed after the network locations "Host" input.
 # Clicking on it will add the new network location to the list.
@@ -176,10 +176,10 @@ about-debugging-runtime-processes =
 about-debugging-runtime-profile-button2 = Հատկագրի կատարումը
 # This string is displayed in the runtime page if the current configuration of the
 # target runtime is incompatible with service workers. "Learn more" points to:
-# https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/index.html#service-workers-not-compatible
+# https://source.firefox.dev/docs/devtools-user/about_colon_debugging/index.html#service-workers-not-compatible
 about-debugging-runtime-service-workers-not-compatible = Ձեր դիտարկիչի կարգաբերումը համատեղելի չէ Service Workers֊ի հետ։ <a>Իմանալ աւելին</a>
 # This string is displayed in the runtime page if the remote browser version is too old.
-# "Troubleshooting" link points to https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/
+# "Troubleshooting" link points to https://source.firefox.dev/docs/devtools-user/about_colon_debugging/
 # { $runtimeVersion } is the version of the remote browser (for instance "67.0a1")
 # { $minVersion } is the minimum version that is compatible with the current Firefox instance (same format)
 about-debugging-browser-version-too-old = Միացուած զննարկիչը հին տարբերակ ունի ({ $runtimeVersion })։ Նուազագոյն համատեղելի տարբերակը ({ $minVersion }) է։ Այս կարգաւորումն անհամատեղելի է եւ կարող է DevTools֊ի խափանման պատճառ դառնալ։ Խնդրում ենք թարմացնել միացուած զննարկիչը։ <a>Անսարքութիւնների կարգաւորում</a>
@@ -187,7 +187,7 @@ about-debugging-browser-version-too-old = Միացուած զննարկիչը հ
 # from Fx 70+ to the old Firefox for Android (aka Fennec) which uses Fx 68.
 about-debugging-browser-version-too-old-fennec = Firefox-ի այս տարբերակը չի կարող վրիպազերծել Firefox-ը  Android (68)-ի համար: Խորհուրդ է տրուում փորձարկելու համար Ձեր հեռախաւսում տեղադրել Firefox Android Nightly: <a>Լրացուցիչ մանրամասներ</a>
 # This string is displayed in the runtime page if the remote browser version is too recent.
-# "Troubleshooting" link points to https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/
+# "Troubleshooting" link points to https://source.firefox.dev/docs/devtools-user/about_colon_debugging/
 # { $runtimeID } is the build ID of the remote browser (for instance "20181231", format is yyyyMMdd)
 # { $localID } is the build ID of the current Firefox instance (same format)
 # { $runtimeVersion } is the version of the remote browser (for instance "67.0a1")

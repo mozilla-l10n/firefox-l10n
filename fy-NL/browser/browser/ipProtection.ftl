@@ -30,14 +30,12 @@ ipprotection-feature-introduction-title-privacy = Foegje noch in laach privacy t
 ipprotection-feature-introduction-title-privacy-1 = Foegje in ekstra laach privacy ta mei ynboude VPN
 ipprotection-feature-introduction-link-text-privacy-1 = De ynboude VPN fan <a data-l10n-name="learn-more-vpn">{ -brand-product-name }</a> helpt jo navigaasje te beskermjen. Kies út ferskate lokaasjes om jo navigaasje mear privee te hâlden.
 ipprotection-feature-introduction-link-text-privacy-3 = Untfang <a data-l10n-name="learn-more-vpn">ekstra privacy</a> troch te kiezen út meardere lokaasjes om te ferbergjen wêr’t jo sneupe.
-# Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = Help jo lokaasje te ferbergjen foar <a data-l10n-name="learn-more-vpn">ekstra privacy</a> wylst jo sneupe. Skeakelje de VPN foar bepaalde websites yn of út.
 ipprotection-feature-introduction-text-summer-promo-1 = Skeakelje it yn om jo navigaasje mear privee te hâlden. <a data-l10n-name="summer-promo-link">Untfang ûnbeheinde bânbreedte</a> en mear lokaasjes om fan te blêdzjen. No oant en mei 31 augustus.
 ipprotection-feature-introduction-title-summer-promo = Hawwe jo reisplannen? Nim jo privacy mei jo mei.
 ipprotection-feature-introduction-description-summer-promo = Gean fierder mei de ynboude VPN fan { -brand-product-name }: mear lokaasjes, ûnbeheinde bânbreedte. No oant en mei 31 augustus.
 ipprotection-feature-introduction-link-text-private-browsing-2 = Brûk ús nije <a data-l10n-name="learn-more-vpn">ynboude VPN</a> om jo lokaasje te ferstopjen en jo gegevens te beskermjen, sels as jo yn in priveefinster binne.
 ipprotection-feature-introduction-description-private-browsing = Navigearje mei ekstra beskerming troch jo lokaasje te ferstopjen, sels as jo in priveefinster brûke.
-# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
 ipprotection-feature-introduction-description-private-browsing-3 = Help jo lokaasje te ferbergjen wylst jo sneupe. Stel regels yn om VPN yn te skeakeljen as jo <a data-l10n-name="learn-more-vpn">ekstra privacy</a> of lokaasje-basearre blêdzjen wolle, en út te skeakeljen as jo dat net wolle.
 ipprotection-feature-introduction-title-captive-portal = Brûke jo iepenbiere wifi? Probearje de ynboude VPN fan { -brand-product-name }.
 ipprotection-feature-introduction-description-captive-portal = Navigearje mei ekstra beskerming troch jo lokaasje te ferstopjen, sels op iepenbiere wifi.

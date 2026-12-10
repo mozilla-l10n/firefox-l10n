@@ -222,7 +222,7 @@ intl-regional-prefs = Տաածաշրջանային նախապատվությու�
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = Հեռակա վրիպազերծման (Chromium հաղորդակարգ)
 remote-debugging-accepting-connections = Ընդունում է միացումները

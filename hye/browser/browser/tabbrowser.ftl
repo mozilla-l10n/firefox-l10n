@@ -58,9 +58,6 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] նուագարկել { $tabCount } ներդիրները
         }
 
-## Tooltips for tab audio control
-
-
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -89,10 +86,6 @@ tabbrowser-confirm-close-windows-button =
 tabbrowser-confirm-close-tabs-with-key-title = Փակել պատուհանը եւ դո՞ւրս գալ { -brand-short-name }-ից։
 tabbrowser-confirm-close-tabs-with-key-button = Դուրս գալ { -brand-short-name }-ից
 
-## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
-## and browser.warnOnQuitShortcut is true.
-
-
 ## Confirmation dialog when opening multiple tabs simultaneously
 
 tabbrowser-confirm-open-multiple-tabs-title = Հաստատել բացումը
@@ -110,9 +103,6 @@ tabbrowser-confirm-open-multiple-tabs-checkbox = Զգուշացնել բազմա
 tabbrowser-confirm-caretbrowsing-title = Գործուն նշորդ
 tabbrowser-confirm-caretbrowsing-message = F7 սեղմելով միանում կամ անջատում են Գործուն Նշորդը։ Այս յատկութիւնը վեբ էջում տեղադրում է շարժական նշորդ՝ հնարաւորութիւն տալով ստեղնաշարի աւգնութեամբ ընտրել որեւէ գրոյթ։ Ցանկանո՞ւմ էք միացնել։
 tabbrowser-confirm-caretbrowsing-checkbox = Այլեւս չցուցադրել այս երկխաւսութեան պատուհանը
-
-## Confirmation dialog for closing all duplicate tabs
-
 
 ## Confirmation dialog when reloading a page that was the result of a form
 ## submission.
@@ -151,42 +141,3 @@ tabbrowser-context-unmute-selected-tabs =
 #   $tabCount (Number): The number of tabs in the current browser window. It will always be 2 at least.
 tabbrowser-ctrl-tab-list-all-tabs =
     .label = Բոլոր { $tabCount } ներդիրները
-
-## Tab manager menu buttons
-## Variables:
-##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
-##                          used when the group's name is empty.
-
-
-##
-
-
-## Tab Groups
-## Variables:
-##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
-##                          used when the group's name is empty.
-
-
-## When collapsed, the tab group label's aria-description will indicate
-## whether the hover menu is open or closed.
-
-
-##
-
-
-## The tab groups list provides a list of all open tab groups and saved tab
-## groups in one place. When the user has no tab groups, the list instead
-## recommends that the user create a tab group.
-
-
-## Open/saved tab group context menu
-
-
-## Tab Notes
-
-
-## Split View
-
-
-## Manage Split View (icon in the address bar & three-dot menu in the footer)
-

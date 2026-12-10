@@ -30,14 +30,12 @@ ipprotection-feature-introduction-title-privacy = Добавьте ещё оди
 ipprotection-feature-introduction-title-privacy-1 = Добавьте ещё один уровень приватности со встроенным VPN
 ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">Встроенный в { -brand-product-name }</a> VPN помогает защитить ваш веб-сёрфинг. Выберите одно из нескольких местоположений, чтобы обеспечить приватность вашего веб-сёрфинга.
 ipprotection-feature-introduction-link-text-privacy-3 = Получите <a data-l10n-name="learn-more-vpn">дополнительную приватность</a>, выбрав одно из множества местоположений, чтобы скрывать своё пребывание в Интернете.
-# Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = Помогите скрыть свое местоположение для <a data-l10n-name="learn-more-vpn">дополнительной конфиденциальности</a> при веб-сёрфинге. Включает или выключает VPN для определенных сайтов.
 ipprotection-feature-introduction-text-summer-promo-1 = Включите его, чтобы сделать ваш веб-сёрфинг более приватным. <a data-l10n-name="summer-promo-link">Получите неограниченную пропускную способность</a> и больше местоположений для веб-сёрфинга. Теперь до 31 августа.
 ipprotection-feature-introduction-title-summer-promo = Есть планы на дорогу? Возьмите приватность с собой.
 ipprotection-feature-introduction-description-summer-promo = Возьмите больше со встроенным VPN в { -brand-product-name }: больше местоположений, неограниченная пропускная способность. Теперь до 31 августа.
 ipprotection-feature-introduction-link-text-private-browsing-2 = Используйте наш новый <a data-l10n-name="learn-more-vpn">встроенный VPN</a>, чтобы скрыть своё местоположение и защитить свои данные, даже когда вы находитесь в приватном окне.
 ipprotection-feature-introduction-description-private-browsing = Работайте в интернете с дополнительной защитой, скрывая своё местоположение, даже когда вы находитесь в приватном окне.
-# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
 ipprotection-feature-introduction-description-private-browsing-3 = Помогите скрыть свое местоположение во время веб-сёрфинга. Установите правила, включающие VPN, когда вы хотите <a data-l10n-name="learn-more-vpn">дополнительную приватность</a> или веб-сёрфинг с учётом местоположения, и выключать, когда вы этого не хотите.
 ipprotection-feature-introduction-title-captive-portal = Используете общедоступный Wi-Fi? Попробуйте встроенный в { -brand-product-name } VPN.
 ipprotection-feature-introduction-description-captive-portal = Работайте в интернете с дополнительной защитой, скрывая своё местоположение даже при подключении к общедоступной сети Wi-Fi.

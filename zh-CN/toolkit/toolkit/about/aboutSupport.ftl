@@ -235,7 +235,7 @@ intl-regional-prefs = 区域偏好
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = 远程调试（Chromium 协议）
 remote-debugging-accepting-connections = 接受连接

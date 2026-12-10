@@ -143,7 +143,3 @@ a11y-android-role-superscript = en posiziun auta
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = livel da titels { $level }
 a11y-android-state-required = obligatoric
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

@@ -135,7 +135,7 @@ intl-regional-prefs = علاقائی ترجیحات
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = بعدیدی ڈیبگنگ (کرومیم پروٹوکول)
 remote-debugging-accepting-connections = روابط قبول کرہا  ھے

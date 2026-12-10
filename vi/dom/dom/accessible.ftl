@@ -142,7 +142,3 @@ a11y-android-role-superscript = chỉ số trên
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = tiêu đề cấp { $level }
 a11y-android-state-required = yêu cầu
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

@@ -66,7 +66,7 @@ about-debugging-sidebar-runtime-item-name =
 about-debugging-sidebar-runtime-item-name-no-device =
     .title = { $displayName }
 # Text to show in the footer of the sidebar that links to a help page
-# (currently: https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/)
+# (currently: https://source.firefox.dev/docs/devtools-user/about_colon_debugging/)
 about-debugging-sidebar-support = Assistèntzia pro sa curretzione de faddinas
 # Text to show as the ALT attribute of a help icon that accompanies the help about
 # debugging link in the footer of the sidebar
@@ -96,7 +96,7 @@ about-debugging-setup-usb-status-updating = Atualizende...
 # USB section step by step guide
 about-debugging-setup-usb-step-plug-device = Acàpia su dispositivu Android a s'elaboradore tuo
 # Text shown in the USB section of the setup page with a link to troubleshoot connection errors.
-# The link goes to https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/index.html#connecting-to-a-remote-device
+# The link goes to https://source.firefox.dev/docs/devtools-user/about_colon_debugging/index.html#connecting-to-a-remote-device
 about-debugging-setup-usb-troubleshoot = Problemas de connessione cun su dispositivu USB? <a>Modalidade de curretzione de faddinas</a>
 # Network section of the Setup page
 about-debugging-setup-network =

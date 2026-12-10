@@ -143,7 +143,3 @@ a11y-android-role-superscript = esponent
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = Livel di intestasion { $level }
 a11y-android-state-required = domandât
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

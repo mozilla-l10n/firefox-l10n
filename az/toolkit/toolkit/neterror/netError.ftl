@@ -45,11 +45,6 @@ neterror-search-cta-error-code = Xəta kodu: { $error }
 
 neterror-pref-reset = Şəbəkə təhlükəsizliyi tənzimləmələri buna səbəb ola bilər. Standart tənzimləməri geri yükləmək istəyirsinizmi?
 
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
-
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Lütfən, URL ünvanının doğru olduğuna əmin olun və təkrar yoxlayın.
@@ -114,18 +109,6 @@ neterror-dns-not-found-hint-check-network-2 = Şəbəkə bağlantınızı yoxlay
 neterror-dns-not-found-hint-firewall-2 = { -brand-short-name } səyyahının internetə çıxış icazəsinin olduğunu yoxlayın (internetə qoruyucu divar (firewall) arxasından qoşulmuş ola bilərsiniz).
 neterror-dns-not-found-offline-hint-header = <strong>Bununla bağlı nə edə bilərsiz?</strong>
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-file-not-found-filename = Faylın adını böyük hərf və ya digər yazı xətaları üçün yoxlayın.
@@ -184,9 +167,6 @@ certerror-bad-cert-domain-what-can-you-do-about-it = Böyük ehtimalla bu saytı
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> saytının HTTP Strict Transport Security (HSTS) adlı təhlükəsizlik siyasəti var, bu deməkdir ki, { -brand-short-name } bununla ancaq təhlükəsiz əlaqə qura bilər. Bu sayta istisna verə bilməzsiz.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

@@ -22,19 +22,9 @@ neterror-return-to-previous-page-button = Dok cen
 neterror-return-to-previous-page-recommended-button = Dok cen (Kicwako)
 neterror-view-certificate-link = Nen Catibiket
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = Nen calo ter me ber bedo per netwak mamegi aye tye ka kelo man. Imito ni ki dwok ter makwongo?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -90,18 +80,6 @@ neterror-load-error-connection = Ka pe iromo cano pot buk mo keken, ngi kakube m
 neterror-load-error-firewall = Ka ce komputa onyo kakube ni kigengo ki lagwok komputa onyo latic pi lawote, nen ni meno { -brand-short-name } tye ki rukuca me donyo i Kakube.
 neterror-captive-portal = Myero kong i dony iyie netwak man me nongo intanet
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-file-not-found-filename = Ngi nying pwail pi nukta madongo onyo coc mogo ma pe kicoyo maber.
@@ -135,9 +113,6 @@ neterror-network-protocol-error-intro = Pot buk ma i tye katemo neno ne pe romo 
 neterror-network-protocol-error-contact-website = Tim ber i kube ki wegi di bar me Web me minigi ngec pi peko man.
 certerror-what-can-you-do-about-it-title = Ngo ma i twero timo pire?
 certerror-bad-cert-domain-what-can-you-do-about-it = Peko ne tutwale twero bedo ki kakube, ki gin mo pe ma itwero timo yubo ne. Itwero miyo ngec me peko man bot luloc me kakube.
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

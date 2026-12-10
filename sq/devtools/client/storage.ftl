@@ -10,22 +10,22 @@ storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
 storage-table-empty-text = Pa të dhëna të pranishme për strehën e përzgjedhur
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = Shihni dhe përpunoni cookie-et duke përzgjedhur një strehë. <a data-l10n-name="learn-more-link">Mësoni më tepër</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = Shihni dhe përpunoni depozitën vendore duke përzgjedhur një strehë. <a data-l10n-name="learn-more-link">Mësoni më tepër</a>
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = Shihni dhe përpunoni depozitën e sesionit duke përzgjedhur një strehë. <a data-l10n-name="learn-more-link">Mësoni më tepër</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = Shihni dhe fshini zëra IndexedDB duke përzgjedhur një bazë të dhënash. <a data-l10n-name="learn-more-link">Mësoni më tepër</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = Shihni dhe fshini zërat e depozitimit në fshehtinë duke përzgjedhur një depozitë. <a data-l10n-name="learn-more-link">Mësoni më tepër</a>
 # Hint shown when the extension storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = Shihni dhe përpunoni depozitën e zgjerimeve duke përzgjedhur një strehë. <a data-l10n-name="learn-more-link">Mësoni më tepër</a>
 # Placeholder for the searchbox that allows you to filter the table items
 storage-search-box =

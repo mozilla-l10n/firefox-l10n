@@ -10,22 +10,22 @@ storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
 storage-table-empty-text = Majun taq tzij k'o pa ri ruk'u'x samaj xcha'
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = Ketz'et chuqa' kenuk' taq kuki rik'in nicha' jun ruk'u'x samaj. <a data-l10n-name="learn-more-link">Tetamäx ch'aqa' chik</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = Ketz'et chuqa' kenuk' ri yakoj chupam rik'in nicha' jun ruk'u'x samaj. <a data-l10n-name="learn-more-link">Tetamäx ch'aqa' chik</a>
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = Ketz'et chuqa' kenuk' ri yakoj molojri'ïl rik'in nicha' jun ruk'u'x samaj. <a data-l10n-name="learn-more-link">Tetamäx ch'aqa' chik</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = Ketz'et chuqa' keyuj taq rokitz'ib' IndexedDB rik'in nicha' jun rucholxe'el tzij. <a data-l10n-name="learn-more-link">Tetamäx ch'aqa' chik</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = Ketz'et chuqa' keyuj taq rokitz'ib' ruyakoj kache rik'in nicha' jun yakoj. <a data-l10n-name="learn-more-link">Tetamäx ch'aqa' chik</a>
 # Hint shown when the extension storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = Ketz'et chuqa' kenuk' ri yakoj k'amal rik'in nicha' jun ruk'u'x samaj. <a data-l10n-name="learn-more-link">Tetamäx ch'aqa' chik</a>
 # Placeholder for the searchbox that allows you to filter the table items
 storage-search-box =

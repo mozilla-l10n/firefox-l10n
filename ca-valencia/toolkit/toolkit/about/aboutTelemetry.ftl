@@ -37,7 +37,7 @@ about-telemetry-fetch-stack-symbols = Obtén els noms de les funcions per a les 
 about-telemetry-page-subtitle = Esta pàgina conté la informació del rendiment, ús i personalitzacions recopilada per a la telemesura. Esta informació s'envia a { $telemetryServerOwner } per ajudar a millorar { -brand-full-name }.
 # string used as a placeholder for the search field
 # More info about it can be found here:
-# https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/main-ping.html
+# https://source.firefox.dev/docs/toolkit/components/telemetry/telemetry/data/main-ping.html
 # Variables:
 #   $selectedTitle (string) - The section name from the structure of the ping.
 about-telemetry-filter-placeholder =

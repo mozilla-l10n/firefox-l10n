@@ -35,9 +35,6 @@ a11y-role-figure = maat
 a11y-role-heading = tñuur chaabkyak
 a11y-role-separator = chapayt ujinchu
 
-## Values reported to accessibility clients.
-
-
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
@@ -57,10 +54,3 @@ a11y-android-role-togglebutton = boton chu ujinchu
 a11y-android-role-treetable = taabl chapaayt knaabchu ( Mas o menos)
 a11y-android-role-caption = chkyuuk
 a11y-android-role-definitionlist = kwaach tñuur ŕit
-
-## Object descriptions and states announced by TalkBack on Android.
-
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

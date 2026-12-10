@@ -30,14 +30,12 @@ ipprotection-feature-introduction-title-privacy = Afegiu una altra capa de priva
 ipprotection-feature-introduction-title-privacy-1 = Afegiu una capa més de privadesa amb la VPN integrada
 ipprotection-feature-introduction-link-text-privacy-1 = La VPN integrada del <a data-l10n-name="learn-more-vpn">{ -brand-product-name }</a> ajuda a protegir la navegació. Trieu entre diverses ubicacions per a navegar amb més privadesa.
 ipprotection-feature-introduction-link-text-privacy-3 = Obteniu <a data-l10n-name="learn-more-vpn">més privadesa</a> triant entre diverses ubicacions per amagar des d'on navegueu.
-# Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = Ajudeu a amagar la vostra ubicació per tenir <a data-l10n-name="learn-more-vpn">més privadesa</a> mentre navegueu. Activeu o desactiveu la VPN per a determinats llocs.
 ipprotection-feature-introduction-text-summer-promo-1 = Activeu-ho per mantenir la privadesa de la navegació. <a data-l10n-name="summer-promo-link">Obteniu amplada de banda il·limitada</a> i més ubicacions des de les quals navegar. Ara fins al 31 d'agost.
 ipprotection-feature-introduction-title-summer-promo = Teniu pensat anar de viatge? Emporteu-vos-hi la privadesa.
 ipprotection-feature-introduction-description-summer-promo = Aneu més lluny amb la VPN integrada del { -brand-product-name }: més ubicacions, amplada de banda il·limitada. Ara fins al 31 d'agost.
 ipprotection-feature-introduction-link-text-private-browsing-2 = Feu servir la nostra nova <a data-l10n-name="learn-more-vpn">VPN integrada</a> per a amagar la vostra ubicació i protegir les dades, fins i tot des d'una finestra privada.
 ipprotection-feature-introduction-description-private-browsing = Navegueu amb protecció addicional amagant la vostra ubicació, fins i tot des d'una finestra privada.
-# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
 ipprotection-feature-introduction-description-private-browsing-3 = Ajudeu a amagar la vostra ubicació mentre navegueu. Definiu regles per activar la VPN quan vulgueu <a data-l10n-name="learn-more-vpn">més privadesa</a> o navegar segons la ubicació, i per desactivar-la quan no.
 ipprotection-feature-introduction-title-captive-portal = En una Wi-Fi pública? Proveu la VPN integrada del { -brand-product-name }.
 ipprotection-feature-introduction-description-captive-portal = Navegueu amb protecció addicional amagant la ubicació, fins i tot en xarxes Wi-Fi públiques.

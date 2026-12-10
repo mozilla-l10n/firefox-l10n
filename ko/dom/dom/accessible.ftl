@@ -148,7 +148,3 @@ a11y-android-role-superscript = 위첨자
 a11y-android-heading-level = 제목 레벨 { $level }
 a11y-android-state-required = 필수
 a11y-android-state-partially-checked = 부분적으로 체크됨
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

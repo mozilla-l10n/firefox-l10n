@@ -232,7 +232,7 @@ intl-regional-prefs = Cài đặt khu vực
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = Gỡ lỗi từ xa (Giao thức Chromium)
 remote-debugging-accepting-connections = Cho phép kết nối

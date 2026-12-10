@@ -162,12 +162,6 @@ neterror-dns-not-found-offline-hint-different-device = Покушајте да �
 neterror-dns-not-found-offline-hint-modem = Проверите свој модем или рутер.
 neterror-dns-not-found-offline-hint-reconnect = Прекините везу и поново се повежите на бежичну мрежу.
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
 ## TRR-only specific messages
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

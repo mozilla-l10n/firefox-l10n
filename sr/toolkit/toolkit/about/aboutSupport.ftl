@@ -222,7 +222,7 @@ intl-regional-prefs = Регионална подешавања
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = Удаљено уклањање грешака (Chromium Protocol)
 remote-debugging-accepting-connections = Прихватање веза

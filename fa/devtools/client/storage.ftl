@@ -10,22 +10,22 @@ storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
 storage-table-empty-text = برای میزبان انتخاب‌شده هیچ داده‌ای وجود ندارد
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = با انتخاب یک میزبان، کلوچک‌‌ها را ببینید و ویرایش کنید. <a data-l10n-name="learn-more-link">بیشتر بدانید</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = با انتخاب یک میزبان، ذخیره‌سازی محلی را ببینید و ویرایش کنید. <a data-l10n-name="learn-more-link">بیشتر بدانید</a>
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = با انتخاب یک میزبان، ذخیره‌سازی جلسه را ببینید و ویرایش کنید. <a data-l10n-name="learn-more-link">بیشتر بدانید</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = با انتخاب یک پایگاه داده، موارد IndexedDB را ببینید و حذف کنید. <a data-l10n-name="learn-more-link">بیشتر بدانید</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = با انتخاب یک ذخیره‌گاه، موارد ذخیره‌سازی حافظهٔ نهان را ببینید و حذف کنید. <a data-l10n-name="learn-more-link">بیشتر بدانید</a>
 # Hint shown when the extension storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = با انتخاب یک میزبان، ذخیره‌سازی افزونه را ببینید و ویرایش کنید. <a data-l10n-name="learn-more-link">بیشتر بدانید</a>
 # Placeholder for the searchbox that allows you to filter the table items
 storage-search-box =

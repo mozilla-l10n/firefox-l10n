@@ -32,7 +32,3 @@ boxmodel-offset-parent-title = Offset parent ຂອງອົງປະກອບ�
 #   $width (String): The width of the selected element.
 #   $height (String): The height of the selected element.
 boxmodel-dimensions = { $width }×{ $height }
-
-## Labels read by screen readers, to communicate the visual information of the
-## box model in a more explicit form.
-

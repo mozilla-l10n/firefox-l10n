@@ -64,11 +64,6 @@ neterror-search-cta-learn-more = තව දැනගන්න
 
 neterror-pref-reset = ඔබගේ ජාලයේ ආරක්‍ෂණ සැකසුම් මෙයට හේතු විය හැකි බව පෙනෙයි. ඔබට පෙරනිමි සැකසුම් ප්‍රත්‍යර්පණය කිරීමට වුවමනා ද?
 
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
-
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = ඒ.ස.නි. නිවැරදි දැයි පරීක්‍ෂා කර නැවත උත්සාහ කරන්න.
@@ -105,11 +100,6 @@ neterror-short-desc-deceptive-blocked = කූට පිටුවක් ලෙ�
 
 neterror-short-desc-connection-failure = { $hostAndPort } සම්බන්ධ කර ගැනීමට තැත් කිරීමේදී සම්බන්ධතාව ප්‍රතික්‍ෂේප විය.
 
-## Short descriptions of page load errors
-## Variables:
-##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
-
-
 ## Specific error messages
 
 neterror-generic-error = යම් හේතුවක් මත { -brand-short-name } මෙම පිටුව පූරණය නොකරයි.
@@ -130,12 +120,6 @@ neterror-dns-not-found-hint-check-network-2 = ඔබගේ අන්තර්ජ
 neterror-dns-not-found-hint-firewall-2 = { -brand-short-name } සඳහා අන්තර්ජාල ප්‍රවේශයට අවසර තිබේදැයි බලන්න. (ඔබ සම්බන්‍ධිත නමුත් ගිනිපවුරක් පිටුපස විය හැකිය).
 neterror-dns-not-found-offline-hint-header = <strong>මේ ගැන ඔබට කුමක් කළ හැකිද?</strong>
 neterror-dns-not-found-offline-hint-reconnect = වයි-ෆයි විසන්ධි කර යළි සම්බන්‍ධ කරන්න.
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
 
 ## TRR-only specific messages
 ## Variables:
@@ -206,9 +190,6 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = <b>{ $mitm }</b> පිළ�
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = දෝෂයේ කේතය: { $responsestatus } { $responsestatustext }
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

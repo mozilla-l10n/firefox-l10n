@@ -143,7 +143,3 @@ a11y-android-role-superscript = надрядковий символ
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = рівень заголовка { $level }
 a11y-android-state-required = вимагається
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

@@ -195,7 +195,7 @@ intl-regional-prefs = Ismenyifen n temnaḍt
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = Tamseɣtayt tanmeggagt (Aneggaf Chromium )
 remote-debugging-accepting-connections = Aqbal n tuqqniwin

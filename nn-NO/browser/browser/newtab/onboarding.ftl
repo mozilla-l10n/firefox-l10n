@@ -406,7 +406,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Finn dei attlatne
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = Opne fanegruppene dine på nytt frå List opp alle faner-menyen når som helst.
 tab-groups-onboarding-dismiss = OK
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = Fanegrupper blir automatisk lagra. Finn dei her.
 
 ## Multi Profiles feature onboarding messages

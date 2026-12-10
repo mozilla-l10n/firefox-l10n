@@ -148,7 +148,3 @@ a11y-android-role-superscript = powyšene
 a11y-android-heading-level = nadpismowa runina { $level }
 a11y-android-state-required = trěbny
 a11y-android-state-partially-checked = zdźěla přepruwowany
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

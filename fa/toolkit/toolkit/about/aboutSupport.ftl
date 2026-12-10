@@ -232,7 +232,7 @@ intl-regional-prefs = تنظیمات منطقه‌ای
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = دیباگ از راه دور (پروتکل کرومیوم)
 remote-debugging-accepting-connections = پذیرش اتصال‌ها

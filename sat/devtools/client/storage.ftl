@@ -10,22 +10,22 @@ storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
 storage-table-empty-text = ᱵᱟᱪᱷᱟᱣ ᱟᱠᱟᱱ ᱦᱚᱥᱴ ᱞᱟᱹᱜᱤᱫ ᱡᱟᱦᱟᱸᱱ ᱰᱮᱴᱟ ᱵᱟᱹᱱᱩᱜᱼᱟ
 # Hint shown when the cookies storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cookies/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = ᱦᱚᱥᱴ ᱵᱟᱪᱷᱟᱣ ᱠᱟᱛᱮ ᱠᱩᱠᱤᱡᱽ ᱧᱮᱞ ᱟᱨ ᱥᱟᱯᱲᱟᱣ ᱢᱮ᱾ <a data-l10n-name="learn-more-link">ᱵᱟᱹᱲᱛᱤ ᱵᱟᱰᱟᱭ ᱢᱮ</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-localstorage-hint = ᱢᱤᱫ ᱦᱚᱥᱴ ᱵᱟᱪᱷᱟᱣ ᱠᱟᱛᱮ ᱞᱚᱠᱟᱞ ᱥᱴᱚᱨᱮᱡᱽ ᱧᱮᱞ ᱟᱨ ᱥᱟᱯᱲᱟᱣ ᱢᱮ᱾ <a data-l10n-name="learn-more-link">ᱵᱟᱹᱲᱛᱤ ᱵᱟᱰᱟᱭ ᱢᱮ</a>
 # Hint shown when the session storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/local_storage_session_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = ᱢᱤᱫ ᱦᱚᱥᱴ ᱵᱟᱪᱷᱟᱣ ᱠᱟᱛᱮ ᱥᱮᱥᱚᱱ ᱥᱴᱚᱨᱮᱡᱽ ᱧᱮᱞ ᱟᱨ ᱥᱟᱯᱲᱟᱣ ᱢᱮ᱾ <a data-l10n-name="learn-more-link">ᱵᱟᱹᱲᱛᱤ ᱵᱟᱰᱟᱭ ᱢᱮ</a>
 # Hint shown when the IndexedDB storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/indexeddb/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/indexeddb/
 storage-table-type-indexeddb-hint = ᱢᱤᱫ ᱰᱮᱴᱟᱵᱮᱥ ᱵᱟᱪᱷᱟᱣ ᱠᱟᱛᱮ IndexedDB ᱟᱫᱮᱨ ᱟᱠᱟᱱᱟᱜ ᱠᱚ ᱧᱮᱞ ᱟᱨ ᱜᱮᱫ ᱜᱤᱰᱤ ᱢᱮ᱾<a data-l10n-name="learn-more-link">ᱵᱟᱹᱲᱛᱤ ᱵᱟᱰᱟᱭ ᱢᱮ᱾</a>
 # Hint shown when the cache storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/cache_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/cache_storage/
 storage-table-type-cache-hint = ᱢᱤᱫ ᱥᱴᱚᱨᱮᱡᱽ ᱵᱟᱪᱷᱟᱣ ᱠᱟᱛᱮ ᱠᱮᱪ ᱥᱴᱚᱨᱮᱡᱽ ᱧᱮᱞ ᱟᱨ ᱜᱮᱫ ᱜᱤᱰᱤ ᱢᱮ᱾ <a data-l10n-name="learn-more-link">ᱵᱟᱹᱲᱛᱤ ᱵᱟᱰᱟᱭ ᱢᱮ᱾</a>
 # Hint shown when the extension storage type is selected. Clicking the link will open
-# https://firefox-source-docs.mozilla.org/devtools-user/storage_inspector/extension_storage/
+# https://source.firefox.dev/docs/devtools-user/storage_inspector/extension_storage/
 storage-table-type-extensionstorage-hint = ᱢᱤᱫ ᱦᱚᱥᱴ ᱵᱟᱪᱷᱟᱣ ᱠᱟᱛᱮ ᱮᱠᱥᱴᱮᱱᱥᱚᱱ ᱥᱴᱚᱨᱮᱡᱽ ᱧᱮᱞ ᱟᱨ ᱥᱟᱯᱲᱟᱣ ᱢᱮ᱾ <a data-l10n-name="learn-more-link">ᱵᱟᱹᱲᱛᱤ ᱵᱟᱰᱟᱭ ᱢᱮ᱾</a>
 # Placeholder for the searchbox that allows you to filter the table items
 storage-search-box =

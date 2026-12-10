@@ -148,7 +148,3 @@ a11y-android-role-superscript = felső index
 a11y-android-heading-level = { $level } fejlécszint
 a11y-android-state-required = szükséges
 a11y-android-state-partially-checked = részlegesen bejelölve
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

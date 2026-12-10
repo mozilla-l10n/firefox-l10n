@@ -66,9 +66,6 @@ a11y-role-tooltip = ເຄັດລັບເຄື່ອງມື
 a11y-role-separator = ໂຕແບ່ງ
 a11y-role-tab-panel = ແຜງແຖບ
 
-## Values reported to accessibility clients.
-
-
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
@@ -120,7 +117,3 @@ a11y-android-role-superscript = ຕົວຍົກ
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = ຫົວຂໍ້ລຳດັບທີ່ { $level }
 a11y-android-state-required = ຕ້ອງການ
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-

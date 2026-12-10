@@ -394,7 +394,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = 可以在網址�
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = 隨時從「列出所有分頁」選單重新開啟分頁群組。
 tab-groups-onboarding-dismiss = 確定
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = 會自動儲存分頁群組，可在此處找到它們。
 
 ## Multi Profiles feature onboarding messages

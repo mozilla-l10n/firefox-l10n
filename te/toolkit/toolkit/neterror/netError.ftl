@@ -23,19 +23,9 @@ neterror-pref-reset-button = అప్రమేయ అమరికలను ప�
 neterror-return-to-previous-page-button = వెనక్కి వెళ్ళు
 neterror-return-to-previous-page-recommended-button = వెనక్కి వెళ్ళు (సిఫారసుచేయబడింది)
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = ఇది మీ నెట్‌వర్కు భద్రతా అమరికల వల్ల అయివుండవచ్చనిపిస్తోంది. అప్రమేత అమరికలను పునరుద్ధరించమంటారా?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -91,18 +81,6 @@ neterror-load-error-connection = మీరు వేరే పేజీలేమ
 neterror-load-error-firewall = మీ కంప్యూటరు లేదా నెట్‌వర్కు ఫైర్‌వాల్ లేక ప్రాక్సీ సంరక్షణలో ఉంటే, { -brand-short-name }కి జాలాన్ని వాడుకునే అనుమతి ఉండేలా చూడండి.
 neterror-dns-not-found-hint-try-again = తరువాత మళ్ళీ ప్రయత్నించండి
 
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
 ##
 
 neterror-file-not-found-filename = కేపిటలైజేషన్ లేదా ఇతర టైపింగు పొరపాట్లు ఫైలు పేరులో ఉన్నాయేమో చూడండి.
@@ -133,9 +111,6 @@ neterror-inadequate-security-intro = <b>{ $hostname }</b> కాలం చెల
 # Do not translate "NS_ERROR_NET_INADEQUATE_SECURITY".
 neterror-inadequate-security-code = దోష సంకేతం: NS_ERROR_NET_INADEQUATE_SECURITY
 certerror-what-can-you-do-about-it-title = దీని గురించి మీరు ఏం చేయవచ్చు?
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

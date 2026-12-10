@@ -404,7 +404,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Encontre os seus 
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = Volte a abrir os seus grupos de separadores a partir do menu Listar Todos os Separadores, sempre que quiser.
 tab-groups-onboarding-dismiss = Ok
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = Os grupos de separadores são guardados automaticamente. Encontre-os aqui.
 
 ## Multi Profiles feature onboarding messages

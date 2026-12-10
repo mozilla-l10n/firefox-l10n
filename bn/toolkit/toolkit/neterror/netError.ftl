@@ -25,19 +25,9 @@ neterror-return-to-previous-page-button = পিছনে ফিরে যাও
 neterror-return-to-previous-page-recommended-button = পেছনে যান (সুপারিশকৃত)
 neterror-view-certificate-link = সার্টিফিকেট প্রদর্শন
 
-## Search call-to-action shown on the online dnsNotFound error page when
-## browser.netError.searchCTA.enabled is true. Offers a one-click web search
-## derived from the address that failed to resolve.
-
-
 ##
 
 neterror-pref-reset = আপনার নেটওয়ার্কের সুরক্ষা সেটিং এই সমস্যা কারণ বলে প্রতীয়মান হচ্ছে। আপনি কি সেটিং পূর্বাবস্থায় ফিরিয়ে নিতে চান?
-
-## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
-## environment variable is set, which causes { -brand-short-name } to log TLS
-## session keys that can be used to decrypt encrypted network traffic.
-
 
 ## Short descriptions of page load errors
 
@@ -102,18 +92,6 @@ neterror-dns-not-found-hint-header = <strong>যদি আপনি সঠিক
 neterror-dns-not-found-hint-try-again = পরে আবার চেষ্টা করুন
 neterror-dns-not-found-hint-check-network = আপনার নেটওয়ার্ক সংযোগ পরীক্ষা করুন
 neterror-dns-not-found-hint-firewall = পরীক্ষা করুন যে { -brand-short-name }-এর ওয়েবে প্রবেশ করার অনুমতি রয়েছে (আপনি হয়ত ফায়ারওয়ালের পিছনে সংযুক্ত আছেন)
-
-## Hints shown, as one list of steps, when a connection to this computer
-## (localhost) is refused.
-## Variables:
-##   $port (String) - The port number the connection was refused on.
-
-
-## TRR-only specific messages
-## Variables:
-##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
 
 ##
 
@@ -183,9 +161,6 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = আপনি যদি <b>{
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> এর HTTP স্ট্রিক্ট ট্রান্সপোর্ট সিকিউরিটি (এইচএসটিএস) নামে একটি নিরাপত্তা নীতি রয়েছে, যার মানে হল যে { -brand-short-name } শুধুমাত্র নিরাপদভাবে সংযোগ করতে পারবে। আপনি এই সাইট দেখার জন্য কোন ব্যতিক্রম যোগ করতে পারবেন না।
-
-## Felt Privacy V1 Strings
-
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

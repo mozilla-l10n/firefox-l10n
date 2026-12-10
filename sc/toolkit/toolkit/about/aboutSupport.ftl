@@ -186,7 +186,7 @@ intl-regional-prefs = Preferèntzias regionales
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = Curretzione de faddinas in remotu (protocollu Chromium)
 remote-debugging-accepting-connections = Connessiones atzetadas

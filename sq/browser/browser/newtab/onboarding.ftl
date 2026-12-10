@@ -404,7 +404,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Gjeni grupet tuaj
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = Rihapni kurdo grupet tuaj të skedave, që nga menuja “Shfaq Krejt Skedat”.
 tab-groups-onboarding-dismiss = OK
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = Grupet e skedave ruhen vetvetiu. Gjejini këtu.
 
 ## Multi Profiles feature onboarding messages

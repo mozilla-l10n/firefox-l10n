@@ -71,9 +71,6 @@ a11y-role-details = detalles
 # The role description for the HTML summary element.
 a11y-role-summary = sumariu
 
-## Values reported to accessibility clients.
-
-
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
@@ -86,10 +83,3 @@ a11y-android-role-listboxoption = opción
 a11y-android-role-mathmlcell = caxella
 a11y-android-role-mathmlfraction = fraición
 a11y-android-role-mathmlsquareroot = raíz cuadrada
-
-## Object descriptions and states announced by TalkBack on Android.
-
-
-## Keyboard modifier key names exposed to assistive technologies on macOS when
-## exposing aria-keyshortcuts via AXKeyShortcutsValue.
-
