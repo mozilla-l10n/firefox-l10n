@@ -44,6 +44,7 @@ tabbrowser-confirm-close-tabs-button = To ntab yinom mu
 ## Confirmation dialog when reloading a page that was the result of a form
 ## submission.
 
+tabbrowser-confirm-repost-message = Sɛ wo pɛ sɛ wo kyerɛ krataafa yi a, ɛwɔ sɛ { -brand-short-name } de infɔmehyɛn kɔ ama woetumi asan ayɛ dwumadi (te sɛ nhwehwɛmu anaaso dwumadi foforo bi) a wo hyɛɛ no dadaw.
 tabbrowser-confirm-repost-resend-button = San-soma-kɔ
 
 ##
