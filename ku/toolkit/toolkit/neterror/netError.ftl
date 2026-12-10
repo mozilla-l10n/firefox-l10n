@@ -26,6 +26,7 @@ neterror-learn-more-link = Bêtir bizane…
 
 ## Short descriptions of page load errors
 
+neterror-short-desc-redirect-loop = Dem têra beralîkirina vê girêdanê nekir. Rûpel li yê tê xwestin nayê barkirin.
 neterror-short-desc-net-reset = Di vî pelî de dane tune ye.
 neterror-short-desc-not-cached = Ev belge êdî tune ye.
 neterror-short-desc-net-offline = Dema negirîdayî be, ev belge nayê nîşandan. Ji bo bibî girêdayî, ji pêşeka Pelê Negirêdayî Bixebite nîşan bike.
@@ -45,17 +46,21 @@ neterror-short-desc-file-not-found = Pela { $url } nayê dîtin. Ji kerema xwe c
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-net-timeout = Dem têra girêdana digel { $hostname } 'e nekir.
 neterror-short-desc-malware-blocked = Malpera li ser { $hostname }'ê wekî malpereke êrîşkan hate raporkirin û di çarçoveya vebijêrkên te yên ewlekariyê hate astengkirin.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = Xwesteka ji bo girêdana digel { $hostAndPort } 'ê hat redkirin.
+neterror-short-desc-net-interrupt = Girêdana digel { $hostAndPort } 'ê ji nedî ve hat birîn. Hinek dane hatin verêkirin.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = Yek ji van ({ $protocols }) ne protokoleke tomarkirî ye yan jî ji bo vê naverokê ne destûrgirtî ye.
 
 ## Specific error messages
 
