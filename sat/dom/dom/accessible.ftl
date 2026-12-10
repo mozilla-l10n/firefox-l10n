@@ -30,11 +30,15 @@ a11y-action-click-ancestor = ᱦᱟᱯᱲᱟᱢ ᱨᱮ ᱚᱛᱚᱭ ᱢᱮ
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = ᱵᱮᱱᱚᱨ
+a11y-landmark-complementary = ᱡᱩᱴᱤᱡᱟᱜ
+a11y-landmark-region = ᱴᱚᱴᱷᱟ
 a11y-landmark-main = ᱢᱩᱬᱩᱛ
 a11y-landmark-navigation = ᱯᱟᱱᱛᱮ ᱚᱲᱟᱜ
 a11y-landmark-search = ᱯᱟᱱᱛᱮ
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML ᱡᱤᱱᱤᱥ
@@ -74,3 +78,25 @@ a11y-role-highlight = ᱪᱤᱱᱦᱟᱹᱯᱟᱜ
 a11y-role-details = ᱵᱤᱵᱨᱚᱬ ᱠᱚ
 # The role description for the HTML summary element.
 a11y-role-summary = ᱥᱟᱨᱛᱮᱫ
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-mathmlroot = ᱨᱩᱴ
+a11y-android-role-mathmlsquareroot = ᱥᱠᱣᱮᱨ ᱨᱩᱴ
+a11y-android-role-subscript = ᱥᱟᱹᱵᱥᱠᱨᱤᱯᱴ
+a11y-android-role-superscript = ᱥᱩᱯᱟᱹᱨᱥᱠᱨᱤᱯᱴ
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = ᱪᱮᱛᱟᱱ ᱧᱩᱛᱩᱢ ᱛᱟᱷ { $level }
+a11y-android-state-required = ᱞᱟᱜᱛᱤ ᱞᱮᱱᱟ
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
