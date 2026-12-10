@@ -99,6 +99,43 @@ a11y-input-color-value = { $red }% čerwjeny { $green }% zeleny { $blue }% módr
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = menijowa lajsta
+a11y-android-role-scrollbar = suwanska lajsta
+a11y-android-role-menupopup = wuskakowacy meni
+a11y-android-role-pane = wobłuk
+a11y-android-role-toolbar = symbolowa lajsta
+a11y-android-role-statusbar = statusowa lajsta
+a11y-android-role-columnheader = špaltowa hłowa
+a11y-android-role-rowheader = rjadkowa hłowa
+a11y-android-role-link = wotkaz
+a11y-android-role-outline = wobrys
+a11y-android-role-outlineitem = wobrysowy element
+a11y-android-role-propertypage = strona kajkosćow
+a11y-android-role-combobox = kombinaciske polo
+a11y-android-role-spinbutton = wjerćite tłóčatko
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animacija
+a11y-android-role-buttonmenu = tłóčatkowy meni
+a11y-android-role-whitespace = prózdny rum
+a11y-android-role-pagetablist = lisćina rajtarkow
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = zapisk menija kontrolnych kašćikow
+a11y-android-role-radiomenuitem = zapisk menija opciskich tłóčatkow
+a11y-android-role-textcontainer = tekstowa schownja
+a11y-android-role-togglebutton = přesaltowanske tłóčatko
+a11y-android-role-treetable = štomowa tabela
+a11y-android-role-caption = popis
+a11y-android-role-comboboxlist = lisćina kombinaciskeho pola
+a11y-android-role-comboboxoption = nastajenje kombinaciskeho pola
+a11y-android-role-imagemap = wotkazowa karta
+a11y-android-role-listboxoption = nastajenje
+a11y-android-role-listbox = lisćinowy kašćik
+a11y-android-role-flatequation = jednora runica
+a11y-android-role-definitionlist = definiciska lisćina
+a11y-android-role-mathmltable = matematiska tabela
+a11y-android-role-mathmlcell = cela
+a11y-android-role-mathmlenclosed = zapřijaty
+a11y-android-role-mathmlfraction = łamk
 a11y-android-role-mathmlroot = korjeń
 a11y-android-role-mathmlsquareroot = kwadratny korjeń
 a11y-android-role-subscript = znižene
@@ -110,6 +147,7 @@ a11y-android-role-superscript = powyšene
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = nadpismowa runina { $level }
 a11y-android-state-required = trěbny
+a11y-android-state-partially-checked = zdźěla přepruwowany
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
