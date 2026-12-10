@@ -7,3 +7,6 @@
 ### Highlighters are visualizations that DevTools draws on top of content to aid
 ### in understanding content sizing, etc.
 
+# Text displayed in the Eyedropper, after a checkmark, when the user selects a
+# color and it is copied to the clipboard.
+eyedropper-color-copied = បាន​ចម្លង
