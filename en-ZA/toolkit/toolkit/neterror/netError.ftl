@@ -28,12 +28,16 @@ neterror-return-to-previous-page-button = Go Back
 
 ## Short descriptions of page load errors
 
+neterror-short-desc-redirect-loop = Redirection limit for this URL exceeded. Unable to load the requested page. This may be caused by cookies that are blocked.
+neterror-short-desc-net-reset = The document contains no data.
 neterror-short-desc-not-cached = This document is no longer available.
 neterror-short-desc-net-offline = This document cannot be displayed while offline. To go online, uncheck Work Offline from the File menu.
 neterror-short-desc-is-printing = The document cannot change while Printing or in Print Preview.
 neterror-short-desc-proxy-resolve-failure = The proxy server you have configured could not be found. Please check your proxy settings and try again.
 neterror-short-desc-proxy-connect-failure = The connection was refused when attempting to contact the proxy server you have configured. Please check your proxy settings and try again.
 neterror-short-desc-unsafe-content-type = The page you are trying to view cannot be shown because it is contained in a file type that may not be safe to open. Please contact the website owners to inform them of this problem.
+neterror-short-desc-csp-blocked = This page has a content security policy that prevents it from being loaded in this way.
+neterror-short-desc-inadequate-security = The website tried to negotiate an inadequate level of security.
 neterror-short-desc-denied-port-access = Access to the port number given has been disabled for security reasons.
 
 ## Short descriptions of page load errors
@@ -41,22 +45,29 @@ neterror-short-desc-denied-port-access = Access to the port number given has bee
 ##   $url (String) - The address that could not be loaded.
 
 neterror-short-desc-file-not-found = The file { $url } cannot be found. Please check the location and try again.
+neterror-short-desc-file-access-denied = The file at { $url } is not readable.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-net-timeout = The operation timed out when attempting to contact { $hostname }.
 neterror-short-desc-malware-blocked = The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.
+neterror-short-desc-unwanted-blocked = The site at { $hostname } has been reported as serving unwanted software and has been blocked based on your security preferences.
+neterror-short-desc-deceptive-blocked = This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = The connection was refused when attempting to contact { $hostAndPort }.
+neterror-short-desc-net-interrupt = The connection to { $hostAndPort } has terminated unexpectedly. Some data may have been transferred.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = One of the following ({ $protocols }) is not a registered protocol or is not allowed in this context.
 
 ## Specific error messages
 
