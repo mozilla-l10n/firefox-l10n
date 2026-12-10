@@ -39,6 +39,9 @@ downloads-cmd-clear-downloads =
     .accesskey = b
 # Displayed when hovering a complete download, indicates that it's possible to
 # open the file using an app available in the system.
+downloads-open-file-2 = Xhal yets ndedizh
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
 downloads-open-file =
     .value = Xhal yets ndedizh
 
