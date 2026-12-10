@@ -29,9 +29,45 @@ neterror-add-exception-button = Selalu lanjutkan untuk situs ini
 neterror-settings-button = Ubah Pengaturan DNS
 neterror-view-certificate-link = Tampilkan Sertifikat
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Tampaknya setelan keamanan jaringan Anda yang mungkin menyebabkan ini. Ingin setelan baku dipulihkan?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Silakan periksa apakah URL sudah benar, lalu coba lagi.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Berkas { $url } tidak ditemukan. Periksa alamat lokasi dan coba lagi.
+neterror-short-desc-file-access-denied = Berkas pada { $url } tidak dapat dibaca.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
 
 ## Specific error messages
 
@@ -54,6 +90,12 @@ neterror-dns-not-found-offline-hint-header = <strong>Apa yang dapat Anda lakukan
 neterror-dns-not-found-offline-hint-different-device = Coba sambungkan di perangkat lain.
 neterror-dns-not-found-offline-hint-modem = Periksa modem atau router Anda.
 neterror-dns-not-found-offline-hint-reconnect = Putuskan dan sambungkan kembali ke Wi-Fi.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -151,6 +193,9 @@ certerror-coep-learn-more = Pelajari lebih lanjut tentang Cross Origin Embedder 
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = Kode kesalahan: { $responsestatus } { $responsestatustext }
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
