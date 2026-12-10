@@ -7,3 +7,10 @@
 
 dom-get-element-by-id-empty-param = Tugadh teaghrán folamh do getElementById().
 dom-document-write-ignored = Rinneadh neamhaird de ghlao document.write() ó script sheachtrach a bhí lódáilte go haisioncronach.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Ceangal obtha agus iarracht ar siúl { $url } a rochtain.
+dom-connection-interrupted = Scoireadh gan choinne den cheangal le { $url }. Seans gur aistríodh roinnt sonraí.
