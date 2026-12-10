@@ -46,6 +46,23 @@ neterror-pref-reset = Tampaknya setelan keamanan jaringan Anda yang mungkin meny
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Silakan periksa apakah URL sudah benar, lalu coba lagi.
+neterror-short-desc-redirect-loop = Batas maksimum jumlah pengalihan untuk URL telah dilewati.  Laman tidak dapat dimuat.  Kemungkinan hal ini disebabkan oleh pemblokiran kuki.
+neterror-short-desc-client-socket-misconfiguration = Klien salah dikonfigurasi dan tidak tahu bagaimana berkomunikasi dengan server.
+neterror-short-desc-net-reset = Dokumen tidak mengandung data.
+neterror-short-desc-not-cached = Dokumen berikut tidak lagi tersedia
+neterror-short-desc-net-offline = Dokumen berikut tidak dapat ditampilkan dalam Mode Luring. Untuk tersambung lagi, matikan pilihan Mode Luring dari menu Berkas.
+neterror-short-desc-is-printing = Dokumen tidak boleh berubah saat Mencetak atau saat Pratinjau Cetak.
+neterror-short-desc-proxy-resolve-failure = Server proksi yang disebutkan pada Pengaturan tidak ditemukan. Periksa pengaturan proksi dan coba lagi.
+neterror-short-desc-proxy-connect-failure = Sambungan ditolak ketika mencoba menghubungi server proksi yang diatur pada pengaturan. Periksa pengaturan proksi dan coba lagi.
+neterror-short-desc-unsafe-content-type = Laman yang ingin dibuka tidak bisa ditampilkan karena mengandung jenis berkas yang mungkin tidak aman untuk dibuka. Mohon hubungi pemilik situs web mengenai masalah ini.
+neterror-short-desc-addon-blocked = Situs diblokir demi keamanan Anda.
+neterror-short-desc-csp-blocked = Laman mengandung kebijakan keamanan konten yang mencegahnya untuk dimuat dengan cara ini.
+neterror-short-desc-xfo-blocked = Laman mengandung kebijakan X-Frame-Options yang mencegahnya untuk dimuat dalam konteks ini.
+neterror-short-desc-inadequate-security = Situs web mencoba menegosiasikan tingkat keamanan yang tidak memadai.
+neterror-short-desc-network-protocol-error = { -brand-short-name } telah mengalami pelanggaran protokol jaringan yang tidak bisa diperbaiki.
+neterror-short-desc-basic-http-auth-disabled = Seseorang yang berpura-pura menjadi situs tersebit dapat mencoba mencuri info Anda. Pengaturan sambungan Anda juga mungkin tidak diatur dengan benar.
+neterror-short-desc-denied-port-access = Akses pada nomor port tersebut telah dinonaktifkan untuk alasan keamanan.
+neterror-short-desc-coop-coep = Laman ini belum dimuat karena sepertinya konfigurasi keamanan tidak cocok dengan laman sebelumnya.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -53,21 +70,34 @@ neterror-short-desc-malformed-uri = Silakan periksa apakah URL sudah benar, lalu
 
 neterror-short-desc-file-not-found = Berkas { $url } tidak ditemukan. Periksa alamat lokasi dan coba lagi.
 neterror-short-desc-file-access-denied = Berkas pada { $url } tidak dapat dibaca.
+neterror-short-desc-http-error-page = { $url } mengirim kembali kesalahan.
+neterror-short-desc-server-error = { $url } mungkin memiliki masalah sementara atau mungkin telah dipindahkan.
+neterror-short-desc-corrupted-content = Situs di { $url } terkena pelanggaran protokol jaringan yang tidak dapat diperbaiki.
+neterror-short-desc-invalid-header-value = { $url } mengirim balik header dengan karakter kosong yang tidak diizinkan oleh standar keamanan web.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = { $hostname } tidak dapat ditemukan. Silakan periksa namanya dan coba lagi.
+neterror-short-desc-net-timeout = Proses time-out saat mencoba menghubungi { $hostname }.
+neterror-short-desc-malware-blocked = Situs di { $hostname } telah dilaporkan sebagai situs penyerang dan telah diblokir sesuai dengan pengaturan keamanan Anda.
+neterror-short-desc-harmful-blocked = Situs di { $hostname } telah dilaporkan sebagai situs yang memiliki potensi bahaya dan telah diblokir berdasarkan preferensi keamanan Anda.
+neterror-short-desc-unwanted-blocked = Situs di { $hostname } telah dilaporkan sebagai situs yang melayani perangkat lunak yang tidak diinginkan dan telah diblokir sesuai dengan pengaturan keamanan Anda.
+neterror-short-desc-deceptive-blocked = Laman web di { $hostname } telah dilaporkan sebagai situs tipuan dan telah diblokir sesuai dengan pengaturan keamanan Anda.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = Sambungan ditolak saat mencoba menghubungi { $hostAndPort }.
+neterror-short-desc-net-interrupt = Sambungan ke { $hostAndPort } terhenti tiba-tiba. Kemungkinan sebagian data telah ditransfer.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = Salah satu dari protokol berikut ({ $protocols }) bukan protokol yang terdaftar atau tidak diizinkan dalam konteks ini.
 
 ## Specific error messages
 
