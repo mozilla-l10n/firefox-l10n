@@ -46,6 +46,21 @@ neterror-pref-reset = I para ch'ils parameters da segirezza da tia rait chaschun
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Controllescha che l'URL saja correct ed emprova anc ina giada.
+neterror-short-desc-redirect-loop = Surpassà la limita da renviaments per quest URL. Impussibel da chargiar la pagina dumandada. Eventualmain èn cookies bloccads la raschun per quest problem.
+neterror-short-desc-net-reset = Il document na cuntegna naginas datas.
+neterror-short-desc-not-cached = Quest document n'è betg pli disponibel.
+neterror-short-desc-net-offline = Quest document na po betg vegnir mussà, sche ti es offline. Deactivescha "Lavurar offline" en il menu "Datoteca" per midar en il modus online.
+neterror-short-desc-is-printing = Impussibel da modifitgar il document durant la stampa u la prevista da stampa.
+neterror-short-desc-proxy-resolve-failure = Impussibel da chattar il proxy server configurà da tai. Controllescha per plaschair ils parameters da proxy ed emprova anc ina giada.
+neterror-short-desc-proxy-connect-failure = Cun empruvar da contactar il proxy server che ti has configurà è la connexiun vegnida refusada. Controllescha per plaschair ils parameters da proxy ed emprova anc ina giada.
+neterror-short-desc-unsafe-content-type = La pagina che ti vuls vesair na po betg vegnir mussada, perquai ch'ella cuntegna in tip da datoteca che na po eventualmain betg vegnir avert a moda segira. Contactescha per plaschair ils administraturs da la pagina d'internet per infurmar els davart quest problem.
+neterror-short-desc-csp-blocked = Questa pagina ha ina directiva da segirezza dal cuntegn (content security policy) che impedescha che la pagina vegnia chargiada uschia.
+neterror-short-desc-xfo-blocked = Questa pagina ha ina directiva X-Frame-Options che impedescha che la pagina vegnia chargiada en quest context.
+neterror-short-desc-inadequate-security = La pagina-web ha empruvà da negoziar in nivel da segirezza inadequat.
+neterror-short-desc-network-protocol-error = { -brand-short-name } ha constatà ina violaziun dal protocol da rait. Impussibel da reparar.
+neterror-short-desc-basic-http-auth-disabled = Insatgi che pretenda dad esser la website pudess empruvar dad engular tias datas. Eventualmain èn era tes parameters da connexiun configurads nuncorrectamain.
+neterror-short-desc-denied-port-access = L'access al numer da port inditgà è vegnì deactivà per motivs da segirezza.
+neterror-short-desc-coop-coep = Questa pagina n’è betg vegnida chargiada perquai ch’i para che la configuraziun da segirezza na correspundia betg a la pagina precedenta.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -53,21 +68,34 @@ neterror-short-desc-malformed-uri = Controllescha che l'URL saja correct ed empr
 
 neterror-short-desc-file-not-found = Impussibel da chattar la datoteca { $url }. Controllescha per plaschair l'adressa ed emprova anc ina giada.
 neterror-short-desc-file-access-denied = La datoteca sin { $url } n'è betg legibla.
+neterror-short-desc-http-error-page = { $url } ha tramess enavos in’errur.
+neterror-short-desc-server-error = Eventualmain sa tracti dad in problem temporar u che { $url } è vegnì spustà.
+neterror-short-desc-corrupted-content = Cun chargiar la pagina { $url } è vegnì violà il protocol da rait. Impussibel da reparar.
+neterror-short-desc-invalid-header-value = { $url } ha tramess enavos in chau-pagina cun caracters vids betg permess da standards da segirezza dal web.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = Impussibel da chattar { $hostname }. Controllescha per plaschair il num ed emprova anc ina giada.
+neterror-short-desc-net-timeout = Surpassà la limita da temp cun connectar cun { $hostname }.
+neterror-short-desc-malware-blocked = La pagina { $hostname } è annunziada sco pagina attatganta e vegn bloccada sin fundament da tias preferenzas da segirezza.
+neterror-short-desc-harmful-blocked = La pagina { $hostname } è vegnida annunziada sco pagina potenzialmain privlusa e vegn bloccada sin fundament da tias preferenzas da segirezza.
+neterror-short-desc-unwanted-blocked = La pagina { $hostname } è vegnida annunziada sco pagina che cuntegna software nungiavischada e vegn bloccada sin fundament da tias preferenzas da segirezza.
+neterror-short-desc-deceptive-blocked = La pagina { $hostname } è annunziada sco pagina che engiona e vegn bloccada sin fundament da tias preferenzas da segirezza.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = Cun empruvar da contactar { $hostAndPort } è la connexiun vegnida refusada.
+neterror-short-desc-net-interrupt = La connexiun cun { $hostAndPort } è vegnida interrutta nunspetgadamain. Ina part da las datas è eventualmain vegnida transferida.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = In dals suandants protocols ({ $protocols }) n'è betg in protocol registrà u n'è betg lubì en quest context.
 
 ## Specific error messages
 
