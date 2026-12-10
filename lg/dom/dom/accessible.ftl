@@ -26,10 +26,12 @@ a11y-action-cycle = Nkulungo
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = bendela
 a11y-landmark-main = main
 a11y-landmark-search = noonya
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Ebirimu HTML
@@ -39,3 +41,17 @@ a11y-role-tab = awadirira
 a11y-role-term = ekigambo
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = okunnyonnyola
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+
+## Object descriptions and states announced by TalkBack on Android.
+
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
