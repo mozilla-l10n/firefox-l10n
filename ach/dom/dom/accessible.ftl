@@ -26,11 +26,15 @@ a11y-action-cycle = Lawala
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = bendera
+a11y-landmark-complementary = mapat
+a11y-landmark-region = kabedo
 a11y-landmark-main = mapire tek
 a11y-landmark-navigation = wot
 a11y-landmark-search = yeny
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Gin manonge iye HTML
@@ -70,3 +74,24 @@ a11y-role-highlight = lanyut
 a11y-role-details = kore ki kore
 # The role description for the HTML summary element.
 a11y-role-summary = wiyewiye
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-mathmlroot = root
+a11y-android-role-mathmlsquareroot = square root
+a11y-android-role-subscript = subscript
+a11y-android-role-superscript = superscript
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = rwom me wiye { $level }
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
