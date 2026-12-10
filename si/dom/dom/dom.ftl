@@ -9,3 +9,9 @@
 # Variables:
 #   $entryTypes (String) - Comma-separated list of the entry types that were ignored.
 dom-performance-observer-unsupported-entry-types = සහාය නොදක්වන entryTypes නොසලකයි: { $entryTypes }.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = { $url } සම්බන්ධ කර ගැනීමට තැත් කිරීමේදී සම්බන්ධතාව ප්‍රතික්‍ෂේප විය.
