@@ -26,6 +26,8 @@ a11y-action-cycle = Òbrócë
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = baner
+a11y-landmark-complementary = ekstra
 a11y-landmark-main = przédny
 a11y-landmark-navigation = nawigacjô
 a11y-landmark-search = szëkba
@@ -89,9 +91,13 @@ a11y-android-role-imagemap = mapa òbrôzków
 a11y-android-role-listboxoption = òptacje lëstë wëbierkù
 a11y-android-role-listbox = pùdełkò wëbierkù
 a11y-android-role-flatequation = plazaté równanié
+a11y-android-role-definitionlist = lësta definicjów
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = léga nôdpisu { $level }
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
