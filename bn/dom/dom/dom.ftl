@@ -17,3 +17,10 @@ dom-performance-observer-no-valid-entry-types = কোনো বৈধ এন্
 #   $tagName (String) - Tag name of the element that starts the loop.
 #   $id (String) - ID of the element.
 dom-svg-reference-loop = আইডি “{ $tagName }” এর SVG <{ $id }> এর রেফারেন্স লুপ আছে।
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = { $url } এর সাথে যোগাযোগ করার সময় সংযোগ প্রত্যাখ্যান করা হয়েছে।
+dom-connection-interrupted = { $url } এর সাথে সংযোগটি অপ্রত্যাশিতভাবে বিচ্ছিন্ন করা হয়েছে। সম্ভবত কিছু তথ্য আদান-প্রদান হয়েছে।
