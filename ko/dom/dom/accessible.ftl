@@ -46,7 +46,8 @@ a11y-role-section-footer = 섹션 바닥글
 # The role description for a section header.
 a11y-role-section-header = 섹션 머리글
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML 콘텐츠
@@ -94,3 +95,19 @@ a11y-role-summary = 요약
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% 빨간색 { $green }% 녹색 { $blue }% 파란색
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-subscript = 아래첨자
+a11y-android-role-superscript = 위첨자
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = 제목 레벨 { $level }
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
