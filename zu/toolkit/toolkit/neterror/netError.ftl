@@ -26,6 +26,14 @@ neterror-page-title = Kune nkinga ekulayisheni ikhasi
 ## Short descriptions of page load errors
 
 neterror-short-desc-redirect-loop = Ukuqondisa kwenye indawo futhi le-URL sekweqe izinga elifanele. Ayikwazi ukulayisha ikhasi eliceliwe. Lokhu kungase kubangelwe amakukizi avimbile.
+neterror-short-desc-net-reset = Le dokhumenti ayinakwaziswa.
+neterror-short-desc-not-cached = Lo mbhalo awusatholakali.
+neterror-short-desc-net-offline = Le dokhumenti ngeke ivezwe ungekho ku-Inthanethi. Ukuze ungene ku-Inthanethi, susa uqhwishi kokuthi Sebenza Ungekho Ku-Inthanethi oHlwini Lokukhona Efayeleni.
+neterror-short-desc-is-printing = Le dokhumenti ngeke ishintshe isaPrinta noma iseMbonweni Wokuzoprintwa.
+neterror-short-desc-proxy-resolve-failure = Le seva ye-proxy oyihlelile ayitholakalanga. Sicela uhlole indlela okuhleleke ngayo i-proxy yakho uphinde uzame.
+neterror-short-desc-proxy-connect-failure = Ukuxhuma kwenqatshiwe lapho uzama ukuthinta iseva ye-proxy oyihlelile. Sicela uhlole indlela okuhleleke ngayo i-proxy yakho uphinde uzame.
+neterror-short-desc-unsafe-content-type = Le khasi ozama ukulibuka alikwazi ukuboniswa ngoba liqukethwe ngohlobo lwefayela ekungenzeka lingaphepheli ukuvulwa. Sicela uxhumane nabanikazi bewebhusayithi ukuze ubazise ngalenkinga.
+neterror-short-desc-denied-port-access = Ukungena kule nombolo yephothi enikeziwe akusebenzanga ngezizathu zokuvikeleka.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -38,6 +46,7 @@ neterror-short-desc-file-not-found = Ifayela { $url } alitholakali. Sicela uhlol
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
 neterror-short-desc-net-timeout = Loku kusebenza kuphelelwe isikhathi lapho uzama ukuthinta u-{ $hostname }.
+neterror-short-desc-malware-blocked = Isayithi elise-{ $hostname } libikwenjenge sayithi lokuhlasela futhi lavinjelwa ngokuya ngokuthandwa kwakho kwezokuphepha.
 
 ## Short descriptions of page load errors
 ## Variables:
