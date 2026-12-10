@@ -158,6 +158,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = Të mbyllen skeda të përs�
 tabbrowser-confirm-close-all-duplicate-tabs-text = Do të mbyllim skeda të përsëdytura në këtë dritare. Skeda e fundit aktive do të mbesë hapur.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Mbylli skedat
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Për të shfaqur këtë faqe, { -brand-short-name }-i duhet të dërgojë të dhëna që do të shkaktojnë përsëritjen e cilitdo veprim (fjala vjen, kërkim, ose ripohim porosie) që po kryhej më parë.
+tabbrowser-confirm-repost-resend-button = Ridërgoje
+
 ##
 
 # Variables:
