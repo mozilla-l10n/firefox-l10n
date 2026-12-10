@@ -82,6 +82,7 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Please check that the URL is correct and try again.
+neterror-short-desc-redirect-loop = Redirection limit for this URL exceeded. Unable to load the requested page. This may be caused by cookies that are blocked.
 neterror-short-desc-client-socket-misconfiguration = The client is misconfigured and doesn’t know how to communicate with the server.
 neterror-short-desc-net-reset = The document contains no data.
 neterror-short-desc-not-cached = This document is no longer available.
@@ -95,6 +96,7 @@ neterror-short-desc-csp-blocked = This page has a content security policy that p
 neterror-short-desc-xfo-blocked = This page has an X-Frame-Options policy that prevents it from being loaded in this context.
 neterror-short-desc-inadequate-security = The website tried to negotiate an inadequate level of security.
 neterror-short-desc-network-protocol-error = { -brand-short-name } has experienced a network protocol violation that cannot be repaired.
+neterror-short-desc-http-auth-scheme-disabled = The authentication method requested by the site has been disabled by your connection settings.
 neterror-short-desc-basic-http-auth-disabled = Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.
 neterror-short-desc-denied-port-access = Access to the port number given has been disabled for security reasons.
 neterror-short-desc-coop-coep = This page has not been loaded because it looks like the security configuration doesn’t match the previous page.
@@ -115,6 +117,7 @@ neterror-short-desc-invalid-header-value = { $url } sent back a header with empt
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
 neterror-short-desc-dns-not-found = { $hostname } could not be found. Please check the name and try again.
+neterror-short-desc-net-timeout = The operation timed out when attempting to contact { $hostname }.
 neterror-short-desc-malware-blocked = The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.
 neterror-short-desc-harmful-blocked = The site at { $hostname } has been reported as a potentially harmful site and has been blocked based on your security preferences.
 neterror-short-desc-unwanted-blocked = The site at { $hostname } has been reported as serving unwanted software and has been blocked based on your security preferences.
@@ -124,11 +127,14 @@ neterror-short-desc-deceptive-blocked = This web page at { $hostname } has been 
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = The connection was refused when attempting to contact { $hostAndPort }.
+neterror-short-desc-net-interrupt = The connection to { $hostAndPort } has terminated unexpectedly. Some data may have been transferred.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = One of the following ({ $protocols }) is not a registered protocol or is not allowed in this context.
 
 ## Specific error messages
 
