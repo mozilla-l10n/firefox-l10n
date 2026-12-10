@@ -53,3 +53,6 @@ simple-highlighters-message = 開啟 prefers-reduced-motion 後，可在設定�
 # Text displayed in a button inside the "simple-highlighters-message" toolbox
 # notification. "Settings" here refers to the DevTools settings panel.
 simple-highlighters-settings-button = 開啟選項
+# Text displayed in the Eyedropper, after a checkmark, when the user selects a
+# color and it is copied to the clipboard.
+eyedropper-color-copied = 已複製
