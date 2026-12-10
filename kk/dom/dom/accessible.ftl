@@ -99,6 +99,43 @@ a11y-input-color-value = { $red }% қызыл { $green }% жасыл { $blue }% 
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = мәзір жолағы
+a11y-android-role-scrollbar = жылжыту жолағы
+a11y-android-role-menupopup = қалқымалы мәзір
+a11y-android-role-pane = панель
+a11y-android-role-toolbar = құралдар панелі
+a11y-android-role-statusbar = қалып-күй жолағы
+a11y-android-role-columnheader = баған тақырыптамасы
+a11y-android-role-rowheader = жол тақырыптамасы
+a11y-android-role-link = байланыс
+a11y-android-role-outline = құрылым
+a11y-android-role-outlineitem = құрылым элементі
+a11y-android-role-propertypage = қасиеттер беті
+a11y-android-role-combobox = тізімді өріс
+a11y-android-role-spinbutton = санағыш
+a11y-android-role-diagram = диаграмма
+a11y-android-role-animation = анимация
+a11y-android-role-buttonmenu = батырмалар мәзірі
+a11y-android-role-whitespace = бос аралық
+a11y-android-role-pagetablist = беттер тізімі
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = мәзірдің белгілеу элементі
+a11y-android-role-radiomenuitem = мәзірдің ауыстыру элементі
+a11y-android-role-textcontainer = мәтін контейнері
+a11y-android-role-togglebutton = ауыстырып қосқыш батырмасы
+a11y-android-role-treetable = ағаш тектес кесте
+a11y-android-role-caption = айдар
+a11y-android-role-comboboxlist = тізімі бар өріс
+a11y-android-role-comboboxoption = тізімі бар өрістің опциясы
+a11y-android-role-imagemap = суретінің картасы
+a11y-android-role-listboxoption = опция
+a11y-android-role-listbox = тізімді жолақ
+a11y-android-role-flatequation = жалпақ тендеу
+a11y-android-role-definitionlist = анықтамалар тізімі
+a11y-android-role-mathmltable = математикалық кесте
+a11y-android-role-mathmlcell = ұяшық
+a11y-android-role-mathmlenclosed = жабылған
+a11y-android-role-mathmlfraction = бөлшек
 a11y-android-role-mathmlroot = түбір
 a11y-android-role-mathmlsquareroot = шаршы түбір
 a11y-android-role-subscript = subscript
@@ -110,6 +147,7 @@ a11y-android-role-superscript = үстіңгі индекс
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = { $level }-ші тақырып деңгейі
 a11y-android-state-required = керек
+a11y-android-state-partially-checked = ішінара белгіленген
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
