@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = suprimir la informació emmagat
 autofill-delete-payment-method-os-prompt-windows = El { -brand-short-name } està intentant suprimir la informació emmagatzemada de formes de pagament. Confirmeu l'accés a aquest compte de Windows a continuació.
 autofill-delete-payment-method-os-prompt-other = El { -brand-short-name } està provant de suprimir la informació emmagatzemada de formes de pagament.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Opcions d'emplenament automàtic de formularis
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Opcions d'emplenament automàtic de formularis
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = No desis mai les targetes
     .accessKey = m
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Voleu actualitzar la targeta?
 credit-card-update-doorhanger-description = Targeta que s'actualitzarà:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = El { -brand-short-name 
 credit-card-capture-dismiss-button =
     .label = Descarta
     .accessKey = D
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =
