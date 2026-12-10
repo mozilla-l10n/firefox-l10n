@@ -99,6 +99,43 @@ a11y-input-color-value = { $red }% röd { $green }% grön { $blue }% blå
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = menyrad
+a11y-android-role-scrollbar = rullningslist
+a11y-android-role-menupopup = meny
+a11y-android-role-pane = panel
+a11y-android-role-toolbar = verktygsfält
+a11y-android-role-statusbar = statusfält
+a11y-android-role-columnheader = kolumnrubrik
+a11y-android-role-rowheader = radrubrik
+a11y-android-role-link = länk
+a11y-android-role-outline = kontur
+a11y-android-role-outlineitem = kontur objekt
+a11y-android-role-propertypage = egenskapssida
+a11y-android-role-combobox = kombinationsruta
+a11y-android-role-spinbutton = rotationsknapp
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animation
+a11y-android-role-buttonmenu = knappmeny
+a11y-android-role-whitespace = mellanrum
+a11y-android-role-pagetablist = fliklista
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = menypost med kryssruta
+a11y-android-role-radiomenuitem = alternativmenypost
+a11y-android-role-textcontainer = textutrymme
+a11y-android-role-togglebutton = växlingsknapp
+a11y-android-role-treetable = trädtabell
+a11y-android-role-caption = rubrik
+a11y-android-role-comboboxlist = kombinationsrutelista
+a11y-android-role-comboboxoption = kombinationsrutealternativ
+a11y-android-role-imagemap = bildkarta
+a11y-android-role-listboxoption = alternativ
+a11y-android-role-listbox = listruta
+a11y-android-role-flatequation = enkel ekvation
+a11y-android-role-definitionlist = definitionslista
+a11y-android-role-mathmltable = mattetabell
+a11y-android-role-mathmlcell = cell
+a11y-android-role-mathmlenclosed = innesluten
+a11y-android-role-mathmlfraction = bråk
 a11y-android-role-mathmlroot = roten
 a11y-android-role-mathmlsquareroot = kvadratroten
 a11y-android-role-subscript = nedsänkt
@@ -110,6 +147,7 @@ a11y-android-role-superscript = upphöjd
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = rubriknivå { $level }
 a11y-android-state-required = begärd
+a11y-android-state-partially-checked = delvis kontrollerad
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
