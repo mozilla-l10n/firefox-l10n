@@ -160,6 +160,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     Az utolsó aktív lap nyitva marad.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Lapok bezárása
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Az oldal megjelenítéséhez a { -brand-short-name }nak olyan információkat kell küldenie, amelyek megismételnek egy korábbi műveletet (például egy keresést vagy egy rendelés megerősítését).
+tabbrowser-confirm-repost-resend-button = Újraküldés
+
 ##
 
 # Variables:
