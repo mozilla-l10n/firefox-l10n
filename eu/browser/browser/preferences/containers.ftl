@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Gehitu webgunea
+containers-site-window-edit =
+    .title = Editatu webgunea
 containers-site-label =
     .label = Webgunea
     .placeholder = adibidea.eus
 containers-site-container-label =
     .label = Edukiontzia
+containers-site-include-subdomains =
+    .description = Adibidea: blog.mozilla.org
+    .label = Sartu azpidomeinuak
 containers-site-dialog =
     .buttonlabelaccept = Gorde
     .buttonaccesskeyaccept = S

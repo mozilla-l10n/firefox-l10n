@@ -91,6 +91,9 @@ policy-EnableTrackingProtection = Gaitu edo desgaitu edukia blokeatzea eta bloke
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Gaitu edo desgaitu Encrypted Media Extensions eta aukeran blokeatu ezarpen hau.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Desgaitu fitxategi-luzapenetan oinarritutako abisuak domeinuetako fitxategi-mota zehatzetarako.
+policy-ExtensionInstallAllowlist = Hedapenen instalaziorako blokeo-zerrendan "*" duten hedapen guztiak blokeatzetik salbuetsita dauden hedapenen IDak.
+policy-ExtensionInstallBlocklist = Instalatu ezin diren hedapenen IDak. Erabili "*" hedapen guztiak blokeatzeko.
+policy-ExtensionInstallForcelist = Automatikoki instalatzen diren eta desgai edo ken ezin daitezkeen hedapenen IDak.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

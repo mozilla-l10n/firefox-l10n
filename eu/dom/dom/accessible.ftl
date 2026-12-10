@@ -148,3 +148,11 @@ a11y-android-role-superscript = goi-indizea
 a11y-android-heading-level = { $level } izenburu-maila
 a11y-android-state-required = beharrezkoa
 a11y-android-state-partially-checked = erdizka markatuta
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
+# The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
+a11y-key-command = Command
+# The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
+a11y-key-option = Option

@@ -366,6 +366,7 @@ sandbox-proc-type-content = edukia
 sandbox-proc-type-file = fitxategiaren edukia
 sandbox-proc-type-media-plugin = multimedia plugina
 sandbox-proc-type-data-decoder = datu-deskodetzailea
+sandbox-proc-type-utility = tresna
 startup-cache-title = Abioko cachea
 startup-cache-disk-cache-path = Diskoko cachearen bide-izena
 startup-cache-ignore-disk-cache = Ezikusi diskoko cachea
