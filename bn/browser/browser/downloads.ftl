@@ -100,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] ফাইন্ডারে দেখান
            *[other] ফোল্ডারে দেখান
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] ফাইন্ডারে দেখান
+       *[other] ফোল্ডারে দেখান
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
