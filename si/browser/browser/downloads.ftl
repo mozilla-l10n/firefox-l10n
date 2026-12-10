@@ -152,6 +152,9 @@ downloads-cmd-choose-open-panel =
     .aria-label = ගොනුව අරින්න හෝ ඉවතලන්න
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = තව තොරතුරු පෙන්වන්න
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = තව තොරතුරු පෙන්වන්න
 # Displayed when hovering a complete download, indicates that it's possible to
