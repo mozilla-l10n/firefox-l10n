@@ -142,3 +142,4 @@ network-request-list-use-as-fetch-in-console =
 ## data.
 
 network-har-request-bodies-not-included = 要求ボディは含まれていません。
+network-har-response-bodies-not-included = 応答ボディは含まれていません。
