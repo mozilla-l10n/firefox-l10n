@@ -480,5 +480,7 @@ ai-smart-form-fill-no-suggestions-heading = Fann ingen forslag
 ai-smart-form-fill-no-suggestions-description = Vi klarte ikkje å lese dette skjemaet eller finne gode treff i kjeldene dine. Det kan vere nyttig å bruke andre kjelder.
 ai-smart-form-fill-error-try-again-heading = Forslag vart ikkje lagt til i skjemaet
 ai-smart-form-fill-error-try-again-description = Noko gjekk gale. Prøv å leggje til forslaga på nytt.
+ai-smart-form-fill-error-heading = Forslaga vart ikkje lagde til
+ai-smart-form-fill-error-description = Noko gjekk gale. For å prøve på nytt, vel eit skjemafelt og vel «Fyll ut frå kjelder».
 ai-smart-form-fill-try-again-button =
     .label = Prøv igjen

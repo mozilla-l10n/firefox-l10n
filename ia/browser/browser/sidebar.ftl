@@ -355,6 +355,18 @@ sidebar-opentabs-window-header =
     .heading = Fenestra { $winID }
 sidebar-bookmarks-title = Marcapaginas
 
+## Labels for the synced tabs panel
+
+# Label for a tab group from another device that has no name.
+sidebar-syncedtabs-tab-group-unnamed =
+    .label = Gruppo sin nomine
+# The name of a tab group duplicated from another device. A number is added
+# to tell the copies apart, starting at 1.
+# Variables:
+#   $groupName (String) - The name of the original tab group.
+#   $copyNumber (Number) - The number of this copy.
+sidebar-syncedtabs-duplicate-tab-group-name = { $groupName } ({ $copyNumber })
+
 ## Context for closing synced tabs when hovering over the items
 
 # Context for hovering over the close tab button that will

@@ -71,6 +71,16 @@ certificate-viewer-timestamp = Časovni žig
 certificate-viewer-value = Vrednost
 certificate-viewer-version = Različica
 certificate-viewer-business-category = Kategorija podjetja
+certificate-viewer-street-address = Ulica
+certificate-viewer-postal-code = Poštna številka
+certificate-viewer-user-id = ID uporabnika
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Naziv
+# The initials of a person's name.
+certificate-viewer-initials = Začetnice
+certificate-viewer-description = Opis
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
 certificate-viewer-subject-name = Ime subjekta
 certificate-viewer-issuer-name = Ime izdajatelja
 certificate-viewer-validity = Veljavnost

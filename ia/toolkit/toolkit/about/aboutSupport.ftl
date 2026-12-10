@@ -369,6 +369,7 @@ sandbox-proc-type-content = contento
 sandbox-proc-type-file = contento del file
 sandbox-proc-type-media-plugin = plugin de media
 sandbox-proc-type-data-decoder = decodificator de datos
+sandbox-proc-type-utility = utilitate
 startup-cache-title = Cache de initio
 startup-cache-disk-cache-path = Percurso al cache sur disco
 startup-cache-ignore-disk-cache = Ignorar le cache sur disco

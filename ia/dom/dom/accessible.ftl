@@ -148,3 +148,9 @@ a11y-android-role-superscript = superscripto
 a11y-android-heading-level = nivello de titulo { $level }
 a11y-android-state-required = necessari
 a11y-android-state-partially-checked = partialmente verificate
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
+# The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
+a11y-key-option = Option

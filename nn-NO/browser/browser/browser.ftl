@@ -1872,6 +1872,7 @@ trustpanel-tracking-header = { -brand-product-name } tillét dette slik at netts
 trustpanel-tracking-description = Utan sporarar kan det hende at enkelte knappar, skjema og innloggingsfelt ikkje fungerer.
 trustpanel-insecure-section-header = Tilkoplinga di er ikkje trygg
 trustpanel-insecure-description = Dataa du sender til denne nettstaden er ikkje krypterte. Dei kan bli sett, stolne eller endra.
+trustpanel-report-broken-site-button = Rapporter problem med ein nettstad
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } sporingsinfokapsel på tvers av nettstadar
@@ -1956,6 +1957,11 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> sporar blokkert på denne nettstaden
        *[other] <span data-l10n-name="count">{ $count }</span> sporarar blokkerte på denne nettstaden
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Personvern som fungerer for deg
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } gjer det vanskelegare for selskap å spore deg. Opne skjolda for å sjå kva sporarar vi har blokkert.
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
