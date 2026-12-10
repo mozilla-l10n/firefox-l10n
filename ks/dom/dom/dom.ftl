@@ -7,3 +7,10 @@
 
 dom-get-element-by-id-empty-param = خٲلی سٹرینگ دِتمُت عنصر Id() ہسابئ انئ نئ خٲطرئ
 dom-document-write-ignored = یک طرف آیہ تراونْہ اکھ کال ڈاکیمینٹ ڈاٹ رایِٹ() کُن اکِہ ایسینکرونسلی۔لوڈیڈ ایکْسٹرنل سیکریپٹْہ پیٹھ۔
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = رئبطہ  خئطرئ اوس رد كرنئ آمُت یل۪ی { $url }  سئتھ رئبطئ كرنئچ كوشش كئر
+dom-connection-interrupted = { $url } کُن کنیکشن چُھ ختم گومُت غیر متوقع طریقس منز۔ کینہ ڈاٹا ما آسہ ٹرانسفر کرنْہ آمُت۔
