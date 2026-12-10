@@ -10,6 +10,10 @@
 ## Options of the network throttling menu. There is not much room in the UI,
 ## so short strings would be best if possible.
 
+# The default option, which disables throttling.
+network-throttling-no-throttling = ללא האטה
+# Makes the browser behave as if there was no network connection available.
+network-throttling-offline = לא־מקוון
 
 ## Menu items for the predefined throttling profiles: the label of each item,
 ## and the tooltip shown when hovering it.
@@ -21,4 +25,5 @@
 ##   $uploadUnit (String): The unit of the upload speed, "Kbps" or "Mbps".
 ##   $latency (String): The latency, in milliseconds.
 
+network-throttling-profile-label = { $name } (↓ { $downloadValue }{ $downloadUnit } ↑ { $uploadValue }{ $uploadUnit } ⏲ { $latency }ms)
 network-throttling-profile-description = הורדה { $downloadValue }{ $downloadUnit }, העלאה { $uploadValue }{ $uploadUnit }, זמן המתנה { $latency }ms
