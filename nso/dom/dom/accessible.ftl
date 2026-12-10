@@ -30,7 +30,8 @@ a11y-landmark-main = e kgolo
 a11y-landmark-navigation = tshepetšo
 a11y-landmark-search = nyaka
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Dikagare tša HTML
@@ -40,6 +41,24 @@ a11y-role-tab = thepo
 a11y-role-term = lereo
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = tlhaloso
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = Seswantšho
 
 ## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-link = lomaganyo
+a11y-android-role-imagemap = mmapa wa seswantšho
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = { $level } ya boemo bja sehlogwana
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
 
