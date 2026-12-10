@@ -97,6 +97,11 @@ downloads-cmd-show-panel-2 =
             [macos] Afișează în FInder
            *[other] Afișează în dosar
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Afișează în Finder
+       *[other] Afișează în dosar
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -148,6 +153,12 @@ downloads-cmd-choose-open =
     .tooltiptext = Deschide sau elimină fișierul
 downloads-cmd-choose-open-panel =
     .aria-label = Deschide sau elimină fișierul
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
+downloads-show-more-information-2 = Afișează mai multe informații
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Deschide fișierul
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
 downloads-show-more-information =
