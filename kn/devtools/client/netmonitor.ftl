@@ -64,3 +64,10 @@ network-request-list-open-in-style-editor =
 network-request-list-start-performance-analysis =
     .label = ಕಾರ್ಯನಿರ್ವಹಣಾ ವಿಶ್ಲೇಷಣೆಯನ್ನು ಆರಂಭಿಸು...
     .accesskey = A
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = ಮನವಿಮಾಡುವ ಮುಖ್ಯಭಾಗಗಳನ್ನು ಸೇರಿಸಲಾಗಿಲ್ಲ.
+network-har-response-bodies-not-included = ಪ್ರತಿಕ್ರಿಯಿಸುವ ಮುಖ್ಯಭಾಗಗಳನ್ನು ಸೇರಿಸಲಾಗಿಲ್ಲ.
