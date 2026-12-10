@@ -16,6 +16,7 @@ browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } er sti
 ## Variables:
 ##   $url (String) - The address that could not be loaded.
 
+browser-neterror-short-desc-file-not-found = { -brand-short-name } finnur ekki skrána á { $url }.
 
 ## Short descriptions of page load errors
 ## Variables:
