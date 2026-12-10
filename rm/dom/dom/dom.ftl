@@ -24,3 +24,10 @@ dom-svg-reference-loop = L'element SVG <{ $tagName }> cun l'identificatur «{ $i
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Ina chadaina da referenza SVG <{ $tagName }> ch'è memia lunga è vegnida interrutta tar l'element cun l'identificatur «{ $id }».
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Cun empruvar da contactar { $url } è la connexiun vegnida refusada.
+dom-connection-interrupted = La connexiun cun { $url } è vegnida interrutta nunspetgadamain. Ina part da las datas è eventualmain vegnida transferida.
