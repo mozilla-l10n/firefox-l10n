@@ -160,6 +160,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     opytáta jurujápe.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Emboty tendayke
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Ehechauka hag̃ua ko kuatiarogue, { -brand-short-name } oikotevẽ omondo marandu ojapojeytaha oimeraẽva tembiapo (taha’e jeheka térã ñemoneĩ mba’ejoguarã) oikova’ekue pe ára mboyve.
+tabbrowser-confirm-repost-resend-button = Ñemondojey
+
 ##
 
 # Variables:
