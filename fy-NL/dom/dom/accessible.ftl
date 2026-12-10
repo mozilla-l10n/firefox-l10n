@@ -99,6 +99,8 @@ a11y-input-color-value = { $red }% read { $green }% grien { $blue }% blau
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = woartel
+a11y-android-role-mathmlsquareroot = fjouwerkantswoartel
 a11y-android-role-subscript = subscript
 a11y-android-role-superscript = superscript
 
