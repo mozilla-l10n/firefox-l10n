@@ -71,6 +71,8 @@ a11y-role-tab-panel = टॅब फलक
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = मूळ
+a11y-android-role-mathmlsquareroot = वर्गमुळ
 a11y-android-role-subscript = सबस्क्रीप्ट
 a11y-android-role-superscript = सुपरस्क्रीप्ट
 
