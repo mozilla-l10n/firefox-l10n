@@ -26,11 +26,15 @@ a11y-action-cycle = Tik'o
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = rupas tzijoxikil
+a11y-landmark-complementary = tz'aqatel
+a11y-landmark-region = rulewal
 a11y-landmark-main = nimaläj
 a11y-landmark-navigation = okem pa k'amaya'l
 a11y-landmark-search = tikanöx
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML rupam
@@ -68,3 +72,25 @@ a11y-role-highlight = Ya'on ruq'ij
 a11y-role-details = Taq b'anikil
 # The role description for the HTML summary element.
 a11y-role-summary = ch'utitzijol
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-mathmlroot = xe'el
+a11y-android-role-mathmlsquareroot = kaxe'el
+a11y-android-role-subscript = xetz'ib'
+a11y-android-role-superscript = witz'ib'
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = jub'i'aj pa rupalem { $level }
+a11y-android-state-required = ajowan
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
