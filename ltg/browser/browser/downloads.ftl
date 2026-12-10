@@ -35,6 +35,12 @@ downloads-file-moved-or-missing = Fails nav atrūnoms
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Nazynuoms izmārs
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Retry Download
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Atceļt lejupīluodi
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -86,6 +92,12 @@ downloads-cmd-choose-open =
     .tooltiptext = Attaiseit voi aizvuokt failu
 downloads-cmd-choose-open-panel =
     .aria-label = Attaiseit voi aizvuokt failu
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
+downloads-show-more-information-2 = Ruodeit papyldus informaceju
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Attaiseit failu
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
 downloads-show-more-information =
