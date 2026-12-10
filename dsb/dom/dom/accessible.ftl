@@ -132,6 +132,10 @@ a11y-android-role-listboxoption = nastajenje
 a11y-android-role-listbox = lisćinowy kašćik
 a11y-android-role-flatequation = jadnora rownica
 a11y-android-role-definitionlist = definiciska lisćina
+a11y-android-role-mathmltable = matematiska tabela
+a11y-android-role-mathmlcell = cela
+a11y-android-role-mathmlenclosed = wobpśimjony
+a11y-android-role-mathmlfraction = łamk
 a11y-android-role-mathmlroot = kórjeń
 a11y-android-role-mathmlsquareroot = kwadratny kórjeń
 a11y-android-role-subscript = znižone
@@ -143,6 +147,7 @@ a11y-android-role-superscript = pówušone
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = nadpismowa rownina { $level }
 a11y-android-state-required = trjebny
+a11y-android-state-partially-checked = pó źělach pśeglědany
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
