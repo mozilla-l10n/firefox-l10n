@@ -143,3 +143,4 @@ network-request-list-use-as-fetch-in-console =
 ## data.
 
 network-har-request-bodies-not-included = Förfrågningsinnehåll ingår inte.
+network-har-response-bodies-not-included = Response bodies are not included.
