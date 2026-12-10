@@ -27,3 +27,23 @@ boxmodel-properties-show-label = Afichar
 boxmodel-offset-parent = descalatge
 # Tooltip for the boxmodel-offset-parent label.
 boxmodel-offset-parent-title = Parent mai prèp de l’element seleccionat
+
+## Labels read by screen readers, to communicate the visual information of the
+## box model in a more explicit form.
+
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+# Example: Size: Width 100, height 200
+boxmodel-size-label = Talha : largor { $width }, nautor { $height }
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+#   $position (String): The value of the CSS position property, e.g. static.
+# Example: Dimensions: Width 100, height 200, position static
+boxmodel-info-label = Dimensions : largor { $width }, nautor { $height }, posicion { $position }
+# Label of each value of the box model that can be clicked for editing.
+# Variables:
+#   $property (String): The CSS property, e.g. margin-left.
+#   $value (String): The value displayed in the box model, e.g. 0.
+boxmodel-editable-label = { $property } : { $value }
