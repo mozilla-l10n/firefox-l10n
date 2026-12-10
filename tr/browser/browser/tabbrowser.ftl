@@ -172,6 +172,7 @@ tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Sekmeleri kapat
 ## submission.
 
 tabbrowser-confirm-repost-message = { -brand-short-name } bu sayfayı göstermek için daha önce gerçekleştirilen eylemi (örn. arama veya sipariş onayı) tekrarlayacak olan bilgiyi yeniden göndermeli.
+tabbrowser-confirm-repost-resend-button = Yeniden gönder
 
 ##
 
