@@ -50,6 +50,12 @@ downloads-file-deleted = ගොනුව මකා ඇත
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = ප්‍රමාණය නොදනී
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = නැවත බාගන්න
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = බාගැනීම අවලංගු කරන්න
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -185,6 +191,12 @@ downloading-file-opens-in-some-time-2 =
     .value = සම්පූර්ණ වූ විට විවෘත වේ...
 downloading-file-click-to-open =
     .value = සම්පූර්ණ වූ විට අරින්න
+downloading-file-opens-in-hours-and-minutes-3 = පැය { $hours } වි. { $minutes } කින් විවෘත වේ…
+downloading-file-opens-in-minutes-3 = වි. { $minutes } කින් විවෘත වේ…
+downloading-file-opens-in-minutes-and-seconds-3 = තත්. { $minutes } වි. { $seconds } කින් විවෘත වේ…
+downloading-file-opens-in-seconds-3 = තත්. { $seconds } කින් විවෘත වේ...
+downloading-file-opens-in-some-time-3 = සම්පූර්ණ වූ විට විවෘත වේ...
+downloading-file-click-to-open-2 = සම්පූර්ණ වූ විට අරින්න
 
 ##
 
