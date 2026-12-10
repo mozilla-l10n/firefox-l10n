@@ -79,6 +79,30 @@ neterror-sslkeylogging-warning =
     .heading = Połączenie może nie zapewniać prywatności
     .message = Aplikacja lub usługa może podejrzeć zaszyfrowany ruch z tej witryny.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Sprawdź, czy adres URL jest prawidłowy, i spróbuj ponownie.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } nie jest w stanie otworzyć tej strony.
