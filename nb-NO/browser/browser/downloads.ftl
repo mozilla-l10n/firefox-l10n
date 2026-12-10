@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = Fil forkastet (blokkert)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Ukjent størrelse
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Prøv å laste ned på nytt
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Avbryt nedlasting
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Vis i Finder
            *[other] Vis i mappe
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Vis i Finder
+       *[other] Vis i mappe
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -150,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Åpne eller slett fil
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Vis detaljer
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Åpne fil
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Vis detaljer
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -177,6 +194,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Åpner om når det er klart…
 downloading-file-click-to-open =
     .value = Åpne når den er fullført
+downloading-file-opens-in-hours-and-minutes-3 = Åpner om { $hours }t { $minutes }m…
+downloading-file-opens-in-minutes-3 = Åpner om { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = Åpner om { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = Åpner om { $seconds }s…
+downloading-file-opens-in-some-time-3 = Åpner om når det er klart…
+downloading-file-click-to-open-2 = Åpne når den er fullført
 
 ##
 
