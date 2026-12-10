@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = Fil forkasta (blokkert)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Ukjend storleik
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Prøv å laste ned på nytt
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Avbryt nedlasting
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Vis i Finder
            *[other] Vis i mappe
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Vis i Finder
+       *[other] Vis i mappe
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -177,6 +188,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Opnar når det er klart…
 downloading-file-click-to-open =
     .value = Opne når det er fullført
+downloading-file-opens-in-hours-and-minutes-3 = Opnar om { $hours }t { $minutes }m…
+downloading-file-opens-in-minutes-3 = Opnar om { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = Opnar om { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = Opnar om { $seconds }s…
+downloading-file-opens-in-some-time-3 = Opnar når det er klart…
+downloading-file-click-to-open-2 = Opne når det er fullført
 
 ##
 
