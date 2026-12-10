@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = Via konekto eble ne estas privata
     .message = Programo aŭ servo povus vidi vian ĉifritan datumtrafikon el tiu ĉi retejo.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Bonvolu kontroli ĉu la retadreso estas ĝusta kaj provu denove.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = La dosiero { $url } ne povas esti trovita. Bonvolu kontroli la lokon kaj klopodi denove.
+neterror-short-desc-file-access-denied = La dosiero ĉe { $url } ne estas legebla.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = Pro iu kialo { -brand-short-name } ne povas ŝargi tiun ĉi paĝon.
