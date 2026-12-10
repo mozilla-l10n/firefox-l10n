@@ -35,6 +35,9 @@ tabbrowser-unmute-tab-audio-background-tooltip =
 tabbrowser-unblock-tab-audio-tooltip =
     .label = ຫຼິ້ນ { $tabCount } ແທັບ
 
+## Tooltips for tab audio control
+
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -63,6 +66,10 @@ tabbrowser-confirm-close-windows-button =
 tabbrowser-confirm-close-tabs-with-key-title = ປິດໜ້າຈໍ ແລະ ອອກຈາກ { -brand-short-name }?
 tabbrowser-confirm-close-tabs-with-key-button = ອອກຈາກ { -brand-short-name }
 
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+
 ## Confirmation dialog when opening multiple tabs simultaneously
 
 tabbrowser-confirm-open-multiple-tabs-title = ຢືນຢັນການເປີດ
@@ -80,6 +87,15 @@ tabbrowser-confirm-open-multiple-tabs-checkbox = ເຕືອນຂ້ອຍເ�
 tabbrowser-confirm-caretbrowsing-title = ການເລື່ອນເບິງໂດຍໃຊ້ແປ້ນພິມ
 tabbrowser-confirm-caretbrowsing-message = ກົດ F7 ເພື່ອເປີດ ຫລື ປິດການເລື່ອນເບິງແປ້ນພິມ. ໃນການເລື່ອນເບິງແບບນີ້ຈະມີເຄີເຊີທີ່ເຄື່ອນທີ່ໄດ້ຢູ່ເທິງຫນ້າເວັບທີ່ເຮັດໃຫ້ທ່ານສາມາດເລືອກຂໍ້ຄວາມດ້ວຍແປ້ນພິມໄດ້. ທ່ານຕ້ອງການເປີດນຳໃຊ້ການເລື່ອນເບິງໂດຍໃຊ້ແປ້ນພິມຫລືບໍ່?
 tabbrowser-confirm-caretbrowsing-checkbox = ບໍ່ຕ້ອງສະແດງບັອກຂໍ້ຄວາມນີ້ອີກ.
+
+## Confirmation dialog for closing all duplicate tabs
+
+
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = ເພື່ອສະແດງຫນ້າເວັບນີ້, { -brand-short-name } ຕ້ອງສົ່ງຂໍ້ມູນທີ່ຈະລື້ມຄືນການກະທຳ (ເຊັ່ນວ່າ: ການຊອກຫາ ຫລື ການຢືນຍັນອື່ນໆ) ທີ່ໄດ້ປະຕິບັດໄປກ່ອນຫນ້ານັ້ນ.
+tabbrowser-confirm-repost-resend-button = ສົ່ງຄືນໃຫມ່
 
 ##
 
@@ -127,7 +143,37 @@ tabbrowser-manager-unmute-tab =
 tabbrowser-manager-close-tab =
     .tooltiptext = ປິດແທັບ
 
+##
+
+
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+
+## When collapsed, the tab group label's aria-description will indicate
+## whether the hover menu is open or closed.
+
+
+##
+
+
+## The tab groups list provides a list of all open tab groups and saved tab
+## groups in one place. When the user has no tab groups, the list instead
+## recommends that the user create a tab group.
+
+
+## Open/saved tab group context menu
+
+
 ## Tab Notes
 
 tab-note-panel-add-note-new-badge =
     .label = ໃຫມ່
+
+## Split View
+
+
+## Manage Split View (icon in the address bar & three-dot menu in the footer)
+
