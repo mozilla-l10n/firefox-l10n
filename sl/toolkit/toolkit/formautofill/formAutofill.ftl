@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = izbrisati shranjene podatke o p
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } poskuša izbrisati shranjene podatke o plačilnih sredstvih. Spodaj potrdite dostop do tega računa Windows.
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name } poskuša izbrisati shranjene podatke o plačilnih sredstvih.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Možnosti samodejnega izpolnjevanja obrazcev
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Možnosti samodejnega izpolnjevanja obrazcev
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = Nikoli ne shranjuj kartic
     .accessKey = N
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Želite posodobiti to kartico?
 credit-card-update-doorhanger-description = Posodabljanje kartice:
 credit-card-capture-save-new-button =
@@ -115,6 +121,13 @@ credit-card-capture-update-payment-method-button =
 credit-card-capture-save-as-new-payment-method-button =
     .label = Shrani kot novo
     .accessKey = S
+
+## Used on the doorhanger when a saved card is submitted with a new or changed
+## security code.
+
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 
 ## Used on the doorhanger when users submit a new card and security codes can be saved.
 
