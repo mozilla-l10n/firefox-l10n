@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = Luchdaidhean a-nuas
 downloads-panel =
     .aria-label = Luchdaidhean a-nuas
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = Luchdaidhean a-nuas
 
 ##
 
@@ -269,6 +274,12 @@ downloads-blocked-malware = Tha bìoras no bathar droch-rùnach san fhaidhle seo
 downloads-blocked-potentially-unwanted = Dh'fhaoidte gun dèan am faidhle seo cron air a' choimpiutair agad.
 downloads-blocked-potentially-insecure = Cha deach am faidhle a luchdadh a-nuas ri linn amharas air cunnart tèarainteachd.
 downloads-blocked-uncommon = Cha luchdaichear a-nuas am faidhle seo gu tric.
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads
