@@ -50,6 +50,12 @@ downloads-file-deleted = Fichièr suprimit
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Talha desconeguda
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Ensajar de nòu de telecargar
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Anullar lo telecargament
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -94,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Mostrar dins Finder
            *[other] Mostrar dins lo dossièr
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Mostrar dins Finder
+       *[other] Mostrar dins lo dossièr
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -174,6 +185,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Dobertura un còp acabat…
 downloading-file-click-to-open =
     .value = Dobrir un còp acabat
+downloading-file-opens-in-hours-and-minutes-3 = Dobertura d’aquí { $hours } h { $minutes } min…
+downloading-file-opens-in-minutes-3 = Dobertura d’aquí { $minutes } min…
+downloading-file-opens-in-minutes-and-seconds-3 = Dobertura d’aquí { $minutes } min { $seconds } s…
+downloading-file-opens-in-seconds-3 = Dobertura d’aquí { $seconds } s…
+downloading-file-opens-in-some-time-3 = Dobertura un còp acabat…
+downloading-file-click-to-open-2 = Dobrir un còp acabat
 
 ##
 
