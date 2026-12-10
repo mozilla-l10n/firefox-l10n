@@ -153,6 +153,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = ¿Cerrar las pestañas dupli
 tabbrowser-confirm-close-all-duplicate-tabs-text = Cerraremos las pestañas duplicadas en esta ventana. La última pestaña activa permanecerá abierta.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Cerrar pestañas
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Para mostrar esta página, { -brand-short-name } necesita enviar información que repetirá cualquier acción (como una búsqueda o una confirmación de compra) realizada anteriormente.
+tabbrowser-confirm-repost-resend-button = Reenviar
+
 ##
 
 # Variables:
