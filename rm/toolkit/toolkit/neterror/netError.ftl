@@ -29,9 +29,45 @@ neterror-add-exception-button = Adina cuntinuar per questa website
 neterror-settings-button = Midar ils parameters DNS
 neterror-view-certificate-link = Mussar il certificat
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = I para ch'ils parameters da segirezza da tia rait chaschunian quest problem. Vuls ti restaurar ils parameters da standard?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Controllescha che l'URL saja correct ed emprova anc ina giada.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Impussibel da chattar la datoteca { $url }. Controllescha per plaschair l'adressa ed emprova anc ina giada.
+neterror-short-desc-file-access-denied = La datoteca sin { $url } n'è betg legibla.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
 
 ## Specific error messages
 
@@ -54,6 +90,12 @@ neterror-dns-not-found-offline-hint-header = <strong>Tge pos ti far per schliar 
 neterror-dns-not-found-offline-hint-different-device = Emprova da ta connectar cun agid d’in auter apparat.
 neterror-dns-not-found-offline-hint-modem = Controllescha tes modem u router.
 neterror-dns-not-found-offline-hint-reconnect = Ta deconnectescha da tes WLAN e ta reconnectescha lura puspè.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -153,6 +195,9 @@ certerror-coep-learn-more = Ulteriuras infurmaziuns davart directivas COEP (Cros
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = Code d’errur: { $responsestatus } { $responsestatustext }
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
