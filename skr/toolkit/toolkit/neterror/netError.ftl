@@ -81,6 +81,23 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = براہ مہربانی چیک کرو جو URL  درست ہے تے ولدا کوشش کرو
+neterror-short-desc-redirect-loop = ایں URL کیتے ری ڈائریکشن دی حد توں تجاوز کر ڳیا ہے۔ مطلوبہ صفحہ لوڈ کرݨ کنوں عاری۔ ایہ بلاک شدہ کوکیاں دی وجہ نال تھی سڳدا ہے۔
+neterror-short-desc-client-socket-misconfiguration = کلائنٹ دی کنفیگریشن غلط اے تے او سرور نال رابطہ کرݨ دا طریقہ نہیں ڄاݨدا۔
+neterror-short-desc-net-reset = دستاویز وِچ کوئی ڈیٹا کائنی
+neterror-short-desc-not-cached = ایہ دستاویز ہݨ دستیاب کائنی۔
+neterror-short-desc-net-offline = ایہ دستاویز آف لائن رہندے ہوئیں ظاہر نہیں کیتی ونڄ سڳدی۔ آن لائن ونڄݨ کیتے، فائل مینیو کنوں ورک آف لائن کوں غیر چیک کرو۔
+neterror-short-desc-is-printing = چھپائی یا چھپائی دے پیش نظارہ دے دوران دستاویز کوں تبدیل کیتا ونڄ سڳدا۔
+neterror-short-desc-proxy-resolve-failure = تساں جیڑھا پراکسی سرور تشکیل ݙتا ہے او نہیں مل سڳیا۔ براہ مہربانی اپݨی پراکسی ترتیباں چیک کرو تے ولدا کوشش کرو۔
+neterror-short-desc-proxy-connect-failure = تہاݙے کنفیگر کردہ پراکسی سرور نال رابطہ کرݨ دی کوشش کریندے ویلھے کنکشن کنوں انکار کر ݙتا ڳیا۔ براہ کرم اپݨی پراکسی ترتیباں چیک کرو تے ولدا کوشش کرو۔
+neterror-short-desc-unsafe-content-type = تساں جیڑھے ورقے کوں ݙیکھݨ دی کوشش کریندے پئے او اونکوں نہیں ݙکھایا ونڄ سڳدا کیوں جو ایہ فائل دی ونکی وِچ موجود ہے جینکوں کھولݨ محفوظ کائنی۔ براہ مہربانی ویب سائٹ دے مالکاں نال رابطہ کر تے انہاں کوں ایں مسئلے کنوں آگاہ کرو۔
+neterror-short-desc-addon-blocked = تہاݙی حفاظت کیتے سائٹ بلاک کیتی ڳئی اے۔
+neterror-short-desc-csp-blocked = ایں ورقے وِچ ہک مواد دی سیکیورٹی پالیسی ہے جیڑھی اینکوں ایں طراں بھریجݨ کنوں روکیندی ہے۔
+neterror-short-desc-xfo-blocked = ایں ورقے وِچ ہک ایکس فریم آپشنز پالیسی ہے جیڑھی اینکوں ایں تناظر وِچ بھری ہوئی ہووݨ کنوں روکیندی ہے۔
+neterror-short-desc-inadequate-security = ویب سائٹ سیکیورٹی دی ناکافی سطح تے ڳالھ مہاڑ کرݨ دی کوشش کیتی۔
+neterror-short-desc-network-protocol-error = فائر فاکس ہک نیٹ ورک پروٹوکول دی خلاف ورزی دا تجربہ کیتا ہے جیندی مرمت نہیں کیتی ونڄ سڳدی۔
+neterror-short-desc-basic-http-auth-disabled = کوئی سائٹ بݨ کے تہاݙیاں معلومات چوری کرݨ دی کوشش کر سڳدا اے۔ تہاݙیاں کنیکشن سیٹنگز وی غلط طریقے نال سیٹ تھی سڳدیاں ہن۔
+neterror-short-desc-denied-port-access = سیکورٹی وجوہات دی بنا تے ݙتے ڳئے پورٹ نمبر تائیں رسائی کوں غیر فعال کر ݙٹا ڳیا ہے۔
+neterror-short-desc-coop-coep = ایندا صفحہ لوڈ نہیں تھیا کیوں جو لڳدا اے کہ سیکیورٹی کنفیگریشن پچھلے صفحے نال نہیں ملدی۔
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -88,21 +105,34 @@ neterror-short-desc-malformed-uri = براہ مہربانی چیک کرو جو U
 
 neterror-short-desc-file-not-found = فائل { $url } نہیں مل سڳدی۔ براہ مہربانی مقام چیک کرو تے ولدا کوشش کرو۔
 neterror-short-desc-file-access-denied = { $url } تے فائل پڑھݨ دے قابل کائنی
+neterror-short-desc-http-error-page = { $url } نے خرابی واپس بھیجی۔
+neterror-short-desc-server-error = { $url } وچ کوئی عارضی مسئلہ ہے یا ایہ ٹور ݙتا ڳیا ہوسی۔
+neterror-short-desc-corrupted-content = { $url } تے سائٹ ہک نیٹ ورک پروٹوکول دی خلاف ورزی کا تجربہ کیتا ہے جیندی مرمت نہیں کیتی ونڄ سڳدی۔
+neterror-short-desc-invalid-header-value = { $url } نے خالی اکھراں آلا ہیڈر بھیجیا جیہڑا ویب سیکیورٹی معیاراں اجازت نئیں ݙیندے۔
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = { $hostname }نہیں مل سڳیا۔ براہ مہربانی ناں دی پڑتال کرو تے ولدا کوشش کرو۔
+neterror-short-desc-net-timeout = { $hostname } نال رابطہ کرݨ دی کوشش کریندے ویلھے آپریشن دا ویلھا ختم تھی ڳیا۔
+neterror-short-desc-malware-blocked = { $hostname } تے سائٹ کوں حملے دی جاہ دے طور تے ݙسایا ڳیا ہے تے تہاݙی سیکیورٹی دیاں ترجیحاں دی بنیاد تے رد کر ݙتا ڳیا ہے۔
+neterror-short-desc-harmful-blocked = { $hostname } تے سائٹ کوں ممکنہ طور تے نقصانی سائٹ دے طور تے ݙسایا ڳیا ہے تے تہاݙی سیکیورٹی دیاں ترجیحاں دی بنیاد تے روک ݙتا ڳیا ہے۔
+neterror-short-desc-unwanted-blocked = { $hostname } تے سائٹ کوں ناپسندیدہ سافٹ ویئر دی سروس دے طور تے ݙسایا ڳیا ہے تے تہاݙی سیکیورٹی دیاں ترجیحاں دی بنیاد تے اینکوں روکیا ڳیا ہے۔
+neterror-short-desc-deceptive-blocked = { $hostname } تے ایں ویب ورقے کوں ہک فریبی سائٹ دے طور تے ݙسایا ڳیا ہے تے تہاݙی سیکیورٹی دیاں ترجیحاں دی بنیاد تے روکیا ڳیا ہے۔
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = جݙاں { $hostAndPort } نال رابطہ کرݨ دی کوشش کیتی ڳئی تاں کنکشن توں انکار کر ݙتا ڳیا۔
+neterror-short-desc-net-interrupt = { $hostAndPort } نال کنکشن غیر متوقع طور تے ختم تھی ڳیا ہے۔ تھی سڳدا ہے کجھ ڈیٹا منتقل تھی ڳیا ہووے۔
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = ہیٹھ درج وِچوں ہک ({ $protocols }) رجسٹرڈ پروٹوکول کائنی یا ایں تناظر وِچ ایندی اجازت کائنی۔
 
 ## Specific error messages
 
