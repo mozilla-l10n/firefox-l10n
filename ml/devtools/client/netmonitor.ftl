@@ -55,3 +55,10 @@ network-request-list-open-in-new-tab =
 network-request-list-start-performance-analysis =
     .label = പ്രവര്‍ത്തന നിരീക്ഷണം ആരംഭിയ്ക്കുക...
     .accesskey = A
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = റിക്വസ്റ്റ് ബോഡി ചേര്‍ത്തിട്ടില്ല.
+network-har-response-bodies-not-included = മറുപടി ബോഡി ചേര്‍ത്തിട്ടില്ല.
