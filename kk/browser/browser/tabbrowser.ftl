@@ -160,6 +160,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     бет ашық қалады.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Беттерді жабу
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Бұл парақты көрсету үшін, { -brand-short-name } ертерек орындалған кейбір әрекетті (іздеу не растау сияқты) қайталайтын мәліметті жіберуі керек.
+tabbrowser-confirm-repost-resend-button = Қайтадан жіберу
+
 ##
 
 # Variables:
