@@ -92,6 +92,11 @@ downloads-cmd-show-panel-2 =
             [macos] Ipakita sa Finder
            *[other] Ipakita sa Folder
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Ipakita sa Finder
+       *[other] Ipakita sa Folder
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
