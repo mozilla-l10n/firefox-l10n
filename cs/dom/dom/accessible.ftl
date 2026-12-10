@@ -99,6 +99,43 @@ a11y-input-color-value = { $red } % červená, { $green } % zelená, { $blue } %
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = lišta nabídek
+a11y-android-role-scrollbar = posuvník
+a11y-android-role-menupopup = vyskakovací nabídka
+a11y-android-role-pane = panel
+a11y-android-role-toolbar = nástrojová lišta
+a11y-android-role-statusbar = stavový řádek
+a11y-android-role-columnheader = záhlaví sloupce
+a11y-android-role-rowheader = záhlaví řádku
+a11y-android-role-link = odkaz
+a11y-android-role-outline = výčet
+a11y-android-role-outlineitem = položka výčtu
+a11y-android-role-propertypage = stránka vlastností
+a11y-android-role-combobox = rozbalovací pole
+a11y-android-role-spinbutton = spin button
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animace
+a11y-android-role-buttonmenu = tlačítková nabídka
+a11y-android-role-whitespace = bílá mezera
+a11y-android-role-pagetablist = seznam panelů stránek
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = položka zaškrtávací nabídky
+a11y-android-role-radiomenuitem = položka přepínací nabídky
+a11y-android-role-textcontainer = textová oblast
+a11y-android-role-togglebutton = přepínací tlačítko
+a11y-android-role-treetable = stromová tabulka
+a11y-android-role-caption = popisek
+a11y-android-role-comboboxlist = rozbalovací seznam
+a11y-android-role-comboboxoption = položka rozbalovacího seznamu
+a11y-android-role-imagemap = obrázková mapa
+a11y-android-role-listboxoption = volba
+a11y-android-role-listbox = seznam
+a11y-android-role-flatequation = rovnice plochy
+a11y-android-role-definitionlist = seznam definic
+a11y-android-role-mathmltable = matematická tabulka
+a11y-android-role-mathmlcell = buňka
+a11y-android-role-mathmlenclosed = uzavřený
+a11y-android-role-mathmlfraction = zlomek
 a11y-android-role-mathmlroot = kořen
 a11y-android-role-mathmlsquareroot = odmocnina
 a11y-android-role-subscript = dolní index
@@ -110,6 +147,7 @@ a11y-android-role-superscript = horní index
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = záhlaví úrovně { $level }
 a11y-android-state-required = vyžadováno
+a11y-android-state-partially-checked = částečně označené
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
