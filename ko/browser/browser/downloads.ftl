@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = 파일 삭제됨 (차단됨)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = 알 수 없는 크기
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = 다운로드 다시 시도
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = 다운로드 취소
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Finder에서 보기
            *[other] 폴더에서 보기
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Finder에서 보기
+       *[other] 폴더에서 보기
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -150,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = 파일 열기 또는 삭제
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = 자세히 보기
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = 파일 열기
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = 자세히 보기
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -177,6 +194,12 @@ downloading-file-opens-in-some-time-2 =
     .value = 완료 후 열림…
 downloading-file-click-to-open =
     .value = 완료 후 열기
+downloading-file-opens-in-hours-and-minutes-3 = { $hours }시간 { $minutes }분 후 열림…
+downloading-file-opens-in-minutes-3 = { $minutes }분 후 열림…
+downloading-file-opens-in-minutes-and-seconds-3 = { $minutes }분 { $seconds }초 후 열림…
+downloading-file-opens-in-seconds-3 = { $seconds }초 후 열림…
+downloading-file-opens-in-some-time-3 = 완료 후 열림…
+downloading-file-click-to-open-2 = 완료 후 열기
 
 ##
 
