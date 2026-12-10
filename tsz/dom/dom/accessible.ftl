@@ -26,11 +26,14 @@ a11y-action-cycle = Xanhatakuni
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = kurhutakua
 a11y-landmark-main = ueenakua
 a11y-landmark-navigation = miiunharhitakua
 a11y-landmark-search = jirhinhani
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML atanhekua
@@ -40,3 +43,24 @@ a11y-role-tab = tab
 a11y-role-term = k'amarhukukua
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = arhikakua
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-link = kunkorhekua
+a11y-android-role-animation = mananharhitakua
+a11y-android-role-buttonmenu = erakutarakua
+a11y-android-role-whitespace = noma ampe unharhikukata
+a11y-android-role-pagetablist = erakutarakua sapiecha
+a11y-android-role-checkmenuitem = ma erakutaraku
+
+## Object descriptions and states announced by TalkBack on Android.
+
+a11y-android-state-required = required
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
