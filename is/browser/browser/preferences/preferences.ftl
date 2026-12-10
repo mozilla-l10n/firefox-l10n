@@ -678,6 +678,8 @@ performance-group =
 browsing-use-autoscroll =
     .label = Nota sjálfvirkt skrun
     .accesskey = o
+keyboard-and-scrolling-group =
+    .label = Flakk með lyklaborði og skrun
 browsing-use-smooth-scrolling =
     .label = Nota fíngert skrun
     .accesskey = f
@@ -765,8 +767,13 @@ choose-bookmark =
     .accesskey = b
 home-homepage-title =
     .label = Upphafssíða
+home-homepage-new-windows =
+    .label = Nýir gluggar
 home-homepage-new-tabs =
     .label = Nýir flipar
+# This option leads to the "Custom Homepage" subpage
+home-homepage-custom-homepage-button =
+    .label = Veldu ákveðið vefsvæði
 # Dropdown option shown when an extension replaces the contents of new windows or tabs.
 # Variables:
 #   $extension (string) - Name of the extension
@@ -814,6 +821,7 @@ home-prefs-support-firefox-header =
     .label = Styddu við { -brand-product-name }
 home-prefs-mission-message = Styrktaraðilar okkar styðja markmið okkar að byggja upp betri vef
 home-prefs-mission-message-learn-more-link = Finndu út hvernig
+home-prefs-choose-wallpaper-link = Veldu bakgrunnsmynd
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -842,6 +850,13 @@ search-show-suggestions-private-windows-2 =
     .label = Leitartillögur í huliðsgluggum
 search-suggestions-cant-show-2 =
     .message = Leitartillögur verða ekki sýndar í veffangastikunni þar sem þú hefur stillt { -brand-short-name } á að muna ekki neinn leitarferil.
+addressbar-header-1 =
+    .description = Veldu hvaða tillögur birtast í veffangastikunni þinni
+    .label = Veffangastika
+# When Firefox Suggest is enabled, this replaces `addressbar-header-1`.
+addressbar-header-firefox-suggest-2 =
+    .description = Tillögur frá { -brand-short-name } og samstarfsaðilum okkar í veffangastikunni þinni.
+    .label = { -firefox-suggest-brand-name }
 # With this option enabled, while on a SERP, the URL normally displayed in the
 # address bar will be replaced with the search term used to generate that SERP.
 search-show-search-term-option-2 =
@@ -851,10 +866,21 @@ search-separate-default-engine-2 =
     .accesskey = u
 search-separate-default-engine-dropdown =
     .aria-label = Sjálfgefin leitarvél í huliðsgluggum
+# "Navigation" here means moving around within the address bar and its results
+# list, not navigation to the address bar.
+addressbar-navigation-group =
+    .label = Flakk í veffangastikunni
+# "Results menu" refers to the menu available on each row of the address bar
+# results list, which offers actions such as dismissing the result.
+addressbar-skip-result-menu-on-tab =
+    .label = Sleppa niðurstöðuvalmyndinni þegar tab-lykillinn er notaður til að færa virkni
 search-suggestions-header-2 =
     .label = Tillögur um leitarvélar
 search-one-click-header2 = Flýtileiðir við leit
 search-one-click-desc = Veldu aðrar leitarvélar sem munu birtast fyrir neðan veffangastikuna og leitarstikuna þegar þú byrjar að slá inn leitarorð.
+search-one-click-header-3 =
+    .description = Veldu hvaða leitarvélar og flýtileiðir birtast í veffangastikunni.
+    .label = Viðbótarleitarvélar
 search-engine-list =
     .aria-label = Leitarvélar og flýtileiðir
 search-edit-engine-2 =
@@ -1369,9 +1395,19 @@ addressbar-locbar-suggest-all-option-2 =
 addressbar-locbar-suggest-sponsored-option-2 =
     .description = Styddu við { -brand-short-name } með einstaka kostuðum tillögum
     .label = Tillögur frá styrktaraðilum
+# This string is used for a checkbox in the settings UI that opts the
+# user into "online" Firefox Suggest, allowing them to receive suggestions from
+# Mozilla's Merino server.
+# "Mozilla" is intentionally hardcoded to prevent forks from replacing it
+# with their own vendor name, since the online suggest is created and maintained
+# by Mozilla.
+addressbar-firefox-suggest-online =
+    .label = Sækja tillögur frá Mozilla um leið og þú skrifar
 addressbar-dismissed-suggestions-label-2 =
     .description = Endurheimta hafnaðar tillögur frá styrktaraðilum og { -brand-short-name }.
     .label = Tillögum vísað frá
+addressbar-restore-dismissed-suggestions-button-2 =
+    .label = Endurheimta tillögur
 
 ## Privacy Section - Content Blocking
 
@@ -1499,6 +1535,9 @@ notifications-filter =
 
 ## Privacy Section - Data Collection
 
+nimbus-rollouts =
+    .description = Breytingar verða innleiddar með fjartengdum hætti.
+    .label = Leyfa { -brand-short-name } að bæta eiginleika, afköst og stöðugleika milli uppfærslna
 addon-recommendations3 =
     .description = Fáðu ráðleggingar um forritsauka til að bæta notkun þína við vafur.
     .label = Leyfa persónusniðnar ráðleggingar um forritsauka
@@ -1530,6 +1569,9 @@ data-collection-health-report =
     .description = Þetta hjálpar okkur að bæta eiginleika, afköst og stöðugleika í { -brand-product-name }.
     .label = Senda tækni- og samskiptagögn til { -vendor-short-name }
     .accesskey = n
+data-collection-run-studies =
+    .description = { -brand-short-name } velur notendur af handahófi til að prófa eiginleika, sem hjálpar til við að bæta gæði fyrir alla.
+    .label = Leyfa { -brand-short-name } að keyra eiginleikarannsóknir
 data-collection-studies-link =
     .label = Skoða rannsóknir frá { -brand-short-name }
 data-collection-usage-ping =
@@ -1681,11 +1723,29 @@ preferences-ai-controls-block-ai =
     .label = { preferences-ai-controls-block-ai-label }
 preferences-ai-controls-blocked-message =
     .message = Lokað er sjálfkrafa á nýjar og núverandi endurbætur með gervigreind. Til að opna fyrir tiltekna eiginleika skaltu nota stjórntækin hér að neðan.
+preferences-ai-controls-tab-group-suggestions-control =
+    .description = Fáðu tillögur að því að nefna og skipuleggja flipana þína.
+    .label = Tillögur að flipahópum
+preferences-ai-controls-block-confirmation-tab-group-suggestions = Tillögur að flipahópum
 preferences-ai-controls-header3 =
     .heading = Gervigreindarstýringar
 
+## Privacy and security status card
+
+# This is the header above a section telling the user about problems in their settings
+security-privacy-status-problem-header = { -brand-short-name } mælir með nokkrum öryggisendurbótum
+
 ## Enhanced Tracking Protection (ETP) status section
 
+preferences-etp-level-radio-group =
+    .aria-label = Aukin rakningarvörn
+preferences-etp-level-standard =
+    .description = Sterk og áreiðanleg vörn sem virkar vel með flestum vefsvæðum.
+    .label = Staðlað (sjálfgefið)
+preferences-etp-header =
+    .heading = Aukin rakningarvörn
+preferences-etp-customize-button =
+    .label = Sérsníða rakningarvörn
 preferences-etp-reload-tabs-hint-button =
     .label = Endurnýja alla flipa
 
