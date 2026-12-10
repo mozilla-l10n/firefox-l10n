@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = Baliteke zure konexioa pribatua ez izatea
     .message = Aplikazio edo zerbitzu batek gune honetako zure trafikoa zifratu gabe ikus lezake.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Egiaztatu URLa zuzena dela eta saiatu berriro.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Ezin da { $url } fitxategia aurkitu. Egiaztatu helbidea eta saiatu berriro.
+neterror-short-desc-file-access-denied = Ezin da { $url } fitxategia irakurri.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name }(e)k ezin du orria kargatu.
