@@ -91,6 +91,9 @@ policy-EnableTrackingProtection = Включает или отключает Б�
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Включает или отключает Encrypted Media Extensions и, по желанию, блокирует изменение этой функции.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Отключает предупреждения, основанные на расширении файлов, для определённых типов файлов в доменах.
+policy-ExtensionInstallAllowlist = Идентификаторы расширений, на которые не распространяется блокировка всех расширений с помощью «*» в списке запрета установки расширений.
+policy-ExtensionInstallBlocklist = Идентификаторы расширений, установка которых запрещена. Используйте «*», чтобы заблокировать установку всех расширений.
+policy-ExtensionInstallForcelist = Идентификаторы расширений, которые устанавливаются автоматически и не могут быть отключены или удалены.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

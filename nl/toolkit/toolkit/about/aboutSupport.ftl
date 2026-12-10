@@ -369,6 +369,7 @@ sandbox-proc-type-content = inhoud
 sandbox-proc-type-file = bestandsinhoud
 sandbox-proc-type-media-plugin = mediaplug-in
 sandbox-proc-type-data-decoder = gegevensdecoder
+sandbox-proc-type-utility = hulpprogramma
 startup-cache-title = Opstartbuffer
 startup-cache-disk-cache-path = Pad naar schijfbuffer
 startup-cache-ignore-disk-cache = Schijfbuffer negeren

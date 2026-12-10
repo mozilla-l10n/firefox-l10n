@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Добавить веб-сайт
+containers-site-window-edit =
+    .title = Изменить веб-сайт
 containers-site-label =
     .label = Веб-сайт
     .placeholder = example.com
 containers-site-container-label =
     .label = Контейнер
+containers-site-include-subdomains =
+    .description = Пример: blog.mozilla.org
+    .label = Включить поддомены
 containers-site-dialog =
     .buttonlabelaccept = Сохранить
     .buttonaccesskeyaccept = S

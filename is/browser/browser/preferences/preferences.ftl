@@ -474,8 +474,17 @@ download-save-files-header =
     .label = Vista skrár yfir í
 download-save-where-3 =
     .aria-label = Vista skrár yfir í
+download-always-ask-where2 =
+    .label = Spyrja hvar eigi að vista skrár áður en þær eru sóttar
+    .accesskey = a
+download-private-browsing-delete2 =
+    .label = Eyða sóttum skrám huliðsglugga við lokun
+    .accesskey = h
 applications-header = Forrit
 applications-description = Veldu hvernig { -brand-short-name } meðhöndlar skrár sem þú sækir af vefnum eða með forritum þegar þú ert að vafra.
+applications-setting2 =
+    .description = Veldu hvernig { -brand-short-name } meðhöndlar sóttar skrár og efni.
+    .label = Skrár og forrit
 applications-filter =
     .placeholder = Leita að skráargerðum og forritum
 applications-type-column =
@@ -549,7 +558,13 @@ applications-handle-new-file-types-description = Hvernig viltu að { -brand-shor
 applications-save-for-new-types =
     .label = Vista skrár
     .accesskey = s
+applications-save-for-new-types2 =
+    .label = Vista skrár sjálfkrafa
+    .accesskey = s
 applications-ask-before-handling =
+    .label = Spyrja hvort eigi að opna eða vista skrár
+    .accesskey = a
+applications-ask-before-handling2 =
     .label = Spyrja hvort eigi að opna eða vista skrár
     .accesskey = a
 drm-group =
@@ -564,11 +579,24 @@ update-application-version = Útgáfa { $version } <a data-l10n-name="learn-more
 update-history-2 =
     .label = Sýna uppfærslusögu
     .accesskey = p
+update-application-installation =
+    .label = Uppsetning
+update-application-radio-group =
+    .aria-label = Uppsetning
+update-application-auto-2 =
+    .label = Setja sjálfvirkt inn uppfærslur (mælt með)
+    .accesskey = S
+update-application-check-choose-2 =
+    .label = Athuga með uppfærslur, en velja hvenær á að setja þær upp
+    .accesskey = g
 update-application-background-enabled =
     .label = Þegar { -brand-short-name } er ekki í gangi
     .accesskey = g
 update-application-warning-cross-user-setting-2 =
     .message = Þessi stilling mun eiga við alla Windows-reikninga og { -brand-short-name } notendur sem nota þessa uppsetningu af { -brand-short-name }.
+update-application-suppress-prompts-2 =
+    .label = Birta færri áminningar um uppfærslur
+    .accesskey = n
 update-setting-write-failure-title2 = Villa við að vista uppfærslustillingar
 # Variables:
 #   $path (string) - Path to the configuration file
@@ -584,6 +612,36 @@ update-in-progress-ok-button = &Henda
 # Continue is the cancel button so pressing escape or using a platform standard
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Halda áfram
+
+## About Firefox
+
+about-firefox-header =
+    .heading = Um { -brand-short-name }
+
+## Firefox updates
+
+update-application-heading =
+    .description = Uppfærslur bæta hraða, stöðugleika og öryggi { -brand-short-name }.
+    .label = { -brand-short-name } uppfærslur
+update-application-suppress-prompts-heading =
+    .label = Tilkynningar
+update-application-updates-managed-by-os =
+    .message = Uppfærslum er stjórnað af stýrikerfinu þínu
+
+## Firefox support
+
+support-get-help =
+    .label = Fáðu aðstoð
+support-share-ideas =
+    .label = Deildu hugmyndum og athugasemdum
+
+## Firefox newsletter
+
+newsletter-settings-heading =
+    .description = Fáðu leiðbeiningar, ráð og fréttir til að gera notkun þína á { -brand-product-name } sem notadrýgsta.
+    .label = Fréttabréf { -brand-product-name }
+newsletter-sign-up-link =
+    .label = Skráðu þig
 
 ## General Section - Performance
 
@@ -1071,6 +1129,10 @@ autofill-addresses-manage-addresses-button =
     .accesskey = m
 autofill-addresses-manage-addresses-title =
     .heading = Sýsla með heimilisföng og fleira
+pane-passwords-autofill-title2 = Lykilorð og sjálfvirk útfylling
+    .title = Lykilorð og sjálfvirk útfylling
+preferences-passwords-autofill-header =
+    .heading = Lykilorð og sjálfvirk útfylling
 addresses-group =
     .label = Heimilisföng og fleira
 payments-group =

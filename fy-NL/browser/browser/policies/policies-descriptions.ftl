@@ -91,6 +91,9 @@ policy-EnableTrackingProtection = Ynhâldsblokkearring ynskeakelje of útskeakel
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Fersifere media-útwreidingen yn- of útskeakelje en opsjoneel beskoattelje.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Warskôgingen útskeakelje op basis fan bestânsútwreidingen foar spesifike bestânstypen op domeinen.
+policy-ExtensionInstallAllowlist = Utwreidings-ID’s dy’t útsûndere binne fan de blokkearring fan alle útwreidingen mei in ‘*’ yn de blokkearlist foar it ynstallearjen fan útwreidingen.
+policy-ExtensionInstallBlocklist = Utwreidings-ID’s dy’t net ynstallearre wurde kinne. Brûk ‘*’ om alle útwreidingen te blokkearjen.
+policy-ExtensionInstallForcelist = Utwreidings-ID’s dy’t automatysk ynstallearre wurde en net útskeakele of fuortsmiten wurde kinne.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
