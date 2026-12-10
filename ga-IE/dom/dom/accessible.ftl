@@ -73,6 +73,8 @@ a11y-role-highlight = aibhsiú
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = fréamh
+a11y-android-role-mathmlsquareroot = fréamh chearnach
 a11y-android-role-subscript = foscript
 a11y-android-role-superscript = forscript
 
