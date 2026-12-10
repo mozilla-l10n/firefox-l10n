@@ -78,6 +78,32 @@ neterror-sslkeylogging-warning =
     .heading = Tu conexión podría no ser privada
     .message = Una app o servicio podría ver tu tráfico cifrado desde este sitio.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Por favor, revis que la URL esté correcta y vuelve a intentarlo.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = El archivo { $url } no puede ser encontrado. Por favor, revise la ubicación e intente de nuevo.
+neterror-short-desc-file-access-denied = El archivo en { $url } no es legible.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } no puede cargar esta página por alguna razón.
@@ -105,6 +131,12 @@ neterror-dns-not-found-offline-hint-header = <strong>¿Qué puedes hacer al resp
 neterror-dns-not-found-offline-hint-different-device = Intenta conectarte en un dispositivo diferente.
 neterror-dns-not-found-offline-hint-modem = Verifica tu modem o router.
 neterror-dns-not-found-offline-hint-reconnect = Desconecta y reconecta el Wi-Fi.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
