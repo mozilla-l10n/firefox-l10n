@@ -129,6 +129,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     จะยังคงเปิดอยู่
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = ปิดแท็บ
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = เพื่อแสดงผลหน้านี้ { -brand-short-name } จะต้องส่งข้อมูลซึ่งจะทำซ้ำการกระทำใด ๆ (อย่างเช่น การค้นหาหรือการยืนยันคำสั่งซื้อ) ที่ได้ดำเนินการไว้ก่อนหน้านี้
+tabbrowser-confirm-repost-resend-button = ส่งใหม่
+
 ##
 
 # Variables:
