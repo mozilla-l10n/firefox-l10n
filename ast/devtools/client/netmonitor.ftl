@@ -80,3 +80,4 @@ network-request-list-open-in-debugger =
 ## data.
 
 network-har-request-bodies-not-included = Los cuerpos de solicitú nun s'inclúin.
+network-har-response-bodies-not-included = Los cuerpos de rempuesta nun s'inclúin.
