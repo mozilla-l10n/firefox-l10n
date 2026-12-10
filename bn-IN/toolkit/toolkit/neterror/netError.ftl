@@ -28,6 +28,7 @@ neterror-view-certificate-link = সার্টিফিকেট প্রদ�
 ## browser.netError.searchCTA.enabled is true. Offers a one-click web search
 ## derived from the address that failed to resolve.
 
+
 ##
 
 neterror-pref-reset = এটা দেখাচ্ছে যে আপনার নেটওয়ার্ক সুরক্ষা হয়তো এই ফাইলটাকে সমস্যা করছে। আপনি কি চান ডিফল্ট বৈশিষ্ট্যাবলী পুনরুদ্ধার করতে?
@@ -35,6 +36,53 @@ neterror-pref-reset = এটা দেখাচ্ছে যে আপনার 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
 ## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-redirect-loop = এই URL‌-র জন্য নির্ধারিত রি-ডাইরেকশনের সীমা পার হয়ে গেছে।  অনুরোধ করা পৃষ্ঠা লোড করা যায়নি।  প্রতিরোধ করা কোনো কুকির জন্য সম্ভবত এটি ঘটেছে।
+neterror-short-desc-net-reset = নথির মধ্যে কোনো তথ্য উপস্থিত নেই।
+neterror-short-desc-not-cached = এই নথিটি আর উপলব্ধ নেই।
+neterror-short-desc-net-offline = নথিটি অফলাইন অবস্থায় প্রদর্শন করা যাবে না। অনলাইন অবস্থায় যাওয়ার জন্য ফাইল মেনু থেকে অফলাইন অবস্থায় কর্ম বৈশিষ্ট্যর পাশে থেকে চেক চিহ্ন সরিয়ে দিন।
+neterror-short-desc-is-printing = প্রিন্ট অথবা পূর্বপ্রদর্শনের সময় নথির মধ্যে কোনো পরিবর্তন করা সম্ভব নয়।
+neterror-short-desc-proxy-resolve-failure = আপনার দ্বারা কনফিগার করা প্রক্সি সার্ভারটি পাওয়া যায়নি। অনুগ্রহ করে প্রক্সির জন্য নির্ধারিত বৈশিষ্ট্য পরীক্ষা করে পুনরায় প্রচেষ্টা করুন।
+neterror-short-desc-proxy-connect-failure = আপনার দ্বারা কনফিগার করা একটি প্রক্সি সার্ভারের সাথে যোগাযোগ করার সময় সংযোগ বিচ্ছিন্ন হয়ে গেছে। অনুগ্রহ করে প্রক্সির জন্য নির্ধারিত বৈশিষ্ট্য পরীক্ষা করে পুনরায় প্রচেষ্টা করুন।
+neterror-short-desc-unsafe-content-type = প্রদর্শনের জন্য চিহ্নিত পৃষ্ঠাটি একটি বিপজ্জনক ধরনের ফাইলের মধ্যে অন্তর্ভুক্ত হওয়ার ফলে এটি প্রদর্শন করা সম্ভব নয়। অনুগ্রহ করে এই সমস্যা সম্পর্কে ওয়েব-সাইট নির্মাতাদের সূচিত করুন।
+neterror-short-desc-csp-blocked = এই পৃষ্ঠার তথ্য নিরাপত্তার নীতির জন্য এই পদ্ধতিতে এটি এমবেড করা সম্ভব হবে না।
+neterror-short-desc-inadequate-security = এই ওয়েবসাইটটি নিরাপত্তা পর্যাপ্ত স্তর দরাদরি করার চেষ্টা করেছে।
+neterror-short-desc-network-protocol-error = { -brand-short-name } একটি নেটওয়ার্ক প্রোটোকল ভঙ্গ করেছে যা আর ভালো করা যাবে না।
+neterror-short-desc-denied-port-access = নিরাপত্তা জড়িত কারণে উল্লিখিত পোর্ট সংখ্যা ব্যবহারের অনুমতি নিষ্ক্রিয় করা হয়েছে।
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } ফাইলটি পাওয়া যায়নি। অনুগ্রহ করে অবস্থানটি পরীক্ষা করে পুনরায় প্রচেষ্টা করুন।
+neterror-short-desc-file-access-denied = ফাইল { $url } পঠনযোগ্য নয়।
+neterror-short-desc-corrupted-content = { $url }-তে এই সাইটের একটি নেটওয়ার্ক প্রোটোকল ভঙ্গ করেছে যা আর ভালো করা যাবে না।
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } খুঁজে পাওয়া যায়নি। অনুগ্রহ করে নাম যাচাই করুন এবং পুনরায় চেষ্টা করুন।
+neterror-short-desc-net-timeout = { $hostname }-র সাথে সংযোগ করার সময় কর্মের জন্য নির্ধারিত সময়সীমা পার হয়ে গেছে।
+neterror-short-desc-malware-blocked = { $hostname }-এ উপস্থিত সাইটটি একটি বিপজ্জনক সাইট রূপে চিহ্নিত হয়েছে এবং আপনার নির্ধারিত সুরক্ষামূলক বৈশিষ্ট্য অনুযায়ী এটির প্রদর্শন প্রতিরোধ করা হয়েছে।
+neterror-short-desc-unwanted-blocked = { $hostname }-এ উপস্থিত সাইটটি একটি বিপজ্জনক সাইট রূপে চিহ্নিত হয়েছে এবং আপনার নির্ধারিত সুরক্ষামূলক বৈশিষ্ট্য অনুযায়ী এটির প্রদর্শন প্রতিরোধ করা হয়েছে।
+neterror-short-desc-deceptive-blocked = { $hostname }-এ উপস্থিত সাইটটি একটি বিপজ্জনক সাইট রূপে চিহ্নিত হয়েছে এবং আপনার নির্ধারিত সুরক্ষামূলক বৈশিষ্ট্য অনুযায়ী এটির প্রদর্শন প্রতিরোধ করা হয়েছে।
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort }-র সাথে যোগাযোগ করার সময় সংযোগ বিচ্ছিন্ন হয়েছে।
+neterror-short-desc-net-interrupt = { $hostAndPort }-র সাথে অপ্রত্যাশিতভাবে সংযোগ বিচ্ছিন্ন করা হয়েছে। সম্ভবত কিছু তথ্য আদান-প্রদান করা হয়েছে।
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = নিম্নলিখিতগুলির ({ $protocols }) মধ্যে একটি রেজিস্টার্ড প্রোটোকল নয় বা এই প্রেক্ষাপটে অনুমোদিত নয়।
 
 ## Specific error messages
 
@@ -44,14 +92,15 @@ neterror-load-error-connection = পেজ লোড সম্ভব না হ�
 neterror-load-error-firewall = আপনার কম্পিউটার যদি কোনো ফায়ারওয়াল  অথবা প্রক্সির আড়ালে স্থাপিত হয় তাহলে { -brand-short-name }-কে ওয়েবে সংযোগ করার অনুমতি প্রদান করুন।
 neterror-captive-portal = ইন্টারনেট প্রবেশ করতে হলে, আপনাকে এই নেটওয়ার্কে অবশ্যই লগইন করতে হবে।
 
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
 ## TRR-only specific messages
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
-## Native fallback specific messages
-## Variables:
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
 
