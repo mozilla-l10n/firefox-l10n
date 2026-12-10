@@ -103,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] نمایش در Finder
            *[other] نمایش در پوشه
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] نمایش در Finder
+       *[other] نمایش در پوشه
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -154,6 +159,12 @@ downloads-cmd-choose-open =
     .tooltiptext = بازکردن یا حذف پرونده
 downloads-cmd-choose-open-panel =
     .aria-label = بازکردن یا حذف پرونده
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
+downloads-show-more-information-2 = نمایش اطلاعات بیشتر
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = بازکردن پرونده
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
 downloads-show-more-information =
