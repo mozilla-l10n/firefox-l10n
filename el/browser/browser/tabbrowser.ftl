@@ -160,6 +160,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     καρτέλα θα παραμείνει ανοικτή.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Κλείσιμο καρτελών
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Για να προβληθεί η σελίδα, το { -brand-short-name } πρέπει να στείλει πληροφορίες που θα επαναλάβουν οποιαδήποτε προηγούμενη ενέργεια (όπως αναζήτηση ή επιβεβαίωση παραγγελίας).
+tabbrowser-confirm-repost-resend-button = Αποστολή ξανά
+
 ##
 
 # Variables:
