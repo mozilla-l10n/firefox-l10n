@@ -25,9 +25,68 @@ neterror-return-to-previous-page-button = Bumalik
 neterror-return-to-previous-page-recommended-button = Bumalik (Inirerekomenda)
 neterror-view-certificate-link = Ipakita ang Certificate
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Mukhang ang iyong mga setting ng seguridad sa network ay maaaring magdulot nito. Nais mo bang maibalik ang mga default na setting?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Mangyaring suriin na tama ang URL at subukang muli.
+neterror-short-desc-redirect-loop = Lampas na sa redirection limit ang URL na ito. Hindi na-load ang hininging pahina. Maaaring dulot ito ng mga naharang na mga cookie.
+neterror-short-desc-net-reset = Walang laman ang dokumento.
+neterror-short-desc-not-cached = Hindi na magagamit ang dokumentong ito.
+neterror-short-desc-net-offline = Hindi maipakita ang dokumento habang offline. Para mag-online, i-uncheck ang Work Offline sa File menu.
+neterror-short-desc-is-printing = Hindi pwedeng baguhin ang dokumentong ito habang nagpi-print o nasa Print Preview.
+neterror-short-desc-proxy-resolve-failure = Hindi mahanap ang proxy server na naka-configure. Pakisuri ng inyong proxy settings at subukan muli.
+neterror-short-desc-proxy-connect-failure = Tinanggihan ang koneksyon noong sinubukan ang naka-configure na proxy server. Pakisuri ng inyong proxy settings at subukan muli.
+neterror-short-desc-unsafe-content-type = Ang pahina na sinusubukan mong tingnan ay hindi maaaring ipakita dahil ito ay nakapaloob sa isang uri ng file na maaaring hindi ligtas upang buksan. Mangyaring makipag-ugnay sa mga may-ari ng website upang ipaalam sa kanila ang problemang ito.
+neterror-short-desc-csp-blocked = Ang page na ito ay may content security policy na pumipigil na mai-load sa ganitong paraan.
+neterror-short-desc-xfo-blocked = May X-Frame-Options policy sa page na pumipigil na paganahin ang page.
+neterror-short-desc-inadequate-security = Sinubukan ng website na makipagkasundo sa isang di-sapat na antas ng seguridad.
+neterror-short-desc-network-protocol-error = Nakaranas ang { -brand-short-name } ng network protocol violation na hindi maaaring ayusin.
+neterror-short-desc-denied-port-access = Hindi pinapahintulutan ang paggamit ng port number na binigay dahil sa seguridad.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Hindi mahanap ang file na { $url }. Pakisuri ng lokasyon at subukan muli.
+neterror-short-desc-file-access-denied = Ang file sa { $url } ay hindi nababasa.
+neterror-short-desc-corrupted-content = Ang site na { $url } ay nakaranas ng isang network protocol violation na hindi maaaring ayusin.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Hindi nakita ang { $hostname }. Mangyaring suriin ang pangalan at subukan muli.
+neterror-short-desc-net-timeout = Nag-time out noong sinubukan i-kontak ang { $hostname }.
+neterror-short-desc-malware-blocked = Ang site sa { $hostname } ay naiulat na isang site ng atake at na-block batay sa iyong mga kagustuhan sa seguridad.
+neterror-short-desc-harmful-blocked = Ang site na { $hostname } ay naiulat na maaaring mapanganib na site at ito ay hinarang na base sa iyong mga security preference.
+neterror-short-desc-unwanted-blocked = Ang site na { $hostname } ay naiulat na nagbibigay ng di kanais-nais na software at ito ay hinarang na base sa iyong mga security preference.
+neterror-short-desc-deceptive-blocked = Ang web page na ito sa { $hostname } ay naiulat bilang isang mapanlinlang na site at hinarang na base sa iyong mga security preference.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Tinanggihan ang koneksyon noong sinubukan i-kontak ang { $hostAndPort }.
+neterror-short-desc-net-interrupt = Naputol bigla ang koneksyon sa { $hostAndPort }. Maaaring may iilang data na nalipat.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Ang isa sa mga sumusunod ({ $protocols }) ay hindi isang rehistradong protocol o hindi pinapayagan sa kontekstong ito.
 
 ## Specific error messages
 
@@ -37,6 +96,18 @@ neterror-load-error-connection = Kung hindi ka nakakapag-load ng kahit anong mga
 neterror-load-error-firewall = Kung ang iyong computer o network ay pinoprotektahan ng isang firewall o proxy, siguruhing pinapayagan ang { -brand-short-name } na makakonekta sa Web.
 neterror-captive-portal = Kailangan mo munang mag-log in sa network na ito bago mo maaccess ang Internet.
 neterror-dns-not-found-hint-header = <strong>Kung tama ang address na iyong inilagay, maaari kang:</strong>
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -108,6 +179,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Kung hindi ka pamilyar sa <
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = Ang <b>{ $hostname }</b> ay may security policy na tinatawag na HTTP Strict Transport Security (HSTS), na ang ibig sabihin ay magko-connect lang ang { -brand-short-name } dito sa isang ligtas na paraan. Hindi ka maaaring magdagdag ng exception para mabisita ang site na ito.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
