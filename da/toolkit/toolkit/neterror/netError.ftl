@@ -82,6 +82,24 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Undersøg om adressen er korrekt og prøv igen.
+neterror-short-desc-redirect-loop = Viderestillingsgrænsen for denne URL er overskredet. Kan ikke hente den ønskede side. Dette kan måske skyldes at cookies evt. er blokeret.
+neterror-short-desc-client-socket-misconfiguration = Klienten er forkert opsat og ved ikke, hvordan den skal kommunikere med serveren.
+neterror-short-desc-net-reset = Dokumentet indeholder ingen data.
+neterror-short-desc-not-cached = Dette dokument er ikke længere tilgængeligt.
+neterror-short-desc-net-offline = Dokumentet kan ikke vises, mens du er offline. Hvis du vil se dokumentet, skal du gøre følgende:
+neterror-short-desc-is-printing = Dokumentet kan ikke ændres mens det udskrives eller mens udskriften vises.
+neterror-short-desc-proxy-resolve-failure = Den proxyserver, du har angivet, kunne ikke findes. Kontroller dine proxyindstillinger og prøv igen.
+neterror-short-desc-proxy-connect-failure = Forbindelsen blev afvist under forsøg på at kontakte den proxyserver du har angivet. Kontroller dine proxyindstillinger og prøv igen.
+neterror-short-desc-unsafe-content-type = Siden kan ikke vises da den er registreret med en filtype som ikke er sikker at åbne. Kontakt ejeren af webstedet omkring dette problem.
+neterror-short-desc-addon-blocked = Websted blokeret for din sikkerheds skyld.
+neterror-short-desc-csp-blocked = Denne side har en indholdssikkerhedspolitik, der forhindrer den i at blive indlæst på denne måde.
+neterror-short-desc-xfo-blocked = Denne side har en politik for X-Frame-Options, der forhindrer den i at blive indlæst i denne kontekst.
+neterror-short-desc-inadequate-security = Webstedet forsøgte at benytte et utilstrækkeligt sikkerhedsniveau.
+neterror-short-desc-network-protocol-error = { -brand-short-name } har opdaget en fejl i netværksprotokollen, der ikke kan repareres.
+neterror-short-desc-http-auth-scheme-disabled = Den godkendelsesmetode, som webstedet anmoder om, er blevet deaktiveret af dine forbindelsesindstillinger.
+neterror-short-desc-basic-http-auth-disabled = Nogen, som udgiver sig for at være webstedet, kan forsøge at stjæle dine oplysninger. Dine forbindelsesindstillinger kan også være forkert sat op.
+neterror-short-desc-denied-port-access = Adgang til det angivede portnummer er blevet forbudt af sikkerhedsårsager.
+neterror-short-desc-coop-coep = Denne side er ikke blevet indlæst, fordi det ser ud til, at sikkerhedskonfigurationen ikke matcher den forrige side.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -89,21 +107,34 @@ neterror-short-desc-malformed-uri = Undersøg om adressen er korrekt og prøv ig
 
 neterror-short-desc-file-not-found = Filen { $url } findes ikke.  Undersøg adressen og prøv igen.
 neterror-short-desc-file-access-denied = Filen på { $url } kan ikke læses.
+neterror-short-desc-http-error-page = { $url } sendte en fejl tilbage.
+neterror-short-desc-server-error = { $url } kan have et midlertidigt problem eller kan være flyttet.
+neterror-short-desc-corrupted-content = Siden på webstedet { $url } kan ikke vises, da der er fundet en fejl i transmissionen af data.
+neterror-short-desc-invalid-header-value = { $url } sendte en header med tomme tegn, hvilket ikke er tilladt ifølge standarder for websikkerhed.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = { $hostname } kunne ikke findes. Kontroller navnet og prøv igen.
+neterror-short-desc-net-timeout = Handlingens tidfrist udløb mens der blev forsøgt kontakt til { $hostname }.
+neterror-short-desc-malware-blocked = Webstedet { $hostname } er blevet anmeldt som et angrebswebsted og er blevet blokeret som følge af dine sikkerhedsindstillinger.
+neterror-short-desc-harmful-blocked = Webstedet { $hostname } er blevet anmeldt som et potentielt skadeligt websted og er blevet blokeret som følge af dine sikkerhedsindstillinger.
+neterror-short-desc-unwanted-blocked = Webstedet { $hostname } er blevet anmeldt for at tilbyde uønsket software og er blevet blokeret som følge af dine sikkerhedsindstillinger.
+neterror-short-desc-deceptive-blocked = Webstedet { $hostname } er blevet anmeldt som et vildledende websted og er blevet blokeret som følge af dine sikkerhedsindstillinger.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = Forbindelsen blev annulleret under forsøget på at kontakte { $hostAndPort }.
+neterror-short-desc-net-interrupt = Forbindelsen til { $hostAndPort } er blevet afbrudt uventet. Nogle data er måske blevet overført.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = En af følgende ({ $protocols }) er ikke en registreret protokol eller er ikke tilladt i denne sammenhæng.
 
 ## Specific error messages
 
