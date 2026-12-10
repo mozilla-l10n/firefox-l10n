@@ -7,6 +7,12 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
+browser-neterror-short-desc-redirect-loop = { -brand-short-name } ตรวจพบว่าเซิร์ฟเวอร์กำลังเปลี่ยนเส้นทางคำขอสำหรับที่อยู่นี้ในทางที่ไม่มีวันเสร็จสมบูรณ์
+browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } ไม่ทราบว่าจะสื่อสารกับเซิร์ฟเวอร์อย่างไร
+browser-neterror-short-desc-net-reset = การเชื่อมต่อไปยังเซิร์ฟเวอร์ถูกตัดขณะที่หน้ากำลังโหลด
+browser-neterror-short-desc-net-offline = ขณะนี้ { -brand-short-name } อยู่ในโหมดออฟไลน์และไม่สามารถเรียกดูได้
+browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } ถูกกำหนดค่าให้ใช้เซิร์ฟเวอร์พร็อกซีที่ไม่สามารถหาพบ
+browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } ถูกกำหนดค่าให้ใช้เซิร์ฟเวอร์พร็อกซีที่ปฏิเสธการเชื่อมต่อ
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -18,13 +24,18 @@ browser-neterror-short-desc-file-not-found = { -brand-short-name } ไม่พ�
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+browser-neterror-short-desc-dns-not-found = เราไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์ที่ { $hostname }
+browser-neterror-short-desc-net-timeout = เซิร์ฟเวอร์ที่ { $hostname } ใช้เวลาตอบสนองนานเกินไป
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+browser-neterror-short-desc-connection-failure = { -brand-short-name } ไม่สามารถสร้างการเชื่อมต่อไปยังเซิร์ฟเวอร์ที่ { $hostAndPort }
+browser-neterror-short-desc-net-interrupt = การเชื่อมต่อไปยัง { $hostAndPort } ถูกขัดจังหวะขณะที่หน้ากำลังโหลด
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+browser-neterror-short-desc-unknown-protocol-found = { -brand-short-name } ไม่ทราบวิธีเปิดที่อยู่นี้ เนื่องจากหนึ่งในโพรโทคอลดังต่อไปนี้ ({ $protocols }) ไม่สัมพันธ์กับโปรแกรมใดๆ หรือไม่อนุญาตในบริบทนี้
