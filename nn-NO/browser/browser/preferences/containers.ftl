@@ -30,6 +30,8 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Legg til nettstad
+containers-site-window-edit =
+    .title = Rediger nettstad
 containers-site-label =
     .label = Nettstad
     .placeholder = example.com
