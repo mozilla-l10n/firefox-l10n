@@ -45,6 +45,21 @@ neterror-pref-reset = Svo virðist sem netöryggisstillingar gætu valdið þess
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Athugaðu hvort URL sé rétt og reyndu aftur.
+neterror-short-desc-redirect-loop = Hámark endurbeininga fyrir þessa URL-slóð er náð. Get ekki hlaðið inn umbeðinni síðu. Ástæða fyrir þessu gæti verið að vefkökur séu ekki leyfðar.
+neterror-short-desc-net-reset = Síðan inniheldur engin gögn.
+neterror-short-desc-not-cached = Þetta skjal er ekki lengur aðgengilegt.
+neterror-short-desc-net-offline = Ekki er hægt að birta þetta skjal þegar verið er að vinna án nettengingar. Til að tengjast, afhakaðu að vinna án nettengingar frá skráarvalmynd.
+neterror-short-desc-is-printing = Þessu skjali er ekki hægt að breyta þegar verið er að prenta eða forskoða.
+neterror-short-desc-proxy-resolve-failure = Milliþjónninn sem þú stilltir fannst ekki. Athugaðu milliþjónsstillingarnar og reyndu aftur.
+neterror-short-desc-proxy-connect-failure = Tengingu var neitað þegar reynt var að hafasamband við milliþjón. Athugaðu milliþjónsstillingarnar og reyndu aftur.
+neterror-short-desc-unsafe-content-type = Ekki er hægt að sýna síðuna því hún innifalin í skráartegund sem getur verið varasöm að opna. Láttu eigendur vefsvæðisins vita af þessu vandamáli.
+neterror-short-desc-csp-blocked = Þessi síða inniheldur öryggisreglu sem kemur í veg fyrir að hægt sé að hlaða henni inn á þennan hátt.
+neterror-short-desc-xfo-blocked = Þessi síða inniheldur X-Frame-Options öryggisreglu sem kemur í veg fyrir að hægt sé að hlaða henni inn á þennan hátt.
+neterror-short-desc-inadequate-security = Vefsvæðið reyndi að koma á ófullnægjandi öryggisstigi.
+neterror-short-desc-network-protocol-error = Upp kom netsamskiptavilla í { -brand-short-name } sem er ekki hægt að laga.
+neterror-short-desc-basic-http-auth-disabled = Einhver sem þykist vera vefsvæðið gæti reynt að stela upplýsingum um þig. Tengistillingar þínar gætu líka verið rangar settar upp.
+neterror-short-desc-denied-port-access = Aðgangur að gátt hefur verið aftengt vegna öryggisstillinga þér til verndar.
+neterror-short-desc-coop-coep = Vafrinn hlóð ekki þessa síðu þar sem það lítur út fyrir að öryggisstillingar passi ekki við fyrri síðu.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -52,21 +67,34 @@ neterror-short-desc-malformed-uri = Athugaðu hvort URL sé rétt og reyndu aftu
 
 neterror-short-desc-file-not-found = Skráin { $url } finnst ekki. Athugaðu staðsetningu og reyndu aftur.
 neterror-short-desc-file-access-denied = Ekki hægt að lesa skrána á { $url }.
+neterror-short-desc-http-error-page = { $url } sendi villu til baka.
+neterror-short-desc-server-error = { $url } gæti átt í tímabundnu vandamáli eða gæti hafa verið fært.
+neterror-short-desc-corrupted-content = Vefsvæðið á { $url } hefur valdið broti á netsamskiptareglum sem ekki er hægt að laga.
+neterror-short-desc-invalid-header-value = { $url } sendi til baka haus með tómum stöfum sem ekki er leyfilegt samkvæmt veföryggisstöðlum.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = Ekki var hægt að finna { $hostname }. Athugaðu nafnið og reyndu aftur.
+neterror-short-desc-net-timeout = Netþjónninn á { $hostname } hefur tekið of langan tíma í að svara.
+neterror-short-desc-malware-blocked = Vefsvæðið { $hostname } hefur verið tilkynnt sem árásarsvæði og aðgangur hefur verið hindraður vegna öryggisstillinga.
+neterror-short-desc-harmful-blocked = Vefsvæðið { $hostname } hefur verið tilkynnt sem hugsanlegt árásarsvæði og aðgangur hefur verið hindraður vegna öryggisstillinga.
+neterror-short-desc-unwanted-blocked = Tilkynnt hefur verið að vefsvæðið { $hostname } sé að deila óæskilegum hugbúnaði og aðgangur hefur því verið hindraður vegna öryggisstillinga.
+neterror-short-desc-deceptive-blocked = Vefsvæðið { $hostname } hefur verið tilkynnt sem svindlsvæði og aðgangur hefur verið hindraður vegna öryggisstillinga.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = Tengingu var hafnað við tengingu við { $hostAndPort }.
+neterror-short-desc-net-interrupt = Tengingin við { $hostAndPort } var rofin óvænt. Einhver gögn gætu hafa tapast.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = Eitt af eftirfarandi ({ $protocols }) er ekki skráð samskiptaregla eða ekki leyft í þessu samhengi.
 
 ## Specific error messages
 
