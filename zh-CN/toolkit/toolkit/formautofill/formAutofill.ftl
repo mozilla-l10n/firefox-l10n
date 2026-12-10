@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = 删除已储存的付款方式�
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } 正在尝试删除已存储的付款方式信息。请在下方验证对此 Windows 账户的访问权限。
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name } 正在尝试删除已存储的付款方式信息。
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = 表单自动填写选项
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = 表单自动填写选项
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = 永不保存卡片
     .accessKey = N
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = 要更新卡片吗？
 credit-card-update-doorhanger-description = 要更新的卡片：
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = { -brand-short-name } �
 credit-card-capture-dismiss-button =
     .label = 知道了
     .accessKey = D
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =
