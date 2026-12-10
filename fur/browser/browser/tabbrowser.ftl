@@ -149,6 +149,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = Sierâ lis schedis doplis?
 tabbrowser-confirm-close-all-duplicate-tabs-text = O sierarìn lis schedis doplis in chest barcon. E restarà vierte la ultime schede ative.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Siere schedis
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Par visualizâ cheste pagjine, { -brand-short-name } al à di mandâ informazions che a ripetaran cualsisei azion za eseguide di pôc (come une ricercje o une conferme di ordin).
+tabbrowser-confirm-repost-resend-button = Torne mande
+
 ##
 
 # Variables:
@@ -247,6 +253,12 @@ tab-context-unnamed-group =
     .label = Grup cence non
 tab-group-name-default = Grup cence non
 
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+
 ## When collapsed, the tab group label's aria-description will indicate
 ## whether the hover menu is open or closed.
 
@@ -324,6 +336,11 @@ tab-group-overflow-count-tooltip =
         [one] { $tabCount } altre schede
        *[other] Altris { $tabCount } schedis
     }
+
+## The tab groups list provides a list of all open tab groups and saved tab
+## groups in one place. When the user has no tab groups, the list instead
+## recommends that the user create a tab group.
+
 
 ## Open/saved tab group context menu
 
