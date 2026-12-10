@@ -99,6 +99,43 @@ a11y-input-color-value = { $red }% rot { $green }% grün { $blue }% blau
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = Menüleiste
+a11y-android-role-scrollbar = Bildlaufleiste
+a11y-android-role-menupopup = Menü-Popup
+a11y-android-role-pane = Bereich
+a11y-android-role-toolbar = Symbolleiste
+a11y-android-role-statusbar = Statuszeile
+a11y-android-role-columnheader = Spaltenkopf
+a11y-android-role-rowheader = Zeilenkopf
+a11y-android-role-link = Link
+a11y-android-role-outline = Gliederung
+a11y-android-role-outlineitem = Gliederungseintrag
+a11y-android-role-propertypage = Eigenschaftsseite
+a11y-android-role-combobox = Kombinationsfeld
+a11y-android-role-spinbutton = Schritt-Schaltfläche
+a11y-android-role-diagram = Diagramm
+a11y-android-role-animation = Animation
+a11y-android-role-buttonmenu = Schaltflächen-Menü
+a11y-android-role-whitespace = Freiraum
+a11y-android-role-pagetablist = Tab-Liste
+a11y-android-role-canvas = Canvas
+a11y-android-role-checkmenuitem = Ein/Aus-Menüeintrag
+a11y-android-role-radiomenuitem = Auswahlmenüeintrag
+a11y-android-role-textcontainer = Textbehälter
+a11y-android-role-togglebutton = Umschaltfläche
+a11y-android-role-treetable = Baum-Tabelle
+a11y-android-role-caption = Legende
+a11y-android-role-comboboxlist = Kombinationsfeld-Liste
+a11y-android-role-comboboxoption = Kombinationsfeld-Option
+a11y-android-role-imagemap = Image-Map
+a11y-android-role-listboxoption = Option
+a11y-android-role-listbox = Auswahlliste
+a11y-android-role-flatequation = Einfache Gleichung
+a11y-android-role-definitionlist = Definitionsliste
+a11y-android-role-mathmltable = Mathematiktabelle
+a11y-android-role-mathmlcell = Zelle
+a11y-android-role-mathmlenclosed = eingeschlossen
+a11y-android-role-mathmlfraction = Bruch
 a11y-android-role-mathmlroot = Wurzel
 a11y-android-role-mathmlsquareroot = Quadratwurzel
 a11y-android-role-subscript = tiefgestellt
@@ -110,6 +147,7 @@ a11y-android-role-superscript = hochgestellt
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = Überschrift Ebene { $level }
 a11y-android-state-required = benötigt
+a11y-android-state-partially-checked = teilweise ausgewählt
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
