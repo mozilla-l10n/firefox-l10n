@@ -35,6 +35,12 @@ downloads-file-moved-or-missing = Dosye avuştırılğan yaki eksik
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Namalüm ölçü
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Endirmeni Kene Deñe
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Endirmeden Vazgeç
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -86,6 +92,12 @@ downloads-cmd-choose-open =
     .tooltiptext = Dosyeni Aç yaki Çetleştir
 downloads-cmd-choose-open-panel =
     .aria-label = Dosyeni Aç yaki Çetleştir
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
+downloads-show-more-information-2 = Daa çoq malümat köster
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Dosye Aç
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
 downloads-show-more-information =
