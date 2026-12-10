@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = ละทิ้งไฟล์แล้ว 
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = ไม่ทราบขนาด
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = ลองดาวน์โหลดใหม่
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ยกเลิกการดาวน์โหลด
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] แสดงในโฟลเดอร์
            *[other] แสดงในโฟลเดอร์
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] แสดงในโฟลเดอร์
+       *[other] แสดงในโฟลเดอร์
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -150,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = เปิดหรือเอาไฟล์ออก
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = แสดงข้อมูลเพิ่มเติม
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = เปิดไฟล์
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = แสดงข้อมูลเพิ่มเติม
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -177,6 +194,12 @@ downloading-file-opens-in-some-time-2 =
     .value = จะเปิดเมื่อเสร็จสมบูรณ์แล้ว…
 downloading-file-click-to-open =
     .value = เปิดเมื่อเสร็จสมบูรณ์แล้ว
+downloading-file-opens-in-hours-and-minutes-3 = จะเปิดในอีก { $hours } ชั่วโมง { $minutes } นาที…
+downloading-file-opens-in-minutes-3 = จะเปิดในอีก { $minutes } นาที…
+downloading-file-opens-in-minutes-and-seconds-3 = จะเปิดในอีก { $minutes } นาที { $seconds } วินาที…
+downloading-file-opens-in-seconds-3 = จะเปิดในอีก { $seconds } วินาที…
+downloading-file-opens-in-some-time-3 = จะเปิดเมื่อเสร็จสมบูรณ์แล้ว…
+downloading-file-click-to-open-2 = เปิดเมื่อเสร็จสมบูรณ์แล้ว
 
 ##
 
