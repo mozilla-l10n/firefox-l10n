@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = Learn more
 ##
 
 neterror-pref-reset = It looks like your network security settings might be causing this. Do you want the default settings to be restored?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } can’t load this address.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
