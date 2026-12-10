@@ -103,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] اعرض في فايندر
            *[other] اعرض في المجلد
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] اعرض في فايندر
+       *[other] اعرض في المجلد
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
