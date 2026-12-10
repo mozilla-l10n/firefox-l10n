@@ -704,6 +704,8 @@ preferences-accessibility-header =
 
 home-new-windows-tabs-header = Nýir gluggar og flipar
 home-new-windows-tabs-description2 = Veldu hvað þú sérð þegar þú opnar upphafssíðuna þína, nýja glugga og nýja flipa.
+home-section =
+    .heading = Upphafssíða og ræsing
 
 ## Home Section - Default Browser
 
@@ -740,6 +742,8 @@ use-current-pages =
 choose-bookmark =
     .label = Nota bókamerki…
     .accesskey = b
+home-homepage-title =
+    .label = Upphafssíða
 home-homepage-new-tabs =
     .label = Nýir flipar
 # Dropdown option shown when an extension replaces the contents of new windows or tabs.
@@ -747,6 +751,9 @@ home-homepage-new-tabs =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Forritsauki ({ $extension })
+home-custom-homepage-header = Sérsniðin upphafssíða
+home-custom-homepage-subpage =
+    .heading = Sérsniðin upphafssíða
 
 ## Home Section - Firefox Home Content Customization
 
@@ -803,14 +810,38 @@ search-show-suggestions-option =
 search-show-suggestions-url-bar-option =
     .label = Sýna leitartillögur í niðurstöðum veffangastikunnar
     .accesskey = l
+# This string describes what the user will observe when the system
+# prioritizes search suggestions over browsing history in the results
+# that extend down from the address bar. In the original English string,
+# "before" refers to location (appearing most proximate to), not time
+# (appearing before).
+search-show-suggestions-above-history-option-2 =
+    .label = Sýna leitartillögur á undan vafurferli í niðurstöðum veffangastikunnar
+search-show-suggestions-private-windows-2 =
+    .label = Leitartillögur í huliðsgluggum
 search-suggestions-cant-show-2 =
     .message = Leitartillögur verða ekki sýndar í veffangastikunni þar sem þú hefur stillt { -brand-short-name } á að muna ekki neinn leitarferil.
 # With this option enabled, while on a SERP, the URL normally displayed in the
 # address bar will be replaced with the search term used to generate that SERP.
 search-show-search-term-option-2 =
     .label = Sýna leitarorð í veffangastikunni á niðurstöðusíðum
+search-separate-default-engine-2 =
+    .label = Velja aðra sjálfgefna leitarvél fyrir huliðsglugga
+    .accesskey = u
+search-separate-default-engine-dropdown =
+    .aria-label = Sjálfgefin leitarvél í huliðsgluggum
+search-suggestions-header-2 =
+    .label = Tillögur um leitarvélar
 search-one-click-header2 = Flýtileiðir við leit
 search-one-click-desc = Veldu aðrar leitarvélar sem munu birtast fyrir neðan veffangastikuna og leitarstikuna þegar þú byrjar að slá inn leitarorð.
+search-engine-list =
+    .aria-label = Leitarvélar og flýtileiðir
+search-edit-engine-2 =
+    .title = Breyta leitarvél
+search-delete-engine =
+    .title = Eyða leitarvél
+search-enable-engine =
+    .title = Virkja leitarvél
 search-choose-engine-column =
     .label = Leitarvél
 search-choose-keyword-column =
@@ -824,6 +855,9 @@ search-remove-engine =
 search-add-engine =
     .label = Bæta við
     .accesskey = a
+search-add-engine-2 =
+    .label = Bæta við leitarvél
+    .accesskey = a
 search-edit-engine =
     .label = Breyta
     .accesskey = e
@@ -835,6 +869,10 @@ search-keyword-warning-title = Stikkorð er þegar til
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Þú hefur valið stikkorð sem er þegar í notkun af “{ $name }”. Veldu eitthvað annað.
 search-keyword-warning-bookmark = Þú hefur valið stikkorð sem er þegar í notkun af bókamerki. Veldu eitthvað annað.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Það er nú þegar til leitarvél með nafninu „{ $name }“. Veldu annað nafn.
 remove-engine-confirmation = Ertu viss um að þú viljir fjarlægja þessa leitarvél?
 remove-engine-remove = Fjarlægja
 remove-addon-engine-alert = Til að fjarlægja þessa leitarvél skaltu fjarlægja tilheyrandi viðbót.
@@ -842,6 +880,9 @@ search-engine-group =
     .label = Sjálfgefin leitarvél
 search-default-engine =
     .aria-label = Sjálfgefin leitarvél
+# Header for the search section ("search" is a noun).
+search-section =
+    .heading = Leita
 
 ## Account and sync
 
@@ -1168,6 +1209,9 @@ history-remember-description4 =
 history-dontremember-description4 =
     .aria-label = { history-group.label }
     .description = { -brand-short-name } mun nota sömu stillingar og í huliðsvafri, og geyma ekki vafraferil.
+history-custom-description4 =
+    .aria-label = { history-group.label }
+    .description = { -brand-short-name } mun nota sérsniðnar stillingar fyrir vafur, niðurhal, innfyllingar og leitarferil.
 history-private-browsing-permanent =
     .label = Nota alltaf huliðsvafursham
     .accesskey = k
@@ -1258,6 +1302,12 @@ addressbar-locbar-engines-option-1 =
 addressbar-locbar-quickactions-option =
     .label = Flýtiaðgerðir
     .accesskey = g
+addressbar-locbar-showrecentsearches-option-2 =
+    .label = Nýlegar leitir
+    .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option-2 =
+    .label = Vinsælar leitartillögur
+    .accesskey = t
 # Toggles whether suggestions are obtained from Firefox Suggest or not (local or online).
 addressbar-locbar-suggest-all-option-2 =
     .description = Fáðu tillögur af vefnum sem tengjast leitinni þinni.
@@ -1383,6 +1433,15 @@ permissions-microphone2 =
     .label = Hljóðnemi
 permissions-notification2 =
     .label = Tilkynningar
+permissions-header3 =
+    .description = Stjórnaðu hverju vefsvæði geta stjórnað, notað eða virkjað.
+    .label = Heimildir
+permissions-data-section =
+    .heading = Heimildir og gögn
+pane-permissions-data-title2 = Heimildir og gögn
+    .title = Heimildir og gögn
+notifications-filter =
+    .placeholder = Leita á vefsvæðum
 
 ## Privacy Section - Data Collection
 
@@ -1540,6 +1599,8 @@ appearance-window-density-group =
     .label = Þéttleiki glugga
 related-settings-accessibility-link =
     .label = Sérsníða aðdráttar- og leturstillingar í Auðveldað aðgengi
+related-settings-home-link =
+    .label = Sérsníða { -firefox-home-brand-name }
 
 ## AI controls page
 
