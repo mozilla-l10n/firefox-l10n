@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = Dataja jo zachyśona (blokěrowana)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Njeznata wjelikosć
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Ześěgnjenje znowego wopytaś
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Ześěgnjenje pśetergnuś
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] W Finder pokazaś
            *[other] W zarědniku pokazaś
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] W Finder pokazaś
+       *[other] W zarědniku pokazaś
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -150,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Dataju wócyniś abo wótpóraś
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Dalšne informacije pokazaś
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Dataju wócyniś
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Dalšne informacije pokazaś
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -177,6 +194,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Wócynja se, gaž dokóńcone…
 downloading-file-click-to-open =
     .value = Wócyniś, gaž dokóńcone
+downloading-file-opens-in-hours-and-minutes-3 = Wócynja se za { $hours }g { $minutes }m…
+downloading-file-opens-in-minutes-3 = Wócynja se za { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = Wócynja se za { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = Wócynja se za { $seconds }s…
+downloading-file-opens-in-some-time-3 = Wócynja se, gaž dokóńcone…
+downloading-file-click-to-open-2 = Wócyniś, gaž dokóńcone
 
 ##
 
