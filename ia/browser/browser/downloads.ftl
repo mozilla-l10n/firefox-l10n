@@ -97,6 +97,11 @@ downloads-cmd-show-panel-2 =
             [macos] Monstrar in Finder
            *[other] Monstrar in dossier
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Monstrar in Finder
+       *[other] Monstrar in dossier
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
