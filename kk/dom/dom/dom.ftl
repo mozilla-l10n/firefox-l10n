@@ -28,3 +28,10 @@ dom-svg-reference-loop = <{ $tagName }> SVG файлында (идентифик
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = <{ $tagName }> SVG тым үлкен сілтемелер тізбегі тайдырылды, элемент идентификаторы "{ $id }" болды.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = { $url } адресімен байланысу кезінде байланыс үзілді.
+dom-connection-interrupted = { $url } адресімен байланыс күтпегенде үзілген. Кейбір мәлімет тасымалданбаған болуы мүмкін.
