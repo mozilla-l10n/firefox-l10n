@@ -7,6 +7,7 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
+browser-neterror-short-desc-redirect-loop = { -brand-short-name } imegundua kuwa sava inaelekeza tena ombi la anwani kwa njia ambayo haitakamilisha kamwe.
 browser-neterror-short-desc-net-reset = Muungano kwa sava umewekwa upya wakatu ukurasa ulikuwa ukipakiwa.
 browser-neterror-short-desc-net-offline = { -brand-short-name } kwa sasa iko hali tumizi ya nje ya mtandao na haiwezi kuvinjari Wavuti.
 browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } imesanidiwa kutumia seva mbadala ambayo haipatikani.
@@ -16,16 +17,20 @@ browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } imesan
 ## Variables:
 ##   $url (String) - The address that could not be loaded.
 
+browser-neterror-short-desc-file-not-found = { -brand-short-name } haipati faili katika { $url }.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+browser-neterror-short-desc-net-timeout = Sava ya { $hostname } inachukua muda mrefu kuitikia.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+browser-neterror-short-desc-connection-failure = { -brand-short-name } haiwazi kuanzisha muungano kwa sava kwa { $hostAndPort }.
+browser-neterror-short-desc-net-interrupt = Muungano na { $hostAndPort } ulikatizwa wakati ukurasa ulikuwa ukipakiwa.
 
 ## Short descriptions of page load errors
 ## Variables:
