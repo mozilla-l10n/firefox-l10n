@@ -95,6 +95,43 @@ a11y-input-color-value = { $red }% pytã { $green }% havyũ { $blue }% hovy
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = poravorã renda
+a11y-android-role-scrollbar = oku’éva renda
+a11y-android-role-menupopup = poravorã apysẽ
+a11y-android-role-pane = mba’evera
+a11y-android-role-toolbar = tembiporu renda
+a11y-android-role-statusbar = tekotee renda
+a11y-android-role-columnheader = Yta moakãha
+a11y-android-role-rowheader = tysyi’i moakãha
+a11y-android-role-link = joajuha
+a11y-android-role-outline = jereguáva
+a11y-android-role-outlineitem = apopyre mba’eporu
+a11y-android-role-propertypage = mba’etee kuatiarogue
+a11y-android-role-combobox = mba’eita ryru
+a11y-android-role-spinbutton = mbojereha votõ
+a11y-android-role-diagram = ta’ãnga’apo
+a11y-android-role-animation = ñemokyre’ỹ
+a11y-android-role-buttonmenu = votõ poravorã
+a11y-android-role-whitespace = pa’ũ inandíva
+a11y-android-role-pagetablist = tenda’i rysýi
+a11y-android-role-canvas = aorã
+a11y-android-role-checkmenuitem = ehechajey poravorã mba’eporu
+a11y-android-role-radiomenuitem = puhoe poravorã mba’eporu
+a11y-android-role-textcontainer = moñe’ẽrã guerekoha
+a11y-android-role-togglebutton = myanydha votõ
+a11y-android-role-treetable = yvyra rerarenda
+a11y-android-role-caption = teratee’i
+a11y-android-role-comboboxlist = ovetã’i jopyrupyre rysýi
+a11y-android-role-comboboxoption = ovetã’i jopyrupyre poravopyrã
+a11y-android-role-imagemap = ta’ãngakuéra yvyra’ãnga
+a11y-android-role-listboxoption = poravopyrã
+a11y-android-role-listbox = tysýi rovetã’i
+a11y-android-role-flatequation = ekuasiõ ipéva
+a11y-android-role-definitionlist = tembiapoite rysýi
+a11y-android-role-mathmltable = matemátika mesa
+a11y-android-role-mathmlcell = tenda’i
+a11y-android-role-mathmlenclosed = ndivegua
+a11y-android-role-mathmlfraction = pehẽngue
 a11y-android-role-mathmlroot = tapo
 a11y-android-role-mathmlsquareroot = tapo hakãmbyrumdyjojáva
 a11y-android-role-subscript = mbopapapy’i
@@ -106,6 +143,7 @@ a11y-android-role-superscript = jehai jo’a
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = moakãha { $level } rehegua
 a11y-android-state-required = oñeikotevẽva
+a11y-android-state-partially-checked = vore ñembosa’y
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
