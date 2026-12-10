@@ -78,6 +78,32 @@ neterror-sslkeylogging-warning =
     .heading = თქვენი კავშირის პირადულობა შესაძლოა დაუცველი იყოს
     .message = გარეშე პროგრამამ ან მომსახურებამ შეიძლება იხილოს თქვენი მიმოცვლილი დაშიფრული მონაცემები ამ საიტთან.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = გთხოვთ, შეამოწმოთ ამ URL-ბმულის სისწორე და სცადოთ ხელახლა.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } ფაილის პოვნა ვერ ხერხდება. გადაამოწმეთ მდებარეობა და კვლავ სცადეთ.
+neterror-short-desc-file-access-denied = ფაილი { $url }-ზე არ იკითხება.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } ვერ ახერხებს ამ გვერდის ჩატვირთვას გაურკვეველი მიზეზით.
