@@ -111,6 +111,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Síne a xíín xita archivo
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Kune'ya kue'eka tu'un
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Síne tutu
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Kune'ya kue'eka tu'un
 # Displayed when hovering a complete download, indicates that it's possible to
