@@ -95,6 +95,21 @@ a11y-input-color-value = { $red } % crvena { $green } % zelena { $blue } % pl
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = traka izbornika
+a11y-android-role-scrollbar = klizna traka
+a11y-android-role-menupopup = prozor izbornika
+a11y-android-role-pane = okno
+a11y-android-role-toolbar = alatna traka
+a11y-android-role-statusbar = statusna traka
+a11y-android-role-columnheader = zaglavlje stupca
+a11y-android-role-rowheader = zaglavlje retka
+a11y-android-role-link = poveznica
+a11y-android-role-outline = struktura
+a11y-android-role-outlineitem = stavka strukture
+a11y-android-role-propertypage = stranica svojstava
+a11y-android-role-combobox = kombinirani okvir
+a11y-android-role-mathmlroot = korijen
+a11y-android-role-mathmlsquareroot = korijen
 a11y-android-role-subscript = indeks
 a11y-android-role-superscript = eksponent
 
@@ -103,6 +118,7 @@ a11y-android-role-superscript = eksponent
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = naslov razine { $level }
+a11y-android-state-required = obavezno
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
