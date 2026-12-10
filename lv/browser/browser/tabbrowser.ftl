@@ -176,6 +176,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     cilne paliks atvērta.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Aizvērt cilnes
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Lai parādītu šo lapu, { -brand-short-name } ir vēlreiz jānosūta informācija, kas izraisīs atkārtotu darbību (piemēram, meklēšanu vai pasūtījuma apstiprināšanu), kas iepriekš tika veikta.
+tabbrowser-confirm-repost-resend-button = Sūtīt vēlreiz
+
 ##
 
 # Variables:

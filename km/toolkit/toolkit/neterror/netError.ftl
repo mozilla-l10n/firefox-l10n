@@ -19,9 +19,65 @@ neterror-open-portal-login-page-button = បើក​ទំព័រ​ចូល
 neterror-pref-reset-button = ស្ដារ​ការ​កំណត់​លំនាំដើម
 neterror-return-to-previous-page-button = ថយក្រោយ
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = វា​ហាក់​ដូចជា​ការ​កំណត់​សុវត្ថិភាព​បណ្ដាញ​របស់​អ្នក​អាច​បង្ក​ឲ្យ​មាន​បញ្ហា​នេះ។ តើ​អ្នក​​ចង់​កំណត់​ជា​លំនាំដើម​ដើម្បី​សារ​បញ្ហា​នេះ​ដែរ ឬ​ទេ?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = សូមពិនិត្យថា URL ត្រឹមត្រូវហើយព្យាយាមម្តងទៀត។
+neterror-short-desc-redirect-loop = ដែន​កំណត់​ការ​ប្ដូរ​ទិស​សម្រាប់ URL ដែល​បាន​លើស ។ មិន​អាច​ផ្ទុក​ទំព័រ​ស្នើសុំ​បាន​ទេ ដោយសារ​ខូគី​ត្រូវ​បាន​ទប់ស្កាត់ ។
+neterror-short-desc-net-reset = ឯកសារ​មិន​មាន​ទិន្នន័យ ។
+neterror-short-desc-not-cached = ឯកសារ​នេះ មិន​មាន​តទៅទៀត​ទេ ។
+neterror-short-desc-net-offline = ឯកសារ​នេះ​មិន​អាច​បង្ហាញ​បាន​ទេ​ពេល​នៅ​ក្រៅ​បណ្ដាញ ។ ដើម្បី​​នៅ​លើ​បណ្ដាញ អ្នក​ត្រូវ​ចូល​ទៅ​ម៉ឺនុយ​ឯកសារ រួច​ដោះ​ធីក​ការងារ​ក្រៅ​បណ្ដាញ ។
+neterror-short-desc-is-printing = មិន​អាច​ផ្លាស់ប្ដូរ​ឯកសារ​បាន​ទេ​ពេល​កំពុង​បោះពុម្ព ឬ​ពេល​កំពុង​មើល​មុន​បោះពុម្ព ។
+neterror-short-desc-proxy-resolve-failure = មិន​អាច​រក​ឃើញ​​ម៉ាស៊ីន​បម្រើ​ប្រូកស៊ី​ដែល​អ្នក​បាន​កំណត់​រចនាសម្ព័ន្ធ​ទេ ។ សូម​ពិនិត្យមើល​ការ​កំណត់​ប្រូកស៊ី​របស់​អ្នក រួច​សាកល្បង​ម្ដងទៀត ។
+neterror-short-desc-proxy-connect-failure = បាន​បដិសេធ​ការ​តភ្ជាប់ ខណៈ​ពេល​ប៉ុនប៉ង​ទាក់ទង​ទៅកាន់​ម៉ាស៊ីន​បម្រើ​ប្រូកស៊ី​ដែល​អ្នក​បាន​កំណត់​រចនាសម្ព័ន្ធ ។ សូម​ពិនិត្យមើល​ការ​កំណត់​ប្រូកស៊ី​របស់​អ្នក រួច​សាកល្បង​ម្ដងទៀត ។
+neterror-short-desc-unsafe-content-type = ទំព័រ​ដែល​អ្នក​កំពុង​ព្យាយាម​មើល​មិន​អាច​បង្ហាញ​បាន​ទេ ព្រោះ​វា​បាន​ផ្ទុក​ទៅ​ដោយ​ឯកសារ​​ដែល​គ្មាន​សុវត្ថិភាព ។ សូម​ទាក់ទង​ទៅ​ម្ចាស់​តំបន់បណ្ដាញ​ដើម្បី​ប្រាប់​អំពី​បញ្ហា​នេះ ។
+neterror-short-desc-csp-blocked = ទំព័រ​នេះ​មាន​គោលនយោបាយ​ទាក់ទង​នឹង​សុវត្ថិភាព​មាតិកា​ដែល​រារាំង​វា​ពី​ការ​ផ្ទុក​តាម​វិធី​នេះ។
+neterror-short-desc-inadequate-security = វេបសាយ​នេះ​បាន​ព្យាយាម​ចរចា​ក្នុង​កម្រិត​សុវត្ថិភាព​មិន​ត្រឹមត្រូវ។
+neterror-short-desc-denied-port-access = ដោយសារ​ហេតុផល​សុវត្ថិភាព វា​បាន​បិទ​ការ​ចូល​ដំណើរការ​ទៅកាន់​លេខ​ច្រក​ដែល​បាន​ផ្ដល់ ។
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = មិន​អាច​រក​ឃើញ​ឯកសារ { $url } បាន​ទេ ។ សូម​ពិនិត្យមើល​ទីតាំង និង​សាកល្បង​ម្ដងទៀត ។
+neterror-short-desc-file-access-denied = ឯកសារ​នៅ { $url } មិន​អាច​អាន​បាន​​ទេ។
+neterror-short-desc-corrupted-content = { $url } នៃ​តំបន់បណ្ដាញ​នេះ​បាន​ជួប​បញ្ហា​ការ​បំពាន​ពិធីការ​បណ្ដាញ​ដែល​មិន​អាច​ជួសជុល​បាន។
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = រក​មិនឃើញ { $hostname } ទេ។ សូម​ពិនិត្យមើល​ឈ្មោះ រួច​សាកល្បង​ម្ដងទៀត។
+neterror-short-desc-net-timeout = អស់​ពេល​ប្រតិបត្តិការ ខណៈ​ដែល​កំពុង​ប៉ុនប៉ង​ទាក់ទង​ទៅកាន់ { $hostname } ។
+neterror-short-desc-malware-blocked = តំបន់​បណ្ដាញ​​នៅ { $hostname } ត្រូវ​បាន​រាយការណ៍​​អំពី​តំបន់​បណ្ដាញ​​ការ​វាយប្រហារ និង​ត្រូវ​បាន​ប្លុក​អាស្រ័យ​ទៅ​តាម​ចំណូលចិត្ត​សុវត្ថិភាព​របស់​អ្នក ។
+neterror-short-desc-unwanted-blocked = តំបន់បណ្ដាញ​នៅ { $hostname } ត្រូវ​បាន​រាយការណ៍​ថា​កំពុង​ប្រើប្រាស់​កម្មវិធី​ដែល​មិន​ចង់​បាន និង​ត្រូវ​បាន​បិទអាស្រ័យ​តាម​ការ​កំណត់​សុវត្ថិភាព​​របស់​អ្នក។
+neterror-short-desc-deceptive-blocked = { $hostname } នៃ​ទំព័រ​បណ្ដាញ​នេះ​បង្ហាញ​ថា​ជា​តំបន់បណ្ដាញ​បោកប្រាស់ ហើយ​វា​ត្រូវ​បាន​ទប់ស្កាត់​ផ្អែក​តាម​ការ​កំណត់​សុវត្ថិភាព​របស់​អ្នក។
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = ការ​តភ្ជាប់​ត្រូវ​បាន​បដិសេធ ខណៈ​ពេល​ដែល​កំពុង​ប៉ុនប៉ង​តភ្ជាប់​ទៅ { $hostAndPort } ។
+neterror-short-desc-net-interrupt = ការ​តភ្ជាប់​ទៅកាន់ { $hostAndPort } ត្រូវ​បាន​ដាច់​ដោយ​ចៃដន្យ ។ មាន​ទិន្នន័យ​ខ្លះ​ត្រូវ​បាន​បញ្ជូន​ ។
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = មួយ​ក្នុង​ចំណោម ({ $protocols }) មិន​ត្រូវ​បាន​ចុះ​ឈ្មោះ​ក្នុង​ពិធីការ ឬ​មិន​ត្រូវ​បាន​ចុះ​ឈ្មោះ​ក្នុង​បរិបទ​នេះ។
 
 ## Specific error messages
 
@@ -32,6 +88,18 @@ neterror-load-error-firewall = ប្រសិនបើ​ កុំព្យូ
 neterror-captive-portal = អ្នក​ត្រូវ​តែ​ចូល​ទៅ​កាន់​បណ្ដាញ​នេះ​មុន​ពេល​អ្នក​អាច​ចូល​ប្រើ​អ៊ីន​ធឺណិត។
 neterror-dns-not-found-hint-try-again = ព្យាយាមម្ដងទៀតនៅពេលក្រោយ
 neterror-dns-not-found-hint-check-network = ពិនិត្យមើលការតភ្ជាប់បណ្ដាញរបស់អ្នក
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -62,6 +130,9 @@ neterror-sslv3-used = ព័ត៌មាន​កម្រិត​ខ្ពស�
 neterror-inadequate-security-intro = <b>{ $hostname }</b> ប្រើ​បច្ចេកវិទ្យា​សុវត្ថិភាព​ដែល​ហួស​សម័យ និង​​ងាយរង​ការ​វាយប្រហារ។ អ្នក​វាយប្រហារ​អាច​​​បញ្ចេញ​ព័ត៌មាន​ដែល​អ្នក​គិត​ថា​​មាន​សុវត្ថិភាព​ឲ្យ​គេ​ដឹង​បាន​យ៉ាង​ងាយស្រួល។ អ្នក​គ្រប់គ្រង​វេបសាយ​នឹង​ត្រូវ​​ជួសជុល​ម៉ាស៊ីន​មេ​ជា​មុន​ មុន​ពេល​អ្នក​អាច​ចូល​មើ​លវេបសាយ​បាន។
 # Do not translate "NS_ERROR_NET_INADEQUATE_SECURITY".
 neterror-inadequate-security-code = កូដ​កំហុស៖ NS_ERROR_NET_INADEQUATE_SECURITY
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

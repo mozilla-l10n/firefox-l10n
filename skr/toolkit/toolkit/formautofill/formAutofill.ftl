@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = محفوظ شدہ ادائیگ�
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } محفوظ شدہ ادائیگی دے طریقے کار دی معلومات حذف کرݨ دی کوشش کریندا پئے۔ ہیٹھ ایں ونڈوز اکاؤنٹ تائیں رسائی دی تصدیق کرو۔
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name } محفوظ شدہ ادائیگی دے طریقے کار دی معلومات حذف کرݨ دی کوشش کریندا پئے۔
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = فارم آٹو فل اختیارات
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = فارم آٹو فل اختیارات
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = کݙان٘ہیں وی کارڈ محفوظ نہ کرو
     .accessKey = این
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = کارڈ اپ ڈیٹ کروں؟
 credit-card-update-doorhanger-description = اپ ڈیٹ کرݨ کِیتے کارڈ:
 credit-card-capture-save-new-button =
@@ -131,6 +137,9 @@ credit-card-save-payment-method-doorhanger-description = { -brand-short-name } �
 credit-card-capture-dismiss-button =
     .label = فارغ کرو
     .accessKey = ف
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =

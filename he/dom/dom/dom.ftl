@@ -18,3 +18,10 @@ dom-svg-reference-loop = ל־SVG‏ <{ $tagName }> עם המזהה “{ $id }”
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = שרשרת הפניות ה־SVG‏ <{ $tagName }> ארוכה מדי והיא נזנחה ברכיב עם המזהה “{ $id }”.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = הקשר נדחה בעת ניסיון להתחבר עם { $url }.
+dom-connection-interrupted = החיבור אל { $url } נותק באופן לא צפוי. יתכן כי חלק מהנתונים הועברו.

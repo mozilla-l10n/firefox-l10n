@@ -28,3 +28,10 @@ dom-svg-reference-loop = ID 為「{ $tagName }」的 SVG <{ $id }> 當中發生�
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> 的參照鏈太長，在 ID 為「{ $id }」的元素後就被放棄。
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = 嘗試連線到 { $url } 時被拒絕。
+dom-connection-interrupted = 與 { $url } 的連線中斷。可能只有部份資料傳送成功。

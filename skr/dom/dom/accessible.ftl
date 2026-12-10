@@ -42,7 +42,8 @@ a11y-landmark-main = مین
 a11y-landmark-navigation = نیویگیشن
 a11y-landmark-search = ڳولو
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML دا مواد
@@ -90,3 +91,60 @@ a11y-role-summary = خلاصہ
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% سرخ { $green }% سبز { $blue }% نیلا
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = مینیو بار
+a11y-android-role-scrollbar = سکرول بار
+a11y-android-role-menupopup = مینیو پوپ اپ
+a11y-android-role-pane = پین
+a11y-android-role-toolbar = ٹول بار
+a11y-android-role-statusbar = سٹیٹس بار
+a11y-android-role-columnheader = کالم ہیڈر
+a11y-android-role-rowheader = قطار ہیڈر
+a11y-android-role-link = لنک
+a11y-android-role-outline = آؤٹ لائن
+a11y-android-role-outlineitem = آؤٹ لائن آئٹم
+a11y-android-role-propertypage = خاصیت ورقہ
+a11y-android-role-combobox = کومبو بکس
+a11y-android-role-spinbutton = سپن بٹݨ
+a11y-android-role-diagram = ڈایا گرام
+a11y-android-role-animation = متحرک تصویر
+a11y-android-role-buttonmenu = بٹݨ مینیو
+a11y-android-role-whitespace = چٹی وتھ
+a11y-android-role-pagetablist = ٹیب تندیر
+a11y-android-role-canvas = کینوس
+a11y-android-role-checkmenuitem = مینیو آئٹم پڑتال کرو
+a11y-android-role-radiomenuitem = ریڈیو مینیو آئٹم
+a11y-android-role-textcontainer = متن کنٹینر
+a11y-android-role-togglebutton = بٹݨ ٹوگل کرو
+a11y-android-role-treetable = شجرہ ٹیبل
+a11y-android-role-caption = کیپشن
+a11y-android-role-comboboxlist = کومبو بکس تندیر
+a11y-android-role-comboboxoption = کومبو بکس اختیار
+a11y-android-role-imagemap = تصویری نقشہ
+a11y-android-role-listboxoption = اختیار
+a11y-android-role-listbox = تندیر بکس
+a11y-android-role-flatequation = سپاٹ مساوات
+a11y-android-role-definitionlist = تعریف تندیر
+a11y-android-role-mathmltable = ریاضی ٹیبل
+a11y-android-role-mathmlcell = سیل
+a11y-android-role-mathmlenclosed = احاطہ تھیا
+a11y-android-role-mathmlfraction = کسر
+a11y-android-role-mathmlroot = جذر
+a11y-android-role-mathmlsquareroot = مربعی جذر
+a11y-android-role-subscript = زیر نوشت
+a11y-android-role-superscript = بالا نوشت
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = { $level } سطح دی سرخی
+a11y-android-state-required = مطلوبہ
+a11y-android-state-partially-checked = جزوی طور تے چیک تھیا
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

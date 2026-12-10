@@ -153,6 +153,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     Варақаи фаъоли охирин кушода меистад.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Пӯшидани варақаҳо
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Барои намоиш додани ин саҳифа, { -brand-short-name } бояд маълумотеро ирсол кунад, ки ҳар гуна амали қаблан иҷрошударо (монанди амали ҷустуҷӯ ё тасдиқи фармоиш) такрор мекунад.
+tabbrowser-confirm-repost-resend-button = Аз нав фиристодан
+
 ##
 
 # Variables:

@@ -160,6 +160,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     L’última pestanya activa romandrà oberta.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Tanca les pestanyes
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Per mostrar la pàgina, el { -brand-short-name } ha d'enviar informació que repetirà qualsevol acció (com ara una cerca o una confirmació de tramesa) que s'hagués fet abans.
+tabbrowser-confirm-repost-resend-button = Torna a enviar
+
 ##
 
 # Variables:

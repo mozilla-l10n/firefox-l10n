@@ -30,11 +30,15 @@ a11y-action-click-ancestor = Սեղմել նախնիին
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = բաններ
+a11y-landmark-complementary = լրացուցիչ
+a11y-landmark-region = շրջան
 a11y-landmark-main = հիմնականը
 a11y-landmark-navigation = ուղղորդումը
 a11y-landmark-search = որոնել
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML-ի բովանդակությունը
@@ -72,3 +76,62 @@ a11y-role-highlight = գունանշել
 a11y-role-details = մանրամասներ
 # The role description for the HTML summary element.
 a11y-role-summary = ամփոփում
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = ցանկ վահանակը
+a11y-android-role-scrollbar = ոլորագոտի
+a11y-android-role-menupopup = թռուցիկ ցանկ
+a11y-android-role-pane = վահանակ
+a11y-android-role-toolbar = գործիքների վահանակ
+a11y-android-role-statusbar = կարգավիճակի տող
+a11y-android-role-columnheader = սյան էջագլուխ
+a11y-android-role-rowheader = տողի էջագլուխ
+a11y-android-role-link = հղում
+a11y-android-role-outline = շրջանակ
+a11y-android-role-outlineitem = շրջանակի տարրը
+a11y-android-role-propertypage = հատկության էջը
+a11y-android-role-combobox = կոմբոպատուհան
+a11y-android-role-spinbutton = պտտման կոճակ
+a11y-android-role-diagram = գծանկար
+a11y-android-role-animation = շարժապատկերում
+a11y-android-role-buttonmenu = ցանկի կոճակը
+a11y-android-role-whitespace = բացատ
+a11y-android-role-pagetablist = ներդիրների ցանկը
+a11y-android-role-canvas = կտավ
+a11y-android-role-checkmenuitem = նշատուփերի տարր
+a11y-android-role-radiomenuitem = ռադիոցանկի տարր
+a11y-android-role-textcontainer = տեքստի պարունակ
+a11y-android-role-togglebutton = փոխանջատիչ կոճակ
+a11y-android-role-treetable = ծառի աղյուսակը
+a11y-android-role-caption = վերնագիր
+a11y-android-role-comboboxlist = կոմբո պատուհանի ցանկ
+a11y-android-role-comboboxoption = կոմբոպատուհանի ընտրանք
+a11y-android-role-imagemap = նկարի քարտեզ
+a11y-android-role-listboxoption = ընտրանք
+a11y-android-role-listbox = ցանկի պատուհան
+a11y-android-role-flatequation = հարթ կառավարում
+a11y-android-role-definitionlist = որոշիչների ցանկը
+a11y-android-role-mathmltable = մաթեմատիկական աղյուսակ
+a11y-android-role-mathmlcell = բջիջ
+a11y-android-role-mathmlenclosed = փակված
+a11y-android-role-mathmlfraction = կոտորակ
+a11y-android-role-mathmlroot = արմատ
+a11y-android-role-mathmlsquareroot = քառակուսի արմատ
+a11y-android-role-subscript = վարգիր
+a11y-android-role-superscript = վերգիր
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = գլխամասի մակարդակ { $level }
+a11y-android-state-required = պահանջվում է
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

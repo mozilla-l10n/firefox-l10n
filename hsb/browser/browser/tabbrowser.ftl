@@ -184,6 +184,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     rajtark wostanje wočinjeny.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Rajtarki začinić
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Zo by tutu stronu zwobraznił, { -brand-short-name } dyrbi informacije pósłać, kotrež budu akciju wospjetować (na přikład pytanje abo wobkrućenje nadawka), kotraž je so prjedy přewjedła.
+tabbrowser-confirm-repost-resend-button = Znowa pósłać
+
 ##
 
 # Variables:

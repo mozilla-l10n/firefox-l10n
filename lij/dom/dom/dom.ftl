@@ -19,3 +19,10 @@ dom-svg-reference-loop = O SVG <{ $tagName }> con ID “{ $id }” o l'à 'n loo
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Ina cadenn-a de referense do SVG <{ $tagName }> a l'é tròppo longa a l'é stæta abandonâ a l'elemento con ID “{ $id }”.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = A conescion a l'é stæta scancelâ quande eo apreuvo a contatâ { $url }.
+dom-connection-interrupted = A conescion a { $url } a l'é terminâ pe un ero. Quarche dæto peu ese stæto trasferio.

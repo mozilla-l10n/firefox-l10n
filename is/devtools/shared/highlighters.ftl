@@ -17,3 +17,6 @@ grid-row-column-positions = Röð { $row } / Dálkur { $column }
 # clicks on the "Pick an element from the page" in about:devtools-toolbox inspector panel,
 # when debugging a remote page.
 remote-node-picker-notice-hide-button = Fela
+# Text displayed in the Eyedropper, after a checkmark, when the user selects a
+# color and it is copied to the clipboard.
+eyedropper-color-copied = afritað

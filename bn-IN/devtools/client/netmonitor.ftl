@@ -48,3 +48,10 @@ network-request-list-open-in-new-tab =
 network-request-list-start-performance-analysis =
     .label = পারফরমেন্স বিশ্লেষণ শুরু করুন…
     .accesskey = A
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = আবেদনকৃত বডিসমূহ এর অন্তর্ভুক্ত নয়।
+network-har-response-bodies-not-included = রেস্পন্স বডি রা এর সাথে নেই।

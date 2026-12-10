@@ -26,11 +26,15 @@ a11y-action-cycle = Kaka
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = complementario
+a11y-landmark-region = ñuu
 a11y-landmark-main = principal
 a11y-landmark-navigation = navegación
 a11y-landmark-search = nánuku
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Tu´un HTML
@@ -68,3 +72,62 @@ a11y-role-highlight = Reflejos
 a11y-role-details = detalles
 # The role description for the HTML summary element.
 a11y-role-summary = resumen
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = barra da menú
+a11y-android-role-scrollbar = barra desplazamiento
+a11y-android-role-menupopup = menú emergente
+a11y-android-role-pane = panel
+a11y-android-role-toolbar = barra da herramientas
+a11y-android-role-statusbar = barra de estado
+a11y-android-role-columnheader = xini columna
+a11y-android-role-rowheader = xini fila
+a11y-android-role-link = enlace
+a11y-android-role-outline = yu´u
+a11y-android-role-outlineitem = elemento yu´u
+a11y-android-role-propertypage = página da propiedades
+a11y-android-role-combobox = caja desplegable
+a11y-android-role-spinbutton = botón da incremento/decremento
+a11y-android-role-diagram = diagrama
+a11y-android-role-animation = a sɨɨ
+a11y-android-role-buttonmenu = menú de botones
+a11y-android-role-whitespace = na yɨ´ɨ nuu ya´a
+a11y-android-role-pagetablist = lista de pestañas
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = elemento de menú seleccionable
+a11y-android-role-radiomenuitem = elemento de menú natiñu radio
+a11y-android-role-textcontainer = contenedor de texto
+a11y-android-role-togglebutton = botón de alternancia
+a11y-android-role-treetable = tabla yutun
+a11y-android-role-caption = descripción
+a11y-android-role-comboboxlist = lista desplegable
+a11y-android-role-comboboxoption = nuu kaji yatun desplejable
+a11y-android-role-imagemap = mapa da tutu nátava
+a11y-android-role-listboxoption = kaji
+a11y-android-role-listbox = yatun da lista
+a11y-android-role-flatequation = ecuación plana
+a11y-android-role-definitionlist = lista da definiciones
+a11y-android-role-mathmltable = tabla matemática
+a11y-android-role-mathmlcell = celda
+a11y-android-role-mathmlenclosed = ma´ñu paréntesis
+a11y-android-role-mathmlfraction = fracción
+a11y-android-role-mathmlroot = raíz
+a11y-android-role-mathmlsquareroot = raíz cuadrada
+a11y-android-role-subscript = subíndice
+a11y-android-role-superscript = superíndice
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = xini nuu nivel { $level }
+a11y-android-state-required = nejika
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

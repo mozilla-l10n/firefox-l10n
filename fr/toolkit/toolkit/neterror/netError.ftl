@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = Votre connexion pourrait ne pas être privée
     .message = Une application ou un service pourrait accéder à votre trafic chiffré provenant de ce site.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Vérifiez que l’URL est correcte puis réessayez.
+neterror-short-desc-redirect-loop = La limite de redirection de cette URL a été dépassée. Chargement interrompu. Cette interruption peut être due à un cookie bloqué.
+neterror-short-desc-client-socket-misconfiguration = Le client est mal configuré et ne sait pas comment communiquer avec le serveur.
+neterror-short-desc-net-reset = Le document ne contient aucune donnée.
+neterror-short-desc-not-cached = Ce document n’est plus disponible.
+neterror-short-desc-net-offline = Ce document ne peut pas être affiché en étant hors connexion. Pour vous connecter, décochez Travailler hors connexion à partir du menu Fichier.
+neterror-short-desc-is-printing = Le document ne peut pas être modifié pendant l’impression ou la prévisualisation.
+neterror-short-desc-proxy-resolve-failure = Le serveur proxy que vous avez configuré est introuvable. Veuillez vérifier les paramètres et réessayer.
+neterror-short-desc-proxy-connect-failure = La connexion a été refusée au contact du serveur proxy que vous avez configuré. Veuillez vérifier les paramètres et réessayer.
+neterror-short-desc-unsafe-content-type = La page que vous essayez de voir ne peut être affichée car elle contient un type de fichier dont l’ouverture peut ne pas être sûre. Veuillez contacter les propriétaires du site web pour les informer de ce problème.
+neterror-short-desc-addon-blocked = Site bloqué pour votre sécurité.
+neterror-short-desc-csp-blocked = Cette page a une stratégie de sécurité de contenu qui l’empêche d’être chargée de cette façon.
+neterror-short-desc-xfo-blocked = Cette page comporte une politique X-Frame-Options qui l’empêche d’être chargée dans ce contexte.
+neterror-short-desc-inadequate-security = Le site web a essayé d’accéder à un niveau de sécurité inapproprié.
+neterror-short-desc-network-protocol-error = { -brand-short-name } a subi une violation de protocole réseau qui ne peut pas être corrigée.
+neterror-short-desc-http-auth-scheme-disabled = La méthode d’authentification requise par ce site est désactivée dans vos paramètres de connexion.
+neterror-short-desc-basic-http-auth-disabled = Quelqu’un se faisant passer pour le site pourrait tenter de dérober vos informations. Vos paramètres de connexion pourraient aussi être mal configurés.
+neterror-short-desc-denied-port-access = L’accès au port spécifié a été désactivé pour des raisons de sécurité.
+neterror-short-desc-coop-coep = Cette page n’a pas été chargée, car il semble que la configuration de sécurité ne corresponde pas à la page précédente.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Impossible de trouver le fichier { $url }. Vérifiez son emplacement et essayez à nouveau.
+neterror-short-desc-file-access-denied = Impossible de lire le fichier à l’adresse { $url }.
+neterror-short-desc-http-error-page = { $url } a renvoyé une erreur.
+neterror-short-desc-server-error = Il est possible que { $url } connaisse un problème temporaire ou ait été déplacé.
+neterror-short-desc-corrupted-content = Le site à l’adresse { $url } a subi une violation de protocole réseau qui ne peut pas être corrigée.
+neterror-short-desc-invalid-header-value = { $url } a renvoyé un en-tête avec des caractères vides non autorisés par les normes de sécurité du Web.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } est introuvable. Veuillez vérifier le nom et essayer à nouveau.
+neterror-short-desc-net-timeout = Délai de connexion dépassé lors du contact de { $hostname }.
+neterror-short-desc-malware-blocked = Le site web à l’adresse { $hostname } a été signalé comme une source d’attaques et a été bloqué suivant vos préférences de sécurité.
+neterror-short-desc-harmful-blocked = Le site web à l’adresse { $hostname } a été signalé comme potentiellement dangereux et a été bloqué suivant vos préférences de sécurité.
+neterror-short-desc-unwanted-blocked = Le site web à l’adresse { $hostname } a été signalé comme comportant des logiciels indésirables et a été bloqué suivant vos préférences de sécurité.
+neterror-short-desc-deceptive-blocked = Le site web à l’adresse { $hostname } a été signalé comme étant trompeur et a été bloqué suivant vos préférences de sécurité.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Connexion refusée lors de la tentative de contact de { $hostAndPort }.
+neterror-short-desc-net-interrupt = La connexion à { $hostAndPort } a été coupée brusquement. Des données peuvent avoir été transmises.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = L’un des protocoles suivants ({ $protocols }) n’est pas un protocole reconnu ou n’est pas autorisé dans ce contexte.
+
 ## Specific error messages
 
 neterror-generic-error = Pour une raison inconnue, { -brand-short-name } ne peut pas charger cette page.

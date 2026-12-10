@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = slette gemte oplysninger om bet
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } forsøger at slette oplysninger om gemte betalingsmetoder. Godkend adgang til denne Windows-konto.
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name } forsøger at slette oplysninger om gemte betalingsmetoder.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Indstillinger for autofyldning af formularer
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Indstillinger for autofyldning af formularer
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = Gem aldrig kort
     .accessKey = G
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Opdater kort?
 credit-card-update-doorhanger-description = Kort, som skal opdateres:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = { -brand-short-name } k
 credit-card-capture-dismiss-button =
     .label = Afvis
     .accessKey = A
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =

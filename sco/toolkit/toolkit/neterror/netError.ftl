@@ -25,9 +25,68 @@ neterror-return-to-previous-page-button = Gang Back
 neterror-return-to-previous-page-recommended-button = Gang Back (Recommendit)
 neterror-view-certificate-link = View Certificate
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = It luiks like yer netwark siccarness settins micht be causin this. Are ye wantin default settins tae be restored?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Gonnae mak siccar that the URL is richt and gie it anither shot.
+neterror-short-desc-redirect-loop = Redirection leemit for this URL owergaen. No able tae load the speirt-efter page. This is mebbe doon tae cookies that are blockit.
+neterror-short-desc-net-reset = The document conteens nae data.
+neterror-short-desc-not-cached = This document isnae available oniemair.
+neterror-short-desc-net-offline = Thon document cannae be kythed while affline. Tae gang online, uncheck Wirk Affline fae the File menu.
+neterror-short-desc-is-printing = The document cannae chynge while Prentin or in Prent Preview.
+neterror-short-desc-proxy-resolve-failure = The proxy server ye've confeegurt couldnae be airtit-oot. Gonnae check yer proxy settins and gie it anither shot.
+neterror-short-desc-proxy-connect-failure = The connection wis refuised when ettling fur tae get in touch wi the proxy server ye've confeegurt. Gonnae check yer proxy settins and gie it anither shot.
+neterror-short-desc-unsafe-content-type = The page ye're ettlin tae luik at cannae be kythed acause it's conteened in a file type that's mebbe no siccar tae open. Gonnae get in touch wi the wabsite owners fur tae lat them ken aboot this problem.
+neterror-short-desc-csp-blocked = This page has a content siccarness policy that staps it fae bein loadit in this wey.
+neterror-short-desc-xfo-blocked = This page has an X-Frame-Options policy that staps it fae bein loadit in this context.
+neterror-short-desc-inadequate-security = The wabsite ettlet at negotiatin a level o siccarness that wisnae guid eneuch.
+neterror-short-desc-network-protocol-error = { -brand-short-name } has unnergaen a netwark protocol violation that cannae be pit richt.
+neterror-short-desc-denied-port-access = Ingang tae the port nummer gien has been disabled for reasons o siccarness.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = The file { $url } cannae be fund. Gonnae mak shair the airtin is richt and gie it anither shot.
+neterror-short-desc-file-access-denied = The file at { $url } is no readable.
+neterror-short-desc-corrupted-content = The site at { $url } has unnergaen a netwark protocol violation that cannae be pit richt.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } couldnae be fund. Gonnae check the nemme and gie it anither shot.
+neterror-short-desc-net-timeout = The operation timed oot when ettlin fur tae get in touch wi { $hostname }.
+neterror-short-desc-malware-blocked = The site at { $hostname } has been reportit as an onding site and has been blockit based on yer siccarness preferences.
+neterror-short-desc-harmful-blocked = The site at { $hostname } has been reportit as ane that micht be hairmfu and has been blockit based on yer siccarness preferences.
+neterror-short-desc-unwanted-blocked = The site at { $hostname } has been reportit as servin no wantit saftware and has been blockit based on yer siccarness preferences.
+neterror-short-desc-deceptive-blocked = This wab page at { $hostname } has been reportit as a bewgowkin site and has been blockit based on yer siccarness preferences.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = The connection wis refuised when ettlin fur tae get in touch wi { $hostAndPort }.
+neterror-short-desc-net-interrupt = The connection tae { $hostAndPort } has been cut aff aw o a sudden. Some data micht no hae been flittit.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Ane o the follaein ({ $protocols }) isnae a registered protocol or isnae allooed in this context.
 
 ## Specific error messages
 
@@ -36,6 +95,18 @@ neterror-load-error-try-again = The site micht no be available the noo or ower t
 neterror-load-error-connection = Gin ye cannae load onie pages, check yer computer's netwark connection.
 neterror-load-error-firewall = Gin yer computer or netwark is bieldit by a firewaw or proxy, mak siccar that { -brand-short-name } is allooed ingang tae the Wab.
 neterror-captive-portal = Ye maun log in tae this netwark afore ye can access the Internet.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -107,6 +178,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Gin yer no fameeliar wi <b>
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> has a siccarness policy cawed HTTP Strict Transport Security (HSTS), which means that { -brand-short-name } can anely connect tae it siccarly. Ye cannae eik on an exception fur tae gang on tae this site.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = Uw verbinding is mogelijk niet privé
     .message = Een app of service kan mogelijk uw versleutelde verkeer vanuit deze website zien.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Controleer of de URL juist is en probeer het opnieuw.
+neterror-short-desc-redirect-loop = De doorverwijzingslimiet voor deze URL is overschreden. Kan de opgevraagde pagina niet laden. Dit kan worden veroorzaakt door geblokkeerde cookies.
+neterror-short-desc-client-socket-misconfiguration = De client is onjuist geconfigureerd en weet niet hoe hij met de server moet communiceren.
+neterror-short-desc-net-reset = Het document bevat geen gegevens.
+neterror-short-desc-not-cached = Dit document is niet meer beschikbaar.
+neterror-short-desc-net-offline = Dit document kan offline niet worden weergegeven. Vink Offline werken in het menu Bestand uit om online te gaan.
+neterror-short-desc-is-printing = Het document kan niet worden gewijzigd tijdens het afdrukken of bekijken als afdrukvoorbeeld.
+neterror-short-desc-proxy-resolve-failure = De proxyserver die u hebt ingesteld kan niet worden gevonden. Controleer uw proxyinstellingen en probeer het opnieuw.
+neterror-short-desc-proxy-connect-failure = De verbinding met de door u ingestelde proxyserver werd geweigerd. Controleer uw proxyinstellingen en probeer het opnieuw.
+neterror-short-desc-unsafe-content-type = De pagina die u wilt bekijken kan niet worden weergegeven, omdat deze zich in een bestandstype bevindt dat misschien niet veilig is om te openen. Neem contact op met de website-eigenaars om ze over dit probleem te informeren.
+neterror-short-desc-addon-blocked = Website geblokkeerd voor uw veiligheid.
+neterror-short-desc-csp-blocked = Deze pagina heeft een inhoudsbeveiligingsbeleid dat laden op deze manier voorkomt.
+neterror-short-desc-xfo-blocked = Deze pagina heeft een beleid voor X-Frame-Options dat laden in deze context voorkomt.
+neterror-short-desc-inadequate-security = De website heeft geprobeerd over een ontoereikend beveiligingsniveau te onderhandelen.
+neterror-short-desc-network-protocol-error = { -brand-short-name } ondervond een schending van het netwerkprotocol die niet kan worden verholpen.
+neterror-short-desc-http-auth-scheme-disabled = De door de website gevraagde authenticatiemethode is door uw verbindingsinstellingen uitgeschakeld.
+neterror-short-desc-basic-http-auth-disabled = Iemand die zich voordoet als de website kan proberen uw gegevens te stelen. Uw verbindingsinstellingen kunnen ook verkeerd zijn ingesteld.
+neterror-short-desc-denied-port-access = Om veiligheidsredenen is toegang tot de gegeven poort onmogelijk gemaakt.
+neterror-short-desc-coop-coep = Deze pagina is niet geladen, omdat het lijkt alsof de beveiligingsconfiguratie niet overeenkomt met die op de vorige pagina.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Het bestand { $url } kan niet worden gevonden. Controleer de locatie en probeer het opnieuw.
+neterror-short-desc-file-access-denied = Het bestand op { $url } is niet leesbaar.
+neterror-short-desc-http-error-page = { $url } heeft een fout teruggestuurd.
+neterror-short-desc-server-error = { $url } heeft mogelijk een tijdelijk probleem of kan zijn verplaatst.
+neterror-short-desc-corrupted-content = De website op { $url } ondervond een schending van het netwerkprotocol die niet kan worden verholpen.
+neterror-short-desc-invalid-header-value = { $url } heeft een header teruggestuurd met lege tekens die niet zijn toegestaan door webbeveiligingsstandaarden.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } kon niet worden gevonden. Controleer de naam en probeer het opnieuw.
+neterror-short-desc-net-timeout = De wachttijd is verstreken bij het pogen te verbinden met { $hostname }.
+neterror-short-desc-malware-blocked = De website op { $hostname } is gerapporteerd als een aanvalsite en is geblokkeerd op basis van uw beveiligingsvoorkeuren.
+neterror-short-desc-harmful-blocked = De website op { $hostname } is gerapporteerd als een mogelijk schadelijke website en is geblokkeerd op basis van uw beveiligingsvoorkeuren.
+neterror-short-desc-unwanted-blocked = De website op { $hostname } is gerapporteerd als een website die ongewenste software aanbiedt en is geblokkeerd op basis van uw beveiligingsvoorkeuren.
+neterror-short-desc-deceptive-blocked = De website op { $hostname } is gerapporteerd als een misleidende website en is geblokkeerd op basis van uw beveiligingsvoorkeuren.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = De verbinding met { $hostAndPort } werd geweigerd.
+neterror-short-desc-net-interrupt = De verbinding met { $hostAndPort } is onverwachts beëindigd. Sommige gegevens kunnen zijn verzonden.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Een van de volgende protocollen ({ $protocols }) is geen geregistreerd protocol of is in deze context niet toegestaan.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } kan deze pagina om de een of andere reden niet laden.

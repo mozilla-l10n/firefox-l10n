@@ -53,3 +53,6 @@ simple-highlighters-message = prefers-reduced-motion이 활성화되면 깜박�
 # Text displayed in a button inside the "simple-highlighters-message" toolbox
 # notification. "Settings" here refers to the DevTools settings panel.
 simple-highlighters-settings-button = 설정 열기
+# Text displayed in the Eyedropper, after a checkmark, when the user selects a
+# color and it is copied to the clipboard.
+eyedropper-color-copied = 복사함

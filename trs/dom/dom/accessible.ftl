@@ -26,11 +26,14 @@ a11y-action-cycle = Gun' ne'ñàan
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = Sa nuto' doj
 a11y-landmark-main = sa asiniin
 a11y-landmark-navigation = gaché nu'
 a11y-landmark-search = Nanà'uì'
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Sa mā riña HTLM
@@ -46,6 +49,7 @@ a11y-role-definition = nui si huin
 a11y-role-search-text-field = Riña nana'ui'
 a11y-role-alert = Ga gudadû
 a11y-role-alert-dialog = gadadut ngà nuguan' na
+a11y-role-dialog = Narinu'un
 a11y-role-article = artikulu
 a11y-role-document = ñanj
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
@@ -61,3 +65,62 @@ a11y-role-timer = sa ahia diu
 a11y-role-tooltip = rasun un
 a11y-role-separator = sa 'iaj ninin
 a11y-role-tab-panel = riñ ma rakij ñanj
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = Riña ma sa raj sun'
+a11y-android-role-scrollbar = riña ma sa dugunaj
+a11y-android-role-menupopup = Riña ma sa rá'ñanj an
+a11y-android-role-pane = panel
+a11y-android-role-toolbar = Riña ma sa raj sun'
+a11y-android-role-statusbar = Daj 'iaj sun ma
+a11y-android-role-columnheader = Ne' rà man
+a11y-android-role-rowheader = Ne' rà dukuan an
+a11y-android-role-link = lnk
+a11y-android-role-outline = Du'ua ma
+a11y-android-role-outlineitem = Sa nankaj du'ua ma
+a11y-android-role-propertypage = sa raj sun página
+a11y-android-role-combobox = Chrún nayi'nej e
+a11y-android-role-spinbutton = Sa nagui'iaj nikó/nagui'iaj lij ma
+a11y-android-role-diagram = diagrama
+a11y-android-role-animation = Sa nasiki'i
+a11y-android-role-buttonmenu = riña ma nej botun
+a11y-android-role-whitespace = Riña hua gatsii
+a11y-android-role-pagetablist = nej rakïj ñanj
+a11y-android-role-canvas = sa uminj ran
+a11y-android-role-checkmenuitem = Sa ga'ue ganahui'
+a11y-android-role-radiomenuitem = riña ma sa garasun' nga radiu
+a11y-android-role-textcontainer = Riña ma nuguan'an
+a11y-android-role-togglebutton = A'ngo riña ga'ue ga'ui'
+a11y-android-role-treetable = Reguechra' chrun
+a11y-android-role-caption = nata' daj huaj
+a11y-android-role-comboboxlist = riña rasuun
+a11y-android-role-comboboxoption = nanahui' daj gi'iaj sun ma
+a11y-android-role-imagemap = Ña ma ñan du'ua ma
+a11y-android-role-listboxoption = Nahui'
+a11y-android-role-listbox = chrún ma sa raj sun'
+a11y-android-role-flatequation = ecuación plana
+a11y-android-role-definitionlist = riña ma sa nata' daj huaj
+a11y-android-role-mathmltable = ruguechra' rì guenda
+a11y-android-role-mathmlcell = ne' ruaa
+a11y-android-role-mathmlenclosed = ganarun
+a11y-android-role-mathmlfraction = dásu
+a11y-android-role-mathmlroot = raíz
+a11y-android-role-mathmlsquareroot = Raíz cuadrada
+a11y-android-role-subscript = ña ayi'ij
+a11y-android-role-superscript = superíndice
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = Hua nika ne' rá ma { $level }
+a11y-android-state-required = Sa ni'ñu'
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

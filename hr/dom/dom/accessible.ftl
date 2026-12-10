@@ -42,7 +42,8 @@ a11y-landmark-main = glavni
 a11y-landmark-navigation = navigacija
 a11y-landmark-search = traži
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML sadržaj
@@ -90,3 +91,59 @@ a11y-role-summary = sažetak
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red } % crvena { $green } % zelena { $blue } % plava
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = traka izbornika
+a11y-android-role-scrollbar = klizna traka
+a11y-android-role-menupopup = prozor izbornika
+a11y-android-role-pane = okno
+a11y-android-role-toolbar = alatna traka
+a11y-android-role-statusbar = statusna traka
+a11y-android-role-columnheader = zaglavlje stupca
+a11y-android-role-rowheader = zaglavlje retka
+a11y-android-role-link = poveznica
+a11y-android-role-outline = struktura
+a11y-android-role-outlineitem = stavka strukture
+a11y-android-role-propertypage = stranica svojstava
+a11y-android-role-combobox = kombinirani okvir
+a11y-android-role-spinbutton = rotirajući gumb
+a11y-android-role-diagram = dijagram
+a11y-android-role-animation = animacija
+a11y-android-role-buttonmenu = izbornik tipke
+a11y-android-role-whitespace = prazni prostor
+a11y-android-role-pagetablist = popis kartica
+a11y-android-role-canvas = platno
+a11y-android-role-checkmenuitem = potvrdna stavka izbornika
+a11y-android-role-radiomenuitem = radio stavka izbornika
+a11y-android-role-textcontainer = tekstualni okvir
+a11y-android-role-togglebutton = tipka za uključivanje/isključivanje
+a11y-android-role-treetable = razgranata tablica
+a11y-android-role-caption = natpis
+a11y-android-role-comboboxlist = popis kombiniranih okvira
+a11y-android-role-comboboxoption = opcija kombiniranog izbornika
+a11y-android-role-imagemap = image map
+a11y-android-role-listboxoption = opcija
+a11y-android-role-listbox = popis okvira
+a11y-android-role-flatequation = ravna jednadžba
+a11y-android-role-definitionlist = popis definicija
+a11y-android-role-mathmltable = matematička tablica
+a11y-android-role-mathmlcell = polje
+a11y-android-role-mathmlenclosed = ograđeno
+a11y-android-role-mathmlfraction = razlomak
+a11y-android-role-mathmlroot = korijen
+a11y-android-role-mathmlsquareroot = korijen
+a11y-android-role-subscript = indeks
+a11y-android-role-superscript = eksponent
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = naslov razine { $level }
+a11y-android-state-required = obavezno
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

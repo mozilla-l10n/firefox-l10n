@@ -25,11 +25,14 @@ a11y-action-activate = Dira tlhaga
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = benara
+a11y-landmark-complementary = tsamaisano
 a11y-landmark-main = kgolo
 a11y-landmark-navigation = pheneno
 a11y-landmark-search = batla
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Diteng ya HTML
@@ -47,8 +50,26 @@ a11y-role-alert = kitsiso
 a11y-role-alert-dialog = tlhagiso puisano
 a11y-role-article = athikele
 a11y-role-document = tokumente
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = palo
 a11y-role-log = motlhalatiriso
 a11y-role-marquee = mokwalo o o pitikang
 
 ## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-link = kgokagano
+a11y-android-role-imagemap = setshwantsho sa mmepe
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = maemo a setlhogo { $level }
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
 

@@ -137,3 +137,10 @@ network-request-list-start-performance-analysis =
 network-request-list-use-as-fetch-in-console =
     .label = Utilizar como Fetch na consola
     .accesskey = F
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = Os corpos de pedidos não estão incluídos.
+network-har-response-bodies-not-included = O corpo das respostas não será incluído.

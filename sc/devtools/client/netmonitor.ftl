@@ -52,3 +52,10 @@ network-request-list-unblock-url =
 network-request-list-open-in-new-tab =
     .label = Aberi in ateruna ischeda
     .accesskey = I
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = Is corpos de is rechestas no sunt incluidos.
+network-har-response-bodies-not-included = Is corpos de is rispostas no sunt incluidos.

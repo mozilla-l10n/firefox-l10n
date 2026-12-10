@@ -78,6 +78,62 @@ neterror-sslkeylogging-warning =
     .heading = Yhteytesi ei välttämättä ole suojattu
     .message = Sovellus tai palvelu saattaa nähdä salatun liikenteesi tältä sivustolta.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Tarkista, että osoite on oikea ja yritä uudestaan.
+neterror-short-desc-redirect-loop = Uudelleenohjausraja osoitteelle ylittyi. Pyydettyä sivua ei voida ladata. Tämä voi johtua estetyistä evästeistä.
+neterror-short-desc-client-socket-misconfiguration = Asiakasohjelma on määritetty väärin, eikä se osaa kommunikoida palvelimen kanssa.
+neterror-short-desc-net-reset = Tiedosto on tyhjä.
+neterror-short-desc-not-cached = Tämä dokumentti ei ole enää saatavilla.
+neterror-short-desc-net-offline = Sivua ei voida näyttää yhteydettömässä tilassa. Siirry yhteystilaan poistamalla valinta Tiedosto-valikon kohdasta Työskentele yhteydettömässä tilassa.
+neterror-short-desc-is-printing = Sivu ei voi muuttua, kun sitä tulostetaan tai tulostusta esikatsellaan.
+neterror-short-desc-proxy-resolve-failure = Välityspalvelinta ei löytynyt. Tarkista välityspalvelinasetukset ja yritä uudelleen.
+neterror-short-desc-proxy-connect-failure = Välityspalvelin kieltäytyi yhteydestä. Tarkista välityspalvelinasetukset ja yritä uudelleen.
+neterror-short-desc-unsafe-content-type = Avattava sivu lähetettiin tiedostomuodossa, joka ei aina ole turvallinen eikä sivua siksi voida näyttää. Ilmoita tästä ongelmasta sivuston omistajalle.
+neterror-short-desc-addon-blocked = Sivusto estetty turvallisuutesi vuoksi.
+neterror-short-desc-csp-blocked = Tällä sivulla on sisällön tietosuojakäytäntö, joka estää sen sisällyttämisen toiseen sivuun tällä tavalla.
+neterror-short-desc-xfo-blocked = Tällä sivulla on X-Frame-Options-käytäntö, joka estää sen lataamisen tässä yhteydessä.
+neterror-short-desc-inadequate-security = Sivusto yritti neuvotella riittämättömän tasoisen turvallisuuden.
+neterror-short-desc-network-protocol-error = { -brand-short-name } kohtasi verkkoyhteyskäytäntöä koskevan rikkomuksen, josta ei voi toipua.
+neterror-short-desc-basic-http-auth-disabled = Sivustona esiintyvä taho voi yrittää varastaa tietosi. Myös yhteysasetuksesi voi olla määritetty väärin.
+neterror-short-desc-denied-port-access = Pääsy pyydettyyn porttiin on estetty turvallisuussyistä.
+neterror-short-desc-coop-coep = Tätä sivua ei ole ladattu, koska vaikuttaa siltä, että suojausasetukset eivät vastaa edellistä sivua.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Tiedostoa { $url } ei löytynyt. Tarkista sen sijainti ja yritä uudelleen.
+neterror-short-desc-file-access-denied = Tiedosto { $url } ei ole luettavissa.
+neterror-short-desc-http-error-page = { $url } lähetti takaisin virheilmoituksen.
+neterror-short-desc-server-error = Sivustolla { $url } saattaa olla väliaikainen ongelma tai se on voinut siirtyä.
+neterror-short-desc-corrupted-content = Sivusto osoitteessa { $url } on kohdannut yhteyskäytäntövirheen, josta ei voi toipua.
+neterror-short-desc-invalid-header-value = { $url } lähetti takaisin tyhjiä merkkejä sisältävän otsakkeen; verkkoturvastandardit eivät salli sitä.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Osoitetta { $hostname } ei löytynyt. Tarkista osoite ja yritä uudelleen.
+neterror-short-desc-net-timeout = Yhteyden muodostus osoitteeseen { $hostname } aikakatkaistiin.
+neterror-short-desc-malware-blocked = Sivuston { $hostname } on ilmoitettu olevan hyökkäyssivusto ja sen avaaminen on estetty turvallisuusasetuksiesi perusteella.
+neterror-short-desc-harmful-blocked = Sivuston { $hostname } on ilmoitettu olevan mahdollisesti haitallinen ja sen avaaminen on estetty turvallisuusasetuksiesi perusteella.
+neterror-short-desc-unwanted-blocked = Sivuston { $hostname } on ilmoitettu yrittävän asentaa sovelluksia pyytämättä ja sen avaaminen on estetty turvallisuusasetuksiesi perusteella.
+neterror-short-desc-deceptive-blocked = Sivuston { $hostname } on ilmoitettu olevan petollinen sivusto ja sen avaaminen on estetty turvallisuusasetuksiesi perusteella.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Yhteyden muodostus osoitteeseen { $hostAndPort } epäonnistui.
+neterror-short-desc-net-interrupt = Yhteys sivulle { $hostAndPort } katkesi yllättäen. Voi olla, että tietoa siirrettiin.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Jokin seuraavista ({ $protocols }) ei ole rekisteröity yhteyskäytäntö tai sitä ei ole sallittu käyttää tällä tavalla.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } ei kykene lataamaan sivua jostain syystä.

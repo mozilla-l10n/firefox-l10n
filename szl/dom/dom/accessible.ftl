@@ -26,11 +26,15 @@ a11y-action-cycle = Zwyrtnij
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = dopōłniynie
+a11y-landmark-region = regiōn
 a11y-landmark-main = głōwno
 a11y-landmark-navigation = nawigacyjo
 a11y-landmark-search = szukanie
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Zawartość HTML
@@ -68,3 +72,62 @@ a11y-role-highlight = ôznaczynie
 a11y-role-details = detajle
 # The role description for the HTML summary element.
 a11y-role-summary = podsumowanie
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = posek myni
+a11y-android-role-scrollbar = zwyrtany posek
+a11y-android-role-menupopup = wyskakujōnce myni
+a11y-android-role-pane = panel
+a11y-android-role-toolbar = posek z noczyniami
+a11y-android-role-statusbar = posek statusu
+a11y-android-role-columnheader = nogōwek kolumny
+a11y-android-role-rowheader = nogōwek raje
+a11y-android-role-link = link
+a11y-android-role-outline = ôrganizacyjo
+a11y-android-role-outlineitem = elymynt z ôrganizacyje
+a11y-android-role-propertypage = strōna włosności
+a11y-android-role-combobox = pole kōmbinacyje
+a11y-android-role-spinbutton = knefel zwyrtki
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animacyjo
+a11y-android-role-buttonmenu = myni knefli
+a11y-android-role-whitespace = bioły plac
+a11y-android-role-pagetablist = wykoz z kartami
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = elymynt myni z zaznaczyniym
+a11y-android-role-radiomenuitem = elymynt z knefli wyboru
+a11y-android-role-textcontainer = tekstowy kastlik
+a11y-android-role-togglebutton = knefel szaltrowanio
+a11y-android-role-treetable = strōmowo tabula
+a11y-android-role-caption = podpis
+a11y-android-role-comboboxlist = wykoz z polami kōmbinacyje
+a11y-android-role-comboboxoption = ôpcyjo pola kōmbinacyje
+a11y-android-role-imagemap = ôbrozkowo mapa
+a11y-android-role-listboxoption = ôpcyjo
+a11y-android-role-listbox = pole na wykazie
+a11y-android-role-flatequation = plaskate rōwnanie
+a11y-android-role-definitionlist = wykoz z definicyjami
+a11y-android-role-mathmltable = matymatyczno tabula
+a11y-android-role-mathmlcell = kōmōrka
+a11y-android-role-mathmlenclosed = na zawarciu
+a11y-android-role-mathmlfraction = ułōmek
+a11y-android-role-mathmlroot = piyrwiostek
+a11y-android-role-mathmlsquareroot = kwadratowy piyrwiostek
+a11y-android-role-subscript = subscript
+a11y-android-role-superscript = superscript
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = nogōwek poziōm { $level }
+a11y-android-state-required = potrzebne
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

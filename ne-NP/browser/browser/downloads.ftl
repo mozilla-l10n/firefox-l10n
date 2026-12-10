@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = डाउनलोडहरू
 downloads-panel =
     .aria-label = डाउनलोडहरू
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = डाउनलोडहरू
 
 ##
 
@@ -42,6 +47,12 @@ downloads-file-moved-or-missing = फाइल सारियो वा हर�
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = अज्ञात आकार
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = डाउनलोड गर्न पुनःप्रयास गर्नुहोस्
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = डाउनलोड रद्द गर्नुहोस्
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -86,6 +97,11 @@ downloads-cmd-show-panel-2 =
             [macos] फाइन्डरमा देखाउनुहोस्
            *[other] फोल्डरमा देखाउनुहोस्
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] फाइन्डरमा देखाउनुहोस्
+       *[other] फोल्डरमा देखाउनुहोस्
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -139,6 +155,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = फाइल खोल्नुहोस् अथवा हटाउनुहोस्
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = थप जानकारी देखाउनुहोस्
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = फाइल खोल्नुहोस्
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = थप जानकारी देखाउनुहोस्
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -166,6 +188,12 @@ downloading-file-opens-in-some-time-2 =
     .value = पूरा भएपछि खोल्दै…
 downloading-file-click-to-open =
     .value = पूरा भएपछि खोल्नुहोस्
+downloading-file-opens-in-hours-and-minutes-3 = { $hours } घन्टा { $minutes } मिनेटमा खुल्दैछ...
+downloading-file-opens-in-minutes-3 = { $minutes }m मा खुल्दै छ...
+downloading-file-opens-in-minutes-and-seconds-3 = { $minutes }m { $seconds }s मा खुल्दैछ...
+downloading-file-opens-in-seconds-3 = { $seconds }s मा खुल्दै छ...
+downloading-file-opens-in-some-time-3 = पूरा भएपछि खोल्दै…
+downloading-file-click-to-open-2 = पूरा भएपछि खोल्नुहोस्
 
 ##
 
@@ -187,6 +215,9 @@ downloads-history =
 # that we are showing the details of a single download.
 downloads-details =
     .title = डाउनलेाडको विवरणहरू
+
+## These strings are displayed in the private browsing view of the downloads panel
+
 
 ## Displayed when a site attempts to automatically download many files.
 ## Variables:
@@ -256,6 +287,12 @@ downloads-state-blocked-parental-controls = अभिभावकीय नि�
 downloads-blocked-malware = यो फाइलमा भाइरस वा मालवेयर समावेश छ।
 downloads-blocked-potentially-unwanted = यो फाइलले तपाईँको कम्प्युटरलाई हानि गर्न सक्छ।
 downloads-blocked-uncommon = यो फाइल सामान्यतया डाउन्लोड गरिन्न।
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads

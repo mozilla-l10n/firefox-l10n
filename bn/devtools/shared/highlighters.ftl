@@ -31,3 +31,6 @@ flextype-item = ফ্লেক্স আইটেম
 # The layout type of an element shown in the infobar when hovering over a DOM element and
 # it is both a flex container and a flex item.
 flextype-dual = ফ্লেক্স কনটেনার/আইটেম
+# Text displayed in the Eyedropper, after a checkmark, when the user selects a
+# color and it is copied to the clipboard.
+eyedropper-color-copied = অনুলিপি করা

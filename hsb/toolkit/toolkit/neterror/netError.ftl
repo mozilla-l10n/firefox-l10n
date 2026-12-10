@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = Waš zwisk snano priwatny njeje
     .message = Nałoženje abo słužby móže waš zaklučowany wobchad z tutoho sydła widźeć.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Přepruwujće prošu, hač URL je korektny a spytajće hišće raz.
+neterror-short-desc-redirect-loop = Dalesposrědkowanski limit za tutón URL bu překročeny. Njeje móžno, požadanu stronu začitać. To so snadź přez placki zawinuje, kotrež su zablokowane.
+neterror-short-desc-client-socket-misconfiguration = Klient je wopak konfigurowany a njewě, kak ma ze serwerom komunikować.
+neterror-short-desc-net-reset = Tutón dokument njewobsahuje daty.
+neterror-short-desc-not-cached = Tutón dokument hižo k dispoziciji njesteji.
+neterror-short-desc-net-offline = Tutón dokument njeda so zwobraznić, mjeztym zo sće offline. Zo byšće online šoł, wotstrońće hóčku z Offline dźěłać w meniju Dataja.
+neterror-short-desc-is-printing = Dokument njeda so změnić, mjeztym zo ćišćeće abo sće w ćišćerskim přehledźe.
+neterror-short-desc-proxy-resolve-failure = Proksyserwer, kotryž sće konfigurował, njeda so namakać. Prošu přepruwujće swoje proksynastajenja a spytajće hišće raz.
+neterror-short-desc-proxy-connect-failure = Při pospyće so z proksyserwerom, kotryž sće konfigurował, do zwiska stajić, bu zwisk wotpokazany. Prošu přepruwujće proksynastajenja a spytajće hišće raz.
+neterror-short-desc-unsafe-content-type = Strona, kotruž chceće sej wobhladać, njeda so pokazać, dokelž je w datajowym typje wobsahowana, kotryž njeda so wěsće wočinić. Prošu stajće so z wobsedźerjemi websydła do zwiska, zo byšće jich wo tutym problemje informował.
+neterror-short-desc-addon-blocked = Sydło je za wašu wěstotu zablokowane.
+neterror-short-desc-csp-blocked = Tuta strona ma wěstotne prawidła za wobsah, kotrež zasadźenju na tute wašnje zadźěwaja.
+neterror-short-desc-xfo-blocked = Tuta strona ma prawidła X-Frame-Options, kotrež jeje začitanju w tutym konteksće zadźěwa.
+neterror-short-desc-inadequate-security = Websydło spyta, njepřihódny wěstotny schodźenk wujednać.
+neterror-short-desc-network-protocol-error = { -brand-short-name } je zranjenje syćoweho protokola dožiwiło, kotrež njeda so porjedźić.
+neterror-short-desc-http-auth-scheme-disabled = Metoda awtentifikacije, kotruž sej sydło žada, je so přez waše zwiskowe nastajenja znjemóžniła.
+neterror-short-desc-basic-http-auth-disabled = Něchtó, kotryž wudawa, zo je sydło, móhł waše informacije kradnyć. Waše zwiskowe nastajenja móhli tež wopak konfigurowane być.
+neterror-short-desc-denied-port-access = Přistup k podatemu portowemu čisłu je so z wěstotnych přičinow znjemóžnił.
+neterror-short-desc-coop-coep = Tuta strona njeje so začitała, dokelž so zda, jako njeby wěstotna konfiguracija z předchadnej stronu wotpowědował.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Dataja { $url } njeda so namakać. Prošu přepruwujće městno a spytajće hišće raz.
+neterror-short-desc-file-access-denied = Dataja na { $url } čitajomna njeje.
+neterror-short-desc-http-error-page = { $url } je zmylk wróćo pósłał.
+neterror-short-desc-server-error = { $url } móhł nachwilny problem měć abo je snano přesunył.
+neterror-short-desc-corrupted-content = Sydło na { $url } je zranjenje syćoweho protokola dožiwiło, kotrež njeda so porjedźić.
+neterror-short-desc-invalid-header-value = { $url } je hłowowu linku z prózdnymi znamješkami wróćo pósłał, kotrež přez standardy web wěstoty dowolene njejsu.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } njeje so namakał. Prošu přepruwujće mjeno a spytajće hišće raz.
+neterror-short-desc-net-timeout = Při pospyće so z { $hostname } do zwiska stajiće, je operacija čas překročiła.
+neterror-short-desc-malware-blocked = Sydło { $hostname } bu jako nadpadowace sydło zdźělene a bu na zakładźe wašich wěstotnych nastajenjow zablokowane.
+neterror-short-desc-harmful-blocked = Sydło { $hostname } bu jako potencielnje škódne sydło zdźělene a bu na zakładźe wašich wěstotnych nastajenjow zablokowane.
+neterror-short-desc-unwanted-blocked = Sydło { $hostname } bu jako zdźělene, kotrež njewitanu softwaru poskića a bu na zakładźe wašich wěstotnych nastajenjow zablokowane.
+neterror-short-desc-deceptive-blocked = Tuta webstrona na { $hostname } bu jako wobšudne sydło zdźělena a bu na zakładźe wašich wěstotnych nastajenjow zablokowana.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Při pospyće so z { $hostAndPort } do zwiska stajić, bu zwisk wotpokazany.
+neterror-short-desc-net-interrupt = Zwisk z { $hostAndPort } je so nadobo přetorhnył. Někotre daty su so snadź přenjesli.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Jedyn ze slědowacych ({ $protocols }) njeje zregistrowany protokol abo njeje w tutym konteksće dowoleny.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } njemóže tutu stronu z někajkeje přičiny začitać.

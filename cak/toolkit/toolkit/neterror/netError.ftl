@@ -26,9 +26,68 @@ neterror-return-to-previous-page-recommended-button = Titzolïx (Chilab'en)
 neterror-settings-button = Kejal taq DNS Nuk'ulem
 neterror-view-certificate-link = Titz'et iqitzijib'äl
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Achi'el ta chi ja ri runuk'ulem rujikomal k'amab'ey, ri nib'ano re re'. ¿La nawajo' chi nitzolïx ri runuk'ulem kan k'o wi?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Tab'ana' utzil tanik'oj chi ütz ri URL k'a ri' tatojtob'ej chik.
+neterror-short-desc-redirect-loop = Xik'o rupam richin niq'axäx juk'an chik re URL re'. Man xtikïr a xusamajib'ej re ruxaq nik'utüx. Rik'in jub'a' eq'aton ri taq kaxlanwey.
+neterror-short-desc-net-reset = Man k'o ta tzij chupam ri wuj.
+neterror-short-desc-not-cached = Man k'o ta chik re wuj re'.
+neterror-short-desc-net-offline = Man tikirel ta nitz'et re wuj re' toq chupinäq. Richin yatok, tawelesaj retal ri tisamäj pa chupuj pa ri k'utüy samaj Yakb'äl.
+neterror-short-desc-is-printing = Man tikirel ta nijal re wuj toq tajin nitz'ajb'äx chuqa' we nijaq ri nab'ey rutzub'al.
+neterror-short-desc-proxy-resolve-failure = Man xilitäj ta ri proxi ruk'u'x samaj tz'ib'an rub'i'. Tanik'oj ri runuk'ulem chuqa' tatojtob'ej chik qa.
+neterror-short-desc-proxy-connect-failure = Xxutüx ri okem toq notojtob'ej nok rik'in ri proxi ruk'u'x samaj b'anon runuk'ulem. Tanik'oj ri runuk'ulem ri proxi richin natojtob'ej chik.
+neterror-short-desc-unsafe-content-type = Man tikirel ta nik'ut pe chawäch ri ruxaq k'amaya'l tajin natojtob'ej yatok chupam ruma k'o chi kikojol jun ruwäch chi yakb'äl, ri man ütz ta chi tijaq. Katzijon el kik'in ri e rajaw richin naya' rutzijol chi ke re k'ayewal re'.
+neterror-short-desc-csp-blocked = Re jun ruxaq k'amaya'l re' k'o jun runa'oj richin rnuchajij rupam, ri man nuya' ta q'ij chi ke re' rub'eyal nisamajïx.
+neterror-short-desc-xfo-blocked = Re jun ruxaq re' k'o jun runa'oj X-Frame-Options, ri man nuya' ta q'ij richin nisamajïx pa re rub'eyal re'.
+neterror-short-desc-inadequate-security = Ri ruxaq k'amaya'l xutojtob'ej xuloq'k'ayij jun ütz ruxak jikomal.
+neterror-short-desc-network-protocol-error = { -brand-short-name } xuk'ulwachij jun tz'ilanem pa rub'eyal rusamaj k'amab'ey, ri man tikirel ta nib'an rutzil.
+neterror-short-desc-denied-port-access = Ri okem pa ri b'ey xya' retal xchupitäj ruma chajinïk.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Man nilitäj ta ri yaksamaj { $url }. Tajikib'a' ri k'ojlemal richin natojtob'ej chik.
+neterror-short-desc-file-access-denied = Man wachel ta ri yakb'äl pa { $url }.
+neterror-short-desc-corrupted-content = Ri ruxaq k'amaya'l pa { $url } xuk'ulwachij jun tz'ilanem pa rub'eyal rusamaj k'amab'ey, ri man tikirel ta nib'an rutzil.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Man xilitäj ta { $hostname }. Tanik'oj ri b'i'aj richin natojtob'ej chik.
+neterror-short-desc-net-timeout = Ri samaj xik'o ri ramaj richin nroyob'ej richin nutojtob'ej nok pa { $hostname }.
+neterror-short-desc-malware-blocked = Re ruxaq k'amaya'l pa { $hostname } xya' rutzijol chi niqeleb'en, ruma ri' toq xq'at ruma ach'ojin achajinik.
+neterror-short-desc-harmful-blocked = Re ruxaq k'amaya'l pa { $hostname } xya' rutzijol chi yalan itzel, ruma ri' xq'at ruma ach'ojin achajinik pa taq nuk'ulem.
+neterror-short-desc-unwanted-blocked = Re ruxaq k'amaya'l re' { $hostname } xya' rutzijol chi nik'atzin chi ke ri itzel taq kema', ruma ri' xq'eleb'ëx richin ri rajowaxik chajinïk.
+neterror-short-desc-deceptive-blocked = Re ruxaq k'amaya'l pa { $hostname } xya' rutzijol chi niqeleb'en, ruma ri' toq xq'at ruma ach'ojin chajinïk.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Xq'at ri okem toq nutojtojb'ej nok pa { $hostAndPort }.
+neterror-short-desc-net-interrupt = K'ate' xk'is ri okem pa { $hostAndPort }. Jujik chi xeq'axäx juk'an chik jujun taq tzij.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Jun chi ke re ({ $protocols }) man tz'ib'an ta rub'i' ri rub'eyal samaj o man nokisäx ta pa re rusamajixik re'.
 
 ## Specific error messages
 
@@ -37,6 +96,12 @@ neterror-load-error-try-again = Wakami rik'in jub'a' man wachel ta re ruxaq k'am
 neterror-load-error-connection = We man yatikïr ta yatok pa majun ruxaq, tanik'oj ri awokem pa ruk'amab'ey ri akematz'ib'.
 neterror-load-error-firewall = We ri asamajib'al o k'amab'ey tajin nichajïx ruma jun firewall o proxi, tajikib'a' chi ri { -brand-short-name } ya'on q'ij chi re chi nok pa k'amaya'l.
 neterror-captive-portal = K'o chi natikirsaj molojri'ïl pa re k'amab'ey re' chuwäch yatok pa k'amaya'l.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -115,6 +180,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = We man ruk'ulun ta chawe ri
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b>k'o jun runa'ojil jikomal b'ina'am HTTP Jikïl Ruk'waxik Jikomal (HSTS), ri nuq'ajuj chi ri { -brand-short-name } xa xe nitikïr nok pa ütz jikomal. Man yatikïr ta natz'aqatisaj jun man relik ta richin natz'ët re ruxaq re'.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

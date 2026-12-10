@@ -19,3 +19,10 @@ dom-svg-reference-loop = “{ $tagName }” ओळख असलेल्या <
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = अति लांब अशी SVG <{ $tagName }> संदर्भ साखळी “{ $id }” ओळख असलेल्या घटकापाशी सोडून देण्यात आली.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = { $url } शी संपर्क साधतेवेळी जोडणी नकारण्यात आली.
+dom-connection-interrupted = { $url } करता जोडणी अनपेक्षितरित्या पूर्ण झाली. काहीक माहिती स्थानांतरित झाली असावी.

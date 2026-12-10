@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = Jo ferbining is mooglik net privee
     .message = In app of service kin mooglik jo fersifere ferkear fan dizze website út sjen.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Kontrolearje oft de URL krekt is en probearje it opnij.
+neterror-short-desc-redirect-loop = De ferwizingslimyt foar dizze URL is te grut wurden. Net yn steat de fersochte side te laden. Dit kin komme troch blokkearre cookies.
+neterror-short-desc-client-socket-misconfiguration = De client is net krekt konfigurearre en wit net hoe’t hy mei de server kommunisearje moat.
+neterror-short-desc-net-reset = It dokument hat gjin gegevens.
+neterror-short-desc-not-cached = Dit dokumint is net langer beskikber.
+neterror-short-desc-net-offline = Dit dokumint kin Sûnder Ferbining net werjaan wurde. Demarkearje Sûnder Ferbining wurkje yn it menu Bestân om online te gean.
+neterror-short-desc-is-printing = It dokumint kin net wizigje wurde wylst it ôfdrukken of besjen as ôfdrukfoarbyld.
+neterror-short-desc-proxy-resolve-failure = De proxyserver dy’t jo ynsteld hawwe kin net fûn wurde. Kontrolearje jo proxy-ynstellingen en probearje it opnij.
+neterror-short-desc-proxy-connect-failure = De ferbining mei de troch jo ynstelde proxyserver wurd wegere. Kontrolearje jo proxy-ynstellingen en probearje it opnij.
+neterror-short-desc-unsafe-content-type = De side dy’t jo besjen wolle kin net toand wurde, omdat it yn in bestânstype sit dat miskien net feilich is om te iepenjen. Nim kontakt op mei de website-eigeners om se te ynformearjen oer dit probleem.
+neterror-short-desc-addon-blocked = Website blokkearre foar jo feilichheid.
+neterror-short-desc-csp-blocked = Dizze side hat in ynhâldsbefeiligingsbelied dat laden op dizze manier foarkomt.
+neterror-short-desc-xfo-blocked = Dizze side hat in belied foar X-Frame-Options dat laden fan dizze kontekst opkeard.
+neterror-short-desc-inadequate-security = De website hat probearre oer in net tarikkend befeiligingsniveau te ûnderhandeljen.
+neterror-short-desc-network-protocol-error = { -brand-short-name } ûnderfûn in skeining fan it netwurkprotokol dy’t net ferholpen wurde kin.
+neterror-short-desc-http-auth-scheme-disabled = De troch de website frege autentikaasjemetoade is troch jo ferbiningsynstellingen útskeakele.
+neterror-short-desc-basic-http-auth-disabled = Immen dy’t him foardocht as de website kin besykje jo ynformaasje te stellen. Jo ferbiningynstellingen kinne ek ferkeard ynsteld wêze.
+neterror-short-desc-denied-port-access = Tagong ta it opjûne poartenûmer is net mooglik makke fanwegen befeiligingsredenen.
+neterror-short-desc-coop-coep = Dizze side is net laden, omdat it liket dat de befeiligingskonfiguraasje net oerienkomt mei dy fan de foarige side.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = It bestân { $url } kin net fûn wurde. Kontrolearje de lokaasje en probearje it opnij.
+neterror-short-desc-file-access-denied = It bestân op { $url } is net te lêzen.
+neterror-short-desc-http-error-page = { $url } hat in flater weromstjoerd.
+neterror-short-desc-server-error = { $url } hat mooglik in tydlik probleem of kin ferpleatst wêze.
+neterror-short-desc-corrupted-content = De side { $url } hat in skansearring fan it netwurkprotokol ûnderfûn dy’t net reparearre wurde kin.
+neterror-short-desc-invalid-header-value = { $url } hat in header weromstjoerd mei lege tekens dy’t net tastien binne troch webbefeiligingsstanderts.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } koe net fûn wurde. Kontrolearje de namme en probearje it opnij.
+neterror-short-desc-net-timeout = De wachttiid is foarby by it pogen te ferbinen mei { $hostname }.
+neterror-short-desc-malware-blocked = De website op { $hostname } is rapportearre as in fertochte side en is blokkearre op basis fan jo befeiligingsfoarkarren.
+neterror-short-desc-harmful-blocked = De website op { $hostname } is rapportearre as in mooglik skeadlike website en is blokkearre op basis fan jo befeiligingsfoarkarren.
+neterror-short-desc-unwanted-blocked = De website op { $hostname } is rapportearre as in website dy’t net-winske software oanbiedt en is blokkearre op basis fan jo befeiligingsfoarkarren.
+neterror-short-desc-deceptive-blocked = De website op { $hostname } is rapportearre as in  misliedende website en is blokkearre op basis fan jo befeiligingsfoarkarren.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = De ferbining mei { $hostAndPort } wurde wegere.
+neterror-short-desc-net-interrupt = De ferbining mei { $hostAndPort } is ûnferwachts beëinige. Guon ynformaasje is mooglik ferstjoerd.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Ien fan de folgjende ({ $protocols }) is net in registearre protokol of is net tastien yn dizze kontekst.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } kin om ien of oare reden dizze side net lade.

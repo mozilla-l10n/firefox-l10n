@@ -80,3 +80,10 @@ network-request-list-open-in-new-tab =
 network-request-list-open-in-debugger =
     .label = ເປີດໃນ Debugger
     .accesskey = D
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = ບໍ່ລວມເນື້ອຫາຄຳຂໍ
+network-har-response-bodies-not-included = ບໍ່ລວມເນື້ອຫາການຕອບສະໜອງ.

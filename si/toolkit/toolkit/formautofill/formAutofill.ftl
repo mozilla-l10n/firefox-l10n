@@ -16,6 +16,9 @@ autofill-edit-payment-method-os-prompt-macos = ගබඩා කළ ගෙවී�
 autofill-edit-payment-method-os-prompt-windows = { -brand-short-name } ගබඩා කළ ගෙවීම් ක්‍රම තොරතුරු පෙන්වීමට උත්සාහ කරයි. මෙම වින්ඩෝස් ගිණුමට ප්‍රවේශය පහතින් තහවුරු කරන්න.
 autofill-edit-payment-method-os-prompt-other = { -brand-short-name } ගබඩා කළ ගෙවීම් ක්‍රම තොරතුරු පෙන්වීමට උත්සාහ කරයි.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = ආකෘති ස්වයං පිරවුම් විකල්ප
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = ආකෘති ස්වයං පිරවුම් විකල්ප
 # The link leads users to Form Autofill browser preferences.
@@ -30,12 +33,59 @@ credit-card-save-doorhanger-header = මෙම පත ආරක්‍ෂිත�
 credit-card-capture-never-save-button =
     .label = කිසිවිටක පත් සුරකින්න එපා
     .accessKey = N
+
+# Used on the doorhanger when an credit card change is detected.
+
 # Label for the button in the dropdown menu used to clear the populated form.
 autofill-clear-form-label = ස්වයං පිරවුම් ආකෘතිය මකන්න
 # Used as a label for the button, displayed at the bottom of the dropdown suggestion, to open Form Autofill browser preferences.
 autofill-manage-addresses-label = ලිපින කළමනාකරණය
 # Used as a label for the button, displayed at the bottom of the dropdown suggestion, to open Form Autofill browser preferences.
 autofill-manage-payment-methods-label = ගෙවීම් ක්‍රම කළමනාකරණය
+
+## The name of the security code printed on a payment card, as each card
+## network calls it.
+
+
+## Details of the card shown on the credit card capture doorhanger, below the
+## masked card number. Each message is used for a different combination of the
+## available details.
+## Variables:
+##   $name (String): The cardholder name. Keep the <span data-l10n-name="name">
+##     around it, so a long name can be cut off with an ellipsis. The details
+##     can be reordered.
+##   $month (String): Two-digit month the card expires
+##   $year (String): Two-digit year the card expires
+##   $securityCode (String): The name of the card's security code, from one of
+##     the credit-card-security-code-name-* strings (for example "CVV")
+
+
+## Details of the card shown on the credit card capture doorhanger, below the
+## masked card number. Each message is used for a different combination of the
+## available details.
+## Variables:
+##   $name (String): The cardholder name. Keep the <span data-l10n-name="name">
+##     around it, so a long name can be cut off with an ellipsis. The details
+##     can be reordered.
+##   $month (String): Two-digit month the card expires
+##   $year (String): Two-digit year the card expires
+##   $securityCode (String): The name of the card's security code, from one of
+##     the credit-card-security-code-name-* strings (for example "CVV")
+
+
+## Used on the doorhanger when a saved card is submitted with changed details
+## and security codes can be saved.
+
+
+## Used on the doorhanger when a saved card is submitted with a new or changed
+## security code.
+
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 
 ## These are brand names and should only be translated when a locale-specific name for that brand is in common use
 

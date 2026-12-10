@@ -42,7 +42,8 @@ a11y-landmark-main = põhisisu
 a11y-landmark-navigation = navigatsioon
 a11y-landmark-search = otsing
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML sisu
@@ -82,3 +83,62 @@ a11y-role-highlight = esiletõstetud
 a11y-role-details = üksikasjad
 # The role description for the HTML summary element.
 a11y-role-summary = kokkuvõte
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = menüüriba
+a11y-android-role-scrollbar = kerimisriba
+a11y-android-role-menupopup = hüpikmenüü
+a11y-android-role-pane = paneel
+a11y-android-role-toolbar = tööriistariba
+a11y-android-role-statusbar = olekuriba
+a11y-android-role-columnheader = veeru päis
+a11y-android-role-rowheader = rea päis
+a11y-android-role-link = link
+a11y-android-role-outline = kontuur
+a11y-android-role-outlineitem = kontuuri element
+a11y-android-role-propertypage = omaduste leht
+a11y-android-role-combobox = combo box
+a11y-android-role-spinbutton = spin button
+a11y-android-role-diagram = diagramm
+a11y-android-role-animation = animatsioon
+a11y-android-role-buttonmenu = nupumenüü
+a11y-android-role-whitespace = tühik
+a11y-android-role-pagetablist = kaartide nimekiri
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = valikumenüü element
+a11y-android-role-radiomenuitem = raadiomenüü element
+a11y-android-role-textcontainer = tekstikonteiner
+a11y-android-role-togglebutton = lüliti
+a11y-android-role-treetable = tree table
+a11y-android-role-caption = alapealkiri
+a11y-android-role-comboboxlist = combo box list
+a11y-android-role-comboboxoption = combo box option
+a11y-android-role-imagemap = image map
+a11y-android-role-listboxoption = list box option
+a11y-android-role-listbox = list box
+a11y-android-role-flatequation = flat equation
+a11y-android-role-definitionlist = definitsioonide nimekiri
+a11y-android-role-mathmltable = math table
+a11y-android-role-mathmlcell = cell
+a11y-android-role-mathmlenclosed = enclosed
+a11y-android-role-mathmlfraction = fraction
+a11y-android-role-mathmlroot = root
+a11y-android-role-mathmlsquareroot = square root
+a11y-android-role-subscript = subscript
+a11y-android-role-superscript = superscript
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = pealkirja tase { $level }
+a11y-android-state-required = nõutud
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

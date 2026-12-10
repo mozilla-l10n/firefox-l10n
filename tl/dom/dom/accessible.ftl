@@ -26,11 +26,15 @@ a11y-action-cycle = Cycle
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = komplimentaryo
+a11y-landmark-region = rehiyon
 a11y-landmark-main = pangunahin
 a11y-landmark-navigation = nabigasyon
 a11y-landmark-search = hanapin
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML ang Laman
@@ -68,3 +72,62 @@ a11y-role-highlight = highlight
 a11y-role-details = mga detalye
 # The role description for the HTML summary element.
 a11y-role-summary = buod
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = menu bar
+a11y-android-role-scrollbar = scroll bar
+a11y-android-role-menupopup = menu popup
+a11y-android-role-pane = pane
+a11y-android-role-toolbar = toolbar
+a11y-android-role-statusbar = status bar
+a11y-android-role-columnheader = column header
+a11y-android-role-rowheader = row header
+a11y-android-role-link = link
+a11y-android-role-outline = outline
+a11y-android-role-outlineitem = outline item
+a11y-android-role-propertypage = property page
+a11y-android-role-combobox = combo box
+a11y-android-role-spinbutton = spin button
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animation
+a11y-android-role-buttonmenu = button menu
+a11y-android-role-whitespace = white space
+a11y-android-role-pagetablist = tab list
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = check menu item
+a11y-android-role-radiomenuitem = radio menu item
+a11y-android-role-textcontainer = text container
+a11y-android-role-togglebutton = toggle button
+a11y-android-role-treetable = tree table
+a11y-android-role-caption = caption
+a11y-android-role-comboboxlist = combo box list
+a11y-android-role-comboboxoption = combo box option
+a11y-android-role-imagemap = image map
+a11y-android-role-listboxoption = option
+a11y-android-role-listbox = list box
+a11y-android-role-flatequation = flat equation
+a11y-android-role-definitionlist = listahan ng kahulugan
+a11y-android-role-mathmltable = math table
+a11y-android-role-mathmlcell = cell
+a11y-android-role-mathmlenclosed = kalakip
+a11y-android-role-mathmlfraction = fraction
+a11y-android-role-mathmlroot = root
+a11y-android-role-mathmlsquareroot = square root
+a11y-android-role-subscript = subscript
+a11y-android-role-superscript = superscript
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = heading level { $level }
+a11y-android-state-required = kailangan
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

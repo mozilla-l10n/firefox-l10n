@@ -46,7 +46,8 @@ a11y-role-section-footer = پاصفحهٔ بخش
 # The role description for a section header.
 a11y-role-section-header = سرآیند بخش
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = محتوای HTML
@@ -94,3 +95,60 @@ a11y-role-summary = خلاصه
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% قرمز { $green }% سبز { $blue }% آبی
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = نوار منو
+a11y-android-role-scrollbar = نوار پیمایش
+a11y-android-role-menupopup = منو بازشو
+a11y-android-role-pane = چهارچوب
+a11y-android-role-toolbar = نوار ابزار
+a11y-android-role-statusbar = نوار وضعیت
+a11y-android-role-columnheader = سرستون
+a11y-android-role-rowheader = عنوان سطر
+a11y-android-role-link = پیوند
+a11y-android-role-outline = نمای خارجی
+a11y-android-role-outlineitem = موارد کلی
+a11y-android-role-propertypage = صفحه خصوصیات
+a11y-android-role-combobox = جعبه کشویی
+a11y-android-role-spinbutton = دکمه چرخشی
+a11y-android-role-diagram = نمودار
+a11y-android-role-animation = پویانمایی
+a11y-android-role-buttonmenu = دکمه ی منو
+a11y-android-role-whitespace = فاصله سفید
+a11y-android-role-pagetablist = لیست زبانه ها
+a11y-android-role-canvas = بوم
+a11y-android-role-checkmenuitem = انتخاب مورد منو
+a11y-android-role-radiomenuitem = مورد منوی رادیویی
+a11y-android-role-textcontainer = کادر متن
+a11y-android-role-togglebutton = دکمه‌ی سویچی
+a11y-android-role-treetable = جدول درختی
+a11y-android-role-caption = عنوان
+a11y-android-role-comboboxlist = لیست بازشو
+a11y-android-role-comboboxoption = تنظیمات لیست بازشو
+a11y-android-role-imagemap = نقشه تصویر
+a11y-android-role-listboxoption = گزینه
+a11y-android-role-listbox = جعبه فهرست
+a11y-android-role-flatequation = معادله قطبی
+a11y-android-role-definitionlist = فهرست تعاریف
+a11y-android-role-mathmltable = جدول ریاضی
+a11y-android-role-mathmlcell = خانه
+a11y-android-role-mathmlenclosed = بسته شده
+a11y-android-role-mathmlfraction = کسر
+a11y-android-role-mathmlroot = ریشه
+a11y-android-role-mathmlsquareroot = ریشه دوم
+a11y-android-role-subscript = زیرنگاشت
+a11y-android-role-superscript = بالانگاشت
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = درجهٔ سرایند { $level }
+a11y-android-state-required = مورد نیاز
+a11y-android-state-partially-checked = تا حدی علامت‌خورده
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

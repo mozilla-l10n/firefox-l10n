@@ -78,6 +78,62 @@ neterror-sslkeylogging-warning =
     .heading = قد لا يكون اتصالك خاصًا
     .message = قد يتمكن تطبيق أو خدمة ما من رؤية حركة المرور المُعمّاة الخاصة بك من هذا الموقع.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = رجاء التأكد من صحة المسار و إعادة المحاولة.
+neterror-short-desc-redirect-loop = تجاوز حد إعادة التمرير لهذا المسار. تعذّر تحميل الصفحة المطلوبة. ربما هذا بسبب حجب الكعكات.
+neterror-short-desc-client-socket-misconfiguration = ضُبط العميل بشكل خاطئ ولا يعرف كيفية التواصل مع الخادوم.
+neterror-short-desc-net-reset = لا يحتوي المستند على بيانات.
+neterror-short-desc-not-cached = هذا المستند لم يعد متاحًا.
+neterror-short-desc-net-offline = لا يمكن عرض هذا المستند بينما لست متصلا. لتتصل، أزل التأشير من على ”اعمل بدون اتصال“ من قائمة ملف.
+neterror-short-desc-is-printing = لا يمكن تغيير المستند أثناء طباعته أو عند معاينة الطباعة.
+neterror-short-desc-proxy-resolve-failure = تعذّر العثور على الخادوم الوسيط الذي حددته. من فضلك افحص إعدادات الوسيط وحاول ثانيةً.
+neterror-short-desc-proxy-connect-failure = رُفِض لاتصال أثناء محاولة الوصول للخادوم الوسيط الذي حددته. من فضلك راجع إعدادات الوسيط وحاول ثانيا.
+neterror-short-desc-unsafe-content-type = الصفحة التي تحاول زيارتها لا يمكن عرضها لأنها تحتوي ملفا من نوع قد لا يكون من الآمن حفظه لفتحه. من فضلك اتصل بمالكي الموقع لإصلاح هذا.
+neterror-short-desc-addon-blocked = حُظر الموقع من أجل سلامتك.
+neterror-short-desc-csp-blocked = سياسة أمن محتوى هذه الصفحة تمنعها من أن تُحمّل بهذا الشكل.
+neterror-short-desc-xfo-blocked = سياسة X-Frame-Options في هذه الصفحة تمنعها من أن تُحمّل في هذا السياق.
+neterror-short-desc-inadequate-security = حاول هذا الموقع التفاوض عن مستوى غير كافِ من الأمن.
+neterror-short-desc-network-protocol-error = واجه { -brand-short-name } مخالفة لبروتوكول الشبكة لا يمكن إصلاحها.
+neterror-short-desc-basic-http-auth-disabled = قد يحاول شخصٌ ما انتحال هوية الموقع قد يسرقة معلوماتك. قد تكون إعدادات اتصالك غير صحيحة.
+neterror-short-desc-denied-port-access = عُطِّل الوصول لرقم المنفذ المعطى لأسباب أمنية.
+neterror-short-desc-coop-coep = لم تُحمّل هذه الصفحة لأن تكوين الأمان يبدو أنه لا يتطابق مع الصفحة السابقة.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = تعذّر العثور على الملفّ { $url }. من فضلك تحقق من المكان ثم أعد المحاولة.
+neterror-short-desc-file-access-denied = الملف في { $url } ليس مقروءًا.
+neterror-short-desc-http-error-page = { $url } أرسل خطأ.
+neterror-short-desc-server-error = قد يكون هناك مشكلة مؤقتة في { $url } أو ربما نُقل.
+neterror-short-desc-corrupted-content = عانى الموقع { $url } من مخالفة لبروتوكول الشبكة لا يمكن إصلاحها.
+neterror-short-desc-invalid-header-value = أرسل { $url } رأسًا يحتوي على أحرف فارغة لا تسمح بها معايير أمان الوِب.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = تعذر العثور على { $hostname }. تأكد من الاسم ثم أعد المحاولة.
+neterror-short-desc-net-timeout = انتهت مهلة العملية عند محاولة التواصل مع { $hostname }.
+neterror-short-desc-malware-blocked = أُبلِغ عن أن الموقع { $hostname } موقع هجمات و حُجِبَ بناء على تفضيلات الأمن.
+neterror-short-desc-harmful-blocked = أُبلِغ الموقع { $hostname } كموقع خطر محتمل وحُجِبَ بناءً على تفضيلاتك الأمنية.
+neterror-short-desc-unwanted-blocked = أُبلِغ عن أن الموقع { $hostname } يقدم برمجيات غير مرغوب فيها و حُجِبَ بناء على تفضيلات الأمن.
+neterror-short-desc-deceptive-blocked = أُبلِغ عن أن الموقع { $hostname } موقع مخادع و حُجِبَ بناء على تفضيلات الأمن.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = رُفِض الاتصال عند محاولة التواصل مع { $hostAndPort }.
+neterror-short-desc-net-interrupt = انتهى الاتصال مع { $hostAndPort } بشكل غير متوقّع. ربما نُقلت بعض البيانات.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = واحد من التالي ({ $protocols }) ليس بروتوكولًا مسجّلًا أو ليس مسموحًا به في هذا السياق.
+
 ## Specific error messages
 
 neterror-generic-error = لا يستطيع { -brand-short-name } تحميل هذه الصفحة لسبب ما.
@@ -105,6 +161,12 @@ neterror-dns-not-found-offline-hint-header = <strong>ماذا يمكنك أن ت
 neterror-dns-not-found-offline-hint-different-device = جرّب الاتصال بجهاز مختلف.
 neterror-dns-not-found-offline-hint-modem = تحقق من المودم أو جهاز توجيهك.
 neterror-dns-not-found-offline-hint-reconnect = افصل الاتصال بشبكة Wi-Fi ثم أعد الاتصال بها.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:

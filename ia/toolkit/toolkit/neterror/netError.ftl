@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = Tu connexion pote non esser private
     .message = Un application o servicio pote vider tu traffico cryptate ab iste sito.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Per favor controla que le URL es correcte e reproba.
+neterror-short-desc-redirect-loop = Le limite de redirectiones pro iste URL esseva excedite. Incapace de cargar le pagina requestate. Isto pote esser causate per cookies que es blocate.
+neterror-short-desc-client-socket-misconfiguration = Le application es mal-configurate e non pote communicar con le servitor.
+neterror-short-desc-net-reset = Le documento non contine ulle datos.
+neterror-short-desc-not-cached = Iste documento non es plus disponibile.
+neterror-short-desc-net-offline = Iste documento non pote esser monstrate sin connexion. Pro connecter se, dismarca ”Travaliar disconnectite“ in le menu File.
+neterror-short-desc-is-printing = Impossibile cambiar le documento durante que illo es imprimite o in vista preliminar de impression.
+neterror-short-desc-proxy-resolve-failure = Le servitor proxy que tu configurava es introvabile. Per favor controla tu predispositiones de proxy e retenta.
+neterror-short-desc-proxy-connect-failure = Le connexion esseva refusate durante le tentativa de contactar le servitor proxy que tu habeva configurate. Per favor controla tu predispositiones de proxy e retenta.
+neterror-short-desc-unsafe-content-type = Le pagina que tu tenta vider non pote esser monstrate perque illo es continite in un typo de file non secur de aperir. Contacta le proprietarios del sito web pro informar les de iste problema.
+neterror-short-desc-addon-blocked = Sito blocate pro tu securitate.
+neterror-short-desc-csp-blocked = Iste pagina ha un politica de securitate de contento que lo impedi de esser cargate in iste maniera.
+neterror-short-desc-xfo-blocked = Iste pagina ha un politica X-Frame-Options que lo impedi de esser cargate in iste contexto.
+neterror-short-desc-inadequate-security = Le sito web tentava de negotiar un nivello de securitate inadequate.
+neterror-short-desc-network-protocol-error = { -brand-short-name } ha incontrate un violation del protocollo de rete que non pote esser corrigite.
+neterror-short-desc-http-auth-scheme-disabled = Le methodo de authentication requirite per le sito ha essite disactivate per tu parametros de connexion.
+neterror-short-desc-basic-http-auth-disabled = Alcuno que finge de esser le sito poterea tentar de robar tu info. Tu parametros de connexion poterea alsi esser configurate incorrectemente.
+neterror-short-desc-denied-port-access = Le accesso al numero del porta esseva disactivate per rationes de securitate.
+neterror-short-desc-coop-coep = Iste pagina non ha essite cargate perque il pare que le configuration de securitate non concorda con le previe pagina.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Le file { $url } non pote esser trovate. Per favor controla le position e retenta.
+neterror-short-desc-file-access-denied = Le file a { $url } non es legibile.
+neterror-short-desc-http-error-page = { $url } restitueva un error.
+neterror-short-desc-server-error = { $url } pote haber un problema temporari o pote haber essite displaciate.
+neterror-short-desc-corrupted-content = Le sito in { $url } pativa un violation de protocollo que non pote ser reparate.
+neterror-short-desc-invalid-header-value = { $url } restitueva un titulo con characteres vacue non permittite per le standards de securitate del Web.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } non pote esser trovate. Per favor controla le nomine e retenta.
+neterror-short-desc-net-timeout = Le operation ha expirate durante le tentativa de contactar { $hostname }.
+neterror-short-desc-malware-blocked = Iste sito web { $hostname } ha essite denunciate como attaccante e ha essite blocate basate in tu preferentias de securitate.
+neterror-short-desc-harmful-blocked = Iste sito web { $hostname } ha essite denunciate como potentialmente nocive e ha essite blocate basate in tu preferentias de securitate.
+neterror-short-desc-unwanted-blocked = Iste sito web { $hostname } ha essite denunciate pro continer software indesirabile e ha essite blocate basate in tu preferentias de securitate.
+neterror-short-desc-deceptive-blocked = Iste pagina web { $hostname } ha essite denunciate como fraudulente e ha essite blocate basate in tu preferentias de securitate.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Connexion declinate al tentativa de entrar in contacto con { $hostAndPort }.
+neterror-short-desc-net-interrupt = Le connexion { $hostAndPort } esseva terminate inexpectatemente. Alun datos pote haber essite transferite.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Un del sequente protocollos ({ $protocols }) non es registrate o non es permittite in iste contexto.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } non pote cargar iste pagina pro alcun ration.

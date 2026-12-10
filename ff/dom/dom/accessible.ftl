@@ -26,11 +26,14 @@ a11y-action-cycle = Yirlu
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = beywal
+a11y-landmark-complementary = timmitorde
 a11y-landmark-main = gadano
 a11y-landmark-navigation = peeragol
 a11y-landmark-search = njiylawu
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Loowdi HTML
@@ -46,6 +49,7 @@ a11y-role-definition = ciforgol
 a11y-role-search-text-field = yiylo gallol binndi
 a11y-role-alert = jeertino
 a11y-role-alert-dialog = kaaldol jeertino
+a11y-role-dialog = haaldorde
 a11y-role-article = winndannde
 a11y-role-document = fiilannde
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
@@ -61,3 +65,62 @@ a11y-role-timer = limtorde
 a11y-role-tooltip = humpitere
 a11y-role-separator = ceerndirgal
 a11y-role-tab-panel = alluwal tabbe
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = palal dosi
+a11y-android-role-scrollbar = palal woro
+a11y-android-role-menupopup = suppitere dosol
+a11y-android-role-pane = alluwal
+a11y-android-role-toolbar = pale kuutorɗe
+a11y-android-role-statusbar = palal ngonka
+a11y-android-role-columnheader = hoore darol
+a11y-android-role-rowheader = hoore palol
+a11y-android-role-link = jokkol
+a11y-android-role-outline = ŋorol
+a11y-android-role-outlineitem = jelogal ŋorol
+a11y-android-role-propertypage = hello keeroraaɗi
+a11y-android-role-combobox = gallol kommbo
+a11y-android-role-spinbutton = Butoŋ jiilo
+a11y-android-role-diagram = jaatumere
+a11y-android-role-animation = jirwitere
+a11y-android-role-buttonmenu = dosol butoŋaaji
+a11y-android-role-whitespace = boowal ɓolal
+a11y-android-role-pagetablist = doggol tabbe
+a11y-android-role-canvas = keertol
+a11y-android-role-checkmenuitem = labo temre dosol
+a11y-android-role-radiomenuitem = temre dosol rajo
+a11y-android-role-textcontainer = wakannde binndi
+a11y-android-role-togglebutton = butoŋ toggilo
+a11y-android-role-treetable = haatumeere calte
+a11y-android-role-caption = ciforgol
+a11y-android-role-comboboxlist = doggol galli kommbo
+a11y-android-role-comboboxoption = suɓre galli kommbo
+a11y-android-role-imagemap = natal dobirgal
+a11y-android-role-listboxoption = suɓre
+a11y-android-role-listbox = gallol doggi
+a11y-android-role-flatequation = hiistannde memlunde
+a11y-android-role-definitionlist = doggol sifannde
+a11y-android-role-mathmltable = taable hiisiwal
+a11y-android-role-mathmlcell = kaarol
+a11y-android-role-mathmlenclosed = cokiiiɗo
+a11y-android-role-mathmlfraction = heltere
+a11y-android-role-mathmlroot = ɗaɗol
+a11y-android-role-mathmlsquareroot = ɗaɗol ɗiɗiwol
+a11y-android-role-subscript = dowkorol
+a11y-android-role-superscript = seɓikorol
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = fotde tiitoonde { $level }
+a11y-android-state-required = ena waɗɗii
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

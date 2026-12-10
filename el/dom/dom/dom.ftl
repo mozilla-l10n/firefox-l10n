@@ -28,3 +28,10 @@ dom-svg-reference-loop = Το SVG <{ $tagName }> με αναγνωριστικό
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Μια αλυσίδα αναφοράς SVG <{ $tagName }>, που είναι πολύ μεγάλη, εγκαταλείφθηκε στο στοιχείο με το αναγνωριστικό «{ $id }».
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Η σύνδεση απορρίφθηκε κατά την απόπειρα επικοινωνίας με το { $url }.
+dom-connection-interrupted = Η σύνδεση με το { $url } τερματίστηκε απρόσμενα. Ορισμένα δεδομένα ενδέχεται να μην έχουν μεταφερθεί.

@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = Telechargiadas
 downloads-panel =
     .aria-label = Telechargiadas
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = Telechargiadas
 
 ##
 
@@ -45,6 +50,12 @@ downloads-file-deleted = Stizzà la datoteca
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Grondezza nunenconuschenta
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Reempruvar da telechargiar
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Interrumper la telechargiada
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -89,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Mussar en il Finder
            *[other] Mussar en l'ordinatur
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Mussar en il Finder
+       *[other] Mussar en l'ordinatur
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -142,6 +158,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Avrir u allontanar la datoteca
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Mussar ulteriuras infurmaziuns
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Avrir la datoteca
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Mussar ulteriuras infurmaziuns
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -169,6 +191,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Vegn avert uschespert che tut è cumplet…
 downloading-file-click-to-open =
     .value = Vegn avert uschespert che tut è cumplet
+downloading-file-opens-in-hours-and-minutes-3 = Vegn avert en { $hours }h { $minutes }m…
+downloading-file-opens-in-minutes-3 = Vegn avert en { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = Vegn avert en { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = Vegn avert en { $seconds }s…
+downloading-file-opens-in-some-time-3 = Vegn avert uschespert che tut è cumplet…
+downloading-file-click-to-open-2 = Vegn avert uschespert che tut è cumplet
 
 ##
 

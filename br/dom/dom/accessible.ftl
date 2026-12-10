@@ -26,12 +26,15 @@ a11y-action-cycle = Kelc'hiad
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banniel
+a11y-landmark-complementary = klokaus
 a11y-landmark-region = bro
 a11y-landmark-main = pennañ
 a11y-landmark-navigation = merdeiñ
 a11y-landmark-search = klask
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Endalc'had HTML
@@ -69,3 +72,62 @@ a11y-role-highlight = sklerijennañ
 a11y-role-details = munudoù
 # The role description for the HTML summary element.
 a11y-role-summary = diverradenn
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = barrenn lañserioù
+a11y-android-role-scrollbar = barrenn dibunañ
+a11y-android-role-menupopup = diflugell lañser
+a11y-android-role-pane = penel
+a11y-android-role-toolbar = barren ostilhoù
+a11y-android-role-statusbar = barren stad
+a11y-android-role-columnheader = talbenn bann
+a11y-android-role-rowheader = talbenn renk
+a11y-android-role-link = ere
+a11y-android-role-outline = steuñv
+a11y-android-role-outlineitem = elfenn steuñv
+a11y-android-role-propertypage = pajenn perzhioù
+a11y-android-role-combobox = boest kenstroll
+a11y-android-role-spinbutton = afell konter
+a11y-android-role-diagram = tresadenn
+a11y-android-role-animation = bliverezh
+a11y-android-role-buttonmenu = lañser afelloù
+a11y-android-role-whitespace = esaouenn
+a11y-android-role-pagetablist = roll an ivinelloù
+a11y-android-role-canvas = steuenn
+a11y-android-role-checkmenuitem = elfenn lañserioù da gevaskañ
+a11y-android-role-radiomenuitem = elfenn lañserioù radio
+a11y-android-role-textcontainer = endalc'her testenn
+a11y-android-role-togglebutton = afell trec'haoliñ
+a11y-android-role-treetable = gwezennad
+a11y-android-role-caption = leadell
+a11y-android-role-comboboxlist = roll boestoù kenstroll
+a11y-android-role-comboboxoption = dibarzh boestoù kenstroll
+a11y-android-role-imagemap = skeudenn
+a11y-android-role-listboxoption = dibarzh
+a11y-android-role-listbox = boest roll
+a11y-android-role-flatequation = atalad
+a11y-android-role-definitionlist = roll despizadurioù
+a11y-android-role-mathmltable = math table
+a11y-android-role-mathmlcell = kellig
+a11y-android-role-mathmlenclosed = enclosed
+a11y-android-role-mathmlfraction = fraction
+a11y-android-role-mathmlroot = root
+a11y-android-role-mathmlsquareroot = square root
+a11y-android-role-subscript = subscript
+a11y-android-role-superscript = superscript
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = live titl { $level }
+a11y-android-state-required = azgoulennet
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

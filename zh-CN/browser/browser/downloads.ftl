@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = 下载
 downloads-panel =
     .aria-label = 下载
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = 下载
 
 ##
 
@@ -48,6 +53,12 @@ downloads-file-blocked-and-deleted = 文件已丢弃（已阻止）
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = 未知大小
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = 重试下载
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = 取消下载
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -92,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] 在访达中显示
            *[other] 在文件夹中显示
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] 在访达中显示
+       *[other] 在文件夹中显示
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -145,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = 打开或移除文件
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = 显示详细信息
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = 打开文件
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = 显示详细信息
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -172,6 +194,12 @@ downloading-file-opens-in-some-time-2 =
     .value = 将在下载完成后打开…
 downloading-file-click-to-open =
     .value = 下载完成后打开
+downloading-file-opens-in-hours-and-minutes-3 = 将在 { $hours } 小时 { $minutes } 分钟后打开
+downloading-file-opens-in-minutes-3 = 将在 { $minutes } 分钟后打开…
+downloading-file-opens-in-minutes-and-seconds-3 = 将在 { $minutes } 分钟 { $seconds } 秒后打开…
+downloading-file-opens-in-seconds-3 = 将在 { $seconds } 秒后打开…
+downloading-file-opens-in-some-time-3 = 将在下载完成后打开…
+downloading-file-click-to-open-2 = 下载完成后打开
 
 ##
 

@@ -160,6 +160,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     ljepblêd bliuwt iepene.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Ljepblêden slute
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Om dizze side wer te jaan moat { -brand-short-name } gegevens ferstjoere, wêrtroch elke hanneling dy’t earder útfierd waard (lykas in sykopdracht of oarderbefêstiging) werhelle wurde sil.
+tabbrowser-confirm-repost-resend-button = Opnij ferstjoere
+
 ##
 
 # Variables:

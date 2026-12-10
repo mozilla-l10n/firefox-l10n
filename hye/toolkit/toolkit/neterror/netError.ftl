@@ -25,9 +25,68 @@ neterror-return-to-previous-page-button = Յետ գնալ
 neterror-return-to-previous-page-recommended-button = Յետ գնալ (առաջարկուում է)
 neterror-view-certificate-link = Զննել արտաւնագիրը
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Կարծես՝ Ձեր ցանցի անվտանգութեան կարգաւորումները առաջացել է դրանից։ Վերականգնե՞լ հիմնական կարգաւորումները։
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Ստուգէք URL-ը եւ կրկին փորձէք:
+neterror-short-desc-redirect-loop = Տուեալ հասցէի (URL) համար վերահասցէաւորման փորձերի թոյղատրելի քանակը սպառուեց: Հասցէն հնարաւոր չէ բացել. Պատճառը կարող են արգելակուած նշոցիկները լինել:
+neterror-short-desc-net-reset = Փաստաթուղթը տուեալ չի պարունակում:
+neterror-short-desc-not-cached = Փաստաթուղթը այլեւս հասանելի չէ։
+neterror-short-desc-net-offline = Հնարաւոր չէ ցուցադրել փաստաթուղթը, քանի դեռ կապն անջատուած է: Կապնուելու համար անջատէք «Աշխատել անցանց» հրամանը Նիշք ցանկից:
+neterror-short-desc-is-printing = Փաստաթուղթը տպելու կամ նախադիտելու ժամանակ չի կարող փոփոխուել:
+neterror-short-desc-proxy-resolve-failure = Անհնար է գտնել Ձեր կողմից կազմաձեւած միջանկեալ սպասարկիչը (Proxy): Ստուգէք միջանկեալ սպասարկչի կազմաձեւումը, այնուհետեւ կրկին փորձէք:
+neterror-short-desc-proxy-connect-failure = Կազմաձեւած միջանկեալ սպասարկչի (Proxy) յետ կապի փորձը մերժուեց: Մեկ անգամ եւս ստուգէք կազմաձեւման տուեալներն ու կրկին փորձէք:
+neterror-short-desc-unsafe-content-type = Էջը, որը դուք փորձում էք դիտել, չի կարող ցուցադրուել քանի որ այն պարունակում է նիշքի այնպիսի տեսակ, որի բացումը կարող է վտանգաւոր լինել: Տեղեկացրէք այս խնդրի մասին կայքի սեպհականատէրերին:
+neterror-short-desc-csp-blocked = Այս էջի պարունակութեան անվտանգութեան կանոնակարգն արգելում է էջի բեռնման այս տարբերակը:
+neterror-short-desc-xfo-blocked = Այս էջում կայ X-Frame֊ ընտրանքների կանոնակարգ, որն արգելում է դրա բեռնումը այս համատեքստում։
+neterror-short-desc-inadequate-security = Կայքը փորձում է հաստատել անվտանգութեան ոչ բաւարար մակարդակով կապակցում:
+neterror-short-desc-network-protocol-error = { -brand-short-name }-ը ցանցի հաղորդակարգի խախտում ունի, որը չի կարող նորոգուել:
+neterror-short-desc-denied-port-access = Անվտանգութիւնից ելնելով նշուած մատոյցին կապակցումն արգելափակուած է:
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Անհնար է գտնել { $url } նիշը: Ստուգէք տեղը, այնուհետեւ կրկին փորձէք:
+neterror-short-desc-file-access-denied = { $url } նիշքը ընթեռնելի չէ։
+neterror-short-desc-corrupted-content = Կայքը { $url }-ում հանդիպել է ցանցային հաղորդակարգի խախտման, ինչը չի կարող նորոգուել:
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Հնարաւոր չէ գտնել { $hostname }-ը: Եւս մեկ անգամ ստուգէք անունը և կրկին փորձէք:
+neterror-short-desc-net-timeout = { $hostname }-­ի հետ կապուելու ընթացքում գործողութեան սպասման ժամանակը սպառուեց:
+neterror-short-desc-malware-blocked = Կաj տեղեկութիւն, որ { $hostname } կայքը աւգտագործուում է աւգտուողների համակարգիչներին հարձակման ենթարկելու համար: Ձեր անվտանգութեան նկատառումներից ելնելով այն արգելափակուել է:
+neterror-short-desc-harmful-blocked = { $hostname } կայքը զեկուցուած է որպէս հնարաւոր վնասակար կայք եւ արգելափակուած է անվտանգութեան կարգաւորումների համաձայն:
+neterror-short-desc-unwanted-blocked = Կայ տեղեկութիւն այն մասին, որ { $hostname } կայքը սպասարկում է անցանկալի ծրագրերի: Ձեր անվտանգութեան նկատառումներից ելնելով այն արգելափակուել է:
+neterror-short-desc-deceptive-blocked = { $hostname } կայքը զեկուցուած է որպէս խաբէական: Ձեր անվտանգութեան նկատառումներից ելնելով այն արգելափակուել է:
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Կապակցումը մերժուել է { $hostAndPort }­-ին միանալուց:
+neterror-short-desc-net-interrupt = { $hostAndPort }ի հետ կապակցումը կէսից խախտուել է. Որոշ տուեալներ  հաւանաբար փոխանցուել են։
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Հետեւեալներից մեկը ({ $protocols }) գրանցուած հաղորդակարգ չէ կամ թոյլատրուած չէ այս համատեքստում:
 
 ## Specific error messages
 
@@ -36,6 +95,18 @@ neterror-load-error-try-again = Հնարաւոր է՝ կայքը անհասան�
 neterror-load-error-connection = Եթե չի ստացուում բացել որեւէ էջ, ստուգէք Ձեր համակարգչի  ցանցային միացումը։
 neterror-load-error-firewall = Եթե Ձեր համակարգիչը կամ ցանցը ապահովագրուած է firewall-ով, համոզուեք, որ  { -brand-short-name }-ը ունի ցանցին միանալու արտոնութիւն։
 neterror-captive-portal = Դուք պէտք է մուտք գործէք այս ցանց, որ կարողանաք մուտք գործել համացանց։
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -107,6 +178,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Եթե Դուք ծանոթ 
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> ունի անվտանգութեան քաղաքականութիւն, որը կոչուում է HTTP Strict Transport Security (HSTS), ինչը նշանակում է, որ { -brand-short-name } կարող է միայն ապահով կերպով միանալու դրան։ Դուք չէք կարող բացառութիւն աւելացնել այս կայք այցելելու համար։
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

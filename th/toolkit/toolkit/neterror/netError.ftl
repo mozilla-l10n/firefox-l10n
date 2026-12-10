@@ -31,9 +31,75 @@ neterror-add-exception-button = ดำเนินการต่อสำหร
 neterror-settings-button = เปลี่ยนการตั้งค่า DNS
 neterror-view-certificate-link = ดูใบรับรอง
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = ดูเหมือนว่าการตั้งค่าความปลอดภัยเครือข่ายของคุณอาจเป็นสาเหตุของสิ่งนี้ คุณต้องการเรียกคืนการตั้งค่าเริ่มต้นหรือไม่?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = โปรดตรวจสอบว่า URL ถูกต้องและลองอีกครั้ง
+neterror-short-desc-redirect-loop = จำนวนครั้งการเปลี่ยนเส้นทางสำหรับ URL นี้ได้เกินกำหนดแล้ว ไม่สามารถโหลดหน้าที่ต้องการได้ ปัญหานี้อาจเกิดจากคุกกี้ถูกปิดกั้น
+neterror-short-desc-client-socket-misconfiguration = ไคลเอนต์ไม่ทราบว่าจะสื่อสารกับเซิร์ฟเวอร์อย่างไร
+neterror-short-desc-net-reset = เอกสารนี้ไม่มีข้อมูล
+neterror-short-desc-not-cached = ไม่มีเอกสารนี้อีกต่อไป
+neterror-short-desc-net-offline = ไม่สามารถแสดงผลเอกสารนี้ขณะออฟไลน์ได้ เพื่อออนไลน์ให้ยกเลิกการกาเครื่องหมาย ทำงานออฟไลน์ จากเมนู ไฟล์
+neterror-short-desc-is-printing = ไม่สามารถเปลี่ยนแปลงเอกสารขณะกำลังพิมพ์หรืออยู่ในตัวอย่างก่อนพิมพ์
+neterror-short-desc-proxy-resolve-failure = ไม่พบเซิร์ฟเวอร์พร็อกซีที่ตั้งค่าไว้ โปรดตรวจสอบการตั้งค่าพร็อกซีของคุณและลองใหม่อีกครั้ง
+neterror-short-desc-proxy-connect-failure = การเชื่อมต่อไปยังเซิร์ฟเวอร์พร็อกซีที่ตั้งค่าไว้ถูกยกเลิก โปรดตรวจสอบการตั้งค่าพร็อกซีของคุณและลองใหม่อีกครั้ง
+neterror-short-desc-unsafe-content-type = ไม่สามารถแสดงหน้าที่คุณกำลังพยายามจะดูเนื่องจากหน้ามีชนิดไฟล์ที่อาจไม่ปลอดภัยที่จะเปิด โปรดติดต่อเจ้าของเว็บไซต์เพื่อแจ้งพวกเขาให้ทราบถึงปัญหานี้
+neterror-short-desc-addon-blocked = ไซต์ถูกปิดกั้นเพื่อความปลอดภัยของคุณ
+neterror-short-desc-csp-blocked = หน้านี้มีนโยบายความปลอดภัยของเนื้อหาที่ป้องกันไม่ให้หน้าถูกโหลดด้วยวิธีนี้
+neterror-short-desc-xfo-blocked = หน้านี้มีนโยบาย X-Frame-Options ที่ป้องกันไม่ให้หน้าถูกโหลดในบริบทนี้
+neterror-short-desc-inadequate-security = เว็บไซต์พยายามจะแลกเปลี่ยนระดับความปลอดภัยที่ไม่เพียงพอ
+neterror-short-desc-network-protocol-error = { -brand-short-name } ได้พบการละเมิดโพรโทคอลเครือข่ายที่ไม่สามารถซ่อมแซมได้
+neterror-short-desc-basic-http-auth-disabled = ผู้ที่แอบอ้างเป็นไซต์อาจพยายามขโมยข้อมูลของคุณ และการตั้งค่าการเชื่อมต่อของคุณก็อาจไม่ถูกต้อง
+neterror-short-desc-denied-port-access = การเข้าถึงพอร์ตที่ระบุถูกระงับด้วยเหตุผลทางความปลอดภัย
+neterror-short-desc-coop-coep = หน้านี้ไม่ได้ถูกโหลดเนื่องจากดูเหมือนว่าการกำหนดค่าความปลอดภัยไม่ตรงกับหน้าก่อนหน้า
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = ไม่พบไฟล์ { $url } โปรดตรวจสอบตำแหน่งที่ตั้งและลองอีกครั้ง
+neterror-short-desc-file-access-denied = ไฟล์ที่ { $url } ไม่สามารถอ่านได้
+neterror-short-desc-http-error-page = { $url } ได้ส่งข้อผิดพลาดกลับมา
+neterror-short-desc-server-error = { $url } อาจมีปัญหาชั่วคราวหรืออาจจะถูกย้ายไปแล้ว
+neterror-short-desc-corrupted-content = ไซต์ที่ { $url } ได้พบการละเมิดโพรโทคอลเครือข่ายที่ไม่สามารถซ่อมแซมได้
+neterror-short-desc-invalid-header-value = { $url } ได้ส่งส่วนหัวกลับมาพร้อมกับอักขระว่างเปล่าซึ่งไม่ได้รับอนุญาตตามมาตรฐานความปลอดภัยเว็บ
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = ไม่พบ { $hostname } โปรดตรวจสอบชื่อและลองอีกครั้ง
+neterror-short-desc-net-timeout = หมดเวลารอขณะพยายามติดต่อไปยัง { $hostname }
+neterror-short-desc-malware-blocked = ไซต์ที่ { $hostname } ถูกรายงานว่าเป็นไซต์รุกรานและถูกปิดกั้นตามค่าปรับแต่งความปลอดภัยของคุณ
+neterror-short-desc-harmful-blocked = ไซต์ที่ { $hostname } ถูกรายงานว่าเป็นไซต์ที่อาจเป็นอันตรายและถูกปิดกั้นตามค่าปรับแต่งความปลอดภัยของคุณ
+neterror-short-desc-unwanted-blocked = ไซต์ที่ { $hostname } ถูกรายงานว่าแจกจ่ายซอฟต์แวร์ไม่พึงประสงค์และถูกปิดกั้นตามค่าปรับแต่งความปลอดภัยของคุณ
+neterror-short-desc-deceptive-blocked = หน้าเว็บนี้ที่ { $hostname } ถูกรายงานว่าเป็นไซต์หลอกลวงและถูกปิดกั้นตามค่าปรับแต่งความปลอดภัยของคุณ
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = การเชื่อมต่อถูกปฏิเสธขณะพยายามติดต่อไปยัง { $hostAndPort }
+neterror-short-desc-net-interrupt = การเชื่อมต่อไปยัง { $hostAndPort } ถูกยกเลิกอย่างไม่คาดคิด ข้อมูลบางส่วนอาจถูกโอนไปแล้ว
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = หนึ่งในดังต่อไปนี้ ({ $protocols }) ไม่ใช่โพรโทคอลที่ลงทะเบียนไว้หรือไม่อนุญาตในบริบทนี้
 
 ## Specific error messages
 
@@ -62,6 +128,12 @@ neterror-dns-not-found-offline-hint-header = <strong>คุณสามารถ
 neterror-dns-not-found-offline-hint-different-device = ลองเชื่อมต่อบนอุปกรณ์อื่น
 neterror-dns-not-found-offline-hint-modem = ตรวจสอบโมเด็มหรือเราเตอร์ของคุณ
 neterror-dns-not-found-offline-hint-reconnect = ตัดการเชื่อมต่อแล้วเชื่อมต่อกับ Wi-Fi อีกครั้ง
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:

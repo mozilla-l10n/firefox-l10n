@@ -29,9 +29,73 @@ neterror-add-exception-button = Uvijek nastavi za ovu stranicu
 neterror-settings-button = Promijenite postavke DNS-a
 neterror-view-certificate-link = Prikaži certifikat
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Izgleda da vaše postavke sigurnosti mreže uzrokuju ovo. Želite li vratiti na početne postavke?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Molimo provjerite da li je URL ispravan i pokušajte ponovo.
+neterror-short-desc-redirect-loop = Limit za preusmjerenje za ovaj URL je premašen. Nije moguće učitati traženu stranu. Ovo može biti uzrokovano kolačićima koji su blokirani.
+neterror-short-desc-net-reset = Dokument ne sadrži ikakve podatke.
+neterror-short-desc-not-cached = Ovaj dokument više nije dostupan.
+neterror-short-desc-net-offline = Ovaj dokument ne može biti prikazan dok niste na vezi. Da se povežete, isključite Radi offline u Fajl meniju.
+neterror-short-desc-is-printing = Dokument se ne može mijenjati dok je na Štampi ili u Pregledu prije štampe.
+neterror-short-desc-proxy-resolve-failure = Proxy server kojeg ste podesili nije pronađen. Molimo provjerite podešavanja proxy servera i probajte ponovo.
+neterror-short-desc-proxy-connect-failure = Konekcija je odbijena prilikom pokušaja povezivanja sa proxy serverom kojeg ste konfigurisali. Molimo vas da provjerite postavke proxy servera i da probate ponovo.
+neterror-short-desc-unsafe-content-type = Stranica koju pokušavate otvoriti ne može biti prikazana jer sadrži tip fajla koji nije siguran za otvaranje. Molimo vas da kontaktirate vlasnike web stranice i obavijestite ih o ovom problemu.
+neterror-short-desc-csp-blocked = Ova stranica ima sigurnosnu policu sadržaja koja spriječava njeno učitavanje na ovaj način.
+neterror-short-desc-xfo-blocked = Ova stranica ima pravilo X-Frame-Options koje sprečava njeno učitavanje u ovom kontekstu.
+neterror-short-desc-inadequate-security = Web stranica je pokušala pregovarati nedovoljan nivo sigurnosti.
+neterror-short-desc-network-protocol-error = { -brand-short-name } je zadesila povreda mrežnog protokola koja ne može biti popravljena.
+neterror-short-desc-basic-http-auth-disabled = Neko ko se pretvara da je ta stranica mogao bi pokušati ukrasti vaše podatke. Vaše postavke veze također mogu biti pogrešno postavljene.
+neterror-short-desc-denied-port-access = Pristup zadanom broju porta je onemogućen iz sigurnosnih razloga.
+neterror-short-desc-coop-coep = Ova stranica nije učitana jer izgleda da sigurnosna konfiguracija ne odgovara prethodnoj stranici.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Fajl { $url } nije pronađen. Provjerite adresu i pokušajte ponovo.
+neterror-short-desc-file-access-denied = Fajl { $url } nije čitljiv.
+neterror-short-desc-http-error-page = { $url } je vratio grešku.
+neterror-short-desc-server-error = { $url } možda ima privremeni problem ili se možda pomaknuo.
+neterror-short-desc-corrupted-content = Stranica { $url } je doživjela povredu mrežnog protokola koja ne može biti ispravljena.
+neterror-short-desc-invalid-header-value = { $url } je vratio zaglavlje sa praznim znakovima koje standardi web sigurnosti ne dozvoljavaju.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Nismo mogli pronaći { $hostname }. Molimo provjerite naziv i pokušajte ponovo.
+neterror-short-desc-net-timeout = Isteklo je vrijeme za operaciju pri pokušaju kontaktiranja { $hostname }.
+neterror-short-desc-malware-blocked = Stranica { $hostname } je prijavljena kao napadačka stranica i blokirana je na osnovu vaših sigurnosnih postavki.
+neterror-short-desc-harmful-blocked = Stranica { $hostname } je prijavljena kao potencijalno opasna stranica i blokirana je na osnovu vaših sigurnosnih postavki.
+neterror-short-desc-unwanted-blocked = Stranica na { $hostname } je prijavljena zbog posluživanja neželjenog softvera, te je blokirana na temelju vaših sigurnosnih postavki.
+neterror-short-desc-deceptive-blocked = Stranica { $hostname } je prijavljena kao obmanjujuća stranica i blokirana je na osnovu vaših sigurnosnih postavki.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Veza je odbijena prilikom pokušaja kontaktiranja { $hostAndPort }.
+neterror-short-desc-net-interrupt = Veza sa { $hostAndPort } je neočekivano prekinuta. Neki podaci su možda preneseni.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Jedan od sljedećih ({ $protocols }) nije registrovani protokol ili nije dopušten u ovom kontekstu.
 
 ## Specific error messages
 
@@ -54,6 +118,12 @@ neterror-dns-not-found-offline-hint-header = <strong>Šta možete učiniti povod
 neterror-dns-not-found-offline-hint-different-device = Pokušajte se povezati na drugom uređaju.
 neterror-dns-not-found-offline-hint-modem = Provjerite svoj modem ili ruter.
 neterror-dns-not-found-offline-hint-reconnect = Isključite se i ponovo se povežite na Wi-Fi.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -151,6 +221,9 @@ certerror-coep-learn-more = Saznajte više o pravilima za ugrađivanje u druge i
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = Kod greške: { $responsestatus } { $responsestatustext }
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

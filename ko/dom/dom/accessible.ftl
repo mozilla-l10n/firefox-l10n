@@ -46,7 +46,8 @@ a11y-role-section-footer = 섹션 바닥글
 # The role description for a section header.
 a11y-role-section-header = 섹션 머리글
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML 콘텐츠
@@ -94,3 +95,60 @@ a11y-role-summary = 요약
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% 빨간색 { $green }% 녹색 { $blue }% 파란색
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = 메뉴 모음
+a11y-android-role-scrollbar = 스크롤 막대
+a11y-android-role-menupopup = 메뉴 팝업
+a11y-android-role-pane = 패널
+a11y-android-role-toolbar = 도구 모음
+a11y-android-role-statusbar = 상태 바
+a11y-android-role-columnheader = 열 헤더
+a11y-android-role-rowheader = 행 헤더
+a11y-android-role-link = 링크
+a11y-android-role-outline = 아웃라인
+a11y-android-role-outlineitem = 아웃라인 항목
+a11y-android-role-propertypage = 속성 페이지
+a11y-android-role-combobox = 콤보박스
+a11y-android-role-spinbutton = 회전 버튼
+a11y-android-role-diagram = 도표
+a11y-android-role-animation = 애니메이션
+a11y-android-role-buttonmenu = 버튼 메뉴
+a11y-android-role-whitespace = 공백 문자
+a11y-android-role-pagetablist = 탭 목록
+a11y-android-role-canvas = 캔버스
+a11y-android-role-checkmenuitem = 체크 메뉴 항목
+a11y-android-role-radiomenuitem = 라디오 메뉴 항목
+a11y-android-role-textcontainer = 텍스트 컨테이너
+a11y-android-role-togglebutton = 변환 버튼
+a11y-android-role-treetable = 트리 테이블
+a11y-android-role-caption = 캡션
+a11y-android-role-comboboxlist = 콤보박스 목록
+a11y-android-role-comboboxoption = 콤보박스 옵션
+a11y-android-role-imagemap = 이미지 맵
+a11y-android-role-listboxoption = 옵션
+a11y-android-role-listbox = 목록 박스
+a11y-android-role-flatequation = 텍스트 형식 방정식
+a11y-android-role-definitionlist = 정의 목록
+a11y-android-role-mathmltable = 표
+a11y-android-role-mathmlcell = 칸
+a11y-android-role-mathmlenclosed = 둘러싸임
+a11y-android-role-mathmlfraction = 분수
+a11y-android-role-mathmlroot = 근
+a11y-android-role-mathmlsquareroot = 루트
+a11y-android-role-subscript = 아래첨자
+a11y-android-role-superscript = 위첨자
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = 제목 레벨 { $level }
+a11y-android-state-required = 필수
+a11y-android-state-partially-checked = 부분적으로 체크됨
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

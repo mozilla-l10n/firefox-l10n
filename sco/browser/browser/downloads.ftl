@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = Doonloads
 downloads-panel =
     .aria-label = Doonloads
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = Doonloads
 
 ##
 
@@ -35,6 +40,12 @@ downloads-file-moved-or-missing = File flittit or missin
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Size no kent
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Gie Doonload Anither Shot
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Stap Doonload
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -96,6 +107,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Open or Remuive File
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Kythe mair information
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Open File
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Kythe mair information
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -123,6 +140,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Openin wance feenisht…
 downloading-file-click-to-open =
     .value = Open wance feenisht
+downloading-file-opens-in-hours-and-minutes-3 = Openin in { $hours }o { $minutes }m…
+downloading-file-opens-in-minutes-3 = Openin in { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = Openin in { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = Openin in { $seconds }s…
+downloading-file-opens-in-some-time-3 = Openin wance feenisht…
+downloading-file-click-to-open-2 = Open wance feenisht
 
 ##
 
@@ -144,6 +167,15 @@ downloads-history =
 # that we are showing the details of a single download.
 downloads-details =
     .title = Doonload Details
+
+## These strings are displayed in the private browsing view of the downloads panel
+
+
+## Displayed when a site attempts to automatically download many files.
+## Variables:
+##   $num (number) - Number of blocked downloads.
+##   $url (string) - The url of the suspicious site, stripped of http, https and www prefix.
+
 
 ##
 
@@ -192,6 +224,12 @@ downloads-blocked-malware = This file conteens a virus or malware.
 downloads-blocked-potentially-unwanted = This file micht hairm yer computer.
 downloads-blocked-potentially-insecure = File no doonloadit: Potential siccarness risk.
 downloads-blocked-uncommon = This file isnae fur ordinar doonloadit.
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads

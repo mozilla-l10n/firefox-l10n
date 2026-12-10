@@ -46,7 +46,8 @@ a11y-role-section-footer = nogowa smužka wótrězka
 # The role description for a section header.
 a11y-role-section-header = głowowa smužka wótrězka
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML-wopśimjeśe
@@ -94,3 +95,60 @@ a11y-role-summary = zespominanje
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% cerwjeny { $green }% zeleny { $blue }% módry
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = menijowa rědka
+a11y-android-role-scrollbar = suwata rědka
+a11y-android-role-menupopup = wuskokujucy meni
+a11y-android-role-pane = wobłuk
+a11y-android-role-toolbar = symbolowa rědka
+a11y-android-role-statusbar = statusowa rědka
+a11y-android-role-columnheader = słupowa głowa
+a11y-android-role-rowheader = smužkowa głowa
+a11y-android-role-link = wótkaz
+a11y-android-role-outline = wobcerjenje
+a11y-android-role-outlineitem = wobcerjenje
+a11y-android-role-propertypage = bok kakosćow
+a11y-android-role-combobox = kombinaciske pólo
+a11y-android-role-spinbutton = wobwjertny tłocašk
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animacija
+a11y-android-role-buttonmenu = tłocaškowy meni
+a11y-android-role-whitespace = prozny rum
+a11y-android-role-pagetablist = lisćina rejtarikow
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = zapisk menija kontrolnych kašćikow
+a11y-android-role-radiomenuitem = zapisk menija opciskich tłocaškow
+a11y-android-role-textcontainer = tekstowy kontejner
+a11y-android-role-togglebutton = pśesaltowański tłocašk
+a11y-android-role-treetable = bomowa tabela
+a11y-android-role-caption = pópisanje
+a11y-android-role-comboboxlist = lisćina kombinaciskego póla
+a11y-android-role-comboboxoption = opcija kombinaciskego póla
+a11y-android-role-imagemap = wótkazowa kórta
+a11y-android-role-listboxoption = nastajenje
+a11y-android-role-listbox = lisćinowy kašćik
+a11y-android-role-flatequation = jadnora rownica
+a11y-android-role-definitionlist = definiciska lisćina
+a11y-android-role-mathmltable = matematiska tabela
+a11y-android-role-mathmlcell = cela
+a11y-android-role-mathmlenclosed = wobpśimjony
+a11y-android-role-mathmlfraction = łamk
+a11y-android-role-mathmlroot = kórjeń
+a11y-android-role-mathmlsquareroot = kwadratny kórjeń
+a11y-android-role-subscript = znižone
+a11y-android-role-superscript = pówušone
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = nadpismowa rownina { $level }
+a11y-android-state-required = trjebny
+a11y-android-state-partially-checked = pó źělach pśeglědany
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

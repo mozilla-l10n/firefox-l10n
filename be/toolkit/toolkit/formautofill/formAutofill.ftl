@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = выдаліць захаван
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } спрабуе выдаліць захаваную інфармацыю пра спосаб аплаты. Пацвердзіце доступ да гэтага ўліковага запісу Windows ніжэй.
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name } спрабуе выдаліць захаваную інфармацыю пра спосаб аплаты.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Налады аўтазапаўнення формаў
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Налады аўтазапаўнення формаў
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = Ніколі не захоўваць карты
     .accessKey = ь
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Абнавіць карту?
 credit-card-update-doorhanger-description = Карта для абнаўлення:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = { -brand-short-name } �
 credit-card-capture-dismiss-button =
     .label = Адхіліць
     .accessKey = А
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =

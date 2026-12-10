@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = Vaše pripojenie nemusí byť súkromné
     .message = Aplikácia alebo služba môže vidieť vašu šifrovanú prevádzku z tejto stránky.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Prosím, skontrolujte, či je URL adresa správna a skúste to znova.
+neterror-short-desc-redirect-loop = Limit počtu presmerovaní pre túto adresu URL vypršal. Požadovanú stránku nie je možné načítať. Toto môžu spôsobovať blokované cookies.
+neterror-short-desc-client-socket-misconfiguration = Klient je nesprávne nakonfigurovaný a nevie, ako komunikovať so serverom.
+neterror-short-desc-net-reset = Tento dokument neobsahuje žiadne údaje.
+neterror-short-desc-not-cached = Tento dokument už viac nie je dostupný.
+neterror-short-desc-net-offline = Tento dokument sa nedá zobraziť v offline režime. Pre prepnutie do online režimu zrušte začiarknutie políčka Pracovať offline v ponuke Súbor.
+neterror-short-desc-is-printing = Súbor sa počas tlače alebo zobrazenia Ukážky pred tlačou nedá zmeniť.
+neterror-short-desc-proxy-resolve-failure = Nepodarilo sa nájsť nastavený server proxy. Skontrolujte nastavenia a skúste to znova.
+neterror-short-desc-proxy-connect-failure = Pri pokuse o spojenie so serverom proxy došlo k odmietnutiu pripojenia. Skontrolujte nastavenie servera proxy a skúste to znova.
+neterror-short-desc-unsafe-content-type = Stránka nemôže byť zobrazená, pretože sa nachádza v archívnom súbore, ktorého otvorenie nemusí byť bezpečné. Obráťte sa na vlastníkov stránky a informujte ich o tomto probléme.
+neterror-short-desc-addon-blocked = Stránka je zablokovaná z dôvodu vašej bezpečnosti.
+neterror-short-desc-csp-blocked = Táto stránka obsahuje zásady ochrany obsahu, ktoré nepovoľujú tento spôsob jej načítania.
+neterror-short-desc-xfo-blocked = Pravidlo X-Frame-Options tejto stránky nepovoľuje tento spôsob načítania.
+neterror-short-desc-inadequate-security = Webová stránka sa pokúsila vyjednať neadekvátnu úroveň zabezpečenia.
+neterror-short-desc-network-protocol-error = { -brand-short-name } zistil porušenie sieťového protokolu, ktoré nie je možné opraviť.
+neterror-short-desc-http-auth-scheme-disabled = Požadovaný spôsob overenia stránky je vypnutý v nastaveniach vášho pripojenia.
+neterror-short-desc-basic-http-auth-disabled = Niekto, kto predstiera, že je webom, by sa mohol pokúsiť ukradnúť vaše údaje. Vaše nastavenia pripojenia môžu byť tiež nesprávne nastavené.
+neterror-short-desc-denied-port-access = Prístup k danému portu bol z bezpečnostných dôvodov zakázaný.
+neterror-short-desc-coop-coep = Táto stránka nebola načítaná, pretože sa zdá, že konfigurácia zabezpečenia nezodpovedá predchádzajúcej stránke.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Súbor { $url } nebol nájdený. Skontrolujte jeho umiestnenie a skúste znova.
+neterror-short-desc-file-access-denied = Súbor { $url } nie je čitateľný.
+neterror-short-desc-http-error-page = Lokalita { $url } poslala späť chybu.
+neterror-short-desc-server-error = Stránka { $url } môže mať dočasný problém alebo mohla byť presunutá.
+neterror-short-desc-corrupted-content = Pri načítaní stránky { $url } došlo k porušeniu sieťového protokolu, ktoré nie je možné opraviť.
+neterror-short-desc-invalid-header-value = { $url } poslal späť hlavičku s prázdnymi znakmi, ktoré štandardy zabezpečenia webu nepovoľujú.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Server { $hostname } nebol nájdený. Skontrolujte jeho názov a skúste znova.
+neterror-short-desc-net-timeout = Server { $hostname } má príliš dlhú odozvu.
+neterror-short-desc-malware-blocked = Stránka { $hostname } bola označená ako podvodná a na základe nastavení zabezpečenia bola zablokovaná.
+neterror-short-desc-harmful-blocked = Stránka { $hostname } bola označená ako potenciálne škodlivá a na základe nastavení zabezpečenia bola zablokovaná.
+neterror-short-desc-unwanted-blocked = Stránka { $hostname } bola označená ako ponúkajúca nevyžiadaný softvér a na základe nastavení zabezpečenia bola zablokovaná.
+neterror-short-desc-deceptive-blocked = Stránka { $hostname } bola označená ako podvodná a na základe nastavení zabezpečenia bola zablokovaná.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Pri pokuse o kontaktovanie servera { $hostAndPort } došlo k odmietnutiu spojenia.
+neterror-short-desc-net-interrupt = Pripojenie k { $hostAndPort } bolo počas načítavania stránky prerušené. Mohlo byť prenesených niekoľko údajov.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Jeden z nasledovných protokolov ({ $protocols }) nie je registrovaným protokolom alebo nie je povolený v tomto kontexte.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } nedokáže z nejakého dôvodu načítať stránku.

@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = 저장된 결제 수단 정보 
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name }가 저장된 결제 수단 정보를 삭제하려고 합니다. 아래 Windows 계정에 대한 접근을 확인하세요.
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name }가 저장된 결제 수단 정보를 삭제하려고 합니다.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = 양식 자동 채우기 옵션
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = 양식 자동 채우기 옵션
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = 카드 저장 안 함
     .accessKey = N
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = 카드를 업데이트하시겠습니까?
 credit-card-update-doorhanger-description = 업데이트할 카드:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = { -brand-short-name }�
 credit-card-capture-dismiss-button =
     .label = 닫기
     .accessKey = D
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =

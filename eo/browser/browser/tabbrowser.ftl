@@ -158,6 +158,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = Ĉu fermi duobligitajn lange
 tabbrowser-confirm-close-all-duplicate-tabs-text = Duobligitaj langetoj en tiu ĉi fenestro estos fermitaj. La laste aktiva langeto restos malfermita.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Fermi langetojn
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Por montri tiun ĉi paĝon { -brand-short-name } devas sendi informon kiu refaros iun ajn agon faritan antaŭe (kiel serĉadon aŭ konfirmadon de aĉetado).
+tabbrowser-confirm-repost-resend-button = Resendi
+
 ##
 
 # Variables:

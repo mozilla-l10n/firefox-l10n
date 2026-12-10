@@ -29,9 +29,74 @@ neterror-add-exception-button = Continue simpri par chest sît
 neterror-settings-button = Modifiche impostazions DNS
 neterror-view-certificate-link = Visualize certificât
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Al somee che lis impostazions di sigurece de tô rêt a causedin chest probleme. Desideristu tornâ a meti lis impostazions predefinidis?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Controle che l'URL al sedi just e torne prove.
+neterror-short-desc-redirect-loop = Il limit di dirotaments par chest URL al è stât superât. Impussibil cjamâ la pagjine domandade. Chest al podarès jessi stât causât di cualchi cookie blocât.
+neterror-short-desc-net-reset = Il document nol conten dâts.
+neterror-short-desc-not-cached = Chest document nol è plui disponibil.
+neterror-short-desc-net-offline = Impussibil visualizâ chest document intant che si lavore fûr rêt. Par tornâ in rêt, tal menù File disative la opzion Lavore fûr rêt.
+neterror-short-desc-is-printing = Impussibil modificâ il document intant che si è daûr a stampâ o intant che si viôt la anteprime di stampe.
+neterror-short-desc-proxy-resolve-failure = Impussibil cjatâ il servidôr proxy che tu âs configurât. Verifiche lis impostazions proxy e torne prove.
+neterror-short-desc-proxy-connect-failure = La conession e je stade refudade cuant che si cirive di contatâ il servidôr proxy che tu âs configurât. Verifiche lis impostazions proxy e torne prove.
+neterror-short-desc-unsafe-content-type = Impussibil visualizâ la pagjine che tu ciris di viodi parcè che e je contignude intun gjenar di file che nol è sigûr vierzi. Contate i proprietaris dal sît par informâju dal probleme.
+neterror-short-desc-addon-blocked = Sît blocât pe tô sigurece.
+neterror-short-desc-csp-blocked = Cheste pagjine e à une politiche di sigurece dai contignûts che i impedìs di cjariâsi in cheste maniere.
+neterror-short-desc-xfo-blocked = Cheste pagjine e à une politiche X-Frame-Options che i impedìs di cjariâsi in chest contest.
+neterror-short-desc-inadequate-security = Il sît web al à cirût di negoziâ un nivel di sigurece inadeguât.
+neterror-short-desc-network-protocol-error = { -brand-short-name } al à riscontrât une violazion dal protocol di rêt che no si pues comedâ.
+neterror-short-desc-basic-http-auth-disabled = Cualchidun che al fâs fente di jessi il sît al podarès cirî di robâti lis tôs informazions. Al è ancje pussibil che lis impostazions di conession no sedin configuradis ben.
+neterror-short-desc-denied-port-access = L'acès ae puarte di rêt indicade al è stât disabilitât par motîfs di sigurece.
+neterror-short-desc-coop-coep = Cheste pagjine no je stade cjariade parcè che al somee che la configurazion di sigurece no corispuint ae pagjine di prime.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Impussibil cjatâ il file { $url }.  Verifiche il percors e torne prove.
+neterror-short-desc-file-access-denied = No si pues lei il file su { $url }.
+neterror-short-desc-http-error-page = { $url } al à tornât un erôr.
+neterror-short-desc-server-error = Al è pussibil che { $url } al vedi un probleme temporani o che al sedi stât spostât.
+neterror-short-desc-corrupted-content = Il sît su { $url } al à patît une violazion di protocol de rêt che no si pues comedâ.
+neterror-short-desc-invalid-header-value = { $url } al à tornât une intestazion cun caratars vueits. In base ai standards di sigurece dal web, chest nol è ametût.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Impussibil cjatâ { $hostname }. Verifiche il non e torne prove.
+neterror-short-desc-net-timeout = Il timp pe operazion al è scjadût dilunc il tentatîf di conession a { $hostname }.
+neterror-short-desc-malware-blocked = Il sît su { $hostname } al è stât segnalât tant che sît malevul e al è stât blocât daûr des tôs preferencis di sigurece.
+neterror-short-desc-harmful-blocked = Il sît su { $hostname } al è stât segnalât tant che sît danôs in mût potenziâl e al è stât blocât in base aes tôs preferencis di sigurece.
+neterror-short-desc-unwanted-blocked = Il sît su { $hostname } al è stât segnalât che al da fûr software malvolût e al è stât blocât in base aes tôs preferencis di sigurece.
+neterror-short-desc-deceptive-blocked = Cheste pagjine web su { $hostname } e je stade segnalade tant che sît ingjanôs e e je stade blocade in base aes tôs preferencis di sigurece.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = La conession e je stade refudade cuant che si à cirût di contatâ { $hostAndPort }.
+neterror-short-desc-net-interrupt = La conession cun { $hostAndPort } e je stade terminade in mût inspietât. Po stâi che cualchi part dai dâts e sedi stade trasferide.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Un di chescj ({ $protocols }) nol è un protocol regjistrât o nol è ametût in chest contest.
 
 ## Specific error messages
 
@@ -54,6 +119,12 @@ neterror-dns-not-found-offline-hint-header = <strong>Ce puedio fâ par risolvi?<
 neterror-dns-not-found-offline-hint-different-device = Prove a colegâti doprant un altri dispositîf.
 neterror-dns-not-found-offline-hint-modem = Controle il modem o il router.
 neterror-dns-not-found-offline-hint-reconnect = Disconetiti e torne conetiti al Wi-Fi.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:

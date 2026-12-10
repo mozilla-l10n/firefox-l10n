@@ -42,7 +42,8 @@ a11y-landmark-main = principal
 a11y-landmark-navigation = navigaziun
 a11y-landmark-search = tschertgar
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Cuntegn HTML
@@ -90,3 +91,59 @@ a11y-role-summary = resumaziun
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% cotschen { $green }% verd { $blue }% blau
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = trav da menus
+a11y-android-role-scrollbar = trav da defilar
+a11y-android-role-menupopup = popup da menu
+a11y-android-role-pane = lastra
+a11y-android-role-toolbar = trav d'utensils
+a11y-android-role-statusbar = trav da status
+a11y-android-role-columnheader = chau da la colonna
+a11y-android-role-rowheader = chau da la lingia
+a11y-android-role-link = colliaziun
+a11y-android-role-outline = plan
+a11y-android-role-outlineitem = element dal plan
+a11y-android-role-propertypage = pagina da caracteristicas
+a11y-android-role-combobox = champ cumbinà
+a11y-android-role-spinbutton = buttun da tscherna
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animaziun
+a11y-android-role-buttonmenu = menu da buttuns
+a11y-android-role-whitespace = spazi vid
+a11y-android-role-pagetablist = glista dals tabs
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = element dal menu cun chaschetta da controlla
+a11y-android-role-radiomenuitem = element dal menu d'opziuns
+a11y-android-role-textcontainer = container da text
+a11y-android-role-togglebutton = buttun per activar/deactivar
+a11y-android-role-treetable = tabella ierarchica
+a11y-android-role-caption = legenda
+a11y-android-role-comboboxlist = glista da champ cumbinà
+a11y-android-role-comboboxoption = opziun da champ cumbinà
+a11y-android-role-imagemap = charta da grafica
+a11y-android-role-listboxoption = opziun dal champ da glista
+a11y-android-role-listbox = champ da glista
+a11y-android-role-flatequation = equaziun simpla
+a11y-android-role-definitionlist = glista da definiziuns
+a11y-android-role-mathmltable = tabella matematica
+a11y-android-role-mathmlcell = cella
+a11y-android-role-mathmlenclosed = integrà
+a11y-android-role-mathmlfraction = fracziun
+a11y-android-role-mathmlroot = ragisch
+a11y-android-role-mathmlsquareroot = ragisch quadrata
+a11y-android-role-subscript = en posiziun bassa
+a11y-android-role-superscript = en posiziun auta
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = livel da titels { $level }
+a11y-android-state-required = obligatoric
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

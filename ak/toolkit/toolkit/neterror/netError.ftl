@@ -9,9 +9,11 @@ neterror-page-title = Kratafa atwe ehyia mfomso
 
 ## Error page actions
 
+
 ## Search call-to-action shown on the online dnsNotFound error page when
 ## browser.netError.searchCTA.enabled is true. Offers a one-click web search
 ## derived from the address that failed to resolve.
+
 
 ##
 
@@ -20,6 +22,44 @@ neterror-page-title = Kratafa atwe ehyia mfomso
 ## environment variable is set, which causes { -brand-short-name } to log TLS
 ## session keys that can be used to decrypt encrypted network traffic.
 
+
+## Short descriptions of page load errors
+
+neterror-short-desc-redirect-loop = Ani-adane mbere ma saa URL yi aboro so. Yentumi antwe kratafa a worehwehwɛ no. Eyi tumi fi nkuki a wɔasi wɔn kwan.
+neterror-short-desc-net-reset = Deta biara nni saa dɔkomɛnte yi mu.
+neterror-short-desc-not-cached = Dɔkomɛnte yi nni hɔ bio.
+neterror-short-desc-net-offline = Yɛnntumi nnkyerɛ dɔkomɛnt yi wɔ bere a wo nni ahoma so. Wo pɛ sɛ wo kɔ ahoma so a, yi Yɛ Adwuma Ɔflaen nhyɛnso fi Fael mɛnu no ase.
+neterror-short-desc-is-printing = Dɔkumɛnt no renntumi nnsesa wɔ bere a wɔreprente anaaso ɛwɔ Prent Priviw mu.
+neterror-short-desc-proxy-resolve-failure = Entumi enhu prɔgsi somfo a wo hyehyɛɛe. San hwɛ wo prɔgsi nhyehyɛe yiye na san sɔ hwɛ.
+neterror-short-desc-proxy-connect-failure = Amma kɔnɛkhyɛn no ho kwan wɔ bere a wopɛ sɛ wo ne prɔgsi somfo a woahyehyɛ no edi nkitaho. Hwɛ wo prɔgsi nhyehyɛe na san-sɔ hwɛ.
+neterror-short-desc-unsafe-content-type = Firefox renntumi nnkyerɛ krataafa a wo pɛ sɛ wo hwɛ efiri sɛ krataafa no de fael sɛso bi a etumi haw adwene na ɔde yɛ edwuma. Yɛsrɛ wo bɔ wɔn a wɛbsaet no yɛ wɔn de amande.
+neterror-short-desc-denied-port-access = Pɔt aba no nni akwanya bio wɔ banbɔ nhehyɛe bi nti.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Yennhu { $url } fael no. San hwehwɛ bea no na san-bɔ hwɛ.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-net-timeout = Yɛyɛɛ sɛ yɛrefrɛ { $hostname } no, dwumadi no mbere atwa mu.
+neterror-short-desc-malware-blocked = Wo aka da sɛ { $hostname } yɛ saet bɔne a ɔhaw adwen nti { -brand-short-name } esiw no kwan ɛnam wo ara ankasa wo sikuriti nhyehyɛe so
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Wopɛ sɛ wobɛfrɛ { $hostAndPort } no, kɔnɛkhyɛn no ankɔ yiye.
+neterror-short-desc-net-interrupt = { $hostAndPort } kɔnɛkhyɛn no ɛto etwa a yɛanhwɛ n'anim saa. Etumi ba ne sɛ deta no bi akɔ amaneɛ.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = Siantiri bi nti { -brand-short-name } nntumi nnkyerɛ krataafa yi.
@@ -27,14 +67,15 @@ neterror-load-error-try-again = Etumi ba no sɛ kwan nnda hɔ mma saet no anaaso
 neterror-load-error-connection = Sɛ wonntumi nnhu krataafa biara a, hwɛ wo kɔmputa nɛtwɛk no mu.
 neterror-load-error-firewall = Sɛ prɔksi anaaso ogyaban bɔ wo nɛtwɛk ne ho ban a, hwɛ  sɛ { -brand-short-name } wɔ ho kwan sɛ ɔbɛkɔ Wɛb no so.
 
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
 ## TRR-only specific messages
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
-## Native fallback specific messages
-## Variables:
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
 

@@ -154,6 +154,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = Fermer les onglets en double
 tabbrowser-confirm-close-all-duplicate-tabs-text = Nous allons fermer les onglets en double dans cette fenêtre. Le dernier onglet actif restera ouvert.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Fermer les onglets
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Pour afficher cette page, les informations précédemment transmises par { -brand-short-name } doivent être renvoyées. Ceci répétera toute action (telle qu’une recherche ou un ordre d’achat) entreprise précédemment.
+tabbrowser-confirm-repost-resend-button = Renvoyer
+
 ##
 
 # Variables:

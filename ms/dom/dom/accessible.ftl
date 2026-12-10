@@ -26,11 +26,14 @@ a11y-action-cycle = Kitaran
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = pelengkap
 a11y-landmark-main = utama
 a11y-landmark-navigation = navigasi
 a11y-landmark-search = cari
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Kandungan HTML
@@ -46,6 +49,7 @@ a11y-role-definition = definisi
 a11y-role-search-text-field = carian medan teks
 a11y-role-alert = amaran
 a11y-role-alert-dialog = dialog amaran
+a11y-role-dialog = dialog
 a11y-role-article = artikel
 a11y-role-document = dokumen
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
@@ -61,3 +65,62 @@ a11y-role-timer = pemasa
 a11y-role-tooltip = panduan alatan
 a11y-role-separator = pemisah
 a11y-role-tab-panel = panel tab
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = bar menu
+a11y-android-role-scrollbar = bar skrol
+a11y-android-role-menupopup = menu popup
+a11y-android-role-pane = tetingkap
+a11y-android-role-toolbar = bar alat
+a11y-android-role-statusbar = bar status
+a11y-android-role-columnheader = pengepala kolum
+a11y-android-role-rowheader = pengepala baris
+a11y-android-role-link = pautan
+a11y-android-role-outline = garisan luar
+a11y-android-role-outlineitem = item garis panduan
+a11y-android-role-propertypage = ciri laman
+a11y-android-role-combobox = kekotak kombo
+a11y-android-role-spinbutton = butang berputar
+a11y-android-role-diagram = gambarajah
+a11y-android-role-animation = animasi
+a11y-android-role-buttonmenu = butang menu
+a11y-android-role-whitespace = ruang kosong
+a11y-android-role-pagetablist = senarai tab
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = item menu semak
+a11y-android-role-radiomenuitem = item menu radio
+a11y-android-role-textcontainer = bekas teks
+a11y-android-role-togglebutton = butang togol
+a11y-android-role-treetable = jadual pepohon
+a11y-android-role-caption = sari kata
+a11y-android-role-comboboxlist = senarai kotak kombo
+a11y-android-role-comboboxoption = pilihan kotak kombo
+a11y-android-role-imagemap = peta imej
+a11y-android-role-listboxoption = pilihan
+a11y-android-role-listbox = kotak senarai
+a11y-android-role-flatequation = persamaan rata
+a11y-android-role-definitionlist = senarai definisi
+a11y-android-role-mathmltable = rajah matematik
+a11y-android-role-mathmlcell = sel
+a11y-android-role-mathmlenclosed = tertutup
+a11y-android-role-mathmlfraction = pecahan
+a11y-android-role-mathmlroot = root
+a11y-android-role-mathmlsquareroot = punca kuasa dua
+a11y-android-role-subscript = subscript
+a11y-android-role-superscript = superskrip
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = tahap tajuk { $level }
+a11y-android-state-required = diminta
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

@@ -16,6 +16,9 @@ autofill-edit-payment-method-os-prompt-macos = prikaži spremljene podatke o na�
 autofill-edit-payment-method-os-prompt-windows = { -brand-short-name } pokušava prikazati spremljene podatke o načinu plaćanja. U nastavku potvrdi pristup ovom Windows računu.
 autofill-edit-payment-method-os-prompt-other = { -brand-short-name } pokušava prikazati spremljene podatke o načinu plaćanja.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Mogućnosti automatskog popunjavanja obrazaca
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Mogućnosti automatskog popunjavanja obrazaca
 # The link leads users to Form Autofill browser preferences.
@@ -37,6 +40,9 @@ credit-card-capture-cancel-button =
 credit-card-capture-never-save-button =
     .label = Nikad ne spremaj kartice
     .accessKey = N
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Aktualizirati kreditnu karticu?
 credit-card-update-doorhanger-description = Kreditna kartica za aktualiziranje:
 credit-card-capture-save-new-button =
@@ -125,6 +131,9 @@ credit-card-save-payment-method-doorhanger-header = Spremiti ovaj način plaćan
 credit-card-capture-dismiss-button =
     .label = Odbaci
     .accessKey = O
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =

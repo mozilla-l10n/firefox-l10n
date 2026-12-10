@@ -78,6 +78,62 @@ neterror-sslkeylogging-warning =
     .heading = თქვენი კავშირის პირადულობა შესაძლოა დაუცველი იყოს
     .message = გარეშე პროგრამამ ან მომსახურებამ შეიძლება იხილოს თქვენი მიმოცვლილი დაშიფრული მონაცემები ამ საიტთან.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = გთხოვთ, შეამოწმოთ ამ URL-ბმულის სისწორე და სცადოთ ხელახლა.
+neterror-short-desc-redirect-loop = ამ URL-ისთვის, გადამისამართების რაოდენობამ ზღვარს მიაღწია. მოთხოვნილი გვერდის გახსნა ვერ ხერხდება. ეს შესაძლოა, გამოწვეული იყოს, ფუნთუშების შეზღუდვის შედეგად.
+neterror-short-desc-client-socket-misconfiguration = კლიენტი გაუმართავია და არ იცის, როგორ უნდა დაუკავშირდეს სერვერს.
+neterror-short-desc-net-reset = დოკუმენტი მონაცემებს არ შეიცავს.
+neterror-short-desc-not-cached = შიგთავსი აღარაა ხელმისაწვდომი.
+neterror-short-desc-net-offline = ეს დოკუმენტი კავშირგარეშე რეჟიმში ვერ გამოჩნდება. ინტერნეტში გასასვლელად, მოხსენით მონიშვნა კავშირგარეშე მუშაობას მენიუდან.
+neterror-short-desc-is-printing = დაბეჭვდისას ან ამოსაბეჭდის ნახვის დროს დოკუმენტის შეცვლა შეუძლებელია.
+neterror-short-desc-proxy-resolve-failure = პროგრამისთვის მითითებული შუამავალი სერვერი ვერ მოიძებნა. გადაამოწმეთ თქვენი პროქსის პარამეტრები და კვლავ სცადეთ.
+neterror-short-desc-proxy-connect-failure = პროგრამისთვის მითითებული შუამავალი სერვერი კავშირს უარყოფს. გადაამოწმეთ თქვენი პროქსის პარამეტრები და კვლავ სცადეთ.
+neterror-short-desc-unsafe-content-type = გვერდის ჩვენება, რომლის ნახვაც გსურთ, შეუძლებელია, რადგან შეიცავს ფაილის ისეთ ტიპს, რომლის გახსნაც სახიფათოა. გთხოვთ, დაუკავშირდეთ საიტის მფლობელს და შეატყობინოთ ხარვეზის შესახებ.
+neterror-short-desc-addon-blocked = საიტი შეიზღუდა თქვენი უსაფრთხოებისთვის.
+neterror-short-desc-csp-blocked = გვერდს გააჩნია უსაფრთხოების დებულება, რომელიც კრძალავს მის ამ გზით ჩატვირთვას.
+neterror-short-desc-xfo-blocked = გვერდს გააჩნია დებულება X-Frame-Options, რომელიც ზღუდავს მის ამ გზით ჩატვირთვას.
+neterror-short-desc-inadequate-security = ვებსაიტმა დაცვის შეუფერებელი დონით ცადა კომუნიკაცია.
+neterror-short-desc-network-protocol-error = { -brand-short-name } გადააწყდა ქსელის ოქმის დარღვევას, რომლის გასწორებაც შეუძლებელია.
+neterror-short-desc-basic-http-auth-disabled = ვიღაც მოჩვენებითი საიტით შეიძლება ცდილობდეს თქვენი მონაცემების მოპარვას. ან შესაძლოა, თქვენი კავშირის პარამეტრები იყოს გაუმართავი.
+neterror-short-desc-denied-port-access = უსაფრთხოების მიზნით მოცემული ნომრის პორტთან წვდომა შეზღუდულია.
+neterror-short-desc-coop-coep = გვერდი აღარ ჩაიტვირთა, ვინაიდან ჩანს, რომ გამართული უსაფრთხოება შეუსაბამოა წინა გვერდთან.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } ფაილის პოვნა ვერ ხერხდება. გადაამოწმეთ მდებარეობა და კვლავ სცადეთ.
+neterror-short-desc-file-access-denied = ფაილი { $url }-ზე არ იკითხება.
+neterror-short-desc-http-error-page = { $url } უკან აგზავნის შეცდომას.
+neterror-short-desc-server-error = { $url } დროებით ხარვეზითაა ან შეიძლება გადატანილია.
+neterror-short-desc-corrupted-content = საიტი { $url } გადააწყდა ქსელის ოქმის დარღვევას, რომლის გასწორებაც შეუძლებელია.
+neterror-short-desc-invalid-header-value = { $url } აბრუნებს თავსართს ცარიელი ასონიშნებით, რაც არაა ნებადართული უსაფრთხოების ვებსტანდარტებით.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } ვერ მოიძებნა. გადაამოწმეთ სახელი და კვლავ სცადეთ.
+neterror-short-desc-net-timeout = კავშირი შეწყდა დაყოვნების გამო { $hostname } სერვერთან დაკავშირების მცდელობისას.
+neterror-short-desc-malware-blocked = { $hostname } ცნობილია, როგორც მოიერიშე საიტი და შეზღუდულია უსაფრთხოების მიზნით.
+neterror-short-desc-harmful-blocked = { $hostname } მიჩნეულია მავნე საიტად და შეზღუდულია უსაფრთხოების მიზნით.
+neterror-short-desc-unwanted-blocked = { $hostname } შემჩნეულია არასასურველი პროგრამების შემოთავაზებაში და შეზღუდულია უსაფრთხოების მიზნით.
+neterror-short-desc-deceptive-blocked = { $hostname } ცნობილია, როგორც თაღლითური საიტი და შეზღუდულია უსაფრთხოების მიზნით.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = კავშირი უარყოფილია { $hostAndPort } სერვერთან დაკავშირების მცდელობისას.
+neterror-short-desc-net-interrupt = კავშირი საიტთან { $hostAndPort } მოულოდნელად შეწყდა. მონაცემების ნაწილი შესაძლოა, გადაიცა.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = ერთ-ერთი ({ $protocols }) ოქმი არსადაა აღნიშნული ან არაა დაშვებული მოცემულ პირობებში.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } ვერ ახერხებს ამ გვერდის ჩატვირთვას გაურკვეველი მიზეზით.

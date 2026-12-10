@@ -25,9 +25,68 @@ neterror-return-to-previous-page-button = Mine tagasi
 neterror-return-to-previous-page-recommended-button = Mine tagasi (soovitatav)
 neterror-view-certificate-link = Vaata sertifikaati
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Paistab, et seda probleemi võivad põhjustada sinu võrguturvalisuse sätted. Kas soovid taastada vaikesätted?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Palun kontrolli URLi korrektsust ja proovi siis uuesti.
+neterror-short-desc-redirect-loop = Ümbersuunamiste limiit sellele URLile on ületatud. Pole võimalik nõutud lehte laadida. See võib olla põhjustatud küpsistest, mis on blokitud.
+neterror-short-desc-net-reset = Dokument ei sisalda mingeid andmeid.
+neterror-short-desc-not-cached = Dokument pole enam saadaval.
+neterror-short-desc-net-offline = Seda dokumenti pole võrguta režiimis võimalik näidata. Võrgurežiimi lülitamiseks eemalda linnuke Tööta võrguta kirjelt Fail menüüs.
+neterror-short-desc-is-printing = Dokumenti pole võimalik printimise või väljatrüki eelvaate vaatamise ajal muuta.
+neterror-short-desc-proxy-resolve-failure = Seadistatud puhverserverit ei leitud. Palun kontrolli oma puhverserveri seadeid.
+neterror-short-desc-proxy-connect-failure = Ühendusest puhverserveriga keelduti. Palun kontrolli oma puhverserveri seadeid.
+neterror-short-desc-unsafe-content-type = Lehte, mida üritad vaadata, pole võimalik kuvada, kuna see sisaldub failis, mille tüüpi on ohtlik avada. Palun võta ühendust veebilehe omanikuga, et informeerida teda probleemist.
+neterror-short-desc-csp-blocked = Vastavalt lehe turvareeglitele on selle kaasamine praegusel moel keelatud.
+neterror-short-desc-xfo-blocked = Sellel lehel on rakendatud X-Frame-Options reeglistik, mis takistab selle laadimist antud kontekstis.
+neterror-short-desc-inadequate-security = Sait üritas luua ebapiisava turvalisusega ühendust.
+neterror-short-desc-network-protocol-error = { -brand-short-name }i tabas võrguprotokolli rikkumine, mida polnud võimalik parandada.
+neterror-short-desc-denied-port-access = Ligipääs sellele pordile on turvakaalutlustel keelatud.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Faili { $url } ei leitud. Palun kontrolli asukohta ja proovi uuesti.
+neterror-short-desc-file-access-denied = Fail asukohas { $url } pole loetav.
+neterror-short-desc-corrupted-content = Saidil { $url } esines võrguprotokolli rikkumine, mida polnud võimalik parandada.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Aadressi { $hostname } ei leitud. Palun kontrolli nime ja proovi uuesti.
+neterror-short-desc-net-timeout = Aegumine ühendumisel aadressiga { $hostname }.
+neterror-short-desc-malware-blocked = Aadressil { $hostname } asuv veebileht on teadete kohaselt ründav leht ja see blokiti vastavalt sinu turvasätetele.
+neterror-short-desc-harmful-blocked = Aadressil { $hostname } asuv veebileht on teadete kohaselt potentsiaalselt kahjulik ja see blokiti vastavalt sinu turvasätetele.
+neterror-short-desc-unwanted-blocked = Aadressil { $hostname } asuv veebileht levitab teadete kohaselt soovimatut tarkvara ja see blokiti vastavalt sinu turvasätetele.
+neterror-short-desc-deceptive-blocked = Aadressil { $hostname } asuv veebileht on teadete kohaselt veebivõltsingut sisaldav leht ja see blokiti vastavalt sinu turvasätetele.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Ühendusest aadressiga { $hostAndPort } keelduti.
+neterror-short-desc-net-interrupt = Ühendus aadressiga { $hostAndPort } katkestati ootamatult. Andmed võidi osaliselt üle kanda.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Üks järgnevatest protokollidest ({ $protocols }) pole registreeritud või pole antud kontekstis lubatud.
 
 ## Specific error messages
 
@@ -36,6 +95,18 @@ neterror-load-error-try-again = Veebileht võib olla ajutiselt kättesaamatu võ
 neterror-load-error-connection = Kui sa ei saa avada ühtegi lehte, siis kontrolli oma arvuti võrguühendust.
 neterror-load-error-firewall = Kui sinu arvuti või võrk on kaitstud tulemüüri või puhverserveri poolt, siis tee kindlaks, et { -brand-short-name }il on lubatud internetti pääseda.
 neterror-captive-portal = Internetti pääsemiseks pead sellesse võrku sisse logima.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -107,6 +178,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Kui <b>{ $mitm }</b> on sul
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = Sait <b>{ $hostname }</b> kasutab HTTP Strict Transport Security (HSTS) tehnoloogiat, et sundida { -brand-short-name } ühenduma ainult turvalise protokolli kaudu. Seetõttu pole selle serdi jaoks erandi lisamine võimalik.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

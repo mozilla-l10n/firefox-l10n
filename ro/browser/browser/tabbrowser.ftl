@@ -172,6 +172,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = Închizi filele duplicate?
 tabbrowser-confirm-close-all-duplicate-tabs-text = Vom închide filele duplicate din această fereastră. Ultima filă activă va rămâne deschisă.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Închide filele
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Pentru a afișa această pagină, { -brand-short-name } trebuie să trimită informații care vor repeta orice acțiune care s-a făcut anterior (cum ar fi o căutare sau o confirmare a unei comenzi).
+tabbrowser-confirm-repost-resend-button = Retrimite
+
 ##
 
 # Variables:

@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = Waš zwisk snaź njejo priwatny
     .message = Nałoženje abo słužba móžo waš skoděrowany wobchad z toś togo sedła wiźeś.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Pśeglědajśo pšosym, lěc URL jo korektny a wopytajśo hyšći raz.
+neterror-short-desc-redirect-loop = Dalejpósrědnjeński limit za toś ten URL jo pśekšocony. Njejo móžno, pominany bok zacytaś. To zawinujo se snaź pśez cookieje, kótarež su blokěrowane.
+neterror-short-desc-client-socket-misconfiguration = Klient je wopaki konfigurěrowany a njewě, kak ma ze serwerom komunicěrowaś.
+neterror-short-desc-net-reset = Dokument njewopśimujo daty.
+neterror-short-desc-not-cached = Toś ten dokument wěcej njestoj k dispoziciji.
+neterror-short-desc-net-offline = Toś ten dokument njedajo se zwobrazniś, mjaztym až sćo offline. Aby online šeł, wótpórajśo kokulku z Offline źěłaś w meniju Dataja.
+neterror-short-desc-is-printing = Dokument njedajo se změniś, mjaztym až śišćyśo abo sćo w śišćaŕskem pśeglěźe.
+neterror-short-desc-proxy-resolve-failure = Proksy-serwer, kótaryž sćo konfigurował, njedajo se namakaś. Pšosym pśeglědajśo swóje proksy-nastajenja a wopytajśo hyšći raz.
+neterror-short-desc-proxy-connect-failure = Pśi wopyśe se z proksy-serwerom, kótaryž sćo konfigurował, do zwiska stajiś, jo se zwisk wotpokazał. Pšosym pśeglědajśo proksy-nastajenja a wopytajśo hyšći raz.
+neterror-short-desc-unsafe-content-type = Bok, kótaryž cośo se wogědaś, njedajo se pokazaś, dokulaž jo w datajowem typje wopśimjony, kótaryž njedajo se wěsće wócyniś. Pšosym stajśo se z wobsejźarjami websedła do zwiska, aby je wó toś tom problemje informěrował.
+neterror-short-desc-addon-blocked = Sedło jo za wašu wěstotu blokěrowane.
+neterror-short-desc-csp-blocked = Toś ten bok ma wěstotne pšawidła za wopśimjeśe, kótarež zajźujo jogo zasajźenjoju na toś ten nałog.
+neterror-short-desc-xfo-blocked = Toś ten bok ma pšawidła X-Frame-Options, kótarež zacytanjeju w toś tom konteksće zajźuju.
+neterror-short-desc-inadequate-security = Websedło jo wopytało, njepśigódny wěstotny schójźeńk wujadnaś.
+neterror-short-desc-network-protocol-error = { -brand-short-name } jo pśekśiwjenje seśowego protokola dožywiło, kótarež njedajo se pórěźiś.
+neterror-short-desc-http-auth-scheme-disabled = Metoda awtentifikacije, kótaruž se sedło pomina, jo se pśez waše zwiskowe nastajenja znjemóžniła.
+neterror-short-desc-basic-http-auth-disabled = Něchten, kótaryž wudawa, až jo sedło, mógał waše informacije kšadnuś. Waše zwiskowe nastajenja mógli teke wopak konfigurěrowane byś.
+neterror-short-desc-denied-port-access = Pśistup k pódanemu portowemu numeroju jo se z wěstotnych pśicynow znjemóžnił.
+neterror-short-desc-coop-coep = Toś ten bok njejo se zacytał, dokulaž se zda, ako njeby wěstotna konfiguracija pjerwjejšnemu bokoju wótpowědował.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Dataja { $url } njedajo se namakaś. Pšosym pśeglědajśo městno a wopytajśo hyšći raz.
+neterror-short-desc-file-access-denied = Dataja na { $url } njejo cytajobna.
+neterror-short-desc-http-error-page = { $url } jo pósłał zmólku slědk.
+neterror-short-desc-server-error = { $url } mógał nachylny problem měś abo jo snaź pśesunuł.
+neterror-short-desc-corrupted-content = Sedło na { $url } jo pśekśiwjenje seśowego protokola dožywiło, kótarež njedajo se pórěźiś.
+neterror-short-desc-invalid-header-value = { $url } jo slědk pósłał głowowu smužku z proznymi znamuškami, kótarež njejsu dowólone pśez standardy webwěstoty.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } njejo se namakał. Pšosym pśeglědajśo mě a wopytajśo hyšći raz.
+neterror-short-desc-net-timeout = Pśi wopyśe se z { $hostname } do zwiska stajiśo, jo operacija cas pśekšocyła.
+neterror-short-desc-malware-blocked = Sedło na { $hostname } jo se ako napadujuce sedło k wěsći dało a jo se na zakłaźe wašych wěstotnych nastajenjow zablokěrowało.
+neterror-short-desc-harmful-blocked = Sedło na { $hostname } jo se ako potencielnje škódne sedło k wěsći dało a jo se na zakłaźe wašych wěstotnych nastajenjow zablokěrowało.
+neterror-short-desc-unwanted-blocked = Sedło na { $hostname } jo se ako sedło k wěsći dało, kótarež póbitujo njewitanu softwaru a jo se na zakłaźe wašych wěstotnych nastajenjow zablokěrowało.
+neterror-short-desc-deceptive-blocked = Toś ten bok na { $hostname } jo se ako wobšudne sedło k wěsći dało a jo se na zakłaźe wašych wěstotnych nastajenjow zablokěrowało.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Pśi wopyśe se z { $hostAndPort } do zwiska stajiś, jo se zwisk wótpokazał.
+neterror-short-desc-net-interrupt = Zwisk z { $hostAndPort } jo se napśisko pśetergnuł. Někotare daty su se snaź pśenjasli.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Jaden ze slědujucych ({ $protocols }) njejo zregistrěrowany protokol abo njejo w toś tom konteksće dowólony.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } njamóžo toś ten bok někakeje pśicyny dla cytaś.

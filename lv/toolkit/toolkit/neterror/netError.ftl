@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = Jūsu savienojums, iespējams, nav privāts
     .message = Lietotne vai pakalpojums var redzēt jūsu šifrēto datplūsmu no šīs vietnes.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Lūdzu pārliecinieties, ka adrese ir pareiza un mēģiniet vēlreiz.
+neterror-short-desc-redirect-loop = Šim URL pārsniegts pārvirzīšanas reižu ierobežojums. Nevar ielādēt pieprasīto lapu. Tas var būt liegtu sīkdatņu dēļ.
+neterror-short-desc-client-socket-misconfiguration = Klients ir nepareizi konfigurēts un nezina, kā sazināties ar serveri.
+neterror-short-desc-net-reset = Dokuments nesatur nekādus datus.
+neterror-short-desc-not-cached = Šis dokuments vairs nav pieejams.
+neterror-short-desc-net-offline = Šo dokumentu nevar attēlot bezsaistē. Lai pārslēgtos tiešsaistē, izvēlnē “Datne” jānoņem atzīme “Strādāt nesaistē”.
+neterror-short-desc-is-printing = Dokumentu nevar izmainīt, kamēr tas tiek drukāts vai tiek apskatīts drukāšanas priekšskatījumā.
+neterror-short-desc-proxy-resolve-failure = Neizdevās atrast norādīto starpniekserveri. Lūgums pārbaudīt starpniekservera iestatījumus un mēģināt vēlreiz.
+neterror-short-desc-proxy-connect-failure = Neizdevās pieslēgties norādītajam starpniekserverim. Lūgums pārbaudīt starpniekservera iestatījumus un mēģināt vēlreiz.
+neterror-short-desc-unsafe-content-type = Lapu, kuru mēģināt aplūkot, nevar parādīt, jo tā satur faila tipu, ko nav droši atvērt. Lūdzu sazinieties ar lapas autoriem un informējiet viņus par šo problēmu.
+neterror-short-desc-addon-blocked = Vietne ir liegta jūsu drošības labad.
+neterror-short-desc-csp-blocked = Šīs lapas satura drošības politika liedz to ievietot šeit šādā veidā.
+neterror-short-desc-xfo-blocked = Šai lapai ir X-Frame-Options politika, kas neļauj to ielādēt šajā kontekstā.
+neterror-short-desc-inadequate-security = Tīmekļvietne mēģināja vienoties par nepiemērotu drošības līmeni.
+neterror-short-desc-network-protocol-error = { -brand-short-name } ir pieredzējis tīkla protokola pārkāpumu, kuru nevar labot.
+neterror-short-desc-http-auth-scheme-disabled = Vietnes pieprasītais autentificēšanās veids ir atspējots savienojuma iestatījumos.
+neterror-short-desc-basic-http-auth-disabled = Kāds, kas izliekas par vietnes īpašnieku, varētu mēģināt nozagt jūsu informāciju. Iespējams, ka jūsu savienojuma iestatījumi ir nepareizi iestatīti.
+neterror-short-desc-denied-port-access = Drošības apsvērumu dēļ, pieeja šim porta numuram nav atļauta.
+neterror-short-desc-coop-coep = Šī lapa nav ielādēta, jo izskatās, ka drošības konfigurācija neatbilst iepriekšējai lapai.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Datne { $url } netika atrasta. Lūgums pārbaudīt atrašanās vietu un mēģināt vēlreiz.
+neterror-short-desc-file-access-denied = Datne { $url } nav lasāma.
+neterror-short-desc-http-error-page = { $url } atsūtīja atpakaļ kļūdu.
+neterror-short-desc-server-error = { $url } varētu būt īslaicīga problēma vai arī tas varētu būt pārvietojies.
+neterror-short-desc-corrupted-content = Lapa { $url } saskārās ar tīkla protokola pārkāpumu, ko nav iespējams salabot.
+neterror-short-desc-invalid-header-value = { $url } nosūtīja atpakaļ galveni ar tukšām rakstzīmēm, ko neatļauj tīmekļa drošības standarti.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } netika atrasts. Lūgums pārbaudīt nosaukumu un mēģināt vēlreiz.
+neterror-short-desc-net-timeout = Darbībai beidzās gaidīšanas laiks, mēģinot sazināties ar { $hostname }.
+neterror-short-desc-malware-blocked = Par vietni { $hostname } ir ticis ziņots kā par uzbrukumu vietni, un tā tika aizturēta, vadoties pēc drošības iestatījumiem.
+neterror-short-desc-harmful-blocked = Vietne { $hostname } ir ziņota kā potenciāli kaitīga un ir liegta, pamatojoties uz jūsu drošības preferencēm.
+neterror-short-desc-unwanted-blocked = Par vietni { $hostname } ir ticis ziņots kā par nevēlamu programmatūru piedāvājošu, un tā tika aizturēta, vadoties pēc drošības iestatījumiem.
+neterror-short-desc-deceptive-blocked = Par šo tīmekļa lapu { $hostname } ir ticis ziņos kā par maldinošu vietni, un tā tika aizturēta, vadoties pēc drošības iestatījumiem.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Savienojums tika atteikts, mēģinot sazināties ar { $hostAndPort }.
+neterror-short-desc-net-interrupt = Savienojums ar { $hostAndPort } negaidīti pārtrūka. Daļa datu, iespējams, tika pārraidīti.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Viens no šiem ({ $protocols }) nav reģistrēts protokols vai nav atļauts šajā kontekstā.
+
 ## Specific error messages
 
 neterror-generic-error = Kāda nezināma iemesla dēļ { -brand-short-name } nevar atvērt šo lapu.

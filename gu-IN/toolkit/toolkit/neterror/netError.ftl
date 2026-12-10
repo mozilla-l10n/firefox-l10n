@@ -25,9 +25,66 @@ neterror-return-to-previous-page-button = પાછા જાવ
 neterror-return-to-previous-page-recommended-button = પાછા જાઓ (ભલામણ કરેલ)
 neterror-view-certificate-link = પ્રમાણપત્ર જુઓ
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = એવું લાગી રહ્યું છે કે તમારાં નેટવર્કની સુરક્ષા વ્યવસ્થા ને કારણે આમ થઇ રહ્યુ છે. શું આપ મૂળભૂત વ્યવસ્થા પાછી લાવવાં ઈચ્છો છો?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = કૃપા કરીને તપાસો કે URL સાચું છે અને ફરીથી પ્રયાસ કરો.
+neterror-short-desc-redirect-loop = આ URL માટેની દ્વિદિશાકીય મર્યાદા વધારે છે. માગણી કરયેલું પાનુ લાવી શકાયુ નથી. તેના માટે કદાચ અટકાવાયેલા કુકીઓ જવાબદાર છે.
+neterror-short-desc-net-reset = દસ્તાવેજ કોઈ માહિતી ધરાવતુ નથી.
+neterror-short-desc-not-cached = આ દસ્તાવેજ હવેથી ઉપલબ્ધ નથી.
+neterror-short-desc-net-offline = જયારે તમે ઓફલાઈન હોવ ત્યારે દસ્તાવેજ બતાવી શકાશે નહિ. ઓનલાઈન થાઓ, ફાઈલ મેનુમાં ઓફલાઈન કામ કરો પરની નિશાની દૂર કરો.
+neterror-short-desc-is-printing = છાપતી વખતે અથવા પૂર્વદર્શન વખતે દસ્તાવેજમાં ફેરફાર કરી શકાશે નહિ.
+neterror-short-desc-proxy-resolve-failure = તમે જે પ્રોક્ષી સર્વર રુપરેખાંકિત કર્યુ છે, તે શોધી શકાયુ નથી. મહેરબાની કરીને તમારી પ્રોક્ષી સુયોજના તપાસો અને ફરીથી પ્રયત્ન કરો.
+neterror-short-desc-proxy-connect-failure = તમે રુપરેખાંકિત કરેલા પ્રોક્ષી સર્વરના સંપર્ક સાધવાના પ્રયત્ન કરતી વખતે જોડાણ દૂર થયુ. મહેરબાની કરીને તમારી પ્રોક્ષી સુયોજના તપાસો અને ફરીથી પ્રયત્ન કરો.
+neterror-short-desc-unsafe-content-type = તમે જે પાનું જોવાનો પ્રયાસ કરી રહ્યા છો તે બતાવી શકાશે નહિં કારણ કે તે એવા ફાઈલ પ્રકારમાં સમાયેલ છે કે જે ખોલવા માટે સુરક્ષિત હોઈ શકે નહિં. આ સમસ્યાની જાણ વેબસાઈટ માલિકોને કરવા માટે મહેરબાની કરીને તેમનો સંપર્ક કરો.
+neterror-short-desc-csp-blocked = આ પાનું સામગ્રી સુરક્ષા નીતિ છે કે જેથી તે આ રીતે લોડ કરવાથી અટકાવે છે.
+neterror-short-desc-inadequate-security = વેબસાઇટએ સુરક્ષાના અપૂરતી સ્તરની વાટાઘાટ કરવાનો પ્રયાસ કર્યો.
+neterror-short-desc-network-protocol-error = { -brand-short-name } એ નેટવર્ક પ્રોટોકોલ ઉલ્લંઘનનો અનુભવ કર્યો છે જે ઠીક કરી શકાતો નથી.
+neterror-short-desc-denied-port-access = આપેલ પોર્ટ નંબર સુરક્ષાઓને કારણે ચલાવવા માટે નિષ્ક્રિય છે.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } ફાઈલ શોધી શકાઈ નથી. મહેરબાની કરીને જગ્યા તપાસો અને ફરીથી પ્રયત્ન કરો
+neterror-short-desc-file-access-denied = { $url } પરની ફાઇલ વાંચી શકાય તેમ નથી.
+neterror-short-desc-corrupted-content = { $url } સાઇટ અનુભવ કર્યો છે કે નેટવર્ક પ્રોટોકોલ ઉલ્લંઘન કે સમારકામ ન થઈ શકે.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } શોધી શકાતુ નથી. કૃપા કરીને નામ તપાસો અને ફરી પ્રયાસ કરો.
+neterror-short-desc-net-timeout = { $hostname } નો સંપર્ક સાધતી વખતે પ્રક્રિયાનો સમય પૂર્ણ થયો.
+neterror-short-desc-malware-blocked = { $hostname } આગળની સાઈટ હુમલા સાઈટ તરીકે અહેવાલ આપવામાં આવેલ છે અને તે તમારી સુરક્ષા પસંદગીઓ પર આધાર રાખીને અટકાવવામાં આવેલ છે.
+neterror-short-desc-unwanted-blocked = { $hostname } પરની સાઇટને અનિચ્છનીય સૉફ્ટવેરની સેવા તરીકે જાણ કરવામાં આવી છે અને તમારી સુરક્ષા પસંદગીઓ પર આધારિત અવરોધિત કરવામાં આવી છે.
+neterror-short-desc-deceptive-blocked = { $hostname } પરના આ વેબ પૃષ્ઠને ભ્રામક સાઇટ તરીકે જાણ કરવામાં આવી છે અને તમારી સુરક્ષા પસંદગીઓ પર આધારિત અવરોધિત કરવામાં આવી છે.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort } સાથે સંપર્ક કરતી વખતે જોડાણ તૂટી ગયુ.
+neterror-short-desc-net-interrupt = { $hostAndPort } સાથેનું જોડાણ અનિચ્છિત રીતે તૂટી ગયુ. થોડી માહિતીનું કદાચ વહન થયુ હશે.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = નીચેનામાંથી ({ $protocols }) એક નોંધાયેલ પ્રોટોકોલ નથી અથવા આ સંદર્ભમાં તેને પરવાનગી નથી.
 
 ## Specific error messages
 
@@ -36,6 +93,18 @@ neterror-load-error-try-again = સાઈટ થોડી વાર માટે
 neterror-load-error-connection = જો તમે કોઈપણ પાનાંઓ લાવવા માટે અસમર્થ હોય, તો તમારા કમ્પ્યૂટરનું નેટવર્ક જોડાણ ચકાસો.
 neterror-load-error-firewall = જો તમારું કમ્પ્યૂટર અથવા નેટવર્ક એ ફાયરવોલ અથવા પ્રોક્સીથી સુરક્ષિત કરાયેલ હોય, તો ખાતરી કરો કે  { -brand-short-name } ને વેબ વપરાશની પરવાનગી છે.
 neterror-captive-portal = તમે ઇન્ટરનેટ ઍક્સેસ કરી શકો તે પહેલાં તમારે આ નેટવર્કમાં લૉગ ઇન કરવું આવશ્યક છે.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -107,6 +176,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = જો તમે <b>{ $mitm
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> પાસે HTTP સખત પરિવહન સુરક્ષા (HSTS) નામની સુરક્ષા નીતિ છે,એટલે { -brand-short-name } ફક્ત તેને સુરક્ષિત રીતે જોડાઈ શકે છે. તમે આ સાઇટની મુલાકાત લેવા માટે અપવાદ ઉમેરી શકતા નથી.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

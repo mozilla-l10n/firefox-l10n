@@ -136,6 +136,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     마지막 활성 탭은 계속 열려 있습니다.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = 탭 닫기
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = 이 페이지를 표시하려면, { -brand-short-name }가 이전에 수행했던 정보가 필요합니다. 이전에 수행했던 작업(검색 또는 주문 확인 등)을 다시 반복합니다.
+tabbrowser-confirm-repost-resend-button = 다시 보내기
+
 ##
 
 # Variables:

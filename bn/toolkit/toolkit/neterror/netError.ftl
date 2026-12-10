@@ -25,9 +25,68 @@ neterror-return-to-previous-page-button = পিছনে ফিরে যাও
 neterror-return-to-previous-page-recommended-button = পেছনে যান (সুপারিশকৃত)
 neterror-view-certificate-link = সার্টিফিকেট প্রদর্শন
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = আপনার নেটওয়ার্কের সুরক্ষা সেটিং এই সমস্যা কারণ বলে প্রতীয়মান হচ্ছে। আপনি কি সেটিং পূর্বাবস্থায় ফিরিয়ে নিতে চান?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = অনুগ্রহ করে যাচাই করুন URL সঠিক এবং আবার চেষ্টা করুন।
+neterror-short-desc-redirect-loop = এই URL'র জন্য নির্ধারিত রিডিরেকশনের সীমা পার হয়ে গেছে।  অনুরোধকৃত পাতা লোড করতে ব্যর্থ।  প্রতিরোধ করা কোনো কুকির কারণে এমনটি ঘটতে পারে।
+neterror-short-desc-net-reset = নথিটিতে কোনো তথ্য নেই।
+neterror-short-desc-not-cached = এই নথিটি আর বিদ্যমান নেই
+neterror-short-desc-net-offline = অফলাইন অবস্থায় নথিটি প্রদর্শন করা যাবে না। অনলাইন হওয়ার জন্য, ফাইল মেনু থেকে "অফলাইনে কাজ" এর পাশ থেকে টিক চিহ্নটি উঠিয়ে দিন।
+neterror-short-desc-is-printing = মুদ্রণ করার সময় বা মুদ্রণ প্রাকদর্শনের সময় নথিতে কোনো পরিবর্তন করা যাবে না।
+neterror-short-desc-proxy-resolve-failure = আপনার কনফিগার করা প্রক্সি সার্ভারটি খুঁজে পাওয়া যায়নি। অনুগ্রহ করে আপনার প্রক্সি সেটিং পরীক্ষা করে পুনরায় চেষ্টা করুন।
+neterror-short-desc-proxy-connect-failure = আপনার কনফিগার করা প্রক্সি সার্ভারের সাথে যোগাযোগ করার সময় সংযোগটি প্রত্যাখ্যান করা হয়েছে। অনুগ্রহ করে আপনার প্রক্সি সেটিং পরীক্ষা করে পুনরায় চেষ্টা করুন।
+neterror-short-desc-unsafe-content-type = আপনি যে পাতাটি দেখতে চাচ্ছেন তা প্রদর্শন করা সম্ভব নয় কারণ এতে এমন এক ধরনের ফাইল রয়েছে যেটি বিপজ্জনক হতে পারে। অনুগ্রহ করে এই সমস্যা সম্পর্কে ওয়েব-সাইট নির্মাতাদের অবগত করুন।
+neterror-short-desc-csp-blocked = পাতাটির কন্টেন্ট নিরাপত্তা নীতিমালা আছে যা কিনা এই ভাবে লোড হতে প্রতিরোধ করে।
+neterror-short-desc-xfo-blocked = এই পৃষ্ঠায় একটি X-Frame-Options নীতি রয়েছে যা এটিকে এভাবে লোড হওয়া থেকে বাধা দেয়।
+neterror-short-desc-inadequate-security = ওয়েবসাইটটি একটি অপর্যাপ্ত স্তরের নিরাপত্তা মধ্যস্ততা করার চেষ্টা করেছে।
+neterror-short-desc-network-protocol-error = { -brand-short-name } এ নেটওয়ার্ক প্রটোকল লঙ্ঘিত হয়েছে যা মেরামত করা সম্ভব নয়।
+neterror-short-desc-denied-port-access = নিরাপত্তাজনিত কারণে উল্লেখিত পোর্ট নম্বর ব্যবহারের অনুমতি নিষ্ক্রিয় করা হয়েছে।
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } ফাইলটি খুঁজে পাওয়া যায়নি। অনুগ্রহ করে অবস্থানটি পরীক্ষা করে পুনরায় চেষ্টা করুন।
+neterror-short-desc-file-access-denied = { $url } এর ফাইলটি পড়া যাবে না।
+neterror-short-desc-corrupted-content = { $url } এর সাইটে একটি নেটওয়ার্ক প্রোটোকল লঙ্ঘিত হয়েছে, যা মেরামত করা যাবে না।
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } খুঁজে পাওয়া যায়নি। অনুগ্রহ করে নাম যাচাই করুন এবং পুনরায় চেষ্টা করুন।
+neterror-short-desc-net-timeout = { $hostname } এর সাথে সংযোগ করার নির্ধারিত সময়সীমা পার হয়ে গেছে।
+neterror-short-desc-malware-blocked = { $hostname } এ বিদ্যমান সাইটটি একটি আক্রমণকারী সাইট হিসেবে চিহ্নিত করা হয়েছে এবং আপনার নির্ধারিত নিরাপত্তা পছন্দসমূহের বৈশিষ্ট্যের উপর ভিত্তি করে এর প্রদর্শন রোধ করা হয়েছে।
+neterror-short-desc-harmful-blocked = { $hostname } সাইটটি সম্ভাব্য ক্ষতিকারক সাইট হিসাবে চিহ্নিত করা হয়েছে এবং আপনার নিরাপত্তা সংক্রান্ত পছন্দসমূহের উপর ভিত্তি করে এটি ব্লক করা হয়েছে।
+neterror-short-desc-unwanted-blocked = { $hostname } এর সাইটটি একটি আক্রমনকারী সাইট হিসেবে চিহ্নিত এবং আপনার নিরাপত্তা সংক্রান্ত পছন্দসমূহ অনুযায়ী এটি ব্লক করা হয়েছে।
+neterror-short-desc-deceptive-blocked = { $hostname } এ বিদ্যমান সাইটটি একটি আক্রমণকারী সাইট হিসেবে চিহ্নিত করা হয়েছে এবং আপনার নির্ধারিত নিরাপত্তা পছন্দসমূহের বৈশিষ্ট্যের উপর ভিত্তি করে এর প্রদর্শন রোধ করা হয়েছে।
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort } এর সাথে যোগাযোগ করার সময় সংযোগ প্রত্যাখ্যান করা হয়েছে।
+neterror-short-desc-net-interrupt = { $hostAndPort } এর সাথে সংযোগটি অপ্রত্যাশিতভাবে বিচ্ছিন্ন করা হয়েছে। সম্ভবত কিছু তথ্য আদান-প্রদান হয়েছে।
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = নিম্নলিখিতগুলির মধ্যে ({ $protocols }) একটি রেজিস্টার্ড প্রোটোকল নয় বা এই প্রেক্ষাপটে অনুমোদিত নয়।
 
 ## Specific error messages
 
@@ -43,6 +102,18 @@ neterror-dns-not-found-hint-header = <strong>যদি আপনি সঠিক
 neterror-dns-not-found-hint-try-again = পরে আবার চেষ্টা করুন
 neterror-dns-not-found-hint-check-network = আপনার নেটওয়ার্ক সংযোগ পরীক্ষা করুন
 neterror-dns-not-found-hint-firewall = পরীক্ষা করুন যে { -brand-short-name }-এর ওয়েবে প্রবেশ করার অনুমতি রয়েছে (আপনি হয়ত ফায়ারওয়ালের পিছনে সংযুক্ত আছেন)
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -112,6 +183,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = আপনি যদি <b>{
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> এর HTTP স্ট্রিক্ট ট্রান্সপোর্ট সিকিউরিটি (এইচএসটিএস) নামে একটি নিরাপত্তা নীতি রয়েছে, যার মানে হল যে { -brand-short-name } শুধুমাত্র নিরাপদভাবে সংযোগ করতে পারবে। আপনি এই সাইট দেখার জন্য কোন ব্যতিক্রম যোগ করতে পারবেন না।
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

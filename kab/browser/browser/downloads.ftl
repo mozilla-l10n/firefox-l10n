@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = Isadaren
 downloads-panel =
     .aria-label = Isadaren
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = Isadaren
 
 ##
 
@@ -45,6 +50,12 @@ downloads-file-deleted = Afaylu yettwakkes
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Teɣzi tarussint
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Ɛreḍ i tikelt-nniḍen azdam
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Sefsex azdam
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -89,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Sken deg ukaram
            *[other] Sken deg ukaram
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Sken deg ukaram
+       *[other] Sken deg ukaram
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -142,6 +158,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Ldi neɣ kkes afaylu
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Sken ugar n telɣut
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Ldi afaylu
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Sken ugar n telɣut
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -169,6 +191,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Tawaledyawt mi ara yemmed…
 downloading-file-click-to-open =
     .value = Ldi mi ara yemmed
+downloading-file-opens-in-hours-and-minutes-3 = Tawaledyawt deg { $hours }h { $minutes }m…
+downloading-file-opens-in-minutes-3 = Tawaledyawt deg { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = Tawaledayawt deg { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = Tawaledyawt deg { $seconds }s…
+downloading-file-opens-in-some-time-3 = Tawaledyawt mi ara yemmed…
+downloading-file-click-to-open-2 = Ldi mi ara yemmed
 
 ##
 
@@ -274,6 +302,12 @@ downloads-blocked-potentially-insecure = Ur d-yettusudar ara ufaylu: yezmer ad i
 downloads-blocked-uncommon = Afaylu-a ur yettwasader ara s tuget.
 downloads-blocked-by-content-analysis = Afaylu-a tessewḥel-it tkebbanit-ik⋅im.
 downloads-warned-by-content-analysis = Asider-a yezmer ad yili d araɣelsan yerna yesra asentem.
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads

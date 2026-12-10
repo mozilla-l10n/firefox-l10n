@@ -136,3 +136,10 @@ network-request-list-start-performance-analysis =
 network-request-list-use-as-fetch-in-console =
     .label = Sử dụng như Fetch trong bảng điều khiển
     .accesskey = F
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = Không bao gồm phần body trong HTTP request.
+network-har-response-bodies-not-included = Không bao gồm phần body trong HTTP response.

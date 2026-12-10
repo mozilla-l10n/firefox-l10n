@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = Descărcări
 downloads-panel =
     .aria-label = Descărcări
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = Descărcări
 
 ##
 
@@ -48,6 +53,12 @@ downloads-file-blocked-and-deleted = File eliminate (Blocate)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Mărime necunoscută
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Reîncearcă descărcarea
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Anulează descărcarea
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -92,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Afișează în FInder
            *[other] Afișează în dosar
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Afișează în Finder
+       *[other] Afișează în dosar
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -145,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Deschide sau elimină fișierul
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Afișează mai multe informații
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Deschide fișierul
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Afișează mai multe informații
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -172,6 +194,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Deschidere când este gata...
 downloading-file-click-to-open =
     .value = Deschide când este gata
+downloading-file-opens-in-hours-and-minutes-3 = Deschidere în { $hours } ore și { $minutes } min...
+downloading-file-opens-in-minutes-3 = Deschidere în { $minutes } min...
+downloading-file-opens-in-minutes-and-seconds-3 = Deschidere în { $minutes } min și { $seconds } sec...
+downloading-file-opens-in-seconds-3 = Deschidere în { $seconds } sec...
+downloading-file-opens-in-some-time-3 = Deschidere când este gata...
+downloading-file-click-to-open-2 = Deschide când este gata
 
 ##
 

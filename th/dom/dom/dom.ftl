@@ -24,3 +24,10 @@ dom-svg-reference-loop = SVG <{ $tagName }> ที่มี ID “{ $id }” ม
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = โซ่อ้างอิง SVG <{ $tagName }> ซึ่งยาวเกินไปถูกทอดทิ้งในอิลิเมนต์ที่มี ID “{ $id }”
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = การเชื่อมต่อถูกปฏิเสธขณะพยายามติดต่อไปยัง { $url }
+dom-connection-interrupted = การเชื่อมต่อไปยัง { $url } ถูกยกเลิกอย่างไม่คาดคิด ข้อมูลบางส่วนอาจถูกโอนไปแล้ว

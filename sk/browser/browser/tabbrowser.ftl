@@ -176,6 +176,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = Zavrieť duplicitné karty?
 tabbrowser-confirm-close-all-duplicate-tabs-text = V tomto okne zatvoríme duplicitné karty. Posledná aktívna karta zostane otvorená.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Zavrieť karty
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Ak chcete zobraziť túto stránku, informácie predtým odoslané aplikáciou { -brand-short-name } musia byť odoslané znova. Ak znova odošlete údaje, každá akcia vykonaná vo formulári (ako vyhľadávanie alebo online objednávka) bude zopakovaná.
+tabbrowser-confirm-repost-resend-button = Znova odoslať
+
 ##
 
 # Variables:

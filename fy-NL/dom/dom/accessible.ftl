@@ -46,7 +46,8 @@ a11y-role-section-footer = seksjefuottekst
 # The role description for a section header.
 a11y-role-section-header = seksjekoptekst
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML-ynhâld
@@ -94,3 +95,60 @@ a11y-role-summary = gearfetting
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% read { $green }% grien { $blue }% blau
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = menubalke
+a11y-android-role-scrollbar = skowbalke
+a11y-android-role-menupopup = menu-pop-up
+a11y-android-role-pane = finster
+a11y-android-role-toolbar = wurkbalke
+a11y-android-role-statusbar = steatbalke
+a11y-android-role-columnheader = kolomtitel
+a11y-android-role-rowheader = rigekoptekst
+a11y-android-role-link = keppeling
+a11y-android-role-outline = omtrek
+a11y-android-role-outlineitem = omtrekitem
+a11y-android-role-propertypage = eigenkippenside
+a11y-android-role-combobox = karlist
+a11y-android-role-spinbutton = kringfjildknop
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animaasje
+a11y-android-role-buttonmenu = knoppenmenu
+a11y-android-role-whitespace = wytromte
+a11y-android-role-pagetablist = ljepblêdelist
+a11y-android-role-canvas = kanvas
+a11y-android-role-checkmenuitem = seleksjemenu-item
+a11y-android-role-radiomenuitem = karrûndsjes menu-item
+a11y-android-role-textcontainer = tekstkontener
+a11y-android-role-togglebutton = wikselknop
+a11y-android-role-treetable = struktuertabel
+a11y-android-role-caption = byskrift
+a11y-android-role-comboboxlist = karlist
+a11y-android-role-comboboxoption = karlistopsje
+a11y-android-role-imagemap = ôfbylding mei keppeling
+a11y-android-role-listboxoption = opsje
+a11y-android-role-listbox = karlist
+a11y-android-role-flatequation = platte fergeliking
+a11y-android-role-definitionlist = definysjelist
+a11y-android-role-mathmltable = wiskundige tabel
+a11y-android-role-mathmlcell = sel
+a11y-android-role-mathmlenclosed = ynsluten
+a11y-android-role-mathmlfraction = breuk
+a11y-android-role-mathmlroot = woartel
+a11y-android-role-mathmlsquareroot = fjouwerkantswoartel
+a11y-android-role-subscript = subscript
+a11y-android-role-superscript = superscript
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = kopnivo { $level }
+a11y-android-state-required = fereaske
+a11y-android-state-partially-checked = foar in part oanfinkt
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

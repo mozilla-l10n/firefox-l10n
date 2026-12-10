@@ -168,6 +168,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     Son etkin sekme açık kalacaktır.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Sekmeleri kapat
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = { -brand-short-name } bu sayfayı göstermek için daha önce gerçekleştirilen eylemi (örn. arama veya sipariş onayı) tekrarlayacak olan bilgiyi yeniden göndermeli.
+tabbrowser-confirm-repost-resend-button = Yeniden gönder
+
 ##
 
 # Variables:

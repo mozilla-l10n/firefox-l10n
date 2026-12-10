@@ -16,6 +16,9 @@ autofill-edit-payment-method-os-prompt-macos = eiporu marandu mbyatypyre ñehepy
 autofill-edit-payment-method-os-prompt-windows = { -brand-short-name } ohechaukase marandu ñongatupyre jehepyme’ẽrã rehegua. Emoneĩ Windows mba’etépe jeike oĩva tenondeve.
 autofill-edit-payment-method-os-prompt-other = { -brand-short-name } ohechaukase marandu mbyatypyre ñehepyme’ẽrã rehegua.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Myanyhẽha ijeheguíva porãvopyrã
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Myanyhẽha ijeheguíva porãvopyrã
 # The link leads users to Form Autofill browser preferences.
@@ -40,6 +43,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = Aníke eñongatu kuatia’atã
     .accessKey = N
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = ¿Embohekopyahu kuatia’atã?
 credit-card-update-doorhanger-description = Kuatia’atã hekopyahútava:
 credit-card-capture-save-new-button =
@@ -128,6 +134,9 @@ credit-card-save-payment-method-doorhanger-header = ¿Eñongatu ko jehepyme’�
 credit-card-capture-dismiss-button =
     .label = Mboyke
     .accessKey = D
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =

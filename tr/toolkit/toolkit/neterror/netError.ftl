@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = Bağlantınız gizli olmayabilir
     .message = Bir uygulama veya hizmet bu siteden gelen şifrelenmiş trafiğinizi görebilir.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Lütfen URL’nin doğruluğunu gözden geçirip yeniden deneyin.
+neterror-short-desc-redirect-loop = Bu URL için yönlendirme sınırı aşıldı. İstenen sayfa yüklenemiyor. Bunun nedeni çerezlerin engellenmesi olabilir.
+neterror-short-desc-client-socket-misconfiguration = İstemci yanlış yapılandırılmış ve sunucuyla nasıl iletişim kurulacağını bilmiyor.
+neterror-short-desc-net-reset = Bu belge hiçbir veri içermiyor.
+neterror-short-desc-not-cached = Bu belge artık mevcut değil.
+neterror-short-desc-net-offline = Bu belge çevrimdışı olarak görüntülenemez. Çevrimiçi olmak için Dosya menüsündeki Çevrimdışı çalış işaretini kaldırın.
+neterror-short-desc-is-printing = Belge yazdırılırken veya yazdırma ön izlemesindeyken değiştirilemez.
+neterror-short-desc-proxy-resolve-failure = Ayarladığınız vekil sunucu bulunamıyor. Lütfen vekil sunucu ayarlarınızı kontrol edip yeniden deneyin.
+neterror-short-desc-proxy-connect-failure = Ayarladığınız vekil sunucuya erişim esnasında bağlantı reddedildi. Vekil sunucu ayarlarınızı kontrol edip yeniden deneyin.
+neterror-short-desc-unsafe-content-type = Bakmak istediğiniz sayfa açılması güvenli olmayan bir dosya türünde kaydedilmiş olduğundan gösterilemiyor. Lütfen site sahipleriyle iletişim kurup onları bu sorundan haberdar edin.
+neterror-short-desc-addon-blocked = Güvenliğiniz için bu site engellendi.
+neterror-short-desc-csp-blocked = Bu sayfa, bu şekilde yüklenmesini engelleyen bir içerik güvenliği politikasına sahip.
+neterror-short-desc-xfo-blocked = Bu sayfa, bu bağlamda yüklenmesini engelleyen bir X-Frame-Options ilkesine sahip.
+neterror-short-desc-inadequate-security = Web sitesi, yetersiz bir güvenlik düzeyi kullanmaya çalıştı.
+neterror-short-desc-network-protocol-error = { -brand-short-name }, onarılamayan bir ağ protokolü ihlali yaşadı.
+neterror-short-desc-http-auth-scheme-disabled = Sitenin istediği kimlik doğrulama yöntemi bağlantı ayarlarınızda devre dışı bırakılmış.
+neterror-short-desc-basic-http-auth-disabled = Birisi bu siteyi taklit ederek bilgilerinizi çalmaya çalışabilir. Bağlantı ayarlarınız yanlış yapılandırılmış da olabilir.
+neterror-short-desc-denied-port-access = Güvenlik nedeniyle, verilen port numarasına erişim devre dışı bırakılmıştır.
+neterror-short-desc-coop-coep = Güvenlik yapılandırması bir önceki sayfayla eşleşmediği için bu sayfa yüklenmedi.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } dosyası bulunamıyor. Lütfen konumu kontrol edip yeniden deneyin.
+neterror-short-desc-file-access-denied = { $url } dosyası okunamıyor.
+neterror-short-desc-http-error-page = { $url } bir hata gönderdi.
+neterror-short-desc-server-error = { $url } geçici bir sorun yaşıyor olabilir veya taşınmış olabilir.
+neterror-short-desc-corrupted-content = { $url } adresindeki site, onarılamayan bir ağ protokolü ihlalinde bulundu.
+neterror-short-desc-invalid-header-value = { $url }, web güvenlik standartlarının izin vermediği boş karakterler içeren bir üst bilgi gönderdi.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } bulunamadı. Lütfen adını kontrol edip yeniden deneyin.
+neterror-short-desc-net-timeout = { $hostname } ile bağlantı zaman aşımına uğradı.
+neterror-short-desc-malware-blocked = { $hostname } konumundaki sitenin saldırı sitesi olduğu bildirildi ve güvenlik tercihlerinize dayanılarak site engellendi.
+neterror-short-desc-harmful-blocked = { $hostname } adresindeki sitenin yüksek olasılıkla zararlı bir site olduğu rapor edilmiş. Güvenlik tercihlerinize dayanılarak site engellendi.
+neterror-short-desc-unwanted-blocked = { $hostname } konumundaki sitenin istenmeyen yazılım dağıttığı bildirildi ve güvenlik tercihlerinize dayanılarak site engellendi.
+neterror-short-desc-deceptive-blocked = { $hostname } web sayfasının aldatıcı bir sayfa olduğu ihbar edilmiştir. Sayfa, güvenlik tercihlerinize dayanılarak engellendi.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort } ile bağlantı kurma isteği reddedildi.
+neterror-short-desc-net-interrupt = { $hostAndPort } ile bağlantı ansızın kesildi. Bazı verilerin aktarımı gerçekleşti.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Aşağıdakilerden ({ $protocols }) birisi kayıtlı bir protokol değil veya bu bağlamda kullanılmasına izin verilmiyor.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } bilinmeyen bir nedenden dolayı bu sayfayı açamıyor.

@@ -28,3 +28,10 @@ dom-svg-reference-loop = "{ $id }" IDa duen <{ $tagName }> SVG etiketak errefere
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Luzeegia den <{ $tagName }> SVG elementuaren erreferentzia-kate bat bertan behera utzi da "{ $id }" IDa duen elementuan.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Konexioa ukatu egin da { $url }(r)ekin kontaktatzen saiatzerakoan.
+dom-connection-interrupted = { $url }(r)ekin konexioa eten egin da ustekabean. Baliteke datu batzuk transferitu izana.

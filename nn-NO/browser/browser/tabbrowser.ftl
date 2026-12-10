@@ -160,6 +160,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     fane held fram med å vere open.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Lat att faner
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = For å vise denne sida må { -brand-short-name } sende informasjon som vil repetere eventuelle handlingar (t.d. eit nettsøk eller ei ordrestadfesting) som er utført tidlegare.
+tabbrowser-confirm-repost-resend-button = Resend
+
 ##
 
 # Variables:

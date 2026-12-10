@@ -28,3 +28,10 @@ dom-svg-reference-loop = SVG <{ $tagName }>-ს ID კოდით “{ $id }”
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> მიმართვის ზედმეტად გრძელი ჯაჭვი გამქრალია ID “{ $id }” კოდის ელემენტთან.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = კავშირი უარყოფილია { $url } სერვერთან დაკავშირების მცდელობისას.
+dom-connection-interrupted = კავშირი საიტთან { $url } მოულოდნელად შეწყდა. მონაცემების ნაწილი შესაძლოა, გადაიცა.

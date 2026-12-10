@@ -42,7 +42,8 @@ a11y-landmark-main = printzipale
 a11y-landmark-navigation = navigatzione
 a11y-landmark-search = chirca
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Cuntenutu HTML
@@ -81,3 +82,54 @@ a11y-role-highlight = in evidèntzia
 a11y-role-details = detàllios
 # The role description for the HTML summary element.
 a11y-role-summary = resumu
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = barra de menù
+a11y-android-role-scrollbar = barra de iscurrimentu
+a11y-android-role-menupopup = menù a cumparsa
+a11y-android-role-pane = pannellu
+a11y-android-role-toolbar = barra de ainas
+a11y-android-role-statusbar = barra de istadu
+a11y-android-role-columnheader = intestatzione de colunna
+a11y-android-role-rowheader = intestatzione de lìnia
+a11y-android-role-link = ligòngiu
+a11y-android-role-outline = ischema
+a11y-android-role-outlineitem = elementu de s'ischema
+a11y-android-role-propertypage = pàgina de propiedades
+a11y-android-role-combobox = càscia de cumbinatziones
+a11y-android-role-diagram = diagramma
+a11y-android-role-animation = animatzione
+a11y-android-role-buttonmenu = butone de menù
+a11y-android-role-whitespace = ispàtziu biancu
+a11y-android-role-pagetablist = lista de ischedas
+a11y-android-role-canvas = telas
+a11y-android-role-checkmenuitem = elementu de su menù de seletzione
+a11y-android-role-textcontainer = cuntenidore de testu
+a11y-android-role-togglebutton = interrutore
+a11y-android-role-treetable = tabella a mata
+a11y-android-role-caption = didascalia
+a11y-android-role-imagemap = mapa immàgine
+a11y-android-role-listboxoption = optzione
+a11y-android-role-definitionlist = lista de definitziones
+a11y-android-role-mathmltable = tabella de matemàticas
+a11y-android-role-mathmlcell = tzella
+a11y-android-role-mathmlenclosed = intre parèntesis
+a11y-android-role-mathmlfraction = fratzione
+a11y-android-role-mathmlroot = raighina
+a11y-android-role-mathmlsquareroot = raighina cuadrada
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = livellu de intestatzione { $level }
+a11y-android-state-required = rechestu
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

@@ -13,3 +13,6 @@
 # $row (integer) - The row index
 # $column (integer) - The column index
 grid-row-column-positions = પંક્તિ { $row } / સ્તંભ { $column }
+# Text displayed in the Eyedropper, after a checkmark, when the user selects a
+# color and it is copied to the clipboard.
+eyedropper-color-copied = નકલ

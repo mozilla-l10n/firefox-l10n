@@ -185,6 +185,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = أغلِق الألسنة ا
 tabbrowser-confirm-close-all-duplicate-tabs-text = سنقوم بإغلاق الألسنة المتكررة في هذه النافذة. وستظل الألسنة النشطة الأخيرة مفتوحة.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = أغلق الألسنة
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = لعرض هذه الصفحة، يجب أن يُرسل { -brand-short-name } المعلومات التي ستكرر أي إجراء (مثل معلومات البحث أو الطلب) تم مُسبقًا.
+tabbrowser-confirm-repost-resend-button = أعِد الإرسال
+
 ##
 
 # Variables:

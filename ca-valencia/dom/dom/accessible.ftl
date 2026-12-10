@@ -26,11 +26,15 @@ a11y-action-cycle = Roda
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = bàner
+a11y-landmark-complementary = complementari
+a11y-landmark-region = regió
 a11y-landmark-main = principal
 a11y-landmark-navigation = navegació
 a11y-landmark-search = cerca
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Contingut HTML
@@ -68,3 +72,62 @@ a11y-role-highlight = ressalta
 a11y-role-details = detalls
 # The role description for the HTML summary element.
 a11y-role-summary = resum
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = barra de menú
+a11y-android-role-scrollbar = barra de desplaçament
+a11y-android-role-menupopup = menú emergent
+a11y-android-role-pane = subfinestra
+a11y-android-role-toolbar = barra d'eines
+a11y-android-role-statusbar = barra d'estat
+a11y-android-role-columnheader = capçalera de la columna
+a11y-android-role-rowheader = capçalera de la fila
+a11y-android-role-link = enllaç
+a11y-android-role-outline = contorn
+a11y-android-role-outlineitem = element de contorn
+a11y-android-role-propertypage = pàgina de propietats
+a11y-android-role-combobox = quadre combinat
+a11y-android-role-spinbutton = botó incremental
+a11y-android-role-diagram = diagrama
+a11y-android-role-animation = animació
+a11y-android-role-buttonmenu = botó de menú
+a11y-android-role-whitespace = espai en blanc
+a11y-android-role-pagetablist = llista de pestanyes
+a11y-android-role-canvas = llenç
+a11y-android-role-checkmenuitem = element de menú seleccionable
+a11y-android-role-radiomenuitem = element de menú d'opció
+a11y-android-role-textcontainer = contenidor de text
+a11y-android-role-togglebutton = botó de commutació
+a11y-android-role-treetable = taula d'arbre
+a11y-android-role-caption = llegenda
+a11y-android-role-comboboxlist = llista de quadre combinat
+a11y-android-role-comboboxoption = opció de quadre combinat
+a11y-android-role-imagemap = mapa d'imatge
+a11y-android-role-listboxoption = opció
+a11y-android-role-listbox = quadre de llista
+a11y-android-role-flatequation = equació plana
+a11y-android-role-definitionlist = llista de definició
+a11y-android-role-mathmltable = taula de matemàtiques
+a11y-android-role-mathmlcell = cel·la
+a11y-android-role-mathmlenclosed = delimitat
+a11y-android-role-mathmlfraction = fracció
+a11y-android-role-mathmlroot = arrel
+a11y-android-role-mathmlsquareroot = arrel quadrada
+a11y-android-role-subscript = subíndex
+a11y-android-role-superscript = superíndex
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = nivell d'encapçalament { $level }
+a11y-android-state-required = necessari
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

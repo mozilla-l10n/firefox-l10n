@@ -46,7 +46,8 @@ a11y-role-section-footer = ਭਾਗ ਫੁੱਟਰ
 # The role description for a section header.
 a11y-role-section-header = ਭਾਗ ਹੈੱਡਰ
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML ਸਮੱਗਰੀ
@@ -94,3 +95,60 @@ a11y-role-summary = ਸੰਖੇਪ
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% ਲਾਲ { $green }% ਹਰਾ { $blue }% ਨੀਲਾ
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = ਮੇਨੂ ਪੱਟੀ
+a11y-android-role-scrollbar = ਸਕਰੋਲ ਪੱਟੀ
+a11y-android-role-menupopup = ਮੇਨੂ ਪੋਪਅੱਪ
+a11y-android-role-pane = ਪੈਨ
+a11y-android-role-toolbar = ਟੂਲਬਾਰ
+a11y-android-role-statusbar = ਸਥਿਤੀ ਪੱਟੀ
+a11y-android-role-columnheader = ਕਾਲਮ ਹੈੱਡਰ
+a11y-android-role-rowheader = ਕਾਲਮ ਹੈੱਡਰ
+a11y-android-role-link = ਲਿੰਕ
+a11y-android-role-outline = ਖ਼ਾਕਾ
+a11y-android-role-outlineitem = ਖ਼ਾਕਾ ਇਕਾਈ
+a11y-android-role-propertypage = ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਸਮ
+a11y-android-role-combobox = ਕੰਬੋ ਬਾਕਸ
+a11y-android-role-spinbutton = ਸਪਿੰਨ ਬਟਨ
+a11y-android-role-diagram = ਸ਼ਕਲ
+a11y-android-role-animation = ਐਨੀਮੇਸ਼ਨ
+a11y-android-role-buttonmenu = ਬਟਨ ਮੇਨੂ
+a11y-android-role-whitespace = ਖਾਲੀ ਥਾਂ
+a11y-android-role-pagetablist = ਟੈਬ ਸੂਚੀ
+a11y-android-role-canvas = ਕੈਨਵਸ
+a11y-android-role-checkmenuitem = ਚੈੱਕ ਮੇਨੂ ਆਈਟਮ
+a11y-android-role-radiomenuitem = ਰੇਡੀਓ ਮੇਨੂ ਇਕਾਈ
+a11y-android-role-textcontainer = ਪਾਠ ਕੰਨਟੇਨਰ
+a11y-android-role-togglebutton = ਤਬਦੀਲ ਬਟਨ
+a11y-android-role-treetable = ਲੜੀ ਸਾਰਣੀ
+a11y-android-role-caption = ਸੁਰਖੀ
+a11y-android-role-comboboxlist = ਕੰਬੋ ਬਾਕਸ ਸੂਚੀ
+a11y-android-role-comboboxoption = ਕੰਬੋ ਬਾਕਸ ਚੋਣ
+a11y-android-role-imagemap = ਚਿੱਤਰ ਨਕਸ਼ਾ
+a11y-android-role-listboxoption = ਸੂਚੀ ਬਾਕਸ ਚੋਣ
+a11y-android-role-listbox = ਸੂਚੀ ਬਾਕਸ
+a11y-android-role-flatequation = ਫਲੈਟ ਸਮੀਕਰਨ
+a11y-android-role-definitionlist = ਪਰਿਭਾਸ਼ਾ ਸੂਚੀ
+a11y-android-role-mathmltable = ਗਣਿਤ ਸਾਰਣੀ
+a11y-android-role-mathmlcell = ਸੈੱਲ
+a11y-android-role-mathmlenclosed = ਬਰੈਕਟਾਂ
+a11y-android-role-mathmlfraction = ਭਿੰਨ
+a11y-android-role-mathmlroot = ਰੂਟ
+a11y-android-role-mathmlsquareroot = ਵਰਗਮੂਲ
+a11y-android-role-subscript = ਪੈਰ 'ਚ
+a11y-android-role-superscript = ਘਾਤ
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = ਹੈਡਿੰਗ ਪੱਧਰ { $level }
+a11y-android-state-required = ਲੋੜੀਂਦਾ
+a11y-android-state-partially-checked = ਅਧੂਰਾ ਚੁਣਿਆ
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

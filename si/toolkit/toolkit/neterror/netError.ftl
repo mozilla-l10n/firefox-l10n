@@ -64,6 +64,52 @@ neterror-search-cta-learn-more = තව දැනගන්න
 
 neterror-pref-reset = ඔබගේ ජාලයේ ආරක්‍ෂණ සැකසුම් මෙයට හේතු විය හැකි බව පෙනෙයි. ඔබට පෙරනිමි සැකසුම් ප්‍රත්‍යර්පණය කිරීමට වුවමනා ද?
 
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = ඒ.ස.නි. නිවැරදි දැයි පරීක්‍ෂා කර නැවත උත්සාහ කරන්න.
+neterror-short-desc-net-reset = ලේඛනයේ දත්ත කිසිවක් නැත.
+neterror-short-desc-not-cached = මෙම පිටුව තවදුරටත් නොපවතී.
+neterror-short-desc-is-printing = මුද්‍රණය වීමේදී හෝ මුද්‍රණ පෙරදසුන තුළ ලේඛනය වෙනස් කළ නොහැකිය.
+neterror-short-desc-proxy-resolve-failure = ඔබ විසින් වින්‍යාස කළ ප්‍රතියුක්ත සේවාදායකය හමු නොවුණි. ප්‍රතියුක්ත සේවාදායකයේ සැකසුම් පරීක්‍ෂා කර නැවත උත්සාහ කරන්න.
+neterror-short-desc-proxy-connect-failure = ඔබ වින්‍යාස කර තිබෙන ප්‍රතියුක්ත සේවාදායකය සම්බන්ධ කර ගැනීමට තැත් කිරීමේදී සම්බන්ධතාව ප්‍රතික්‍ෂේප විය. ඔබගේ ප්‍රතියුක්ත සැකසුම් පරීක්‍ෂා කර යළි උත්සාහ කරන්න.
+neterror-short-desc-unsafe-content-type = ඔබ දැකීමට උත්සාහ කරන පිටුවෙහි විවෘත කිරීමට අවදානම් ගොනු වර්ගයක් අඩංගු බැවින් එය පෙන්වීමට නොහැකිය. දේශීය සේවාවක් නම් මෙම ගැටලුව පිළිබඳව අඩවියෙහි හිමිකරුවන්ට දන්වන්න.
+neterror-short-desc-csp-blocked = මෙම පිටුවට අන්තර්ගත ආරක්‍ෂණ ප්‍රතිපත්තියක් තිබේ, එය මේ ආකාරයෙන් පූරණය වීම වළක්වයි.
+neterror-short-desc-inadequate-security = අඩවිය නොසෑහෙන මට්ටමේ ආරක්‍ෂාවක් කතිකා කිරීමට උත්සාහ කෙරිණි.
+neterror-short-desc-denied-port-access = ආරක්‍ෂණ හේතුන් මත දෙන ලද තොට අංකයට ප්‍රවේශය අබල කර ඇත.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } ගොනුව හමු නොවුණි. ස්ථානය පරීක්‍ෂා කර නැවත උත්සාහ කරන්න.
+neterror-short-desc-file-access-denied = { $url } හි ගොනුව කියවීමට නොහැකිය.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } හමු නොවුණි. නම පරීක්‍ෂා කර නැවත උත්සාහ කරන්න.
+neterror-short-desc-net-timeout = { $hostname } වෙත සබැඳුමට තැත් කරන විට මෙහෙයුම කල් ඉකුත් විය.
+neterror-short-desc-malware-blocked = ප්‍රහාරක අඩවියක් ලෙස { $hostname } වාර්තා කර ඇත. ඔබගේ ආරක්‍ෂණ අභිප්‍රේත මත පදනම්ව අවහිර කර ඇත.
+neterror-short-desc-harmful-blocked = { $hostname } අඩවිය හානිකර යැයි වාර්තා කර ඇත. ඔබගේ ආරක්‍ෂණ අභිප්‍රේත මත පදනම්ව අවහිර කර ඇත.
+neterror-short-desc-deceptive-blocked = කූට පිටුවක් ලෙස { $hostname } වාර්තා කර ඇත. ඔබගේ ආරක්‍ෂණ අභිප්‍රේත මත පදනම්ව අවහිර කර ඇත.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort } සම්බන්ධ කර ගැනීමට තැත් කිරීමේදී සම්බන්ධතාව ප්‍රතික්‍ෂේප විය.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = යම් හේතුවක් මත { -brand-short-name } මෙම පිටුව පූරණය නොකරයි.
@@ -84,6 +130,12 @@ neterror-dns-not-found-hint-check-network-2 = ඔබගේ අන්තර්ජ
 neterror-dns-not-found-hint-firewall-2 = { -brand-short-name } සඳහා අන්තර්ජාල ප්‍රවේශයට අවසර තිබේදැයි බලන්න. (ඔබ සම්බන්‍ධිත නමුත් ගිනිපවුරක් පිටුපස විය හැකිය).
 neterror-dns-not-found-offline-hint-header = <strong>මේ ගැන ඔබට කුමක් කළ හැකිද?</strong>
 neterror-dns-not-found-offline-hint-reconnect = වයි-ෆයි විසන්ධි කර යළි සම්බන්‍ධ කරන්න.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -154,6 +206,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = <b>{ $mitm }</b> පිළ�
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = දෝෂයේ කේතය: { $responsestatus } { $responsestatustext }
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

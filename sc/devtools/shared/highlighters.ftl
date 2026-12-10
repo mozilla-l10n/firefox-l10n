@@ -29,3 +29,6 @@ remote-node-picker-notice-hide-button = Cua
 # Text displayed in a button inside the "simple-highlighters-message" toolbox
 # notification. "Settings" here refers to the DevTools settings panel.
 simple-highlighters-settings-button = Aberi sa cunfiguratzione
+# Text displayed in the Eyedropper, after a checkmark, when the user selects a
+# color and it is copied to the clipboard.
+eyedropper-color-copied = copiadu

@@ -3,6 +3,9 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Strings used in the status bar of the DevTools Network Panel
+
+
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
@@ -30,3 +33,10 @@ network-request-list-open-in-new-tab =
 network-request-list-start-performance-analysis =
     .label = प्रदर्शन विश्लेषण शुरू करू…
     .accesskey = A
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = अनुरोध बॉडी शामिल नहि केल गेल अछि
+network-har-response-bodies-not-included = प्रतिक्रिया बॉडी शामिल नहि कैल गेल अछि

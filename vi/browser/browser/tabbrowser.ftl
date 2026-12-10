@@ -136,6 +136,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     gần nhất sẽ vẫn mở.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Đóng thẻ
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Để hiển thị trang này, { -brand-short-name } phải gửi những thông tin làm lặp lại hành động đã thực hiện trước đó (chẳng hạn như một xác nhận tìm kiếm hoặc giao dịch).
+tabbrowser-confirm-repost-resend-button = Gửi lại
+
 ##
 
 # Variables:

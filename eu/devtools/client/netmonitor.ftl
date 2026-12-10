@@ -137,3 +137,10 @@ network-request-list-start-performance-analysis =
 network-request-list-use-as-fetch-in-console =
     .label = Erabili Fetch gisa kontsolan
     .accesskey = F
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = Eskaeren gorputzak ez dira sartuko.
+network-har-response-bodies-not-included = Erantzunen gorputzak ez dira sartuko.

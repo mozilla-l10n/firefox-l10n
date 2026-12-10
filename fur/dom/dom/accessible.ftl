@@ -42,7 +42,8 @@ a11y-landmark-main = principâl
 a11y-landmark-navigation = navigazion
 a11y-landmark-search = ricercje
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Contignût HTML
@@ -90,3 +91,59 @@ a11y-role-summary = sintesi
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% ros { $green }% vert { $blue }% blu
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = Sbare dal menù
+a11y-android-role-scrollbar = Sbare di scoriment
+a11y-android-role-menupopup = Menu a comparse
+a11y-android-role-pane = Veri
+a11y-android-role-toolbar = sbare dai impresč
+a11y-android-role-statusbar = Sbare di stât
+a11y-android-role-columnheader = intestadure di colone
+a11y-android-role-rowheader = intestadure di rie
+a11y-android-role-link = colegament
+a11y-android-role-outline = struture
+a11y-android-role-outlineitem = element de struture
+a11y-android-role-propertypage = pàgine des proprietâs
+a11y-android-role-combobox = casele combinade
+a11y-android-role-spinbutton = botòn di rotazion
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animazion
+a11y-android-role-buttonmenu = botòn dal menù
+a11y-android-role-whitespace = spazi blanc
+a11y-android-role-pagetablist = liste dai tab
+a11y-android-role-canvas = tele
+a11y-android-role-checkmenuitem = controle articul dal menù
+a11y-android-role-radiomenuitem = articul tarond dal menù
+a11y-android-role-textcontainer = recipient dal test
+a11y-android-role-togglebutton = botòn di scambio
+a11y-android-role-treetable = tabele a morâr
+a11y-android-role-caption = didascalìe
+a11y-android-role-comboboxlist = liste de casele cumbinade
+a11y-android-role-comboboxoption = opzion de casele cumbinade
+a11y-android-role-imagemap = mape de figure
+a11y-android-role-listboxoption = opzion
+a11y-android-role-listbox = casele de liste
+a11y-android-role-flatequation = Equasion platte
+a11y-android-role-definitionlist = Liste di definision
+a11y-android-role-mathmltable = tabele matematiche
+a11y-android-role-mathmlcell = cele
+a11y-android-role-mathmlenclosed = tra parentesis
+a11y-android-role-mathmlfraction = frazion
+a11y-android-role-mathmlroot = lidrîs
+a11y-android-role-mathmlsquareroot = lidrîs cuadrade
+a11y-android-role-subscript = deponent
+a11y-android-role-superscript = esponent
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = Livel di intestasion { $level }
+a11y-android-state-required = domandât
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

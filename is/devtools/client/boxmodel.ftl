@@ -25,3 +25,23 @@ boxmodel-properties-show-label = Sýna
 # Short label displayed next to the position property of a positioned element,
 # in front of the DOM node that is its offset parent.
 boxmodel-offset-parent = offset
+# Dimensions of the selected element, e.g. 100×200.
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+boxmodel-dimensions = { $width }×{ $height }
+
+## Labels read by screen readers, to communicate the visual information of the
+## box model in a more explicit form.
+
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+# Example: Size: Width 100, height 200
+boxmodel-size-label = Stærð: Breidd { $width }, hæð { $height }
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+#   $position (String): The value of the CSS position property, e.g. static.
+# Example: Dimensions: Width 100, height 200, position static
+boxmodel-info-label = Mál: Breidd { $width }, hæð { $height }, staðsetning { $position }

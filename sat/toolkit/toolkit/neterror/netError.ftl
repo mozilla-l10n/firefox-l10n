@@ -27,9 +27,68 @@ neterror-add-exception-button = ᱱᱚᱶᱟ ᱥᱟᱭᱤᱴ ᱞᱟᱹᱜᱤᱫ 
 neterror-settings-button = DNS ᱥᱟᱡᱟᱣᱠᱚ ᱵᱚᱫᱚᱞ ᱢᱮ
 neterror-view-certificate-link = ᱯᱚᱨᱢᱟᱱ ᱥᱟᱠᱟᱢ ᱧᱮᱞ ᱢᱮ
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = ᱱᱚᱠᱟ ᱵᱩᱡᱷᱟᱹᱣᱜ ᱠᱟᱱᱟ ᱟᱢᱟᱜ ᱱᱮᱴᱣᱟᱨᱠ ᱥᱟᱡᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱱᱚᱠᱟ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾ ᱟᱢ ᱫᱚ ᱢᱩᱞ ᱥᱟᱡᱟᱣ ᱞᱮᱠᱷᱟᱛᱮ ᱫᱩᱦᱲᱟᱹ ᱫᱚᱦᱚ ᱥᱟᱱᱟᱢ ᱠᱟᱱᱟ ᱥᱮ ?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱧᱮᱞ ᱢᱮ URL ᱫᱚ ᱴᱷᱤᱠ ᱟ ᱥᱮ ᱵᱟᱝᱟ ᱟᱨ ᱫᱩᱦᱲᱟᱹ ᱪᱮᱥᱴᱟᱭ ᱢᱮ ᱾
+neterror-short-desc-redirect-loop = ᱱᱚᱣᱟ URL ᱨᱮᱭᱟᱜ ᱫᱚᱦᱲᱟ ᱦᱩᱫᱤᱥ ᱮᱢ ᱥᱤᱢᱟᱹ ᱵᱟᱲᱛᱤ ᱭᱟᱠᱟᱱᱟ ᱾  ᱱᱮᱦᱚᱨᱟᱜ ᱥᱟᱦᱴᱟ ᱞᱟᱫᱮ  ᱵᱟᱝ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱠ ᱟ ᱾  ᱱᱚᱣᱟ  ᱯᱟᱞᱮᱱ ᱠᱩᱠᱤ ᱫᱟᱨᱟᱭ ᱛᱮ ᱟᱠᱮᱚᱴ ᱟᱠᱟᱱᱟ ᱾
+neterror-short-desc-net-reset = ᱫᱚᱞᱤᱞ ᱨᱮ ᱡᱟᱦᱟᱱᱟᱜ ᱰᱟᱴᱟ ᱵᱟᱹᱱᱩᱜᱼᱟ᱾
+neterror-short-desc-not-cached = ᱱᱚᱶᱟ ᱫᱚᱞᱤᱞ ᱟᱫᱚ ᱵᱟᱭ ᱧᱟᱢᱚᱜ ᱟ ᱾
+neterror-short-desc-net-offline = ᱟᱯᱷᱞᱟᱤᱱ ᱨᱮ ᱛᱟᱦᱮᱱ ᱡᱚᱦᱚᱜ ᱱᱚᱣᱟ ᱫᱚᱞᱤᱞ ᱵᱟᱝ ᱩᱫᱩᱜ ᱫᱟᱲᱮᱭᱟᱜ ᱟ ᱾ ᱟᱱᱞᱟᱤᱱ ᱪᱟᱞᱟᱜ ᱞᱟᱹᱜᱤᱫ ᱨᱮᱫ ᱢᱤᱱᱩ ᱠᱷᱚᱱ ᱯᱷᱞᱟᱤᱱ ᱠᱟᱹᱢᱤ  ᱵᱚᱸᱫ ᱢᱮ ᱾
+neterror-short-desc-is-printing = ᱪᱷᱟᱯᱟᱜ ᱟᱨ ᱵᱟᱝ ᱪᱷᱟᱯᱟ ᱢᱟᱲᱟᱝ ᱛᱮᱭᱟᱜ ᱧᱮᱞ ᱡᱚᱦᱚᱜ ᱫᱚᱞᱤᱞ ᱵᱟᱝ ᱵᱚᱫᱚᱞ ᱫᱟᱲᱮᱭᱟᱜ ᱟ .
+neterror-short-desc-proxy-resolve-failure = ᱮᱲᱮ ᱥᱨᱚᱣᱨ ᱟᱢᱮᱢ ᱛᱮᱭᱟᱨᱚ ᱞᱮᱫ ᱵᱟᱝ ᱧᱟᱢ ᱫᱟᱲᱮᱭᱟᱜ ᱟ. ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱟᱢᱟ ᱮᱲᱮ ᱥᱟᱡᱟᱣ ᱧᱮᱞ ᱢᱮ ᱟᱨ ᱫᱚᱦᱲᱟ ᱠᱩᱨᱩᱢᱩᱴᱩ ᱢᱮ ᱾
+neterror-short-desc-proxy-connect-failure = ᱡᱚᱱᱚᱲᱟᱣ ᱵᱟᱭ ᱥᱤᱠᱟᱹᱨ ᱞᱮᱫ ᱛᱟᱦᱮᱱᱟ ᱛᱤᱱ ᱨᱮ ᱮᱲᱮ  ᱥᱨᱚᱣᱨᱚ ᱥᱟᱸᱣ ᱥᱚᱢᱯᱚᱠ ᱠᱩᱨᱩᱢᱩᱴᱩᱭᱮᱫ ᱛᱟᱦᱮᱱᱟ ᱚᱠᱟ ᱟᱢᱮᱢ ᱛᱮᱭᱟᱨ ᱞᱮᱫ ᱟ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱟᱢᱟᱜ ᱮᱲᱮ ᱥᱟᱡᱟᱣ ᱧᱮᱸᱞ ᱢᱮ ᱟᱨ ᱫᱚᱦᱲᱟ ᱠᱩᱨᱩᱢᱩᱴᱩ ᱢᱮ ᱾
+neterror-short-desc-unsafe-content-type = ᱥᱟᱦᱴᱟ ᱟᱢ ᱧᱮᱞ ᱞᱟᱹᱜᱤᱫ ᱮᱢ ᱠᱩᱨᱩᱢᱩᱴᱩᱭᱮᱫ ᱵᱟᱝ ᱩᱫᱩᱜ ᱫᱟᱲᱮᱭᱟᱜ ᱟ ᱪᱮᱫᱟᱜ ᱡᱮ ᱱᱚᱣᱟ ᱨᱮᱫ ᱞᱮᱠᱟᱱ ᱨᱮ ᱢᱮᱱᱟᱜ ᱟ ᱚᱠᱟ ᱡᱷᱤᱡ ᱞᱟᱹᱜᱤᱫ ᱡᱟᱹᱯᱛᱤ ᱵᱟᱭ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱠ ᱾ ᱱᱚᱣᱟ ᱫᱤᱜᱜᱷᱟ ᱵᱟᱰᱟᱭ ᱦᱚᱪᱚ ᱞᱟᱹᱜᱤᱫ ᱛᱮ ᱣᱮᱵ ᱥᱟᱭᱤᱴ ᱢᱟᱹᱞᱤᱠ ᱥᱚᱢᱯᱚᱠ ᱮᱢ ᱾
+neterror-short-desc-csp-blocked = ᱱᱚᱶᱟ ᱥᱟᱦᱴᱟ ᱨᱮ ᱡᱤᱱᱤᱥ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱱᱤᱛᱤ ᱢᱮᱱᱟᱜᱼᱟ ᱡᱟᱦᱟᱸ ᱫᱚ ᱱᱚᱠᱟ ᱦᱤᱥᱟᱹᱵᱽ ᱛᱮ ᱞᱟᱫᱮ ᱠᱷᱚᱱ ᱢᱟᱱᱟᱭᱟᱭ ᱾
+neterror-short-desc-xfo-blocked = ᱱᱚᱶᱟ ᱥᱟᱦᱴᱟ ᱨᱮ ᱫᱚ ᱢᱤᱫᱴᱟᱝ X-ᱯᱷᱨᱮᱢ-ᱚᱯᱥᱚᱱ ᱱᱤᱛᱤ ᱢᱮᱱᱟᱜᱼᱟ ᱡᱟᱦᱟᱸ ᱫᱚ ᱱᱚᱶᱟ ᱦᱤᱥᱟᱹᱵ ᱛᱮ ᱞᱟᱫᱮ ᱠᱷᱚᱱ ᱟᱴᱠᱟᱣ ᱮ ᱠᱟᱱᱟᱭ ᱾
+neterror-short-desc-inadequate-security = ᱣᱮᱵᱽᱥᱟᱭᱤᱴ ᱫᱚ ᱢᱤᱫᱴᱟᱝ ᱵᱟᱝ ᱯᱚᱨᱡᱟᱯᱛ ᱞᱮᱣᱮᱞ ᱨᱮᱭᱟᱜ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱢᱟᱱᱟ ᱮᱫᱟᱭ ᱾
+neterror-short-desc-network-protocol-error = { -brand-short-name } ᱫᱚ ᱢᱤᱫᱴᱟᱝ ᱱᱮᱴᱣᱟᱨᱠ ᱯᱨᱚᱴᱚᱠᱚᱞ ᱱᱤᱭᱟᱢ ᱵᱟᱭ ᱢᱟᱱᱟᱣ ᱞᱮᱫᱟᱭ ᱡᱟᱦᱟᱸ ᱫᱚ ᱥᱟᱡᱟᱣ ᱵᱟᱭ ᱜᱟᱱᱚᱜᱼᱟ ᱾
+neterror-short-desc-denied-port-access = ᱡᱟᱹᱯᱛᱤ ᱠᱟᱨᱚᱱ ᱞᱟᱹᱜᱤᱫ ᱛᱤᱸᱜᱩᱱ ᱴᱷᱟᱸᱣ ᱦᱟᱹᱵᱤᱪ ᱟᱹᱛᱩᱨ ᱵᱟᱝ ᱦᱩᱭ ᱦᱚᱪᱚ ᱟᱠᱟᱱᱟ ᱾
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = ᱨᱮᱫ { $url } ᱵᱟᱝ ᱧᱟᱢ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱴᱷᱟᱶ ᱧᱮᱞ ᱢᱮ ᱟᱨ ᱫᱚᱦᱲᱟ ᱠᱩᱨᱩᱢᱩᱴᱩᱭ ᱢᱮ ᱾
+neterror-short-desc-file-access-denied = ᱨᱮᱫ { $url } ᱫᱚ ᱯᱟᱲᱦᱟᱣ ᱵᱟᱝ ᱜᱟᱱᱚᱜ ᱠᱟᱱᱟ ᱾
+neterror-short-desc-corrupted-content = { $url } ᱨᱮ ᱢᱮᱱᱟᱜ ᱥᱟᱭᱤᱴ ᱫᱚ ᱱᱮᱴᱣᱟᱨᱠ ᱯᱨᱚᱴᱚᱠᱚᱞ ᱱᱤᱭᱚᱢ ᱵᱟᱝ ᱢᱟᱱᱟᱣ ᱠᱮᱜᱼᱟᱭ ᱡᱟᱦᱟᱸ ᱫᱚ ᱥᱟᱡᱟᱣ ᱵᱟᱭ ᱜᱟᱱᱚᱜᱼᱟ ᱾
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } ᱵᱟᱝ ᱧᱟᱢ ᱞᱮᱱᱟ ᱾ ᱫᱟᱭᱟᱠᱟᱛᱮ ᱧᱩᱛᱩᱢ ᱧᱮᱞ ᱢᱮ ᱟᱨ ᱫᱩᱦᱲᱟᱹ ᱪᱮᱥᱴᱟᱭ ᱢᱮ ᱾
+neterror-short-desc-net-timeout = { $hostname }  ᱥᱚᱢᱯᱚᱠ ᱞᱟᱹᱜᱤᱫ ᱠᱩᱨᱩᱢᱩᱴᱩ ᱡᱚᱦᱚᱜ ᱠᱟᱹᱢᱤ ᱚᱠᱛᱚ ᱯᱟᱨᱚᱢᱮᱱᱟ ᱾
+neterror-short-desc-malware-blocked = { $hostname } ᱨᱮ ᱥᱟᱭᱤᱴ ᱢᱤᱫ ᱢᱩᱸᱦᱟᱹᱝ ᱞᱮᱠᱟ ᱨᱤᱯᱚᱨᱚᱴ ᱟᱠᱟᱱᱟ ᱟᱨ ᱟᱢᱟᱜ ᱡᱟᱹᱯᱛᱤ ᱠᱩᱥᱤᱭᱟᱜ ᱨᱮ ᱵᱟᱹᱭᱥᱟᱹᱣ ᱟᱠᱚᱴ ᱟᱠᱟᱱᱟ ᱾
+neterror-short-desc-harmful-blocked = { $hostname } ᱨᱮ ᱢᱮᱱᱟᱜ ᱥᱟᱭᱤᱴ ᱫᱚ ᱠᱷᱟᱹᱛᱨᱟ ᱜᱮᱭᱟ ᱟᱨ ᱟᱢᱟᱜ ᱥᱮᱠᱭᱚᱨᱟᱹᱴᱭ ᱯᱨᱤᱯᱷᱮᱨᱮᱱᱥ ᱦᱤᱥᱟᱹᱵ ᱛᱮ ᱵᱞᱚᱠ ᱟᱠᱟᱱᱟ ᱾
+neterror-short-desc-unwanted-blocked = { $hostname } ᱨᱮ ᱢᱮᱱᱟᱜ ᱥᱟᱭᱤᱴ ᱫᱚ ᱵᱮᱠᱟᱨ ᱥᱚᱯᱷᱴᱣᱮᱨ ᱠᱚ ᱵᱟᱛᱚᱣ ᱟᱨ ᱟᱢᱟᱜ ᱥᱮᱠᱭᱚᱨᱟᱹᱴᱭ ᱯᱨᱤᱯᱷᱮᱨᱮᱱᱥ ᱦᱤᱥᱟᱹᱵ ᱛᱮ ᱵᱞᱚᱠ ᱟᱠᱟᱱᱟ ᱾
+neterror-short-desc-deceptive-blocked = { $hostname } ᱨᱮ ᱢᱮᱱᱟᱜ ᱥᱟᱭᱤᱴ ᱫᱚ ᱠᱷᱟᱹᱛᱨᱟ ᱟᱨ ᱮᱲᱮ ᱜᱮᱭᱟ ᱢᱮᱱᱛᱮ ᱠᱚ ᱠᱷᱚᱵᱚᱨ ᱟᱠᱟᱫᱼᱟ ᱟᱨ ᱟᱢᱟᱜ ᱥᱮᱠᱭᱚᱨᱟᱹᱴᱭ ᱯᱨᱤᱯᱷᱮᱨᱮᱱᱥ ᱦᱤᱥᱟᱹᱵ ᱛᱮ ᱵᱞᱚᱠ ᱟᱠᱟᱱᱟ ᱾
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = ᱥᱚᱢᱯᱚᱨᱠ ᱠᱩᱨᱩᱢᱩᱴᱩ ᱡᱚᱠᱷᱟᱜ ᱡᱚᱱᱚᱲᱟᱣ ᱵᱟᱭ ᱦᱮᱸᱞᱮᱛ ᱛᱟᱦᱮᱸᱱᱟ { $hostAndPort } ᱾
+neterror-short-desc-net-interrupt = { $hostAndPort } ᱡᱚᱱᱚᱲᱟᱣ ᱵᱟᱝ ᱟᱸᱥ ᱞᱮᱠᱟᱛᱮ ᱚᱪᱚᱜ ᱮᱱᱟ ᱾ ᱛᱤᱱᱟᱹᱜ ᱜᱟᱱ ᱰᱟᱴᱟ ᱩᱪᱟᱹᱲ ᱡᱟᱦᱟᱱ ᱮᱱᱟ ᱾
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = ᱱᱚᱶᱟ ᱠᱚ ᱢᱤᱫ ({ $protocols }) ᱫᱚ ᱢᱤᱫ ᱧᱩᱛᱩᱢ ᱚᱞ ᱦᱚᱪᱚ ᱜᱟᱯᱟᱛᱮ ᱵᱟᱝ ᱠᱟᱱᱟ ᱟᱨ ᱵᱟᱝ ᱱᱚᱶᱟ ᱠᱟᱛᱷᱟ ᱨᱮ ᱵᱟᱛᱟᱣ ᱵᱟᱭ ᱮᱢ ᱠᱟᱱᱟ ᱾
 
 ## Specific error messages
 
@@ -45,6 +104,12 @@ neterror-dns-not-found-hint-header = <strong>ᱡᱩᱫᱤ ᱟᱢ ᱴᱷᱤᱠ �
 neterror-dns-not-found-hint-try-again = ᱛᱟᱭᱚᱢ ᱛᱮ ᱫᱩᱦᱲᱟᱹ ᱠᱩᱨᱩᱢᱩᱴᱩᱭ ᱢᱮ
 neterror-dns-not-found-hint-check-network = ᱟᱢᱟᱜ ᱱᱮᱴᱣᱟᱤᱠ ᱡᱚᱱᱚᱲᱟᱣ ᱧᱮᱞ ᱵᱤᱲᱟᱣ ᱢᱮ
 neterror-dns-not-found-hint-firewall = ᱧᱮᱞ ᱢᱮ ᱡᱮ { -brand-short-name } ᱴᱷᱮᱱ ᱣᱮᱵᱽ (ᱟᱢ ᱡᱩᱲᱟᱹᱣ ᱠᱚᱜᱼᱟᱢ ᱢᱮᱱᱠᱷᱟᱱ ᱯᱷᱟᱭᱟᱨᱣᱟᱞ ᱛᱟᱭᱚᱢ ᱨᱮ) ᱟᱫᱮᱨ ᱞᱟᱹᱜᱤᱫ ᱫᱚᱨᱠᱟᱨ ᱦᱚᱠ ᱢᱮᱱᱟᱜᱼᱟ ᱥᱮ ᱵᱟᱝᱟ
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -133,6 +198,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts =
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> ᱴᱷᱮᱱ ᱫᱚ ᱢᱤᱫ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱱᱤᱛᱤ ᱱᱤᱭᱚᱢ ᱢᱮᱱᱟᱜᱼᱟ ᱡᱟᱦᱟᱸ ᱫᱚ HTTP ᱥᱴᱨᱤᱠᱴ ᱴᱨᱟᱱᱥᱯᱚᱴ ᱥᱮᱠᱭᱚᱨᱤᱴᱤ (HSTS) ᱢᱮᱱᱛᱮ ᱠᱚ ᱢᱮᱱᱟ, ᱡᱟᱦᱟᱸ ᱢᱮᱱ ᱫᱚ { -brand-short-name } ᱜᱟᱱ ᱜᱮ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱥᱟᱹᱦᱤᱡ ᱠᱚ ᱡᱩᱲᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾ ᱱᱚᱶᱟ ᱥᱟᱭᱤᱴ ᱨᱮ ᱪᱟᱞᱟᱣ ᱞᱟᱹᱛᱤᱫ ᱪᱷᱟᱰ ᱵᱟᱝ ᱥᱮᱞᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

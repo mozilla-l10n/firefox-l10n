@@ -160,6 +160,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     fitxa aktiboa irekita mantenduko da.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Itxi fitxak
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Orria bistaratzeko, { -brand-short-name }(e)k aurretik bidalitako informazioa birbidali behar da. Honek aurretik eginiko edozein ekintza (bilaketak edo eskaeren berrespenak, adibidez) berriz egitea eragingo du.
+tabbrowser-confirm-repost-resend-button = Birbidali
+
 ##
 
 # Variables:

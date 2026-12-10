@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = Luchdaidhean a-nuas
 downloads-panel =
     .aria-label = Luchdaidhean a-nuas
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = Luchdaidhean a-nuas
 
 ##
 
@@ -45,6 +50,12 @@ downloads-file-deleted = Chaidh am faidhle a sguabadh às
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Chan eil fhios dè cho mòr 's a tha e
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Feuch ris an luchdadh a-nuas às ùr
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Sguir dhen luchdadh a-nuas
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -89,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Seall san lorgaire
            *[other] Seall sa phasgan
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Seall san lorgaire
+       *[other] Seall sa phasgan
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -142,6 +158,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Fosgail no thoir air falbh faidhle
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Seall barrachd fiosrachaidh
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Fosgail am faidhle
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Seall barrachd fiosrachaidh
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -169,6 +191,12 @@ downloading-file-opens-in-some-time-2 =
     .value = A’ dol ga fhosgladh nuair a bhios e deiseil…
 downloading-file-click-to-open =
     .value = Fosgail e nuair a bhios e deiseil…
+downloading-file-opens-in-hours-and-minutes-3 = Ga fhosgladh ann an { $hours }u { $minutes }m…
+downloading-file-opens-in-minutes-3 = Ga fhosgladh ann an { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = Ga fhosgladh ann an { $minutes }m { $seconds }d…
+downloading-file-opens-in-seconds-3 = Ga fhosgladh ann an { $seconds }s…
+downloading-file-opens-in-some-time-3 = A’ dol ga fhosgladh nuair a bhios e deiseil…
+downloading-file-click-to-open-2 = Fosgail e nuair a bhios e deiseil…
 
 ##
 
@@ -269,6 +297,12 @@ downloads-blocked-malware = Tha bìoras no bathar droch-rùnach san fhaidhle seo
 downloads-blocked-potentially-unwanted = Dh'fhaoidte gun dèan am faidhle seo cron air a' choimpiutair agad.
 downloads-blocked-potentially-insecure = Cha deach am faidhle a luchdadh a-nuas ri linn amharas air cunnart tèarainteachd.
 downloads-blocked-uncommon = Cha luchdaichear a-nuas am faidhle seo gu tric.
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads

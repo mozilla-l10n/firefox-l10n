@@ -46,7 +46,8 @@ a11y-role-section-footer = pied de section
 # The role description for a section header.
 a11y-role-section-header = en-tête de section
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Contenu HTML
@@ -94,3 +95,60 @@ a11y-role-summary = résumé
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red } % rouge { $green } % vert { $blue } % bleu
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = barre de menus
+a11y-android-role-scrollbar = barre de défilement
+a11y-android-role-menupopup = menu popup
+a11y-android-role-pane = panneau
+a11y-android-role-toolbar = barre d’outils
+a11y-android-role-statusbar = barre d’état
+a11y-android-role-columnheader = en-tête de colonne
+a11y-android-role-rowheader = en-tête de ligne
+a11y-android-role-link = lien
+a11y-android-role-outline = plan
+a11y-android-role-outlineitem = élément de plan
+a11y-android-role-propertypage = propriété de page
+a11y-android-role-combobox = liste déroulante
+a11y-android-role-spinbutton = bouton à deux positions
+a11y-android-role-diagram = diagramme
+a11y-android-role-animation = animation
+a11y-android-role-buttonmenu = bouton de menu
+a11y-android-role-whitespace = espace
+a11y-android-role-pagetablist = liste d’onglets
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = élément de menu à cocher
+a11y-android-role-radiomenuitem = élément de menu avec bouton radio
+a11y-android-role-textcontainer = conteneur de texte
+a11y-android-role-togglebutton = bouton à bascule
+a11y-android-role-treetable = arborescence
+a11y-android-role-caption = légende
+a11y-android-role-comboboxlist = liste déroulante
+a11y-android-role-comboboxoption = option de liste déroulante
+a11y-android-role-imagemap = image découpée
+a11y-android-role-listboxoption = option
+a11y-android-role-listbox = liste
+a11y-android-role-flatequation = équation
+a11y-android-role-definitionlist = liste de définitions
+a11y-android-role-mathmltable = tableau mathématique
+a11y-android-role-mathmlcell = cellule
+a11y-android-role-mathmlenclosed = entre parenthèses
+a11y-android-role-mathmlfraction = fraction
+a11y-android-role-mathmlroot = racine
+a11y-android-role-mathmlsquareroot = racine carrée
+a11y-android-role-subscript = subscript
+a11y-android-role-superscript = superscript
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = niveau de titre { $level }
+a11y-android-state-required = requis
+a11y-android-state-partially-checked = partiellement coché
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

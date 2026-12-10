@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = ডাউনলোড
 downloads-panel =
     .aria-label = ডাউনলোড
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = ডাউনলোড
 
 ##
 
@@ -30,6 +35,12 @@ downloads-file-moved-or-missing = ফাইল সরানো হয়েছে �
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = আকার অজানা
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = পুনরায় ডাউনলোড করুন
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ডাউনলোড বাতিল করুন
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -81,6 +92,12 @@ downloads-cmd-choose-open =
     .tooltiptext = ফাইলটি খুলুন বা মুছে ফেলুন
 downloads-cmd-choose-open-panel =
     .aria-label = ফাইলটি খুলুন বা মুছে ফেলুন
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
+downloads-show-more-information-2 = আরও তথ্য প্রদর্শন করো
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = ফাইল খুলুন
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
 downloads-show-more-information =

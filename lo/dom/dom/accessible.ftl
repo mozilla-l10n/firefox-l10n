@@ -26,11 +26,14 @@ a11y-action-cycle = ວົງມົນ
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = ປ້າຍ
+a11y-landmark-complementary = ປະກອບ
 a11y-landmark-main = ສ່ວນຫຼັກ
 a11y-landmark-navigation = ການນຳທາງ
 a11y-landmark-search = ຄົ້ນຫາ
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML ເນື້ອຫາ
@@ -46,6 +49,7 @@ a11y-role-definition = ຄຳນິຍາມ
 a11y-role-search-text-field = ປ່ອງຄົ້ນຫາຂໍ້ຄວາມ
 a11y-role-alert = ການແຈ້ງເຕືອນ
 a11y-role-alert-dialog = ກ່ອງໂຕ້ຕອບການແຈ້ງເຕືອນ
+a11y-role-dialog = ກ່ອງໂຕ້ຕອບ
 a11y-role-article = ບົດຄວາມ
 a11y-role-document = ເອກະສານ
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
@@ -61,3 +65,62 @@ a11y-role-timer = ໂຕຈັບເວລາ
 a11y-role-tooltip = ເຄັດລັບເຄື່ອງມື
 a11y-role-separator = ໂຕແບ່ງ
 a11y-role-tab-panel = ແຜງແຖບ
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = ແຖບເມນູ
+a11y-android-role-scrollbar = ແຖບເລື່ອນ
+a11y-android-role-menupopup = ເມນູປັອບອັບ
+a11y-android-role-pane = ຫນ້າຕ່າງ
+a11y-android-role-toolbar = ແຖບເຄື່ອງມື
+a11y-android-role-statusbar = ແຖບສະຖານະ
+a11y-android-role-columnheader = ຫົວຖັນ
+a11y-android-role-rowheader = ຫົວແຖວ
+a11y-android-role-link = ລີ້ງ
+a11y-android-role-outline = ໂຄງຮ່າງ
+a11y-android-role-outlineitem = ລາຍການໃນໂຄງຮ່າງ
+a11y-android-role-propertypage = ຫນ້າຄຸນສົມບັດ
+a11y-android-role-combobox = ກ່ອງຕົວເລືອກ
+a11y-android-role-spinbutton = ປູ່ມຫມຸນ
+a11y-android-role-diagram = ແຜນພາບ
+a11y-android-role-animation = ພາບເຄື່ອນໄຫວ
+a11y-android-role-buttonmenu = ປຸ່ມເມນູ
+a11y-android-role-whitespace = ຊ່ອງວ່າງ
+a11y-android-role-pagetablist = ລາຍການແທັບ
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = ລາຍການເມນູແບບຫລາຍຕົວເລືອກ
+a11y-android-role-radiomenuitem = ລາຍການເມນູແບບຕົວເລືອກດຽວ
+a11y-android-role-textcontainer = ຕົວບັນຈຸຂໍ້ຄວາມ
+a11y-android-role-togglebutton = ປຸ່ມສະລັບຄ່າ
+a11y-android-role-treetable = ຕາຕະລາງແບບຕົ້ນໄມ້
+a11y-android-role-caption = ປ້າຍບັນລະຍາຍ
+a11y-android-role-comboboxlist = ລາຍການກ່ອງຕົວເລືອກ
+a11y-android-role-comboboxoption = ການຕັ້ງຄ່າກ່ອງຕົວເລືອກ
+a11y-android-role-imagemap = ແຜນທີ່ຮູບພາບ
+a11y-android-role-listboxoption = ຕົວເລືອກ
+a11y-android-role-listbox = ກອ່ງລາຍຊື່
+a11y-android-role-flatequation = ສົມຜົນ flat
+a11y-android-role-definitionlist = ລາຍການຄຳນິຍາມ
+a11y-android-role-mathmltable = ຕາຕະລາງຄະນິດສາດ
+a11y-android-role-mathmlcell = ເຊວ
+a11y-android-role-mathmlenclosed = ຄັດຕິດ
+a11y-android-role-mathmlfraction = ເສດສ່ວນ
+a11y-android-role-mathmlroot = root
+a11y-android-role-mathmlsquareroot = ຖອນຫາກ
+a11y-android-role-subscript = ຕົວຫ້ອຍ
+a11y-android-role-superscript = ຕົວຍົກ
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = ຫົວຂໍ້ລຳດັບທີ່ { $level }
+a11y-android-state-required = ຕ້ອງການ
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

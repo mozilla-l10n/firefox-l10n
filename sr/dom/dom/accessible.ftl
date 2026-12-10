@@ -42,7 +42,8 @@ a11y-landmark-main = главно
 a11y-landmark-navigation = навигација
 a11y-landmark-search = потражи
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML садржај
@@ -90,3 +91,60 @@ a11y-role-summary = сажетак
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% црвене, { $green }% зелене, { $blue }% плаве
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = трака са менијем
+a11y-android-role-scrollbar = линија за скроловање
+a11y-android-role-menupopup = искачући мени
+a11y-android-role-pane = панел
+a11y-android-role-toolbar = трака са алаткама
+a11y-android-role-statusbar = статусна трака
+a11y-android-role-columnheader = заглавље колоне
+a11y-android-role-rowheader = заглавље реда
+a11y-android-role-link = веза
+a11y-android-role-outline = оквир
+a11y-android-role-outlineitem = ставка оквира
+a11y-android-role-propertypage = страница са својствима
+a11y-android-role-combobox = combo поље
+a11y-android-role-spinbutton = дугме за мењање вредности
+a11y-android-role-diagram = дијаграм
+a11y-android-role-animation = анимација
+a11y-android-role-buttonmenu = мени са дугмадима
+a11y-android-role-whitespace = размак
+a11y-android-role-pagetablist = списак језичака
+a11y-android-role-canvas = платно
+a11y-android-role-checkmenuitem = ставка check менија
+a11y-android-role-radiomenuitem = ставка radio менија
+a11y-android-role-textcontainer = садржалац текста
+a11y-android-role-togglebutton = toggle дугме
+a11y-android-role-treetable = табела стабла
+a11y-android-role-caption = натпис
+a11y-android-role-comboboxlist = листа combo поља
+a11y-android-role-comboboxoption = опције combo поља
+a11y-android-role-imagemap = мапа слике
+a11y-android-role-listboxoption = опције листа
+a11y-android-role-listbox = листа
+a11y-android-role-flatequation = линеарна једначина
+a11y-android-role-definitionlist = листа дефиниција
+a11y-android-role-mathmltable = табела
+a11y-android-role-mathmlcell = ћелија
+a11y-android-role-mathmlenclosed = ограђен
+a11y-android-role-mathmlfraction = разломак
+a11y-android-role-mathmlroot = корен
+a11y-android-role-mathmlsquareroot = квадратни корен
+a11y-android-role-subscript = индекс
+a11y-android-role-superscript = експонент
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = ниво угнежђивања { $level }
+a11y-android-state-required = обавезно
+a11y-android-state-partially-checked = делимично проверено
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

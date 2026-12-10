@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = பதிவிறக்கங்கள்
 downloads-panel =
     .aria-label = பதிவிறக்கங்கள்
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = பதிவிறக்கங்கள்
 
 ##
 
@@ -30,6 +35,18 @@ downloads-file-moved-or-missing = கோப்பு நகர்ந்துவ
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = தெரியாத அளவு
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = பதிவிறக்கத்தை மீட்டெடு
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = பதிவிறக்கத்தை ரத்து செய்
+
+## Displayed in the downloads context menu for files that can be opened.
+## Variables:
+##   $handler (String) - The name of the mime type's default file handler.
+##   Example: "Notepad", "Acrobat Reader DC", "7-Zip File Manager"
+
 
 ##
 
@@ -77,12 +94,27 @@ downloads-cmd-choose-open-panel =
     .aria-label = கோப்பை நீக்கு அல்லது திற
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = கூடுதல் தகவலைக் காட்டு
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = கோப்பைத் திற
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = கூடுதல் தகவலைக் காட்டு
 # Displayed when hovering a complete download, indicates that it's possible to
 # open the file using an app available in the system.
 downloads-open-file =
     .value = கோப்பைத் திற
+
+## Displayed when the user clicked on a download in process. Indicates that the
+## downloading file will be opened after certain amount of time using an app
+## available in the system.
+## Variables:
+##   $hours (number) - Amount of hours left till the file opens.
+##   $seconds (number) - Amount of seconds left till the file opens.
+##   $minutes (number) - Amount of minutes till the file opens.
+
 
 ##
 
@@ -104,6 +136,15 @@ downloads-history =
 # that we are showing the details of a single download.
 downloads-details =
     .title = விவரங்களைப் பதிவிறக்கு
+
+## These strings are displayed in the private browsing view of the downloads panel
+
+
+## Displayed when a site attempts to automatically download many files.
+## Variables:
+##   $num (number) - Number of blocked downloads.
+##   $url (string) - The url of the suspicious site, stripped of http, https and www prefix.
+
 
 ##
 
@@ -146,6 +187,12 @@ downloads-state-blocked-parental-controls = பெற்றோர் கட்�
 downloads-blocked-malware = இக்கோப்பு ஒரு நச்சுநிரல் அல்லது மால்வேரைக் கொண்டுள்ளது.
 downloads-blocked-potentially-unwanted = இக்கோப்பு உங்கள் கணினியை பாதிக்கலாம்.
 downloads-blocked-uncommon = இந்த கோப்பு பொதுவாக பதிவிறக்கப்படாதது
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads

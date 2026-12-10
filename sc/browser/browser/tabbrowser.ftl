@@ -151,6 +151,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     ativa at a abarrare aberta.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Serra is ischedas
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Pro ammustrare sa pàgina, { -brand-short-name } depet imbiare informatzione chi at a repìtere cale si siat atzione (comente una chirca o una cunfirma de petitzione) fata prima.
+tabbrowser-confirm-repost-resend-button = Torra·dda a imbiare
+
 ##
 
 # Variables:
@@ -244,6 +250,16 @@ tab-group-description = { $tabGroupName } — Grupu de ischedas
 tab-context-unnamed-group =
     .label = Grupu chene nòmine
 tab-group-name-default = Grupu chene nòmine
+
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+
+## When collapsed, the tab group label's aria-description will indicate
+## whether the hover menu is open or closed.
+
 
 ##
 
@@ -353,3 +369,6 @@ tab-context-separate-split-view =
     .label = Serra s’ischermu partzidu
     .accesskey = S
 tab-context-badge-new = Nou
+
+## Manage Split View (icon in the address bar & three-dot menu in the footer)
+

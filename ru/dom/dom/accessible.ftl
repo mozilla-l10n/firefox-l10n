@@ -46,7 +46,8 @@ a11y-role-section-footer = нижний колонтитул раздела
 # The role description for a section header.
 a11y-role-section-header = заголовок раздела
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Содержимое HTML
@@ -94,3 +95,60 @@ a11y-role-summary = сводка
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% красный { $green }% зелёный { $blue }% синий
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = панель меню
+a11y-android-role-scrollbar = панель прокрутки
+a11y-android-role-menupopup = всплывающее меню
+a11y-android-role-pane = панель
+a11y-android-role-toolbar = панель инструментов
+a11y-android-role-statusbar = панель состояния
+a11y-android-role-columnheader = заголовок столбца
+a11y-android-role-rowheader = заголовок строки
+a11y-android-role-link = ссылка
+a11y-android-role-outline = очертание
+a11y-android-role-outlineitem = элемент очертания
+a11y-android-role-propertypage = страница свойства
+a11y-android-role-combobox = комбинированное окно
+a11y-android-role-spinbutton = кнопка-карусель
+a11y-android-role-diagram = диаграмма
+a11y-android-role-animation = анимация
+a11y-android-role-buttonmenu = меню кнопки
+a11y-android-role-whitespace = пустое пространство
+a11y-android-role-pagetablist = список вкладок
+a11y-android-role-canvas = холст
+a11y-android-role-checkmenuitem = элемент меню флажков
+a11y-android-role-radiomenuitem = элемент радиоменю
+a11y-android-role-textcontainer = контейнер с текстом
+a11y-android-role-togglebutton = кнопка-переключатель
+a11y-android-role-treetable = таблица дерево
+a11y-android-role-caption = подпись
+a11y-android-role-comboboxlist = список комбинированного окна
+a11y-android-role-comboboxoption = опция комбинированного окна
+a11y-android-role-imagemap = карта изображения
+a11y-android-role-listboxoption = опция
+a11y-android-role-listbox = окно списка
+a11y-android-role-flatequation = плоское уравнение
+a11y-android-role-definitionlist = список определений
+a11y-android-role-mathmltable = математическая таблица
+a11y-android-role-mathmlcell = ячейка
+a11y-android-role-mathmlenclosed = вложено
+a11y-android-role-mathmlfraction = дробь
+a11y-android-role-mathmlroot = корень
+a11y-android-role-mathmlsquareroot = квадратный корень
+a11y-android-role-subscript = нижний индекс
+a11y-android-role-superscript = верхний индекс
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = уровень заголовка { $level }
+a11y-android-state-required = требуется
+a11y-android-state-partially-checked = частично выбрано
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

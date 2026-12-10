@@ -148,6 +148,12 @@ tabbrowser-confirm-caretbrowsing-checkbox = Ur iy-id-skan ara akka d asawen tana
 tabbrowser-confirm-close-all-duplicate-tabs-title = Mdel accaren i d-yettεawden?
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Mdel accaren
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Akken asebter-a ad d-ittusken, issefk talɣut yettwaznen yakan sɣuṛ { -brand-short-name } ad tettuceggeɛ tikelt-nniḍen. Aya ad isniles yal tigawt (am unadi neɣ asentem n tladna) yettwaslekmen yakan.
+tabbrowser-confirm-repost-resend-button = Azen i tikelt-nniḍen
+
 ##
 
 # Variables:
@@ -236,6 +242,16 @@ tab-context-unnamed-group =
     .label = Agraw s war isem
 tab-group-name-default = Agraw s war isem
 
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+
+## When collapsed, the tab group label's aria-description will indicate
+## whether the hover menu is open or closed.
+
+
 ##
 
 tab-group-editor-action-new-tab =
@@ -274,6 +290,11 @@ tab-group-overflow-count-tooltip =
        *[other] { $tabCount } n waccaren nniḍen
     }
 
+## The tab groups list provides a list of all open tab groups and saved tab
+## groups in one place. When the user has no tab groups, the list instead
+## recommends that the user create a tab group.
+
+
 ## Open/saved tab group context menu
 
 # For a tab group open in any window, clicking this will create a new
@@ -303,3 +324,9 @@ tab-group-context-open-saved-group-in-new-window =
 
 tab-note-panel-add-note-new-badge =
     .label = Amaynut
+
+## Split View
+
+
+## Manage Split View (icon in the address bar & three-dot menu in the footer)
+

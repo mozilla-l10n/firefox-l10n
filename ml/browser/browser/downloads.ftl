@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = ഇറക്കിവയ്ക്കലുകൾ
 downloads-panel =
     .aria-label = ഇറക്കിവയ്ക്കലുകൾ
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = ഇറക്കിവയ്ക്കലുകൾ
 
 ##
 
@@ -42,6 +47,12 @@ downloads-file-moved-or-missing = ഫയൽ ഇവിടുന്നു മാ�
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = അപരിചിതമായ വ്യാപ്തി
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = ഇറക്കിവയ്ക്കാൻ വീണ്ടും ശ്രമിക്കുക
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ഇറക്കിവയ്ക്കുന്നതു് റദ്ദാക്കുക
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -86,6 +97,11 @@ downloads-cmd-show-panel-2 =
             [macos] അറയിൽ കാണിക്കുക
            *[other] അറയിൽ കാണിക്കുക
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] അറയിൽ കാണിക്കുക
+       *[other] അറയിൽ കാണിക്കുക
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -139,6 +155,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = ഫയല്‍ തുറക്കുകയോ നീക്കം ചെയ്യുകയോ ചെയ്യുക
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = കൂടുതൽ വിവരങ്ങൾ കാണിക്കുക
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = ഫയല്‍ തുറക്കുക
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = കൂടുതൽ വിവരങ്ങൾ കാണിക്കുക
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -166,6 +188,12 @@ downloading-file-opens-in-some-time-2 =
     .value = പൂർത്തിയാകുമ്പോൾ തുറക്കും...
 downloading-file-click-to-open =
     .value = തീരുമ്പോൾ തുറക്കുക
+downloading-file-opens-in-hours-and-minutes-3 = { $hours }മണിക്കൂ‌ർ { $minutes } മിനിറ്റിൽ തുറക്കും
+downloading-file-opens-in-minutes-3 = { $minutes } മിനിറ്റിൽ തുറക്കും
+downloading-file-opens-in-minutes-and-seconds-3 = { $minutes } മിനിറ്റു് { $seconds } സെക്കണ്ടിൽ തുറക്കും
+downloading-file-opens-in-seconds-3 = { $seconds } നിമിഷങ്ങളിൽ തുറക്കും...
+downloading-file-opens-in-some-time-3 = പൂർത്തിയാകുമ്പോൾ തുറക്കും...
+downloading-file-click-to-open-2 = തീരുമ്പോൾ തുറക്കുക
 
 ##
 
@@ -265,6 +293,12 @@ downloads-state-blocked-parental-controls = പേരന്റ് നിയന�
 downloads-blocked-malware = ഈ ഫയലില്‍ ഒരു വൈറസോ മാല്‍വെയറോ ഉണ്ട്.
 downloads-blocked-potentially-unwanted = ഈ ഫയല്‍ നിങ്ങളുടെ കമ്പ്യൂട്ടറിനു് പ്രശ്നമുണ്ടാക്കാം.
 downloads-blocked-uncommon = ഈ ഫയൽ സാധാരണയായി ഇറക്കിവയ്ക്കാറില്ല.
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads

@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = اطلاعات روش پردا�
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } در تلاش است اطلاعات روش پرداخت ذخیره‌شده را حذف کند. دسترسی به این حساب Windows را در زیر تأیید کنید.
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name } در تلاش است اطلاعات روش پرداخت ذخیره‌شده را حذف کند.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = گزینه‌های پرکردن خودکار فرم
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = گزینه‌های پرکردن خودکار فرم
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = هرگز کارت‌ها را ذخیره نکنید
     .accessKey = ن
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = به‌روزرسانی کارت؟
 credit-card-update-doorhanger-description = کارتی که باید به‌روزرسانی شود:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = { -brand-short-name } �
 credit-card-capture-dismiss-button =
     .label = رد کردن
     .accessKey = ر
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =

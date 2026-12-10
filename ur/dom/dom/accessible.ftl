@@ -26,11 +26,14 @@ a11y-action-cycle = دورہ
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = بینر
+a11y-landmark-complementary = اعزازی
 a11y-landmark-main = مین
 a11y-landmark-navigation = نیویگیشن
 a11y-landmark-search = تلاش کریں
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML کا مواد
@@ -66,3 +69,62 @@ a11y-role-tab-panel = ٹیب پینل
 a11y-role-highlight = نمایاں کریں
 # The role description for the HTML summary element.
 a11y-role-summary = خلاصہ
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = مینیوبار
+a11y-android-role-scrollbar = طومار بار
+a11y-android-role-menupopup = مینیو پوپ اپ
+a11y-android-role-pane = پین
+a11y-android-role-toolbar = ٹولبار
+a11y-android-role-statusbar = حالت بار
+a11y-android-role-columnheader = کالم سر تحریر
+a11y-android-role-rowheader = صف سر تحریر
+a11y-android-role-link = لنک
+a11y-android-role-outline = آؤٹ لائن
+a11y-android-role-outlineitem = شے آؤٹ لائن کریں
+a11y-android-role-propertypage = خاصیت صفحہ
+a11y-android-role-combobox = طومار خانہ
+a11y-android-role-spinbutton = سپن بٹن
+a11y-android-role-diagram = ڈایا گرام
+a11y-android-role-animation = حرکت اندازی
+a11y-android-role-buttonmenu = بٹن مینیو
+a11y-android-role-whitespace = سفید فاصلہ
+a11y-android-role-pagetablist = ٹیب فہرست
+a11y-android-role-canvas = کینوس
+a11y-android-role-checkmenuitem = مینیو شے پڑتال کریں
+a11y-android-role-radiomenuitem = ریڈیو مینیو شہ
+a11y-android-role-textcontainer = متن حامل
+a11y-android-role-togglebutton = بٹن ٹوگل کریں
+a11y-android-role-treetable = شجر جدول
+a11y-android-role-caption = کیپشن
+a11y-android-role-comboboxlist = طومار خانہ فہرست
+a11y-android-role-comboboxoption = طومار خانہ اختیار
+a11y-android-role-imagemap = نقش کا نقشہ
+a11y-android-role-listboxoption = اختیار
+a11y-android-role-listbox = فہرست خانہ
+a11y-android-role-flatequation = سپاٹ مساوات
+a11y-android-role-definitionlist = تعریف فہرست
+a11y-android-role-mathmltable = میتھ جدول
+a11y-android-role-mathmlcell = سیل
+a11y-android-role-mathmlenclosed = احاطہ کردہ
+a11y-android-role-mathmlfraction = کسر
+a11y-android-role-mathmlroot = جڑ
+a11y-android-role-mathmlsquareroot = مربع اساس
+a11y-android-role-subscript = زیر نوشت
+a11y-android-role-superscript = بالا نوشت
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = { $level } سطح کی سرخی
+a11y-android-state-required = مطلوب
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

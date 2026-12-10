@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = Beureukaih teukeubah
 downloads-panel =
     .aria-label = Beureukaih teukeubah
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = Beureukaih teukeubah
 
 ##
 
@@ -24,6 +29,12 @@ downloads-file-moved-or-missing = Beureukaih ka jipinah ho laén atawa pih ka ga
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Hana Jituri seunipat
+
+## Displayed in the downloads context menu for files that can be opened.
+## Variables:
+##   $handler (String) - The name of the mime type's default file handler.
+##   Example: "Notepad", "Acrobat Reader DC", "7-Zip File Manager"
+
 
 ##
 
@@ -41,8 +52,42 @@ downloads-cmd-choose-open-panel =
     .aria-label = Peuhah atawa Böh Beureukaih
 # Displayed when hovering a complete download, indicates that it's possible to
 # open the file using an app available in the system.
+downloads-open-file-2 = Peuhah Beureukaih
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
 downloads-open-file =
     .value = Peuhah Beureukaih
+
+## Displayed when the user clicked on a download in process. Indicates that the
+## downloading file will be opened after certain amount of time using an app
+## available in the system.
+## Variables:
+##   $hours (number) - Amount of hours left till the file opens.
+##   $seconds (number) - Amount of seconds left till the file opens.
+##   $minutes (number) - Amount of minutes till the file opens.
+
+
+##
+
+
+## These strings are displayed in the private browsing view of the downloads panel
+
+
+## Displayed when a site attempts to automatically download many files.
+## Variables:
+##   $num (number) - Number of blocked downloads.
+##   $url (string) - The url of the suspicious site, stripped of http, https and www prefix.
+
+
+##
+
+
+## Download errors
+
+
+## Download states, displayed in the status line of each download in the
+## Downloads Panel and the Downloads View.
+
 
 ## These strings are shown in the status line and in the details sub-panel
 ## for some types of blocked downloads.
@@ -50,6 +95,12 @@ downloads-open-file =
 downloads-blocked-malware = Na virus atawa malware lam beureukaih nyoë.
 downloads-blocked-potentially-unwanted = Beureukaih nyoë mungkén jipeureulöh komputer droëneuh.
 downloads-blocked-uncommon = Beureukaih nyoë hana that kayém jidownload.
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads

@@ -158,6 +158,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = ਡੁਪਲੀਕੇਟ ਟ
 tabbrowser-confirm-close-all-duplicate-tabs-text = ਅਸੀਂ ਇਸ ਟੈਬ ਵਿੱਚ ਡੁਪਲੀਕੇਟ ਟੈਬਾਂ ਨੂੰ ਬੰਦ ਕਰਾਂਗੇ। ਆਖਰੀ ਸਰਗਰਮ ਟੈਬ ਹਮੇਸ਼ਾਂ ਖੁੱਲ੍ਹੀ ਰਹੇਗੀ।
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = ਟੈਬਾਂ ਨੂੰ ਬੰਦ ਕਰੋ
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = ਇਹ ਸਫ਼ਾ ਵੇਖਣ ਵਾਸਤੇ, { -brand-short-name } ਵਲੋਂ ਪਹਿਲਾਂ ਭੇਜੀ ਜਾਣਕਾਰੀ ਨੂੰ ਮੁੜ-ਸੈੱਟ ਭੇਜਣਾ ਲਾਜ਼ਮੀ ਹੈ। ਇਸ ਨਾਲ ਕੋਈ ਵੀ ਐਕਸ਼ਨ (ਜਿਵੇਂ ਕਿ ਖੋਜ ਜਾਂ ਭੇਜਣਾ), ਜੋ ਕਿ ਪਹਿਲਾਂ ਕੀਤੇ ਗਏ ਹਨ, ਰਪੀਟ ਕੀਤੇ ਜਾਣਗੇ।
+tabbrowser-confirm-repost-resend-button = ਮੁੜ-ਭੇਜੋ
+
 ##
 
 # Variables:

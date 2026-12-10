@@ -71,6 +71,9 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Cluich { $tabCount } taba
         }
 
+## Tooltips for tab audio control
+
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -111,6 +114,10 @@ tabbrowser-confirm-close-windows-button =
 tabbrowser-confirm-close-tabs-with-key-title = A bheil thu airson an uinneag a dhùnadh is { -brand-short-name } a dhùnadh?
 tabbrowser-confirm-close-tabs-with-key-button = Fàg { -brand-short-name }
 
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+
 ## Confirmation dialog when opening multiple tabs simultaneously
 
 tabbrowser-confirm-open-multiple-tabs-title = Dearbhadh an fhosglaidh
@@ -128,6 +135,15 @@ tabbrowser-confirm-open-multiple-tabs-checkbox = Thoir rabhadh dhomh ma tha mi g
 tabbrowser-confirm-caretbrowsing-title = Brabhsadh carait
 tabbrowser-confirm-caretbrowsing-message = Cuiridh tu brabhsadh carait air is dheth le F7. Cuiridh an gleus seo carait ghluasadach ann an duilleag-lìn agus ’s urrainn dhut teacsa a thaghadh leis a’ mheur-chlàr leis. A bheil thu airson brabhsadh carait a chur air a-nis?
 tabbrowser-confirm-caretbrowsing-checkbox = Na seall am bogsa-còmhraidh seo dhomh a-rithist.
+
+## Confirmation dialog for closing all duplicate tabs
+
+
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Gus an duilleag seo a shealltainn dhut, feumaidh { -brand-short-name } fiosrachadh a chur gus gnìomh sam bith a rinn thu roimhe (can lorg no dearbhadh òrduigh) a dhèanamh a-rithist.
+tabbrowser-confirm-repost-resend-button = Ath-sheòl
 
 ##
 
@@ -169,7 +185,43 @@ tabbrowser-ctrl-tab-list-all-tabs =
            *[other] Seall na tabaichean air fad ({ $tabCount })
         }
 
+## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+
+##
+
+
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+
+## When collapsed, the tab group label's aria-description will indicate
+## whether the hover menu is open or closed.
+
+
+##
+
+
+## The tab groups list provides a list of all open tab groups and saved tab
+## groups in one place. When the user has no tab groups, the list instead
+## recommends that the user create a tab group.
+
+
+## Open/saved tab group context menu
+
+
 ## Tab Notes
 
 tab-note-panel-add-note-new-badge =
     .label = Ùr
+
+## Split View
+
+
+## Manage Split View (icon in the address bar & three-dot menu in the footer)
+

@@ -30,11 +30,15 @@ a11y-action-click-ancestor = ᱦᱟᱯᱲᱟᱢ ᱨᱮ ᱚᱛᱚᱭ ᱢᱮ
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = ᱵᱮᱱᱚᱨ
+a11y-landmark-complementary = ᱡᱩᱴᱤᱡᱟᱜ
+a11y-landmark-region = ᱴᱚᱴᱷᱟ
 a11y-landmark-main = ᱢᱩᱬᱩᱛ
 a11y-landmark-navigation = ᱯᱟᱱᱛᱮ ᱚᱲᱟᱜ
 a11y-landmark-search = ᱯᱟᱱᱛᱮ
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML ᱡᱤᱱᱤᱥ
@@ -74,3 +78,62 @@ a11y-role-highlight = ᱪᱤᱱᱦᱟᱹᱯᱟᱜ
 a11y-role-details = ᱵᱤᱵᱨᱚᱬ ᱠᱚ
 # The role description for the HTML summary element.
 a11y-role-summary = ᱥᱟᱨᱛᱮᱫ
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = ᱢᱤᱱᱩ ᱵᱟᱨ
+a11y-android-role-scrollbar = ᱥᱠᱨᱚᱞ ᱵᱟᱨ
+a11y-android-role-menupopup = ᱢᱤᱱᱩ ᱯᱚᱯ ᱚᱯ
+a11y-android-role-pane = ᱯᱮᱱ
+a11y-android-role-toolbar = ᱴᱩᱞᱵᱟᱨ
+a11y-android-role-statusbar = ᱫᱚᱥᱟ ᱵᱟᱨ
+a11y-android-role-columnheader = ᱠᱟᱸᱫᱷᱟ ᱪᱮᱛᱟᱱ ᱚᱞ
+a11y-android-role-rowheader = ᱛᱷᱟᱨ ᱪᱮᱛᱟᱱ ᱚᱞ
+a11y-android-role-link = ᱠᱷᱚᱸᱡᱟ
+a11y-android-role-outline = ᱨᱩᱯ ᱛᱮᱭᱟᱨ
+a11y-android-role-outlineitem = ᱨᱩᱯ ᱛᱚᱭᱟᱨ ᱡᱤᱱᱤᱥ
+a11y-android-role-propertypage = ᱜᱩᱱ ᱥᱟᱦᱴᱟ
+a11y-android-role-combobox = ᱠᱚᱢᱵᱟ ᱵᱟᱠᱥᱟ
+a11y-android-role-spinbutton = ᱟᱹᱪᱩᱨᱟᱜ ᱵᱩᱛᱟᱢ
+a11y-android-role-diagram = ᱜᱟᱨ ᱛᱮ ᱵᱮᱱᱟᱣ
+a11y-android-role-animation = ᱦᱩᱞᱟᱹᱥ
+a11y-android-role-buttonmenu = ᱵᱩᱛᱟᱢ ᱢᱤᱱᱩ
+a11y-android-role-whitespace = ᱯᱩᱸᱰ ᱯᱷᱟᱸᱠᱟ
+a11y-android-role-pagetablist = ᱴᱮᱵᱽ ᱛᱟᱹᱞᱠᱟ
+a11y-android-role-canvas = ᱪᱤᱛᱟᱹᱨ ᱯᱷᱟᱸᱠᱟ
+a11y-android-role-checkmenuitem = ᱢᱤᱱᱩ ᱡᱤᱱᱤᱥ ᱧᱮᱞ
+a11y-android-role-radiomenuitem = ᱨᱮᱰᱤᱭᱳ ᱢᱤᱱᱩ ᱡᱤᱱᱤᱥ
+a11y-android-role-textcontainer = ᱚᱱᱚᱞ ᱫᱚᱦᱚᱦᱟᱜ
+a11y-android-role-togglebutton = ᱴᱚᱜᱟᱞ ᱵᱩᱛᱟᱢ
+a11y-android-role-treetable = ᱫᱟᱨᱮ ᱵᱩᱛᱟᱢ
+a11y-android-role-caption = ᱧᱩᱛᱩᱢ ᱮᱢ
+a11y-android-role-comboboxlist = ᱠᱚᱢᱵᱟ ᱵᱚᱠᱥᱟ ᱛᱟᱹᱞᱠᱟ
+a11y-android-role-comboboxoption = ᱠᱚᱢᱵᱟ ᱵᱟᱠᱥᱟ ᱟᱯᱱᱟᱨ ᱢᱚᱱᱮ ᱛᱮᱭᱟᱜ
+a11y-android-role-imagemap = ᱪᱤᱛᱟᱹᱨ ᱢᱮᱯ
+a11y-android-role-listboxoption = ᱢᱚᱱᱮ ᱛᱮᱭᱟᱜ
+a11y-android-role-listbox = ᱞᱤᱥᱤ ᱵᱟᱠᱚᱥ
+a11y-android-role-flatequation = ᱪᱟᱯᱲᱟ ᱵᱟᱨᱟᱵᱟᱨᱤ
+a11y-android-role-definitionlist = ᱩᱯᱩᱨᱩᱢ ᱞᱤᱥᱴᱤ
+a11y-android-role-mathmltable = ᱮᱞᱠᱷᱟ ᱴᱮᱵᱩᱞ
+a11y-android-role-mathmlcell = ᱠᱚᱴᱨᱤ
+a11y-android-role-mathmlenclosed = ᱵᱚᱱᱫᱚ ᱟᱠᱟᱱᱟ
+a11y-android-role-mathmlfraction = ᱵᱷᱟᱜᱽ
+a11y-android-role-mathmlroot = ᱨᱩᱴ
+a11y-android-role-mathmlsquareroot = ᱥᱠᱣᱮᱨ ᱨᱩᱴ
+a11y-android-role-subscript = ᱥᱟᱹᱵᱥᱠᱨᱤᱯᱴ
+a11y-android-role-superscript = ᱥᱩᱯᱟᱹᱨᱥᱠᱨᱤᱯᱴ
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = ᱪᱮᱛᱟᱱ ᱧᱩᱛᱩᱢ ᱛᱟᱷ { $level }
+a11y-android-state-required = ᱞᱟᱜᱛᱤ ᱞᱮᱱᱟ
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

@@ -25,9 +25,68 @@ neterror-return-to-previous-page-button = Nanikàj rukù
 neterror-return-to-previous-page-recommended-button = Nanikàj ruku' (Sa sā' huin)
 neterror-view-certificate-link = Ni'io' sertifikado
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Rû’ huaj sisī konfigurasiûn si seguridâ internet ‘iaj hua sa huā dànanj. Ruhuât nanìka dàj rû’ hua niñanj ‘naj da’ nahuin sà’aj aj?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Ni'iaj si Hua hue'è URL ni garahuè ñu râ.
+neterror-short-desc-redirect-loop = Ngà ûta ga'ì garanj huet ngà URL na. Nù ga'ue nayi'nin pajina na. Si ruhuaj ni rayi'ì nej cookies huin.
+neterror-short-desc-net-reset = Nītaj nūnj nù riña ñanj na ma.
+neterror-short-desc-not-cached = Nitaj ñanj na nū sā a'man.
+neterror-short-desc-net-offline = Si ga'uè ni'ajt ñanj ngà nitaj si hua Konektadot. Si ruhuat gi'iaj sunt ni guxūn da'nga'a riña 'na' modo Konektado.
+neterror-short-desc-is-printing = Si ga'ue naduna riña ñanj na sisī hìaj narit ñadu'ua asi ma si ni'iajt dàj narit ma.
+neterror-short-desc-proxy-resolve-failure = Proxy gi'iàt nī nitaj nari' aga' na. Ni'iaj si hua hue'uej ni garahuè ñut.
+neterror-short-desc-proxy-connect-failure = Nù ga'ue gatù riña servidor Proxy anin ruhuat. Ni'iaj si hua hue'ej ni garahuè ñut.
+neterror-short-desc-unsafe-content-type = Pagina ruhuat na'nint nī si ga'ue dìganj ma'ān dadin' gàhuin nī nū ngò yi'īi riña ma. Ga'ninj ngò nuguan'anj ga'anj riña nej dugui; dugumîn Sitio Web na.
+neterror-short-desc-csp-blocked = Hua nej sa dugumî sa mà riña pagina na ni yi'ì dan na'uej man nayi'nïn ma dannàj.
+neterror-short-desc-xfo-blocked = Nikāj pajinâ nan ‘ngō nuguan’ gù’nàj X-Frame-Options yi’ì dan na’uēj man nayi’nïn man dànanj.
+neterror-short-desc-inadequate-security = Naguin ran doj rayi'i pagina ñan gaché nu'.
+neterror-short-desc-network-protocol-error = Nari' { -brand-short-name } 'ngō protokolô hua a'nan' nī si ga'ue nahuin man.
+neterror-short-desc-denied-port-access = Nitaj si hùaj gàtut riña anin ruhuat dàdin' àhì hua man.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Nù nari'ij sa gu'naj { $url }. Ni'iaj si hua hue'ej ni garahuè ñu râ.
+neterror-short-desc-file-access-denied = Sa gu'naj { $url } nitaj si ranga' hue'e.
+neterror-short-desc-corrupted-content = Sitio { $url } gatuj riña nga sa hua a'nan ni si ga'ue nahuin ma.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } nù ganari'ij ma. Gi'iaj suntuj u nī ni'iajt si hua hue'ej ni garahuè ñu râ.
+neterror-short-desc-net-timeout = Ganauij diu guenda gache nu' riña { $hostname }.
+neterror-short-desc-malware-blocked = Sitiô { $hostname } ni 'ngo sitiô yi'ìi huin yi'ì dan narrán aga' na ma dadin' daj gà' gataj na'anjt gunï.
+neterror-short-desc-harmful-blocked = Hìaj nayi'nïn sitiô nan { $hostname } sanī gānarán riñaj dadin’ nīka sa yì’ìi.
+neterror-short-desc-unwanted-blocked = Sitiô nu riña { $hostname } ni 'ngo sitiô yi'ìi huin ma ni narrán aga' na riñaj dadin' gà' dànj gataj na'anjt gunï ma.
+neterror-short-desc-deceptive-blocked = Sitiô { $hostname } ni 'ngo sitiô yi'ìi huin yi'ì dan narrán aga' na ma dadin' daj gà' gataj na'anjt gunï.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Nù garayinaj gatù riña { $hostAndPort }.
+neterror-short-desc-net-interrupt = Conexión gua nga { $hostAndPort } ni ganarān ma'ān mā. Hua da'j si datot ni gana'nì sa'aj.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Hua go'ngò nej sa ({ $protocols }) ni si ga'ue na'nint ñuna.
 
 ## Specific error messages
 
@@ -36,6 +95,18 @@ neterror-load-error-try-again = Hua chruj riña sitiô nan asi giyichin' man si 
 neterror-load-error-connection = Sisi na'ue nayi'nïn ngà' si 'ngo pâjina, ni'iaj si hua koneksiûn.
 neterror-load-error-firewall = Sisi hua rán rayi'î si aga't 'iaj proxi, ni'iaj sisi nan { -brand-short-name } ga'nïn gatut riña Web.
 neterror-captive-portal = Da'uit gayi'ìt sesiôn asij gachrin gatut riña internet.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -107,6 +178,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Sisī nitāj si râj sun y�
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> hua 'ngo sa dugumin ma gu'naj ma HTTP Strict Transport Security (HSTS), sa gata ruaj huin si { -brand-short-name } man 'nga na gi'iaj sunj. Si ga'ue ahuin si gataj gà gatut riña sitio na.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

@@ -26,11 +26,13 @@ a11y-action-cycle = Percorrer
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-region = rexón
 a11y-landmark-main = principal
 a11y-landmark-navigation = navegación
 a11y-landmark-search = buscar
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Conteníu HTML
@@ -68,3 +70,26 @@ a11y-role-highlight = elementu rescampláu
 a11y-role-details = detalles
 # The role description for the HTML summary element.
 a11y-role-summary = sumariu
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-pane = panel
+a11y-android-role-link = enllaz
+a11y-android-role-diagram = diagrama
+a11y-android-role-animation = animación
+a11y-android-role-canvas = llenzu
+a11y-android-role-listboxoption = opción
+a11y-android-role-mathmlcell = caxella
+a11y-android-role-mathmlfraction = fraición
+a11y-android-role-mathmlsquareroot = raíz cuadrada
+
+## Object descriptions and states announced by TalkBack on Android.
+
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

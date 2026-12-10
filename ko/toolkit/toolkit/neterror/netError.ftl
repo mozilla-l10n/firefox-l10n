@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = 연결의 보안이 유지되지 않을 수 있습니다
     .message = 특정 앱이나 서비스가 이 사이트에서 주고받는 암호화된 트래픽을 조회할 수 있습니다.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = URL이 맞는지 확인하고 다시 시도하세요.
+neterror-short-desc-redirect-loop = 이 URL에 대한 리디렉션 한도를 초과했습니다. 요청한 페이지를 로드할 수 없습니다. 차단된 쿠키 때문일 수 있습니다.
+neterror-short-desc-client-socket-misconfiguration = 클라이언트가 잘못 설정되어 서버와 통신하는 방법을 알 수 없습니다.
+neterror-short-desc-net-reset = 문서에 데이터가 없습니다.
+neterror-short-desc-not-cached = 이 문서는 더 이상 사용할 수 없습니다.
+neterror-short-desc-net-offline = 오프라인에서는 이 문서를 표시 할 수 없습니다. 온라인으로 전환하려면, 파일 메뉴에서 오프라인으로 작업을 선택 취소하세요.
+neterror-short-desc-is-printing = 인쇄 중 또는 미리 보기에서는 문서를 수정할 수 없습니다.
+neterror-short-desc-proxy-resolve-failure = 구성한 프록시 서버를 찾을 수 없습니다. 프록시 설정을 확인하고 다시 시도하세요.
+neterror-short-desc-proxy-connect-failure = 구성한 프록시 서버에 접속하려고 할 때 연결이 거부되었습니다. 프록시 설정을 확인하고 다시 시도하세요.
+neterror-short-desc-unsafe-content-type = 현재 보시려는 페이지는 열기에 안전하지 않은 형식의 파일을 포함하고 있어 표시할 수 없습니다. 웹 사이트 관리자에게 연락하여 이 문제를 알려주실 수 있습니다.
+neterror-short-desc-addon-blocked = 안전을 위해 사이트 차단됨.
+neterror-short-desc-csp-blocked = 이 페이지에는 이러한 방식으로 로드되지 않도록 하는 콘텐츠 보안 정책이 있습니다.
+neterror-short-desc-xfo-blocked = 이 페이지에는 이 컨텍스트에서 로드되지 않도록 하는 X-Frame-Options 정책이 있습니다.
+neterror-short-desc-inadequate-security = 웹 사이트가 부적절한 보안 수준의 연결을 시도했습니다.
+neterror-short-desc-network-protocol-error = { -brand-short-name }에서 복구할 수 없는 네트워크 프로토콜 위반이 발생했습니다.
+neterror-short-desc-http-auth-scheme-disabled = 사이트에서 요청한 인증 방법이 연결 설정에 의해 비활성화되었습니다.
+neterror-short-desc-basic-http-auth-disabled = 누군가 사이트를 사칭하여 정보를 훔칠 수 있습니다. 연결 설정이 잘못되었을 수도 있습니다.
+neterror-short-desc-denied-port-access = 보안상의 이유로 지정된 포트 번호에 대한 액세스가 비활성화되었습니다.
+neterror-short-desc-coop-coep = 보안 구성이 이전 페이지와 일치하지 않기 때문에 이 페이지가 로드되지 않았습니다.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } 파일을 찾을 수 없습니다. 위치를 확인하고 다시 시도하세요.
+neterror-short-desc-file-access-denied = { $url }의 파일을 읽을 수 없습니다.
+neterror-short-desc-http-error-page = { $url }에서 오류를 반환했습니다.
+neterror-short-desc-server-error = { $url }에 일시적인 문제가 생겼거나 이동되었을 수도 있습니다.
+neterror-short-desc-corrupted-content = { $url }의 사이트에서 복구할 수 없는 네트워크 프로토콜 위반이 발생했습니다.
+neterror-short-desc-invalid-header-value = { $url }가 웹 보안 표준에서 허용하지 않는 빈 문자를 포함하는 헤더를 보냈습니다.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } 서버를 찾을 수 없습니다. 이름을 확인하고 다시 시도하세요.
+neterror-short-desc-net-timeout = { $hostname }에 접속하려고 할 때 작업 시간이 초과되었습니다.
+neterror-short-desc-malware-blocked = { $hostname }의 사이트는 공격 사이트로 신고되어 보안 설정에 따라 차단되었습니다.
+neterror-short-desc-harmful-blocked = { $hostname }의 사이트는 잠재적으로 유해한 사이트로 신고되어 보안 설정에 따라 차단되었습니다.
+neterror-short-desc-unwanted-blocked = { $hostname }의 사이트는 사용자 동의 없이 설치하는 소프트웨어를 제공하는 것으로 신고되어 보안 설정에 따라 차단되었습니다.
+neterror-short-desc-deceptive-blocked = { $hostname }의 웹 페이지는 가짜 사이트로 신고되어 보안 설정에 따라 차단되었습니다.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort }에 접속하려고 할 때 연결이 거부되었습니다.
+neterror-short-desc-net-interrupt = { $hostAndPort }에 대한 연결이 예기치 않게 종료되었습니다. 일부 데이터가 전송되었을 수 있습니다.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = 다음 ({ $protocols }) 중 하나가 등록된 프로토콜이 아니거나 이 컨텍스트에서 허용되지 않습니다.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name }가 어떠한 이유로 인하여 이 페이지를 읽을 수 없습니다.

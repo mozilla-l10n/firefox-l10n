@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = Baixades
 downloads-panel =
     .aria-label = Baixades
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = Baixades
 
 ##
 
@@ -42,6 +47,12 @@ downloads-file-moved-or-missing = Falta el fitxer o s'ha mogut
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Mida desconeguda
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Reintenta la baixada
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Cancel·la la baixada
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -76,6 +87,11 @@ downloads-cmd-show-panel-2 =
             [macos] Mostra-ho en el Finder
            *[other] Obre la carpeta on es troba
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Mostra-ho en el Finder
+       *[other] Obre la carpeta on es troba
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -126,6 +142,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Obri o elimina el fitxer
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Mostra més informació
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Obri el fitxer
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Mostra més informació
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -151,6 +173,11 @@ downloading-file-opens-in-seconds-2 =
     .value = S'obrirà d'ací a { $seconds } s…
 downloading-file-opens-in-some-time-2 =
     .value = S'obrirà quan acabi…
+downloading-file-opens-in-hours-and-minutes-3 = S'obrirà d'ací a { $hours } h i { $minutes } min…
+downloading-file-opens-in-minutes-3 = S'obrirà d'ací a { $minutes } min…
+downloading-file-opens-in-minutes-and-seconds-3 = S'obrirà d'ací a { $minutes } min i { $seconds } s…
+downloading-file-opens-in-seconds-3 = S'obrirà d'ací a { $seconds } s…
+downloading-file-opens-in-some-time-3 = S'obrirà quan acabi…
 
 ##
 
@@ -172,6 +199,15 @@ downloads-history =
 # that we are showing the details of a single download.
 downloads-details =
     .title = Detalls de la baixada
+
+## These strings are displayed in the private browsing view of the downloads panel
+
+
+## Displayed when a site attempts to automatically download many files.
+## Variables:
+##   $num (number) - Number of blocked downloads.
+##   $url (string) - The url of the suspicious site, stripped of http, https and www prefix.
+
 
 ##
 
@@ -229,6 +265,12 @@ downloads-blocked-malware = Este fitxer conté un virus o programari maliciós.
 downloads-blocked-potentially-unwanted = Este fitxer podria malmetre l'ordinador.
 downloads-blocked-potentially-insecure = No s'ha baixat el fitxer: risc potencial de seguretat.
 downloads-blocked-uncommon = Este no és un fitxer que es baixe sovint.
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads

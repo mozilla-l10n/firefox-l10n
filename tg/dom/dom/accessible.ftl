@@ -42,7 +42,8 @@ a11y-landmark-main = асосӣ
 a11y-landmark-navigation = паймоиш
 a11y-landmark-search = ҷустуҷӯ
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Муҳтавои HTML
@@ -90,3 +91,59 @@ a11y-role-summary = ҷамъбаст
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% сурх { $green }% сабз { $blue }% кабуд
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = навори меню
+a11y-android-role-scrollbar = навори ҳаракат
+a11y-android-role-menupopup = менюи зоҳиршаванда
+a11y-android-role-pane = лавҳа
+a11y-android-role-toolbar = навори абзорҳо
+a11y-android-role-statusbar = навори вазъият
+a11y-android-role-columnheader = сарлавҳаи сутун
+a11y-android-role-rowheader = сарлавҳаи қатор
+a11y-android-role-link = пайванд
+a11y-android-role-outline = тарҳ
+a11y-android-role-outlineitem = унсури тарҳ
+a11y-android-role-propertypage = саҳифаи хусусият
+a11y-android-role-combobox = қуттии мураккаб
+a11y-android-role-spinbutton = тугмаи печутоб
+a11y-android-role-diagram = нақша
+a11y-android-role-animation = ҳаракатдиҳӣ
+a11y-android-role-buttonmenu = менюи тугма
+a11y-android-role-whitespace = фазои холӣ
+a11y-android-role-pagetablist = рӯйхати варақаҳо
+a11y-android-role-canvas = саҳна
+a11y-android-role-checkmenuitem = унсури менюи байрақдор
+a11y-android-role-radiomenuitem = унсури менюи нуқтадор
+a11y-android-role-textcontainer = дарбаргирандаи матн
+a11y-android-role-togglebutton = тугмаи қатъу васл
+a11y-android-role-treetable = ҷадвали дарахтшакл
+a11y-android-role-caption = зернавис
+a11y-android-role-comboboxlist = рӯйхати қуттии мураккаб
+a11y-android-role-comboboxoption = имкони қуттии мураккаб
+a11y-android-role-imagemap = харитаи тасвир
+a11y-android-role-listboxoption = имкон
+a11y-android-role-listbox = қуттии рӯйхат
+a11y-android-role-flatequation = муодилаи ҳамвор
+a11y-android-role-definitionlist = рӯйхати таърифҳо
+a11y-android-role-mathmltable = ҷадвали риёзиёт
+a11y-android-role-mathmlcell = катак
+a11y-android-role-mathmlenclosed = замима
+a11y-android-role-mathmlfraction = каср
+a11y-android-role-mathmlroot = реша
+a11y-android-role-mathmlsquareroot = решаи мураббаъ
+a11y-android-role-subscript = зернавис
+a11y-android-role-superscript = болонавис
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = сатҳи сарлавҳаи { $level }
+a11y-android-state-required = ҳатмист
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

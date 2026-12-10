@@ -83,3 +83,10 @@ network-request-list-open-in-style-editor =
 network-request-list-start-performance-analysis =
     .label = Fuɗɗo Ƴeewndo Jaawgol golle…
     .accesskey = A
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = Ɓalli ɗaɓɓaaɗe ɗee njeyaaka heen.
+network-har-response-bodies-not-included = Ɓalli jaabtol ngol njeyaaka heen.

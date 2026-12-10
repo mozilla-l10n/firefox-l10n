@@ -46,7 +46,8 @@ a11y-role-section-footer = troedyn adran
 # The role description for a section header.
 a11y-role-section-header = troedyn pennyn
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Cynnwys HTML
@@ -94,3 +95,60 @@ a11y-role-summary = crynodeb
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% coch { $green }% gwyrdd { $blue }% glas
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = bar dewislen
+a11y-android-role-scrollbar = bar sgrolio
+a11y-android-role-menupopup = llamlen dewislen
+a11y-android-role-pane = paen
+a11y-android-role-toolbar = bar offer
+a11y-android-role-statusbar = bar statws
+a11y-android-role-columnheader = pennyn colofn
+a11y-android-role-rowheader = pennyn rhes
+a11y-android-role-link = dolen
+a11y-android-role-outline = amlinell
+a11y-android-role-outlineitem = eitem amlinell
+a11y-android-role-propertypage = tudalen priodwedd
+a11y-android-role-combobox = blwch cyfun
+a11y-android-role-spinbutton = botwm troilli
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animeiddio
+a11y-android-role-buttonmenu = dewislen botwm
+a11y-android-role-whitespace = bwlch gwyn
+a11y-android-role-pagetablist = rhestr tabiau
+a11y-android-role-canvas = cynfas
+a11y-android-role-checkmenuitem = eitem dewislen gwirio
+a11y-android-role-radiomenuitem = eitem dewislen radio
+a11y-android-role-textcontainer = cynhwysydd testun
+a11y-android-role-togglebutton = botwm toglo
+a11y-android-role-treetable = tabl coeden
+a11y-android-role-caption = pennawd
+a11y-android-role-comboboxlist = rhestr blwch cyfun
+a11y-android-role-comboboxoption = dewis blwch cyfun
+a11y-android-role-imagemap = map delwedd
+a11y-android-role-listboxoption = dewisol
+a11y-android-role-listbox = blwch rhestr
+a11y-android-role-flatequation = hafaliad gwastad
+a11y-android-role-definitionlist = rhestr diffiniadau
+a11y-android-role-mathmltable = tabl math
+a11y-android-role-mathmlcell = cell
+a11y-android-role-mathmlenclosed = amgau
+a11y-android-role-mathmlfraction = ffracsiwn
+a11y-android-role-mathmlroot = gwraidd
+a11y-android-role-mathmlsquareroot = ail isradd
+a11y-android-role-subscript = isysgrif
+a11y-android-role-superscript = uwchysgrif
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = lefel pennyn { $level }
+a11y-android-state-required = angenrheidiol
+a11y-android-state-partially-checked = wedi'i wirio'n rhannol
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

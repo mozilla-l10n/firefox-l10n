@@ -42,7 +42,8 @@ a11y-landmark-main = 主要
 a11y-landmark-navigation = 导航
 a11y-landmark-search = 搜索
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML 内容
@@ -90,3 +91,60 @@ a11y-role-summary = 摘要
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% 红色 { $green }% 绿色 { $blue }% 蓝色
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = 菜单栏
+a11y-android-role-scrollbar = 滚动条
+a11y-android-role-menupopup = 弹出菜单
+a11y-android-role-pane = 窗格
+a11y-android-role-toolbar = 工具栏
+a11y-android-role-statusbar = 状态栏
+a11y-android-role-columnheader = 列标题
+a11y-android-role-rowheader = 行标题
+a11y-android-role-link = 链接
+a11y-android-role-outline = 大纲
+a11y-android-role-outlineitem = 大纲项
+a11y-android-role-propertypage = 属性页
+a11y-android-role-combobox = 组合框
+a11y-android-role-spinbutton = 旋钮
+a11y-android-role-diagram = 图表
+a11y-android-role-animation = 动画
+a11y-android-role-buttonmenu = 按钮菜单
+a11y-android-role-whitespace = 空白
+a11y-android-role-pagetablist = 标签页列表
+a11y-android-role-canvas = Canvas
+a11y-android-role-checkmenuitem = 复选菜单项
+a11y-android-role-radiomenuitem = 单选菜单项
+a11y-android-role-textcontainer = 文本容器
+a11y-android-role-togglebutton = 切换按钮
+a11y-android-role-treetable = 树状表
+a11y-android-role-caption = 说明文字
+a11y-android-role-comboboxlist = 组合框列表
+a11y-android-role-comboboxoption = 组合框选项
+a11y-android-role-imagemap = 图像映射
+a11y-android-role-listboxoption = 列表框选项
+a11y-android-role-listbox = 列表框
+a11y-android-role-flatequation = 平面方程
+a11y-android-role-definitionlist = 定义列表
+a11y-android-role-mathmltable = 数学表格
+a11y-android-role-mathmlcell = 单元格
+a11y-android-role-mathmlenclosed = 已关闭
+a11y-android-role-mathmlfraction = 分数
+a11y-android-role-mathmlroot = 根
+a11y-android-role-mathmlsquareroot = 平方根
+a11y-android-role-subscript = 下标
+a11y-android-role-superscript = 上标
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = 标题级别 { $level }
+a11y-android-state-required = 必需
+a11y-android-state-partially-checked = 已部分选中
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

@@ -26,11 +26,15 @@ a11y-action-cycle = Tik'o
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = rupas tzijoxikil
+a11y-landmark-complementary = tz'aqatel
+a11y-landmark-region = rulewal
 a11y-landmark-main = nimaläj
 a11y-landmark-navigation = okem pa k'amaya'l
 a11y-landmark-search = tikanöx
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML rupam
@@ -68,3 +72,62 @@ a11y-role-highlight = Ya'on ruq'ij
 a11y-role-details = Taq b'anikil
 # The role description for the HTML summary element.
 a11y-role-summary = ch'utitzijol
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = Rukajtz'ik kutüy samaj
+a11y-android-role-scrollbar = rukatz'ik silonel
+a11y-android-role-menupopup = elenel k'utüy samaj
+a11y-android-role-pane = pas
+a11y-android-role-toolbar = kikajtz'ik taq samajib'äl
+a11y-android-role-statusbar = rukatz'ik b'enäq
+a11y-android-role-columnheader = rujub'i'aj tem
+a11y-android-role-rowheader = rujub'i'aj cholaj
+a11y-android-role-link = Ximonel
+a11y-android-role-outline = ruchi'
+a11y-android-role-outlineitem = ruch'akul ruchi'
+a11y-android-role-propertypage = kixaq taq ch'akulal
+a11y-android-role-combobox = tunun kajtz'ik
+a11y-android-role-spinbutton = rupitz'b'al jotob'anïk/qasanïk
+a11y-android-role-diagram = tunwachib'äl
+a11y-android-role-animation = silonem
+a11y-android-role-buttonmenu = kik'utüy samaj taq pitz'b'äl
+a11y-android-role-whitespace = majun k'o chupam
+a11y-android-role-pagetablist = rucholajem ruwi'
+a11y-android-role-canvas = taq peraj
+a11y-android-role-checkmenuitem = tinik'öx ruch'akul k'utüy samaj
+a11y-android-role-radiomenuitem = ruch'akul k'utüy samaj richin talutzij
+a11y-android-role-textcontainer = ruk'ojlib'al rucholajem tz'ij
+a11y-android-role-togglebutton = rupitz'b'al richin nitzij
+a11y-android-role-treetable = rukajtz'ik ruche'el
+a11y-android-role-caption = ojqan tzij
+a11y-android-role-comboboxlist = rucholb'al ri tunun kajtz'ik
+a11y-android-role-comboboxoption = rucha'oj ri tunun kajtz'ik
+a11y-android-role-imagemap = kitzub'al taq wachib'äl
+a11y-android-role-listboxoption = cha'oj
+a11y-android-role-listbox = rukajtz'ik cholb'äl
+a11y-android-role-flatequation = choj junamajilab'al
+a11y-android-role-definitionlist = rucholajem taq q'ajarib'äl
+a11y-android-role-mathmltable = ruch'atal retamab'alil ajilanem
+a11y-android-role-mathmlcell = ch'utikajtz'ik
+a11y-android-role-mathmlenclosed = chikikojol q'inijuch'
+a11y-android-role-mathmlfraction = k'ajin
+a11y-android-role-mathmlroot = xe'el
+a11y-android-role-mathmlsquareroot = kaxe'el
+a11y-android-role-subscript = xetz'ib'
+a11y-android-role-superscript = witz'ib'
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = jub'i'aj pa rupalem { $level }
+a11y-android-state-required = ajowan
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

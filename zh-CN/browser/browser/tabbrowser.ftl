@@ -134,6 +134,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = 确定要关闭重复标签�
 tabbrowser-confirm-close-all-duplicate-tabs-text = 将关闭此窗口中的重复标签页，仅保留最近一次活跃的标签页。
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = 关闭标签页
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = 为了显示此页面，{ -brand-short-name } 必须发送将重复此前操作（例如搜索或者确认订单）的信息。
+tabbrowser-confirm-repost-resend-button = 重新发送
+
 ##
 
 # Variables:

@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = ডাউনল'ডসমূহ
 downloads-panel =
     .aria-label = ডাউনল'ডসমূহ
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = ডাউনল'ডসমূহ
 
 ##
 
@@ -33,6 +38,12 @@ downloads-cmd-cancel-panel =
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = অজ্ঞাত আকাৰ
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = ডাউনল'ড পুনঃচেষ্টা কৰক
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ডাউনল'ড বাতিল কৰক
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -94,6 +105,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = ফাইল খোলক বা আঁতৰাওক
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = অধিক তথ্য দেখুৱাওক
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = ফাইল খোলক
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = অধিক তথ্য দেখুৱাওক
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -119,6 +136,11 @@ downloading-file-opens-in-seconds-2 =
     .value = { $seconds }ছেঃ পাছত খোল খাব…
 downloading-file-opens-in-some-time-2 =
     .value = শেষ হ'লে খোল খাব…
+downloading-file-opens-in-hours-and-minutes-3 = { $hours }ঘঃ { $minutes }মিঃ পাছত খোল খাব…
+downloading-file-opens-in-minutes-3 = { $minutes }মিঃ পাছত খোল খাব…
+downloading-file-opens-in-minutes-and-seconds-3 = { $minutes }মিঃ { $seconds }ছেঃ পাছত খোল খাব…
+downloading-file-opens-in-seconds-3 = { $seconds }ছেঃ পাছত খোল খাব…
+downloading-file-opens-in-some-time-3 = শেষ হ'লে খোল খাব…
 
 ##
 
@@ -140,6 +162,15 @@ downloads-history =
 # that we are showing the details of a single download.
 downloads-details =
     .title = ডাউনল'ডৰ বিশদ-বিৱৰণ
+
+## These strings are displayed in the private browsing view of the downloads panel
+
+
+## Displayed when a site attempts to automatically download many files.
+## Variables:
+##   $num (number) - Number of blocked downloads.
+##   $url (string) - The url of the suspicious site, stripped of http, https and www prefix.
+
 
 ##
 
@@ -180,6 +211,12 @@ downloads-state-blocked-parental-controls = উপধায়ক নিয়ন্�
 
 downloads-blocked-malware = এই ফাইলত এটা ভাইৰাচ অথবা মেলৱেৰ আছে।
 downloads-blocked-potentially-unwanted = এই ফাইলে আপোনাৰ কমপিউটাৰৰ ক্ষতি কৰিব পাৰে।
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads

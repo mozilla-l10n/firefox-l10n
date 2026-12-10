@@ -160,6 +160,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     tabblad blijft geopend.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Tabbladen sluiten
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Om deze pagina weer te geven, moet { -brand-short-name } gegevens verzenden, waardoor elke handeling die eerder werd uitgevoerd (zoals een zoekopdracht of orderbevestiging) zal worden herhaald.
+tabbrowser-confirm-repost-resend-button = Opnieuw verzenden
+
 ##
 
 # Variables:

@@ -199,6 +199,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = Zavřít duplicitní panely?
 tabbrowser-confirm-close-all-duplicate-tabs-text = V tomto okně zavřeme duplicitní panely. Poslední aktivní panel zůstane otevřený.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Zavřít panely
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Pro zobrazení této stránky musí { -brand-short-name } znovu odeslat požadavek, který zopakuje dříve provedenou akci (jako např. vyhledávání nebo potvrzení objednávky).
+tabbrowser-confirm-repost-resend-button = Znovu odeslat
+
 ##
 
 # Variables:

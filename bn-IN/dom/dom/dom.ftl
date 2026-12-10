@@ -7,3 +7,10 @@
 
 dom-get-element-by-id-empty-param = getElementById()-র জন্য ফাঁকা পংক্তি উল্লেখ করা হয়েছে।
 dom-document-write-ignored = অ্যাসিংক্রোনাস পদ্ধতিতে লোড করা একটি বহিস্থিত স্ক্রিপ্ট থেকে document.write()-র অনুরোধ উপেক্ষা করা হয়েছে।
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = { $url }-র সাথে যোগাযোগ করার সময় সংযোগ বিচ্ছিন্ন হয়েছে।
+dom-connection-interrupted = { $url }-র সাথে অপ্রত্যাশিতভাবে সংযোগ বিচ্ছিন্ন করা হয়েছে। সম্ভবত কিছু তথ্য আদান-প্রদান করা হয়েছে।

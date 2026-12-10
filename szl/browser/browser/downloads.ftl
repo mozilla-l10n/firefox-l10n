@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = Pobrania
 downloads-panel =
     .aria-label = Pobrania
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = Pobrania
 
 ##
 
@@ -45,6 +50,12 @@ downloads-file-deleted = Zbiōr je skasowany
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Niypoznano srogość
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Sprōbuj zaś pobrać
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Pociep pobiyranie
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -89,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Pokoż we Finderze
            *[other] Pokoż w katalogu
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Pokoż we Finderze
+       *[other] Pokoż w katalogu
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -142,6 +158,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Ôtwōrz abo wymaż zbiōr
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Pokoż wiyncyj informacyji
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Ôtwōrz zbiōr
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Pokoż wiyncyj informacyji
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -169,6 +191,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Ôdewrzi sie po skōńczyniu…
 downloading-file-click-to-open =
     .value = Ôdewrzij po skōńczyniu
+downloading-file-opens-in-hours-and-minutes-3 = Ôdewrzi sie za { $hours } godz. { $minutes } min…
+downloading-file-opens-in-minutes-3 = Ôdewrzi sie za { $minutes } min…
+downloading-file-opens-in-minutes-and-seconds-3 = Ôdewrzi sie za { $minutes } min { $seconds } s…
+downloading-file-opens-in-seconds-3 = Ôdewrzi sie za { $seconds } s…
+downloading-file-opens-in-some-time-3 = Ôdewrzi sie po skōńczyniu…
+downloading-file-click-to-open-2 = Ôdewrzij po skōńczyniu
 
 ##
 
@@ -190,6 +218,9 @@ downloads-history =
 # that we are showing the details of a single download.
 downloads-details =
     .title = Ôsobliwości pobiyranio
+
+## These strings are displayed in the private browsing view of the downloads panel
+
 
 ## Displayed when a site attempts to automatically download many files.
 ## Variables:
@@ -262,6 +293,12 @@ downloads-blocked-malware = Tyn zbiōr mo wirusa abo je sorōński w inkszy spus
 downloads-blocked-potentially-unwanted = Tyn zbiōr może szkłōdzić twojimu kōmputrowi.
 downloads-blocked-potentially-insecure = Zbiōr niy ma pobrany: Możebne ryzyko bezpieczyństwa.
 downloads-blocked-uncommon = Tyn zbiōr niy ma czynsto pobiyrany.
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads

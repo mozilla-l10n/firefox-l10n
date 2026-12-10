@@ -15,3 +15,31 @@ boxmodel-geometry-button-title = Editar la posición
 
 boxmodel-properties-hide-label = Anubrir
 boxmodel-properties-show-label = Amosar
+
+##
+
+# Dimensions of the selected element, e.g. 100×200.
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+boxmodel-dimensions = { $width }×{ $height }
+
+## Labels read by screen readers, to communicate the visual information of the
+## box model in a more explicit form.
+
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+# Example: Size: Width 100, height 200
+boxmodel-size-label = Tamañu: anchor { $width }, altor { $height }
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+#   $position (String): The value of the CSS position property, e.g. static.
+# Example: Dimensions: Width 100, height 200, position static
+boxmodel-info-label = Dimensiones: anchor { $width }, altor { $height }, posición { $position }
+# Label of each value of the box model that can be clicked for editing.
+# Variables:
+#   $property (String): The CSS property, e.g. margin-left.
+#   $value (String): The value displayed in the box model, e.g. 0.
+boxmodel-editable-label = { $property }: { $value }

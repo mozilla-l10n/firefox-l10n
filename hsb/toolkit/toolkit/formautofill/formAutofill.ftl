@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = składowane informacije płaće
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } pospytuje, składowane daty płaćenskeje metody zhašeć. Wobkrućće přistup k Windowsowemu kontu deleka.
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name } pospytuje, składowane informacije płaćenskeje metody zhašeć.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Nastajenja za awtomatiske wupjelnjenje formularow
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Nastajenja za awtomatiske wupjelnjenje formularow
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = Karty ženje njeskładować
     .accessKey = K
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Kartu aktualizować?
 credit-card-update-doorhanger-description = Karta, kotraž so ma aktualizować:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = { -brand-short-name } w
 credit-card-capture-dismiss-button =
     .label = Zaćisnyć
     .accessKey = Z
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =

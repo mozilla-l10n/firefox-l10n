@@ -46,7 +46,8 @@ a11y-role-section-footer = rodapé da secção
 # The role description for a section header.
 a11y-role-section-header = cabeçalho da secção
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Conteúdo HTML
@@ -94,3 +95,60 @@ a11y-role-summary = resumo
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% vermelho { $green }% verde { $blue }% azul
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = barra de menu
+a11y-android-role-scrollbar = barra de deslocação
+a11y-android-role-menupopup = menu pop-up
+a11y-android-role-pane = painel
+a11y-android-role-toolbar = barra de ferramentas
+a11y-android-role-statusbar = barra de estado
+a11y-android-role-columnheader = cabeçalho de coluna
+a11y-android-role-rowheader = cabeçalho de linha
+a11y-android-role-link = ligação
+a11y-android-role-outline = contorno
+a11y-android-role-outlineitem = item de contorno
+a11y-android-role-propertypage = página de propriedades
+a11y-android-role-combobox = caixa de seleção
+a11y-android-role-spinbutton = botão rotativo
+a11y-android-role-diagram = diagrama
+a11y-android-role-animation = animação
+a11y-android-role-buttonmenu = botão de menu
+a11y-android-role-whitespace = espaço em branco
+a11y-android-role-pagetablist = lista de separador
+a11y-android-role-canvas = tela
+a11y-android-role-checkmenuitem = item de menu de seleção
+a11y-android-role-radiomenuitem = item de menu de opção
+a11y-android-role-textcontainer = contentor de texto
+a11y-android-role-togglebutton = botão de troca
+a11y-android-role-treetable = tabela em árvore
+a11y-android-role-caption = legenda
+a11y-android-role-comboboxlist = lista de caixa de seleção
+a11y-android-role-comboboxoption = opção de caixa de seleção
+a11y-android-role-imagemap = mapa de imagem
+a11y-android-role-listboxoption = opção
+a11y-android-role-listbox = caixa de lista
+a11y-android-role-flatequation = equação simples
+a11y-android-role-definitionlist = lista de definições
+a11y-android-role-mathmltable = tabela matemática
+a11y-android-role-mathmlcell = célula
+a11y-android-role-mathmlenclosed = envolvido
+a11y-android-role-mathmlfraction = fração
+a11y-android-role-mathmlroot = raiz
+a11y-android-role-mathmlsquareroot = raiz quadrada
+a11y-android-role-subscript = subscrito
+a11y-android-role-superscript = sobrescrito
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = nível do cabeçalho { $level }
+a11y-android-state-required = necessário
+a11y-android-state-partially-checked = parcialmente verificado
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

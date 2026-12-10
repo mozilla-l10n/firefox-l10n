@@ -3,6 +3,9 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Strings used in the status bar of the DevTools Network Panel
+
+
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
@@ -37,3 +40,10 @@ network-request-list-open-in-new-tab =
 network-request-list-start-performance-analysis =
     .label = Qalisa Ukwenziwa koHlalutyo...
     .accesskey = A
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = Imibuthob yokufaka isicelo ayibandakanywanga.
+network-har-response-bodies-not-included = Imibutho yokuphendula ayibandakanywanga.

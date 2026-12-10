@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = διαγράψει αποθηκ
 autofill-delete-payment-method-os-prompt-windows = Το { -brand-short-name } προσπαθεί να διαγράψει αποθηκευμένα στοιχεία μεθόδου πληρωμής. Επιβεβαιώστε παρακάτω την πρόσβαση σε αυτόν τον λογαριασμό των Windows.
 autofill-delete-payment-method-os-prompt-other = Το { -brand-short-name } προσπαθεί να διαγράψει αποθηκευμένα στοιχεία μεθόδου πληρωμής.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Επιλογές αυτόματης συμπλήρωσης φορμών
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Επιλογές αυτόματης συμπλήρωσης φορμών
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = Να μην γίνεται ποτέ αποθήκευση καρτών
     .accessKey = Ν
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Ενημέρωση κάρτας;
 credit-card-update-doorhanger-description = Κάρτα προς ενημέρωση:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = Το { -brand-short-nam
 credit-card-capture-dismiss-button =
     .label = Απόρριψη
     .accessKey = Α
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =

@@ -33,3 +33,10 @@ network-request-list-open-in-new-tab =
 network-request-list-start-performance-analysis =
     .label = Start Performance Analysis…
     .accesskey = A
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = Request bodies are not included.
+network-har-response-bodies-not-included = Response bodies are not included.

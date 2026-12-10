@@ -27,3 +27,28 @@ boxmodel-properties-show-label = Hechauka
 boxmodel-offset-parent = hepyme’ẽ
 # Tooltip for the boxmodel-offset-parent label.
 boxmodel-offset-parent-title = Offset mba’eporu poravopyre tuichavéva
+# Dimensions of the selected element, e.g. 100×200.
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+boxmodel-dimensions = { $width }×{ $height }
+
+## Labels read by screen readers, to communicate the visual information of the
+## box model in a more explicit form.
+
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+# Example: Size: Width 100, height 200
+boxmodel-size-label = Tuichakue: Ipe { $width }, ijyvate { $height }
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+#   $position (String): The value of the CSS position property, e.g. static.
+# Example: Dimensions: Width 100, height 200, position static
+boxmodel-info-label = Kakuaakue: Ipe { $width }, ijyvate { $height }, henda { $position }
+# Label of each value of the box model that can be clicked for editing.
+# Variables:
+#   $property (String): The CSS property, e.g. margin-left.
+#   $value (String): The value displayed in the box model, e.g. 0.
+boxmodel-editable-label = { $property }: { $value }

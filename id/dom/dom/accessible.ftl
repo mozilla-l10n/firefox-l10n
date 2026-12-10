@@ -42,7 +42,8 @@ a11y-landmark-main = utama
 a11y-landmark-navigation = navigasi
 a11y-landmark-search = cari
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Konten HTML
@@ -90,3 +91,59 @@ a11y-role-summary = ringkasan
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% merah { $green }% hijau { $blue }% biru
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = bilah menu
+a11y-android-role-scrollbar = bilah penggulung
+a11y-android-role-menupopup = popup menu
+a11y-android-role-pane = panel
+a11y-android-role-toolbar = bilah alat
+a11y-android-role-statusbar = bilah status
+a11y-android-role-columnheader = kepala kolom
+a11y-android-role-rowheader = kepala baris
+a11y-android-role-link = tautan
+a11y-android-role-outline = kerangka
+a11y-android-role-outlineitem = item kerangka
+a11y-android-role-propertypage = laman properti
+a11y-android-role-combobox = kotak pilihan
+a11y-android-role-spinbutton = tombol putar
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animasi
+a11y-android-role-buttonmenu = menu tombol
+a11y-android-role-whitespace = spasi kosong
+a11y-android-role-pagetablist = daftar tab laman
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = item menu centang
+a11y-android-role-radiomenuitem = item menu radio
+a11y-android-role-textcontainer = kontainer teks
+a11y-android-role-togglebutton = tombol aktif/mati
+a11y-android-role-treetable = tabel pohon
+a11y-android-role-caption = takarir
+a11y-android-role-comboboxlist = daftar kotak pilihan
+a11y-android-role-comboboxoption = opsi kotak pilihan
+a11y-android-role-imagemap = peta gambar
+a11y-android-role-listboxoption = opsi kotak daftar
+a11y-android-role-listbox = kotak daftar
+a11y-android-role-flatequation = rumus biasa
+a11y-android-role-definitionlist = daftar definisi
+a11y-android-role-mathmltable = table matematika
+a11y-android-role-mathmlcell = sel
+a11y-android-role-mathmlenclosed = dikurungi
+a11y-android-role-mathmlfraction = fraksi
+a11y-android-role-mathmlroot = akar
+a11y-android-role-mathmlsquareroot = akar kuadrat
+a11y-android-role-subscript = subskrip
+a11y-android-role-superscript = superskrip
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = tajuk tingkat { $level }
+a11y-android-state-required = diwajibkan
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

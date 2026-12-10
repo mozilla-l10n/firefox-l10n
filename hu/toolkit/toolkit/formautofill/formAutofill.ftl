@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = törölni a tárolt fizetésim�
 autofill-delete-payment-method-os-prompt-windows = A { -brand-short-name } tárolt fizetésimód-információkat akar használni. Erősítse meg a hozzáférést az alábbi Windows-fiókhoz.
 autofill-delete-payment-method-os-prompt-other = A { -brand-short-name } törölni akarja a tárolt fizetésimód-információkat.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Automatikus űrlapkitöltési beállítások
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Automatikus űrlapkitöltési beállítások
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = Sose mentsen el kártyákat
     .accessKey = S
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Kártya frissítése?
 credit-card-update-doorhanger-description = Frissítendő kártya:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = A { -brand-short-name }
 credit-card-capture-dismiss-button =
     .label = Eltüntetés
     .accessKey = E
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =

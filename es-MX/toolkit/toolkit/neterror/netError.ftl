@@ -31,9 +31,75 @@ neterror-add-exception-button = Continuar siempre para este sitio
 neterror-settings-button = Cambiar los ajustes de DNS
 neterror-view-certificate-link = Ver certificado
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Parece que la configuración de seguridad de tu red podría estar causando este problema. ¿Quieres que se restablezcan las configuraciones predeterminadas?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Por favor, revisa que la URL está correcta y vuelve a intentarlo.
+neterror-short-desc-redirect-loop = El límite de redirección para esta dirección se superó. No es posible cargar la página solicitada. La causa pudiera ser el bloqueo de Datos de Terceros (cookies).
+neterror-short-desc-client-socket-misconfiguration = El cliente tiene una configuración incorrecta y no sabe cómo comunicarse con el servidor.
+neterror-short-desc-net-reset = El documento está vacío.
+neterror-short-desc-not-cached = Este documento ya no está disponible.
+neterror-short-desc-net-offline = Este documento no se puede ver en modo Desconectado. Para trabajar en modo Conectado desmarca la opción Trabajar sin conexión del menú Archivo.
+neterror-short-desc-is-printing = El documento no puede cambiar mientras se imprime o previsualiza.
+neterror-short-desc-proxy-resolve-failure = No se encontró el servidor Proxy registrado. Revisa tu configuración e inténtalo nuevamente.
+neterror-short-desc-proxy-connect-failure = La conexión se rechazó al intentar conectarse al servidor Proxy registrado. Revisa tu configuración e intenta nuevamente.
+neterror-short-desc-unsafe-content-type = La página que estás intentando ver no puede mostrarse porque está contenida en un tipo de archivo que puede ser inseguro al abrirse. Contacta con los propietarios del Sitio Web para informarles sobre este problema.
+neterror-short-desc-addon-blocked = Sitio bloqueado por seguridad.
+neterror-short-desc-csp-blocked = Esta página tiene una política de seguridad de contenido que previene cargarla de esta forma.
+neterror-short-desc-xfo-blocked = Esta página tiene una política X-Frame-Options que le impide cargarse en este contexto.
+neterror-short-desc-inadequate-security = El sitio web trató de negociar un inadecuado nivel de seguridad.
+neterror-short-desc-network-protocol-error = { -brand-short-name } ha experimentado una violación de protocolo de red que no puede ser reparada.
+neterror-short-desc-basic-http-auth-disabled = Alguien haciéndose pasar por el sitio podría intentar robar su información. Su configuración de conexión también podría estar configurada incorrectamente.
+neterror-short-desc-denied-port-access = Por razones de seguridad, se ha cerrado el acceso a este puerto.
+neterror-short-desc-coop-coep = Esta página no se ha cargado porque parece que la configuración de seguridad no coincide con la página anterior.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = No se encontró el archivo { $url }. Revisa la ubicación e intenta nuevamente.
+neterror-short-desc-file-access-denied = El archivo en { $url } no se puede leer.
+neterror-short-desc-http-error-page = { $url } devolvió un error.
+neterror-short-desc-server-error = { $url } podría tener un problema temporal o podría haberse movido.
+neterror-short-desc-corrupted-content = El sitio { $url } ha experimentado una violación de protocolo de red que no puede ser reparada.
+neterror-short-desc-invalid-header-value = { $url } ha devuelto una cabecera con caracteres vacíos no permitidos por los estándares de seguridad web.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } no pudo ser encontrado. Por favor, revisa el nombre y vuelve a intentarlo.
+neterror-short-desc-net-timeout = Se rebasó el tiempo de espera al intentar conectarse a { $hostname }.
+neterror-short-desc-malware-blocked = Este Sitio web fue reportado en { $hostname } como peligroso y fue bloqueado basándose en tus preferencias de seguridad.
+neterror-short-desc-harmful-blocked = El sitio en { $hostname } ha sido identificado como potencialmente peligroso y se ha bloqueado en base a tus preferencias de seguridad.
+neterror-short-desc-unwanted-blocked = El sitio web en { $hostname } ha sido reportado como contenedor de software peligroso y ha sido bloqueado basándonos en tus preferencias de seguridad.
+neterror-short-desc-deceptive-blocked = Este sitio web fue reportado en { $hostname } como peligroso y fue bloqueado basándose en tus preferencias de seguridad.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = La conexión se rechazó al intentar conectarse a { $hostAndPort }.
+neterror-short-desc-net-interrupt = La conexión a { $hostAndPort } terminó inesperadamente. Algunos datos pudieron haberse transferido.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Uno de los siguientes ({ $protocols }) no es un protocolo registrado o no está permitido en este contexto.
 
 ## Specific error messages
 
@@ -62,6 +128,12 @@ neterror-dns-not-found-offline-hint-header = <strong>¿Qué puedes hacer al resp
 neterror-dns-not-found-offline-hint-different-device = Intenta conectarte desde un dispositivo diferente.
 neterror-dns-not-found-offline-hint-modem = Revisa el módem o router.
 neterror-dns-not-found-offline-hint-reconnect = Desconectarse y volver a conectarse a Wi-Fi.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:

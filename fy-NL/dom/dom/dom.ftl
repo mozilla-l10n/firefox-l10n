@@ -28,3 +28,10 @@ dom-svg-reference-loop = De SVG <{ $tagName }> mei ID ‘{ $id }’ hat in refer
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = In SVG <{ $tagName }>-referinsjeketen dy’t te lang is, is ôfbrutsen by it elemint mei ID ‘{ $id }’.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = De ferbining mei { $url } wurde wegere.
+dom-connection-interrupted = De ferbining mei { $url } is ûnferwachts beëinige. Guon ynformaasje is mooglik ferstjoerd.

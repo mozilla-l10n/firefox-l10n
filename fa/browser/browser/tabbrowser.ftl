@@ -166,6 +166,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     فعال باز باقی می‌ماند.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = بستن زبانه‌ها
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = برای نمایش صفحه، { -brand-short-name } باید اطلاعاتی را ارسال کند که باعث تکرار عملی که قبلاً در این صفحه انجام شده بود (مانند جست‌وجو یا تأیید سفارش) می‌شود.
+tabbrowser-confirm-repost-resend-button = ارسال مجدد
+
 ##
 
 # Variables:

@@ -97,3 +97,10 @@ network-request-list-open-in-style-editor =
 network-request-list-start-performance-analysis =
     .label = Пускане на анализ на производителността…
     .accesskey = П
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = Телата на заявките не са включени.
+network-har-response-bodies-not-included = Телата на отговорите не са включени.

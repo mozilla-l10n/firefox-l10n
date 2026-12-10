@@ -31,9 +31,75 @@ neterror-add-exception-button = Секогаш продолжи за ова ме
 neterror-settings-button = Промени ги поставките за DNS
 neterror-view-certificate-link = Прикажи сертификат
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Се чини дека Вашите поставки за мрежна безбедност се причина за ова. Дали сакате да се вратат стандардните поставки?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Проверете дали адресата е точна и обидете се повторно.
+neterror-short-desc-redirect-loop = Границата за редирекција за ова URL е надмината. Бараната страница не може да се вчита. Ова може да е предизвикано од блокирањето колачиња.
+neterror-short-desc-client-socket-misconfiguration = Клиентот е погрежно конфигуриран и не знае како да комуницира со серверот.
+neterror-short-desc-net-reset = Документот не содржи податоци.
+neterror-short-desc-not-cached = Овој документ веќе не е достапен.
+neterror-short-desc-net-offline = Овој документ не може да биде прикажан локално. За да одите на Интернет, исклучете ја опцијата Работи локално од менито Датотека.
+neterror-short-desc-is-printing = Документот не може да се измени за време на печатење или при преглед за печатење.
+neterror-short-desc-proxy-resolve-failure = Серверот посредник кој го конфигуриравте не може да се пронајде. Проверете ги поставките и обидете се повторно.
+neterror-short-desc-proxy-connect-failure = При обидот да се контактира со серверот посредник кој вие го конфигуриравте врската беше одбиена. Проверете ги поставките и обидете се повторно.
+neterror-short-desc-unsafe-content-type = Страницата која сакате да ја видите не може да биде прикажана бидејќи содржи тип на датотека кој не е безбедно да се отвори. Контактирајте со сопствениците на страницата за да ги информирате за овој проблем.
+neterror-short-desc-addon-blocked = Местото е блокирано за Ваша безбедност.
+neterror-short-desc-csp-blocked = Оваа страница има политика за безбедност на содржината што спречува нејзино вчитување на овој начин.
+neterror-short-desc-xfo-blocked = Оваа страница има политика X-Frame-Options што спречува нејзино вчитување во овој контекст.
+neterror-short-desc-inadequate-security = Мрежното место се обиде да преговара со несоодветно ниво на безбедност.
+neterror-short-desc-network-protocol-error = На { -brand-short-name } му се случи прекршување на мрежниот протокол кое што не може да се поправи.
+neterror-short-desc-basic-http-auth-disabled = Некој што се преправа дека е ова место можеби се обидува да украде Ваши информации. Или можеби Вашите поставки за поврзување не се правилно поставени.
+neterror-short-desc-denied-port-access = Пристапот до наведениот порт е оневозможен од безбедносни причини.
+neterror-short-desc-coop-coep = Оваа страница не е вчитана бидејќи личи дека нејзината безбедносна конигурација не е иста таа на претходната страница.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Датотеката { $url } не може да се пронајде. Проверете ја локацијата и обидете се повторно.
+neterror-short-desc-file-access-denied = Датотеката { $url } не може да се прочита.
+neterror-short-desc-http-error-page = { $url } врати грешка.
+neterror-short-desc-server-error = { $url } можеби има привремен проблем или можеби е преместено.
+neterror-short-desc-corrupted-content = Местото на { $url } има прекршување на мрежниот протокол кое не може да се поправи.
+neterror-short-desc-invalid-header-value = { $url } врати заглавје со празни знаци што не е дозволено според стандардите за мрежна безбедност.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } не може да се пронајде. Проверете го името и обидете се повторно.
+neterror-short-desc-net-timeout = Времето за операцијата истече додека траеше обидот за контактирање со { $hostname }.
+neterror-short-desc-malware-blocked = Местото { $hostname } е пријавено како напаѓачко место и е блокирано врз основа на вашите безбедносни поставки.
+neterror-short-desc-harmful-blocked = Местото { $hostname } е пријавено како можно штетно мести и е блокирано согласно Вашите преференции за безбедност.
+neterror-short-desc-unwanted-blocked = Местото { $hostname } е пријавено како место што служи непосакуван софтвер и е блокирано согласно Вашите преференции за безбедност.
+neterror-short-desc-deceptive-blocked = Оваа мрежна страница на { $hostname } е пријавен како измамничка и е блокирана согласно Вашите преференции за безбедност.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = При обидот за контакт со { $hostAndPort }, врската беше одбиена.
+neterror-short-desc-net-interrupt = Врската со { $hostAndPort } неочекувано беше прекината. Некои податоци можеби се пренесени.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Едно од следниве ({ $protocols }) не е регистриран протокол или не е дозволен во овој контекст.
 
 ## Specific error messages
 
@@ -60,6 +126,12 @@ neterror-dns-not-found-offline-hint-header = <strong>Што можете да н
 neterror-dns-not-found-offline-hint-different-device = Обидете се да се поврзете со друг уред.
 neterror-dns-not-found-offline-hint-modem = Проверете го вашиот модем или рутер.
 neterror-dns-not-found-offline-hint-reconnect = Исклучете се и повторно поврзете се на Wi-Fi.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:

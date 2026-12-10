@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = దింపుకోళ్ళు
 downloads-panel =
     .aria-label = దింపుకోళ్ళు
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = దింపుకోళ్ళు
 
 ##
 
@@ -42,6 +47,12 @@ downloads-file-moved-or-missing = దస్త్రం వేరేచోటి
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = తెలియని పరిమాణం
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = దింపుకోలును మళ్ళీ ప్రయత్నించు
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = దింపుకోలును రద్దుచేయి
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -75,6 +86,11 @@ downloads-cmd-show-panel-2 =
             [macos] ఫైండర్‌లో చూపించు
            *[other] సంచయంలో చూపించు
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] ఫైండర్‌లో చూపించు
+       *[other] సంచయంలో చూపించు
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -128,6 +144,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = తెరువు లేదా ఫైలుని తొలగించు
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = మరింత సమాచారాన్ని చూపించు
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = ఫైలును తెరువు
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = మరింత సమాచారాన్ని చూపించు
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -149,6 +171,9 @@ downloading-file-opens-in-minutes-2 =
     .value = { $minutes }నిమి.లో తెరవబడుతుంది…
 downloading-file-click-to-open =
     .value = పూర్తయిన తర్వాత తెరువు
+downloading-file-opens-in-hours-and-minutes-3 = { $hours }గం. { $minutes }నిమి.లో తెరవబడుతుంది…
+downloading-file-opens-in-minutes-3 = { $minutes }నిమి.లో తెరవబడుతుంది…
+downloading-file-click-to-open-2 = పూర్తయిన తర్వాత తెరువు
 
 ##
 
@@ -170,6 +195,15 @@ downloads-history =
 # that we are showing the details of a single download.
 downloads-details =
     .title = దింపుకోలు వివరాలు
+
+## These strings are displayed in the private browsing view of the downloads panel
+
+
+## Displayed when a site attempts to automatically download many files.
+## Variables:
+##   $num (number) - Number of blocked downloads.
+##   $url (string) - The url of the suspicious site, stripped of http, https and www prefix.
+
 
 ##
 
@@ -221,6 +255,12 @@ downloads-state-blocked-parental-controls = పేరెంటల్ నియ�
 downloads-blocked-malware = ఈ ఫైల్ వైరల్ లేదా మాల్‌వేర్ కలిగివుంది.
 downloads-blocked-potentially-unwanted = ఈ ఫైల్ మీ కంప్యూటర్‌కు హాని కలిగించవచ్చు.
 downloads-blocked-uncommon = సాధారణంగా ఈ దస్త్రాన్ని దింపుకోరు.
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads

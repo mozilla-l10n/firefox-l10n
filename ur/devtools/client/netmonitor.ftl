@@ -85,3 +85,10 @@ network-request-list-open-in-debugger =
 network-request-list-start-performance-analysis =
     .label = سرانجام دہی تجزیہ شروع کریں…
     .accesskey = A
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = گذارش کرنے والے افراد شامل نہیں
+network-har-response-bodies-not-included = جواب دینے والے افراد شامل نہیں

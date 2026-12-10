@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = Baliteke zure konexioa pribatua ez izatea
     .message = Aplikazio edo zerbitzu batek gune honetako zure trafikoa zifratu gabe ikus lezake.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Egiaztatu URLa zuzena dela eta saiatu berriro.
+neterror-short-desc-redirect-loop = URL honen birbideratze-muga gainditu da. Ezin izan da eskatutako orria kargatu. Blokeatutako cookien erruz izan liteke.
+neterror-short-desc-client-socket-misconfiguration = Bezeroa gaizki konfiguratuta dago eta ez daki nola komunikatu zerbitzariarekin.
+neterror-short-desc-net-reset = Dokumentuak ez du daturik.
+neterror-short-desc-not-cached = Dokumentua ez dago eskuragarri jada.
+neterror-short-desc-net-offline = Dokumentua ezin da lineaz kanpo bistaratu. Linean jartzeko desgaitu Lan egin lineaz kanpo Fitxategia menuan eta saiatu berriro.
+neterror-short-desc-is-printing = Dokumentua ezin da aldatu inprimatzen edo inprimatzeko aurrebistan dagoela
+neterror-short-desc-proxy-resolve-failure = Ezin da konfiguratu duzun proxy-zerbitzaria aurkitu. Egiaztatu proxy-ezarpenak eta saiatu berriro.
+neterror-short-desc-proxy-connect-failure = Konexioa ukatu egin da konfiguratu duzun proxy-zerbitzariarekin kontaktatu nahian. Egiaztatu proxy-ezarpenak eta saiatu berriro.
+neterror-short-desc-unsafe-content-type = Ikusten saiatzen ari zaren orria ezin da erakutsi irekitzea segurua ez den fitxategi mota baten barnean dagoelako. Jar zaitez harremanetan webguneren jabeekin arazo honen berri emateko.
+neterror-short-desc-addon-blocked = Gunea blokeatu da zure babeserako.
+neterror-short-desc-csp-blocked = Modu honetan kargatzea eragozten duen edukien segurtasun-politika du orri honek.
+neterror-short-desc-xfo-blocked = Testuinguru honetan kargatzea eragozten duen X-Frame-Options politika du orri honek.
+neterror-short-desc-inadequate-security = Segurtasun-maila desegokia negoziatzen saiatu da webgunea.
+neterror-short-desc-network-protocol-error = { -brand-short-name }ek sare-protokoloaren bortxaketa izan du eta ezin da konpondu.
+neterror-short-desc-http-auth-scheme-disabled = Guneak eskatzen duen autentifikazio-metodoa desgaitu egin da zure konexio-ezarpenak direla eta.
+neterror-short-desc-basic-http-auth-disabled = Gunea izateko itxurak egiten dabilen norbait zure informazioa lapurtzen saia liteke. Zure konexio-ezarpenak ere gaizki konfiguratuta egon litezke.
+neterror-short-desc-denied-port-access = Emandako ataka-zenbakirako sarbidea desgaitu egin da segurtasun-arrazoiengatik.
+neterror-short-desc-coop-coep = Orri hau ez da kargatu bere segurtasun-konfigurazioa aurreko orriarenarekin bat ez datorrela baitirudi.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Ezin da { $url } fitxategia aurkitu. Egiaztatu helbidea eta saiatu berriro.
+neterror-short-desc-file-access-denied = Ezin da { $url } fitxategia irakurri.
+neterror-short-desc-http-error-page = { $url } ostalariak errorea itzuli du.
+neterror-short-desc-server-error = { $url } ostalariak baliteke behin-behineko arazo bat izatea edo tokiz aldatu izana.
+neterror-short-desc-corrupted-content = { $url } helbideko guneak sare-protokoloaren bortxaketa izan du eta ezin da konpondu.
+neterror-short-desc-invalid-header-value = { $url } ostalariak web segurtasunaren estandarrek onartzen ez dituzten karaktere hutsak bidali ditu goiburu batean.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Ezin da { $hostname } aurkitu. Egiaztatu izena eta saiatu berriro.
+neterror-short-desc-net-timeout = Eragiketaren denbora-muga gainditu da { $hostname } kontaktatzen saiatzean.
+neterror-short-desc-malware-blocked = { $hostname }(e)ko gunea gune erasotzaile bezala erreportaturik dago eta zure segurtasun-irizpideetan oinarrituta blokeatuta dago.
+neterror-short-desc-harmful-blocked = { $hostname } gunea balizko gune arriskutsu bezala salatua dago eta blokeatu egin da zure segurtasun-ezarpenetan oinarrituta.
+neterror-short-desc-unwanted-blocked = { $hostname } gunea nahi ez den softwarearen zerbitzari bezala salatua dago eta blokeatu egin da zure segurtasun-ezarpenetan oinarrituta.
+neterror-short-desc-deceptive-blocked = { $hostname } helbideko orria iruzurti gisa dago salatuta eta blokeatu egin da zure segurtasun-ezarpenetan oinarrituta.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Konexioa ukatu egin da { $hostAndPort }(r)ekin kontaktatzen saiatzerakoan.
+neterror-short-desc-net-interrupt = { $hostAndPort }(r)ekin konexioa eten egin da ustekabean. Baliteke datu batzuk transferitu izana.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Ondorengoetako bat ({ $protocols }) ez da erregistratutako protokoloa edo ez dago baimenduta testuinguru honetan.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name }(e)k ezin du orria kargatu.

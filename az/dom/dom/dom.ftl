@@ -19,3 +19,10 @@ dom-svg-reference-loop = <{ $tagName }> SVG-sində (ID: “{ $id }”) istinad d
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Çox uzun olan <{ $tagName }> SVG istinad zənciri “{ $id }” ID-li elementdə buraxıldı.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = { $url } ilə bağlantı qurmaq istəyi rədd edildi.
+dom-connection-interrupted = { $url } ilə bağlantı kəsildi. Bəzi məlumatların ötürülməsi baş tutdu.

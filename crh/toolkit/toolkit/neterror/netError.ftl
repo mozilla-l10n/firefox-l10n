@@ -25,9 +25,66 @@ neterror-return-to-previous-page-button = Keri Bar
 neterror-return-to-previous-page-recommended-button = Keri Bar (Tevsiyeli)
 neterror-view-certificate-link = Şeadetnameni Köster
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Bunıñ müsebbibi şebeke emniyeti ayarları olabilir kibi körüne. Ögbelgilengen ayarlarnıñ keri tiklenmesini isteysiñizmi?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Adresniñ doğrulığını teşkerip yañıdan deñeñiz.
+neterror-short-desc-redirect-loop = Bu URL içün kene yönetme haddi aşıldı. İstengen saife yüklenalmay. Bunıñ sebebi bloklanğan çörekler olabilir.
+neterror-short-desc-net-reset = Bu vesiqa iç veriler ihtiva etmey.
+neterror-short-desc-not-cached = Bu vesiqa artıq faydalanışlı degildir.
+neterror-short-desc-net-offline = Bu vesiqa, devre-tışı olunğanda kösterilamaz. Devre-içi barmaq içün, Dosye menüsindeki Devre-tışı Çalış unsurını çavkesizleñiz.
+neterror-short-desc-is-printing = Vesiqa, Bastırılğanda yaki Bastıruv Ögbaqışında deñişalmaz.
+neterror-short-desc-proxy-resolve-failure = Ayarlağan olğanıñız proksi sunucısı tapılamadı. Lütfen proksi ayarlarıñıznı teşkerip tekrar deñeñiz.
+neterror-short-desc-proxy-connect-failure = Ayarlağan olğanıñız proksi sunucısı ile temasqa keçmege talpınğanda bağlantı red etildi. Lütfen proksi ayarlarıñıznı teşkerip tekrar deñeñiz.
+neterror-short-desc-unsafe-content-type = Baqmağa talpınğanıñız saife kösterilalmay, çünki açıluvı belki emin olmağan bir dosye türünde ihtiva etile. Lütfen ağ saytı saipleri ile temasqa keçip olarnı bu meseleden haberdar etiñiz.
+neterror-short-desc-csp-blocked = Bu saife, bu şekilde yüklenmesiniñ aldını alğan bir muhteva emniyeti siyasetine saiptir.
+neterror-short-desc-inadequate-security = Ağ-saytı, yetersiz bir emniyet seviyesi ile el sıqışmağa çalıştı.
+neterror-short-desc-network-protocol-error = { -brand-short-name }, tamir etilalmağan bir şebeke protokolı ihlâline duçar qaldı.
+neterror-short-desc-denied-port-access = Emniyet ihtiyatlarından dolayı, berilgen liman nomerasına irişim ğayrı qabilleştirilgen.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } dosyesi tapılalmay. Lütfen qonumnı teşkerip tekrar deñeñiz.
+neterror-short-desc-file-access-denied = { $url } dosyesi oqulalmay.
+neterror-short-desc-corrupted-content = { $url } adresindeki sayt, tamir etilalmağan bir şebeke protokolı ihlâlini tecribe etkendir.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } tapılamadı. Lütfen isimni teşkerip yañıdan deñeñiz.
+neterror-short-desc-net-timeout = { $hostname } ile temasqa keçmege talpınğanda işlem zaman aşımına oğradı.
+neterror-short-desc-malware-blocked = { $hostname } qonumındaki sayt bir ücüm saytı olaraq bildirilgen olıp emniyet tercihleriñizge binaen bloklandı.
+neterror-short-desc-unwanted-blocked = { $hostname } qonumındaki sayt istenmegen yazılım sunğanlardan olaraq bildirilgendir ve emniyet tercihleriñizge binaen bloklanğandır.
+neterror-short-desc-deceptive-blocked = { $hostname } qonumındaki sayt yañıltıcı bir sayt olaraq bildirilgen olıp emniyet tercihleriñizge binaen bloklanğandır.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort } ile temasqa keçmege talpılğanda bağlantı red etildi.
+neterror-short-desc-net-interrupt = { $hostAndPort } ile bağlantı beklenilmeden bitirilgen. Bazı veriler keçirilgen olabilir.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Aşağıdakilerden ({ $protocols }) birisi qaydlı bir protokol degildir yaki bu bağlamda caiz degildir.
 
 ## Specific error messages
 
@@ -36,6 +93,18 @@ neterror-load-error-try-again = Sayt muvaqqat olaraq faydalanışsız ya da fazl
 neterror-load-error-connection = İç bir saifeni açalmay iseñiz, bilgisayarıñıznıñ şebeke bağlantısını teşkeriñiz.
 neterror-load-error-firewall = Bilgisayarıñız ya da şebekeñiz ateş-divarı ya da proksi tarafından qoruna ise, { -brand-short-name } uyğulamasına Ağğa irişmege ruhsetniñ berilgen olğanından emin oluñız.
 neterror-captive-portal = İnternet'ke irişebilmezden evvel bu şebekege içeri imzalanmalısıñız.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -107,6 +176,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = <b>{ $mitm }</b> ile tanı�
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b>, HTTP Sıqı Naqliye Emniyeti (HSNE; HSTS) dengen bir emniyet siyasetine saiptir ki, { -brand-short-name } oña faqat emniyetlice bağlanabilir demek. Bu saytnı ziyaret etmek içün bir istisna ekleyalmaysıñız.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

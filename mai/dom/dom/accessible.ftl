@@ -26,11 +26,14 @@ a11y-action-cycle = चक्र
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = बैनर
+a11y-landmark-complementary = पूरक
 a11y-landmark-main = मुख्य
 a11y-landmark-navigation = संचरण
 a11y-landmark-search = ढूंढें
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML सामग्री
@@ -46,8 +49,13 @@ a11y-role-definition = परिभाषा
 a11y-role-search-text-field = पाठ क्षेत्र खोजू
 a11y-role-alert = सावधान
 a11y-role-alert-dialog = चेतावनी संवाद
+a11y-role-dialog = संवाद
 a11y-role-article = आलेख
 a11y-role-document = दस्तावेज
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = चित्र
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = शीर्षक
 a11y-role-log = लॉग
 a11y-role-marquee = मार्की
 a11y-role-math = पथ
@@ -57,3 +65,62 @@ a11y-role-timer = टाइमर
 a11y-role-tooltip = टूलटिप
 a11y-role-separator = पृथक्कारक
 a11y-role-tab-panel = टैब पटल
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = मेनू पट्टी
+a11y-android-role-scrollbar = स्क्राल पट्टी
+a11y-android-role-menupopup = मेनू पाप-अप
+a11y-android-role-pane = फलक
+a11y-android-role-toolbar = आओजार पट्टी
+a11y-android-role-statusbar = प्रस्थिति बार
+a11y-android-role-columnheader = कालम हेडर
+a11y-android-role-rowheader = पंक्ति हेडर
+a11y-android-role-link = लिंक
+a11y-android-role-outline = अभिन्यास
+a11y-android-role-outlineitem = अभिन्यास मद
+a11y-android-role-propertypage = विशेषता पृष्ठ
+a11y-android-role-combobox = काम्बो बक्सा
+a11y-android-role-spinbutton = स्पिन बटन
+a11y-android-role-diagram = आरेख
+a11y-android-role-animation = एनीमेशन
+a11y-android-role-buttonmenu = बटन मेनू
+a11y-android-role-whitespace = खाली स्थान
+a11y-android-role-pagetablist = टैब सूची
+a11y-android-role-canvas = कैनवास
+a11y-android-role-checkmenuitem = मेनू मद जाँचू
+a11y-android-role-radiomenuitem = रेडियो मेनू मद
+a11y-android-role-textcontainer = पाठ कंटेनर
+a11y-android-role-togglebutton = टागल बटन
+a11y-android-role-treetable = ट्री-तालिका
+a11y-android-role-caption = अनुशीर्षक
+a11y-android-role-comboboxlist = कोबो पेटी सूची
+a11y-android-role-comboboxoption = कोंबो पेटी विकल्प
+a11y-android-role-imagemap = छवि मानचित्र
+a11y-android-role-listboxoption = (वैकल्पिक)
+a11y-android-role-listbox = सूची पेटी
+a11y-android-role-flatequation = समतल समीकरण
+a11y-android-role-definitionlist = परिभाषा सूची
+a11y-android-role-mathmltable = गणित सारणी
+a11y-android-role-mathmlcell = कोष्ठ
+a11y-android-role-mathmlenclosed = संलग्न
+a11y-android-role-mathmlfraction = भिन्न
+a11y-android-role-mathmlroot = रूट
+a11y-android-role-mathmlsquareroot = वर्ग रूट
+a11y-android-role-subscript = सबस्क्रिप्ट
+a11y-android-role-superscript = सुपरस्क्रिप्ट
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = शीर्षक स्तर { $level }
+a11y-android-state-required = जरूरी
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

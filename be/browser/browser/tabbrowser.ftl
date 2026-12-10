@@ -176,6 +176,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     дзейная картка застанецца адкрытай.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Закрыць карткі
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Каб паказаць гэту старонку, { -brand-short-name } мусіць даслаць звесткі, што паўторыць усякае дзеянне (напрыклад, пошук або куплю), якое было зроблена раней.
+tabbrowser-confirm-repost-resend-button = Перадаслаць
+
 ##
 
 # Variables:

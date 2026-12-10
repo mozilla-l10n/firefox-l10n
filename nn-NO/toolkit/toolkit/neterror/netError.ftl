@@ -78,6 +78,62 @@ neterror-sslkeylogging-warning =
     .heading = Tilkoplinga er kanskje ikkje privat
     .message = Ein app eller teneste kan sjå den krypterte trafikken din frå denne nettstaden.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Kontroller at nettadressa er rett og prøv på nytt.
+neterror-short-desc-redirect-loop = Omdirigerings-grense for adressa vart nådd. Klarte ikkje å laste den etterspurde sida. Dette kan vere pga. infokapslar som er blokkerte.
+neterror-short-desc-client-socket-misconfiguration = Klienten er feilkonfigurert og veit ikkje korleis han skal kommunisere med serveren.
+neterror-short-desc-net-reset = Dokumentet inneheld ingen data.
+neterror-short-desc-not-cached = Dokumentet er ikkje lenger tilgjengeleg.
+neterror-short-desc-net-offline = Dokumentet kan ikkje visast medan du er fråkopla. For å kople til, fjern valet på «Arbeid fråkopla» i Fil-menyen.
+neterror-short-desc-is-printing = Dokumentet kan ikkje endrast medan du skriv ut eller er i førehandsvising.
+neterror-short-desc-proxy-resolve-failure = Fann ikkje proxyserveren du har sett opp. Kontroller innstillingane for proxyserveren og prøv på nytt.
+neterror-short-desc-proxy-connect-failure = Tilkoplinga til proxyserveren vart avvist. Kontroller innstillingane for proxyserveren og prøv på nytt.
+neterror-short-desc-unsafe-content-type = Sida kan ikkje visast fordi ho er i ein filtype som ikkje kan opnast trygt. Kontakt nettsideeigaren og informer om problemet.
+neterror-short-desc-addon-blocked = Nettstaden er blokkert for sikkerheita di.
+neterror-short-desc-csp-blocked = Denne nettsida har ein tryggingspraksis for innhald som hindrar henne frå å lastast inn på denne måten.
+neterror-short-desc-xfo-blocked = Denne nettsida har ein X-Frame-Options-policy som hindrar at ho vert lasta i denne konteksten.
+neterror-short-desc-inadequate-security = Nettstaden freista å forhandle fram eit mangelfullt tryggingsnivå.
+neterror-short-desc-network-protocol-error = { -brand-short-name } har opplevd eit nettverksprotokollbrot som ikkje kan reparerast.
+neterror-short-desc-basic-http-auth-disabled = Nokon som gir seg ut for å vere nettstaden kan prøve å stele informasjonen din. Det kan òg vere noko feil med tilkoplingsinnstillingane dine.
+neterror-short-desc-denied-port-access = Tilgang til den spesifiserte porten er avgrensa av tryggingsomsyn.
+neterror-short-desc-coop-coep = Denne sida har ikkje vorte lasta inn fordi det ser ut til at tryggingskonfigurasjonen ikkje samsvarer med førre side.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Klarte ikkje å finne fila { $url }. Kontroller plasseringa og prøv på nytt.
+neterror-short-desc-file-access-denied = Fila på { $url } kan ikkje lesast.
+neterror-short-desc-http-error-page = { $url } sende tilbake ein feil.
+neterror-short-desc-server-error = { $url } kan ha eit kortvarig problem, eller kan ha blitt flytta.
+neterror-short-desc-corrupted-content = Nettsida { $url } har opplevd ei krenking av nettverksprotokollen som ikkje kan reparerast.
+neterror-short-desc-invalid-header-value = { $url } sende tilbake ein header med tomme teikn som ikkje er tillaten av nettryggingsstandardar.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Klarte ikkje å finne { $hostname }. Kontroller namnet og prøv på nytt.
+neterror-short-desc-net-timeout = Operasjonen brukte for lang tid på å kople til { $hostname }.
+neterror-short-desc-malware-blocked = Nettstaden på { $hostname } er rapportert som ein åtaksnettstad og er blokkert i følgje tryggingsinnstillingane dine.
+neterror-short-desc-harmful-blocked = Nettstaden { $hostname } er rapportert som ein potensiell skadeleg nettstad, og har blitt blokkert basert på sikkerheitsinnstillingane dine.
+neterror-short-desc-unwanted-blocked = Nettstaden på { $hostname } er rapportert som at den leverer uønskt programvare, og er blokkert basert på tryggingsinnstillingane dine.
+neterror-short-desc-deceptive-blocked = Denne nettsida på { $hostname } er rapportert som ein villeiande nettstad og er blokkert på grunnlag av tryggingsinnstillingane dine.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Tilkoplinga til { $hostAndPort } vart avvist.
+neterror-short-desc-net-interrupt = Tilkoplinga til { $hostAndPort } vart broten. Nokre data kan ha blitt overførte.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Ei av følgjande ({ $protocols }) er ikkje ein registrert protokoll, eller er ikkje tillaten brukt i denne sammanhengen.
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } klarte ikkje å laste denne sida av ukjend årsak.

@@ -9,9 +9,11 @@ neterror-page-title = Problem loading page
 
 ## Error page actions
 
+
 ## Search call-to-action shown on the online dnsNotFound error page when
 ## browser.netError.searchCTA.enabled is true. Offers a one-click web search
 ## derived from the address that failed to resolve.
+
 
 ##
 
@@ -20,6 +22,41 @@ neterror-page-title = Problem loading page
 ## environment variable is set, which causes { -brand-short-name } to log TLS
 ## session keys that can be used to decrypt encrypted network traffic.
 
+
+## Short descriptions of page load errors
+
+neterror-short-desc-redirect-loop = Moedi wa ho kgeloswa ha URL ena o tlotswe. Ha ho kgonahale ho laela leqephe le tlotsweng. Sena e ka nna yaba se bakilwe ke dikhuki tse thibetsweng.
+neterror-short-desc-net-reset = Tokomane ha e na dintlha.
+neterror-short-desc-net-offline = Tokomane ena ha e kgone ho bontshwa o sa hokelwa. Ho hokelwa, tshwaolla Sebetsa o sa Hokelwa ho Menu ya Faele.
+neterror-short-desc-is-printing = Tokomane e ka se fetolwe ha o Printa kapa o le ho Tekolo Pele o Printa.
+neterror-short-desc-proxy-resolve-failure = Seva ya proksi eo o e hlophileng ha e fumanehe. Ka kopo, lekola disetwa tsa proksi mme o leke hape.
+neterror-short-desc-proxy-connect-failure = Kgokahano e ile ya hanelwa ha o ne o leka ho ikopanya le seva ya phroksi eo o e hlophileng. Ka kopo, lekole ditlhophiso tsa hao tsa phroksi mme o leke hape.
+neterror-short-desc-denied-port-access = Phihlello ya nomoro ya photo eo ho fannweng ka yona e thibetswa ka mabaka a polokeho.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Faele ya { $url } ha e fumanehe. Ka kopo, lekodisisa sebaka sa yona o boele o leke hape.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-net-timeout = Tshebetso e siilwe ke nako ha ho lekwa kgokelo ho { $hostname }.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Kgokelo e hanetswe ha e leka ho hokela ho { $hostAndPort }.
+neterror-short-desc-net-interrupt = Kgokelo le { $hostAndPort } e kgaohile e sa lebellwa. E ka nna yaba dintlha tse ding di fetisitswe.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } can't load this page for some reason.
@@ -27,14 +64,15 @@ neterror-load-error-try-again = The site could be temporarily unavailable or too
 neterror-load-error-connection = If you are unable to load any pages, check your computer's network connection.
 neterror-load-error-firewall = If your computer or network is protected by a firewall or proxy, make sure that { -brand-short-name } is permitted to access the Web.
 
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
 ## TRR-only specific messages
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
-## Native fallback specific messages
-## Variables:
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
 

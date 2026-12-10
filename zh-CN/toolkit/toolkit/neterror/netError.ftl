@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = 连接可能不私密
     .message = 应用或服务可能可以窥探来自此网站的加密流量。
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = 请检查网址是否正确，然后重试。
+neterror-short-desc-redirect-loop = 此 URL 超过重定向限制次数。无法加载请求的页面。这可能是因 Cookie 被阻挡所致。
+neterror-short-desc-client-socket-misconfiguration = 客户端配置错误，且不知道如何与该服务器通信。
+neterror-short-desc-net-reset = 此文档中无数据。
+neterror-short-desc-not-cached = 该文档不再可用。
+neterror-short-desc-net-offline = 脱机时无法显示文档。您可以通过反选“文件”菜单中的“脱机工作”切换至联机。
+neterror-short-desc-is-printing = 正在打印或者打印预览时文档无法修改。
+neterror-short-desc-proxy-resolve-failure = 无法找到您指定的代理服务器。请检查您的代理设置然后再试。
+neterror-short-desc-proxy-connect-failure = 尝试联系您指定的代理服务器时连接被拒绝。请检查您的代理设置然后再试。
+neterror-short-desc-unsafe-content-type = 无法显示您尝试查看的页面，它包含在不能安全打开的文件类型中。建议向此网站的管理员反馈这个问题。
+neterror-short-desc-addon-blocked = 网站因安全原因被阻止。
+neterror-short-desc-csp-blocked = 此页面的内容安全策略禁止它以这种方式加载。
+neterror-short-desc-xfo-blocked = 此页面包含的内容安全策略阻止了在此上下文中进行的加载。
+neterror-short-desc-inadequate-security = 该网站尝试协商的安全级别不足。
+neterror-short-desc-network-protocol-error = { -brand-short-name } 遇到一个无法修复的网络协议违规。
+neterror-short-desc-http-auth-scheme-disabled = 该网站请求使用的身份验证方式已在您的连接设置中被禁用。
+neterror-short-desc-basic-http-auth-disabled = 若有人冒充此网站，其可试图窃取您的信息；也有可能是您的连接设置不正确。
+neterror-short-desc-denied-port-access = 由于安全原因，对所提供端口的访问已被禁用。
+neterror-short-desc-coop-coep = 未加载此页面，因为其安全配置与上个页面似乎不一致。
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = 无法找到 { $url }。请检查网址再重试。
+neterror-short-desc-file-access-denied = 无法读取 { $url } 上的该文件。
+neterror-short-desc-http-error-page = { $url } 发回一个错误。
+neterror-short-desc-server-error = { $url } 可能暂时出现问题，也可能已被移动。
+neterror-short-desc-corrupted-content = 在网站 { $url } 遇到一个无法修复的网络协议违规。
+neterror-short-desc-invalid-header-value = { $url } 发回了一个消息头，其中包含 Web 安全标准所不允许的空字符。
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = 未能找到 { $hostname }。请检查名称，然后重试。
+neterror-short-desc-net-timeout = 当试图与 { $hostname } 联系时，操作超时。
+neterror-short-desc-malware-blocked = 根据举报，位于 { $hostname } 的此网页有攻击行为。现已依照您的安全首选项予以拦截。
+neterror-short-desc-harmful-blocked = 根据举报，位于 { $hostname } 的此网页有攻击行为。现已依照您的安全首选项予以拦截。
+neterror-short-desc-unwanted-blocked = 根据举报，位于 { $hostname } 的此网页提供流氓软件。现已依照您的安全首选项予以拦截。
+neterror-short-desc-deceptive-blocked = 根据举报，位于 { $hostname } 的此网页是诈骗网站。现已依照您的安全首选项予以拦截。
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = 当试图与 { $hostAndPort } 联系时，连接被拒绝。
+neterror-short-desc-net-interrupt = 到 { $hostAndPort } 的连接已经意外终止。可能已经传送了部分数据。
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = 浏览器不知道如何打开 { $protocols } 中的某个协议，或者该协议不允许在这种情况下使用。
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } 因某些不明原因无法加载此页面。

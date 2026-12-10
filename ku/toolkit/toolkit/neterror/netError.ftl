@@ -15,12 +15,52 @@ neterror-learn-more-link = Bêtir bizane…
 ## browser.netError.searchCTA.enabled is true. Offers a one-click web search
 ## derived from the address that failed to resolve.
 
+
 ##
 
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
 ## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-redirect-loop = Dem têra beralîkirina vê girêdanê nekir. Rûpel li yê tê xwestin nayê barkirin.
+neterror-short-desc-net-reset = Di vî pelî de dane tune ye.
+neterror-short-desc-not-cached = Ev belge êdî tune ye.
+neterror-short-desc-net-offline = Dema negirîdayî be, ev belge nayê nîşandan. Ji bo bibî girêdayî, ji pêşeka Pelê Negirêdayî Bixebite nîşan bike.
+neterror-short-desc-is-printing = Dema nivîsandinê û dema ku Çaper pêşdîtin dike nikarî guhartinan çêkî.
+neterror-short-desc-proxy-resolve-failure = Pêşkêşkara Cîgir a ku te mîheng kiriye, nayê dîtin. Ji kerema xwe, mîhengên pêşkêşkara Cîgir lontrol bike û ji nû ve biceribîne.
+neterror-short-desc-proxy-connect-failure = Mîhegên te dema ku digel pêşkêşkara Cîgir têkilî dihat danîn, girêdanê red kir. Mîhegnên pêşkêşkara Cîgir kontrol bike û ji nû ve biceribîne.
+neterror-short-desc-unsafe-content-type = Cureyê Naverokê yê Neewle.
+neterror-short-desc-denied-port-access = Ji ber sedemên ewlekariyê gihîştina ji bo hejmara portê ya hatiye dayîn, girtî ye.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Pela { $url } nayê dîtin. Ji kerema xwe ciyê wê kontrol bike û dîsa biceribîne.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-net-timeout = Dem têra girêdana digel { $hostname } 'e nekir.
+neterror-short-desc-malware-blocked = Malpera li ser { $hostname }'ê wekî malpereke êrîşkan hate raporkirin û di çarçoveya vebijêrkên te yên ewlekariyê hate astengkirin.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Xwesteka ji bo girêdana digel { $hostAndPort } 'ê hat redkirin.
+neterror-short-desc-net-interrupt = Girêdana digel { $hostAndPort } 'ê ji nedî ve hat birîn. Hinek dane hatin verêkirin.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Yek ji van ({ $protocols }) ne protokoleke tomarkirî ye yan jî ji bo vê naverokê ne destûrgirtî ye.
 
 ## Specific error messages
 
@@ -29,14 +69,15 @@ neterror-load-error-try-again = Dibe ku mapler ji bo demekê hatibe rawestandin 
 neterror-load-error-connection = Heke nikaribî tu malperan vekî, girêdana torê ya komputera xwe kontrol bike.
 neterror-load-error-firewall = Heke komputer an jî tora te ji hêla Firewall an jî proxyekê ve tê parastin, binêre ka destûra { -brand-short-name } 'ê ya têketina webê heye an na.
 
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
 ## TRR-only specific messages
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
-##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
-
-
-## Native fallback specific messages
-## Variables:
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
 

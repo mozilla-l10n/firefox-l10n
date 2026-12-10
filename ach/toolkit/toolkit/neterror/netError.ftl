@@ -22,9 +22,65 @@ neterror-return-to-previous-page-button = Dok cen
 neterror-return-to-previous-page-recommended-button = Dok cen (Kicwako)
 neterror-view-certificate-link = Nen Catibiket
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Nen calo ter me ber bedo per netwak mamegi aye tye ka kelo man. Imito ni ki dwok ter makwongo?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Tim ber i nen ni URL tye kakare ka item doki.
+neterror-short-desc-redirect-loop = Agiki me cim pa URL okato woko. Pe romo cano potbuk ma kikwayo ni. Man twero bedo ni gin ma kelo aye angija ma kigengo woko.
+neterror-short-desc-net-reset = Dokumen ne pe tye ki data.
+neterror-short-desc-not-cached = Coc acoya ma eni ni pe dong nonge.
+neterror-short-desc-net-offline = Pwail man pe romo yare ka maleng ka i peke iwiyamo. Me bedo i wiyamo, gwet tii ma ipe i wiyamo ki acaki me pwail.
+neterror-short-desc-is-printing = Coc acoya pe twero loke kun tye ka gono coc onyo i nen me gono coc.
+neterror-short-desc-proxy-resolve-failure = Lapok tic me proxi ma icano ni pe onongo twero nonge. Tim ber i rot ter me proxy kadong i tem doki.
+neterror-short-desc-proxy-connect-failure = Kube okwero woko kun i temo kubo lapok tic me proxi ma icano. Tim ber i rot ter me proxi mamegi ki i tem doki.
+neterror-short-desc-unsafe-content-type = Pot buk ma itye ka temo neno pe romo nyutu pien tye iyi kit fail ma pe tye ki gwok maber me yabone. Tim ber i kube ki wegi di bar me Web wek i mii ngec bot gi pi peko man.
+neterror-short-desc-csp-blocked = Pot buk man tye ki cik me gwoko kuc pi gin manonge iye ma gengo cano ne i yor man.
+neterror-short-desc-inadequate-security = Kakube otemo poro rwom me ber bedo ma pe romo.
+neterror-short-desc-denied-port-access = Donyo i namba me bur ma kimiyoni kijuko woko pi te lok me gwoko kuc.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Pwail { $url } pe romo nonge. Tim ber irot kabedone ki i tem doki.
+neterror-short-desc-file-access-denied = Pwail ma i { $url } pe kwane.
+neterror-short-desc-corrupted-content = Kakube ma i { $url } onongo turo twero me cik me netwak ma pe kitwero yubo.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } pe onongo twero nonge. Tim ber i rot nying ki tem doki.
+neterror-short-desc-net-timeout = Cawa me tic dong otum ikare me temo kube { $hostname }.
+neterror-short-desc-malware-blocked = Kakube ma i { $hostname } kimiyo ripot ni obedo kakube me mony kadong kigengo woko malube ki miti ni me ber bedo.
+neterror-short-desc-unwanted-blocked = Kakube ma i { $hostname } kimiyo ripot ni tiyo pi purugram ma pe kimito kadong kigengo woko malube ki miti ni me ber bedo.
+neterror-short-desc-deceptive-blocked = Pot buk me kakube man ma i { $hostname } kimiyo ripot ni obedo kakube me bwola kadong kigengo woko malube ki miti ni me ber bedo.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Kityeko kwero kube man woko ikare me temo kube { $hostAndPort }.
+neterror-short-desc-net-interrupt = Kube ki { $hostAndPort } kijuko woko atura. Nen calo tic mogo kikobo.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Acel ikin magi ({ $protocols }) pe tye cik ma kicoyo onyo pe ki ye i kama orumu man.
 
 ## Specific error messages
 
@@ -33,6 +89,18 @@ neterror-load-error-try-again = Kakube romo bedo ni pe nonge pi tutunu onyo tic 
 neterror-load-error-connection = Ka pe iromo cano pot buk mo keken, ngi kakube me komputa mamegi.
 neterror-load-error-firewall = Ka ce komputa onyo kakube ni kigengo ki lagwok komputa onyo latic pi lawote, nen ni meno { -brand-short-name } tye ki rukuca me donyo i Kakube.
 neterror-captive-portal = Myero kong i dony iyie netwak man me nongo intanet
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -67,6 +135,9 @@ neterror-network-protocol-error-intro = Pot buk ma i tye katemo neno ne pe romo 
 neterror-network-protocol-error-contact-website = Tim ber i kube ki wegi di bar me Web me minigi ngec pi peko man.
 certerror-what-can-you-do-about-it-title = Ngo ma i twero timo pire?
 certerror-bad-cert-domain-what-can-you-do-about-it = Peko ne tutwale twero bedo ki kakube, ki gin mo pe ma itwero timo yubo ne. Itwero miyo ngec me peko man bot luloc me kakube.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

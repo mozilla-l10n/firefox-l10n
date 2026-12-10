@@ -30,11 +30,15 @@ a11y-action-click-ancestor = Click ancestor
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = bratach
+a11y-landmark-complementary = co-shlànach
+a11y-landmark-region = region
 a11y-landmark-main = prìomh-chlàr-taice
 a11y-landmark-navigation = seòladh
 a11y-landmark-search = lorg
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Susbaint HTML
@@ -74,3 +78,62 @@ a11y-role-highlight = highlight
 a11y-role-details = details
 # The role description for the HTML summary element.
 a11y-role-summary = summary
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = bàr a' chlàir-thaice
+a11y-android-role-scrollbar = bàr-sgrolaidh
+a11y-android-role-menupopup = priob-uinneag clàir-thaice
+a11y-android-role-pane = leòsan
+a11y-android-role-toolbar = bàr-inneal
+a11y-android-role-statusbar = bàr na staid
+a11y-android-role-columnheader = bann-cinn a' chuilbh
+a11y-android-role-rowheader = bann-cinn an ràigh
+a11y-android-role-link = ceangal
+a11y-android-role-outline = oir-loidhne
+a11y-android-role-outlineitem = nì oir-loidhne
+a11y-android-role-propertypage = duilleag nan roghainnean
+a11y-android-role-combobox = bogsa combo
+a11y-android-role-spinbutton = putan toinnidh
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = beòthachadh
+a11y-android-role-buttonmenu = clàr-taice putain
+a11y-android-role-whitespace = àite bàn
+a11y-android-role-pagetablist = liosta thabaichean
+a11y-android-role-canvas = canabhas
+a11y-android-role-checkmenuitem = ball a' chlàir-thaice chromaige
+a11y-android-role-radiomenuitem = ball a' chlàir-thaice rèidio
+a11y-android-role-textcontainer = soitheach teacsa
+a11y-android-role-togglebutton = putan toglachaidh
+a11y-android-role-treetable = clàr craoibhe
+a11y-android-role-caption = caipsean
+a11y-android-role-comboboxlist = liosta bogsa combo
+a11y-android-role-comboboxoption = roghainn bogsa combo
+a11y-android-role-imagemap = mapa deilbh
+a11y-android-role-listboxoption = roghainn
+a11y-android-role-listbox = bogsa liosta
+a11y-android-role-flatequation = co-aontar rèidh
+a11y-android-role-definitionlist = liosta nan deifinisean
+a11y-android-role-mathmltable = clàr matamataig
+a11y-android-role-mathmlcell = cealla
+a11y-android-role-mathmlenclosed = iadhta
+a11y-android-role-mathmlfraction = bloigh
+a11y-android-role-mathmlroot = freumh
+a11y-android-role-mathmlsquareroot = freumh ceàrnagach
+a11y-android-role-subscript = fo-sgrìobhte
+a11y-android-role-superscript = os-sgrìobhte
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = leibheil a’ cheann-sgrìobhaidh { $level }
+a11y-android-state-required = riatanach
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

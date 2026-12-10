@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = 您的連線可能不私密
     .message = 可能有其他應用程式或服務能看到您在此網站的加密傳輸內容。
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = 請檢查 URL 是否正確，然後再試一次。
+neterror-short-desc-redirect-loop = 已超過此網址的轉向限制，無法載入網頁。可能是因為您不允許此網站使用 Cookie。
+neterror-short-desc-client-socket-misconfiguration = 客戶端設定有誤，不知道如何與伺服器通訊。
+neterror-short-desc-net-reset = 此文件無資料。
+neterror-short-desc-not-cached = 此文件已不存在。
+neterror-short-desc-net-offline = 離線模式無法顯示此文件。要切換到連線模式請從選單「檔案」「離線模式」切換。
+neterror-short-desc-is-printing = 不能修改列印或預覽列印中的文件。
+neterror-short-desc-proxy-resolve-failure = 找不到您所設定的 Proxy 伺服器，請檢查您的設定是否正確後再試一次。
+neterror-short-desc-proxy-connect-failure = 您設定的 Proxy 伺服器拒絕連線，請檢查您的設定是否正確後再試一次。
+neterror-short-desc-unsafe-content-type = 因為其中含有可能不安全的檔案類型，無法顯示您嘗試檢視的頁面。請向網站擁有者回報此問題。
+neterror-short-desc-addon-blocked = 為了您的安全，已封鎖此網站。
+neterror-short-desc-csp-blocked = 這個頁面包含了內容安全政策以致於無法以這種方式被載入。
+neterror-short-desc-xfo-blocked = 這個頁面包含 X-Frame-Options 政策，以致於無法以這種方式載入。
+neterror-short-desc-inadequate-security = 此網站嘗試建立安全性不足的連線。
+neterror-short-desc-network-protocol-error = { -brand-short-name } 遇到了違反通訊協定的情況，無法修復。
+neterror-short-desc-http-auth-scheme-disabled = 此網站要求使用的驗證方式在您的連線設定中已停用。
+neterror-short-desc-basic-http-auth-disabled = 可能是其他假扮為該網站的有心人，正嘗試偷走您的資料；也有可能是您的連線設定不正確。
+neterror-short-desc-denied-port-access = 由於安全性考量，目前無法存取指定的 Port。
+neterror-short-desc-coop-coep = 因為此頁面的安全性設定與前一頁不符，未載入此頁面。
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = 找不到檔案 { $url }。請確定位置正確後再試一次。
+neterror-short-desc-file-access-denied = 無法讀取位於 { $url } 的檔案。
+neterror-short-desc-http-error-page = { $url } 回傳錯誤訊息。
+neterror-short-desc-server-error = { $url } 可能暫時有問題，或內容已經移走。
+neterror-short-desc-corrupted-content = 網站 { $url } 發生了違反通訊協定的情況，無法修復。
+neterror-short-desc-invalid-header-value = { $url } 送回了網頁安全標準不允許的含有空白字元的檔頭。
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = 找不到 { $hostname }。請檢查名稱是否正確然後再試一次。
+neterror-short-desc-net-timeout = 嘗試連線到 { $hostname } 但超過時間限制仍無回應。
+neterror-short-desc-malware-blocked = { $hostname } 這個網站被檢舉為有害網站，已依照您的安全性偏好設定予以封鎖。
+neterror-short-desc-harmful-blocked = { $hostname } 這個網站被檢舉為可能有害的網站，已依照您的安全性偏好設定予以封鎖。
+neterror-short-desc-unwanted-blocked = { $hostname } 這個網站被檢舉為提供不安全軟體的網站，已依照您的安全性偏好設定予以封鎖。
+neterror-short-desc-deceptive-blocked = { $hostname } 這張網頁被檢舉為詐騙網站，已依照您的安全性偏好設定封鎖。
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = 嘗試連線到 { $hostAndPort } 時被拒絕。
+neterror-short-desc-net-interrupt = 與 { $hostAndPort } 的連線中斷。可能只有部份資料傳送成功。
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = 某個下列的通訊協定 { $protocols } 不是已註冊的通訊協定，或不允許在此環境中使用。
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } 因為某些原因無法載入此網頁。

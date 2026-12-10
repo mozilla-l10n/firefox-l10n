@@ -74,3 +74,10 @@ network-request-list-open-in-new-tab =
 network-request-list-open-in-debugger =
     .label = Abrir en Depurador
     .accesskey = D
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = Los cuerpos de solicitú nun s'inclúin.
+network-har-response-bodies-not-included = Los cuerpos de rempuesta nun s'inclúin.

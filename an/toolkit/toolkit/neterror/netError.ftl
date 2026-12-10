@@ -25,9 +25,68 @@ neterror-return-to-previous-page-button = Ir enta zaga
 neterror-return-to-previous-page-recommended-button = Tornar enta zaga (recomendau)
 neterror-view-certificate-link = Amostrar lo certificau
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Pareix que los suyos achustes de seguranza de ret sigan la causa d'isto. Quiere restaurar los achustes por defecto?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Compreba que la URL ye correcta y torna a intentar-lo.
+neterror-short-desc-redirect-loop = S'ha excediu o limite de reendrezamiento ta ista URL. No s'ha puesto cargar a pachina solicitada. Isto puede estar a causa que as cookies sían bloqueyadas.
+neterror-short-desc-net-reset = O documento no contiene datos.
+neterror-short-desc-not-cached = Isto documento ya no ye disponible.
+neterror-short-desc-net-offline = No se puede veyer iste documento mientres ye desconnectau. Ta connectar, desmarque Treballar sin Connexión dende o menú Fichero.
+neterror-short-desc-is-printing = O documento no puede cambiar mientres s'imprenta u previsualiza.
+neterror-short-desc-proxy-resolve-failure = No s'ha puesto trobar o servidor proxy configurau. Por favor, comprebe a configuración d'o proxy y torne-lo a prebar.
+neterror-short-desc-proxy-connect-failure = A connexión s'ha refusau en mirar de connectar con o servidor proxy configurado. Por favor, compruebe a configuración d'o proxy y torne-lo a prebar.
+neterror-short-desc-unsafe-content-type = A pachina que ye mirando de veyer no se puede amostrar porque ye contenida en un tipo de fichero que ubrir-lo podría estar inseguro. Por favor, contacte con os propietarios d'o puesto web ta informar-les d'iste problema.
+neterror-short-desc-csp-blocked = Ista pachina tiene una politica de seguranza de conteniu que impide que se pueda cargar d'ista traza.
+neterror-short-desc-xfo-blocked = Esta pachina tiene una politica de X-Frame-Options que priva que se pueda cargar en este contexto.
+neterror-short-desc-inadequate-security = Lo puesto web ha mirau de negociar en un libel de seguranza inadequau.
+neterror-short-desc-network-protocol-error = { -brand-short-name } ha experimentau una violación de protocolo de ret que no se puede reparar.
+neterror-short-desc-denied-port-access = L'acceso ta o puerto indicau ha estau desactivau por motivos de seguranza.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = No s'ha puesto trobar o fichero { $url }. Por favor, comprebe a ubicación y torne-lo a prebar.
+neterror-short-desc-file-access-denied = Lo fichero de { $url } no ye leyible.
+neterror-short-desc-corrupted-content = Lo puesto { $url } ha experimentau una violación de protocolo de ret que no se puede reparar.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = No s'ha puesto trobar { $hostname }. Compreba lo nombre y torna-lo a intentar.
+neterror-short-desc-net-timeout = A operación superó o tiempo d'aspera en intentar contactar con { $hostname }.
+neterror-short-desc-malware-blocked = S'ha informau que { $hostname } ye un puesto atacant y s'ha boqueyau seguntes as suyas preferencias de seguranza.
+neterror-short-desc-harmful-blocked = Lo puesto en { $hostname } s'ha reportau como un puesto potencialment danyoso y s'ha blocau seguntes las tuyas preferencias de seguranza.
+neterror-short-desc-unwanted-blocked = S'ha informau que { $hostname } sirve software no deseyau y s'ha bloqueyau seguntes as suyas preferencias de seguranza.
+neterror-short-desc-deceptive-blocked = S'ha informau que { $hostname } ye un puesto atacant y s'ha bloqueyau seguntes las suyas preferencias de seguranza.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = S'a refusau a connexión en intentar connectar con { $hostAndPort }.
+neterror-short-desc-net-interrupt = A connexión con { $hostAndPort } s'ha rematau inasperadament. Talment s'han transferiu qualques datos.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Una d'as siguients ({ $protocols }) u no ye un protocolo rechistrau u no ye permitiu en iste contexto.
 
 ## Specific error messages
 
@@ -36,6 +95,18 @@ neterror-load-error-try-again = Lo puesto podría estar temporalment no disponib
 neterror-load-error-connection = Si no puede cargar garra pachina, comprebe a connexión de ret d'o suyo equipo.
 neterror-load-error-firewall = Si o suyo equipo u ret son protechius por un tallafuegos u proxy, asegure-se que o { -brand-short-name } tiene permiso ta accedir ta la web.
 neterror-captive-portal = Has d'iniciar sesión en iste ret antes d'acceder a internet.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -107,6 +178,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Si no yes familiar con <b>{
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> tiene una politica de seguranza clamada HTTP Strict Transport Security (HSTS), que significa que { -brand-short-name } nomás puede connectar-se a ell de traza segura. No puetz anyadir una excepción pa vesitar este puesto.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

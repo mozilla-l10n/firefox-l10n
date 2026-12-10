@@ -46,7 +46,8 @@ a11y-role-section-footer = υποσέλιδο ενότητας
 # The role description for a section header.
 a11y-role-section-header = επικεφαλίδα ενότητας
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Περιεχόμενο HTML
@@ -94,3 +95,60 @@ a11y-role-summary = περίληψη
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% κόκκινο { $green }% πράσινο { $blue }% μπλε
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = γραμμή μενού
+a11y-android-role-scrollbar = γραμμή κύλισης
+a11y-android-role-menupopup = αναδυόμενο μενού
+a11y-android-role-pane = παράθυρο
+a11y-android-role-toolbar = γραμμή εργαλείων
+a11y-android-role-statusbar = γραμμή κατάστασης
+a11y-android-role-columnheader = κεφαλίδα στήλης
+a11y-android-role-rowheader = κεφαλίδα γραμμής
+a11y-android-role-link = σύνδεσμος
+a11y-android-role-outline = διάταξη
+a11y-android-role-outlineitem = στοιχείο περιγράμματος
+a11y-android-role-propertypage = σελίδα ιδιοτήτων
+a11y-android-role-combobox = πλαίσιο συνδυασμών
+a11y-android-role-spinbutton = κουμπί περιστροφής
+a11y-android-role-diagram = διάγραμμα
+a11y-android-role-animation = κίνηση
+a11y-android-role-buttonmenu = κουμπί μενού
+a11y-android-role-whitespace = κενός χώρος
+a11y-android-role-pagetablist = λίστα καρτελών
+a11y-android-role-canvas = καμβάς
+a11y-android-role-checkmenuitem = στοιχείο ελέγχου στο μενού
+a11y-android-role-radiomenuitem = στοιχείο επιλογής στο μενού
+a11y-android-role-textcontainer = περιέκτης κειμένου
+a11y-android-role-togglebutton = κουμπί-διακόπτης
+a11y-android-role-treetable = δενδρικής δομής πίνακας
+a11y-android-role-caption = τίτλος
+a11y-android-role-comboboxlist = λίστα πλαισίου συνδυασμών
+a11y-android-role-comboboxoption = επιλογή πλαισίου συνδυασμών
+a11y-android-role-imagemap = χάρτης εικόνας
+a11y-android-role-listboxoption = επιλογή
+a11y-android-role-listbox = πλαίσιο λίστας
+a11y-android-role-flatequation = επίπεδη εξίσωση
+a11y-android-role-definitionlist = λίστα ορισμών
+a11y-android-role-mathmltable = μαθηματικός πίνακας
+a11y-android-role-mathmlcell = κελί
+a11y-android-role-mathmlenclosed = κλεισμένος
+a11y-android-role-mathmlfraction = κλάσμα
+a11y-android-role-mathmlroot = ρίζα
+a11y-android-role-mathmlsquareroot = τετραγωνική ρίζα
+a11y-android-role-subscript = δείκτης
+a11y-android-role-superscript = εκθέτης
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = επίπεδο κεφαλίδας { $level }
+a11y-android-state-required = απαιτείται
+a11y-android-state-partially-checked = μερικώς επιλεγμένο
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+

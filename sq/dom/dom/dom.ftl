@@ -24,3 +24,10 @@ dom-svg-reference-loop = SVG-ja <{ $tagName }> me ID “{ $id }” përmban një
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Te elementi me ID “{ $tagName }” u braktis një zinxhir referencash SVG <{ $id }>, i cili është shumë i gjatë.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Nuk u pranua lidhja gjatë përpjekjes për t’u lidhur me { $url }.
+dom-connection-interrupted = Lidhja me { $url } është përfunduar papritmas. Një pjesë e të dhënave mund të jenë shpërngulur.

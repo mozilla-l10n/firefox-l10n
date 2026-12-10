@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = șterge informațiile stocate d
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } încearcă să șteargă informațiile stocate despre metoda de plată. Confirmă accesul la acest cont Windows mai jos.
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name } încearcă să șteargă informațiile stocate despre metoda de plată.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Opțiuni de completare automată a formularelor
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Opțiuni de completare automată a formularelor
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = Nu salva niciodată carduri
     .accessKey = N
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Actualizezi cardul?
 credit-card-update-doorhanger-description = Card de actualizat:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = { -brand-short-name } �
 credit-card-capture-dismiss-button =
     .label = Închide
     .accessKey = D
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =
