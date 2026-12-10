@@ -26,6 +26,8 @@ a11y-action-cycle = Wissel
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banier
+a11y-landmark-complementary = komplementêr
 a11y-landmark-main = hoof
 a11y-landmark-navigation = navigasie
 a11y-landmark-search = soek
@@ -56,6 +58,7 @@ a11y-role-separator = skeier
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = opskrif vlak { $level }
+a11y-android-state-required = benodig
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
