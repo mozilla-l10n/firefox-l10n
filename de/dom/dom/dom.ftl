@@ -28,3 +28,10 @@ dom-svg-reference-loop = Das SVG-Element <{ $tagName }> mit der ID "{ $id }" ent
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Eine SVG-<{ $tagName }>-Referenzkette wurde an dem Element mit der ID "{ $id }" beendet, da die Referenzkette zu lang ist.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Beim Versuch { $url } zu kontaktieren, wurde die Verbindung abgelehnt.
+dom-connection-interrupted = Die Verbindung mit { $url } wurde unerwartet abgebrochen. Ein Teil der Daten wurde eventuell übertragen.
