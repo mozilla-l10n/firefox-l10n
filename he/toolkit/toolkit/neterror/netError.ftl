@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = ייתכן שהחיבור שלך אינו פרטי
     .message = יישום או שירות עשויים לראות את התעבורה המוצפנת שלך מאתר זה.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = נא לבדוק שכתובת האתר נכונה ולנסות שוב.
+neterror-short-desc-redirect-loop = נעבר גבול ההכוונה מחדש עבור כתובת זו. לא ניתן לטעון את הדף המבוקש. יתכן והדבר נגרם מעוגיות שנחסמות.
+neterror-short-desc-client-socket-misconfiguration = הלקוח מוגדר בצורה שגויה ואינו יודע כיצד לתקשר עם השרת.
+neterror-short-desc-net-reset = המסמך אינו מכיל נתונים.
+neterror-short-desc-not-cached = מסמך זה לא זמין יותר.
+neterror-short-desc-net-offline = לא ניתן להציג מסמך זה במצב לא־מקוון. כדי לעבור למצב מקוון, יש לבטל את הסימון של "עבודה לא־מקוונת" מהתפריט קובץ.
+neterror-short-desc-is-printing = לא ניתן לשנות את המסמך במהלך הדפסה או תצוגה לפני הדפסה.
+neterror-short-desc-proxy-resolve-failure = לא ניתן למצוא את השרת המתווך שהגדרת. נא לבדוק את הגדרות השרת המתווך שלך ולנסות שוב.
+neterror-short-desc-proxy-connect-failure = ההתחברות נדחתה בניסיון להתחבר לשרת המתווך שהגדרת. נא לבדוק את הגדרות השרת המתווך שלך ולנסות שוב.
+neterror-short-desc-unsafe-content-type = לא ניתן להציג את הדף המבוקש מכיוון שהוא מכיל סוג קובץ שעלול להיות מסוכן לפתיחה. נא ליצור קשר עם בעלי האתר כדי ליידע אותם על בעיה זו.
+neterror-short-desc-addon-blocked = האתר נחסם למען ביטחונך.
+neterror-short-desc-csp-blocked = דף זה מכיל מדיניות תוכן המונעת ממנו טעינה באופן זה.
+neterror-short-desc-xfo-blocked = לדף זה יש מדיניות X-Frame-Options המונעת ממנו להיטען בהקשר זה.
+neterror-short-desc-inadequate-security = האתר ניסה לשאת ולתת על רמה בלתי מספקת של אבטחה.
+neterror-short-desc-network-protocol-error = ‏{ -brand-short-name } נתקל בהפרה של פרוטוקול רשת שאינו ניתן לתיקון.
+neterror-short-desc-http-auth-scheme-disabled = שיטת האימות שהאתר ביקר הושבתה על־ידי הגדרות החיבור שלך.
+neterror-short-desc-basic-http-auth-disabled = מישהו שמתחזה לאתר יכול לנסות לגנוב את המידע שלך. ייתכן גם שהגדרות החיבור שלך מוגדרות בצורה שגויה.
+neterror-short-desc-denied-port-access = הגישה למספר השער שניתן נחסמה מסיבות אבטחה.
+neterror-short-desc-coop-coep = ‏דף זה לא נטען מכיוון שנראה שתצורת האבטחה לא תואמת את הדף הקודם.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = לא ניתן למצוא את הקובץ { $url }. נא לבדוק את המיקום ולנסות שוב.
+neterror-short-desc-file-access-denied = הקובץ במיקום { $url } אינו ניתן לקריאה.
+neterror-short-desc-http-error-page = ‏{ $url } שלח חזרה שגיאה.
+neterror-short-desc-server-error = ייתכן של־{ $url } יש בעיה זמנית או שהוא עבר מקום.
+neterror-short-desc-corrupted-content = האתר בכתובת { $url } נתקל בהפרה של פרוטוקול רשת שאינו ניתן לתיקון.
+neterror-short-desc-invalid-header-value = ‏{ $url } שלח בחזרה כותרת עם תווים ריקים שאינם מותרים לפי תקני אבטחת האינטרנט.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = לא ניתן למצוא את { $hostname }. נא לבדוק את השם ולנסות שוב.
+neterror-short-desc-net-timeout = תם הזמן המוקצב בעת ניסיון להתחבר עם { $hostname }.
+neterror-short-desc-malware-blocked = האתר בכתובת { $hostname } דווח כאתר תקיפה ונחסם בהתאם להעדפות האבטחה שלך.
+neterror-short-desc-harmful-blocked = האתר בכתובת { $hostname } דווח כאתר שככל הנראה מזיק ונחסם בהתאם להעדפות האבטחה שלך.
+neterror-short-desc-unwanted-blocked = האתר בכתובת { $hostname } דווח כאתר המגיש תוכנה בלתי רצויה ונחסם בהתאם להעדפות האבטחה שלך.
+neterror-short-desc-deceptive-blocked = הדף בכתובת { $hostname } דווח כאתר מטעה ונחסם בהתאם להעדפות האבטחה שלך.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = הקשר נדחה בעת ניסיון להתחבר עם { $hostAndPort }.
+neterror-short-desc-net-interrupt = החיבור אל { $hostAndPort } נותק באופן לא צפוי. יתכן כי חלק מהנתונים הועברו.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = אחד מהפרוטוקולים הבאים ({ $protocols }) אינו פרוטוקול רשום או שאינו מורשה בהקשר זה.
+
 ## Specific error messages
 
 neterror-generic-error = מסיבה בלתי ידועה, אין ל־{ -brand-short-name } אפשרות לטעון דף זה.
