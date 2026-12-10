@@ -35,6 +35,12 @@ downloads-file-moved-or-missing = ফাইল সরানো হয়েছে �
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = আকার অজানা
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = পুনরায় ডাউনলোড করুন
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ডাউনলোড বাতিল করুন
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
