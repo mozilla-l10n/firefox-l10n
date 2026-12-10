@@ -29,9 +29,73 @@ neterror-add-exception-button = Continuar sempre para este sitio
 neterror-settings-button = Cambiar a configuración de DNS
 neterror-view-certificate-link = Ver o certificado
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Semella que a súa configuración de seguranza de rede podería causar isto. Quere restaurar a configuración predeterminada?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Comprobe que o URL é correcto e tente de novo.
+neterror-short-desc-redirect-loop = Excedeuse o límite de redireccionamento para este URL. Imposíbel cargar a páxina solicitada. Isto pode ser debido ao bloqueo de cookies.
+neterror-short-desc-net-reset = Este documento non contén datos.
+neterror-short-desc-not-cached = Este documento xa non está dispoñíbel.
+neterror-short-desc-net-offline = Non é posíbel amosar este documento sen conexión. Para conectarse, desmarque a opción Traballar sen conexión no menú Ficheiro.
+neterror-short-desc-is-printing = Non é posíbel modificar o documento mentres se imprime ou se visualiza na Previsualización da impresión.
+neterror-short-desc-proxy-resolve-failure = Non foi posíbel atopar o servidor proxy configurado. Comprobe a configuración do proxy e tente de novo.
+neterror-short-desc-proxy-connect-failure = Rexeitouse a conexión ao tentar contactar co servidor proxy configurado. Verifique a configuración proxy e tente de novo.
+neterror-short-desc-unsafe-content-type = Non é posíbel amosar a páxina que está a tentar visualizar porque está inserida nun tipo de ficheiro que pode non ser seguro ao abrilo. Contacte cos propietarios do sitio web para informalos deste problema.
+neterror-short-desc-csp-blocked = Esta páxina ten unha política de seguranza de contido que evita que se cargue desta forma.
+neterror-short-desc-xfo-blocked = Esta páxina ten unha política de X-Frame-Options que impide que se cargue neste contexto.
+neterror-short-desc-inadequate-security = O sitio web tentou negociar un nivel de seguranza inadecuado.
+neterror-short-desc-network-protocol-error = { -brand-short-name } experimentou unha violación do protocolo de rede que non é posíbel reparar.
+neterror-short-desc-basic-http-auth-disabled = Alguén facéndose pasar polo sitio podería tentar roubar a túa información. A túa configuración de conexión tamén podería estar configurada incorrectamente.
+neterror-short-desc-denied-port-access = Desactivouse o acceso a ese número de porto por seguranza.
+neterror-short-desc-coop-coep = Esta páxina non se cargou porque parece que a configuración de seguranza non coincide coa páxina anterior.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Non é posíbel atopar o ficheiro { $url }. Comprobe a localización e tente de novo.
+neterror-short-desc-file-access-denied = O ficheiro en { $url } non é lexíbel.
+neterror-short-desc-http-error-page = { $url } enviou un erro.
+neterror-short-desc-server-error = É posible que { $url } teña un problema temporal ou que se movese.
+neterror-short-desc-corrupted-content = O sitio { $url } experimentou unha violación do protocolo de rede que non é posíbel reparar.
+neterror-short-desc-invalid-header-value = { $url } devolveu unha cabeceira con caracteres baleiros non permitidos polos estándares de seguranza web.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Non foi posíbel atopar { $hostname }. Comprobe o nome e tente de novo.
+neterror-short-desc-net-timeout = Esgotouse o tempo de espera ao tentar contactar con { $hostname }.
+neterror-short-desc-malware-blocked = O sitio { $hostname } identificouse como sitio atacante e bloqueouse segundo as súas preferencias de seguranza.
+neterror-short-desc-harmful-blocked = O sitio { $hostname } foi denunciado como sitio potencialmente pernicioso e bloqueouse segundo as súas preferencias de seguranza.
+neterror-short-desc-unwanted-blocked = O sitio { $hostname } identificouse como un sitio que serve software non desexado e bloqueouse segundo as súas preferencias de seguranza.
+neterror-short-desc-deceptive-blocked = Este sitio web { $hostname } identificouse como sitio enganoso e bloqueouse segundo as súas preferencias de seguranza.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Rexeitouse a conexión ao tentar conectar con { $hostAndPort }.
+neterror-short-desc-net-interrupt = A conexión con { $hostAndPort } rematou inesperadamente. É posíbel que algúns datos fosen transferidos.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Un dos seguintes ({ $protocols }) non é un protocolo rexistrado ou non está permitido neste contexto.
 
 ## Specific error messages
 
@@ -54,6 +118,12 @@ neterror-dns-not-found-offline-hint-header = <strong>Que podes facer ao respecto
 neterror-dns-not-found-offline-hint-different-device = Proba a conectarte nun dispositivo diferente.
 neterror-dns-not-found-offline-hint-modem = Comproba o teu módem ou router.
 neterror-dns-not-found-offline-hint-reconnect = Desconecta e volve conectar á Wi-Fi.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -151,6 +221,9 @@ certerror-coep-learn-more = Máis información sobre as políticas de integraci�
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = Código de erro: { $responsestatus } { $responsestatustext }
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
