@@ -25,9 +25,68 @@ neterror-return-to-previous-page-button = Nazod
 neterror-return-to-previous-page-recommended-button = Nazod (Doradzane)
 neterror-view-certificate-link = Pokoż certyfikat
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Zdo sie, co może to być skuli nasztalowań bezpieczyństwa twojigo neca. Wrōcić bazowe nasztalowania?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Badnij, jeźli adresa URL je dobro, i sprōbuj zaś.
+neterror-short-desc-redirect-loop = Limit przekerowań do tego URL bōł przestōmpiōny. Niy idzie zaladowac proszōnyj strōny. Może tak być skuli zaszperowanio cookies.
+neterror-short-desc-net-reset = Tyn dokumynt niy mo żodnych danych.
+neterror-short-desc-not-cached = Tyn dokumynt niy ma już dostympny.
+neterror-short-desc-net-offline = Niy idzie pokozać tego dokumyntu offline. Coby zacznōnć być online, ôdznocz "Rōb offline" w myni Zbiōr.
+neterror-short-desc-is-printing = Niy idzie zmiynić dokumyntu, jak sie durkuje abo je we podglōndzie durkowanio.
+neterror-short-desc-proxy-resolve-failure = Niy szło znojś nastawiōnego serwera proxy. Badnij na nasztalowania i sprōbuj zaś.
+neterror-short-desc-proxy-connect-failure = Przi prōbie kōntaktu z nasztalowanym serwerym proxy połōnczynie było ôdciepane. Badnij na nasztalowania i sprōbuj jeszcze roz.
+neterror-short-desc-unsafe-content-type = Niy idzie pokozać strōny, kero prōbujesz ôboczyć, bo mo typ zbioru, co może być niybezpiecznie ôdewrzić. Dej znać ô tym problymie posiedzicielōm strōny.
+neterror-short-desc-csp-blocked = Ta strōna mo polityka bezpieczyństwa, kero niy dowo sie jij tak zaladować.
+neterror-short-desc-xfo-blocked = Ta strōna mo polityka X-Frame-Options, kero niy dowo sie jij zaladować w tym kōntekście.
+neterror-short-desc-inadequate-security = Serwer prōbowoł dogodać niyadekwatny poziōm bezpieczyństwa.
+neterror-short-desc-network-protocol-error = { -brand-short-name } mioł złōmanie necowego protokołu, kerego niy idzie naprawić.
+neterror-short-desc-denied-port-access = Dostymp do tego nōmeru portu je zastawiōny skuli bezpieczyństwa.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Niy idzie znojś zbioru { $url }. Badnij na jego adresa i sprōbuj jeszcze roz.
+neterror-short-desc-file-access-denied = Niy idzie ôdczytać zbioru na { $url }.
+neterror-short-desc-corrupted-content = Strōna { $url } miała takie złōmanie necowego protokołu, kerego niy idzie naprawić.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Niy idzie znojś zbioru { $hostname }. Badnij na jego miano i sprōbuj jeszcze roz.
+neterror-short-desc-net-timeout = Przi prōbie kōntaktu ze { $hostname } czasowy limit był przestōmpiōny.
+neterror-short-desc-malware-blocked = Strōna { $hostname } była zgłoszōno za napasztliwo i je zaszperowano pudug twojich preferyncyji bezpieczyństwa.
+neterror-short-desc-harmful-blocked = Strōna { $hostname } była zgłoszōno za potyncjalnie szkodliwo i je zaszperowano pudug twojich preferyncyji bezpieczyństwa.
+neterror-short-desc-unwanted-blocked = Strōna { $hostname } była zgłoszōno za dowanie nioychcianego softwaru i je zaszperowano pudug twojich preferyncyji bezpieczyństwa.
+neterror-short-desc-deceptive-blocked = Ta strōna { $hostname } była zgłoszōno za ôszyda i je zaszperowano pudug twojich preferyncyji bezpieczyństwa.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Przi prōbie kōntaktu ze { $hostAndPort } połōnczynie było ôdciepane.
+neterror-short-desc-net-interrupt = Połōnczynie ze { $hostAndPort } ôroz sie skōńczyło. Trocha danych mogło sie już przesłać.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Jedyn ś nich ({ $protocols }) to niy ma zaregistrowany protokōł abo niy śmiy sie pokazować w tym kōntekście.
 
 ## Specific error messages
 
@@ -43,6 +102,18 @@ neterror-dns-not-found-hint-header = <strong>Jak to je dobro adresa, to idzie:</
 neterror-dns-not-found-hint-try-again = Sprōbuj zaś niyskorzij
 neterror-dns-not-found-hint-check-network = Badnij na swoje połōnczynie z necym
 neterror-dns-not-found-hint-firewall = Badnij jeźli aplikacyjo { -brand-short-name } mo zgoda na połōnczynie z necym (może być szperowano ôd firewalla)
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -112,6 +183,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Jak niy poznowosz <b>{ $mit
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = Serwer <b>{ $hostname }</b> mo polityka bezpieczyństwa HTTP Strict Transport Security (HSTS), bez co aplikacyjo { -brand-short-name } poradzi sie ś nim połōnczyć ino bezpiecznie. Niy idzie przidać wyjōntku, coby nawiydzić ta strōna.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
