@@ -99,6 +99,43 @@ a11y-input-color-value = %{ $red } gorria %{ $green } berdea %{ $blue } urdina
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = menu-barra
+a11y-android-role-scrollbar = korritze-barra
+a11y-android-role-menupopup = laster-menua
+a11y-android-role-pane = panela
+a11y-android-role-toolbar = tresna-barra
+a11y-android-role-statusbar = egoera-barra
+a11y-android-role-columnheader = zutabe-goiburua
+a11y-android-role-rowheader = errenkada-goiburua
+a11y-android-role-link = lotura
+a11y-android-role-outline = eskema
+a11y-android-role-outlineitem = eskemako elementua
+a11y-android-role-propertypage = propietate-orria
+a11y-android-role-combobox = konbinazio-koadroa
+a11y-android-role-spinbutton = biratze-botoia
+a11y-android-role-diagram = diagrama
+a11y-android-role-animation = animazioa
+a11y-android-role-buttonmenu = menu-botoia
+a11y-android-role-whitespace = zuriunea
+a11y-android-role-pagetablist = orri-fitxen zerrenda
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = kontrol-menuko elementua
+a11y-android-role-radiomenuitem = aukera-menuko elementua
+a11y-android-role-textcontainer = testu-edukiontzia
+a11y-android-role-togglebutton = txandakatze-botoia
+a11y-android-role-treetable = zuhaitz-taula
+a11y-android-role-caption = epigrafea
+a11y-android-role-comboboxlist = konbinazio-koadroen zerrenda
+a11y-android-role-comboboxoption = konbinazio-koadroko aukera
+a11y-android-role-imagemap = irudi-mapa
+a11y-android-role-listboxoption = zerrenda-koadroko aukera
+a11y-android-role-listbox = zerrenda-koadroa
+a11y-android-role-flatequation = ekuazio laua
+a11y-android-role-definitionlist = definizio-zerrenda
+a11y-android-role-mathmltable = matematika-taula
+a11y-android-role-mathmlcell = gelaxka
+a11y-android-role-mathmlenclosed = inguratuta
+a11y-android-role-mathmlfraction = zatikia
 a11y-android-role-mathmlroot = erroa
 a11y-android-role-mathmlsquareroot = erro karratua
 a11y-android-role-subscript = azpi-indizea
@@ -110,6 +147,7 @@ a11y-android-role-superscript = goi-indizea
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = { $level } izenburu-maila
 a11y-android-state-required = beharrezkoa
+a11y-android-state-partially-checked = erdizka markatuta
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
