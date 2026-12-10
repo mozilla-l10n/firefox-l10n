@@ -346,6 +346,7 @@ sandbox-proc-type-content = 내용
 sandbox-proc-type-file = 파일 내용
 sandbox-proc-type-media-plugin = 미디어 플러그인
 sandbox-proc-type-data-decoder = 데이터 디코더
+sandbox-proc-type-utility = 유틸리티
 startup-cache-title = 시작 캐시
 startup-cache-disk-cache-path = 디스크 캐시 경로
 startup-cache-ignore-disk-cache = 디스크 캐시 무시

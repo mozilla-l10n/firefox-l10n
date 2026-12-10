@@ -91,6 +91,9 @@ policy-EnableTrackingProtection = 콘텐츠 차단을 사용하거나 사용하�
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = 암호화된 미디어 확장 기능을 사용하거나 사용하지 않게 하고 선택적으로 잠급니다.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = 도메인의 특정 파일 형식에 대해 파일 확장자를 기반으로 한 경고를 사용 안 합니다.
+policy-ExtensionInstallAllowlist = 확장 기능 설치 차단 목록의 “*” 설정(모든 확장 기능 차단)에서 제외할 확장 기능 ID.
+policy-ExtensionInstallBlocklist = 설치할 수 없는 확장 기능 ID입니다. 모든 확장 기능을 차단하려면 "*"를 사용하세요.
+policy-ExtensionInstallForcelist = 자동으로 설치되며 끄거나 제거할 수 없는 확장 기능 ID.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

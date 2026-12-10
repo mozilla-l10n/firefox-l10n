@@ -91,6 +91,9 @@ policy-EnableTrackingProtection = Seitenelementeblockierung aktivieren oder deak
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Encrypted Media Extensions (Module zur Wiedergabe verschlüsselter Mediendateien) aktivieren oder deaktivieren und optional Änderung dieser Einstellung verbieten
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Warnungen basierend auf der Dateierweiterung für bestimmte Dateitypen in Domains deaktivieren
+policy-ExtensionInstallAllowlist = Erweiterungs-IDs, die vom Blockieren ausgenommen sind, alle Erweiterungen mit "*" in der Blockierliste für Erweiterungen.
+policy-ExtensionInstallBlocklist = Erweiterungs-IDs, die nicht installiert werden können. Verwenden Sie "*", um alle Erweiterungen zu blockieren.
+policy-ExtensionInstallForcelist = Erweiterungs-IDs, die automatisch installiert werden und nicht deaktiviert oder entfernt werden können.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

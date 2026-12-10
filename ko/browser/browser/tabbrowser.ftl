@@ -423,6 +423,9 @@ tab-note-preview-edit-icon =
 tab-note-preview-expand = 더 읽기
 tab-note-panel-add-note-new-badge =
     .label = 신규
+# Shown in the tab hover preview when this tab's contents are being captured
+# by a screen sharing session, for example in a video call.
+tab-preview-is-being-shared = 이 탭은 공유되고 있음
 # Displayed within the tab note edit dialog box when the user has entered more
 # characters than are allowed.
 # Variables:
