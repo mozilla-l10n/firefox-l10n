@@ -91,6 +91,9 @@ policy-EnableTrackingProtection = Attiva o disattiva il blocco contenuti ed even
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Attiva o disattiva Encrypted Media Extensions ed eventualmente impedisci modifiche all’opzione.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Disattiva avvisi associati all’estensione dei file per determinati tipi di file e domini.
+policy-ExtensionInstallAllowlist = ID delle estensioni la cui installazione è consentita anche quando tutte le estensioni sono bloccate tramite il carattere “*” nell’elenco di blocco.
+policy-ExtensionInstallBlocklist = ID delle estensioni la cui installazione non è consentita. Utilizzare “*” per bloccare tutte le estensioni.
+policy-ExtensionInstallForcelist = ID delle estensioni installate automaticamente che non possono essere disattivate o rimosse.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
@@ -174,5 +177,3 @@ policy-Windows10SSO = Permetti l’utilizzo di Windows single sign-on per accoun
 policy-MicrosoftEntraSSO = Permetti l’utilizzo di Windows single sign-on per account Microsoft Entra.
 # Do not translate "XSLTProcessor" as it is the name of an API interface.
 policy-XSLTEnabled = Attiva o disattiva il supporto per l’API JavaScript XSLTProcessor e per l’istruzione di elaborazione XSLT.
-
-

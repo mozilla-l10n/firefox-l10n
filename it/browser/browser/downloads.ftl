@@ -10,10 +10,6 @@ downloads-window =
     .title = Download
 downloads-panel =
     .aria-label = Download
-
-## The title message and aria-label attribute are used by screen readers to describe
-## the about:downloads page and Downloads Panel, respectively.
-
 about-downloads-title = Download
 
 ##
@@ -357,4 +353,3 @@ downloads-unblock-button-confirm-block =
 
 downloads-status-separator = { $start } — { $end }
 downloads-status-separator-before-number = { $start } —  { $end }
-

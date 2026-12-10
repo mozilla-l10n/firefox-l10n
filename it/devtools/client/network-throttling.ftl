@@ -27,4 +27,3 @@ network-throttling-offline = Non in linea
 
 network-throttling-profile-label = { $name } (↓ { $downloadValue }{ $downloadUnit } ↑ { $uploadValue }{ $uploadUnit } ⏲ { $latency }ms)
 network-throttling-profile-description = download { $downloadValue } { $downloadUnit }, upload { $uploadValue } { $uploadUnit }, latenza { $latency } ms
-
