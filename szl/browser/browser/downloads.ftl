@@ -100,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Pokoż we Finderze
            *[other] Pokoż w katalogu
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Pokoż we Finderze
+       *[other] Pokoż w katalogu
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
