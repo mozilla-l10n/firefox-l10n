@@ -7,3 +7,10 @@
 
 dom-get-element-by-id-empty-param = مُرِّر سطر فارغ إلى ‪getElementById()‬.
 dom-document-write-ignored = حدث تجاهل لاستدعاء document.write() من سكربت خارجي محمّل بشكل غير تزامنيّ.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = رُفِض الاتصال عند محاولة التواصل مع { $url }.
+dom-connection-interrupted = انتهى الاتصال مع { $url } بشكل غير متوقّع. ربما نُقلت بعض البيانات.
