@@ -355,6 +355,31 @@ sidebar-opentabs-window-header =
     .heading = Fenster { $winID }
 sidebar-bookmarks-title = Lesezeichen
 
+## Labels for the synced tabs panel
+
+# Label for a tab group from another device that has no name.
+sidebar-syncedtabs-tab-group-unnamed =
+    .label = Gruppe ohne Namen
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = Auf diesem Gerät duplizieren
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] Link in der Gruppe kopieren
+            [one] { $linkCount } Link in der Gruppe kopieren
+           *[other] { $linkCount } Links in der Gruppe kopieren
+        }
+# The name of a tab group duplicated from another device. A number is added
+# to tell the copies apart, starting at 1.
+# Variables:
+#   $groupName (String) - The name of the original tab group.
+#   $copyNumber (Number) - The number of this copy.
+sidebar-syncedtabs-duplicate-tab-group-name = { $groupName } ({ $copyNumber })
+
 ## Context for closing synced tabs when hovering over the items
 
 # Context for hovering over the close tab button that will
