@@ -221,7 +221,7 @@ markup-context-menu-copy-image-data-url =
 # Items of the Paste submenu.
 markup-context-menu-paste-inner-html =
     .label = Inner HTML
-    .accesskey = I
+    .accesskey = n
 markup-context-menu-paste-outer-html =
     .label = Outer HTML
     .accesskey = O

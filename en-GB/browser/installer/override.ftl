@@ -99,6 +99,6 @@ nsis-skipped = Skipped:{ " " }
 nsis-copy-details = Copy Details To Clipboard
 nsis-log-install = Log install process
 nsis-byte = B
-nsis-kilo = k
+nsis-kilo = K
 nsis-mega = M
 nsis-giga = G

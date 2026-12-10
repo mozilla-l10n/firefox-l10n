@@ -216,7 +216,7 @@ webconsole-filter-button-info = Info
 webconsole-filter-button-debug = Debug
 webconsole-filter-button-css = CSS
 # Tooltip of the CSS button when the filter is not enabled.
-webconsole-filter-button-css-inactive-tooltip = Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from JavaScript.
+webconsole-filter-button-css-inactive-tooltip = Stylesheets will be reparsed to check for errors. Refresh the page to also see errors from stylesheets modified from Javascript.
 # Requests made with XMLHttpRequest or fetch().
 webconsole-filter-button-xhr = XHR
 # All network requests, e.g. for images or scripts.
