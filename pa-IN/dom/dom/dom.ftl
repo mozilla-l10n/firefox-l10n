@@ -7,3 +7,10 @@
 
 dom-get-element-by-id-empty-param = ਖਾਲੀ ਲਾਇਨ getElementById() ਨੂੰ ਪਾਸ ਕੀਤੀ ਗਈ ਹੈ।
 dom-document-write-ignored = ਅਸੈਕਰੋਨਾਈਜ਼-ਲੋਡ ਕੀਤੀ ਬਾਹਰੀ ਸਕ੍ਰਿਪਟ ਤੋਂ document.write() ਲਈ ਕਾਲ ਨੂੰ ਅਣਡਿੱਠਾ ਕੀਤਾ ਗਿਆ।
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = { $url } ਨਾਲ ਕੁਨੈਕਸ਼ਨ ਬਣਾਉਣ ਦੌਰਾਨ ਇਸ ਲਈ ਇਨਕਾਰ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।
+dom-connection-interrupted = ਕੁਨੈਕਸ਼ਨ { $url } ਨਾਲ ਅਸਧਾਰਨ ਢੰਗ ਨਾਲ ਸਮਾਪਤ ਹੋ ਗਿਆ ਹੈ। ਕੁਝ ਡਾਟਾ ਤਬਦੀਲ ਹੋ ਚੁੱਕਿਆ ਹੋ ਸਕਦਾ ਹੈ।
