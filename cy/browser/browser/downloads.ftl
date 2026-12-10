@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = Ffeil wedi'i dileu (wedi'i rhwystro)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Maint anhysbys
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Ceisio Llwytho i Lawr Eto
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Diddymu Llwytho i Lawr
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -193,6 +199,7 @@ downloading-file-opens-in-minutes-3 = Yn agor ymhen { $minutes }m…
 downloading-file-opens-in-minutes-and-seconds-3 = Yn agor ymhen { $minutes }m { $seconds }e…
 downloading-file-opens-in-seconds-3 = Yn agor ymhen { $seconds }e…
 downloading-file-opens-in-some-time-3 = Yn agor pan fydd wedi ei gwblhau…
+downloading-file-click-to-open-2 = Agor pan fydd wedi ei gwblhau
 
 ##
 
