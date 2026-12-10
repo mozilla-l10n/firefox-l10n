@@ -46,7 +46,8 @@ a11y-role-section-footer = piedo de sekcio
 # The role description for a section header.
 a11y-role-section-header = kaptitolo de sekcio
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Enhavo HTML
@@ -94,3 +95,21 @@ a11y-role-summary = resumo
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% ruĝo { $green }% verdo { $blue }% bluo
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-mathmlroot = radiko
+a11y-android-role-mathmlsquareroot = kvadrata radiko
+a11y-android-role-subscript = subindico
+a11y-android-role-superscript = superindico
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = rubriko de nivelo { $level }
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
