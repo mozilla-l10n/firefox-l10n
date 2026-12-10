@@ -36,3 +36,10 @@ network-menu-summary-tooltip-finish =
 network-request-list-copy-url =
     .label = URL ਕਾਪੀ ਕਰੋ
     .accesskey = U
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = ਰਿਕੁਐਸਟ ਬਾਡੀਆਂ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹਨ।
+network-har-response-bodies-not-included = ਰਿਸਪਾਂਸ ਬਾਡੀਆਂ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹਨ।
