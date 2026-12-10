@@ -79,6 +79,31 @@ neterror-sslkeylogging-warning =
     .heading = Vaše připojení nemusí být soukromé
     .message = Aplikace nebo služba může vidět vaši šifrovanou komunikaci z této stránky.
 
+## Short descriptions of page load errors
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Soubor { $url } nebyl nalezen. Zkontrolujte prosím jeho adresu a zkuste to znovu.
+neterror-short-desc-file-access-denied = Soubor na adrese { $url } je nečitelný.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } nemůže tuto stránku načíst.
