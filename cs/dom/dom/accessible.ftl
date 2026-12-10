@@ -107,6 +107,7 @@ a11y-android-role-superscript = horní index
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = záhlaví úrovně { $level }
+a11y-android-state-required = vyžadováno
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
