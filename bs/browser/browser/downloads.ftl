@@ -50,6 +50,12 @@ downloads-file-deleted = Datoteka je izbrisana
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Nepoznata veličina
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Ponovo pokušaj preuzimanje
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Otkaži preuzimanje
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
