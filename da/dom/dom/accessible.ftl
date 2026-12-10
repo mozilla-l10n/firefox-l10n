@@ -102,6 +102,11 @@ a11y-android-role-superscript = hævet skrift
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = overskrift niveau { $level }
+a11y-android-state-required = påkrævet
+a11y-android-state-partially-checked = delvis afkrydset
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
