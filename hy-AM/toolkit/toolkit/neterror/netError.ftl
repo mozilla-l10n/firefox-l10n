@@ -30,9 +30,69 @@ neterror-try-again-button-2 = Կրկին փորձել
 neterror-settings-button = Փոխել DNS-ի կարգավորումները
 neterror-view-certificate-link = Տեսնել արտոնագիրը
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Կարծես՝ ձեր ցանցի անվտանգության կարգավորումները առաջացնել սա: Վերականգնե՞լ հիմնական կարգավորումները:
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Ստուգեք, որ URL-ն ճիշտ լինի և կրին փորձեք:
+neterror-short-desc-redirect-loop = Տվյալ Հասցեի (URL) համար վերահասցեավորման փորձերի թույլատրելի քանակը սպառվեց: Հասցեն հնարավոր չէ բացել. Պատճառը կարող են արգելակված պատրաստուքները լինել:
+neterror-short-desc-net-reset = Էջը որեւէ տվկալներ չի պարունակում:
+neterror-short-desc-not-cached = Փաստաթուղթը այլևս հասանելի չէ։
+neterror-short-desc-net-offline = Հնարավոր չէ ցուցադրել փաստաթուղթը, քանի դեռ կապն անջատված է: Կապնվելու համար անջատեք «Աշխատել անցանց» հրամանը Ֆայլ ցանկում:
+neterror-short-desc-is-printing = Փաստաթղթը տպելու կամ նախադիտելու ժամանակ չի կարող փոփոխվել:
+neterror-short-desc-proxy-resolve-failure = Անհնար է գտնել Ձեր կողմից կազմաձեվված միջանկյալ սպասարկիչը (Proxy): Խնդրում եմ ստուգեք միջանկյալ սպասարկչի կազմաձևումը, այնուհետեւ կրկին փորձեք:
+neterror-short-desc-proxy-connect-failure = Կազմաձեվված միջանկյալ սպասարկչի (Proxy) հետ կապի փորձը մերժվեց: Խնդրում եմ մեկ անգամ եվս ստուգեք կազմաձեվման տվյալներն ու կրկին փորձեք:
+neterror-short-desc-unsafe-content-type = Էջը, որը դուք փորձում էք դիտել, չի կարող ցուցադրվել քանի որ այն պարունակում է ֆայլի այնպիտի տեսակ որի բացումը կարող է վտանգավոր լինել: Տեղեկացրեք այս պռոբլեմի մասին կայքի ադմինիստրատորների:
+neterror-short-desc-csp-blocked = Այս էջի պարունակության անվտանգության կանոնակարգն արգելում է էջի ներպարփակման այս տարբերակը:
+neterror-short-desc-xfo-blocked = Այս էջում կա X-Frame֊ ընտրանքների քաղաքականություն, որն արգելափակում է դրա բեռնումը այս համատեքստում։
+neterror-short-desc-inadequate-security = Կայքը փորձում է բանակցել անվտանգության ոչ բավարար մակարդակով:
+neterror-short-desc-network-protocol-error = { -brand-short-name }-ը ցանցի հաղորդակարգի խախտում ունի, որը չի կարող նորոգվել:
+neterror-short-desc-denied-port-access = Անվտանգությունից ելնելով նշված պորտին կապակցումն արգելափակված է:
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Անհնար է գտնել { $url } տվյալը: Խնդրում եմ ստուգեք հասցեն, այնուհետև կրկին փորձեք:
+neterror-short-desc-file-access-denied = { $url } ֆայլն անհնար է կարդալ:
+neterror-short-desc-http-error-page = { $url }-ը սխալ է վերադարձրել։
+neterror-short-desc-corrupted-content = Կայքը { $url }-ում հանդիպել է ցանցային հաղորդակարգի խախտման, ինչը չի կարող նորոգվել:
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Հնարավոր չէ գտնել { $hostname }­-ը: Եվս մեկ անգամ ստուգեք անունը և կրկին փորձեք:
+neterror-short-desc-net-timeout = { $hostname }-­ի հետ կապնվելու ընթացքում թույլատրելի սպասման ժամկետը սպառվեց:
+neterror-short-desc-malware-blocked = { $hostname } կայքը զեկուցված է որպես օգտատերերի համակարգիչները հարձակման ենթարկող կայք և արգելափակված է Ձեր անվտանգության նախապատվությունների հիման վրա։
+neterror-short-desc-harmful-blocked = { $hostname } կայքը զեկուցված է որպես հնարավոր վնասակար կայք և արգելափակված է Ձեր անվտանգության նախապատվությունների հիման վրա։
+neterror-short-desc-unwanted-blocked = { $hostname } կայքը զեկուցված է որպես անցանկալի ծրագրային ապահովումներ մատուցող կայք և արգելափակված է Ձեր անվտանգության նախապատվությունների հիման վրա։
+neterror-short-desc-deceptive-blocked = { $hostname } կայքը զեկուցված է որպես կասկածելի կայք և արգելափակված է Ձեր անվտանգության նախապատվությունների հիման վրա։
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Կապակցումը մերժվել է { $hostAndPort }­-ի կողմից:
+neterror-short-desc-net-interrupt = { $hostAndPort }­ի հետ կապակցումը կեսից խախտվել է. Այնուամենայնիվ տվյալների մի մասը հավանաբար ստացվել/ուղղարկվել է:
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Հետևյալներից մեկը ({ $protocols }) գրանցված հաղորդակարգ չէ կամ թույլատրված չէ:
 
 ## Specific error messages
 
@@ -51,6 +111,12 @@ neterror-dns-not-found-hint-check-network-2 = Ստուգեք կապակցում�
 neterror-dns-not-found-hint-firewall-2 = Ստուգեք, որ { -brand-short-name }-ին թույլատրված է մատչել վեբը  (հնարավոր է՝ կապակցված եք, գտնվում եք firewall-ի հետևում):
 neterror-dns-not-found-offline-hint-header = <strong>Ի՞նչ կարող եք անել։</strong>
 neterror-dns-not-found-offline-hint-different-device = Փորձեք կապակցվել այլ սարքից։
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -131,6 +197,9 @@ certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> ու�
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = Սխալի կոդ՝ { $responsestatus } { $responsestatustext }
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
