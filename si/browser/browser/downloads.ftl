@@ -94,6 +94,11 @@ downloads-cmd-show-panel-2 =
             [macos] බහාලුමෙහි පෙන්වන්න
            *[other] බහාලුමෙහි පෙන්වන්න
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] බහාලුමෙහි පෙන්වන්න
+       *[other] බහාලුමෙහි පෙන්වන්න
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
