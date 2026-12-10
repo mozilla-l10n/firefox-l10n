@@ -26,11 +26,14 @@ a11y-action-cycle = Kitaran
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = pelengkap
 a11y-landmark-main = utama
 a11y-landmark-navigation = navigasi
 a11y-landmark-search = cari
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Kandungan HTML
@@ -61,3 +64,18 @@ a11y-role-timer = pemasa
 a11y-role-tooltip = panduan alatan
 a11y-role-separator = pemisah
 a11y-role-tab-panel = panel tab
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+
+## Object descriptions and states announced by TalkBack on Android.
+
+a11y-android-state-required = diminta
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
