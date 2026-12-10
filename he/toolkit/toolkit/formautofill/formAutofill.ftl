@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = למחוק את פרטי אמצ
 autofill-delete-payment-method-os-prompt-windows = מתבצע ניסיון מצד { -brand-short-name } למחוק את פרטי אמצעי התשלום השמור. יש לאשר את הגישה לחשבון ה־Windows הזה להלן.
 autofill-delete-payment-method-os-prompt-other = מתבצע ניסיון מצד { -brand-short-name } למחוק את פרטי אמצעי התשלום השמור.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = אפשרויות מילוי טפסים אוטומטי
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = אפשרויות מילוי טפסים אוטומטי
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = לעולם לא לשמור כרטיסים
     .accessKey = ע
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = לעדכן את הכרטיס?
 credit-card-update-doorhanger-description = כרטיס לעדכון:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = ‏{ -brand-short-name 
 credit-card-capture-dismiss-button =
     .label = סגירה
     .accessKey = ס
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =
