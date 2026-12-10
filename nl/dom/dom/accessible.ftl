@@ -99,6 +99,43 @@ a11y-input-color-value = { $red }% rood { $green }% groen { $blue }% blauw
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = menubalk
+a11y-android-role-scrollbar = scrolbalk
+a11y-android-role-menupopup = menupop-up
+a11y-android-role-pane = venster
+a11y-android-role-toolbar = werkbalk
+a11y-android-role-statusbar = statusbalk
+a11y-android-role-columnheader = kolomtitel
+a11y-android-role-rowheader = rijkoptekst
+a11y-android-role-link = koppeling
+a11y-android-role-outline = omtrek
+a11y-android-role-outlineitem = contouronderdeel
+a11y-android-role-propertypage = eigenschappenpagina
+a11y-android-role-combobox = keuzelijst
+a11y-android-role-spinbutton = kringveldknop
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animatie
+a11y-android-role-buttonmenu = knoppenmenu
+a11y-android-role-whitespace = witruimte
+a11y-android-role-pagetablist = tabbladenlijst
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = selectiemenu-item
+a11y-android-role-radiomenuitem = keuzerondjesmenu-item
+a11y-android-role-textcontainer = tekstcontainer
+a11y-android-role-togglebutton = wisselknop
+a11y-android-role-treetable = structuurtabel
+a11y-android-role-caption = bijschrift
+a11y-android-role-comboboxlist = keuzelijst
+a11y-android-role-comboboxoption = keuzelijstoptie
+a11y-android-role-imagemap = afbeelding met hyperlinks
+a11y-android-role-listboxoption = optie
+a11y-android-role-listbox = keuzelijst
+a11y-android-role-flatequation = platte vergelijking
+a11y-android-role-definitionlist = definitielijst
+a11y-android-role-mathmltable = wiskundige tabel
+a11y-android-role-mathmlcell = cel
+a11y-android-role-mathmlenclosed = ingesloten
+a11y-android-role-mathmlfraction = breuk
 a11y-android-role-mathmlroot = wortel
 a11y-android-role-mathmlsquareroot = vierkantswortel
 a11y-android-role-subscript = subscript
@@ -110,6 +147,7 @@ a11y-android-role-superscript = superscript
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = kopniveau { $level }
 a11y-android-state-required = vereist
+a11y-android-state-partially-checked = gedeeltelijk aangevinkt
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
