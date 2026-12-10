@@ -28,3 +28,10 @@ dom-svg-reference-loop = ID "{ $tagName }" دے نال SVG <{ $id }> وِچ ہک
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = ہک SVG <{ $tagName }> حوالہ سلسلہ جیڑھا ٻہوں درگھا ہے ID "{ $id }" والے عنصر تے چھوڑ ݙتا ڳیا ہا۔
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = جݙاں { $url } نال رابطہ کرݨ دی کوشش کیتی ڳئی تاں کنکشن توں انکار کر ݙتا ڳیا۔
+dom-connection-interrupted = { $url } نال کنکشن غیر متوقع طور تے ختم تھی ڳیا ہے۔ تھی سڳدا ہے کجھ ڈیٹا منتقل تھی ڳیا ہووے۔
