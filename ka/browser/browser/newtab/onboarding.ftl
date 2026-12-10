@@ -591,6 +591,13 @@ onboarding-refresh-ai-killswitch-block-tooltip =
 onboarding-refresh-ai-killswitch-block-description =
     .aria-description = დაიმალება ხელგონის შესაძლებლობები და მათ შესახებ ამომხტომი ცნობები.
 onboarding-refresh-ai-killswitch-block-notice = ხელგონის მართვის საშუალებები არ იმოქმედებს Google-ის ძიების შედეგებზე ან მონახულებული საიტების ხელგონის შესაძლებლობებზე.
+onboarding-refresh-ai-killswitch-block-notice-link = უფრო ვრცლად
+onboarding-refresh-primary-button-save-start = შენახვა და გვერდების თვალიერება
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = შეარჩიეთ მოდელი ხელგონის გასაუმჯობესებლად თქვენს გვერდით ზოლზე
+onboarding-refresh-dont-use-model-choice = ნუ გამოიყენებს ხელგონს { -brand-short-name } გვერდით ზოლზე
 
 ## Smart window switcher callout
 

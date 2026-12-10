@@ -125,6 +125,10 @@ ipprotection-holiday-promo-primary-button = გახსენით VPN
 ipprotection-holiday-promo-secondary-button = აცილება
 ipprotection-holiday-promo-title-1 = მიიღეთ VPN შეუზღუდავად 31 იანვრამდე
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = შეუზღუდავი VPN-მოცულობა სრულდება 31 იანვარს
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -150,6 +154,12 @@ site-rules-status-heading = თქვენი წესი
 site-rules-description-exclusion = VPN გამორთულია ამ საიტზე
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = VPN ჩართულია ამ საიტზე
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPN ჩართულია სხვა საიტებზე
+    .aria-label = VPN ჩართულია სხვა საიტებზე
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = VPN გამორთულია სხვა საიტებზე
+    .aria-label = VPN გამორთულია სხვა საიტებზე
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -245,6 +255,8 @@ ipprotection-connection-status-generic-error-try-again = გთხოვთ ს�
 ipprotection-connection-status-network-error-title-1 = შეამოწმეთ ქსელთან კავშირი
     .aria-label = შეამოწმეთ ქსელთან კავშირი
 ipprotection-connection-status-network-error-description = დაუკავშირდით ინტერნეტს და შემდეგ ჩართეთ VPN.
+ipprotection-connection-status-blocked-error-title-2 = ვერ მიუერთდა VPN
+    .aria-label = ვერ მიუერთდა VPN
 ipprotection-connection-status-blocked-error-title-1 = VPN მიუწვდომელია
     .aria-label = VPN მიუწვდომელია
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -282,6 +294,11 @@ ipprotection-message-body-hide-location = დამალეთ თქვენ�
 ipprotection-connection-status-generic-error-title-1 = ვერ მიუერთდა VPN
     .aria-label = ვერ მიუერთდა VPN
 ipprotection-connection-status-try-again-button = ხელახლა ცდა
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = გამოირთოს VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = უკავშირდება…
+    .aria-label = უკავშირდება…
 
 ## IP Protection bandwidth callouts
 
