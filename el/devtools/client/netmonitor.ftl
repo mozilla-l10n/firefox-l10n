@@ -137,3 +137,9 @@ network-request-list-start-performance-analysis =
 network-request-list-use-as-fetch-in-console =
     .label = Χρήση ως «Λήψη σε κονσόλα»
     .accesskey = Λ
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = Δεν περιλαμβάνονται τα κύρια μέρη των αιτημάτων.
