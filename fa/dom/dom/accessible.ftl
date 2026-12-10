@@ -99,9 +99,16 @@ a11y-input-color-value = { $red }% قرمز { $green }% سبز { $blue }% آبی
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = ریشه
+a11y-android-role-mathmlsquareroot = ریشه دوم
+a11y-android-role-subscript = زیرنگاشت
+a11y-android-role-superscript = بالانگاشت
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = درجهٔ سرایند { $level }
 a11y-android-state-required = مورد نیاز
 a11y-android-state-partially-checked = تا حدی علامت‌خورده
 
