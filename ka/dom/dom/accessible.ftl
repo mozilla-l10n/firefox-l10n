@@ -99,6 +99,43 @@ a11y-input-color-value = { $red }% წითელი { $green }% მწვა�
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = მენიუს ზოლი
+a11y-android-role-scrollbar = გადაადგილების ზოლი
+a11y-android-role-menupopup = ამომხტარი მენიუ
+a11y-android-role-pane = არე
+a11y-android-role-toolbar = ხელსაწყოთა ზოლი
+a11y-android-role-statusbar = მდგომარეობის ზოლი
+a11y-android-role-columnheader = სვეტის კოლონტიტული
+a11y-android-role-rowheader = რიგის კოლონტიტული
+a11y-android-role-link = ბმული
+a11y-android-role-outline = გარემოხაზულობა
+a11y-android-role-outlineitem = გარემოხაზულობის ელემენტი
+a11y-android-role-propertypage = გვერდის თვისებები
+a11y-android-role-combobox = კომბინირებული ფანჯარა
+a11y-android-role-spinbutton = დატრიალების ღილაკი
+a11y-android-role-diagram = დიაგრამა
+a11y-android-role-animation = ანიმაცია
+a11y-android-role-buttonmenu = ღილაკის მენიუ
+a11y-android-role-whitespace = თეთრი სივრცე
+a11y-android-role-pagetablist = ჩანართის სია
+a11y-android-role-canvas = გამოსახვის არე
+a11y-android-role-checkmenuitem = მოსანიშნი მენიუს ელემენტი
+a11y-android-role-radiomenuitem = არჩევანის მენიუს ელემენტი
+a11y-android-role-textcontainer = ტექსტის სათავსი
+a11y-android-role-togglebutton = გადამრთველი ღილაკი
+a11y-android-role-treetable = ხე-ცხრილი
+a11y-android-role-caption = წარწერა
+a11y-android-role-comboboxlist = კომბინირებული ფანჯრის სია
+a11y-android-role-comboboxoption = კომბინირებული ფანჯრის არჩევანი
+a11y-android-role-imagemap = სურათის რუკა
+a11y-android-role-listboxoption = არჩევანი
+a11y-android-role-listbox = სიის ფანჯარა
+a11y-android-role-flatequation = წრფივი განტოლება
+a11y-android-role-definitionlist = განმარტებების სია
+a11y-android-role-mathmltable = მათემატიკის ცხრილი
+a11y-android-role-mathmlcell = უჯრა
+a11y-android-role-mathmlenclosed = დახურული
+a11y-android-role-mathmlfraction = წილადი
 a11y-android-role-mathmlroot = ფესვი
 a11y-android-role-mathmlsquareroot = კვადრატული ფესვი
 a11y-android-role-subscript = სუბსკრიპტი
@@ -110,6 +147,7 @@ a11y-android-role-superscript = სუპერსკრიპტი
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = კოლონტიტულის დონე { $level }
 a11y-android-state-required = სავალდებულო
+a11y-android-state-partially-checked = ნაწილობრივ შემოწმებული
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
