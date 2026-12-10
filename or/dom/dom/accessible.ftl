@@ -44,7 +44,12 @@ a11y-role-term = ଶବ୍ଦ
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = ସଂଜ୍ଞା
 a11y-role-alert = ସତର୍କ
+a11y-role-dialog = ସଂଳାପ
 a11y-role-document = ଦଲିଲ
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = ସଂଖ୍ୟା
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
+a11y-role-heading = ଶୀର୍ଷକ
 a11y-role-note = ଟିପ୍ପଣୀ
 a11y-role-separator = ପୃଥକକାରୀ
 
@@ -54,9 +59,45 @@ a11y-role-separator = ପୃଥକକାରୀ
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = ତାଲିକା ପଟି
+a11y-android-role-scrollbar = ଟଣା ପଟି
+a11y-android-role-menupopup = ତାଲିକା ପପଅପ
+a11y-android-role-pane = ପଟ୍ଟିକ
+a11y-android-role-toolbar = ସାଧନ ପଟି
+a11y-android-role-statusbar = ସ୍ଥିତି ପଟି
+a11y-android-role-columnheader = ସ୍ତମ୍ଭ ଶୀର୍ଷକ
+a11y-android-role-rowheader = ଧାଡ଼ି ଶୀର୍ଷକ
+a11y-android-role-link = ସଂଯୋଗିକୀ
+a11y-android-role-outline = ସାରାଂଶ
+a11y-android-role-outlineitem = ସାରାଂଶ ବସ୍ତୁ
+a11y-android-role-propertypage = ଗୁଣଧର୍ମ ପୃଷ୍ଠା
+a11y-android-role-combobox = ଯୁଗଳ ବାକ୍ସ
+a11y-android-role-spinbutton = ସ୍ପିନ ବଟନ
+a11y-android-role-diagram = ଚିତ୍ର
+a11y-android-role-animation = ଜୀବନାୟନ
+a11y-android-role-buttonmenu = ବଟନ ତାଲିକା
+a11y-android-role-whitespace = ଧଳା ସ୍ଥାନ
+a11y-android-role-pagetablist = ଟ୍ୟାବ ତାଲିକା
+a11y-android-role-canvas = ଚିତ୍ରପଟ
+a11y-android-role-checkmenuitem = ତାଲିକା ବସ୍ତୁକୁ ଯାଞ୍ଚ କରନ୍ତୁ
+a11y-android-role-radiomenuitem = ରେଡିଓ ତାଲିକା ବସ୍ତୁ
+a11y-android-role-textcontainer = ପାଠ୍ୟ ଧାରଣକର୍ତ୍ତା
+a11y-android-role-togglebutton = ବଟନକୁ ଏପଟ ସେପଟ କରନ୍ତୁ
+a11y-android-role-treetable = ବୃକ୍ଷ ସାରଣୀ
+a11y-android-role-caption = ଶୀର୍ଷକ
+a11y-android-role-comboboxlist = ଯୁଗଳ ବାକ୍ସ ତାଲିକା
+a11y-android-role-comboboxoption = ଯୁଗଳ ବାକ୍ସ ବିକଳ୍ପ
+a11y-android-role-imagemap = ପ୍ରତିଛବି ମ୍ୟାପ
+a11y-android-role-listboxoption = ବିକଳ୍ପ
+a11y-android-role-listbox = ତାଲିକା ବାକ୍ସ
+a11y-android-role-flatequation = ସରଳ ସମୀକରଣ
+a11y-android-role-definitionlist = ସଂଜ୍ଞା ତାଲିକା
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = ଶୀର୍ଷକ ସ୍ତର { $level }
 a11y-android-state-required = ଆବଶ୍ୟକୀୟ
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
