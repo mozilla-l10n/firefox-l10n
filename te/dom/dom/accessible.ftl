@@ -26,11 +26,15 @@ a11y-action-cycle = సైకిల్
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = పతాకం
+a11y-landmark-complementary = కాంప్లిమెంటరీ
+a11y-landmark-region = ప్రాంతం
 a11y-landmark-main = ముఖ్య
 a11y-landmark-navigation = విహారం
 a11y-landmark-search = వెతుకు
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML విషయం
@@ -61,3 +65,18 @@ a11y-role-timer = టైమర్
 a11y-role-tooltip = టూల్ చిట్కా
 a11y-role-separator = విచ్ఛేదని
 a11y-role-tab-panel = ట్యాబు ప్యానెల్
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+
+## Object descriptions and states announced by TalkBack on Android.
+
+a11y-android-state-required = కావలసిన
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
