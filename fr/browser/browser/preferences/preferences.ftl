@@ -2042,11 +2042,11 @@ notifications-option-allow =
 ## Variables:
 ##   $site (string) - Host of the website that changed, e.g. "example.com".
 
-notifications-announce-always = { $site } défini sur Toujours
-notifications-announce-allow = { $site } défini sur Autoriser
-notifications-announce-when-open = { $site } défini sur lorsque { -brand-short-name } est ouvert
+notifications-announce-always = { $site } réglé sur Toujours
+notifications-announce-allow = { $site } réglé sur Autoriser
+notifications-announce-when-open = { $site } réglé sur Lorsque { -brand-short-name } est ouvert
 notifications-announce-never = { $site } réglé sur Jamais
-notifications-announce-removed = { $site } supprimés
+notifications-announce-removed = { $site } supprimé
 
 ## Privacy Section - Data Collection
 
@@ -2267,10 +2267,10 @@ preferences-doh-status-item-off-reasons =
     .heading = Le DNS via HTTPS est désactivé
 # Variables:
 #   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
-preferences-doh-off-reason-region = Le DNS automatique via HTTPS n’est pas encore disponible dans { $region }.
+preferences-doh-off-reason-region = Le DNS via HTTPS automatique n’est pas encore disponible dans la région suivante : { $region }.
 preferences-doh-off-reason-region-unknown = { -brand-short-name } n’a pas pu déterminer votre région.
 preferences-doh-off-reason-user = Vous avez sélectionné Désactivé ci-dessous.
-preferences-doh-off-reason-manual = Une préférence contenue dans about:config outrepasse le paramètre automatique.
+preferences-doh-off-reason-manual = Une préférence définie dans about:config outrepasse le paramètre automatique.
 preferences-doh-off-reason-pending = { -brand-short-name } vérifie toujours votre réseau.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
@@ -2309,8 +2309,8 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
-preferences-doh-heuristic-google = Votre réseau utilise Google SafeSearch.
-preferences-doh-heuristic-youtube = Votre réseau applique le mode restreint de YouTube.
+preferences-doh-heuristic-google = Votre réseau impose Google SafeSearch.
+preferences-doh-heuristic-youtube = Votre réseau impose le mode restreint de YouTube.
 preferences-doh-heuristic-zscaler-canary = Votre réseau utilise Zscaler Shift.
 preferences-doh-heuristic-canary = Votre réseau a demandé à { -brand-short-name } de ne pas utiliser le DNS via HTTPS.
 preferences-doh-heuristic-browser-parent = Le contrôle parental est activé.
