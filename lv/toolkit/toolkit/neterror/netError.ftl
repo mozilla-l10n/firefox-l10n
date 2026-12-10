@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = Uzzināt vairāk
 ##
 
 neterror-pref-reset = Izskatās, ka šo varētu izraisīt tīkla drošības iestatījumi. Vai atjaunot noklusējuma iestatījumus?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } nevar ielādēt šo adresi.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS

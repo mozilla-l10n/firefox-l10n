@@ -371,6 +371,7 @@ sandbox-proc-type-content = saturs
 sandbox-proc-type-file = faila saturs
 sandbox-proc-type-media-plugin = informācijas nesēju spraudnis
 sandbox-proc-type-data-decoder = datu dekodētājs
+sandbox-proc-type-utility = lietderība
 startup-cache-title = Startēšanas kešatmiņa
 startup-cache-disk-cache-path = Diska kešatmiņas ceļš
 startup-cache-ignore-disk-cache = Ignorēt diska kešatmiņu
