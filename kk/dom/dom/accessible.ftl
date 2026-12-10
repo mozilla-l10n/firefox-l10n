@@ -107,6 +107,7 @@ a11y-android-role-superscript = үстіңгі индекс
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = { $level }-ші тақырып деңгейі
+a11y-android-state-required = керек
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
