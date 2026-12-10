@@ -150,6 +150,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Faylı aç və ya sil
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Əlavə məlumat ver
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Fayl Aç
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Əlavə məlumat ver
 # Displayed when hovering a complete download, indicates that it's possible to
