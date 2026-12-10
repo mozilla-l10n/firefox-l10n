@@ -148,3 +148,4 @@ a11y-android-role-superscript = apice
 a11y-android-heading-level = titolo di livello { $level }
 a11y-android-state-required = obbligatorio
 a11y-android-state-partially-checked = parzialmente selezionato
+

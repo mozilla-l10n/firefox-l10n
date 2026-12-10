@@ -52,3 +52,4 @@ boxmodel-info-label = Dimensioni: larghezza { $width }, altezza { $height }, pos
 #   $property (String): The CSS property, e.g. margin-left.
 #   $value (String): The value displayed in the box model, e.g. 0.
 boxmodel-editable-label = { $property }: { $value }
+

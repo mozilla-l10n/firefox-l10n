@@ -39,3 +39,4 @@ browser-neterror-short-desc-net-interrupt = La connessione con { $hostAndPort } 
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
 browser-neterror-short-desc-unknown-protocol-found = { -brand-short-name } non sa come aprire questo indirizzo in quanto uno dei seguenti protocolli ({ $protocols }) non è associato ad alcun programma o non è consentito in questo contesto.
+

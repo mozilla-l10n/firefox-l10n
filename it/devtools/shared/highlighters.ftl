@@ -56,3 +56,4 @@ simple-highlighters-settings-button = Apri impostazioni
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = copiato
+
