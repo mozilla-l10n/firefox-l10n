@@ -184,6 +184,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     zavihek bo ostal odprt.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Zapri zavihke
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Za prikaz te strani mora { -brand-short-name } poslati podatke, ki bodo ponovili vsa predhodno izvedena dejanja (npr. iskanje ali potrdilo naročila).
+tabbrowser-confirm-repost-resend-button = Ponovno pošlji
+
 ##
 
 # Variables:
