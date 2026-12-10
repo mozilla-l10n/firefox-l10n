@@ -26,6 +26,8 @@ a11y-action-cycle = Kuubi
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = deeji-zaara
+a11y-landmark-complementary = timmandihaya
 a11y-landmark-main = boŋ
 a11y-landmark-navigation = naaruyan
 a11y-landmark-search = ceeci
@@ -73,6 +75,7 @@ a11y-android-role-superscript = beenešigira
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = dunbumaa adadu { $level }
+a11y-android-state-required = waažibante
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
