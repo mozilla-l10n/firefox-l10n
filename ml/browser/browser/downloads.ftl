@@ -177,6 +177,11 @@ downloading-file-opens-in-some-time-2 =
     .value = പൂർത്തിയാകുമ്പോൾ തുറക്കും...
 downloading-file-click-to-open =
     .value = തീരുമ്പോൾ തുറക്കുക
+downloading-file-opens-in-hours-and-minutes-3 = { $hours }മണിക്കൂ‌ർ { $minutes } മിനിറ്റിൽ തുറക്കും
+downloading-file-opens-in-minutes-3 = { $minutes } മിനിറ്റിൽ തുറക്കും
+downloading-file-opens-in-minutes-and-seconds-3 = { $minutes } മിനിറ്റു് { $seconds } സെക്കണ്ടിൽ തുറക്കും
+downloading-file-opens-in-seconds-3 = { $seconds } നിമിഷങ്ങളിൽ തുറക്കും...
+downloading-file-opens-in-some-time-3 = പൂർത്തിയാകുമ്പോൾ തുറക്കും...
 
 ##
 
