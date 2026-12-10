@@ -50,6 +50,12 @@ downloads-file-deleted = Ficheiro eliminado
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Tamaño descoñecido
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Reintentar descarga
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Cancelar descarga
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -174,6 +180,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Abrir ao completar...
 downloading-file-click-to-open =
     .value = Abrir ao completar
+downloading-file-opens-in-hours-and-minutes-3 = Vaise abrir en { $hours }h { $minutes }m...
+downloading-file-opens-in-minutes-3 = Vaise abrir en { $minutes }m...
+downloading-file-opens-in-minutes-and-seconds-3 = Vaise abrir en { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = Vaise abrir en { $seconds }s...
+downloading-file-opens-in-some-time-3 = Abrir ao completar...
+downloading-file-click-to-open-2 = Abrir ao completar
 
 ##
 
