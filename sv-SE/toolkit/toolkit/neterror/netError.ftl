@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = Din anslutning kanske inte är privat
     .message = En app eller tjänst kan se din krypterade trafik från den här webbplatsen.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Kontrollera att webbadressen är korrekt och försök igen.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Filen { $url } kan inte hittas. Kontrollera adressen och försök igen.
+neterror-short-desc-file-access-denied = Filen på { $url } är inte läsbar.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } kan av någon anledning inte visa sidan.
