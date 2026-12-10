@@ -26,6 +26,7 @@ neterror-page-title = Хуудас дуудах алдаа
 ## Short descriptions of page load errors
 
 neterror-short-desc-redirect-loop = Энэ хаягийн дамжуулалтын хязгаар дууссан байна. Шаардсан хуудсыг дуудах боломжгүй. Энэ нь күүкийг хааснаас болсон байж магадгүй.
+neterror-short-desc-net-reset = Энэ хуудсанд ямар ч өгөгдөл алга байна.
 
 ## Short descriptions of page load errors
 ## Variables:
