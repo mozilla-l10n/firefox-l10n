@@ -96,3 +96,10 @@ network-request-list-open-in-debugger =
 network-request-list-open-in-style-editor =
     .label = ශෛලි සංස්කරකයෙහි අරින්න
     .accesskey = S
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = ඉල්ලීම් අන්තර්ගත අඩංගු නොවේ.
+network-har-response-bodies-not-included = ප්‍රතිචාර අන්තර්ගත අඩංගු නොවේ.
