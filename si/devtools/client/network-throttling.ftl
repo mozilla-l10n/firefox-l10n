@@ -10,6 +10,8 @@
 ## Options of the network throttling menu. There is not much room in the UI,
 ## so short strings would be best if possible.
 
+# The default option, which disables throttling.
+network-throttling-no-throttling = අවකරණ නැත
 
 ## Menu items for the predefined throttling profiles: the label of each item,
 ## and the tooltip shown when hovering it.
