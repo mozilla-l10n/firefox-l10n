@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = Bestand verwijderd (Geblokkeerd)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Onbekende grootte
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Downloaden opnieuw proberen
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Downloaden annuleren
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Tonen in Finder
            *[other] In map tonen
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Tonen in Finder
+       *[other] In map tonen
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -150,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Bestand openen of verwijderen
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Meer informatie tonen
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Bestand openen
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Meer informatie tonen
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -177,6 +194,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Wordt geopend bij voltooien…
 downloading-file-click-to-open =
     .value = Openen bij voltooien
+downloading-file-opens-in-hours-and-minutes-3 = Wordt geopend over { $hours } u { $minutes } m…
+downloading-file-opens-in-minutes-3 = Wordt geopend over { $minutes } m…
+downloading-file-opens-in-minutes-and-seconds-3 = Wordt geopend over { $minutes } m { $seconds } s…
+downloading-file-opens-in-seconds-3 = Wordt geopend over { $seconds } s…
+downloading-file-opens-in-some-time-3 = Wordt geopend bij voltooien…
+downloading-file-click-to-open-2 = Openen bij voltooien
 
 ##
 
