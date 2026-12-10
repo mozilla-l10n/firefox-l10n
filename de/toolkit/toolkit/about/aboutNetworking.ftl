@@ -85,7 +85,7 @@ about-networking-ssl-tokens-expired =
 # $tokenLength (Number) - Size in bytes of the raw TLS resumption token
 # $payloadLength (Number) - Size in bytes of the token as stored, without its certificates
 about-networking-ssl-tokens-stored-size = { $payloadLength } B
-    .title = Token: { $payloadLength } B.
+    .title = Token: { $tokenLength } B.
 # $tokenLength (Number) - Total size in bytes of the raw TLS resumption token(s)
 # $decompressedLength (Number) - Total size in bytes before compression
 # $compressedLength (Number) - Total size in bytes after compression
