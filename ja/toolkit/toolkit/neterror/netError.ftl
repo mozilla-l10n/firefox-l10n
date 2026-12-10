@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = 現在の接続はプライベートになりません
     .message = アプリまたはサービスがこのサイトからユーザーの暗号化された通信を見られる可能性があります。
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = URL が正しいことを確認して再度試してください。
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = ファイル { $url } が見つかりません。ファイルの場所を再確認してください。
+neterror-short-desc-file-access-denied = { $url } のファイルを読めません。
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = 何らかの理由により { -brand-short-name } はこのページを正常に読み込めませんでした。
