@@ -248,6 +248,10 @@ tabbrowser-manager-current-window-tab-group-expanded =
     .aria-description = { $tabGroupName } — Skupina kariet
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — aktuálne okno
+tabbrowser-manager-current-window-tab-group-collapsed =
+    .aria-description = { $tabGroupName } – Zbalená skupina kariet
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } – Aktuálne okno
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — aktuálne okno
@@ -490,6 +494,9 @@ tab-note-preview-edit-icon =
 tab-note-preview-expand = Čítať ďalej
 tab-note-panel-add-note-new-badge =
     .label = Novinka
+# Shown in the tab hover preview when this tab's contents are being captured
+# by a screen sharing session, for example in a video call.
+tab-preview-is-being-shared = Obsah tejto karty sa zdieľa
 # Displayed within the tab note edit dialog box when the user has entered more
 # characters than are allowed.
 # Variables:

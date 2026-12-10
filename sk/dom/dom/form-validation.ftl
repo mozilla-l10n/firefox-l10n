@@ -31,13 +31,13 @@ dom-form-validation-pattern-mismatch-with-title = Hodnota nie je v požadovanom 
 dom-form-validation-number-range-overflow = Zvoľte hodnotu, ktorá nie je väčšia ako { $maximum }.
 # Variables:
 #   $maximum (String) - The latest value allowed in the field, a date or a time.
-dom-form-validation-date-time-range-overflow = Prosím, vyberte dátum, ktorý nie je neskorší než { $maximum }.
+dom-form-validation-date-time-range-overflow = Prosím, vyberte hodnotu, ktorá nie je neskoršia než { $maximum }.
 # Variables:
 #   $minimum (String) - The minimum value allowed in the field, a number.
 dom-form-validation-number-range-underflow = Zvoľte hodnotu, ktorá nie je menšia ako { $minimum }.
 # Variables:
 #   $minimum (String) - The earliest value allowed in the field, a date or a time.
-dom-form-validation-date-time-range-underflow = Prosím, vyberte dátum, ktorý nie je skorší než { $minimum }.
+dom-form-validation-date-time-range-underflow = Prosím, vyberte hodnotu, ktorá nie je skoršia než { $minimum }.
 # Variables:
 #   $lowValue (String) - The nearest valid value below the entered one. It can be a number, a date or a time.
 #   $highValue (String) - The nearest valid value above the entered one. It can be a number, a date or a time.

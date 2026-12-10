@@ -1715,6 +1715,8 @@ trustpanel-cryptominer-not-blocking-tab-header =
        *[other] { -brand-product-name } leyfði { $count } rafmyntagrafara
     }
 trustpanel-cryptominer-tab-list-header = Þessi vefsvæði eru að reyna að grafa eftir rafmyntum hjá þér:
+# "account on this site" refers to the (breached) site the user is currently visiting, not a Mozilla Monitor account.
+trustpanel-breachalerts-anonymous-breached-header = Ertu með reikning fyrir þetta vefsvæði?
 trustpanel-breachalerts-anonymous-breached-button-dismiss = Afgreiða
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")

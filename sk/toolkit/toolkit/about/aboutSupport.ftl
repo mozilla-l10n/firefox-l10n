@@ -374,6 +374,7 @@ sandbox-proc-type-content = obsah
 sandbox-proc-type-file = obsah súboru
 sandbox-proc-type-media-plugin = zásuvný modul médií
 sandbox-proc-type-data-decoder = dekodér údajov
+sandbox-proc-type-utility = pomocný proces
 startup-cache-title = Vyrovnávacia pamäť spustenia
 startup-cache-disk-cache-path = Cesta k vyrovnávacej pamäti na disku
 startup-cache-ignore-disk-cache = Ignorovať vyrovnávaciu pamäť disku

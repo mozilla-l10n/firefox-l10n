@@ -19,7 +19,7 @@ dom-edit-context-character-bounds-warning = Funkcia EditContext.updateCharacterB
 #   $entryTypes (String) - Comma-separated list of the entry types that were ignored.
 dom-performance-observer-unsupported-entry-types = Ignorujem nepodporované entryTypes: { $entryTypes }.
 # Do not translate "entryTypes".
-dom-performance-observer-no-valid-entry-types = Žiadny platný typ vstupu; prerušenie registrácie.
+dom-performance-observer-no-valid-entry-types = Žiadne platné entryTypes. Registrácia sa ruší.
 # Variables:
 #   $tagName (String) - Tag name of the element that starts the loop.
 #   $id (String) - ID of the element.

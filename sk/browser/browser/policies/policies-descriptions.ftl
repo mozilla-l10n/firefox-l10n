@@ -91,6 +91,9 @@ policy-EnableTrackingProtection = Zapne alebo vypne blokovanie obsahu a prípadn
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Zapne alebo vypne Encrypted Media Extensions a prípadne uzamkne toto nastavenie.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = V doménach zakáže upozornenia pre konkrétne typy súborov na základe ich prípony.
+policy-ExtensionInstallAllowlist = Identifikátory rozšírení, na ktoré sa nevzťahuje blokovanie všetkých rozšírení pomocou znaku “*” v zozname blokovaných inštalácií rozšírení.
+policy-ExtensionInstallBlocklist = Identifikátory rozšírení, ktorých inštalácia nie je povolená. Ak chcete zablokovať všetky rozšírenia, použite “*”.
+policy-ExtensionInstallForcelist = Identifikátory rozšírení, ktoré sa automaticky nainštalujú a nemožno ich zakázať ani odstrániť.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

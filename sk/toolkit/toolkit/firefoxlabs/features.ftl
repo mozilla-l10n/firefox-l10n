@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Produktivita
 experimental-features-group-newtab-widgets =
     .label = Miniaplikácie na { -firefox-home-brand-name(case: "loc") }
+experimental-features-group-privacy =
+    .label = Súkromie
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Vyberte si vlastnú tapetu alebo farbu pre novú kartu
@@ -99,3 +101,7 @@ experimental-features-tab-context-menu-description = Po kliknutí pravým tlači
 experimental-features-resource-monitor =
     .label = Monitor prostriedkov
 experimental-features-resource-monitor-description = Sledujte odhadované využitie pamäte a procesora otvorenými kartami priamo v bočnom paneli a nepoužívané karty uvoľnite, aby ste šetrili systémové zdroje. <a data-l10n-name="connect">Zdieľať spätnú väzbu</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Nastaviť ‘Kopírovať čistý odkaz’ ako predvolenú voľbu kopírovania
+experimental-features-copy-clean-link-description = Pri kopírovaní odkazov z nich automaticky odstráni nadbytočné a sledovacie prvky, čím sa funkcia Kopírovať čistý odkaz použije predvolene.

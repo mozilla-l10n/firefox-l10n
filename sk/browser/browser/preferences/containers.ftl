@@ -30,14 +30,22 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Pridať stránku
+containers-site-window-edit =
+    .title = Upraviť webovú stránku
 containers-site-label =
     .label = Webová stránka
     .placeholder = example.com
 containers-site-container-label =
     .label = Kontajner
+containers-site-include-subdomains =
+    .description = Príklad: blog.mozilla.org
+    .label = Zahrnúť subdomény
 containers-site-dialog =
     .buttonlabelaccept = Uložiť
     .buttonaccesskeyaccept = U
+# Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = Zadajte platnú doménu alebo subdoménu, napríklad example.com či blog.example.com
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Zadajte platnú, zabezpečenú webovú stránku

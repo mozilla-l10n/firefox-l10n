@@ -12,9 +12,9 @@ dom-manifest-id-not-same-origin = Člen ID musí mať rovnaký pôvod ako člen 
 dom-manifest-should-be-object = Manifest by mal byť objekt.
 dom-manifest-scope-url-invalid = URL adresa rozsahu je neplatná.
 dom-manifest-scope-not-same-origin = URL adresa rozsahu musí mať rovnaký pôvod ako dokument.
-dom-manifest-start-url-outside-scope = Začiatok URL adresy je mimo rozsah, a tým je neplatný.
-dom-manifest-start-url-invalid = Začiatok URL adresy je neplatný.
-dom-manifest-start-url-should-be-same-origin = Začiatok URL adresy musí byť rovnakého pôvodu ako dokument.
+dom-manifest-start-url-outside-scope = Úvodná URL adresa je mimo rozsahu, a preto je rozsah neplatný.
+dom-manifest-start-url-invalid = Úvodná URL adresa je neplatná.
+dom-manifest-start-url-should-be-same-origin = Úvodná URL adresa musí mať rovnaký pôvod ako dokument.
 # Variables:
 #   $objectName (String) - The name of the object whose property is invalid, e.g. "manifest".
 #   $property (String) - The name of the invalid property, e.g. "start_url".

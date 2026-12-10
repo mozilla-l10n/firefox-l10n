@@ -71,7 +71,7 @@ a11y-role-document = dokument
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
 a11y-role-figure = obrázok
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
-a11y-role-heading = hlavička
+a11y-role-heading = nadpis
 a11y-role-log = denník
 a11y-role-marquee = pohybujúci sa text
 a11y-role-math = matematika

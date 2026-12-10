@@ -37,6 +37,8 @@ category-list =
     .aria-label = Flokkar
 pane-general-title = Almennt
 pane-home-title = Upphafssíða
+pane-home-startup-title2 = Upphafssíða og ræsing
+    .title = Upphafssíða og ræsing
 pane-search-title2 = Leita
     .title = Leita
 pane-privacy-title3 = Friðhelgi og öryggi
@@ -44,8 +46,26 @@ pane-privacy-title3 = Friðhelgi og öryggi
 pane-privacy-section =
     .heading = Friðhelgi og öryggi
 pane-sync-title3 = Samstilling
+pane-ai-controls-title2 = Gervigreindarstýringar
+    .title = Gervigreindarstýringar
+pane-about-firefox-title = Um { -brand-short-name }
+    .title = { pane-about-firefox-title }
+pane-appearance-title = Útlit
+    .title = { pane-appearance-title }
+pane-downloads-title2 = Niðurhal
+    .title = Niðurhal
+pane-downloads3 =
+    .heading = Sótt gögn
+pane-accessibility-title = Auðveldað aðgengi
+    .title = { pane-accessibility-title }
+pane-languages-title2 = Tungumál
+    .title = Tungumál
+preferences-languages-header3 =
+    .heading = Tungumál
 settings-pane-labs-title2 = { -firefoxlabs-brand-name }
     .title = { -firefoxlabs-brand-name }
+settings-pane-labs-header =
+    .heading = { -firefoxlabs-brand-name }
 pane-experimental-reset =
     .label = Endurheimta sjálfgefin gildi
     .accesskey = r
@@ -102,6 +122,9 @@ extension-controlling-proxy-config = <img data-l10n-name ="icon"/><strong>{ $nam
 # <img data-l10n-name="addons-icon"/> will be replaced with Add-ons icon
 # <img data-l10n-name="menu-icon"/> will be replaced with Menu icon
 extension-controlled-enable = Til að virkja forritsaukann farðu þá í <img data-l10n-name="addons-icon"/> viðbætur í <img data-l10n-name="menu-icon"/> valmyndinni.
+# This string is shown to notify the user that their home page or new tab preferences
+# are being controlled by an extension.
+extension-controlling-homepage = { $name } stjórnar sumum af stillingum upphafssíðunnar þinnar.
 
 ## Extension Control Messages
 ##
@@ -123,6 +146,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> stýrir hvernig { -brand-short-name } tengist við internetið.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> stýrir stillingum þínum fyrir DNS í gegnum HTTPS.
 
 ## Preferences UI Search Results
 
@@ -145,8 +171,15 @@ windows-launch-on-login =
     .label = Opna { -brand-short-name } sjálfkrafa þegar tölvan þín ræsir
     .accesskey = O
 windows-launch-on-login-disabled = Þessi kjörstilling hefur verið gerð óvirk í Windows. Til að breyta því, skaltu fara í <a data-l10n-name="startup-link">Ræsiforrit / Startup Apps</a> í kerfisstillingunum.
+# Option to also opens a new tab, in addition to restoring previous tabs and windows
+windows-launch-on-login-open-new-tab =
+    .label = Opna einnig nýjan flipa
+    .accesskey = n
 disable-extension =
     .label = Slökkva á forritsauka
+preferences-data-migration-group =
+    .description = Sæktu bókamerki, lykilorð, feril, forritsauka og sjálfvirk útfyllingargögn úr öðrum vafra.
+    .label = Flytja inn vafragögn
 preferences-data-migration-button =
     .label = Flytja inn gögn
     .accesskey = F
@@ -159,8 +192,21 @@ preferences-profiles-section-header =
     .label = Notkunarsnið
 preferences-manage-profiles-button =
     .label = Sýsla með notkunarsnið
+preferences-profiles-settings-button =
+    .label = Stillingar
+preferences-copy-profile-button = Afrita
+tabs-browsing-section =
+    .heading = Flipar og vafur
+pane-tabs-browsing-title2 = Flipar og vafur
+    .title = Flipar og vafur
 tabs-group-header2 =
     .label = Flipar
+tabs-opening-heading =
+    .label = Opnun
+tabs-interaction-heading =
+    .label = Gagnvirkni
+tabs-closing-heading =
+    .label = Lokun
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab skiptir á milli flipa í notkunarröð
     .accesskey = T
@@ -172,6 +218,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = Staðfesta áður en mörgum flipum er lokað
     .accesskey = m
+ask-on-close-multiple-tabs-pbmode =
+    .label = Spyrja áður en mörgum flipum er lokað í huliðsgluggum
+    .accesskey = y
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -183,10 +232,16 @@ ask-on-quit-with-key =
 warn-on-open-many-tabs =
     .label = Vara við ef opnun á mörgum flipum gæti hægt á { -brand-short-name }
     .accesskey = o
+switch-to-new-tabs-2 =
+    .label = Þegar tenglar eða efni er opnað í nýjum flipa skal skipta yfir í hann strax.
+    .accesskey = g
 show-tabs-in-taskbar =
     .label = Sýna flipasýnishorn í Windows-verkefnastikunni
     .accesskey = k
 browser-containers-learn-more = Kanna nánar
+browser-containers-settings-2 =
+    .label = Sýsla með stillingar
+    .accesskey = l
 containers-disable-alert-title = Loka öllum sérefnisflipum?
 startup-group =
     .label = Ræsing
@@ -614,6 +669,14 @@ search-default-engine =
 
 sync-group-label =
     .label = Samstilling
+account-group-label2 =
+    .label = Reikningur
+account-disabled-group =
+    .description = Stillingar reiknings eru ekki tiltækar.
+    .label = Reikningur
+account-placeholder2 =
+    .description = Skráðu þig inn og haltu gögnunum þínum einka, dulrituðum og aðgengilegum strax allsstaðar þar sem þú notar { -brand-short-name }.
+    .label = Þú ert ekki skráð(ur) inn
 account-sync-section =
     .heading = Reikningur og samstilling
 pane-account-sync-title2 = Reikningur og samstilling
@@ -626,6 +689,9 @@ sync-signedout-caption = Taktu vefinn með þér
 sync-signedout-description2 = Samstilltu bókamerki, feril, flipa, lykilorð, viðbætur, og stillingar á milli allra tækjanna þinna.
 sync-signedout-account-signin3 =
     .label = Skráðu inn til að samstilla…
+    .accesskey = i
+sync-signedout-account-signin-4 =
+    .label = Skráðu þig inn á reikninginn þinn til að hefja samstillingu
     .accesskey = i
 # This message contains two links and two icon images.
 #   `<img data-l10n-name="android-icon"/>` - Android logo icon
@@ -663,6 +729,9 @@ sync-manage-account2 =
 ## $name (string) - Name used for Firefox account
 
 sync-signedin-unverified = { $email } er ekki staðfestur.
+sync-signedin-unverified2 =
+    .description = Kíktu á pósthólfið þitt til að staðfesta aðganginn þinn og gera hann opinberan.
+    .label = { $email } er ekki ennþá staðfest
 sync-signedin-login-failure = Skráðu þig inn aftur til að tengjast aftur { $email }
 
 ##
@@ -1254,3 +1323,9 @@ preferences-doh-manage-exceptions =
 
 desktop-folder-name = Skjáborð
 downloads-folder-name = Niðurhal
+
+## Warnings section
+
+security-privacy-issue-warning-password-manager =
+    .description = Lykilorðastjórar hjálpa þér að geyma sterk lykilorð fyrir reikningana þína.
+    .label = Lykilorðsstjóri er óvirkur

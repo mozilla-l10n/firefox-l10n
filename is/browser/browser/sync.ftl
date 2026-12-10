@@ -17,6 +17,8 @@ fxa-menu-turn-on-sync =
 fxa-menu-turn-on-sync-default = Kveikja á samstillingu
 fxa-menu-connect-another-device =
     .label = Tengja annað tæki…
+fxviewtabrow-send-to-mobile-not-verified = Reikningur er ekki staðfestur
+fxviewtabrow-send-to-mobile-verify-account = Staðfestu reikninginn þinn
 # This is shown dynamically within "Send tab to device" in fxa menu.
 fxa-menu-send-tab-to-device-syncnotready =
     .label = Samstilli tæki…
@@ -25,6 +27,9 @@ fxa-menu-send-tab-to-device-description = Sendu flipa samstundis í hvaða tæki
 fxa-menu-sign-out =
     .label = Útskrá…
 fxa-menu-sync-description = Fáðu aðgang að vefnum þínum hvar sem er
+# Subtitle shown under the account email on the signed-in account button in the
+# account menu, indicating that activating it opens account management.
+fxa-menu-manage-account-subtitle = Sýsla með reikning
 fxa-avatar-sign-in = Skrá inn
 fxa-avatar-sign-up = Nýskrá
 fxa-avatar-tooltip =
