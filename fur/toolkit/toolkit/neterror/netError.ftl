@@ -29,9 +29,45 @@ neterror-add-exception-button = Continue simpri par chest sît
 neterror-settings-button = Modifiche impostazions DNS
 neterror-view-certificate-link = Visualize certificât
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Al somee che lis impostazions di sigurece de tô rêt a causedin chest probleme. Desideristu tornâ a meti lis impostazions predefinidis?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Controle che l'URL al sedi just e torne prove.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Impussibil cjatâ il file { $url }.  Verifiche il percors e torne prove.
+neterror-short-desc-file-access-denied = No si pues lei il file su { $url }.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
 
 ## Specific error messages
 
@@ -54,6 +90,12 @@ neterror-dns-not-found-offline-hint-header = <strong>Ce puedio fâ par risolvi?<
 neterror-dns-not-found-offline-hint-different-device = Prove a colegâti doprant un altri dispositîf.
 neterror-dns-not-found-offline-hint-modem = Controle il modem o il router.
 neterror-dns-not-found-offline-hint-reconnect = Disconetiti e torne conetiti al Wi-Fi.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
