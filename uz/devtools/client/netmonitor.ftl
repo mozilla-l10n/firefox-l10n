@@ -3,6 +3,9 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Strings used in the status bar of the DevTools Network Panel
+
+
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
@@ -15,3 +18,10 @@ network-request-list-copy-url-params =
 network-request-list-copy-image-as-data-uri =
     .label = Rasmdan URI ma’lumotlari sifatida nusxa olish
     .accesskey = I
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = So‘rov matni qo‘shilmagan.
+network-har-response-bodies-not-included = Javob matni qo‘shilmagan.
