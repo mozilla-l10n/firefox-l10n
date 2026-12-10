@@ -7,18 +7,9 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
-browser-neterror-short-desc-redirect-loop = Ta naslov preusmerja zahtevo tako, da se zahteva nikdar ne bi izpolnila.
 browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } se ne zna povezati na ta strežnik.
 browser-neterror-short-desc-net-reset = Povezava s strežnikom je bila prekinjena med nalaganjem.
 browser-neterror-short-desc-net-offline = { -brand-short-name } je trenutno v nepovezanem načinu, v katerem ne more brskati po spletu.
-browser-neterror-short-desc-proxy-resolve-failure = Posrednika, ki ste ga navedli, ni mogoče najti.
-browser-neterror-short-desc-proxy-connect-failure = Povezava do posrednika, ki ste ga nastavili, je bila zavrnjena.
-
-## Short descriptions of page load errors
-## Variables:
-##   $url (String) - The address that could not be loaded.
-
-browser-neterror-short-desc-file-not-found = Datoteke { $url } ni mogoče najti.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -31,7 +22,6 @@ browser-neterror-short-desc-net-timeout = Časovna omejitev za vzpostavitev pove
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
-browser-neterror-short-desc-connection-failure = Pri vzpostavljanju povezave s stranjo { $hostAndPort } je bila zahteva zavrnjena.
 browser-neterror-short-desc-net-interrupt = Povezava s stranjo { $hostAndPort } se je nepričakovano uničila. Nekaj podatkov pa se je morda vendarle preneslo.
 
 ## Short descriptions of page load errors
