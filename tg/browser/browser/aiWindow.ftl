@@ -89,6 +89,8 @@ aiwindow-input-model-select-button-label-fast = Тез
 aiwindow-input-model-select-button-label-allpurpose = Фасеҳ
 aiwindow-input-model-select-button-label-personal = Шахсӣ
 aiwindow-input-model-select-button-label-custom = Фармоишӣ
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Худкор
 aiwindow-input-model-select-default-badge =
     .label = Пешфарз
     .title = Модели пешфарзии интихобшуда
