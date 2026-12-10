@@ -147,6 +147,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Digeriñ pe dilemel ar restr
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Diskouez muioc'h a ditouroù
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Digeriñ ar restr
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Diskouez muioc'h a ditouroù
 # Displayed when hovering a complete download, indicates that it's possible to
