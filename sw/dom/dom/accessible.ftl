@@ -43,6 +43,8 @@ a11y-role-tab = kichupo
 a11y-role-term = neno
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = ufafanuzi
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = umbo
 
 ## Values reported to accessibility clients.
 
@@ -50,6 +52,8 @@ a11y-role-definition = ufafanuzi
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-link = kiungo
+a11y-android-role-imagemap = ramani ya picha
 
 ## Object descriptions and states announced by TalkBack on Android.
 
