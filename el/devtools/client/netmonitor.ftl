@@ -143,3 +143,4 @@ network-request-list-use-as-fetch-in-console =
 ## data.
 
 network-har-request-bodies-not-included = Δεν περιλαμβάνονται τα κύρια μέρη των αιτημάτων.
+network-har-response-bodies-not-included = Δεν περιλαμβάνονται τα κύρια μέρη των απαντήσεων.
