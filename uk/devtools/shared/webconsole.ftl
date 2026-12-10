@@ -104,7 +104,7 @@ webconsole-selfxss-message = Попередження про шахрайств�
 # isn’t pretty printed, and original variable mapping is disabled.
 # `Show original variables` should match the checkbox label in the Scopes panel
 # of the debugger.
-webconsole-evaluation-notification-no-original-variable-mapping = Зіставлення назв оригінальних змінних у налагоджувачі вимкнено. Результати оцінювання можуть бути неточними. Щоб увімкнути, встановіть прапорець "Показати вихідні змінні" на панелі областей налагоджувача.
+webconsole-evaluation-notification-no-original-variable-mapping = Зіставлення назв оригінальних змінних у налагоджувачі вимкнено. Результати оцінювання можуть бути неточними. Щоб увімкнути, встановіть прапорець "Показати оригінальні змінні" на панелі областей налагоджувача.
 # Tooltip of the arrow used to expand or collapse the details of a message
 # (e.g. the stack trace of console.error()).
 webconsole-message-toggle-details = Показати/сховати подробиці повідомлення.

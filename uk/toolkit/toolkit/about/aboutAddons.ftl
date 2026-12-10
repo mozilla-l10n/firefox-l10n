@@ -221,7 +221,7 @@ shortcuts-input =
     .placeholder = Введіть комбінацію клавіш
 # Accessible name for a trashcan icon button that removes an existent shortcut
 shortcuts-remove-button =
-    .aria-label = Видалити ярлик
+    .aria-label = Видалити комбінацію клавіш
 shortcuts-browserAction2 = Активувати кнопку панелі
 shortcuts-pageAction = Активувати дію сторінки
 shortcuts-sidebarAction = Перемкнути бічну панель
