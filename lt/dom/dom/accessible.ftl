@@ -83,11 +83,16 @@ a11y-role-summary = santrauka
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = šaknis
+a11y-android-role-mathmlsquareroot = kvadratinė šaknis
 a11y-android-role-subscript = apatinis indeksas
 a11y-android-role-superscript = viršutinis indeksas
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = { $level }-o lygio antraštė
 a11y-android-state-required = privalomas (-a)
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
