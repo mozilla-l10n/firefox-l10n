@@ -27,9 +27,68 @@ neterror-add-exception-button = Lean air adhart air an làrach seo an-còmhnaidh
 neterror-settings-button = Atharraich na roghainnean DNS
 neterror-view-certificate-link = Seall an teisteanas
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Tha coltas gur e roghainnean tèarainteachd an lìonraidh agad ag adhbharachadh seo. A bheil thu airson na roghainnean bunaiteach a thilleadh?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Dèan cinnteach gu bheil an URL ceart is feuch ris a-rithist.
+neterror-short-desc-redirect-loop = Cus ath-stiùiridh aig an URL seo. Cha ghabh an duilleag a dh'iarr thu a luchdadh. 'S mathaid gu bheil casgadh bhriosgaidean 'ga adhbharachadh.
+neterror-short-desc-net-reset = Chan eil dàta sa sgrìobhainn seo.
+neterror-short-desc-not-cached = Chan eil an sgrìobhainn seo ri fhaighinn tuilleadh.
+neterror-short-desc-net-offline = Chan fhaic thu an sgrìobhainn seo fhad 's a bhios tu far loidhne. Dì-chomharraich "Obair far loidhne" sa chlàr-taice Faidhle gus dol air loidhne.
+neterror-short-desc-is-printing = Chan ghabh sgrìobhainn atharrachadh fhad 's a thathar 'ga chlò-bhualadh no fhad 's a thathar 'ga ro-shealladh.
+neterror-short-desc-proxy-resolve-failure = Cha deach am frithealaiche progsaidh a rèitich thu a lorg. Cuir sùil air na roghainnean progsaidh agad is feuch ris a-rithist.
+neterror-short-desc-proxy-connect-failure = Chaidh an ceangal a dhiùltadh nuair a dh'iarradh ceangal ris an fhrithealaiche phrogsaidh a rèitich thu. Cuir sùil air na roghainnean progsaidh agad is feuch ris a-rithist.
+neterror-short-desc-unsafe-content-type = Chan fhaic thu an duilleag sin a chionn 's gum faod a leithid de dh'fhaidhle a bhith cunnartach ma dh'fhosglas tu e. Nach leig thu fios air an duilgheadas seo gun fheadhainn aig a bheil an làrach-lìn?
+neterror-short-desc-csp-blocked = Tha poileasaidh tèarainteachd susbainte aig an duilleag seo a tha a' cur casg air luchdadh air an dòigh seo.
+neterror-short-desc-xfo-blocked = This page has an X-Frame-Options policy that prevents it from being loaded in this context.
+neterror-short-desc-inadequate-security = Rinn an làrach-lìn oidhirp air ìre de thèarainteachd nach eil iomchaidh.
+neterror-short-desc-network-protocol-error = Chaidh pròtacal lìonraidh a bhriseadh ann am { -brand-short-name } is cha ghabh a chàradh.
+neterror-short-desc-denied-port-access = Chaidh casg a chur air inntrigeadh gun a' phort a thagh thu air sgàth adhbharan tèarainteachd.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Cha deach am faidhle { $url } a lorg. Dèan cinnteach gu bheil thu 'ga lorg san àite cheart is feuch ris a-rithist.
+neterror-short-desc-file-access-denied = Chan urrainn dhuinn am faidhle aig { $url } a leughadh.
+neterror-short-desc-corrupted-content = Chaidh pròtacal lìonraidh a bhriseadh air an làrach aig { $url } nach gabh a chàradh.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = Cha b’ urrainn dhuinn { $hostname } a lorg. Dèan cinnteach gu bheil an t-ainm ceart is feuch ris a-rithist.
+neterror-short-desc-net-timeout = Chaidh an gnìomh thar tìde nuair a dh'iarraidh inntrigeadh gu { $hostname }.
+neterror-short-desc-malware-blocked = Chaidh aithris gur e làrach ionnsaighe a tha san làrach { $hostname } is chaidh bacadh a chur air a-rèir do roghainnean tèarainteachd.
+neterror-short-desc-harmful-blocked = The site at { $hostname } has been reported as a potentially harmful site and has been blocked based on your security preferences.
+neterror-short-desc-unwanted-blocked = Chaidh aithris gur e làrach a sgaoileas bathar-bog gun iarrtas a tha san làrach { $hostname } is chaidh bacadh a chur air a-rèir do roghainnean tèarainteachd.
+neterror-short-desc-deceptive-blocked = Chaidh aithris gur e làrach ionnsaighe a tha san duilleag-lìn seo air { $hostname } is chaidh bacadh a chur air a-rèir nan roghainnean tèarainteachd agad.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Chaidh an ceangal a dhiùltadh nuair a dh'iarradh inntrigeadh gu { $hostAndPort }.
+neterror-short-desc-net-interrupt = Bhris an ceangal ri { $hostAndPort } gu h-obann. Dh'fhaodadh gun deach cuid dhen dàta a thoirt seachad.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Tha co-dhiù aon dhe na pròtacalan a leanas (/{ $protocols }) 'na phròtacal nach deach a chlàradh no chan eil e ceadaichte san t-suidheachadh seo.
 
 ## Specific error messages
 
@@ -45,6 +104,12 @@ neterror-dns-not-found-hint-header = <strong>Mas e an seòladh ceart a chuir thu
 neterror-dns-not-found-hint-try-again = Feuchainn ris an ceann greis
 neterror-dns-not-found-hint-check-network = Sùil a thoirt air a’ cheangal agad ris an lìonra
 neterror-dns-not-found-hint-firewall = Sùil a thoirt a bheil cead-inntrigidh aig { -brand-short-name } dhan lìon (dh’fhaoidte gu bheil ceangal agad ach air cùlaibh cachaileith-theine)
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -128,6 +193,9 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Mur eil thu eòlach air <b>
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = Tha poileasaidh tèarainteachd aig <b>{ $hostname }</b> air a bheil HTTP Strict Transport Security (HSTS), agus is ciall dha sin nach urrainn dha { -brand-short-name } ach ceangal tèarainte a dhèanamh. Chan urrainn dhut eisgeachd a chur ris a thadhal air an làrach seo.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
