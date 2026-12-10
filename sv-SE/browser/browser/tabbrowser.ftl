@@ -158,6 +158,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = Stäng dubbla flikar?
 tabbrowser-confirm-close-all-duplicate-tabs-text = Vi stänger dubbletter av flikar i det här fönstret. Den senast aktiva fliken förblir öppen.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Stäng flikar
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = För att visa sidan måste { -brand-short-name } skicka information som kommer att upprepa en tidigare utförd åtgärd (såsom en sökning eller beställningsbekräftelse).
+tabbrowser-confirm-repost-resend-button = Skicka igen
+
 ##
 
 # Variables:
