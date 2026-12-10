@@ -218,7 +218,7 @@ fp-certerror-hide-advanced-button = შემოკლებულად
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
 
-fp-certerror-intro = { -brand-short-name } მიიჩნევს, რომ <strong>{ $hostname }</strong> საფრთხის შემცველია. სხვა საიტად გასაღების მცდელობისას შეიძლება მოიპარონ საკრედიტო ბარათის მონაცემები, პაროლები ან ელფოსტა.
+fp-certerror-intro = { -brand-short-name } მიიჩნევს, რომ <strong>{ $hostname }</strong> საფრთხის შემცველია. ვიღაც მოჩვენებითი საიტით შეიძლება ცდილობდეს მოიპაროს თქვენი მონაცემები, როგორიცაა ბარათის ნომრები, პაროლები ან ელფოსტა.
 fp-certerror-expired-into = { -brand-short-name } მიიჩნევს, რომ <strong>{ $hostname }</strong> საფრთხის შემცველია. ან საიტია გაუმართავი, ან თქვენი საათია არეული.
 fp-certerror-transparency-intro = ვიღაც, თავს ასაღებს საიტად <strong>{ $hostname }</strong> და შეიძლება ეცადოს თქვენი ინფორმაციის მოპარვას, მათ შორის მომხმარებლის სახელის, პაროლისა თუ ელფოსტის.
 fp-certerror-override-exception-button-2 = მაინც გაიხსნას { $hostname } (სახიფათოა)

@@ -95,7 +95,7 @@ neterror-short-desc-csp-blocked = გვერდს გააჩნია უ�
 neterror-short-desc-xfo-blocked = გვერდს გააჩნია დებულება X-Frame-Options, რომელიც ზღუდავს მის ამ გზით ჩატვირთვას.
 neterror-short-desc-inadequate-security = ვებსაიტმა დაცვის შეუფერებელი დონით ცადა კომუნიკაცია.
 neterror-short-desc-network-protocol-error = { -brand-short-name } გადააწყდა ქსელის ოქმის დარღვევას, რომლის გასწორებაც შეუძლებელია.
-neterror-short-desc-basic-http-auth-disabled = ვიღაც მოჩვენებითი საიტით შეიძლება ცდილობდეს თქვენი მონაცემების მოპარვას. ან შესაძლოა, თქვენი კავშირის პარამეტრები იყოს გაუმართავი.
+neterror-short-desc-basic-http-auth-disabled = ვიღაც მოჩვენებითი საიტით შეიძლება ცდილობდეს მოიპაროს თქვენი მონაცემები. ამას გარდა, შესაძლოა, თქვენი კავშირის პარამეტრები იყოს გაუმართავი.
 neterror-short-desc-denied-port-access = უსაფრთხოების მიზნით მოცემული ნომრის პორტთან წვდომა შეზღუდულია.
 neterror-short-desc-coop-coep = გვერდი აღარ ჩაიტვირთა, ვინაიდან ჩანს, რომ გამართული უსაფრთხოება შეუსაბამოა წინა გვერდთან.
 
@@ -299,7 +299,7 @@ fp-neterror-invalid-header-value-intro = <strong>{ $hostname }</strong> აბ�
 fp-neterror-content-encoding-intro = გვერდი, რომლის ნახვაც გსურთ, ვერ გამოჩნდება, რადგან გაუმართავი ან მხარდაუჭერელი სახის შეკუმშვითაა.
 fp-neterror-coop-coep-intro = { -brand-short-name } არ ჩატვირთავს ამ გვერდს, ვინაიდან ჩანს, უსაფრთხოება გამართვა არ ემთხვევა წინა გვერდისას.
 fp-neterror-blocked-by-policy-intro = თქვენს დაწესებულებას შეზღუდული აქვს ამ გვერდთან ან ვებსაიტთან წვდომა.
-fp-neterror-http-auth-disabled-intro = ვიღაც მოჩვენებითი საიტით შეიძლება ცდილობდეს თქვენი მონაცემების მოპარვას, როგორიცაა მომხმარებლის სახელი, პაროლი ან ელფოსტა.
+fp-neterror-http-auth-disabled-intro = ვიღაც მოჩვენებითი საიტით შეიძლება ცდილობდეს მოიპაროს თქვენი მონაცემები, როგორიცაა მომხმარებლის სახელი, პაროლი ან ელფოსტა.
 fp-neterror-http-auth-disabled-secure-connection = ეს საიტი დაცულ კავშირს საჭიროებს და გამონაკლისად ვერ მიუთითებთ, რომ მოინახულოთ.
 fp-neterror-why-did-this-happen = რატომ მოხდა ეს?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
