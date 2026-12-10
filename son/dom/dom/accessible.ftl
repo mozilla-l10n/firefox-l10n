@@ -67,6 +67,8 @@ a11y-role-tab-panel = kanji feddi
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = linji
+a11y-android-role-mathmlsquareroot = kaare linji
 a11y-android-role-subscript = beenešigira
 a11y-android-role-superscript = beenešigira
 
