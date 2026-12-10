@@ -712,6 +712,8 @@ browsing-group =
     .label = Leit
 preferences-accessibility-header =
     .heading = Auðveldað aðgengi
+preferences-default-zoom-select =
+    .aria-label = Sjálfgefinn aðdráttur
 
 ## Home Section
 
@@ -722,6 +724,12 @@ home-section =
 
 ## Home Section - Default Browser
 
+home-default-browser-title =
+    .label = Sjálfgefinn vafri
+is-default-browser-2 =
+    .message = { -brand-short-name } er sjálfgefni vafrinn þinn. Góður kostur.
+is-not-default-browser-2 =
+    .message = Pssst, { -brand-short-name } er ekki sjálfgefinn hjá þér.
 set-as-my-default-browser-2 =
     .label = Gera sjálfgefið
     .accesskey = s
@@ -1021,6 +1029,12 @@ sync-cwts-migration-notification =
 sync-syncing-across-devices-heading = Þú ert að samstilla þessi atriði á öllum tengdum tækjum:
 sync-syncing-across-devices-heading-2 = Gögn samstillt á milli tækja
 sync-syncing-across-devices-heading-3 = Gögn að samstillast á þetta tæki
+sync-syncing-across-devices-empty-state2 =
+    .description = Þú ert ekki að samstilla neitt ... ennþá. Byrjaðu að samstilla til að fá öll gögnin þín á öll tækin þín.
+    .label = Sýsla með samstillt gögn
+sync-syncing-across-devices-empty-state3 =
+    .description = Þú ert ekki að samstilla neitt ... ennþá. Veldu hvað á að samstilla á þessu tæki.
+    .label = Sýsla með samstillt gögn
 sync-currently-syncing-bookmarks = Bókamerki
 sync-currently-syncing-history = Ferill
 sync-currently-syncing-tabs = Opnir flipar
@@ -1031,6 +1045,9 @@ sync-currently-syncing-addons = Viðbætur
 sync-currently-syncing-settings = Stillingar
 sync-manage-options =
     .label = Stjórna samstillingu...
+    .accesskey = m
+sync-manage-options-2 =
+    .label = Sýsla með samstillt gögn
     .accesskey = m
 
 ## The "Choose what to sync" dialog.
@@ -1077,6 +1094,13 @@ sync-choose-what-to-sync-dialog4 =
     .buttonaccesskeyextra2 = g
     .style = min-width: 36em;
     .title = Stjórnaðu því sem samstillist á öllum tengdum tækjum þínum
+sync-choose-what-to-sync-dialog5 =
+    .buttonlabelaccept = Vista
+    .buttonlabelextra2 = Aftengjast…
+    .buttonaccesskeyaccept = S
+    .buttonaccesskeyextra2 = D
+    .style = min-width: 36em;
+    .title = Stjórnaðu því hvað samstillist á þessu tæki
 
 ## The device name controls.
 
@@ -1615,6 +1639,18 @@ preferences-doh-select-resolver = Veldu þjónustuveitu:
 preferences-doh-manage-exceptions =
     .label = Sýsla með undantekningar
     .accesskey = k
+preferences-doh-overview-default =
+    .description = Notaðu öruggt DNS á svæðum þar sem það er í boði.
+    .label = Sjálfgefin vernd
+preferences-doh-overview-off =
+    .description = Notaðu sjálfgefna DNS-leysarann þinn.
+    .label = Óvirkt
+preferences-doh-radio-default =
+    .description = Nota öruggt DNS á svæðum þar sem það er tiltækt
+    .label = Sjálfgefið
+preferences-doh-radio-off =
+    .description = Nota sjálfgefna DNS-leysarann þinn
+    .label = Óvirkt
 
 ## The following strings are used in the Download section of settings
 
@@ -1628,6 +1664,12 @@ preferences-appearance-header =
 appearance-window-density-group =
     .description = Stilltu bilið í kringum gluggaeiningar eins og verkfærastiku, flipa og hliðarstiku.
     .label = Þéttleiki glugga
+appearance-window-density-automatic =
+    .description = Staðlað, þjappað eða snertibil er notað sjálfkrafa
+    .label = Sjálfvirkt (sjálfgefið)
+appearance-window-density-automatic-no-touch =
+    .description = Staðlað eða þjappað bil er notað sjálfkrafa
+    .label = Sjálfvirkt (sjálfgefið)
 related-settings-accessibility-link =
     .label = Sérsníða aðdráttar- og leturstillingar í Auðveldað aðgengi
 related-settings-home-link =
