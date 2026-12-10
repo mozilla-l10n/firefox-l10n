@@ -7,3 +7,10 @@
 
 dom-get-element-by-id-empty-param = Ebingambo ebitaliyo binyisirwamu ku getElementById().
 dom-document-write-ignored = Okuyita document.write() okuva mu kiwandiko kyebiragiriro bya kompyuta ekyebweru.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Okugatibwaako kwagaana nga tugezaako okweyunga ku { $url }.
+dom-connection-interrupted = Enkwanaganya ku { $url } kulekedde awo nga tetutegedde. Ebiwandiiko  ebimu byandiba nga byawerezeddwa.
