@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = Datei verworfen (Blockiert)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Unbekannte Größe
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Download erneut versuchen
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Download abbrechen
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -183,6 +189,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Wird nach Abschluss geöffnet…
 downloading-file-click-to-open =
     .value = Nach Abschluss öffnen
+downloading-file-opens-in-hours-and-minutes-3 = Wird in { $hours }h { $minutes }m geöffnet…
+downloading-file-opens-in-minutes-3 = Wird in { $minutes }m geöffnet…
+downloading-file-opens-in-minutes-and-seconds-3 = Wird in { $minutes }m { $seconds }s geöffnet…
+downloading-file-opens-in-seconds-3 = Wird in { $seconds }s geöffnet…
+downloading-file-opens-in-some-time-3 = Wird nach Abschluss geöffnet…
+downloading-file-click-to-open-2 = Nach Abschluss öffnen
 
 ##
 
