@@ -30,7 +30,8 @@ a11y-landmark-main = প্রধান
 a11y-landmark-navigation = ন্যাভিগেশন
 a11y-landmark-search = অনুসন্ধান করুন
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML কন্টেন্ট
@@ -63,4 +64,20 @@ a11y-role-separator = বিভাজক
 a11y-role-tab-panel = ট্যাব প্যানেল
 
 ## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-radiomenuitem = রেডিও মেনু আইটেম
+a11y-android-role-textcontainer = টেক্সট ধারক
+a11y-android-role-togglebutton = টগল বাটন
+a11y-android-role-treetable = ট্রি সারণি
+a11y-android-role-caption = ক্যাপশন
+
+## Object descriptions and states announced by TalkBack on Android.
+
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
 
