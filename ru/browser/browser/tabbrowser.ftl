@@ -176,6 +176,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     вкладка останется открытой.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Закрыть вкладки
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Чтобы отобразить эту страницу, { -brand-short-name } должен отправить сведения для повторения ранее произведённого действия (например, запрос на поиск или подтверждение заказа).
+tabbrowser-confirm-repost-resend-button = Повторить отправку
+
 ##
 
 # Variables:
