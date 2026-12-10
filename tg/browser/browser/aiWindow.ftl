@@ -99,6 +99,7 @@ aiwindow-input-model-select-settings-link = Танзимоти намуна
 ## Firstrun memories onboarding
 
 aiwindow-firstrun-memories-conversation-title = Идома додани суҳбат
+aiwindow-firstrun-memories-privacy-title = Хусусӣ аз рӯи тарҳ
 aiwindow-firstrun-memories-checkbox-chats = Суҳбатҳо дар «{ -smart-window-brand-name }»
 aiwindow-firstrun-memories-update-settings = Танзимотро дар вақти дилхоҳ навсозӣ кунед.
 aiwindow-firstrun-memories-no-create = Фаҳмидам. «{ -smart-window-brand-name }» ёддоштҳоро эҷод намекунад. Танзимотро дар вақти дилхоҳ навсозӣ кунед.
@@ -245,3 +246,14 @@ aiwindow-feedback-cancel = Бекор кардан
 aiwindow-feedback-reason-other = Дигар
 aiwindow-feedback-preview-report = Дидани тафсилоти суҳбат
 aiwindow-feedback-preview-report-with-page = Дидани тафсилоти суҳбат ва саҳифа
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+ai-smart-form-fill-close-review-button =
+    .label = Пӯшидан
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Бекор кардан
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Тайёр
