@@ -24,9 +24,66 @@ neterror-return-to-previous-page-button = Rutto
 neterror-return-to-previous-page-recommended-button = Rutto (Wasiyaa)
 neterror-view-certificate-link = Yiy Sartifikaa
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Ena wayi hono teelte kisal laylaytol maa gaddata ɗee caɗe. Aɗa yiɗi artirde teelte goowaaɗe ɗee?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Tiiɗno ƴeewto URL ngol so ina moƴƴi ennditoyaa.
+neterror-short-desc-redirect-loop = Kaaɗol ɓenningol diwtaama e ndee URL. Horiima loowde hello ɗaɓɓaango ngoo. Ɗum ena waawi tawa ko kukiije palaaɗe.
+neterror-short-desc-net-reset = Fiilannde ndee alaa hay keɓe.
+neterror-short-desc-not-cached = Ndee fiilannde nattii heɓaade.
+neterror-short-desc-net-offline = Ndee fiilannde waawaa jaytineede tuma nde wonaa e ceŋtol. Ngam yahde e ceŋol, labto Gollo e Ceŋtol e dodol Fiilde ngol.
+neterror-short-desc-is-printing = Fiilannde ndee waawaa waylaade tuma nde Winndittoo walla nde woni e Jiytol winndito.
+neterror-short-desc-proxy-resolve-failure = Sarworde proxy nde teelti-ɗaa ndee horiima yiyteede. Tiiɗno ƴeewto teelte proxy maa tee puɗɗito-ɗaa.
+neterror-short-desc-proxy-connect-failure = Ceŋagol ngol salaama tuma nde etaa jokkondiral e sarworde proxy nde teelti-ɗaa ndee. Tiiɗno ƴeewto teele proxy maa tee puɗɗito-ɗaa.
+neterror-short-desc-unsafe-content-type = Hello ngo etoto-ɗaa yiyde ngoo waawaa hollireede sabu ngo woni ko e fiilde nde hoolnaaki udditde. Tiiɗno jokkondir e jeyɓe lowre ndee ngam humpitde-ɓe caɗeele ɗee.
+neterror-short-desc-csp-blocked = Ngoo hello ena jogii dawirdol kisnal loowdi kaɗowol yo ngol loowre hono nih.
+neterror-short-desc-inadequate-security = Lowre ndee etiima lijjitde tolno kisal ngal fotaani.
+neterror-short-desc-network-protocol-error = { -brand-short-name } hawrii e goofol jaɓɓitorde geese nde waawaa feewniteede.
+neterror-short-desc-denied-port-access = Heɓde ndee-ɗoon tonngoode poor koko daaƴaa ngam kisal.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Fiilde { $url } horiima yiyteede. Tiiɗno ƴeewto nokkuure mayre ndee kadi puɗɗito-ɗaa.
+neterror-short-desc-file-access-denied = Ndee fiilde to { $url } tarotaako.
+neterror-short-desc-corrupted-content = Lowre wonnde to { $url } ndee heɓii goofol jaɓɓitore laylaytol ngol waawaa feewniteede.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } waawaani yiyteede. Tiiɗno ƴeewto innde nde ennditaa.
+neterror-short-desc-net-timeout = Gollal ngal hobii waktu tuma nde etaa jokkondiral e { $hostname }.
+neterror-short-desc-malware-blocked = Ndee lowre to { $hostname } jaŋtaama wonde ko lowre njangu etee ko ko daaƴaa e cuɓoraaɗe kisal maa.
+neterror-short-desc-unwanted-blocked = Ndee lowre to { $hostname } jaŋtaama wonde sarwat topirɗe gañaaɗe etee koko daaƴaa e cuɓoraaɗe kisal maa.
+neterror-short-desc-deceptive-blocked = Ndee lowre to { $hostname } jaŋtaama wonde ko lowre fuuntoore etee koko daaƴaa e cuɓoraaɗe kisal maa.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Ceŋol ngol salaama tuma nde etaa jokkondiral e { $hostAndPort }.
+neterror-short-desc-net-interrupt = Seŋagol e { $hostAndPort } dartinaama e bettere. Won keɓe keɓi ɓennineede.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Gootal e ɗee-ɗoo ({ $protocols }) wonaa jaɓɓitorde winnditaande tee yamiraaka e ndee weeyre.
 
 ## Specific error messages
 
@@ -35,6 +92,18 @@ neterror-load-error-try-again = Ndee lowre ena waawi tawo heɓotaako walla ko nd
 neterror-load-error-connection = So a horiima loowde hay so hello, ƴeewto laylaytol ordinateer maa so ena seŋii.
 neterror-load-error-firewall = So tawii ordinateer walla laylaytol maa koko suraa caggal ɓalal-jaynge, yuurno so { -brand-short-name } ena yamiraa naatde e geese.
 neterror-captive-portal = Aɗa foti seŋaade tawo e ngolɗoo laylaytol hade maa heɓde enternet.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -94,6 +163,9 @@ certerror-bad-cert-domain-what-can-you-do-about-it = Ellee saɗeende ndee jotond
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> ina jogii politik kisal biyeteengal HSTS (HTTP Strict Transport Security), ɗum firti ko { -brand-short-name } seŋortoo tan ko e kisal. A waawaa ɓeydude luulndal ngam yillaade ndee lowre.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
