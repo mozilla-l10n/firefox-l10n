@@ -96,6 +96,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Abrir o quitar el ficheru
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Amosar más información
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Abrir el ficheru
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Amosar más información
 # Displayed when hovering a complete download, indicates that it's possible to
