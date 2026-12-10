@@ -82,6 +82,24 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Gwiriwch fod yr URL yn gywir a cheisiwch eto.
+neterror-short-desc-redirect-loop = Mae'r terfyn ailgyfeirio ar gyfer yr URL wedi ei groesi. Methu llwytho'r dudalen honno. Gall hyn fod wedi ei achosi gan gwcis sydd wedi ei rwystro.
+neterror-short-desc-client-socket-misconfiguration = Mae'r rhaglen wedi'i gamffurfweddu ac nid yw'n gwybod sut i gyfathrebu â'r gweinydd.
+neterror-short-desc-net-reset = Nid yw'r ddogfen yn cynnwys data.
+neterror-short-desc-not-cached = Nid yw'r ddogfen ar gael bellach.
+neterror-short-desc-net-offline = Nid oes modd dangos y ddogfen tra'n all-lein. I fynd ar-lein, dad-diciwch Gweithio All-lein yn newislen Ffeil.
+neterror-short-desc-is-printing = Nid oes modd i'r ddogfen newid wrth Argraffu neu yn y Rhagolwg Argraffu.
+neterror-short-desc-proxy-resolve-failure = Nid oedd modd canfod y gweinydd dirprwyol rydych wedi ei ffurfweddu. Gwiriwch eich gosodiadau a cheisio eto.
+neterror-short-desc-proxy-connect-failure = Cafodd y cyswllt ei wrthod wrth geisio cysylltu â'r gweinydd dirprwyol rydych wedi ei ffurfweddu. Gwiriwch eich gosodiadau a cheisio eto.
+neterror-short-desc-unsafe-content-type = Nid oes modd dangos y dudalen rydych yn ceisio ei darllen am ei bod yn cynnwys math o ffeil gall fod nad yw'n ddiogel ei hagor. Cysylltwch â pherchennog y wefan i'w hysbysu o'r broblem.
+neterror-short-desc-addon-blocked = Gwefan wedi'i rhwystro er eich diogelwch.
+neterror-short-desc-csp-blocked = Mae gan y dudalen bolisi diogelwch cynnwys sy'n ei hatal rhag cael ei llwytho yn y ffordd yma.
+neterror-short-desc-xfo-blocked = Mae gan y dudalen hon bolisi X-Frame-Options sy'n ei hatal rhag cael ei lwytho yn y cyd-destun hwn.
+neterror-short-desc-inadequate-security = Mae'r wefan wedi ceisio negydu lefel annigonol o ddiogelwch.
+neterror-short-desc-network-protocol-error = Mae { -brand-short-name } wedi profi trosedd protocol rhwydwaith nad oes modd ei drwsio.
+neterror-short-desc-http-auth-scheme-disabled = Mae'r dull dilysu gofynnodd y wefan amdano wedi'i analluogi gan eich gosodiadau cysylltu.
+neterror-short-desc-basic-http-auth-disabled = Gallai rhywun sy'n cymryd arno mai nhw yw'r wefan geisio dwyn eich manylion. Gall eich gosodiadau cysylltiad hefyd fod wedi cael eu gosod yn anghywir.
+neterror-short-desc-denied-port-access = Nae mynediad at rhif y porth wedi ei analluogi am resymau diogelwch.
+neterror-short-desc-coop-coep = Nid yw'r dudalen hon wedi'i llwytho oherwydd mae'n edrych yn debyg nad yw'r ffurfweddiad diogelwch yn cyfateb i'r dudalen flaenorol.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -89,21 +107,34 @@ neterror-short-desc-malformed-uri = Gwiriwch fod yr URL yn gywir a cheisiwch eto
 
 neterror-short-desc-file-not-found = Nid oes modd canfod ffeil { $url }. Gwiriwch y lleoliad a cheisio eto.
 neterror-short-desc-file-access-denied = Nid yw ffeil { $url } yn ddarllenadwy.
+neterror-short-desc-http-error-page = Anfonodd { $url } wall yn ôl.
+neterror-short-desc-server-error = Mae'n bosib bod gan { $url } broblem dros dro neu fe allai fod wedi symud.
+neterror-short-desc-corrupted-content = Mae'r wefan { $url } wedi profi trosedd protocol rhwydwaith nad oes modd ei drwsio.
+neterror-short-desc-invalid-header-value = Anfonodd { $url } bennyn yn ôl gyda nodau gwag sydd ddim yn cael eu caniatáu gan safonau diogelwch gwe.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = Methu canfod { $hostname }. Gwiriwch yr enw a cheisiwch eto.
+neterror-short-desc-net-timeout = Daeth yr amser i ben wrth geisio cysylltu â { $hostname }.
+neterror-short-desc-malware-blocked = Mae'r wefan { $hostname } wedi ei hysbysu fel gwefan ymosod ac wedi cael ei rwystro yn seiliedig ar y dewisiadau diogelwch.
+neterror-short-desc-harmful-blocked = Mae'r wefan yn { $hostname } yn hysbys fel gwefan niweidiol posib ac wedi cael ei rhwystro ar sail eich dewisiadau diogelwch.
+neterror-short-desc-unwanted-blocked = Mae'r wefan { $hostname } yn hysbys fel gwefan sy'n gweini meddalwedd dieisiau ac wedi cael ei rhwystro ar sail eich dewisiadau diogelwch.
+neterror-short-desc-deceptive-blocked = Mae'r wefan { $hostname } wedi ei hysbysu fel gwefan twyllodrus ac wedi cael ei rhwystro yn seiliedig ar y dewisiadau diogelwch.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = Gwrthodwyd y cyswllt wrth geisio cysylltu â { $hostAndPort }.
+neterror-short-desc-net-interrupt = Daeth y cyswllt a { $hostAndPort } i be yn annisgwyl. Mae peth data wedi ei drosglwyddo.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = Nid yw un o'r canlynol ({ $protocols }) yn brotocol cofrestredig ac nid yw'n cael ei ganiatáu yn y cyd-destun hwn.
 
 ## Specific error messages
 
