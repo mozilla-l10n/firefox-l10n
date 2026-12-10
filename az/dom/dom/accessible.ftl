@@ -26,11 +26,15 @@ a11y-action-cycle = Çevrim
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = əlavə
+a11y-landmark-region = bölgə
 a11y-landmark-main = ana
 a11y-landmark-navigation = gəzinmə
 a11y-landmark-search = axtarış
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML məzmun
@@ -63,3 +67,18 @@ a11y-role-separator = ayırıcı
 a11y-role-tab-panel = vərəq paneli
 # The role description for the HTML mark element.
 a11y-role-highlight = vurğulama
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+
+## Object descriptions and states announced by TalkBack on Android.
+
+a11y-android-state-required = lazımlı
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
