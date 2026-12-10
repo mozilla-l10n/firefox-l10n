@@ -103,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Rādīt mapē
            *[other] Rādīt mapē
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Rādīt mapē
+       *[other] Rādīt mapē
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -157,6 +162,9 @@ downloads-cmd-choose-open-panel =
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
 downloads-show-more-information-2 = Rādīt papildu informāciju
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Atvērt datni
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
 downloads-show-more-information =
