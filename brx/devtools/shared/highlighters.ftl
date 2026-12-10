@@ -22,3 +22,6 @@ gridtype-item = ग्रिड आइटेम
 # The layout type of an element shown in the infobar when hovering over a DOM element and
 # it is both a grid container and a grid item.
 gridtype-dual = ग्रिड दोनग्रा/Item
+# Text displayed in the Eyedropper, after a checkmark, when the user selects a
+# color and it is copied to the clipboard.
+eyedropper-color-copied = कपि खालामबाय
