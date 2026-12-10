@@ -19,3 +19,10 @@ dom-svg-reference-loop = SVG <{ $tagName }> (kimligi: “{ $id }”) bir sıltav
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Fazla uzun olğan bir SVG <{ $tagName }> sıltav zıncırı “{ $id }” kimlikli unsurda terk etildi.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = { $url } ile temasqa keçmege talpılğanda bağlantı red etildi.
+dom-connection-interrupted = { $url } ile bağlantı beklenilmeden bitirilgen. Bazı veriler keçirilgen olabilir.
