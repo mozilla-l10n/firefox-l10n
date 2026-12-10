@@ -82,6 +82,24 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Ellenőrizze, hogy a webcím helyes-e, és próbálja újra.
+neterror-short-desc-redirect-loop = A webcím túllépte az átirányítási korlátot. A kért lapot nem lehet letölteni. Ezt visszautasított sütik okozhatják.
+neterror-short-desc-client-socket-misconfiguration = A kliens hibásan van beállítva, és nem tudja, hogy kommunikáljon a kiszolgálóval.
+neterror-short-desc-net-reset = A dokumentum nem tartalmaz adatot.
+neterror-short-desc-not-cached = Ez a dokumentum nem érhető el többé.
+neterror-short-desc-net-offline = Ez a dokumentum nem jeleníthető meg kapcsolat nélküli üzemmódban. A kapcsolódáshoz vegye le a jelölést a Fájl menü Kapcsolat nélküli munka menüpontjáról.
+neterror-short-desc-is-printing = A dokumentum nem változhat meg nyomtatás közben vagy nyomtatási kép készítése közben.
+neterror-short-desc-proxy-resolve-failure = A beállított proxykiszolgáló nem található. Ellenőrizze a proxybeállításokat, és próbálja újra.
+neterror-short-desc-proxy-connect-failure = A kapcsolat el lett utasítva a beállított proxykiszolgálóhoz. Ellenőrizze a proxybeállításokat, és próbálja újra.
+neterror-short-desc-unsafe-content-type = A megtekinteni kívánt oldal nem jeleníthető meg, mert olyan fájltípust tartalmaz, amelyet nem biztonságos megnyitni. Értesítse a webhely tulajdonosait erről a problémáról.
+neterror-short-desc-addon-blocked = A webhely az Ön biztonsága érdekében blokkolva.
+neterror-short-desc-csp-blocked = Az oldal tartalombiztonsági házirendje tiltja, hogy ezen a módon betöltsék.
+neterror-short-desc-xfo-blocked = Az oldal X-Frame-Options házirendje tiltja, hogy ebben a környezetben betöltsék.
+neterror-short-desc-inadequate-security = A weboldal elégtelen szintű biztonságot akart beállítani.
+neterror-short-desc-network-protocol-error = A { -brand-short-name } hálózati protokollsértést tapasztalt, amely nem javítható.
+neterror-short-desc-http-auth-scheme-disabled = A webhely által kért hitelesítési mód le van tiltva a kapcsolatbeállításokban.
+neterror-short-desc-basic-http-auth-disabled = Valaki, aki a webhelynek adja ki magát, megpróbálhatja ellopni az adatait. Az is lehet, hogy a kapcsolat beállításai helytelenül vannak megadva.
+neterror-short-desc-denied-port-access = A megadott portszámhoz nem lehet hozzáférni biztonsági okokból.
+neterror-short-desc-coop-coep = Az oldal nem lett betöltve, mert a biztonsági beállítások nem felelnek meg az előző oldalnak.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -89,21 +107,34 @@ neterror-short-desc-malformed-uri = Ellenőrizze, hogy a webcím helyes-e, és p
 
 neterror-short-desc-file-not-found = A következő fájl nem található: { $url }. Ellenőrizze az elérési utat, és próbálja újra.
 neterror-short-desc-file-access-denied = A fájl nem olvasható itt: { $url }.
+neterror-short-desc-http-error-page = A(z) { $url } hibát küldött vissza.
+neterror-short-desc-server-error = Lehet, hogy a(z) { $url } átmeneti problémával küzd, vagy elköltözött.
+neterror-short-desc-corrupted-content = A(z) { $url } oldal hálózati protokollsértést tapasztalt, amely nem javítható.
+neterror-short-desc-invalid-header-value = A { $url } olyan fejlécet küldött vissza, amely a webes biztonsági szabványok által nem engedélyezett üres karaktereket tartalmaz.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = A(z) { $hostname } nem található. Ellenőrizze a nevet, majd próbálkozzon újra.
+neterror-short-desc-net-timeout = A kapcsolódási kísérlet a(z) { $hostname } kiszolgálóhoz túllépte a maximális várakozási időt.
+neterror-short-desc-malware-blocked = A(z) { $hostname } címen működő webhelyről bejelentés érkezett, hogy támadó webhely, ezért a biztonsági beállítások alapján a böngésző a hozzáférést nem engedélyezi.
+neterror-short-desc-harmful-blocked = A(z) { $hostname } címen működő webhelyről bejelentés érkezett, hogy ártalmas webhely lehet, ezért a biztonsági beállítások alapján a böngésző a hozzáférést nem engedélyezi.
+neterror-short-desc-unwanted-blocked = A(z) { $hostname } címen működő webhelyről bejelentés érkezett, hogy nem kívánatos szoftvereket szolgál ki, ezért a biztonsági beállítások alapján a böngésző a hozzáférést nem engedélyezi.
+neterror-short-desc-deceptive-blocked = A(z) { $hostname } címen működő webhelyről bejelentés érkezett, hogy félrevezető webhely, ezért a biztonsági beállítások alapján a böngésző a hozzáférést nem engedélyezi.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = A(z) { $hostAndPort } kiszolgálóhoz való kapcsolódási kísérlet el lett utasítva.
+neterror-short-desc-net-interrupt = A kapcsolat a(z) { $hostAndPort } kiszolgálóhoz váratlanul megszakadt. Bizonyos adatok esetleg mégis átjutottak.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = A következők egyike nem egy regisztrált protokoll, vagy nem engedélyezett ebben a kontextusban: { $protocols }.
 
 ## Specific error messages
 
