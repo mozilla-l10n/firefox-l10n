@@ -100,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Ammustra in Finder
            *[other] Ammustra in sa cartella
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Ammustra in Finder
+       *[other] Ammustra in sa cartella
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
