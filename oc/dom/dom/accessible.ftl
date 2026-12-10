@@ -42,7 +42,8 @@ a11y-landmark-main = principal
 a11y-landmark-navigation = navegacion
 a11y-landmark-search = recercar
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Contengut HTML
@@ -82,3 +83,24 @@ a11y-role-highlight = enlusiment
 a11y-role-details = detalhs
 # The role description for the HTML summary element.
 a11y-role-summary = resumit
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-mathmlroot = raiç
+a11y-android-role-mathmlsquareroot = raiç carrada
+a11y-android-role-subscript = subscript
+a11y-android-role-superscript = superscript
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = nivèl de títol { $level }
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
