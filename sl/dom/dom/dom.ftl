@@ -24,3 +24,10 @@ dom-svg-reference-loop = SVG <{ $tagName }> z ID “{ $id }” ima zanko sklicev
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Predolga veriga sklicev SVG <{ $tagName }> je bila opuščena pri elementu z ID “{ $id }”.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Pri vzpostavljanju povezave s stranjo { $url } je bila zahteva zavrnjena.
+dom-connection-interrupted = Povezava s stranjo { $url } se je nepričakovano uničila. Nekaj podatkov pa se je morda vendarle preneslo.
