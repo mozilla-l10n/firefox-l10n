@@ -91,6 +91,9 @@ policy-EnableTrackingProtection = הפעלה או השבתה של חסימת ת�
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = הפעלה או השבתה של Encrypted Media Extensions עם אפשרות לנעול את הבחירה.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = השבתת אזהרות המבוססות על סיומת קובץ עבור סוגי קבצים ספציפיים במתחמים.
+policy-ExtensionInstallAllowlist = מזהי הרחבות הפטורים מחסימת כל ההרחבות המסומנים ב־״*״ ברשימת החסימות של התקנת ההרחבות.
+policy-ExtensionInstallBlocklist = מזהי הרחבות שלא ניתנים להתקנה. יש להשתמש ב־״*״ כדי לחסום את כל ההרחבות.
+policy-ExtensionInstallForcelist = מזהי הרחבות המותקנים באופן אוטומטי ולא ניתן להשבית או להסיר אותם.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

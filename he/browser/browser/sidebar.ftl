@@ -355,6 +355,12 @@ sidebar-opentabs-window-header =
     .heading = חלון { $winID }
 sidebar-bookmarks-title = סימניות
 
+## Labels for the synced tabs panel
+
+# Label for a tab group from another device that has no name.
+sidebar-syncedtabs-tab-group-unnamed =
+    .label = קבוצה ללא שם
+
 ## Context for closing synced tabs when hovering over the items
 
 # Context for hovering over the close tab button that will

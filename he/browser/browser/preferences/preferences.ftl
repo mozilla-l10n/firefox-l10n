@@ -1107,6 +1107,14 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = הוספת אתר
     .accesskey = ה
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = עריכת { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = מחיקת { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.

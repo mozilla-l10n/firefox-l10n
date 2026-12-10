@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = הוספת אתר
+containers-site-window-edit =
+    .title = עריכת אתר
 containers-site-label =
     .label = אתר
     .placeholder = example.com
 containers-site-container-label =
     .label = מגירה
+containers-site-include-subdomains =
+    .description = לדוגמה: blog.mozilla.org
+    .label = לכלול תתי מתחם
 containers-site-dialog =
     .buttonlabelaccept = שמירה
     .buttonaccesskeyaccept = ש
