@@ -26,6 +26,8 @@ neterror-page-title = Kratafa atwe ehyia mfomso
 ## Short descriptions of page load errors
 
 neterror-short-desc-redirect-loop = Ani-adane mbere ma saa URL yi aboro so. Yentumi antwe kratafa a worehwehwɛ no. Eyi tumi fi nkuki a wɔasi wɔn kwan.
+neterror-short-desc-net-reset = Deta biara nni saa dɔkomɛnte yi mu.
+neterror-short-desc-not-cached = Dɔkomɛnte yi nni hɔ bio.
 
 ## Short descriptions of page load errors
 ## Variables:
