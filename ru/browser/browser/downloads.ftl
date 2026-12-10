@@ -161,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Открыть или удалить файл
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Показать больше информации
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Открыть файл
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Показать больше информации
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -188,6 +194,10 @@ downloading-file-opens-in-some-time-2 =
     .value = Откроется после завершения…
 downloading-file-click-to-open =
     .value = Открыть по завершении
+downloading-file-opens-in-hours-and-minutes-3 = Откроется через { $hours } ч { $minutes } мин…
+downloading-file-opens-in-minutes-3 = Откроется через { $minutes } мин…
+downloading-file-opens-in-minutes-and-seconds-3 = Откроется через { $minutes } мин { $seconds } с…
+downloading-file-opens-in-seconds-3 = Откроется через { $seconds } с…
 downloading-file-opens-in-some-time-3 = Откроется после завершения…
 downloading-file-click-to-open-2 = Открыть по завершении
 
