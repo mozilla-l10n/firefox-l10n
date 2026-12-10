@@ -100,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Tampilkan di Finder
            *[other] Tampilkan di Folder
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Tampilkan di Finder
+       *[other] Tampilkan di Folder
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
