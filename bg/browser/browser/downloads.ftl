@@ -100,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Показване в папката
            *[other] Показване в папката
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Показване в папката
+       *[other] Показване в папката
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
