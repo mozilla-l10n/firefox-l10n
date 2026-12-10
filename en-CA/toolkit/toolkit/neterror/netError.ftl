@@ -82,6 +82,22 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Please check that the URL is correct and try again.
+neterror-short-desc-client-socket-misconfiguration = The client is misconfigured and doesn’t know how to communicate with the server.
+neterror-short-desc-net-reset = The document contains no data.
+neterror-short-desc-not-cached = This document is no longer available.
+neterror-short-desc-net-offline = This document cannot be displayed while offline. To go online, uncheck Work Offline from the File menu.
+neterror-short-desc-is-printing = The document cannot change while Printing or in Print Preview.
+neterror-short-desc-proxy-resolve-failure = The proxy server you have configured could not be found. Please check your proxy settings and try again.
+neterror-short-desc-proxy-connect-failure = The connection was refused when attempting to contact the proxy server you have configured. Please check your proxy settings and try again.
+neterror-short-desc-unsafe-content-type = The page you are trying to view cannot be shown because it is contained in a file type that may not be safe to open. Please contact the website owners to inform them of this problem.
+neterror-short-desc-addon-blocked = Site blocked for your safety.
+neterror-short-desc-csp-blocked = This page has a content security policy that prevents it from being loaded in this way.
+neterror-short-desc-xfo-blocked = This page has an X-Frame-Options policy that prevents it from being loaded in this context.
+neterror-short-desc-inadequate-security = The website tried to negotiate an inadequate level of security.
+neterror-short-desc-network-protocol-error = { -brand-short-name } has experienced a network protocol violation that cannot be repaired.
+neterror-short-desc-basic-http-auth-disabled = Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.
+neterror-short-desc-denied-port-access = Access to the port number given has been disabled for security reasons.
+neterror-short-desc-coop-coep = This page has not been loaded because it looks like the security configuration doesn’t match the previous page.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -89,11 +105,20 @@ neterror-short-desc-malformed-uri = Please check that the URL is correct and try
 
 neterror-short-desc-file-not-found = The file { $url } cannot be found. Please check the location and try again.
 neterror-short-desc-file-access-denied = The file at { $url } is not readable.
+neterror-short-desc-http-error-page = { $url } sent back an error.
+neterror-short-desc-server-error = { $url } might have a temporary problem or it could have moved.
+neterror-short-desc-corrupted-content = The site at { $url } has experienced a network protocol violation that cannot be repaired.
+neterror-short-desc-invalid-header-value = { $url } sent back a header with empty characters not allowed by web security standards.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = { $hostname } could not be found. Please check the name and try again.
+neterror-short-desc-malware-blocked = The site at { $hostname } has been reported as an attack site and has been blocked based on your security preferences.
+neterror-short-desc-harmful-blocked = The site at { $hostname } has been reported as a potentially harmful site and has been blocked based on your security preferences.
+neterror-short-desc-unwanted-blocked = The site at { $hostname } has been reported as serving unwanted software and has been blocked based on your security preferences.
+neterror-short-desc-deceptive-blocked = This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.
 
 ## Short descriptions of page load errors
 ## Variables:

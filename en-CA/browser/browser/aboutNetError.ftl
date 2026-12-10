@@ -7,6 +7,11 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
+browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } doesn’t know how to communicate with the server.
+browser-neterror-short-desc-net-reset = The connection to the server was reset while the page was loading.
+browser-neterror-short-desc-net-offline = { -brand-short-name } is currently in offline mode and can’t browse the Web.
+browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } is configured to use a proxy server that can’t be found.
+browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } is configured to use a proxy server that is refusing connections.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -18,6 +23,7 @@ browser-neterror-short-desc-file-not-found = { -brand-short-name } can’t find 
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+browser-neterror-short-desc-dns-not-found = We can’t connect to the server at { $hostname }.
 
 ## Short descriptions of page load errors
 ## Variables:
