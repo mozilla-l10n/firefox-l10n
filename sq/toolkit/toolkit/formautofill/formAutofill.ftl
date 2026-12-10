@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = fshijë hollësi të depozituar
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name }-i po rreket të fshijë hollësi të depozituara metode pagese. Ripohoni hyrje te kjo llogari Windows më poshtë.
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name }-i po provon të fshijë hollësi të depozituara metode pagesash.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Mundësi Vetëplotësimi Formularësh
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Mundësi Vetëplotësimi Formularësh
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = Mos ruaj kurrë karta
     .accessKey = k
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Të përditësohet karta?
 credit-card-update-doorhanger-description = Kartë për t’u përditësuar:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = { -brand-short-name }-i
 credit-card-capture-dismiss-button =
     .label = Hidhe tej
     .accessKey = H
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =
