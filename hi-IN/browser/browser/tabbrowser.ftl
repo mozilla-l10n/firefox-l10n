@@ -19,10 +19,29 @@ tabbrowser-close-tabs-button =
            *[other] { $tabCount } टैब बंद करें
         }
 
+## Tooltips for tab audio control
+## Variables:
+##   $tabCount (Number): The number of tabs that will be affected.
+
+
+## Tooltips for tab audio control
+
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
 tabbrowser-confirm-close-tabs-button = टैब बंद करें
+
+## Confirmation dialog when quitting using the menu and multiple windows are open.
+
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## Windows does not show a prompt on quit when using the keyboard shortcut by default.
+
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -35,6 +54,18 @@ tabbrowser-confirm-open-multiple-tabs-message =
     }
 tabbrowser-confirm-open-multiple-tabs-button = टैब्स खोले
 tabbrowser-confirm-open-multiple-tabs-checkbox = हमें चेतावनी दें जब कई टैब { -brand-short-name } को धीमा कर सकता हैं
+
+## Confirmation dialog for enabling caret browsing
+
+
+## Confirmation dialog for closing all duplicate tabs
+
+
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = यह पृष्ठ दिखाने के लिए, { -brand-short-name } को जरूर सूचनाओं को भेजना चाहिए जो कि कोई क्रिया दुहराएगा (जैसे कि खोज या आदेश संपुष्टि) जो पहले किया गया था.
+tabbrowser-confirm-repost-resend-button = फिर भेजें
 
 ##
 
@@ -63,3 +94,42 @@ tabbrowser-context-unmute-selected-tabs =
 #   $tabCount (Number): The number of tabs in the current browser window. It will always be 2 at least.
 tabbrowser-ctrl-tab-list-all-tabs =
     .label = List All { $tabCount } Tabs
+
+## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+
+##
+
+
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+
+## When collapsed, the tab group label's aria-description will indicate
+## whether the hover menu is open or closed.
+
+
+##
+
+
+## The tab groups list provides a list of all open tab groups and saved tab
+## groups in one place. When the user has no tab groups, the list instead
+## recommends that the user create a tab group.
+
+
+## Open/saved tab group context menu
+
+
+## Tab Notes
+
+
+## Split View
+
+
+## Manage Split View (icon in the address bar & three-dot menu in the footer)
+
