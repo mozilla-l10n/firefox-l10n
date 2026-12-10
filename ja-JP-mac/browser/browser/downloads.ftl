@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = ファイルを破棄しました (ブロ�
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = サイズ不明
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = ダウンロードを再試行
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ダウンロードを中断
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Finder に表示
            *[other] 保存フォルダーを開く
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Finder に表示
+       *[other] 保存フォルダーを開く
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -177,6 +188,12 @@ downloading-file-opens-in-some-time-2 =
     .value = ダウンロードが完了したら開きます...
 downloading-file-click-to-open =
     .value = ダウンロードが完了したら開きます
+downloading-file-opens-in-hours-and-minutes-3 = { $hours } 時間 { $minutes } 分後に開きます...
+downloading-file-opens-in-minutes-3 = { $minutes } 分後に開きます...
+downloading-file-opens-in-minutes-and-seconds-3 = { $minutes } 分 { $seconds } 秒後に開きます...
+downloading-file-opens-in-seconds-3 = { $seconds } 秒後に開きます...
+downloading-file-opens-in-some-time-3 = ダウンロードが完了したら開きます...
+downloading-file-click-to-open-2 = ダウンロードが完了したら開きます
 
 ##
 
