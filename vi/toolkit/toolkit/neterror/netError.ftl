@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = Kết nối của bạn có thể không riêng tư
     .message = Một ứng dụng hoặc dịch vụ nào đó có thể xem được lưu lượng truy cập được mã hóa của bạn từ trang web này.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Vui lòng kiểm tra lại URL đã chính xác hay chưa và thử lại lần nữa.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Không tìm thấy tập tin { $url }. Vui lòng kiểm tra vị trí và thử lại.
+neterror-short-desc-file-access-denied = Tập tin { $url } không thể đọc được.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = Vì lý do nào đó, { -brand-short-name } không thể mở trang này.
