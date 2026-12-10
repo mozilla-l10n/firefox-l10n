@@ -28,3 +28,10 @@ dom-svg-reference-loop = Az „{ $id }” azonosítójú SVG <{ $tagName }> cím
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = A túl hosszú SVG <{ $tagName }> referencialánc a(z) „{ $id }” azonosítójú elemnél meg lett szakítva.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = A(z) { $url } kiszolgálóhoz való kapcsolódási kísérlet el lett utasítva.
+dom-connection-interrupted = A kapcsolat a(z) { $url } kiszolgálóhoz váratlanul megszakadt. Bizonyos adatok esetleg mégis átjutottak.
