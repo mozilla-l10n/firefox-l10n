@@ -46,7 +46,8 @@ a11y-role-section-footer = nogowa smužka wótrězka
 # The role description for a section header.
 a11y-role-section-header = głowowa smužka wótrězka
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML-wopśimjeśe
@@ -94,3 +95,22 @@ a11y-role-summary = zespominanje
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = { $red }% cerwjeny { $green }% zeleny { $blue }% módry
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-mathmlroot = kórjeń
+a11y-android-role-mathmlsquareroot = kwadratny kórjeń
+a11y-android-role-subscript = znižone
+a11y-android-role-superscript = pówušone
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = nadpismowa rownina { $level }
+a11y-android-state-required = trjebny
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
