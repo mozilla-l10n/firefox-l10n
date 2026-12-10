@@ -27,7 +27,13 @@ neterror-learn-more-link = Bêtir bizane…
 ## Short descriptions of page load errors
 
 neterror-short-desc-net-reset = Di vî pelî de dane tune ye.
+neterror-short-desc-not-cached = Ev belge êdî tune ye.
+neterror-short-desc-net-offline = Dema negirîdayî be, ev belge nayê nîşandan. Ji bo bibî girêdayî, ji pêşeka Pelê Negirêdayî Bixebite nîşan bike.
+neterror-short-desc-is-printing = Dema nivîsandinê û dema ku Çaper pêşdîtin dike nikarî guhartinan çêkî.
+neterror-short-desc-proxy-resolve-failure = Pêşkêşkara Cîgir a ku te mîheng kiriye, nayê dîtin. Ji kerema xwe, mîhengên pêşkêşkara Cîgir lontrol bike û ji nû ve biceribîne.
+neterror-short-desc-proxy-connect-failure = Mîhegên te dema ku digel pêşkêşkara Cîgir têkilî dihat danîn, girêdanê red kir. Mîhegnên pêşkêşkara Cîgir kontrol bike û ji nû ve biceribîne.
 neterror-short-desc-unsafe-content-type = Cureyê Naverokê yê Neewle.
+neterror-short-desc-denied-port-access = Ji ber sedemên ewlekariyê gihîştina ji bo hejmara portê ya hatiye dayîn, girtî ye.
 
 ## Short descriptions of page load errors
 ## Variables:
