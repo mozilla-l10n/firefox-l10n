@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = Dosiero forĵetita (blokita)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Nekonata grandeco
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Reprovi elŝuton
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Nuligi elŝuton
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Montri en Finder
            *[other] Montri en dosierujo
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Montri en Finder
+       *[other] Montri en dosierujo
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -150,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Malfermi aŭ forigi dosieron
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Montri pli da informo
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Malfermi dosieron
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Montri pli da informo
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -177,6 +194,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Malfermo post finiĝo…
 downloading-file-click-to-open =
     .value = Malfermi post elŝuto
+downloading-file-opens-in-hours-and-minutes-3 = Malfermo post { $hours }h { $minutes }m…
+downloading-file-opens-in-minutes-3 = Malfermo post { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = Malfermo post { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = Malfermo post { $seconds }s…
+downloading-file-opens-in-some-time-3 = Malfermo post finiĝo…
+downloading-file-click-to-open-2 = Malfermi post elŝuto
 
 ##
 
