@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Websydło přidać
+containers-site-window-edit =
+    .title = Websydło wobdźěłać
 containers-site-label =
     .label = Websydło
     .placeholder = example.com
 containers-site-container-label =
     .label = Kontejner
+containers-site-include-subdomains =
+    .description = Přikład: blog.mozilla.org
+    .label = Poddomeny zapřijeć
 containers-site-dialog =
     .buttonlabelaccept = Składować
     .buttonaccesskeyaccept = S

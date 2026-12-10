@@ -66,6 +66,11 @@ about-logging-preset-gfx-description = აღრიცხვის მოდუ�
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = აღრიცხვის მოდულები Microsoft Windows სისტემასთან დაკავშირებული ხარვეზების გამოსავლენად
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = შეყვანის საშუალება
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = აღრიცხვის მოდულები კლავიატურის ხარვეზების გამოსავლენად, მათ შორის შეყვანის დამხმარე საშუალებისთვის (IME)
 about-logging-preset-custom-label = მითითებული
 about-logging-preset-custom-description = აღრიცხვის მოდულები ხელითაა შერჩეული
 # Error handling
@@ -121,6 +126,7 @@ about-logging-save-error = შეცდომა წარმოიშვა ფ
 about-logging-uploaded-profile-name = აღწერილობა { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = ატვირთული აღწერილობები
 about-logging-no-uploaded-profiles = აღწერილობები ჯერ არ ატვირთულა.
+about-logging-share-uploaded-profile = გაზიარება
 about-logging-delete-uploaded-profile = წაშლა
 about-logging-view-uploaded-profile = აღწერილობის ნახვა
 about-logging-delete-profile-confirm-title = აღწერილობის წაშლა
