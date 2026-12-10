@@ -10,6 +10,10 @@
 ## Options of the network throttling menu. There is not much room in the UI,
 ## so short strings would be best if possible.
 
+# The default option, which disables throttling.
+network-throttling-no-throttling = 不限速
+# Makes the browser behave as if there was no network connection available.
+network-throttling-offline = 離線
 
 ## Menu items for the predefined throttling profiles: the label of each item,
 ## and the tooltip shown when hovering it.
