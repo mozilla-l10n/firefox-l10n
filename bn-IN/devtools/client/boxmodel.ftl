@@ -18,3 +18,12 @@ boxmodel-geometry-button-title = জায়গা এডিট করুন
 
 ##
 
+# Dimensions of the selected element, e.g. 100×200.
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+boxmodel-dimensions = { $width }×{ $height }
+
+## Labels read by screen readers, to communicate the visual information of the
+## box model in a more explicit form.
+
