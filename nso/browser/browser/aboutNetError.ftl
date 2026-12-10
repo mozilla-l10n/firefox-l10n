@@ -8,6 +8,7 @@
 ## which other applications use.
 
 browser-neterror-short-desc-redirect-loop = { -brand-short-name } e utolotšwe gore seabi se laela gape kgopelo ya aterese ye ka tsela yeo e ka se tsogego e feditše.
+browser-neterror-short-desc-net-reset = Kgokaganyo ya seabi e beakantšwe gape mola letlakala le dutše le hlahlela.
 browser-neterror-short-desc-net-offline = { -brand-short-name } ga bjale e mokgweng wa go se be inthaneteng gape e ka se phetle wepe.
 browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } e rulagantšwe go diriša seabi sa kemedi seo se ka se hwetšwego.
 browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } e rulagantšwe go diriša seabi sa kemedi seo se ganago dikgokaganyo.
@@ -16,6 +17,7 @@ browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } e rula
 ## Variables:
 ##   $url (String) - The address that could not be loaded.
 
+browser-neterror-short-desc-file-not-found = { -brand-short-name } ga e hwetše faele go { $url }.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -27,6 +29,7 @@ browser-neterror-short-desc-net-timeout = Seabi sa { $hostname } e tšea nako e 
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+browser-neterror-short-desc-connection-failure = { -brand-short-name } ga e kgone go thea kgokaganyo go ya go seabi go { $hostAndPort }.
 browser-neterror-short-desc-net-interrupt = Kgokaganyo go { $hostAndPort } e šitišitšwe mola letlakala le dutše le hlahlela.
 
 ## Short descriptions of page load errors
