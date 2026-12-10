@@ -100,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Seall san lorgaire
            *[other] Seall sa phasgan
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Seall san lorgaire
+       *[other] Seall sa phasgan
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
