@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = اتصال شما ممکن است خصوصی نباشد
     .message = ممکن است یک برنامه یا سرویس ترافیک رمزگذاری‌شدهٔ شما از این سایت را مشاهده کند.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = لطفاURL بررسی کنید که درست باشد و مجددا تلاش کنید.
+neterror-short-desc-redirect-loop = محدودیت تغییر مسیر برای این نشانی اینترنتی پر شده است. بار کردن صفحهٔ درخواست شده ممکن نیست. ممکن است این مسئله به خاطر کلوچک‌های مسدود شده باشد.
+neterror-short-desc-client-socket-misconfiguration = پیکربندی کارخواه نادرست است و نمی‌داند چطور با سرور ارتباط برقرار کند.
+neterror-short-desc-net-reset = نوشتار حاوی هیچ اطلاعاتی نیست.
+neterror-short-desc-not-cached = این پرونده دیگر قابل دسترس نیست.
+neterror-short-desc-net-offline = این نوشتار در حالت منفصل قابل نمایش نمی‌باشد. برای متصل شدن، نشانهٔ کار منفصل را از منوی پرونده بردارید.
+neterror-short-desc-is-printing = تغییر نوشتار هنگام چاپ یا در پیش‌نمای چاپ ممکن نیست.
+neterror-short-desc-proxy-resolve-failure = کارگزار پیشکاری که تنظیم شده پیدا نمی‌شود. لطفاً تنظیمات پیشکار را بررسی کرده و دوباره امتحان کنید.
+neterror-short-desc-proxy-connect-failure = هنگام تلاش برای وصل شدن به کارگزار پیشکاری پیکربندی شده، اتصال رد شد. لطفاً تنظیمات پیشکار را بررسی کرده و دوباره امتحان کنید.
+neterror-short-desc-unsafe-content-type = امکان نمایش صفحه‌ای که برای باز کردنش تلاش می‌کنید نیست زیرا در پرونده‌ای قرار دارد که ممکن است باز کردنش امن نباشد. لطفاً با مدیران این پایگاه اینترنتی تماس بگیرید تا آنها را از این مشکل با خبر کنید.
+neterror-short-desc-addon-blocked = این سایت برای امنیت شما مسدود شد.
+neterror-short-desc-csp-blocked = این صفحه دارای یک سیاست امنیتی محتوا است که به آن اجازهٔ استفاده به این شیوه را نمی‌دهد.
+neterror-short-desc-xfo-blocked = این صفحه دارای یک سیاست امنیتی X-Frame-Options است که از بارگیری آن در این زمینه جلوگیری می‌کند.
+neterror-short-desc-inadequate-security = سطح امنیتی این پایگاه وب برای مذاکره ناکافی است.
+neterror-short-desc-network-protocol-error = فایرفاکس نقض پروتکل شبکه‌ای را تجربه کرده است که قابل تعمیر نیست.
+neterror-short-desc-http-auth-scheme-disabled = روش احراز هویتی که وبگاه درخواست کرده، در تنظیمات اتصال شما ازکار افتاده است.
+neterror-short-desc-basic-http-auth-disabled = کسی که خود را جای این سایت جا زده ممکن است تلاش کند اطلاعاتتان را بدزدد. همچنین ممکن است تنظیمات اتصال شما نادرست باشد.
+neterror-short-desc-denied-port-access = دسترسی به شمارهٔ درگاه داده شده به دلایل امنیتی از کار انداخته شده است.
+neterror-short-desc-coop-coep = این صفحه بار نشد، چون به نظر می‌رسد پیکربندی امنیتی آن با صفحهٔ قبلی جور نیست.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = پروندهٔ «‪{ $url }‬» پیدا نمی شود. لطفاً مکان آن را بررسی کرده و دوباره امتحان کنید.
+neterror-short-desc-file-access-denied = پرونده در{ $url } غیرقابل خواندن است.
+neterror-short-desc-http-error-page = { $url } یک خطا برگرداند.
+neterror-short-desc-server-error = ممکن است { $url } مشکل موقتی داشته باشد یا به جای دیگری منتقل شده باشد.
+neterror-short-desc-corrupted-content = پایگاه اینترنتی در { $url } دارای نقص در پروتکل شبکه می باشد که امکان اصلاح آن نیست.
+neterror-short-desc-invalid-header-value = { $url } سرآیندی با نویسه‌های خالی برگرداند که استانداردهای امنیت وب اجازه نمی‌دهند.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } قارد به پیدا شدن نیست. لطفا نام را بررسی کنید و مجددا تلاش کنید.
+neterror-short-desc-net-timeout = هنگام تلاش برای اتصال به «‪{ $hostname }‬» مهلت عملیات منقضی شد.
+neterror-short-desc-malware-blocked = پایگاه { $hostname } به عنوان یک پایگاه تهاجمی گزارش شده و بر اساس ترجیحات امنیتی شما مسدود شده است.
+neterror-short-desc-harmful-blocked = پایگاه { $hostname } به عنوان یک پایگاه تهاجمی گزارش شده و بر اساس ترجیحات امنیتی شما مسدود شده است.
+neterror-short-desc-unwanted-blocked = سایت { $hostname } به عنوان یک سایت حاوی نرم افزار ناخواسته گزارش شده و بر اساس ترجیحات امنیتی شما مسدود شده است.
+neterror-short-desc-deceptive-blocked = صفحه { $hostname } به عنوان یک پایگاه وب گمراه‌کننده گزارش شده و بر اساس ترجیحات امنیتی شما مسدود شده است.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = هنگام تلاش برای وصل شدن به «‪{ $hostAndPort }‬» از اتصال خودداری شد.
+neterror-short-desc-net-interrupt = اتصال به «‪{ $hostAndPort }‬» به صورت غیر منتظره پایان یافت. ممکن است بعضی از داده‌ها منتقل شده باشند.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = یکی از موارد ({ $protocols }) جزو پروتکل های ثبت شده نمی‌باشد و یا اجازه قرار گرفتن در این قسمت را ندارد.
+
 ## Specific error messages
 
 neterror-generic-error = ‏{ -brand-short-name } به دلایلی نمی‌تواند این صفحه را بارگیری کند.
