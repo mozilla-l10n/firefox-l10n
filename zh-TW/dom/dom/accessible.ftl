@@ -99,6 +99,43 @@ a11y-input-color-value = { $red }% 紅 { $green }% 綠 { $blue }% 藍
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = 選單列
+a11y-android-role-scrollbar = 捲動列
+a11y-android-role-menupopup = 彈出選單
+a11y-android-role-pane = 窗格
+a11y-android-role-toolbar = 工具列
+a11y-android-role-statusbar = 狀態列
+a11y-android-role-columnheader = 欄標題
+a11y-android-role-rowheader = 行標題
+a11y-android-role-link = 鏈結
+a11y-android-role-outline = 大綱
+a11y-android-role-outlineitem = 大綱項目
+a11y-android-role-propertypage = 屬性頁面
+a11y-android-role-combobox = 下拉選單
+a11y-android-role-spinbutton = 旋轉按鈕
+a11y-android-role-diagram = 圖表
+a11y-android-role-animation = 動畫
+a11y-android-role-buttonmenu = 按鈕選單
+a11y-android-role-whitespace = 空白
+a11y-android-role-pagetablist = 導覽標籤清單
+a11y-android-role-canvas = 畫布
+a11y-android-role-checkmenuitem = 複選清單項目
+a11y-android-role-radiomenuitem = 單選清單項目
+a11y-android-role-textcontainer = 文字容器
+a11y-android-role-togglebutton = 開關按鈕
+a11y-android-role-treetable = 樹狀表格
+a11y-android-role-caption = 表格標題
+a11y-android-role-comboboxlist = 複選下拉清單
+a11y-android-role-comboboxoption = 複選下拉清單項目
+a11y-android-role-imagemap = 影像地圖
+a11y-android-role-listboxoption = 下拉選單項目
+a11y-android-role-listbox = 下拉選單
+a11y-android-role-flatequation = 方程式
+a11y-android-role-definitionlist = 定義清單
+a11y-android-role-mathmltable = 數學表格
+a11y-android-role-mathmlcell = 格子
+a11y-android-role-mathmlenclosed = 包入
+a11y-android-role-mathmlfraction = 分數
 a11y-android-role-mathmlroot = 方根
 a11y-android-role-mathmlsquareroot = 平方根
 a11y-android-role-subscript = 下標
@@ -110,6 +147,7 @@ a11y-android-role-superscript = 上標
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = 標題等級 { $level }
 a11y-android-state-required = 必要的
+a11y-android-state-partially-checked = 部分勾選
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
