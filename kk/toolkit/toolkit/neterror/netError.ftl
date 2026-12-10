@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = Сіздің байланысыңыз жеке емес болуы мүмкін
     .message = Қолданба немесе қызмет осы сайттан шифрленген трафикті көруі мүмкін.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = URL дұрыстығын тексеріп, қайталап көріңіз.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } файлы табылмаған. Оның бар-жоғын тексергеннен кейін қайталап көріңіз.
+neterror-short-desc-file-access-denied = { $url } файлын оқу мүмкін емес.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } осы парақты белгісіз себептермен жүктей алмайды.
