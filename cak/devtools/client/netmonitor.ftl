@@ -131,3 +131,4 @@ network-request-list-use-as-fetch-in-console =
 ## data.
 
 network-har-request-bodies-not-included = Kek'utüx taq ch'akulal man yeya'on ta qa chupam.
+network-har-response-bodies-not-included = Man eya'on ta qa chupam kich'akul tzolin tzij.
