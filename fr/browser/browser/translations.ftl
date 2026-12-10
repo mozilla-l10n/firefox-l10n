@@ -64,8 +64,8 @@ translations-panel-translate-button =
     .label = Traduire
 # This button opens a separate translation tool beside the current page in Split View.
 translations-panel-companion-button =
-    .aria-label = Traductions instantanées en mode partagé
-    .tooltiptext = Traductions instantanées en mode partagé
+    .aria-label = Traductions instantanées en vue scindée
+    .tooltiptext = Traductions instantanées en vue scindée
 translations-panel-translate-button-loading =
     .label = Veuillez patienter…
 translations-panel-translate-cancel =

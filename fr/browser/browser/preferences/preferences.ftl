@@ -2312,13 +2312,13 @@ preferences-doh-header2 =
 preferences-doh-heuristic-google = Votre réseau impose Google SafeSearch.
 preferences-doh-heuristic-youtube = Votre réseau impose le mode restreint de YouTube.
 preferences-doh-heuristic-zscaler-canary = Votre réseau utilise Zscaler Shift.
-preferences-doh-heuristic-canary = Votre réseau a demandé à { -brand-short-name } de ne pas utiliser le DNS via HTTPS.
+preferences-doh-heuristic-canary = Votre réseau a demandé à { -brand-short-name } de désactiver le DNS via HTTPS.
 preferences-doh-heuristic-browser-parent = Le contrôle parental est activé.
 preferences-doh-heuristic-policy = { -brand-short-name } est géré par votre organisation.
 preferences-doh-heuristic-vpn = Un VPN est en cours d’utilisation.
 preferences-doh-heuristic-proxy = Un proxy est en cours d’utilisation.
 # NRPT is the Windows Name Resolution Policy Table.
-preferences-doh-heuristic-nrpt = Votre système possède des règles de table de résolution de noms.
+preferences-doh-heuristic-nrpt = Votre système comporte des règles dans la table de stratégie de résolution de noms.
 
 ## Connection and software security section
 
