@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = ڈاؤن لوڈ
 downloads-panel =
     .aria-label = ڈاؤن لوڈ
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = ڈاؤن لوڈ
 
 ##
 
@@ -35,6 +40,12 @@ downloads-cmd-show-menuitem-2 =
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = نامعلوم سائز
+
+## Displayed in the downloads context menu for files that can be opened.
+## Variables:
+##   $handler (String) - The name of the mime type's default file handler.
+##   Example: "Notepad", "Acrobat Reader DC", "7-Zip File Manager"
+
 
 ##
 
@@ -141,6 +152,15 @@ downloads-history =
 downloads-details =
     .title = تفصیلات ڈاؤن لوڈ کریں
 
+## These strings are displayed in the private browsing view of the downloads panel
+
+
+## Displayed when a site attempts to automatically download many files.
+## Variables:
+##   $num (number) - Number of blocked downloads.
+##   $url (string) - The url of the suspicious site, stripped of http, https and www prefix.
+
+
 ##
 
 downloads-clear-downloads-button =
@@ -182,6 +202,12 @@ downloads-state-blocked-parental-controls = پرینٹل کنٹرول سے بل�
 downloads-blocked-malware = اس مسل میں وائرس یا برا سافٹ ویئر ہے۔
 downloads-blocked-potentially-unwanted = یہ مسل آپ کے کمپیوٹر کو نقصان پہنچا سکتی ہے۔
 downloads-blocked-uncommon = یہ مسل عامومن طور پر ڈاؤن لوڈ نہیں ہوئی
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads
