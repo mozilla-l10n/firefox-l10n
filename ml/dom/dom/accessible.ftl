@@ -28,6 +28,7 @@ a11y-action-cycle = സൈക്കിള്‍
 
 a11y-landmark-banner = കൊടിക്കൂറ
 a11y-landmark-complementary = കോംപ്ലിമെന്ററി
+a11y-landmark-region = പ്രദേശം
 a11y-landmark-main = പ്രധാനം
 a11y-landmark-navigation = നാവിഗേഷന്‍
 a11y-landmark-search = തിരച്ചിൽ
@@ -80,6 +81,43 @@ a11y-role-summary = ചുരുക്കം
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = മെനു ബാര്‍
+a11y-android-role-scrollbar = സ്ക്രോള്‍ ബാര്‍
+a11y-android-role-menupopup = മെനു പോപ്പപ്പ്
+a11y-android-role-pane = പെയിന്‍
+a11y-android-role-toolbar = ടൂള്‍ബാര്‍
+a11y-android-role-statusbar = സ്റ്റേറ്റസ് ബാര്‍
+a11y-android-role-columnheader = നിരയ്ക്കുള്ള തലക്കെട്ട്
+a11y-android-role-rowheader = വരിയ്ക്കുള്ള തലക്കെട്ട്
+a11y-android-role-link = കണ്ണി
+a11y-android-role-outline = ഔട്ട്‌ലൈന്‍
+a11y-android-role-outlineitem = ഔട്ട്‌ലൈനിലുള്ള വസ്തു
+a11y-android-role-propertypage = വിശേഷതയ്ക്കുള്ള താള്‍
+a11y-android-role-combobox = കോംബോ ബോക്സ്
+a11y-android-role-spinbutton = ചുറ്റുന്ന ബട്ടണ്‍
+a11y-android-role-diagram = രേഖാചിത്രം
+a11y-android-role-animation = ആനിമേഷന്‍
+a11y-android-role-buttonmenu = ബട്ടണ്‍ മെനു
+a11y-android-role-whitespace = ശുന്യസ്ഥാനം
+a11y-android-role-pagetablist = ടാബ് പട്ടിക
+a11y-android-role-canvas = കാന്‍വാസ്
+a11y-android-role-checkmenuitem = ചെക്ക് മെനു വസ്തു
+a11y-android-role-radiomenuitem = റേഡിയോ മെനു വസ്തു
+a11y-android-role-textcontainer = ടെക്സ്റ്റ് കണ്ടെയിനര്‍
+a11y-android-role-togglebutton = ബട്ടന്റെ സ്ഥിതി മാറ്റുക
+a11y-android-role-treetable = ട്രീ റ്റേബിള്‍
+a11y-android-role-caption = തലക്കെട്ട്
+a11y-android-role-comboboxlist = കോംബോ ബോക്സ് ലിസ്റ്റ്
+a11y-android-role-comboboxoption = കോംബോ ബോക്സ് ഐച്ഛികം
+a11y-android-role-imagemap = ഇമേജിനുള്ള മാപ്പ്
+a11y-android-role-listboxoption = ഉപാധി
+a11y-android-role-listbox = ലിസ്റ്റ് ബോക്സ്
+a11y-android-role-flatequation = ഫ്ലാറ്റ് സമവാക്യം
+a11y-android-role-definitionlist = നിഷ്കര്‍ഷിയ്ക്കുന്നതിനുള്ള ലിസ്റ്റ്
+a11y-android-role-mathmltable = ഗണിതപ്പട്ടിക
+a11y-android-role-mathmlcell = അറ
+a11y-android-role-mathmlenclosed = അടച്ചിരിയ്ക്കുന്നു
+a11y-android-role-mathmlfraction = ഘടകം
 a11y-android-role-mathmlroot = വര്‍ഗമൂലം
 a11y-android-role-mathmlsquareroot = വര്‍ഗ്ഗമൂലം
 a11y-android-role-subscript = സബ്‌‌സ്ക്രിപ്റ്റ്
@@ -90,6 +128,7 @@ a11y-android-role-superscript = സൂപ്പർസ്ക്രിപ്റ്
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = തലക്കെട്ട് ലവല്‍ { $level }
+a11y-android-state-required = ആവശ്യമായിരിയ്ക്കുന്നു
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
