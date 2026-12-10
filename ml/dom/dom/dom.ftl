@@ -7,3 +7,10 @@
 
 dom-get-element-by-id-empty-param = getElementById()-ലേക്കു് ശൂന്യമായ സ്ട്രിങ് നല്‍കിയിരിക്കുന്നു.
 dom-document-write-ignored = അസിന്‍ക്രൊണസായി ലഭ്യമാക്കിയ എക്സ്റ്റേണല്‍ സ്ക്രിപ്റ്റില്‍ നിന്നും document.write()-ലേക്കുള്ള കോള്‍ വേണ്ടെന്നു് വച്ചു.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = { $url }-മായി ബന്ധപ്പെടുവാനുള്ള ശ്രമത്തിനിടയില്‍ കണക്ഷന്‍ ലഭ്യമായില്ല.
+dom-connection-interrupted = { $url }-ലേക്കുള്ള കണക്ഷന്‍ അപ്രതീക്ഷിതമായി  അവസാനിച്ചിരിക്കുന്നു. ചില ഡേറ്റാ ഒരു പക്ഷേ നീക്കം ചെയ്തിരിക്കാം.
