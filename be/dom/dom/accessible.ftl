@@ -99,6 +99,43 @@ a11y-input-color-value = { $red }% чырвоны { $green }% зялёны { $bl
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = паліца меню
+a11y-android-role-scrollbar = стужка пракруткі
+a11y-android-role-menupopup = выплыўное меню
+a11y-android-role-pane = абшар
+a11y-android-role-toolbar = паліца прылад
+a11y-android-role-statusbar = панэль стану
+a11y-android-role-columnheader = загаловак слупка
+a11y-android-role-rowheader = загаловак радка
+a11y-android-role-link = спасылка
+a11y-android-role-outline = абрыс
+a11y-android-role-outlineitem = элемент абрысу
+a11y-android-role-propertypage = старонка ўласцівасцяў
+a11y-android-role-combobox = графа з спісам
+a11y-android-role-spinbutton = кнопка кальцавога спіса
+a11y-android-role-diagram = дыяграма
+a11y-android-role-animation = анімацыя
+a11y-android-role-buttonmenu = кнопкавае меню
+a11y-android-role-whitespace = прабел
+a11y-android-role-pagetablist = спіс картак
+a11y-android-role-canvas = палатно
+a11y-android-role-checkmenuitem = адзінка-адзнака меню
+a11y-android-role-radiomenuitem = радыё-адзінка меню
+a11y-android-role-textcontainer = змяшчальня тэксту
+a11y-android-role-togglebutton = кнопка-пераключальнік
+a11y-android-role-treetable = дрэвавідная табліца
+a11y-android-role-caption = надпіс
+a11y-android-role-comboboxlist = спіс графы з спісам
+a11y-android-role-comboboxoption = выбар графы з спісам
+a11y-android-role-imagemap = мапа выявы
+a11y-android-role-listboxoption = выбар
+a11y-android-role-listbox = поле з спісам
+a11y-android-role-flatequation = простае раўнанне
+a11y-android-role-definitionlist = спіс азначэнняў
+a11y-android-role-mathmltable = матэматычная табліца
+a11y-android-role-mathmlcell = клетка
+a11y-android-role-mathmlenclosed = закрыта
+a11y-android-role-mathmlfraction = фракцыя
 a11y-android-role-mathmlroot = корань
 a11y-android-role-mathmlsquareroot = квадратны корань
 a11y-android-role-subscript = ніжні індэкс
@@ -110,6 +147,7 @@ a11y-android-role-superscript = верхні індэкс
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = загаловак узроўню { $level }
 a11y-android-state-required = патрэбны
+a11y-android-state-partially-checked = часткова адзначана
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
