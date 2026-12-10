@@ -49,8 +49,11 @@ a11y-role-definition = tekki
 a11y-role-search-text-field = seetuwaay
 a11y-role-alert = aartu
 a11y-role-alert-dialog = palanteeru aartu
+a11y-role-dialog = waxtaan
 a11y-role-article = jukki
 a11y-role-document = wayndare
+# https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
+a11y-role-figure = péeñ
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
 a11y-role-heading = koj
 a11y-role-log = yéenekaay
@@ -69,6 +72,43 @@ a11y-role-tab-panel = lefu làcc
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = banqaasu njël
+a11y-android-role-scrollbar = bànqaasu jàllale
+a11y-android-role-menupopup = njëlu popup
+a11y-android-role-pane = laf
+a11y-android-role-toolbar = bànqaasu jumtukaay
+a11y-android-role-statusbar = bànqaasu nekkiin
+a11y-android-role-columnheader = kawaanu keno
+a11y-android-role-rowheader = kawaanu rëdd
+a11y-android-role-link = lëkkalekaay
+a11y-android-role-outline = tëddiin
+a11y-android-role-outlineitem = këfu tëddiin
+a11y-android-role-propertypage = xëtu jagle
+a11y-android-role-combobox = boyot buy tàlleeku
+a11y-android-role-spinbutton = bësub ñaari péete
+a11y-android-role-diagram = rëdd-rëddat
+a11y-android-role-animation = xumbal
+a11y-android-role-buttonmenu = njëlu bësu
+a11y-android-role-whitespace = dig-digal
+a11y-android-role-pagetablist = limu làcc
+a11y-android-role-canvas = rëddaatuwaay
+a11y-android-role-checkmenuitem = këfu bànqaasu xosi
+a11y-android-role-radiomenuitem = këfu bànqaasu radio
+a11y-android-role-textcontainer = ëmbukaayu mbind
+a11y-android-role-togglebutton = bësub jàllarbi
+a11y-android-role-treetable = xaatim gu garab
+a11y-android-role-caption = piri
+a11y-android-role-comboboxlist = boyot buy tàlleeku
+a11y-android-role-comboboxoption = dajaloob boyot yuy tàlleeku
+a11y-android-role-imagemap = dog-dogeeg ay nataal
+a11y-android-role-listboxoption = tànnéef
+a11y-android-role-listbox = limu ay boyot
+a11y-android-role-flatequation = yamoo
+a11y-android-role-definitionlist = limu tekki
+a11y-android-role-mathmltable = xaatimu xayma
+a11y-android-role-mathmlcell = kër
+a11y-android-role-mathmlenclosed = diggante ñaari xala
+a11y-android-role-mathmlfraction = fraction
 a11y-android-role-mathmlroot = reen
 a11y-android-role-mathmlsquareroot = racine carrée
 a11y-android-role-subscript = mbind mu suuf
