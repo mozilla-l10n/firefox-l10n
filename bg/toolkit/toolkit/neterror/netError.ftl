@@ -28,9 +28,67 @@ neterror-add-exception-button = Продължаване винаги за то�
 neterror-settings-button = Промяна на настройките за DNS
 neterror-view-certificate-link = Преглед на сертификата
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Изглежда настройките на сигурността може да са предизвикали това. Искате ли да бъдат възстановени настройките по подразбиране?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Уверете се, че адресът е верен и пробвайте отново.
+neterror-short-desc-redirect-loop = Ограничението за брой пренасочвания на този адрес беше превишено. Страницата не може да бъде заредена. Това може да е предизвикано от изключени бисквитки.
+neterror-short-desc-net-reset = Документът не съдържа данни.
+neterror-short-desc-not-cached = Този документ вече не е наличен.
+neterror-short-desc-net-offline = Документът не може да бъде показан без връзка с Интернет. Махнете отметката на „Работа извън мрежата“ от менюто „Файл“.
+neterror-short-desc-is-printing = Документът не може да бъде променян, докато се отпечатва или се преглежда за печат.
+neterror-short-desc-proxy-resolve-failure = Мрежовият посредник не може да бъде открит. Моля, проверете настройките на посредниците и опитайте отново.
+neterror-short-desc-proxy-connect-failure = Свързването с мрежовия посредник беше отказано. Моля, проверете настройките на посредника и опитайте отново.
+neterror-short-desc-unsafe-content-type = Страницата, която се опитвате да отворите, не може да бъде показана, защото се съдържа във файлов тип, който може би не е безопасно да отваряте. Моля, уведомете собствениците на страницата за проблема.
+neterror-short-desc-csp-blocked = Тази страница е с политика за сигурност, която възпрепятства да бъде вградена по този начин.
+neterror-short-desc-inadequate-security = Сайтът се опита да договори неадекватно ниво на сигурност.
+neterror-short-desc-network-protocol-error = { -brand-short-name } се натъкна на нарушение на мрежовия протокол и комуникацията не може да бъде възстановена.
+neterror-short-desc-denied-port-access = От съображения за сигурност достъпът до указания порт е ограничен.
+neterror-short-desc-coop-coep = Тази страница не е заредена, защото изглежда, че конфигурацията за защита не съвпада с тази на предишната страница.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Файлът { $url } не може да бъде намерен. Моля, проверете местоположението и опитайте отново.
+neterror-short-desc-file-access-denied = Файлът в { $url } няма права за четене.
+neterror-short-desc-corrupted-content = При зареждане на страницата { $url } се получи нарушение на мрежовия протокол и комуникацията не може да бъде възстановена.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } не може да бъде намерен. Моля, проверете името и опитайте отново.
+neterror-short-desc-net-timeout = Просрочено време за при опит за достъп до { $hostname }.
+neterror-short-desc-malware-blocked = Страницата { $hostname } е докладвана като враждебна и е блокирана спрямо вашите настройки за безопасност.
+neterror-short-desc-unwanted-blocked = Страницата { $hostname } е докладвана за сервиране на нежелан софтуер и е блокирана спрямо вашите настройки за безопасност.
+neterror-short-desc-deceptive-blocked = Страницата { $hostname } е докладвана като измамническа и е блокирана спрямо вашите настройки за безопасност.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Свързването беше отказано при опит за достъп до { $hostAndPort }.
+neterror-short-desc-net-interrupt = Връзката с { $hostAndPort } беше прекъсната неочаквано. Някои данни може да са предадени.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Едно от следните ({ $protocols }) не е регистриран протокол или не е позволен в този контекст.
 
 ## Specific error messages
 
@@ -50,6 +108,12 @@ neterror-dns-not-found-hint-check-network = Проверете мрежоват�
 neterror-dns-not-found-hint-firewall = Проверете дали { -brand-short-name } има права за достъп до мрежата (може и да сте свързани, но зад защитна стена)
 neterror-dns-not-found-hint-check-network-2 = Проверете мрежовата си връзка.
 neterror-dns-not-found-offline-hint-header = <strong>Какво можете да направите?</strong>
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
