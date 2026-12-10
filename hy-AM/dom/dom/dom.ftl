@@ -21,3 +21,10 @@ dom-svg-reference-loop = SVG-ն <{ $tagName }> հետևյալ ID-ով “{ $id }
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> հղման շղթան, որը շատ երկար էր վերացվել է բաղադրիչից ID-ով “{ $id }”։
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Կապակցումը մերժվել է { $url }­-ի կողմից:
+dom-connection-interrupted = { $url }­ի հետ կապակցումը կեսից խախտվել է. Այնուամենայնիվ տվյալների մի մասը հավանաբար ստացվել/ուղղարկվել է:
