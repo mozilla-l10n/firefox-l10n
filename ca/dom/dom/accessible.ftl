@@ -103,6 +103,8 @@ a11y-android-role-superscript = superíndex
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = nivell d'encapçalament { $level }
+a11y-android-state-required = necessari
+a11y-android-state-partially-checked = parcialment comprovat
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
