@@ -1984,7 +1984,7 @@ trustpanel-blocker-section-header2 =
 ## Feature callout shown the first time the tracker count appears in the URL bar
 
 urlbar-trust-icon-tracker-count-callout-title = Une protection de la vie privée à votre service
-urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } rend plus difficile pour les entreprises de garder un œil sur vous. Ouvrez le bouclier pour voir les traqueurs que nous avons bloqués.
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } empêche plus efficacement les entreprises de vous pister. Ouvrez le bouclier pour découvrir les traqueurs que nous avons bloqués.
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes

@@ -306,10 +306,10 @@ containers-delete-alert-title = Supprimer le conteneur { $name } ?
 #   $tabCount (number) - Number of tabs open in the container that will be closed.
 containers-delete-alert-msg-with-tabs =
     { $tabCount ->
-        [one] { -brand-short-name } fermera l’onglet ouvert dans ce conteneur et effacera les cookies et les données de sites. Vous serez déconnecté·e des sites que vous utilisiez là-bas.
-       *[other] { -brand-short-name } va fermer les { $tabCount } onglets ouverts dans ce conteneur et effacer les cookies et les données de sites. Vous serez déconnecté·e des sites que vous utilisiez là-bas.
+        [1] { -brand-short-name } fermera l’onglet ouvert dans ce conteneur et supprimera ses cookies et données des sites. Vous serez déconnecté·e des sites que vous y consultiez.
+       *[other] { -brand-short-name } fermera les { $tabCount } onglets ouverts dans ce conteneur et supprimera ses cookies et données des sites. Vous serez déconnecté·e des sites que vous y consultiez.
     }
-containers-delete-alert-msg = { -brand-short-name } effacera les cookies et les données de sites de ce conteneur. Vous serez déconnecté·e des sites que vous utilisiez là-bas.
+containers-delete-alert-msg = { -brand-short-name } effacera les cookies et les données des sites de ce conteneur. Vous serez déconnecté·e des sites que vous y consultiez.
 containers-delete-alert-ok-button = Supprimer
 # Shown after the message of the dialog shown before deleting a container, when
 # the container has browsing history.
@@ -320,8 +320,8 @@ containers-delete-alert-history-kept = L’historique de navigation de ce conten
 #   $pageCount (number) - Number of pages visited in the container.
 containers-delete-alert-history-checkbox =
     { $pageCount ->
-        [one] Supprimer également l’historique de navigation de ce conteneur (page { $pageCount })
-       *[other] Supprimer également l’historique de navigation de ce conteneur ({ $pageCount } pages)
+        [one] Supprimer également l’historique de navigation de ce conteneur ({ $pageCount } page)
+       *[other] Supprimer également l’historique de navigation de ce conteneur ({ $pageCount } pages)
     }
 containers-remove-alert-title = Supprimer ce conteneur ?
 # Variables:
@@ -1109,7 +1109,7 @@ containers-sites-add-button =
     .accesskey = A
 # Shown below a site in the list of site-specific containers when the
 # association also applies to its subdomains.
-containers-site-row-with-subdomains = Inclusion de sous-domaines
+containers-site-row-with-subdomains = Sous-domaines inclus
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
 containers-site-edit-button =
