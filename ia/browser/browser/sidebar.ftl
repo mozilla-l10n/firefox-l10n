@@ -360,6 +360,19 @@ sidebar-bookmarks-title = Marcapaginas
 # Label for a tab group from another device that has no name.
 sidebar-syncedtabs-tab-group-unnamed =
     .label = Gruppo sin nomine
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = Duplicar sur iste apparato
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] Copiar ligamine in gruppo
+            [one] Copiar ligamine in gruppo
+           *[other] Copiar { $linkCount } ligamines in gruppo
+        }
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.
 # Variables:

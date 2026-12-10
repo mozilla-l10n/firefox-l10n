@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = Pro saper plus
 ##
 
 neterror-pref-reset = Pare que le configuration de securitate del rete pote esser le causa de isto. Vole tu restaurar le configuration predefinite?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } non pote cargar iste adresse.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS

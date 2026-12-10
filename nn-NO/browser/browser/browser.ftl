@@ -1898,6 +1898,7 @@ trustpanel-site-issue-header =
 # whether one of them causes the problem.
 trustpanel-site-issue-steps-intro = Slå av desse for å sjå om det løyser problemet:
 trustpanel-report-broken-site-button = Rapporter problem med ein nettstad
+trustpanel-report-broken-site-description = Rapporten din hjelper oss med å forbetre { -brand-short-name } for alle.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } sporingsinfokapsel på tvers av nettstadar
