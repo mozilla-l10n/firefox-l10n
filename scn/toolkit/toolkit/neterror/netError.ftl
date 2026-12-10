@@ -29,6 +29,9 @@ neterror-return-to-previous-page-button = Vai nn’arrè
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Pi favuri cuntrolla chi u nnirizzu è giustu e prova arrè.
+neterror-short-desc-redirect-loop = Fu supiratu u lìmiti pî rinnirizzi di st’URL. Mpussìbbili carricari a pàggina addumannata. Chistu putissi èssiri causatu dî viscotta bluccati.
+neterror-short-desc-net-reset = U ducumentu nun àvi dati.
+neterror-short-desc-not-cached = Stu ducumentu nun è cchiù dispunìbbili.
 neterror-short-desc-net-offline = Stu ducumentu nun po èssiri mustratu mentri chi sì scullijatu. Pi cullijàriti, lèvacci a spunta â vuci "Travagghia scullijatu" nnô minù Pricu.
 neterror-short-desc-is-printing = U ducumentu nun po èssiri canciatu mentri chi veni stampatu o veni fatta l’antiprima di stampa.
 neterror-short-desc-proxy-resolve-failure = Nun pozzu attruvari u sirburi proxy chi cunfijurasti. Pi favuri cuntrolla i mpustazzioni e prova arrè.
@@ -51,6 +54,7 @@ neterror-short-desc-server-error = { $url } putissi aviri un prubblema timpurani
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
 neterror-short-desc-dns-not-found = Nun pozzu attruvari { $hostname }. Cuntrolla u nomu e prova arrè.
+neterror-short-desc-net-timeout = Scadìu u tempu pi cumplitari a cunnissiuni cu { $hostname }.
 neterror-short-desc-malware-blocked = U situ { $hostname } fu signalijatu comu na funti d’attacchi e fu bluccatu sicutannu i to prifirenzi di sicurizza.
 neterror-short-desc-harmful-blocked = U situ { $hostname } fu signalijatu comu piriculusu e fu bluccatu sicutannu i to prifirenzi di sicurizza.
 neterror-short-desc-unwanted-blocked = U situ { $hostname } fu signalijatu chi cunteni prugrammi piriculusi e fu bluccatu sicutannu i to prifirenzi di sicurizza.
@@ -61,6 +65,7 @@ neterror-short-desc-deceptive-blocked = A pàggina a { $hostname } fu signalijat
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
 neterror-short-desc-connection-failure = A cunnissiuni fu rifiutata pruvannu a cuntattari { $hostAndPort }.
+neterror-short-desc-net-interrupt = A cunnissiuni a { $hostAndPort } fu chiujuta di ’n sùbbitu. Capaci chi fu trasfirutu quarchi datu.
 
 ## Short descriptions of page load errors
 ## Variables:
