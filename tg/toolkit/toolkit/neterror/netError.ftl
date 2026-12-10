@@ -31,9 +31,45 @@ neterror-add-exception-button = Барои ин сомна ҳамеша идом
 neterror-settings-button = Тағйир додани танзимоти DNS
 neterror-view-certificate-link = Дидани гувоҳнома
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Чунин ба назар мерасад, ки сабаби пайдоиши ин мушкилӣ танзимоти амнияти шабакаи шумо мебошад. Шумо мехоҳед, ки танзимоти пешфарз барқарор карда шавад?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Лутфан, дуруст будани нишонии URL-ро санҷед ва аз нав кӯшиш кунед.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Файли { $url } ёфт нашуд. Лутфан, ҷойгиршавиро санҷед ва аз нав кӯшиш кунед.
+neterror-short-desc-file-access-denied = Файл дар { $url } хонда намешавад.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
 
 ## Specific error messages
 
@@ -59,6 +95,12 @@ neterror-dns-not-found-offline-hint-header = <strong>Шумо дар ин мас
 neterror-dns-not-found-offline-hint-different-device = Кӯшиш кунед, ки дар дастгоҳи дигар пайваст шавед.
 neterror-dns-not-found-offline-hint-modem = Модем ё роутери худро тафтиш кунед.
 neterror-dns-not-found-offline-hint-reconnect = Пайвастро қатъ карда, ба «Wi-Fi» аз нав пайваст шавед.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
