@@ -23,9 +23,65 @@ neterror-pref-reset-button = అప్రమేయ అమరికలను ప�
 neterror-return-to-previous-page-button = వెనక్కి వెళ్ళు
 neterror-return-to-previous-page-recommended-button = వెనక్కి వెళ్ళు (సిఫారసుచేయబడింది)
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = ఇది మీ నెట్‌వర్కు భద్రతా అమరికల వల్ల అయివుండవచ్చనిపిస్తోంది. అప్రమేత అమరికలను పునరుద్ధరించమంటారా?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = చిరునామా సరియో కాదో చూసుకొని మళ్ళీ ప్రయత్నించండి.
+neterror-short-desc-redirect-loop = పునఃదిశానిర్దేశం పరిమితి ఈ URLకు మించిపోయింది.అబ్యర్దించిన పేజీను లోడు చెయ్యలేక పోతోంది.ఇది బ్లాక్‌చేయబడిన కుకీల వలనకావచ్చు.
+neterror-short-desc-net-reset = ఆ పత్రము ఎటువంటి డాటాను కలిగిలేదు.
+neterror-short-desc-not-cached = ఈ పత్రం ఇక అందుబాటులో లేదు.
+neterror-short-desc-net-offline = ఆఫ్‌లైనులో వున్నప్పుడు ఈపత్రము ప్రదర్శితం అవ్వదు. ఆన్‌లైన్ వెళ్ళుటకు, ఫైల్ మెనూనుండి ఆఫ్‌లైన్‌గా పనిచేయును అన్‌చెక్ చేయుము.
+neterror-short-desc-is-printing = ముద్రిస్తున్నప్పడు లేదా ముద్రణ మునుజూపులో ఉన్నప్పుడు పత్రం మారకూడదు.
+neterror-short-desc-proxy-resolve-failure = మీరు ఆకృతీకరించిన ప్రోక్సీసేవిక కనుగొనబడలేదు.మీప్రోక్సీ అమరికలను పరిశీలించుకొని మరలాప్రయత్నించండి.
+neterror-short-desc-proxy-connect-failure = మీరు ఆకృతీకరించిన ప్రోక్సీసేవికను సంప్రదించుటకు ప్రయత్నించునప్పుడు అనుసందానం తిరస్కరించ బడుతోంది.మీ ప్రోక్సీఅమరికలను పరిశీలించుకొని మరలాప్రయత్నించండి.
+neterror-short-desc-unsafe-content-type = మీరు దర్శించుటకు ప్రయత్నిస్తున్న పేజీ చూపబడదు ఎంచేతంటే అదికలగివున్న ఫైల్‌ రకము తెరువుట సురక్షితంకాకపోవచ్చు. ఈ సమస్యగురించి తెలియజెప్పుటకు దయచేసి వెబ్‌సైటు యజమానులను సంప్రదించండి.
+neterror-short-desc-csp-blocked = ఈ పేజీకి కాంటెంట్ రక్షణ విధానం ఉంది. అది ఈ పేజీను ఈ విధంగా తెరవడాన్ని నివారిస్తూంది.
+neterror-short-desc-inadequate-security = వెబ్సైట్ భద్రత సరిపోయేంత స్థాయిలో చర్చలు ప్రయత్నిస్తున్నది.
+neterror-short-desc-denied-port-access = పోర్టు సంఖ్యలకు అనుమతి రక్షణ కారణాలవల్ల అచేతనం చేయబడింది.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } ఫైలు కనుగొనబడలేదు. దయచేసి స్థానాన్ని పరిశీలించి మరలా ప్రయత్నించండి
+neterror-short-desc-file-access-denied = { $url } వద్ద ఉన్న ఫైలు చదువలేరు.
+neterror-short-desc-corrupted-content = { $url } వద్ద సైట్ మరమ్మతులు సాధ్యం కాదని ఒక నెట్ వర్క్ ప్రోటోకాల్ ఉల్లంఘన అనుభవించింది.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } కనబడలేదు. పేరు సరి చూసుకొని మళ్ళీ ప్రయత్నించండి.
+neterror-short-desc-net-timeout = { $hostname }ను సంప్రదించడాని ప్రయత్నిస్తున్నప్పుడు ఆపరేషన్ సమయం అయిపోయింది.
+neterror-short-desc-malware-blocked = { $hostname } వద్ద గల సైటు దాడిచేసే సైటుగా నివేదించబడి ఉంది, మీ భద్రత అభిరుచుల మేరకు ఆ సైటు నిరోధించబడింది.
+neterror-short-desc-unwanted-blocked = { $hostname } వద్ద గల సైటు అవాంఛిత సాఫ్ట్‌వేరును అందించేదిగా నివేదించబడి ఉంది, మీ భద్రత అభిరుచుల మేరకు ఆ సైటు నిరోధించబడింది.
+neterror-short-desc-deceptive-blocked = { $hostname } వద్ద గల వెబ్ పేజీ మోసపూరితమైన సైటుగా నివేదించబడి ఉంది, మీ భద్రత అభిరుచుల మేరకు ఆ సైటు నిరోధించబడింది.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort } సంప్రదించుటకు ప్రయత్నిస్తున్నప్పడు అనుసంధానం తిరస్కరిస్తోంది.
+neterror-short-desc-net-interrupt = { $hostAndPort }కు అనుసంధానం అనుకోకుండా సమాప్తం చేయబడింది.కొంత డాటా బదిలీకరించబడి వుండవచ్చు.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = వీటిలో ({ $protocols }) ఒకటి నమోదు కాని ప్రొటోకాలు లేదా ఈ సందర్భంలో అనుమతించబడనిది.
 
 ## Specific error messages
 
@@ -34,6 +90,18 @@ neterror-load-error-try-again = ఈ సైటు తాత్కాలికం�
 neterror-load-error-connection = మీరు వేరే పేజీలేమీ తెరవలేకపోతూంటే, మీ కంప్యూటర్ నెట్‌వర్క్ అనుసంధానాన్ని సరిచూసుకోండి.
 neterror-load-error-firewall = మీ కంప్యూటరు లేదా నెట్‌వర్కు ఫైర్‌వాల్ లేక ప్రాక్సీ సంరక్షణలో ఉంటే, { -brand-short-name }కి జాలాన్ని వాడుకునే అనుమతి ఉండేలా చూడండి.
 neterror-dns-not-found-hint-try-again = తరువాత మళ్ళీ ప్రయత్నించండి
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -65,6 +133,9 @@ neterror-inadequate-security-intro = <b>{ $hostname }</b> కాలం చెల
 # Do not translate "NS_ERROR_NET_INADEQUATE_SECURITY".
 neterror-inadequate-security-code = దోష సంకేతం: NS_ERROR_NET_INADEQUATE_SECURITY
 certerror-what-can-you-do-about-it-title = దీని గురించి మీరు ఏం చేయవచ్చు?
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
