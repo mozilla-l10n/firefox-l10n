@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = Dosya silindi (Engellendi)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Boyut bilinmiyor
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = İndirmeyi yeniden dene
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = İndirmekten vazgeç
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Finder’da göster
            *[other] Klasörde göster
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Finder’da göster
+       *[other] Klasörde göster
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -150,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Dosyayı aç veya sil
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Daha fazla bilgi ver
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Dosyayı aç
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Daha fazla bilgi ver
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -177,6 +194,7 @@ downloading-file-opens-in-some-time-2 =
     .value = Tamamlandığında açılacak…
 downloading-file-click-to-open =
     .value = Tamamlandığında aç
+downloading-file-click-to-open-2 = Tamamlandığında aç
 
 ##
 
