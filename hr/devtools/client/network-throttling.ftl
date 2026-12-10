@@ -12,6 +12,8 @@
 
 # The default option, which disables throttling.
 network-throttling-no-throttling = Bez smanjivanja brzine
+# Makes the browser behave as if there was no network connection available.
+network-throttling-offline = Neumrežno
 
 ## Menu items for the predefined throttling profiles: the label of each item,
 ## and the tooltip shown when hovering it.
@@ -23,3 +25,5 @@ network-throttling-no-throttling = Bez smanjivanja brzine
 ##   $uploadUnit (String): The unit of the upload speed, "Kbps" or "Mbps".
 ##   $latency (String): The latency, in milliseconds.
 
+network-throttling-profile-label = { $name } (↓ { $downloadValue } { $downloadUnit } ↑ { $uploadValue } { $uploadUnit } ⏲ { $latency } ms)
+network-throttling-profile-description = preuzimanje { $downloadValue } { $downloadUnit }, prijenos { $uploadValue } { $uploadUnit }, latencija { $latency } ms
