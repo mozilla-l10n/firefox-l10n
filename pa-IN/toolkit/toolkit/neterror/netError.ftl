@@ -82,6 +82,24 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = ਜਾਂਚ ਕਰੋ ਕਿ URL ਠੀਕ ਹੈ ਅਤੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।
+neterror-short-desc-redirect-loop = ਇਸ URL ਦੀ ਵਾਪਸ ਭੇਜਣ ਹੱਦ ਤੋਂ ਵੱਧ ਗਿਆ ਹੈ। ਲੋੜੀਦਾ ਸਫਾ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ ਹੈ। ਇਹ ਦਾ ਕਾਰਨ ਕੂਕੀਜ਼ ਤੇ ਲੱਗੀ ਪਾਬੰਦੀ ਹੋ ਸਕਦੀ ਹੈ।
+neterror-short-desc-client-socket-misconfiguration = ਕਲਾਈਂਟ ਦੀ ਸੰਰਚਨਾ ਗਲਤ ਕੀਤੀ ਹੈ ਅਤੇ ਨਹੀਂ ਜਾਣਦਾ ਹੈ ਕਿ ਸਰਵਰ ਨਾਲ ਕਿਵੇਂ ਸੰਚਾਰ ਕਰਨਾ ਹੈ।
+neterror-short-desc-net-reset = ਡੌਕੂਮੈਂਟ ਵਿੱਚ ਕੋਈ ਡਾਟਾ ਨਹੀਂ ਹੈ।
+neterror-short-desc-not-cached = ਇਹ ਡੌਕੂਮੈਂਟ ਹੁਣ ਉਪਲੱਬਧ ਨਹੀਂ ਰਿਹਾ
+neterror-short-desc-net-offline = ਇਹ ਡੌਕੂਮੈਂਟ ਆਫਲਾਈਨ ਸਥਿਤੀ ਵਿੱਚ ਵੇਖਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਹੈ। ਆਨਲਾਈਨ ਜਾਣ ਲਈ, ਫਾਇਲ ਮੇਨੂ ਵਿੱਚੋਂ ਆਫਲਾਇਨ ਕੰਮ ਕਰੋ ਤੋਂ ਸਹੀਂ ਹਟਾਉ।
+neterror-short-desc-is-printing = ਪਰਿੰਟਿੰਗ ਜਾਂ ਪਰਿੰਟ ਝਲਕ ਦੌਰਾਨ ਡੌਕੂਮੈਂਟ ਤਬਦੀਲ ਨਹੀਂ ਹੋ ਸਕਦਾ ਹੈ।
+neterror-short-desc-proxy-resolve-failure = ਪਰਾਕਸੀ ਸਰਵਰ, ਜਿਸ ਨੂੰ ਤੁਸੀਂ ਸੰਰਚਿਤ ਕੀਤਾ ਹੈ, ਲੱਭਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ ਹੈ। ਆਪਣੀ ਸੈਟਿੰਗ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਮੁੜ ਕੋਸ਼ਿਸ ਕਰੋ।
+neterror-short-desc-proxy-connect-failure = ਕੁਨੈਕਸ਼ਨ ਤੋਂ ਇਨਕਾਰ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ, ਜਦੋਂ ਕਿ ਉਸ ਪਰਾਕਸੀ ਸਰਵਰ ਨਾਲ ਸੰਪਰਕ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ ਕੀਤੀ ਗਈ ਹੈ, ਜਿਸ ਨੂੰ ਤੁਸੀਂ ਸੰਰਚਿਤ ਕੀਤਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਪਰਾਕਸੀ ਸੈਟਿੰਗ ਦੀ ਜਾਂਚ ਕਰਕੇ ਮੁੜ ਕੋਸ਼ਿਸ ਕਰੋ।
+neterror-short-desc-unsafe-content-type = ਸਫ਼ਾ, ਜੋ ਤੁਸੀਂ ਵੇਖਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰ ਰਹੇ ਹੋ, ਵੇਖਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਹੈ, ਕਿਉਂਕਿ ਇਸ ਵਿੱਚ ਇੱਕ ਫਾਇਲ ਟਾਈਪ ਹੈ, ਜੋ ਕਿ ਖੋਲ੍ਹਣ ਲਈ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਹੈ। ਇਸ ਸਮੱਸਿਆ ਬਾਰੇ ਜਾਣਕਾਰੀ ਵੈੱਬ ਸਾਇਟ ਦੇ ਮਾਲਕਾਂ ਨੂੰ ਦਿਓ ਜੀ।
+neterror-short-desc-addon-blocked = ਤੁਹਾਡੀ ਸੁਰੱਖਿਆ ਲਈ ਸਾਈਟ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾਈ ਗਈ ਹੈ।
+neterror-short-desc-csp-blocked = ਇਹ ਸਫ਼ੇ ਉੱਤੇ ਸਮੱਗਰੀ ਸੁਰੱਖਿਆ ਪਾਲਸੀ ਹੈ, ਜੋ ਕਿ ਇਸ ਨੂੰ ਇਹ ਢੰਗ ਨਾਲ ਲੋਡ ਕਰਨ ਤੋਂ ਰੋਕਦੀ ਹੈ।
+neterror-short-desc-xfo-blocked = ਇਹ ਸਫ਼ੇ ‘ਤੇ X-ਫਰੇਮ-ਚੋਣਾਂ ਨੀਤੀ ਹੈ, ਜੋ ਕਿ ਇਸ ਨੂੰ ਇਹ ਪਰਸੰਗ ‘ਚ ਲੋਡ ਕਰਨ ਤੋਂ ਰੋਕਦੀ ਹੈ।
+neterror-short-desc-inadequate-security = ਵੈੱਬਸਾਈਟ ਨੇ ਸੁਰੱਖਿਆ ਦੇ ਅਢੁੱਕਵੇਂ ਪੱਧਰ ਉੱਤੇ ਸਮਝੌਤਾ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ ਹੈ।
+neterror-short-desc-network-protocol-error = { -brand-short-name } ਨੇ ਨੈੱਟਵਰਕ ਪਰੋਟੋਕੋਲ ਉਲੰਘਣ ਦਾ ਅਨੁਭਵ ਕੀਤਾ ਹੈ, ਜਿਸ ਦੀ ਮੁਰੰਮਤ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕਦੀ।
+neterror-short-desc-http-auth-scheme-disabled = ਸਾਈਟ ਵਲੋਂ ਮੰਗ ਕੀਤੇ ਪਰਮਾਣੀਕਰਨ ਢੰਗ ਨੂੰ ਤੁਹਾਡੀਆਂ ਕਨੈਕਸ਼ਨ ਸੈਟਿੰਗਾਂ ਵਲੋਂ ਅਸਮਰੱਥ ਕੀਤਾ ਹੋਇਆ ਹੈ।
+neterror-short-desc-basic-http-auth-disabled = ਸਾਈਟ ਦਾ ਦਿਖਾਵਾ ਕਰਕੇ ਕੋਈ ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਨੂੰ ਚੋਰੀ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰ ਸਕਦਾ ਹੈ। ਤੁਹਾਡੀ ਕਨੈਕਸ਼ਨ ਸੈਟਿੰਗਾਂ ਵੀ ਗਲਤ ਢੰਗ ਨਾਲ ਸੈੱਟ ਅੱਪ ਕੀਤੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ।
+neterror-short-desc-denied-port-access = ਸੁਰੱਖਿਆ ਕਾਰਨਾਂ ਕਰਕੇ ਦਿੱਤੇ ਪੋਰਟ ਨੰਬਰ ਤੇ ਪਹੁੰਚ ਤੇ ਪਾਬੰਦੀ ਹੈ।
+neterror-short-desc-coop-coep = ਇਸ ਸਫ਼ੇ ਦੀ ਸੁਰੱਖਿਆ ਸੰਰਚਨਾ ਪਿਛਲੇ ਸਫ਼ੇ ਨਾਲ ਨਾ ਮਿਲਦੀ ਹੋਣ ਕਰਕੇ ਇਸ ਨੂੰ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਗਿਆ ਹੈ।
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -89,21 +107,34 @@ neterror-short-desc-malformed-uri = ਜਾਂਚ ਕਰੋ ਕਿ URL ਠੀਕ 
 
 neterror-short-desc-file-not-found = ਫਾਈਲ { $url } ਲੱਭੀ ਨਹੀਂ ਜਾ ਸਕਦੀ ਹੈ। ਟਿਕਾਣੇ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਮੁੜ ਕੋਸ਼ਿਸ ਕਰੋ ਜੀ।
 neterror-short-desc-file-access-denied = { $url } ਉੱਤੇ ਫਾਈਲ ਪੜ੍ਹਨਯੋਗ ਨਹੀਂ ਹੈ।
+neterror-short-desc-http-error-page = { $url } ਨੇ ਗ਼ਲਤੀ ਦਿੱਤੀ ਹੈ।
+neterror-short-desc-server-error = { $url } ਨਾਲ ਆਰਜ਼ੀ ਤੌਰ ਉੱਤੇ ਸਮੱਸਿਆ ਹੋ ਸਕਦੀ ਹੈ ਜਾਂ ਇਸ ਨੂੰ ਬਦਲਿਆ ਗਿਆ ਹੋ ਸਕਦਾ ਹੈ।
+neterror-short-desc-corrupted-content = { $url } ਤੋਂ ਸਾਈਟ ਲਈ ਨੈੱਟਵਰਕ ਪਰੋਟੋਕਾਲ ਉਲੰਘਣ ਮਿਲਿਆ ਹੈ, ਜਿਸ ਦੀ ਮੁਰੰਮਤ ਨਹੀਂ ਹੋ ਸਕਦੀ ਹੈ।
+neterror-short-desc-invalid-header-value = { $url } ਵਲੋਂ ਖਾਲੀ ਅੱਖਰਾਂ ਨਾਲ ਵਾਪਸ ਭੇਜੇ ਹੈੱਡਰ ਦੀ ਵੈੱਬ ਸੁਰੱਖਿਆ ਮਿਆਰਾਂ ਮੁਤਾਬਕ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ।
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = { $hostname } ਨੂੰ ਲੱਭਿਆ ਨਹੀਂ ਸਕਿਆ। ਨਾਂ ਦੀ ਜਾਂਚ ਕਰਕੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।
+neterror-short-desc-net-timeout = { $hostname } ਨਾਲ ਸੰਪਰਕ ਕਰਨ ਦੌਰਾਨ ਸਮਾਂ ਅੰਤਰਾਲ ਸਮਾਪਤ ਹੋ ਗਿਆ ਹੈ।
+neterror-short-desc-malware-blocked = { $hostname } ਉਤੇ ਸਾਇਟ ਨੂੰ ਹਮਲਾਵਾਰ ਸਾਇਟ ਗਰਦਾਨਿਆ ਗਿਆ ਹੈ ਅਤੇ ਤੁਹਾਡੀਆਂ ਸੁਰੱਖਿਆ ਪਸੰਦ ਦੇ ਅਧਾਰ ਉੱਤੇ ਪਾਬੰਦੀ ਲਗਾਈ ਗਈ ਹੈ।
+neterror-short-desc-harmful-blocked = { $hostname } ਉਤੇ ਸਾਇਟ ਨੂੰ ਸੰਭਾਵਿਤ ਖ਼ਤਰ ਸਾਇਟ ਗਰਦਾਨਿਆ ਗਿਆ ਹੈ ਅਤੇ ਤੁਹਾਡੀਆਂ ਸੁਰੱਖਿਆ ਪਸੰਦ ਦੇ ਅਧਾਰ ਉੱਤੇ ਪਾਬੰਦੀ ਲਗਾਈ ਗਈ ਹੈ।
+neterror-short-desc-unwanted-blocked = { $hostname } ਤੋਂ ਸਾਈਟ ਨੂੰ ਬੇਲੋੜੇ ਸਾਫਟਵੇਅਰ ਵੰਡਣ ਵਾਲੀ ਵਜੋਂ ਗਰਦਾਨਿਆ ਗਿਆ ਹੈ ਅਤੇ ਤੁਹਾਡੀਆਂ ਸੁਰੱਖਿਆ ਪਸੰਦ ਦੇ ਅਧਾਰ ਉੱਤੇ ਪਾਬੰਦੀ ਲਗਾਈ ਗਈ ਹੈ।
+neterror-short-desc-deceptive-blocked = { $hostname } ਤੋਂ ਇਸ ਵੈੱਬ ਸਫ਼ੇ ਨੂੰ ਭਰਮਪੂਰਨ ਸਾਈਟ ਵਜੋਂ ਗਰਦਾਨਿਆ ਗਿਆ ਹੈ ਅਤੇ ਤੁਹਾਡੀਆਂ ਸੁਰੱਖਿਆ ਪਸੰਦਾਂ ਦੇ ਅਧਾਰ ਉੱਤੇ ਪਾਬੰਦੀ ਲਗਾਈ ਗਈ ਹੈ।
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = { $hostAndPort } ਨਾਲ ਕੁਨੈਕਸ਼ਨ ਬਣਾਉਣ ਦੌਰਾਨ ਇਸ ਲਈ ਇਨਕਾਰ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।
+neterror-short-desc-net-interrupt = ਕੁਨੈਕਸ਼ਨ { $hostAndPort } ਨਾਲ ਅਸਧਾਰਨ ਢੰਗ ਨਾਲ ਸਮਾਪਤ ਹੋ ਗਿਆ ਹੈ। ਕੁਝ ਡਾਟਾ ਤਬਦੀਲ ਹੋ ਚੁੱਕਿਆ ਹੋ ਸਕਦਾ ਹੈ।
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = ਹੇਠ ਦਿੱਤਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਪਰੋਟੋਕਾਲ ({ $protocols }) ਰਜਿਸਟਰ ਨਹੀਂ ਹੈ ਜਾਂ ਇਸ ਪ੍ਰਸੰਗ ਵਿੱਚ ਵਰਤਣ ਦੀ ਇਜ਼ਾਜ਼ਤ ਨਹੀਂ ਹੈ।
 
 ## Specific error messages
 
