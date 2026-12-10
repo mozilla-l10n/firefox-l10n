@@ -28,6 +28,12 @@ neterror-page-title = Kratafa atwe ehyia mfomso
 neterror-short-desc-redirect-loop = Ani-adane mbere ma saa URL yi aboro so. Yentumi antwe kratafa a worehwehwɛ no. Eyi tumi fi nkuki a wɔasi wɔn kwan.
 neterror-short-desc-net-reset = Deta biara nni saa dɔkomɛnte yi mu.
 neterror-short-desc-not-cached = Dɔkomɛnte yi nni hɔ bio.
+neterror-short-desc-net-offline = Yɛnntumi nnkyerɛ dɔkomɛnt yi wɔ bere a wo nni ahoma so. Wo pɛ sɛ wo kɔ ahoma so a, yi Yɛ Adwuma Ɔflaen nhyɛnso fi Fael mɛnu no ase.
+neterror-short-desc-is-printing = Dɔkumɛnt no renntumi nnsesa wɔ bere a wɔreprente anaaso ɛwɔ Prent Priviw mu.
+neterror-short-desc-proxy-resolve-failure = Entumi enhu prɔgsi somfo a wo hyehyɛɛe. San hwɛ wo prɔgsi nhyehyɛe yiye na san sɔ hwɛ.
+neterror-short-desc-proxy-connect-failure = Amma kɔnɛkhyɛn no ho kwan wɔ bere a wopɛ sɛ wo ne prɔgsi somfo a woahyehyɛ no edi nkitaho. Hwɛ wo prɔgsi nhyehyɛe na san-sɔ hwɛ.
+neterror-short-desc-unsafe-content-type = Firefox renntumi nnkyerɛ krataafa a wo pɛ sɛ wo hwɛ efiri sɛ krataafa no de fael sɛso bi a etumi haw adwene na ɔde yɛ edwuma. Yɛsrɛ wo bɔ wɔn a wɛbsaet no yɛ wɔn de amande.
+neterror-short-desc-denied-port-access = Pɔt aba no nni akwanya bio wɔ banbɔ nhehyɛe bi nti.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -40,6 +46,7 @@ neterror-short-desc-file-not-found = Yennhu { $url } fael no. San hwehwɛ bea no
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
 neterror-short-desc-net-timeout = Yɛyɛɛ sɛ yɛrefrɛ { $hostname } no, dwumadi no mbere atwa mu.
+neterror-short-desc-malware-blocked = Wo aka da sɛ { $hostname } yɛ saet bɔne a ɔhaw adwen nti { -brand-short-name } esiw no kwan ɛnam wo ara ankasa wo sikuriti nhyehyɛe so
 
 ## Short descriptions of page load errors
 ## Variables:
