@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = 연결의 보안이 유지되지 않을 수 있습니다
     .message = 특정 앱이나 서비스가 이 사이트에서 주고받는 암호화된 트래픽을 조회할 수 있습니다.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = URL이 맞는지 확인하고 다시 시도하세요.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } 파일을 찾을 수 없습니다. 위치를 확인하고 다시 시도하세요.
+neterror-short-desc-file-access-denied = { $url }의 파일을 읽을 수 없습니다.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name }가 어떠한 이유로 인하여 이 페이지를 읽을 수 없습니다.
