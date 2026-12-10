@@ -27,6 +27,12 @@ neterror-page-title = Хуудас дуудах алдаа
 
 neterror-short-desc-redirect-loop = Энэ хаягийн дамжуулалтын хязгаар дууссан байна. Шаардсан хуудсыг дуудах боломжгүй. Энэ нь күүкийг хааснаас болсон байж магадгүй.
 neterror-short-desc-net-reset = Энэ хуудсанд ямар ч өгөгдөл алга байна.
+neterror-short-desc-not-cached = Энэ мэдээллийг харах боломжгүй байна.
+neterror-short-desc-net-offline = Салангид үед энэ хуудсыг харуулах боломжгүй.
+neterror-short-desc-is-printing = Энэ хуудас Хэвлэгдэж байх үед юм уу Хэвлэх харагдацанд байх үед өөрчлөгдөж чадахгүй.
+neterror-short-desc-proxy-resolve-failure = Таны тохируулсан прокси сервер олдсонгүй. Прокси серверийн тохируулгыг шалгаад дахин оролдоно уу.
+neterror-short-desc-proxy-connect-failure = Таны тохируулсан прокси сервер лүү холбогдох оролдлого татгалзагдлаа. Прокси серверийн тохируулгыг шалгаад дахин оролдоно уу.
+neterror-short-desc-denied-port-access = Нууцлалын шалтгаанаар өгөгдсөн портын дугаар луу хандах боломжгүй.
 
 ## Short descriptions of page load errors
 ## Variables:
