@@ -50,6 +50,12 @@ downloads-file-deleted = ᱨᱮᱫ ᱢᱮᱴᱟᱣ ᱮᱱᱟ
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = ᱵᱟᱝ ᱵᱟᱲᱟᱭ ᱢᱟᱯ
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = ᱫᱩᱦᱲᱟᱹ ᱰᱟᱣᱱᱞᱚᱰ ᱢᱮ
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ᱚᱛᱩᱨ ᱟᱲᱜᱩ ᱵᱟᱹᱰᱨᱟᱹᱭ ᱢᱮ
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -94,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] ᱯᱟᱱᱛᱮᱤᱡ ᱨᱮ ᱫᱮᱠᱷᱟᱣ ᱢᱮ
            *[other] ᱯᱚᱴᱚᱢ ᱨᱮ ᱫᱮᱠᱷᱟᱣ ᱢᱮ
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] ᱧᱟᱢᱤᱡ ᱨᱮ ᱫᱮᱠᱷᱟᱣ ᱢᱮ
+       *[other] ᱯᱚᱴᱚᱢ ᱨᱮ ᱫᱮᱠᱷᱟᱣ ᱢᱮ
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -147,6 +158,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = ᱨᱮᱫᱽ ᱠᱷᱩᱞᱟᱹᱭ ᱢᱮ ᱟᱨᱵᱟᱝᱠᱷᱟᱱ ᱚᱪᱚᱜᱽ ᱢᱮ
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = ᱰᱷᱮᱨ ᱵᱤᱵᱨᱚᱬ ᱫᱮᱠᱷᱟᱣ ᱢᱮ
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = ᱨᱮᱫ ᱡᱷᱤᱡᱽ ᱢᱮ
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = ᱰᱷᱮᱨ ᱵᱤᱵᱨᱚᱬ ᱫᱮᱠᱷᱟᱣ ᱢᱮ
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -174,6 +191,12 @@ downloading-file-opens-in-some-time-2 =
     .value = ᱯᱩᱨᱟᱹᱣ ᱞᱮᱠᱷᱟᱱ ᱠᱷᱩᱞᱟᱹᱜᱼᱟ …
 downloading-file-click-to-open =
     .value = ᱯᱩᱨᱟᱹᱣ ᱞᱮᱠᱷᱟᱱ ᱠᱷᱩᱞᱟᱹᱜᱼᱟ
+downloading-file-opens-in-hours-and-minutes-3 = { $hours }ᱴᱟᱲᱟᱝ { $minutes }ᱴᱤᱯᱤᱡ ᱨᱮ ᱠᱷᱩᱞᱟᱹᱜ ᱠᱟᱱᱟ …
+downloading-file-opens-in-minutes-3 = { $minutes }ᱴᱤᱯᱤᱡ ᱨᱮ ᱠᱷᱩᱞᱟᱹᱜ ᱠᱟᱱᱟ…
+downloading-file-opens-in-minutes-and-seconds-3 = { $minutes }ᱴᱤᱯᱤᱡ { $seconds }ᱴᱤᱡ …
+downloading-file-opens-in-seconds-3 = { $seconds } ᱴᱤᱡ ᱨᱮ ᱠᱷᱩᱞᱟᱹᱜ ᱠᱟᱱᱟ …
+downloading-file-opens-in-some-time-3 = ᱯᱩᱨᱟᱹᱣ ᱞᱮᱠᱷᱟᱱ ᱠᱷᱩᱞᱟᱹᱜᱼᱟ …
+downloading-file-click-to-open-2 = ᱯᱩᱨᱟᱹᱣ ᱞᱮᱠᱷᱟᱱ ᱠᱷᱩᱞᱟᱹᱜᱼᱟ
 
 ##
 
