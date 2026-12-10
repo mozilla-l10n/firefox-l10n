@@ -26,11 +26,14 @@ a11y-action-cycle = Ciclo
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = banner
+a11y-landmark-complementary = conplementâ
 a11y-landmark-main = prinçipâ
 a11y-landmark-navigation = navegaçion
 a11y-landmark-search = riçerca
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Contegnuo HTML
@@ -46,6 +49,7 @@ a11y-role-definition = definiçion
 a11y-role-search-text-field = canpo de riçerca testo
 a11y-role-alert = avizo
 a11y-role-alert-dialog = barcon d'avizo
+a11y-role-dialog = dialogo
 a11y-role-article = articolo
 a11y-role-document = documento
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
@@ -61,3 +65,62 @@ a11y-role-timer = timer
 a11y-role-tooltip = conseggio
 a11y-role-separator = separatô
 a11y-role-tab-panel = panello feuggi
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = bara do menû
+a11y-android-role-scrollbar = bara de scorimento
+a11y-android-role-menupopup = menû popup
+a11y-android-role-pane = riquaddro
+a11y-android-role-toolbar = bara di strumenti
+a11y-android-role-statusbar = bara de stato
+a11y-android-role-columnheader = testâ da colònna
+a11y-android-role-rowheader = testâ da riga
+a11y-android-role-link = colegamento
+a11y-android-role-outline = feua da linia
+a11y-android-role-outlineitem = ògetto feua da linia
+a11y-android-role-propertypage = propietæ da pagina
+a11y-android-role-combobox = combo box
+a11y-android-role-spinbutton = pomello spin
+a11y-android-role-diagram = diagramma
+a11y-android-role-animation = animaçion
+a11y-android-role-buttonmenu = pomello menu
+a11y-android-role-whitespace = spaçio gianco
+a11y-android-role-pagetablist = lista di tab da pagina
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = contròlla i ògetti do menû
+a11y-android-role-radiomenuitem = ògetti do menû radio
+a11y-android-role-textcontainer = contenitô de testo
+a11y-android-role-togglebutton = pomello toggle
+a11y-android-role-treetable = tabella a erbo
+a11y-android-role-caption = titolo
+a11y-android-role-comboboxlist = lista de combo box
+a11y-android-role-comboboxoption = inpostaçioin da combo box
+a11y-android-role-imagemap = mappa da inmagine
+a11y-android-role-listboxoption = inpostaçioin da list box
+a11y-android-role-listbox = list box
+a11y-android-role-flatequation = flat equation
+a11y-android-role-definitionlist = elenco definiçioin
+a11y-android-role-mathmltable = tabella matematica
+a11y-android-role-mathmlcell = çella
+a11y-android-role-mathmlenclosed = drento
+a11y-android-role-mathmlfraction = fraçion
+a11y-android-role-mathmlroot = reixe
+a11y-android-role-mathmlsquareroot = reixe quadrâ
+a11y-android-role-subscript = pedice
+a11y-android-role-superscript = apice
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = levello da testâ { $level }
+a11y-android-state-required = obligatöio
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
