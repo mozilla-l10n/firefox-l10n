@@ -81,6 +81,23 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Prepričajte se, da je URL pravilen, in poskusite znova.
+neterror-short-desc-redirect-loop = Omejitev za preusmeritev za ta naslov je bila prekoračena. Ni mogoče naložiti zahtevane strani.
+neterror-short-desc-client-socket-misconfiguration = Odjemalec je napačno nastavljen in se ne zna povezati na ta strežnik.
+neterror-short-desc-net-reset = Dokument ne vsebuje podatkov.
+neterror-short-desc-not-cached = Ta dokument ni več na voljo.
+neterror-short-desc-net-offline = Tega dokumenta ni mogoče prikazati, ko ste brez povezave
+neterror-short-desc-is-printing = Dokumenta ne morete spremeniti, ko se tiska ali pa ste v predogledu tiskanja.
+neterror-short-desc-proxy-resolve-failure = Posrednika, ki ste ga navedli, ni mogoče najti. Prosim, preglejte nastavitve posrednika in poskusite znova.
+neterror-short-desc-proxy-connect-failure = Povezava do posrednika, ki ste ga nastavili, je bila zavrnjena. Prosim, preglejte nastavitve posrednika in poskusite znova.
+neterror-short-desc-unsafe-content-type = Strani, ki si jo želite ogledati, ni mogoče prikazati, ker je vsebovana v vrsti datoteke, ki je morda ni varno odpreti. O napaki obvestite lastnike spletne strani.
+neterror-short-desc-addon-blocked = Stran je zaradi vaše varnosti blokirana.
+neterror-short-desc-csp-blocked = Varnostna politika vsebine strani ne dovoljuje nalaganja v taki obliki.
+neterror-short-desc-xfo-blocked = Ta stran vsebuje pravilnik X-Frame-Options, ki ne dovoli prikaza strani na ta način.
+neterror-short-desc-inadequate-security = Spletno mesto se je poskusilo dogovoriti za neustrezno raven varnosti.
+neterror-short-desc-network-protocol-error = { -brand-short-name } je naletel na kršitev omrežnega protokola, ki je ni mogoče popraviti.
+neterror-short-desc-basic-http-auth-disabled = Nekdo, ki bi se izdajal za to spletno mesto, bi lahko poskušal ukrasti vaše podatke. Morda so tudi nastavitve povezave nepravilno nastavljene.
+neterror-short-desc-denied-port-access = Dostop do teh vrat je onemogočen zaradi varnostnih razlogov.
+neterror-short-desc-coop-coep = Ta stran se ni naložila, ker se zdi, da se njena varnostna nastavitev ne ujema s prejšnjo stranjo.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -88,21 +105,34 @@ neterror-short-desc-malformed-uri = Prepričajte se, da je URL pravilen, in posk
 
 neterror-short-desc-file-not-found = Datoteke { $url } ni mogoče najti. Preverite njen naslov in poskusite znova.
 neterror-short-desc-file-access-denied = Datoteke na naslovu { $url } ni mogoče brati.
+neterror-short-desc-http-error-page = { $url } je vrnil napako.
+neterror-short-desc-server-error = { $url } se ta trenutek morda sooča z napako ali pa je preseljen.
+neterror-short-desc-corrupted-content = Stran { $url } je naletela na kršitev omrežnega protokola, ki je ni mogoče popraviti.
+neterror-short-desc-invalid-header-value = { $url } je vrnila glavo s praznimi znaki, česar standardi spletne varnosti ne dovoljujejo.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = Strani { $hostname } ni mogoče najti. Preverite ime in poskusite znova.
+neterror-short-desc-net-timeout = Časovna omejitev za vzpostavitev povezave s stranjo { $hostname } je potekla.
+neterror-short-desc-malware-blocked = Spletna stran na naslovu { $hostname } je bila prijavljena kot napadalna in je zaradi vaših varnostnih nastavitev zavrnjena.
+neterror-short-desc-harmful-blocked = Spletna stran na naslovu { $hostname } je bila prijavljena kot morebitno škodljiva in je zaradi vaših varnostnih nastavitev zavrnjena.
+neterror-short-desc-unwanted-blocked = Spletna stran na naslovu { $hostname } je bila prijavljena, da ponuja neželeno programsko opremo, in je zaradi vaših varnostnih nastavitev zavrnjena.
+neterror-short-desc-deceptive-blocked = Ta spletna stran na { $hostname } je bila prijavljena kot zavajajoča in je bila zaradi vaših varnostnih nastavitev zavrnjena.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = Pri vzpostavljanju povezave s stranjo { $hostAndPort } je bila zahteva zavrnjena.
+neterror-short-desc-net-interrupt = Povezava s stranjo { $hostAndPort } se je nepričakovano uničila. Nekaj podatkov pa se je morda vendarle preneslo.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = Eden izmed protokolov ({ $protocols }) ni registriran ali ni dovoljen v tem okolju.
 
 ## Specific error messages
 
