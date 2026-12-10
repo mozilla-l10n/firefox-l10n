@@ -29,9 +29,68 @@ neterror-add-exception-button = Yal ass ttkemmil i usmel-a
 neterror-settings-button = Beddel iɣewwaṛen DNS
 neterror-view-certificate-link = Sken aselkin
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Akken nettwali, d iɣewwaṛen n tɣellist n uzeṭṭa-inek i d-yewwin ugur-a. Tebɣiḍ ad terreḍ iɣewwaṛen imezwar?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Ttxilek senqed URL ma yesseḥa sakin ɛreḍ tikelt nniḍen.
+neterror-short-desc-redirect-loop = Talast n uwehhi n tansa-yagi URL tezger. Asali yewḥel. Yezmer d akken asewḥel-agi yekka-d seg uzegrir iweḥlen.
+neterror-short-desc-net-reset = Isemli-yagi ur yegbir ara isefka.
+neterror-short-desc-not-cached = Isemli-yagi ur yezga-ara yella.
+neterror-short-desc-net-offline = Ur tezmireḍ ara ad twaliḍ isemli-a deg war tuqqna. Iwakken ad teqqneḍ, kkes aṛcam Mahel War Tuqqna seg umuɣ afaylu.
+neterror-short-desc-is-printing = Ur tezmireḍ ara a ţsnifleḍ isemli deg usiggez neɣ askan send asiggez.
+neterror-short-desc-proxy-resolve-failure = Aqeddac apṛuksi i t-sewleḍ ulac-it. Ma ulac aɣilif, senqed iɣewwaṛen sakin ɛṛeḍ tikelt nniḍen.
+neterror-short-desc-proxy-connect-failure = Tuqqna tettwagwi i unermis n uqeddac aseɣẓan apṛuksi i t-sewleḍ. Ma ulac aɣilif, senqed iɣewwaṛen-ik sakin ɛreḍ tikelt nniḍen.
+neterror-short-desc-unsafe-content-type = Asebter-agi i tebɣiḍ ad twaliḍ ur yizmir ara ad yettwasken, acku yegber tawsit n ufaylu tarussint. Ma ulac aɣilif nermes imawlan n usmel web ɣef ugur-yagi.
+neterror-short-desc-csp-blocked = Asebter-agi ɣur-s tasertit n tɣellist n ugbur it isweḥlen akken ad yali s tarrayt-agi.
+neterror-short-desc-xfo-blocked = Asebter-a yegber tasertit X-Frame-Options i t-yesseḥbasen seg walluy deg usatal-a.
+neterror-short-desc-inadequate-security = Asmel web yettaɛraḍ aswir n tɣellist ur iwatan ara.
+neterror-short-desc-network-protocol-error = { -brand-short-name } yemmuger-d azḍam n uneggaf n uẓeṭṭa ur yezmir ara ad iseggem.
+neterror-short-desc-denied-port-access = Ankcum ɣer tebburt d-iţunefken yensa ɣef sebba n  tɣellist.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Afaylu { $url } ulac-it. Ma ulac aɣilif, senqed adeg u ɛreḍ tikelt nniḍen.
+neterror-short-desc-file-access-denied = Afaylu deg { $url } ur ittwaɣar ara.
+neterror-short-desc-corrupted-content = Asmel { $url } yemmuger-d azḍam n uneggaf n uẓeṭṭa ur yezmir ara ad iseggem.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } ulac it. Ma ulac aɣilif senqed isem u ɛreḍ i tikelt nniḍen.
+neterror-short-desc-net-timeout = Tanzagt n tuqqna tezri  deg unermes n { $hostname }.
+neterror-short-desc-malware-blocked = Asmel web illan deg tansa { $hostname } ittwammel d akken d asmel n uẓḍam. Ihi ittusewḥel akken llan ismenyifen-inek n tɣellist.
+neterror-short-desc-harmful-blocked = Asmel web { $hostname } ittwammel d akken d yir asmel i teɣllist-i daɣen ittusewḥel akken llan ismenyifen-inek n tɣellist.
+neterror-short-desc-unwanted-blocked = Asmel web illan deg tansa { $hostname } ittwammel d akken igber yir iseɣẓanen. Ihi ittusewḥel akken llan ismenyifen-inek n tɣellist.
+neterror-short-desc-deceptive-blocked = Asmel web illan deg tansa { $hostname } ittwammel d akken d asmel n uẓḍam. Ihi, ittusewḥel akken llan ismenyifen-inek n tɣellist.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Tuqqna tgguma a ţteddu ma teɛreḍ a ţnermes { $hostAndPort }.
+neterror-short-desc-net-interrupt = Tuqqna ɣer { $hostAndPort } Tegzem akken ur terǧiḍ. Ahat ad ilin kra n isefka ig ţwaznen yakan.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Yiwen seg ineggafen-agi ({ $protocols }) mačči d aneggaf ussin neɣ d-win ittwasiregen deg umnaḍ-agi.
 
 ## Specific error messages
 
@@ -52,6 +111,12 @@ neterror-dns-not-found-offline-hint-header = <strong>Acu i tzemreḍ ad txedme�
 neterror-dns-not-found-offline-hint-different-device = Ɛreḍ tuqqna ɣef yibenk nniḍen.
 neterror-dns-not-found-offline-hint-modem = Senqed anajkas neɣ ameglay inek.
 neterror-dns-not-found-offline-hint-reconnect = Senser tuqqna sakin qqen ar Wi-Fi tikkelt-nniḍen.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
@@ -142,6 +207,9 @@ certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> ɣur-
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
 neterror-response-status-code = Tangalt n tuccḍa: { $responsestatus } { $responsestatustext }
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
