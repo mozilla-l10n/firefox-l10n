@@ -369,9 +369,8 @@ sidebar-syncedtabs-context-duplicate-tab-group =
 sidebar-syncedtabs-context-copy-tab-group-links =
     .label =
         { $linkCount ->
-            [1] Copier le lien dans le groupe
-            [one] Copier les { $linkCount } liens dans le groupe
-           *[other] Copier les { $linkCount } liens dans le groupe
+            [1] Copier le lien du groupe
+           *[other] Copier les { $linkCount } liens du groupe
         }
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.

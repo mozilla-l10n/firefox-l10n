@@ -87,7 +87,7 @@ certificate-viewer-uri = URI
 # A name in an X.500 directory, used as an alternative name of the certificate subject.
 certificate-viewer-directory-name = Nom de répertoire
 # An object identifier (OID) registered as an alternative name of the certificate subject.
-certificate-viewer-registered-id = pièce d’identité enregistrée
+certificate-viewer-registered-id = Identifiant enregistré
 certificate-viewer-subject-name = Nom du sujet
 certificate-viewer-issuer-name = Nom de l’émetteur
 certificate-viewer-validity = Validité

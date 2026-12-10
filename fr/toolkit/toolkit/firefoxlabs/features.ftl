@@ -103,5 +103,5 @@ experimental-features-resource-monitor =
 experimental-features-resource-monitor-description = Consultez directement dans le panneau latéral l’utilisation estimée de la mémoire et du processeur par vos onglets ouverts, et déchargez les onglets que vous n’utilisez pas pour libérer des ressources. <a data-l10n-name="connect">Donnez votre avis</a>
 # Copy Clean Link
 experimental-features-copy-clean-link =
-    .label = Définissez « Copier en mode propre le lien » comme option de copie par défaut
-experimental-features-copy-clean-link-description = Nettoyez automatiquement les éléments inutiles et les traqueurs de vos liens lorsque vous les copiez, en faisant de la fonctionnalité « Copier et nettoyer » le lien par défaut.
+    .label = Définir « Copier le lien nettoyé » comme mode de copie par défaut
+experimental-features-copy-clean-link-description = Supprime automatiquement les éléments superflus et les traqueurs de vos liens lorsque vous les copiez, faisant de la fonctionnalité « Copier le lien nettoyé » le mode de copie par défaut.
