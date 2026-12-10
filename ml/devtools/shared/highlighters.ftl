@@ -16,3 +16,6 @@ grid-row-column-positions = വരി { $row } / നിര { $column }
 # Text displayed in a button inside the "simple-highlighters-message" toolbox
 # notification. "Settings" here refers to the DevTools settings panel.
 simple-highlighters-settings-button = ക്രമീകരണങ്ങൾ തുറക്കുക
+# Text displayed in the Eyedropper, after a checkmark, when the user selects a
+# color and it is copied to the clipboard.
+eyedropper-color-copied = പകര്‍ത്തിയിരിയ്ക്കുന്നു
