@@ -40,6 +40,12 @@ downloads-cmd-show-menuitem-2 =
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = نامعلوم سائز
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = ڈاؤن لوڈ کی پھر کوشش کریں
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ڈاؤن لوڈ منسوخ کریں
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -136,6 +142,8 @@ downloading-file-opens-in-some-time-2 =
     .value = مکمل ہونے پر کھولیں…
 downloading-file-click-to-open =
     .value = مکمل ہونے پر کھولیں
+downloading-file-opens-in-some-time-3 = مکمل ہونے پر کھولیں…
+downloading-file-click-to-open-2 = مکمل ہونے پر کھولیں
 
 ##
 
