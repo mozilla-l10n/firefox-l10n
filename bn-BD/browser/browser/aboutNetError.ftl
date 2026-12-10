@@ -23,15 +23,18 @@ browser-neterror-short-desc-file-not-found = { $url } এর ফাইলটি 
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+browser-neterror-short-desc-dns-not-found = আমরা { $hostname } এ সার্ভারে সংযোগ করতে পারছি না।
 browser-neterror-short-desc-net-timeout = { $hostname } এর সার্ভারটি সংযোগ করতে অতিরিক্ত বেশি সময় নিচ্ছে।
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+browser-neterror-short-desc-connection-failure = { $hostAndPort } এর সার্ভারের সাথে সংযোগ স্থাপন করা সম্ভব হয়নি।
 browser-neterror-short-desc-net-interrupt = পাতা লোড করার সময় { $hostAndPort } এর সাথে সংযোগ বিঘ্নিত হয়েছে।
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+browser-neterror-short-desc-unknown-protocol-found = { -brand-short-name } জানেনা কিভাবে এই ঠিকানাটি খুলতে হবে, কারন প্রোটোকলগুলির মধে একটি ({ $protocols }) কোন প্রোগ্রামের সাথে যুক্ত নয় বা এই প্রেক্ষাপটে অনুমোদিত নয়।
