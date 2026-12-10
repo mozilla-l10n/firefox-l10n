@@ -160,6 +160,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     ჩანართი დარჩება გახსნილი.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = ჩანართების დახურვა
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = ამ გვერდის საჩვენებლად, { -brand-short-name } საჭიროებს მონაცემების ხელახლა გადაგზავნას, რის შედეგადაც უკვე შესრულებული გარკვეული მოქმედება (მაგალითად ფრაზის მოძიება, ანგარიშზე შესვლა ან შეკვეთის დადასტურება) განმეორდება.
+tabbrowser-confirm-repost-resend-button = ხელახლა გადაგზავნა
+
 ##
 
 # Variables:
