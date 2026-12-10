@@ -129,8 +129,8 @@ contextual-manager-passwords-remove-all-confirm =
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-confirm-button =
     { $total ->
-        [1] Odstrániť všetky
-        [one] Odstrániť všetky
+        [1] Odstrániť
+        [one] Odstrániť
         [few] Odstrániť všetky
        *[other] Odstrániť všetky
     }

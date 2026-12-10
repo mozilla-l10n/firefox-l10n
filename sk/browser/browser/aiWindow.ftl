@@ -24,7 +24,7 @@ menu-history-chats-recent =
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = Nová karta
 main-context-menu-open-link-new-smart-window-2 =
-    .label = Otvorené v novom { -smart-window-brand-name(case: "loc") }
+    .label = Otvoriť v novom { -smart-window-brand-name(case: "loc") }
     .accesskey = I
 
 ## Smart Window Toggle Button
@@ -224,7 +224,7 @@ aiwindow-fullpage-more =
 
 ## Sign out dialog
 
-fxa-signout-dialog-body-aiwindow = Synchronizované údaje zostanú vo vašom účte. Otvorením { -smart-window-brand-name(case: "gen", plural-form: "true") } prepnete na klasické okná.
+fxa-signout-dialog-body-aiwindow = Synchronizované údaje zostanú vo vašom účte. Otvorením { -smart-window-brand-name(case: "gen", plural-form: "true") } sa prepnú na klasické okná.
 
 ## Smart Window Toggle Button (in-page)
 

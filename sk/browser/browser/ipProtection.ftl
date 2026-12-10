@@ -322,7 +322,7 @@ ip-protection-bandwidth-warning-infobar-message-75 = <strong>Blížite sa k vyč
 ip-protection-bandwidth-warning-infobar-message-90 = <strong>Takmer máte minulé dáta VPN.</strong> Zostáva vám { $usageLeft } GB. Keď ich všetky miniete, vaša VPN sa pozastaví, kým sa vaše dáta nevynulujú v prvý deň nasledujúceho mesiaca.
 # Variables
 #   $usageLeft (number) - The amount of data a user has left in a month (in MB)
-ip-protection-bandwidth-warning-infobar-message-90-mb = <strong>Blížite sa k vášmu limitu pre dáta VPN.</strong> Zostáva vám { $usageLeft } GB. Keď ich všetky miniete, vaša VPN sa pozastaví, kým sa vaše dáta nevynulujú v prvý deň nasledujúceho mesiaca.
+ip-protection-bandwidth-warning-infobar-message-90-mb = <strong>Takmer ste minuli dáta VPN.</strong> Zostáva vám { $usageLeft } MB. Keď ich všetky miniete, vaša VPN sa pozastaví, kým sa vaše dáta nevynulujú v prvý deň nasledujúceho mesiaca.
 
 ## IP Protection Settings
 
@@ -468,7 +468,7 @@ ip-protection-bandwidth-left-this-month-mb = Tento mesiac zostáva { $usageLeft 
 # Variables
 #   $usageLeft (number) - The amount of data a user has left in a month (in MB)
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ip-protection-bandwidth-left-mb-1 = Zostáva <span data-l10n-name="usage">{ $usageLeft } MB</span> z { $maxUsage } MB
+ip-protection-bandwidth-left-mb-1 = Zostáva <span data-l10n-name="usage">{ $usageLeft } MB</span> z { $maxUsage } GB
 # Variables
 #   $usageLeft (number) - The amount of data a user has left in a month (in MB)
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)

@@ -591,7 +591,7 @@ popup-all-windows-shared = Všetky okná viditeľné na vašej obrazovke budú z
 
 ## WebRTC window or screen share tab switch warning
 
-sharing-warning-window = Zdieľate { -brand-short-name(case: "acc") }. Ostatní ľudia uvidia obsah každej karty, ktorú otvoríte.
+sharing-warning-window = Zdieľate { -brand-short-name(case: "acc") }. Ostatní ľudia uvidia, keď prepnete na novú kartu.
 sharing-warning-screen = Zdieľate celú svoju obrazovku. Ostatní ľudia uvidia obsah každej karty, ktorú otvoríte.
 sharing-warning-proceed-to-tab =
     .label = Prejsť na kartu
@@ -1410,7 +1410,7 @@ eme-notifications-drm-content-disabled-button =
 eme-notifications-drm-content-cdm-installing-message = { -brand-short-name } inštaluje komponenty potrebné na prehratie zvuku alebo videa na tejto stránke. Skúste to znova neskôr.
 decoder-doctor-no-codecs-linux-message = Na prehrávanie videa môže byť potrebné nainštalovať video kodeky.
 decoder-doctor-no-hw-acceleration-message = Pre zlepšenie kvality videa môže byť potrebné nainštalovať Media Feature Pack od Microsoftu.
-decoder-doctor-no-pulse-audio-message = Na prehrávanie hudby môže byť potrebné nainštalovať softvér PulseAudio.
+decoder-doctor-no-pulse-audio-message = Na prehrávanie zvuku bude možno potrebné nainštalovať softvér PulseAudio.
 decoder-doctor-unsupported-libavcodec-message = Verzia knižnice libavcodec môže byť zraniteľná alebo nie je podporovaná a na prehrávanie videa je potrebná jej aktualizácia.
 decoder-doctor-decode-error-message = Pri dekódovaní média sa vyskytla chyba.
 decoder-doctor-decode-warning-message = Pri dekódovaní média sa vyskytla chyba, ktorú možno opraviť.

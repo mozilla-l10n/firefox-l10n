@@ -85,7 +85,7 @@ un-refresh-page-title = Chcete namiesto toho { $BrandShortName } obnoviť?
 un-refresh-page-explanation =
     Ak máte problémy s aplikáciou { $BrandShortName }, jej obnovenie môže tieto problémy vyriešiť.
     
-    Obnovené budú predvolené nastavenia a budú odstránené doplnky.
+    Obnovené budú predvolené nastavenia a budú odstránené doplnky. Začnite odznova a získajte optimálny výkon.
 un-refresh-learn-more = Ďalšie informácie
     .accesskey = Ď
 un-refresh-button = Obnoviť { $BrandShortName }

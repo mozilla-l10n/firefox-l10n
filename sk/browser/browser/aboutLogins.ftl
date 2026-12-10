@@ -195,8 +195,8 @@ about-logins-confirm-delete-dialog-confirm-button = Odstrániť
 
 about-logins-confirm-remove-all-dialog-confirm-button-label =
     { $count ->
-        [1] Odstrániť všetky
-        [one] Odstrániť všetky
+        [1] Odstrániť
+        [one] Odstrániť
         [few] Odstrániť všetky
        *[other] Odstrániť všetky
     }

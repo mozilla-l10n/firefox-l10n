@@ -209,7 +209,7 @@ webconsole-filtered-messages-by-text-tooltip =
         [few] { $count } položky skryté textovým filtrom
        *[other] { $count } položiek skrytých textovým filtrom
     }
-webconsole-close-split-console-button-tooltip = Zavrie konzolu (Esc)
+webconsole-close-split-console-button-tooltip = Zavrie rozdelenú konzolu (Esc)
 
 ## Filter buttons, used to show or hide each category of messages.
 
@@ -351,7 +351,7 @@ webconsole-input-open-javascript-file-filter = Súbory typu JavaScript
 # Name used for the main thread of execution of the page in the evaluation
 # context selector.
 webconsole-input-selector-top = Hlavné
-webconsole-input-selector-tooltip = Zvoľte kontext hodnotenia
+webconsole-input-selector-tooltip = Zvoľte kontext vyhodnocovania
 
 ## Labels of groups of similar warnings.
 

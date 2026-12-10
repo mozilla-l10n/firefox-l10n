@@ -71,7 +71,7 @@ animation-inspector-some-properties-on-compositor = Niektoré vlastnosti animác
 
 animation-inspector-css-animation-name = { $name } - animácia CSS
 animation-inspector-css-transition-name = { $name } - prechod CSS
-animation-inspector-script-animation-name = { $name } - skript animácie
+animation-inspector-script-animation-name = { $name } - skriptová animácia
 animation-inspector-script-animation-unnamed = Skript animácie
 
 ##

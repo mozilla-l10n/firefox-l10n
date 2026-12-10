@@ -614,6 +614,10 @@ search-default-engine =
 
 sync-group-label =
     .label = Samstilling
+account-sync-section =
+    .heading = Reikningur og samstilling
+pane-account-sync-title2 = Reikningur og samstilling
+    .title = Reikningur og samstilling
 
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").

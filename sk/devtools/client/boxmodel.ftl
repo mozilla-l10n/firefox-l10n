@@ -26,7 +26,7 @@ boxmodel-properties-show-label = Zobraziť
 # in front of the DOM node that is its offset parent.
 boxmodel-offset-parent = posunutie
 # Tooltip for the boxmodel-offset-parent label.
-boxmodel-offset-parent-title = Posunutie rodiča vybratého prvku
+boxmodel-offset-parent-title = Rodičovský prvok posunutia vybratého prvku
 # Dimensions of the selected element, e.g. 100×200.
 # Variables:
 #   $width (String): The width of the selected element.

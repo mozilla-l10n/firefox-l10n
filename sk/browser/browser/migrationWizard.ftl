@@ -69,7 +69,7 @@ migration-no-permissions-instructions-step1 = Zvoľte tlačidlo “Pokračovať�
 #  $permissionsPath (String): the file system path that the user will need to grant read permission to.
 migration-no-permissions-instructions-step2-2 =
     { PLATFORM() ->
-        [macos] V dialógovom okne na výber súborov zvoľte “Vybrať”
+        [macos] V dialógovom okne na výber súborov zvoľte “Otvoriť”
        *[other] V dialógovom okne na výber súborov prejdite do priečinka <code>{ $permissionsPath }</code> a zvoľte “Vybrať”
     }
 # The second step in getting permissions to read data for the selected
