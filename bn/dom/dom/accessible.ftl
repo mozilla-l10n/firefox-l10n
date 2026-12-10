@@ -83,6 +83,7 @@ a11y-android-role-superscript = সুপারস্ক্রিপ্ট
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = শিরোনাম স্তর { $level }
+a11y-android-state-required = আবশ্যকীয়
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
