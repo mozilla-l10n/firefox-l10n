@@ -158,6 +158,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = Clauder schedas duplicate?
 tabbrowser-confirm-close-all-duplicate-tabs-text = Nos claudera le schedas duple i iste fenestra. Le ultime scheda active restara aperte.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Clauder schedas
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Pro monstrar iste pagina, { -brand-short-name } debe inviar informationes que repetera qualcunque action (tal como un recerca o un confirmation de compra) que ha essite exequite previemente.
+tabbrowser-confirm-repost-resend-button = Reinviar
+
 ##
 
 # Variables:
