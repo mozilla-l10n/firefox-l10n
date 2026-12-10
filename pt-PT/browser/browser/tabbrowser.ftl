@@ -160,6 +160,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     ativo irá permanecer aberto.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Fechar separadores
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Para mostrar esta página, o { -brand-short-name } tem de enviar informação que irá repetir qualquer ação (como uma pesquisa ou confirmação de uma encomenda) que foi realizada anteriormente.
+tabbrowser-confirm-repost-resend-button = Reenviar
+
 ##
 
 # Variables:
