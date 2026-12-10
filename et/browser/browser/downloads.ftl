@@ -50,6 +50,12 @@ downloads-file-deleted = Fail kustutati
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Tundmatu suurus
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Proovi uuesti alla laadida
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Katkesta allalaadimine
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -94,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Kuva Finderis
            *[other] Ava faili sisaldav kaust
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Kuva Finderis
+       *[other] Ava faili sisaldav kaust
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -147,6 +158,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Ava või kustuta fail
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Kuva rohkem teavet
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Ava fail
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Kuva rohkem teavet
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -174,6 +191,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Avatakse allalaadimise lõppemisel…
 downloading-file-click-to-open =
     .value = Avatakse allalaadimise lõppemisel
+downloading-file-opens-in-hours-and-minutes-3 = Avatakse { $hours }t { $minutes }m pärast…
+downloading-file-opens-in-minutes-3 = Avatakse { $minutes }m pärast…
+downloading-file-opens-in-minutes-and-seconds-3 = Avatakse { $minutes }m { $seconds }s pärast…
+downloading-file-opens-in-seconds-3 = Avatakse { $seconds }s pärast…
+downloading-file-opens-in-some-time-3 = Avatakse allalaadimise lõppemisel…
+downloading-file-click-to-open-2 = Avatakse allalaadimise lõppemisel
 
 ##
 
