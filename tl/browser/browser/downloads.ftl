@@ -47,6 +47,12 @@ downloads-file-moved-or-missing = Ang file ay nailipat or nawala na
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Di alam kung gaano kalaki
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Ulitin ang Download
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Itigil ang Download
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -139,6 +145,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Buksan o Alisin ang File na ito
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Ipakita ang iba pang impormasyon
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Magbukas ng File
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Ipakita ang iba pang impormasyon
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -166,6 +178,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Magbubukas kapag nakumpleto…
 downloading-file-click-to-open =
     .value = Buksan kapag nakumpleto
+downloading-file-opens-in-hours-and-minutes-3 = Magbubukas sa loob ng { $hours } oras { $minutes } minuto…
+downloading-file-opens-in-minutes-3 = Magbubukas sa loob ng { $minutes } minuto…
+downloading-file-opens-in-minutes-and-seconds-3 = Magbubukas sa loob ng { $minutes } minuto { $seconds } segundo…
+downloading-file-opens-in-seconds-3 = Magbubukas sa loob ng { $seconds } segundo…
+downloading-file-opens-in-some-time-3 = Magbubukas kapag nakumpleto…
+downloading-file-click-to-open-2 = Buksan kapag nakumpleto
 
 ##
 
