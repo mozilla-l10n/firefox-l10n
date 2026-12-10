@@ -72,9 +72,16 @@ a11y-role-tab-panel = ట్యాబు ప్యానెల్
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = రూట్
+a11y-android-role-mathmlsquareroot = వర్గమూలం
+a11y-android-role-subscript = సబ్‌స్క్రిప్ట్
+a11y-android-role-superscript = అధిలిపి
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = శీర్షిక స్థాయి { $level }
 a11y-android-state-required = కావలసిన
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
