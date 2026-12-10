@@ -919,6 +919,10 @@ urlbar-result-flight-status-status-ontime = I rute
 urlbar-result-flight-status-status-inflight = I lufta
 urlbar-result-flight-status-status-arrived = Framkome
 urlbar-result-flight-status-status-cancelled = Kansellert
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Forseinka til { $departureEstimatedTime }
 # Example: 30 min left
 # Variables:
 #   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
@@ -1835,6 +1839,7 @@ trustpanel-clear-cookies-subview-button-cancel = Avbryt
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header-redesign =
     .title = Slett nettstad-data for { $host }
+trustpanel-clear-cookies-description-redesign = Du blir logga ut av nettstadar. Det kan hende at handlekorger blir tømde.
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
@@ -1843,6 +1848,9 @@ trustpanel-site-information-header =
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-connection-info-header =
     .title = Tilkoplingsinformasjon for { $host }
+trustpanel-connection-secure = Tilkoplinga til denne nettstaden er sikker.
+trustpanel-connection-not-secure = Tilkoplinga til denne nettstaden er ikkje sikker.
+trustpanel-connection-not-secure-description = Unngå å skrive inn opplysningar som passord eller kredittkortinformasjon for å redusere risikoen for at dei blir stolne.
 trustpanel-siteinformation-morelink = Meir informasjon om nettstaden
 trustpanel-blocker-see-all = Vis alle
 trustpanel-blocker-see-trackers-button = Sjå sporarar
@@ -1862,6 +1870,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } sporar blokkert
        *[other] { $count } sporarar blokkerte
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } sporar blokkert på denne nettsaden
+       *[other] { $count } sporarar blokkerte på denne nettsaden
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Ingen sporarar funne på denne nettstaden
+urlbar-trust-icon-tracking-protection-off-tooltip = Sporingsvern er slått av for denne nettstaden
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1872,6 +1889,14 @@ trustpanel-tracking-header = { -brand-product-name } tillét dette slik at netts
 trustpanel-tracking-description = Utan sporarar kan det hende at enkelte knappar, skjema og innloggingsfelt ikkje fungerer.
 trustpanel-insecure-section-header = Tilkoplinga di er ikkje trygg
 trustpanel-insecure-description = Dataa du sender til denne nettstaden er ikkje krypterte. Dei kan bli sett, stolne eller endra.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Fungerer ikkje nettstaden? Prøv desse stega.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Slå av desse for å sjå om det løyser problemet:
 trustpanel-report-broken-site-button = Rapporter problem med ein nettstad
 trustpanel-list-label-tracking-cookies =
     { $count ->
@@ -1970,6 +1995,14 @@ urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } gjer de
 trustpanel-site-issue-step-extensions = Utvidingar
 trustpanel-site-issue-step-vpn = Innebygd VPN
 trustpanel-site-issue-step-etp = Utvida sporingsvern
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] { -brand-short-name } blokkerte <span data-l10n-name="count">{ $count }</span> sporar på denne nettstaden
+       *[other] { -brand-short-name } blokkerte <span data-l10n-name="count">{ $count }</span> sporarar på denne nettstaden
+    }
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
