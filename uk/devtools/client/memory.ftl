@@ -142,7 +142,7 @@ memory-heap-no-difference = Немає відмінностей між осно�
 # Displayed when no objects match the filter.
 memory-heap-none-match = Немає збігів.
 memory-heap-empty = Порожньо.
-memory-heap-no-allocation-stacks = Не знайдено алокації стеків. Запис алокації стеків перед створенням знімку купи.
+memory-heap-no-allocation-stacks = Не знайдено стеків викликів. Записуйте стеки викликів перед створенням знімка.
 
 ## Column headers of the Aggregate, Dominators and individual objects views
 

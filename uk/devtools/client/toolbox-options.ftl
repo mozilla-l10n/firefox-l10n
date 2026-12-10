@@ -25,7 +25,7 @@ options-select-dev-tools-theme-label = Теми
 ## Inspector section
 
 # The heading
-options-context-inspector = Ревізор
+options-context-inspector = Інспектор
 # The label for the checkbox option to show user agent styles
 options-show-user-agent-styles-label = Показати стилі браузера
 options-show-user-agent-styles-tooltip =

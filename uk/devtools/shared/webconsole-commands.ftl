@@ -31,7 +31,7 @@ webconsole-commands-copy-error = Не вдалося виконати коман
 # Displayed when the :block command is successful.
 # Variables:
 #   $url (String) - The URL filter.
-webconsole-commands-blocked-url = Запити до URL, що містять “{ $url }” тепер блокуються
+webconsole-commands-blocked-url = Запити до URL, що містять “{ $url }”, тепер блокуються
 # Displayed when the :unblock command is successful.
 # Variables:
 #   $url (String) - The URL filter.
