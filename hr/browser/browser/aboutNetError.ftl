@@ -21,6 +21,7 @@ browser-neterror-short-desc-file-not-found = { -brand-short-name } ne može pron
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+browser-neterror-short-desc-dns-not-found = Ne možemo se povezati sa serverom na { $hostname }.
 
 ## Short descriptions of page load errors
 ## Variables:
