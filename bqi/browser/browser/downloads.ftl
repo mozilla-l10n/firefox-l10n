@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = دانلودا
 downloads-panel =
     .aria-label = دانلودا
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = دانلودا
 
 ##
 
@@ -258,6 +263,16 @@ downloads-state-failed = شکست خرد
 downloads-state-paused = واڌاشتن
 downloads-state-canceled = لقو وابیڌه
 downloads-state-completed = ٱنجوم وابی
+
+## These strings are shown in the status line and in the details sub-panel
+## for some types of blocked downloads.
+
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads
