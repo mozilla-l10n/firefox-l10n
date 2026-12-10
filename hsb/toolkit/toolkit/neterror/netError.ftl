@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = Waš zwisk snano priwatny njeje
     .message = Nałoženje abo słužby móže waš zaklučowany wobchad z tutoho sydła widźeć.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Přepruwujće prošu, hač URL je korektny a spytajće hišće raz.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Dataja { $url } njeda so namakać. Prošu přepruwujće městno a spytajće hišće raz.
+neterror-short-desc-file-access-denied = Dataja na { $url } čitajomna njeje.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } njemóže tutu stronu z někajkeje přičiny začitać.
