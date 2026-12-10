@@ -31,9 +31,49 @@ neterror-add-exception-button = ดำเนินการต่อสำหร
 neterror-settings-button = เปลี่ยนการตั้งค่า DNS
 neterror-view-certificate-link = ดูใบรับรอง
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = ดูเหมือนว่าการตั้งค่าความปลอดภัยเครือข่ายของคุณอาจเป็นสาเหตุของสิ่งนี้ คุณต้องการเรียกคืนการตั้งค่าเริ่มต้นหรือไม่?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = โปรดตรวจสอบว่า URL ถูกต้องและลองอีกครั้ง
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = ไม่พบไฟล์ { $url } โปรดตรวจสอบตำแหน่งที่ตั้งและลองอีกครั้ง
+neterror-short-desc-file-access-denied = ไฟล์ที่ { $url } ไม่สามารถอ่านได้
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-malware-blocked = ไซต์ที่ { $hostname } ถูกรายงานว่าเป็นไซต์รุกรานและถูกปิดกั้นตามค่าปรับแต่งความปลอดภัยของคุณ
+neterror-short-desc-harmful-blocked = ไซต์ที่ { $hostname } ถูกรายงานว่าเป็นไซต์ที่อาจเป็นอันตรายและถูกปิดกั้นตามค่าปรับแต่งความปลอดภัยของคุณ
+neterror-short-desc-unwanted-blocked = ไซต์ที่ { $hostname } ถูกรายงานว่าแจกจ่ายซอฟต์แวร์ไม่พึงประสงค์และถูกปิดกั้นตามค่าปรับแต่งความปลอดภัยของคุณ
+neterror-short-desc-deceptive-blocked = หน้าเว็บนี้ที่ { $hostname } ถูกรายงานว่าเป็นไซต์หลอกลวงและถูกปิดกั้นตามค่าปรับแต่งความปลอดภัยของคุณ
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
 
 ## Specific error messages
 
@@ -62,6 +102,12 @@ neterror-dns-not-found-offline-hint-header = <strong>คุณสามารถ
 neterror-dns-not-found-offline-hint-different-device = ลองเชื่อมต่อบนอุปกรณ์อื่น
 neterror-dns-not-found-offline-hint-modem = ตรวจสอบโมเด็มหรือเราเตอร์ของคุณ
 neterror-dns-not-found-offline-hint-reconnect = ตัดการเชื่อมต่อแล้วเชื่อมต่อกับ Wi-Fi อีกครั้ง
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
 
 ## TRR-only specific messages
 ## Variables:
