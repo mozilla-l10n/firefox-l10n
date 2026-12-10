@@ -147,6 +147,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = ເປີດໄຟລ ຫລື ລົບໄຟລ
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = ສະແດງຂໍ້ມູນເພີ່ມເຕີມ
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = ເປີດໄຟລ໌
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = ສະແດງຂໍ້ມູນເພີ່ມເຕີມ
 # Displayed when hovering a complete download, indicates that it's possible to
