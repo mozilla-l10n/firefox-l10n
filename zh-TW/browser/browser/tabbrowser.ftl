@@ -134,6 +134,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = 要關閉重複開啟的分�
 tabbrowser-confirm-close-all-duplicate-tabs-text = 將關閉此視窗中重複的分頁，只保留最後使用的分頁。
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = 關閉分頁
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = { -brand-short-name } 必須重新傳送先前送過的資料才能顯示此網頁。這會重做一次所有事情（像是搜尋或線上購物）。
+tabbrowser-confirm-repost-resend-button = 重新傳送
+
 ##
 
 # Variables:
