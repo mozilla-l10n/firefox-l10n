@@ -30,6 +30,8 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = 新增網站
+containers-site-window-edit =
+    .title = 編輯網站
 containers-site-label =
     .label = 網站
     .placeholder = example.com

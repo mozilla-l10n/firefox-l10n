@@ -104,7 +104,7 @@ permissions-exceptions-cookie-desc = Na tomto mieste môžete určiť, ktoré st
 
 permissions-exceptions-shutdown-clearing-window =
     .style = { permissions-window2.style }
-    .title = Výnimky – Vymazať históriu pri vypnutí
+    .title = Výnimky – Vymazanie histórie pri ukončení
 permissions-exceptions-shutdown-clearing-desc = Môžete určiť, ktoré webové stránky si uchovajú svoje údaje, keď { -brand-short-name } vymaže históriu pri zatvorení. Zadajte presnú adresu stránky, ktorú chcete spravovať, a potom kliknite na tlačidlo Povoliť.
 
 ## Exceptions - HTTPS-Only Mode

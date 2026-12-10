@@ -738,7 +738,7 @@ newtab-menu-show-privacy-info = Naši sponzori a vaše súkromie
 newtab-menu-report = Nahlásiť
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
-newtab-menu-section-block = Blokovať
+newtab-menu-section-block = Zakázať
 # "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow-topic = Prestať sledovať

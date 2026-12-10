@@ -14,7 +14,7 @@ storage-table-empty-text = Pre aktuálnu stránku nie sú dostupné žiadne úda
 storage-table-type-cookies-hint = Súbory cookie môžete zobraziť a upraviť zvolením servera. <a data-l10n-name="learn-more-link">Ďalšie informácie</a>
 # Hint shown when the local storage type is selected. Clicking the link will open
 # https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
-storage-table-type-localstorage-hint = Miestne úložisko môžete zobraziť a upraviť zvolením servera. <a data-l10n-name="learn-more-link"> Ďalšie informácie </a>
+storage-table-type-localstorage-hint = Lokálne úložisko môžete zobraziť a upraviť zvolením servera. <a data-l10n-name="learn-more-link">Ďalšie informácie</a>
 # Hint shown when the session storage type is selected. Clicking the link will open
 # https://source.firefox.dev/docs/devtools-user/storage_inspector/local_storage_session_storage/
 storage-table-type-sessionstorage-hint = Úložisko relácie môžete zobraziť a upraviť zvolením servera. <a data-l10n-name="learn-more-link">Ďalšie informácie</a>
