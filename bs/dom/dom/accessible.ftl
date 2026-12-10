@@ -95,6 +95,43 @@ a11y-input-color-value = { $red }% crvena { $green }% zelena { $blue }% plava
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = traka sa menijem
+a11y-android-role-scrollbar = traka sa skrolom
+a11y-android-role-menupopup = menu popup
+a11y-android-role-pane = pane
+a11y-android-role-toolbar = alatna traka
+a11y-android-role-statusbar = statusna traka
+a11y-android-role-columnheader = zaglavlje kolone
+a11y-android-role-rowheader = zaglavlje reda
+a11y-android-role-link = link
+a11y-android-role-outline = outline
+a11y-android-role-outlineitem = outline stavka
+a11y-android-role-propertypage = stranica osobine
+a11y-android-role-combobox = kombo box
+a11y-android-role-spinbutton = spin dugme
+a11y-android-role-diagram = dijagram
+a11y-android-role-animation = animacija
+a11y-android-role-buttonmenu = meni dugmeta
+a11y-android-role-whitespace = white space
+a11y-android-role-pagetablist = lista tabova stranica
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = check menu stavka
+a11y-android-role-radiomenuitem = radio menu stavka
+a11y-android-role-textcontainer = saržavalac teksta
+a11y-android-role-togglebutton = toggle dugme
+a11y-android-role-treetable = tree tabela
+a11y-android-role-caption = caption
+a11y-android-role-comboboxlist = kombo box lista
+a11y-android-role-comboboxoption = kombo box opcija
+a11y-android-role-imagemap = mapa slike
+a11y-android-role-listboxoption = list box opcija
+a11y-android-role-listbox = list box
+a11y-android-role-flatequation = flat jednačina
+a11y-android-role-definitionlist = lista definicija
+a11y-android-role-mathmltable = matematička tabela
+a11y-android-role-mathmlcell = ćelija
+a11y-android-role-mathmlenclosed = ograđeno
+a11y-android-role-mathmlfraction = razlomak
 a11y-android-role-mathmlroot = korijen
 a11y-android-role-mathmlsquareroot = kvadratni korijen
 a11y-android-role-subscript = subscript
@@ -105,6 +142,7 @@ a11y-android-role-superscript = superscript
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = heading nivo { $level }
+a11y-android-state-required = potreban
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
