@@ -26,11 +26,14 @@ a11y-action-cycle = Umjikelo
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = ibhena
+a11y-landmark-complementary = njengesipho
 a11y-landmark-main = phambili
 a11y-landmark-navigation = ufuniselo
 a11y-landmark-search = khangela
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = Isiqulatho se-HTML
@@ -57,3 +60,18 @@ a11y-role-timer = isibali-xesha
 a11y-role-tooltip = i-tooltip
 a11y-role-separator = isihlukanisi
 a11y-role-tab-panel = ithebhu yephaneli
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+
+## Object descriptions and states announced by TalkBack on Android.
+
+a11y-android-state-required = funekayo
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
