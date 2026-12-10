@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = xoá thông tin phương thức
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } đang cố gắng xóa thông tin phương thức thanh toán đã lưu. Vui lòng xác nhận quyền truy cập vào tài khoản Windows này bên dưới.
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name } đang cố gắng xóa thông tin phương thức thanh toán đã lưu.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Tùy chọn tự động điền mẫu
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Tùy chọn tự động điền mẫu
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = Không bao giờ lưu thẻ
     .accessKey = N
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Cập nhật thẻ?
 credit-card-update-doorhanger-description = Thẻ sẽ được cập nhật:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = { -brand-short-name } m
 credit-card-capture-dismiss-button =
     .label = Bỏ qua
     .accessKey = D
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =
