@@ -50,6 +50,12 @@ downloads-file-deleted = File eliminât
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Dimension no cognossude
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Torne prove a discjariâ
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Anule discjariament
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -94,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Mostre in Finder
            *[other] Mostre te cartele
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Mostre in Finder
+       *[other] Mostre te cartele
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -147,6 +158,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Vierç o elimine file
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Mostre plui informazions
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Vierç file
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Mostre plui informazions
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -174,6 +191,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Al vignarà viert a pene completât…
 downloading-file-click-to-open =
     .value = Al vignarà viert a pene che al sarà completât
+downloading-file-opens-in-hours-and-minutes-3 = Al vignarà viert chi di { $hours }h { $minutes }m…
+downloading-file-opens-in-minutes-3 = Al vignarà viert chi di { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = Al vignarà viert chi di { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = Al vignarà viert chi di { $seconds }s…
+downloading-file-opens-in-some-time-3 = Al vignarà viert a pene completât…
+downloading-file-click-to-open-2 = Al vignarà viert a pene che al sarà completât
 
 ##
 
