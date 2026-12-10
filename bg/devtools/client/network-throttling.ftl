@@ -23,3 +23,4 @@ network-throttling-no-throttling = Неограничено
 ##   $uploadUnit (String): The unit of the upload speed, "Kbps" or "Mbps".
 ##   $latency (String): The latency, in milliseconds.
 
+network-throttling-profile-description = изтеглено{ $downloadValue } { $downloadUnit }, изпратено { $uploadValue } { $uploadUnit }, забавяне { $latency } мс
