@@ -35,6 +35,12 @@ downloads-file-moved-or-missing = S'ha tresladau lo fichero u no existe
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Mida desconoixida
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Reintentar la descarga
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Cancelar la descarga
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -121,6 +127,11 @@ downloading-file-opens-in-seconds-2 =
     .value = S'ubrirá d'aquí a { $seconds }s…
 downloading-file-opens-in-some-time-2 =
     .value = S'ubrirá quan remate la descarga…
+downloading-file-opens-in-hours-and-minutes-3 = S'ubrirá d'aquí a { $hours }h { $minutes }m…
+downloading-file-opens-in-minutes-3 = S'ubrirá d'aquí a { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = S'ubrirá d'aquí a { $minutes }m { $seconds }s…
+downloading-file-opens-in-seconds-3 = S'ubrirá d'aquí a { $seconds }s…
+downloading-file-opens-in-some-time-3 = S'ubrirá quan remate la descarga…
 
 ##
 
