@@ -57,6 +57,12 @@ downloads-file-blocked-and-deleted = Soubor zahozen (blokován)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Neznámá velikost
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Opakovat stahování
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Zrušit stahování
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -101,6 +107,11 @@ downloads-cmd-show-panel-2 =
             [macos] Zobrazit ve Finderu
            *[other] Otevřít složku
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Zobrazit ve Finderu
+       *[other] Otevřít složku
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -187,6 +198,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Otevře se po dokončení stahování…
 downloading-file-click-to-open =
     .value = Otevřít po dokončení stahování
+downloading-file-opens-in-hours-and-minutes-3 = Otevře se za { $hours } h { $minutes } m…
+downloading-file-opens-in-minutes-3 = Otevře se za { $minutes } m…
+downloading-file-opens-in-minutes-and-seconds-3 = Otevře se za { $minutes } m { $seconds } s…
+downloading-file-opens-in-seconds-3 = Otevře se za { $seconds } s…
+downloading-file-opens-in-some-time-3 = Otevře se po dokončení stahování…
+downloading-file-click-to-open-2 = Otevřít po dokončení stahování
 
 ##
 
