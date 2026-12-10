@@ -163,6 +163,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     A aba com atividade mais recente ficará aberta.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Fechar abas
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Para exibir esta página, o { -brand-short-name } precisa enviar informações que repetirão qualquer ação (como uma pesquisa ou confirmação de compra) efetuada anteriormente.
+tabbrowser-confirm-repost-resend-button = Reenviar
+
 ##
 
 # Variables:
