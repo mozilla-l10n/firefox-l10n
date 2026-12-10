@@ -154,6 +154,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Otevřít nebo odstranit soubor
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Zobrazit více informací
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Otevřít soubor
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Zobrazit více informací
 # Displayed when hovering a complete download, indicates that it's possible to
