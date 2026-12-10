@@ -28,3 +28,10 @@ dom-svg-reference-loop = SVG <{ $tagName }> cu ID-ul “{ $id }” are o buclă 
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Un lanț de referință SVG <{ $tagName }> care este prea lung a fost abandonat la elementul cu ID-ul „{ $id }”.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Conexiunea a fost refuzată la încercarea de contactare { $url }.
+dom-connection-interrupted = Conexiunea cu { $url } s-a întrerupt. Este posibil să se fi transferat ceva date.
