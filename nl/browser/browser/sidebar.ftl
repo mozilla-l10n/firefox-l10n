@@ -360,6 +360,19 @@ sidebar-bookmarks-title = Bladwijzers
 # Label for a tab group from another device that has no name.
 sidebar-syncedtabs-tab-group-unnamed =
     .label = Naamloze groep
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = Op dit apparaat dupliceren
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] Koppeling naar groep kopiëren
+            [one] { $linkCount } koppelingen naar groep kopiëren
+           *[other] { $linkCount } koppelingen naar groep kopiëren
+        }
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.
 # Variables:

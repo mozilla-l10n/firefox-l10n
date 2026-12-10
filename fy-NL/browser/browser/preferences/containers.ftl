@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Website tafoegje
+containers-site-window-edit =
+    .title = Website bewurkje
 containers-site-label =
     .label = Website
     .placeholder = example.com
 containers-site-container-label =
     .label = Kontener
+containers-site-include-subdomains =
+    .description = Bygelyks: blog.mozilla.org
+    .label = Subdomeinen opnimme
 containers-site-dialog =
     .buttonlabelaccept = Bewarje
     .buttonaccesskeyaccept = S

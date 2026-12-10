@@ -10,6 +10,15 @@
 browser-neterror-short-desc-redirect-loop = { -brand-short-name } hat fêststeld dat de server de oanfraach foar dit adres trochferwiist op in manier dy’t nea einigje sil.
 browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } wit net hoe’t it mei de server kommunisearje kin.
 browser-neterror-short-desc-net-reset = It dokument hat gjin gegevens.
+browser-neterror-short-desc-net-offline = { -brand-short-name } is op dit stuit yn offlinemodus en kin net op it web blêdzje.
+browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } is ynsteld om in proxyserver te brûken dy’t net fûn wurde kin.
+browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } is ynsteld om in proxyserver te brûken dy’t ferbiningen wegeret.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+browser-neterror-short-desc-file-not-found = { -brand-short-name } kin it bestân op { $url } net fine.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -22,6 +31,7 @@ browser-neterror-short-desc-net-timeout = De wachttiid is foarby by it probearje
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+browser-neterror-short-desc-connection-failure = { -brand-short-name } kin gjin ferbining meitsje mei de server op { $hostAndPort }.
 browser-neterror-short-desc-net-interrupt = De ferbining mei { $hostAndPort } is ûnferwachts beëinige wylst it laden fan de side.
 
 ## Short descriptions of page load errors
