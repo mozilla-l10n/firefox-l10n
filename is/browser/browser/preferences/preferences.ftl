@@ -1748,6 +1748,8 @@ preferences-etp-customize-button =
     .label = Sérsníða rakningarvörn
 preferences-etp-reload-tabs-hint-button =
     .label = Endurnýja alla flipa
+preferences-etp-customize-header =
+    .heading = Sérsníða rakningarvörn
 
 ## Warnings section
 
