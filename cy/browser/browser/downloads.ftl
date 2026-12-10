@@ -97,6 +97,11 @@ downloads-cmd-show-panel-2 =
             [macos] Dangos yn Finder
            *[other] Dangos mewn Ffolder
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Dangos yn Finder
+       *[other] Dangos mewn Ffolder
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -150,6 +155,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Agor neu Dynnu'r Ffeil
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Dangos rhagor o wybodaeth
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Agor Ffeil
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Dangos rhagor o wybodaeth
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -177,6 +188,11 @@ downloading-file-opens-in-some-time-2 =
     .value = Yn agor pan fydd wedi ei gwblhau…
 downloading-file-click-to-open =
     .value = Agor pan fydd wedi ei gwblhau
+downloading-file-opens-in-hours-and-minutes-3 = Yn agor ymhen { $hours }a { $minutes }m…
+downloading-file-opens-in-minutes-3 = Yn agor ymhen { $minutes }m…
+downloading-file-opens-in-minutes-and-seconds-3 = Yn agor ymhen { $minutes }m { $seconds }e…
+downloading-file-opens-in-seconds-3 = Yn agor ymhen { $seconds }e…
+downloading-file-opens-in-some-time-3 = Yn agor pan fydd wedi ei gwblhau…
 
 ##
 
