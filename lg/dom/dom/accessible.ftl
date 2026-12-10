@@ -48,6 +48,7 @@ a11y-role-definition = okunnyonnyola
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-link = akagata
 
 ## Object descriptions and states announced by TalkBack on Android.
 
