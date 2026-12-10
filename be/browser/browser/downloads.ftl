@@ -103,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Паказаць у Finder
            *[other] Паказаць у папцы
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Паказаць у Finder
+       *[other] Паказаць у папцы
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -189,6 +194,10 @@ downloading-file-opens-in-some-time-2 =
     .value = Адкрыецца пасля сканчэння...
 downloading-file-click-to-open =
     .value = Адкрыць пасля завяршэння
+downloading-file-opens-in-minutes-3 = Адкрыецца праз { $minutes } хв...
+downloading-file-opens-in-minutes-and-seconds-3 = Адкрыецца праз { $minutes } хв { $seconds } с
+downloading-file-opens-in-seconds-3 = Адкрыецца праз { $seconds } с...
+downloading-file-opens-in-some-time-3 = Адкрыецца пасля сканчэння...
 downloading-file-click-to-open-2 = Адкрыць пасля завяршэння
 
 ##
