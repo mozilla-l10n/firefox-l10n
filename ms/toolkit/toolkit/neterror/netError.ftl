@@ -24,9 +24,66 @@ neterror-return-to-previous-page-button = Undur
 neterror-return-to-previous-page-recommended-button = Undur (Disyorkan)
 neterror-view-certificate-link = Papar Sijil
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = Tetapan keselamatan rangkaian anda mungkin menyebabkan masalah ini. Adakah anda mahu tetapan piawai anda dipulihkan?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Sila semak bahawa URL adalah betul dan cuba lagi.
+neterror-short-desc-redirect-loop = Had pelencongan untuk URL telah melebihi had.  Tidak dapat memuat halaman diminta. Ini mungkin disebabkan oleh kuki yang telah disekat.
+neterror-short-desc-net-reset = Dokumen tidak mengandungi data.
+neterror-short-desc-not-cached = Dokumen ini sudah tiada.
+neterror-short-desc-net-offline = Dokumen ini tidak dapat dipaparkan ketika di luar talian. Untuk pergi atas talian, nyahtanda Kerja Luar talian daripada menu Fail.
+neterror-short-desc-is-printing = Dokumen tidak boleh diubah ketika Mencetak atau dalam Previu Cetak.
+neterror-short-desc-proxy-resolve-failure = Pelayan proksi yang anda konfigur tidak dapat ditemui. Sila periksa tetapan proksi anda dan cuba lagi.
+neterror-short-desc-proxy-connect-failure = Sambungan telah dinafikan ketika cubaan untuk menghubungi pelayan proksi yang telah anda konfigur. Sila periksa tetapan proksi anda dan cuba lagi.
+neterror-short-desc-unsafe-content-type = Halaman yang anda cuba lihat tidak dapat dipaparkan kerana mengandungi fail yang berkemungkinan tidak selamat untuk dibuka. Sila hubungi pemilik laman web untuk memaklumkan masalah ini.
+neterror-short-desc-csp-blocked = Halaman ini mengandungi polisi keselamatan kandungan yang mencegah laman dimuatkan sebegini.
+neterror-short-desc-inadequate-security = Laman web cuba menggunakan tahap keselamatan yang tidak sesuai.
+neterror-short-desc-network-protocol-error = { -brand-short-name } mengalami pelanggaran protokol rangkaian yang tidak dapat diperbaiki.
+neterror-short-desc-denied-port-access = Capaian ke nombor port yang diberi telah dinyahdayakan atas alasan keselamatan.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Fail { $url } tidak ditemui. Sila semak lokasi dan cuba lagi.
+neterror-short-desc-file-access-denied = Fail { $url } tidak boleh dibaca.
+neterror-short-desc-corrupted-content = Laman ini { $url } telah mengalami pencabulan protokol rangkaian yang tidak boleh dibaiki.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } tidak dapat ditemui. Sila semak nama dan cuba lagi.
+neterror-short-desc-net-timeout = Operasi telah tamat tempoh ketika cuba menghubungi { $hostname }.
+neterror-short-desc-malware-blocked = Laman { $hostname } telah dilaporkan sebagai laman penyerang dan telah disekat berdasarkan keutamaan keselamatan anda.
+neterror-short-desc-unwanted-blocked = Laman { $hostname } telah dilaporkan menyediakan perisian yang tidak diingini dan telah disekat berdasarkan kepada keutamaan anda.
+neterror-short-desc-deceptive-blocked = Halaman web { $hostname } telah dilaporkan sebagai laman mengelirukan dan telah disekat berdasarkan keutamaan keselamatan anda.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Sambungan telah dinafikan ketika cubaan untuk menghubungi { $hostAndPort }.
+neterror-short-desc-net-interrupt = Sambungan kepada { $hostAndPort } telah dihentikan tanpa dijangka. Terdapat data yang telah dipindahkan.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Satu daripada ({ $protocols }) berikut bukanlah protokol yang didaftarkan atau tidak dibenarkan di dalam konteks ini.
 
 ## Specific error messages
 
@@ -35,6 +92,18 @@ neterror-load-error-try-again = Laman ini tidak ada buat sementara waktu atau te
 neterror-load-error-connection = Jika anda tidak dapat memuatkan sebarang halaman, semak sambungan rangkaian komputer.
 neterror-load-error-firewall = Jika komputer atau rangkaian anda dilindungi firewall atau proksi, sila pastikan bahawa { -brand-short-name } diberi izin mengakses Web.
 neterror-captive-portal = Anda perlu log masuk ke rangkaian ini sebelum anda boleh mengakses Internet.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -94,6 +163,9 @@ certerror-bad-cert-domain-what-can-you-do-about-it = Isu ini mungkin berkaitan l
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> ada polisi keselamatan yang dipanggil HTTP Keselamatan Pengangkutan Ketat (HSTS), iaitu { -brand-short-name } boleh menyambung secara selamat sahaja. Anda tidak boleh menambah pengecualian untuk melawat laman ini.
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
