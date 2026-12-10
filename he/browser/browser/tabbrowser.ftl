@@ -158,6 +158,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = לסגור לשוניות כ
 tabbrowser-confirm-close-all-duplicate-tabs-text = נסגור כרטיסיות כפולות בחלון זה. הלשונית הפעילה האחרונה תישאר פתוחה.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = סגירת לשוניות
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = כדי להציג דף זה, על { -brand-short-name } לשלוח מידע שיבצע שוב כל פעולה (כגון חיפוש או אישור הזמנה) שבוצעה קודם לכן.
+tabbrowser-confirm-repost-resend-button = שליחה חוזרת
+
 ##
 
 # Variables:
