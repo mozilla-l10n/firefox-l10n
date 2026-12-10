@@ -263,6 +263,7 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Halda virku áfram
+containers-delete-alert-ok-button = Eyða
 containers-remove-alert-title = Fjarlægja sérefnisflipa?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -278,19 +279,37 @@ settings-tabs-show-image-in-preview =
     .accessKey = h
 browser-layout-header2 =
     .label = Framsetning vafra
+browser-layout-horizontal-tabs2 =
+    .description = Flipar efst
+    .label = Láréttir flipar
+    .title = Flipar efst
+browser-layout-vertical-tabs2 =
+    .description = Flipar á hliðinni, í hliðarstikunni
+    .label = Lóðréttir flipar
+    .title = Flipar á hliðinni, í hliðarstikunni
 browser-layout-show-sidebar2 =
     .description = Fáðu einfaldan aðgang að bókamerkjum, flipum úr símanum þínum, spjallforritum og fleiru án þess að fara úr aðalskjánum þínum.
     .label = Sýna hliðarstiku
+page-navigation-group =
+    .label = Síðuflakk
 
 ## General Section - Language & Appearance
 
 language-and-appearance-header = Tungumál og útlit
+appearance-group2 =
+    .description = Sum vefsvæði breyta litum sínum til að passa við óskir þínar. Veldu litasamsetningu.
+    .label = Útlit vefsvæðis
+preferences-web-appearance-choice-auto3 =
+    .label = Kerfi
+    .title = Breyta sjálfvirkt bakgrunni og útliti efnis á vefsvæðum byggt á kerfisstillingum þínum og þema í { -brand-short-name }.
 preferences-web-appearance-choice-light2 =
     .label = Ljóst
     .title = Nota ljóst útlit fyrir bakgrunn og efni vefsvæðisins.
 preferences-web-appearance-choice-dark2 =
     .label = Dökkt
     .title = Nota dökkt útlit fyrir bakgrunn og efni vefsvæðisins.
+web-appearance-group =
+    .aria-label = Útlit vefsvæðis
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning3 =
@@ -326,6 +345,30 @@ preferences-zoom-text-only =
     .accesskey = t
 language-header = Tungumál
 choose-language-description = Veldu þau tungumál sem hafa forgang við birtingu vefsíðu
+website-language-heading =
+    .description = Sum vefsvæði er birt á mörgum tungumálum. Veldu tungumál í þeirri röð sem þú vilt.
+    .label = Tungumál vefsvæðis
+website-preferred-language =
+    .label = Umbeðin tungumál
+website-language-list =
+    .aria-label = Umbeðin tungumál
+website-add-language =
+    .label = Bæta við tungumáli
+website-add-language-button =
+    .aria-label = Bæta við völdu tungumáli
+    .title = Bæta við völdu tungumáli
+# The pattern used to generate strings presented to the user in the
+# website languages selection list.
+#
+# Example:
+#   Icelandic
+#   Spanish (Chile)
+#
+# Variables:
+#   $locale (String) - A name of the locale (for example: "Icelandic", "Spanish (Chile)")
+website-remove-language-button =
+    .aria-label = Fjarlægja { $locale }
+    .title = Fjarlægja { $locale }
 choose-button =
     .label = Velja…
     .accesskey = V
@@ -335,19 +378,94 @@ manage-browser-languages-button =
     .accesskey = l
 confirm-browser-language-change-description = Endurræstu { -brand-short-name } til að staðfesta þessar breytingar
 confirm-browser-language-change-button = Staðfesta og endurræsa
+browser-language-heading =
+    .description = Veldu tungumálið sem notað er til að birta valmyndir, skilaboð og tilkynningar frá { -brand-short-name }.
+    .label = Tungumál vafra
+browser-language-preferred-label =
+    .label = Umbeðið tungumál
+browser-language-fallback-label =
+    .description = Notað þegar staðfærsla á kjörmáli er ófullkomin.
+    .label = Varamál
 browser-language-install-error =
     .message = { -brand-short-name } getur ekki keyrt uppfærslu á þínu tungumáli þessa stundina. Athugið nettengingu eða reynið aftur.
 fx-translate-web-pages = { -translations-brand-name }
 translate-exceptions =
     .label = Undanþágur…
     .accesskey = U
+settings-translations-header =
+    .aria-label = Þýðingar
+    .description = Þýddu síður eða valinn texta. Til að vernda friðhelgi þína eru þýðingar geymdar í tækinu þínu.
+    .label = Þýðingar
+settings-translations-offer-to-translate-label =
+    .label = Bjóða upp á heilsíðuþýðingar
+settings-translations-more-settings-button =
+    .description = Stilltu stillingar fyrir tungumál, vefsvæði og þýðingar án nettengingar.
+    .label = Fleiri þýðingarstillingar
+settings-translations-subpage-header =
+    .heading = Fleiri þýðingarstillingar
+settings-translations-subpage-speed-up-translation-header =
+    .description = Sæktu heil tungumál til að fá hraðari þýðingar og til að þýða án nettengingar.
+    .label = Hraðaðu þýðingum
+settings-translations-subpage-automatic-translation-header =
+    .label = Sjálfvirk þýðing
+settings-translations-subpage-always-translate-header =
+    .label = Alltaf þýða þessi tungumál
+settings-translations-subpage-never-translate-header =
+    .label = Aldrei þýða þessi tungumál
+settings-translations-subpage-never-translate-sites-header =
+    .label = Aldrei þýða þessi vefsvæði
+settings-translations-subpage-language-select-option =
+    .label = Bæta við tungumáli
+settings-translations-subpage-language-add-button =
+    .aria-label = Bæta við tungumáli
+    .title = Bæta við tungumáli
+settings-translations-subpage-download-languages-header =
+    .label = Sækja tungumál
+settings-translations-subpage-download-languages-select-option =
+    .label = Veldu tungumál
+settings-translations-subpage-download-languages-button =
+    .aria-label = Sækja tungumál
+    .title = Sækja tungumál
+# Variables:
+#   $language (string) - Localized name of the language to download.
+#   $size (string) - Download size in megabytes, formatted for the locale.
+settings-translations-subpage-download-language-option = { $language } ({ $size }MB)
+    .label = { $language } ({ $size }MB)
+settings-translations-subpage-no-languages-downloaded =
+    .label = Engin tungumál sótt
+settings-translations-subpage-no-languages-added =
+    .label = Engum tungumálum bætt við
+settings-translations-subpage-download-progress = Verið að sækja…
+# Variables:
+#   $language (string) - The localized display name of the language.
+#   $size (string) - The download size of the language in megabytes.
+settings-translations-subpage-download-error = Tókst ekki að sækja { $language } ({ $size }MB)
+settings-translations-subpage-download-retry-button =
+    .label = Reyna aftur
+# Variables:
+#   $language (string) - The localized display name of the language.
+#   $size (string) - The download size of the language in megabytes.
+settings-translations-subpage-download-delete-confirm = Eyða { $language } ({ $size }MB)?
+settings-translations-subpage-download-delete-button =
+    .label = Eyða
+settings-translations-subpage-download-cancel-button =
+    .label = Hætta við
+settings-translations-subpage-no-sites-added =
+    .label = Engum vefsvæðum bætt við
 # Variables:
 #    $localeName (string) - Localized name of the locale to be used.
 use-system-locale =
     .label = Notaðu stýrikerfisstillingarnar þínar fyrir „{ $localeName }“ til að forsníða dagsetningar, tíma, tölur og mælingar.
+settings-spellcheck-header =
+    .label = Stafsetningaryfirferð
 check-user-spelling =
     .label = Athuga stafsetningu um leið og texti er sleginn inn
     .accesskey = t
+spellcheck-download-dictionaries =
+    .label = Sækja orðasöfn
+spellcheck-promo =
+    .heading = Hvernig á að nota stafsetningaryfirferð
+    .message = Hægrismelltu á textareit til að kveikja eða slökkva á yfirferð stafsetningar eða til að breyta tungumálinu. Ekki eru allir reitir sem styðja yfirferð stafsetningar.
 
 ## Downloads - Files and applications
 
