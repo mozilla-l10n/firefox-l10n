@@ -80,9 +80,16 @@ a11y-role-summary = ചുരുക്കം
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = വര്‍ഗമൂലം
+a11y-android-role-mathmlsquareroot = വര്‍ഗ്ഗമൂലം
+a11y-android-role-subscript = സബ്‌‌സ്ക്രിപ്റ്റ്
+a11y-android-role-superscript = സൂപ്പർസ്ക്രിപ്റ്റ്
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = തലക്കെട്ട് ലവല്‍ { $level }
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
