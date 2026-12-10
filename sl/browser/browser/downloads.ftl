@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = Datoteka zavržena (blokirano)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Neznana velikost
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Ponovno zaženi prenos
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Prekliči prenos
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -177,6 +183,11 @@ downloading-file-opens-in-some-time-2 =
     .value = Odprto, ko bo končano …
 downloading-file-click-to-open =
     .value = Odpri, ko se dokonča
+downloading-file-opens-in-hours-and-minutes-3 = Odprto čez { $hours }h { $minutes }m …
+downloading-file-opens-in-minutes-3 = Odprto čez { $minutes }m …
+downloading-file-opens-in-minutes-and-seconds-3 = Odprto čez { $minutes }m { $seconds }s …
+downloading-file-opens-in-seconds-3 = Odprto čez { $seconds }s …
+downloading-file-opens-in-some-time-3 = Odprto, ko bo končano …
 
 ##
 
