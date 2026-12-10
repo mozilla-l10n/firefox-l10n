@@ -160,6 +160,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     välilehti jää auki.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Sulje välilehdet
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Sivu voidaan näyttää vain lähettämällä { -brand-short-name }in jo aikaisemmin lähettämät tiedot. Tietojen lähettäminen toistaa aikaisemmin suoritetun toiminnon (kuten haun tai tuotteen tilauksen verkkokaupasta).
+tabbrowser-confirm-repost-resend-button = Lähetä uudestaan
+
 ##
 
 # Variables:
