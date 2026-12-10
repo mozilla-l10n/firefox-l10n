@@ -26,6 +26,9 @@ a11y-action-cycle = រង្វង់
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = បដា
+a11y-landmark-complementary = បន្ថែម
+a11y-landmark-region = តំបន់
 a11y-landmark-main = ចម្បង
 a11y-landmark-navigation = ការ​រុករក
 a11y-landmark-search = ស្វែងរក
@@ -77,6 +80,7 @@ a11y-android-role-superscript = ស្វ័យគុណ
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = កម្រិត​ក្បាល { $level }
+a11y-android-state-required = បាន​ទាមទារ
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
