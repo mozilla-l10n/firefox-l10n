@@ -99,6 +99,43 @@ a11y-input-color-value = { $red } % rdeče { $green } % zelene { $blue } % modre
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = vrstica z menijem
+a11y-android-role-scrollbar = drsni trak
+a11y-android-role-menupopup = pojavni meni
+a11y-android-role-pane = pano
+a11y-android-role-toolbar = orodna vrstica
+a11y-android-role-statusbar = vrstica stanja
+a11y-android-role-columnheader = glava stolpca
+a11y-android-role-rowheader = glava vrstice
+a11y-android-role-link = povezava
+a11y-android-role-outline = oris
+a11y-android-role-outlineitem = element orisa
+a11y-android-role-propertypage = stran lastnosti
+a11y-android-role-combobox = spustno polje
+a11y-android-role-spinbutton = vrtljivi gumb
+a11y-android-role-diagram = diagram
+a11y-android-role-animation = animacija
+a11y-android-role-buttonmenu = menijski gumb
+a11y-android-role-whitespace = prazen prostor
+a11y-android-role-pagetablist = seznam zavihkov za strani
+a11y-android-role-canvas = platno
+a11y-android-role-checkmenuitem = potrditveni element
+a11y-android-role-radiomenuitem = izbirni element
+a11y-android-role-textcontainer = vsebovalnik besedila
+a11y-android-role-togglebutton = preklopni gumb
+a11y-android-role-treetable = tabela z drevesom
+a11y-android-role-caption = napis
+a11y-android-role-comboboxlist = seznam spustnega polja
+a11y-android-role-comboboxoption = možnost spustnega polja
+a11y-android-role-imagemap = slikovni zemljevid
+a11y-android-role-listboxoption = možnost polja s seznamom
+a11y-android-role-listbox = polje s seznamom
+a11y-android-role-flatequation = ploska enačba
+a11y-android-role-definitionlist = seznam definicij
+a11y-android-role-mathmltable = matematična tabela
+a11y-android-role-mathmlcell = celica
+a11y-android-role-mathmlenclosed = vključeno
+a11y-android-role-mathmlfraction = ulomek
 a11y-android-role-mathmlroot = koren
 a11y-android-role-mathmlsquareroot = kvadratni koren
 a11y-android-role-subscript = podpisano
@@ -110,6 +147,7 @@ a11y-android-role-superscript = nadpisano
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = naslovna raven { $level }
 a11y-android-state-required = obvezno
+a11y-android-state-partially-checked = delno potrjeno
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
