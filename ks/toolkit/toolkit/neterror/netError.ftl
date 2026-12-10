@@ -11,6 +11,72 @@ neterror-page-title = صفحئ لوڈ كرنس منز دقت
 
 neterror-learn-more-link = مزید  زٲنیو۔ ۔ ۔
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
+##
+
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-redirect-loop = یتھ یو آر ایلس باپت  ریڈاریکشن لیمییٹ گو پار۔ ہیوک نْہ لوڈ کْرتھ درخواست کرنْہ آمُت پیج۔ یہ ہیکہ کوکیو سْیت گْژھیتھ یم ذن بُلاک چِھ۔
+neterror-short-desc-net-reset = دستاویزس  منز چھُنئ كہین داٹا
+neterror-short-desc-not-cached = یئ دستاویز چھُ نئ وين دستیاب
+neterror-short-desc-net-offline = یہ دستاویز ہیکو نْہ ڈیسپْلے کْرتھ آف لایِن۔ آن لاین گژھنہ باپت کْریو ان چک وْرک آف لاین  فایل مینیو پیٹھ۔
+neterror-short-desc-is-printing = دستاویز  ہیك۪ی نئ بدلیتھ پرنٹنگ ویز۪ی یا  یا پرنٹ پری وویو ویز۪ی ۔
+neterror-short-desc-proxy-resolve-failure = پراکزی سْرور یوس توہیہ کنفیگر کور ہیوک نْہ لْبِتھ۔ مہربأنی کْرتھ کْریو چک پننِہ پراکزی سیٹینگ تْہ کْریو دوبار کوشش۔
+neterror-short-desc-proxy-connect-failure = کنیکشنس آو انکار کرنْہ ییلہ کوشش کران أسئ کنٹیکٹْہ کرنْچ سُہ پراکزی سْرور یوس توہیہ کنفیگر کور ۔ مہربأنی کْرتھ کْریو چک پننِہ پراکزی سیٹینگ تْہ کْریو دوبار کوشش۔
+neterror-short-desc-unsafe-content-type = پیج یوس توہیہ کوشش کران چھیو ویو کرنْچ ہیکو نْہ ہأوِتھ کیازِ یہ چُھ أکس  تِتھس فایل ٹایپس منز یوس کھولُن محفوظ آسِہ نْہ۔ مہربأنی کْرتھ کْریو کنٹیکٹْہ ویب سایِٹ مألکن تِمن امِپ پرابلیم ہْنز جانکأری دِنْہ باپت۔
+neterror-short-desc-csp-blocked = یتھ پیجس چھ اکھ کنٹینٹ حفاظتی پالیس یوس اتھ رُکاون چھ یتھ ظریقس منز لوڈ گژھنس۔
+neterror-short-desc-denied-port-access = پورٹ نمبرئ خئطرئ وصالت چھئ آمئژ ناممكن بناونئ تہفُظی وجوہاتئو ك۪ین۔
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = { $url } فایل آی نئ اتھ۪ی.مہربئنی كریتھ وچھیو جاے تئ دوبارئ كریو كوشش.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-malware-blocked = پیٹھ سایٹ چھ رپورٹ کرنْہ آمْژ بطور اکھ حملہ سایِٹ تْہ چھ بُلاک کرنْہ آمْژ تُہنزن حفاظتی ترجیحاتن پیٹھ۔{ $hostname }
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = رئبطہ  خئطرئ اوس رد كرنئ آمُت یل۪ی { $hostAndPort }  سئتھ رئبطئ كرنئچ كوشش كئر
+neterror-short-desc-net-interrupt = { $hostAndPort } کُن کنیکشن چُھ ختم گومُت غیر متوقع طریقس منز۔ کینہ ڈاٹا ما آسہ ٹرانسفر کرنْہ آمُت۔
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = یمو منز اکھ  ({ $protocols })  چھ نْہ اکھ رجسٹر کرنْہ آمْژ پروٹوکال یا چُھس نْہ اجازت یتھ کنٹیکْسٹس منز۔
+
+## Specific error messages
+
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
+
 ##
 
 neterror-file-not-found-filename = چک کْریو فایل ناو کیپٹیلایزیشن یا بدل ٹایپینگ ایرر باپت۔
@@ -32,6 +98,9 @@ neterror-nss-failure-not-verified = یہ پیج یوس توہیہ ویو کرن�
 neterror-nss-failure-contact-website = مہربأنی کْرتھ کْریو کنٹیکٹْہ ویب سایِٹ مألک تِمن انفارم کرنْہ باپت یہ پرابلیم۔
 neterror-corrupted-content-intro = یہ پیج یوس توہیہ ویو کرنْچ کوشش کران چھیو  ہیکو نْہ ہأوِتھ کیازِ کِہ ڈاٹا ٹرانسمیشنس منز آو اکھ ایرر۔
 neterror-corrupted-content-contact-website = مہربأنی کْرتھ کْریو کنٹیکٹْہ ویب سایِٹ مألک تِمن انفارم کرنْہ باپت یہ پرابلیم۔
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
