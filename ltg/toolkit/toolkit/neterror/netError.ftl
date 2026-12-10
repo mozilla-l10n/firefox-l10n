@@ -22,9 +22,65 @@ neterror-pref-reset-button = Atjaunōt nūkluseitūs īstatiejumus
 neterror-return-to-previous-page-button = Īt atpakaļ
 neterror-return-to-previous-page-recommended-button = Īt atpakaļ (īteicams)
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = It looks like your network security settings might be causing this. Do you want the default settings to be restored?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Lyudzu puorsalīcinojit, ka adress ir pareiza i raugit vēļreiz.
+neterror-short-desc-redirect-loop = Puorsnīgts puoorvirzes limits itam URL. Navar īluodeit pīpraseitū lopu. Tū var izraiseit nūblokeitys seikdatnes.
+neterror-short-desc-net-reset = Dokuments nasatur nikaidus datus.
+neterror-short-desc-not-cached = Itys dokuments vairs nav pīejams.
+neterror-short-desc-net-offline = Dokumentu nav īspiejams attāluot, atsarūnūt nasaistis režymā. Kab puorslāgūts tīšsaistes režymā atslēdzit Struoduot nasaistī nu Fails izvēlnes/izvielnes.
+neterror-short-desc-is-printing = Dokumentu navar izmaineit drukuošonys voi drukys prīkšskatejuma laikā.
+neterror-short-desc-proxy-resolve-failure = Naizadeve atrast jiusu nūruodeitū storpnīkserveri. Lyudzu puorbaudit storpnīkservera īstatiejumus i raugit vēļreiz.
+neterror-short-desc-proxy-connect-failure = Naizadeve pīsasliegt jiusu nūruodeitajam storpnīkserverim. Lyudzu puorbaudit storpnīkservera īstatiejumus i raugit vēļreiz.
+neterror-short-desc-unsafe-content-type = The page you are trying to view cannot be shown because it is contained in a file type that may not be safe to open. Please contact the website owners to inform them of this problem.
+neterror-short-desc-csp-blocked = Ituos lopys satura drūseibys politika līdz tū īvītuot ite itaidā veidā.
+neterror-short-desc-inadequate-security = The website tried to negotiate an inadequate level of security.
+neterror-short-desc-denied-port-access = Drūseibys apsvārumu dieļ, pīeja itam porta numuram nav atļauta.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Fails { $url } natyka atrosts. Lyudzu puorbaudit atsarasšona vītu i raugit vēļreiz.
+neterror-short-desc-file-access-denied = Fails { $url } nav pīejams.
+neterror-short-desc-corrupted-content = The site at { $url } has experienced a network protocol violation that cannot be repaired.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } natyka atrosts. Lyudzu puorbaudit nūsaukumu i raugit vēļreiz.
+neterror-short-desc-net-timeout = Darbeibai beidzuos gaideišonys laiks, raugūt sasazynuot ar { $hostname }.
+neterror-short-desc-malware-blocked = Lītuotuoji lopu { $hostname } ir atzeimiejuši kai beistamu kvuorobu lopu. Bolstūtīs iz jiusu drūseibys īstatiejumym, itei lopa tyka blokeita.
+neterror-short-desc-unwanted-blocked = The site at { $hostname } has been reported as serving unwanted software and has been blocked based on your security preferences.
+neterror-short-desc-deceptive-blocked = Lītuotuoji lopu { $hostname } ir atzeimiejuši kai krupopnīcisku lopu. Bolstūtīs iz jiusu drūseibys īstatiejumym, itei lopa tyka blokeita.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = Savīnuojums tyka atsaceits, raugūt sasazynuot ar { $hostAndPort }.
+neterror-short-desc-net-interrupt = Savīnuojums ar { $hostAndPort } nagaideiti puortryuka. Daļa datu, īspiejams, tyka puorraideiti.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = Vīns nu itim ({ $protocols }) nav registreits protokols voi nav atļauts itymā kontekstā.
 
 ## Specific error messages
 
@@ -33,6 +89,18 @@ neterror-load-error-try-again = Lopa var byut eislaiceigi napīejama voi puoruok
 neterror-load-error-connection = Nui navarot attaiseit nivīnu lopu, puorbaudit sova datora teikla savīnuojumu.
 neterror-load-error-firewall = Nui jiusu datu aizsardzeibai tīk izmontuots guņsmyurs, puorsalīcinojit, ka { -brand-short-name } ir atļauts pīkliut šķārsteiklam.
 neterror-captive-portal = You must log in to this network before you can access the Internet.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -82,3 +150,10 @@ certerror-bad-cert-domain-what-can-you-do-about-it = Dreižōk vysa tei ir lopys
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> izmontoj drūšeibys politiku, kū sauc HTTP Strict Transport Security (HSTS), kas nozeimoj, ka { -brand-short-name } var lopai pīzaslēgt viņ drūšajā režimā. Tu navari pīvīnōt izjāmumu, kab apsavērt itū lopu.
+
+## Felt Privacy V1 Strings
+
+
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+
