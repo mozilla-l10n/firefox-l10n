@@ -366,6 +366,7 @@ sandbox-proc-type-content = innehåll
 sandbox-proc-type-file = filinnehåll
 sandbox-proc-type-media-plugin = insticksmodul media
 sandbox-proc-type-data-decoder = dataavkodare
+sandbox-proc-type-utility = användbarhet
 startup-cache-title = Startcache
 startup-cache-disk-cache-path = Sökväg diskcache
 startup-cache-ignore-disk-cache = Ignorera diskcache

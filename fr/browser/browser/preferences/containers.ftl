@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Ajouter un site web
+containers-site-window-edit =
+    .title = Modifier le site
 containers-site-label =
     .label = Site web
     .placeholder = example.com
 containers-site-container-label =
     .label = Conteneur
+containers-site-include-subdomains =
+    .description = Exemple : blog.mozilla.org
+    .label = Inclure les sous-domaines
 containers-site-dialog =
     .buttonlabelaccept = Enregistrer
     .buttonaccesskeyaccept = E

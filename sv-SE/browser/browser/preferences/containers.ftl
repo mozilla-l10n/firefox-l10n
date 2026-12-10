@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Lägg till webbplats
+containers-site-window-edit =
+    .title = Redigera webbplats
 containers-site-label =
     .label = Webbplats
     .placeholder = exempel.se
 containers-site-container-label =
     .label = Behållare
+containers-site-include-subdomains =
+    .description = Exempel: blog.mozilla.org
+    .label = Inkludera underdomäner
 containers-site-dialog =
     .buttonlabelaccept = Spara
     .buttonaccesskeyaccept = S

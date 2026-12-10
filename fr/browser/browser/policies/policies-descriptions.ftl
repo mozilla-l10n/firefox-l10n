@@ -91,6 +91,9 @@ policy-EnableTrackingProtection = Activer ou désactiver le blocage de contenu e
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Activer ou désactiver les extensions de médias chiffrés (EME) et permettre de verrouiller ce choix.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Désactiver les avertissements selon l’extension des fichiers, pour des types de fichiers spécifiques dans des domaines précis.
+policy-ExtensionInstallAllowlist = Les identifiants des extensions exemptées du blocage sont toutes les extensions marquées d’une « * » dans la liste de blocage de l’installation.
+policy-ExtensionInstallBlocklist = Identifiants d’extensions qui ne peuvent pas être installées. Utilisez « * » pour bloquer toutes les extensions.
+policy-ExtensionInstallForcelist = Les identifiants des extensions installées automatiquement et qui ne peuvent pas être désactivés ou supprimés.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

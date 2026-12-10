@@ -91,6 +91,9 @@ policy-EnableTrackingProtection = Aktivera eller inaktivera Innehållsblockering
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Aktivera eller inaktivera Encrypted Media Extensions och lås eventuellt inställningen.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Inaktivera varningar baserade på filtillägg för specifika filtyper på domäner.
+policy-ExtensionInstallAllowlist = Tilläggs-ID som är undantagna från att blockera alla tillägg med ”*” i blockeringslistan för tilläggsinstallationer.
+policy-ExtensionInstallBlocklist = Tilläggs-ID som inte kan installeras. Använd ”*” för att blockera alla tillägg.
+policy-ExtensionInstallForcelist = Tilläggs-ID som installeras automatiskt och kan inte inaktiveras eller ta bort.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
