@@ -7,3 +7,10 @@
 
 dom-get-element-by-id-empty-param = ৰিক্ত শব্দ getElementById() লৈ আগবঢ়োৱা হয়।
 dom-document-write-ignored = এটা অসংমিহলিতভাৱে ল'ড হোৱা বহিৰ্তম স্ক্ৰিপ্টৰ পৰা document.write() লে কল উপেক্ষা কৰা হৈছে।
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = { $url } ৰ সৈতে সংযোগ স্থাপন কৰাৰ চেষ্টাত সংযোগ মনা নহল।
+dom-connection-interrupted = { $url } লৈ সংযোগ অপ্ৰত্যাশিতভাবে অন্ত হ'ল। কিছুমান তথ্য গমন কৰা হ'বও পাৰে।
