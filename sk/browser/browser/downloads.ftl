@@ -97,6 +97,11 @@ downloads-cmd-show-panel-2 =
             [macos] Zobraziť vo Finderi
            *[other] Zobraziť v priečinku
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Zobraziť vo Finderi
+       *[other] Zobraziť v priečinku
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -150,6 +155,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = Otvoriť alebo odstrániť súbor
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = Zobraziť ďalšie informácie
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Otvoriť súbor
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = Zobraziť ďalšie informácie
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -177,6 +188,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Otvorí sa po dokončení sťahovania…
 downloading-file-click-to-open =
     .value = Otvoriť po dokončení sťahovania
+downloading-file-opens-in-hours-and-minutes-3 = Otvorí sa o { $hours } h { $minutes } m…
+downloading-file-opens-in-minutes-3 = Otvorí sa o { $minutes } m…
+downloading-file-opens-in-minutes-and-seconds-3 = Otvorí sa o { $minutes } m { $seconds } s…
+downloading-file-opens-in-seconds-3 = Otvorí sa o { $seconds } s…
+downloading-file-opens-in-some-time-3 = Otvorí sa po dokončení sťahovania…
+downloading-file-click-to-open-2 = Otvoriť po dokončení sťahovania
 
 ##
 
