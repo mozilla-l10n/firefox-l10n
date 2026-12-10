@@ -176,6 +176,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     karta nie zostanie zamknięta.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Zamknij karty
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Aby wyświetlić tę stronę, { -brand-short-name } musi ponownie przesłać dane, które spowodują powtórzenie zadań wykonanych wcześniej (takich jak przeszukiwanie czy potwierdzenie zlecenia).
+tabbrowser-confirm-repost-resend-button = Prześlij ponownie
+
 ##
 
 # Variables:
