@@ -64,9 +64,14 @@ a11y-role-separator = பிரிப்பி
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = மூலம்
+a11y-android-role-mathmlsquareroot = வர்க்க மூலம்
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = தலைப்பு நிலை { $level }
 a11y-android-state-required = அவசியம்
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
