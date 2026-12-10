@@ -94,6 +94,11 @@ downloads-cmd-show-panel-2 =
             [macos] Tik'ut pan Ilob'äl
            *[other] Tik'ut pan Molyakb'äl
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Tik'ut pan Ilob'äl
+       *[other] Tik'ut pa Molyab'äl
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -145,6 +150,12 @@ downloads-cmd-choose-open =
     .tooltiptext = Tijaq o telesäx el ri yakb'äl
 downloads-cmd-choose-open-panel =
     .aria-label = Tijaq o telesäx el ri yakb'äl
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
+downloads-show-more-information-2 = Kek'ut pe ch'aqa' chik rutzijol
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = Tijaq Yakb'äl
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
 downloads-show-more-information =
