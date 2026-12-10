@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = Archivo descartado (Bloqueado)
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Tamaño desconocido
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Reintentar descarga
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Cancelar descarga
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -97,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Mostrar en Finder
            *[other] Mostrar en carpeta
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Mostrar en Finder
+       *[other] Mostrar en carpeta
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -177,6 +188,7 @@ downloading-file-opens-in-some-time-2 =
     .value = Se abrirá cuando se complete…
 downloading-file-click-to-open =
     .value = Abrir cuando se complete
+downloading-file-click-to-open-2 = Abrir cuando se complete
 
 ##
 
