@@ -7,3 +7,10 @@
 
 dom-get-element-by-id-empty-param = Rêzika vala getElementById() derbas kir.
 dom-document-write-ignored = Bangeke ji bo document.write() ji hêla barkirineke-nehevdem a skrîpteke navxweyî ve hate astenkirin.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Xwesteka ji bo girêdana digel { $url } 'ê hat redkirin.
+dom-connection-interrupted = Girêdana digel { $url } 'ê ji nedî ve hat birîn. Hinek dane hatin verêkirin.
