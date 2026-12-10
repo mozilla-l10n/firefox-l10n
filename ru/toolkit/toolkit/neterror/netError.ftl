@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = Ваше соединение не может быть защищено
     .message = Приложение или сервис могут просматривать ваш зашифрованный трафик с этого сайта.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Пожалуйста, проверьте, что URL корректен и попробуйте снова.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Файл { $url } не существует. Проверьте правильность написания адреса и попробуйте снова.
+neterror-short-desc-file-access-denied = Файл { $url } не может быть прочитан.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } не может загрузить эту страницу по неопределённой причине.
