@@ -137,3 +137,10 @@ network-request-list-start-performance-analysis =
 network-request-list-use-as-fetch-in-console =
     .label = کنسول وِچ بازیافت دے طور تے استعمال کرو
     .accesskey = F
+
+## Comments added to the HAR files exported by the DevTools Network Panel,
+## when the HTTP request or response bodies are not included in the exported
+## data.
+
+network-har-request-bodies-not-included = ارداس کرݨ والے افراد شامل کائنی
+network-har-response-bodies-not-included = رسپانس باڈیز شامل کائنی۔
