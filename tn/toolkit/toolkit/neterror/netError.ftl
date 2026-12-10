@@ -25,6 +25,16 @@ neterror-learn-more-link = Ithute thata...
 
 ## Short descriptions of page load errors
 
+neterror-short-desc-redirect-loop = Tekanyetso ya Kabelosešwa ya URL eno e fetilwe. Ga go kgonege go laisa tsebe e e kopilweng. Seno se ka ne se bakwa ke dikhuki tse di thibaneng.
+neterror-short-desc-net-reset = Tokumente eno ga e na tshedimosetso epe.
+neterror-short-desc-not-cached = Tokumente e ga e sa tlhola ele teng
+neterror-short-desc-net-offline = Tokumente eno e ka se ke ya bontshiwa fa go kgaogile nakwana. Go nna mo kgolaganyong ya inthanete, tshwaolola Dira go Kgaogile Nakwana mo lenanekhomphiutareng la Faele.
+neterror-short-desc-is-printing = Tokumente eno e ka se fetoge fa o Gatisa gongwe o le mo Tebopeleng ya Kgatiso.
+neterror-short-desc-proxy-resolve-failure = Dikgatlhong tsa kemedi tse o di rulagantseng ga di bonwe. Tsweetswee tlhola boalo jwa gago jwa kemedi mme o leke gape.
+neterror-short-desc-proxy-connect-failure = Go ganetswe ka kgokagano fa go ne go lekiwa go golagana le dikgatlhong tsa kemedi tse o di rulagantseng. Tsweetswee tlhola boalo jwa gago jwa kemedi mme o leke gape.
+neterror-short-desc-unsafe-content-type = Tsebe e o lekang go e leba ga e kake ya supiwa ka gore e tshotswe mo mofuta faeleng e ka tswang e sa babalesega go bulwa. Tswêê-tswêê itshwaraganye le beng ba webosaete go ba itsitse ka bothata jo.
+neterror-short-desc-csp-blocked = Tsebe e ena le pholisi tshireletso ya diteng e thibelang go tsenyiwa ka tsela e.
+neterror-short-desc-denied-port-access = Tetlelesego mo nomoro ya setshwaraganyi e neetsweng e ntse e sa dire ka mabaka a pabalesego.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -36,16 +46,22 @@ neterror-short-desc-file-not-found = Faele ya { $url } ga e bonwe. Tsweetswee tl
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-net-timeout = Tiro e feletswe ke nako fa go ne go lekiwa go golagana le { $hostname }.
+neterror-short-desc-malware-blocked = Saete ko { $hostname } e begilwe fa e direla serweboleta se sesa batliweng mme e thibetswe go itebagantswe le tsireletso dikgetlhwa ya gago.
+neterror-short-desc-unwanted-blocked = Saete ko { $hostname } e begilwe fa e direla serweboleta se sesa batliweng mme e thibetswe go itebagantswe le tsireletso dikgetlhwa ya gago.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = Go ganetswe ka kgokagano fa go ne go lekiwa go golagana le{ $hostAndPort }.
+neterror-short-desc-net-interrupt = Kgokagano ya { $hostAndPort } e khutlile go sa solofelwa. Tshedimosetso nngwe e ka ne e fetisitswe.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = Nngwe ya tse di latelang ({ $protocols }) ga e a kwadisiwa kgotsa ga e letlelelwe mo lenaaneng le.
 
 ## Specific error messages
 
