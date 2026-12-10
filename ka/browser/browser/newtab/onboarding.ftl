@@ -576,6 +576,21 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = ბრაუზერის ფანჯარა გამოსახული ჩანართებით პატარა ხატულებად ეკრანის კიდის გასწვრივ, შემცირებულ გვერდით ზოლზე.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = ხელგონი ყოველთვის თქვენი არჩევანია
+onboarding-refresh-ai-killswitch-use-label = გამოიყენეთ { -brand-short-name } AI შესაძლებლობებით
+onboarding-refresh-ai-killswitch-use-body = ჩაშენებული თარგმანები, დახმარება ჩანართების მოწესრიგებაში თუ სხვ.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = ჩაშენებული თარგმანები, დახმარება ჩანართების მოწესრიგებაში თუ სხვ.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = ჩაშენებული თარგმანები, დახმარება ჩანართების მოწესრიგებაში თუ სხვ.
+onboarding-refresh-ai-killswitch-block-label = შეიზღუდოს { -brand-short-name } AI შესაძლებლობებით
+onboarding-refresh-ai-killswitch-block-body = დაიმალება ხელგონის შესაძლებლობები და მათ შესახებ ამომხტომი ცნობები.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = დაიმალება ხელგონის შესაძლებლობები და მათ შესახებ ამომხტომი ცნობები.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = დაიმალება ხელგონის შესაძლებლობები და მათ შესახებ ამომხტომი ცნობები.
+onboarding-refresh-ai-killswitch-block-notice = ხელგონის მართვის საშუალებები არ იმოქმედებს Google-ის ძიების შედეგებზე ან მონახულებული საიტების ხელგონის შესაძლებლობებზე.
 
 ## Smart window switcher callout
 

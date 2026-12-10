@@ -329,6 +329,7 @@ support-sandbox-gpu-level = רמת ארגז חול של תהליך GPU
 sandbox-proc-type-content = תוכן
 sandbox-proc-type-file = תוכן קובץ
 sandbox-proc-type-media-plugin = תוסף מדיה
+sandbox-proc-type-data-decoder = מפענח נתונים
 startup-cache-title = מטמון הפעלה
 startup-cache-disk-cache-path = נתיב מטמון הכונן
 startup-cache-ignore-disk-cache = התעלמות ממטמון הכונן

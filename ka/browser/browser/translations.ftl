@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = ითარგმნება
 translations-panel-settings-button =
     .aria-label = თარგმნის პარამეტრების გამართვა
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = ამ გვერდის თარგმნა
+urlbar-translations-button-intro-2 =
+    .tooltiptext = მოსინჯეთ პირადული { -brand-shorter-name }-თარგმანები
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = ითარგმნოს გვერდი?
 translations-panel-translate-button =
     .label = გადათარგმნა
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = მყისიერი თარგმანი გაყოფილი ხედით
+    .tooltiptext = მყისიერი თარგმანი გაყოფილი ხედით
 translations-panel-translate-button-loading =
     .label = გთხოვთ, მოითმინოთ…
 translations-panel-translate-cancel =
@@ -185,6 +194,19 @@ main-context-menu-translate-link-text =
 #   $language (string) - The localized display name of the target language
 main-context-menu-translate-link-text-to-language =
     .label = ბმულის ტექსტის { $language } თარგმანი
+    .accesskey = ნ
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = გვერდის თარგმნა…
+    .accesskey = ნ
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = გვერდის { $language } თარგმანი
     .accesskey = ნ
 # Text displayed in the select translations panel header.
 select-translations-panel-header = თარგმნა
