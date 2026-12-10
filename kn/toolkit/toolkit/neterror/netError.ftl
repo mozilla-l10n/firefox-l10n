@@ -19,9 +19,65 @@ neterror-open-portal-login-page-button = ಜಾಲ ಸಂಪರ್ಕ ಲಾಗ�
 neterror-pref-reset-button = ಪೂರ್ವನಿಯೋಜಿತ ಸಿದ್ಧತೆಗಳನ್ನು ಮರಳಿ ಸ್ಥಾಪಿಸು
 neterror-return-to-previous-page-button = ಹಿಂದೆ ಹೋಗು
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = ನಿಮ್ಮ ನೆಟ್‍‍ವರ್ಕ್ ಸುರಕ್ಷತೆ ಸಿದ್ಧತೆಗಳಿಂದಾಗಿ ಇದು ಸಂಭವಿಸುತ್ತಿರಬೇಕು. ನೀವು ಪೂರ್ವನಿಯೋಜಿತ ಸಿದ್ಧತೆಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಬಯಸುವಿರಾ?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = ದಯವಿಟ್ಟು URL ಸರಿಯಿದೆಯೇ ಎಂದು ಪರೀಕ್ಷೀಸಿ ಮತ್ತು ಮರಳಿ ಪ್ರಯತ್ನಿಸಿ.
+neterror-short-desc-redirect-loop = ಈ URL ಗಾಗಿನ ಮರಳಿ ನಿರ್ದೇಶಿಸುವ ಮಿತಿಯನ್ನು ತಲುಪಿದೆ.  ಅಪೇಕ್ಷಿತ ಪುಟವನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿಲ್ಲ.  ಇದು ನಿರ್ಬಂಧಿಸಲಾದ ಕುಕಿಗಳ ಕಾರಣದಿಂದ ಆಗಿರಬಹುದು.
+neterror-short-desc-net-reset = ದಸ್ತಾವೇಜು ಯಾವುದೆ ಮಾಹಿತಿಯನ್ನು ಹೊಂದಿಲ್ಲ.
+neterror-short-desc-not-cached = ಈ ದಸ್ತಾವೇಜು ಈಗ ಲಭ್ಯವಿಲ್ಲ.
+neterror-short-desc-net-offline = ಆಫ್‍ಲೈನ್‍ನಲ್ಲಿದ್ದಾಗ ಈ ದಸ್ತಾವೇಜನ್ನು ತೋರಿಸಲಾಗುವುದಿಲ್ಲ. ಆನ್‍ಲೈನಿಗೆ ತೆರಳಲು, ಕಡತ ಮೆನ್ಯುವಿನಲ್ಲಿರುವ ಆಫ್‍ಲೈನ್‍ನಲ್ಲಿ ಕೆಲಸ ಮಾಡು ಅನ್ನು ಗುರುತು ಹಾಕದಿರಿ.
+neterror-short-desc-is-printing = ದಸ್ತಾವೇಜನ್ನು ಮುದ್ರಿಸುವಾಗ ಅಥವ ಮುದ್ರಣ ಮುನ್ನೋಟದಲ್ಲಿದ್ದಾಗ ಅದನ್ನು ಬದಲಾಯಿಸಲಾಗುವುದಿಲ್ಲ.
+neterror-short-desc-proxy-resolve-failure = ನೀವು ಸಂರಚಿಸಿದ ಪ್ರಾಕ್ಸಿ ಪರಿಚಾರಕವು ಕಂಡು ಬಂದಿಲ್ಲ. ನಿಮ್ಮ ಪ್ರಾಕ್ಸಿ ಸಿದ್ಧತೆಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ ನಂತರ ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ.
+neterror-short-desc-proxy-connect-failure = ನೀವು ಸಂರಚಿಸಿದ ಪ್ರಾಕ್ಸಿ ಪರಿಚಾರಕದೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಲು ಪ್ರಯತ್ನಿಸಿದಾಗ ಸಂಪರ್ಕವು ನಿರಾಕರಿಸಲ್ಪಟ್ಟಿದೆ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪ್ರಾಕ್ಸಿ ಸಿದ್ಧತೆಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ ನಂತರ ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ.
+neterror-short-desc-unsafe-content-type = ನೀವು ನೋಡಲು ಪ್ರಯತ್ನಿಸುತ್ತಿರುವ ಪುಟವನ್ನು ತೋರಿಸಲು ಸಾಧ್ಯವಾಗಿಲ್ಲ ಏಕೆಂದರೆ ಅದನ್ನು ಹೊಂದಿರುವ ಕಡತದ ಬಗೆಯು ಸುರಕ್ಷಿತವಲ್ಲದ್ದಾಗಿದೆ. ದಯವಿಟ್ಟು ಈ ತೊಂದರೆಯ ಬಗ್ಗೆ ತಿಳಿಸಲು ಜಾಲತಾಣದ ಮಾಲಿಕರನ್ನು ಸಂಪರ್ಕಿಸಿ.
+neterror-short-desc-csp-blocked = ಈ ಪುಟವನ್ನು ಈ ಬಗೆಯಲ್ಲಿ ಲೋಡ್‌ ಆಗದಂತೆ ತಡೆಯುತ್ತಿರುವ ಒಂದು ವಿಷಯ ಸುರಕ್ಷತಾ ನಿಯಮವನ್ನು ಇದು ಹೊಂದಿದೆ.
+neterror-short-desc-inadequate-security = ಈ ಜಾಲತಾಣ ಅಸಮರ್ಪಕ ಹಂತದ ಸುರಕ್ಷತೆಯನ್ನು ನಿವಾರಿಸಲು ಪ್ರಯತ್ನಿಸಿತು.‍
+neterror-short-desc-denied-port-access = ಒದಗಿಸಲಾದ ಸಂಪರ್ಕಸ್ಥಾನ ಸಂಖ್ಯೆಗೆ ಅನುಮತಿಯನ್ನು ಸುರಕ್ಷತಾ ಕಾರಣಗಳಿಂದಾಗಿ ನಿರಾಕರಿಸಲಾಗಿದೆ.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = ಕಡತ { $url } ವು ಕಂಡುಬಂದಿಲ್ಲ. ದಯವಿಟ್ಟು ಸ್ಥಳವನ್ನು ಪರೀಕ್ಷಿಸಿ ಹಾಗು ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ.
+neterror-short-desc-file-access-denied = { $url } ನಲ್ಲಿನ ಕಡತವನ್ನು ಓದಲಾಗುವುದಿಲ್ಲ.
+neterror-short-desc-corrupted-content = { $url } ನಲ್ಲಿನ ಈ ತಾಣ ಸರಿಪಡಿಸಲಾಗದ ನೆಟ್‌ವರ್ಕ್ ಪ್ರೋಟೋಕೋಲ್ ಉಲ್ಲಂಘನೆಯನ್ನು ಅನುಭವಿಸಿದೆ.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } ವು ಕಂಡು ಬಂದಿಲ್ಲ. ದಯವಿಟ್ಟು ಹೆಸರನ್ನು ಪರೀಕ್ಷಿಸಿ ಹಾಗು ಇನ್ನೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ.
+neterror-short-desc-net-timeout = { $hostname } ಅನ್ನು ಸಂಪರ್ಕಿಸಲು ಪ್ರಯತ್ನಿಸಿದಾಗ ಕಾರ್ಯಾಚರಣೆಯ ಅವಧಿ ಅಂತ್ಯಗೊಂಡಿದೆ.
+neterror-short-desc-malware-blocked = { $hostname } ಒಂದು ಧಾಳಿಕಾರಕ ತಾಣವೆಂದು ವರದಿ ಮಾಡಲ್ಪಟ್ಟಿದೆ ಹಾಗು ನಿಮ್ಮ ಸುರಕ್ಷತಾ ಆದ್ಯತೆಗಳಿಗನುಸಾರವಾಗಿಅದು ನಿರ್ಬಂಧಿಸಲ್ಪಟ್ಟಿದೆ.
+neterror-short-desc-unwanted-blocked = { $hostname } ಅವಶ್ಯವಲ್ಲದ ತಂತ್ರಾಂಶಗಳನ್ನು ಒದಗಿಸುವ ತಾಣವೆಂದು ವರದಿ ಮಾಡಲ್ಪಟ್ಟಿದೆ ಹಾಗು ಇದನ್ನು ನಿಮ್ಮ ಸುರಕ್ಷತಾ ಆದ್ಯತೆಗಳಿಗನುಸಾರವಾಗಿ ನಿರ್ಬಂಧಿಸಲ್ಪಟ್ಟಿದೆ.
+neterror-short-desc-deceptive-blocked = { $hostname } ನಲ್ಲಿನ ಈ ಜಾಲ ಪುಟವು ಒಂದು ವಂಚಕ ತಾಣದ್ದೆಂದು ವರದಿಯಾಗಿದೆ ಮತ್ತು ನಿಮ್ಮ ಸುರಕ್ಷತಾ ಆದ್ಯತೆಗಳ ‍ಅನುಸಾರವಾಗಿ ಇದನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort } ಅನ್ನು ಸಂಪರ್ಕಿಸಲು ಪ್ರಯತ್ನಿಸಿದಾಗ ಸಂಪರ್ಕವನ್ನು ನಿರಾಕರಿಸಲ್ಪಟ್ಟಿದೆ.
+neterror-short-desc-net-interrupt = { $hostAndPort } ಗೆ ಸಂಪರ್ಕವು ಅನಿರೀಕ್ಷಿತವಾಗಿ ಅಂತ್ಯಗೊಂಡಿದೆ. ಒಂದಿಷ್ಟು ಮಾಹಿತಿಯು ವರ್ಗಾಯಿಸಲ್ಪಟ್ಟಿರಬಹುದು.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = ಈ ಕೆಳಗಿರುವ ಯಾವುದೋ ಒಂದು ({ $protocols }) ನೊಂದಣಿಯಾಗದ ಪ್ರೋಟೋಕೋಲ್ ಅಥವಾ ಈ ಪರಿಸ್ಥಿತಿಯಲ್ ಅದನ್ನು ಅನುಮತಿಸಲಾಗಿಲ್ಲ.
 
 ## Specific error messages
 
@@ -29,6 +85,18 @@ neterror-generic-error = { -brand-short-name } ಕ್ಕೆ ಈ ಪುಟವನ�
 neterror-load-error-try-again = ತಾಣವು ತಾತ್ಕಾಲಿಕವಾಗಿ ಅಲಭ್ಯವಾಗಿದೆ ಅಥವ ಬಹುವಾಗಿ ಬಳಸಲ್ಪಡುತ್ತಿದೆ. ಕೆಲವು ಕ್ಷಣಗಳನಂತರ ಮರಳಿ ಪ್ರಯತ್ನಿಸಿ.
 neterror-load-error-connection = ನಿಮಗೆ ಯಾವುದೆ ಪುಟವನ್ನು ಲೋಡ್‍ ಮಾಡಲುಆಗದೇ ಹೋದರೆ, ನಿಮ್ಮ ಗಣಕದ ಜಾಲ ಸಂಪರ್ಕವನ್ನು ಪರೀಕ್ಷಿಸಿ.
 neterror-load-error-firewall = ನಿಮ್ಮ ಗಣಕ ಅಥವ ಜಾಲಬಂಧವು ಒಂದು ಫೈರ್ವಾಲ್ ಅಥವ ಪ್ರಾಕ್ಸಿ ಇಂದ ಸಂರಕ್ಷಿತಗೊಂಡಿದ್ದೆ, { -brand-short-name } ವುಜಾಲವನ್ನು ನಿಲುಕಿಸಿಕೊಳ್ಳಲು ಅನುಮತಿ ಇದೆ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -59,6 +127,9 @@ neterror-sslv3-used = ಸುಧಾರಿತ ಮಾಹಿತಿ: SSL_ERROR_UNSUPP
 neterror-inadequate-security-intro = <b>{ $hostname }</b>ಹಳತಾದ ಮತ್ತು ಆಕ್ರಮಣಕ್ಕೆ ಸಿಲುಕಬಹುದಾದ ಸುರಕ್ಷತಾ ತಂತ್ರಜ್ಞಾನವನ್ನು ಬಳಸುತ್ತಿದೆ. ಆಕ್ರಮಣಕಾರ ನಿಮಗೆ ಸುರಕ್ಷಿತ ಎನಿಸಬಹುದಾದ ಮಾಹಿತಿಯನ್ನು ಸುಲಭವಾಗಿ ಬಹಿರಂಗಪಡಿಸಬಲ್ಲ. ಜಾಲತಾಣದ ನಿರ್ವಾಹಕ ಈ ಸರ್ವರ್ ಅನ್ನು ನೀವು ಭೇಟಿ ನೀಡುವುದಕ್ಕಿಂತ ಮುಂಚೆ ಸರಿಪಡಿಸಬೇಕಿದೆ.
 # Do not translate "NS_ERROR_NET_INADEQUATE_SECURITY".
 neterror-inadequate-security-code = ದೋಷದ ಸಂಕೇತ: NS_ERROR_NET_INADEQUATE_SECURITY
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
