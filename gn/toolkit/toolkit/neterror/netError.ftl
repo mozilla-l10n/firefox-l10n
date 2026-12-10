@@ -80,27 +80,59 @@ neterror-sslkeylogging-warning =
 
 ## Short descriptions of page load errors
 
+neterror-short-desc-malformed-uri = Ehechajey nde URL oĩporãpa ha eha’ã jey.
+neterror-short-desc-redirect-loop = Ipukurasáma URL rehegua. Ndaikatúi oñemyanehẽ kuatiarogue jerurepyre. Kóva oikokuaa kookie jejokopyre rupi.
+neterror-short-desc-client-socket-misconfiguration = Joguahára oñembohekovai ha ndoikuaái mba’éichapa oñe’ẽta mohendahavusu ndive.
+neterror-short-desc-net-reset = Pe kuatiatee ndoguerekói mba’ekuaarã.
+neterror-short-desc-not-cached = Ko kuatia ndojeporukuaamo’ãvéima.
+neterror-short-desc-net-offline = Ndaikatúi ojehecha ko kuatiatee jeikekuaa’ỹ jave. Reikekuaa hag̃ua, eipe’a Mba’apo jeikekatu’ỹre poravorã Marandurenda guive.
+neterror-short-desc-is-printing = Kuatiatee ndaikatúi iñambue oñembokuatia térã jehecha’ypykuévo.
+neterror-short-desc-proxy-resolve-failure = Ndojejuhúi proxi mohendahavusu ñembohekopyréa. Ehechajey proxi ñemboheko ha eha’ã jey.
+neterror-short-desc-proxy-connect-failure = Jeikekatu ndoikói oikesévo mohendahavusu proxy mbohekopyrévape. Ehechajey proxy mba’epytyvõrã ha eha’ã jey uperire.
+neterror-short-desc-unsafe-content-type = Pe kuatiarogue ehechaséva ndaikatúi ojechauka oĩ rupi peteĩ marandurenda eikekuévo iñapañuaikuaáva. Eñe’ẽ ñanduti renda jára ndive emomarandu hag̃ua chupe ko apañuái guasu rehegua.
+neterror-short-desc-addon-blocked = Tenda ojejokóva ne rekorosãrã.
+neterror-short-desc-csp-blocked = Ko kuatiarogue oguereko peteĩ tapereko rekorosã retepy rehegua nomoñeĩriva ñemyanyhẽ koichagua.
+neterror-short-desc-xfo-blocked = Ko kuatiarogue oreko X-Frame-Options porureko omboykéva henyhẽvo ko apu’ápe.
+neterror-short-desc-inadequate-security = Pe ñanduti kuatiarogue oñeha’ã oguereko hag̃ua tekorosã.
+neterror-short-desc-network-protocol-error = { -brand-short-name } oguereko apañuái guasu iñandutípe ha ndaikatúi gueteri omoĩporã.
+neterror-short-desc-basic-http-auth-disabled = Oĩramo oikéva ambuévaramo pe tendápe ikatúva omondase ne marandu. Ne ñemboheko jeike reheguáva ikatu avei noĩri hekoitépe.
+neterror-short-desc-denied-port-access = Pe jeike mbojuajuhaite ha’etévape ojeipe’a tekorasãrã rupi.
+neterror-short-desc-coop-coep = Ko kuatiarogue nahenyhẽi ha’ete pe ñemboheko rekorosãrã ndojokupytýi haguére pe kuatiarogue oĩva’ekue rehe.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $url (String) - The address that could not be loaded.
 
+neterror-short-desc-file-not-found = Ndojejuhúi { $url } mohendaha’i. Ehechajey moõpa oĩ ha eha’ã jey.
 neterror-short-desc-file-access-denied = Ndaikatúi emoñe’ẽ marandurenda { $url } pegua.
+neterror-short-desc-http-error-page = { $url } ombojevyjey jejavy.
+neterror-short-desc-server-error = { $url } ikatu iñapañuái sapy’ami térã ikatúkuri oku’e hendágui.
+neterror-short-desc-corrupted-content = Pe tenda { $url } pegua ombyai ñanduti raperekoite ikatuve’ỹ hag̃uáicha oñemyatyrõ.
+neterror-short-desc-invalid-header-value = { $url } omondo peteĩ myakãha heko nandíva reheve nomoneĩriva ñanduti rogue hekorosãva.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = { $hostname } ndaikatúi ejuhu. Ehechajey héra ha eha’ã jey.
+neterror-short-desc-net-timeout = Tembiapo hi’aravopa eikesehápe { $hostname } ndive.
+neterror-short-desc-malware-blocked = Pe tenda { $hostname } pegua ojejuhu ha’eha peteĩ tenda ivaíva ha upévare ojejoko hekotee’ỹ rupi.
+neterror-short-desc-harmful-blocked = Oje’e pe tenda { $hostname } pegua ojejuhu ha’eha peteĩ tenda ivaíva ha upévare ojejoko nde eguerohoryvéva rekorosarã rehehápe.
+neterror-short-desc-unwanted-blocked = Tenda { $hostname }-pe ojekuaauka software mohendahavusu hekovaíva ha ojejoko hekotee’ỹgui.
+neterror-short-desc-deceptive-blocked = Pe tenda { $hostname } pegua ojejuhu ha’eha peteĩ tenda ivaíva ha upévare ojejoko hekotee’ỹ rupi.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = Oñembotove jeikekatu oha’ãvo oike { $hostAndPort } ndive.
+neterror-short-desc-net-interrupt = Jeikekatu { $hostAndPort } ndive opa ha’eñorei. Heta mba’ekuaarã ikatu kuri ova ambue hendápe.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = Peteĩ umi ambuéva ({ $protocols }) ndaha’éi pe mba’e ha’etéva térã noñemoneĩri ko jereregua.
 
 ## Specific error messages
 
