@@ -132,6 +132,10 @@ a11y-android-role-listboxoption = opção
 a11y-android-role-listbox = caixa de lista
 a11y-android-role-flatequation = equação linear
 a11y-android-role-definitionlist = lista de definições
+a11y-android-role-mathmltable = tabela matemática
+a11y-android-role-mathmlcell = célula
+a11y-android-role-mathmlenclosed = contido
+a11y-android-role-mathmlfraction = fração
 a11y-android-role-mathmlroot = raiz
 a11y-android-role-mathmlsquareroot = raiz quadrada
 a11y-android-role-subscript = subscrito
@@ -143,6 +147,7 @@ a11y-android-role-superscript = sobrescrito
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = título nível { $level }
 a11y-android-state-required = obrigatório
+a11y-android-state-partially-checked = marcado parcialmente
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
