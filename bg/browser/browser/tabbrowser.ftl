@@ -72,6 +72,9 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Включване звука на { $tabCount } раздела
         }
 
+## Tooltips for tab audio control
+
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -146,6 +149,12 @@ tabbrowser-confirm-caretbrowsing-checkbox = Да не се показва тоз
 tabbrowser-confirm-close-all-duplicate-tabs-title = Да бъдат ли затворени дублиращите се раздели?
 tabbrowser-confirm-close-all-duplicate-tabs-text = Дублиращите се раздели в прозореца ще бъдат затворени. Ще бъде оставен последният използван раздел
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Затваряне на разделите
+
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = За да видите страницата, { -brand-short-name } трябва да повтори действието (напр. търсене или поръчка по Интернет).
+tabbrowser-confirm-repost-resend-button = Повторно изпращане
 
 ##
 
@@ -222,6 +231,16 @@ tab-group-description = { $tabGroupName } — Група от раздели
 tab-context-unnamed-group =
     .label = Неименувана група
 tab-group-name-default = Неименувана група
+
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+
+## When collapsed, the tab group label's aria-description will indicate
+## whether the hover menu is open or closed.
+
 
 ##
 
@@ -324,3 +343,6 @@ tab-note-panel-add-note-new-badge =
 
 # The label of a badge shown in menu items to call out features that are in beta.
 tab-context-badge-beta = Бета
+
+## Manage Split View (icon in the address bar & three-dot menu in the footer)
+
