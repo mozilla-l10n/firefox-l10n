@@ -7,6 +7,9 @@ about-translations-title = { -brand-short-name } – თარგმანებ
 # The brief description of the Translations functionality on the page.
 about-translations-description = მყისიერი თარგმანი თქვენი პირადულობის გათვალისწინებით.
 about-translations-learn-more-link = ვრცლად
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = დაიხუროს { -brand-short-name }-თარგმანი
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = თარგმანი მიუწვდომელია ამ მოწყობილობაზე

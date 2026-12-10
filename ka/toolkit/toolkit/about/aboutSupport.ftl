@@ -366,6 +366,7 @@ sandbox-proc-type-content = შიგთავსი
 sandbox-proc-type-file = ფაილის შიგთავსი
 sandbox-proc-type-media-plugin = მედიის მოდული
 sandbox-proc-type-data-decoder = მონაცემთა გამშიფრავი
+sandbox-proc-type-utility = დამხმარე პროგრამა
 startup-cache-title = გაშვების მარაგი
 startup-cache-disk-cache-path = დისკის მარაგის მისამართი
 startup-cache-ignore-disk-cache = დისკის მარაგის უგულებელყოფა

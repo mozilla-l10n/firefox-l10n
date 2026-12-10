@@ -227,6 +227,10 @@ tabbrowser-manager-current-window-tab-group-expanded =
     .aria-description = { $tabGroupName } — ჩანართების ჯგუფი
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — მიმდინარე ფანჯარა
+tabbrowser-manager-current-window-tab-group-collapsed =
+    .aria-description = { $tabGroupName } — ჩაკეცილი ჩანართების ჯგუფი
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — მიმდინარე ფანჯარა
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — მიმდინარე ფანჯარა
@@ -447,6 +451,9 @@ tab-note-preview-edit-icon =
 tab-note-preview-expand = ვრცლად
 tab-note-panel-add-note-new-badge =
     .label = სიახლე
+# Shown in the tab hover preview when this tab's contents are being captured
+# by a screen sharing session, for example in a video call.
+tab-preview-is-being-shared = ეს ჩანართი ზიარდება
 # Displayed within the tab note edit dialog box when the user has entered more
 # characters than are allowed.
 # Variables:
