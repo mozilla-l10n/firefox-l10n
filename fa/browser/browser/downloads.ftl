@@ -53,6 +53,12 @@ downloads-file-blocked-and-deleted = پرونده کنار گذاشته شد (م
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = اندازهٔ نامعلوم
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = بارگیری مجدد
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = لغو بارگیری
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -177,6 +183,12 @@ downloading-file-opens-in-some-time-2 =
     .value = پس از اتمام باز خواهد شد…
 downloading-file-click-to-open =
     .value = پس از اتمام باز شود
+downloading-file-opens-in-hours-and-minutes-3 = در { $hours } ساعت و { $minutes } دقیقه دیگر باز خواهد شد…
+downloading-file-opens-in-minutes-3 = در { $minutes } دقیقه دیگر باز خواهند شد…
+downloading-file-opens-in-minutes-and-seconds-3 = در { $minutes } دقیقه و { $seconds } ثانیه دیگر باز خواهد شد…
+downloading-file-opens-in-seconds-3 = در { $seconds } ثانیه دیگر باز خواهد شد…
+downloading-file-opens-in-some-time-3 = پس از اتمام باز خواهد شد…
+downloading-file-click-to-open-2 = پس از اتمام باز شود
 
 ##
 
