@@ -103,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Prikaži v Finderju
            *[other] Prikaži v mapi
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Prikaži v Finderju
+       *[other] Prikaži v mapi
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -194,6 +199,7 @@ downloading-file-opens-in-minutes-3 = Odprto čez { $minutes }m …
 downloading-file-opens-in-minutes-and-seconds-3 = Odprto čez { $minutes }m { $seconds }s …
 downloading-file-opens-in-seconds-3 = Odprto čez { $seconds }s …
 downloading-file-opens-in-some-time-3 = Odprto, ko bo končano …
+downloading-file-click-to-open-2 = Odpri, ko se dokonča
 
 ##
 
