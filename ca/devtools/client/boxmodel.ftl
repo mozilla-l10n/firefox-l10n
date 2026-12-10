@@ -27,6 +27,11 @@ boxmodel-properties-show-label = Mostra
 boxmodel-offset-parent = desplaçament
 # Tooltip for the boxmodel-offset-parent label.
 boxmodel-offset-parent-title = Desplaçament pare de l'element seleccionat
+# Dimensions of the selected element, e.g. 100×200.
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+boxmodel-dimensions = { $width }×{ $height }
 
 ## Labels read by screen readers, to communicate the visual information of the
 ## box model in a more explicit form.
