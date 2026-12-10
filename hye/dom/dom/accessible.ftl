@@ -26,11 +26,15 @@ a11y-action-cycle = Շրջան
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = ազդերիզ
+a11y-landmark-complementary = լրացուցիչ
+a11y-landmark-region = տարածք
 a11y-landmark-main = հիմնական
 a11y-landmark-navigation = ուղղորդում
 a11y-landmark-search = փնտրել
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML-ի բովանդակութիւնը
@@ -68,3 +72,25 @@ a11y-role-highlight = գունանշել
 a11y-role-details = մանրամասներ
 # The role description for the HTML summary element.
 a11y-role-summary = ամփոփագիր
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-mathmlroot = արմատ
+a11y-android-role-mathmlsquareroot = քառակուսի արմատ
+a11y-android-role-subscript = ենթագրոյթ
+a11y-android-role-superscript = վերին գրոյթ
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = գլխամասի մակարդակ { $level }
+a11y-android-state-required = պահանջուած
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
