@@ -26,6 +26,8 @@ a11y-action-cycle = ಆವರ್ತ
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = ಬ್ಯಾನರ್
+a11y-landmark-complementary = ಪ್ರೋತ್ಸಾಹದಾಯಕ
 a11y-landmark-main = ಪ್ರಮುಖ
 a11y-landmark-navigation = ನ್ಯಾವಿಗೇಶನ್
 a11y-landmark-search = ಹುಡುಕಾಟ
@@ -77,6 +79,7 @@ a11y-android-role-superscript = ಮೇಲಕ್ಷರ
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = { $level } ನ ಶೀರ್ಷಿಕೆಯ ಮಟ್ಟ
+a11y-android-state-required = ಅಗತ್ಯವಿರುವುದು
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
