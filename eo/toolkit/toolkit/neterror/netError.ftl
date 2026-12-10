@@ -82,6 +82,24 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Bonvolu kontroli ĉu la retadreso estas ĝusta kaj provu denove.
+neterror-short-desc-redirect-loop = Redirection limit for this URL exceeded. Unable to load the requested page. This may be caused by cookies that are blocked.
+neterror-short-desc-client-socket-misconfiguration = La kliento estas malbone agordita kaj ne scias kiel komunikiĝi kun la servilo.
+neterror-short-desc-net-reset = La dokumento estas malplena.
+neterror-short-desc-not-cached = Tiu ĉi dokumento ne plu haveblas.
+neterror-short-desc-net-offline = This document cannot be displayed while offline. To go online, uncheck Work Offline from the File menu.
+neterror-short-desc-is-printing = La dokumento ne povas esti ŝanĝata dum presado aŭ antaŭvido de presado.
+neterror-short-desc-proxy-resolve-failure = The proxy server you have configured could not be found. Please check your proxy settings and try again.
+neterror-short-desc-proxy-connect-failure = The connection was refused when attempting to contact the proxy server you have configured. Please check your proxy settings and try again.
+neterror-short-desc-unsafe-content-type = La paĝo, kiun vi klopodas vidi, ne povas esti montrata, ĉar ĝi estas enhavo de dosiero kies tipo povas esti ne sekure malfermebla. Bonvolu kontakti la retejajn posedantojn por raporti tiun ĉi problemon al ili.
+neterror-short-desc-addon-blocked = Retejo blokita por via sekureco.
+neterror-short-desc-csp-blocked = Tiu ĉi paĝo havas sekurecan politikon pri enhavo, kiu malpermesas ŝargi ĝin ĉi tiel.
+neterror-short-desc-xfo-blocked = Tiu ĉi paĝo havas X-Frame-Options politikon, kiu malpermesas ŝargi ĝin en tiu ĉi kunteksto.
+neterror-short-desc-inadequate-security = La retejo klopodis intertrakti netaŭgan nivelon de sekureco.
+neterror-short-desc-network-protocol-error = { -brand-short-name } spertis malobeon de reta protokolo, kiu ne povas esti riparita.
+neterror-short-desc-http-auth-scheme-disabled = La aŭtentiga metodo petita de la retejo estis malaktivigita en viaj agordoj pri konekto.
+neterror-short-desc-basic-http-auth-disabled = Iu, kiu pretas esti la retejo, povus klopodi ŝteli informojn de vi. Ankaŭ povus esti ke viiaj agordoj pri konekto malĝustas.
+neterror-short-desc-denied-port-access = Aliro al la donita numero de pordo estas malpermesata pro sekurecaj kialoj.
+neterror-short-desc-coop-coep = Tiu ĉi paĝo ne estis ŝargita ĉar ŝajne la sekurecaj agordoj ne kongruas kun tiuj de la antaŭa paĝo.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -89,21 +107,34 @@ neterror-short-desc-malformed-uri = Bonvolu kontroli ĉu la retadreso estas ĝus
 
 neterror-short-desc-file-not-found = La dosiero { $url } ne povas esti trovita. Bonvolu kontroli la lokon kaj klopodi denove.
 neterror-short-desc-file-access-denied = La dosiero ĉe { $url } ne estas legebla.
+neterror-short-desc-http-error-page = { $url } respondis per eraro.
+neterror-short-desc-server-error = { $url } povus havi provizoran problemon aŭ ĝi povus esti translokita.
+neterror-short-desc-corrupted-content = La retejo ĉe { $url } spertis protokolan malobservon, kiu ne povas esti riparita.
+neterror-short-desc-invalid-header-value = { $url } sendis mesaĝkapon kun malplenaj signoj, ne permesataj de retaj sekurecaj normoj.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
+neterror-short-desc-dns-not-found = { $hostname } ne estis trovita. Bonvolu kontroli la nomon kaj provu denove.
+neterror-short-desc-net-timeout = Elĉerpiĝis la tempo por la operacio dum la klopodo kontakti { $hostname }.
+neterror-short-desc-malware-blocked = La retejo ĉe { $hostname } estis denuncita kiel ataka retejo, kaj ĝi estis blokita surbaze de viaj sekurecaj preferoj.
+neterror-short-desc-harmful-blocked = La retejo ĉe { $hostname } estis denuncita kiel eble malutila retejo, kaj ĝi estis blokita surbaze de viaj sekurecaj preferoj.
+neterror-short-desc-unwanted-blocked = La retejo ĉe { $hostname } estis denuncita kiel programtruda retejo, kaj ĝi estis blokita surbaze de viaj sekurecaj preferoj.
+neterror-short-desc-deceptive-blocked = Tiu ĉi paĝo ĉe { $hostname } estis denuncita kiel trompa retejo, kaj ĝi estis blokita surbaze de viaj sekurecaj preferoj.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = La konekto estis rifuzita dum la klopodo konekti al { $hostAndPort }.
+neterror-short-desc-net-interrupt = La konekto al { $hostAndPort } neatendite finiĝis. Kelkaj datumoj povus esti senditaj/ricevitaj.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
+neterror-short-desc-unknown-protocol-found = Unu el la jenaj ({ $protocols }) protokoloj ne estas registrita, aŭ ne estas permesata en tiu ĉi kunteksto.
 
 ## Specific error messages
 
