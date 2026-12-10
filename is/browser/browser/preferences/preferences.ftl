@@ -194,6 +194,19 @@ preferences-manage-profiles-button =
     .label = Sýsla með notkunarsnið
 preferences-profiles-settings-button =
     .label = Stillingar
+# This string labels the entire copy profile section in the profiles sub-pane.
+preferences-copy-profile-header =
+    .description = Nýja notkunarsniðið mun afrita stillingar þínar, forritsauka, feril og vistaðar upplýsingar eins og bókamerki og lykilorð - en ekki reikninginn þinn eða samstillingarupplýsingar.
+    .label = Opna fyrirliggjandi notkunarsnið
+# This string sits next to the copy controls, both the copy-profile-select
+# drop-down and the copy-profile-button, so that the user understands they
+# need to first pick a profile to copy, and then click the copy button.
+preferences-profile-to-copy =
+    .label = Notkunarsnið sem á að afrita
+# This string is a placeholder that will be shown in a drop-down list of
+# profiles. The user will select a profile, then click the copy button
+# to make a copy of that profile.
+preferences-copy-profile-select = Veldu notkunarsnið
 preferences-copy-profile-button = Afrita
 tabs-browsing-section =
     .heading = Flipar og vafur
@@ -952,6 +965,9 @@ sync-signedin-unverified2 =
     .description = Kíktu á pósthólfið þitt til að staðfesta aðganginn þinn og gera hann opinberan.
     .label = { $email } er ekki ennþá staðfest
 sync-signedin-login-failure = Skráðu þig inn aftur til að tengjast aftur { $email }
+sync-signedin-login-failure2 =
+    .description = Skráðu þig inn aftur til að tengjast aftur og hefja samstillingu gagna.
+    .label = Þú hefur skráð út af { $email }
 
 ##
 
@@ -968,7 +984,16 @@ sync-sign-in =
 ## Sync section - enabling or disabling sync.
 
 prefs-syncing-on = Samstilling: Á
+prefs-syncing-on-2 =
+    .label = Kveikt er á samstillingu
 prefs-syncing-off = Samstilling: AF
+prefs-syncing-off-2 =
+    .description = Kveiktu á samstillingu til að fá aðgang að bókamerkjum, lykilorðum, ferli og fleiru á hvaða tæki sem er.
+    .label = Slökkt er á samstillingu
+# This string is shown when the user's device has per-device syncing enabled but sync is disabled on the device.
+prefs-syncing-off-3 =
+    .description = Kveiktu á samstillingu til að ná í bókamerki, lykilorð, feril og fleira á þessu tæki.
+    .label = Slökkt er á samstillingu
 prefs-sync-turn-on-syncing =
     .label = Kveikja á samstillingu…
     .accesskey = s
@@ -987,10 +1012,15 @@ prefs-syncing-button =
 prefs-syncing-button-2 =
     .label = Samstilli…
     .title = Samstilla núna
+# "Your sync choices" refers to the choices a user makes on what types of data they want to sync
+sync-cwts-migration-notification =
+    .message = Samstillingarvalkostir þínir eiga nú aðeins við um þetta tæki.
 
 ## The list of things currently syncing.
 
 sync-syncing-across-devices-heading = Þú ert að samstilla þessi atriði á öllum tengdum tækjum:
+sync-syncing-across-devices-heading-2 = Gögn samstillt á milli tækja
+sync-syncing-across-devices-heading-3 = Gögn að samstillast á þetta tæki
 sync-currently-syncing-bookmarks = Bókamerki
 sync-currently-syncing-history = Ferill
 sync-currently-syncing-tabs = Opnir flipar
@@ -1469,6 +1499,7 @@ data-collection =
 data-collection-link = Skoða upplýsingar um meðferð persónuupplýsinga
 data-collection-preferences-across-profiles =
     .message = Þessar stillingar eiga við um öll { -brand-product-name } notkunarsnið á þessu tæki.
+data-collection-profiles-link = Skoða öll notkunarsnið
 data-collection-health-report-telemetry-disabled =
     .message = Þú leyfir { -vendor-short-name } ekki lengur að safna tækni- og samskiptagögnum. Öllum fyrri gögnum verður eytt innan 30 daga.
 data-collection-health-report =
