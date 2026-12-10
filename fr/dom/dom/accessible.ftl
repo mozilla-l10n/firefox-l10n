@@ -79,7 +79,7 @@ a11y-role-note = note
 a11y-role-status = état de l’application
 a11y-role-timer = minuteur
 a11y-role-tooltip = infobulle
-a11y-role-separator = separator
+a11y-role-separator = séparateur
 a11y-role-tab-panel = panneau à onglets
 # The role description for the HTML mark element.
 a11y-role-highlight = mise en surbrillance

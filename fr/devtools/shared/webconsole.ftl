@@ -202,8 +202,8 @@ webconsole-filtered-messages-by-text =
 #   $count (Number) - Number of hidden messages.
 webconsole-filtered-messages-by-text-tooltip =
     { $count ->
-        [one] { $count } élément masqué par des filtres
-       *[other] { $count } éléments masqués par des filtres
+        [one] { $count } élément masqué par le filtre textuel
+       *[other] { $count } éléments masqués par le filtre textuel
     }
 webconsole-close-split-console-button-tooltip = Fermer la console scindée (Échap)
 
