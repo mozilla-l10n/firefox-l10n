@@ -1107,6 +1107,9 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = הוספת אתר
     .accesskey = ה
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = כולל תתי מתחם
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
 containers-site-edit-button =

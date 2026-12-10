@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = საიტის დამატება
+containers-site-window-edit =
+    .title = საიტის ჩასწორება
 containers-site-label =
     .label = ვებსაიტი
     .placeholder = example.com
 containers-site-container-label =
     .label = სათავსი
+containers-site-include-subdomains =
+    .description = მაგალითად: blog.mozilla.org
+    .label = ქვეჯგუფების ჩათვლით
 containers-site-dialog =
     .buttonlabelaccept = შენახვა
     .buttonaccesskeyaccept = ხ
