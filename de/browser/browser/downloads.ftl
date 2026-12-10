@@ -103,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Im Finder anzeigen
            *[other] In Ordner anzeigen
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Im Finder anzeigen
+       *[other] In Ordner anzeigen
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
