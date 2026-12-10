@@ -99,6 +99,43 @@ a11y-input-color-value = %{ $red } kırmızı %{ $green } yeşil %{ $blue } mavi
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = menü çubuğu
+a11y-android-role-scrollbar = kaydırma çubuğu
+a11y-android-role-menupopup = açılır menü
+a11y-android-role-pane = bölme
+a11y-android-role-toolbar = araç çubuğu
+a11y-android-role-statusbar = durum çubuğu
+a11y-android-role-columnheader = sütun başlığı
+a11y-android-role-rowheader = satır başlığı
+a11y-android-role-link = bağlantı
+a11y-android-role-outline = ana hat
+a11y-android-role-outlineitem = ana hat öğesi
+a11y-android-role-propertypage = özellik sayfası
+a11y-android-role-combobox = birleşik giriş kutusu
+a11y-android-role-spinbutton = döndürme düğmesi
+a11y-android-role-diagram = diyagram
+a11y-android-role-animation = animasyon
+a11y-android-role-buttonmenu = düğme menüsü
+a11y-android-role-whitespace = beyaz alan
+a11y-android-role-pagetablist = sekme listesi
+a11y-android-role-canvas = canvas
+a11y-android-role-checkmenuitem = onay menüsü öğesi
+a11y-android-role-radiomenuitem = radyo menü öğesi
+a11y-android-role-textcontainer = metin kapsayıcı
+a11y-android-role-togglebutton = aç/kapat düğmesi
+a11y-android-role-treetable = ağaç tablo
+a11y-android-role-caption = altyazı
+a11y-android-role-comboboxlist = birleşik giriş kutusu listesi
+a11y-android-role-comboboxoption = birleşik giriş kutusu seçeneği
+a11y-android-role-imagemap = resim haritası
+a11y-android-role-listboxoption = seçenek
+a11y-android-role-listbox = liste kutusu
+a11y-android-role-flatequation = düz denklem
+a11y-android-role-definitionlist = tanım listesi
+a11y-android-role-mathmltable = matematik tablosu
+a11y-android-role-mathmlcell = hücre
+a11y-android-role-mathmlenclosed = kapsar
+a11y-android-role-mathmlfraction = kesir
 a11y-android-role-mathmlroot = kök
 a11y-android-role-mathmlsquareroot = kare kök
 a11y-android-role-subscript = alt karakter
@@ -110,6 +147,7 @@ a11y-android-role-superscript = üst karakter
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = başlık düzeyi { $level }
 a11y-android-state-required = gerekli
+a11y-android-state-partially-checked = kısmen işaretlendi
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
