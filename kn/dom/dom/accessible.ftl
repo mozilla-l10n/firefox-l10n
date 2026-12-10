@@ -30,7 +30,8 @@ a11y-landmark-main = ಪ್ರಮುಖ
 a11y-landmark-navigation = ನ್ಯಾವಿಗೇಶನ್
 a11y-landmark-search = ಹುಡುಕಾಟ
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML ವಿಷಯಗಳು
@@ -61,3 +62,22 @@ a11y-role-timer = ಟೈಮರ್
 a11y-role-tooltip = ಉಪಕರಣಸುಳಿವು
 a11y-role-separator = ವಿಭಜಕ
 a11y-role-tab-panel = ಹಾಳೆ ಮುಖ್ಯ ಪಟ್ಟಿ
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-subscript = ಉಪಲಿಪಿ
+a11y-android-role-superscript = ಮೇಲಕ್ಷರ
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = { $level } ನ ಶೀರ್ಷಿಕೆಯ ಮಟ್ಟ
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
