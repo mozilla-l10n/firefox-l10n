@@ -100,6 +100,9 @@ a11y-android-role-superscript = eksponent
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = naslov razine { $level }
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
