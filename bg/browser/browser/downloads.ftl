@@ -50,6 +50,12 @@ downloads-file-deleted = Файлът е изтрит
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = Неизвестен размер
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = Повторен опит за изтегляне
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = Прекъсване
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -174,6 +180,12 @@ downloading-file-opens-in-some-time-2 =
     .value = Отваряне, когато приключи…
 downloading-file-click-to-open =
     .value = Отваряне, когато приключи
+downloading-file-opens-in-hours-and-minutes-3 = Отваряне след { $hours } часа и { $minutes } минути
+downloading-file-opens-in-minutes-3 = Отваряне след { $minutes } минути
+downloading-file-opens-in-minutes-and-seconds-3 = Отваряне след { $minutes } минути и { $seconds } секунди
+downloading-file-opens-in-seconds-3 = Отваряне след { $seconds } секунди
+downloading-file-opens-in-some-time-3 = Отваряне, когато приключи…
+downloading-file-click-to-open-2 = Отваряне, когато приключи
 
 ##
 
