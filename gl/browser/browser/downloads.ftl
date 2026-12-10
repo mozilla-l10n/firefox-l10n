@@ -100,6 +100,11 @@ downloads-cmd-show-panel-2 =
             [macos] Mostrar no Finder
            *[other] Mostrar no cartafol
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Mostrar no Finder
+       *[other] Mostrar no cartafol
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
