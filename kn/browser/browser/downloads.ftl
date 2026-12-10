@@ -85,6 +85,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = ತೆರೆ ಅಥವಾ ಕಡತ ತೆಗೆ
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = ಹೆಚ್ಚಿನ ಮಾಹಿತಿಯನ್ನು ತೋರಿಸು
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = ಕಡತವನ್ನು ತೆರೆ
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = ಹೆಚ್ಚಿನ ಮಾಹಿತಿಯನ್ನು ತೋರಿಸು
 # Displayed when hovering a complete download, indicates that it's possible to
