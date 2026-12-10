@@ -46,6 +46,7 @@ a11y-role-term = தவனை
 # The role description for a definition in a definition list (HTML dd element).
 a11y-role-definition = வரையறை
 a11y-role-alert = எச்சரிக்கை
+a11y-role-dialog = உரையாடல்
 a11y-role-article = கட்டுரை
 a11y-role-document = ஆவணம்
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-figure
@@ -64,6 +65,43 @@ a11y-role-separator = பிரிப்பி
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = பட்டி பட்டை
+a11y-android-role-scrollbar = உருள் பட்டை
+a11y-android-role-menupopup = மேல் தோன்றும் பட்டி
+a11y-android-role-pane = பலகம்
+a11y-android-role-toolbar = கருவிப்பட்டை
+a11y-android-role-statusbar = நிலைப்பட்டி
+a11y-android-role-columnheader = நிரல் தலைப்பு
+a11y-android-role-rowheader = நிரை தலைப்பு
+a11y-android-role-link = இணைப்பு
+a11y-android-role-outline = உருவரை
+a11y-android-role-outlineitem = உருவரை உருப்படி
+a11y-android-role-propertypage = பண்பு பக்கம்
+a11y-android-role-combobox = சேர்க்கை பெட்டி
+a11y-android-role-spinbutton = சுழல் பொத்தான்
+a11y-android-role-diagram = வரைபடம்
+a11y-android-role-animation = அசைவூட்டம்
+a11y-android-role-buttonmenu = பொத்தான் பட்டி
+a11y-android-role-whitespace = வெற்று இடைவெளி
+a11y-android-role-pagetablist = கீற்று பட்டியல்
+a11y-android-role-canvas = பரப்பு
+a11y-android-role-checkmenuitem = பட்டி உருப்படியைத் தெரிவுசெய்க
+a11y-android-role-radiomenuitem = ஒற்றைத் தெரிவு பட்டி உருப்படி
+a11y-android-role-textcontainer = உரை பெட்டகம்
+a11y-android-role-togglebutton = நிலைமாற்று பொத்தான்
+a11y-android-role-treetable = கிளையமைப்பு அட்டவணை
+a11y-android-role-caption = தலைப்பு
+a11y-android-role-comboboxlist = சேர்க்கை பெட்டி பட்டியல்
+a11y-android-role-comboboxoption = சேர்க்கை பெட்டி தேர்வு
+a11y-android-role-imagemap = பட வரைபடம்
+a11y-android-role-listboxoption = தேர்வு
+a11y-android-role-listbox = பட்டியல் பெட்டி
+a11y-android-role-flatequation = தட்டையான சமன்பாடு
+a11y-android-role-definitionlist = வரையறை பட்டியல்
+a11y-android-role-mathmltable = கணித அட்டவணை
+a11y-android-role-mathmlcell = கலம்
+a11y-android-role-mathmlenclosed = மூடியது
+a11y-android-role-mathmlfraction = பின்னம்
 a11y-android-role-mathmlroot = மூலம்
 a11y-android-role-mathmlsquareroot = வர்க்க மூலம்
 
