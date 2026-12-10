@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = Atsiuntimai
 downloads-panel =
     .aria-label = Atsiuntimai
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = Atsiuntimai
 
 ##
 
@@ -191,6 +196,9 @@ downloads-history =
 downloads-details =
     .title = Atsiuntimo informacija
 
+## These strings are displayed in the private browsing view of the downloads panel
+
+
 ## Displayed when a site attempts to automatically download many files.
 ## Variables:
 ##   $num (number) - Number of blocked downloads.
@@ -262,6 +270,12 @@ downloads-blocked-malware = Šiame faile yra virusas ar kita kenksminga programa
 downloads-blocked-potentially-unwanted = Šis failas gali pažeisti jūsų kompiuterio failus.
 downloads-blocked-potentially-insecure = Failas neatsiųstas: galima saugumo rizika.
 downloads-blocked-uncommon = Šis failas nėra įprastai parsisiunčiamas.
+
+## Displayed when a download is blocked because of an error with the
+## data-loss prevention (DLP) software used by the organization.
+## Variables:
+##   $agent (String) - The name of the DLP agent.
+
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads
