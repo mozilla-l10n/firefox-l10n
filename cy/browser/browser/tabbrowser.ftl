@@ -200,6 +200,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     gweithredol olaf yn aros ar agor.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Cau tabiau
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = I ddangos y dudalen hon, rhaid i { -brand-short-name } anfon gwybodaeth fydd yn ailadrodd unrhyw weithred (megis chwilio neu gadarnhau gorchymyn) gafodd ei chyflawni ynghynt.
+tabbrowser-confirm-repost-resend-button = Ail anfon
+
 ##
 
 # Variables:
