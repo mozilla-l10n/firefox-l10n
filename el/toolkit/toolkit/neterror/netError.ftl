@@ -79,6 +79,31 @@ neterror-sslkeylogging-warning =
     .heading = Η σύνδεσή σας ενδέχεται να μην είναι ιδιωτική
     .message = Μια εφαρμογή ή υπηρεσία ενδέχεται να βλέπει την κρυπτογραφημένη κίνηση από αυτόν τον ιστότοπο.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-inadequate-security = Ο ιστότοπος επιχείρησε να διαπραγματευτεί ένα ανεπαρκές επίπεδο ασφαλείας.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-access-denied = Το αρχείο στο { $url } δεν είναι αναγνώσιμο.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = Το { -brand-short-name } δεν μπορεί να φορτώσει αυτήν τη σελίδα για κάποιο λόγο.
