@@ -90,6 +90,43 @@ a11y-input-color-value = { $red }% punainen { $green }% vihreä { $blue }% sinin
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-menubar = valikko
+a11y-android-role-scrollbar = vierityspalkki
+a11y-android-role-menupopup = ponnahdusvalikko
+a11y-android-role-pane = paneeli
+a11y-android-role-toolbar = työkalupalkki
+a11y-android-role-statusbar = tilarivi
+a11y-android-role-columnheader = sarakeotsikko
+a11y-android-role-rowheader = riviotsikko
+a11y-android-role-link = linkki
+a11y-android-role-outline = otsikkotaso
+a11y-android-role-outlineitem = otsikkotason rivi
+a11y-android-role-propertypage = ominaisuussivu
+a11y-android-role-combobox = monivalintakohta
+a11y-android-role-spinbutton = kiertopainike
+a11y-android-role-diagram = kuvaaja
+a11y-android-role-animation = animaatio
+a11y-android-role-buttonmenu = painikevalikko
+a11y-android-role-whitespace = tyhjä tila
+a11y-android-role-pagetablist = välilehtilista
+a11y-android-role-canvas = piirtoalue
+a11y-android-role-checkmenuitem = valintavalikkokohta
+a11y-android-role-radiomenuitem = yhden valinnan valikon kohta
+a11y-android-role-textcontainer = tekstilaatikko
+a11y-android-role-togglebutton = joko-tai -painike
+a11y-android-role-treetable = puutaulukko
+a11y-android-role-caption = kuvateksti
+a11y-android-role-comboboxlist = monivalintakohtien lista
+a11y-android-role-comboboxoption = monivalintakohdan asetukset
+a11y-android-role-imagemap = kuvakartta
+a11y-android-role-listboxoption = valinta
+a11y-android-role-listbox = listavalinta
+a11y-android-role-flatequation = yksinkertainen yhtälö
+a11y-android-role-definitionlist = määritelmäluettelo
+a11y-android-role-mathmltable = matematiikkataulukko
+a11y-android-role-mathmlcell = solu
+a11y-android-role-mathmlenclosed = sisällytetty
+a11y-android-role-mathmlfraction = murtoluku
 a11y-android-role-mathmlroot = juuri
 a11y-android-role-mathmlsquareroot = neliöjuuri
 a11y-android-role-subscript = alaindeksi
@@ -101,6 +138,7 @@ a11y-android-role-superscript = yläindeksi
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = otsikkotaso { $level }
 a11y-android-state-required = vaadittu
+a11y-android-state-partially-checked = osittain valittu
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
