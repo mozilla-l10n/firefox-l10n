@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = bewarre betellingsmetoade fuort
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } probearret bewarre betellingsgegevens fuort te smiten. Befêstigje hjirûnder tagong ta dizze Windows-account.
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name } probearret bewarre betellingsgegevens fuort te smiten.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Opsjes foar Formulieren automatysk ynfolje
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Opsjes foar Formulieren automatysk ynfolje
 # The link leads users to Form Autofill browser preferences.
@@ -45,6 +48,9 @@ credit-card-capture-never-save-payment-methods-button =
 credit-card-capture-never-save-button =
     .label = Kaarten nea bewarje
     .accessKey = j
+
+# Used on the doorhanger when an credit card change is detected.
+
 credit-card-update-doorhanger-header = Kaart bywurkje?
 credit-card-update-doorhanger-description = By te wurkjen kaart:
 credit-card-capture-save-new-button =
@@ -137,6 +143,9 @@ credit-card-save-payment-method-doorhanger-description = { -brand-short-name } f
 credit-card-capture-dismiss-button =
     .label = Slute
     .accessKey = S
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =
