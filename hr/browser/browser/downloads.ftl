@@ -103,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Prikaži u Finderu
            *[other] Prikaži u mapi
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Prikaži u Finderu
+       *[other] Prikaži u mapi
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -189,6 +194,8 @@ downloading-file-opens-in-some-time-2 =
     .value = Otvaranje po završetku…
 downloading-file-click-to-open =
     .value = Otvori po završetku
+downloading-file-opens-in-hours-and-minutes-3 = Otvaranje za { $hours }h { $minutes }m…
+downloading-file-opens-in-minutes-3 = Otvaranje za { $minutes }m…
 downloading-file-opens-in-minutes-and-seconds-3 = Otvara se za { $minutes } min { $seconds } s …
 downloading-file-opens-in-seconds-3 = Otvara se za { $seconds } s …
 downloading-file-opens-in-some-time-3 = Otvaranje po završetku…
