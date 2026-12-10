@@ -57,8 +57,8 @@ dom-form-validation-bad-input-number = Veuillez saisir un nombre.
 #   $textLength (String) - Number of characters currently in the field, as digits.
 dom-form-validation-text-too-long =
     { $maxLength ->
-        [one] Veuillez raccourcir ce texte à { $maxLengthText } caractères ou moins (longueur actuelle : { $textLength }).
-       *[other] Veuillez raccourcir ce texte à { $maxLengthText } caractères ou moins (longueur actuelle : { $textLength }).
+        [one] Veuillez raccourcir ce texte à { $maxLengthText } caractère maximum (longueur actuelle : { $textLength }).
+       *[other] Veuillez raccourcir ce texte à { $maxLengthText } caractères maximum (longueur actuelle : { $textLength }).
     }
 # Variables:
 #   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
@@ -66,6 +66,6 @@ dom-form-validation-text-too-long =
 #   $textLength (String) - Number of characters currently in the field, as digits.
 dom-form-validation-text-too-short =
     { $minLength ->
-        [one] Veuillez utiliser au moins { $minLengthText } caractères (longueur actuelle : { $textLength }).
-       *[other] Veuillez utiliser au moins { $minLengthText } caractères (longueur actuelle : { $textLength }).
+        [one] Veuillez saisir au moins { $minLengthText } caractère (longueur actuelle : { $textLength }).
+       *[other] Veuillez saisir au moins { $minLengthText } caractères (longueur actuelle : { $textLength }).
     }

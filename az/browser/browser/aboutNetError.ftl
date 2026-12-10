@@ -29,7 +29,6 @@ browser-neterror-short-desc-net-timeout = { $hostname } serveri çox gec cavab v
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
-browser-neterror-short-desc-connection-failure = { $hostAndPort } serveri ilə əlaqə yaradıla bilmir.
 browser-neterror-short-desc-net-interrupt = Səhifə yüklənərkən { $hostAndPort } ilə əlaqə kəsildi.
 
 ## Short descriptions of page load errors

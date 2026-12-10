@@ -15,12 +15,6 @@ browser-neterror-short-desc-proxy-connect-failure = Il proxy server definì en l
 
 ## Short descriptions of page load errors
 ## Variables:
-##   $url (String) - The address that could not be loaded.
-
-browser-neterror-short-desc-file-not-found = Impussibel da chattar la datoteca { $url }.
-
-## Short descriptions of page load errors
-## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
 browser-neterror-short-desc-dns-not-found = Impussibel da connectar cun il server sin { $hostname }.

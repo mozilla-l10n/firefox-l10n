@@ -95,7 +95,6 @@ neterror-short-desc-addon-blocked = Zablokowano witrynę ze względów bezpiecze
 neterror-short-desc-csp-blocked = Polityka bezpieczeństwa treści tej strony nie pozwala na wczytanie jej w taki sposób.
 neterror-short-desc-xfo-blocked = Polityka „X-Frame-Options” tej strony nie pozwala na wczytanie jej w tym kontekście.
 neterror-short-desc-inadequate-security = Witryna próbowała wynegocjować niewystarczający poziom zabezpieczeń.
-neterror-short-desc-network-protocol-error = Wystąpiło naruszenie protokołu sieciowego, którego nie można naprawić.
 neterror-short-desc-http-auth-scheme-disabled = Metoda uwierzytelniania wymagana przez tę witrynę jest wyłączona w ustawieniach połączeń.
 neterror-short-desc-basic-http-auth-disabled = Ktoś podszywający się pod witrynę może próbować ukraść Twoje dane. Ustawienia połączeń mogą być również niepoprawnie skonfigurowane.
 neterror-short-desc-denied-port-access = Dostęp do portu o podanym numerze został zablokowany ze względów bezpieczeństwa.

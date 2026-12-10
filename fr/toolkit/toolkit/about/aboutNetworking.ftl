@@ -63,8 +63,8 @@ about-networking-ssl-tokens-unexpired-count =
     }
 # $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
 # $payloadLength (Number) - Total size in bytes of this row's tokens as stored, without their certificates
-about-networking-ssl-tokens-tokens-stored = { $payloadLength } mds stockés
-    .title = Jetons : { $tokenLength } B.
+about-networking-ssl-tokens-tokens-stored = { $payloadLength } o stockés
+    .title = Jetons : { $tokenLength } o.
 # $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
 # $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
 # $compressedLength (Number) - Total size in bytes of this row's tokens after compression
@@ -88,8 +88,8 @@ about-networking-ssl-tokens-expired =
     .title = Expiré
 # $tokenLength (Number) - Size in bytes of the raw TLS resumption token
 # $payloadLength (Number) - Size in bytes of the token as stored, without its certificates
-about-networking-ssl-tokens-stored-size = { $payloadLength } G
-    .title = Jeton : { $tokenLength } B.
+about-networking-ssl-tokens-stored-size = { $payloadLength } o
+    .title = Jeton : { $tokenLength } o.
 # $tokenLength (Number) - Total size in bytes of the raw TLS resumption token(s)
 # $decompressedLength (Number) - Total size in bytes before compression
 # $compressedLength (Number) - Total size in bytes after compression
@@ -179,18 +179,22 @@ about-networking-ssl-tokens-cert-size = { $size } o
 about-networking-ssl-tokens-summary-tokens-term = Jetons
 about-networking-ssl-tokens-summary-stored-term = Stocké
 # $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
-about-networking-ssl-tokens-summary-stored-size = { $payloadLength } G
+about-networking-ssl-tokens-summary-stored-size = { $payloadLength } o
 about-networking-ssl-tokens-summary-compression-term = Compressé
 # $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
 # $compressedLength (Number) - Total compressed size in bytes across all tokens
 about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } o
 # $saved (Number) - Percentage of space saved by compression
-about-networking-ssl-tokens-summary-compression-saved = { $saved } % économisé
+about-networking-ssl-tokens-summary-compression-saved = { $saved } % d’espace économisé
 about-networking-ssl-tokens-summary-certs-term = Certificats
 # Each certificate is stored once, however many tokens use it.
 # $count (Number) - Number of stored certificates
 # $bytes (Number) - Cache space taken by the stored certificates, in bytes
-about-networking-ssl-tokens-summary-certs-stored = { $count } de données ({ $bytes } Obs)
+about-networking-ssl-tokens-summary-certs-stored =
+    { $count ->
+        [one] { $count } stocké ({ $bytes } o)
+       *[other] { $count } stockés ({ $bytes } o)
+    }
 # $references (Number) - Number of times tokens use a stored certificate
 about-networking-ssl-tokens-summary-certs-references =
     { $references ->

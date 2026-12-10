@@ -95,7 +95,6 @@ neterror-short-desc-addon-blocked = این سایت برای امنیت شما �
 neterror-short-desc-csp-blocked = این صفحه دارای یک سیاست امنیتی محتوا است که به آن اجازهٔ استفاده به این شیوه را نمی‌دهد.
 neterror-short-desc-xfo-blocked = این صفحه دارای یک سیاست امنیتی X-Frame-Options است که از بارگیری آن در این زمینه جلوگیری می‌کند.
 neterror-short-desc-inadequate-security = سطح امنیتی این پایگاه وب برای مذاکره ناکافی است.
-neterror-short-desc-network-protocol-error = فایرفاکس نقض پروتکل شبکه‌ای را تجربه کرده است که قابل تعمیر نیست.
 neterror-short-desc-http-auth-scheme-disabled = روش احراز هویتی که وبگاه درخواست کرده، در تنظیمات اتصال شما ازکار افتاده است.
 neterror-short-desc-basic-http-auth-disabled = کسی که خود را جای این سایت جا زده ممکن است تلاش کند اطلاعاتتان را بدزدد. همچنین ممکن است تنظیمات اتصال شما نادرست باشد.
 neterror-short-desc-denied-port-access = دسترسی به شمارهٔ درگاه داده شده به دلایل امنیتی از کار انداخته شده است.

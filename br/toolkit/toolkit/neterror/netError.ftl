@@ -47,7 +47,6 @@ neterror-short-desc-unsafe-content-type = Ar bajennad emaoc'h o klask gwelout n'
 neterror-short-desc-csp-blocked = Ar bajennad-mañ he deus ur reolenn diogelroez a-fet endalc'hadoù a vir anezhi ouzh bezañ enframmet gant an doare-mañ.
 neterror-short-desc-xfo-blocked = Ur reolenn X-Frame-Options a zo gant ar bajenn a vir anezhi da vezañ karget er c'hemperzh-mañ.
 neterror-short-desc-inadequate-security = Ul live direizh a ziogelroez a zo bet klasket da gevraouiñ gant al lec'hienn.
-neterror-short-desc-network-protocol-error = Arnodet ez eus bet ur gwallerezh komenad rouedad gant FIrefox ha n'hall ket bezañ ratreet.
 neterror-short-desc-denied-port-access = Ar chomlec'h-mañ a ra gant ur porzh rouedad hag a vez arveret ent boaz evit palioù all eget merdeiñ war internet. Dilezet eo bet an azgoulenn gant Firefox evit ho kwarez.
 
 ## Short descriptions of page load errors
