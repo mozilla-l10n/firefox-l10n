@@ -30,11 +30,15 @@ a11y-action-click-ancestor = Spustelėti konteinerį
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = iškaba
+a11y-landmark-complementary = papildoma informacija
+a11y-landmark-region = sritis
 a11y-landmark-main = pagrindinis turinys
 a11y-landmark-navigation = navigacija
 a11y-landmark-search = paieškos forma
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML turinys
@@ -72,3 +76,20 @@ a11y-role-highlight = paryškinimas
 a11y-role-details = išsamiau
 # The role description for the HTML summary element.
 a11y-role-summary = santrauka
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-subscript = apatinis indeksas
+a11y-android-role-superscript = viršutinis indeksas
+
+## Object descriptions and states announced by TalkBack on Android.
+
+a11y-android-state-required = privalomas (-a)
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
