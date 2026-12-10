@@ -171,6 +171,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-text =
     покренут језичак остаће отворен.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Затвори језичке
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = Да би ова страница била приказана, { -brand-short-name } мора да пошаље податке који ће поновити свако дејство (попут претраге или потврде наруџбине) која је претходно извршена.
+tabbrowser-confirm-repost-resend-button = Пошаљи поново
+
 ##
 
 # Variables:
