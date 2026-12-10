@@ -39,6 +39,9 @@ neterror-pref-reset = আপনার নেটওয়ার্কের সু�
 
 ## Short descriptions of page load errors
 
+neterror-short-desc-not-cached = এই নথিটি আর বিদ্যমান নেই
+neterror-short-desc-net-offline = অফলাইন অবস্থায় নথিটি প্রদর্শন করা যাবে না। অনলাইন হওয়ার জন্য, ফাইল মেনু থেকে "অফলাইনে কাজ" এর পাশ থেকে টিক চিহ্নটি উঠিয়ে দিন।
+neterror-short-desc-is-printing = মুদ্রণ করার সময় বা মুদ্রণ প্রাকদর্শনের সময় নথিতে কোনো পরিবর্তন করা যাবে না।
 neterror-short-desc-denied-port-access = নিরাপত্তাজনিত কারণে উল্লেখিত পোর্ট নম্বর ব্যবহারের অনুমতি নিষ্ক্রিয় করা হয়েছে।
 
 ## Short descriptions of page load errors
