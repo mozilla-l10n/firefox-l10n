@@ -206,7 +206,11 @@ about-networking-ssl-tokens-summary-capacity-term = Cache
 # $capacity (Number) - Total cache capacity, in kilobytes
 about-networking-ssl-tokens-summary-capacity-used = { $used } / { $capacity } Ko
 # $percent (Number) - Percentage of the cache capacity currently in use
-about-networking-ssl-tokens-summary-capacity-percent = { $percent } % utilisés
+about-networking-ssl-tokens-summary-capacity-percent =
+    { $percent ->
+        [one] { $percent } % utilisé
+       *[other] { $percent } % utilisés
+    }
 
 ## Legend and tooltips of the cache capacity bar. Each certificate is stored
 ## once, however many tokens use it, so the tokens' cache space excludes their
@@ -216,41 +220,41 @@ about-networking-ssl-tokens-summary-capacity-percent = { $percent } % utilisés
 # $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
 # $count (Number) - Number of unexpired tokens of that protocol
 # $size (Number) - Cache space taken by those tokens, in kilobytes
-about-networking-ssl-tokens-capacity-protocol = { $protocol } : { $count } pour { $size } Ko
+about-networking-ssl-tokens-capacity-protocol = { $protocol } : { $count } @ { $size } Ko
 # $count (Number) - Number of unexpired tokens of any other or no protocol
 # $size (Number) - Cache space taken by those tokens, in kilobytes
-about-networking-ssl-tokens-capacity-other = Autres jetons : { $count } à { $size } Ko
+about-networking-ssl-tokens-capacity-other = Autres jetons : { $count } @ { $size } Ko
 # $count (Number) - Number of stored certificates
 # $size (Number) - Cache space taken by the stored certificates, in kilobytes
-about-networking-ssl-tokens-capacity-certs = Certificats : { $count } à { $size } Ko
+about-networking-ssl-tokens-capacity-certs = Certificats : { $count } @ { $size } Ko
 # $count (Number) - Number of expired tokens
 # $size (Number) - Cache space taken by expired tokens, in kilobytes
-about-networking-ssl-tokens-capacity-expired = Expiré : { $count } à { $size } Ko
+about-networking-ssl-tokens-capacity-expired = Expirés : { $count } @ { $size } Ko
 # Tooltip on the cache capacity bar's segment for the unexpired tokens of one protocol.
 # $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
 # $count (Number) - Number of unexpired tokens of that protocol
 # $bytes (Number) - Cache space taken by those tokens, in bytes
 # $percent (Number) - Percentage of the cache capacity taken by this segment
 about-networking-ssl-tokens-capacity-protocol-details =
-    .title = Jetons { $protocol } non expirés : { $count }, { $bytes } G ({ $percent } % de la capacité)
+    .title = Jetons { $protocol } non expirés : { $count }, { $bytes } o ({ $percent } % de la capacité)
 # Tooltip on the cache capacity bar's segment for the unexpired tokens of any other or no protocol.
 # $count (Number) - Number of those unexpired tokens
 # $bytes (Number) - Cache space taken by those tokens, in bytes
 # $percent (Number) - Percentage of the cache capacity taken by this segment
 about-networking-ssl-tokens-capacity-other-details =
-    .title = Autres jetons non expirés : { $count }, { $bytes } B ({ $percent } % de la capacité)
+    .title = Autres jetons non expirés : { $count }, { $bytes } o ({ $percent } % de la capacité)
 # Tooltip on the cache capacity bar's certificates segment.
 # $count (Number) - Number of stored certificates
 # $bytes (Number) - Cache space taken by those certificates, in bytes
 # $percent (Number) - Percentage of the cache capacity taken by this segment
 about-networking-ssl-tokens-capacity-certs-details =
-    .title = Certificats : { $count }, { $bytes } Go ({ $percent } % de la capacité)
+    .title = Certificats : { $count }, { $bytes } o ({ $percent } % de la capacité)
 # Tooltip on the cache capacity bar's expired tokens segment.
 # $count (Number) - Number of expired tokens
 # $bytes (Number) - Cache space taken by those tokens, in bytes
 # $percent (Number) - Percentage of the cache capacity taken by this segment
 about-networking-ssl-tokens-capacity-expired-details =
-    .title = Jetons expirés : { $count }, { $bytes } B ({ $percent } % de la capacité)
+    .title = Jetons expirés : { $count }, { $bytes } o ({ $percent } % de la capacité)
 
 ## Link is intended as "network link"
 

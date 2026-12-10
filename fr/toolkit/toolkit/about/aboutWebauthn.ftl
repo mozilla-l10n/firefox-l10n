@@ -126,8 +126,8 @@ about-webauthn-auth-option-null = Non pris en charge
 ## Info fields correspond to the CTAP2 authenticatorGetInfo field member name and definitions found in https://fidoalliance.org/specs/fido-v2.1-ps-20210615/fido-client-to-authenticator-protocol-v2.1-ps-20210615.html#authenticatorGetInfo
 
 about-webauthn-auth-info-vendor-prototype-config-commands = Commandes de configuration de prototype par un fournisseur
-about-webauthn-auth-info-attestation-formats = Formats d’authentification
-about-webauthn-auth-info-uv-count-since-last-pin-entry = Nombre de vérifications de l'utilisateur depuis la dernière entrée du code PIN
+about-webauthn-auth-info-attestation-formats = Formats d’attestation
+about-webauthn-auth-info-uv-count-since-last-pin-entry = Nombre de vérifications de l’utilisateur depuis la dernière saisie du code PIN
 # Whether the authenticator requires the user to touch it for several seconds before it can be reset.
 about-webauthn-auth-info-long-touch-for-reset = Effleurement long pour réinitialiser
 about-webauthn-auth-info-remaining-discoverable-credentials = Informations d’authentification détectables restantes
