@@ -27,6 +27,11 @@ boxmodel-properties-show-label = Көрсету
 boxmodel-offset-parent = шегініс
 # Tooltip for the boxmodel-offset-parent label.
 boxmodel-offset-parent-title = Таңдалған элементтің шегініс аталық элементі
+# Dimensions of the selected element, e.g. 100×200.
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+boxmodel-dimensions = { $width }×{ $height }
 
 ## Labels read by screen readers, to communicate the visual information of the
 ## box model in a more explicit form.
