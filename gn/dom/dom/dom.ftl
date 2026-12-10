@@ -24,3 +24,10 @@ dom-svg-reference-loop = Pe SVG <{ $tagName }> ID ndive “{ $id }” oguereko i
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Joajuha rysýi ha’etéva SVG <{ $tagName }> tuichaitereíva ojehejarei mba’eporurãme ID “{ $id }” ndive.
+
+## Messages reported when a WebSocket or EventSource connection fails.
+## Variables:
+##   $url (String) - The URL of the connection.
+
+dom-connection-failure = Oñembotove jeikekatu oha’ãvo oike { $url } ndive.
+dom-connection-interrupted = Jeikekatu { $url } ndive opa ha’eñorei. Heta mba’ekuaarã ikatu kuri ova ambue hendápe.
