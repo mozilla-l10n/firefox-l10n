@@ -113,9 +113,16 @@ aiwindow-input-model-select-button-label-fast = Brzo
 aiwindow-input-model-select-button-label-allpurpose = Fleksibilno
 aiwindow-input-model-select-button-label-personal = Osobno
 aiwindow-input-model-select-button-label-custom = Prilagođeno
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Automatski
 aiwindow-input-model-select-default-badge =
     .label = Zadano
     .title = Odabrani zadani model
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Preporučeno
+    .title = Preporučeni model
 aiwindow-input-model-select-settings-link = Postavke modela
 
 ## Firstrun memories onboarding
