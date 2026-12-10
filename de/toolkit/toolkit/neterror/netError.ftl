@@ -79,6 +79,32 @@ neterror-sslkeylogging-warning =
     .heading = Ihre Verbindung ist möglicherweise nicht privat
     .message = Eine App oder ein Dienst kann möglicherweise Ihren verschlüsselten Datenverkehr von dieser Website einsehen.
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = Bitte überprüfen Sie, ob die Adresse korrekt ist, und versuchen Sie es anschließend erneut.
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = Die Datei { $url } konnte nicht gefunden werden. Bitte überprüfen Sie die Adresse und versuchen Sie es erneut.
+neterror-short-desc-file-access-denied = Die Datei auf { $url } ist nicht lesbar.
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+
 ## Specific error messages
 
 neterror-generic-error = { -brand-short-name } konnte die Seite aus unbekanntem Grund nicht laden.
