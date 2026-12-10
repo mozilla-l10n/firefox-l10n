@@ -11,3 +11,4 @@
 ##   $url (String) - The URL of the connection.
 
 dom-connection-failure = A cunnissiuni fu rifiutata pruvannu a cuntattari { $url }.
+dom-connection-interrupted = A cunnissiuni a { $url } fu chiujuta di ’n sùbbitu. Capaci chi fu trasfirutu quarchi datu.
