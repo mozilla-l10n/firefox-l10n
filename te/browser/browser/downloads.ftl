@@ -47,6 +47,12 @@ downloads-file-moved-or-missing = దస్త్రం వేరేచోటి
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = తెలియని పరిమాణం
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = దింపుకోలును మళ్ళీ ప్రయత్నించు
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = దింపుకోలును రద్దుచేయి
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -165,6 +171,9 @@ downloading-file-opens-in-minutes-2 =
     .value = { $minutes }నిమి.లో తెరవబడుతుంది…
 downloading-file-click-to-open =
     .value = పూర్తయిన తర్వాత తెరువు
+downloading-file-opens-in-hours-and-minutes-3 = { $hours }గం. { $minutes }నిమి.లో తెరవబడుతుంది…
+downloading-file-opens-in-minutes-3 = { $minutes }నిమి.లో తెరవబడుతుంది…
+downloading-file-click-to-open-2 = పూర్తయిన తర్వాత తెరువు
 
 ##
 
