@@ -142,3 +142,4 @@ network-request-list-use-as-fetch-in-console =
 ## data.
 
 network-har-request-bodies-not-included = 요청 전문이 들어있지 않습니다.
+network-har-response-bodies-not-included = 응답 본문이 포함되지 않습니다.
