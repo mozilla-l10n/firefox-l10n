@@ -26,11 +26,14 @@ a11y-action-cycle = ဝိုင်းပါ
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = နဖူးစည်း
+a11y-landmark-complementary = ပေါင်းစပ်ခြင်း
 a11y-landmark-main = အဓိက
 a11y-landmark-navigation = လမ်းညွှန်
 a11y-landmark-search = ရှာရန်
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML ပါဝင်မှု
@@ -57,3 +60,18 @@ a11y-role-timer = အချိန်မှတ်
 a11y-role-tooltip = ကိရိယာ အညွှန်း
 a11y-role-separator = ကြားခံ
 a11y-role-tab-panel = ကော်လံ အကွက်
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+
+## Object descriptions and states announced by TalkBack on Android.
+
+a11y-android-state-required = လိုအပ်သော
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
