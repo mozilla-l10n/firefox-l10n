@@ -232,6 +232,7 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Рекомендовані задані параметри для профілювання { -brand-shorter-name }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = Набір параметрів із низьким навантаженням для дослідження продуктивності { -brand-shorter-name } у тестах, як-от Speedometer.
 profiler-popup-presets-graphics-description = Задані параметри для виявлення помилок графіки в { -brand-shorter-name }.
 profiler-popup-presets-graphics-label =
     .label = Графіка
