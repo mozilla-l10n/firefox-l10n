@@ -98,6 +98,7 @@ a11y-android-role-definitionlist = lësta definicjów
 # Variables:
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = léga nôdpisu { $level }
+a11y-android-state-required = wëmôgóné
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
