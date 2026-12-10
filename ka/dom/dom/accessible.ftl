@@ -99,9 +99,16 @@ a11y-input-color-value = { $red }% წითელი { $green }% მწვა�
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
+a11y-android-role-mathmlroot = ფესვი
+a11y-android-role-mathmlsquareroot = კვადრატული ფესვი
+a11y-android-role-subscript = სუბსკრიპტი
+a11y-android-role-superscript = სუპერსკრიპტი
 
 ## Object descriptions and states announced by TalkBack on Android.
 
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = კოლონტიტულის დონე { $level }
 a11y-android-state-required = სავალდებულო
 
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
