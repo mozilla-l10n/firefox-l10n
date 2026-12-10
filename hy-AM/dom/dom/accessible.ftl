@@ -30,6 +30,9 @@ a11y-action-click-ancestor = Սեղմել նախնիին
 ## users might want to navigate quickly. See this page for more information:
 ## https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/general-principles.html
 
+a11y-landmark-banner = բաններ
+a11y-landmark-complementary = լրացուցիչ
+a11y-landmark-region = շրջան
 a11y-landmark-main = հիմնականը
 a11y-landmark-navigation = ուղղորդումը
 a11y-landmark-search = որոնել
