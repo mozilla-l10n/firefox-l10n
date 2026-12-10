@@ -30,7 +30,8 @@ a11y-landmark-main = ចម្បង
 a11y-landmark-navigation = ការ​រុករក
 a11y-landmark-search = ស្វែងរក
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = មាតិកា HTML
@@ -61,3 +62,22 @@ a11y-role-timer = កំណត់​ម៉ោង
 a11y-role-tooltip = អត្ថបទ​ជំនួយ
 a11y-role-separator = សញ្ញា​បំបែក
 a11y-role-tab-panel = ស្លាបព្រិល​ផ្ទាំង
+
+## Values reported to accessibility clients.
+
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-subscript = ស្វ័យគុណ
+a11y-android-role-superscript = ស្វ័យគុណ
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = កម្រិត​ក្បាល { $level }
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
