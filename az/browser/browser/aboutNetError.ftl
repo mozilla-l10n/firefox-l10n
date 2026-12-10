@@ -7,7 +7,6 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
-browser-neterror-short-desc-redirect-loop = Açmağa çalışdığınız ünvan heç bir zaman sonlanmayacaq bir yönləndirmə dairəsinə girdi.
 browser-neterror-short-desc-net-reset = Səhifə yüklənərkən serverlə əlaqə kəsildi.
 browser-neterror-short-desc-net-offline = { -brand-short-name } hazırda oflayn modundadır və interneti gəzə bilmir.
 browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } tapıla bilməyən bir proxy serverə qoşulacaq şəkildə nizamlanıb.

@@ -7,18 +7,11 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
-browser-neterror-short-desc-redirect-loop = Server přesměrovává požadavky na tuto adresu sám na sebe, a to takovým způsobem, který zabraňuje jejich dokončení.
 browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } neví, jak má komunikovat s tímto serverem.
 browser-neterror-short-desc-net-reset = Spojení se serverem bylo v průběhu načítání stránky ukončeno.
 browser-neterror-short-desc-net-offline = Webová stránka je nedostupná, protože je teď { -brand-short-name } v režimu offline.
 browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } je nastaven, aby používal proxy server, který nelze nalézt.
 browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } je nastaven, aby používal proxy server, který odmítá spojení.
-
-## Short descriptions of page load errors
-## Variables:
-##   $url (String) - The address that could not be loaded.
-
-browser-neterror-short-desc-file-not-found = Soubor { $url } nelze nalézt.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -33,9 +26,3 @@ browser-neterror-short-desc-net-timeout = Při pokusu kontaktovat server { $host
 
 browser-neterror-short-desc-connection-failure = { -brand-short-name } nemůže navázat spojení se serverem { $hostAndPort }.
 browser-neterror-short-desc-net-interrupt = Spojení se serverem { $hostAndPort } bylo v průběhu načítání stránky přerušeno.
-
-## Short descriptions of page load errors
-## Variables:
-##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
-
-browser-neterror-short-desc-unknown-protocol-found = Tuto adresu nelze otevřít, protože jeden z následujících protokolů ({ $protocols }) není přiřazen k žádnému programu nebo není v tomto kontextu povolen.

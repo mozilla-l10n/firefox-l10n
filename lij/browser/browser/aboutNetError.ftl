@@ -32,9 +32,3 @@ browser-neterror-short-desc-net-timeout = O server { $hostname } o ghe mette tr�
 
 browser-neterror-short-desc-connection-failure = { -brand-short-name } o no se peu conette a-o server { $hostAndPort }.
 browser-neterror-short-desc-net-interrupt = A conescion a { $hostAndPort } l'é stæta scancelâ.
-
-## Short descriptions of page load errors
-## Variables:
-##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
-
-browser-neterror-short-desc-unknown-protocol-found = Inposcibile arvî sto indirisso: un di sti pròtocòlli ({ $protocols }) o no l'é asociou a nisciun programma òpure o no l'é permesso in sto contesto.

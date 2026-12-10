@@ -7,18 +7,11 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
-browser-neterror-short-desc-redirect-loop = Die aufgerufene Website leitet die Anfrage so um, dass sie nie beendet werden kann.
 browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } weiß nicht, wie mit dem Server kommuniziert werden soll.
 browser-neterror-short-desc-net-reset = Die Verbindung zum Server wurde zurückgesetzt, während die Seite geladen wurde.
 browser-neterror-short-desc-net-offline = { -brand-short-name } ist momentan im Offline-Modus und kann nicht zum Browsen im Web verwendet werden.
 browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } wurde konfiguriert, einen Proxy-Server zu nutzen, der nicht gefunden werden kann.
 browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } wurde konfiguriert, einen Proxy-Server zu nutzen, der die Verbindung zurückweist.
-
-## Short descriptions of page load errors
-## Variables:
-##   $url (String) - The address that could not be loaded.
-
-browser-neterror-short-desc-file-not-found = Die Dateien unter { $url } konnten nicht gefunden werden.
 
 ## Short descriptions of page load errors
 ## Variables:

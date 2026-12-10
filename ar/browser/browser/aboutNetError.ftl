@@ -8,7 +8,6 @@
 ## which other applications use.
 
 browser-neterror-short-desc-redirect-loop = وجد { -brand-short-name } أن الخادوم يعيد توجيه الطلب بشكل تعذر معه أن يكتمل.
-browser-neterror-short-desc-client-socket-misconfiguration = لا يعرف فَيَرفُكس كيف يتصل بالخادوم.
 browser-neterror-short-desc-net-reset = صُفِّر الاتصال بالخادوم أثناء تحميل الصّفحة.
 browser-neterror-short-desc-net-offline = يعمل { -brand-short-name } حاليًا بالوضع دون اتصال و لا يمكنه تصفح الوِب.
 browser-neterror-short-desc-proxy-resolve-failure = ضُبط { -brand-short-name } ليستخدم خادومًا وسيطًا تعذر إيجاده.

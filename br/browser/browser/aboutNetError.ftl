@@ -7,7 +7,6 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
-browser-neterror-short-desc-redirect-loop = An dafariad a adheñch ar goulenn evit ar chomlec'h-mañ gant un doare ne vo biken peurechuet.
 browser-neterror-short-desc-net-reset = Adderaouekaet eo bet ar c'hennask ouzh an dafariad pa oa ar bajenn o kargañ.
 browser-neterror-short-desc-net-offline = Emañ { -brand-short-name } en e vod ezlinenn ha n’hall ket merdeiñ war ar genrouedad.
 browser-neterror-short-desc-proxy-resolve-failure = Kefluniet eo { -brand-short-name } evit arverañ un dafariad proksi ha n'hall ket bezañ kavet.

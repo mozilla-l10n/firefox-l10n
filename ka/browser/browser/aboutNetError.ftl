@@ -10,7 +10,6 @@
 browser-neterror-short-desc-redirect-loop = { -brand-short-name }-მა დაადგინა, რომ საიტის მიერ, მოთხოვნის მოცემულ მისამართზე ამგვარად გადამისამართება, ვერასდროს დასრულდება.
 browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } ვერ ახერხებს გარკვევას, როგორ დაუკავშირდეს ამ სერვერს.
 browser-neterror-short-desc-net-reset = კავშირი სერვერთან გაწყდა, გვერდის ჩამოტვირთვისას.
-browser-neterror-short-desc-net-offline = პროგრამა კავშირგარეშე რეჟიმშია და ინტერნეტში ვერ იმუშავებს.
 browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } მომართულია იმ შუამავალი სერვერით სარგებულობისთვის, რომელიც ვერ მოიძებნა.
 browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } მომართულია იმ შუამავალი სერვერით სარგებულობისთვის, რომელიც კავშირებს უარყოფს.
 

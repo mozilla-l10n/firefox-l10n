@@ -7,11 +7,8 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
-browser-neterror-short-desc-redirect-loop = Puorsnīgts puoorvirzes limits itam URL. Nav īspiejams īluodeit pīpraseitū lopu. Tū var izraiseit blokeitys seikdatnes.
 browser-neterror-short-desc-net-reset = Nav datu - savīnuojums ar serveri tyka puortraukts lopys īluodes laikā.
 browser-neterror-short-desc-net-offline = { -brand-short-name } itūbreid ir bezsaistes režymā i navar attaiseit itū lopu.
-browser-neterror-short-desc-proxy-resolve-failure = Naizadeve atrast jiusu nūruodeitū storpnīkserveri.
-browser-neterror-short-desc-proxy-connect-failure = Naizadeve pīsasliegt jiusu nūruodeitajam storpnīkserverim. Lyudzu, puorbaudit storpnīkservera īstatiejumus i raugit vēļreiz.
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -30,7 +27,6 @@ browser-neterror-short-desc-net-timeout = Gaidūt servera { $hostname } atbiļdi
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
-browser-neterror-short-desc-connection-failure = Savīnuojums tyka atsaceits, raugūt sasazynuot ar { $hostAndPort }.
 browser-neterror-short-desc-net-interrupt = Savīnuojums ar { $hostAndPort } tyka puortraukts lopys īluodes laikā.
 
 ## Short descriptions of page load errors
