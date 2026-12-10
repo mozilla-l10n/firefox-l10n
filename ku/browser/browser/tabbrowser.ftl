@@ -44,6 +44,7 @@ tabbrowser-confirm-close-tabs-button = Hilpekînan Bigire
 ## Confirmation dialog when reloading a page that was the result of a form
 ## submission.
 
+tabbrowser-confirm-repost-message = Ji bo vekirina vê rûpelê, divê { -brand-short-name } agahiyên ku dê bên dubarekirin bişeyîne.
 tabbrowser-confirm-repost-resend-button = Dîsşandin
 
 ##
