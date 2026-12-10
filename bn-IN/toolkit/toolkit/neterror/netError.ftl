@@ -40,6 +40,7 @@ neterror-pref-reset = এটা দেখাচ্ছে যে আপনার 
 
 ## Short descriptions of page load errors
 
+neterror-short-desc-malformed-uri = অনুগ্রহ করে যাচাই করুন URL সঠিক কিনা এবং আবার চেষ্টা করুন।
 neterror-short-desc-redirect-loop = এই URL‌-র জন্য নির্ধারিত রি-ডাইরেকশনের সীমা পার হয়ে গেছে।  অনুরোধ করা পৃষ্ঠা লোড করা যায়নি।  প্রতিরোধ করা কোনো কুকির জন্য সম্ভবত এটি ঘটেছে।
 neterror-short-desc-net-reset = নথির মধ্যে কোনো তথ্য উপস্থিত নেই।
 neterror-short-desc-not-cached = এই নথিটি আর উপলব্ধ নেই।
