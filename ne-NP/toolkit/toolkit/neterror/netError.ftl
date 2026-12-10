@@ -20,9 +20,65 @@ neterror-return-to-previous-page-button = पछाडि जानुहोस�
 neterror-return-to-previous-page-recommended-button = पछाडी जानुहोस्(सिफारिस गरिएको)
 neterror-view-certificate-link = प्रमाणपत्र हेर्नुहोस्
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+
 ##
 
 neterror-pref-reset = तपाईँको नेटवर्क सुरक्षा सेटिङ्हरूका कारण यो पैदा भएको जस्तो देखिन्छ। के तपाईँ पूर्वनिर्धारित सेटिङहरू पुनः स्थापित गर्न चाहनुहुन्छ?
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = कृपया जाँच गर्नुहोस् कि URL ठीक छ र पुनःप्रयास गर्नुहोस् ।
+neterror-short-desc-redirect-loop = यो युआरएलको पुनःदिशानिर्देश सीमा नाघेको छ।  आग्रह गरिएको पृष्ठ लोड गर्न सकिएन।  रोकिएका कुकिहरू भएको कारणले यो भएको हुन सक्छ।
+neterror-short-desc-net-reset = कागजातसँग कुनै लगत छैन।
+neterror-short-desc-not-cached = यो कागजात उपलब्ध छैन ।
+neterror-short-desc-net-offline = यो कागजातलाई अफलाइनमा प्रदर्शन गर्न मिल्दैन। अनलाइनमा जानका लागि, फाइल मेनुबाट अफलाइनमा गर्ने कार्यको जाँच नगर्नुहोस्।
+neterror-short-desc-is-printing = मुद्रण गर्दा वा मुद्रण पूर्वदृश्यमा यो कागजात परिवर्तन हुन सक्दैन।
+neterror-short-desc-proxy-resolve-failure = तपाईँले कन्फिगर गर्नुभएको प्रोक्सि सर्भर फेला पार्न सकिएन। कृपया तपाईँको प्रोक्सि सेटिङ्हरू जाँच गरेर पुनः प्रयास गर्नुहोस्।
+neterror-short-desc-proxy-connect-failure = तपाईँले कन्फिगर गर्नुभएको प्रोक्सि सेवादायकमा सम्पर्क गर्न खोज्दा जडान नकारिएको छ। कृपया तपाईँको प्रोक्सि सेटिङ्हरू जाँच गरेर पुनः प्रयास गर्नुहोस्।
+neterror-short-desc-unsafe-content-type = तपईँले हेर्न खोजी राख्नुभएको पृष्ठ देखाउन सकिँदैन किनभने यो असुरक्षित फाइल प्रकारमा रहेको छ। कृपया यो समस्या बारे वेबसाइट मालिकलाई जानकारी गराउनुहोस ।
+neterror-short-desc-csp-blocked = यस पृष्ठमा यसलाई यसरी लोड हुनबाट रोक्ने एउटा सामग्री सुरक्षा नीति छ।
+neterror-short-desc-inadequate-security = यो वेबसाइटले थोरै सुरक्षा को सम्झौताको लागि वार्ता गर्न प्रयास गरेको छ
+neterror-short-desc-denied-port-access = सुरक्षाको कारणले दिइएको पोर्ट संख्यामा हुने पहुँचलाई असक्षम पारिएको छ।
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = फाइल { $url } फेला पार्न सकिएन। कृपया ठेगाना जाँच गरेर पुनः प्रयास गर्नुहोस्।
+neterror-short-desc-file-access-denied = { $url } मा भएको फाइल पढ्न सकिँदैन।
+neterror-short-desc-corrupted-content = { $url } साइटले मर्मत गर्न नसकिने किसिमले नेटवर्क प्रोटोकोल उल्लंघन अनुभव गरेको छ।
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } फेला पार्न सकिएन । कृपया नाम जाँच गरेर पुनःप्रयास गर्नुहोस् ।
+neterror-short-desc-net-timeout = { $hostname } सँग सम्पर्क गर्न खोज्दा अपरेसनले समयसीमा नाघ्यो।
+neterror-short-desc-malware-blocked = { $hostname } मा यो साइट आक्रामक साइट भएको प्रतिवेदन दिइएको छ र तपाईँको सुरक्षा प्राथमिकताहरूका अनुसार बन्द गरिएको छ ।
+neterror-short-desc-unwanted-blocked = { $hostname } मा यो साइटमा अन्वान्छित सामग्री भएको प्रतिवेदन दिइएको छ र तपाईँको सुरक्षा प्राथमिकताहरूका अनुसार रोक लागाएको छ ।
+neterror-short-desc-deceptive-blocked = { $hostname } मा यो साइट आक्रामक साइट भएको प्रतिवेदन दिइएको छ र तपाईँको सुरक्षा प्राथमिकताहरूका अनुसार बन्द गरिएको छ ।
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort }मा सम्पर्क गर्न खोज्दा जडानलाई नकारिएको छ।
+neterror-short-desc-net-interrupt = { $hostAndPort }को जडान अनपेक्षित रूपमा सकिएको छ। केही डाटाहरू स्थानान्तरित भएका हुन सक्छन्।
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = ({ $protocols }) कुनै दर्ता गरिएको छैन र यो सन्दर्भमा अनुमति छैन
 
 ## Specific error messages
 
@@ -31,6 +87,18 @@ neterror-load-error-try-again = यो साइट केही समयको
 neterror-load-error-connection = यदि कुनै पनि पृष्ठहरू लोड नभएको खन्डमा, कृपया आफ्नो क्म्प्युटरको सञ्जाल जडान जाँच गर्नुहोस्।
 neterror-load-error-firewall = यदि तपाईँको कम्प्युटर वा सञ्जाल कुनै फायरवाल अथवा प्रोक्सीबाट सुरक्षित गरिएको छ भने, { -brand-short-name } लाई वेब पहुँचको अनुमति छ भन्ने निश्चय गर्नुहोस्।
 neterror-captive-portal = इन्टरनेटमा पहुँच गर्नु अघि तपाईँले यस नेटवर्कमा लग इन गर्नु पर्छ ।
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
 
 ##
 
@@ -61,6 +129,9 @@ neterror-sslv3-used = अग्रसर जानकारी: SSL_ERROR_UNSUPP
 neterror-inadequate-security-intro = <b>{ $hostname }</b> ले सुरक्षा टेक्नोलोजी चलाउछ जुन मिति गुज्रेको छ र आक्रमण प्रति असुरक्षित छ। हमलाकारीले गोप्य कुरा सजिलै खोल्न सक्छ जुन तपाईँले सुरक्षित छ भनेर सोच्नु हुन्छ। वेबसाइट मुख्य प्रबन्धकले साइट हेर्नु भन्दा पहिले सर्भर निर्धारित गर्नु पर्छ।
 # Do not translate "NS_ERROR_NET_INADEQUATE_SECURITY".
 neterror-inadequate-security-code = Error code: NS_ERROR_NET_INADEQUATE_SECURITY
+
+## Felt Privacy V1 Strings
+
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
