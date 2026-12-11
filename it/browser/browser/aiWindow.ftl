@@ -480,3 +480,374 @@ ai-smart-form-fill-error-heading = Impossibile inserire i suggerimenti
 ai-smart-form-fill-error-description = Si è verificato un problema. Per riprovare, seleziona un campo del modulo e scegli Compila dalle fonti.
 ai-smart-form-fill-try-again-button =
     .label = Riprova
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Attività
+    .tooltiptext = Attività
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Attività
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nuove corrispondenze
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Recenti
+smartwindow-tasks-panel-empty-title = Dedica meno tempo ai controlli
+smartwindow-tasks-panel-empty-description = Descrivi una modifica da monitorare nelle pagine che scegli. { -smart-window-brand-name(form: "uppercase-singular") } ti avviserà quando la trova.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Monitora questa pagina
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Corrispondenza
+smartwindow-tasks-panel-result-no-match = Nessuna corrispondenza
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Controllo non riuscito
+smartwindow-tasks-panel-create = Crea attività
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Crea attività
+    .title = Hai raggiunto il numero massimo di attività attive. Mettine in pausa o eliminane una per aggiungerne un’altra.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Crea un’attività
+smartwindow-tasks-panel-manage = Gestisci attività
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Corrispondenza trovata
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name(form: "uppercase-singular") } ha trovato una corrispondenza in una pagina che stai monitorando.
+       *[other] { -smart-window-brand-name(form: "uppercase-singular") } ha trovato una corrispondenza nelle pagine che stai monitorando.
+    }
+smartwindow-tasks-notification-snooze = Posticipa
+smartwindow-tasks-notification-dismiss = Chiudi
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Monitoraggio di { $site } attivato. Riceverai una notifica come questa quando verrà trovata una corrispondenza.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Monitoraggio di { $site } e di { $extraCount } altra pagina attivato. Riceverai una notifica come questa quando verrà trovata una corrispondenza.
+       *[other] Monitoraggio di { $site } e di altre { $extraCount } pagine attivato. Riceverai una notifica come questa quando verrà trovata una corrispondenza.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Questa attività è stata messa in pausa automaticamente dopo { $days } giorno senza corrispondenze. Puoi riprenderla in qualsiasi momento.
+       *[other] Questa attività è stata messa in pausa automaticamente dopo { $days } giorni senza corrispondenze. Puoi riprenderla in qualsiasi momento.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Questa attività è stata messa in pausa automaticamente dopo { $days } giorno. Puoi riprenderla in qualsiasi momento.
+       *[other] Questa attività è stata messa in pausa automaticamente dopo { $days } giorni. Puoi riprenderla in qualsiasi momento.
+    }
+smartwindow-tasks-notification-resume = Riprendi
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Impossibile eseguire questa attività. Controlla i dettagli.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Nome attività
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Descrivi in dettaglio la modifica che vuoi monitorare.
+    .label = Avvisami quando
+    .placeholder =
+        Esempi:
+        Nuove cuffie JBL Tune 670NC a meno di 50 € (non ricondizionate).
+        La ricetta delle lasagne compare nella pagina iniziale del blog.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Puoi aggiungere fino a { $maxPages } pagina.
+           *[other] Puoi aggiungere fino a { $maxPages } pagine.
+        }
+    .label = Pagine da monitorare
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Frequenza dei controlli
+smartwindow-tasks-form-time-label = Orario del controllo
+smartwindow-tasks-form-day-label = Giorno
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Ogni giorno
+smartwindow-tasks-form-schedule-weekly =
+    .label = Ogni settimana
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Domenica
+smartwindow-tasks-form-weekday-monday =
+    .label = Lunedì
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Martedì
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Mercoledì
+smartwindow-tasks-form-weekday-thursday =
+    .label = Giovedì
+smartwindow-tasks-form-weekday-friday =
+    .label = Venerdì
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sabato
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Crea
+smartwindow-tasks-form-cancel-button = Annulla
+smartwindow-tasks-form-save-button = Salva modifiche
+smartwindow-tasks-delete-button =
+    .aria-label = Elimina attività
+smartwindow-tasks-edit-button = Modifica
+smartwindow-tasks-pause-button = Metti in pausa
+smartwindow-tasks-resume-button = Riprendi
+smartwindow-tasks-check-now-button =
+    .label = Controlla adesso
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Scrivi per me
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Generazione in corso…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Riprova
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Crea un’attività
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Campo obbligatorio
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Attività
+smartwindow-tasks-page-create-button = Crea attività
+smartwindow-tasks-page-description = { -smart-window-brand-name(form: "uppercase-singular") } può monitorare prezzi e contenuti nelle pagine che scegli. Riceverai una notifica quando trova una corrispondenza.
+smartwindow-tasks-page-unavailable-title = Le attività delle { -smart-window-brand-name } non sono disponibili nella tua regione
+smartwindow-tasks-page-unavailable-message = Scopri di più <a data-l10n-name="smart-window-link">sulle { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = Le attività delle { -smart-window-brand-name } sono bloccate nei controlli IA
+smartwindow-tasks-page-empty-description = Crea un’attività per tenere traccia di prezzi o contenuti nelle pagine che scegli. Riceverai una notifica quando { -smart-window-brand-name(form: "uppercase-singular") } trova una corrispondenza.
+smartwindow-tasks-page-empty-title = Tieni d’occhio ciò che conta
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Attive
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = In pausa
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } di { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Mostra { $count } altra attività
+       *[other] Mostra altre { $count } attività
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Mostra meno
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Inserisci un nome per questa attività.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Inserisci che cosa vuoi monitorare.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Inserisci un URL valido.
+smartwindow-tasks-form-error-duplicate-url = Questo URL è già stato aggiunto.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Aggiungi almeno una pagina da monitorare.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Puoi monitorare al massimo { $maxUrls } pagina. Eliminala per aggiungerne un’altra.
+       *[other] Puoi monitorare al massimo { $maxUrls } pagine. Eliminane una per aggiungerne un’altra.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Hai raggiunto il numero massimo di attività attive. Mettine in pausa o eliminane una per aggiungerne o riprenderne un’altra.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Impossibile generare un suggerimento. Riprova.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Mostra dettagli attività
+smartwindow-tasks-form-add-page =
+    .aria-label = Aggiungi pagina
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Risultato
+smartwindow-tasks-details-history-description = I risultati mostrano ciò che { -smart-window-brand-name(form: "uppercase-singular") } ha trovato al momento di ciascun controllo. Apri la pagina per verificare.
+smartwindow-tasks-details-pages = Pagine da monitorare
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Avvisami quando
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Controlla ogni giorno alle { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Controlla ogni domenica alle { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Controlla ogni lunedì alle { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Controlla ogni martedì alle { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Controlla ogni mercoledì alle { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Controlla ogni giovedì alle { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Controlla ogni venerdì alle { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Controlla ogni sabato alle { DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Attiva
+smartwindow-tasks-status-paused = In pausa
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Hai { $count } attività di monitoraggio attiva, che corrisponde al limite attuale. Per creare una nuova attività, vai su <a data-l10n-name="tasks">about:smartwindowtasks</a> ed eliminane una che non ti serve più.
+       *[other] Hai { $count } attività di monitoraggio attive, che corrisponde al limite attuale. Per creare una nuova attività, vai su <a data-l10n-name="tasks">about:smartwindowtasks</a> ed eliminane una che non ti serve più.
+    }
+smartwindow-tasks-chat-setup = Creiamo un’attività per monitorare questa pagina. Più dettagli fornisci su ciò che stai cercando, migliori saranno i risultati.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Non posso monitorare questa pagina: il monitoraggio funziona con le normali pagine web, non con le schermate interne di { -brand-short-name }.<br/>
+    Apri la pagina che vuoi controllare e digita { $command }.
+# Fallback name used for $monitorName when the watched page has no title.
+smartwindow-tasks-chat-default-name = Monitoraggio pagina
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Controllerò { $monitorName } ogni giorno alle { DATETIME($time, hour: "numeric", minute: "2-digit") }. Ti avviserò quando troverò contenuti corrispondenti alla tua attività. Puoi visualizzare o modificare questa attività in qualsiasi momento su <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Controllerò { $monitorName } ogni { DATETIME($time, weekday: "long") } alle { DATETIME($time, hour: "numeric", minute: "2-digit") }. Ti avviserò quando troverò contenuti corrispondenti alla tua attività. Puoi visualizzare o modificare questa attività in qualsiasi momento su <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Ho smesso di monitorare { $monitorName } e ho rimosso questa attività.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Operazione annullata. Posso aiutarti con qualcos’altro?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Controllo eseguito, condizione non soddisfatta. Ricontrolla più tardi.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Eliminare questa attività?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name(form: "uppercase-singular") } non monitorerà più queste pagine. Per interrompere temporaneamente il monitoraggio, metti in pausa l’attività.
+smartwindow-tasks-delete-dialog-confirm-button = Elimina
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Corrispondenza
+    .title = Corrispondenza
+smartwindow-tasks-last-result-no-match = Nessuna corrispondenza
+    .title = Nessuna corrispondenza
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Controllo non riuscito
+    .title = Controllo non riuscito
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Corrispondenza
+smartwindow-tasks-history-no-match = Nessuna corrispondenza
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Controllo non riuscito
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name(form: "uppercase-singular") } non è riuscita a connettersi a questa pagina, quindi non è stato effettuato alcun confronto. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-timeout = La pagina ha impiegato troppo tempo a rispondere. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name(form: "uppercase-singular") } ha raggiunto il limite settimanale di controlli. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name(form: "uppercase-singular") } ha raggiunto il limite di richieste per il momento. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-too-large = Il contenuto della pagina era troppo esteso per essere confrontato in un unico controllo. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-capacity = È stato raggiunto il limite di capacità per le { -smart-window-brand-name }. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name(form: "uppercase-singular") } sta gestendo temporaneamente troppe richieste. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name(form: "uppercase-singular") } ha bloccato temporaneamente le richieste provenienti dalla tua connessione. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name(form: "uppercase-singular") } ha bloccato questa richiesta per motivi di sicurezza. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name(form: "uppercase-singular") } non è riuscita a elaborare questa richiesta. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name(form: "uppercase-singular") } ha raggiunto il limite di utilizzo. L’attività verrà ripetuta al prossimo orario programmato.
+# The service rejected the user's Firefox account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = Per utilizzare { -smart-window-brand-name(form: "uppercase-singular") } è necessario accedere al tuo account { -vendor-short-name }, quindi non è stato effettuato alcun confronto. Dopo l’accesso, il prossimo controllo dovrebbe funzionare correttamente.
+smartwindow-tasks-history-error-content-extraction = Impossibile leggere questa pagina: potrebbe essere stata spostata o eliminata. Verifica l’indirizzo salvato in questa attività.
+smartwindow-tasks-history-error-canceled = Hai interrotto questo controllo prima che terminasse, quindi non è stato effettuato alcun confronto.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } è stato chiuso durante l’esecuzione di questo controllo, quindi non è stato effettuato alcun confronto. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name(form: "uppercase-singular") } non è riuscita a raggiungere il servizio che legge le pagine. Non è stato effettuato alcun confronto. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name(form: "uppercase-singular") } non è riuscita a caricare le istruzioni per questo controllo, quindi non è stato effettuato alcun confronto. L’attività verrà ripetuta al prossimo orario programmato.
+smartwindow-tasks-history-error-unknown = Si è verificato un problema da parte nostra e questo controllo non è stato eseguito. Non è stato effettuato alcun confronto.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Attività
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = monitora
+smartbar-command-watch-description = Ricevi una notifica quando le pagine cambiano
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Altri tipi di attività saranno disponibili a breve
