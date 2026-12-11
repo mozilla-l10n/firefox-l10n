@@ -376,6 +376,7 @@ sandbox-proc-type-content = wopśimjeśe
 sandbox-proc-type-file = datajowe wopśimjeśe
 sandbox-proc-type-media-plugin = medijowy tykac
 sandbox-proc-type-data-decoder = dekoděrowak datow
+sandbox-proc-type-utility = pomocny program
 startup-cache-title = Startowy pufrowak
 startup-cache-disk-cache-path = Sćažka platowego pufrowaka
 startup-cache-ignore-disk-cache = Platowy pufrowak ignorěrowaś

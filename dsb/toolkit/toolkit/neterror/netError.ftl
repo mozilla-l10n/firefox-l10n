@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = Dalšne informacije
 ##
 
 neterror-pref-reset = Zda se, až waše nastajenja seśoweje wěstoty by mógli to zawinowaś. Cośo standardne nastajenja wótnowiś?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } njamóžo toś tu adresu zacytaś.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
