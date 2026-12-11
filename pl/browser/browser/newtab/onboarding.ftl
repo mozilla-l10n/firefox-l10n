@@ -408,7 +408,7 @@ tab-groups-onboarding-session-restore-title-2 = W każdej chwili możesz przywr
 tab-groups-onboarding-dismiss = OK
 # "here" refers to the Tab Groups toolbar button, or to the application menu
 # button if the Tab Groups button isn't on the toolbar
-tab-groups-onboarding-auto-saved-title = Grupy kart zachowują się automatycznie. Znajdziesz je tutaj.
+tab-groups-onboarding-auto-saved-title = Grupy kart są automatycznie zachowywane. Znajdziesz je tutaj.
 
 ## Multi Profiles feature onboarding messages
 

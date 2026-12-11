@@ -20,7 +20,7 @@ smart-window-context-chips-tag-count =
 smartwindow-assistant-error-generic-header = Coś się nie powiodło. Spróbuj ponownie.
 smartwindow-assistant-error-budget-header = Przekroczono dzisiejsze ograniczenie rozmowy.
 smartwindow-assistant-error-account-header = Korzystanie z { -smart-window-brand-name(capitalization: "lower-singular", case: "gen") } wymaga zalogowania się.
-smartwindow-assistant-error-capacity-header = { -smart-window-brand-name(capitalization: "upper-singular", case: "nom") } jest teraz zbyt zajęte. Spróbuj ponownie później.
+smartwindow-assistant-error-capacity-header = { -smart-window-brand-name(capitalization: "upper-singular", case: "nom") } jest w tej chwili przeciążone. Spróbuj ponownie później.
 smartwindow-assistant-error-budget-body = Nadal możesz przeglądać Internet w tym oknie. Rozmowa będzie ponownie dostępna po przywróceniu dziennego ograniczenia.
 smartwindow-assistant-error-many-requests-header = Poczekaj chwilę i spróbuj ponownie. Za dużo wiadomości zostało wysłanych w krótkim czasie.
 smartwindow-assistant-error-max-length-header = Czas zacząć nową rozmowę. Ta przekroczyła ograniczenie długości.
@@ -226,8 +226,8 @@ action-log-searched-web-with-exa = Przeszukano Internet za pomocą <a data-l10n-
 # brand name that should not be translated. The <a> wraps "Exa" as a link to a
 # support article explaining the third-party web search integration.
 action-log-searched-and-answered-with-exa = Przeszukano Internet i udzielono odpowiedzi za pomocą <a data-l10n-name="exa-link">Exa</a>
-action-log-checking-memories = Przeszukiwanie zapamiętanych treści
-action-log-checked-memories = Przeszukano zapamiętane treści
+action-log-checking-memories = Sprawdzanie zapamiętanych treści
+action-log-checked-memories = Sprawdzono zapamiętane treści
 action-log-searching-settings = Przeszukiwanie ustawień
 action-log-searched-settings = Przeszukano ustawienia
 # Variables
