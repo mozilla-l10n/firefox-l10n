@@ -1124,7 +1124,7 @@ containers-site-edit-button =
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
 containers-site-remove-button2 =
-    .title = Dzēst { $vietni }
+    .title = Dzēst { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
