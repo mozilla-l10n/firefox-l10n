@@ -652,7 +652,7 @@ play-drm-content-learn-more = Ďalšie informácie
 # $version (string) - Firefox version
 update-application-version = Verzia { $version } <a data-l10n-name="learn-more">Čo je nové</a>
 update-history-2 =
-    .label = Zobraziť históriu aktualizácii
+    .label = Zobraziť históriu aktualizácií
     .accesskey = h
 update-application-installation =
     .label = Inštalácia
@@ -678,7 +678,7 @@ update-setting-write-failure-title2 = Chyba pri ukladaní nastavení pre aktuali
 # The newlines between the main text and the line containing the path is
 # intentional so the path is easier to identify.
 update-setting-write-failure-message2 =
-    Aplikácia { -brand-short-name } zaznamenala chybu a túto zmenu neuložila. Berte na vedomie, že upravenie toho nastavenia vyžaduje oprávnenie na zápis do nižšie uvedeného súboru. Vy alebo váš správca systému môžete túto chybu vyriešiť udelením správnych oprávnení pre skupinu Používatelia,
+    Aplikácia { -brand-short-name } zaznamenala chybu a túto zmenu neuložila. Berte na vedomie, že upravenie tohto nastavenia vyžaduje oprávnenie na zápis do nižšie uvedeného súboru. Vy alebo váš správca systému môžete túto chybu vyriešiť udelením správnych oprávnení pre skupinu Používatelia,
     
     Nebolo možné zapísať do súboru: { $path }
 update-in-progress-title = Prebieha aktualizácia
@@ -2454,7 +2454,7 @@ security-privacy-status-problem-header = { -brand-short-name } odporúča určit
 security-privacy-status-ok-label = Rozšírená ochrana pred sledovaním je zapnutá
 security-privacy-status-problem-label = Našli sme nastavenia ovplyvňujúce vašu ochranu
 security-privacy-status-problem-helper-label = Zobraziť problémy
-security-privacy-status-pending-trackers-label = Hľadá sa, koľko sledovacích prvok { -brand-short-name } zablokoval za posledný mesiac
+security-privacy-status-pending-trackers-label = Hľadá sa, koľko sledovacích prvkov { -brand-short-name } zablokoval za posledný mesiac
 # This label tells the user how many trackers we have blocked for them.
 # Variables:
 #   $trackerCount (Number) - Number of trackers we have blocked in the last month

@@ -56,8 +56,9 @@ about-glean-label-for-log-pings = (Voliteľné. Označte toto políčko, ak chce
 #   $debug-tag (String): The user-set value of the debug tag input on this page. Like "about-glean-kV"
 # An in-line button labeled "Apply settings and submit ping" precedes this string.
 about-glean-label-for-controls-submit =
-    Stlačením tohto tlačidla označíte všetky pingy nástroja { -glean-brand-name } vašou značkou a odošlite vybratý ping.
-    (Všetky pingy odoslané odvtedy až do reštartovania aplikácie budú označené značkou <code>{ $debug-tag }</code>.)
+    Stlačením vedľajšieho tlačidla označíte všetky pingy nástroja { -glean-brand-name } svojou značkou a odošlete vybraný ping.
+    (Všetky pingy odoslané odvtedy až do reštartovania aplikácie budú označené značkou
+    <code>{ $debug-tag }</code>.)
 about-glean-li-for-visit-gdpv = <a data-l10n-name="gdpv-tagged-pings-link">Navštívte stránku { glean-debug-ping-viewer-brand-name }, kde nájdete ping s vašou značkou</a>. Od stlačenia tlačidla po príchod pingu by to nemalo trvať dlhšie ako niekoľko sekúnd. Niekedy to môže trvať niekoľko minút.
 # Do not translate strings between <code> </code> tags.
 about-glean-adhoc-explanation2 =

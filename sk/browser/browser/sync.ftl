@@ -4,7 +4,7 @@
 
 fxa-toolbar-sync-syncing2 = Synchronizuje sa…
 sync-disconnect-dialog-title2 = Odpojiť?
-sync-disconnect-dialog-body = { -brand-product-name } ukončí synchronizáciu s vašim účtom ale neodstráni z tohto zariadenia žiadne údaje.
+sync-disconnect-dialog-body = { -brand-product-name } ukončí synchronizáciu s vaším účtom, ale neodstráni z tohto zariadenia žiadne údaje.
 sync-disconnect-dialog-button = Odpojiť
 fxa-signout-dialog-title2 = Odhlásiť sa z vášho účtu?
 fxa-signout-dialog-body = Synchronizované údaje zostanú vo vašom účte.

@@ -391,7 +391,7 @@ synced-tabs-context-close-tab-title =
     .title = Zavrieť kartu v zariadení { $deviceName }
 show-sidebars =
     .label = Bočné panely
-    .tooltiptext = Zobrazí bočne panely
+    .tooltiptext = Zobrazí bočné panely
 
 ## Tooltips for the sidebar toolbar widget.
 

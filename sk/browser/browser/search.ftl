@@ -13,7 +13,7 @@ opensearch-error-duplicate-desc = Aplikácii { -brand-short-name } sa nepodarilo
 opensearch-error-format-title = Neplatný formát
 opensearch-error-format-desc = Aplikácii { -brand-short-name } sa nepodarilo nainštalovať vyhľadávač z { $location-url }
 opensearch-error-download-title = Chyba pri sťahovaní
-opensearch-error-download-desc = Aplikácii { -brand-short-name } sa nepodarilo sťiahnuť vyhľadávač z { $location-url }
+opensearch-error-download-desc = Aplikácii { -brand-short-name } sa nepodarilo stiahnuť vyhľadávač z { $location-url }
 
 ##
 

@@ -6,7 +6,7 @@
 ## Preonboarding modal screen strings
 
 preonboarding-title = Víta vás { -brand-product-name }
-preonboarding-subtitle = Pokračovaním vyjadrujete súhlas s Zmluvnými podmienkami používania { -brand-product-name(case: "gen") } a naším Vyhlásením o ochrane osobných údajov. S cieľom vylepšovania prehliadača odosiela { -brand-product-name } diagnostické údaje a údaje o používaní spoločnosti { -vendor-short-name }.
+preonboarding-subtitle = Pokračovaním vyjadrujete súhlas so Zmluvnými podmienkami používania { -brand-product-name(case: "gen") } a naším Vyhlásením o ochrane osobných údajov. S cieľom vylepšovania prehliadača odosiela { -brand-product-name } diagnostické údaje a údaje o používaní spoločnosti { -vendor-short-name }.
 preonboarding-primary-cta = Súhlasím a pokračovať
 preonboarding-primary-cta-v2 = Pokračovať
 # Labels for header style button that toggles showing the terms of use, privacy notice, and data preferences checklist

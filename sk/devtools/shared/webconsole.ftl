@@ -104,7 +104,7 @@ webconsole-selfxss-message = Upozornenie na podvod: dávajte si pozor, ak vklad�
 # isn’t pretty printed, and original variable mapping is disabled.
 # `Show original variables` should match the checkbox label in the Scopes panel
 # of the debugger.
-webconsole-evaluation-notification-no-original-variable-mapping = Mapovanie názvov pôvodných premenných v ladiacom nástroji je zakázané. Výsledky hodnotenia nemusia byť presné. Aktivujete ho kliknutím na začiarkavacie políčko “Zobraziť pôvodné premenné” na paneli rozsahov ladiaceho nástroja.
+webconsole-evaluation-notification-no-original-variable-mapping = Mapovanie názvov pôvodných premenných v ladiacom nástroji je zakázané. Výsledky vyhodnotenia nemusia byť presné. Aktivujete ho kliknutím na začiarkavacie políčko “Zobraziť pôvodné premenné” na paneli rozsahov ladiaceho nástroja.
 # Tooltip of the arrow used to expand or collapse the details of a message
 # (e.g. the stack trace of console.error()).
 webconsole-message-toggle-details = Zobraziť/skryť podrobnosti o správe.

@@ -23,7 +23,7 @@ a11y-action-cycle = Cyklovať
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
-a11y-action-click-ancestor = Kliknite na predka
+a11y-action-click-ancestor = Kliknúť na predka
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
