@@ -1900,6 +1900,11 @@ newtab-nova-customization-callout-primary-button =
 # "Cozy season" means the cold months, when people enjoy staying warm and
 # comfortable at home. Do not refer to any specific holiday.
 newtab-seasonal-wallpaper-callout-winter-header = Novas imagens de fundo para os dias frios
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Escolha o seu estilo para dias de inverno com neve ou celebrações de Ano Novo cheias de brilho.
 
 ## Strings for the Clock widget
 
