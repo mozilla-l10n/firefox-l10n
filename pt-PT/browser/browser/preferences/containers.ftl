@@ -30,14 +30,22 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Adicionar Site
+containers-site-window-edit =
+    .title = Editar site
 containers-site-label =
     .label = Site
     .placeholder = exemplo.com
 containers-site-container-label =
     .label = Contentor
+containers-site-include-subdomains =
+    .description = Exemplo: blogue.mozilla.org
+    .label = Incluir subdomínios
 containers-site-dialog =
     .buttonlabelaccept = Guardar
     .buttonaccesskeyaccept = S
+# Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = Insira um domínio ou subdomínio válido, como exemplo.com ou blogue.exemplo.com
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Insira um site válido, e seguro

@@ -1905,6 +1905,17 @@ newtab-seasonal-wallpaper-callout-winter-header = Novas imagens de fundo para os
 # of the calendar year. Do not refer to any other holiday, and keep winter and
 # New Year’s equally important.
 newtab-seasonal-wallpaper-callout-winter-message = Escolha o seu estilo para dias de inverno com neve ou celebrações de Ano Novo cheias de brilho.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = As novas imagens de fundo trazem um toque de verão
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Escolha o seu estilo para desfrutar do verão ou celebrar a chegada do novo ano.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Explorar imagens de fundo
 
 ## Strings for the Clock widget
 

@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> controla como é que { -brand-short-name } se liga à Internet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> controla as suas definições de DNS sobre HTTPS.
 
 ## Preferences UI Search Results
 
@@ -295,6 +298,10 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Manter ativado
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Apagar o contentor { $name }?
 containers-remove-alert-title = Remover este contentor?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

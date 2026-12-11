@@ -575,6 +575,26 @@ onboarding-minimal-tabs-description =
     .aria-description = Uma janela de navegador a mostrar separadores como pequenos ícones ao longo do lado do ecrã, numa barra lateral minimizada.
 # AI Killswitch screen: present users with the choice to use or block AI features
 onboarding-refresh-ai-killswitch-title = A IA é sempre uma escolha sua
+onboarding-refresh-ai-killswitch-use-label = Utilizar as funcionalidades de IA do { -brand-short-name }
+onboarding-refresh-ai-killswitch-use-body = Traduções integradas, ajuda para organizar separadores e muito mais.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Traduções integradas, ajuda para organizar separadores e muito mais.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Traduções integradas, ajuda para organizar separadores e muito mais.
+onboarding-refresh-ai-killswitch-block-label = Bloquear as funcionalidades de IA do { -brand-short-name }
+onboarding-refresh-ai-killswitch-block-body = Oculta funcionalidades de IA e pop-ups que as promovem.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Oculta funcionalidades de IA e pop-ups que as promovem.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Oculta funcionalidades de IA e pop-ups que as promovem.
+onboarding-refresh-ai-killswitch-block-notice = Os controlos de IA não afetam os resultados de pesquisa do Google ou as funcionalidades de IA nos sites que visita.
+onboarding-refresh-ai-killswitch-block-notice-link = Obter mais detalhes
+onboarding-refresh-primary-button-save-start = Guardar e começar a navegar
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Escolha um modelo para a IA usar na sua barra lateral
+onboarding-refresh-dont-use-model-choice = Não usar IA na barra lateral do { -brand-short-name }
 
 ## Smart window switcher callout
 
