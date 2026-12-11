@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Webhely hozzáadása
+containers-site-window-edit =
+    .title = Webhely szerkesztése
 containers-site-label =
     .label = Webhely
     .placeholder = example.com
 containers-site-container-label =
     .label = Konténerek
+containers-site-include-subdomains =
+    .description = Példa: blog.mozilla.org
+    .label = Aldomainek felvétele
 containers-site-dialog =
     .buttonlabelaccept = Mentés
     .buttonaccesskeyaccept = M

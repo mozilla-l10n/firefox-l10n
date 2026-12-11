@@ -355,6 +355,25 @@ sidebar-opentabs-window-header =
     .heading = { $winID }. ablak
 sidebar-bookmarks-title = Könyvjelzők
 
+## Labels for the synced tabs panel
+
+# Label for a tab group from another device that has no name.
+sidebar-syncedtabs-tab-group-unnamed =
+    .label = Névtelen csoport
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = Másolat megnyitása ezen az eszközön
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] Hivatkozás másolása a csoportból
+            [one] { $linkCount } hivatkozás másolása a csoportból
+           *[other] { $linkCount } hivatkozás másolása a csoportból
+        }
+
 ## Context for closing synced tabs when hovering over the items
 
 # Context for hovering over the close tab button that will
