@@ -183,3 +183,60 @@ firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numer
 ## Message displayed in Firefox View when the user has no chat data
 
 firefoxview-chats-empty-header = Вратете се во вашите разговори
+firefoxview-chats-empty-description = Како што го користите { -smart-window-brand-name }, вашите разговори ќе бидат зачувани тука.
+
+## Count displayed in fxview chat search results
+
+firefoxview-search-chat-results-count =
+    { $count ->
+        [one] { $count } разговор
+       *[other] { $count } разговори
+    }
+
+## Clear browsing data dialog
+
+item-history-downloads-and-chat =
+    .label = Историја на прелистување, преземања и разговори
+    .accesskey = м
+item-history-downloads-and-chat-description = Ја брише историјата за местата, преземањата и разговорите
+
+## Natural Language Interactions
+
+smart-window-confirm-select-all =
+    .aria-label = Избери сè
+    .label = Избери сè
+smart-window-confirm-deselect-all =
+    .aria-label = Поништи избор
+    .label = Поништи избор
+smart-window-close-confirm =
+    .aria-label = Откажи го барањето и затвори
+    .tooltiptext = Откажи го барањето и затвори
+smart-window-confirm-close-tab = Затвори
+# Variables
+#   $count (number) - Number of tabs to close
+smart-window-confirm-close-tabs =
+    { $count ->
+        [one] Затвори { $count } јазиче
+       *[other] Затвори { $count } јазичиња
+    }
+
+## Natural Language action callouts
+
+# Shown after the Smart Window closes the user’s current tab in response to a
+# natural language prompt action, anchored to the toolbar menu button.
+smartwindow-close-tab-callout-title = Јазичето е затворено
+smartwindow-close-tab-callout-subtitle = Во секое време можете повторно да ги отворите јазичињата од историјата
+
+## Smart Window new tab promo
+
+smart-window-default-promo-heading = Направи го { -smart-window-brand-name } основно?
+smart-window-default-promo-message = { -brand-short-name } секој пат ќе го отвара { -smart-window-brand-name }.
+smart-window-default-promo-primary-button = Постави како основен
+smart-window-default-promo-additional-button = Не сега
+
+## Feedback modal
+
+aiwindow-feedback-modal-title = Сподели повратни информации
+aiwindow-feedback-what-worked-well = Што функционираше добро? Без лични информации, молам.
+aiwindow-feedback-choose-any = Одбери тоа што е соодветно
+aiwindow-feedback-add-details = Дајте детали ако сакате, Без лични информации, молам.
