@@ -492,7 +492,7 @@ main-context-menu-inspect =
 # as another item's, such as "Copy Image".
 main-context-menu-inspect-a11y-properties2 =
     .label = Исследовать свойства поддержки доступности
-    .accesskey = Н
+    .accesskey = И
 main-context-menu-inspect-a11y-properties =
     .label = Исследовать свойства поддержки доступности
 main-context-menu-eme-learn-more =
