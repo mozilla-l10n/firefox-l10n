@@ -302,6 +302,27 @@ containers-disable-alert-cancel-button = Manter ativado
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Apagar o contentor { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] O { -brand-short-name } irá fechar o separador aberto neste contentor e eliminar os respetivos cookies e dados dos sites. A sua sessão será terminada nos sites que estava a utilizar nesse contentor.
+       *[other] O { -brand-short-name } irá fechar os { $tabCount } separadores abertos neste contentor e limpar os respetivos cookies e dados de sites. A sua sessão será terminada nos sites que estava a utilizar nesse contentor.
+    }
+containers-delete-alert-msg = O { -brand-short-name } irá limpar os cookies e os dados de sites deste contentor. A sua sessão será terminada nos sites que estava a utilizar nesse contentor.
+containers-delete-alert-ok-button = Apagar
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = O histórico de navegação deste contentor será mantido fora dos contentores a menos que opte por apagá-lo.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Apagar também o histórico de navegação deste contentor ({ $pageCount } página)
+       *[other] Apagar também o histórico de navegação deste contentor ({ $pageCount } páginas)
+    }
 containers-remove-alert-title = Remover este contentor?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1086,6 +1107,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Adicionar um site
     .accesskey = w
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = Incluir subdomínios
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Editar { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = Apagar { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
