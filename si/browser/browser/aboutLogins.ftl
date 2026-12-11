@@ -286,6 +286,10 @@ about-logins-import-file-picker-tsv-filter-title =
 ##  $count (number) - The number of affected elements
 
 about-logins-import-dialog-title = ආයාත වීම සම්පූර්ණයි
+about-logins-import-dialog-items-added2 =
+    { $count ->
+       *[other] <span>නව මුරපද </span> <span data-l10n-name="count">{ $count }</span> ක් එක් කෙරිණි
+    }
 about-logins-import-dialog-items-error =
     { $count ->
        *[other] <span>දෝෂ:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(ආයාත කර නැත)</span>
