@@ -185,7 +185,7 @@ permissions-site-xr-disable-desc = Týmto zakážete webovým stránkam, ktoré 
 permissions-site-app-links-window =
     .style = { permissions-window2.style }
     .title = Nastavenia – Blokované stránky pre otváranie odkazov v aplikáciách
-permissions-site-app-links-desc = Tieto stránky nemôžu žiadať o otvorenie odkazov v aplikáciách, napríklad e-mailových odkazov (mailto:). Ak chcete stránke znova povoliť odosielanie takýchto žiadostí, odstráňte ju zo zoznamu.
+permissions-site-app-links-desc = Tieto stránky nemôžu žiadať o otvorenie odkazov v aplikáciách, napríklad e‑mailových odkazov (mailto:). Ak chcete stránke znova povoliť odosielanie takýchto žiadostí, odstráňte ju zo zoznamu.
 
 ## Site Permissions - Camera
 
