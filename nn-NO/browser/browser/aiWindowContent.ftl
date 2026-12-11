@@ -185,7 +185,7 @@ smart-window-ungroup-success-summary =
     }
 smart-window-ungrouped-row-label =
     { $count ->
-        [one] Tok { $count } fane ut av gruppen
+        [one] Tok { $count } fane ut av gruppa
        *[other] Tok { $count } faner ut av gruppa
     }
 
