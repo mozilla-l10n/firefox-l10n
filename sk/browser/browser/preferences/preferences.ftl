@@ -2464,7 +2464,6 @@ security-privacy-status-trackers-label =
     { $trackerCount ->
         [one] { $trackerCount } sledovací prvok zablokovaný za posledný mesiac
         [few] { $trackerCount } sledovacie prvky zablokované za posledný mesiac
-        [many] { $trackerCount } sledovacích prvkov zablokovaných za posledný mesiac
        *[other] { $trackerCount } sledovacích prvkov zablokovaných za posledný mesiac
     }
 # This string appears under "Enhanced Tracking Protection is on" when a user has enabled "Strict" in Enhanced Tracking Protection advanced settings

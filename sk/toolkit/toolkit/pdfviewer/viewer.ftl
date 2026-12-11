@@ -769,35 +769,30 @@ pdfjs-digital-signature-properties-banner-unknown =
     { $count ->
         [one] Dokument bol podpísaný, ale { $count } digitálny podpis sa nepodarilo overiť
         [few] Dokument bol podpísaný, ale { $count } digitálne podpisy sa nepodarilo overiť
-        [many] Dokument bol podpísaný, ale { $count } digitálnych podpisov sa nepodarilo overiť
        *[other] Dokument bol podpísaný, ale { $count } digitálnych podpisov sa nepodarilo overiť
     }
 pdfjs-digital-signature-properties-banner-untrusted =
     { $count ->
         [one] Dokument bol podpísaný { $count } certifikátom, ktorý nie je dôveryhodný
         [few] Dokument bol podpísaný { $count } certifikátmi, ktoré nie sú dôveryhodné
-        [many] Dokument bol podpísaný { $count } certifikátmi, ktoré nie sú dôveryhodné
        *[other] Dokument bol podpísaný { $count } certifikátmi, ktoré nie sú dôveryhodné
     }
 pdfjs-digital-signature-properties-banner-expired =
     { $count ->
         [one] Dokument bol podpísaný { $count } certifikátom, ktorému vypršala platnosť
         [few] Dokument bol podpísaný { $count } certifikátmi, ktorých platnosť vypršala
-        [many] Dokument bol podpísaný { $count } certifikátmi, ktorých platnosť vypršala
        *[other] Dokument bol podpísaný { $count } certifikátmi, ktorých platnosť vypršala
     }
 pdfjs-digital-signature-properties-banner-invalid =
     { $count ->
         [one] Dokument má { $count } neplatný digitálny podpis
         [few] Dokument má { $count } neplatné digitálne podpisy
-        [many] Dokument má { $count } neplatných digitálnych podpisov
        *[other] Dokument má { $count } neplatných digitálnych podpisov
     }
 pdfjs-digital-signature-properties-banner-revoked =
     { $count ->
         [one] Dokument bol podpísaný { $count } zrušeným certifikátom
         [few] Dokument bol podpísaný { $count } zrušenými certifikátmi
-        [many] Dokument bol podpísaný { $count } zrušenými certifikátmi
        *[other] Dokument bol podpísaný { $count } zrušenými certifikátmi
     }
 

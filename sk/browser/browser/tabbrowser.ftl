@@ -320,7 +320,6 @@ tab-context-move-tab-to-new-group =
             [1] Pridať kartu do novej skupiny
             [one] Pridať kartu do novej skupiny
             [few] Pridať karty do novej skupiny
-            [many] Pridať karty do novej skupiny
            *[other] Pridať karty do novej skupiny
         }
     .accesskey = r
@@ -339,7 +338,6 @@ tab-context-move-tab-to-group =
             [1] Pridať kartu do skupiny
             [one] Pridať kartu do skupiny
             [few] Pridať karty do skupiny
-            [many] Pridať karty do skupiny
            *[other] Pridať karty do skupiny
         }
     .accesskey = r
@@ -349,7 +347,6 @@ tab-context-move-split-view-to-new-group =
             [1] Pridať rozdelené zobrazenie do novej skupiny
             [one] Pridať rozdelené zobrazenie do novej skupiny
             [few] Pridať rozdelené zobrazenia do novej skupiny
-            [many] Pridať rozdelené zobrazenia do novej skupiny
            *[other] Pridať rozdelené zobrazenia do novej skupiny
         }
     .accesskey = r
@@ -359,7 +356,6 @@ tab-context-move-split-view-to-group =
             [1] Pridať rozdelené zobrazenie do skupiny
             [one] Pridať rozdelené zobrazenie do skupiny
             [few] Pridať rozdelené zobrazenia do skupiny
-            [many] Pridať rozdelené zobrazenia do skupiny
            *[other] Pridať rozdelené zobrazenia do skupiny
         }
     .accesskey = r
@@ -377,7 +373,6 @@ tab-group-editor-action-copy-links =
             [1] Kopírovať odkaz v skupine
             [one] Kopírovať odkaz v skupine
             [few] Kopírovať { $linkCount } odkazy v skupine
-            [many] Kopírovať { $linkCount } odkazov v skupine
            *[other] Kopírovať { $linkCount } odkazov v skupine
         }
 tab-group-editor-action-save =

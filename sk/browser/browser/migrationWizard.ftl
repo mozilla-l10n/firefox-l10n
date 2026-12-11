@@ -130,7 +130,6 @@ migration-wizard-progress-success-new-passwords =
     { $newEntries ->
         [one] { $newEntries } pridané
         [few] { $newEntries } pridané
-        [many] { $newEntries } pridaných
        *[other] { $newEntries } pridaných
     }
 # Shown in the migration wizard after importing passwords from a file
@@ -142,7 +141,6 @@ migration-wizard-progress-success-updated-passwords =
     { $updatedEntries ->
         [one] { $updatedEntries } aktualizované
         [few] { $updatedEntries } aktualizované
-        [many] { $updatedEntries } aktualizovaných
        *[other] { $updatedEntries } aktualizovaných
     }
 migration-bookmarks-from-file-picker-title = Import súboru záložiek
@@ -169,7 +167,6 @@ migration-wizard-progress-success-new-bookmarks =
     { $newEntries ->
         [one] { $newEntries } záložka
         [few] { $newEntries } záložky
-        [many] { $newEntries } záložiek
        *[other] { $newEntries } záložiek
     }
 migration-import-button-label = Importovať
@@ -240,7 +237,6 @@ migration-wizard-progress-success-bookmarks =
     { $quantity ->
         [one] { $quantity } záložka
         [few] { $quantity } záložky
-        [many] { $quantity } záložiek
        *[other] { $quantity } záložiek
     }
 # Shown in the migration wizard after importing bookmarks from either
@@ -254,7 +250,6 @@ migration-wizard-progress-success-favorites =
     { $quantity ->
         [one] { $quantity } obľúbená položka
         [few] { $quantity } obľúbené položky
-        [many] { $quantity } obľúbených položiek
        *[other] { $quantity } obľúbených položiek
     }
 
@@ -271,7 +266,6 @@ migration-wizard-progress-success-extensions =
     { $quantity ->
         [one] { $quantity } rozšírenie
         [few] { $quantity } rozšírenia
-        [many] { $quantity } rozšírení
        *[other] { $quantity } rozšírení
     }
 # Shown in the migration wizard after importing a partial amount of
@@ -298,7 +292,6 @@ migration-wizard-progress-success-passwords =
     { $quantity ->
         [one] { $quantity } heslo
         [few] { $quantity } heslá
-        [many] { $quantity } hesiel
        *[other] { $quantity } hesiel
     }
 # Shown in the migration wizard after importing history from another
@@ -310,7 +303,6 @@ migration-wizard-progress-success-history =
     { $maxAgeInDays ->
         [one] Za posledný deň
         [few] Za posledné { $maxAgeInDays } dni
-        [many] Za posledných { $maxAgeInDays } dní
        *[other] Za posledných { $maxAgeInDays } dní
     }
 migration-wizard-progress-success-formdata = Údaje zadané do formulárov
@@ -323,7 +315,6 @@ migration-wizard-progress-success-payment-methods =
     { $quantity ->
         [one] { $quantity } spôsob platby
         [few] { $quantity } spôsoby platby
-        [many] { $quantity } spôsobov platby
        *[other] { $quantity } spôsobov platby
     }
 migration-wizard-safari-permissions-sub-header = Ak chcete importovať záložky a históriu prehliadania zo Safari:

@@ -32,7 +32,6 @@ confirmation-hint-duplicate-tabs-closed =
     { $tabCount ->
         [one] Bola zatvorená { $tabCount } karta
         [few] Boli zatvorené { $tabCount } karty
-        [many] Bolo zatvorených { $tabCount } kariet
        *[other] Bolo zatvorených { $tabCount } kariet
     }
 # Subtle notification shown when Extensions button moves into the application menu.

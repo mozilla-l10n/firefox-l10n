@@ -30,7 +30,6 @@ requested-crash-reports-message-new =
     { $reportCount ->
         [one] Máte neodoslané hlásenie o zlyhaní súvisiace s vyšetrovanými zlyhaniami. Jeho odoslaním nám pomôžete vylepšiť { -brand-product-name }. Zatvorením tohto upozornenia sa toto hlásenie ignoruje.
         [few] Máte { $reportCount } neodoslaných hlásení o zlyhaniach súvisiacich s vyšetrovanými zlyhaniami. Ich odoslaním nám pomôžete vylepšiť { -brand-product-name }. Zatvorením tohto upozornenia sa tieto hlásenia ignorujú.
-        [many] Máte { $reportCount } neodoslaných hlásení o zlyhaniach súvisiacich s vyšetrovanými zlyhaniami. Ich odoslaním nám pomôžete vylepšiť { -brand-product-name }. Zatvorením tohto upozornenia sa tieto hlásenia ignorujú.
        *[other] Máte { $reportCount } neodoslaných hlásení o zlyhaniach súvisiacich s vyšetrovanými zlyhaniami. Ich odoslaním nám pomôžete vylepšiť { -brand-product-name }. Zatvorením tohto upozornenia sa tieto hlásenia ignorujú.
     }
 requested-crash-reports-dont-show-again =
@@ -42,6 +41,5 @@ pending-crash-reports-message-new =
     { $reportCount ->
         [one] Máte jedno nedávne neodoslané hlásenie o zlyhaní
         [few] Máte { $reportCount } nedávne neodoslané hlásenia o zlyhaní
-        [many] Máte { $reportCount } nedávnych neodoslaných hlásení o zlyhaní
        *[other] Máte { $reportCount } nedávnych neodoslaných hlásení o zlyhaní
     }

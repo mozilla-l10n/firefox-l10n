@@ -172,7 +172,6 @@ newtab-privacy-trackers-blocked-today =
     { $count ->
         [one] Sledovací prvok zablokovaný dnes
         [few] Sledovacie prvky zablokované dnes
-        [many] Sledovacích prvkov zablokovaných dnes
        *[other] Sledovacích prvkov zablokovaných dnes
     }
 # Second line of the readout, under the large number and "Trackers blocked
@@ -185,7 +184,6 @@ newtab-privacy-across-sites =
     { $count ->
         [one] Na { $count } stránke
         [few] Na { $count } stránkach
-        [many] Na { $count } stránkach
        *[other] Na { $count } stránkach
     }
 
@@ -277,7 +275,6 @@ newtab-privacy-message-milestone-week =
     { $count ->
         [one] Tento týždeň bol zablokovaný { $count } sledovací prvok. Pozrite sa, pred čím vás { -brand-short-name } chráni.
         [few] Tento týždeň boli zablokované { $count } sledovacie prvky. Pozrite sa, pred čím vás { -brand-short-name } chráni.
-        [many] Tento týždeň bolo zablokovaných { $count } sledovacích prvkov. Pozrite sa, pred čím vás { -brand-short-name } chráni.
        *[other] Tento týždeň bolo zablokovaných { $count } sledovacích prvkov. Pozrite sa, pred čím vás { -brand-short-name } chráni.
     }
 newtab-privacy-message-milestone-week-cta = Zobraziť ochrany
@@ -287,7 +284,6 @@ newtab-privacy-message-milestone-month =
     { $count ->
         [one] Tento mesiac bol zablokovaný { $count } sledovací prvok. Malý krok pre súkromie. Veľký krok pre pokoj v duši.
         [few] Tento mesiac boli zablokované { $count } sledovacie prvky. Malý krok pre súkromie. Veľký krok pre pokoj v duši.
-        [many] Tento mesiac bolo zablokovaných { $count } sledovacích prvkov. Malý krok pre súkromie. Veľký krok pre pokoj v duši.
        *[other] Tento mesiac bolo zablokovaných { $count } sledovacích prvkov. Malý krok pre súkromie. Veľký krok pre pokoj v duši.
     }
 newtab-privacy-message-milestone-month-cta = Zobraziť ochrany
@@ -297,7 +293,6 @@ newtab-privacy-message-milestone-year =
     { $count ->
         [one] Tento rok bol zablokovaný { $count } sledovací prvok. Je to silný rok ochrany vášho súkromia.
         [few] Tento rok boli zablokované { $count } sledovacie prvky. Je to silný rok ochrany vášho súkromia.
-        [many] Tento rok bolo zablokovaných { $count } sledovacích prvkov. Je to silný rok ochrany vášho súkromia.
        *[other] Tento rok bolo zablokovaných { $count } sledovacích prvkov. Je to silný rok ochrany vášho súkromia.
     }
 newtab-privacy-message-milestone-year-cta = Zobraziť ochrany
@@ -307,7 +302,6 @@ newtab-privacy-message-milestone-total =
     { $count ->
         [one] Bol zablokovaný { $count } sledovací prvok. To je významný pokrok smerom k ochrane súkromia podľa vašich predstáv.
         [few] Boli zablokované { $count } sledovacie prvky. To je významný pokrok smerom k ochrane súkromia podľa vašich predstáv.
-        [many] Bolo zablokovaných { $count } sledovacích prvkov. To je významný pokrok smerom k ochrane súkromia podľa vašich predstáv.
        *[other] Bolo zablokovaných { $count } sledovacích prvkov. To je významný pokrok smerom k ochrane súkromia podľa vašich predstáv.
     }
 newtab-privacy-message-milestone-total-cta = Zobraziť ochrany
@@ -323,7 +317,6 @@ newtab-privacy-message-streak =
     { $count ->
         [one] Boli ste chránení { $count } deň.
         [few] Boli ste chránení { $count } dni po sebe.
-        [many] Boli ste chránení { $count } dní po sebe.
        *[other] Boli ste chránení { $count } dní po sebe.
     }
 newtab-privacy-message-streak-cta = Zobraziť ochrany
@@ -1614,7 +1607,6 @@ newtab-widget-timer-start-aria =
         { $minutes ->
             [one] Spustiť časovač na { $minutes } minútu
             [few] Spustiť časovač na { $minutes } minúty
-            [many] Spustiť časovač na { $minutes } minút
            *[other] Spustiť časovač na { $minutes } minút
         }
 newtab-widget-timer-pause-aria =
@@ -1626,7 +1618,6 @@ newtab-widget-timer-spinbutton-name =
         { $minutes ->
             [one] { $minutes } minúta
             [few] { $minutes } minúty
-            [many] { $minutes } minút
            *[other] { $minutes } minút
         }
 newtab-widget-timer-decrease-min =
@@ -1673,7 +1664,6 @@ newtab-sports-widget-follow-teams-title =
     { $number ->
         [one] Sledujte { $number } tím
         [few] Sledujte { $number } tímy
-        [many] Sledujte { $number } tímov
        *[other] Sledujte { $number } tímov
     }
 newtab-sports-widget-choose-wallpaper =

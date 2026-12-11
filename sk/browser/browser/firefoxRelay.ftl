@@ -22,7 +22,6 @@ firefox-relay-reuse-masks-header =
     { $count ->
         [one] Použili ste všetky bezplatné e‑mailové masky (celkom { $count })
         [few] Použili ste všetky bezplatné e‑mailové masky (celkom { $count })
-        [many] Použili ste všetky bezplatné e‑mailové masky (celkom { $count })
        *[other] Použili ste všetky bezplatné e‑mailové masky (celkom { $count })
     }
 # Description following warning that the user has used all their free email masks.

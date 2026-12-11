@@ -160,7 +160,6 @@ firefoxview-search-results-count =
     { $count ->
         [one] { $count } stránka
         [few] { $count } stránky
-        [many] { $count } stránok
        *[other] { $count } stránok
     }
 # Message displayed when a search is performed and no matching results were found.

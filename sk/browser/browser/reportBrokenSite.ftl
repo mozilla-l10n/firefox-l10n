@@ -63,7 +63,6 @@ report-broken-site-panel-invalid-description-label =
     { $minLength ->
         [one] Zadajte aspoň { $minLength } znak
         [few] Zadajte aspoň { $minLength } znaky
-        [many] Zadajte aspoň { $minLength } znakov
        *[other] Zadajte aspoň { $minLength } znakov
     }
 report-broken-site-panel-screenshot-label =

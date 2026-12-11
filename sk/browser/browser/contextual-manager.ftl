@@ -104,7 +104,6 @@ contextual-manager-passwords-remove-all-title =
         [1] Odstrániť heslo?
         [one] Odstrániť heslo?
         [few] Odstrániť { $total } heslá?
-        [many] Odstrániť všetkých { $total } hesiel?
        *[other] Odstrániť všetkých { $total } hesiel?
     }
 # Confirm the deletion of all saved passwords when per-device sync is enabled
@@ -122,7 +121,6 @@ contextual-manager-passwords-remove-all-confirm =
         [1] Áno, odstrániť heslo
         [one] Áno, odstrániť heslo
         [few] Áno, odstrániť heslá
-        [many] Áno, odstrániť heslá
        *[other] Áno, odstrániť heslá
     }
 # Button label to confirm removal of saved passwords
@@ -150,7 +148,6 @@ contextual-manager-passwords-remove-all-message =
         [1] Týmto sa odstráni heslo uložené vo { -brand-short-name(case: "loc") } a všetky upozornenia na únik údajov. Túto akciu nie je možné vrátiť späť.
         [one] Týmto sa odstráni heslo uložené vo { -brand-short-name(case: "loc") } a všetky upozornenia na únik údajov. Túto akciu nie je možné vrátiť späť.
         [few] Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") } a všetky upozornenia na únik údajov. Túto akciu nie je možné vrátiť späť.
-        [many] Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") } a všetky upozornenia na únik údajov. Túto akciu nie je možné vrátiť späť.
        *[other] Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") } a všetky upozornenia na únik údajov. Túto akciu nie je možné vrátiť späť.
     }
 # Message for modal to confirm the removal of all saved passwords when user HAS SYNC
@@ -160,7 +157,6 @@ contextual-manager-passwords-remove-all-message-sync =
         [1] Týmto sa odstráni heslo uložené vo { -brand-short-name(case: "loc") } na všetkých vašich synchronizovaných zariadeniach a odstránia sa všetky upozornenia na únik údajov. Túto akciu nemôžete vrátiť späť.
         [one] Týmto sa odstráni heslo uložené vo { -brand-short-name(case: "loc") } na všetkých vašich synchronizovaných zariadeniach a odstránia sa všetky upozornenia na únik údajov. Túto akciu nemôžete vrátiť späť.
         [few] Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") } na všetkých vašich synchronizovaných zariadeniach a odstránia sa všetky upozornenia na únik údajov. Túto akciu nemôžete vrátiť späť.
-        [many] Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") } na všetkých vašich synchronizovaných zariadeniach a odstránia sa všetky upozornenia na únik údajov. Túto akciu nemôžete vrátiť späť.
        *[other] Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") } na všetkých vašich synchronizovaných zariadeniach a odstránia sa všetky upozornenia na únik údajov. Túto akciu nemôžete vrátiť späť.
     }
 # Message for modal to confirm the deletion of all saved passwords when user HAS SYNC with per-device sync
@@ -204,7 +200,6 @@ contextual-manager-passwords-delete-password-success-heading =
             [1] Heslo bolo odstránené
             [one] Heslo bolo odstránené
             [few] Heslá boli odstránené
-            [many] Heslá boli odstránené
            *[other] Heslá boli odstránené
         }
 contextual-manager-passwords-delete-password-success-button = Hotovo
@@ -328,7 +323,6 @@ contextual-manager-view-alert-heading-2 =
             [1] Zobraziť upozornenie
             [one] Zobraziť upozornenie
             [few] Zobraziť upozornenia
-            [many] Zobraziť upozornenia
            *[other] Zobraziť upozornenia
         }
 # Variables
@@ -339,7 +333,6 @@ contextual-manager-view-alert-button-2 =
             [1] Skontrolovať upozornenie
             [one] Skontrolovať upozornenie
             [few] Skontrolovať upozornenia
-            [many] Skontrolovať upozornenia
            *[other] Skontrolovať upozornenia
         }
 contextual-manager-show-password-button =
@@ -380,7 +373,6 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [1] Áno, odstrániť heslo
         [one] Áno, odstrániť heslo
         [few] Áno, odstrániť heslá
-        [many] Áno, odstrániť heslá
        *[other] Áno, odstrániť heslá
     }
 # Checkbox label to confirm the deletion of saved passwords when per-device sync is enabled

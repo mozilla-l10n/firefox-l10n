@@ -1988,14 +1988,12 @@ trustpanel-fingerprinter-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } zablokoval { $count } čítačku digitálnych odtlačkov
         [few] { -brand-product-name } zablokoval { $count } čítačky digitálnych odtlačkov
-        [many] { -brand-product-name } zablokoval { $count } čítačiek digitálnych odtlačkov
        *[other] { -brand-product-name } zablokoval { $count } čítačiek digitálnych odtlačkov
     }
 trustpanel-fingerprinter-not-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } povolil { $count } čítačku digitálnych odtlačkov
         [few] { -brand-product-name } povolil { $count } čítačky digitálnych odtlačkov
-        [many] { -brand-product-name } povolil { $count } čítačiek digitálnych odtlačkov
        *[other] { -brand-product-name } povolil { $count } čítačiek digitálnych odtlačkov
     }
 trustpanel-fingerprinter-list-header = Tieto stránky sa snažia odhaliť vaše digitálne odtlačky:
@@ -2003,14 +2001,12 @@ trustpanel-cryptominer-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } zablokoval { $count } ťažiara kryptomien
         [few] { -brand-product-name } zablokoval { $count } ťažiarov kryptomien
-        [many] { -brand-product-name } zablokoval { $count } ťažiarov kryptomien
        *[other] { -brand-product-name } zablokoval { $count } ťažiarov kryptomien
     }
 trustpanel-cryptominer-not-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } povolil { $count } ťažiara kryptomien
         [few] { -brand-product-name } povolil { $count } ťažiarov kryptomien
-        [many] { -brand-product-name } povolil { $count } ťažiarov kryptomien
        *[other] { -brand-product-name } povolil { $count } ťažiarov kryptomien
     }
 trustpanel-cryptominer-tab-list-header = Tieto stránky sa snažia ťažiť kryptomeny:
@@ -2023,7 +2019,6 @@ trustpanel-blocker-section-header2 =
     { $count ->
         [one] Na tejto stránke je zablokovaný <span data-l10n-name="count">{ $count }</span> sledovací prvok
         [few] Na tejto stránke sú zablokované <span data-l10n-name="count">{ $count }</span> sledovacie prvky
-        [many] Na tejto stránke je zablokovaných <span data-l10n-name="count">{ $count }</span> sledovacích prvkov
        *[other] Na tejto stránke je zablokovaných <span data-l10n-name="count">{ $count }</span> sledovacích prvkov
     }
 

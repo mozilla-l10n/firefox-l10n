@@ -122,7 +122,6 @@ genai-shortcuts-selected-warning-generic =
         { $selectionLength ->
             [one] Označili ste približne { $selectionLength } znak. Počet znakov, ktoré môžeme poslať chatbotovi s umelou inteligenciou, je približne { $maxLength }.
             [few] Označili ste približne { $selectionLength } znaky. Počet znakov, ktoré môžeme poslať chatbotovi s umelou inteligenciou, je približne { $maxLength }.
-            [many] Označili ste približne { $selectionLength } znakov. Počet znakov, ktoré môžeme poslať chatbotovi s umelou inteligenciou, je približne { $maxLength }.
            *[other] Označili ste približne { $selectionLength } znakov. Počet znakov, ktoré môžeme poslať chatbotovi s umelou inteligenciou, je približne { $maxLength }.
         }
 # $provider (string) - name of the provider
@@ -134,7 +133,6 @@ genai-shortcuts-selected-warning =
         { $selectionLength ->
             [one] Označili ste približne { $selectionLength } znak. Počet znakov, ktoré môžeme poslať službe { $provider }, je približne { $maxLength }.
             [few] Označili ste približne { $selectionLength } znaky. Počet znakov, ktoré môžeme poslať službe { $provider }, je približne { $maxLength }.
-            [many] Označili ste približne { $selectionLength } znakov. Počet znakov, ktoré môžeme poslať službe { $provider }, je približne { $maxLength }.
            *[other] Označili ste približne { $selectionLength } znakov. Počet znakov, ktoré môžeme poslať službe { $provider }, je približne { $maxLength }.
         }
 genai-shortcuts-hide =
@@ -240,7 +238,6 @@ link-preview-reading-time =
     { $rangePlural ->
         [one] Čas čítania: { $range } minúta
         [few] Čas čítania: { $range } minúty
-        [many] Čas čítania: { $range } minút
        *[other] Čas čítania: { $range } minút
     }
 # Error message displayed when a link preview cannot be generated

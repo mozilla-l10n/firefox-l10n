@@ -349,7 +349,6 @@ ip-protection-site-exceptions-all-sites-button =
         { $count ->
             [one] { $count } webová stránka
             [few] { $count } webové stránky
-            [many] { $count } webových stránok
            *[other] { $count } webových stránok
         }
     .label = Spravovať nastavenia webových stránok

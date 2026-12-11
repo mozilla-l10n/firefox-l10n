@@ -26,7 +26,6 @@ fxa-menu-send-to-device =
             [1] Odoslať do zariadenia
             [one] Odoslať do zariadenia
             [few] Odoslať { $tabCount } karty do zariadenia
-            [many] Odoslať { $tabCount } kariet do zariadenia
            *[other] Odoslať { $tabCount } kariet do zariadenia
         }
 # Variables:
@@ -38,7 +37,6 @@ fxa-menu-send-to-mobile =
             [1] Odoslať do mobilu
             [one] Odoslať do mobilu
             [few] Odoslať { $tabCount } karty do mobilu
-            [many] Odoslať { $tabCount } kariet do mobilu
            *[other] Odoslať { $tabCount } kariet do mobilu
         }
 fxa-menu-send-to-mobile-device-missing2 = Nevidíte svoje zariadenie?

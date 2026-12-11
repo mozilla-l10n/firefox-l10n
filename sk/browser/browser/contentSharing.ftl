@@ -10,14 +10,12 @@ content-sharing-modal-more-tabs =
     { $count ->
         [one] + { $count } ďalšia
         [few] + { $count } ďalšie
-        [many] + { $count } ďalších
        *[other] + { $count } ďalších
     }
 content-sharing-tabs-title =
     { $count ->
         [one] { $count } karta
         [few] { $count } karty
-        [many] { $count } kariet
        *[other] { $count } kariet
     }
 content-sharing-modal-view-page-2 =
@@ -42,7 +40,6 @@ content-sharing-modal-too-many-links-2 =
     { $count ->
         [one] Zahrnutý bude iba { $count } odkaz
         [few] Zahrnuté budú iba { $count } odkazy
-        [many] Zahrnutých bude iba { $count } odkazov
        *[other] Zahrnutých bude iba { $count } odkazov
     }
 content-sharing-modal-no-shareable-links =
@@ -55,7 +52,6 @@ content-sharing-modal-too-many-pages =
         { $count ->
             [one] Zdieľali ste { $count } stránku
             [few] Zdieľali ste { $count } stránky
-            [many] Zdieľali ste { $count } stránok
            *[other] Zdieľali ste { $count } stránok
         }
     .message = Skúste to znova po vypršaní platnosti jednej zo stránok.
