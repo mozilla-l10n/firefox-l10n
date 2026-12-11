@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Questo tasto è già assegnato a { $conflict }. So
 customkeys-reset-all-confirm = Ripristinare le impostazioni predefinite di tutte le scorciatoie da tastiera?
 customkeys-file-duplicate-tab = Duplica scheda
 customkeys-file-copy-tab-url = Copia URL scheda
+customkeys-file-unload-tab = Scarica scheda
 customkeys-file-focus-search = Attiva la barra di ricerca
 customkeys-history-reopen-tab = Riapri l’ultima scheda chiusa
 customkeys-history-reopen-window = Riapri l’ultima finestra chiusa
