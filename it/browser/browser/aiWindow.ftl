@@ -493,7 +493,7 @@ smartwindow-tasks-panel-title = Attività
 smartwindow-tasks-panel-new-matches = Nuove corrispondenze
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Recenti
-smartwindow-tasks-panel-empty-title = Dedica meno tempo ai controlli
+smartwindow-tasks-panel-empty-title = Non perdere tempo a cercare aggiornamenti
 smartwindow-tasks-panel-empty-description = Descrivi una modifica da monitorare nelle pagine che scegli. { -smart-window-brand-name(form: "uppercase-singular") } ti avviserà quando la trova.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
@@ -507,7 +507,7 @@ smartwindow-tasks-panel-create = Crea attività
 # Create button when the limit of active tasks has been reached. The tooltip
 # explains why the button is disabled. Paused tasks don’t count toward the limit.
 smartwindow-tasks-panel-create-at-limit = Crea attività
-    .title = Hai raggiunto il numero massimo di attività attive. Mettine in pausa o eliminane una per aggiungerne un’altra.
+    .title = Hai raggiunto il numero massimo di attività in corso. Mettine in pausa o eliminane una per aggiungerne un’altra.
 # Panel title while the user is filling in the create form
 smartwindow-tasks-panel-create-title = Crea un’attività
 smartwindow-tasks-panel-manage = Gestisci attività
@@ -538,7 +538,7 @@ smartwindow-tasks-notification-created-single-body = Monitoraggio di { $site } a
 #   $extraCount (Number) - How many more pages the monitor watches besides $site
 smartwindow-tasks-notification-created-body =
     { $extraCount ->
-        [one] Monitoraggio di { $site } e di { $extraCount } altra pagina attivato. Riceverai una notifica come questa quando verrà trovata una corrispondenza.
+        [one] Monitoraggio di { $site } e di un’altra pagina attivato. Riceverai una notifica come questa quando verrà trovata una corrispondenza.
        *[other] Monitoraggio di { $site } e di altre { $extraCount } pagine attivato. Riceverai una notifica come questa quando verrà trovata una corrispondenza.
     }
 # Desktop notification shown when a monitor pauses itself, either because it
@@ -676,7 +676,7 @@ smartwindow-tasks-page-group-count = { $count }
 #   $count (number) - The number of tasks currently hidden
 smartwindow-tasks-page-group-show-more =
     { $count ->
-        [one] Mostra { $count } altra attività
+        [one] Mostra altra attività
        *[other] Mostra altre { $count } attività
     }
 # Button below an expanded group of tasks that hides all but the first few again.
@@ -703,7 +703,7 @@ smartwindow-tasks-form-error-max-urls =
     }
 # Shown when creating or resuming a task is refused because the limit of
 # active tasks has been reached. Paused tasks don’t count toward the limit.
-smartwindow-tasks-error-active-limit = Hai raggiunto il numero massimo di attività attive. Mettine in pausa o eliminane una per aggiungerne o riprenderne un’altra.
+smartwindow-tasks-error-active-limit = Hai raggiunto il numero massimo di attività in corso. Mettine in pausa o eliminane una per aggiungerne o riprenderne un’altra.
 # Shown next to the "Write it for me" button when no suggestion could be written
 smartwindow-tasks-form-error-suggestion-failed = Impossibile generare un suggerimento. Riprova.
 
@@ -833,7 +833,7 @@ smartwindow-tasks-history-error-canceled = Hai interrotto questo controllo prima
 smartwindow-tasks-history-error-interrupted = { -brand-short-name } è stato chiuso durante l’esecuzione di questo controllo, quindi non è stato effettuato alcun confronto. L’attività verrà ripetuta al prossimo orario programmato.
 smartwindow-tasks-history-error-model = { -smart-window-brand-name(form: "uppercase-singular") } non è riuscita a raggiungere il servizio che legge le pagine. Non è stato effettuato alcun confronto. L’attività verrà ripetuta al prossimo orario programmato.
 smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name(form: "uppercase-singular") } non è riuscita a caricare le istruzioni per questo controllo, quindi non è stato effettuato alcun confronto. L’attività verrà ripetuta al prossimo orario programmato.
-smartwindow-tasks-history-error-unknown = Si è verificato un problema da parte nostra e questo controllo non è stato eseguito. Non è stato effettuato alcun confronto.
+smartwindow-tasks-history-error-unknown = Si è verificato un problema nei nostri sistemi e questo controllo non è stato eseguito. Non è stato effettuato alcun confronto.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
@@ -846,7 +846,7 @@ smartbar-command-tasks-header = Attività
 # no leading "/". The first keyword is shown in the command palette. The
 # English keyword "watch" always works in addition to these, and it's fine to
 # include it, for example in English locales.
-smartbar-command-watch-keywords = monitora
+smartbar-command-watch-keywords = monitora,controlla
 smartbar-command-watch-description = Ricevi una notifica quando le pagine cambiano
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.
