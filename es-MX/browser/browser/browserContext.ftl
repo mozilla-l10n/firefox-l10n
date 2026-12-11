@@ -180,6 +180,15 @@ main-context-menu-open-link-container-tab-2 =
 main-context-menu-open-link-new-window-2 =
     .label = Abrir en una nueva ventana
     .accesskey = d
+main-context-menu-open-link-mini-window =
+    .label = Abrir en una miniventana
+    .accesskey = M
+main-context-menu-open-link-new-private-window-2 =
+    .label = Abrir en una nueva ventana privada
+    .accesskey = P
+main-context-menu-bookmark-link-3 =
+    .label = Agregar a marcadores…
+    .accesskey = B
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -402,6 +411,17 @@ main-context-menu-manage-passwords =
 main-context-menu-add-engine =
     .label = Agregar motor de búsqueda
     .accesskey = S
+# Only shown on macOS. Opens the system dictionary popover for the selected
+# text. "Look Up" is the name macOS uses for this command, so it should match
+# the macOS translation of "Look Up “…”" where possible.
+# Variables
+#   $text (String) - The selected text, shortened if it is long.
+main-context-menu-look-up =
+    .label = Consultar “{ $text }”
+# Actions menu that appears when selecting text with actions like Ask AI, Search, or Copy.
+main-context-menu-turn-on-actions-menu =
+    .label = Activar menú de acciones
+    .accesskey = A
 main-context-menu-link-send-to-device =
     .label = Enviar enlace a dispositivo
     .accesskey = d
