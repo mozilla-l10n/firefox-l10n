@@ -373,6 +373,12 @@ sidebar-syncedtabs-context-copy-tab-group-links =
             [one] { $linkCount } hivatkozás másolása a csoportból
            *[other] { $linkCount } hivatkozás másolása a csoportból
         }
+# The name of a tab group duplicated from another device. A number is added
+# to tell the copies apart, starting at 1.
+# Variables:
+#   $groupName (String) - The name of the original tab group.
+#   $copyNumber (Number) - The number of this copy.
+sidebar-syncedtabs-duplicate-tab-group-name = { $groupName } ({ $copyNumber })
 
 ## Context for closing synced tabs when hovering over the items
 

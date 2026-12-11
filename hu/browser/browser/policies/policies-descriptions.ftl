@@ -91,6 +91,8 @@ policy-EnableTrackingProtection = A Tartalomblokkolás engedélyezése vagy leti
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = A Titkosított médiakiterjesztések engedélyezése vagy letiltása, és válaszható módon, annak zárolása.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = A fájlok kiterjesztésén alapuló figyelmeztetések letiltása bizonyos fájltípusok és domainek esetén.
+policy-ExtensionInstallAllowlist = Azon kiegészítők azonosítói, amelyek telepítése a tiltólistán szereplő „*” szabály ellenére is engedélyezett.
+policy-ExtensionInstallBlocklist = A nem telepíthető kiegészítők azonosítói. Az összes kiegészítő letiltásához használja a „*” karaktert.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

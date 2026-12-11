@@ -366,6 +366,7 @@ sandbox-proc-type-content = tartalom
 sandbox-proc-type-file = fájltartalom
 sandbox-proc-type-media-plugin = médiabővítmény
 sandbox-proc-type-data-decoder = adatdekódoló
+sandbox-proc-type-utility = segédeszköz
 startup-cache-title = Indítási gyorsítótár
 startup-cache-disk-cache-path = Lemezgyorsítótár elérési útja
 startup-cache-ignore-disk-cache = Lemezgyorsítótár figyelmen kívül hagyása
