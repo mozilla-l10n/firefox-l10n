@@ -178,6 +178,10 @@ ipprotection-connection-status-connecting-1 = VPN-ը կապակցվում է…
 # Button to turn off the VPN
 ipprotection-button-turn-vpn-off-1 = Անջատել
 
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
+ipprotection-unlimited-bandwidth-upgraded = Անսահմանափակ թողունակություն
+
 ## Location controls
 
 # The button displays the selected VPN location.
@@ -251,6 +255,8 @@ ipprotection-message-body-hide-location = Թաքցրեք ձեր գտնվելու
 ipprotection-connection-status-generic-error-title-1 = Չհաջողվեց միանալ VPN-ին
     .aria-label = Չհաջողվեց միանալ VPN-ին
 ipprotection-connection-status-try-again-button = Կրկին փորձել
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Անջատել VPN-ը
 
 ## IP Protection bandwidth callouts
 

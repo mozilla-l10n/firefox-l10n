@@ -389,6 +389,8 @@ onboarding-checklist-extension = Հավելել ընդլայնում
 onboarding-checklist-sign-up = Գրանցվեք կամ մուտք գործեք ձեր հաշիվ
 onboarding-checklist-minimize =
     .label = Նվազեցնել
+onboarding-checklist-remove =
+    .label = Հեռացնել ստուգաթերթը
 onboarding-checklist-remove-2 = Հեռացնել ստուգաթերթիկը
 
 ## Tab Groups feature onboarding strings
@@ -557,6 +559,7 @@ onboarding-refresh-fro-import-body = Ձեր անձնական տվյալները 
 onboarding-refresh-fro-skip-button = Բաց թողնել
 onboarding-refresh-fro-theme-header = Խաղացեք տեսքի հետ
 onboarding-refresh-tab-layout-header = Փորձեք ներդիրի այլ դասավորություն
+onboarding-refresh-fro-tab-layout-title = Ընտրեք նոր ներդիրի դասավորություն
 onboarding-refresh-tab-layout-top = Վերևում
 onboarding-refresh-tab-layout-side = Կողքում
 onboarding-refresh-tab-layout-minimal = Նվազագույն
