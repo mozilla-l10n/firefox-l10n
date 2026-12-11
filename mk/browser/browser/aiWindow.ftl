@@ -55,3 +55,131 @@ toolbar-switcher-customizable-label-v2 =
 
 aiwindow-input-cta-submit-label-chat = Прашај
 aiwindow-input-cta-submit-label-navigate = Оди
+aiwindow-input-cta-submit-label-search = Пребарај
+aiwindow-input-cta-submit-label-stop = Стоп
+# Text announced to screen readers when response generation starts.
+aiwindow-generation-started-announcement = Создавањето на одговор започна
+aiwindow-input-cta-menu-label-chat = Прашај
+aiwindow-input-cta-menu-label-navigate = Оди до место
+# $searchEngineName (string) - The name of the default search engine
+aiwindow-input-cta-menu-label-search = Пребарувај со { $searchEngineName }
+aiwindow-input-cta-menu-label-search-with = Пребарувај со…
+aiwindow-input-cta-search-submenu-header = Пребарувај
+aiwindow-input-cta-stop-button =
+    .aria-label = Сопри создавање на одговор
+    .title = Сопри одговор
+
+## Smartbar
+
+smartbar-placeholder =
+    .placeholder = Прашај, пребарај или внеси URL-адреса
+smartbar-placeholder-hint-1 = Користете @ за да споменете неодамнешни јазичиња…
+smartbar-placeholder-hint-2 = Прашај што било…
+smartbar-placeholder-hint-3 = Внеси мрежна адреса…
+smartbar-placeholder-hint-4 = Пребарај на интернет…
+
+## Mentions
+
+smartbar-mention-typing-placeholder = Означи јазиче или место
+smartbar-mentions-list-no-results-label = Не се пронајдени резултати
+smartbar-mentions-list-tab-groups-label = Скорашни групи
+smartbar-mentions-list-recent-tabs-label = Скорашни јазичиња
+
+## Context mentions menu toggle button
+
+smartbar-context-menu-button =
+    .aria-label = Додај јазиче или место
+    .tooltiptext = Додај јазиче или место
+
+## Website Chip
+
+aiwindow-website-chip-placeholder = Означи јазиче или место
+aiwindow-website-chip-history-deleted = Историјата е избришана
+aiwindow-website-chip-remove-button =
+    .aria-label = Отстрани
+
+## Firstrun onboarding
+
+aiwindow-firstrun-title = Добредојдовте во { -smart-window-brand-name }
+aiwindow-firstrun-model-title-v2 = Изберете модел за да започнете
+aiwindow-firstrun-model-subtitle-v2 = Секој модел може да ви помогне да резимирате, споредувате и истражувате низ вашите јазичиња. Префрлете се во секое време.
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-fast-label-v2 = Брз: { $shortName }
+aiwindow-firstrun-model-fast-body-v2 = Најдобар за брзи одговори
+
+## Chat History Menu
+## The menu opened from the "..." button next to the new chat button. Its main
+## view links to the chat history subview and Smart Window settings; the chat
+## history subview lists recent chats and a shortcut to all chats.
+
+aiwindow-history-menu =
+    .aria-label = Повеќе опции
+    .tooltiptext = Повеќе опции
+aiwindow-history-menu-chat-history = Историја на разговори
+aiwindow-history-menu-back =
+    .aria-label = Назад
+    .tooltiptext = Назад
+aiwindow-history-menu-view-all-chats = Прикажи ги сите разговори
+aiwindow-history-menu-settings = Поставки за { -smart-window-brand-name }
+
+## Fullpage top actions
+## Labeled buttons shown at the top of the fullpage Smart Window.
+
+aiwindow-fullpage-new-chat =
+    .label = Нов разговор
+aiwindow-fullpage-chat-history =
+    .label = Историја на разговори
+# "More" is the label for a button that opens a menu of additional Smart Window
+# options (currently Smart Window settings) — i.e. "more actions/options", not
+# more content or more chat history.
+aiwindow-fullpage-more =
+    .label = Повеќе
+    .title = Повеќе
+
+## Sign out dialog
+
+fxa-signout-dialog-body-aiwindow = Синхронизираните податоци ќе останат во вашата сметка. Отворањето на { -smart-window-brand-name(plural-form: "true") } ќе ве префрли во класични прозорци.
+
+## Smart Window Toggle Button (in-page)
+
+smartwindow-switch-to-smart-window = Префрли се на { -smart-window-brand-name }
+
+## Fullpage Footer Actions
+
+smartwindow-footer-chats =
+    .aria-label = Разговори
+    .label = Разговори
+    .tooltiptext = Разговори
+smartwindow-footer-history =
+    .aria-label = Историја
+    .label = Историја
+    .tooltiptext = Историја
+
+## Disclaimer
+## Text displayed to user to warn user about potential mistakes.
+
+smartwindow-disclaimer = ВИ може да направи грешки.
+
+## FirefoxView Chats
+## Chats in this context refers to chats saved from the Smart Window Assistant
+
+firefoxview-chats-nav = Разговори
+    .title = Разговори
+firefoxview-chats-header = Разговори
+firefoxview-chat-context-delete = Избриши од разговори
+    .accesskey = д
+# Placeholder for the input field to search in open tabs ("search" is a verb).
+firefoxview-search-text-box-chats =
+    .placeholder = Пребарувај во разговори
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-chat-date-today = Денес - { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-yesterday = Вчера - { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+## Message displayed in Firefox View when the user has no chat data
+
+firefoxview-chats-empty-header = Вратете се во вашите разговори
