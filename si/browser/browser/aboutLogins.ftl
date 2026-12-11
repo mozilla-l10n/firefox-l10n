@@ -329,11 +329,11 @@ about-logins-import-report-row-description-error-missing-field = දෝෂය: {
 
 about-logins-import-report-added2 =
     { $count ->
-       *[other] <div data-l10n-name="details">නව මුරපද එක් කෙරිණි:</div> <div data-l10n-name="count">{ $count }</div>
+       *[other] <div data-l10n-name="details">නව මුරපද</div> <div data-l10n-name="count">{ $count }</div> ක් එක් කෙරිණි
     }
 about-logins-import-report-modified2 =
     { $count ->
-       *[other] <div data-l10n-name="details">පවතින නිවේශිත යාවත්කාල විය:</div> <div data-l10n-name="count">{ $count }</div>
+       *[other] <div data-l10n-name="details">පවතින නිවේශිත</div> <div data-l10n-name="count">{ $count }</div> ක් යාවත්කාල විය
     }
 about-logins-import-report-error =
     { $count ->
