@@ -14,6 +14,9 @@ pipnss-manufacturer-id = Mozilla.org
 
 ## Certificates
 
+pipnss-cert-org-unknown = (Sconosciuto)
+pipnss-cert-not-stored = (Non salvato)
 
 ## Certificate import alerts
 
+pipnss-user-cert-imported = Il certificato personale è stato installato. Si consiglia di effettuarne una copia di sicurezza.
