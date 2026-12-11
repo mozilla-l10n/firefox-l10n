@@ -165,6 +165,21 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Editar marcador…
     .tooltiptext = Editar marcador ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = Abrir
+    .accesskey = O
+main-context-menu-open-link-new-tab-2 =
+    .label = Abrir en una nueva pestaña
+    .accesskey = T
+main-context-menu-open-link-split-view-2 =
+    .label = Abrir en vista dividida
+    .accesskey = M
+main-context-menu-open-link-container-tab-2 =
+    .label = Abrir en una nueva pestaña de contenedor
+    .accesskey = w
+main-context-menu-open-link-new-window-2 =
+    .label = Abrir en una nueva ventana
+    .accesskey = d
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
