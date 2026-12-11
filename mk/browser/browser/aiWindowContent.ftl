@@ -28,3 +28,50 @@ smartwindow-assistant-error-request-blocked-header = { -smart-window-brand-name 
 #   $status (Number) - HTTP status code returned by the inference back-end
 smartwindow-assistant-error-http-header = Грешка на серверот (HTTP { $status }). Обидете се повторно.
 smartwindow-retry-btn = Обиди се повторно
+smartwindow-clear-btn = Нов разговор
+smartwindow-signin-btn = Пријави се
+
+## Assistant Message footer
+
+aiwindow-memories-used = Искористена меморија
+aiwindow-memories-callout-description = Меморијата помогна да се персонализира овој одговор.
+aiwindow-memories-learn-more = Дознај повеќе
+aiwindow-manage-memories =
+    .label = Поставки за меморија
+aiwindow-retry-without-memories =
+    .label = Обиди се повторно без меморија
+aiwindow-retry =
+    .aria-label = Пробај пак
+    .tooltiptext = Пробај пак
+aiwindow-copy-message =
+    .aria-label = Копирај порака
+    .tooltiptext = Копирај
+aiwindow-copy-table =
+    .aria-label = Копирај табела
+    .tooltiptext = Копирај табела
+aiwindow-table-scroll-indicator = Помрднете се за да видите повеќе
+aiwindow-thumbs-up =
+    .aria-label = Споделете позитивни повратни информации
+    .tooltiptext = Споделете позитивни повратни информации
+aiwindow-thumbs-down =
+    .aria-label = Споделете негативни повратни информации
+    .tooltiptext = Споделете негативни повратни информации
+aiwindow-applied-memories-popover =
+    .aria-label = Табла со меморија
+aiwindow-applied-memories-list =
+    .aria-label = Меморија
+# Variables:
+#   $summary (String) - The memory text that will be deleted
+aiwindow-delete-memory-button =
+    .aria-label = Избриши { $summary }
+
+## Jump to Bottom Button
+
+aiwindow-jump-to-bottom =
+    .aria-label = Скокни до дното на разговорот
+    .tooltiptext = Скокни до дното
+
+## Natural Language Action
+
+smartwindow-nl-retry-tool-button =
+    .label = Пробај пак

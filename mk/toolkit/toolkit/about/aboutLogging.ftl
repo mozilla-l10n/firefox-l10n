@@ -68,6 +68,11 @@ about-logging-preset-gfx-description = Модули на записникот з
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Модули на записникот за дијагноза на проблеми специфични за Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Начин на внесување
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Модули за запишување на со тастатурата, вклучувајќи го и уредувачот на начин на внесување (IME)
 about-logging-preset-custom-label = Прилагодено
 about-logging-preset-custom-description = Рачно избрани модули на записникот
 # Error handling
@@ -123,6 +128,7 @@ about-logging-save-error = Се случи грешка при снимањет�
 about-logging-uploaded-profile-name = Профил { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Товарени профили
 about-logging-no-uploaded-profiles = Сè уште не се товерени профили.
+about-logging-share-uploaded-profile = Сподели
 about-logging-delete-uploaded-profile = Избриши
 about-logging-view-uploaded-profile = Прикажи профил
 about-logging-delete-profile-confirm-title = Избриши профил
