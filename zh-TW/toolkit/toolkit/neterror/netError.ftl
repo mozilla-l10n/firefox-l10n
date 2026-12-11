@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = 更多資訊
 ##
 
 neterror-pref-reset = 看來可能是您的網路安全設定造成此問題，您是否要恢復預設設定值？
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } 無法載入此網址。
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS

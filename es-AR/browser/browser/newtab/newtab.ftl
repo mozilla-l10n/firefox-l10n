@@ -297,6 +297,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } rastreadores bloqueados. Ese es un gran progreso hacia la privacidad bajo sus propias condiciones.
     }
 newtab-privacy-message-milestone-total-cta = Ver protecciones
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Menos rastreadores significa más privacidad.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Más de 100 rastreadores bloqueados hoy.) Menos rastreadores significa más privacidad.
 newtab-privacy-message-daily-cap-cta = Ver protecciones
