@@ -142,6 +142,9 @@ site-rules-description-inclusion = VPN-ը միացված է այս կայքի հ
 # Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
 site-rules-status-on-elsewhere = VPN-ը միացված է այլ կայքերի համար
     .aria-label = VPN-ը միացված է այլ կայքերի համար
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = VPN-ը անջատված է այլ կայքերի համար
+    .aria-label = VPN-ը անջատված է այլ կայքերի համար
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
