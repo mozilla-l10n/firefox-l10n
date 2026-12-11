@@ -19,7 +19,7 @@
 # messages from all processes, not just the parent process.
 browserconsole-multiprocess-title = Konzola pre viacprocesový prehliadač
 # Used when the pref is set to "parent-process".
-browserconsole-parent-process-title = Nadradený proces Konzola prehliadača
+browserconsole-parent-process-title = Konzola prehliadača nadradeného procesu
 
 ##
 
@@ -55,7 +55,7 @@ webconsole-time-end = { $name }: { $duration } ms - časovač bol ukončený
 webconsole-console-cleared = Obsah konzoly bol vymazaný.
 # Displayed when console.clear() is ignored because the “Persist Logs” setting
 # is enabled. “Persist Logs” should match webconsole-settings-persistent-logs.label.
-webconsole-console-clear-prevented = Volanie console.clear() bolo zablokované z dôvodu zapnúť predvoľby “Protokol natrvalo”
+webconsole-console-clear-prevented = Volanie console.clear() bolo zablokované z dôvodu zapnutej predvoľby “Protokol natrvalo”
 # Displayed for console.count() calls without a label.
 webconsole-no-counter-label = <bez menovky>
 # Displayed when console.countReset() is called with a counter that doesn’t exist.
@@ -296,7 +296,7 @@ webconsole-reverse-search-next-button-tooltip = Ďalší výsledok ({ $shortcut 
 webconsole-confirm-dialog-getter-label = Vyvolať getter <span data-l10n-name="getter-name">{ $getterName }</span> a získať zoznam vlastností?
 # Variables:
 #   $shortcut (String) - Keyboard shortcut for the action.
-webconsole-confirm-dialog-getter-invoke-button = Vyvolané ({ $shortcut })
+webconsole-confirm-dialog-getter-invoke-button = Vyvolať ({ $shortcut })
 # Variables:
 #   $shortcut (String) - Keyboard shortcut for the action.
 webconsole-confirm-dialog-getter-close-button-tooltip = Zavrieť ({ $shortcut })

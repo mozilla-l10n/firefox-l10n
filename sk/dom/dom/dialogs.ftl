@@ -18,7 +18,7 @@ dom-slow-addon-script-dialog-title = Upozornenie: skript doplnku nereaguje
 # Variables:
 #   $extensionName (String) - Name of the extension running the script.
 dom-slow-addon-script-dialog-message =
-    Skript rozšírenia “{ $extensionName }”, ktorý beží na tejto stránke spôsobil, že aplikácia { -brand-short-name } nereaguje.
+    Na tejto stránke beží skript z rozšírenia “{ $extensionName }”, ktorý spôsobuje, že { -brand-short-name } nereaguje.
     
-    Skript je buď zaneprázdnený alebo prestal reagovať. Môžete ho ukončiť alebo počkať, či sa dokončí sám.
+    Možno je zaneprázdnený alebo natrvalo prestal reagovať. Skript môžete teraz zastaviť alebo môžete pokračovať a zistiť, či sa dokončí.
 dom-slow-addon-script-dialog-checkbox = Zabrániť spusteniu skriptu rozšírenia na tejto stránke do jej ďalšieho načítania
