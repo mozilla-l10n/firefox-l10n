@@ -415,10 +415,7 @@ about-logins-import-report-modified2 =
     }
 about-logins-import-report-no-change2 =
     { $count ->
-        [one] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">Duplicitný záznam</div><div data-l10n-name="not-imported">(neimportovaný)</div>
-        [few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">Duplicitné záznamy</div><div data-l10n-name="not-imported">(neimportované)</div>
-        [many] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">Duplicitných záznamov</div><div data-l10n-name="not-imported">(neimportované)</div>
-       *[other] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">Duplicitných záznamov</div><div data-l10n-name="not-imported">(neimportované)</div>
+       *[other] <div data-l10n-name="details">Duplicné položky:</div> <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="not-imported">(neimportované)</div>
     }
 about-logins-import-report-error =
     { $count ->
