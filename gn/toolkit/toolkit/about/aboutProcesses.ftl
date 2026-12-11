@@ -68,6 +68,9 @@ about-processes-column-name = Téra
 about-processes-column-memory-resident = Mandu’arenda
 about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = CPU
+    .title = % CPU oñongatukuaáva opaite núcleope. Umi tendayke ojeporúva ojehecha ivoremínte.
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % CPU pu’akakue opaite núcleope
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
@@ -264,6 +267,14 @@ about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minim
 # As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
 about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
     .aria-label = Jekuaa’ỹva { about-processes-tab-cpu2 }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-total-memory-size-no-change, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-mb-estimated = ~{ about-processes-total-memory-size-no-change }
+    .aria-label = Jekuaa’ỹva { about-processes-total-memory-size-no-change }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-tab-memory-gb, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-gb-estimated = ~{ about-processes-tab-memory-gb }
+    .aria-label = Jekuaa’ỹva { about-processes-tab-memory-gb }
     .title = { about-processes-tab-estimate-tooltip }
 
 ## Duration units

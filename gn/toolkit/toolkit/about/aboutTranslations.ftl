@@ -7,6 +7,9 @@ about-translations-title = { -brand-short-name } ñe’ẽasaita
 # The brief description of the Translations functionality on the page.
 about-translations-description = Ñe’ẽasaita oikóva omomba’eguasúva nde rekoñami.
 about-translations-learn-more-link = Eikuaave
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = Emboty { -brand-short-name } ñe’ẽasaita
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = Pe ñemoñe’ẽasa ndaipóri ko mba’e’okápe

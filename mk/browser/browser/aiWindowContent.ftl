@@ -160,3 +160,60 @@ smart-window-opened-tabs-summary-single =
         [one] Отворено е { $count } јазиче.
        *[other] Отворени се { $count } јазичиња.
     }
+# Variables
+#   $count (number) - Number of tabs opened
+#   $label (string) - The label of the tab group
+smart-window-opened-tabs-summary-group =
+    { $count ->
+        [one] Креирана е групата „{ $label }“ и отворено е { $count } јазиче.
+       *[other] Креирана е групата „{ $label }“ и отворени се { $count } јазичиња.
+    }
+smart-window-opened-tabs-row-label = Отворени јазичиња
+# Action result labels for switching to a single already-open tab
+smart-window-switched-tab-label = Префрлени јазичиња
+# Variables
+#   $title (String) - Title of the tab switched to
+smart-window-switched-tab-summary = Префрлено на „{ $title }“.
+# Action result labels for ungrouped tabs
+smart-window-grouped-and-ungrouped-label = Разгрупирани јазичиња
+# Variables
+#   $count (number) - Number of tabs ungrouped
+smart-window-ungroup-success-summary =
+    { $count ->
+        [one] { $count } јазиче групирано, потоа разгрупирано.
+       *[other] { $count } јазичиња групирани, потоа разгрупирани.
+    }
+smart-window-ungrouped-row-label =
+    { $count ->
+        [one] Разгрупирано { $count } јазиче
+       *[other] Разгрупирани { $count } јазичиња
+    }
+
+## Action log
+
+action-log-searching-tabs = Пребарување на јазичиња
+action-log-searched-open-tabs = Пребарани се отворените јазичиња
+action-log-searching-history = Пребарување на историјата
+action-log-searched-history = Историјата е пребарана
+action-log-reading-page = Читање на страницата
+# Read is past tense, to indicate that the action has been completed.
+action-log-read-page = Прочитана е содржината на страницата
+action-log-searching-web = Пребарување на интернет
+action-log-searched-web = Пребарано е на интернет
+# Exa is the name of a third-party web search API and a brand name that
+# should not be translated. The <a> wraps "Exa" as a link to a support
+# article explaining the third-party web search integration.
+action-log-searching-web-with-exa = Пребарување на интернет со помош на <a data-l10n-name="exa-link">Exa</a>
+# Exa is the name of a third-party web search API and a brand name that
+# should not be translated. The <a> wraps "Exa" as a link to a support
+# article explaining the third-party web search integration.
+action-log-searched-web-with-exa = Пребарано е на интернет со помош на <a data-l10n-name="exa-link">Exa</a>
+# Shown instead of action-log-searched-web-with-exa when Exa both searched the
+# web and wrote the reply shown to the user, rather than the assistant answering
+# from the search results. Exa is the name of a third-party web search API and a
+# brand name that should not be translated. The <a> wraps "Exa" as a link to a
+# support article explaining the third-party web search integration.
+action-log-searched-and-answered-with-exa = Пребарано и одговорено со помош на <a data-l10n-name="exa-link">Exa</a>
+action-log-checking-memories = Проверување на меморијата
+action-log-checked-memories = Меморијата е проверена
+action-log-searching-settings = Поставки за пребарување

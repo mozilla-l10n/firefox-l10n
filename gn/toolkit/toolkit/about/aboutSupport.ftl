@@ -366,6 +366,7 @@ sandbox-proc-type-content = tetepy
 sandbox-proc-type-file = Marandurenda rechapyrã
 sandbox-proc-type-media-plugin = plugin maranduguáva
 sandbox-proc-type-data-decoder = Mba’ekuaarã papapy’o
+sandbox-proc-type-utility = jeporúva
 startup-cache-title = Kache ñepyrũgua
 startup-cache-disk-cache-path = Disco Kache Rape
 startup-cache-ignore-disk-cache = Ehejarei Disco Kache
