@@ -249,7 +249,6 @@ other-backup-files-founds =
     { $numberOfOtherBackupsFound ->
         [one] <b>Poznámka:</b> bol nájdený { $numberOfOtherBackupsFound } ďalší súbory zálohy
         [few] <b>Poznámka:</b> boli nájdené { $numberOfOtherBackupsFound } ďalšie súbory zálohy
-        [many] <b>Poznámka:</b> bolo nájdených { $numberOfOtherBackupsFound } ďalších súborov zálohy
        *[other] <b>Poznámka:</b> bolo nájdených { $numberOfOtherBackupsFound } ďalších súborov zálohy
     }
 # Variables:

@@ -439,7 +439,6 @@ fxa-menu-device-view-all-synced-tabs =
         { $tabCount ->
             [one] Zobraziť synchronizovanú kartu
             [few] Zobraziť { $tabCount } synchronizované karty
-            [many] Zobraziť všetkých { $tabCount } synchronizovaných kariet
            *[other] Zobraziť všetkých { $tabCount } synchronizovaných kariet
         }
 # Button in the recent tabs sub-panel that sends the current page to the synced device.

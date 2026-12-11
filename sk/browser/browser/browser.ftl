@@ -35,7 +35,6 @@ urlbar-identity-button2 =
             [1] Zobraziť informácie o stránke (1 zablokovaný sledovací prvok)
             [one] Zobraziť informácie o stránke (1 zablokovaný sledovací prvok)
             [few] Zobraziť informácie o stránke ({ $count } zablokované sledovacie prvky)
-            [many] Zobraziť informácie o stránke ({ $count } zablokovaných sledovacích prvkov)
            *[other] Zobraziť informácie o stránke ({ $count } zablokovaných sledovacích prvkov)
         }
 # Caption shown in the native macOS share picker for the items being shared.
@@ -793,7 +792,6 @@ urlbar-result-explanation-last-visited-days =
     { $daysAgo ->
         [one] Naposledy navštívená pred { $daysAgo } dňom
         [few] Naposledy navštívená pred { $daysAgo } dňami
-        [many] Naposledy navštívená pred { $daysAgo } dňami
        *[other] Naposledy navštívená pred { $daysAgo } dňami
     }
 # This explanation is used when the last-visited date is a small number of weeks
@@ -804,7 +802,6 @@ urlbar-result-explanation-last-visited-weeks =
     { $weeksAgo ->
         [one] Naposledy navštívená pred týždňom
         [few] Naposledy navštívená pred { $weeksAgo } týždňami
-        [many] Naposledy navštívená pred { $weeksAgo } týždňami
        *[other] Naposledy navštívená pred { $weeksAgo } týždňami
     }
 # This explanation is used when the last-visited date is a small number of
@@ -815,7 +812,6 @@ urlbar-result-explanation-last-visited-months =
     { $monthsAgo ->
         [one] Naposledy navštívená pred mesiacom
         [few] Naposledy navštívená pred { $monthsAgo } mesiacmi
-        [many] Naposledy navštívená pred { $monthsAgo } mesiacmi
        *[other] Naposledy navštívená pred { $monthsAgo } mesiacmi
     }
 # This explanation is used when the last-visited date is further in the past.
@@ -887,7 +883,6 @@ urlbar-result-dates-countdown =
     { $daysUntilStart ->
         [one] { $name } · O { $daysUntilStart } deň
         [few] { $name } · O { $daysUntilStart } dni
-        [many] { $name } · O { $daysUntilStart } dní
        *[other] { $name } · O { $daysUntilStart } dní
     }
 # The name of a multiple day long event and the number of days until it starts
@@ -899,7 +894,6 @@ urlbar-result-dates-countdown-range =
     { $daysUntilStart ->
         [one] { $name } · Začína o { $daysUntilStart } deň
         [few] { $name } · Začína o { $daysUntilStart } dni
-        [many] { $name } · Začína o { $daysUntilStart } dní
        *[other] { $name } · Začína o { $daysUntilStart } dní
     }
 # The name of a multiple day long event and the number of days until it ends
@@ -911,7 +905,6 @@ urlbar-result-dates-ongoing =
     { $daysUntilEnd ->
         [one] { $name } · Končí o { $daysUntilEnd } deň
         [few] { $name } · Končí o { $daysUntilEnd } dni
-        [many] { $name } · Končí o { $daysUntilEnd } dní
        *[other] { $name } · Končí o { $daysUntilEnd } dní
     }
 # The name of an event and a note that it is happening today separated by a
@@ -1485,7 +1478,6 @@ menu-share-copy-links =
         { $count ->
             [one] Kopírovať odkaz
             [few] Kopírovať { $count } odkazy
-            [many] Kopírovať { $count } odkazov
            *[other] Kopírovať { $count } odkazov
         }
     .accesskey = o
@@ -1743,7 +1735,6 @@ redirect-warning-with-popup-message =
         [1] { -brand-short-name } zabránil tejto stránke v otvorení { $popupCount } vyskakovacieho okna a presmerovania.
         [one] { -brand-short-name } zabránil tejto stránke v otvorení { $popupCount } vyskakovacieho okna a presmerovania.
         [few] { -brand-short-name } zabránil tejto stránke v otvorení { $popupCount } vyskakovacích okien a presmerovaní.
-        [many] { -brand-short-name } zabránil tejto stránke v otvorení { $popupCount } vyskakovacích okien a presmerovaní.
        *[other] { -brand-short-name } zabránil tejto stránke v otvorení { $popupCount } vyskakovacích okien a presmerovaní.
     }
 # The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
@@ -1761,7 +1752,6 @@ popup-warning-exceeded-with-redirect-message =
     { $popupCount ->
         [one] { -brand-short-name } zabránil tejto stránke v otvorení { $popupCount } vyskakovacieho okna a presmerovania.
         [few] { -brand-short-name } zabránil tejto stránke v otvorení viac ako { $popupCount } vyskakovacích okien a presmerovaní.
-        [many] { -brand-short-name } zabránil tejto stránke v otvorení viac ako { $popupCount } vyskakovacích okien a presmerovaní.
        *[other] { -brand-short-name } zabránil tejto stránke v otvorení viac ako { $popupCount } vyskakovacích okien a presmerovaní.
     }
 popup-warning-button =
@@ -1900,7 +1890,6 @@ urlbar-trust-icon-trackers-blocked-longform-label =
     { $count ->
         [one] { $count } zablokovaný sledovací prvok
         [few] { $count } zablokované sledovacie prvky
-        [many] { $count } zablokovaných sledovacích prvkov
        *[other] { $count } zablokovaných sledovacích prvkov
     }
 # Variables:
@@ -1937,7 +1926,6 @@ trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } sledovací súbor cookie tretích strán
         [few] { $count } sledovacie súbory cookies tretích strán
-        [many] { $count } sledovacích súborov cookies tretích strán
        *[other] { $count } sledovacích súborov cookies tretích strán
     }
 trustpanel-list-label-tracking-content = Sledovací obsah
@@ -1945,63 +1933,54 @@ trustpanel-list-label-fingerprinter =
     { $count ->
         [one] { $count } čítačka digitálnych odtlačkov
         [few] { $count } čítačky digitálnych odtlačkov
-        [many] { $count } čítačiek digitálnych odtlačkov
        *[other] { $count } čítačiek digitálnych odtlačkov
     }
 trustpanel-list-label-social-tracking =
     { $count ->
         [one] { $count } sledovací prvok sociálnych médií
         [few] { $count } sledovacie prvky sociálnych médií
-        [many] { $count } sledovacích prvkov sociálnych médií
        *[other] { $count } sledovacích prvkov sociálnych médií
     }
 trustpanel-list-label-cryptominer =
     { $count ->
         [one] { $count } ťažiar kryptomien
         [few] { $count } ťažiari kryptomien
-        [many] { $count } ťažiarov kryptomien
        *[other] { $count } ťažiarov kryptomien
     }
 trustpanel-social-tracking-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } zablokoval { $count } sledovací prvok sociálnych médií
         [few] { -brand-product-name } zablokoval { $count } sledovacie prvky sociálnych médií
-        [many] { -brand-product-name } zablokoval { $count } sledovacích prvkov sociálnych médií
        *[other] { -brand-product-name } zablokoval { $count } sledovacích prvkov sociálnych médií
     }
 trustpanel-social-tracking-not-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } povolil { $count } sledovací prvok sociálnych médií
         [few] { -brand-product-name } povolil { $count } sledovacie prvky sociálnych médií
-        [many] { -brand-product-name } povolil { $count } sledovacích prvkov sociálnych médií
        *[other] { -brand-product-name } povolil { $count } sledovacích prvkov sociálnych médií
     }
 trustpanel-tracking-cookies-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } zablokoval { $count } sledovací súbor cookie tretích strán
         [few] { -brand-product-name } zablokoval { $count } sledovacie súbory cookies tretích strán
-        [many] { -brand-product-name } zablokoval { $count } sledovacích súborov cookies tretích strán
        *[other] { -brand-product-name } zablokoval { $count } sledovacích súborov cookies tretích strán
     }
 trustpanel-tracking-cookies-not-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } povolil { $count } sledovací súbor cookie tretích strán
         [few] { -brand-product-name } povolil { $count } sledovacie súbory cookies tretích strán
-        [many] { -brand-product-name } povolil { $count } sledovacích súborov cookies tretích strán
        *[other] { -brand-product-name } povolil { $count } sledovacích súborov cookies tretích strán
     }
 trustpanel-tracking-content-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } zablokoval { $count } sledovací prvok
         [few] { -brand-product-name } zablokoval { $count } sledovacie prvky
-        [many] { -brand-product-name } zablokoval { $count } sledovacích prvkov
        *[other] { -brand-product-name } zablokoval { $count } sledovacích prvkov
     }
 trustpanel-tracking-content-not-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } povolil { $count } sledovací prvok
         [few] { -brand-product-name } povolil { $count } sledovacie prvky
-        [many] { -brand-product-name } povolil { $count } sledovacích prvkov
        *[other] { -brand-product-name } povolil { $count } sledovacích prvkov
     }
 trustpanel-tracking-content-tab-list-header = Tieto stránky sa vás snažia sledovať:

@@ -97,6 +97,5 @@ account-tabs-closed-remotely =
     { $closedCount ->
         [one] { $closedCount } karta { -brand-short-name(case: "gen") } bola zatvorená
         [few] { $closedCount } karty { -brand-short-name(case: "gen") } boli zatvorené
-        [many] { $closedCount } kariet { -brand-short-name(case: "gen") } bolo zatvorených
        *[other] { $closedCount } kariet { -brand-short-name(case: "gen") } bolo zatvorených
     }

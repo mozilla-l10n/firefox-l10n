@@ -25,7 +25,6 @@ about-networking-ssl-tokens-summary-count =
     { $count ->
         [one] { $count } token
         [few] { $count } tokeny
-        [many] { $count } tokenov
        *[other] { $count } tokenov
     }
 # $count (Number) - Number of cached tokens that have already expired

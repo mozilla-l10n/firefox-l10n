@@ -277,7 +277,6 @@ firefoxview-search-chat-results-count =
     { $count ->
         [one] { $count } rozhovor
         [few] { $count } rozhovory
-        [many] { $count } rozhovorov
        *[other] { $count } rozhovorov
     }
 
@@ -306,7 +305,6 @@ smart-window-confirm-close-tabs =
     { $count ->
         [one] Zavrieť { $count } kartu
         [few] Zavrieť { $count } karty
-        [many] Zavrieť { $count } kariet
        *[other] Zavrieť { $count } kariet
     }
 

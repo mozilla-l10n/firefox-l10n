@@ -41,7 +41,6 @@ login-list-count2 =
     { $count ->
         [one] { $count } heslo
         [few] { $count } heslá
-        [many] { $count } hesiel
        *[other] { $count } hesiel
     }
 # Variables
@@ -51,7 +50,6 @@ login-list-filtered-count2 =
     { $total ->
         [one] { $count } z { $total } hesla
         [few] { $count } z { $total } hesiel
-        [many] { $count } z { $total } hesiel
        *[other] { $count } z { $total } hesiel
     }
 login-list-sort-label-text = Zoradiť podľa:
@@ -415,7 +413,7 @@ about-logins-import-report-modified2 =
     }
 about-logins-import-report-no-change2 =
     { $count ->
-       *[other] <div data-l10n-name="details">Duplicné položky:</div> <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="not-imported">(neimportované)</div>
+       *[other] <div data-l10n-name="details">Duplicitné položky:</div> <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="not-imported">(neimportované)</div>
     }
 about-logins-import-report-error =
     { $count ->

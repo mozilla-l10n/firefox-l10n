@@ -12,7 +12,6 @@ smart-window-context-chips-tag-count =
     { $tags ->
         [one] { $tags } označenie
         [few] { $tags } označenia
-        [many] { $tags } označení
        *[other] { $tags } označení
     }
 
@@ -92,14 +91,12 @@ smart-window-closed-tabs-label =
     { $count ->
         [one] Bola zavretá { $count } karta
         [few] Boli zavreté { $count } karty
-        [many] Bolo zavretých { $count } kariet
        *[other] Bolo zavretých { $count } kariet
     }
 smart-window-closed-tabs-summary =
     { $count ->
         [one] Hotovo! Karta je zatvorená.
         [few] Hotovo! Karty sú zatvorené.
-        [many] Hotovo! Karty sú zatvorené.
        *[other] Hotovo! Karty sú zatvorené.
     }
 smart-window-closed-tabs-row-label = Zatvorené karty
@@ -108,14 +105,12 @@ smart-window-restored-row-label =
     { $count ->
         [one] Obnovená { $count } karta
         [few] Obnovené { $count } karty
-        [many] Obnovených { $count } kariet
        *[other] Obnovených { $count } kariet
     }
 smart-window-restore-success-summary =
     { $count ->
         [one] Karta zatvorená a potom obnovená.
         [few] Karty zatvorené a potom obnovené.
-        [many] Karty zatvorené a potom obnovené.
        *[other] Karty zatvorené a potom obnovené.
     }
 smart-window-cancelled-label = Žiadosť bola zrušená.
@@ -126,7 +121,6 @@ smart-window-confirm-group-tabs =
     { $count ->
         [one] Zoskupiť { $count } kartu
         [few] Zoskupiť { $count } karty
-        [many] Zoskupiť { $count } kariet
        *[other] Zoskupiť { $count } kariet
     }
 # Button label - "Open" is a verb (action to open, then group, tabs)
@@ -145,7 +139,6 @@ smart-window-grouped-tabs-label =
     { $count ->
         [one] Zoskupená { $count } karta
         [few] Zoskupené { $count } karty
-        [many] Zoskupených { $count } kariet
        *[other] Zoskupených { $count } kariet
     }
 # Fallback name used in place of $label above when the model didn't provide
@@ -158,7 +151,6 @@ smart-window-grouped-tabs-summary =
     { $count ->
         [one] Vytvorila sa skupina “{ $label }” a pridala sa do nej { $count } karta.
         [few] Vytvorila sa skupina “{ $label }” a pridali sa do nej { $count } karty.
-        [many] Vytvorila sa skupina “{ $label }” a pridalo sa do nej { $count } kariet.
        *[other] Vytvorila sa skupina “{ $label }” a pridalo sa do nej { $count } kariet.
     }
 smart-window-grouped-tabs-row-label = Zoskupené karty
@@ -202,14 +194,12 @@ smart-window-ungroup-success-summary =
     { $count ->
         [one] { $count } karta zoskupená a potom oddelená zo skupiny.
         [few] { $count } karty zoskupené a potom oddelené zo skupiny.
-        [many] { $count } kariet zoskupených a potom oddelených zo skupiny.
        *[other] { $count } kariet zoskupených a potom oddelených zo skupiny.
     }
 smart-window-ungrouped-row-label =
     { $count ->
         [one] { $count } karta oddelená zo skupiny
         [few] { $count } karty oddelené zo skupiny
-        [many] { $count } kariet oddelených zo skupiny
        *[other] { $count } kariet oddelených zo skupiny
     }
 
@@ -248,7 +238,6 @@ action-log-completed-steps =
     { $count ->
         [one] Dokončený 1 krok
         [few] Dokončené { $count } kroky
-        [many] Dokončených { $count } krokov
        *[other] Dokončených { $count } krokov
     }
 # A step in the assistant action log, which lists the model used for the response.
