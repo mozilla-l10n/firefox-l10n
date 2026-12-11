@@ -216,4 +216,18 @@ action-log-searched-web-with-exa = Пребарано е на интернет �
 action-log-searched-and-answered-with-exa = Пребарано и одговорено со помош на <a data-l10n-name="exa-link">Exa</a>
 action-log-checking-memories = Проверување на меморијата
 action-log-checked-memories = Меморијата е проверена
-action-log-searching-settings = Поставки за пребарување
+action-log-searching-settings = Пребарување на поставки
+action-log-searched-settings = Поставките се пребарани
+# Variables
+#   $count (Number) - how many tool steps completed in the turn
+action-log-completed-steps =
+    { $count ->
+        [one] Завршен е 1 чекор
+       *[other] Завршени се { $count } чекори
+    }
+# A step in the assistant action log, which lists the model used for the response.
+# Variables
+#   $model (String) - name of the model that answered
+action-log-picked-model = За оваа задача избран е моделот: { $model }
+# Header of the assistant action log while the assistant picks the model for the response.
+action-log-deciding-model = Одлучување за најдобар модел

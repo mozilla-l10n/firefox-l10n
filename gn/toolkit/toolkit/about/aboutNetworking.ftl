@@ -51,6 +51,10 @@ about-networking-ssl-tokens-unexpired-count =
        *[other] { $count } tokens
     }
 # $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $payloadLength (Number) - Total size in bytes of this row's tokens as stored, without their certificates
+about-networking-ssl-tokens-tokens-stored = { $payloadLength } B mbyatypyre
+    .title = Tokens: { $tokenLength } B.
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
 # $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
 # $compressedLength (Number) - Total size in bytes of this row's tokens after compression
 # $saved (Number) - Percentage of space saved by compression
@@ -71,6 +75,10 @@ about-networking-ssl-tokens-new =
 about-networking-ssl-tokens-expired =
     .alt = Ndoikovéima:
     .title = Ndoikovéima:
+# $tokenLength (Number) - Size in bytes of the raw TLS resumption token
+# $payloadLength (Number) - Size in bytes of the token as stored, without its certificates
+about-networking-ssl-tokens-stored-size = { $payloadLength } B
+    .title = Token: { $tokenLength } B.
 # $tokenLength (Number) - Total size in bytes of the raw TLS resumption token(s)
 # $decompressedLength (Number) - Total size in bytes before compression
 # $compressedLength (Number) - Total size in bytes after compression
@@ -127,6 +135,8 @@ about-networking-ssl-tokens-token-column = Token
 # Header of the column with the application protocol (such as h2 or h3) of the
 # connection each token is from
 about-networking-ssl-tokens-protocol-column = Taperekoite
+# Header of the column with the size of each token as stored
+about-networking-ssl-tokens-stored-column = Mbyatypyre
 # Header of the column with the space saved by compressing each token
 about-networking-ssl-tokens-compression-column = Jejopyha
 # Shown in the Protocol column for a token whose connection negotiated no
@@ -142,6 +152,30 @@ about-networking-ssl-tokens-protocol-not-decoded = Ipapapy’ỹva
 
 about-networking-ssl-tokens-certs-heading = Mboajepyre
 about-networking-ssl-tokens-cert-subject = Mba’eregua
+about-networking-ssl-tokens-cert-issuer = Guenohẽha
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = Ani uperire
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Jekuaarãva
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Tuichakue
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = Tokens
+about-networking-ssl-tokens-summary-stored-term = Mbyatypyre
+# $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
+about-networking-ssl-tokens-summary-stored-size = { $payloadLength } B
+about-networking-ssl-tokens-summary-compression-term = Momichĩmbyre
+# $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
+# $compressedLength (Number) - Total compressed size in bytes across all tokens
+about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-summary-compression-saved = { $saved }% ñongatupyre
+about-networking-ssl-tokens-summary-certs-term = Mboajepyre
 
 ## Link is intended as "network link"
 

@@ -66,6 +66,9 @@ about-logging-preset-gfx-description = Mboheraguapy ra’ãha ehecha hag̃ua koo
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Jehai ra’ãha ehesa’ỹijo hag̃ua Microsoft Windows apañuái
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Mba’éicha oikéta
 about-logging-preset-custom-label = Ñemomba’epyre
 about-logging-preset-custom-description = Mboheraguapy ra’ãha pópe poravopyre
 # Error handling
@@ -121,6 +124,7 @@ about-logging-save-error = Oiko peteĩ jejavy eñongatukuévo mba’ete: { $erro
 about-logging-uploaded-profile-name = Mba’ete { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Mba’ete hupipyre
 about-logging-no-uploaded-profiles = Nodjehupíri gueteri mba’ete.
+about-logging-share-uploaded-profile = Moherakuã
 about-logging-delete-uploaded-profile = Mboguete
 about-logging-view-uploaded-profile = Ehecha mba’ete
 about-logging-delete-profile-confirm-title = Mba’ete Mboguete

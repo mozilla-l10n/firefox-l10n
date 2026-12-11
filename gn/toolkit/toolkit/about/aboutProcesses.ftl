@@ -70,6 +70,9 @@ about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab2 = CPU
     .title = % CPU oñongatukuaáva opaite núcleope. Umi tendayke ojeporúva ojehecha ivoremínte.
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Umi tendayke ojeporúva ojehecha ivoremínte upe ñongatukuaaha ojeporúvare.
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % CPU pu’akakue opaite núcleope

@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Дозволи дијалози за избо
 policy-AppAutoUpdate = Овозможи или оневозможи автоматско ажурирање на апликацијата.
 policy-AppUpdatePin = Спречете го ажурирањето на { -brand-short-name } надвор од наведената верзија.
 policy-AppUpdateURL = Поставете сопствено URL за ажурирање на апликација.
+policy-Authentication2 = Конфигурирајте ја интегрираната автентикација за мрежните места што ја поддржуваат и чии шеми за HTTP автентикација се оневозможени.
 policy-Authentication = Конфигурирај интегрирана автентикација за мрежни места што ја поддржуваат.
 policy-AutofillAddressEnabled = Овозможи автоматско пополнување за адреси.
 policy-AutofillCreditCardEnabled = Овозможи автоматско пополнување за методите на плаќање.
@@ -38,6 +39,7 @@ policy-ClearOnShutdown = Исчисти ја историјата секојпа
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = Овозможи го договорот за клуч CNSA 2.0 ML-KEM-1024 за TLS.
+policy-CompressionDictionaryTransportEnabled = Овозможете или оневозможете речници за компресија на HTTP.
 policy-ContentAnalysis = Овозможи или оневозможи поврзување со агент за спречување на губење на податоци.
 policy-Cookies = Дозволи или одбиј мрежните места да поставуваат колачиња.
 # Containers in this context is referring to container tabs in Firefox.
@@ -89,6 +91,9 @@ policy-EnableTrackingProtection = Овозможи или оневозможи �
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Овозможи или оневозможи ги екстензии за шифрирани медиуми и опционално заклучи ги.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Оневозможи ги предупредувањата врз основа на екстензијата на датотеката за специфични типови датотеки на домените.
+policy-ExtensionInstallAllowlist = ID-а на проширувања кои се ослободени од блокирање на сите проширувања со „*“ во списокот за блокирање на инсталација на проширувања.
+policy-ExtensionInstallBlocklist = ID-а на проширувања што не можат да се инсталираат. Користете „*“ за да ги блокирате сите проширувања.
+policy-ExtensionInstallForcelist = ID-а на проширувања што се инсталираат автоматски и не можат да се оневозможат или отстранат.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

@@ -71,6 +71,23 @@ certificate-viewer-timestamp = Временска ознака
 certificate-viewer-value = Вредност
 certificate-viewer-version = Верзија
 certificate-viewer-business-category = Деловна категорија
+certificate-viewer-street-address = Улична адреса
+certificate-viewer-postal-code = Поштенски број
+certificate-viewer-user-id = Кориснички ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Компонента на доменот
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Наслов
+# The initials of a person's name.
+certificate-viewer-initials = Иницијали
+certificate-viewer-pseudonym = Псевдоним
+certificate-viewer-description = Опис
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Име на директориум
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Регистриран ID
 certificate-viewer-subject-name = Име на предметот
 certificate-viewer-issuer-name = Име на издавачот
 certificate-viewer-validity = Важење
