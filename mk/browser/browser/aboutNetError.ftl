@@ -8,6 +8,7 @@
 ## which other applications use.
 
 browser-neterror-short-desc-redirect-loop = { -brand-short-name } откри дека серверот го пренасочува барањето за оваа адреса на начин на кој тоа никогаш нема да заврши.
+browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } не знае како да комуницира со серверот.
 browser-neterror-short-desc-net-reset = Врската со серверот беше ресетирана додека се вчитуваше страницата.
 browser-neterror-short-desc-net-offline = { -brand-short-name } е во локален режим и не може да пристапи на Интернет.
 browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } е конфигуриран да користи сервер посредник кој не може да се пронајде.

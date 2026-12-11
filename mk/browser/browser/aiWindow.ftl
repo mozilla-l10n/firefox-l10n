@@ -151,6 +151,47 @@ aiwindow-firstrun-memories-subtitle = { -smart-window-brand-name } може да
 aiwindow-firstrun-memories-conversation-title = Продолжете со разговорот
 aiwindow-firstrun-memories-conversation-body = Учењето од разговори значи дека ќе мора помалку да се повторувате.
 aiwindow-firstrun-memories-relevance-title = Порелевантни одговори
+aiwindow-firstrun-memories-relevance-body = Учењето од прелистување му дава на { -smart-window-brand-name } поширока слика.
+aiwindow-firstrun-memories-privacy-title = Дизајниран за приватност
+aiwindow-firstrun-memories-privacy-body = Меморијата се снима на овој уред. Избришете ги или исклучете ги во секое време.
+aiwindow-firstrun-memories-choose-label = Изберете од што учи { -smart-window-brand-name }
+aiwindow-firstrun-memories-checkbox-chats = Разговори во { -smart-window-brand-name }
+aiwindow-firstrun-memories-checkbox-browsing = Сурфање низ { -brand-product-name }
+aiwindow-firstrun-memories-update-settings = Ажурирајте во поставките во секое време.
+aiwindow-firstrun-memories-no-create = Разбрано. { -smart-window-brand-name } нема да создава меморија. Ажурирајте во поставките во секое време.
+
+## Firstrun set as default onboarding
+
+aiwindow-firstrun-default-title = Направете го { -smart-window-brand-name } основен
+aiwindow-firstrun-default-subtitle = Пребарувајте, пребарувајте и прашувајте на едно место. Сè уште можете да отворате приватни и класични прозорци кога сакате.
+aiwindow-firstrun-default-checkbox-label = Секогаш отворај го { -brand-product-name } во { -smart-window-brand-name }
+aiwindow-firstrun-default-checkbox-description = Ажурирајте во поставките во секое време.
+
+## Ask Toolbar Button
+
+smartwindow-ask-button =
+    .label = Прашај
+
+## Memories toggle button
+
+aiwindow-memories-on =
+    .aria-label = Меморија вклучена
+    .tooltiptext = Користете меморија во одговорите кога е корисно
+aiwindow-memories-off =
+    .aria-label = Меморија исклучена
+    .tooltiptext = Не користи меморија во одговорите
+
+## New Chat Button
+
+aiwindow-new-chat =
+    .aria-label = Нов разговор
+    .tooltiptext = Нов разговор
+
+## Close Sidebar Button
+
+aiwindow-close-sidebar =
+    .aria-label = Затвори
+    .tooltiptext = Затвори
 
 ## Chat History Menu
 ## The menu opened from the "..." button next to the new chat button. Its main
@@ -294,6 +335,8 @@ aiwindow-feedback-reason-lacks-personalization = Му недостасува п�
 aiwindow-feedback-reason-performance-or-usability = Проблемо со перформансите или употребливоста
 aiwindow-feedback-reason-harmful-or-offensive = Штетно или навредливо
 aiwindow-feedback-reason-other = Друго
+aiwindow-feedback-preview-report = Прикажи ги деталите за разговорот
+aiwindow-feedback-preview-report-with-page = Прикажи ги деталите за разговорот и страницата
 
 ## Smart Form Fill
 ## Generates values for form fields from one or more sources, which are tabs

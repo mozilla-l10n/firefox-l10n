@@ -66,6 +66,7 @@ aboutdialog-submit-feedback = Испратете повратни информа
 community-exp = <label data-l10n-name="community-exp-mozillaLink">{ -vendor-short-name }</label> е <label data-l10n-name="community-exp-creditsLink">глобална заедница</label> која работи заедно за да ја зачува мрежата отворена, јавна и достапна за сите.
 community-2 = { -brand-short-name } е дизајниран од <label data-l10n-name="community-mozillaLink">{ -vendor-short-name }</label>, <label data-l10n-name="community-creditsLink">глобална заедница</label> која работи заедно за да ја зачува мрежата отворена, јавна и достапна за сите.
 helpus = Сакате да придонесете? <label data-l10n-name="helpus-donateLink">Донирајте</label> или <label data-l10n-name="helpus-getInvolvedLink">приклучете се!</label>
+helpus-referrals2 = Сакате да помогнете? <label data-l10n-name="helpus-donateLink">Донирајте</label>, <label data-l10n-name="helpus-shareFirefoxLink">споделете { -brand-product-name }</label> или <label data-l10n-name="helpus-getInvolvedLink">вклучете се!</label>
 bottomLinks-license = Информации за лиценцирањето
 bottom-links-terms = Услови на употреба
 bottom-links-privacy = Белешка за приватност
