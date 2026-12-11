@@ -176,6 +176,7 @@ perftools-presets-web-developer-label = Ñanduti Mboguatahára
 perftools-presets-web-developer-description = Ñemboheko iporãva emopotĩ hag̃ua ñanduti tembiporu’i, nahenyhẽrasáiva.
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = Ñemboheko ypykue eiporukuaáva emoheñói hag̃ua mba’ete { -brand-shorter-name }.
+perftools-presets-benchmark-label = Ñepyrũhaite
 perftools-presets-graphics-label = Ta’ãnga
 perftools-presets-graphics-description = Oñemoĩva ohapykuerereka hag̃ua mba’epu ha ta’ãngamýi { -brand-shorter-name }.
 perftools-presets-media-label = Momaranduha

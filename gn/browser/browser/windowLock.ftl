@@ -9,3 +9,5 @@
 
 window-lock-unlock-button =
     .label = Mbojera
+# Title of the Windows authentication prompt when unlocking browser windows.
+window-lock-os-auth-dialog-caption = { -brand-full-name }

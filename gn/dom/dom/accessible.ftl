@@ -41,6 +41,8 @@ a11y-landmark-region = tendaguasu
 a11y-landmark-main = ha’etéva
 a11y-landmark-navigation = kundaha
 a11y-landmark-search = heka
+# The role description for a section footer.
+a11y-role-section-footer = kuatiarogue yvy gotyo
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
 ## (TalkBack).

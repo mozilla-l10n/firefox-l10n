@@ -231,3 +231,17 @@ action-log-completed-steps =
 action-log-picked-model = За оваа задача избран е моделот: { $model }
 # Header of the assistant action log while the assistant picks the model for the response.
 action-log-deciding-model = Одлучување за најдобар модел
+
+## Assistant Loader
+
+# Shown while the assistant analyzes search results that it loaded into the
+# current tab on the user’s behalf. Communicates both that the tab’s content
+# changed and that the assistant is reviewing the results before responding.
+smartwindow-search-loader-text = Резултатите од пребарувањето се вчитани во ова јазиче. Се анализира…
+
+## Citations
+
+# Label for the button that reveals overflowing citation sources.
+# Variables:
+#   $count (Number) - Number of the additional hidden sources
+smartwindow-assistant-citations-more-label = уште + { $count }
