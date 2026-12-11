@@ -1079,6 +1079,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = ਵੈੱਬਸਾਈਟ ਨੂੰ ਜੋੜੋ
     .accesskey = w
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = ਸਬ-ਡੋਮੇਨਾਂ ਸਮੇਤ
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = { $site } ਨੂੰ ਸੋਧੋ
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = { $site } ਨੂੰ ਹਟਾਓ
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.

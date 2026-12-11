@@ -7,7 +7,7 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
-browser-neterror-short-desc-redirect-loop = { -brand-short-name } ਨੇ ਪਤਾ ਲਗਾਇਆ ਹੈ ਕਿ ਸਰਵਰ ਮੰਗ ਨੂੰ ਉਸ ਐਡਰੈੱਸ ਉੱਤੇ ਰੀ-ਡਾਇਰੈਕਟ ਕਰ ਰਿਹਾ ਹੈ ਕਿ ਇਹ ਕਦੇ ਵੀ ਪੂਰੀ ਹੋਵੇਗੀ।
+browser-neterror-short-desc-redirect-loop = { -brand-short-name } ਨੇ ਪਤਾ ਲਗਾਇਆ ਹੈ ਕਿ ਸਰਵਰ ਮੰਗ ਨੂੰ ਉਸ ਸਿਰਨਾਵੇਂ ਉੱਤੇ ਰੀ-ਡਾਇਰੈਕਟ ਕਰ ਰਿਹਾ ਹੈ ਕਿ ਇਹ ਕਦੇ ਵੀ ਪੂਰੀ ਹੋਵੇਗੀ।
 browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } ਇਹ ਨਹੀਂ ਜਾਣਦਾ ਹੈ ਕਿ ਸਰਵਰ ਨਾਲ ਕਮਿਊਨੀਕੇਟ ਕਿਵੇਂ ਕੀਤਾ ਜਾਵੇ।
 browser-neterror-short-desc-net-reset = ਸਫ਼ਾ ਲੋਡ ਹੋਣ ਦੌਰਾਨ ਹੀ ਸਰਵਰ ਨਾਲ ਕਨੈਕਸ਼ਨ ਰੀ-ਸੈੱਟ ਕਰ ਦਿੱਤਾ ਗਿਆ।
 browser-neterror-short-desc-net-offline = { -brand-short-name } ਇਸ ਵੇਲੇ ਆਫ਼ਲਾਈਨ ਹੈ ਅਤੇ ਵੈੱਬ ਬਰਾਊਜ਼ਰ ਨਹੀਂ ਕਰ ਸਕਦਾ ਹੈ।

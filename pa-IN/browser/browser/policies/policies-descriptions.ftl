@@ -91,6 +91,7 @@ policy-EncryptedMediaExtensions =
     ਇਨਕ੍ਰਿਪਟ ਕੀਤੀਆਂ ਮੀਡੀਆ ਇਕਸਟੈਨਸ਼ਨਾਂ ਨੂੰ ਸਮਰੱਥ ਜਾਂ ਅਸਮਰੱਥ ਕਰੋ 
     ਅਤੇ ਚੋਣਵੇਂ ਤੌਰ ਉਤੇ ਇਸਨੂੰ ਲੌਕ ਕਰੋ।
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = ਡੋਮੇਨ ਉੱਤੇ ਖਾਸ ਫਾਇਲ ਕਿਸਮਾਂ ਲਈ ਫਾਇਲ ਇਕਸਟੈਨਸ਼ਨਾਂ ਉੱਤੇ ਆਧਾਰਿਤ ਚੇਤਾਵਨੀਆਂ ਅਸਮਰੱਥ ਕਰੋ।
+policy-ExtensionInstallForcelist = ਆਪਣੇ-ਆਪ ਇੰਸਟਾਲ ਹੋਣ ਵਾਲੇ ਅਤੇ ਅਸਮਰੱਥ ਜਾਂ ਹਟਾਏ ਨਾ ਜਾ ਸਕਣ ਵਾਲੇ ਇਕਸਟੈਨਸ਼ਨ ID ਹਨ।
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

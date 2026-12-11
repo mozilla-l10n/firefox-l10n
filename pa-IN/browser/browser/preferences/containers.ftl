@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = ਵੈੱਬਸਾਈਟ ਨੂੰ ਜੋੜੋ
+containers-site-window-edit =
+    .title = ਵੈੱਬਸਾਈਟ ਨੂੰ ਸੋਧੋ
 containers-site-label =
     .label = ਵੈੱਬਸਾਈਟ
     .placeholder = example.com
 containers-site-container-label =
     .label = ਕਨਟੇਨਰ
+containers-site-include-subdomains =
+    .description = ਜਿਵੇਂ: blog.mozilla.org
+    .label = ਸਬ-ਡੋਮੇਨਾਂ ਸਮੇਂਤ
 containers-site-dialog =
     .buttonlabelaccept = ਸੰਭਾਲੋ
     .buttonaccesskeyaccept = S
