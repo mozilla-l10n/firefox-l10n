@@ -229,7 +229,7 @@ profiler-button-dropmarker =
 profiler-popup-presets-web-developer-description = Рекомендований набір параметрів для налагодження більшості вебпрограм із низьким навантаженням.
 profiler-popup-presets-web-developer-label =
     .label = Веброзробник
-profiler-popup-presets-firefox-description = Рекомендовані задані параметри для профілювання { -brand-shorter-name }.
+profiler-popup-presets-firefox-description = Рекомендований набір параметрів для профілювання { -brand-shorter-name }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
 profiler-popup-presets-benchmark-description = Набір параметрів із низьким навантаженням для дослідження продуктивності { -brand-shorter-name } у тестах, як-от Speedometer.
@@ -248,7 +248,7 @@ profiler-popup-presets-networking-label =
 profiler-popup-presets-networking-with-logs-description = Заданий параметр для дослідження помилок мережі в { -brand-shorter-name }, зокрема мережевих журналів. Ці журнали можуть містити вразливу інформацію, як-от URL-адреси, які ви відвідуєте.
 profiler-popup-presets-networking-with-logs-label =
     .label = Мережа і журнали
-profiler-popup-presets-power-description = Задані параметри з низьким споживанням ресурсів для виявлення помилок використання потужності { -brand-shorter-name }.
+profiler-popup-presets-power-description = Набір параметрів із низьким навантаженням для дослідження помилок енергоспоживання у { -brand-shorter-name }.
 # "Power" is used in the sense of energy (electricity used by the computer).
 profiler-popup-presets-power-label =
     .label = Потужність

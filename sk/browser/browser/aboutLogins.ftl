@@ -214,7 +214,6 @@ about-logins-confirm-remove-all-dialog-checkbox-label2 =
         [1] Áno, odstrániť heslo
         [one] Áno, odstrániť heslo
         [few] Áno, odstrániť heslá
-        [many] Áno, odstrániť heslá
        *[other] Áno, odstrániť heslá
     }
 # Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
@@ -230,7 +229,6 @@ about-logins-confirm-remove-all-dialog-title2 =
     { $count ->
         [one] Odstrániť { $count } heslo?
         [few] Odstrániť { $count } heslá?
-        [many] Odstrániť všetkých { $count } hesiel?
        *[other] Odstrániť všetkých { $count } hesiel?
     }
 # Message for modal to confirm the removal of saved passwords when user is NOT synced
@@ -239,7 +237,6 @@ about-logins-confirm-remove-all-dialog-message2 =
         [1] Týmto sa odstráni heslo uložené vo { -brand-short-name(case: "loc") } a všetky upozornenia na únik údajov. Túto akciu nie je možné vrátiť späť.
         [one] Týmto sa odstráni heslo uložené vo { -brand-short-name(case: "loc") } a všetky upozornenia na únik údajov. Túto akciu nie je možné vrátiť späť.
         [few] Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") } a všetky upozornenia na únik údajov. Túto akciu nie je možné vrátiť späť.
-        [many] Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") } a všetky upozornenia na únik údajov. Túto akciu nie je možné vrátiť späť.
        *[other] Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") } a všetky upozornenia na únik údajov. Túto akciu nie je možné vrátiť späť.
     }
 # Title for modal to confirm the removal of all saved passwords when user IS SYNCED
@@ -247,7 +244,6 @@ about-logins-confirm-remove-all-sync-dialog-title2 =
     { $count ->
         [one] Odstrániť { $count } heslo zo všetkých zariadení?
         [few] Odstrániť { $count } heslá zo všetkých zariadení?
-        [many] Odstrániť { $count } hesiel zo všetkých zariadení?
        *[other] Odstrániť { $count } hesiel zo všetkých zariadení?
     }
 # Title for modal to confirm the deletion of all saved passwords when user IS SYNCED with per-device sync
@@ -262,9 +258,8 @@ about-logins-confirm-remove-all-sync-dialog-message3 =
     { $count ->
         [1] Týmto sa odstráni heslo uložené vo { -brand-short-name(case: "loc") } zo všetkých synchronizovaných zariadení. Takisto sa odstránia všetky upozornenia na únik údajov, ktoré sa tu môžu zobrazovať. Túto akciu nie je možné vrátiť späť.
         [one] Týmto sa odstráni heslo uložené vo { -brand-short-name(case: "loc") } zo všetkých synchronizovaných zariadení. Takisto sa odstránia všetky upozornenia na únik údajov, ktoré sa tu môžu zobrazovať. Túto akciu nie je možné vrátiť späť.
-        [few] Týmto sa odstráni heslá uložené vo { -brand-short-name(case: "loc") } zo všetkých synchronizovaných zariadení. Takisto sa odstránia všetky upozornenia na únik údajov, ktoré sa tu môžu zobrazovať. Túto akciu nie je možné vrátiť späť.
-        [many] Týmto sa odstráni heslá uložené vo { -brand-short-name(case: "loc") } zo všetkých synchronizovaných zariadení. Takisto sa odstránia všetky upozornenia na únik údajov, ktoré sa tu môžu zobrazovať. Túto akciu nie je možné vrátiť späť.
-       *[other] Týmto sa odstráni heslá uložené vo { -brand-short-name(case: "loc") } zo všetkých synchronizovaných zariadení. Takisto sa odstránia všetky upozornenia na únik údajov, ktoré sa tu môžu zobrazovať. Túto akciu nie je možné vrátiť späť.
+        [few] Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") } zo všetkých synchronizovaných zariadení. Takisto sa odstránia všetky upozornenia na únik údajov, ktoré sa tu môžu zobrazovať. Túto akciu nie je možné vrátiť späť.
+       *[other] Týmto sa odstránia heslá uložené vo { -brand-short-name(case: "loc") } zo všetkých synchronizovaných zariadení. Takisto sa odstránia všetky upozornenia na únik údajov, ktoré sa tu môžu zobrazovať. Túto akciu nie je možné vrátiť späť.
     }
 # Message for modal to confirm the deletion of saved passwords when user IS synced with per-device sync.
 about-logins-confirm-delete-all-sync-dialog-message =
@@ -360,7 +355,6 @@ about-logins-import-dialog-items-added2 =
     { $count ->
         [one] <span>Pridané nové heslá:</span> <span data-l10n-name="count">{ $count }</span>
         [few] <span>Pridané nové heslá:</span> <span data-l10n-name="count">{ $count }</span>
-        [many] <span>Pridané nové heslá:</span> <span data-l10n-name="count">{ $count }</span>
        *[other] <span>Pridané nové heslá:</span> <span data-l10n-name="count">{ $count }</span>
     }
 about-logins-import-dialog-items-modified2 =
@@ -369,10 +363,7 @@ about-logins-import-dialog-items-modified2 =
     }
 about-logins-import-dialog-items-no-change2 =
     { $count ->
-        [one] <span>Duplicitné heslá:</span><span data-l10n-name="count">{ $count }</span><span data-l10n-name="meta">(neboli importované)</span>
-        [few] <span>Duplicitné heslá:</span><span data-l10n-name="count">{ $count }</span><span data-l10n-name="meta">(neboli importované)</span>
-        [many] <span>Duplicitné heslá:</span><span data-l10n-name="count">{ $count }</span><span data-l10n-name="meta">(neboli importované)</span>
-       *[other] <span>Duplicitné heslá:</span><span data-l10n-name="count">{ $count }</span><span data-l10n-name="meta">(neboli importované)</span>
+       *[other] <span>Nájdené duplicitné položky:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(neimportované)</span>
     }
 about-logins-import-dialog-items-error =
     { $count ->
@@ -416,17 +407,11 @@ about-logins-import-report-row-description-error-missing-field = Chyba: chýbaj�
 
 about-logins-import-report-added2 =
     { $count ->
-        [one] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details"> nové pridané heslo</div>
-        [few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details"> nové pridané heslá</div>
-        [many] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details"> nových pridaných hesiel</div>
-       *[other] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details"> nových pridaných hesiel</div>
+       *[other] <div data-l10n-name="details">Nové pridané heslá:</div> <div data-l10n-name="count">{ $count }</div>
     }
 about-logins-import-report-modified2 =
     { $count ->
-        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">záznam aktualizovaný</div>
-        [few] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">záznamy aktualizované</div>
-        [many] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">záznamov aktualizovaných</div>
-       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">záznamov aktualizovaných</div>
+       *[other] <div data-l10n-name="details">Aktualizované existujúce položky:</div> <div data-l10n-name="count">{ $count }</div>
     }
 about-logins-import-report-no-change2 =
     { $count ->

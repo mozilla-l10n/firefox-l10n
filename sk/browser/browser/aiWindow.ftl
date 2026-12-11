@@ -162,7 +162,7 @@ aiwindow-firstrun-memories-no-create = Rozumiem. { -smart-window-brand-name } ne
 
 ## Firstrun set as default onboarding
 
-aiwindow-firstrun-default-title = Urobte si { -smart-window-brand-name(case: "acc") } svojim obľúbeným nástrojom
+aiwindow-firstrun-default-title = Urobte si { -smart-window-brand-name(case: "acc") } svojím obľúbeným nástrojom
 aiwindow-firstrun-default-subtitle = Prehliadajte, vyhľadávajte a pýtajte sa na jednom mieste. Súkromné aj klasické okná môžete stále otvárať, kedykoľvek chcete.
 aiwindow-firstrun-default-checkbox-label = { -brand-product-name(case: "acc") } vždy otvárať v { -smart-window-brand-name(case: "loc") }
 aiwindow-firstrun-default-checkbox-description = Zmeniť to môžete kedykoľvek v nastaveniach
