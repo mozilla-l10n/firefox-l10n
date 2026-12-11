@@ -81,7 +81,6 @@ webext-perms-host-description-multiple-domains =
     { $domainCount ->
         [one] Pristupovať k údajom webových stránok v { $domainCount } doméne
         [few] Pristupovať k údajom webových stránok v { $domainCount } doménach
-        [many] Pristupovať k údajom webových stránok v { $domainCount } doménach
        *[other] Pristupovať k údajom webových stránok v { $domainCount } doménach
     }
 # Title of the file picker opened when an extension saves a page as PDF.

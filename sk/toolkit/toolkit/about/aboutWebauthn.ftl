@@ -48,7 +48,6 @@ about-webauthn-results-pin-invalid-error =
         [0] Chyba: Nesprávny kód PIN. Skúste to znova. Zostáva vám { $retriesLeft } pokusov.
         [one] Chyba: Nesprávny kód PIN. Skúste to znova. Zostáva vám { $retriesLeft } pokus.
         [few] Chyba: Nesprávny kód PIN. Skúste to znova. Zostávajú vám { $retriesLeft } pokusy.
-        [many] Chyba: Nesprávny kód PIN. Skúste to znova. Zostáva vám { $retriesLeft } pokusov.
        *[other] Chyba: Nesprávny kód PIN. Skúste to znova. Zostáva vám { $retriesLeft } pokusov.
     }
 about-webauthn-results-pin-blocked-error = Chyba: nezostali žiadne pokusy a vaše zariadenie bolo uzamknuté, pretože ste príliš veľakrát zadali nesprávny kód PIN. Zariadenie potrebuje obnovenie.
@@ -169,7 +168,6 @@ about-webauthn-samples-still-needed =
     { $repeatCount ->
         [one] Ešte je potrebná { $repeatCount } vzorka.
         [few] Ešte sú potrebné { $repeatCount } vzorky.
-        [many] Ešte je potrebných { $repeatCount } vzoriek.
        *[other] Ešte je potrebných { $repeatCount } vzoriek.
     }
 # Scan (e.g. of fingerprint) was successful.

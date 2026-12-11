@@ -195,7 +195,6 @@ tab-context-close-n-tabs2 =
             [1] Zavrieť
             [one] Zavrieť
             [few] Zavrieť { $tabCount } karty
-            [many] Zavrieť { $tabCount } kariet
            *[other] Zavrieť { $tabCount } kariet
         }
     .accesskey = Z
@@ -223,7 +222,6 @@ tab-context-move-tabs2 =
             [1] Presunúť kartu do
             [one] Presunúť kartu do
             [few] Presunúť { $tabCount } karty do
-            [many] Presunúť { $tabCount } kariet do
            *[other] Presunúť { $tabCount } kariet do
         }
     .accesskey = r
@@ -242,7 +240,6 @@ tab-context-send-to-device =
             [1] Odoslať do zariadenia
             [one] Odoslať do zariadenia
             [few] Odoslať { $tabCount } karty do zariadenia
-            [many] Odoslať { $tabCount } kariet do zariadenia
            *[other] Odoslať { $tabCount } kariet do zariadenia
         }
     .accesskey = d
@@ -256,7 +253,6 @@ tab-context-send-to-mobile =
             [1] Odoslať { $tabCount } kartu do mobilu
             [one] Odoslať { $tabCount } kartu do mobilu
             [few] Odoslať { $tabCount } karty do mobilu
-            [many] Odoslať { $tabCount } kariet do mobilu
            *[other] Odoslať { $tabCount } kariet do mobilu
         }
     .accesskey = m
@@ -272,7 +268,6 @@ tab-context-unload-n-tabs =
             [1] Uvoľniť kartu
             [one] Uvoľniť kartu
             [few] Uvoľniť { $tabCount } karty
-            [many] Uvoľniť { $tabCount } kariet
            *[other] Uvoľniť { $tabCount } kariet
         }
     .accesskey = U

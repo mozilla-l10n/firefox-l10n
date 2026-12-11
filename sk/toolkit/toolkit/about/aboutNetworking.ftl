@@ -32,7 +32,6 @@ about-networking-ssl-tokens-summary-expired =
     { $count ->
         [one] (platnosť { $count } vypršala)
         [few] (platnosť { $count } vypršala)
-        [many] (platnosť { $count } vypršala)
        *[other] (platnosť { $count } vypršala)
     }
 # $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
@@ -76,7 +75,6 @@ about-networking-ssl-tokens-token-list =
     { $count ->
         [one] { $count } token
         [few] { $count } tokeny
-        [many] { $count } tokenov
        *[other] { $count } tokenov
     }
 about-networking-ssl-tokens-restored =

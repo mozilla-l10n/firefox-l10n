@@ -64,7 +64,6 @@ inactive-css-text-wrap-balance-lines-exceeded =
     { $lineCount ->
         [one] Vlastnosť <strong>{ $property }</strong> nemá žiadny vplyv na tento prvok, pretože tento má viac ako { $lineCount } riadok.
         [few] Vlastnosť <strong>{ $property }</strong> nemá žiadny vplyv na tento prvok, pretože tento má viac ako { $lineCount } riadky.
-        [many] Vlastnosť <strong>{ $property }</strong> nemá žiadny vplyv na tento prvok, pretože tento má viac ako { $lineCount } riadkov.
        *[other] Vlastnosť <strong>{ $property }</strong> nemá žiadny vplyv na tento prvok, pretože tento má viac ako { $lineCount } riadkov.
     }
 inactive-css-text-wrap-balance-fragmented = Vlastnosť <strong>{ $property }</strong> nemá na tento prvok žiadny vplyv, pretože tento je fragmentovaný, t. j. jeho obsah je rozdelený do viacerých stĺpcov alebo stránok.

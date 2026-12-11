@@ -19,7 +19,6 @@ contentanalysis-slow-agent-dialog-body-file-and-more =
     { $count ->
         [one] { $agent } kontroluje súbor “{ $filename }” a { $count } ďalšiu položku v súlade s pravidlami správy údajov vo vašej organizácii. Môže to chvíľu trvať.
         [few] { $agent } kontroluje súbor “{ $filename }” a { $count } ďalšie položky v súlade s pravidlami správy údajov vo vašej organizácii. Môže to chvíľu trvať.
-        [many] { $agent } kontroluje súbor “{ $filename }” a { $count } ďalších položiek v súlade s pravidlami správy údajov vo vašej organizácii. Môže to chvíľu trvať.
        *[other] { $agent } kontroluje súbor “{ $filename }” a { $count } ďalších položiek v súlade s pravidlami správy údajov vo vašej organizácii. Môže to chvíľu trvať.
     }
 # Variables:

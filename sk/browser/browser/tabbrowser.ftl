@@ -400,7 +400,6 @@ tab-context-ungroup-tab =
             [1] Odstrániť zo skupiny
             [one] Odstrániť zo skupiny
             [few] Odstrániť zo skupín
-            [many] Odstrániť zo skupín
            *[other] Odstrániť zo skupín
         }
     .accesskey = d
@@ -413,7 +412,6 @@ tab-group-overflow-count-tooltip =
     { $tabCount ->
         [one] { $tabCount } ďalšia karta
         [few] { $tabCount } ďalšie karty
-        [many] { $tabCount } ďalších kariet
        *[other] { $tabCount } ďalších kariet
     }
 
@@ -501,7 +499,6 @@ tab-note-editor-character-limit =
     { $maxAllowedCharacters ->
         [one] { NUMBER($totalCharacters, useGrouping: "false") }/{ NUMBER($maxAllowedCharacters, useGrouping: "false") } znak
         [few] { NUMBER($totalCharacters, useGrouping: "false") }/{ NUMBER($maxAllowedCharacters, useGrouping: "false") } znaky
-        [many] { NUMBER($totalCharacters, useGrouping: "false") }/{ NUMBER($maxAllowedCharacters, useGrouping: "false") } znakov
        *[other] { NUMBER($totalCharacters, useGrouping: "false") }/{ NUMBER($maxAllowedCharacters, useGrouping: "false") } znakov
     }
 

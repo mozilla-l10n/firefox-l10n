@@ -80,7 +80,6 @@ unified-extensions-mb-blocklist-warning-multiple2 =
         { $extensionsCount ->
             [one] { $extensionsCount } rozšírenie je zakázané
             [few] { $extensionsCount } rozšírenia sú zakázané
-            [many] { $extensionsCount } rozšírení je zakázaných
            *[other] { $extensionsCount } rozšírení je zakázaných
         }
     .message =
@@ -93,7 +92,6 @@ unified-extensions-mb-blocklist-error-multiple =
         { $extensionsCount ->
             [one] { $extensionsCount } rozšírenie je zakázané
             [few] { $extensionsCount } rozšírenia sú zakázané
-            [many] { $extensionsCount } rozšírení je zakázaných
            *[other] { $extensionsCount } rozšírení je zakázaných
         }
     .message = Niektoré z vašich rozšírení boli zakázané pre porušenie pravidiel Mozilly.

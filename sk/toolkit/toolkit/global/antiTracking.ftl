@@ -11,7 +11,6 @@ btp-warning-tracker-classified =
     { $gracePeriodSeconds ->
         [one] Server “{ $siteHost }” bol klasifikovaný ako sledovač odchodov. Ak neobdrží interakciu od používateľa do { $gracePeriodSeconds } sekundy, jeho stav bude vymazaný.
         [few] Server “{ $siteHost }” bol klasifikovaný ako sledovač odchodov. Ak neobdrží interakciu od používateľa do nasledujúcich { $gracePeriodSeconds } sekúnd, jeho stav bude vymazaný.
-        [many] Server “{ $siteHost }” bol klasifikovaný ako sledovač odchodov. Ak neobdrží interakciu od používateľa do nasledujúcich { $gracePeriodSeconds } sekúnd, jeho stav bude vymazaný.
        *[other] Server “{ $siteHost }” bol klasifikovaný ako sledovač odchodov. Ak neobdrží interakciu od používateľa do nasledujúcich { $gracePeriodSeconds } sekúnd, jeho stav bude vymazaný.
     }
 # Message which is shown when visiting a site which Bounce Tracking Protection
