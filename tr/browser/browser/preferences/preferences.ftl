@@ -1087,6 +1087,14 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Web sitesi ekle
     .accesskey = W
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = { $site } sitesini düzenle
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = { $site } sitesini sil
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1959,6 +1967,12 @@ notifications-list-header-empty =
 #   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
 notifications-site-select =
     .aria-label = { $site } bildirimleri
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = { $site } sitesini kaldır
+    .title = Kaldır
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1988,6 +2002,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Her zaman
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = { -brand-short-name } açıkken
 notifications-option-never =
     .label = Asla
 # The website can send notifications. Used when notifications cannot be

@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = Daha fazla bilgi al
 ##
 
 neterror-pref-reset = Ağ güvenliği ayarlarınız buna yol açıyor olabilir. Varsayılan ayarları geri yüklemek ister misiniz?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } bu adresi yükleyemedi.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
@@ -319,6 +322,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Adresi HTTPS olarak deği�
 fp-neterror-coop-coep-why-did-this-happen-body = Bazen web siteleri, kendilerinin başka sitelerle istenmeyen etkileşimlere girmesini önleyen korumalar kurar.
 fp-learn-more-about-https-connections = HTTPS bağlantıları hakkında bilgi alın
 fp-neterror-vpn-error-title = VPN’e bağlanılamadı
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Yeniden bağlanmayı deneyin. VPN’e bağlı değilseniz { $hostname } konumunuzu görebilir.
 fp-neterror-vpn-error-description = Birkaç dakika sonra yeniden deneyin.
 fp-neterror-vpn-error-continue-button = VPN olmadan devam et
     .accesskey = V

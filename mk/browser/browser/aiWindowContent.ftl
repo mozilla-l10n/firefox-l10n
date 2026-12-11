@@ -76,3 +76,87 @@ aiwindow-jump-to-bottom =
 smartwindow-nl-retry-tool-button =
     .label = Пробај пак
 smartwindow-nl-retry-message = Ако сè уште сакате да затворите јазичиња, изберете <strong>Пробај пак</strong> и направете го вашиот избор во картичката што ќе се отвори.
+smartwindow-nl-retry-group-tabs-message = Ако сè уште сакате да групирате јазичиња, изберете <strong>Пробај пак</strong> и изберете кои на картичката што ќе се отвори.
+smartwindow-nl-thinking = Барам соодветни јазичиња…
+smartwindow-loading-assistant-response =
+    .aria-label = Вчитување на одговорот на асистентот
+smartwindow-nl-undo-button =
+    .label = Врати
+
+## Variables
+##   $count (number) - Number of tabs closed/restored
+
+smart-window-closed-tabs-label =
+    { $count ->
+        [one] Затворено е { $count } јазиче
+       *[other] Затворени се { $count } јазичиња
+    }
+smart-window-closed-tabs-summary =
+    { $count ->
+        [one] Готово! Јазичето е затворено.
+       *[other] Готово! Јазичињата се затворени.
+    }
+smart-window-closed-tabs-row-label = Затворени јазичиња
+smart-window-closed-and-restored-label = Затворени и вратени јазичиња
+smart-window-restored-row-label =
+    { $count ->
+        [one] Вратено е { $count } јазиче
+       *[other] Вратени се { $count } јазичиња
+    }
+smart-window-restore-success-summary =
+    { $count ->
+        [one] Јазичето е затворено, а потоа вратено.
+       *[other] Јазичињата се затворени, а потоа вратени.
+    }
+smart-window-cancelled-label = Барањето е откажано.
+# Button label - "Group" is a verb (action to group tabs)
+smart-window-confirm-group-tab = Група
+# Button label - "Group" is a verb (action to group tabs)
+smart-window-confirm-group-tabs =
+    { $count ->
+        [one] Групирај { $count } јазиче
+       *[other] Групирај { $count } јазичиња
+    }
+# Button label - "Open" is a verb (action to open, then group, tabs)
+smart-window-confirm-open-tab = Отвори
+# Button label - "Open" is a verb (action to open, then group, tabs)
+smart-window-confirm-open-tabs =
+    { $count ->
+        [one] Отвори { $count } јазиче
+       *[other] Отвори { $count } јазичиња
+    }
+# Action result labels for grouped tabs
+# Variables
+#   $count (number) - Number of tabs grouped
+smart-window-grouped-tabs-label =
+    { $count ->
+        [one] Групирано { $count } јазиче
+       *[other] Групирани { $count } јазичиња
+    }
+# Fallback name used in place of $label above when the model didn't provide
+# one for the tab group.
+smart-window-default-tab-group-label = Група на јазичиња
+# Variables
+#   $count (number) - Number of tabs grouped
+#   $label (string) - The label of the tab group
+smart-window-grouped-tabs-summary =
+    { $count ->
+        [one] Креирана е групата „{ $label }“ и додадена е { $count } јазиче.
+       *[other] Креирана е групата „{ $label }“ и додадени се { $count } јазичиња.
+    }
+smart-window-grouped-tabs-row-label = Групирани јазичиња
+# Action result labels for opened (and grouped) tabs
+# Variables
+#   $count (number) - Number of tabs opened
+smart-window-opened-tabs-label =
+    { $count ->
+        [one] Отворено е { $count } јазиче
+       *[other] Отворени се { $count } јазичиња
+    }
+# Variables
+#   $count (number) - Number of tabs opened
+smart-window-opened-tabs-summary-single =
+    { $count ->
+        [one] Отворено е { $count } јазиче.
+       *[other] Отворени се { $count } јазичиња.
+    }

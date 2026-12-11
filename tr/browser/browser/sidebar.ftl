@@ -355,6 +355,31 @@ sidebar-opentabs-window-header =
     .heading = Pencere { $winID }
 sidebar-bookmarks-title = Yer imleri
 
+## Labels for the synced tabs panel
+
+# Label for a tab group from another device that has no name.
+sidebar-syncedtabs-tab-group-unnamed =
+    .label = Adsız grup
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = Bu cihazda çoğalt
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] Gruptaki bağlantıyı kopyala
+            [one] Gruptaki { $linkCount } bağlantıyı kopyala
+           *[other] Gruptaki { $linkCount } bağlantıyı kopyala
+        }
+# The name of a tab group duplicated from another device. A number is added
+# to tell the copies apart, starting at 1.
+# Variables:
+#   $groupName (String) - The name of the original tab group.
+#   $copyNumber (Number) - The number of this copy.
+sidebar-syncedtabs-duplicate-tab-group-name = { $groupName } ({ $copyNumber })
+
 ## Context for closing synced tabs when hovering over the items
 
 # Context for hovering over the close tab button that will

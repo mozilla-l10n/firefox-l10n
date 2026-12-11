@@ -73,6 +73,21 @@ certificate-viewer-version = Peteĩchagua
 certificate-viewer-business-category = Ñemuha jehechaukaha
 certificate-viewer-street-address = Kundaharape
 certificate-viewer-postal-code = Código postal
+certificate-viewer-user-id = ID poruhára mba’e
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Tendatee reheguaite
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Teratee
+# The initials of a person's name.
+certificate-viewer-initials = Taiñepyrũ
+certificate-viewer-pseudonym = Teragua’u
+certificate-viewer-description = Moha'ãnga
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Marandurenda’aty réra
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = ID ojehaipyre
 certificate-viewer-subject-name = Téma réra
 certificate-viewer-issuer-name = Me’ẽhára réra
 certificate-viewer-validity = Oikóva
