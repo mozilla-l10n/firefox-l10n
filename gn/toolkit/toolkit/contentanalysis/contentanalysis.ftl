@@ -85,6 +85,7 @@ contentanalysis-block-dialog-title-download-file = Ndererekói ñemoneĩ embogue
 contentanalysis-block-dialog-body-download-file = He’iháicha pe mba’ekuaarã ñemo’ã porureko, noñemoneĩri emboguejy hag̃ua “{ $filename }” marandurenda. Eikuaave hag̃ua, eñe’ẽ ne ñangarekoha ndive.
 contentanalysis-block-dialog-title-clipboard = Noñemoĩri ndéve embojakuaa hag̃ua ko tetepy
 contentanalysis-block-dialog-body-clipboard = Tendaguasu mba’ekuaarã ñemo’ã porureko he’iháicha, ndaikatumo’ãi emboja ko tetepy. Eñe’ẽ iñangarekohára ndive eikuaave hag̃ua.
+contentanalysis-block-dialog-title-clipboard-copy = Noñemoĩri ndéve emonguatia hag̃ua ko tetepy
 contentanalysis-block-dialog-title-dropped-text = Noñemoĩri ndéve epoikuaa hag̃ua ko tetepy
 contentanalysis-block-dialog-body-dropped-text = Tendaguasu mba’ekuaarã ñemo’ã porureko he’iháicha, ndaikatumo’ãi embosyryry ha epoi ko tetepy. Eñe’ẽ iñangarekohára ndive eikuaave hag̃ua.
 contentanalysis-block-dialog-title-print = Noñemoĩri ndéve omonguatiávo ko kuatia

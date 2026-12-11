@@ -15,6 +15,9 @@ autofill-use-payment-method-os-prompt-other = { -brand-short-name } oiporuse mar
 autofill-edit-payment-method-os-prompt-macos = eiporu marandu mbyatypyre ñehepyme’ẽrã rehegua
 autofill-edit-payment-method-os-prompt-windows = { -brand-short-name } ohechaukase marandu ñongatupyre jehepyme’ẽrã rehegua. Emoneĩ Windows mba’etépe jeike oĩva tenondeve.
 autofill-edit-payment-method-os-prompt-other = { -brand-short-name } ohechaukase marandu mbyatypyre ñehepyme’ẽrã rehegua.
+# In macOS, this string is preceded by the operating system with "Firefox is trying to ",
+# and has a period added to its end. Make sure to test in your locale.
+autofill-delete-payment-method-os-prompt-macos = embogue marandu mbyatypyre ñehepyme’ẽrã rehegua
 # The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button-2 =
     .tooltiptext = Myanyhẽha ijeheguíva porãvopyrã

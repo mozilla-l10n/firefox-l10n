@@ -75,3 +75,4 @@ aiwindow-jump-to-bottom =
 
 smartwindow-nl-retry-tool-button =
     .label = Пробај пак
+smartwindow-nl-retry-message = Ако сè уште сакате да затворите јазичиња, изберете <strong>Пробај пак</strong> и направете го вашиот избор во картичката што ќе се отвори.
