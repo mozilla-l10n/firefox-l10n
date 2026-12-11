@@ -13,7 +13,7 @@
 onboarding-welcome-header = Víta vás { -brand-short-name }
 onboarding-start-browsing-button-label = Poďme prehliadať
 onboarding-not-now-button-label = Teraz nie
-mr1-onboarding-get-started-primary-button-label = Začíname
+mr1-onboarding-get-started-primary-button-label = Poďme na to
 
 ## Custom Return To AMO onboarding strings
 

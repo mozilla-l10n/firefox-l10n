@@ -222,7 +222,7 @@ fxa-sync-cfr-secondary = Pripomenúť neskôr
 
 device-migration-fxa-spotlight-heavy-user-header = Nezabudnite si zálohovať údaje
 device-migration-fxa-spotlight-heavy-user-body = Uistite sa, že dôležité informácie – ako sú záložky a heslá – sú aktualizované a chránené na všetkých vašich zariadeniach.
-device-migration-fxa-spotlight-heavy-user-primary-button = Začíname
+device-migration-fxa-spotlight-heavy-user-primary-button = Poďme na to
 device-migration-fxa-spotlight-older-device-header = Pokoj v duši, od { -brand-product-name(case: "gen") }
 device-migration-fxa-spotlight-older-device-body = Účet udržuje vaše dôležité informácie aktualizované a chránené na akomkoľvek zariadení, ktoré pripojíte.
 device-migration-fxa-spotlight-older-device-primary-button = Vytvoriť účet

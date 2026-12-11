@@ -52,7 +52,7 @@ ipprotection-feature-introduction-button-secondary-remove = Odstrániť VPN z pa
 ipprotection-feature-introduction-button-secondary-remove-1 =
     .label = Odstrániť VPN z panela nástrojov
 ipprotection-feature-introduction-button-open-vpn = Otvoriť VPN
-ipprotection-feature-introduction-button-get-started = Začíname
+ipprotection-feature-introduction-button-get-started = Poďme na to
 
 ## Callout shown when the user opens a private browsing window
 
@@ -142,7 +142,7 @@ unauthenticated-hide-location-message-3 = <a data-l10n-name="learn-more-vpn">Skr
 unauthenticated-private-location-message = Pri prehliadaní vo { -brand-product-name(case: "loc") } pomáha <a data-l10n-name="learn-more-vpn">udržiavať vašu polohu v súkromí</a>.
 unauthenticated-choose-location-message-1 = Vyberte si z niekoľkých lokalít alebo nechajte { -brand-product-name(case: "acc") } vybrať tú najrýchlejšiu.
 unauthenticated-site-rules-message = Určite, ktoré stránky majú používať VPN a ktoré nie.
-unauthenticated-get-started = Začíname
+unauthenticated-get-started = Poďme na to
 unauthenticated-terms-of-service-privacy-notice = Pokračovaním súhlasíte so <a data-l10n-name="vpn-terms-of-service">Podmienkami používania</a> a <a data-l10n-name="vpn-privacy-notice">Vyhlásením o ochrane osobných údajov</a>.
 site-exclusion-toggle-enabled-1 =
     .aria-label = VPN je pre túto stránku zapnutá
@@ -341,7 +341,7 @@ ip-protection-not-opted-in-4 =
 ip-protection-not-opted-in-inclusions-enabled =
     .heading = Ste pripravení ju vyskúšať?
     .message = Získajte každý mesiac { $maxUsage } GB zadarmo a vyberte si, ktoré stránky používajú VPN.
-ip-protection-not-opted-in-button = Začíname
+ip-protection-not-opted-in-button = Poďme na to
 # Variables:
 #   $count (number) - The number of sites saved as VPN exclusions.
 ip-protection-site-exceptions-all-sites-button =

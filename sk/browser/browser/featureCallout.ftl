@@ -23,7 +23,7 @@ callout-firefox-view-recently-closed-subtitle = Všetky vaše zatvorené karty s
 # Alternative: ”Improve your browsing experience with tab pickup”
 continuous-onboarding-firefox-view-tab-pickup-title = Zlepšite svoje prehliadanie pomocou funkcie vyzdvihnutia kariet
 continuous-onboarding-firefox-view-tab-pickup-subtitle = Pristupujte k otvoreným kartám z akéhokoľvek zariadenia. Navyše synchronizujte svoje záložky, heslá a ďalšie položky.
-continuous-onboarding-firefox-view-tab-pickup-primary-button-label = Začíname
+continuous-onboarding-firefox-view-tab-pickup-primary-button-label = Poďme na to
 
 ## PDF.js Feature Tour Strings
 
