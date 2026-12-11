@@ -136,7 +136,7 @@ network-request-list-start-performance-analysis =
     .label = Rozpocznij analizowanie wydajności…
     .accesskey = R
 network-request-list-use-as-fetch-in-console =
-    .label = Otwórz jako „Fetch” w konsoli
+    .label = Użyj jako „Fetch” w konsoli
     .accesskey = F
 
 ## Comments added to the HAR files exported by the DevTools Network Panel,
