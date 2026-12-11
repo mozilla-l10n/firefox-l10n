@@ -5,7 +5,7 @@
 
 ### The term "Service Workers" and "Workers" should not be translated
 
-about-service-workers-title = Čo je skript typu worker
+about-service-workers-title = Čo je Service Worker
 about-service-workers-main-title = Registrované skripty typu worker
 about-service-workers-warning-not-enabled = Skripty typu worker nie sú povolené.
 about-service-workers-warning-no-service-workers = Nie sú registrované žiadne skripty typu worker.

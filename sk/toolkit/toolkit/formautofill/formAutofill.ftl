@@ -109,7 +109,7 @@ credit-card-update-saved-payment-method-doorhanger-header = Chcete aktualizovať
 # Saves the submitted details as a new payment method instead of updating
 # the saved one.
 credit-card-capture-save-as-new-payment-method-button =
-    .label = Uložiť ako novú
+    .label = Uložiť ako nový
     .accessKey = U
 
 ## Used on the doorhanger when a saved card is submitted with a new or changed

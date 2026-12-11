@@ -69,6 +69,12 @@ about-processes-column-name = Názov
 about-processes-column-memory-resident = Pamäť
 about-processes-column-cpu-total = Procesor
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = Procesor
+    .title = % celkovej kapacity CPU vo všetkých jadrách. Karty, ktoré bežia spolu, zobrazujú odhadovaný podiel.
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Karty, ktoré bežia spolu, zobrazujú odhadovaný podiel svojej pamäte.
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = Procesor
     .title = % celkovej kapacity CPU vo všetkých jadrách
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
@@ -267,6 +273,12 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) } { $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) } { $totalUnit }
+# Tooltip for a CPU or memory figure that is an estimated share of a process.
+about-processes-tab-estimate-tooltip = Odhadovaná hodnota. Karty spustené spoločne možno merať iba ako skupinu, preto je tento údaj približný.
+# As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
+    .aria-label = Odhadom { about-processes-tab-cpu2 }
+    .title = { about-processes-tab-estimate-tooltip }
 # As about-processes-total-memory-size-no-change, for an estimated share. The leading "~" marks it as approximate.
 about-processes-tab-memory-mb-estimated = ~{ about-processes-total-memory-size-no-change }
     .aria-label = Odhadom { about-processes-total-memory-size-no-change }
