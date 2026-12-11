@@ -365,10 +365,7 @@ about-logins-import-dialog-items-added2 =
     }
 about-logins-import-dialog-items-modified2 =
     { $count ->
-        [one] <span>Aktualizované heslá:</span><span data-l10n-name="count">{ $count }</span>
-        [few] <span>Aktualizované heslá:</span><span data-l10n-name="count">{ $count }</span>
-        [many] <span>Aktualizované heslá:</span><span data-l10n-name="count">{ $count }</span>
-       *[other] <span>Aktualizované heslá:</span><span data-l10n-name="count">{ $count }</span>
+       *[other] <span>Aktualizované existujúce záznamy:</span> <span data-l10n-name="count">{ $count }</span>
     }
 about-logins-import-dialog-items-no-change2 =
     { $count ->

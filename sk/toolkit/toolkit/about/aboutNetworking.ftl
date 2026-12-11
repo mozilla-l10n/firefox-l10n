@@ -62,6 +62,16 @@ about-networking-ssl-tokens-unexpired-count =
         [few] { $count } tokeny
        *[other] { $count } tokenov
     }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $payloadLength (Number) - Total size in bytes of this row's tokens as stored, without their certificates
+about-networking-ssl-tokens-tokens-stored = Uložených { $payloadLength } B
+    .title = Tokeny: { $tokenLength } B.
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } B (úspora { $saved } %)
+    .title = Tokeny: { $tokenLength } B. Zakódovaných: { $decompressedLength } → { $compressedLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -143,6 +153,36 @@ about-networking-ssl-tokens-protocol-column = Protokol
 about-networking-ssl-tokens-stored-column = Veľkosť po uložení
 # Header of the column with the space saved by compressing each token
 about-networking-ssl-tokens-compression-column = Kompresia
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Žiadny
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Neznámy
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = Nedekódované
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = Certifikáty
+about-networking-ssl-tokens-cert-subject = Subjekt
+about-networking-ssl-tokens-cert-issuer = Vydavateľ
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = Platnosť do
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Počet použití
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Veľkosť
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = Tokeny
+about-networking-ssl-tokens-summary-stored-term = Veľkosť po uložení
+# $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
+about-networking-ssl-tokens-summary-stored-size = { $payloadLength } B
 
 ## Link is intended as "network link"
 

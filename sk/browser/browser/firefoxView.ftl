@@ -25,7 +25,7 @@ firefoxview-syncedtabs-adddevice-header-2 = Vezmite si karty odkiaľkoľvek
 firefoxview-syncedtabs-adddevice-description-2 = Prihláste sa do { -brand-product-name(case: "gen") } na svojom telefóne alebo inom počítači, aby ste tu mohli vidieť karty. Pozrite sa, ako <a data-l10n-name="url">pripojiť ďalšie zariadenia</a>.
 firefoxview-syncedtabs-adddevice-primarybutton = Vyskúšajte { -brand-product-name } pre mobilné zariadenia
 # "Your tabs called" - this is playful messaging indicating that a user can find their synced tabs on their phone.
-firefoxview-syncedtabs-adddevice-header-3 = Volajú tvoje karty. Sú v tvojom telefóne.
+firefoxview-syncedtabs-adddevice-header-3 = Volajú vaše karty. Sú vo vašom telefóne.
 firefoxview-syncedtabs-adddevice-description-3 = Naskenujte QR kód, získajte { -brand-product-name(case: "acc") } pre mobilné zariadenia a môžete synchronizovať otvorené karty a ďalšie položky. Pozrite sa, ako môžete <a data-l10n-name="url">pripojiť ďalšie zariadenia</a>.
 firefoxview-tabpickup-synctabs-primarybutton = Zapnúť synchronizáciu kariet
 firefoxview-tabpickup-synctabs-primarybutton-2 = Zapnúť synchronizáciu kariet

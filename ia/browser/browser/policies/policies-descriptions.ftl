@@ -95,6 +95,7 @@ policy-ExtensionInstallAllowlist = IDs de extension que es exempte de blocar tot
 policy-ExtensionInstallBlocklist =
     IDs de extension que non pote esser installate. 
     Usar “*” pro blocar tote le extensiones.
+policy-ExtensionInstallForcelist = IDs de extensiones que es installate automaticamente e non pote esser disactivate o removite.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

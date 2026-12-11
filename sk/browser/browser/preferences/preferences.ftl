@@ -2324,6 +2324,8 @@ preferences-doh-heuristic-browser-parent = Rodičovská kontrola je zapnutá.
 preferences-doh-heuristic-policy = { -brand-short-name } je spravovaný vašou organizáciou.
 preferences-doh-heuristic-vpn = Používa sa VPN.
 preferences-doh-heuristic-proxy = Je nastavený proxy server.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Váš systém obsahuje pravidlá tabuľky politík prekladu názvov.
 
 ## Connection and software security section
 
@@ -2526,7 +2528,7 @@ preferences-etp-rfp-warning-message =
     .message = Používate funkciu Resist Fingerprinting (RFP), ktorá nahrádza niektoré nastavenia ochrany pred digitálnymi odtlačkami vo { -brand-short-name(case: "loc") }. To môže spôsobiť problémy s niektorými stránkami.
 preferences-etp-level-warning-message =
     .heading = Pozor! Niektoré stránky nemusia fungovať podľa očakávaní.
-    .message = Niektoré stránky zabudovávajú sledovacie prvky do svojich funkcií alebo obsahu. Keď ich { -brand-short-name } blokuje, stránka vyzerá nefunkčne. Skúste použiť možnosť “Opraviť problém so stránkou” alebo vypnite ochranu pred sledovaním na danej stránke.
+    .message = Niektoré stránky zabudovávajú sledovacie prvky do svojich funkcií alebo obsahu. Keď ich { -brand-short-name } blokuje, stránka vyzerá nefunkčne. Skúste použiť možnosť “Vyriešiť problém so stránkou” alebo vypnite ochranu pred sledovaním na danej stránke.
 preferences-etp-manage-exceptions-button =
     .description = Spravujte webové stránky, na ktorých je vypnutá rozšírená ochrana pred sledovaním.
     .label = Spravovať výnimky
