@@ -420,7 +420,67 @@ smartwindow-onboarding-save =
 
 # Accessible name for the Smart Form Fill autocomplete row, read by screen
 # readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
-ai-smart-form-fill-autocomplete-label = Пополнете од извори
+ai-smart-form-fill-autocomplete-label = Пополни од извори
 ai-smart-form-fill-autocomplete-loading = Се вчитува
+ai-smart-form-fill-autocomplete-sources-label = Пополни од извори
+ai-smart-form-fill-autocomplete-choose-tabs = Отворете или изберете страници поврзани со овој формулар за да добиете предлози за автоматско пополнување
+ai-smart-form-fill-autocomplete-open-tabs = Отворете страници поврзани со овој формулар за да добиете предлози за автоматско пополнување
+ai-smart-form-fill-close-review-button =
+    .label = Затвори
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } јазиче
+       *[other] { $tabs } јазичиња
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Уреди извори
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Уреди извори
 ai-smart-form-fill-suggested-tabs-heading = Предложени јазичиња
 ai-smart-form-fill-other-tabs-heading = Други јазичиња
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Вклучи/исклучи избор на јазиче за „{ $tabTitle }“
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Откажи
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Готово
+ai-smart-form-fill-fill-form-button =
+    .label = Пополни го формуларот
+ai-smart-form-fill-review-heading = Прегледај предлози
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Најдовме предлози за полето { $count }. Уредете или избришете сè што не е точно.
+       *[other] Најдовме предлози за { $count } полиња. Уредете или избришете сè што не е точно.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Поле
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Скокни до дното на предлозите
+    .tooltiptext = Скокни до дното
+ai-smart-form-fill-cancel-review-button =
+    .label = Откажи
+ai-smart-form-fill-finding-suggestions = Пронаоѓање на предлози
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Сопри го пронаоѓањето на предлози
+ai-smart-form-fill-success-heading = Предлозите се додадени во формуларот
+ai-smart-form-fill-success-description = Прегледајте го формуларот и пополнете ги преостанатите полиња пред да го испратите.
+ai-smart-form-fill-no-changes-heading = Ништо не е додадено во формуларот
+ai-smart-form-fill-no-changes-description = Некои полиња можеби се променети или веќе биле пополнети. За да се обидете повторно, избришете поле, изберете го, а потоа изберете „Пополни од извори“.
+ai-smart-form-fill-no-suggestions-heading = Не се пронајдени предлози
+ai-smart-form-fill-no-suggestions-description = Овој формулар не можеше да се прочита или не можеше да се најдат соодветни совпаѓања во вашите извори. Користењето на различни извори може да помогне.
+ai-smart-form-fill-error-try-again-heading = Предлозите не беа додадени во формуларот
+ai-smart-form-fill-error-try-again-description = Нешто тргна наопаку. Обидете се повторно да додадете предлози.
+ai-smart-form-fill-error-heading = Предлозите не беа додадени
+ai-smart-form-fill-error-description = Нешто тргна наопаку. За да се обидете повторно, изберете поле за формулар и изберете „Пополни од извори“.
+ai-smart-form-fill-try-again-button =
+    .label = Пробај пак
