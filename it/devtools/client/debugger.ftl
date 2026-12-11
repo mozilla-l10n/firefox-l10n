@@ -160,7 +160,7 @@ debugger-copy-source =
     .label = Copia testo sorgente
     .accesskey = i
 debugger-copy-source-uri =
-    .label = Copia sorgente URL
+    .label = Copia URL sorgente
     .accesskey = U
 # Select the source in the Sources pane.
 debugger-reveal-in-tree =
