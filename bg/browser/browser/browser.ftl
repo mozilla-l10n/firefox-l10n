@@ -1028,6 +1028,10 @@ qrcode-copy-button =
     .label = Копиране
 qrcode-save-button =
     .label = Запазване
+qrcode-window-title = QR код
+qrcode-dialog-title = QR код
+qrcode-image =
+    .aria-label = QR код
 toolbar-button-save-page =
     .label = Запазване на страницата
     .tooltiptext = Запазване на страницата ({ $shortcut })
@@ -1106,6 +1110,14 @@ toolbar-button-zoom-reset-without-shortcut-tooltip = Нулиране на ма�
 toolbar-button-zoom-in-without-shortcut =
     .label = Увеличаване
     .tooltiptext = Увеличаване
+
+## Default filenames used when saving a QR code. The file extension (.png)
+## is added automatically.
+
+qrcode-save-filename-base = qrcode
+# Variables:
+#  $domain (String): The current page's domain used in the suggested filename.
+qrcode-save-filename-with-domain-base = qrcode-{ $domain }
 
 ## EME notification panel
 
@@ -1190,6 +1202,11 @@ panel-save-update-password-2 =
 # "More" item in macOS share menu
 menu-share-more =
     .label = Още…
+menu-share-windows =
+    .label = Още настройки
+menu-share-windows2 =
+    .label = Още настройки
+    .accesskey = О
 ui-tour-info-panel-close =
     .tooltiptext = Затваряне
 

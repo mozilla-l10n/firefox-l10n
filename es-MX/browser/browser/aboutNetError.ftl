@@ -7,7 +7,7 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
-browser-neterror-short-desc-redirect-loop = { -brand-short-name } detectó que el servidor está redirigiendo la solicitud para esta dirección en un modo que nunca se completará.
+browser-neterror-short-desc-redirect-loop = { -brand-short-name } ha detectado que el servidor está redirigiendo la solicitud de esta dirección de una manera que nunca se completará.
 browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } no sabe cómo comunicarse con el servidor.
 browser-neterror-short-desc-net-reset = La conexión al servidor se reinició mientras se cargaba la página.
 browser-neterror-short-desc-net-offline = { -brand-short-name } está en modo sin conexión y no puede navegar en la web.
