@@ -1847,7 +1847,7 @@ content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name }
 content-blocking-warning-learn-how = Ďalšie informácie
 content-blocking-baseline-exceptions-3 =
     .description = Pomáha načítavať stránky a funkcie odblokovaním iba základných prvkov, ktoré môžu obsahovať sledovacie programy. Zahŕňa najbežnejšie problémy.
-    .label = Opraviť hlavné problémy so stránkami (odporúčané)
+    .label = Opraviť závažné problémy so stránkami (odporúčané)
 # This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-3)
 content-blocking-convenience-exceptions-3 =
     .description = Obnovuje veci ako videá v článku alebo sekcie komentárov odblokovaním prvkov, ktoré môžu obsahovať sledovacie prvky. Toto môže znížiť problémy so stránkou, ale ponúka menšiu ochranu. Musí sa použiť s opravami závažných problémov.
