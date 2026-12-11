@@ -3,10 +3,29 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 profile-window-heading = { -brand-short-name } පැතිකඩක් තෝරන්න
+profile-window-body = මුරපද හා පොත්යොමු වැනි දේ ඇතුළුව ඔබගේ කාර්යාල සහ පෙද්ගලික බ්‍රවුස් කිරීම සම්පූර්ණයෙන්ම වෙන්ව තබා ගන්න. නැතහොත් මෙම උපාංගය භාවිතා කරන සෑම කෙනෙකුටම පැතිකඩ සාදන්න.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = { -brand-short-name } විවෘත වූ විට පැතිකඩක් තෝරන්න
+# This subcopy appears below the checkbox when it is unchecked
+profile-window-checkbox-subcopy = ඔබ මෑත දී භාවිතා කළ පැතිකඩට { -brand-short-name } විවෘත වනු ඇත.
 profile-window-create-profile = පැතිකඩක් සාදන්න
+profile-card-edit-button =
+    .aria-label = පැතිකඩ සංස්කරණය
+    .title = පැතිකඩ සංස්කරණය
+profile-card-delete-button =
+    .aria-label = පැතිකඩ මකන්න
+    .title = පැතිකඩ මකන්න
+# Variables
+#   $profileName (string) - The name of the profile
+profile-card =
+    .aria-label = { $profileName } අරින්න
+    .title = { $profileName } අරින්න
+# Variables
+#   $number (number) - The number of the profile
+default-profile-name = පැතිකඩ { $number }
+# The word 'original' is used in the sense that it is the initial or starting profile when you install Firefox.
+original-profile-name = මුල් පැතිකඩ
 edit-profile-page-desktop-shortcut-toggle-2 =
     .label = වැඩතල කෙටිමඟක් සාදන්න
 edit-profile-page-desktop-shortcut-header = වැඩතල කෙටිමඟක් සාදන්න
