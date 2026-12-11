@@ -106,6 +106,51 @@ aiwindow-firstrun-model-subtitle-v2 = Секој модел може да ви �
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-fast-label-v2 = Брз: { $shortName }
 aiwindow-firstrun-model-fast-body-v2 = Најдобар за брзи одговори
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-flexible-label = Прилагодлив: { $shortName }
+aiwindow-firstrun-model-flexible-body = Спремен за различни задачи
+# Recommended represents the chat brand and model we recommend for users. Only affects European users.
+aiwindow-firstrun-model-recommended = Препорачан
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-personal-label-v2 = Личен: { $shortName }
+aiwindow-firstrun-model-personal-body-v2 = Направен за персонализирана помош на различни јазици
+aiwindow-firstrun-button = Одиме
+aiwindow-firstrun-back-button = Назад
+aiwindow-firstrun-next-button = Напред
+
+## These are labels describing model types in the smartbar model select.
+
+aiwindow-input-model-select-button-label-fast = Брз
+aiwindow-input-model-select-button-label-allpurpose = Прилагодлив
+aiwindow-input-model-select-button-label-personal = Личен
+aiwindow-input-model-select-button-label-custom = Сопствен
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Автоматски
+aiwindow-input-model-select-default-badge =
+    .label = Основен
+    .title = Основниот избран модел
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Препорачн
+    .title = Препорачаниот модел
+aiwindow-input-model-select-settings-link = Поставки на моделот
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } го избира најдобриот модел за вашата задача
+aiwindow-input-model-select-fast-description = Брзи одговори кога се движите брзо
+aiwindow-input-model-select-flexible-description = Спремен за различни задачи
+aiwindow-input-model-select-personal-description = Добар ако разговарате и сурфате во повеќе јазици
+
+## Firstrun memories onboarding
+
+aiwindow-firstrun-memories-title = Покорисни одговори, под ваши услови
+aiwindow-firstrun-memories-subtitle = { -smart-window-brand-name } може да учи од вашите разговори, прелистување или од двете за да создаде меморија. Меморијата ги прави одговорите покорисни со текот на времето.
+aiwindow-firstrun-memories-conversation-title = Продолжете со разговорот
+aiwindow-firstrun-memories-conversation-body = Учењето од разговори значи дека ќе мора помалку да се повторувате.
+aiwindow-firstrun-memories-relevance-title = Порелевантни одговори
 
 ## Chat History Menu
 ## The menu opened from the "..." button next to the new chat button. Its main
@@ -240,3 +285,19 @@ aiwindow-feedback-modal-title = Сподели повратни информац
 aiwindow-feedback-what-worked-well = Што функционираше добро? Без лични информации, молам.
 aiwindow-feedback-choose-any = Одбери тоа што е соодветно
 aiwindow-feedback-add-details = Дајте детали ако сакате, Без лични информации, молам.
+aiwindow-feedback-disclaimer = Поднесувањето ги споделува вашите повратни информации и овој разговор за да му помогне на { -brand-shorter-name } да го подобри { -smart-window-brand-name }. Другите ваши разговори остануваат приватни. <a data-l10n-name="learn-more">Дознајте повеќе</a>
+aiwindow-feedback-submit = Поднеси
+aiwindow-feedback-cancel = Откажи
+aiwindow-feedback-reason-incorrect-or-misleading = Неточно или заведувачко
+aiwindow-feedback-reason-doesnt-address-my-request = Не одговара на моето барање
+aiwindow-feedback-reason-lacks-personalization = Му недостасува персонализација или контекст
+aiwindow-feedback-reason-performance-or-usability = Проблемо со перформансите или употребливоста
+aiwindow-feedback-reason-harmful-or-offensive = Штетно или навредливо
+aiwindow-feedback-reason-other = Друго
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+ai-smart-form-fill-suggested-tabs-heading = Предложени јазичиња
+ai-smart-form-fill-other-tabs-heading = Други јазичиња
