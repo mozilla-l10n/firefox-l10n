@@ -1094,6 +1094,10 @@ containers-site-row-with-subdomains = 包含子網域
 #   $site (string) - Domain of the website, for example “example.com”.
 containers-site-edit-button =
     .title = 編輯 { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = 刪除 { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
