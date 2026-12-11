@@ -71,6 +71,23 @@ certificate-viewer-timestamp = Časová známka
 certificate-viewer-value = Hodnota
 certificate-viewer-version = Verzia
 certificate-viewer-business-category = Druh spoločnosti
+certificate-viewer-street-address = Ulica a číslo domu
+certificate-viewer-postal-code = PSČ
+certificate-viewer-user-id = Identifikátor používateľa
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Časť domény
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Pozícia
+# The initials of a person's name.
+certificate-viewer-initials = Iniciály
+certificate-viewer-pseudonym = Pseudonym
+certificate-viewer-description = Popis
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Názov v adresári
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Registrovaný identifikátor
 certificate-viewer-subject-name = Názov subjektu
 certificate-viewer-issuer-name = Názov vydavateľa
 certificate-viewer-validity = Platnosť

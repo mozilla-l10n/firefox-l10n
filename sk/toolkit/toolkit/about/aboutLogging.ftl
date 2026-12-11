@@ -126,6 +126,7 @@ about-logging-save-error = Pri ukladaní súboru sa vyskytla chyba: { $errorText
 about-logging-uploaded-profile-name = Profil { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Nahrané profily
 about-logging-no-uploaded-profiles = Zatiaľ neboli nahrané žiadne profily.
+about-logging-share-uploaded-profile = Zdieľať
 about-logging-delete-uploaded-profile = Odstrániť
 about-logging-view-uploaded-profile = Zobraziť profil
 about-logging-delete-profile-confirm-title = Odstrániť profil

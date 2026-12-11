@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = Ďalšie informácie
 ##
 
 neterror-pref-reset = Zdá sa, že príčinou môžu byť vaše nastavenia zabezpečenia internetu. Chceli by ste obnoviť predvolené nastavenia?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } nedokáže načítať túto adresu.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
@@ -319,6 +322,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Skúste zmeniť URL adresu
 fp-neterror-coop-coep-why-did-this-happen-body = Webové stránky si niekedy nastavia ochranu pred nechcenými interakciami s inými stránkami.
 fp-learn-more-about-https-connections = Ďalšie informácie o pripojeniach HTTPS
 fp-neterror-vpn-error-title = Nepodarilo sa pripojiť k VPN
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Skúste sa pripojiť znova. Ak nie ste pripojení k VPN, stránka { $hostname } môže zistiť vašu polohu.
 fp-neterror-vpn-error-description = Skúste to znova o pár minút.
 fp-neterror-vpn-error-continue-button = Pokračovať bez VPN
     .accesskey = V

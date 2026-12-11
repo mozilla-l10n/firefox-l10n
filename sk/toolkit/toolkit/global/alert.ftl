@@ -10,3 +10,9 @@ alert-settings-title =
 ## Reminder Notifications
 
 notification-default-dismiss = Zavrieť
+# Item in the "..." menu of a Windows notification. Opens the notification
+# settings of the browser, to tell it apart from the Windows settings item.
+notification-settings-with-brand = Nastavenia upozornení pre { -brand-short-name(case: "acc") }
+# Item in the "..." menu of a Windows notification that arrived while the
+# browser was closed. Turns off notifications while the browser is closed.
+notification-disable-when-closed = Nezobrazovať upozornenia, keď je aplikácia { -brand-short-name } zatvorená

@@ -55,6 +55,13 @@ about-networking-ssl-tokens-partition-key = Kľúč oddielu
 about-networking-ssl-tokens-tokens-column = Tokeny
 about-networking-ssl-tokens-expires = Platnosť do
 about-networking-ssl-tokens-certificate = Certifikát
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } token
+        [few] { $count } tokeny
+       *[other] { $count } tokenov
+    }
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -132,6 +139,8 @@ about-networking-ssl-tokens-token-column = Token
 # Header of the column with the application protocol (such as h2 or h3) of the
 # connection each token is from
 about-networking-ssl-tokens-protocol-column = Protokol
+# Header of the column with the size of each token as stored
+about-networking-ssl-tokens-stored-column = Veľkosť po uložení
 # Header of the column with the space saved by compressing each token
 about-networking-ssl-tokens-compression-column = Kompresia
 
