@@ -50,6 +50,10 @@ about-networking-ssl-tokens-certificate = 憑證
 # $count (Number) - Number of unexpired tokens sharing this row's host and certificate
 about-networking-ssl-tokens-unexpired-count = { $count } 個 token
 # $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $payloadLength (Number) - Total size in bytes of this row's tokens as stored, without their certificates
+about-networking-ssl-tokens-tokens-stored = 已儲存 { $payloadLength } 位元組
+    .title = Token：{ $tokenLength } 位元組。
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
 # $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
 # $compressedLength (Number) - Total size in bytes of this row's tokens after compression
 # $saved (Number) - Percentage of space saved by compression
@@ -66,6 +70,10 @@ about-networking-ssl-tokens-new =
 about-networking-ssl-tokens-expired =
     .alt = 已過期
     .title = 已過期
+# $tokenLength (Number) - Size in bytes of the raw TLS resumption token
+# $payloadLength (Number) - Size in bytes of the token as stored, without its certificates
+about-networking-ssl-tokens-stored-size = { $payloadLength } 位元組
+    .title = Token：{ $tokenLength } 位元組。
 # $tokenLength (Number) - Total size in bytes of the raw TLS resumption token(s)
 # $decompressedLength (Number) - Total size in bytes before compression
 # $compressedLength (Number) - Total size in bytes after compression
@@ -122,6 +130,8 @@ about-networking-ssl-tokens-token-column = Token
 # Header of the column with the application protocol (such as h2 or h3) of the
 # connection each token is from
 about-networking-ssl-tokens-protocol-column = 通訊協定
+# Header of the column with the size of each token as stored
+about-networking-ssl-tokens-stored-column = 已儲存
 # Header of the column with the space saved by compressing each token
 about-networking-ssl-tokens-compression-column = 壓縮
 # Shown in the Protocol column for a token whose connection negotiated no
@@ -151,6 +161,9 @@ about-networking-ssl-tokens-cert-size = { $size } 位元組
 ## messages that follow it.
 
 about-networking-ssl-tokens-summary-tokens-term = Token
+about-networking-ssl-tokens-summary-stored-term = 已儲存
+# $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
+about-networking-ssl-tokens-summary-stored-size = { $payloadLength } 位元組
 about-networking-ssl-tokens-summary-compression-term = 壓縮
 # $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
 # $compressedLength (Number) - Total compressed size in bytes across all tokens
