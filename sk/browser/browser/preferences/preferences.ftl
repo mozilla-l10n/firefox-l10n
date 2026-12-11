@@ -163,6 +163,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = Toto nasta
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> spravuje, ako sa { -brand-short-name } pripája k internetu.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> spravuje vaše nastavenia pre DNS cez HTTPS.
 
 ## Preferences UI Search Results
 
@@ -297,6 +300,33 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Nechať povolené
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Odstrániť kontajner { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } zatvorí kartu otvorenú v tomto kontajneri a vymaže jeho súbory cookie a údaje stránok. Zo stránok používaných v tomto kontajneri budete odhlásení.
+        [few] { -brand-short-name } zatvorí { $tabCount } karty otvorené v tomto kontajneri a vymaže jeho súbory cookie a údaje stránok. Zo stránok používaných v tomto kontajneri budete odhlásení.
+       *[other] { -brand-short-name } zatvorí { $tabCount } kariet otvorených v tomto kontajneri a vymaže jeho súbory cookie a údaje stránok. Zo stránok používaných v tomto kontajneri budete odhlásení.
+    }
+containers-delete-alert-msg = { -brand-short-name } odstráni súbory cookie a údaje stránok z tohto kontajnera. Zo stránok, ktoré ste v ňom používali, budete odhlásení.
+containers-delete-alert-ok-button = Odstrániť
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = História prehliadania z tohto kontajnera zostane zachovaná mimo kontajnerov, ak sa ju nerozhodnete odstrániť.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Odstrániť aj históriu prehliadania z tohto kontajnera ({ $pageCount } stránka)
+        [few] Odstrániť aj históriu prehliadania z tohto kontajnera ({ $pageCount } stránky)
+       *[other] Odstrániť aj históriu prehliadania z tohto kontajnera ({ $pageCount } stránok)
+    }
 containers-remove-alert-title = Odstrániť tento kontajner?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1083,6 +1113,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Pridať webovú stránku
     .accesskey = w
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = Vrátane subdomén
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Upraviť { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = Odstrániť { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1950,6 +1991,18 @@ notifications-list-header-state = Povoliť upozornenia
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Webové stránky
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Upozornenia pre { $site }
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Odstrániť { $site }
+    .title = Odstrániť
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1979,6 +2032,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Vždy
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Keď je { -brand-short-name } spustený
 notifications-option-never =
     .label = Nikdy
 # The website can send notifications. Used when notifications cannot be
@@ -1986,6 +2042,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Povoliť
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site }: nastavené na možnosť Vždy
+notifications-announce-allow = { $site }: nastavené na možnosť Povoliť
+notifications-announce-when-open = { $site }: nastavené na možnosť Keď je { -brand-short-name } spustený
+notifications-announce-never = { $site }: nastavené na možnosť Nikdy
+notifications-announce-removed = { $site } bola odstránená
 
 ## Privacy Section - Data Collection
 
@@ -2174,6 +2242,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Použite predvolený DNS resolver.
     .label = Vypnuté
+preferences-doh-advanced-button-on =
+    .description = DNS cez HTTPS je zapnuté.
+    .label = Rozšírené nastavenia
+preferences-doh-advanced-button-off =
+    .description = DNS cez HTTPS je vypnuté.
+    .label = Rozšírené nastavenia
 preferences-doh-advanced-button =
     .label = Rozšírené nastavenia
 preferences-doh-advanced-section =
@@ -2195,6 +2269,16 @@ preferences-doh-fallback-label =
     .label = Vždy ma upozorniť, ak zabezpečené DNS nie je k dispozícii
 preferences-doh-status-item-off =
     .message = DNS cez HTTPS je vypnuté
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS cez HTTPS je vypnuté
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Automatické DNS cez HTTPS zatiaľ nie je pre región { $region } dostupné.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } nedokázal určiť váš región.
+preferences-doh-off-reason-user = Nižšie ste zvolili možnosť Vypnuté.
+preferences-doh-off-reason-manual = Predvoľba v about:config nahrádza automatické nastavenie.
+preferences-doh-off-reason-pending = { -brand-short-name } ešte stále overuje vašu sieť.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2228,6 +2312,18 @@ preferences-doh-custom-provider-label =
     .aria-label = Zadajte URL adresu vlastného poskytovateľa
 preferences-doh-header2 =
     .heading = DNS cez HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Vaša sieť vyžaduje používanie služby Google SafeSearch.
+preferences-doh-heuristic-youtube = Vaša sieť vyžaduje používanie obmedzeného režimu služby YouTube.
+preferences-doh-heuristic-zscaler-canary = Vo vašej sieti sa používa Zscaler Shift.
+preferences-doh-heuristic-canary = Vaša sieť požiadala prehliadač { -brand-short-name }, aby nepoužíval DNS cez HTTPS.
+preferences-doh-heuristic-browser-parent = Rodičovská kontrola je zapnutá.
+preferences-doh-heuristic-policy = { -brand-short-name } je spravovaný vašou organizáciou.
+preferences-doh-heuristic-vpn = Používa sa VPN.
+preferences-doh-heuristic-proxy = Je nastavený proxy server.
 
 ## Connection and software security section
 

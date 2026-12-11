@@ -153,6 +153,6 @@ a11y-android-state-partially-checked = zdźěla přepruwowany
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
 
 # The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
-a11y-key-command = Command
+a11y-key-command = Přikazowa tasta
 # The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
 a11y-key-option = Option
