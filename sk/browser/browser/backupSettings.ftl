@@ -247,7 +247,7 @@ backup-file-other-browser-restore-step-4 = Reštartujte { -brand-short-name(case
 # $numberOfOtherBackupsFound (number) - The number of backups found other than the displayed default backup
 other-backup-files-founds =
     { $numberOfOtherBackupsFound ->
-        [one] <b>Poznámka:</b> boli nájdený { $numberOfOtherBackupsFound } ďalší súbory zálohy
+        [one] <b>Poznámka:</b> bol nájdený { $numberOfOtherBackupsFound } ďalší súbory zálohy
         [few] <b>Poznámka:</b> boli nájdené { $numberOfOtherBackupsFound } ďalšie súbory zálohy
         [many] <b>Poznámka:</b> bolo nájdených { $numberOfOtherBackupsFound } ďalších súborov zálohy
        *[other] <b>Poznámka:</b> bolo nájdených { $numberOfOtherBackupsFound } ďalších súborov zálohy

@@ -79,7 +79,7 @@ smartwindow-nl-retry-tool-button =
     .label = Skúsiť znova
 smartwindow-nl-retry-message = Ak chcete stále zavrieť karty, vyberte možnosť <strong>Skúsiť znova</strong> a vyberte si požadovanú možnosť na karte, ktorá sa otvorí.
 smartwindow-nl-retry-group-tabs-message = Ak chcete karty stále zoskupovať, vyberte možnosť <strong>Skúsiť znova</strong> a na otvorenej karte vyberte tie, ktoré chcete zoskupiť.
-smartwindow-nl-thinking = Hľadajú zodpovedajúce karty…
+smartwindow-nl-thinking = Hľadajú sa zodpovedajúce karty…
 smartwindow-loading-assistant-response =
     .aria-label = Načítava sa odpoveď asistenta
 smartwindow-nl-undo-button =
@@ -200,7 +200,7 @@ smart-window-grouped-and-ungrouped-label = Karty boli oddelené zo skupiny
 #   $count (number) - Number of tabs ungrouped
 smart-window-ungroup-success-summary =
     { $count ->
-        [one] { $count } karty zoskupená a potom oddelená zo skupiny.
+        [one] { $count } karta zoskupená a potom oddelená zo skupiny.
         [few] { $count } karty zoskupené a potom oddelené zo skupiny.
         [many] { $count } kariet zoskupených a potom oddelených zo skupiny.
        *[other] { $count } kariet zoskupených a potom oddelených zo skupiny.

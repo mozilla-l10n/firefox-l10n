@@ -225,7 +225,7 @@ urlbar-web-notifications-blocked =
 urlbar-camera-blocked =
     .tooltiptext = Tejto stránke ste zakázali prístup k vašej kamere.
 urlbar-microphone-blocked =
-    .tooltiptext = Tejto stránke ste zakázali prístup v vášmu mikrofónu.
+    .tooltiptext = Tejto stránke ste zakázali prístup k vášmu mikrofónu.
 urlbar-screen-blocked =
     .tooltiptext = Tejto stránke ste zakázali zdieľanie vašej obrazovky.
 urlbar-persistent-storage-blocked =
@@ -1800,7 +1800,7 @@ file-picker-crashed-show-in-folder =
 
 ## Unsigned add-ons notification
 
-unsigned-addons-disabled-message = Jeden alebo viac doplnkov nebolo možné overiť a preto boli zakázané.
+unsigned-addons-disabled-message = Jeden alebo viac doplnkov nebolo možné overiť, a preto boli zakázané.
 unsigned-addons-disabled-learn-more =
     .label = Ďalšie informácie
     .accesskey = a

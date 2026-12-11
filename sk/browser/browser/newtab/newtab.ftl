@@ -822,7 +822,7 @@ newtab-section-header-todays-picks = Dnešný výber pre vás
 
 newtab-empty-section-highlights = Začnite s prehliadaním a my vám na tomto mieste ukážeme skvelé články, videá a ostatné stránky, ktoré ste nedávno navštívili alebo pridali medzi záložky.
 # Ex. When there are no more story recommendations, in the space where there would have been stories, this is shown instead.
-newtab-empty-section-topstories-generic = Už ste prečítali. Vráťte sa neskôr a pozrite si ďalšie články. Nemôžete sa dočkať? Vyberte si populárnu tému a nájdite ďalšie skvelé články z celého webu.
+newtab-empty-section-topstories-generic = Už ste prečítali všetko. Vráťte sa neskôr a pozrite si ďalšie články. Nemôžete sa dočkať? Vyberte si populárnu tému a nájdite ďalšie skvelé články z celého webu.
 
 ## Empty Section (Content Discovery Experience). These show when there are no more stories or when some stories fail to load.
 

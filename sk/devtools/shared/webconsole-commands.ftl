@@ -8,7 +8,7 @@ webconsole-commands-usage-block =
     
     Začne blokovať sieťové požiadavky
     
-      Prijíma iba jeden parameter URLSTRING, reťazec bez úvodzoviek, ktorý sa použije na blokovanie všetkých požiadaviek, ktorých adresa URL obsahuje tento reťazec.
+      Prijíma iba jeden parameter URL_STRING, reťazec bez úvodzoviek, ktorý sa použije na blokovanie všetkých požiadaviek, ktorých adresa URL obsahuje tento reťazec.
       Ak to chcete vrátiť späť, použite príkaz :unblock alebo bočný panel blokovania požiadaviek v Monitore sieťovej aktivity.
 # Usage string for :unblock command
 webconsole-commands-usage-unblock =

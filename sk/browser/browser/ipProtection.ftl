@@ -64,11 +64,11 @@ ipprotection-feature-introduction-title-private-browsing = Zvýšte svoje súkro
 ipprotection-summer-promo-offramp-generic-title = Vaše limity pre vstavanú VPN sa obnovia 1. septembra
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ipprotection-summer-promo-offramp-generic-description = Pre väčšie súkromie využite { $maxUsage } GB a až 6 lokalít, aby bolo pri prehliadanie webu vás ťažšie vysledovať.
+ipprotection-summer-promo-offramp-generic-description = Pre väčšie súkromie využite { $maxUsage } GB a až 6 lokalít, aby vás bolo pri prehliadaní webu ťažšie vysledovať.
 # Generic summer promo offramp message for users who cannot upgrade to Mozilla VPN due to locale and already have Firefox as their default browser
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ipprotection-summer-promo-offramp-generic-description-default-browser-users-no-upgrade = Pre väčšie súkromie využite { $maxUsage } GB a až 20 ďalších lokalít, aby bolo pri prehliadanie webu vás ťažšie vysledovať.
+ipprotection-summer-promo-offramp-generic-description-default-browser-users-no-upgrade = Pre väčšie súkromie využite { $maxUsage } GB a až 20 ďalších lokalít, aby vás bolo pri prehliadaní webu ťažšie vysledovať
 # Mozilla VPN subscriber summer promo offramp message
 # Message shown to current subscribers of Mozilla VPN
 # Refers to subscribers now receiving unlimited bandwidth and more locations in the Firefox built-in VPN
@@ -97,7 +97,7 @@ ipprotection-site-settings-callout-button = Rozumiem
 ## Location selection callout
 
 ipprotection-location-selection-callout-title = Novinka: Zmeňte svoju polohu
-ipprotection-location-selection-callout-description-1 = Vstavaná sieť VPN od <a data-l10n-name="learn-more-vpn">{ -brand-product-name(case: "gen") }</a> vám umožňuje vybrať si z niekoľkých rôznych lokalít pre vaše prehliadanie. Alebo vám vyberieme pre vás tú najrýchlejšiu.
+ipprotection-location-selection-callout-description-1 = Vstavaná sieť VPN od <a data-l10n-name="learn-more-vpn">{ -brand-product-name(case: "gen") }</a> vám umožňuje vybrať si z niekoľkých rôznych lokalít pre vaše prehliadanie. Alebo vám vyberieme tú najrýchlejšiu.
 ipprotection-location-selection-callout-primary-button = Vyskúšajte to
 ipprotection-location-selection-callout-secondary-button = Zavrieť
 
@@ -319,7 +319,7 @@ ipprotection-bandwidth-upgrade-text = Vyberte si lokalitu VPN a pridajte ochranu
 ip-protection-bandwidth-warning-infobar-message-75 = <strong>Blížite sa k vyčerpaniu limitu VPN.</strong> Zostáva vám { $usageLeft } GB. Vaše dáta sa vynulujú začiatkom budúceho mesiaca.
 # Variables
 #   $usageLeft (string) - The amount of data a user has left in a month (in GB)
-ip-protection-bandwidth-warning-infobar-message-90 = <strong>Takmer máte minulé dáta VPN.</strong> Zostáva vám { $usageLeft } GB. Keď ich všetky miniete, vaša VPN sa pozastaví, kým sa vaše dáta nevynulujú v prvý deň nasledujúceho mesiaca.
+ip-protection-bandwidth-warning-infobar-message-90 = <strong>Takmer ste minuli dáta VPN.</strong> Zostáva vám { $usageLeft } GB. Keď ich všetky miniete, vaša VPN sa pozastaví, kým sa vaše dáta nevynulujú v prvý deň nasledujúceho mesiaca.
 # Variables
 #   $usageLeft (number) - The amount of data a user has left in a month (in MB)
 ip-protection-bandwidth-warning-infobar-message-90-mb = <strong>Takmer ste minuli dáta VPN.</strong> Zostáva vám { $usageLeft } MB. Keď ich všetky miniete, vaša VPN sa pozastaví, kým sa vaše dáta nevynulujú v prvý deň nasledujúceho mesiaca.
