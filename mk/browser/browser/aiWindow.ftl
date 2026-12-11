@@ -337,10 +337,90 @@ aiwindow-feedback-reason-harmful-or-offensive = Штетно или навред
 aiwindow-feedback-reason-other = Друго
 aiwindow-feedback-preview-report = Прикажи ги деталите за разговорот
 aiwindow-feedback-preview-report-with-page = Прикажи ги деталите за разговорот и страницата
+aiwindow-feedback-include-page-content = Споделете ги страниците наведени во овој разговор
+
+## Smart Window ai-chat-grid
+
+aiwindow-ai-chat-grid-view-controls =
+    .aria-label = Промени го распоредот на приказот
+aiwindow-ai-chat-grid-list-view =
+    .aria-label = Режим на префрлање: преглед во вид на список
+    .tooltiptext = Преглед во вид на список
+aiwindow-ai-chat-grid-grid-view =
+    .aria-label = Режим на префрлање: преглед во вид на мрежа
+    .tooltiptext = Преглед во вид на мрежа
+
+## Smart Window new-tab conversation starters
+## These are short suggested user queries used to prompt the AI assistant when clicked on.
+## They then become the first message in the conversation.
+## When localizing, please write them as short instructions a user would give to an assistant.
+## They should also be concise and direct, but not at the expense of losing meaning.
+
+aiwindow-starter-writing-first-draft = Напиши прв нацрт
+aiwindow-starter-writing-improve = Подобри го пишувањето
+aiwindow-starter-writing-proofread = Провери правопис на пораката
+aiwindow-starter-planning-simplify = Поедностави тема
+aiwindow-starter-planning-brainstorm = Предложи идеи
+aiwindow-starter-planning-plan = Помогни во планирање
+aiwindow-starter-browsing-history = Најди јазичиња во историја
+aiwindow-starter-browsing-summarize = Резимирај јазичиња
+aiwindow-starter-browsing-compare = Спореди јазичиња
+
+## Conversation Starter Scroll Buttons
+## Scrolls the conversation-starter pill row toward its start/end.
+
+aiwindow-starter-scroll-start =
+    .aria-label = Лизгај назад
+    .tooltiptext = Лизгај назад
+aiwindow-starter-scroll-end =
+    .aria-label = Лизгај напред
+    .tooltiptext = Лизгај напред
+# Dismisses a "pick up where you left off" resume-activity suggestion pill.
+# Variables:
+#   $text (String) - The suggestion headline being dismissed
+aiwindow-starter-dismiss =
+    .aria-label = Отфрли { $text }
+    .title = Отфрли { $text }
+
+## Single-page onboarding
+
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    Работи покрај тебе за да помогне.
+    Планирајте, спореувајте, истражувајте и друго.
+smartwindow-onboarding-title = Направи го свој
+smartwindow-onboarding-subtitle = Поставете го { -smart-window-brand-name } како што сакате. Правете промени во секое време во поставките.
+smartwindow-onboarding-model-label = Изберете го ВИ модел
+smartwindow-onboarding-model-description = Моделот овозможува разговори и дејства во { -smart-window-brand-name }.
+smartwindow-onboarding-model-auto = Автоматски
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = Препорачан
+smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } го избира најдобриот модел за вашата задача
+smartwindow-onboarding-model-mistral-description = Добар ако разговарате и сурфате во повеќе јазици
+smartwindow-onboarding-model-gemini-description = Брзи одговори кога се движите брзо
+smartwindow-onboarding-memories-label = Одлучете како { -smart-window-brand-name } учи за вас
+smartwindow-onboarding-memories-description = { -smart-window-brand-name } може да учи од вашите разговори, прелистување или од двете за да создаде меморија. Меморијата се користи за да се персонализира вашето искуство со текот на времето.
+smartwindow-onboarding-memories-both = Разговори и прелистување
+smartwindow-onboarding-memories-browsing = Само прелистување
+smartwindow-onboarding-memories-chats = Само разговори
+smartwindow-onboarding-memories-none = Не учи од активноста
+smartwindow-onboarding-memories-both-description = Разговори во { -smart-window-brand-name }, прелистување низ { -brand-short-name }
+smartwindow-onboarding-memories-browsing-description = Сурфање низ { -brand-short-name }
+smartwindow-onboarding-memories-chats-description = Разговори во { -smart-window-brand-name }
+smartwindow-onboarding-memories-none-description = Ќе видите помалку прилагодени предлози и можеби ќе треба да повторувате детали низ разговорите.
+smartwindow-onboarding-default-window =
+    .description = Користете го кога { -brand-short-name } се стартува, рестартира или отвора врски од други апликации.
+    .label = Почни во { -smart-window-brand-name }
+smartwindow-onboarding-save =
+    .label = Зачувај и оди
 
 ## Smart Form Fill
 ## Generates values for form fields from one or more sources, which are tabs
 ## selected by the user.
 
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Пополнете од извори
+ai-smart-form-fill-autocomplete-loading = Се вчитува
 ai-smart-form-fill-suggested-tabs-heading = Предложени јазичиња
 ai-smart-form-fill-other-tabs-heading = Други јазичиња
