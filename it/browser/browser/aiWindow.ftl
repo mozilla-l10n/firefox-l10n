@@ -423,6 +423,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Apri pagine relative a questo modulo
 ai-smart-form-fill-close-review-button =
     .label = Chiudi
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } sorgente
+       *[other] { $count } sorgenti
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -433,12 +440,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Modifica fonti
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Modifica fonti
+ai-smart-form-fill-saved-addresses-heading = Indirizzi salvati
 ai-smart-form-fill-suggested-tabs-heading = Schede suggerite
 ai-smart-form-fill-other-tabs-heading = Altre schede
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Attiva o disattiva la selezione della scheda “{ $tabTitle }”
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Seleziona o deseleziona l’indirizzo salvato “{ $address }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Annulla
 ai-smart-form-fill-accept-tab-select-button =
