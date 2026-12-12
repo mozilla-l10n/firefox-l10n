@@ -1087,6 +1087,9 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Web sitesi ekle
     .accesskey = W
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = Alt alan adları dahil
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
 containers-site-edit-button =

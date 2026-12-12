@@ -148,3 +148,9 @@ a11y-android-role-superscript = üst karakter
 a11y-android-heading-level = başlık düzeyi { $level }
 a11y-android-state-required = gerekli
 a11y-android-state-partially-checked = kısmen işaretlendi
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
+# The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
+a11y-key-command = Komut

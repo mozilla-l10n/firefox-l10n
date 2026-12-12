@@ -19,7 +19,7 @@ about-networking-alt-svc-alpn = ALPN
 about-networking-alt-svc-validated = Doğrulandı
 about-networking-alt-svc-ttl = TTL
 about-networking-alt-svc-origin-attributes-suffix = İzolasyon anahtarı
-about-networking-ssl-tokens = TLS jetonları
+about-networking-ssl-tokens = TLS Jetonları
 # $count (Number) - Number of cached TLS resumption tokens
 about-networking-ssl-tokens-summary-count =
     { $count ->
@@ -51,6 +51,12 @@ about-networking-ssl-tokens-partition-key = Bölüm anahtarı
 about-networking-ssl-tokens-tokens-column = Jetonlar
 about-networking-ssl-tokens-expires = Bitiş tarihi
 about-networking-ssl-tokens-certificate = Sertifika
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } jeton
+       *[other] { $count } jeton
+    }
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -107,13 +113,18 @@ about-networking-dns-lookup-button = Çözümle
 about-networking-dns-domain = Alan adı:
 about-networking-dns-lookup-table-column = IP’ler
 about-networking-dns-https-rrs-lookup-table-column = HTTPS RR’leri
-about-networking-networkid = Ağ kimliği
-about-networking-networkid-id = Ağ Kimliği
+about-networking-networkid = Ağ Kimliği
+about-networking-networkid-id = Ağ kimliği
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Bu sayfa <a data-l10n-name="about-logging-url">about:logging</a>’e taşındı.
+about-networking-ssl-tokens-show-expired =
+    .label = Süresi dolmuş jetonları göster
+about-networking-ssl-tokens-expand-tokens =
+    .label = Tüm jetonları genişlet
 
 ## Headers of the per-row table listing each token.
 
+about-networking-ssl-tokens-token-column = Jeton
 # Header of the column with the application protocol (such as h2 or h3) of the
 # connection each token is from
 about-networking-ssl-tokens-protocol-column = Protokol
@@ -129,12 +140,15 @@ about-networking-ssl-tokens-protocol-unknown = Bilinmiyor
 ## Table of the certificates stored for the TLS tokens, each once.
 
 about-networking-ssl-tokens-certs-heading = Sertifikalar
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Referanslar
 # Header of the column with the cache space each certificate takes
 about-networking-ssl-tokens-cert-size-column = Boyut
 
 ## Summary above the TLS tokens table: each "-term" message labels the
 ## messages that follow it.
 
+about-networking-ssl-tokens-summary-tokens-term = Jetonlar
 # $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
 about-networking-ssl-tokens-summary-stored-size = { $payloadLength } B
 about-networking-ssl-tokens-summary-compression-term = Sıkıştırılmış
@@ -142,6 +156,12 @@ about-networking-ssl-tokens-summary-compression-term = Sıkıştırılmış
 # $compressedLength (Number) - Total compressed size in bytes across all tokens
 about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
 about-networking-ssl-tokens-summary-certs-term = Sertifikalar
+# $references (Number) - Number of times tokens use a stored certificate
+about-networking-ssl-tokens-summary-certs-references =
+    { $references ->
+        [one] { $references } referans
+       *[other] { $references } referans
+    }
 about-networking-ssl-tokens-summary-capacity-term = Önbellek
 # $used (Number) - Cache size currently in use, in kilobytes
 # $capacity (Number) - Total cache capacity, in kilobytes
