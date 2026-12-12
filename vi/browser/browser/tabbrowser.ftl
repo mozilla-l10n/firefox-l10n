@@ -423,6 +423,9 @@ tab-note-preview-edit-icon =
 tab-note-preview-expand = Xem thêm
 tab-note-panel-add-note-new-badge =
     .label = Mới
+# Shown in the tab hover preview when this tab's contents are being captured
+# by a screen sharing session, for example in a video call.
+tab-preview-is-being-shared = Thẻ này đang được chia sẻ
 # Displayed within the tab note edit dialog box when the user has entered more
 # characters than are allowed.
 # Variables:
