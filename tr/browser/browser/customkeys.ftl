@@ -66,6 +66,8 @@ customkeys-category-split-view =
 customkeys-split-view-add-split-view = Ayrık görünüm ekle
 # Separate is a verb
 customkeys-split-view-separate-split-view = Ayrık görünümden çıkar
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Ayrık görünüm sekmelerini tersine çevir
 customkeys-split-view-close-tabs-split-view = Ayrık görünüm sekmelerini kapat
 customkeys-category-navigation-2 =
     .heading = Gezinme

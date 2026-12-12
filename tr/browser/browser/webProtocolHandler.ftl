@@ -16,7 +16,7 @@ protocolhandler-never-allow-button =
 protocolhandler-add-handler-message = “{ $host }” uygulaması { $protocol } bağlantılarını açmak üzere eklensin mi?
 protocolhandler-add-handler-button =
     .label = Uygulamayı ekle
-    .accesskey = e
+    .accesskey = U
 
 ## Variables:
 ##  $url (String): The url of a webmailer, but only its full domain name.

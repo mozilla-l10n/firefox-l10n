@@ -9,10 +9,10 @@
 
 browser-neterror-short-desc-redirect-loop = { -brand-short-name } noteica, ka serveris pārvirza šīs adreses pieprasījumu tādā veidā, kas nekad netiks pabeigts.
 browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } nezina, kā sazināties ar serveri.
-browser-neterror-short-desc-net-reset = Nav datu - savienojums ar serveri tika pārtraukts lapas ielādes laikā.
-browser-neterror-short-desc-net-offline = { -brand-short-name } šobrīd ir bezsaistes režīmā un nevar atvērt šo lapu.
-browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } ir konfigurēts tā, lai izmantotu starpniekserveri, kuru nevar atrast.
-browser-neterror-short-desc-proxy-connect-failure = Konfigurācija liek { -brand-short-name } izmantot starpniekserveri, bet serveris atsaka savienojumus.
+browser-neterror-short-desc-net-reset = Savienojums ar serveri tika atiestatīts lapas ielādes laikā.
+browser-neterror-short-desc-net-offline = { -brand-short-name } šobrīd ir bezsaistes režīmā un nevar pārlūkot tīmekli.
+browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } ir konfigurēts izmantot starpniekserveri, kuru nevar atrast.
+browser-neterror-short-desc-proxy-connect-failure = Konfigurācija liek { -brand-short-name } izmantot starpniekserveri, kas atsaka savienojumu izveidi.
 
 ## Short descriptions of page load errors
 ## Variables:
