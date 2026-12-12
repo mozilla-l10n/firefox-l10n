@@ -45,6 +45,7 @@ protections-close-button2 =
     .aria-label = Bağla
     .title = Bağla
 mobile-app-title = Reklam izləyicilərini daha çox cihazda əngəlləyin
+mobile-app-card-content = Reklam izləyicilərinə qarşı daxili qorumaya sahib mobil brauzeri istifadə edin.
 
 ## The title attribute is used to display the type of protection.
 ## The aria-label is spoken by screen readers to make the visual graph accessible to blind users.

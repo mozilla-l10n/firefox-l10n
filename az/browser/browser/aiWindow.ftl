@@ -47,6 +47,14 @@ smartbar-placeholder-hint-1 = Son vərəqlərdən bəhs etmək üçün @ işarə
 smartbar-placeholder-hint-2 = İstədiyinizi soruşun...
 smartbar-placeholder-hint-3 = Veb ünvanı daxil elə…
 
+## Mentions
+
+smartbar-mentions-list-recent-tabs-label = Son vərəqlər
+
+## Website Chip
+
+aiwindow-website-chip-history-deleted = Tarixçə silindi
+
 ## Firstrun onboarding
 
 aiwindow-firstrun-back-button = Geri

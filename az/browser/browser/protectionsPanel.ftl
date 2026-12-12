@@ -16,6 +16,8 @@ protections-popup-footer-protection-label-standard = Standart
 # The text a screen reader speaks when focused on the info button.
 protections-panel-etp-more-info =
     .aria-label = Artırılmış İzlənmə Qoruması haqqında daha çox məlumat
+protections-panel-etp-on-header = Artırılmış İzlənmə Qoruması bu sayt üçün açıqdır.
+protections-panel-etp-off-header = Artırılmış İzlənmə Qoruması bu sayt üçün söndürülüb.
 
 ##
 
