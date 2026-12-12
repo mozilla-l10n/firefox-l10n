@@ -154,6 +154,10 @@ neterror-dns-not-found-trr-unknown-problem = Neočekivani problem.
 
 neterror-file-not-found-filename = Provjeri ime datoteke (korištenje velikih i malih slova ili druge greške pri tipkanju).
 neterror-file-not-found-moved = Provjeri, je li datoteka premještena, preimenovana ili izbrisana.
+# Variables:
+#   $path (String) - Path of the local file that could not be found.
+neterror-file-not-found-intro = { -brand-short-name } ne može pronaći datoteku na <strong>{ $path }</strong>. Datoteka ne postoji ili je putanja neispravna.
+neterror-file-not-found-what-can-you-do = Ako si adresu upisao/la ručno, provjeri ima li grešaka u pisanju velikih slova ili tipografskih grešaka u imenu datoteke ili putanji. Ako slijediš spremljenu oznaku ili poveznicu, datoteka je možda premještena, preimenovana ili izbrisana od kad je spremljena. Pokušaj je pronaći koristeći upravljač datoteka ili nedavne pretrage.
 neterror-access-denied = Možda je uklonjena, premještena ili dozvole za datoteku spriječavaju pristup.
 neterror-unknown-protocol = Možda je potrebno instalirati jedan drugi program za otvaranje ove adrese.
 neterror-redirect-loop = Uzrok tome može biti isključivanje ili odbijanje primanja kolačića.

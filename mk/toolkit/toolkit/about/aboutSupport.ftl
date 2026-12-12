@@ -109,14 +109,33 @@ graphics-failure-log-title = Дневник на грешки
 graphics-gpu1-title = GPU #1
 graphics-gpu2-title = GPU #2
 graphics-decision-log-title = Дневник на одлуки
+graphics-crash-guards-title = Оневозможување на особеностите заштита од рушење
+graphics-workarounds-title = Заобиколни решенија
+graphics-device-pixel-ratios = Сооднос на пиксели на уред на прозорец
+# Windowing system in use on Linux (e.g. X11, Wayland).
+graphics-window-protocol = Протокол на прозорец
+# Desktop environment in use on Linux (e.g. GNOME, KDE, XFCE, etc).
+graphics-desktop-environment = Околина на работната површина
+place-database-title = База на податоци за места
+place-database-stats = Статистика
+place-database-stats-show = Прикажи статистика
+place-database-stats-hide = Скриј статистика
+place-database-stats-entity = Ентитет
+place-database-stats-count = Број
+place-database-stats-size-kib = Големина (KiB)
+place-database-stats-size-perc = Големина (%)
 place-database-stats-efficiency-perc = Ефикасност (%)
 place-database-stats-sequentiality-perc = Секвенцијалност (%)
 place-database-integrity = Интегритет
 place-database-verify-integrity = Потврди интегритет
 place-database-last-idle-maintenance-data = Датум на последно одржување во мирување
+# Vacuum refers to a type of database maintenance process
+place-database-last-vacuum-date = Последен датум на чистење
+place-database-last-integrity-corruption-date = Последен датум на корупција на интегритетот
 a11y-title = Пристапност
 a11y-activated = Активирана
 a11y-force-disabled = Сопри пристапност
+a11y-handler-used = Користен е управувач за пристапност
 library-version-title = Верзија на библиотеката
 copy-text-to-clipboard-label = Копирај го текстот
 copy-raw-data-to-clipboard-label = Копирај ги сировите податоци
