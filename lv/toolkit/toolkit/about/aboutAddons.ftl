@@ -457,13 +457,13 @@ recommended-theme-1 = Jūtaties radoši? <a data-l10n-name="link">Izveidojiet sa
 
 ## Page headings
 
-extension-heading = Pārvaldiet savus paplašinājumus
-theme-heading = Pārvaldiet savas motīvus
-plugin-heading = Pārvaldiet savus spraudņus
-dictionary-heading = Pārvaldiet savas vārdnīcas
+extension-heading = Paplašinājumu pārvaldīšana
+theme-heading = Tēmu pārvaldīšana
+plugin-heading = Spraudņu pārvaldīšana
+dictionary-heading = Vārdnīcu pārvaldīšana
 locale-heading = Pārvaldīt valodas
-updates-heading = Pārvaldiet savus atjauninājumus
-sitepermission-heading = Pārvaldiet savas vietnes atļaujas
+updates-heading = Atjauninājumu pārvaldīšana
+sitepermission-heading = Vietņu atļauju pārvaldīšana
 discover-heading = Personalizējiet savu { -brand-short-name }
 shortcuts-heading = Pārvaldīt paplašinājumu saīsnes
 default-heading-search-label = Atrast vairāk papildinājumu
@@ -540,7 +540,7 @@ mlmodel-speech-recognition = { -brand-short-name } izmanto to ierīcē esošai r
 addon-category-mlmodel = Ierīcē iebūvētais MI
 addon-category-mlmodel-title =
     .title = Ierīcē iebūvētais MI
-mlmodel-heading = Pārvaldiet ierīcē esošos MI modeļus
+mlmodel-heading = Ierīcē esošo MI modeļu pārvaldīšana
 mlmodel-description = Dažas { -brand-short-name } iespējas un paplašinājumus darbina MI modeļi, kas vietēji darbojas ierīcē. Šī pieeja aizsargā privātumu un daudzos gadījumos paātrina veiktspēju. <a data-l10n-name="learn-more">Uzzināt vairāk</a>
 # Label for button that when clicked removed local model
 mlmodel-remove-addon-button =

@@ -58,7 +58,7 @@ mobile-app-title = Liegt reklāmu izsekotājus vairākās ierīcēs
 mobile-app-card-content = Izmanto mobilo pārlūku ar iebūvētu aizsardzību pret izsekošanu reklāmās.
 mobile-app-links = { -brand-product-name } Pārlūks operētājsistēmām <a data-l10n-name="android-mobile-inline-link">Android</a> un <a data-l10n-name="ios-mobile-inline-link">iOS</a>
 lockwise-title = Nekad vairs neaizmirstiet paroli
-passwords-title-logged-in = Pārvaldiet jūsu paroles
+passwords-title-logged-in = Pārvaldi savas paroles
 passwords-header-content = { -brand-product-name } droši glabā jūsu paroles jūsu pārlūkprogramma.
 lockwise-header-content-logged-in = Droši glabā un vienādo savas paroles visās savās ierīcēs!
 protection-report-passwords-save-passwords-button = Saglabāt paroles
