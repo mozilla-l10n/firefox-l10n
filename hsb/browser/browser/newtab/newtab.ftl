@@ -1934,6 +1934,12 @@ newtab-seasonal-wallpaper-callout-winter-message = Wubjerće swoju naladu za zas
 # "A splash of summer" means a bright, cheerful bit of summer. The water image
 # isn’t important; the meaning is.
 newtab-seasonal-wallpaper-callout-summer-header = Nowe pozadkowe wobrazy přidych lěća přinjesu
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Wubjerće, w kotrej naledźe słónco tankujeće abo nowe lěto zazwonjeće.
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = Pozadkowe wobrazy wuslědźić
 
