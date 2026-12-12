@@ -178,6 +178,7 @@ perftools-presets-web-developer-description = Dopórucone pśednastajenje za pyt
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = Dopórucone pśednastajenje za profilěrowanje { -brand-shorter-name }
 perftools-presets-benchmark-label = Benchmark
+perftools-presets-benchmark-description = Pśednastajenja za analyzu wugbaśa { -brand-shorter-name } pla benchmarkow kaž na pśikład speedometer, z niskim pśeśěženim.
 perftools-presets-graphics-label = Grafika
 perftools-presets-graphics-description = Pśednastajenje za wuslěźenje zmólkow grafiki w { -brand-shorter-name }.
 perftools-presets-media-label = Medije

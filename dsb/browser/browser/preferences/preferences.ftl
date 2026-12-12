@@ -315,7 +315,11 @@ containers-delete-alert-msg-with-tabs =
         [few] { -brand-short-name } { $tabCount } rejtariki zacynijo, kótaryž jo w toś tom kontejnerje wócynjony, a wulašujo jogo cookieje a sedłowe daty. Wótzjawiju was wót sedłow, kótarež sćo tam wužywał.
        *[other] { -brand-short-name } { $tabCount } rejtarikow zacynijo, kótaryž jo w toś tom kontejnerje wócynjony, a wulašujo jogo cookieje a sedłowe daty. Wótzjawiju was wót sedłow, kótarež sćo tam wužywał.
     }
+containers-delete-alert-msg = { -brand-short-name } cookieje a sedłowe daty toś togo kontejnera wulašujo. Wótzjawjaju was wót sedłow, kótarež sćo tam wužywali.
 containers-delete-alert-ok-button = Lašowaś
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Historija pśeglědowanja z toś togo kontejnera zwenka kontejnerow wóstawaju, snaźkuli se rozsuźujośo, je wulašowaś.
 # Checkbox in the dialog shown before deleting a container. When unchecked, the
 # history of the container is kept and moved outside of any container.
 # Variables:
@@ -2327,6 +2331,8 @@ preferences-doh-heuristic-browser-parent = Źiśece šćitne zareglowanje jo zm�
 preferences-doh-heuristic-policy = { -brand-short-name } se pśez wašu organizaciju zastoj.
 preferences-doh-heuristic-vpn = VPN se wužywa.
 preferences-doh-heuristic-proxy = Proksy se wužywa.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Waš system ma pšawidła w tabeli směrnicow za rozpušćenje mjenjow.
 
 ## Connection and software security section
 
