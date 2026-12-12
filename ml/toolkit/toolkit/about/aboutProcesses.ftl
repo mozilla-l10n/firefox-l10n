@@ -46,6 +46,9 @@ about-processes-thread-name-and-id = { $name }
 # Variables:
 #   $name (String) The name of the tab (typically the title of the page, might be the url while the page is loading).
 about-processes-tab-name = ടാബു് : { $name }
+# Bulk-action bar button: closes every selected tab.
+about-processes-bulk-close-tabs =
+    .label = അടയ്ക്കുക
 
 ## Displaying CPU (percentage and total)
 ## Variables:

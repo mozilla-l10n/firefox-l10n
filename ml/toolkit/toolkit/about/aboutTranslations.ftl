@@ -7,6 +7,9 @@ about-translations-title = { -brand-short-name } മൊഴിമാറ്റങ�
 # The brief description of the Translations functionality on the page.
 about-translations-description = താങ്ങളുടെ സ്വകാര്യത മാനിക്കുന്ന ഉടനടി മൊഴിമാറ്റങ്ങൾ
 about-translations-learn-more-link = കൂടുതല്‍ അറിയുക
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = { -brand-short-name } മൊഴിമാറ്റങ്ങൾ അടയ്ക്കുക
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = ഈ ഉപകരണത്തിൽ മൊഴിമാറ്റൽവ്യവസ്ഥ ലഭ്യമല്ല

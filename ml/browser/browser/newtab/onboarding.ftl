@@ -272,3 +272,7 @@ restored-from-backup-error-primary-button = അടയ്ക്കുക
 ## A screen shown to users during the onboarding process that asks them two qualifying questions about their use of the browser
 
 onboarding-personalization-motivation-other-option = മറ്റുള്ളവ
+
+## Smart Window Sidebar Auto-Open Pref
+
+smartwindow-sidebar-auto-open-callout-accept = അതെ, അടച്ചിടുക

@@ -39,6 +39,7 @@ download-ui-cancel-downloads-ok =
         [1] 1 ഡൌണ്‍ലോഡ്‌ റദ്ദുചെയ്യുക
        *[other] { $downloadsCount } ഡൌണ്‍ലോഡുകള്‍ റദ്ദുചെയ്യുക
     }
+download-ui-confirm-private-browsing-button = ജാലകം അടയ്ക്കുക
 
 ##
 

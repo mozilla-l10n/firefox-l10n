@@ -68,6 +68,26 @@ sidebar-context-menu-close-remote-tab2 =
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName }-ൽ ടാബു് അടയ്ക്കുക
 
+## Labels for sidebar open tabs context menu items
+
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab =
+    .label = ടാബ് അടയ്ക്കുക
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = ടാബു് അടയ്ക്കുക
+    .accesskey = അ
+
+## Labels for the open tabs hover preview
+
+# Tooltip for the button that closes a tab from the Open Tabs hover preview.
+# Variables:
+#   $tabTitle (String) - Title of tab being closed
+sidebar-opentabs-preview-close-tab =
+    .title = { $tabTitle } അടയ്ക്കുക
+
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =

@@ -74,6 +74,11 @@ menu-file-close-tab =
            *[other] { $tabCount } ടാബുകളെ അടയ്ക്കുക
         }
     .accesskey = അ
+# Replaces menu-file-close-tab in a window that can only ever hold one tab,
+# such as a popup, where closing the tab closes the window.
+menu-file-close =
+    .label = അടയ്ക്കുക
+    .accesskey = അ
 menu-file-close-window =
     .label = ജാലകം അടയ്ക്കുക
     .accesskey = d

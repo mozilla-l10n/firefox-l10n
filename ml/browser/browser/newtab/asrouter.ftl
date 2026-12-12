@@ -284,6 +284,14 @@ windows-10-eos-sync-callout-get-started-button = തുടങ്ങാം
 set-default-menu-message-primary-button = തനിമട്ടാക്കുക
 set-default-menu-message-primary-button-variant = പ്രാഥമിക അന്വേഷിയന്ത്രമാക്കുക
 
+## Firefox launch options spotlight
+##
+## Shown as a spotlight prompt on browser close or launch, offering
+## launch-on-login, taskbar pinning, and session restore.
+
+# Primary button on the browser-close prompt
+launch-options-spotlight-primary-button-close = { -brand-short-name }-നെ കരുതിവയ്ക്കുകയും അടയ്ക്കുകയും ചെയ്യുക
+
 ## Refresh Firefox infobar
 ##
 ## Shown at startup when the profile has not been used in over 60 days, or when

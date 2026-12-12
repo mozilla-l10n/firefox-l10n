@@ -23,7 +23,37 @@ tabbrowser-close-tabs-button =
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
+# The singular form is not considered since this string is used only for multiple tabs.
+# Variables:
+#   $tabCount (Number): The number of tabs that will be closed.
+tabbrowser-confirm-close-tabs-title =
+    { $tabCount ->
+        [one] { $tabCount } ടാബുകൾ അടയ്ക്കണോ?
+       *[other] { $tabCount } ടാബുകൾ അടയ്ക്കണോ?
+    }
 tabbrowser-confirm-close-tabs-button = റ്റാബുകള്‍ അടയ്ക്കുക
+
+## Confirmation dialog when quitting using the menu and multiple windows are open.
+
+# The forms for 0 or 1 items are not considered since this string is used only for
+# multiple windows.
+# Variables:
+#   $windowCount (Number): The number of windows that will be closed.
+tabbrowser-confirm-close-windows-title =
+    { $windowCount ->
+        [one] { $windowCount } ജാലകങ്ങളും അടയ്ക്കണോ?
+       *[other] { $windowCount } ജാലകങ്ങളും അടയ്ക്കണോ?
+    }
+tabbrowser-confirm-close-windows-button =
+    { PLATFORM() ->
+        [windows] അടച്ചു പുറത്തുകടക്കുക
+       *[other] അടച്ചു പുറത്തുകടക്കുക
+    }
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-tab-only-button = നിലവിലെ ടാബു് അടയ്ക്കുക
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -139,6 +169,8 @@ tab-context-move-tab-to-group =
            *[other] ടാബുക്കൂട്ടത്തിലേക്കു് ടാബിനെ ചേൎക്കുക
         }
     .accesskey = ക
+tab-context-move-tab-to-group-saved-groups =
+    .label = അടച്ച ടാബുകൂട്ടങ്ങൾ
 tab-group-editor-action-new-tab =
     .label = കൂട്ടത്തിൽ പുതിയ ടാബു്
 tab-group-editor-action-new-window =
@@ -197,3 +229,8 @@ tab-note-editor-button-cancel =
     .accesskey = റ
 tab-note-panel-add-note-new-badge =
     .label = പുതിയതു്
+
+## Manage Split View (icon in the address bar & three-dot menu in the footer)
+
+split-view-menuitem-close-both-tabs =
+    .label = രണ്ടു ടാബും അടയ്ക്കുക

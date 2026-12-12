@@ -82,10 +82,16 @@ move-to-end =
 move-to-new-window =
     .label = പുതിയ ജാലകത്തിലേക്ക് നീക്കുക
     .accesskey = W
+tab-context-close-multiple-tabs =
+    .label = ഒന്നിന്മേൽ ടാബുകൾ അടയ്ക്കുക
+    .accesskey = അ
 # Sub-menu label in context menu with different options to close multiple tabs (e.g. close to right, left, etc.).
 tab-context-close-multiple-tabs2 =
     .label = ഒന്നിന്മേൽ അടയ്ക്കുക
     .accesskey = ഒ
+tab-context-close-duplicate-tabs =
+    .label = ഇരട്ടിയായ ടാബുകൾ അടയ്ക്കുക
+    .accesskey = ഇ
 tab-context-close-duplicate-tabs2 =
     .label = ഈ ടാബിന്റെ തനിപ്പകൎപ്പുകൾ അടയ്ക്കുക
     .accesskey = അ
@@ -102,6 +108,8 @@ tab-context-new-tab-open-vertical =
 tab-context-new-group =
     .label = പുതിയ കൂട്ടം
     .accesskey = ക
+tab-context-add-tab-to-group-closed-groups =
+    .label = അടച്ച ടാബുകൂട്ടങ്ങൾ
 
 ## Variables:
 ##  $tabCount (Number): the number of tabs that are affected by the action.
@@ -122,6 +130,14 @@ tab-context-close-n-tabs =
            *[other] { $tabCount } ടാബുകളെ അടയ്ക്കുക
         }
     .accesskey = അ
+tab-context-close-n-tabs2 =
+    .label =
+        { $tabCount ->
+            [1] അടയ്ക്കുക
+            [one] { $tabCount } ടാബുകളും അടയ്ക്കുക
+           *[other] { $tabCount } ടാബുകളും അടയ്ക്കുക
+        }
+    .accesskey = ട
 tab-context-move-tabs =
     .label =
         { $tabCount ->
