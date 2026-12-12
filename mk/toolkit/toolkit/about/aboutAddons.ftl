@@ -270,6 +270,9 @@ colorway-removal-notice-button = Земи ажурирани теми со бо�
 # This notice is only visible on Windows.
 forced-colors-theme-notice =
     .message = Поставките за контраст на Windows ги заменуваат темите на { -brand-short-name }. Исклучете ги овие поставки за да користите теми во { -brand-short-name }.
+# Message-bar notice shown in the about:addons themes list view after users opt in into the Smart Window mode.
+smartwindow-themes-notice =
+    .message = { -smart-window-brand-name } има свои вградени светли и темни теми кои ги следат поставките на вашиот систем.
 privacy-policy = Политика за приватност
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -323,6 +326,8 @@ release-notes-addon-button = Белешки за изданието
 permissions-addon-button = Дозволи
 extension-enabled-heading = Овозможено
 extension-disabled-heading = Оневозможено
+theme-enabled-heading2 =
+    .heading = Активна тема
 theme-disabled-heading3 =
     .heading = Снимени теми
 theme-enabled-heading = Овозможено
@@ -604,6 +609,11 @@ themes-mode =
 # Heading for the in-product themes picker section in about:addons
 aboutaddons-themes-picker-heading =
     .heading = Теми за { -brand-product-name }
+# Heading for the section of the themes picker listing the classic themes
+# (a selection of official Firefox themes from previous Firefox releases,
+# for users who prefer a gradient-free look).
+aboutaddons-classic-themes-heading =
+    .heading = Класични теми
 # Show more / show less button at the bottom of the themes picker
 aboutaddons-themes-picker-see-more = Прикажи повеќе
 aboutaddons-themes-picker-see-less = Прикажи помалку

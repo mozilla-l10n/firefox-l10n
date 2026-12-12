@@ -5,6 +5,8 @@
 about-pdf-title = { -brand-short-name } уредувач на PDF
 about-pdf-header = { -brand-short-name } PDF
 about-pdf-tagline = Бесплатна алатка за читање, спојување, потпишување, коментирање и друго — со вградена приватност
+about-pdf-features-cta =
+    .label = Истражи алатки за PDF
 about-pdf-dropzone =
     .title = Спуштете PDF-датотека тука за почеток или притиснете Enter
 about-pdf-dropzone-hint = Спуштете PDF-датотека тука за да започнете
@@ -22,3 +24,18 @@ about-pdf-set-default =
     .label = Постави како основен
 about-pdf-dismiss =
     .label = Отфрли
+
+## The about:pdf#features page.
+
+about-pdf-features-header = { -brand-short-name } алатки за PDF
+about-pdf-features-intro = Читајте, означувајте и потпишувајте PDF датотеки таму каде што сурфате. Едноставно е, бесплатно и приватно.
+about-pdf-features-back =
+    .label = Назад
+about-pdf-feature-organize-heading = Организирај страници
+about-pdf-feature-organize-description = Променете редослед, отстранете, спојете и извезете страници.
+about-pdf-feature-signatures-heading = Сними потписи
+about-pdf-feature-signatures-description = Креирајте повеќе потписи и додадете ги во формулари.
+about-pdf-feature-comments-heading = Додај белешки
+about-pdf-feature-comments-description = Оставете коментари и потсетници додека читате.
+about-pdf-feature-annotate-heading = Означете PDF датотеки
+about-pdf-feature-annotate-description = Додај текст, нагласувања и цртежи.
