@@ -71,6 +71,8 @@ certificate-viewer-timestamp = Dấu thời gian
 certificate-viewer-value = Giá trị
 certificate-viewer-version = Phiên bản
 certificate-viewer-business-category = Hạng mục kinh doanh
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Chức danh
 certificate-viewer-subject-name = Tên chủ đề
 certificate-viewer-issuer-name = Tên nhà cung cấp
 certificate-viewer-validity = Tính hiệu lực
