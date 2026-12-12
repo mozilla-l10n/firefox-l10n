@@ -136,6 +136,11 @@ a11y-title = Пристапност
 a11y-activated = Активирана
 a11y-force-disabled = Сопри пристапност
 a11y-handler-used = Користен е управувач за пристапност
+a11y-instantiator = Стартувач на пристапност
+pdfjs-title = PDF читач
+# PDF.js is the name of the project, leave it unchanged.
+pdfjs-version = Верзија на PDF.js
+pdfjs-enabled = Овозможено
 library-version-title = Верзија на библиотеката
 copy-text-to-clipboard-label = Копирај го текстот
 copy-raw-data-to-clipboard-label = Копирај ги сировите податоци

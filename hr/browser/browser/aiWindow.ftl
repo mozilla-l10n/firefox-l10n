@@ -74,6 +74,7 @@ smartbar-placeholder-hint-4 = Pretraži web…
 
 ## Mentions
 
+smartbar-mention-typing-placeholder = Označi karticu ili web-stranicu
 smartbar-mentions-list-no-results-label = Nema rezultata
 smartbar-mentions-list-tab-groups-label = Nedavne grupe
 smartbar-mentions-list-recent-tabs-label = Nedavne kartice
@@ -86,6 +87,7 @@ smartbar-context-menu-button =
 
 ## Website Chip
 
+aiwindow-website-chip-placeholder = Označi karticu ili web-stranicu
 aiwindow-website-chip-history-deleted = Povijest je izbrisana
 aiwindow-website-chip-remove-button =
     .aria-label = Ukloni
