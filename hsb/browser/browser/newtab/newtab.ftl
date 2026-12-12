@@ -1150,6 +1150,8 @@ newtab-wallpaper-firefox-wrexham = Wopon Wrexham AFC na čerwjenym pozadku
 
 newtab-wallpaper-firefox-seasonal-summer-light = Kit wodnjo ze słónčnymi nawočemi na płuwanskej rynce w poolu płuwa
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit w nocy ze słónčnymi nawočemi na płuwanskej rynce w poolu płuwa
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit hwižk trubi, mjeztym zo so wohnjostroj nad měšćanskej siluetu na čistym njebju zabłyšća
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit hwižk trubi, mjeztym zo wohnjostroj nad měšćanskej siluetu nócne njebjo rozswětluje
 
 ## Firefox
 
