@@ -104,3 +104,4 @@ experimental-features-resource-monitor-description = Pokazajće trochowany skła
 # Copy Clean Link
 experimental-features-copy-clean-link =
     .label = „Čisty wotkaz kopěrować“ jako standardne nastajenje za kopěrowanje nastajić
+experimental-features-copy-clean-link-description = Šmjat a přesćěhowaki awtomatisce z wašich wotkazow wotstronić, hdyž je kopěrujeće a wužiwa funkciju Čisty wotkaz kopěrować.

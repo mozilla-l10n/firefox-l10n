@@ -232,6 +232,7 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Dopórucone pśednastajenje za profilěrowanje { -brand-shorter-name }
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = Pśednastajenja za analyzu wugbaśa { -brand-shorter-name } pla benchmarkow kaž na pśikład speedometer, z niskim pśeśěženim.
 profiler-popup-presets-benchmark-label =
     .label = Benchmark
 profiler-popup-presets-graphics-description = Pśednastajenje za wuslěźenje zmólkow grafiki w { -brand-shorter-name }.

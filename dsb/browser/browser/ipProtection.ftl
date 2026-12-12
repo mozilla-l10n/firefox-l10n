@@ -128,6 +128,11 @@ ipprotection-holiday-promo-title-1 = Dostańśo njewobgranicowany VPN až do 31.
 ## Holiday Promotion Offramp Callout
 
 ipprotection-holiday-promo-offramp-title = Njewobgranicowane daty VPN se 31. januara skóńcyju
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Sćo w zjawnem WLAN abo pśi nakupowanju? Wužywajśo VPN, aby swójo pśeglědowanje priwatne wobchował. Waš mjasecny limit { $maxUsage } GB buźo zasej wót 1. februara płaśiś.
 
 ## Panel
 
