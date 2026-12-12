@@ -141,20 +141,38 @@ pdfjs-title = PDF читач
 # PDF.js is the name of the project, leave it unchanged.
 pdfjs-version = Верзија на PDF.js
 pdfjs-enabled = Овозможено
+# The annotation editor is the set of PDF editing tools (draw, add image, add
+# text, signature).
+pdfjs-enabled-annotation-editor = Уредникот за напомени е овозможен
+# XFA (XML Form Architecture) refers to Adobe’s technology for forms.
+pdfjs-enabled-xfa = Овозможени се XFA формулари
+pdfjs-open-attachments-inline = Прикажи ги PDF прилозите како дел од пораката
 library-version-title = Верзија на библиотеката
 copy-text-to-clipboard-label = Копирај го текстот
 copy-raw-data-to-clipboard-label = Копирај ги сировите податоци
 sandbox-title = Игралиште
+sandbox-sys-call-log-title = Одбиени системски повици
 sandbox-sys-call-index = #
 sandbox-sys-call-age = Пред неколку секунди
 sandbox-sys-call-pid = PID
 sandbox-sys-call-tid = TID
 sandbox-sys-call-proc-type = Вид на процес
+sandbox-sys-call-number = Системски повик
 sandbox-sys-call-args = Аргументи
+troubleshoot-mode-title = Дијагнозирај проблеми
+restart-in-troubleshoot-mode-label = Режим за решавање проблеми…
+clear-startup-cache-title = Обидете се да го исчистите кешот на стартување
+clear-startup-cache-label = Исчисти го кешот на стартување…
+startup-cache-dialog-title2 = Рестартирајте го { -brand-short-name } за да го исчисти кешот на стартување?
+startup-cache-dialog-body2 = Ова нема да ги промени вашите поставки ниту ќе ги отстрани проширувањата.
+restart-button-label = Рестартирај
 
 ## Media titles
 
+audio-backend = Аудио позадина
 max-audio-channels = Максимум канали
+sample-rate = Претпочитана стапка на семплирање
+roundtrip-latency = Доцнење на повратниот пат (стандардна девијација)
 media-title = Медиум
 media-output-devices-title = Излезни уреди
 media-input-devices-title = Влезни уреди
@@ -167,6 +185,20 @@ media-device-format = Формат
 media-device-channels = Канали
 media-device-rate = Стапка
 media-device-latency = Доцнење
+media-capabilities-title = Можности на медиумот
+media-codec-support-info = Информации за поддршка на кодек
+# List all the entries of the database.
+media-capabilities-enumerate = Попис на внесените ставки во базата на податоци
+
+## Codec support table
+
+media-codec-support-sw-decoding = Софтверско декодирање
+media-codec-support-hw-decoding = Хардверско декодирање
+media-codec-support-sw-encoding = Софтверско енкодирање
+media-codec-support-hw-encoding = Хардверско енкодирање
+media-codec-support-codec-name = Име на кодекот
+media-codec-support-supported = Поддржан
+media-codec-support-unsupported = Неподдржан
 
 ## Media Content Decryption Modules (CDM)
 ## See EME Spec for more explanation for following technical terms
