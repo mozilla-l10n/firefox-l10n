@@ -1152,6 +1152,8 @@ newtab-wallpaper-firefox-seasonal-summer-light = Kit wodnjo ze słónčnymi nawo
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit w nocy ze słónčnymi nawočemi na płuwanskej rynce w poolu płuwa
 newtab-wallpaper-firefox-seasonal-new-year-light = Kit hwižk trubi, mjeztym zo so wohnjostroj nad měšćanskej siluetu na čistym njebju zabłyšća
 newtab-wallpaper-firefox-seasonal-new-year-dark = Kit hwižk trubi, mjeztym zo wohnjostroj nad měšćanskej siluetu nócne njebjo rozswětluje
+newtab-wallpaper-firefox-seasonal-winter-light = Kit z plećenskej čapku wodnjo na liškojteho sněhoweho muža w sněze hlada
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit z plećenskej čapku w nocy na liškojteho sněhoweho muža w sněze hlada
 
 ## Firefox
 
