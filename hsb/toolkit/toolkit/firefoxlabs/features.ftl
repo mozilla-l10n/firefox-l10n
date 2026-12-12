@@ -101,3 +101,6 @@ experimental-features-tab-context-menu-description = Hladajće jednoriši kontek
 experimental-features-resource-monitor =
     .label = Resursowy monitor
 experimental-features-resource-monitor-description = Pokazajće trochowany skład a wužiće CPU za waše rajtarki direktnje w bóčnicy a wuprózdńće rajtarki, kotrež njewužiwaće, zo byšće resursy wuswobodźił. <a data-l10n-name="connect">Měnjenje dźělić</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = „Čisty wotkaz kopěrować“ jako standardne nastajenje za kopěrowanje nastajić
