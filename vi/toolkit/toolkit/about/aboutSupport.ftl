@@ -346,6 +346,7 @@ sandbox-proc-type-content = nội dung
 sandbox-proc-type-file = nội dung tập tin
 sandbox-proc-type-media-plugin = phần bổ trợ phương tiện
 sandbox-proc-type-data-decoder = bộ giải mã dữ liệu
+sandbox-proc-type-utility = tiện ích
 startup-cache-title = Bộ nhớ đệm khởi động
 startup-cache-disk-cache-path = Đường dẫn bộ nhớ đệm trên đĩa
 startup-cache-ignore-disk-cache = Bỏ qua bộ nhớ đệm trên đĩa
