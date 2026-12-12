@@ -1109,7 +1109,7 @@ containers-sites-add-button =
     .accesskey = L
 # Shown below a site in the list of site-specific containers when the
 # association also applies to its subdomains.
-containers-site-row-with-subdomains = Inklusive underdomäner
+containers-site-row-with-subdomains = Omfattar även underdomäner
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
 containers-site-edit-button =
@@ -2027,7 +2027,7 @@ notifications-option-always =
     .label = Alltid
 # The website can send notifications only while the browser is running.
 notifications-option-when-open =
-    .label = När { -brand-short-name } är öppen
+    .label = När { -brand-short-name } körs
 notifications-option-never =
     .label = Aldrig
 # The website can send notifications. Used when notifications cannot be
@@ -2042,11 +2042,11 @@ notifications-option-allow =
 ## Variables:
 ##   $site (string) - Host of the website that changed, e.g. "example.com".
 
-notifications-announce-always = { $site } inställd på Alltid
-notifications-announce-allow = { $site } inställd på Tillåt
-notifications-announce-when-open = { $site } är inställd på När { -brand-short-name } är öppen
-notifications-announce-never = { $site } satt på Aldrig
-notifications-announce-removed = { $site } har tagits bort
+notifications-announce-always = { $site } har ställts in på Alltid
+notifications-announce-allow = { $site } har ställts in på Tillåt
+notifications-announce-when-open = { $site } har ställts in på När { -brand-short-name } körs
+notifications-announce-never = { $site } har ställts in på Aldrig
+notifications-announce-removed = { $site } borttagen
 
 ## Privacy Section - Data Collection
 

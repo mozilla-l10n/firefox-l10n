@@ -363,15 +363,14 @@ sidebar-syncedtabs-tab-group-unnamed =
 # Context menu item that opens a copy of a tab group from another device in
 # this window, as a new tab group.
 sidebar-syncedtabs-context-duplicate-tab-group =
-    .label = Dubblett på denna enhet
+    .label = Duplicera på den här enheten
 # Variables:
 #   $linkCount (Number) - The number of links in the tab group.
 sidebar-syncedtabs-context-copy-tab-group-links =
     .label =
         { $linkCount ->
-            [1] Kopiera länk i grupp
-            [one] Copy { $linkCount } links in group
-           *[other] Copy { $linkCount } links in group
+            [1] Kopiera länk i gruppen
+           *[other] Kopiera { $linkCount } länkar i gruppen
         }
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.

@@ -72,7 +72,7 @@ neterror-search-cta-learn-more = Läs mer
 neterror-pref-reset = Det ser ut som nätverkets säkerhetsinställningar kan orsaka detta. Vill du att standardinställningarna ska återställas?
 # Shown in an alert dialog when a load fails and the application doesn’t
 # display an error page instead.
-neterror-alert-load-error = { -brand-short-name } kan inte ladda den här adressen.
+neterror-alert-load-error = { -brand-short-name } kunde inte läsa in den här adressen.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS

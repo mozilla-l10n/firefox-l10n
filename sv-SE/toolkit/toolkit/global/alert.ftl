@@ -15,4 +15,4 @@ notification-default-dismiss = Ignorera
 notification-settings-with-brand = { -brand-short-name } aviseringsinställningar
 # Item in the "..." menu of a Windows notification that arrived while the
 # browser was closed. Turns off notifications while the browser is closed.
-notification-disable-when-closed = Meddela mig inte när { -brand-short-name } är stängd
+notification-disable-when-closed = Visa inga aviseringar när { -brand-short-name } är stängd

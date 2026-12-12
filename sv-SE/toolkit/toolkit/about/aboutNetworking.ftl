@@ -143,7 +143,7 @@ about-networking-ssl-tokens-token-column = Token
 # connection each token is from
 about-networking-ssl-tokens-protocol-column = Protokoll
 # Header of the column with the size of each token as stored
-about-networking-ssl-tokens-stored-column = Sparad
+about-networking-ssl-tokens-stored-column = Lagrad
 # Header of the column with the space saved by compressing each token
 about-networking-ssl-tokens-compression-column = Komprimering
 # Shown in the Protocol column for a token whose connection negotiated no
@@ -173,7 +173,7 @@ about-networking-ssl-tokens-cert-size = { $size } B
 ## messages that follow it.
 
 about-networking-ssl-tokens-summary-tokens-term = Tokens
-about-networking-ssl-tokens-summary-stored-term = Sparad
+about-networking-ssl-tokens-summary-stored-term = Lagrad
 # $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
 about-networking-ssl-tokens-summary-stored-size = { $payloadLength } B
 about-networking-ssl-tokens-summary-compression-term = Komprimerad
