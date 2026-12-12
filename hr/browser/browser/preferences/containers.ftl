@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Dodaj web stranicu
+containers-site-window-edit =
+    .title = Uredi web-stranicu
 containers-site-label =
     .label = Web stranica
     .placeholder = primjer.hr
 containers-site-container-label =
     .label = Kontejner
+containers-site-include-subdomains =
+    .description = Primjer: blog.mozilla.org
+    .label = Uključi poddomene
 containers-site-dialog =
     .buttonlabelaccept = Spremi
     .buttonaccesskeyaccept = S

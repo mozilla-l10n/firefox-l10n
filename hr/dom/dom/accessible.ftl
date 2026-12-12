@@ -143,3 +143,12 @@ a11y-android-role-superscript = eksponent
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = naslov razine { $level }
 a11y-android-state-required = obavezno
+a11y-android-state-partially-checked = djelomično provjereno
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
+# The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
+a11y-key-command = Naredba
+# The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
+a11y-key-option = Opcija

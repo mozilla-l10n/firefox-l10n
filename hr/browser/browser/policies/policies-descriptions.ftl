@@ -74,6 +74,9 @@ policy-EnableTrackingProtection = Aktiviraj ili deaktiviraj blokiranje sadržaja
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Aktiviraj ili deaktiviraj proširenja za šifrirane medije i opcionalno ih zaključaj.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Deaktiviraj upozorenja na temelju datotečnih sufiksa za određene vrste datoteka na domenama.
+policy-ExtensionInstallAllowlist = ID-ovi proširenja koja su izuzeta od blokiranja svih proširenja sa zvjednicom (*) na popisu blokiranih instalacija proširenja.
+policy-ExtensionInstallBlocklist = ID-ovi proširenja koja se ne mogu instalirati. Koristi zvjezdicu (*) za blokiranje svih proširenja.
+policy-ExtensionInstallForcelist = ID-ovi proširenja koja se instaliraju automatski i koja se ne mogu deaktivirati ili ukloniti.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

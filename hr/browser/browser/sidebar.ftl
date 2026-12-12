@@ -357,6 +357,23 @@ sidebar-bookmarks-title = Zabilješke
 
 ## Labels for the synced tabs panel
 
+# Label for a tab group from another device that has no name.
+sidebar-syncedtabs-tab-group-unnamed =
+    .label = Neimenovana grupa
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = Duplikat na ovom uređaju
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] Kopiraj poveznicu u grupu
+            [one] Kopiraj { $linkCount } poveznicu u grupi
+            [few] Kopiraj { $linkCount } poveznice u grupi
+           *[other] Kopiraj { $linkCount } poveznica u grupi
+        }
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.
 # Variables:
