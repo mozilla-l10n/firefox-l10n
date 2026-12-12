@@ -315,7 +315,11 @@ containers-delete-alert-msg-with-tabs =
         [few] { -brand-short-name } { $tabCount } rajtarki začini, kotryž je w tutym kontejnerje wočinjeny, a zhaša jeho placki a sydłowe daty. Wotzjewja was wot sydłow, kotrež sće tam wužiwał.
        *[other] { -brand-short-name } { $tabCount } rajtarkow začini, kotryž je w tutym kontejnerje wočinjeny, a zhaša jeho placki a sydłowe daty. Wotzjewja was wot sydłow, kotrež sće tam wužiwał.
     }
+containers-delete-alert-msg = { -brand-short-name } placki a sydłowe daty tutoho kontejnera zhaša. Wotzjewja was wot sydłow, kotrež sće tam wužiwali.
 containers-delete-alert-ok-button = Zhašeć
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Historija přehladowanja z tutoho kontejnera zwonka kontejnerow wostawaja, chibazo so rozsudźeće, je zhašeć.
 # Checkbox in the dialog shown before deleting a container. When unchecked, the
 # history of the container is kept and moved outside of any container.
 # Variables:
