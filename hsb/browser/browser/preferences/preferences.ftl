@@ -2331,6 +2331,8 @@ preferences-doh-heuristic-browser-parent = Škitne připrawy za dźěći su zmó
 preferences-doh-heuristic-policy = { -brand-short-name } so přez wašu organizaciju rjaduje.
 preferences-doh-heuristic-vpn = VPN so wužiwa.
 preferences-doh-heuristic-proxy = Proksy so wužiwa.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Waš system ma prawidła w tabeli směrnicow za rozpušćenje mjenow.
 
 ## Connection and software security section
 
