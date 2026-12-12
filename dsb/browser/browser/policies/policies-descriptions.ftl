@@ -91,6 +91,7 @@ policy-EnableTrackingProtection = Blokěrowanje wopśimjeśa zmóžniś abo znje
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Encrypted Media Extension zmóžniś abo znjemóžniś a jo na žycenje zastajiś.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Warnowanja na zakłaźe datajoweje kóńcowki za wěste datajowe typy w domenach znjemóžniś.
+policy-ExtensionInstallAllowlist = ID rozšyrjenjow, kótarež su wót blokěrowanja wšych rozšyrjenjow pśez „*“ w lisćinje blokěrowanjow za instalěrowanje rozšyrjenjow wuwzete.
 policy-ExtensionInstallBlocklist = ID rozšyrjenjow, kótarež njedaju se instalěrowaś. Wužywajśo „*“, aby wšykne rozšyrjenja blokěrował.
 policy-ExtensionInstallForcelist = ID rozšyrjenjow, kótarež su se awtomatiski instalěrowali a njedaju se znjemóžniś abo wótwónoźeś.
 # A “locked” extension can’t be disabled or removed by the user. This policy
