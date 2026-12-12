@@ -104,3 +104,4 @@ experimental-features-resource-monitor-description = Pokažćo pówoblicony skł
 # Copy Clean Link
 experimental-features-copy-clean-link =
     .label = „Cysty wótkaz kopěrowaś“ ako standardne nastajenje za kopěrowanje nastajiś
+experimental-features-copy-clean-link-description = Cajk a pśeslědowaki awtomatiski z wašych wótkazow wótwónoźeś, gaž je kopěrujośo a wužywa funkciju Cysty wótkaz kopěrowaś.
