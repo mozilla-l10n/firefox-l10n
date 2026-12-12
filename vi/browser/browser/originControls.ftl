@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = Không thể đọc và thay đổi dữ liệu trên trang này
 origin-controls-state-quarantined = Không được phép bởi { -vendor-short-name } trên trang này
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = Tổ chức của bạn không cho phép trên trang web này
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = Không được phép bởi { -vendor-short-name } trên trang này
 origin-controls-state-always-on = Luôn luôn đọc và thay đổi dữ liệu trên trang này
 origin-controls-state-when-clicked = Cần quyền để đọc và thay đổi dữ liệu
 origin-controls-state-hover-run-visit-only = Chỉ chạy cho lần truy cập này
