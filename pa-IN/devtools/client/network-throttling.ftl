@@ -26,3 +26,4 @@ network-throttling-offline = ਆਫਲਾਈਨ
 ##   $latency (String): The latency, in milliseconds.
 
 network-throttling-profile-label = { $name } (↓ { $downloadValue }{ $downloadUnit } ↑ { $uploadValue }{ $uploadUnit } ⏲ { $latency }ms)
+network-throttling-profile-description = ਡਾਊਨਲੋਡ { $downloadValue }{ $downloadUnit }, ਅੱਪਲੋਡ { $uploadValue }{ $uploadUnit }, ਦੇਰੀ { $latency }ਮਿਲੀ-ਸਕਿੰਟ

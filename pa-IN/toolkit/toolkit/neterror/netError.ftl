@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = ਹੋਰ ਜਾਣੋ
 ##
 
 neterror-pref-reset = ਜਾਪਦਾ ਹੈ ਕਿ ਤੁਹਾਡੀ ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ ਸੈਟਿੰਗਾਂ ਇਸ ਦਾ ਕਾਰਨ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਕੀ ਤੁਸੀਂ ਡਿਫਾਲਟ ਸੈਟਿੰਗਾਂ ਨੂੰ ਬਹਾਲ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } ਇਸ ਸਿਰਨਾਵੇਂ ਨੂੰ ਲੋਡ ਨਹੀ ਕਰ ਸਕਦਾ ਹੈ।
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS

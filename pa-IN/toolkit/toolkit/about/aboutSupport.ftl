@@ -366,6 +366,7 @@ sandbox-proc-type-content = ਸਮੱਗਰੀ
 sandbox-proc-type-file = ਫ਼ਾਇਲ ਸਮੱਗਰੀ
 sandbox-proc-type-media-plugin = ਮੀਡੀਆ ਪਲੱਗਇਨ
 sandbox-proc-type-data-decoder = ਡਾਟਾ ਡੀਕੋਡਰ
+sandbox-proc-type-utility = ਵਰਤੋਂ
 startup-cache-title = ਸ਼ੁਰੂਆਤੀ ਕੈਸ਼
 startup-cache-disk-cache-path = ਡਿਸਕ ਕੈਸ਼ ਮਾਰਗ
 startup-cache-ignore-disk-cache = ਡਿਸਕ ਕੈਸ਼ ਅਣਡਿੱਠਾ ਕਰੋ

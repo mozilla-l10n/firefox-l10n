@@ -36,6 +36,17 @@ boxmodel-dimensions = { $width }×{ $height }
 ## Labels read by screen readers, to communicate the visual information of the
 ## box model in a more explicit form.
 
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+# Example: Size: Width 100, height 200
+boxmodel-size-label = ਆਕਾਰ: ਚੌੜਾਈ { $width }, ਉਚਾਈ { $height }
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+#   $position (String): The value of the CSS position property, e.g. static.
+# Example: Dimensions: Width 100, height 200, position static
+boxmodel-info-label = ਮਾਪ: ਚੌੜਾਈ { $width }, ਉਚਾਈ { $height }, ਸਥਿਤੀ { $position }
 # Label of each value of the box model that can be clicked for editing.
 # Variables:
 #   $property (String): The CSS property, e.g. margin-left.

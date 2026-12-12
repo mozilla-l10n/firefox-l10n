@@ -42,6 +42,10 @@ about-networking-ssl-tokens-summary-capacity = { $used } / { $capacity } KB ({ $
 about-networking-ssl-tokens-tokens-column = ਟੋਕਨ
 about-networking-ssl-tokens-expires = ਮਿਆਦ
 about-networking-ssl-tokens-certificate = ਸਰਟੀਫਿਕੇਟ
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $payloadLength (Number) - Total size in bytes of this row's tokens as stored, without their certificates
+about-networking-ssl-tokens-tokens-stored = { $payloadLength } B ਸਟੋਰ ਕੀਤੇ
+    .title = { $payloadLength } B
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -57,6 +61,10 @@ about-networking-ssl-tokens-new =
 about-networking-ssl-tokens-expired =
     .alt = ਮਿਆਦ ਪੁੱਗੀ
     .title = ਮਿਆਦ ਪੁੱਗੀ
+# $tokenLength (Number) - Size in bytes of the raw TLS resumption token
+# $payloadLength (Number) - Size in bytes of the token as stored, without its certificates
+about-networking-ssl-tokens-stored-size = { $payloadLength } B
+    .title = ਟੋਕਨ: { $tokenLength } B
 # $tokenLength (Number) - Total size in bytes of the raw TLS resumption token(s)
 # $decompressedLength (Number) - Total size in bytes before compression
 # $compressedLength (Number) - Total size in bytes after compression
@@ -100,6 +108,18 @@ about-networking-networkid = ਨੈੱਟਵਰਕ ਪਛਾਣ
 about-networking-networkid-id = ਨੈੱਟਵਰਕ ਪਛਾਣ
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = ਇਸ ਸਫ਼ੇ ਨੂੰ <a data-l10n-name="about-logging-url">about:logging</a> ਉੱਤੇ ਭੇਜਿਆ ਗਿਆ ਹੈ।
+
+## Headers of the per-row table listing each token.
+
+# Header of the column with the size of each token as stored
+about-networking-ssl-tokens-stored-column = ਸੰਭਾਲੇ
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-stored-term = ਸੰਭਾਲੇ
+# $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
+about-networking-ssl-tokens-summary-stored-size = { $payloadLength } B
 
 ## Link is intended as "network link"
 
