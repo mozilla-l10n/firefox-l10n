@@ -30,14 +30,22 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Thêm trang web
+containers-site-window-edit =
+    .title = Chỉnh sửa trang web
 containers-site-label =
     .label = Trang web
     .placeholder = example.com
 containers-site-container-label =
     .label = Ngăn chứa
+containers-site-include-subdomains =
+    .description = Ví dụ: blog.mozilla.org
+    .label = Bao gồm tên miền phụ
 containers-site-dialog =
     .buttonlabelaccept = Lưu
     .buttonaccesskeyaccept = S
+# Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = Nhập tên miền hoặc tên miền phụ hợp lệ, ví dụ như example.com hoặc blog.example.com
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Nhập một trang web hợp lệ, an toàn

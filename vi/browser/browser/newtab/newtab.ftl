@@ -1085,6 +1085,19 @@ newtab-wallpaper-firefox-sky-light = Những ngọn đồi thoai thoải dưới
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = Huy hiệu của câu lạc bộ Wrexham AFC trên nền đỏ
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit đang nằm thư giãn trên một chiếc phao bơi trong hồ bơi vào ban ngày, đeo kính râm
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit đang nằm thư giãn trên một chiếc phao trong hồ bơi vào ban đêm, đeo kính râm
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit thổi kèn ăn mừng khi pháo hoa rực rỡ trên bầu trời đêm thành phố
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit thổi kèn ăn mừng khi pháo hoa thắp sáng bầu trời đêm trên đường chân trời thành phố
+newtab-wallpaper-firefox-seasonal-winter-light = Kit đội mũ len, đang ngắm nhìn người tuyết hình con cáo trên tuyết vào ban ngày
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit đội mũ len, đang ngắm nhìn người tuyết hình con cáo trên tuyết vào ban đêm
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1831,6 +1844,32 @@ newtab-nova-customization-callout-header = Cá nhân hoá { -brand-product-name 
 newtab-nova-customization-callout-message = Khám phá các chủ đề và hình nền sáng hoặc tối để giúp chiếc { -brand-product-name } mới của bạn trở nên cá nhân hoá hơn.
 newtab-nova-customization-callout-primary-button =
     .label = Chọn phong cách của bạn
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Hình nền mới cho mùa ấm cúng
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Hãy chọn phong cách phù hợp với bạn cho những ngày đông tuyết rơi hoặc những lễ đón năm mới lấp lánh.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Hình nền mới mang đến sắc hè rực rỡ
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Hãy chọn phong cách phù hợp để tận hưởng ánh nắng mặt trời hoặc đón chào năm mới.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Khám phá hình nền
 
 ## Strings for the Clock widget
 

@@ -68,6 +68,7 @@ customkeys-split-view-add-split-view = Chế độ chia cửa sổ
 customkeys-split-view-separate-split-view = Tách các thẻ
 # Reverses the order left/right of two split view tabs
 customkeys-split-view-reverse-tabs-split-view = Đảo vị trí các thẻ
+customkeys-split-view-close-tabs-split-view = Đóng các thẻ ở chế độ chia cửa sổ
 customkeys-category-navigation-2 =
     .heading = Điều hướng
 customkeys-caution-message = Tính năng này đang trong giai đoạn thử nghiệm và có thể không hoạt động như mong đợi.

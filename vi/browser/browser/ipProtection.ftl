@@ -125,6 +125,15 @@ ipprotection-holiday-promo-primary-button = Mở VPN
 ipprotection-holiday-promo-secondary-button = Bỏ qua
 ipprotection-holiday-promo-title-1 = Nhận VPN không giới hạn đến hết ngày 31 tháng 1
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Dữ liệu VPN không giới hạn kết thúc vào ngày 31 tháng 1
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Sử dụng Wi-Fi công cộng hoặc mua sắm trực tuyến? Hãy dùng VPN để giúp bảo mật thông tin duyệt web của bạn. Giới hạn dung lượng lưu trữ hàng tháng { $maxUsage } GB của bạn sẽ được khôi phục vào ngày 1 tháng 2.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -247,6 +256,8 @@ ipprotection-connection-status-generic-error-try-again = Vui lòng thử lại s
 ipprotection-connection-status-network-error-title-1 = Kiểm tra kết nối Internet của bạn
     .aria-label = Kiểm tra kết nối Internet của bạn
 ipprotection-connection-status-network-error-description = Hãy kết nối internet, sau đó thử bật VPN lên.
+ipprotection-connection-status-blocked-error-title-2 = Không thể kết nối tới VPN
+    .aria-label = Không thể kết nối tới VPN
 ipprotection-connection-status-blocked-error-title-1 = VPN không khả dụng
     .aria-label = VPN không khả dụng
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -280,6 +291,11 @@ ipprotection-message-body-hide-location = Ẩn vị trí của bạn khi duyệt
 ipprotection-connection-status-generic-error-title-1 = Không thể kết nối tới VPN
     .aria-label = Không thể kết nối tới VPN
 ipprotection-connection-status-try-again-button = Thử lại
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Tắt VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Đang kết nối…
+    .aria-label = Đang kết nối…
 
 ## IP Protection bandwidth callouts
 
