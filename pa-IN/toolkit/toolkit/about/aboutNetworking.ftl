@@ -45,7 +45,7 @@ about-networking-ssl-tokens-certificate = ਸਰਟੀਫਿਕੇਟ
 # $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
 # $payloadLength (Number) - Total size in bytes of this row's tokens as stored, without their certificates
 about-networking-ssl-tokens-tokens-stored = { $payloadLength } B ਸਟੋਰ ਕੀਤੇ
-    .title = { $payloadLength } B
+    .title = { $tokenLength } B
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
