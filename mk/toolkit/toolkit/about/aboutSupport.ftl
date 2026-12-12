@@ -369,3 +369,21 @@ support-remote-experiments-see-about-studies = Видете <a data-l10n-name="s
 support-remote-features-title = Особености на далечина
 support-remote-features-name = Име
 support-remote-features-status = Статус
+
+## Pointing devices
+
+pointing-device-mouse = Глушец
+pointing-device-touchscreen = Екран на допир
+pointing-device-pen-digitizer = Дигитализатор на пенкало
+pointing-device-none = Нема покажувачки уреди
+
+## Content Analysis (DLP)
+
+# DLP stands for Data Loss Prevention, an industry term for external software
+# that enterprises can set up to prevent sensitive data from being transferred
+# to external websites.
+content-analysis-title = Анализа на содржина (DLP)
+content-analysis-active = Активна
+content-analysis-connected-to-agent = Поврзана со агент
+content-analysis-agent-path = Патека на агентот
+content-analysis-agent-failed-signature-verification = Неуспешна проверка на потписот на агентот
