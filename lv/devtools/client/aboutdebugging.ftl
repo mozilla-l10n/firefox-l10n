@@ -104,7 +104,7 @@ about-debugging-setup-usb-disable-button = Atspējot USB ierīces
 about-debugging-setup-usb-updating-button = Notiek atjaunināšana…
 # USB section of the Setup page (USB status)
 about-debugging-setup-usb-status-enabled = Iespējots
-about-debugging-setup-usb-status-disabled = Deaktivēts
+about-debugging-setup-usb-status-disabled = Atspējots
 about-debugging-setup-usb-status-updating = Notiek atjaunināšana…
 # USB section step by step guide
 about-debugging-setup-usb-step-enable-dev-menu2 = Iespējojiet izstrādātāja izvēlni savā Android ierīcē.

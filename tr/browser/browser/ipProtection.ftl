@@ -128,6 +128,11 @@ ipprotection-holiday-promo-title-1 = 31 Ocak’a kadar sınırsız VPN’den yar
 ## Holiday Promotion Offramp Callout
 
 ipprotection-holiday-promo-offramp-title = Sınırsız VPN kotası 31 Ocak’ta sona eriyor
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Halka açık Wi-Fi ağlarına bağlanıyor musunuz? İnternette gezinirken gizliliğinizi korumak için VPN kullanın. 1 Şubat’ta aylık kotanız yeniden { $maxUsage } GB olacak.
 
 ## Panel
 

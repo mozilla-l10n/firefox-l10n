@@ -369,6 +369,7 @@ sandbox-proc-type-content = içerik
 sandbox-proc-type-file = dosya içeriği
 sandbox-proc-type-media-plugin = ortam yan uygulaması
 sandbox-proc-type-data-decoder = veri çözücü
+sandbox-proc-type-utility = yardımcı işlem
 startup-cache-title = Başlangıç önbelleği
 startup-cache-disk-cache-path = Disk önbellek yolu
 startup-cache-ignore-disk-cache = Disk önbelleğini yok say

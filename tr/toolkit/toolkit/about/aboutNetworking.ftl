@@ -57,6 +57,10 @@ about-networking-ssl-tokens-unexpired-count =
         [one] { $count } jeton
        *[other] { $count } jeton
     }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $payloadLength (Number) - Total size in bytes of this row's tokens as stored, without their certificates
+about-networking-ssl-tokens-tokens-stored = { $payloadLength } B depolandı
+    .title = Jeton: { $tokenLength } B
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -72,6 +76,10 @@ about-networking-ssl-tokens-new =
 about-networking-ssl-tokens-expired =
     .alt = Süresi doldu
     .title = Süresi doldu
+# $tokenLength (Number) - Size in bytes of the raw TLS resumption token
+# $payloadLength (Number) - Size in bytes of the token as stored, without its certificates
+about-networking-ssl-tokens-stored-size = { $payloadLength } B
+    .title = Jeton: { $tokenLength } B
 # $tokenLength (Number) - Total size in bytes of the raw TLS resumption token(s)
 # $decompressedLength (Number) - Total size in bytes before compression
 # $compressedLength (Number) - Total size in bytes after compression
@@ -128,6 +136,8 @@ about-networking-ssl-tokens-token-column = Jeton
 # Header of the column with the application protocol (such as h2 or h3) of the
 # connection each token is from
 about-networking-ssl-tokens-protocol-column = Protokol
+# Header of the column with the size of each token as stored
+about-networking-ssl-tokens-stored-column = Depolanan
 # Header of the column with the space saved by compressing each token
 about-networking-ssl-tokens-compression-column = Sıkıştırma
 # Shown in the Protocol column for a token whose connection negotiated no
@@ -144,11 +154,14 @@ about-networking-ssl-tokens-certs-heading = Sertifikalar
 about-networking-ssl-tokens-cert-references = Referanslar
 # Header of the column with the cache space each certificate takes
 about-networking-ssl-tokens-cert-size-column = Boyut
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
 
 ## Summary above the TLS tokens table: each "-term" message labels the
 ## messages that follow it.
 
 about-networking-ssl-tokens-summary-tokens-term = Jetonlar
+about-networking-ssl-tokens-summary-stored-term = Depolanan
 # $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
 about-networking-ssl-tokens-summary-stored-size = { $payloadLength } B
 about-networking-ssl-tokens-summary-compression-term = Sıkıştırılmış
@@ -166,6 +179,8 @@ about-networking-ssl-tokens-summary-capacity-term = Önbellek
 # $used (Number) - Cache size currently in use, in kilobytes
 # $capacity (Number) - Total cache capacity, in kilobytes
 about-networking-ssl-tokens-summary-capacity-used = { $used } / { $capacity } KB
+# $percent (Number) - Percentage of the cache capacity currently in use
+about-networking-ssl-tokens-summary-capacity-percent = %{ $percent } kullanımda
 
 ## Legend and tooltips of the cache capacity bar. Each certificate is stored
 ## once, however many tokens use it, so the tokens' cache space excludes their
@@ -176,6 +191,40 @@ about-networking-ssl-tokens-summary-capacity-used = { $used } / { $capacity } KB
 # $count (Number) - Number of unexpired tokens of that protocol
 # $size (Number) - Cache space taken by those tokens, in kilobytes
 about-networking-ssl-tokens-capacity-protocol = { $protocol }: { $count } @ { $size } KB
+# $count (Number) - Number of unexpired tokens of any other or no protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-other = Diğer jetonlar: { $count } @ { $size } KB
+# $count (Number) - Number of stored certificates
+# $size (Number) - Cache space taken by the stored certificates, in kilobytes
+about-networking-ssl-tokens-capacity-certs = Sertifikalar: { $count } @ { $size } KB
+# $count (Number) - Number of expired tokens
+# $size (Number) - Cache space taken by expired tokens, in kilobytes
+about-networking-ssl-tokens-capacity-expired = Süresi doldu: { $count } @ { $size } KB
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of one protocol.
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-protocol-details =
+    .title = Süresi dolmamış { $protocol } jetonları: { $count }, { $bytes } B (kapasitenin %{ $percent } kadarı)
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of any other or no protocol.
+# $count (Number) - Number of those unexpired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-other-details =
+    .title = Diğer süresi dolmamış jetonlar: { $count }, { $bytes } B (kapasitenin %{ $percent } kadarı)
+# Tooltip on the cache capacity bar's certificates segment.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by those certificates, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-certs-details =
+    .title = Sertifikalar: { $count }, { $bytes } B (kapasitenin %{ $percent } kadarı)
+# Tooltip on the cache capacity bar's expired tokens segment.
+# $count (Number) - Number of expired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-expired-details =
+    .title = Süresi dolmuş jetonlar: { $count }, { $bytes } B (kapasitenin %{ $percent } kadarı)
 
 ## Link is intended as "network link"
 

@@ -15,11 +15,11 @@
 ## Toolbar
 
 memory-toolbar-clear-snapshots-button =
-    .title = Dzēst visus ierakstus
+    .title = Izdzēst visus mirkļuzņēmumus
 memory-toolbar-take-snapshot-button =
     .title = Veikt mirkļuzņēmumu
 memory-toolbar-diff-snapshots-button =
-    .title = Salīdzināt momentuzņēmumus
+    .title = Salīdzināt mirkļuzņēmumus
 memory-toolbar-import-snapshot-button =
     .title = Ievietot…
 memory-toolbar-record-call-stacks = Ierakstīt izsaukumu grēdas

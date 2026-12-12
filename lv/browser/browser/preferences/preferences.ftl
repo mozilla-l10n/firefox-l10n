@@ -2035,7 +2035,7 @@ notifications-option-always =
     .label = Vienmēr
 # The website can send notifications only while the browser is running.
 notifications-option-when-open =
-    .label = Kamēr { -brand-short-name } ir palaists
+    .label = Kamēr { -brand-short-name } ir atvērts
 notifications-option-never =
     .label = Nekad
 # The website can send notifications. Used when notifications cannot be
@@ -2050,11 +2050,11 @@ notifications-option-allow =
 ## Variables:
 ##   $site (string) - Host of the website that changed, e.g. "example.com".
 
-notifications-announce-always = { $site } iestatīts uz Vienmēr
-notifications-announce-allow = { $site } iestatīts uz Atļaut
-notifications-announce-when-open = { $site } iestatīts uz Kad { -brand-short-name } ir palaists
-notifications-announce-never = { $site } iestatīts uz Nekad
-notifications-announce-removed = Vietne { $site } ir noņemta
+notifications-announce-always = { $site } iestatīta uz “Vienmēr”
+notifications-announce-allow = { $site } iestatīta uz “Atļaut”
+notifications-announce-when-open = { $site } iestatīta uz “Kad { -brand-short-name } ir atvērts”
+notifications-announce-never = { $site } iestatīta uz “Nekad”
+notifications-announce-removed = Vietne { $site } noņemta
 
 ## Privacy Section - Data Collection
 
