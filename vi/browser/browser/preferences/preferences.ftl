@@ -1083,6 +1083,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Thêm trang web
     .accesskey = T
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = Bao gồm tên miền phụ
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Chỉnh sửa { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = Xoá { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1945,6 +1956,18 @@ notifications-list-header-state = Cho phép thông báo
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Trang web
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Thông báo từ { $site }
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Xoá { $site }
+    .title = Xoá
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1974,6 +1997,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Luôn luôn
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Khi { -brand-short-name } đang mở
 notifications-option-never =
     .label = Không bao giờ
 # The website can send notifications. Used when notifications cannot be
@@ -1981,6 +2007,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Cho phép
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } được đặt thành Luôn luôn
+notifications-announce-allow = { $site } được đặt thành Cho phép
+notifications-announce-when-open = { $site } được đặt thành Khi { -brand-short-name } đang mở
+notifications-announce-never = { $site } được đặt thành Không bao giờ
+notifications-announce-removed = { $site } đã bị xoá
 
 ## Privacy Section - Data Collection
 
@@ -2169,6 +2207,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Sử dụng trình phân giải DNS mặc định của bạn.
     .label = Tắt
+preferences-doh-advanced-button-on =
+    .description = DNS qua HTTPS đã được bật.
+    .label = Cài đặt nâng cao
+preferences-doh-advanced-button-off =
+    .description = DNS qua HTTPS đã bị tắt.
+    .label = Cài đặt nâng cao
 preferences-doh-advanced-button =
     .label = Cài đặt nâng cao
 preferences-doh-advanced-section =
@@ -2190,6 +2234,16 @@ preferences-doh-fallback-label =
     .label = Luôn cảnh báo tôi nếu DNS bảo mật không khả dụng
 preferences-doh-status-item-off =
     .message = DNS qua HTTPS đã bị tắt
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS qua HTTPS đã bị tắt
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Tính năng DNS qua HTTPS tự động hiện chưa khả dụng tại { $region }.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } không thể xác định khu vực của bạn.
+preferences-doh-off-reason-user = Bạn đã chọn Tắt ở bên dưới.
+preferences-doh-off-reason-manual = Một tuỳ chỉnh trong about:config ghi đè cài đặt tự động.
+preferences-doh-off-reason-pending = { -brand-short-name } vẫn đang kiểm tra mạng của bạn.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2223,6 +2277,20 @@ preferences-doh-custom-provider-label =
     .aria-label = Nhập URL nhà cung cấp tùy chỉnh
 preferences-doh-header2 =
     .heading = DNS qua HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Mạng của bạn đang bắt buộc sử dụng Google SafeSearch.
+preferences-doh-heuristic-youtube = Mạng của bạn đang bắt buộc sử dụng Chế độ hạn chế của YouTube.
+preferences-doh-heuristic-zscaler-canary = Mạng của bạn sử dụng Zscaler Shift.
+preferences-doh-heuristic-canary = Mạng của bạn đã yêu cầu { -brand-short-name } không sử dụng DNS qua HTTPS.
+preferences-doh-heuristic-browser-parent = Chế độ kiểm soát của phụ huynh đang được bật.
+preferences-doh-heuristic-policy = { -brand-short-name } đang được quản lý bởi tổ chức của bạn.
+preferences-doh-heuristic-vpn = Một VPN đang được sử dụng.
+preferences-doh-heuristic-proxy = Một proxy đang được sử dụng.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Hệ thống của bạn có các quy tắc Name Resolution Policy Table (NRPT).
 
 ## Connection and software security section
 
