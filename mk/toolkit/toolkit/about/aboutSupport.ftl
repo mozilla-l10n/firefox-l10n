@@ -199,6 +199,8 @@ media-codec-support-hw-encoding = Хардверско енкодирање
 media-codec-support-codec-name = Име на кодекот
 media-codec-support-supported = Поддржан
 media-codec-support-unsupported = Неподдржан
+media-codec-support-error = Информациите за поддршката за кодекот не се достапни. Обидете се повторно откако ќе репродуцирате медиумска датотека.
+media-codec-support-lack-of-extension = Инталирај проширување
 
 ## Media Content Decryption Modules (CDM)
 ## See EME Spec for more explanation for following technical terms
@@ -209,11 +211,21 @@ media-key-system-name = Име на системот за клучеви
 media-video-robustness = Робустност на видеото
 media-audio-robustness = Робусност на звук
 media-cdm-capabilities = Способности
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = Нешифриран вовед
 
 ##
 
+intl-title = Интернационализација и локализација
 intl-app-title = Поставки за апликацијата
+intl-locales-requested = Побарувани јазици
+intl-locales-available = Достапни јазици
+intl-locales-supported = Јазици на апликацијата
+intl-locales-default = Основен јазик
 intl-os-title = Оперативен систем
+intl-os-prefs-system-locales = Системски јазици
 intl-regional-prefs = Регионални преференци
 
 ## Remote Debugging
@@ -225,10 +237,19 @@ intl-regional-prefs = Регионални преференци
 ##
 ## See also https://source.firefox.dev/docs/remote/
 
+remote-debugging-title = Далечинско отстранување на грешки (Chromium Protocol)
+remote-debugging-accepting-connections = Прифаќање на врски
 remote-debugging-url = URL
 
 ##
 
+# Variables
+# $days (Integer) - Number of days of crashes to log
+report-crash-for-days =
+    { $days ->
+        [one] Извештаи за уривање за последните { $days } ден
+       *[other] Извештаи за уривање за последните { $days } дена
+    }
 # Variables
 # $minutes (integer) - Number of minutes since crash
 crashes-time-minutes =
@@ -250,6 +271,13 @@ crashes-time-days =
         [one] пред { $days } ден
        *[other] пред { $days } дена
     }
+# Variables
+# $reports (integer) - Number of pending reports
+pending-reports =
+    { $reports ->
+        [one] Сите извештаи за уривање (вклучувајќи и { $reports } нерешено уривање во дадениот временски опсег)
+       *[other] Сите извештаи за уривање (вклучувајќи и { $reports } нерешени уривања во дадениот временски опсег)
+    }
 raw-data-copied = Сировите податоци се ископирани
 text-copied = Текстот е ископиран
 
@@ -258,6 +286,7 @@ text-copied = Текстот е ископиран
 blocked-driver = Блокирано за верзијата на графичкиот драјвер.
 blocked-gfx-card = Блокирано за графичката картичка поради нерешени проблеми со драјверот.
 blocked-os-version = Блокирано за верзијата на оперативниот систем.
+blocked-mismatched-version = Блокирано поради несовпаѓање на верзијата на графичкиот драјвер помеѓу регистарот и DLL.
 # Variables
 # $driverVersion - The graphics driver version string
 try-newer-driver =
@@ -307,3 +336,36 @@ keyboard-enabled = овозможена е тастатура
 policies-inactive = Неактивно
 policies-active = Активно
 policies-error = Грешка
+
+## Printing section
+
+support-printing-title = Печатење
+support-printing-troubleshoot = Решавање на проблеми
+support-printing-clear-settings-button = Исчисти ги снимените поставки за печатење
+support-printing-modified-settings = Променети поставки за печатење
+support-printing-prefs-name = Име
+support-printing-prefs-value = Вредност
+
+## Remote Settings sections
+
+support-remote-settings-title = Поставки на далечина
+support-remote-settings-status = Статус
+support-remote-settings-status-ok = Во ред
+# Status when synchronization is not working.
+support-remote-settings-status-broken = Не работи
+support-remote-settings-last-check = Последна проверка
+support-remote-settings-local-timestamp = Локална временска ознака
+support-remote-settings-sync-history = Историја
+support-remote-settings-sync-history-status = Статус
+support-remote-settings-sync-history-datetime = Датум
+support-remote-settings-sync-history-infos = Информации
+
+## Normandy sections
+
+support-remote-experiments-title = Експерименти на далечина
+support-remote-experiments-name = Име
+support-remote-experiments-branch = Гранка на експеримент
+support-remote-experiments-see-about-studies = Видете <a data-l10n-name="support-about-studies-link">about:studies</a> за повеќе информации, вклучително и како да се оневозможат поединечни експерименти или да се оневозможи { -brand-short-name } да извршува ваков тип експеримент во иднина.
+support-remote-features-title = Особености на далечина
+support-remote-features-name = Име
+support-remote-features-status = Статус
