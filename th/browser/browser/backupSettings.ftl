@@ -177,6 +177,7 @@ change-backup-encryption-header = เปลี่ยนรหัสผ่าน�
 
 password-rules-header = ข้อกำหนดรหัสผ่าน
 password-rules-length-description = อย่างน้อย 8 ตัวอักษร
+password-rules-email-description2 = ไม่ใช่ที่อยู่อีเมล
 password-rules-email-description = ไม่ใช่ที่อยู่อีเมลของคุณ
 password-rules-disclaimer = รักษาความปลอดภัยด้วยการไม่ใช้รหัสผ่านซ้ำ ดูเคล็ดลับในการ<a data-l10n-name="password-support-link">สร้างรหัสผ่านที่รัดกุม</a>เพิ่ม
 password-validity-has-email = ต้องไม่เป็นที่อยู่อีเมล

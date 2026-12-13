@@ -92,4 +92,7 @@ about-private-browsing-spotlight-basics-subtitle = หน้าต่างส�
 about-private-browsing-spotlight-basics-what-to-know = สิ่งที่ควรรู้
 about-private-browsing-spotlight-basics-activity-seen = บางกิจกรรมอาจยังคงปรากฏให้เห็นแก่เว็บไซต์ เครื่องมือค้นหา ผู้ให้บริการอินเทอร์เน็ต หรือนายจ้างของคุณ
 about-private-browsing-spotlight-basics-bookmarks-downloads = ที่คั่นหน้าและไฟล์ที่ดาวน์โหลดจะไม่ถูกลบและอาจปรากฏในแถบที่อยู่
+# This is a section header in the Private Window basics spotlight dialog,
+# introducing additional privacy protection features available in { -brand-short-name }.
+about-private-browsing-spotlight-basics-more-privacy = การปกป้องความเป็นส่วนตัวที่มากขึ้น
 about-private-browsing-spotlight-basics-learn-more = เรียนรู้เพิ่มเติม

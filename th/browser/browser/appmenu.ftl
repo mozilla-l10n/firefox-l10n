@@ -47,8 +47,15 @@ appmenuitem-translate =
     .label = แปลหน้า…
 appmenuitem-zoom =
     .value = ซูม
+# This menu item opens the referral page, where the user can invite others to
+# use the browser. "Share" here means recommending or referring the browser
+appmenuitem-referrals =
+    .label = แบ่งปัน { -brand-product-name }
 appmenuitem-more-tools =
     .label = เครื่องมือเพิ่มเติม
+# Menu combining the previous "Help" menu and report broken site
+appmenuitem-help-and-report =
+    .label = ความช่วยเหลือและการรายงาน
 appmenuitem-help =
     .label = ช่วยเหลือ
 appmenuitem-exit2 =
@@ -109,6 +116,9 @@ appmenuitem-fxa-sign-in = ลงชื่อเข้า { -brand-product-name }
 appmenuitem-fxa-manage-account = จัดการบัญชี
 fxa-menu-sync-status-on = Sync เปิดอยู่
 fxa-menu-sync-status-off = Sync ปิดอยู่
+# Shown in place of "Sync is Off" on the sync status button when the user has
+# never signed in. Sync is a verb, short for synchronize.
+fxa-menu-sync-your-data = ซิงค์ข้อมูลของคุณ
 # Shown as a secondary label under "Sync is Off" when the user is signed in but
 # sync is turned off.
 fxa-menu-sync-off-data-description = ข้อมูลของคุณไม่ได้ซิงค์อยู่
@@ -116,6 +126,7 @@ fxa-menu-sync-off-data-description = ข้อมูลของคุณไม�
 # turned off. Turns syncing on by opening sync preferences.
 fxa-menu-sync-status-turn-on-button =
     .label = เปิด
+fxa-menu-sync-status-turn-on-button-aria-label = เปิด
 # Shown as a secondary label under "Sync is Off" when the user needs to sign in
 # (again) for sync to work.
 fxa-menu-sync-off-signin-description = ลงชื่อเข้าเพื่อซิงค์
@@ -149,6 +160,11 @@ appmenu-fxa-last-sync = ซิงค์ล่าสุดเมื่อ { $time
     .label = ซิงค์ล่าสุดเมื่อ { $time }
 appmenu-fxa-sync-and-save-data2 = ซิงค์และบันทึกข้อมูล
 appmenu-fxa-signed-in-label = ลงชื่อเข้า
+# Sign-in promo shown in the app menu when signed out and no menu message or
+# update banner is present, prompting the user to sign in and sync. The user can
+# dismiss it, after which the compact sign-in row is shown in its place.
+appmenu-fxa-sign-in-promo-heading2 = ซิงค์ข้อมูลของคุณได้ทุกที่
+appmenu-fxa-sign-in-promo-link = ลงชื่อเข้า
 appmenu-fxa-setup-sync =
     .label = เปิดการซิงค์…
 appmenu-fxa-setup-sync-new = เปิด
@@ -213,6 +229,8 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = ค่าที่ตั้งล่วงหน้าที่แนะนำสำหรับการรวบรวมประวัติ { -brand-shorter-name }
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-label =
+    .label = เกณฑ์มาตรฐาน
 profiler-popup-presets-graphics-description = ค่าที่ตั้งล่วงหน้าสำหรับการตรวจสอบบั๊กเกี่ยวกับกราฟิกใน { -brand-shorter-name }
 profiler-popup-presets-graphics-label =
     .label = กราฟิก
@@ -258,6 +276,15 @@ appmenu-recently-closed-windows =
 appmenu-search-history =
     .label = ค้นหาประวัติ
 
+## Sync promo shown at the bottom of the History and Bookmarks panels. Its
+## variant depends on the user's account and Sync state. The sign-in heading and
+## all three call-to-action labels are shared by both panels; the remaining
+## headings are specific to the panel they appear in.
+
+appmenu-sync-promo-signin-cta = เข้าสู่ระบบ
+appmenu-sync-promo-turnonsync-cta = เปิดการซิงค์
+appmenu-sync-promo-connectdevice-cta = เชื่อมต่ออุปกรณ์
+
 ## Help panel
 
 appmenu-help-header =
@@ -276,6 +303,12 @@ appmenu-help-share-ideas =
     .accesskey = บ
 appmenu-help-switch-device =
     .label = สลับไปยังอุปกรณ์ใหม่
+# Menu header for combination of "Help" menu and report broken site
+appmenu-help-and-report-header =
+    .title = ความช่วยเหลือและการรายงาน
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = ช่วยเหลือ
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.
@@ -324,6 +357,8 @@ appmenuitem-relay-description2 = ช่วยป้องกันสแปม�
 appmenuitem-relay-description = ปิดบังอีเมลและหมายเลขโทรศัพท์จริงของคุณ
 appmenuitem-services-relay-description = เปิดแดชบอร์ดตัวปกปิดอีเมล
 appmenuitem-vpn-title2 = ซ่อนตำแหน่งของคุณด้วย { -mozilla-vpn-brand-name }
+# Shown in place of appmenuitem-vpn-title2 when the user has signed up for VPN.
+appmenuitem-vpn-title-signed-in1 = ดาวน์โหลด { -mozilla-vpn-brand-name }
 appmenuitem-vpn-title = { -mozilla-vpn-brand-name }
 appmenuitem-vpn-description-2 = รับการป้องกันครอบคลุมทั้งอุปกรณ์
 appmenu-services-header = บริการของฉัน
