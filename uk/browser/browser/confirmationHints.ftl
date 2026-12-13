@@ -11,6 +11,8 @@ confirmation-hint-password-created = Пароль збережено
 confirmation-hint-password-updated = Пароль оновлено
 confirmation-hint-address-created = Адресу збережено
 confirmation-hint-address-updated = Адресу оновлено
+confirmation-hint-payment-method-saved = Спосіб оплати збережено
+confirmation-hint-payment-method-updated = Спосіб оплати оновлено
 confirmation-hint-credit-card-created = Картку збережено
 confirmation-hint-credit-card-updated = Картку оновлено
 confirmation-hint-passport-created = Паспорт збережено
@@ -21,6 +23,9 @@ confirmation-hint-send-to-device = Надіслано!
 confirmation-hint-firefox-relay-mask-created = Нова маска створена!
 confirmation-hint-firefox-relay-mask-reused = Наявна маска використана повторно!
 confirmation-hint-screenshot-copied = Знімок екрана скопійовано!
+confirmation-hint-tab-group-saved = Групу вкладок збережено
+# Shown after the tab groups button is removed from the toolbar. Points to the app menu where tab groups can still be found.
+confirmation-hint-tab-group-button-removed = Знайдіть групи вкладок у цьому меню
 # Variables:
 #   $tabCount (Number): The number of duplicate tabs closed, at least 1.
 confirmation-hint-duplicate-tabs-closed =

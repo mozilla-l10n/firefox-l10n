@@ -18,6 +18,7 @@ contextual-manager-passwords-command-import-from-browser = Імпортуват�
 contextual-manager-passwords-command-import = Імпортувати з файлу…
 contextual-manager-passwords-command-export = Експортувати паролі
 contextual-manager-passwords-command-remove-all = Вилучити всі паролі
+contextual-manager-passwords-command-delete-all = Видалити всі паролі
 contextual-manager-passwords-command-options = Налаштування
 contextual-manager-passwords-command-help = Допомога
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
@@ -105,6 +106,14 @@ contextual-manager-passwords-remove-all-title =
         [few] Вилучити { $total } паролі?
        *[many] Вилучити { $total } паролів?
     }
+# Confirm the deletion of all saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-title =
+    { $total ->
+        [one] Видалити { $total } пароль?
+        [few] Видалити { $total } паролі?
+       *[many] Видалити { $total } паролів?
+    }
 # Checkbox label to confirm the removal of saved passwords
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-confirm =
@@ -121,6 +130,13 @@ contextual-manager-passwords-remove-all-confirm-button =
         [many] Вилучити { $count }
        *[other] Вилучити все
     }
+# Button label to confirm deletion of saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-confirm-button =
+    { $total ->
+        [1] Видалити
+       *[other] Видалити всі
+    }
 # Message to confirm the removal of all saved passwords when user DOES NOT HAVE SYNC
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-message =
@@ -134,6 +150,13 @@ contextual-manager-passwords-remove-all-message-sync =
     { $total ->
         [1] Ця дія призведе до вилучення пароля, збереженого в { -brand-short-name } на всіх синхронізованих пристроях, а також до скасування сповіщень про витоки даних. Це незворотна дія.
        *[other] Ця дія призведе до вилучення паролів, збережених у { -brand-short-name } на всіх синхронізованих пристроях, а також до скасування сповіщень про витоки даних. Це незворотна дія.
+    }
+# Message for modal to confirm the deletion of all saved passwords when user HAS SYNC with per-device sync
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-message-sync =
+    { $total ->
+        [1] Це призведе до видалення його з { -brand-short-name } на кожному пристрої, який синхронізує ваші паролі. Цю дію неможливо скасувати.
+       *[other] Це призведе до видалення їх з { -brand-short-name } на кожному пристрої, який синхронізує ваші паролі. Цю дію неможливо скасувати.
     }
 contextual-manager-passwords-origin-label = Вебсайт
 # The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
@@ -179,12 +202,16 @@ contextual-manager-passwords-radiobutton-all = Усі ({ $total })
 contextual-manager-passwords-radiobutton-alerts = Попередження ({ $total })
 # This message is displayed to make sure that a user wants to delete an existing login.
 contextual-manager-passwords-remove-login-card-title = Вилучити пароль?
+# This message is displayed to make sure that a user wants to delete an existing login when per-device sync is enabled.
+contextual-manager-passwords-delete-login-card-title = Видалити пароль?
 # This message warns the user that deleting a login is permanent.
 contextual-manager-passwords-remove-login-card-message = Цю дію неможливо скасувати.
 # This message gives the user an option to go back to the edit login form.
 contextual-manager-passwords-remove-login-card-back-message = Назад
 # This message confirms that the user wants to remove an existing login.
 contextual-manager-passwords-remove-login-card-remove-button = Вилучити
+# This message confirms that the user wants to delete an existing login when per-device sync is enabled.
+contextual-manager-passwords-delete-login-card-delete-button = Видалити
 # This message gives the user the option to cancel their attempt to remove a login.
 contextual-manager-passwords-remove-login-card-cancel-button = Скасувати
 contextual-manager-passwords-alert-card =
@@ -216,6 +243,9 @@ contextual-manager-passwords-update-label =
     .label = Оновити пароль
 contextual-manager-passwords-remove-label =
     .title = Вилучити пароль
+# Tooltip for the delete button in the edit password form when per-device sync is enabled
+contextual-manager-passwords-delete-label =
+    .title = Видалити пароль
 contextual-manager-passwords-origin-field =
     .label = Адреса вебсайту
     .placeholder = https://www.example.com
@@ -331,6 +361,13 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [one] Так, вилучити пароль
         [few] Так, вилучити паролі
        *[many] Так, вилучити паролі
+    }
+# Checkbox label to confirm the deletion of saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-passwords-checkbox =
+    { $total ->
+        [1] Так, видалити пароль
+       *[other] Так, видалити паролі
     }
 # This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
 contextual-manager-primary-password-reauth-header = Щоб переглянути збережені паролі, введіть свій головний пароль.

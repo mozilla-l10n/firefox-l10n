@@ -809,8 +809,38 @@ onboarding-minimal-tabs-description =
     .aria-description = Okno prohlížeče zobrazující panely jako malé ikony po stranách obrazovky v minimalizované postranní liště.
 # AI Killswitch screen: present users with the choice to use or block AI features
 onboarding-refresh-ai-killswitch-title = AI je vždy vaší volbou
+onboarding-refresh-ai-killswitch-use-label =
+    { -brand-short-name.case-status ->
+        [with-cases] Použít AI funkce { -brand-short-name(case: "gen") }
+       *[no-cases] Použít AI funkce aplikace { -brand-short-name }
+    }
+onboarding-refresh-ai-killswitch-use-body = Vestavěné překlady, pomoc s organizací panelů a další funkce.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Vestavěné překlady, pomoc s organizací panelů a další funkce.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Vestavěné překlady, pomoc s organizací panelů a další funkce.
+onboarding-refresh-ai-killswitch-block-label =
+    { -brand-short-name.case-status ->
+        [with-cases] Blokovat AI funkce { -brand-short-name(case: "gen") }
+       *[no-cases] Blokovat AI funkce aplikace { -brand-short-name }
+    }
+onboarding-refresh-ai-killswitch-block-body = Skryje funkce AI a vyskakovací okna, která je propagují.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Skryje funkce AI a vyskakovací okna, která je propagují.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Skryje funkce AI a vyskakovací okna, která je propagují.
+onboarding-refresh-ai-killswitch-block-notice = Nastavení AI nemá vliv na výsledky vyhledávání Google ani na funkce AI na navštívených stránkách.
 onboarding-refresh-ai-killswitch-block-notice-link = Získat více informací
 onboarding-refresh-primary-button-save-start = Uložit a začít prohlížet
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Vyberte model AI použitý pro postranní lištu
+onboarding-refresh-dont-use-model-choice =
+    { -brand-short-name.case-status ->
+        [with-cases] Nepoužívat AI pro postranní lištu { -brand-short-name(case: "gen") }
+       *[no-cases] Nepoužívat AI pro postranní lištu aplikace { -brand-short-name }
+    }
 
 ## Smart window switcher callout
 

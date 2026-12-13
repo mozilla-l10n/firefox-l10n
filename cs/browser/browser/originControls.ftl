@@ -36,6 +36,11 @@ origin-controls-state-quarantined =
         [with-cases] Není povolené { -vendor-short-name(case: "ins") } na této stránce
        *[no-cases] Není povolené organizací { -vendor-short-name } na této stránce
     }
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = Vaše organizace toto rozšíření na této stránce nepovoluje
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = Na této stránce není povoleno organizací { -vendor-short-name }
 origin-controls-state-always-on = Může vždy číst a měnit data na tomto webu
 origin-controls-state-when-clicked = Pro čtení nebo změnu dat na tomto webu je nutné oprávnění
 origin-controls-state-hover-run-visit-only = Spustit pouze pro tuto návštěvu

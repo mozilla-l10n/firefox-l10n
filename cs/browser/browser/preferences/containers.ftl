@@ -30,6 +30,8 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Přidat stránku
+containers-site-window-edit =
+    .title = Upravit webovou stránku
 containers-site-label =
     .label = Webová stránka
     .placeholder = example.com

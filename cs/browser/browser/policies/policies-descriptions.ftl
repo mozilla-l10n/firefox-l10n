@@ -47,6 +47,7 @@ policy-ClearOnShutdown =
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = Povolí dohodu o klíčích CNSA 2.0 ML-KEM-1024 pro TLS.
+policy-CompressionDictionaryTransportEnabled = Povolí nebo zakáže kompresní slovníky protokolu HTTP.
 policy-ContentAnalysis = Povolení nebo zakázání připojení k agentovi pro prevenci ztráty dat.
 policy-Cookies = Pravidla pro ukládání nebo blokování cookies.
 # Containers in this context is referring to container tabs in Firefox.
@@ -130,6 +131,9 @@ policy-EnableTrackingProtection = Zapnutí nebo vypnutí blokování obsahu a p�
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Zapnutí nebo vypnutí Encrypted Media Extensions a případně uzamčení tohoto nastavení.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Zakáže varování na základě přípony souborů pro konkrétní typy souborů v doménách.
+policy-ExtensionInstallAllowlist = ID rozšíření, na která se nevztahuje blokování všech instalací pomocí „*“ v seznamu blokovaných rozšíření.
+policy-ExtensionInstallBlocklist = ID rozšíření, jejichž instalace není povolena. Pomocí „*“ zablokujete všechna rozšíření.
+policy-ExtensionInstallForcelist = ID rozšíření, které se instalují automaticky a nelze je zakázat ani odebrat.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
