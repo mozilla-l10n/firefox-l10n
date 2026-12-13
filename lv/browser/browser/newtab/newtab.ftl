@@ -1286,7 +1286,7 @@ newtab-section-unfollow-button-label =
     .aria-label = Seko: Atcelt { $topic } sekošanu
 # A modal may appear next to the Follow button, directing users to try out the feature
 newtab-section-follow-highlight-title = Precizējiet savu plūsmu
-newtab-section-follow-highlight-subtitle = Sekojiet savām interesēm, lai redzētu vairāk to, kas jums patīk.
+newtab-section-follow-highlight-subtitle = Seko tam, kas Tevi saista, lai redzētu vairāk to, kas Tev patīk!
 
 ## Topic navigation
 ## A row of buttons above the stories, each scrolling the page to that topic's section.

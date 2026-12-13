@@ -5,7 +5,7 @@
 # The title of the about:translations page.
 about-translations-title = { -brand-short-name } tulkojumi
 # The brief description of the Translations functionality on the page.
-about-translations-description = Tūlītēji tulkojumi, kas respektē jūsu privātumu.
+about-translations-description = Tūlītēji tulkojumi, kas ievēro Tavu privātumu.
 about-translations-learn-more-link = Uzzināt vairāk
 # This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
 about-translations-split-view-close-button =
