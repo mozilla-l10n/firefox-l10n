@@ -1159,7 +1159,7 @@ newtab-wallpaper-celestial-lunar-eclipse = Mēness aptumsums
 newtab-wallpaper-celestial-earth-night = Nakts foto no zemas Zemes orbītas
 newtab-wallpaper-celestial-starry-sky = Zvaigžņotas debesis
 newtab-wallpaper-celestial-eclipse-time-lapse = Mēness aptumsuma laika intervāla filmēšana
-newtab-wallpaper-celestial-black-hole = Melnā cauruma galaktikas ilustrācija
+newtab-wallpaper-celestial-black-hole = Melnā cauruma galaktikas attēlojums
 newtab-wallpaper-celestial-river = Upes satelītattēls
 
 ## New Tab Weather
