@@ -339,6 +339,9 @@ newtab-privacy-message-milestone-total =
        *[other] Bylo zablokováno { $count } sledovacích prvků. To je významný pokrok směrem k ochraně soukromí podle vašich představ.
     }
 newtab-privacy-message-milestone-total-cta = Zobrazit ochrany
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Méně sledovacích prvků znamená více soukromí.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Dnes bylo zablokováno přes 100 sledovacích prvků.) Čím méně sledovacích prvků, tím větší soukromí.
 newtab-privacy-message-daily-cap-cta = Zobrazit ochrany
@@ -1169,6 +1172,19 @@ newtab-wallpaper-firefox-sky-light = Světlé kopce pod jemnou oblohou
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = Znak Wrexham AFC na červeném pozadí
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit se přes den v bazénu vznáší na nafukovacím kruhu a má sluneční brýle
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit se v noci v bazénu vznáší na nafukovacím kruhu a má sluneční brýle
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit troubí na párty trubku, zatímco nad panoramatem města na jasné obloze září ohňostroj
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit troubí na párty trumpetku, zatímco ohňostroj rozzáří noční oblohu nad panoramatem města
+newtab-wallpaper-firefox-seasonal-winter-light = Kit v pletené čepici se za dne dívá na sněhuláka ve tvaru lišky ve sněhu
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit v pletené čepici pozoruje v noci ve sněhu sněhuláka ve tvaru lišky
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1442,6 +1458,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Vyžaduje platbu nebo předplatné
 newtab-report-content-requires-payment-subscription-learn-more = Zjistit více
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Nahlásit
 newtab-report-cancel = Zrušit
 newtab-report-submit = Odeslat
 newtab-toast-thanks-for-reporting =
@@ -1973,6 +1993,23 @@ newtab-nova-customization-callout-primary-button =
 ## the summer variant in the Southern Hemisphere, where New Year’s falls in
 ## summer.
 
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Nové tapety pro zimní pohodu
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Vyberte si atmosféru pro zasněžené zimní dny nebo jiskřivé oslavy Nového roku.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Nové tapety přinášející nádech léta
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Vyberte si styl pro slunečné letní dny nebo oslavy příchodu nového roku.
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = Prozkoumat tapety
 

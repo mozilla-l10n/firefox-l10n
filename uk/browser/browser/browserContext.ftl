@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Потягніть вниз, щоб показати історію вкладки
            *[other] Натисніть праву клавішу чи потягніть вниз, щоб показати історію вкладки
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Копіювати вибране
+    .accesskey = К
 
 ## Back
 
@@ -165,6 +171,30 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Редагувати закладку…
     .tooltiptext = Редагувати закладку ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = Відкрити
+    .accesskey = В
+main-context-menu-open-link-new-tab-2 =
+    .label = Відкрити в новій вкладці
+    .accesskey = л
+main-context-menu-open-link-split-view-2 =
+    .label = Відкрити в розділеному екрані
+    .accesskey = з
+main-context-menu-open-link-container-tab-2 =
+    .label = Відкрити в новій вкладці контейнера
+    .accesskey = н
+main-context-menu-open-link-new-window-2 =
+    .label = Відкрити в новому вікні
+    .accesskey = і
+main-context-menu-open-link-mini-window =
+    .label = Відкрити в мінівікні
+    .accesskey = м
+main-context-menu-open-link-new-private-window-2 =
+    .label = Відкрити в приватному вікні
+    .accesskey = п
+main-context-menu-bookmark-link-3 =
+    .label = Додати закладку…
+    .accesskey = з
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -387,6 +417,20 @@ main-context-menu-manage-passwords =
 main-context-menu-add-engine =
     .label = Додати пошукову систему
     .accesskey = о
+# Only shown on macOS. Opens the system dictionary popover for the selected
+# text. "Look Up" is the name macOS uses for this command, so it should match
+# the macOS translation of "Look Up “…”" where possible.
+# Variables
+#   $text (String) - The selected text, shortened if it is long.
+main-context-menu-look-up =
+    .label = Тлумачити “{ $text }”
+# Actions menu that appears when selecting text with actions like Ask AI, Search, or Copy.
+main-context-menu-turn-on-actions-menu =
+    .label = Увімкнути меню дій
+    .accesskey = е
+main-context-menu-link-send-to-your-devices =
+    .label = Надіслати на пристрої
+    .accesskey = с
 main-context-menu-link-send-to-device =
     .label = Надіслати посилання на пристрій
     .accesskey = Н
@@ -444,11 +488,21 @@ main-context-menu-bidi-switch-page =
 main-context-menu-inspect =
     .label = Дослідити
     .accesskey = л
+# This item only shows for DevTools users, so its access key may be the same
+# as another item's, such as "Copy Image".
+main-context-menu-inspect-a11y-properties2 =
+    .label = Дослідити властивості доступності
+    .accesskey = и
 main-context-menu-inspect-a11y-properties =
     .label = Дослідити властивості доступності
 main-context-menu-eme-learn-more =
     .label = Докладніше про DRM…
     .accesskey = Д
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Відкрити в новій вкладці { $containerName }
+    .accesskey = л
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =
@@ -459,6 +513,8 @@ main-context-menu-reveal-password =
     .accesskey = П
 # The label of a badge shown in menu items to call out new features.
 main-context-menu-new-feature-badge = Нове
+# The label of a badge shown in menu items to call out features that are in beta.
+main-context-menu-beta-feature-badge = Beta
 main-context-menu-pdfjs-copy-page2 =
     .label = Копіювати сторінку
     .accesskey = К

@@ -252,6 +252,11 @@ profiler-popup-presets-firefox-description =
     }
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description =
+    { -brand-shorter-name.case-status ->
+        [with-cases] Předvolba pro analýzu výkonu { -brand-shorter-name(case: "gen") } ve výkonnostních testech, jako je Speedometer, s nízkou režií.
+       *[no-cases] Předvolba pro analýzu výkonu aplikace { -brand-shorter-name } ve výkonnostních testech, jako je Speedometer, s nízkou režií.
+    }
 profiler-popup-presets-benchmark-label =
     .label = Výkonnostní test
 profiler-popup-presets-graphics-description =
