@@ -585,6 +585,7 @@ onboarding-refresh-ai-killswitch-block-tooltip =
     .title = Yapay zekâ özelliklerini ve tanıtımlarını gizler.
 onboarding-refresh-ai-killswitch-block-description =
     .aria-description = Yapay zekâ özelliklerini ve tanıtımlarını gizler.
+onboarding-refresh-ai-killswitch-block-notice = Yapay zekâ kontrolleri Google arama sonuçlarını ve ziyaret ettiğiniz sitelerdeki yapay zekâ özelliklerini etkilemez.
 onboarding-refresh-ai-killswitch-block-notice-link = Ayrıntılı bilgi alın
 onboarding-refresh-primary-button-save-start = Kaydet ve gezinmeye başla
 
