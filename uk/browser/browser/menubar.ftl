@@ -84,6 +84,11 @@ menu-file-close-tab =
            *[many] Закрити { $tabCount } вкладок
         }
     .accesskey = к
+# Replaces menu-file-close-tab in a window that can only ever hold one tab,
+# such as a popup, where closing the tab closes the window.
+menu-file-close =
+    .label = Закрити
+    .accesskey = З
 menu-file-close-window =
     .label = Закрити вікно
     .accesskey = а
@@ -129,6 +134,9 @@ menu-edit-find-in-page =
 menu-edit-find-again =
     .label = Знайти знову
     .accesskey = т
+menu-edit-find-selection =
+    .label = Використати вибране для "Знайти"
+    .accesskey = и
 menu-edit-bidi-switch-text-direction =
     .label = Перемкнути напрям тексту на сторінці
     .accesskey = к
@@ -238,6 +246,9 @@ menu-history-undo-window-menu =
 # "Search" is a verb, as in "Search in History"
 menu-history-search =
     .label = Шукати в історії
+# "Search" is a verb, as in "Search in Tabs"
+menu-history-search-tabs =
+    .label = Шукати у вкладках
 
 ## Bookmarks Menu
 
@@ -263,6 +274,10 @@ menu-bookmarks-other =
     .label = Інші закладки
 menu-bookmarks-mobile =
     .label = Мобільні закладки
+# The native macOS menu may limit the number of entries. When that happens,
+# this item opens the bookmarks or history sidebar to show more results.
+menu-places-show-more-in-sidebar =
+    .label = Показати більше на бічній панелі
 
 ## Profiles Menu
 

@@ -17,9 +17,11 @@ customkeys-reset-all = Скинути всі комбінації клавіш �
 customkeys-conflict-confirm = Цю комбінацію клавіш уже призначено для { $conflict }. Хочете замінити?
 customkeys-reset-all-confirm = Ви дійсно хочете скинути всі комбінації клавіш до типових значень?
 customkeys-file-duplicate-tab = Дублювати вкладку
+customkeys-file-copy-tab-url = Копіювати URL-адресу вкладки
 customkeys-file-focus-search = Фокус на панелі пошуку
 customkeys-history-reopen-tab = Відновити останню закриту вкладку
 customkeys-history-reopen-window = Відкрити останнє закрите вікно
+customkeys-history-reopen-tab-current-window = Повторно відкрити останню закриту вкладку поточного вікна
 customkeys-sidebar-toggle = Перемкнути бічну панель
 customkeys-view-bookmarks-toolbar = Перемкнути панель закладок
 customkeys-view-picture-in-picture = Зображення в зображенні
@@ -56,7 +58,17 @@ customkeys-nav-select-tab-8 = Перейти до вкладки 8
 customkeys-nav-select-last-tab = Перейти до останньої вкладки
 customkeys-nav-toggle-mute = Вимкнути/ввімкнути звук
 customkeys-edit-find-previous = Знайти попереднє
+customkeys-edit-find-selection = Використати вибране для "Знайти"
 customkeys-tools-screenshot = Зробити знімок екрана
+customkeys-tools-lock-windows = Блокувати приватні вікна
+customkeys-category-split-view =
+    .heading = Розділений екран
+customkeys-split-view-add-split-view = Додати розділений екран
+# Separate is a verb
+customkeys-split-view-separate-split-view = Вийти з розділеного екрану
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Змінити місцями вкладки в розділеному екрані
+customkeys-split-view-close-tabs-split-view = Закрити вкладки розділеного екрану
 customkeys-category-navigation-2 =
     .heading = Навігація
 customkeys-caution-message = Це експериментальна функція, тому вона може працювати не так, як очікувалось.
@@ -83,6 +95,16 @@ customkeys-key-new =
     .label = Натисніть нову клавішу:
 # Displayed below the action label (e.g. "Undo") when the shortcut cannot be changed.
 customkeys-key-unchangeable = (не можна змінити)
+# Displayed below the action label (e.g. "Undo") when the user has assigned the
+# shortcut in the operating system's keyboard settings (System Settings on
+# macOS). That shortcut is used instead of any shortcut set here, and it can't
+# be changed here. Translate "keyboard settings" the way the operating system
+# names these settings in your language. "set" here means "assigned".
+customkeys-key-system-assigned =
+    { PLATFORM() ->
+        [macos] (встановлюється в налаштуваннях клавіатури macOS)
+       *[other] (встановлюється в налаштуваннях клавіатури вашої системи)
+    }
 
 ## Confirmation dialogs
 

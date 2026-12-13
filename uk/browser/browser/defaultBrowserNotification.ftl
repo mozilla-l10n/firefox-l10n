@@ -44,3 +44,5 @@ default-browser-guidance-notification-dismiss = Готово
 default-browser-guidance-notification-v2-title = Зробіть { -brand-short-name } своїм типовим браузером
 default-browser-guidance-notification-v2-body = У налаштуваннях виберіть “Встановити типовим” для { -brand-short-name }.
 default-browser-guidance-notification-v2-title-only = Зробіть { -brand-short-name } своїм типовим браузером
+default-browser-guidance-notification-auto-trigger-title = Відкривайте посилання у { -brand-short-name }
+default-browser-guidance-notification-auto-trigger-body = Виберіть { -brand-short-name } типовим браузером у налаштуваннях.
