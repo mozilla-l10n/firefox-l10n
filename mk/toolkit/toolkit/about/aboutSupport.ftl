@@ -295,6 +295,9 @@ try-newer-driver =
 # "ClearType" is a proper noun and should not be translated. Feel free to leave English strings if
 # there are no good translations, these are only used in about:support
 clear-type-parameters = Параметри за ClearType
+compositing = Составување
+support-font-determination = Информации за отстранување грешки при видливост на фонтови
+hardware-h264 = Хардверско H264 декодирање
 yes = Да
 no = Не
 unknown = Непознато
