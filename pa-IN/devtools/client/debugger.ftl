@@ -142,6 +142,15 @@ debugger-download-file =
 
 ## Context menu of a source tab.
 
+debugger-tab-close =
+    .label = ਟੈਬ ਨੂੰ ਬੰਦ ਕਰੋ
+    .accesskey = c
+debugger-tab-close-others =
+    .label = ਹੋਰ ਟੈਬਾਂ ਨੂੰ ਬੰਦ ਕਰੋ
+    .accesskey = o
+debugger-tab-close-to-end =
+    .label = ਸੱਜੇ ਪਾਸੇ ਵਾਲੀਆਂ ਟੈਬਾਂ ਨੂੰ ਬੰਦ ਕਰੋ
+    .accesskey = C
 debugger-tab-close-all =
     .label = ਸਾਰੀਆਂ ਟੈਬਾਂ ਬੰਦ ਕਰੋ
     .accesskey = a

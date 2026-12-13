@@ -1965,6 +1965,12 @@ notifications-list-header-empty =
 #   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
 notifications-site-select =
     .aria-label = { $site } ਲਈ ਨੋਟੀਫਿਕੇਸ਼ਨ
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = { $site } ਨੂੰ ਹਟਾਓ
+    .title = ਹਟਾਓ
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1994,6 +2000,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = ਹਮੇਸ਼ਾਂ
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = ਜਦੋਂ { -brand-short-name } ਖੁੱਲ੍ਹਦਾ ਹੈ
 notifications-option-never =
     .label = ਕਦੇ ਨਹੀਂ
 # The website can send notifications. Used when notifications cannot be
@@ -2001,6 +2010,15 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = ਮਨਜ਼ੂਰ
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } ਨੂੰ ਹਮੇਸ਼ਾਂ ਸੈੱਟ ਕਰੋ
+notifications-announce-removed = { $site } ਨੂੰ ਹਟਾਇਆ
 
 ## Privacy Section - Data Collection
 
@@ -2189,6 +2207,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = ਆਪਣੇ ਮੂਲ DNS ਹੱਲ਼ਕਰਤਾ ਨੂੰ ਵਰਤੋਂ।
     .label = ਬੰਦ
+preferences-doh-advanced-button-on =
+    .description = HTTPS ਉੱਤੇ DNS ਚਾਲੂ ਹੈ।
+    .label = ਤਕਨੀਕੀ ਸੈਟਿੰਗਾਂ
+preferences-doh-advanced-button-off =
+    .description = HTTPS ਉੱਤੇ DNS ਬੰਦ ਹੈ।
+    .label = ਤਕਨੀਕੀ ਸੈਟਿੰਗਾਂ
 preferences-doh-advanced-button =
     .label = ਤਕਨੀਕੀ ਸੈਟਿੰਗਾਂ
 preferences-doh-advanced-section =
@@ -2210,6 +2234,9 @@ preferences-doh-fallback-label =
     .label = ਜਦੋਂ ਵੀ ਸੁਰੱਖਿਅਤ DNS ਮੌਜੂਦ ਨਾ ਹੋਵੇ ਤਾਂ ਮੈਨੂੰ ਹਮੇਸ਼ਾਂ ਸਾਵਧਾਨ ਕਰੋ
 preferences-doh-status-item-off =
     .message = HTTPS ਉੱਤੇ DNS ਬੰਦ ਹੈ
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = HTTPS ਉੱਤੇ DNS ਬੰਦ ਹੈ
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2243,6 +2270,12 @@ preferences-doh-custom-provider-label =
     .aria-label = ਇੱਕ ਚੁਣਿੰਦਾ ਪੂਰਕ URL ਦਿਓ
 preferences-doh-header2 =
     .heading = HTTPS ਉੱਤੇ DNS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-vpn = VPN ਵਰਤੋਂ ਵਿੱਚ ਹੈ।
+preferences-doh-heuristic-proxy = ਪਰਾਕਸੀ ਵਰਤੋਂ ਵਿੱਚ ਹੈ।
 
 ## Connection and software security section
 
