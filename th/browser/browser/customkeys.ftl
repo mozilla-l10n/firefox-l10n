@@ -17,6 +17,7 @@ customkeys-reset-all = กลับค่าแป้นลัดทั้งห
 customkeys-conflict-confirm = แป้นนี้ถูกกำหนดให้กับ { $conflict } แล้ว คุณต้องการแทนที่หรือไม่?
 customkeys-reset-all-confirm = คุณแน่ใจหรือไม่ว่าจะกลับค่าแป้นพิมพ์ลัดทั้งหมดเป็นค่าเริ่มต้น?
 customkeys-file-duplicate-tab = ทำสำเนาแท็บ
+customkeys-file-copy-tab-url = คัดลอก URL ของแท็บ
 customkeys-file-focus-search = โฟกัสแถบค้นหา
 customkeys-history-reopen-tab = เปิดแท็บที่ปิดล่าสุดใหม่
 customkeys-history-reopen-window = เปิดหน้าต่างที่ปิดล่าสุดใหม่
@@ -57,6 +58,13 @@ customkeys-nav-select-last-tab = ไปยังแท็บสุดท้า�
 customkeys-nav-toggle-mute = ปิด/เปิดเสียง
 customkeys-edit-find-previous = ค้นหาก่อนหน้า
 customkeys-tools-screenshot = จับภาพหน้าจอ
+customkeys-category-split-view =
+    .heading = มุมมองแยก
+customkeys-split-view-add-split-view = เพิ่มมุมมองแยก
+# Separate is a verb
+customkeys-split-view-separate-split-view = แบ่งมุมมองแยก
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = แท็บมุมมองแบบแยกกลับด้าน
 customkeys-category-navigation-2 =
     .heading = การนำทาง
 customkeys-caution-message = คุณลักษณะนี้ยังอยู่ในขั้นทดลองและอาจไม่ทำงานอย่างที่คาดหวัง
@@ -81,6 +89,8 @@ customkeys-key-reset =
 
 customkeys-key-new =
     .label = กดแป้นใหม่:
+# Displayed below the action label (e.g. "Undo") when the shortcut cannot be changed.
+customkeys-key-unchangeable = (ไม่สามารถเปลี่ยนแปลงได้)
 
 ## Confirmation dialogs
 

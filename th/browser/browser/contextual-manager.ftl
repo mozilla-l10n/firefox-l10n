@@ -18,6 +18,7 @@ contextual-manager-passwords-command-import-from-browser = นำเข้าจ
 contextual-manager-passwords-command-import = นำเข้าจากไฟล์…
 contextual-manager-passwords-command-export = ส่งออกรหัสผ่าน
 contextual-manager-passwords-command-remove-all = เอารหัสผ่านทั้งหมดออก
+contextual-manager-passwords-command-delete-all = ลบรหัสผ่านทั้งหมด
 contextual-manager-passwords-command-options = ตัวเลือก
 contextual-manager-passwords-command-help = ช่วยเหลือ
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
@@ -173,12 +174,16 @@ contextual-manager-passwords-radiobutton-all = ทั้งหมด ({ $total }
 contextual-manager-passwords-radiobutton-alerts = การแจ้งเตือน ({ $total })
 # This message is displayed to make sure that a user wants to delete an existing login.
 contextual-manager-passwords-remove-login-card-title = ลบรหัสผ่านหรือไม่?
+# This message is displayed to make sure that a user wants to delete an existing login when per-device sync is enabled.
+contextual-manager-passwords-delete-login-card-title = ลบรหัสผ่าน?
 # This message warns the user that deleting a login is permanent.
 contextual-manager-passwords-remove-login-card-message = คุณไม่สามารถเรียกคืนการกระทำนี้ได้
 # This message gives the user an option to go back to the edit login form.
 contextual-manager-passwords-remove-login-card-back-message = ย้อนกลับ
 # This message confirms that the user wants to remove an existing login.
 contextual-manager-passwords-remove-login-card-remove-button = ลบ
+# This message confirms that the user wants to delete an existing login when per-device sync is enabled.
+contextual-manager-passwords-delete-login-card-delete-button = ลบ
 # This message gives the user the option to cancel their attempt to remove a login.
 contextual-manager-passwords-remove-login-card-cancel-button = ยกเลิก
 contextual-manager-passwords-alert-card =
@@ -209,6 +214,9 @@ contextual-manager-passwords-create-label =
 contextual-manager-passwords-update-label =
     .label = อัปเดตรหัสผ่าน
 contextual-manager-passwords-remove-label =
+    .title = ลบรหัสผ่าน
+# Tooltip for the delete button in the edit password form when per-device sync is enabled
+contextual-manager-passwords-delete-label =
     .title = ลบรหัสผ่าน
 contextual-manager-passwords-origin-field =
     .label = ที่อยู่เว็บไซต์

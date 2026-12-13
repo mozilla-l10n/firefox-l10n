@@ -127,6 +127,15 @@ taskbar-tabs-media-callout-subtitle = เปิดไซต์สตรีมม
 taskbar-tabs-value-prop-callout-title = เพิ่มไซต์นี้ลงในแถบงานของคุณ
 taskbar-tabs-value-prop-callout-subtitle = เปิดไซต์ในหน้าต่างของตัวเองพร้อมส่วนติดต่อที่เรียบง่ายด้วยการคลิกเพียงครั้งเดียว
 
+## Taskbar Tabs callout strings (treatment B copy variants)
+##
+## In the subtitles below, a "streamlined window" is a taskbar tab: the site
+## opens in its own dedicated window with a simplified interface, without the
+## usual browser tabs and toolbars.
+
+# Button that pins the current site to the taskbar as a taskbar tab
+taskbar-tabs-callout-primary-button-v3 = ปักหมุดเข้ากับแถบงาน
+
 ## Windows 10 EoS Sync messages group 1 callouts
 
 windows-10-eos-sync-urgency-title-1 = อย่าปล่อยให้ทุกสิ่งที่คุณบันทึกไว้สูญหายเมื่อเปลี่ยนไปใช้ Windows 11
@@ -173,6 +182,17 @@ tab-groups-2026-onboarding-callout-subtitle = จัดกลุ่มแท็�
 # Button label — keep short (ideally under ~15 characters) so it fits in the
 # callout UI. "Start a group" means "create a new tab group."
 tab-groups-2026-onboarding-cta-button = เริ่มกลุ่ม
+
+## Closed-browser web notifications callout
+## Shown after the browser starts delivering notifications from sites the
+## user has allowed, even while the browser is closed.
+
+# Opens the notification settings.
+closed-browser-notifications-callout-manage-button = จัดการ
+# Stops notifications from being delivered while the browser is closed.
+closed-browser-notifications-callout-turn-off-button = ปิด
+# Keeps notifications being delivered while the browser is closed.
+closed-browser-notifications-callout-keep-on-button = เปิดไว้
 
 ## Sidebar Strings
 
