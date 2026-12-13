@@ -858,6 +858,9 @@ urlbar-result-dates-ends-today = { $name } · ٱمرۊز تموم ابۊ
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
 
+urlbar-result-flight-status-status-ontime = سر مجال
+urlbar-result-flight-status-status-arrived = رسیڌه
+urlbar-result-flight-status-status-cancelled = لقو وابی
 # Example: 30 min left
 # Variables:
 #   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
