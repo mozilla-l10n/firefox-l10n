@@ -26,7 +26,7 @@ preferences-window-lock-windows =
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
-global-privacy-control-search = Globālā privātuma kontrole (GPC)
+global-privacy-control-search = Global Privacy Control (GPC)
 settings-page-title = Iestatījumi
 category-nav-heading =
     .heading = Iestatījumi
