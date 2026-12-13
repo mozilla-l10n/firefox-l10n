@@ -73,6 +73,9 @@ certificate-viewer-version = Sürüm
 certificate-viewer-business-category = İş kategorisi
 certificate-viewer-street-address = Sokak adresi
 certificate-viewer-postal-code = Posta kodu
+certificate-viewer-user-id = Kullanıcı kimliği
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Alan adı bileşeni
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = Unvan
 certificate-viewer-description = Açıklama

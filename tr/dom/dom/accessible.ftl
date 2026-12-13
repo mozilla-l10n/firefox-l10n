@@ -154,3 +154,5 @@ a11y-android-state-partially-checked = kısmen işaretlendi
 
 # The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
 a11y-key-command = Komut
+# The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
+a11y-key-option = Opşın
