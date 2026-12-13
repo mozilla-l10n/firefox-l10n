@@ -150,6 +150,12 @@ site-rules-status-heading = ਤੁਹਾਡਾ ਨਿਯਮ
 site-rules-description-exclusion = ਇਸ ਸਾਈਟ ਲਈ VPN ਬੰਦ ਹੈ
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = ਇਸ ਸਾਈਟ ਲਈ VPN ਚਾਲੂ ਹੈ
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = ਹੋਰ ਸਾਈਟਾਂ ਲਈ VPN ਚਾਲੂ ਹੈ
+    .aria-label = ਹੋਰ ਸਾਈਟਾਂ ਲਈ VPN ਚਾਲੂ ਹੈ
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = ਹੋਰ ਸਾਈਟਾਂ ਲਈ VPN ਬੰਦ ਹੈ
+    .aria-label = ਹੋਰ ਸਾਈਟਾਂ ਲਈ VPN ਬੰਦ ਹੈ
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -245,6 +251,8 @@ ipprotection-connection-status-generic-error-try-again = ਬਾਅਦ ਵਿੱ�
 ipprotection-connection-status-network-error-title-1 = ਆਪਣੇ ਇੰਟਰਨੈੱਟ ਦੀ ਜਾਂਚ ਕਰੋ
     .aria-label = ਆਪਣੇ ਇੰਟਰਨੈੱਟ ਦੀ ਜਾਂਚ ਕਰੋ
 ipprotection-connection-status-network-error-description = ਇੰਟਰਨੈੱਟ ਨਾਲ ਕਨੈਕਟ ਕਰੋ ਅਤੇ ਫੇਰ VPN ਨੂੰ ਚਾਲੂ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਿਓ।
+ipprotection-connection-status-blocked-error-title-2 = VPN ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ
+    .aria-label = VPN ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ
 ipprotection-connection-status-blocked-error-title-1 = VPN ਮੌਜੂਦ ਨਹੀਂ ਹੈ
     .aria-label = VPN ਮੌਜੂਦ ਨਹੀਂ ਹੈ
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -282,6 +290,11 @@ ipprotection-message-body-hide-location = ਹੋਰ ਪਰਦੇਦਾਰੀ ਅ
 ipprotection-connection-status-generic-error-title-1 = VPN ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ
     .aria-label = VPN ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ
 ipprotection-connection-status-try-again-button = ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = VPN ਬੰਦ ਕਰੋ
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = …ਕਨੈਕਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ
+    .aria-label = …ਕਨੈਕਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ
 
 ## IP Protection bandwidth callouts
 

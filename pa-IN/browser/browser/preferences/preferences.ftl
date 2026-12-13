@@ -295,6 +295,7 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = ਸਮਰੱਥ ਰੱਖੋ
+containers-delete-alert-ok-button = ਹਟਾਓ
 containers-remove-alert-title = ਇਹ ਕਨਟੇਨਰ ਨੂੰ ਹਟਾਉਣਾ ਹੈ?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1958,6 +1959,12 @@ notifications-list-header-state = ਨੋਟੀਫਿਕੇਸ਼ਨ ਦੀ ਮਨ�
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = ਵੈੱਬਸਾਈਟਾਂ
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = { $site } ਲਈ ਨੋਟੀਫਿਕੇਸ਼ਨ
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.

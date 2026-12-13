@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] ਅਤੀਤ ਵੇਖਣ ਲਈ ਹੇਠਾਂ ਖਿੱਚੋ
            *[other] ਅਤੀਤ ਵੇਖਣ ਲਈ ਸੱਜਾ ਕਲਿੱਕ ਕਰੋ ਜਾਂ ਹੇਠਾਂ ਖਿੱਚੋ
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = ਚੋਣ ਨੂੰ ਕਾਪੀ ਕਰੋ
+    .accesskey = C
 
 ## Back
 

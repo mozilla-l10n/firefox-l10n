@@ -574,6 +574,11 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = ਬਰਾਊਜ਼ਰ ਵਿੰਡੋ ਟੈਬਾਂ ਨੂੰ ਘੱਟੋ-ਘੱਟ ਕੀਤੀ ਬਾਹੀ ਵਿੱਚ ਸਕਰੀਨ ਦੇ ਨਾਲ ਛੋਟੇ ਆਈਕਾਨ ਦੇ ਵਜੋਂ ਦਿਖਾਉਂਦੀ ਹੈ।
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = AI ਹਮੇਸ਼eਂ ਤੁਹਾਡੀ ਚੋਣ ਹੈ
+onboarding-refresh-ai-killswitch-use-label = { -brand-short-name } AI ਫ਼ੀਚਰਾਂ ਨੂੰ ਵਰਤੋਂ
+onboarding-refresh-ai-killswitch-block-notice-link = ਹੋਰ ਵੇਰਵੇ ਲਵੋ
+onboarding-refresh-primary-button-save-start = ਸੰਭਾਲੋ ਅਤੇ ਬਰਾਊਜ਼ ਕਰਨਾ ਸ਼ੁਰੂ ਕਰੋ
 
 ## Smart window switcher callout
 

@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } ਟਰੈਕਰਾਂ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾਈ। ਇਹ ਤੁਹਾਡੀਆਂ ਸ਼ਰਤਾਂ ਮੁਤਾਬਕ ਪਰਦੇਦਾਰੀ ਵੱਲ ਇੱਕ ਵੱਡਾ ਕਦਮ ਹੈ।
     }
 newtab-privacy-message-milestone-total-cta = ਸੁਰੱਖਿਆਵਾਂ ਨੂੰ ਵੇਖੋ
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = ਜਿੰਨੇ ਘੱਟ ਟਰੈਕਰ ਓਨੀ ਵੱਧ ਪਰਦੇਦਾਰੀ।
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (ਅੱਜ 100+ ਟਰੈਕਰਾਂ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾਈ ਗਈ।) ਘੱਟ ਟਰੈਕਰ ਵੱਧ ਪਰਦੇਦਾਰੀ।
 newtab-privacy-message-daily-cap-cta = ਸੁਰੱਖਿਆਵਾਂ ਨੂੰ ਵੇਖੋ
@@ -1372,6 +1375,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = ਭੁਗਤਾਨ ਜਾਂ ਮੈਂਬਰੀ ਚਾਹੀਦੀ ਹੈ
 newtab-report-content-requires-payment-subscription-learn-more = ਹੋਰ ਜਾਣੋ
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = ਇਤਲਾਹ ਕਰੋ
 newtab-report-cancel = ਰੱਦ ਕਰੋ
 newtab-report-submit = ਭੇਜੋ
 newtab-toast-thanks-for-reporting =
