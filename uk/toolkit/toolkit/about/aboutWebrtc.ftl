@@ -92,7 +92,7 @@ about-webrtc-nominated = Номіновано
 # This represents an attribute of an ICE candidate.
 about-webrtc-selected = Вибрано
 about-webrtc-save-page-label = Зберегти сторінку
-about-webrtc-enable-logging-label = Увімкнути заданий параметр журналу WebRTC
+about-webrtc-enable-logging-label = Увімкнути набір параметрів журналу WebRTC
 about-webrtc-peerconnections-section-heading = Статистика RTCPeerConnection
 about-webrtc-peerconnections-section-show-msg = Показати статистику RTCPeerConnection
 about-webrtc-peerconnections-section-hide-msg = Приховати статистику RTCPeerConnection
