@@ -2317,6 +2317,8 @@ preferences-doh-heuristic-browser-parent = Os controlos parentais estão ativado
 preferences-doh-heuristic-policy = O { -brand-short-name } está a ser gerido pela sua organização.
 preferences-doh-heuristic-vpn = Está a ser utilizada uma VPN.
 preferences-doh-heuristic-proxy = Está a ser utilizado um proxy.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = O seu sistema tem regras na Tabela de Políticas de Resolução de Nomes.
 
 ## Connection and software security section
 

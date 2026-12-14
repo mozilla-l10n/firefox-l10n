@@ -227,6 +227,10 @@ tabbrowser-manager-current-window-tab-group-expanded =
     .aria-description = { $tabGroupName } — Grupo de separadores
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Janela atual
+tabbrowser-manager-current-window-tab-group-collapsed =
+    .aria-description = { $tabGroupName } — Grupo de separadores colapsado
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Janela atual
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Janela atual
@@ -448,6 +452,9 @@ tab-note-preview-edit-icon =
 tab-note-preview-expand = Saber mais
 tab-note-panel-add-note-new-badge =
     .label = Nova
+# Shown in the tab hover preview when this tab's contents are being captured
+# by a screen sharing session, for example in a video call.
+tab-preview-is-being-shared = Este separador está a ser partilhado
 # Displayed within the tab note edit dialog box when the user has entered more
 # characters than are allowed.
 # Variables:
