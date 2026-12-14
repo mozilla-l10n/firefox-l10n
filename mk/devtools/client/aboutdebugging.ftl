@@ -5,6 +5,31 @@
 
 ### These strings are used inside the about:debugging UI.
 
+# Page title (ie tab title) for the Setup page
+about-debugging-page-title-setup-page = Поставување на отстранување на грешки
+# Page title (ie tab title) for the Runtime page
+# Variables:
+#   $selectedRuntimeId - ID of the current runtime, such as "this-firefox", "localhost:6080", etc.
+about-debugging-page-title-runtime-page = Остранување на грешки - извршување / { $selectedRuntimeId }
+# Display name of the runtime for the currently running instance of Firefox. Used in the
+# Sidebar and in the Setup page.
+about-debugging-this-firefox-runtime-name = Ова { -brand-shorter-name }
+# Sidebar heading and title for selecting the currently running instance of Firefox
+about-debugging-sidebar-this-firefox2 = Ова { -brand-shorter-name }
+about-debugging-sidebar-this-firefox-title =
+    .title = Ова { -brand-shorter-name }
+# Sidebar heading and title for connecting to some remote source
+about-debugging-sidebar-setup2 = Поставување
+about-debugging-sidebar-setup-title =
+    .title = Поставување
+# Sidebar heading for selecting the currently running instance of Firefox
+# .name is processed by fluent-react / SidebarFixedItem
+about-debugging-sidebar-this-firefox =
+    .name = { about-debugging-this-firefox-runtime-name }
+# Sidebar heading for connecting to some remote source
+# .name is processed by fluent-react / SidebarFixedItem
+about-debugging-sidebar-setup =
+    .name = Поставување
 # Text displayed in the about:debugging sidebar when USB devices discovery is enabled.
 about-debugging-sidebar-usb-enabled = УСБ е овозможено
 # Text displayed in the about:debugging sidebar when USB devices discovery is disabled
@@ -17,6 +42,8 @@ aboutdebugging-sidebar-runtime-connection-status-disconnected = Исклучен
 # Text displayed in buttons found in sidebar items representing remote runtimes.
 # Clicking on the button will attempt to connect to the runtime.
 about-debugging-sidebar-item-connect-button = Поврзи
+# Text displayed in buttons found in sidebar items when the runtime is connecting.
+about-debugging-sidebar-item-connect-button-connecting = Се поврзува…
 # Title for runtime sidebar items that are related to a specific device (USB, WiFi).
 # Variables:
 #   $displayName (string) - Displayed name
@@ -29,13 +56,19 @@ about-debugging-sidebar-runtime-item-name =
 #   $displayName (string) - Displayed name
 about-debugging-sidebar-runtime-item-name-no-device =
     .title = { $displayName }
+# Title of the Setup page.
+about-debugging-setup-title = Поставување
 # Title of the heading Connect section of the Setup page.
 about-debugging-setup-connect-heading = Поврзете уред
 # USB section of the Setup page
 about-debugging-setup-usb-title = УСБ
+# Text of the button displayed in the USB section of the setup page while USB debugging
+# components are downloaded and installed.
+about-debugging-setup-usb-updating-button = Се ажурира…
 # USB section of the Setup page (USB status)
 about-debugging-setup-usb-status-enabled = Овозможено
 about-debugging-setup-usb-status-disabled = Оневозможено
+about-debugging-setup-usb-status-updating = Се ажурира…
 # Text of a button displayed after the network locations "Host" input.
 # Clicking on it will add the new network location to the list.
 about-debugging-network-locations-add-button = Додај

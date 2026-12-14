@@ -43,8 +43,25 @@ credit-card-capture-cancel-button =
     .label = Не сега
     .accessKey = Н
 credit-card-capture-never-save-payment-methods-button =
-    .label = Никогаш не зачувувајте методи на плаќање
+    .label = Никогаш не снимај методи на плаќање
+    .accessKey = г
+credit-card-capture-never-save-button =
+    .label = Никогаш не снимај картички
     .accessKey = к
+credit-card-update-doorhanger-header = Ажурирај ја картичката?
+credit-card-update-doorhanger-description = Картичка за ажурирање:
+credit-card-capture-save-new-button =
+    .label = Сними како нова картичка
+    .accessKey = С
+credit-card-capture-update-button =
+    .label = Ажурирај постоечка картичка
+    .accessKey = А
+# Label for the button in the dropdown menu used to clear the populated form.
+autofill-clear-form-label = Исчисти го формуларот за автоматско пополнување
+# Used as a label for the button, displayed at the bottom of the dropdown suggestion, to open Form Autofill browser preferences.
+autofill-manage-addresses-label = Управувај со адреси
+# Used as a label for the button, displayed at the bottom of the dropdown suggestion, to open Form Autofill browser preferences.
+autofill-manage-payment-methods-label = Управувај со начини на плаќање
 
 ## The name of the security code printed on a payment card, as each card
 ## network calls it.
@@ -82,8 +99,27 @@ credit-card-doorhanger-card-details-name-expiration-security-code-2 = <span data
 credit-card-doorhanger-card-details-name-expiration-security-code = { $name } | { $month }/{ $year } | { $securityCode }
 credit-card-doorhanger-card-details-name-2 = <span data-l10n-name="name">{ $name }</span>
 
+## Used on the doorhanger when a saved card is submitted with changed details
+## and security codes can be saved.
+
+credit-card-capture-update-payment-method-button =
+    .label = Ажурирај
+    .accessKey = А
+credit-card-update-saved-payment-method-doorhanger-header = Ажурирај го снимениот начин на плаќање?
+# Saves the submitted details as a new payment method instead of updating
+# the saved one.
+credit-card-capture-save-as-new-payment-method-button =
+    .label = Сними како нов
+    .accessKey = С
+
+## Used on the doorhanger when a saved card is submitted with a new or changed
+## security code.
+
+credit-card-save-security-code-doorhanger-header = Сними го безбедносниот код?
+
 ## Used on the doorhanger when users submit a new card and security codes can be saved.
 
+credit-card-save-payment-method-doorhanger-header = Сними го овој начин на плаќање?
 # Also used on the doorhanger when a saved card is submitted with a new or
 # changed security code.
 # “Checkout” refers to the payment stage on websites.

@@ -11,6 +11,8 @@
 ##   $extension (String): replaced with the localized name of the extension.
 
 webext-perms-sideload-header = { $extension } е додаден
+webext-perms-optional-perms-header2 = { $extension } бара дополнителни дозволи
+webext-perms-header2 = Додај { $extension }
 
 ## Headers used in the webextension permissions dialog, inside the content.
 
