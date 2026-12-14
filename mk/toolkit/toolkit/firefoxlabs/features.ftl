@@ -25,3 +25,5 @@ experimental-features-group-productivity =
     .label = Продуктивност
 experimental-features-group-newtab-widgets =
     .label = Помагала на { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Приватност
