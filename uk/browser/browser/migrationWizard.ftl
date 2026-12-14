@@ -19,6 +19,8 @@ migration-wizard-selection-option-without-profile = { $sourceBrowser }
 #  $sourceBrowser (String): the name of the browser to import from.
 #  $profileName (String): the name of the user profile to import from.
 migration-wizard-selection-option-with-profile = { $sourceBrowser } – { $profileName }
+# Name for the Arc browser - this should not be localized
+migration-wizard-migrator-display-name-arc = Arc
 migration-wizard-migrator-display-name-brave = Brave
 migration-wizard-migrator-display-name-canary = Chrome Canary
 migration-wizard-migrator-display-name-chrome = Chrome
@@ -29,6 +31,7 @@ migration-wizard-migrator-display-name-chromium-360se = 360 Secure Browser
 migration-wizard-migrator-display-name-chromium-edge = Microsoft Edge
 migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge (застарілий)
+migration-wizard-migrator-display-name-self = { -brand-product-name }
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Паролі з файлу CSV
 migration-wizard-migrator-display-name-file-bookmarks = Закладки з файлу HTML
@@ -42,6 +45,14 @@ migration-source-name-edge = Microsoft Edge
 migration-source-name-chrome = Google Chrome
 migration-imported-safari-reading-list = Список читання (з Safari)
 migration-imported-edge-reading-list = Список читання (з Edge)
+# Name of the bookmark folder created when importing a space from the Arc
+# browser that the user did not give a name. Spaces are Arc's way of grouping
+# tabs, similar to tab groups.
+# Note: Arc was never localized so there are no official translastions for "Spaces"
+#
+# Variables:
+#  $number (Number): the position of the space among the imported profile's spaces, starting at 1.
+migration-imported-arc-untitled-space = Простір { $number }
 
 ## These strings are shown if the selected browser data directory is unreadable.
 ## In practice, this tends to only occur on Linux when Firefox
@@ -50,6 +61,17 @@ migration-imported-edge-reading-list = Список читання (з Edge)
 migration-no-permissions-message = { -brand-short-name } не має доступу до інших профілів браузера, встановленого на цьому пристрої.
 migration-no-permissions-instructions = Щоб продовжити імпорт даних з іншого браузера, надайте { -brand-short-name } доступ до теки його профілів.
 migration-no-permissions-instructions-step1 = Виберіть “Продовжити”
+# The second step in getting permissions to read data for the selected
+# browser type. On macOS, the file picker already opens in the folder that
+# needs to be selected.
+#
+# Variables:
+#  $permissionsPath (String): the file system path that the user will need to grant read permission to.
+migration-no-permissions-instructions-step2-2 =
+    { PLATFORM() ->
+        [macos] У засобі вибору файлів виберіть “Відкрити”
+       *[other] У засобі вибору файлів перейдіть до <code>{ $permissionsPath }</code> і натисніть “Вибрати”
+    }
 # The second step in getting permissions to read data for the selected
 # browser type.
 #
@@ -188,6 +210,10 @@ migration-wizard-progress-icon-in-progress =
 migration-wizard-progress-icon-completed =
     .aria-label = Завершено
 migration-safari-password-import-header = Імпорт паролів із Safari
+migration-safari-password-import-post-sequoia-step1 = Відкрийте <a data-l10n-name="macos-passwords-app">програму "Паролі"</a> на вашому Mac
+migration-safari-password-import-post-sequoia-step2 = На панелі меню у верхній частині екрана виберіть Файл > Експортувати всі паролі до файлу…
+migration-safari-password-import-post-sequoia-step3 = Збережіть файл
+migration-safari-password-import-post-sequoia-step4 = Виберіть збережений файл
 migration-safari-password-import-steps-header = Щоб імпортувати паролі з Safari:
 migration-safari-password-import-step1 = У Safari відкрийте меню “Safari” та перейдіть до Параметри > Паролі.
 migration-safari-password-import-step2 = Натисніть кнопку <img data-l10n-name="safari-icon-3dots"/> і виберіть “Експортувати всі паролі”
@@ -200,6 +226,7 @@ migration-chrome-windows-password-import-step2 = Виберіть розділ "
 migration-chrome-windows-password-import-step3 = В категорії "Експортувати паролі" натисніть кнопку "Завантажити файл".
 migration-chrome-windows-password-import-step4 = Поверніться сюди й натисніть "Вибрати файл", щоб завершити імпорт.
 migration-manual-password-import-skip-button = Пропустити
+migration-manual-password-import-cancel-button = Скасувати
 migration-manual-password-import-select-button = Вибрати файл
 # Shown in the migration wizard after importing bookmarks from another
 # browser has completed.
