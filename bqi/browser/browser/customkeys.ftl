@@ -54,6 +54,9 @@ customkeys-nav-select-last-tab = رئڌن و بلگه دیندایی
 customkeys-nav-toggle-mute = بؽ دونگ/وا دونگ کردن آرنگ
 customkeys-edit-find-previous = جوستن پؽشی
 customkeys-tools-screenshot = شؽوات ز بلگه بگیرین
+customkeys-split-view-add-split-view = ٱووردن نما تقسیم وابیڌه
+# Separate is a verb
+customkeys-split-view-separate-split-view = جوڌا کردن نما تقسیم وابیڌه
 customkeys-category-navigation-2 =
     .heading = ناوبری
 customkeys-caution-message = ای ویژیی آزمایشی هڌ وو گاشڌ چونووݩ ک انتزار اروه کار نکونه.

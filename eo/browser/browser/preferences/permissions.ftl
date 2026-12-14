@@ -91,7 +91,7 @@ permissions-invalid-uri-label = Bonvolu tajpi validan servilan nomon
 permissions-exceptions-etp-window2 =
     .style = { permissions-window2.style }
     .title = Esceptoj por la plibonigita protekto kontraŭ spurado
-permissions-exceptions-manage-etp-desc = Vi povas difini, kiuj retejoj havas plibonigitan kontraŭspuran protekton malŝaltita. Tajpu la ekzaktan adreso de la administota retejo kaj aklaku sur Aldoni escepton.
+permissions-exceptions-manage-etp-desc = Vi povas difini, kiuj retejoj havas plibonigitan kontraŭspuran protekton malŝaltita. Tajpu la ekzaktan adreson de la administrota retejo kaj aklaku sur Aldoni escepton.
 
 ## Exceptions - Cookies
 
@@ -112,7 +112,7 @@ permissions-exceptions-shutdown-clearing-desc = Vi povas difini, kiuj retejoj ga
 permissions-exceptions-https-only-window2 =
     .style = { permissions-window2.style }
     .title = Esceptoj - HTTPS-nura reĝimo
-permissions-exceptions-https-only-desc2 = Vi povas malŝalti la HTTPS-nuran reĝimon por specifaj retejoj. { -brand-short-name } ne klopodos plibonigi la konekton pero uzo de HTTPS por tiuj retejoj.
+permissions-exceptions-https-only-desc2 = Vi povas malŝalti la HTTPS-nuran reĝimon por specifaj retejoj. { -brand-short-name } ne klopodos plibonigi la konekton per uzo de HTTPS por tiuj retejoj.
 
 ## Exceptions - Pop-ups And Third-Party Redirects
 

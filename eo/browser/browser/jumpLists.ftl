@@ -14,7 +14,7 @@ jump-list-task-new-window =
     .description = Malfermi novan retumilan fenestron.
     .label = Malfermi novan fenestron
 jump-list-task-new-private-window =
-    .description = Malfermi novan fenestro en reĝimo de privata retumo.
+    .description = Malfermi novan fenestron en reĝimo de privata retumo.
     .label = Nova privata fenestro
 
 ## Header of the Jump List section with the most visited websites.

@@ -152,6 +152,8 @@ tab-groups-2026-onboarding-cta-button = وورکل بونکۊ
 closed-browser-notifications-callout-manage-button = دؽوۉداری
 # Stops notifications from being delivered while the browser is closed.
 closed-browser-notifications-callout-turn-off-button = کۊر کردن
+# Keeps notifications being delivered while the browser is closed.
+closed-browser-notifications-callout-keep-on-button = رۊشن بمهنه
 
 ## Sidebar Strings
 
