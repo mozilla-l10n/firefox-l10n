@@ -21,3 +21,5 @@ experimental-features-group-webpage-display =
     .label = Приказ на веб-страница
 experimental-features-group-customize-browsing =
     .label = Прилагодете го вашето сурфање
+experimental-features-group-productivity =
+    .label = Продуктивност
