@@ -40,6 +40,35 @@ download-ui-cancel-downloads-ok =
        *[other] Откажи { $downloadsCount } преземања
     }
 download-ui-confirm-cancel-button = Откажи
+download-ui-confirm-quit-title =
+    { PLATFORM() ->
+        [windows]
+            { $downloadsCount ->
+                [1] Сопри 1 преземање и излези од { -brand-short-name }?
+                [one] Сопри  { $downloadsCount } преземање и излези од { -brand-short-name }?
+               *[other] Сопри  { $downloadsCount } преземања и излези од { -brand-short-name }?
+            }
+       *[other]
+            { $downloadsCount ->
+                [1] Сопри 1 преземање и излези од { -brand-short-name }?
+                [one] Сопри  { $downloadsCount } преземање и излези од { -brand-short-name }?
+               *[other] Сопри  { $downloadsCount } преземања и излези од { -brand-short-name }?
+            }
+    }
+download-ui-confirm-quit-message = { -brand-short-name } ќе се обиде да ги продолжи преземањата кога повторно ќе се отвори, но напредокот може да се изгуби.
+download-ui-confirm-quit-button =
+    { PLATFORM() ->
+        [windows] Излези од { -brand-short-name }
+       *[other] Излези од { -brand-short-name }
+    }
+download-ui-confirm-offline-title =
+    { $downloadsCount ->
+        [1] Сопри едно преземање и работи локално
+        [one] Сопри { $downloadsCount } преземање и работи локално
+       *[other] Сопри { $downloadsCount } преземања и работи локално
+    }
+download-ui-confirm-offline-message = { -brand-short-name } ќе се обиде да ги продолжи преземањата кога ќе се вратите на интернет, но напредокот може да се изгуби.
+download-ui-confirm-offline-button = Работи локално
 
 ##
 
