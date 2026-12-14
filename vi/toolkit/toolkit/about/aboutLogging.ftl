@@ -126,6 +126,7 @@ about-logging-save-error = Đã xảy ra lỗi khi lưu tập tin: { $errorText 
 about-logging-uploaded-profile-name = Profile { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Hồ sơ đã tải lên
 about-logging-no-uploaded-profiles = Chưa có hồ sơ nào được tải lên.
+about-logging-share-uploaded-profile = Chia sẻ
 about-logging-delete-uploaded-profile = Xóa
 about-logging-view-uploaded-profile = Xem hồ sơ
 about-logging-delete-profile-confirm-title = Xóa hồ sơ
