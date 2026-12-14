@@ -57,6 +57,9 @@ pictureinpicture-seekbackward-btn =
 pictureinpicture-seekforward-btn =
     .aria-label = Напред
     .tooltip = Напред (→)
+pictureinpicture-playback-rate-btn =
+    .aria-label = Брзина на репродукција
+    .tooltip = Брзина на репродукција
 
 ##
 
@@ -67,6 +70,11 @@ pictureinpicture-subtitles-panel-accessible = Поставки за титлов
 pictureinpicture-subtitles-toggle =
     .label = Титлови
 pictureinpicture-subtitles-label = Титлови
+# This string is never displayed on the window. Is intended to be announced by
+# a screen reader whenever a user opens the playback speed settings panel
+# after selecting the playback speed button.
+pictureinpicture-playback-rate-panel-accessible = Поставки за брзина на репродукција
+pictureinpicture-playback-rate-label = Брзина на репродукција
 # The live readout of the current playback speed shown in the playback speed
 # panel, updated as the user moves the slider. Unlike the preset labels, whole
 # numbers are not padded with a trailing ".0" (e.g. "1×", "1.05×", "1.25×",

@@ -14,3 +14,11 @@ dom-slow-script-dialog-location = Script: { $location }
 dom-slow-script-dialog-dont-ask-again = &Don't ask me again
 dom-slow-script-dialog-stop-button = Stop script
 dom-slow-script-dialog-continue-button = Continue
+dom-slow-addon-script-dialog-title = Предупредување: Скриптата за додатокот не реагира
+# Variables:
+#   $extensionName (String) - Name of the extension running the script.
+dom-slow-addon-script-dialog-message =
+    На оваа страница работи скрипта од проширувањето „{ $extensionName }“ и ја забавува работата на { -brand-short-name }.
+    
+    Можеби е зафатена или можеби трајно престанала да одговара. Можете да ја запрете скриптата сега или можете да продолжите за да видите дали ќе заврши.
+dom-slow-addon-script-dialog-checkbox = Спречи го извршувањето на скриптата на проширувањето на оваа страница до следното повторно вчитување

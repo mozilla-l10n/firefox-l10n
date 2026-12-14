@@ -17,3 +17,10 @@ dom-deprecated-capture-events = Use of captureEvents() is deprecated. To upgrade
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }
+# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
+dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() е застарен. Наместо тоа, користете IDBObjectStore.getAll().
+# Do not translate "accent" and "mo" (the name of a MathML element).
+# Variables:
+#   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
+#   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
+dom-deprecated-mathml-mo-explicit-accent = Поставувањето на атрибутот accent на mo елементите е застарено. Наместо тоа, користете го атрибутот „{ $attribute }“ на „{ $element }“.

@@ -18,6 +18,10 @@ dom-form-validation-select-missing = Please select an item in the list.
 dom-form-validation-invalid-email = Please enter an email address.
 dom-form-validation-invalid-url = Please enter a URL.
 dom-form-validation-invalid-date = Ве молиме внесете валидна датум.
+dom-form-validation-invalid-time = Внесете важечко име.
+dom-form-validation-invalid-date-time = Внесете важечки датум и време.
+dom-form-validation-invalid-month = Внесете важечи месец.
+dom-form-validation-invalid-week = Внесете важеча седмица.
 dom-form-validation-pattern-mismatch = Please match the requested format.
 # Variables:
 #   $title (String) - The value of the title attribute of the field, possibly truncated.
@@ -42,4 +46,26 @@ dom-form-validation-step-mismatch = Please select a valid value. The two nearest
 # Variables:
 #   $value (String) - The nearest valid value. It can be a number, a date or a time.
 dom-form-validation-step-mismatch-one-value = Please select a valid value. The nearest valid value is { $value }.
+# Variables:
+#   $minimum (String) - The earliest time allowed in the field.
+#   $maximum (String) - The latest time allowed in the field.
+dom-form-validation-time-reversed-range = Одберете вредност помеѓу { $minimum } и { $maximum }.
 dom-form-validation-bad-input-number = Внесете број.
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long =
+    { $maxLength ->
+        [one] Скратете го овој текст на { $maxLengthText } знак или помалку (тековна должина: { $textLength }).
+       *[other] Скратете го овој текст на { $maxLengthText } знаци или помалку (тековна должина: { $textLength }).
+    }
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] Ве молиме користете најмалку { $minLengthText } знак (тековна должина: { $textLength }).
+       *[other] Ве молиме користете најмалку { $minLengthText } знаци (тековна должина: { $textLength }).
+    }
