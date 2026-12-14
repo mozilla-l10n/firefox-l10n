@@ -154,6 +154,12 @@ site-rules-status-heading = Ο κανόνας σας
 site-rules-description-exclusion = Το VPN είναι ανενεργό για αυτόν τον ιστότοπο
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = Το VPN είναι ενεργό για αυτόν τον ιστότοπο
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = Το VPN είναι ενεργό για άλλους ιστοτόπους
+    .aria-label = Το VPN είναι ενεργό για άλλους ιστοτόπους
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = Το VPN είναι ανενεργό για άλλους ιστοτόπους
+    .aria-label = Το VPN είναι ανενεργό για άλλους ιστοτόπους
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -249,6 +255,8 @@ ipprotection-connection-status-generic-error-try-again = Δοκιμάστε ξα
 ipprotection-connection-status-network-error-title-1 = Ελέγξτε τη σύνδεσή σας στο διαδίκτυο
     .aria-label = Ελέγξτε τη σύνδεσή σας στο διαδίκτυο
 ipprotection-connection-status-network-error-description = Συνδεθείτε στο διαδίκτυο και δοκιμάστε να ενεργοποιήσετε το VPN.
+ipprotection-connection-status-blocked-error-title-2 = Δεν ήταν δυνατή η σύνδεση στο VPN
+    .aria-label = Δεν ήταν δυνατή η σύνδεση στο VPN
 ipprotection-connection-status-blocked-error-title-1 = Το VPN δεν είναι διαθέσιμο
     .aria-label = Το VPN δεν είναι διαθέσιμο
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox

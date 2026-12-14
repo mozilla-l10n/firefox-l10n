@@ -126,6 +126,7 @@ about-logging-save-error = Προέκυψε σφάλμα κατά την απο�
 about-logging-uploaded-profile-name = Προφίλ { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Μεταφορτωμένα προφίλ
 about-logging-no-uploaded-profiles = Δεν έχει μεταφορτωθεί κανένα προφίλ ακόμα.
+about-logging-share-uploaded-profile = Κοινοποίηση
 about-logging-delete-uploaded-profile = Διαγραφή
 about-logging-view-uploaded-profile = Προβολή προφίλ
 about-logging-delete-profile-confirm-title = Διαγραφή προφίλ

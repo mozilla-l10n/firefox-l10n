@@ -295,6 +295,7 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Να παραμείνουν ενεργές
+containers-delete-alert-ok-button = Διαγραφή
 containers-remove-alert-title = Αφαίρεση θεματικής καρτέλας;
 # Variables:
 #   $count (number) - Number of tabs that will be closed.

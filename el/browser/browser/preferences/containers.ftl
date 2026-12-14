@@ -30,6 +30,8 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Προσθήκη ιστοτόπου
+containers-site-window-edit =
+    .title = Επεξεργασία ιστοτόπου
 containers-site-label =
     .label = Ιστότοπος
     .placeholder = example.com

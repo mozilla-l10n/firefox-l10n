@@ -51,6 +51,12 @@ about-networking-ssl-tokens-partition-key = Κλειδί διαμερίσματ�
 about-networking-ssl-tokens-tokens-column = Διακριτικά
 about-networking-ssl-tokens-expires = Λήξη
 about-networking-ssl-tokens-certificate = Πιστοποιητικό
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } διακριτικό
+       *[other] { $count } διακριτικά
+    }
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -112,14 +118,29 @@ about-networking-networkid-id = ID δικτύου
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Αυτή η σελίδα έχει μετακινηθεί στο <a data-l10n-name="about-logging-url">about:logging</a>.
 
+## Headers of the per-row table listing each token.
+
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Πρωτόκολλο
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Συμπίεση
+
 ## Table of the certificates stored for the TLS tokens, each once.
 
+about-networking-ssl-tokens-certs-heading = Πιστοποιητικά
+about-networking-ssl-tokens-cert-subject = Θέμα
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Αναφορές
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Μέγεθος
 # $size (Number) - Cache space taken by the certificate, in bytes
 about-networking-ssl-tokens-cert-size = { $size } B
 
 ## Summary above the TLS tokens table: each "-term" message labels the
 ## messages that follow it.
 
+about-networking-ssl-tokens-summary-tokens-term = Διακριτικά
 # $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
 about-networking-ssl-tokens-summary-stored-size = { $payloadLength } B
 # $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
