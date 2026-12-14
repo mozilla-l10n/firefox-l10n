@@ -93,6 +93,7 @@ policy-EncryptedMediaExtensions = A Titkosított médiakiterjesztések engedély
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = A fájlok kiterjesztésén alapuló figyelmeztetések letiltása bizonyos fájltípusok és domainek esetén.
 policy-ExtensionInstallAllowlist = Azon kiegészítők azonosítói, amelyek telepítése a tiltólistán szereplő „*” szabály ellenére is engedélyezett.
 policy-ExtensionInstallBlocklist = A nem telepíthető kiegészítők azonosítói. Az összes kiegészítő letiltásához használja a „*” karaktert.
+policy-ExtensionInstallForcelist = Az automatikusan telepített, le nem tiltható és el nem távolítható kiegészítők azonosítói.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

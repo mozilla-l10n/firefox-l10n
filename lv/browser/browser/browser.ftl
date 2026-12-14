@@ -1563,7 +1563,7 @@ restore-session-startup-suggestion-button = Atvērt pamācību
 
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
 
-filepicker-blocked-infobar = Jūsu organizācija ir bloķējusi piekļuvi vietējām datnēm šajā datorā
+filepicker-blocked-infobar = Apvienība ir liegusi piekļuvi vietējām datnēm šajā datorā
 
 ## Address bar result shown when someone who used the Extensions and Themes
 ## keyboard shortcut presses that shortcut after it moved to Search Tabs.
@@ -1947,9 +1947,9 @@ trustpanel-list-label-cryptominer =
     }
 trustpanel-social-tracking-blocking-tab-header =
     { $count ->
-        [zero] { -brand-product-name } bloķēja { $count } sociālo mediju izsekotāju
-        [one] { -brand-product-name } bloķēja { $count } sociālo mediju izsekotāju
-       *[other] { -brand-product-name } bloķēja { $count } sociālo mediju izsekotājus
+        [zero] { -brand-product-name } aizturēja { $count } sabiedrisko mediju izsekotāju
+        [one] { -brand-product-name } aizturēja { $count } sabiedrisko mediju izsekotāju
+       *[other] { -brand-product-name } aizturēja { $count } sabiedrisko mediju izsekotājus
     }
 trustpanel-social-tracking-not-blocking-tab-header =
     { $count ->
@@ -1997,9 +1997,9 @@ trustpanel-fingerprinter-not-blocking-tab-header =
 trustpanel-fingerprinter-list-header = Šīs vietnes mēģina noņemt jūsu pirkstu nospiedumus:
 trustpanel-cryptominer-blocking-tab-header =
     { $count ->
-        [zero] { -brand-product-name } bloķēja { $count } kriptovalūtu ieguvējus
-        [one] { -brand-product-name } bloķēja { $count } kriptovalūtu ieguvēju
-       *[other] { -brand-product-name } bloķēja { $count } kriptovalūtu ieguvējus
+        [zero] { -brand-product-name } aizturēja { $count } kriptovalūtu ieguvējus
+        [one] { -brand-product-name } aizturēja { $count } kriptovalūtu ieguvēju
+       *[other] { -brand-product-name } aizturēja { $count } kriptovalūtu ieguvējus
     }
 trustpanel-cryptominer-not-blocking-tab-header =
     { $count ->

@@ -2250,6 +2250,7 @@ preferences-doh-status-item-off =
 preferences-doh-status-item-off-reasons =
     .heading = HTTPS üzerinden DNS kapalı
 preferences-doh-off-reason-region-unknown = { -brand-short-name } bulunduğunuz bölgeyi belirleyemedi.
+preferences-doh-off-reason-user = Aşağıdan “Kapalı” seçeneğini seçtiniz.
 preferences-doh-off-reason-pending = { -brand-short-name } ağınızı kontrol etmeye devam ediyor.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
@@ -2288,6 +2289,8 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
+preferences-doh-heuristic-google = Ağınız Google Güvenli Arama kullanımını zorunlu kılıyor.
+preferences-doh-heuristic-youtube = Ağınız YouTube Kısıtlı Mod kullanımını zorunlu kılıyor.
 preferences-doh-heuristic-zscaler-canary = Ağınızda Zscaler Shift kullanılıyor.
 preferences-doh-heuristic-canary = Ağınız { -brand-short-name } tarayıcısının HTTPS üzerinden DNS kullanmamasını istedi.
 preferences-doh-heuristic-browser-parent = Ebeveyn denetimleri etkin.

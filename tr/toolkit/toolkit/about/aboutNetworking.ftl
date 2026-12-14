@@ -150,6 +150,8 @@ about-networking-ssl-tokens-protocol-unknown = Bilinmiyor
 ## Table of the certificates stored for the TLS tokens, each once.
 
 about-networking-ssl-tokens-certs-heading = Sertifikalar
+about-networking-ssl-tokens-cert-subject = Özne
+about-networking-ssl-tokens-cert-issuer = Yayıncı
 # Header of the column with the number of times tokens use each certificate
 about-networking-ssl-tokens-cert-references = Referanslar
 # Header of the column with the cache space each certificate takes
@@ -168,6 +170,8 @@ about-networking-ssl-tokens-summary-compression-term = Sıkıştırılmış
 # $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
 # $compressedLength (Number) - Total compressed size in bytes across all tokens
 about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-summary-compression-saved = %{ $saved } tasarruf
 about-networking-ssl-tokens-summary-certs-term = Sertifikalar
 # $references (Number) - Number of times tokens use a stored certificate
 about-networking-ssl-tokens-summary-certs-references =
