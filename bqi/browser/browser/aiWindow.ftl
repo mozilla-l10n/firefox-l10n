@@ -76,6 +76,7 @@ smartbar-placeholder-hint-4 = پیتینیڌن من وب…
 
 smartbar-mention-typing-placeholder = ی بلگه یا وبگه ن تگ کۊنین
 smartbar-mentions-list-no-results-label = نتیجه ای نجوست
+smartbar-mentions-list-tab-groups-label = بونکۊ یل دیندایی
 smartbar-mentions-list-recent-tabs-label = بلگه یل هیم دمۊوی
 
 ## Context mentions menu toggle button
