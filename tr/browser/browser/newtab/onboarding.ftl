@@ -579,6 +579,11 @@ onboarding-minimal-tabs-description =
 # AI Killswitch screen: present users with the choice to use or block AI features
 onboarding-refresh-ai-killswitch-title = Yapay zekâ her zaman sizin tercihiniz
 onboarding-refresh-ai-killswitch-use-label = { -brand-short-name } yapay zekâ özelliklerini kullan
+onboarding-refresh-ai-killswitch-use-body = Yerleşik çeviri, sekme organizasyonuna yardımcı özellikler ve daha fazlası.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Yerleşik çeviri, sekme organizasyonuna yardımcı özellikler ve daha fazlası.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Yerleşik çeviri, sekme organizasyonuna yardımcı özellikler ve daha fazlası.
 onboarding-refresh-ai-killswitch-block-label = { -brand-short-name } yapay zekâ özelliklerini engelle
 onboarding-refresh-ai-killswitch-block-body = Yapay zekâ özelliklerini ve tanıtımlarını gizler.
 onboarding-refresh-ai-killswitch-block-tooltip =
@@ -592,6 +597,7 @@ onboarding-refresh-primary-button-save-start = Kaydet ve gezinmeye başla
 ## Model choice screen
 
 onboarding-refresh-model-choice-title = Kenar çubuğunuzdaki yapay zekâya güç verecek bir model seçin
+onboarding-refresh-dont-use-model-choice = { -brand-short-name } kenar çubuğunda yapay zekâ kullanma
 
 ## Smart window switcher callout
 

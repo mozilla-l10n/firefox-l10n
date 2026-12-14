@@ -30,6 +30,8 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Site ekle
+containers-site-window-edit =
+    .title = Siteyi düzenle
 containers-site-label =
     .label = Web sitesi
     .placeholder = example.com
@@ -41,6 +43,9 @@ containers-site-include-subdomains =
 containers-site-dialog =
     .buttonlabelaccept = Kaydet
     .buttonaccesskeyaccept = K
+# Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = Geçerli bir alan adı ya da alt alan adı girin (örn. example.com ya da blog.example.com).
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Geçerli ve güvenli bir web sitesi yazın

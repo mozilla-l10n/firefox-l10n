@@ -302,6 +302,14 @@ containers-disable-alert-cancel-button = Vazgeç
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = { $name } kapsayıcısı silinsin mi?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } bu kapsayıcıda açık olan sekmeyi kapatıp kapsayıcının çerezlerini ve site verilerini temizleyecek. Burada kullandığınız sitelerdeki oturumlarınız kapatılacak.
+       *[other] { -brand-short-name } bu kapsayıcıda açık olan { $tabCount } sekmeyi kapatıp kapsayıcının çerezlerini ve site verilerini temizleyecek. Burada kullandığınız sitelerdeki oturumlarınız kapatılacak.
+    }
+containers-delete-alert-msg = { -brand-short-name } bu kapsayıcıya ait çerezleri ve site verilerini temizleyecek. Bu kapsayıcıda kullandığınız sitelerdeki oturumlarınız kapatılacak.
 containers-delete-alert-ok-button = Sil
 containers-remove-alert-title = Bu kapsayıcı silinsin mi?
 # Variables:
@@ -2280,7 +2288,10 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
+preferences-doh-heuristic-zscaler-canary = Ağınızda Zscaler Shift kullanılıyor.
+preferences-doh-heuristic-canary = Ağınız { -brand-short-name } tarayıcısının HTTPS üzerinden DNS kullanmamasını istedi.
 preferences-doh-heuristic-browser-parent = Ebeveyn denetimleri etkin.
+preferences-doh-heuristic-policy = { -brand-short-name } kuruluşunuz tarafından yönetiliyor.
 preferences-doh-heuristic-vpn = VPN kullanılıyor.
 preferences-doh-heuristic-proxy = Vekil sunucu kullanılıyor.
 
