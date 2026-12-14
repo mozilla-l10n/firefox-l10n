@@ -21,6 +21,7 @@ html-parser-error-no-digits-in-ncr = Nessuna cifra nel riferimento carattere num
 html-parser-error-gt-in-system-id = Rilevato “>” in identificatore di sistema.
 html-parser-error-gt-in-public-id = Rilevato “>” in identificatore pubblico.
 html-parser-error-nameless-doctype = Doctype privo di nome.
+html-parser-error-unquoted-attribute-grave = Rilevato “`” in un valore attributo senza virgolette. Probabile causa: è stato utilizzato il carattere errato per le virgolette.
 html-parser-error-equals-sign-before-attribute-name = Rilevato “=” mentre era previsto un nome attributo. Probabile causa: nome attributo mancante.
 html-parser-error-bad-char-after-lt = Carattere non valido dopo “<”. Probabile causa: un “<” non preceduto da carattere di escape. Provare a utilizzare “&lt;”.
 html-parser-error-lt-gt = Rilevato “<>”. Probabili cause: “<” non preceduto da carattere di escape (utilizzare “&lt;”) o tag di apertura errato.
