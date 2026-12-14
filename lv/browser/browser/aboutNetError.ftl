@@ -7,7 +7,7 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
-browser-neterror-short-desc-redirect-loop = { -brand-short-name } noteica, ka serveris pārvirza šīs adreses pieprasījumu tādā veidā, kas nekad netiks pabeigts.
+browser-neterror-short-desc-redirect-loop = { -brand-short-name } noteica, ka serveris pārvirza šīs adreses pieprasījumu tādā veidā, ka tas nekad netiks pabeigts.
 browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } nezina, kā sazināties ar serveri.
 browser-neterror-short-desc-net-reset = Savienojums ar serveri tika atiestatīts lapas ielādes laikā.
 browser-neterror-short-desc-net-offline = { -brand-short-name } šobrīd ir bezsaistes režīmā un nevar pārlūkot tīmekli.
@@ -31,7 +31,7 @@ browser-neterror-short-desc-net-timeout = Serveris { $hostname } pārāk ilgi ne
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
-browser-neterror-short-desc-connection-failure = { -brand-short-name } nevar izveidot savienojumu ar serveri vietnē { $hostAndPort }.
+browser-neterror-short-desc-connection-failure = { -brand-short-name } nevar izveidot savienojumu ar serveri { $hostAndPort }.
 browser-neterror-short-desc-net-interrupt = Savienojums ar { $hostAndPort } tika pārtraukts lapas ielādes laikā.
 
 ## Short descriptions of page load errors

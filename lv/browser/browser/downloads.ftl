@@ -161,7 +161,7 @@ downloads-cmd-choose-open-panel =
     .aria-label = Atvērt vai izņemt datni
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
-downloads-show-more-information-2 = Rādīt papildu informāciju
+downloads-show-more-information-2 = Rādīt vairāk informācijas
 # Displayed when hovering a complete download, indicates that it's possible to
 # open the file using an app available in the system.
 downloads-open-file-2 = Atvērt datni
@@ -194,8 +194,8 @@ downloading-file-opens-in-some-time-2 =
     .value = Atvērsies, kad būs pabeigta…
 downloading-file-click-to-open =
     .value = Atvērt, kad ir pabeigts
-downloading-file-opens-in-hours-and-minutes-3 = Atvērsies pēc { $hours }st. { $minutes }min.
-downloading-file-opens-in-minutes-3 = Atvērsies pēc { $minutes }min.
+downloading-file-opens-in-hours-and-minutes-3 = Atvērsies pēc { $hours } st. { $minutes } min.…
+downloading-file-opens-in-minutes-3 = Atvērsies pēc { $minutes } min.…
 downloading-file-opens-in-minutes-and-seconds-3 = Atvērsies pēc { $minutes }min. { $seconds }sek.
 downloading-file-opens-in-seconds-3 = Atvērsies pēc { $seconds }sek.
 downloading-file-opens-in-some-time-3 = Atvērsies, kad būs pabeigta…
