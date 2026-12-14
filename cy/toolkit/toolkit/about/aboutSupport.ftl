@@ -386,6 +386,7 @@ sandbox-proc-type-content = cynnwys
 sandbox-proc-type-file = cynnwys ffeil
 sandbox-proc-type-media-plugin = ategyn cyfrwng
 sandbox-proc-type-data-decoder = datgodydd data
+sandbox-proc-type-utility = cyfleustod
 startup-cache-title = Storfa cychwyn
 startup-cache-disk-cache-path = Llwybr Storfa Disg
 startup-cache-ignore-disk-cache = Anwybyddu Storfa Disg

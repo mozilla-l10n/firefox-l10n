@@ -327,11 +327,46 @@ webgl1-renderer = Рендерер за драјвери WebGL 1
 webgl1-version = Верзија на драјвер за WebGL 1
 webgl1-driver-extensions = Проширување за драјвери WebGL 1
 webgl1-extensions = Проширувања за WebGL 1
+webgl2-wsiinfo = Информации за WSI за драјверот WebGL 2
+webgl2-renderer = Рендерер за драјвери WebGL 2
+webgl2-version = Верзија на драјвер за WebGL 2
+webgl2-driver-extensions = Проширување за драјвери WebGL 2
+webgl2-extensions = Проширувања за WebGL 2
+webgpu-default-adapter = Стандарден адаптер за WebGPU
+webgpu-fallback-adapter = Резервен адаптер за WebGPU
+# Variables
+#   $bugNumber (string) - Bug number on Bugzilla
+support-blocklisted-bug = Блокирано поради познати проблеми: <a data-l10n-name="bug-link">bug { $bugNumber }</a>
+# Variables
+# $failureCode (string) - String that can be searched in the source tree.
+unknown-failure = Блокирано; код за грешка { $failureCode }
+d3d11layers-crash-guard = D3D11 составувач
 glcontext-crash-guard = OpenGL
+wmfvpxvideo-crash-guard = WMF VPX видео декодер
 reset-on-next-restart = Ресетирај при следното рестартирање
+gpu-process-kill-button = Прекини го GPU процесот
 gpu-device-reset = Ресетирање на уредот
+gpu-device-reset-button = Стартувај ресетирање на уредот
+uses-tiling = Користи распоредување
+content-uses-tiling = Користи распоредување (содржина)
+off-main-thread-paint-enabled = Овозможено е цртање што не е на главната нишка
+off-main-thread-paint-worker-count = Број на работници што не цртаат на главната нишка
+target-frame-rate = Целна брзина на кадри
 min-lib-versions = Очекувана минимална верзија
 loaded-lib-versions = Верзија во употреба
+has-seccomp-bpf = Seccomp-BPF (филтрирање на системски повици)
+has-seccomp-tsync = Синхронизација на нишки Seccomp
+has-user-namespaces = Кориснички именски простори
+has-privileged-user-namespaces = Кориснички именски простори за привилегирани процеси
+# Variables
+# $status (string) - Boolean value of hasUserNamespaces (should only be false when support-user-namespaces-unavailable is used)
+support-user-namespaces-unavailable = { $status } — Оваа особеност не е дозволена од вашиот систем. Ова може да ги ограничи безбедносните функции на { -brand-short-name }.
+can-sandbox-content = Изолирање на процесот на содржина
+can-sandbox-media = Изолирање на медиумските приклучоци
+content-sandbox-level = Ниво на изолирање на процесот на содржина
+effective-content-sandbox-level = Применето ниво на изолирање на процесот на содржина
+content-win32k-lockdown-state = Состојба на заклучување на Win32k за процесот на содржина
+support-sandbox-gpu-level = Ниво на изолирање на GPU процесот
 sandbox-proc-type-content = содржина
 sandbox-proc-type-file = содржина на датотека
 launcher-process-status-0 = Вклучено
