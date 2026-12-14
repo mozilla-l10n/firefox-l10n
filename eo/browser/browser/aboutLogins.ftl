@@ -254,7 +254,7 @@ about-logins-confirm-delete-all-sync-dialog-message =
 
 about-logins-confirm-export-dialog-title2 = Rimarko pri eksporto de pasvortoj
 about-logins-confirm-export-dialog-message2 =
-    Kiam vi eksportas, viaj pasvortoj estos konservitaj en dosiero per legebla teksto.
+    Kiam vi eksportas ilin, viaj pasvortoj estos konservitaj en dosiero per legebla teksto.
     Post la uzo de tiu dosiero, ni rekomendas forigi ĝin, tiel ke aliaj uzantoj de la aparato ne povos vidi viajn pasvortojn.
 about-logins-confirm-export-dialog-confirm-button2 = Daŭrigi la eksporton
 about-logins-alert-import-message = Vidi detalan raporton pri importo

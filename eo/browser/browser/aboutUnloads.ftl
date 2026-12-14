@@ -7,7 +7,7 @@
 ### feature.
 
 about-unloads-page-title = Malŝargado de langetoj
-about-unloads-intro = { -brand-short-name } havas funktion kiu aŭtomate malŝargas langetojn por eviti paneojn pro manko da memoro. La venonta malŝargita langeto estas elektita surbaze de pluraj  atributoj. Tiuj ĉi paĝo montras kiel { -brand-short-name } indicas langetojn kaj kiu langeto estos malŝargita kiam la malŝargado de langetoj aktiviĝos. Vi povas permane aktivigi la malŝargadon de langetoj alklakante la suban butonon <em>Malŝargi</em>.
+about-unloads-intro = { -brand-short-name } havas funkcion kiu aŭtomate malŝargas langetojn por eviti paneojn pro manko da memoro. La venonta malŝargita langeto estas elektita surbaze de pluraj  atributoj. Tiuj ĉi paĝo montras kiel { -brand-short-name } indicas langetojn kaj kiu langeto estos malŝargita kiam la malŝargado de langetoj aktiviĝos. Vi povas permane aktivigi la malŝargadon de langetoj alklakante la suban butonon <em>Malŝargi</em>.
 # The link points to a Firefox documentation page, only available in English,
 # with title "Tab Unloading"
 about-unloads-learn-more = Vidu <a data-l10n-name="doc-link">Malŝargado de langetoj</a> por lerni pli pri tiu ĉi trajto kaj paĝo.
