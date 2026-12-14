@@ -555,7 +555,7 @@ content-blocking-expand-section =
 ## Privacy Section - Permissions
 
 permissions-location2 =
-    .label = Местоположба
+    .label = Локација
 permissions-xr2 =
     .label = Виртуелна реалност
 permissions-camera2 =

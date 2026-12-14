@@ -7,6 +7,9 @@
 ## Variables:
 ##  $scheme (string) - The type of link that's being opened.
 
+chooser-dialog =
+    .buttonlabelaccept = Отвори ја врската
+    .buttonaccesskeyaccept = О
 choose-other-app-description = Изберете други програми
 choose-app-btn =
     .label = Изберете…

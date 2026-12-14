@@ -54,7 +54,7 @@ cert-error-code-prefix-link = Код за грешка: <a data-l10n-name="error
 #   $hostname (string) - Hostname of the website with SSL error.
 #   $errorMessage (string) - Error message corresponding to the type of error we are experiencing.
 cert-error-ssl-connection-error = Настана грешка при поврзување со { $hostname }. { $errorMessage }
-cert-error-old-tls-version = Оваа веб-локација можеби нема да го поддржува протоколот TLS 1.2, што е минималната верзија поддржана од { -brand-short-name }.
+cert-error-old-tls-version = Ова мрежно место можеби нема да го поддржува протоколот TLS 1.2, што е минималната верзија поддржана од { -brand-short-name }.
 # Variables:
 #   $hasHSTS (Boolean) - Indicates whether HSTS header is present.
 cert-error-details-hsts-label = Строга безбедност на транспортот преку HTTP: { $hasHSTS }

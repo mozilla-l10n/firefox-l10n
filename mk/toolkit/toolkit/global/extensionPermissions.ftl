@@ -17,7 +17,7 @@ webext-perms-description-devtools = Прошири развојни алатки
 webext-perms-description-downloads = Презема датотеки и ја чита и менува историјата на преземања на прелистувачот
 webext-perms-description-downloads-open = Отвора датотеки преземени на вашиот компјутер
 webext-perms-description-find = Го чита текстот во сите отворени јазичиња
-webext-perms-description-geolocation = Пристапува до вашата местоположба
+webext-perms-description-geolocation = Пристапува до вашата локација
 webext-perms-description-history = Пристапува до историјата на прелистување
 webext-perms-description-management = Го следи користењето на проширувањата и управува со теми
 webext-perms-description-nativeMessaging = Разменува пораки со програми различни од { -brand-short-name }
@@ -50,5 +50,25 @@ webext-perms-description-data-short-bookmarksInfo = обележувачи
 webext-perms-description-data-short-browsingActivity = сурферска активност
 webext-perms-description-data-short-financialAndPaymentInfo = информации за финансии и плаќање
 webext-perms-description-data-short-healthInfo = здравствени информации
-webext-perms-description-data-short-locationInfo = местоположба
+webext-perms-description-data-short-locationInfo = локација
 webext-perms-description-data-short-personalCommunications = лични комуникации
+webext-perms-description-data-short-personallyIdentifyingInfo = информации кои го отркиваат личноит идентитет
+webext-perms-description-data-short-searchTerms = поими од пребарување
+webext-perms-description-data-short-technicalAndInteraction = технички и интеракциски податоци
+webext-perms-description-data-short-websiteActivity = активност на мрежни места
+webext-perms-description-data-short-websiteContent = содржина на мрежни места
+
+## Long form to be used in `about:addons` when these data collection permissions are optional.
+
+webext-perms-description-data-long-authenticationInfo = Споделеи информации за автентикација со авторот на проширувањето
+webext-perms-description-data-long-bookmarksInfo = Сподели информации за обележувачите со авторот на проширувањето
+webext-perms-description-data-long-browsingActivity = Сподели сурферска активнос со авторот на проширувањето
+webext-perms-description-data-long-financialAndPaymentInfo = Сподели информации за финансии и плаќања со авторот на проширувањето
+webext-perms-description-data-long-healthInfo = Сподели здравствени информации со авторот на проширувањето
+webext-perms-description-data-long-locationInfo = Сподели информации за локација со авторот на проширувањето
+webext-perms-description-data-long-personalCommunications = Сподели лична комуникација со авторот на проширувањето
+webext-perms-description-data-long-personallyIdentifyingInfo = Сподели информации кои го откриваат личниот идентитет со авторот на проширувањето
+webext-perms-description-data-long-searchTerms = Сподели поими од пребарувањето со авторот на проширувањето
+webext-perms-description-data-long-technicalAndInteraction = Сподели технички и интеракциски податоци со авторот на проширувањето
+webext-perms-description-data-long-websiteActivity = Сподели активност од мрежното место со авторот на проширувањето
+webext-perms-description-data-long-websiteContent = Сподели содржина на мрежното место со авторот на проширувањето

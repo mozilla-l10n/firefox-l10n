@@ -65,7 +65,7 @@ settings-data-change-password2 =
 
 turn-on-scheduled-backups-header = Увімкнути резервне копіювання
 turn-on-scheduled-backups-description = { -brand-short-name } створюватиме знімок ваших даних кожні 24 години. Ви зможете відновити дані з цього знімка у разі виникнення проблеми або під час налаштування нового пристрою.
-turn-on-scheduled-backups-support-link = Які дані зберігаються до резервних копій?
+turn-on-scheduled-backups-support-link = Які дані зберігаються в резервних копіях?
 # "Location" refers to the save location or a folder where users want backups stored.
 turn-on-scheduled-backups-location-label = Розташування
 # Variables:
@@ -194,7 +194,7 @@ password-rules-a11y-warning =
 
 disable-backup-encryption-header = Зняти захист паролем
 disable-backup-encryption-description2 = Ваші збережені паролі та способи оплати також більше не входитимуть до резервних копій.
-disable-backup-encryption-support-link = Які дані зберігаються до резервних копій?
+disable-backup-encryption-support-link = Які дані зберігаються в резервних копіях?
 disable-backup-encryption-cancel-button = Скасувати
 disable-backup-encryption-confirm-button = Вилучити пароль
 
