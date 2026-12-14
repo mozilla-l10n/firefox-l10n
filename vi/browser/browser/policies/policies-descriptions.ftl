@@ -90,6 +90,9 @@ policy-EnableTrackingProtection = Kích hoạt hoặc vô hiệu hóa chặn n�
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Kích hoạt hoặc vô hiệu hóa tiện ích mở rộng phương tiện được mã hóa và tùy chọn khóa nó.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Tắt cảnh báo dựa trên phần mở rộng của tập tin cho các loại tập tin cụ thể trên miền.
+policy-ExtensionInstallAllowlist = ID tiện ích mở rộng được phép cài đặt khi danh sách chặn cài đặt tiện ích mở rộng dùng “*” để chặn tất cả tiện ích.
+policy-ExtensionInstallBlocklist = ID tiện ích mở rộng không thể cài đặt. Sử dụng ký hiệu “*” để chặn tất cả các tiện ích mở rộng.
+policy-ExtensionInstallForcelist = ID tiện ích mở rộng được cài đặt tự động và không thể vô hiệu hóa hoặc gỡ bỏ.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
