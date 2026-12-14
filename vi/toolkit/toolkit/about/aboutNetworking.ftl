@@ -128,6 +128,8 @@ about-networking-ssl-tokens-token-column = Token
 about-networking-ssl-tokens-protocol-column = Giao thức
 # Header of the column with the size of each token as stored
 about-networking-ssl-tokens-stored-column = Đã lưu trữ
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Nén
 # Shown in the Protocol column for a token whose connection negotiated no
 # application protocol (ALPN)
 about-networking-ssl-tokens-protocol-none = Không có
@@ -144,6 +146,8 @@ about-networking-ssl-tokens-cert-subject = Chủ thể
 about-networking-ssl-tokens-cert-issuer = Người cấp
 # Header of the column with the end of each certificate's validity period
 about-networking-ssl-tokens-cert-not-after = Hiệu lực đến
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Số lượt tham chiếu
 # Header of the column with the cache space each certificate takes
 about-networking-ssl-tokens-cert-size-column = Kích thước
 # $size (Number) - Cache space taken by the certificate, in bytes
@@ -167,6 +171,8 @@ about-networking-ssl-tokens-summary-certs-term = Chứng chỉ
 # $count (Number) - Number of stored certificates
 # $bytes (Number) - Cache space taken by the stored certificates, in bytes
 about-networking-ssl-tokens-summary-certs-stored = { $count } đã lưu trữ ({ $bytes } B)
+# $references (Number) - Number of times tokens use a stored certificate
+about-networking-ssl-tokens-summary-certs-references = { $references } lượt tham chiếu
 about-networking-ssl-tokens-summary-capacity-term = Bộ nhớ đệm
 # $used (Number) - Cache size currently in use, in kilobytes
 # $capacity (Number) - Total cache capacity, in kilobytes

@@ -18,6 +18,8 @@ about-webauthn-pin-section-title = Quản lý mã PIN
 about-webauthn-credential-management-section-title = Quản lý thông tin xác thực
 about-webauthn-pin-required-section-title = Yêu cầu mã PIN
 about-webauthn-confirm-deletion-section-title = Xác nhận xóa
+# Section showing a log of the messages exchanged with a security token (CTAP protocol).
+about-webauthn-logging-section-title = Nhật ký
 
 ## Info field texts
 
@@ -28,6 +30,8 @@ about-webauthn-text-select-device = Vui lòng chọn token bảo mật mong mu�
 about-webauthn-text-non-ctap2-device = Không thể quản lý các tùy chọn vì token bảo mật của bạn không hỗ trợ CTAP2.
 about-webauthn-text-not-available = Không có sẵn trên nền tảng này.
 about-webauthn-logging-warning = Nhật ký này có thể chứa thông tin cá nhân, chẳng hạn như tên người dùng, mã định danh tài khoản và địa chỉ trang web. Vui lòng xem xét kỹ trước khi chia sẻ.
+# CTAP (Client to Authenticator Protocol) and WebAuthn are protocol names and should not be translated.
+about-webauthn-logging-scope-note = Chức năng này chỉ ghi nhật ký các yêu cầu đến triển khai CTAP native của { -brand-short-name }. Nó không ghi nhật ký các yêu cầu đến API WebAuthn của nền tảng hoặc các tiện ích mở rộng trình duyệt.
 
 ## Results label
 

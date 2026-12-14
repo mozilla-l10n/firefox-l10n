@@ -177,6 +177,12 @@ about-glean-no-data-to-display = Không có dữ liệu để hiển thị.
 # Do not translate strings between <code> </code> tags.
 about-glean-dual-labeled-metric-warning = Các số liệu <code>DualLabeledCounter</code> vẫn chưa được hỗ trợ trong chế độ xem của <code>about:glean</code>.
 about-glean-unknown-metric-type-warning = Kiểu số liệu không xác định.
+# Label for selection drop-down list containing Pings for selection
+about-glean-store-submitted-pings-select-label = Ping:
+# Toggle label to enable the storage of Pings that are submitted
+about-glean-store-submitted-pings =
+    .description = Cho phép lưu trữ các gói tin Ping đã gửi trong bộ nhớ
+    .label = Lưu các Ping đã gửi
 # Header for a section that shows client information
 about-glean-submitted-ping-client-info-title = Thông tin máy khách
 # Header for a section that shows Ping information
