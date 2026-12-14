@@ -1984,6 +1984,18 @@ notifications-list-header-state = Permitir notificações
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Sites
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Notificações de { $site }
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Remover { $site }
+    .title = Remover
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2013,6 +2025,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Sempre
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Quando o { -brand-short-name } estiver aberto
 notifications-option-never =
     .label = Nunca
 # The website can send notifications. Used when notifications cannot be
@@ -2020,6 +2035,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Permitir
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } definido para Sempre
+notifications-announce-allow = { $site } definido para Permitir
+notifications-announce-when-open = { $site } definido para Quando o { -brand-short-name } estiver aberto
+notifications-announce-never = { $site } definido para Nunca
+notifications-announce-removed = { $site } removido
 
 ## Privacy Section - Data Collection
 
@@ -2208,6 +2235,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Utilizar o seu tradutor de DNS padrão.
     .label = Desligado
+preferences-doh-advanced-button-on =
+    .description = O DNS sobre HTTPS está ligado.
+    .label = Definições avançadas
+preferences-doh-advanced-button-off =
+    .description = DNS sobre HTTPS está desligado.
+    .label = Definições avançadas
 preferences-doh-advanced-button =
     .label = Definições avançadas
 preferences-doh-advanced-section =
@@ -2229,6 +2262,16 @@ preferences-doh-fallback-label =
     .label = Avisar-me sempre se o DNS seguro não estiver disponível
 preferences-doh-status-item-off =
     .message = O DNS sobre HTTPS está desligado
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = O DNS sobre HTTPS está desligado
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = O DNS automático sobre HTTPS ainda não está disponível em { $region }.
+preferences-doh-off-reason-region-unknown = O { -brand-short-name } não conseguiu determinar a sua região.
+preferences-doh-off-reason-user = Selecionou a opção Desligado abaixo.
+preferences-doh-off-reason-manual = Uma preferência em about:config sobrepõe a definição automática.
+preferences-doh-off-reason-pending = O { -brand-short-name } ainda está a verificar a sua rede.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2262,6 +2305,18 @@ preferences-doh-custom-provider-label =
     .aria-label = Introduza o URL de um fornecedor personalizado
 preferences-doh-header2 =
     .heading = DNS sobre HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = A sua rede impõe a utilização do Google SafeSearch.
+preferences-doh-heuristic-youtube = A sua rede impõe o modo restrito do YouTube.
+preferences-doh-heuristic-zscaler-canary = A sua rede utiliza o Zscaler Shift.
+preferences-doh-heuristic-canary = A sua rede pediu ao { -brand-short-name } para não utilizar DNS sobre HTTPS.
+preferences-doh-heuristic-browser-parent = Os controlos parentais estão ativados.
+preferences-doh-heuristic-policy = O { -brand-short-name } está a ser gerido pela sua organização.
+preferences-doh-heuristic-vpn = Está a ser utilizada uma VPN.
+preferences-doh-heuristic-proxy = Está a ser utilizado um proxy.
 
 ## Connection and software security section
 
