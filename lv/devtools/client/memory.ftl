@@ -45,11 +45,11 @@ memory-toolbar-view-dominators = Nomācēji
 # Aggregate view.
 memory-toolbar-group-by = Apkopot pēc:
 memory-toolbar-group-by-tooltip =
-    .title = Mainiet objektu grupēšanu
+    .title = Mainīt kā objekti tiek apkopoti
 memory-census-display-type =
-    .title = Apkopot vienumus pēc veida
+    .title = Apkopot vienumus pēc to veida
 memory-census-display-call-stack =
-    .title = Grupēt vienības pēc JavaScript steka ieraksta objekta izdalīšanai
+    .title = Apkopot vienumus pēc JavaScript grēdas ieraksta, kad objekts tika izdalīts
 memory-census-display-inverted-call-stack =
     .title = Grupēt vienības pēc invertēta JavaScript izsaukumu steka ieraksta objekta izdalīšanai
 # Label of the selector used to choose how objects are labeled in the
