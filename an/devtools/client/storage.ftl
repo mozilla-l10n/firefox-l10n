@@ -18,7 +18,7 @@ storage-add-button =
     .title = Anyader un elemento
 # Context menu action to delete all storage items
 storage-context-menu-delete-all =
-    .label = Borrar-los totz
+    .label = Borrar-los toz
 # Context menu action to delete all session cookies
 storage-context-menu-delete-all-session-cookies =
     .label = Borrar totas las cookies de sesión
@@ -26,7 +26,7 @@ storage-context-menu-delete-all-session-cookies =
 # Variables:
 #   $itemName (String) - Name of the storage item that will be deleted
 storage-context-menu-delete =
-    .label = Borrar “{ $itemName }”
+    .label = Borrar «{ $itemName }»
 # Context menu action to add an item
 storage-context-menu-add-item =
     .label = Anyader un elemento
@@ -34,7 +34,7 @@ storage-context-menu-add-item =
 # Variables:
 #   $host (String) - Host for which we want to delete the items
 storage-context-menu-delete-all-from =
-    .label = Borrar totz de “{ $host }”
+    .label = Borrar toz de «{ $host }»
 
 ## Header names of the columns in the Storage Table for each type of storage available
 ## through the Storage Tree to the side.
