@@ -1131,6 +1131,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Ychwanegu gwefan
     .accesskey = Y
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = Gan gynnwys is-barthau
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Golygu { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = Dileu { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -2001,6 +2012,18 @@ notifications-list-header-state = Caniatáu hysbysiadau
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Gwefannau
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Hysbysiadau ar gyfer { $site }
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Dileu { $site }
+    .title = Dileu
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2030,6 +2053,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Bob tro
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Pan fydd { -brand-short-name } ar agor
 notifications-option-never =
     .label = Byth
 # The website can send notifications. Used when notifications cannot be
@@ -2037,6 +2063,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Caniatáu
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } wedi'i osod i Bob Tro
+notifications-announce-allow = { $site } wedi'i osod i Caniatáu
+notifications-announce-when-open = { $site } wedi'i osod i Pan mae { -brand-short-name } ar agor
+notifications-announce-never = { $site } wedi'i osod i Byth
+notifications-announce-removed = { $site } wedi'i ddileu
 
 ## Privacy Section - Data Collection
 

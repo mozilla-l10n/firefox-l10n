@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Ychwanegu Gwefan
+containers-site-window-edit =
+    .title = Golygu Gwefan
 containers-site-label =
     .label = Gwefan
     .placeholder = example.com
 containers-site-container-label =
     .label = Cynhwysydd:
+containers-site-include-subdomains =
+    .description = Enghraifft: blog.mozilla.org
+    .label = Cynnwys is-barthau
 containers-site-dialog =
     .buttonlabelaccept = Cadw
     .buttonaccesskeyaccept = C

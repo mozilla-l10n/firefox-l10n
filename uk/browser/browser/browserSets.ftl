@@ -165,7 +165,7 @@ private-browsing-shortcut =
 window-lock-shortcut =
     .key = L
 search-tabs-shortcut =
-    .key = А
+    .key = A
 
 ## The shortcuts below are for Mac specific
 ## global menu.

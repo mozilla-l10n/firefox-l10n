@@ -91,8 +91,9 @@ policy-EnableTrackingProtection = Galluogi neu analluogi Rhwystro Cynnwys ac o d
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Galluogi neu Analluogi Estyniadau Cyfryngau Amgryptiedig ac o ddewis eu cloi.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Analluogi rhybuddion yn seiliedig ar estyniad ffeil ar gyfer mathau penodol o ffeiliau ar barthau.
-policy-ExtensionInstallAllowlist = IDau estyniad sydd wedi'u heithrio rhag rhwystro pob estyniad gyda “*” yn y rhestr rhwystro gosod estyniad.
-policy-ExtensionInstallBlocklist = IDau estyniad nad oes modd eu gosod. Defnyddiwch “*” i rwystro pob estyniad.
+policy-ExtensionInstallAllowlist = IDau estyniadau sydd wedi'u heithrio rhag rhwystro pob estyniad gyda “*” yn y rhestr rhwystro gosod estyniad.
+policy-ExtensionInstallBlocklist = IDau estyniadau nad oes modd eu gosod. Defnyddio “*” i rwystro pob estyniad.
+policy-ExtensionInstallForcelist = IDau estyniadau sy'n cael eu gosod yn awtomatig ac nad oes modd eu hanalluogi na'u dileu.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

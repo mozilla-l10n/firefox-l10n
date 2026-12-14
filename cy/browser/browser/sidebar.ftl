@@ -355,6 +355,35 @@ sidebar-opentabs-window-header =
     .heading = Ffenest { $winID }
 sidebar-bookmarks-title = Nodau Tudalen
 
+## Labels for the synced tabs panel
+
+# Label for a tab group from another device that has no name.
+sidebar-syncedtabs-tab-group-unnamed =
+    .label = Grŵp dienw
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = Dyblyg ar y ddyfais hon
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] Copïo dolen yn y grŵp
+            [zero] Copïo { $linkCount } dolen yn y grŵp
+            [one] Copïo { $linkCount } dolen yn y grŵp
+            [two] Copïo { $linkCount } ddolen yn y grŵp
+            [few] Copïo { $linkCount } dolen yn y grŵp
+            [many] Copïo { $linkCount } dolen yn y grŵp
+           *[other] Copïo { $linkCount } dolen yn y grŵp
+        }
+# The name of a tab group duplicated from another device. A number is added
+# to tell the copies apart, starting at 1.
+# Variables:
+#   $groupName (String) - The name of the original tab group.
+#   $copyNumber (Number) - The number of this copy.
+sidebar-syncedtabs-duplicate-tab-group-name = { $groupName } ( { $copyNumber } )
+
 ## Context for closing synced tabs when hovering over the items
 
 # Context for hovering over the close tab button that will
