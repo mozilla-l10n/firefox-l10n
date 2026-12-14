@@ -71,6 +71,19 @@ certificate-viewer-timestamp = Χρονική σήμανση
 certificate-viewer-value = Τιμή
 certificate-viewer-version = Έκδοση
 certificate-viewer-business-category = Κατηγορία επιχείρησης
+certificate-viewer-street-address = Διεύθυνση
+certificate-viewer-postal-code = Ταχυδρομικός κώδικας
+certificate-viewer-user-id = Αναγνωριστικό χρήστη
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Τίτλος
+# The initials of a person's name.
+certificate-viewer-initials = Αρχικά
+certificate-viewer-pseudonym = Ψευδώνυμο
+certificate-viewer-description = Περιγραφή
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Όνομα καταλόγου
 certificate-viewer-subject-name = Όνομα θέματος
 certificate-viewer-issuer-name = Όνομα εκδότη
 certificate-viewer-validity = Εγκυρότητα

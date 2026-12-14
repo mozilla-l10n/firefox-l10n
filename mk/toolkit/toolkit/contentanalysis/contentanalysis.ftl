@@ -56,3 +56,43 @@ contentanalysis-notification-title = Анализа на содржина
 #   $content - Description of the content being reported, such as "clipboard" or "aFile.txt"
 #   $response - The response received from the content analysis agent, such as "REPORT_ONLY"
 contentanalysis-genericresponse-message = Анализата на содржината одговори со { $response } за ресурсот: { $content }
+# Variables:
+#   $content - Description of the content being blocked, such as "clipboard" or "aFile.txt"
+contentanalysis-block-message = Вашата организација користи софтвер за спречување на губење на податоци кој ја означил оваа содржина како небезбедна: { $content }. Дали да се користи сепак?
+# Variables:
+#   $agent - The name of the DLP agent doing the analysis
+#   $content - Localized text describing the content being blocked, such as "Paste denied."
+contentanalysis-unspecified-error-message-content = Настана грешка при комуникацијата со { $agent }. { $content }
+# Variables:
+#   $agent - The name of the DLP agent doing the analysis
+#   $content - Localized text describing the content being blocked, such as "Paste denied."
+contentanalysis-no-agent-connected-message-content = Не може да се поврзе со { $agent }. { $content }
+# Variables:
+#   $agent - The name of the DLP agent doing the analysis
+#   $content - Localized text describing the content being blocked, such as "Paste denied."
+contentanalysis-invalid-agent-signature-message-content = Неуспешна верификација на потпис за { $agent }. { $content }
+# Variables:
+#   $filename - Name of the file that was blocked, such as "aFile.txt"
+contentanalysis-error-message-upload-file = Прикачувањето на „{ $filename }“ е одбиено.
+contentanalysis-error-message-dropped-text = Повлекувањето и пуштањето е одбиено.
+contentanalysis-error-message-clipboard = Залепувањето е одбиено.
+contentanalysis-error-message-clipboard-copy = Копирањето е одбиена.
+contentanalysis-error-message-print = Печатењето е одбиено.
+# Variables:
+#   $agent - The name of the DLP agent doing the analysis
+#   $contentName - Description of the content, such as "clipboard" or "aFile.txt"
+contentanalysis-timeout-block-error-message-content = Врската со { $agent } истече. { $contentName } е блокирана.
+contentanalysis-block-dialog-title-upload-file = Не ви е дозволено да ја прикачите оваа датотека
+# Variables:
+#   $filename - Name of the file that was blocked, such as "aFile.txt"
+contentanalysis-block-dialog-body-upload-file = Според политиките за заштита на податоци на вашата организација, не ви е дозволено да ја прикачите датотеката „{ $filename }“. Контактирајте го вашиот администратор за повеќе информации.
+contentanalysis-block-dialog-title-download-file = Не ви е дозволено да ја преземете оваа датотека
+# Variables:
+#   $filename - Name of the file that was blocked, such as "aFile.txt"
+contentanalysis-block-dialog-body-download-file = Според политиките за заштита на податоци на вашата организација, не ви е дозволено да ја преземете датотеката „{ $filename }“. Контактирајте го вашиот администратор за повеќе информации.
+contentanalysis-block-dialog-title-clipboard = Не ви е дозволено да ја залепите оваа содржина
+contentanalysis-block-dialog-body-clipboard = Според политиките за заштита на податоци на вашата организација, не ви е дозволено да ја залепите оваа содржина. Контактирајте го вашиот администратор за повеќе информации.
+contentanalysis-block-dialog-title-clipboard-copy = Не ви е дозволено да ја копирате оваа содржина
+contentanalysis-block-dialog-body-clipboard-copy = Според политиките за заштита на податоци на вашата организација, не ви е дозволено да ја копирате оваа содржина. Контактирајте го вашиот администратор за повеќе информации.
+contentanalysis-block-dialog-title-dropped-text = Не ви е дозволено да ја пренесете оваа содржина
+contentanalysis-block-dialog-body-dropped-text = Според политиките за заштита на податоци на вашата организација, не ви е дозволено да ја влечете и пуштате оваа содржина. Контактирајте го вашиот администратор за повеќе информации.

@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Παραγωγικότητα
 experimental-features-group-newtab-widgets =
     .label = Γραφικά στοιχεία στην { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Απόρρητο
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Επιλέξτε μια προσαρμοσμένη ταπετσαρία ή χρώμα για τη νέα καρτέλα

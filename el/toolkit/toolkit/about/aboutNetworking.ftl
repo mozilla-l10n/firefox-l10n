@@ -151,6 +151,9 @@ about-networking-ssl-tokens-capacity-protocol = { $protocol }: { $count } @ { $s
 # $count (Number) - Number of unexpired tokens of any other or no protocol
 # $size (Number) - Cache space taken by those tokens, in kilobytes
 about-networking-ssl-tokens-capacity-other = Άλλα διακριτικά: { $count } @ { $size } KB
+# $count (Number) - Number of stored certificates
+# $size (Number) - Cache space taken by the stored certificates, in kilobytes
+about-networking-ssl-tokens-capacity-certs = Πιστοποιητικά: { $count } @ { $size } KB
 
 ## Link is intended as "network link"
 
