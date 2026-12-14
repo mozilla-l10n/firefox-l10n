@@ -39,6 +39,7 @@ download-ui-cancel-downloads-ok =
         [1] Откажи 1 преземање
        *[other] Откажи { $downloadsCount } преземања
     }
+download-ui-confirm-cancel-button = Откажи
 
 ##
 

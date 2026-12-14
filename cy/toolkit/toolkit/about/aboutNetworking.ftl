@@ -190,6 +190,8 @@ about-networking-ssl-tokens-cert-size = { $size } B
 
 about-networking-ssl-tokens-summary-tokens-term = Tocynnau
 about-networking-ssl-tokens-summary-stored-term = Wedi'i gadw
+# $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
+about-networking-ssl-tokens-summary-stored-size = { $payloadLength } B
 about-networking-ssl-tokens-summary-compression-term = Cywasgedig
 # $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
 # $compressedLength (Number) - Total compressed size in bytes across all tokens

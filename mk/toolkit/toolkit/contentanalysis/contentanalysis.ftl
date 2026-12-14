@@ -74,7 +74,7 @@ contentanalysis-invalid-agent-signature-message-content = Неуспешна в�
 # Variables:
 #   $filename - Name of the file that was blocked, such as "aFile.txt"
 contentanalysis-error-message-upload-file = Прикачувањето на „{ $filename }“ е одбиено.
-contentanalysis-error-message-dropped-text = Повлекувањето и пуштањето е одбиено.
+contentanalysis-error-message-dropped-text = Пренесувањто е одбиено.
 contentanalysis-error-message-clipboard = Залепувањето е одбиено.
 contentanalysis-error-message-clipboard-copy = Копирањето е одбиена.
 contentanalysis-error-message-print = Печатењето е одбиено.
@@ -95,4 +95,9 @@ contentanalysis-block-dialog-body-clipboard = Според политиките 
 contentanalysis-block-dialog-title-clipboard-copy = Не ви е дозволено да ја копирате оваа содржина
 contentanalysis-block-dialog-body-clipboard-copy = Според политиките за заштита на податоци на вашата организација, не ви е дозволено да ја копирате оваа содржина. Контактирајте го вашиот администратор за повеќе информации.
 contentanalysis-block-dialog-title-dropped-text = Не ви е дозволено да ја пренесете оваа содржина
-contentanalysis-block-dialog-body-dropped-text = Според политиките за заштита на податоци на вашата организација, не ви е дозволено да ја влечете и пуштате оваа содржина. Контактирајте го вашиот администратор за повеќе информации.
+contentanalysis-block-dialog-body-dropped-text = Според политиките за заштита на податоци на вашата организација, не ви е дозволено да ја пренесете оваа содржина. Контактирајте го вашиот администратор за повеќе информации.
+contentanalysis-block-dialog-title-print = Не ви е дозволено да го печатите овој документ
+contentanalysis-block-dialog-body-print = Според политиките за заштита на податоци на вашата организација, не ви е дозволено да го печатите овој документ. Контактирајте го вашиот администратор за повеќе информации.
+contentanalysis-inprogress-quit-title = Излези од { -brand-shorter-name }?
+contentanalysis-inprogress-quit-message = Неколку дејства се во тек. Ако го излезете од { -brand-shorter-name }, овие дејства нема да бидат завршени.
+contentanalysis-inprogress-quit-yesbutton = Да, излези
