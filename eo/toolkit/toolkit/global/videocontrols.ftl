@@ -30,7 +30,7 @@ videocontrols-closed-caption-off =
     .offlabel = Malŝaltita
 # This string is used as part of the Picture-in-Picture video toggle button when
 # the mouse is hovering it.
-videocontrols-picture-in-picture-label = Bildo en bildo
+videocontrols-picture-in-picture-label = Inkrustita video
 # This string is used as the label for a variation of the Picture-in-Picture video
 # toggle button when the mouse is hovering over the video.
 videocontrols-picture-in-picture-toggle-label2 = Elstarigi tiun ĉi filmeton
@@ -44,7 +44,7 @@ videocontrols-error-decode = Ne eblas ludi la videon ĉar la dosiero estas difek
 videocontrols-error-src-not-supported = La formo aŭ tipo MIME de la video ne estas subtenata.
 videocontrols-error-no-source = Neniu video kun subtenata formo kaj tipo MIME estis trovita.
 videocontrols-error-generic = Ludado de video abortita pro nekonata eraro.
-videocontrols-status-picture-in-picture = Tiu ĉi filmeto estas ludata en reĝimo bildo en bildo.
+videocontrols-status-picture-in-picture = Videaĵo inkrustite ludata.
 # Android counterpart of videocontrols-status-picture-in-picture.
 videocontrols-status-picture-in-picture-android = Videaĵo inkrustite ludata
 # This message shows the current position and total video duration

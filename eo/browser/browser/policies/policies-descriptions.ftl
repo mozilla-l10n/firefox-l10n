@@ -140,7 +140,7 @@ policy-PostQuantumKeyAgreementEnabled = Aktivigi la akcepton de postkvantuma ŝl
 # PDF.js and PDF should not be translated
 policy-PDFjs = Malaktivigi aŭ agordi PDF.js, la integritan legilon de PDF en { -brand-short-name }.
 policy-Permissions2 = Agordi permesojn por filmilo, mikrofono, pozicio,sciigoj kaj aŭtomata ludado.
-policy-PictureInPicture = Aktivigi aŭ malaktivigi la reĝimon bildo en bildo
+policy-PictureInPicture = Aktivigi aŭ malaktivigi la inkrustadon de video.
 policy-PopupBlocking2 = Permesi al kelkaj retejoj montri ŝprucaĵojn kaj esti redirektitaj de kadroj de aliaj
 policy-Preferences = Difini kaj bloki la valoron por aro de preferoj.
 policy-PrivateBrowsingModeAvailability = Agordi la disponeblon de la reĝimo de privata retumo.
