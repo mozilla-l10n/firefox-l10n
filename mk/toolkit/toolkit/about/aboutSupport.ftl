@@ -385,6 +385,16 @@ launcher-process-status-unknown = Непознат статус
 # $remoteWindows (integer) - Number of remote windows
 # $totalWindows (integer) - Number of total windows
 multi-process-windows = { $remoteWindows }/{ $totalWindows }
+# Variables
+# $fissionWindows (integer) - Number of remote windows
+# $totalWindows (integer) - Number of total windows
+fission-windows = { $fissionWindows }/{ $totalWindows }
+fission-status-disabled-by-e10s-env = Оневозможено од околината
+fission-status-enabled-by-env = Овозможено од околината
+fission-status-disabled-by-env = Овозможено од околината
+fission-status-enabled-by-default = Овозможено од основни поставки
+fission-status-disabled-by-default = Оневозможено од основни поставки
+fission-status-enabled-by-user-pref = Овозможено од корисникот
 apz-none = Ништо
 touch-enabled = овозможен е тактилен внес
 drag-enabled = влечење на лизгач овозможено
