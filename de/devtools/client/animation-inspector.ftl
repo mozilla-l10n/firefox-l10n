@@ -9,7 +9,7 @@
 # Displayed in the panel when there are no animations to display (e.g. when the
 # selected node is not an element, or is not animated).
 animation-inspector-no-animation =
-    Keine Informationen für das aktuelle gewählte Element gefunden.
+    Keine Animationen für das aktuell gewählte Element gefunden.
     Wählen Sie ein anderes Element der Seite.
 
 ## Lines of the tooltip displayed when hovering over an animation in the
@@ -69,9 +69,9 @@ animation-inspector-some-properties-on-compositor = Einige Animationseigenschaft
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
-animation-inspector-css-animation-name = { $name } - CSS-Animation
-animation-inspector-css-transition-name = { $name } - CSS-Transition
-animation-inspector-script-animation-name = { $name } - Skript-Animation
+animation-inspector-css-animation-name = { $name } – CSS-Animation
+animation-inspector-css-transition-name = { $name } – CSS-Transition
+animation-inspector-script-animation-name = { $name } – Skript-Animation
 animation-inspector-script-animation-unnamed = Skript-Animation
 
 ##
