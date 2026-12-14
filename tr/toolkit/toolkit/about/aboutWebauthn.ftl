@@ -127,6 +127,8 @@ about-webauthn-auth-option-null = Desteklenmiyor
 
 about-webauthn-auth-info-vendor-prototype-config-commands = Sağlayıcı prototip yapılandırma komutları
 about-webauthn-auth-info-uv-count-since-last-pin-entry = Son PIN girişinden bu yana kullanıcı doğrulama sayısı
+# Whether the authenticator requires the user to touch it for several seconds before it can be reset.
+about-webauthn-auth-info-long-touch-for-reset = Sıfırlama için uzun dokunma
 about-webauthn-auth-info-remaining-discoverable-credentials = Kalan keşfedilebilir kimlik bilgileri
 about-webauthn-auth-info-certifications = Sertifikalar
 about-webauthn-auth-info-uv-modality = Kullanıcı doğrulama yöntemi
