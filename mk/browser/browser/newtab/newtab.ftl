@@ -15,6 +15,10 @@ home-homepage-new-tabs =
 
 ## Firefox Home content
 
+home-prefs-widgets-header =
+    .label = Помагала
+home-prefs-manage-widgets-link =
+    .label = Управувај со помагалата
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option-srd =
@@ -37,6 +41,11 @@ home-prefs-highlights-options-bookmarks-srd =
     .label = Обележувачи
 home-prefs-highlights-option-most-recent-download-srd =
     .label = Последно преземање
+
+## Strings for the navigable panels that new tab content area can be
+## split into.
+
+newtab-spaces-tab-widgets = Помагала
 
 ## Search box component.
 
@@ -157,6 +166,77 @@ newtab-discovery-empty-section-topstories-timed-out = Упс! Скоро го в
 
 newtab-error-fallback-info = Упс, нешто отиде погрешно со прикажување на оваа содржина
 newtab-error-fallback-refresh-link = Освежете ја страницата за да се обидете повторно.
+
+## New Tab Appearance (browser theme picker)
+
+newtab-custom-widget-section-title = Помагала
+newtab-custom-widget-section-toggle =
+    .label = Помагала
+newtab-widget-manage-title = Помагала
+newtab-widget-manage-widget-button =
+    .label = Управувај со помагалата
+
+## Strings for reporting issues with ads and content
+## Preceded by "Why are you reporting this?"
+
+newtab-toast-widgets-hidden =
+    .message = Изберете го моливчето за да додадете помагала во секое време.
+
+## Strings for task / to-do list productivity widget
+
+newtab-widget-section-title = Помагала
+newtab-widget-menu-hide = Скриј помагала
+# Submenu item under "Move"; moves the widget from Home back to the Widgets
+# space, the New Tab space that holds every widget not pinned to Home.
+newtab-widget-menu-move-to-widgets = Помагала
+# Tooltip for hide all widgets button
+newtab-widget-section-hide-all-button =
+    .aria-label = Скриј ги сите помагала
+    .title = Криење на помагала
+newtab-widget-section-maximize =
+    .aria-label = Прошири ги сите помагала до целосна големина
+    .title = Проширување на помагала
+newtab-widget-section-minimize =
+    .aria-label = Намали ги сите помагала во компактна големина
+    .title = Минимизирање на помагала
+# Shown on the widgets section header button while the section is
+# auto-minimized to its title row, to open the section back up.
+newtab-widget-section-show-widgets =
+    .aria-label = Прикажи го делот со помагала
+    .title = Прикажување на помагала
+newtab-widget-section-menu-button =
+    .aria-label = Отвори го менито за помагала
+    .title = Мени за помагала
+newtab-widget-add-widgets-button =
+    .aria-label = Додај помагало
+    .title = Додавање на помагала
+newtab-widget-section-menu-manage = Управувај со помагалата
+newtab-widget-section-menu-hide-all = Скриј помагала
+# Button shown when additional widgets are hidden beyond the
+# first row, allowing users to show them.
+newtab-widget-section-show-more =
+    .label = Прикажи повеќе помагала
+# Button shown when the widgets row is expanded to multiple rows,
+# allowing users to collapse it back to one row.
+newtab-widget-section-show-less =
+    .label = Прикажи помалку помагала
+# Shown in place of a widget's content when the widget could not be loaded.
+# The widget's name is shown and read out separately, just before this message,
+# so this message names no widget.
+newtab-widget-error-not-available = Помагалото е недостапно. Пробај пак подоцна.
+
+## Strings introduced by the Nova redesign of the Timer widget
+
+newtab-widget-message-focus-forecasts-body = Нека денот биде како песна со { -brand-product-name }. Проверете ја прогнозата, фокусирајте се на задачата или следете го времето низ целиот свет.
+
+## World Cup wallpaper OMC messages
+## Shown as on-screen messages promoting the World Cup wallpapers.
+
+newtab-sports-widget-message-add-widgets-cta =
+    .label = Додај помагало
+newtab-sports-widget-message-day-in-play-title = Нека биде денот како песна со помагалата на { -brand-product-name }
+newtab-sports-widget-message-explore-widgets-cta =
+    .label = Истражети ги помагалата
 
 ## Strings for the Clock widget
 
