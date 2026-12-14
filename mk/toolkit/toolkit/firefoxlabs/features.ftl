@@ -62,3 +62,29 @@ experimental-features-newtab-widget-lists =
     .label = Списоци на { -firefox-home-brand-name }
 experimental-features-newtab-widget-lists-new =
     .label = Списоци
+experimental-features-newtab-widget-lists-description = Списокот со обврски нека ви биде при рака кога ќе отворите ново јазиче. Од список за пакување до список за купување, направете ги вашите планови во { -brand-product-name }. <a data-l10n-name="connect">Споделете повратни информации</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Одбројувач на { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-new =
+    .label = Одбројувач
+experimental-features-newtab-widget-timer-description = Поставете одбројувач што ќе ве држи фокусирани, ќе ве поттикне да останете на задачата или ќе ве потсети да се освежите. <a data-l10n-name="connect">Споделете повратни информации</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Списоци и одбројувач на { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Списокот со обврски нека ви биде при рака кога ќе отворите ново јазиче. Од список за пакување до список за купување, направете ги вашите планови во { -brand-product-name }. Поставете одбројувач што ќе ве држи фокусирани, ќе ве поттикне да останете на задачата или ќе ве потсети да се освежите. <a data-l10n-name="connect">Споделете повратни информации</a>
+# Weather Widget
+experimental-features-newtab-widget-weather =
+    .label = Временски прогнози
+experimental-features-newtab-widget-weather-description = Добијте јасен преглед на денешнота временска порогноза освежена секој час. <a data-l10n-name="connect">Споделете повратни информации</a>
+# Picture of the Day Widget
+experimental-features-newtab-widget-picture-of-the-day =
+    .label = Слика на денот
+experimental-features-newtab-widget-picture-of-the-day-description = Додадете малку шаренило во вашиот ден. Добијте нова слика, научете нешто интересно и поставете нова позадина за миг. <a data-l10n-name="connect">Споделете повратни информации</a>
+# Clocks Widget
+experimental-features-newtab-widget-clocks =
+    .label = Часовници
+experimental-features-newtab-widget-clocks-description = Додадете до четири часовници со прилагодени имиња за да го следите времето на местата што ви се важни. <a data-l10n-name="connect">Споделете повратни информации</a>
+# Semantic History Search
+experimental-features-semantic-history-search =
+    .label = Семантичко пребарување на историја
