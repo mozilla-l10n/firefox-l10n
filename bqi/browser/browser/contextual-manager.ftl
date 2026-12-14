@@ -135,6 +135,14 @@ contextual-manager-passwords-remove-all-message =
         [one] ای کار رزما زفت وابیڌه من { -brand-short-name } وو هر هوشدار نقز ٱمنیتی ن پاک اکونه. ایسا نترین ای کار ن لقو کۊنین.
        *[other] ای کار رزما زفت وابیڌه من { -brand-short-name } وو هر هوشدار نقز ٱمنیتی ن پاک اکونه. ایسا نترین ای کار ن لقو کۊنین.
     }
+# Message for modal to confirm the deletion of all saved passwords when user HAS SYNC with per-device sync
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-message-sync =
+    { $total ->
+        [1] ای کار هونه ز { -brand-short-name } من پوی دسگایلی ک رزما تووݩ ن هوم گوم اکونن پاک اکونه. دی وورگشتنی من ای کار نؽ.
+        [one] ای کار هونه ز { -brand-short-name } من پوی دسگایلی ک رزما تووݩ ن هوم گوم اکونن پاک اکونه. دی وورگشتنی من ای کار نؽ.
+       *[other] ای کار هونه ز { -brand-short-name } من پوی دسگایلی ک رزما تووݩ ن هوم گوم اکونن پاک اکونه. دی وورگشتنی من ای کار نؽ.
+    }
 contextual-manager-passwords-origin-label = وبگه اینترنتی
 # The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
 contextual-manager-passwords-username-label = نوم منتوری
