@@ -15,6 +15,11 @@ about-networking-websockets = WebSockets
 about-networking-alt-svc-origin = Origen
 about-networking-alt-svc-alpn = ALPN
 about-networking-alt-svc-ttl = TTL
+about-networking-ssl-tokens = Testimonis TLS
+# $used (Number) - Cache size currently in use, in kilobytes
+# $capacity (Number) - Total cache capacity, in kilobytes
+# $percent (Number) - Percentage of the cache capacity currently in use
+about-networking-ssl-tokens-summary-capacity = { $used } / { $capacity } KB ({ $percent } %)
 about-networking-ssl-tokens-expired =
     .alt = Ha vençut
     .title = Ha vençut

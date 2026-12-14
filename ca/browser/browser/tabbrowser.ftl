@@ -35,7 +35,7 @@ tabbrowser-close-tabs-button =
 tab-splitview-splitter =
     .aria-label = Canvia la mida de les pestanyes dividides
 tab-devtools-splitter =
-    .aria-label = Redimensiona el plafó d'eines per a desenvolupadors
+    .aria-label = Canvia la mida de la subfinestra Eines per a desenvolupadors
 # Used for the "Add to Group" submenu when opened on a split view.
 # The split view's two tabs are added to the group together.
 tab-context-add-split-view-to-group =

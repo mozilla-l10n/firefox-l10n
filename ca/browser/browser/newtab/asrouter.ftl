@@ -446,7 +446,7 @@ set-default-menu-message-split-layout-subtitle =
        *[other] Aconseguiu una navegació més ràpida i protecció automàtica de la privadesa.
     }
 set-default-menu-message-primary-button = Estableix com a predeterminat
-set-default-menu-message-primary-button-variant = Estableix com a navegador principal
+set-default-menu-message-primary-button-variant = Defineix com a navegador principal
 set-default-menu-message-primary-button-short-variant = Feu que el { -brand-short-name } sigui el navegador per defecte
 
 ## Firefox Relay 50 Masks Announcement

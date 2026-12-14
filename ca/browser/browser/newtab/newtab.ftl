@@ -467,9 +467,9 @@ newtab-picture-widget-open-menu-button =
 # previous day’s, as the New Tab background wallpaper. The button collapses to an
 # icon when not hovered/focused, so .title is its tooltip.
 newtab-picture-set-wallpaper2 =
-    .aria-label = Estableix aquesta imatge com a fons de pantalla
-    .label = Estableix com a fons de pantalla
-    .title = Estableix com a fons de pantalla
+    .aria-label = Defineix aquesta imatge com a fons de pantalla
+    .label = Defineix com a fons de pantalla
+    .title = Defineix com a fons de pantalla
 # Context menu item that opens the New Tab customization panel.
 newtab-picture-menu-manage-wallpaper = Gestiona el fons de pantalla
 # Context menu item that hides the picture shown in the widget.

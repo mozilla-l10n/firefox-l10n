@@ -355,6 +355,20 @@ sidebar-opentabs-window-header =
     .heading = Finestra { $winID }
 sidebar-bookmarks-title = Adreces d'interès
 
+## Labels for the synced tabs panel
+
+# Label for a tab group from another device that has no name.
+sidebar-syncedtabs-tab-group-unnamed =
+    .label = Grup sense nom
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [one] Copia un enllaç del grup
+           *[other] Copia { $linkCount } enllaços del grup
+        }
+
 ## Context for closing synced tabs when hovering over the items
 
 # Context for hovering over the close tab button that will

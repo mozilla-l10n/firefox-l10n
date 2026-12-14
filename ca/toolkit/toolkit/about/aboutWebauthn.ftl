@@ -66,7 +66,7 @@ about-webauthn-confirm-deletion-label = Esteu a punt d'eliminar:
 
 ## Buttons
 
-about-webauthn-current-set-pin-button = Estableix el PIN
+about-webauthn-current-set-pin-button = Defineix el PIN
 about-webauthn-current-change-pin-button = Canvia el PIN
 # List is a verb, as in "Show list of credentials"
 about-webauthn-list-credentials-button = Llista de credencials
