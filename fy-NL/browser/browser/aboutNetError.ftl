@@ -9,7 +9,7 @@
 
 browser-neterror-short-desc-redirect-loop = { -brand-short-name } hat fêststeld dat de server de oanfraach foar dit adres trochferwiist op in manier dy’t nea einigje sil.
 browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } wit net hoe’t it mei de server kommunisearje kin.
-browser-neterror-short-desc-net-reset = It dokument hat gjin gegevens.
+browser-neterror-short-desc-net-reset = De ferbining mei de server waard opnij ynsteld wylst it laden fan de side.
 browser-neterror-short-desc-net-offline = { -brand-short-name } is op dit stuit yn offlinemodus en kin net op it web blêdzje.
 browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } is ynsteld om in proxyserver te brûken dy’t net fûn wurde kin.
 browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } is ynsteld om in proxyserver te brûken dy’t ferbiningen wegeret.
@@ -38,4 +38,4 @@ browser-neterror-short-desc-net-interrupt = De ferbining mei { $hostAndPort } is
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
-browser-neterror-short-desc-unknown-protocol-found = { -brand-short-name } wit net hoe’t dit adres iepene wurde moat, omdat ien fan de folgjende protokollen ({ $protocols }) net assosjearre is mei in programma of is net tastien yn dizze kontekst.
+browser-neterror-short-desc-unknown-protocol-found = { -brand-short-name } wit net hoe’t dit adres iepene wurde moat, omdat ien fan de folgjende protokollen ({ $protocols }) net assosjearre is mei in programma of net tastien is yn dizze kontekst.
