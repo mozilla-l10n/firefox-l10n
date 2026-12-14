@@ -67,6 +67,12 @@ about-processes-column-name = Tên
 about-processes-column-memory-resident = Bộ nhớ
 about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = CPU
+    .title = % tổng CPU đã sử dụng trên tất cả các lõi. Các thẻ chạy cùng nhau sẽ hiển thị tỷ lệ theo ước tính.
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Các thẻ chạy cùng nhau sẽ ước tính tỷ lệ dung lượng bộ nhớ mà chúng chiếm dụng.
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % tổng dung lượng CPU trên tất cả các lõi
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
