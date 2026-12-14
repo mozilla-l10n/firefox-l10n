@@ -12,6 +12,16 @@
 
 webext-perms-sideload-header = { $extension } е додаден
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+webext-perms-header-data-collection-is-none = Прибирање на податоци:
+# This is a header used in the add-ons "update" prompt, shown when the new
+# version requires new data collection permissions.
+webext-perms-header-update-data-collection-perms = Ново задолжително прибирање на податоци:
+# This is a header used in the add-ons "optional" prompt, shown when the
+# extension requests new data collection permissions programmatically.
+webext-perms-header-optional-data-collection-perms = Ново прибирање на податоци:
+
 ##
 
 webext-perms-add =

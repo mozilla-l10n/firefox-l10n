@@ -8,3 +8,7 @@ browser-utils-url-scheme = Ресурс { $scheme }
 # Special case of done-scheme for file:
 # This is used as an eTLD replacement for local files, so make it lower case
 browser-utils-file-scheme = локална датотека
+# Used for extension URLs
+# Variables:
+#   $extension (string) - Name of the extension that generated the URL
+browser-utils-url-extension = Проширување ({ $extension })

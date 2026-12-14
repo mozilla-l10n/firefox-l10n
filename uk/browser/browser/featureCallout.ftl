@@ -65,7 +65,7 @@ split-dismiss-button-default-label =
 # The 'account icon' is the toolbar button with a 'profile' icon of a human
 # head/shoulders. It's for dealing with your Mozilla account. When hovering the
 # icon, the tooltip says 'Account'.
-login-status-advisory-title = Ви вийшли з облікового запису. Натисніть піктограму облікового запису, щоб увійти.
+login-status-advisory-title = Ви не ввійшли в обліковий запис. Натисніть піктограму облікового запису, щоб увійти.
 
 ## Bookmarks toolbar callout strings
 
@@ -101,6 +101,9 @@ perplexity-callout-secondary-label-2 = Зрозуміло
 ## Startpage callout strings. Startpage (https://www.startpage.com/) is a
 ## brand name and should not be translated or transliterated.
 
+start-page-callout-title = Хочете спробувати новий пошук, орієнтований на приватність?
+start-page-callout-subtitle = Спробуйте Startpage. Він розроблений, щоб забезпечити приватність ваших пошукових запитів.
+start-page-callout-primary-label = Спробувати Startpage
 start-page-callout-secondary-label = Відхилити
 
 ## Account Adoption Passwords callout strings
@@ -114,13 +117,13 @@ fxa-adoption-passwords-primary-button-label = Зареєструватись
 ## Taskbar Tabs callout strings
 
 taskbar-tabs-social-callout-title = Закріпіть свої улюблені стрічки новин на панелі завдань
-taskbar-tabs-social-callout-subtitle = Запускайте свої соціальні мережі як звичайні програми в зручному вікні, захищеному { -brand-short-name }.
+taskbar-tabs-social-callout-subtitle = Запускайте свої соціальні мережі як програми у спрощених вікнах, захищених { -brand-short-name }.
 taskbar-tabs-chat-callout-title = Спілкуйтеся з панелі завдань
-taskbar-tabs-chat-callout-subtitle = Запускайте свої чати як звичайні програми в зручному вікні, захищеному { -brand-short-name }.
+taskbar-tabs-chat-callout-subtitle = Запускайте свої чати як програми у спрощених вікнах, захищених { -brand-short-name }.
 taskbar-tabs-email-callout-title = Закріпіть електронну пошту на панелі завдань
-taskbar-tabs-email-callout-subtitle = Запускайте свою електронну пошту як звичайну програму в зручному вікні, захищеному { -brand-short-name }.
+taskbar-tabs-email-callout-subtitle = Запускайте свою електронну пошту як програму в спрощеному вікні, захищеному { -brand-short-name }.
 taskbar-tabs-media-callout-title = Закріпіть потокове відтворення на панелі завдань
-taskbar-tabs-media-callout-subtitle = Запускайте свої сайти потокового відтворення як звичайні програми в зручному вікні, захищеному { -brand-short-name }.
+taskbar-tabs-media-callout-subtitle = Запускайте свої сайти потокового відтворення як програми у спрощених вікнах, захищених { -brand-short-name }.
 taskbar-tabs-value-prop-callout-title = Додайте цей сайт до панелі завдань
 taskbar-tabs-value-prop-callout-subtitle = Миттєво запускайте його в окремому вікні зі зручним інтерфейсом.
 
@@ -130,6 +133,17 @@ taskbar-tabs-value-prop-callout-subtitle = Миттєво запускайте �
 ## opens in its own dedicated window with a simplified interface, without the
 ## usual browser tabs and toolbars.
 
+# Treatment B changes only the title for chat; the subtitle is unchanged from
+# treatment A, so this variant reuses taskbar-tabs-chat-callout-subtitle.
+taskbar-tabs-chat-callout-title-v3 = Будьте на зв'язку завдяки панелі завдань
+taskbar-tabs-email-callout-title-v3 = Закріпіть свою поштову скриньку на панелі завдань
+taskbar-tabs-email-callout-subtitle-v3 = Запускайте вебверсії електронної пошти як програми у спрощених вікнах, захищених { -brand-short-name }.
+taskbar-tabs-media-callout-title-v3 = Закріпіть своє потокове відтворення на панелі завдань
+taskbar-tabs-media-callout-subtitle-v3 = Запускайте свої медіасайти як програми у спрощених вікнах, захищених { -brand-short-name }.
+taskbar-tabs-value-prop-callout-title-v3 = Закріпіть улюблені сайти на панелі завдань
+taskbar-tabs-value-prop-callout-subtitle-v3 = Запускайте будь-який сайт як програму в спрощеному вікні, захищеному { -brand-short-name }.
+taskbar-tabs-gaming-callout-title-v3 = Повертайтеся до ігор з панелі завдань
+taskbar-tabs-gaming-callout-subtitle-v3 = Запускайте свої ігрові сайти як програми у спрощених вікнах, захищених { -brand-short-name }.
 # Button that pins the current site to the taskbar as a taskbar tab
 taskbar-tabs-callout-primary-button-v3 = Закріпити на панелі завдань
 
@@ -161,6 +175,38 @@ windows-10-eos-sync-callout-primary-advance-button-label = Далі
 
 link-preview-onboarding-callout-title = Новинка! Натисніть і утримуйте для перегляду посилань.
 link-preview-onboarding-callout-description = Перегляньте короткий опис, тривалість читання та інші дані, щоб вирішити, чи варто відкривати посилання. Також доступно при натисканні правою кнопкою.
+
+## Tab Groups Onboarding Strings
+## These strings appear in a callout shown to users to introduce tab groups,
+## a feature that lets people organize related tabs into named collections.
+## Translators should feel free to adapt these strings to phrasing that sounds
+## natural in their language rather than translating literally — the goal is
+## an inviting, conversational tone, not a word-for-word match.
+
+# "Cut the clutter" is an English idiom meaning "reduce visual mess." Please
+# adapt to a phrase that conveys the idea of cleaning up or organizing a busy
+# tab strip in a way that sounds natural in your language.
+tab-groups-2026-onboarding-callout-title = Наведіть лад за допомогою груп вкладок
+# "Drag more in as you go" means users can add additional tabs to the group
+# over time, while they’re working. Please adapt for natural phrasing.
+tab-groups-2026-onboarding-callout-subtitle = Групуйте вкладки за завданнями або темами. Під час роботи додавайте до груп інші вкладки.
+# Button label — keep short (ideally under ~15 characters) so it fits in the
+# callout UI. "Start a group" means "create a new tab group."
+tab-groups-2026-onboarding-cta-button = Створити групу
+
+## Closed-browser web notifications callout
+## Shown after the browser starts delivering notifications from sites the
+## user has allowed, even while the browser is closed.
+
+closed-browser-notifications-callout-title = Отримуйте вебсповіщення, коли { -brand-short-name } закрито
+# <a data-l10n-name="learn-more"> is a link to a support article.
+closed-browser-notifications-callout-body = Відтепер дозволені вами сайти можуть надсилати сповіщення, навіть коли { -brand-short-name } закрито. <a data-l10n-name="learn-more">Докладніше</a>
+# Opens the notification settings.
+closed-browser-notifications-callout-manage-button = Керувати
+# Stops notifications from being delivered while the browser is closed.
+closed-browser-notifications-callout-turn-off-button = Вимкнути
+# Keeps notifications being delivered while the browser is closed.
+closed-browser-notifications-callout-keep-on-button = Зберегти
 
 ## Sidebar Strings
 

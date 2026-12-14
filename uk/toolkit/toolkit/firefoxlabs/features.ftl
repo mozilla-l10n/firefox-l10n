@@ -51,7 +51,7 @@ experimental-features-newtab-sections-follow-block-description = Організ�
 experimental-features-fx-web-apps =
     .label = Додайте сайти до панелі завдань
 # “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
-experimental-features-fx-web-apps-description = Відкривайте часто відвідувані сайти з панелі завдань, як вебпрограми. Знайдіть піктограму “Додати вкладку до панелі завдань” у правій частині панелі адреси, щоб відкрити сайт у спеціальному вікні з повним захистом { -brand-product-name }. <a data-l10n-name="connect">Поділіться враженням</a>
+experimental-features-fx-web-apps-description = Відкривайте часто відвідувані сайти з панелі завдань, як вебпрограми. Знайдіть піктограму “Додати вкладку до панелі завдань” у правій частині панелі адреси, щоб відкрити сайт у спрощеному вікні з повним захистом { -brand-product-name }. <a data-l10n-name="connect">Поділіться враженням</a>
 
 ## New Tab Productivity Widgets
 

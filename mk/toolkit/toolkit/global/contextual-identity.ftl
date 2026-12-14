@@ -32,14 +32,25 @@ user-context-shopping2 =
 user-context-manage-containers =
     .label = Управувај со контејнери
     .accesskey = о
+user-context-new-tab =
+    .label = Ново јазиче
+    .accesskey = Н
+user-context-new-tab2 =
+    .label = Ново јазиче
+user-context-add-container2 =
+    .label = Додај нов контејнер
 user-context-manage-containers2 =
     .label = Управувај со контејнери
+user-context-new-tab2-panel-item = Ново јазиче
+user-context-add-container2-panel-item = Додај нов контејнер
 user-context-manage-containers2-panel-item = Управувај со контејнери
 
 ## Container colors, shown as selectable swatches in the container creation/edit dialog.
 
 user-context-color-blue =
     .label = Сина
+user-context-color-cyan =
+    .label = Цијан
 user-context-color-green =
     .label = Зелена
 user-context-color-yellow =
@@ -52,6 +63,10 @@ user-context-color-pink =
     .label = Розова
 user-context-color-purple =
     .label = Виолетова
+user-context-color-violet =
+    .label = Виолетова
+user-context-color-gray =
+    .label = Сива
 
 ## Container icons, shown as selectable swatches in the container
 ## creation/edit dialog.
@@ -84,3 +99,5 @@ user-context-icon-circle =
     .label = Точка
 user-context-icon-fence =
     .label = Ограда
+user-context-icon-robot =
+    .label = Робот
