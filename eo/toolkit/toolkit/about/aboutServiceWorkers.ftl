@@ -26,8 +26,8 @@ script-spec = <strong>Skripta specifo:</strong> <a data-l10n-name="link">{ $url 
 current-worker-url = <strong>URL de nuna Worker:</strong> <a data-l10n-name="link">{ $url }</a>
 active-cache-name = <strong>Nomo de aktiva stokejo:</strong> { $name }
 waiting-cache-name = <strong>Nomo de atendanta stokejo:</strong> { $name }
-push-end-point-waiting = <strong>Flanko de «Push»:</strong> { waiting }
-push-end-point-result = <strong>Flanko de «Push»:</strong> { $name }
+push-end-point-waiting = <strong>Adreso de «Push»:</strong> { waiting }
+push-end-point-result = <strong>Adreso de «Push»:</strong> { $name }
 # This term is used as a button label (verb, not noun).
 update-button = Ĝisdatigi
 unregister-button = Malregistri
