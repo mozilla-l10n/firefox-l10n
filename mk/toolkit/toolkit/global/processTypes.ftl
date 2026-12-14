@@ -50,6 +50,7 @@ process-type-utility-actor-mf-media-engine = Помошник Media Foundation E
 process-type-utility-actor-js-oracle = Помошник JavaScript Oracle
 process-type-utility-actor-windows-utils = Помошник Windows Utils
 process-type-utility-actor-windows-file-dialog = Помошник Windows дијалог за датотеки
+process-type-utility-actor-hw-inference = Алатка хардверски забрзана инференца
 
 ##
 ## Other

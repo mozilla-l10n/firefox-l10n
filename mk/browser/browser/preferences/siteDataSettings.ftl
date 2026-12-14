@@ -56,4 +56,5 @@ site-data-removing-table = Колачињата и податоците за с�
 ## Clear all site data prompt
 
 site-data-clear-all-prompt-title = Исчисти ги сите колачиња и податоци за местото
+site-data-clear-all-prompt-text = Избирањето на „Избриши сега“ ќе ги избрише сите колачиња и податоци од местото складирани од { -brand-short-name }. Ова може да ве одјави од мрежните места и да ја отстрани локалната содржина.
 site-data-clear-all-prompt-button = Исчисти сега
