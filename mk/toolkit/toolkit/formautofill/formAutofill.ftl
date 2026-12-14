@@ -3,6 +3,49 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## OS Prompt Dialog
+
+# The macos string is preceded by the operating system (macOS) with "Firefox is trying to ",
+# and has a period added to its end. Make sure to test in your locale.
+autofill-use-payment-method-os-prompt-macos = користи ги зачуваните информации за начинот на плаќање
+autofill-use-payment-method-os-prompt-windows = { -brand-short-name } се обидува да ги користи зачуваните информации за начинот на плаќање. Потврдете го пристапот до оваа Windows сметка подолу.
+autofill-use-payment-method-os-prompt-other = { -brand-short-name } се обидува да ги користи зачуваните информации за начинот на плаќање.
+# In macOS, this string is preceded by the operating system with "Firefox is trying to ",
+# and has a period added to its end. Make sure to test in your locale.
+autofill-edit-payment-method-os-prompt-macos = прикажи ги зачуваните информации за начинот на плаќање
+autofill-edit-payment-method-os-prompt-windows = { -brand-short-name } се обидува да прикаже информации за зачуваниот начин на плаќање. Потврдете го пристапот до оваа сметка на Windows подолу.
+autofill-edit-payment-method-os-prompt-other = { -brand-short-name } се обидува да прикаже зачувани информации за начинот на плаќање.
+# In macOS, this string is preceded by the operating system with "Firefox is trying to ",
+# and has a period added to its end. Make sure to test in your locale.
+autofill-delete-payment-method-os-prompt-macos = избриши ги зачуваните информации за начинот на плаќање
+autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } се обидува да ги избрише складираните информации за начинот на плаќање. Потврдете го пристапот до оваа сметка на Windows подолу.
+autofill-delete-payment-method-os-prompt-other = { -brand-short-name } се обидува да ги избрише складираните информации за начинот на плаќање.
+# The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Опции за автоматско пополнување на формулари
+# The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button =
+    .title = Опции за автоматско пополнување на формулари
+# The link leads users to Form Autofill browser preferences.
+autofill-options-link = Опции за автоматско пополнување на формулари
+
+##
+
+# If Sync is enabled and credit card sync is available,
+# this checkbox is displayed on the doorhanger shown when saving credit card.
+credit-card-doorhanger-credit-cards-sync-checkbox = Синхронизирај ги сите зачувани картички на моите уреди
+credit-card-save-doorhanger-header = Безбедно зачувај ја оваа картичка?
+credit-card-save-doorhanger-description = { -brand-short-name } го шифрира бројот на вашата картичка. Вашиот безбедносен код нема да биде зачуван.
+credit-card-capture-save-button =
+    .label = Сними
+    .accessKey = С
+credit-card-capture-cancel-button =
+    .label = Не сега
+    .accessKey = Н
+credit-card-capture-never-save-payment-methods-button =
+    .label = Никогаш не зачувувајте методи на плаќање
+    .accessKey = к
+
 ## The name of the security code printed on a payment card, as each card
 ## network calls it.
 

@@ -88,3 +88,20 @@ experimental-features-newtab-widget-clocks-description = Додадете до �
 # Semantic History Search
 experimental-features-semantic-history-search =
     .label = Семантичко пребарување на историја
+experimental-features-semantic-history-search-description = Користете локален модел на машинско учење за да предложите записи од историјата што се поврзани со вашите пребарувања врз основа на разбирање на природниот јазик во адресната лента { -brand-product-name }. <a data-l10n-name="connect">Споделете повратни информации</a>
+# Tab Notes
+experimental-features-tab-notes =
+    .label = Белешки за јазичиња
+experimental-features-tab-notes-description = Белешките за јазичиња се експериментална особеност што ви овозможува да додавате лепливи белешки во јазичињата на вашиот прелистувач. Запишувајте контекст, потсетници или следни чекори за да можете да се вратите и да се сетите зошто сте го отвориле. Би сакале да го чуеме вашето мислење додека продолжуваме да ја подобруваме оваа функција. <a data-l10n-name="connect">Споделете повратни информации</a>
+# Streamlined Tab Context Menu
+experimental-features-tab-context-menu =
+    .label = Поедноставено мени со јазичиња
+experimental-features-tab-context-menu-description = Видете поедноставно контекстуално мени кога ќе кликнете со десното копче на таб. Дизајнирано е за полесно наоѓање на вообичаените дејства. <a data-l10n-name="connect">Споделете повратни информации</a>
+# Resource Monitor
+experimental-features-resource-monitor =
+    .label = Надзор на ресурси
+experimental-features-resource-monitor-description = Погледнете ја проценетата меморија и користење на процесорот за вашите отворени јазичиња директно во страничната лента и ослободете ги јазичињата што не ги користите за да ослободите ресурси. <a data-l10n-name="connect">Споделете повратни информации</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Поставете „Копирај чиста врска“ како стандардна опција за копирање
+experimental-features-copy-clean-link-description = Автоматски отстранувајте код за следење од вашите врски додека ги копирате, со што функцијата „Копирај чист линк“ ќе биде стандардна копија.
