@@ -69,6 +69,19 @@ download-ui-confirm-offline-title =
     }
 download-ui-confirm-offline-message = { -brand-short-name } ќе се обиде да ги продолжи преземањата кога ќе се вратите на интернет, но напредокот може да се изгуби.
 download-ui-confirm-offline-button = Работи локално
+download-ui-confirm-private-browsing-title =
+    { $downloadsCount ->
+        [1] Сопри 1 преземање и затвори го овој приватен прозорец?
+        [one] Сопри { $downloadsCount } преземање и затвори овој приватен прозорец?
+       *[other] Сопри { $downloadsCount } преземања и затвори овој приватен прозорец?
+    }
+download-ui-confirm-private-browsing-message =
+    { $downloadsCount ->
+        [1] Нема да можете да го продолжите ова преземање.
+        [one] Нема да можете да го продолжите ова преземање.
+       *[other] Нема да можете да ги продолжите овие преземања.
+    }
+download-ui-confirm-private-browsing-button = Затвори го прозорецот
 
 ##
 
