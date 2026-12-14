@@ -13,3 +13,6 @@ notification-default-dismiss = Bỏ qua
 # Item in the "..." menu of a Windows notification. Opens the notification
 # settings of the browser, to tell it apart from the Windows settings item.
 notification-settings-with-brand = Cài đặt thông báo của { -brand-short-name }
+# Item in the "..." menu of a Windows notification that arrived while the
+# browser was closed. Turns off notifications while the browser is closed.
+notification-disable-when-closed = Không thông báo khi đóng { -brand-short-name }

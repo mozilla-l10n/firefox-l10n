@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = Tìm hiểu thêm
 ##
 
 neterror-pref-reset = Dường như là cài đặt bảo mật mạng của bạn có thể gây ra điều này. Bạn có muốn khôi phục cài đặt mặc định?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } không thể mở địa chỉ này.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
@@ -319,6 +322,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Hãy thử đổi URL sang
 fp-neterror-coop-coep-why-did-this-happen-body = Đôi khi các trang web thiết lập các biện pháp bảo vệ cho chính họ từ các tương tác không mong muốn với các trang web khác.
 fp-learn-more-about-https-connections = Tìm hiểu về kết nối HTTPS
 fp-neterror-vpn-error-title = Không thể kết nối tới VPN
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Hãy thử kết nối lại. Nếu không kết nối VPN, { $hostname } có thể thấy vị trí của bạn.
 fp-neterror-vpn-error-description = Hãy thử lại sau vài phút.
 fp-neterror-vpn-error-continue-button = Tiếp tục mà không dùng VPN
     .accesskey = C
