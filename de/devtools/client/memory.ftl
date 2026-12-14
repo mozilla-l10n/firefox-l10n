@@ -169,6 +169,8 @@ memory-individuals-field-node = Knoten
 
 ## Tree items
 
+memory-tree-item-view-individuals-button =
+    .title = Individuelle Knoten in dieser Gruppe und die sie enthaltenden Pfade anzeigen
 memory-tree-item-load-more = Mehr laden…
 # Root of the dominator tree. GC stands for garbage collector.
 memory-tree-item-gc-roots = GC-Wurzeln

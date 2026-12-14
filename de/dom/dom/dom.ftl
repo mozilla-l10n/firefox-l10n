@@ -33,5 +33,5 @@ dom-svg-reference-chain-length-exceeded = Eine SVG-<{ $tagName }>-Referenzkette 
 ## Variables:
 ##   $url (String) - The URL of the connection.
 
-dom-connection-failure = Beim Versuch { $url } zu kontaktieren, wurde die Verbindung abgelehnt.
+dom-connection-failure = Beim Versuch, { $url } zu kontaktieren, wurde die Verbindung abgelehnt.
 dom-connection-interrupted = Die Verbindung mit { $url } wurde unerwartet abgebrochen. Ein Teil der Daten wurde eventuell übertragen.

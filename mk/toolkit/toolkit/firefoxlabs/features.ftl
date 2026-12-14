@@ -27,3 +27,10 @@ experimental-features-group-newtab-widgets =
     .label = Помагала на { -firefox-home-brand-name }
 experimental-features-group-privacy =
     .label = Приватност
+# New Tab Custom Wallpapers
+experimental-features-custom-wallpaper =
+    .label = Изберете сопствена позадина или боја за за ново јазиче
+experimental-features-custom-wallpaper-description = Прикачете сопствена позадина или изберете боја за позадината на вашето ново јазиче.
+# Link Previews with AI
+experimental-features-link-previews =
+    .label = Преглед на врски

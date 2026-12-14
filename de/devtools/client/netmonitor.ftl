@@ -60,15 +60,15 @@ network-request-list-copy-request-data =
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =
-    .label = Als cURL-Adresse kopieren
+    .label = Als cURL-Befehl kopieren
     .accesskey = c
 # Shown on Windows instead of network-request-list-copy-as-curl, together with
 # network-request-list-copy-as-curl-posix.
 network-request-list-copy-as-curl-windows =
-    .label = Als cURL-Adresse kopieren (Windows)
+    .label = Als cURL-Befehl kopieren (Windows)
     .accesskey = c
 network-request-list-copy-as-curl-posix =
-    .label = Als cURL-Adresse kopieren (POSIX)
+    .label = Als cURL-Befehl kopieren (POSIX)
     .accesskey = P
 network-request-list-copy-as-powershell =
     .label = Als PowerShell kopieren
@@ -126,13 +126,13 @@ network-request-list-open-in-new-tab =
     .label = In neuem Tab öffnen
     .accesskey = T
 network-request-list-open-in-debugger =
-    .label = In Debugger öffnen
+    .label = Im Debugger öffnen
     .accesskey = D
 network-request-list-open-in-style-editor =
     .label = In Stil-Bearbeitung öffnen
     .accesskey = S
 network-request-list-start-performance-analysis =
-    .label = Netzwerkanalyse starten
+    .label = Leistungsanalyse starten
     .accesskey = N
 network-request-list-use-as-fetch-in-console =
     .label = Als Fetch in Konsole verwenden
