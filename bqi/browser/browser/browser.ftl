@@ -1750,6 +1750,7 @@ trustpanel-tracking-header = { -brand-product-name } سی خۊو کار کردن
 trustpanel-tracking-description = بؽ ی قرده ز رڌجۊرا، عملکرد ی قرده ز دویمه یل، فورما وو فیلدا و من ٱووڌن گاشڌ وا اختلال ری ب ری بۊن.
 trustpanel-insecure-section-header = منپیز ایسا ایمن نؽ
 trustpanel-insecure-description = داده یلی ک ایسا و ای وبگه افشنین رزم ناهاڌه نؽبۊن وو گاشڌ نیشتن، دۊزی یا دستکاری بۊن.
+trustpanel-report-broken-site-button = گوزارش خراوی وبگه
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } کۊکیا رڌجۊر منجا وبگهی
@@ -1834,6 +1835,14 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> رڌجۊر من ای وبگه مسدۊد وابین
        *[other] <span data-l10n-name="count">{ $count }</span> رڌجۊر من ای وبگه مسدۊد وابین
     }
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = وردنی یل
+trustpanel-site-issue-step-vpn = VPN منی
+trustpanel-site-issue-step-etp = زفت وابیڌن پؽش رئڌه جلاو رڌجۊری
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
