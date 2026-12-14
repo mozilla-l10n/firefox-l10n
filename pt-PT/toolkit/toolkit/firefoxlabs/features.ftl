@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Produtividade
 experimental-features-group-newtab-widgets =
     .label = Widgets no { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Privacidade
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Escolher um fundo ou cor personalizada para o novo separador
@@ -99,3 +101,7 @@ experimental-features-tab-context-menu-description = Veja um menu de contexto ma
 experimental-features-resource-monitor =
     .label = Monitor de recursos
 experimental-features-resource-monitor-description = Veja a utilização estimada de memória e de CPU para os seus separadores abertos diretamente na barra lateral, e esvazie os separadores que não está a utilizar para libertar recursos. <a data-l10n-name="connect">Partilhar feedback</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Definir ‘Copiar ligação limpa’ como a opção de cópia predefinida
+experimental-features-copy-clean-link-description = Remover automaticamente elementos desnecessários e rastreadores das ligações ao copiá-las, tornando a funcionalidade Copiar ligação limpa a opção de cópia predefinida.

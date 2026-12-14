@@ -51,6 +51,16 @@ about-networking-ssl-tokens-partition-key = Chave da Partição
 about-networking-ssl-tokens-tokens-column = Tokens
 about-networking-ssl-tokens-expires = Expira
 about-networking-ssl-tokens-certificate = Certificado
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } token
+       *[other] { $count } tokens
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $payloadLength (Number) - Total size in bytes of this row's tokens as stored, without their certificates
+about-networking-ssl-tokens-tokens-stored = { $payloadLength } B armazenados
+    .title = Tokens: { $tokenLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->

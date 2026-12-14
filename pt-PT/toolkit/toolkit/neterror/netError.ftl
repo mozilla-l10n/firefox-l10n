@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = Saber mais
 ##
 
 neterror-pref-reset = Parece que as suas definições de segurança de rede podem estar a causar isto. Pretende que as definições predefinidas sejam restauradas?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = O { -brand-short-name } não consegue carregar este endereço.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
@@ -319,6 +322,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Experimente alterar o URL 
 fp-neterror-coop-coep-why-did-this-happen-body = Por vezes os sites configuram proteções para si próprios contra interações indesejadas com outros sites.
 fp-learn-more-about-https-connections = Saiba mais sobre as ligações HTTPS
 fp-neterror-vpn-error-title = Não foi possível ligar à VPN
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Tente ligar-se novamente. Sem a VPN ligada, { $hostname } pode ver a sua localização.
 fp-neterror-vpn-error-description = Tente novamente dentro de alguns minutos.
 fp-neterror-vpn-error-continue-button = Continuar sem VPN
     .accesskey = C

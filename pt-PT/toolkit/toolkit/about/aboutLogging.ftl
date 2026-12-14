@@ -126,6 +126,7 @@ about-logging-save-error = Ocorreu um erro ao guardar o ficheiro: { $errorText }
 about-logging-uploaded-profile-name = Perfil { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Perfis enviados
 about-logging-no-uploaded-profiles = Ainda não foram enviados perfis.
+about-logging-share-uploaded-profile = Partilhar
 about-logging-delete-uploaded-profile = Eliminar
 about-logging-view-uploaded-profile = Ver perfil
 about-logging-delete-profile-confirm-title = Eliminar perfil
