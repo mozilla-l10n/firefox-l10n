@@ -103,3 +103,4 @@ experimental-features-resource-monitor =
 # Copy Clean Link
 experimental-features-copy-clean-link =
     .label = Establecer 'Copiar enlace limpio' como la opción de copia predeterminada
+experimental-features-copy-clean-link-description = Eliminá automáticamente el desorden y los rastreadores de los enlaces mientras se copian, haciendo que la función Copiar enlace limpio sea la copia predeterminada.

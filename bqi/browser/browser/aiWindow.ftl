@@ -96,6 +96,7 @@ aiwindow-website-chip-remove-button =
 
 aiwindow-firstrun-title = و { -smart-window-brand-name } خش ٱوۊڌین
 aiwindow-firstrun-model-title-v2 = سی شۊرۊع ی مودل پسند کۊنین
+aiwindow-firstrun-model-subtitle-v2 = هر مودل تره من خولاسه کردن، موقایسه وو گشتن من بلگه یل تووݩ و ایسا هیاری بڌه. هر سا ک خاستین ترین هو ن آلشت بڌین.
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-fast-label-v2 = زل: { $shortName }
 aiwindow-firstrun-model-fast-body-v2 = بؽڌرین گۊزینه سی جواوا زی، مجالی ک عجله دارین
@@ -122,13 +123,20 @@ aiwindow-input-model-select-button-label-auto = خوتکار
 aiwindow-input-model-select-default-badge =
     .label = پؽش فرز
     .title = مودل پؽش فرز پسند وابیڌه
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = پؽشنهاڌی
+    .title = مودل پؽشنهاڌی
 aiwindow-input-model-select-settings-link = سامووا مودل
 
 ## Descriptions shown under each model in the smartbar model select when the
 ## Auto model is offered.
 
+aiwindow-input-model-select-auto-description = ‏{ -smart-window-brand-name } بؽڌرین مودل ن سی ایسا پسند اکونه
 aiwindow-input-model-select-fast-description = جواوا زی، مجالی ک عجله دارین
 aiwindow-input-model-select-flexible-description = ٱماڌه سی تیف موتنوعی ز کارا
+aiwindow-input-model-select-personal-description = موناسو ٱر و چنتا زووݩ چت اکۊنین وو اگردین
 
 ## Firstrun memories onboarding
 

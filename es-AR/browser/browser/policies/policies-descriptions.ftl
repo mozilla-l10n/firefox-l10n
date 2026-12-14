@@ -91,6 +91,7 @@ policy-EnableTrackingProtection = Habilitar o deshabilitar el bloqueo de conteni
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Habilitar o deshabilitar extensiones de medios cifrados y, opcionalmente, bloquearlos.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Deshabilitar las advertencias según la extensión del archivo para tipos de archivo específicos en los dominios.
+policy-ExtensionInstallAllowlist = IDs de extensiones que están exentas del bloqueo total con “*” en la lista de bloqueo de instalación de extensiones.
 policy-ExtensionInstallBlocklist = IDs de extensiones que no pueden ser instaladas. Use “*” para bloquear todas las extensiones.
 policy-ExtensionInstallForcelist = IDs de extensiones que se instalan automáticamente y no se pueden ser deshabilitadas ni eliminadas.
 # A “locked” extension can’t be disabled or removed by the user. This policy

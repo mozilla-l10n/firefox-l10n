@@ -1127,7 +1127,8 @@ newtab-wallpaper-firefox-wrexham = El escudo de Wrexham AFC sobre un fondo rojo
 ## night. Each string describes one variation.
 ## “Kit” is the name of the Firefox mascot and should not be translated.
 
-newtab-wallpaper-firefox-seasonal-summer-light = Kit flota en un salvavidas en una pileta durante el día, usando anteojos de sol
+newtab-wallpaper-firefox-seasonal-summer-light = Kit flotando en un salvavidas en una pileta durante el día, usando anteojos de sol
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit flotando en un salvavidas en una pileta de noche, usando anteojos de sol
 newtab-wallpaper-firefox-seasonal-new-year-light = Kit soplando una corneta de fiesta mientras estallan fuegos artificiales sobre el perfil de una ciudad bajo un cielo luminoso
 newtab-wallpaper-firefox-seasonal-new-year-dark = Kit soplando una corneta de fiesta mientras los fuegos artificiales iluminan el cielo nocturno sobre el perfil de una ciudad
 newtab-wallpaper-firefox-seasonal-winter-light = Kit con un gorro tejido mirando un muñeco de nieve con forma de zorro durante el día
