@@ -195,6 +195,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = Μετάφραση κειμένου συνδέσμου στα { $language }
     .accesskey = τ
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = Μετάφραση σελίδας…
+    .accesskey = φ
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = Μετάφραση σελίδας στα { $language }
+    .accesskey = φ
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Μετάφραση
 # Text displayed above the from-language dropdown menu.

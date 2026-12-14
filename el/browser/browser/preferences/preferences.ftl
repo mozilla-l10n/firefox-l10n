@@ -1079,6 +1079,14 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Προσθήκη ιστοτόπου
     .accesskey = ι
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Επεξεργασία του { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = Διαγραφή του { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1945,6 +1953,18 @@ notifications-list-header-state = Αποδοχή ειδοποιήσεων
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Ιστότοποι
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Ειδοποιήσεις για το { $site }
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Αφαίρεση του { $site }
+    .title = Αφαίρεση
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2169,6 +2189,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Χρήση της προεπιλεγμένης υπηρεσίας ανάλυσης DNS.
     .label = Ανενεργό
+preferences-doh-advanced-button-on =
+    .description = Το DNS μέσω HTTPS είναι ενεργό.
+    .label = Σύνθετες ρυθμίσεις
+preferences-doh-advanced-button-off =
+    .description = Το DNS μέσω HTTPS είναι ανενεργό.
+    .label = Σύνθετες ρυθμίσεις
 preferences-doh-advanced-button =
     .label = Σύνθετες ρυθμίσεις
 preferences-doh-advanced-section =
@@ -2190,6 +2216,9 @@ preferences-doh-fallback-label =
     .label = Πάντα προειδοποίηση αν το ασφαλές DNS δεν είναι διαθέσιμο
 preferences-doh-status-item-off =
     .message = Το DNS μέσω HTTPS είναι ανενεργό
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = Το DNS μέσω HTTPS είναι ανενεργό
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2223,6 +2252,12 @@ preferences-doh-custom-provider-label =
     .aria-label = Εισαγάγετε ένα προσαρμοσμένο URL παρόχου
 preferences-doh-header2 =
     .heading = DNS μέσω HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-vpn = Χρησιμοποιείται VPN.
+preferences-doh-heuristic-proxy = Χρησιμοποιείται διακομιστής μεσολάβησης.
 
 ## Connection and software security section
 

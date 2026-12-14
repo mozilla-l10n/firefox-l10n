@@ -125,6 +125,10 @@ ipprotection-holiday-promo-primary-button = Άνοιγμα VPN
 ipprotection-holiday-promo-secondary-button = Απόρριψη
 ipprotection-holiday-promo-title-1 = Απεριόριστο VPN έως τις 31 Ιανουαρίου
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Τα απεριόριστα δεδομένα VPN λήγουν στις 31 Ιανουαρίου
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -282,6 +286,11 @@ ipprotection-message-body-hide-location = Αποκρύψτε την τοποθε
 ipprotection-connection-status-generic-error-title-1 = Δεν ήταν δυνατή η σύνδεση στο VPN
     .aria-label = Δεν ήταν δυνατή η σύνδεση στο VPN
 ipprotection-connection-status-try-again-button = Δοκιμή ξανά
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Απενεργοποίηση VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Σύνδεση…
+    .aria-label = Σύνδεση…
 
 ## IP Protection bandwidth callouts
 

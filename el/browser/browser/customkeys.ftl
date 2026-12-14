@@ -61,6 +61,14 @@ customkeys-edit-find-previous = Εύρεση προηγουμένου
 customkeys-edit-find-selection = Χρήση επιλογής για εύρεση
 customkeys-tools-screenshot = Λήψη στιγμιότυπου
 customkeys-tools-lock-windows = Κλείδωμα ιδιωτικών παραθύρων
+customkeys-category-split-view =
+    .heading = Διαχωρισμός προβολής
+customkeys-split-view-add-split-view = Έναρξη διαχωρισμού προβολής
+# Separate is a verb
+customkeys-split-view-separate-split-view = Αναίρεση διαχωρισμού προβολής
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Αντιστροφή καρτελών διαχωρισμού προβολής
+customkeys-split-view-close-tabs-split-view = Κλείσιμο καρτελών διαχωρισμού προβολής
 customkeys-category-navigation-2 =
     .heading = Πλοήγηση
 customkeys-caution-message = Αυτή η λειτουργία είναι πειραματική και ενδέχεται να μην λειτουργεί με τον αναμενόμενο τρόπο.
