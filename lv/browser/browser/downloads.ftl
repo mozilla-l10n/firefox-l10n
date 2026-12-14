@@ -276,9 +276,9 @@ downloads-more-downloading =
 downloads-error-alert-title = Lejupielādes kļūda
 # Variables:
 #   $extension (String): the name of the blocking extension.
-downloads-error-blocked-by = Lejupielādi nevar saglabāt, jo to bloķē { $extension }.
+downloads-error-blocked-by = Lejupielādi nevar saglabāt, jo { $extension } to liedz.
 # Used when the name of the blocking extension is unavailable.
-downloads-error-extension = Lejupielādi nevar saglabāt, jo to bloķē paplašinājums.
+downloads-error-extension = Lejupielādi nevar saglabāt, jo paplašinājums to liedz.
 # Line breaks in this message are meaningful, and should be maintained.
 downloads-error-generic =
     Šo lejupielādi nevar saglabāt, jo gadījās nezināma kļūda.

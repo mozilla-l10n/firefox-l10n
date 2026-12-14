@@ -24,26 +24,26 @@ memory-toolbar-import-snapshot-button =
     .title = Ievietot…
 memory-toolbar-record-call-stacks = Ierakstīt izsaukumu grēdas
 memory-toolbar-record-call-stacks-tooltip =
-    .title = Pārslēdz izsaukumu steku ierakstīšanu objektu izdalīšanai. Tālākie momentuzņēmumi varēs grupēt un atzīmēt objektus pēc to izsaukumu stekiem. Šī iespēja būs pieejama objektiem, kas radīti pēc šīs iespējas ieslēgšanas. Izsaukumu steku ierakstīšana prasa papildu datora jaudu.
+    .title = Pārslēdz izsaukumu grēdu ierakstīšanu objektu izdalīšanai. Turpmākie mirkļuzņēmumi varēs apkopot un atzīmēt objektus pēc to izsaukumu grēdām. Šī iespēja būs pieejama objektiem, kas radīti pēc šīs iespējas ieslēgšanas. Izsaukumu grēdu ierakstīšana rada papildu slogu veiktspējai.
 # Label of the selector used to switch between the Tree Map, Aggregate and
 # Dominators views.
 memory-toolbar-view = Skats:
 memory-toolbar-view-tooltip =
-    .title = Izmainīt momentuzņēmuma skatu
+    .title = Mainīt mirkļuzņēmuma skatu
 memory-toolbar-view-tree-map = Koka karte
-    .title = Atmiņas izmantojuma vizualizācija: Lielāki bloki atbilst lielākam atmiņas izmantojumam
+    .title = Attēlo atmiņas lietojumu: lielāki gabali atbilst lielākam atmiņas lietojumam
 # The Aggregate view groups objects together, for example by their type or by
 # the call stack that allocated them.
-memory-toolbar-view-census = Agregāts
-    .title = Aplūkot visu momentuzņēmumu saturu grupējot objektus
+memory-toolbar-view-census = Apkopot
+    .title = Aplūkot visu mirkļuzņēmumu saturu ar objektu apvienošanu kopās
 # The Dominators view shows the dominator tree of the snapshot: an object
 # dominates another one if every path from the garbage collector roots to the
 # latter goes through the former.
-memory-toolbar-view-dominators = Dominators
-    .title = Aplūkot dominances koku un izcelt lielākās struktūras momentuzņēmumā
+memory-toolbar-view-dominators = Nomācēji
+    .title = Aplūkot nomācēju koku un izcelt momentuzņēmuma lielākos veidojumus
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
-memory-toolbar-group-by = Grupēt pēc:
+memory-toolbar-group-by = Apkopot pēc:
 memory-toolbar-group-by-tooltip =
     .title = Mainiet objektu grupēšanu
 memory-census-display-type =

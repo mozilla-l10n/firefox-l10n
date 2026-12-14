@@ -40,7 +40,7 @@ firefoxview-syncedtabs-loading-description-2 = Notiek vienādošana. Cilnes drī
 firefoxview-tabpickup-fxa-admin-disabled-header = Jūsu organizācija ir izslēgusi sinhronizāciju
 firefoxview-tabpickup-fxa-disabled-by-policy-description = { -brand-short-name } nevar vienādot cilnes starp ierīcēm, jo apvienībā ir atspējota vienādošana.
 firefoxview-tabpickup-fxa-admin-disabled-header-2 = Ciļņu vienādošāna ir izslēgta
-firefoxview-tabpickup-fxa-disabled-by-policy-description-2 = Jūsu organizācija bloķēja šo funkciju.
+firefoxview-tabpickup-fxa-disabled-by-policy-description-2 = Apvienība liedza šo iespēju.
 firefoxview-tabpickup-network-offline-header = Jāpārbauda savienojums ar internetu
 firefoxview-tabpickup-network-offline-description = Ja izmanto ugunsmūri vai starpniekserveri, jāpārbauda, vai { -brand-short-name } ir atļauja piekļūt tīmeklim.
 firefoxview-tabpickup-network-offline-primarybutton = Mēģināt vēlreiz
@@ -60,7 +60,7 @@ firefoxview-tabpickup-password-locked-description = Lai izmantotu cilnes, jums b
 firefoxview-tabpickup-password-locked-link = Uzzināt vairāk
 firefoxview-tabpickup-password-locked-primarybutton = Ievadiet galveno paroli
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Uzzināt vairāk</a>
-firefoxview-tabpickup-password-locked-header-2 = Atbloķējiet cilnes ar savu galveno paroli
+firefoxview-tabpickup-password-locked-header-2 = Atslēdz cilnes ar savu galveno paroli
 firefoxview-tabpickup-password-locked-description-2 = Jūsu privātuma labad sinhronizētās cilnes ir aizsargātas. Ievadiet savu { -brand-short-name } galveno paroli, lai skatītu cilnes no citām savām ierīcēm.
 firefoxview-tabpickup-signed-out-header = Piesakies, lai atkal savienotos
 firefoxview-tabpickup-signed-out-description2 = Lai atkal savienotos un piekļūtu savām cilnēm, jāpiesakās savā kontā.
