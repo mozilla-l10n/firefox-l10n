@@ -48,3 +48,15 @@ about-translations-detect-default-label =
 #   $language (string) - The localized display name of the detected language
 about-translations-detect-language-label =
     .label = { $language } (препознаен)
+# Text displayed on target-language selector when no language option is selected.
+about-translations-select-label =
+    .label = Избери јазик
+# A message displayed in the target-language output area while waiting for the translation to complete.
+about-translations-translating-message = Преведување…
+# The title attribute for the swap languages button, which swaps the selected
+# source and target languages, reversing the direction of translation.
+about-translations-swap-languages =
+    .title = Замени јазици
+# The title attribute for the button that clears the source text area.
+about-translations-clear-button =
+    .title = Исчисти го изворниот текст
