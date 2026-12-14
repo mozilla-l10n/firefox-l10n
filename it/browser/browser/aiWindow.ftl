@@ -836,7 +836,7 @@ smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name(
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name(form: "uppercase-singular") } ha bloccato questa richiesta per motivi di sicurezza. L’attività verrà ripetuta al prossimo orario programmato.
 smartwindow-tasks-history-error-request = { -smart-window-brand-name(form: "uppercase-singular") } non è riuscita a elaborare questa richiesta. L’attività verrà ripetuta al prossimo orario programmato.
 smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name(form: "uppercase-singular") } ha raggiunto il limite di utilizzo. L’attività verrà ripetuta al prossimo orario programmato.
-# The service rejected the user's Firefox account sign-in. This is not about a
+# The service rejected the user's Mozilla account sign-in. This is not about a
 # sign-in prompt on the page being watched.
 smartwindow-tasks-history-error-auth = Per utilizzare { -smart-window-brand-name(form: "uppercase-singular") } è necessario accedere al tuo account { -vendor-short-name }, quindi non è stato effettuato alcun confronto. Dopo l’accesso, il prossimo controllo dovrebbe funzionare correttamente.
 smartwindow-tasks-history-error-content-extraction = Impossibile leggere questa pagina: potrebbe essere stata spostata o eliminata. Verifica l’indirizzo salvato in questa attività.
