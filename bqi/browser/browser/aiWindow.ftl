@@ -141,7 +141,9 @@ aiwindow-input-model-select-personal-description = موناسو ٱر و چنتا
 ## Firstrun memories onboarding
 
 aiwindow-firstrun-memories-title = جواوا مۊفیدتر، و ری شرایت ایسا
+aiwindow-firstrun-memories-subtitle = ‏{ -smart-window-brand-name } تره سی وورکل ویرگه، ز چتا، گشتن وب، یا هر دو تا ویر بگره. ای کار و مورۊر زمووݩ جواوا ن کاربوردی تر اکونه.
 aiwindow-firstrun-memories-conversation-title = گوفت وو لوفت ن وا پؽش بوورین
+aiwindow-firstrun-memories-conversation-body = ویر گرؽڌن ز چتا و ای معنی هڌ ک کمتر بۊخۊین هرفاتووه تکرار کۊنین.
 aiwindow-firstrun-memories-relevance-title = جواوا ی جۊر تر
 aiwindow-firstrun-memories-privacy-title = تراهی سیخومی
 aiwindow-firstrun-memories-choose-label = پسند کۊنین ک { -smart-window-brand-name } ز چ چیایی ویر بگره
