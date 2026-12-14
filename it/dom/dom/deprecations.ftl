@@ -37,9 +37,6 @@ dom-deprecated-mathml-munder-non-explicit-accentunder = La deduzione della propr
 # Variables:
 #   $element (String) - Name of the MathML element with the href attribute.
 dom-deprecated-mathml-href-on-non-anchor-element = L’attributo href per l’elemento MathML <{ $element }> è deprecato. Al suo posto considerare l’utilizzo di un elemento <a>.
-
-## Deprecated MathML features. Don't translate “MathML”.
-
 # Variables:
 #   $value (String) - The deprecated length value, for example “thinmathspace”.
 dom-deprecated-mathml-math-space-value = Il valore di lunghezza MathML “{ $value }” è deprecato e verrà rimosso in futuro.

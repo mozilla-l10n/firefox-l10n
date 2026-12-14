@@ -838,7 +838,7 @@ smartwindow-tasks-history-error-request = { -smart-window-brand-name(form: "uppe
 smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name(form: "uppercase-singular") } ha raggiunto il limite di utilizzo. L’attività verrà ripetuta al prossimo orario programmato.
 # The service rejected the user's Mozilla account sign-in. This is not about a
 # sign-in prompt on the page being watched.
-smartwindow-tasks-history-error-auth = Per utilizzare { -smart-window-brand-name(form: "uppercase-singular") } è necessario accedere al tuo account { -vendor-short-name }, quindi non è stato effettuato alcun confronto. Dopo l’accesso, il prossimo controllo dovrebbe funzionare correttamente.
+smartwindow-tasks-history-error-auth = Per utilizzare { -smart-window-brand-name(form: "uppercase-singular") } è necessario accedere al tuo { -mozilla-account-brand-name }, quindi non è stato effettuato alcun confronto. Dopo l’accesso, il prossimo controllo dovrebbe funzionare correttamente.
 smartwindow-tasks-history-error-content-extraction = Impossibile leggere questa pagina: potrebbe essere stata spostata o eliminata. Verifica l’indirizzo salvato in questa attività.
 smartwindow-tasks-history-error-canceled = Hai interrotto questo controllo prima che terminasse, quindi non è stato effettuato alcun confronto.
 smartwindow-tasks-history-error-interrupted = { -brand-short-name } è stato chiuso durante l’esecuzione di questo controllo, quindi non è stato effettuato alcun confronto. L’attività verrà ripetuta al prossimo orario programmato.
