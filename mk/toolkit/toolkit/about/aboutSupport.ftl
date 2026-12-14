@@ -395,10 +395,22 @@ fission-status-disabled-by-env = Овозможено од околината
 fission-status-enabled-by-default = Овозможено од основни поставки
 fission-status-disabled-by-default = Оневозможено од основни поставки
 fission-status-enabled-by-user-pref = Овозможено од корисникот
+fission-status-disabled-by-user-pref = Оневозможено од корисникот
+fission-status-disabled-by-e10s-other = E10s се оневозможени
+async-pan-zoom = Асинхроно поместување/зумирање
 apz-none = Ништо
+wheel-enabled = овозможен е внес со тркалце
 touch-enabled = овозможен е тактилен внес
 drag-enabled = влечење на лизгач овозможено
 keyboard-enabled = овозможена е тастатура
+autoscroll-enabled = овозможено е автоматско лизгање
+zooming-enabled = овозможено е мазно зумирање со штипнување
+
+## Variables
+## $preferenceKey (string) - String ID of preference
+
+wheel-warning = Асинхроно внесувањето со тркалце е оневозможено поради неподдржана преференција: { $preferenceKey }
+touch-warning = Асинхроно внесувањето со допир е оневозможено поради неподдржана преференција: { $preferenceKey }
 
 ## Strings representing the status of the Enterprise Policies engine.
 
@@ -456,3 +468,4 @@ content-analysis-active = Активна
 content-analysis-connected-to-agent = Поврзана со агент
 content-analysis-agent-path = Патека на агентот
 content-analysis-agent-failed-signature-verification = Неуспешна проверка на потписот на агентот
+content-analysis-request-count = Број на барања

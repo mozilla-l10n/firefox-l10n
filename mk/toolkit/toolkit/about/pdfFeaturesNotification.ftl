@@ -5,3 +5,4 @@
 pdf-features-notification =
     .aria-label = Известување
     .heading = Работата со PDF датотеки стана полесна во { -brand-short-name }.
+pdf-features-notification-message = Разделување, спојување и друго. <a data-l10n-name="features-link">Погледнете ги особеностите за работа со PDF документи</a>

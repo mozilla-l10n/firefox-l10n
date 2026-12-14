@@ -7,6 +7,9 @@ about-translations-title = Преведување во { -brand-short-name }
 # The brief description of the Translations functionality on the page.
 about-translations-description = Инстант преводи што ја почитуваат вашата приватност.
 about-translations-learn-more-link = Дознајте повеќе
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = Затвори ги преводите на { -brand-short-name }
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = Преводот не е достапен на овој уред
@@ -48,6 +51,17 @@ about-translations-detect-default-label =
 #   $language (string) - The localized display name of the detected language
 about-translations-detect-language-label =
     .label = { $language } (препознаен)
+# Placeholder text shown in the target-language output area when no translation has occurred.
+about-translations-output-placeholder =
+    .placeholder = Превод
+# Button label for copying the translated output to the clipboard.
+about-translations-copy-button-default =
+    .label = Копирај
+    .title = Копирање на превод
+# Button label shown after the translated output has been copied to the clipboard.
+about-translations-copy-button-copied =
+    .label = Копирано
+    .title = Копирање на превод
 # Text displayed on target-language selector when no language option is selected.
 about-translations-select-label =
     .label = Избери јазик
