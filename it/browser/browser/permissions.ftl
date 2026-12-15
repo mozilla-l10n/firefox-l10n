@@ -107,8 +107,8 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
-perm-fullscreen-prompt-canceled = Richiesta di permessi annullata: non è possibile effettuare una richiesta di permessi prima di passare a schermo intero (DOM),
-perm-fullscreen-exited = Modalità schermo interno (DOM) terminata: non è possibile effettuare una richiesta di permessi in modalità schermo intero.
+perm-fullscreen-prompt-canceled = Richiesta di permessi annullata: non è possibile effettuare una richiesta di permessi prima di passare a schermo intero (DOM).
+perm-fullscreen-exited = Modalità schermo intero (DOM) terminata: non è possibile effettuare una richiesta di permessi in modalità schermo intero.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
