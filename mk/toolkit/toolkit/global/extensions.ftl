@@ -13,9 +13,12 @@
 webext-perms-sideload-header = { $extension } е додаден
 webext-perms-optional-perms-header2 = { $extension } бара дополнителни дозволи
 webext-perms-header2 = Додај { $extension }
+webext-perms-list-intro-unsigned = Оваа непроверено проширување може да ја загрози вашата приватност или да го компромитира вашиот уред. Додајте го само ако му верувате на изворот.
 
 ## Headers used in the webextension permissions dialog, inside the content.
 
+webext-perms-header-required-perms = Потребни дозволи:
+webext-perms-header-optional-settings = Опционални поставки:
 webext-perms-header-data-collection-is-none = Прибирање на податоци:
 # This is a header used in the add-ons "update" prompt, shown when the new
 # version requires new data collection permissions.

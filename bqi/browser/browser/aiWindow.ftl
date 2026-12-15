@@ -377,6 +377,7 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-model-auto = خوتکار
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = پؽشنهاڌ وابیڌه
+smartwindow-onboarding-model-mistral-description = موناسو ٱر و چنتا زووݩ چت اکۊنین وو اگردین
 smartwindow-onboarding-model-gemini-description = جواوا زی، مجالی ک عجله دارین
 smartwindow-onboarding-memories-both = چتا وو وب گشتی
 smartwindow-onboarding-memories-browsing = تینا گشتن
