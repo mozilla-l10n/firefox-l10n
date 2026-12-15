@@ -66,8 +66,88 @@ webext-perms-host-description-wildcard = Пристапува до вашите 
 # Variables:
 #   $domain (String): will be replaced by the DNS host name for which a webextension is requesting access (e.g., www.mozilla.org)
 webext-perms-host-description-one-site = Пристапува до вашите податоци за { $domain }
+# Variables:
+#   $domain (String): will be replaced by the DNS host name for which a webextension is requesting access (e.g., mozilla.org),
+#     $domain should be treated as plural (because it may also include all subdomains, e.g www.mozilla.org, ftp.mozilla.org).
+webext-perms-host-description-one-domain = Пристапува до вашите податоци за места во домејнот { $domain }
+# Permission string used for webextensions requesting access to 2 or more domains (and so $domainCount is expected to always
+# be >= 2, for webextensions requesting access to only one domain the `webext-perms-host-description-one-domain` string is
+# used instead).
+# Variables:
+#   $domainCount (Number): Integer indicating the number of websites domains for which this webextension is requesting permission
+#     (the list of domains will follow this string).
+webext-perms-host-description-multiple-domains =
+    { $domainCount ->
+        [one] Пристапува до вашите податоци за места во { $domainCount } домејн
+       *[other] Пристапува до вашите податоци за места во { $domainCount } домејни
+    }
 # Title of the file picker opened when an extension saves a page as PDF.
 webext-save-as-pdf-dialog-title = Сними како
+
+## Strings for data collection permissions in the permission prompt.
+
+webext-perms-description-data-none = Авторот вели дека ова проширување не бара прибирање податоци.
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some = Авторот вели дека ова проширување прибира: { $permissions }
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some-update = Авторот вели дека ова проширување ќе прибира: { $permissions }
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some-optional = Авторот вели дека проширувањето сака да прибира: { $permissions }
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-update-text-with-data-collection = { $extension } бара нови поставки за да се ажурира
+webext-perms-update-list-intro-with-data-collection = Откажете за да ја задржите тековната верзија и поставките или ажурирајте за да ја добиете новата верзија и одобрете ги промените.
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-optional-text-with-data-collection = { $extension } бара дополнителни поставки
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-optional-text-with-data-collection-only = { $extension } бара дополнително прибирање на податоци
+
+## Headers used in the webextension permissions dialog for synthetic add-ons.
+## The part of the string describing what privileges the extension gives should be consistent
+## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
+## Note, this string will be used as raw markup. Avoid characters like <, >, &
+## Variables:
+##   $hostname (String): the hostname of the site the add-on is being installed from.
+
+webext-site-perms-header-with-gated-perms-midi = Овој додаток му дава пристап на { $hostname } до вашите музички уреди.
+webext-site-perms-header-with-gated-perms-midi-sysex = Овој додаток му дава пристап на { $hostname } до вашите музички уреди (со поддршка за SysEx).
+webext-site-perms-header-with-gated-perms-serial = Овој додаток му дава пристап на { $hostname } до вашите сериски уреди.
+
+##
+
+# This string is used as description in the webextension permissions dialog for synthetic add-ons.
+# Note, the empty line is used to create a line break between the two sections.
+# Note, this string will be used as raw markup. Avoid characters like <, >, &
+webext-site-perms-description-gated-perms-midi =
+    Ова се обично приклучни уреди како аудио синтисајзери, но може да бидат вградени и во вашиот компјутер.
+    
+    На мрежните места вообичаено не им е дозволен пристап до MIDI уреди. Неправилната употреба може да предизвика штета или да ја загрози безбедноста.
+webext-site-perms-description-gated-perms-webserial =
+    Ова се уреди како микроконтролери, 3D печатачи и други уреди што се поврзуваат преку USB, сериски порти или Bluetooth.
+    
+    Ќе можете да изберете до кои уреди мрежното место ќе има пристап.
+    
+    На мрежните места вообичаено не им е дозволено да пристапуваат до сериски уреди. Неправилната употреба може да предизвика штета или да ја загрози безбедноста.
+
+## Headers used in the webextension permissions dialog.
+## Note: This string will be used as raw markup. Avoid characters like <, >, &
+## Variables:
+##   $extension (String): replaced with the localized name of the extension being installed.
+##   $hostname (String): will be replaced by the DNS host name for which a webextension enables permissions.
+
+webext-site-perms-header-with-perms = Додај{ $extension }? Ова проширување му ги доделува следниве можности на { $hostname }:
+webext-site-perms-header-unsigned-with-perms = Додај { $extension }? Ова проширување не е проверено. Злонамерните проширувања можат да ги украдат вашите приватни информации или да го компромитираат вашиот компјутер. Додадете го само ако му верувате на изворот. Ова проширување му ги доделува следниве можности на { $hostname }:
+
+## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+
+webext-site-perms-midi = Пристап до музички уреди
+webext-site-perms-midi-sysex = Пристап до музички уреди со поддршка за SysEx
+webext-site-perms-serial = Пристап до сериски уреди
 
 ## Confirmation dialog shown when an extension requests to uninstall itself.
 ## Variables:
