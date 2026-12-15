@@ -23,6 +23,7 @@ about-logins-menu-menuitem-import-from-another-browser = Увези подато
 about-logins-menu-menuitem-import-from-a-file = Увоз од датотека
 about-logins-menu-menuitem-export-logins2 = Извоз на лозинки…
 about-logins-menu-menuitem-remove-all-logins2 = Отстрани ги сите лозинки…
+about-logins-menu-menuitem-delete-all-logins = Избриши ги сите лозинки…
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] Преференции
@@ -89,6 +90,7 @@ about-logins-intro-import3 = Изберете го копчето со знак�
 about-logins-login-item-new-login-title = Додај лозинка
 login-item-edit-button = Уреди
 about-logins-login-item-remove-button = Отстрани
+about-logins-login-item-delete-button = Избриши
 login-item-origin-label = Веб-сајт адреса
 about-logins-origin-tooltip2 = Внесете ја целосната адреса и проверете дали точно се совпаѓа со местото каде што се најавувате.
 # Variables
@@ -174,9 +176,15 @@ confirmation-dialog-dismiss-button =
     .title = Откажи
 # Title for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-title = Да се отстрани лозинката?
+# Title for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-title2 = Избриши ја лозинката?
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = Не можете да го вратите ова дејство.
+# Message for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-message2 = Ова ја брише лозинката од { -brand-short-name } на секој уред што ги синхронизира вашите лозинки. Ова е неповратно дејство.
 about-logins-confirm-remove-dialog-confirm-button = Отстрани
+# Confirm button for the modal to delete one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-confirm-button = Избриши
 
 ## Variables
 ##   $count (number) - Number of items
@@ -187,12 +195,26 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [one] Отстрани
        *[other] Отстрани ги сите
     }
+# Confirm button for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-confirm-button-label =
+    { $count ->
+        [1] Избриши
+        [one] Избриши
+       *[other] Избриши сè
+    }
 # Checkbox for modal to confirm the removal of saved passwords
 about-logins-confirm-remove-all-dialog-checkbox-label2 =
     { $count ->
         [1] Да, отстрани ја лозинката
         [one] Да, отстрани ја лозинката
        *[other] Да, отстрани ги лозинките
+    }
+# Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-checkbox-label =
+    { $count ->
+        [1] Да, избриши ја лозинката
+        [one] Да, избриши ја лозинката
+       *[other] Да, избриши ги лозинките
     }
 # Title for modal to confirm the removal of all saved passwords when user is NOT synced
 about-logins-confirm-remove-all-dialog-title2 =
@@ -213,12 +235,25 @@ about-logins-confirm-remove-all-sync-dialog-title2 =
         [one] Да се отстрани { $count } лозинка од сите уреди?
        *[other] Да се отстранат сите { $count } лозинки од сите уреди?
     }
+# Title for modal to confirm the deletion of all saved passwords when user IS SYNCED with per-device sync
+about-logins-confirm-delete-all-sync-dialog-title =
+    { $count ->
+        [one] Избриши { $count } лозинка?
+       *[other] Избриши { $count } лозинки?
+    }
 # Message for modal to confirm the removal of saved passwords when user IS synced.
 about-logins-confirm-remove-all-sync-dialog-message3 =
     { $count ->
         [1] Ова ќе ја отстрани лозинката зачувана во { -brand-short-name } на сите ваши синхронизирани уреди. Ова исто така ќе ги отстрани сите известувања за прекршување на безбедноста што се појавуваат тука. Не можете да го вратите ова дејство.
         [one] Ова ќе ја отстрани лозинката зачувана во { -brand-short-name } на сите ваши синхронизирани уреди. Ова исто така ќе ги отстрани сите известувања за прекршување на безбедноста што се појавуваат тука. Не можете да го вратите ова дејство.
        *[other] Ова ќе ги отстрани сите лозинки зачувани во { -brand-short-name } на сите ваши синхронизирани уреди. Ова исто така ќе ги отстрани сите известувања за прекршување на безбедноста што се појавуваат тука. Не можете да го вратите ова дејство.
+    }
+# Message for modal to confirm the deletion of saved passwords when user IS synced with per-device sync.
+about-logins-confirm-delete-all-sync-dialog-message =
+    { $count ->
+        [1] Ова ја брише лозинката од { -brand-short-name } на секој уред што ги синхронизира вашите лозинки. Ова е неповратно дејство.
+        [one] Ова ја брише лозинката од { -brand-short-name } на секој уред што ги синхронизира вашите лозинки. Ова е неповратно дејство.
+       *[other] Ова ги брише лозинките од { -brand-short-name } на секој уред што ги синхронизира вашите лозинки. Ова е неповратно дејство.
     }
 
 ##
