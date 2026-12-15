@@ -1140,3 +1140,28 @@ process-hang-addon-learn-more =
 process-hang-stop-button =
     .label = Arrestar
     .accesskey = A
+
+## The urlbar trust icon & panel
+
+# Keep this string as short as possible, this is displayed in the URL bar
+# Variables
+#  $count (number): the number of trackers blocked.
+urlbar-trust-icon-trackers-blocked-longform-label = { $count } a blocat un traçador
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip = { $count } traçadors blocats aquesta sus aqueste site
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-social-tracking-blocking-tab-header = { -brand-product-name } a blocat { $count } traçadors de ret social
+trustpanel-tracking-content-blocking-tab-header = { -brand-product-name } a blocat { $count } traçadors
+trustpanel-blocker-section-header2 = <span data-l10n-name="count">{ $count }</span> traçadors blocats sus aqueste site
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } fa venir mai complicat de vos pistar per las entrepresas. Dobrissètz l’escut per veire qual traçador avèm blocat.
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header2-redesign = { -brand-short-name } a blocat <span data-l10n-name="count">{ $count }</span> traçadors sus aqueste site
