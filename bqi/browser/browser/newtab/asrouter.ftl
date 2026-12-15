@@ -186,6 +186,8 @@ launch-on-login-infobar-final-reject-button = ن ممنووݩ
 ## experiment enabled launch-on-login for the user), informing them that this
 ## happened and letting them keep it on or turn it off.
 
+launch-on-login-autostart-infobar-keep-button = رۊشن بمهنه
+    .accesskey = ر
 launch-on-login-autostart-infobar-turn-off-button = کۊر کردن
     .accesskey = T
 

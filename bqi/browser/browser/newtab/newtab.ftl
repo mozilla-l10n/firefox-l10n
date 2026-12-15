@@ -384,6 +384,24 @@ newtab-travel-menu-learn-more = قلوه دووسته بۊین
 # Context menu item linking to more information about the widget.
 newtab-solitaire-menu-learn-more = قلوه دووسته بۊین
 
+## Strings for the Wrexham AFC widget. Wrexham AFC is a football club from
+## Wrexham, Wales. For now, the widget is only expected to be shown in Welsh
+## and British English. “Wrexham AFC” is the club’s name. Use the name the
+## club is known by in your language, if it has one: in Welsh, “CPD Wrecsam”.
+
+# Menu item opening a submenu that switches what the widget shows. “View” is a
+# noun here, as in “the view the widget shows”.
+newtab-widget-wrexhamafc-menu-view = نما
+
+## Options in the View submenu, each switching the widget to a different view.
+## These are football terms: “Matches” shows the club’s latest or next match,
+## with its score once it has started; “Table” shows the league table, the
+## standings of the teams in the club’s league; and “Fixtures” lists the club’s
+## upcoming scheduled matches.
+
+# Menu item opening the New Tab customize panel, where wallpapers are chosen.
+newtab-widget-wrexhamafc-menu-wallpapers = کاقز دیواری یل
+
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
 
@@ -642,6 +660,9 @@ newtab-custom-widget-privacy-toggle =
 # Crossword is a widget on New Tab that shows a daily crossword puzzle.
 newtab-custom-widget-crossword-toggle =
     .label = جدول کلمه یل موتقاتع
+# Finance is a widget on New Tab that shows stock ticker prices.
+newtab-custom-widget-stocks-toggle2 =
+    .label = مالی
 newtab-custom-widget-picture-toggle =
     .label = شؽوات رۊز
 newtab-custom-widget-search-toggle =
@@ -839,6 +860,10 @@ newtab-weather-menu-change-location = آلشت جاگه
 newtab-weather-change-location-search-input-placeholder =
     .aria-label = پیتینیڌن جاگه
     .placeholder = پیتینیڌن جاگه
+# "Back" is an icon-only button next to the location search field that returns to the widget.
+newtab-weather-search-back-button =
+    .aria-label = وورگشتن
+    .title = وورگشتن
 # "Current" refers to the user's physical/geographic location detected via geolocation.
 newtab-weather-change-location-search-use-current =
     .label = و کار گرؽڌن جاگه هیم سکویی
@@ -1102,6 +1127,12 @@ newtab-widget-menu-move-left = چپ
 # Submenu item under "Move"; moves the widget one position to the right.
 # RTL locales should translate this as "Left".
 newtab-widget-menu-move-right = راست
+# Submenu item under "Move"; pins the widget to Home, the New Tab space the
+# page opens on.
+newtab-widget-menu-move-to-home = هووه
+# Submenu item under "Move"; moves the widget from Home back to the Widgets
+# space, the New Tab space that holds every widget not pinned to Home.
+newtab-widget-menu-move-to-widgets = ویجتا
 newtab-widget-size-small = کۊچیر
 newtab-widget-size-medium = منجقا
 newtab-widget-size-large = گپ
