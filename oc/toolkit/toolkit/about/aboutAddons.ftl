@@ -442,5 +442,23 @@ plugins-widevine-description = Aqueste plugin permet la lectura de supòrts chif
 ## Headings for the Permissions tab in `about:addons` when the data collection
 ## feature is enabled.
 
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Autorizacions e donadas
 addon-permissions-data-collection-heading = Culhida de donadas
 addon-permissions-data-collection-empty = Lo desvolopaire d’aquesta extension a pas besonh de reculhir de donadas.
+
+## Themes Mode segmented control shown at the top of the about:addons themes list view
+## when Project Nova is enabled.
+
+themes-mode-light =
+    .label = Clar
+themes-mode-dark =
+    .label = Escur
+
+## Enable/disable/install buttons on each theme card inside the theme picker.
+
+# Checkbox shown inside the enabled default theme's addon-card, on Linux
+# only, to opt-in/opt-out matching the GTK/system theme colors instead of
+# the built-in default theme colors.
+aboutaddons-linux-theme-colors-checkbox-label =
+    .label = Utilizar lo tèma sistèma Linux

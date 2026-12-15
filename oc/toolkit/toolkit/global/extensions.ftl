@@ -73,6 +73,16 @@ webext-save-as-pdf-dialog-title = Enregistrar jos
 
 ## Strings for data collection permissions in the permission prompt.
 
+webext-perms-description-data-none = Lo desvolopaire d’aquesta extension a pas besonh de reculhir de donadas.
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some = Le desvolopaire ditz qu’aquesta extension reculhís : { $permissions }
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some-update = Le desvolopaire ditz qu’aquesta extension reculhirà : { $permissions }
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some-optional = Le desvolopaire d’aquesta extension vòl reculhir : { $permissions }
 # Variables:
 #   $extension (String): replaced with the localized name of the extension.
 webext-perms-optional-text-with-data-collection = { $extension } demanda d’autorizacions suplementàrias

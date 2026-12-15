@@ -41,6 +41,9 @@ appmenu-addon-post-install-message3 = Gerissètz vòstres moduls complementaris 
 # This string is used in the confirmation popup displayed after an extension
 # has been installed, when the data collection feature is enabled.
 appmenu-addon-post-install-message-with-data-collection = Podètz actualizar las autorizacions e preferéncias de donadas quand volgatz dins los <a data-l10n-name="settings-link">paramètres d’exetension</a>.
+appmenu-addon-post-install-pin-toolbarbutton-checkbox =
+    .label = Penjar l’extension a la barra d’aisinas
+    .accesskey = P
 appmenu-new-tab-controlled-changes =
     .buttonlabel = Servar las modificacions
     .buttonaccesskey = S

@@ -66,6 +66,7 @@ about-reader-custom-colors-visited-links2 =
 about-reader-text-header = Tèxte
 about-reader-text-size-label = Talha de tèxte
 about-reader-font-type-selector-label = Polissa
+about-reader-font-weight-light = Clar
 about-reader-font-weight-bold = Gras
 about-reader-layout-header = Disposicion
 about-reader-slider-label-spacing-standard = Estandarda

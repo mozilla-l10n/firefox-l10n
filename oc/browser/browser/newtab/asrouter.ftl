@@ -274,6 +274,14 @@ etp-strict-exceptions-infobar-not-now = Pas ara
 nova-early-access-infobar-primary-button = Plan comprés
     .accesskey = P
 
+## Firefox launch options spotlight
+##
+## Shown as a spotlight prompt on browser close or launch, offering
+## launch-on-login, taskbar pinning, and session restore.
+
+# Primary button on the browser-launch prompt
+launch-options-spotlight-primary-button-launch = Enregistrar e contunhar
+
 ## Refresh Firefox infobar
 ##
 ## Shown at startup when the profile has not been used in over 60 days, or when

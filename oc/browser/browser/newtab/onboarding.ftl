@@ -328,6 +328,7 @@ multi-profile-callout-cta = Crear un perfil
 
 ## Restored from Backup spotlight
 
+restored-from-backup-success-with-checklist-primary-button = Enregistrar e contunhar
 restored-from-backup-success-with-checklist-secondary-button = Passar aquesta etapa
 
 ## Onboarding Personalization Screen
@@ -337,8 +338,18 @@ onboarding-personalization-title = Personalizatz vòstra experiéncia { -brand-s
 
 ## Onboarding 2026 brand refresh
 
+onboarding-refresh-import-subtitle = Importatz vòstres senhals, los marcapaginas, l’istoric e encara mai.
+onboarding-refresh-import-title = Fasètz que { -brand-short-name } siá encara mai lo vòstre
 onboarding-refresh-onboarding-addons-subtitle = Las extensions son de pichonas aplicacions que vos permeton de personalizar { -brand-short-name }. Pòdon reforzar vòstra confidencialitat, melhorar la productivitat, cambiar l'aparéncia de { -brand-short-name }, e fòrça mai.
+onboarding-refresh-sync-subtitle = Accedissètz a vòstres marcapaginas, vòstres senhals e plan d’autres elements ont que siatz connectat·da via { -brand-short-name }. E coma vòstras donadas son chifradas, solament vos las podètz consultar.
+onboarding-refresh-sync-title = Anatz ont volgatz. Sincronizatz-o tot.
 
 ## Smart Window Sidebar Auto-Open Pref
 
 smartwindow-sidebar-auto-open-callout-rejected-title = Plan comprés
+
+## Theme Picker screen strings
+
+onboarding-theme-picker-title = Causissètz un tèma
+onboarding-theme-picker-subtitle = Apondètz una tòca de colors a { -brand-short-name }.
+onboarding-theme-picker-button-label = Enregistrar e contunhar

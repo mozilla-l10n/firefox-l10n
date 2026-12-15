@@ -1020,6 +1020,10 @@ permissions-microphone2 =
     .label = Microfòn
 permissions-notification2 =
     .label = Notificacions
+permissions-data-section =
+    .heading = Autorizacions e donadas
+pane-permissions-data-title2 = Autorizacions e donadas
+    .title = Autorizacions e donadas
 
 ## Privacy Section - Data Collection
 
