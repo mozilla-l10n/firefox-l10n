@@ -909,6 +909,11 @@ urlbar-result-dates-today = { $name } · اج
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · اج ختم تھیسی
 
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+urlbar-result-sports-status-final = فائنل
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.

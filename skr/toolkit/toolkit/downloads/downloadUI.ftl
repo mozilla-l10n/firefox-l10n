@@ -44,6 +44,7 @@ download-ui-cancel-downloads-ok =
         [one] 1 ڈاؤن لوڈ منسوخ کرو
        *[other] { $downloadsCount } ڈاؤن لوڈ منسوخ کرو
     }
+download-ui-confirm-cancel-button = منسوخ
 
 ##
 

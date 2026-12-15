@@ -255,6 +255,12 @@ ipprotection-come-back-title = بلٹ اِن VPN آزماوݨ کیتے واپس 
 ipprotection-message-body-hide-location = اپݨی لوکیشن لکاو جݙاں تساں { -brand-product-name } وچ براؤز کریندے ہو، بیا پرائیویسی تے کنٹرول کیتے۔
 ipprotection-connection-status-generic-error-title-1 = VPN نال جڑ نہ سڳے
     .aria-label = VPN نال جڑ نہ سڳے
+ipprotection-connection-status-try-again-button = ولدا کوشش کرو
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = VPN بند کرو
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = جوڑیندا پیا ہے …
+    .aria-label = جوڑیندا پیا ہے …
 
 ## IP Protection bandwidth callouts
 

@@ -123,6 +123,7 @@ about-logging-save-error = فائل محفوظ کریندیں ویلے ہک غل
 about-logging-uploaded-profile-name = پروفائل { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = اپلوڈ کیتے ہوئے پروفائلز
 about-logging-no-uploaded-profiles = ہالی تائیں کوئی پروفائل اپلوڈ نہیں تھیا۔
+about-logging-share-uploaded-profile = شیئر
 about-logging-delete-uploaded-profile = مٹاؤ
 about-logging-view-uploaded-profile = پروفائل ݙیکھو
 about-logging-delete-profile-confirm-title = پروفائل مٹاؤ

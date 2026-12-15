@@ -121,9 +121,16 @@ aiwindow-input-model-select-button-label-fast = تیز
 aiwindow-input-model-select-button-label-allpurpose = لچکدار
 aiwindow-input-model-select-button-label-personal = ذاتی
 aiwindow-input-model-select-button-label-custom = مخصوص
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = آٹو
 aiwindow-input-model-select-default-badge =
     .label = ڈیفالٹ
     .title = چُݨیا ڳیا ڈیفالٹ ماڈل
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = سفارش تھئے ہوئے
+    .title = سفارش تھئے ہوئے ماڈل
 aiwindow-input-model-select-settings-link = ماڈل سیٹنگز
 
 ## Firstrun memories onboarding
@@ -363,3 +370,10 @@ aiwindow-starter-scroll-end =
 aiwindow-starter-dismiss =
     .aria-label = { $text } کوں ہٹاؤ
     .title = { $text } کوں ہٹاؤ
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+ai-smart-form-fill-close-review-button =
+    .label = بند کرو

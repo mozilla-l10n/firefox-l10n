@@ -97,3 +97,6 @@ smart-window-model-flexible-v2 =
 smart-window-model-personal-v2 =
     .description = زباناں اچ ذاتی مدد کیتے بݨایا ڳیا۔ پورا ناں: { $ownerName } دا { $model }۔
     .label = { $shortName }: ذاتی
+smart-window-model-qwen =
+    .description = مختلف قسماں دے کماں کیتے تیار۔ پورا ناں: { $ownerName } دا { $model }۔
+    .label = { $shortName }

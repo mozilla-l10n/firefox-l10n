@@ -75,6 +75,12 @@ about-webauthn-add-bio-enrollment-button = اندراج شامل کرو
 about-webauthn-cancel-button = منسوخ
 about-webauthn-send-pin-button = ٹھیک ہے
 about-webauthn-delete-button = مٹاؤ
+# Starts recording the log of messages exchanged with a security token.
+about-webauthn-start-button = شروع کرو
+# Stops recording the log of messages exchanged with a security token.
+about-webauthn-stop-button = رک ونڄو
+# Clears the log of messages exchanged with a security token.
+about-webauthn-clear-button = صاف کرو
 about-webauthn-start-enrollment-button = اندراج شروع کرو
 about-webauthn-update-button = اپ ڈیٹ کرو
 

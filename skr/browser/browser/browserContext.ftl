@@ -165,6 +165,12 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = بک مارک ترمیم کرو…
     .tooltiptext = بک مارک ترمیم کرو ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = کھولو
+    .accesskey = O
+main-context-menu-open-link-new-tab-2 =
+    .label = نویں ٹیب وِچ کھولو
+    .accesskey = T
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =

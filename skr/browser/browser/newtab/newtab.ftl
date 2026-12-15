@@ -1325,6 +1325,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = ادائیگی یا سبسکرپشن لوڑیندی اے
 newtab-report-content-requires-payment-subscription-learn-more = بیا سکھو
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = رپورٹ کرو
 newtab-report-cancel = منسوخ کرو
 newtab-report-submit = جمع کراو
 newtab-toast-thanks-for-reporting =
@@ -1416,6 +1420,12 @@ newtab-widget-menu-move-left = سجّے
 # Submenu item under "Move"; moves the widget one position to the right.
 # RTL locales should translate this as "Left".
 newtab-widget-menu-move-right = کھٻا
+# Submenu item under "Move"; pins the widget to Home, the New Tab space the
+# page opens on.
+newtab-widget-menu-move-to-home = مُکھ پناں
+# Submenu item under "Move"; moves the widget from Home back to the Widgets
+# space, the New Tab space that holds every widget not pinned to Home.
+newtab-widget-menu-move-to-widgets = ویجٹس
 newtab-widget-size-small = نکّا
 newtab-widget-size-medium = درمیانا
 newtab-widget-size-large = وݙا

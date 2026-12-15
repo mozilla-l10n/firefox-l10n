@@ -112,6 +112,27 @@ about-networking-networkid-id = نیٹ ورک آئی ڈی
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = ایں ورقہ کوں <a data-l10n-name="about-logging-url">دے بارے: لاگنگ</a> وِچ منتقل کر ݙتا ڳیا ہے۔
 
+## Headers of the per-row table listing each token.
+
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = کوئی وی کائنی
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = اݨ ڄاتا
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = سائز
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size }  بی
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = ٹوکنز
+
 ## Link is intended as "network link"
 
 about-networking-networkid-is-up = لنک اوتے ہے

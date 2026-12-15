@@ -671,6 +671,11 @@ support-get-help =
 support-share-ideas =
     .label = خیالات اتے رائے سانجھے کرو
 
+## Firefox newsletter
+
+newsletter-sign-up-link =
+    .label = سائن اپ
+
 ## General Section - Performance
 
 performance-settings-learn-more = ٻیا سِکھو
