@@ -85,7 +85,7 @@ certificate-viewer-description = Beskriuwing
 # URI (Uniform Resource Identifier) is a technical term, usually not translated.
 certificate-viewer-uri = URI
 # A name in an X.500 directory, used as an alternative name of the certificate subject.
-certificate-viewer-directory-name = Mapnamme
+certificate-viewer-directory-name = Directorynamme
 # An object identifier (OID) registered as an alternative name of the certificate subject.
 certificate-viewer-registered-id = Registrearre ID
 certificate-viewer-subject-name = Underwerpnamme
