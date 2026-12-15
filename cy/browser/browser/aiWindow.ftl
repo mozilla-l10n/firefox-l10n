@@ -365,7 +365,7 @@ aiwindow-ai-chat-grid-grid-view =
 ## They should also be concise and direct, but not at the expense of losing meaning.
 
 aiwindow-starter-writing-first-draft = Ysgrifennu drafft cyntaf
-aiwindow-starter-writing-improve = Gwella ysgrifennu
+aiwindow-starter-writing-improve = Gwella'r ysgrifennu
 aiwindow-starter-writing-proofread = Prawf ddarllen neges
 aiwindow-starter-planning-simplify = Symleiddio pwnc
 aiwindow-starter-planning-brainstorm = Datblygu syniadau
