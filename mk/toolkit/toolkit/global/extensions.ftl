@@ -17,8 +17,11 @@ webext-perms-list-intro-unsigned = Оваа непроверено прошир�
 
 ## Headers used in the webextension permissions dialog, inside the content.
 
-webext-perms-header-required-perms = Потребни дозволи:
+webext-perms-header-required-perms = Задолжителни дозволи:
 webext-perms-header-optional-settings = Опционални поставки:
+webext-perms-header-update-required-perms = Нови задолжителни дозволи:
+webext-perms-header-optional-required-perms = Нови дозволи:
+webext-perms-header-data-collection-perms = Задолжително прибирање на податоци:
 webext-perms-header-data-collection-is-none = Прибирање на податоци:
 # This is a header used in the add-ons "update" prompt, shown when the new
 # version requires new data collection permissions.

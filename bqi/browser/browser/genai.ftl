@@ -17,9 +17,17 @@ genai-menu-remove-provider =
     .label = پاک کردن { $provider }
 genai-menu-remove-sidebar =
     .label = پاک کردن ز نوار کلی
+# Shown briefly after clicking the Copy action in the text selection menu,
+# confirming the selection was copied to the clipboard.
+genai-shortcut-copy-confirmation = لف گیری وابی
 genai-shortcut-more-actions-button =
     .aria-label = گۊزینه یل قلوه
     .tooltiptext = گۊزینه یل قلوه
+# $provider (string) - name of the chatbot provider
+genai-more-actions-ai-provider =
+    .label = پورس کردن ز { $provider }
+genai-more-actions-ai-generic =
+    .label = پۊرسیڌن ز هۊش مسنۊعی
 genai-more-actions-search =
     .label = پیتینیڌن
 genai-more-actions-copy =
