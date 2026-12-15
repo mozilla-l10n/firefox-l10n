@@ -209,7 +209,7 @@ ipprotection-unlimited-bandwidth-upgraded = Lled band diderfyn
 
 # The button displays the selected VPN location.
 # This shows the default selection, "Recommended" which is the recommended location as determined by Firefox.
-ipprotection-recommended-location-button = Lleoliad: Cymeradwy
+ipprotection-recommended-location-button = Lleoliad: Y Gorau
 ipprotection-recommended-location-description = Bydd { -brand-product-name } yn dod o hyd i'r lleoliad cyflymaf
 ipprotection-recommended-location-badge = NEWYDD
 # Variables
@@ -218,7 +218,7 @@ ipprotection-location-country-button = Lleoliad: { $country }
 ipprotection-locations-subview =
     .title = Dewis lleoliad
 ipprotection-locations-subview-description = Dewis lleoliad gwahanol i bori oddi yno.
-ipprotecion-locations-subview-recommended-label = Cymeradwy
+ipprotecion-locations-subview-recommended-label = Y Gorau
 ipprotection-locations-subview-recommended-description = Yn dod o hyd i'r lleoliad cyflymaf
 # Label shown next to a VPN location that the user cannot select.
 # The aria-label is for accessibility, and should communicate that the

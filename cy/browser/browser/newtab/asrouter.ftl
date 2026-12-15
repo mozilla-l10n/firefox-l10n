@@ -5,8 +5,8 @@
 
 ## These messages are used as headings in the recommendation doorhanger
 
-cfr-doorhanger-extension-heading = Estyniadau Cymeradwy
-cfr-doorhanger-feature-heading = Nodwedd Cymeradwy
+cfr-doorhanger-extension-heading = Yr Estyniadau Gorau
+cfr-doorhanger-feature-heading = Y Nodweddion Gorau
 
 ##
 

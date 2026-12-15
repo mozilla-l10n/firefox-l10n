@@ -132,7 +132,7 @@ aiwindow-input-model-select-default-badge =
 # Badge next to the Auto model in the smartbar model select, shown when Auto
 # isn't the default model.
 aiwindow-input-model-select-recommended-badge =
-    .label = Cymeradwy
+    .label = Y Gorau
     .title = Y model sy'n cael ei argymell
 aiwindow-input-model-select-settings-link = Gosodiadau'r model
 
@@ -396,17 +396,17 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Mae'n gweithio ochr yn ochr â chi i wneud pethau.
     Cynllunio, cymharu, archwilio, a mwy.
-smartwindow-onboarding-title = Gadewch i ni ei wneud yn addas i chi
+smartwindow-onboarding-title = Dyma'r lle i'w addasu ar eich cyfer
 smartwindow-onboarding-subtitle = Gallwch osod { -smart-window-brand-name } fel sydd orau i chi. Gwnewch newidiadau unrhyw bryd yn y gosodiadau.
 smartwindow-onboarding-model-label = Dewis eich model AI
 smartwindow-onboarding-model-description = Mae'r model yn pweru sgyrsiau a gweithredoedd yn y { -smart-window-brand-name }.
 smartwindow-onboarding-model-auto = Awto
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
-smartwindow-onboarding-model-recommended = Cymeradwy
+smartwindow-onboarding-model-recommended = Y Gorau
 smartwindow-onboarding-model-auto-description = Mae { -smart-window-brand-name } yn dewis y model gorau ar gyfer eich tasg
 smartwindow-onboarding-model-mistral-description = Yn dda os ydych chi'n sgwrsio a phori mewn sawl iaith
 smartwindow-onboarding-model-gemini-description = Atebion cyflym pan fyddwch chi ar frys
-smartwindow-onboarding-memories-label = Dewiswch sut mae'r { -smart-window-brand-name } yn dysgu amdanoch chi
+smartwindow-onboarding-memories-label = Dewis sut mae'r { -smart-window-brand-name } yn dysgu amdanoch chi
 smartwindow-onboarding-memories-description = Gall { -smart-window-brand-name } ddysgu o sgyrsiau, pori, neu'r ddau i greu atgofion. Mae'n eu defnyddio i bersonoli'ch profiad dros amser.
 smartwindow-onboarding-memories-both = Sgyrsiau a phori
 smartwindow-onboarding-memories-browsing = Dim ond pori
@@ -417,7 +417,7 @@ smartwindow-onboarding-memories-browsing-description = Yn pori ar draws { -brand
 smartwindow-onboarding-memories-chats-description = Sgyrsiau yn { -smart-window-brand-name }
 smartwindow-onboarding-memories-none-description = Byddwch yn gweld llai o awgrymiadau wedi'u teilwra ac efallai y bydd angen i chi ailadrodd manylion ar draws sgyrsiau.
 smartwindow-onboarding-default-window =
-    .description = Defnyddiwch ef pan fydd { -brand-short-name } yn cychwyn, yn ailgychwyn, neu'n agor dolenni o apiau eraill.
+    .description = Gallwch ei defnyddio ef pan fydd { -brand-short-name } yn cychwyn, yn ailgychwyn, neu'n agor dolenni o apiau eraill.
     .label = Cychwyn mewn { -smart-window-brand-name }
 smartwindow-onboarding-save =
     .label = Cadw a mynd
