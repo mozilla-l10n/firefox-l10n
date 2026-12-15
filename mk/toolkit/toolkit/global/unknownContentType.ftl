@@ -35,6 +35,9 @@ unknowncontenttype-choose-handler =
 unknowncontenttype-save-file =
     .label = Сними ја датотеката
     .accesskey = С
+# Label of the accept button, used when saving the file is the only option.
+unknowncontenttype-accept-save-file =
+    .label = Сними ја датотеката
 unknowncontenttype-remember-choice =
     .label = Од сега па натаму прави го ова автоматски со сите вакви датотеки.
     .accesskey = а

@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Серверот не е пронајден
 neterror-malformed-uri-page-title = Неисправно URL
 general-body-title = Внимателно. Нешто не изгледа како што треба.
 problem-with-this-site-title = Изгледа како да има проблем со ова место
+neterror-http-auth-scheme-disabled-title = Начинот за најавување на ова место е исклучен
 
 ## Error page actions
 
@@ -30,6 +31,41 @@ neterror-try-again-button-2 = Обиди се повторно
 neterror-add-exception-button = Секогаш продолжи за ова место
 neterror-settings-button = Промени ги поставките за DNS
 neterror-view-certificate-link = Прикажи сертификат
+
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+neterror-search-cta-title = До ова место не може да се пристапи
+# $hostname (String) - The host of the address that failed to load, including
+# any subdomains, for example "docs.example.com". The host is emphasized.
+neterror-search-cta-intro2 = Не можеме да се поврземе со серверот на <strong>{ $hostname }</strong>.
+# Heading above the list of recovery hints on the search CTA error page.
+neterror-search-cta-things-to-try = Пробајте со овие чекори:
+neterror-search-cta-hint-check-address = Проверете ја уште еднаш адресата на мрежното место
+# Shown when no Search button is offered, so no specific query can be named.
+neterror-search-cta-hint-search = Пребарајте на интернет за да го пронајдете местото
+# Shown when the Search button is offered, naming the exact query it will run.
+# $query (String) - The search query derived from the address that failed to
+# load, beginning with the site's name, for example "example best hiking
+# boots". The query and the quotation marks around it are emphasized.
+neterror-search-cta-hint-search-query = Пребарајте на интернет за <strong>„{ $query }“</strong>
+# .tooltiptext doubles as the button's accessible description, so it explains
+# that results open in a new tab.
+neterror-search-cta-search-button =
+    .label = Барај
+    .tooltiptext = Отвара резултати од пребарување во ново јазиче
+    .accesskey = а
+neterror-search-cta-reload-button =
+    .label = Превчитај
+    .accesskey = р
+# Shown in place of the Search button when the user clicks it but connectivity
+# has dropped since the page loaded, so the search cannot be performed.
+neterror-search-cta-offline = Се чини дека сте исклучени од интернет. Повторно поврзете се и обидете се повторно.
+# $error (String) - The error code, for example "dnsNotFound".
+neterror-search-cta-error-code = Код на грешка: { $error }
+# The search CTA's own "Learn more" link text (no trailing ellipsis).
+neterror-search-cta-learn-more = Дознајте повеќе
 
 ##
 

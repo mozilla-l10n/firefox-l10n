@@ -45,6 +45,8 @@ videocontrols-error-src-not-supported = Video format or MIME type is not support
 videocontrols-error-no-source = No video with supported format and MIME type found.
 videocontrols-error-generic = Video playback aborted due to an unknown error.
 videocontrols-status-picture-in-picture = Ова видео се репродуцира во режим „Слика во слика“.
+# Android counterpart of videocontrols-status-picture-in-picture.
+videocontrols-status-picture-in-picture-android = Видеото се репродуцира во режим „Слика во слика“.
 # This message shows the current position and total video duration
 #
 # Variables:
