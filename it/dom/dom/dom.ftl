@@ -35,3 +35,26 @@ dom-svg-reference-chain-length-exceeded = Una catena di riferimenti SVG <{ $tagN
 
 dom-connection-failure = La connessione è stata rifiutata durante il tentativo di connessione a { $url }.
 dom-connection-interrupted = La connessione con { $url } è stata terminata in modo imprevisto. Può essere stata trasferita parte dei dati.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Richiesta di passare alla modalità schermo intero rifiutata in quanto le relative API sono state disattivate nelle preferenze dell’utente.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Richiesta di passare alla modalità schermo intero rifiutata in quanto generata da un elemento <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Richiesta di passare alla modalità schermo intero rifiutata in quanto almeno uno degli elementi che contiene il documento non è un iframe o non presenta l’attributo “allowfullscreen”.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Richiesta di passare alla modalità schermo intero rifiutata in quanto Element.requestFullscreen() non è stato chiamato da un gestore eventi rapido generato dall’utente.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Richiesta di passare alla modalità schermo intero rifiutata in quanto Element.requestFullscreen() è stato chiamato all’interno di un gestore eventi del mouse non generato da un clic del tasto sinistro del mouse.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Richiesta di passare alla modalità schermo intero rifiutata in quanto l’elemento che l’ha generata non è <svg>, <math> o un elemento HTML.
+dom-fullscreen-denied-not-in-document = Richiesta di passare alla modalità schermo intero rifiutata in quanto l’elemento che l’ha generata non è più presente nel documento.
+dom-fullscreen-denied-moved-document = Richiesta di passare alla modalità schermo intero rifiutata in quanto l’elemento che l’ha generata non è più disponibile nel documento.
+dom-fullscreen-denied-lost-window = Richiesta di passare alla modalità schermo intero rifiutata in quanto non è più disponibile una finestra.
+dom-fullscreen-denied-popover-open = Richiesta di passare alla modalità schermo intero rifiutata in quanto l’elemento è già aperto come popover.
+dom-fullscreen-denied-subdocument-fullscreen = Richiesta di passare alla modalità schermo intero rifiutata in quanto un sottodocumento del documento che l’ha generata è già in modalità schermo intero.
+dom-fullscreen-denied-not-focused-tab = Richiesta di passare alla modalità schermo intero rifiutata in quanto l’elemento che l’ha generata non si trova nella scheda attualmente selezionata.
+dom-fullscreen-exit-window-focus = Abbandonata la modalità schermo intero in quanto una finestra è stata selezionata (focused).
+dom-fullscreen-element-removed = Abbandonata la modalità schermo intero in quanto l’elemento full-screen è stato rimosso dal documento.
