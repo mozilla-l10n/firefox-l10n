@@ -146,7 +146,17 @@ about-networking-ssl-tokens-cert-size = { $size } B
 ## messages that follow it.
 
 about-networking-ssl-tokens-summary-tokens-term = Tokeny
+about-networking-ssl-tokens-summary-compression-term = Komprimované údaje
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-summary-compression-saved = Ušetřeno: { $saved } %
 about-networking-ssl-tokens-summary-certs-term = Certifikáty
+# $references (Number) - Number of times tokens use a stored certificate
+about-networking-ssl-tokens-summary-certs-references =
+    { $references ->
+        [one] { $references } použití
+        [few] { $references } použití
+       *[other] { $references } použití
+    }
 about-networking-ssl-tokens-summary-capacity-term = Mezipaměť
 # $percent (Number) - Percentage of the cache capacity currently in use
 about-networking-ssl-tokens-summary-capacity-percent = { $percent }% využito

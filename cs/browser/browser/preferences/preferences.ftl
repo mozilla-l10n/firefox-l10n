@@ -1198,6 +1198,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Přidat webovou stránku
     .accesskey = P
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = Včetně subdomén
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Upravit { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = Smazat { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -2085,6 +2096,12 @@ notifications-list-header-state = Povolit oznámení
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Webové stránky
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Oznámení pro { $site }
 # Removes the website's stored decision, so it may ask again on a future visit.
 # Variables:
 #   $site (string) - Host of the website to remove, e.g. "example.com".

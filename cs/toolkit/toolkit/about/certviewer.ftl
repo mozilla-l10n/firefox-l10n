@@ -73,8 +73,18 @@ certificate-viewer-version = Verze
 certificate-viewer-business-category = Druh společnosti
 certificate-viewer-postal-code = PSČ
 certificate-viewer-user-id = ID uživatele
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Pozice
+# The initials of a person's name.
+certificate-viewer-initials = Iniciály
+certificate-viewer-pseudonym = Pseudonym
+certificate-viewer-description = Popis
 # URI (Uniform Resource Identifier) is a technical term, usually not translated.
 certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Název v adresáři
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Registrovaný identifikátor
 certificate-viewer-subject-name = Jméno subjektu
 certificate-viewer-issuer-name = Jméno vydavatele
 certificate-viewer-validity = Platnost
