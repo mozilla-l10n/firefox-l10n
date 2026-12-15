@@ -38,6 +38,7 @@ webext-perms-add =
 webext-perms-cancel =
     .label = Откажи
     .accesskey = О
+webext-perms-sideload-text = Друга програма на вашиот компјутер инсталираше додаток што може да влијае на вашиот прелистувач. Прегледајте ги барањата за дозволи за овој додаток и изберете дали ќе го овозможите или не.
 webext-perms-sideload-enable =
     .label = Овозможи
     .accesskey = О

@@ -171,6 +171,12 @@ ipprotection-connection-status-blocked-error-title-1 = VPN من دسرس نؽ
 confirmation-hint-ipprotection-navigated-to-excluded-site = VPN سی ای وبگه کۊر هڌ
 confirmation-hint-ipprotection-navigated-to-included-site = VPN سی ای وبگه رۊشن هڌ
 ipprotection-open-button = گۊشیڌن { -brand-product-name }
+ipprotection-connection-status-try-again-button = قپ ریت دووارته
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = کۊر کردن VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = هونی منپیز ابۊ…
+    .aria-label = هونی منپیز ابۊ…
 
 ## IP Protection Settings
 
@@ -207,6 +213,8 @@ ip-protection-autostart-private-checkbox =
 
 ip-protection-exceptions-dialog-window =
     .title = دؽوۉداری سامووا وبگه
+ip-protection-site-rule-window =
+    .title = سامووݩ قانووݩ
 ip-protection-site-rule-dialog =
     .buttonlabelaccept = سامووݩ
     .buttonaccesskeyaccept = S
@@ -217,6 +225,8 @@ ip-protection-delete-site-rule-cancel =
     .label = لقو
 ip-protection-delete-site-rule-confirm =
     .label = پاک کردن
+ip-protection-delete-all-site-rules-confirm =
+    .label = پاک کردن پوی قانووا
 # Shown in place of the delete confirmation when deleting a rule fails.
 ip-protection-delete-site-rule-error = نترست قانووݩ ن پاک کونه
 # Shown in place of the delete confirmation when deleting all rules fails.
@@ -230,6 +240,7 @@ ip-protection-bandwidth-header-1 = مئدۊدیت داده ماهانه
 
 ## IP Protection bandwidth reset callout
 
+ipprotection-bandwidth-reset-text = سی قلوه کردن هریم سیخومی، VPN ن رۊشن کۊنین، هر ما مۊفتی.
 ipprotection-bandwidth-reset-button = فئمیم
 
 ## IP Protection alerts
