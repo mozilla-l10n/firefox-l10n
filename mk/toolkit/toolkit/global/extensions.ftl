@@ -38,13 +38,17 @@ webext-perms-add =
 webext-perms-cancel =
     .label = Откажи
     .accesskey = О
-webext-perms-sideload-text = Друга програма на вашиот компјутер инсталираше додаток што може да влијае на вашиот прелистувач. Прегледајте ги барањата за дозволи за овој додаток и изберете дали ќе го овозможите или не.
+webext-perms-sideload-text = Друга програма на вашиот компјутер инсталираше додаток што може да влијае на вашиот прелистувач. Прегледајте ги барањата за дозволи за овој додаток и одберете дали ќе го овозможите или не.
+webext-perms-sideload-text-no-perms = Друга програма на вашиот компјутер инсталираше додаток што може да влијае на вашиот прелистувач. Одберете дали ќе го овозможите или не.
 webext-perms-sideload-enable =
     .label = Овозможи
     .accesskey = О
 webext-perms-sideload-cancel =
     .label = Откажи
     .accesskey = О
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-update-text2 = { $extension } беше надградено. Морате да одобрите нови дозволи пред надградбата да биде инсталирана. Со избор на „Откажи“ ја задржувате сегашната верзија на проширувањето.
 webext-perms-update-accept =
     .label = Надградби
     .accesskey = Н
@@ -73,3 +77,8 @@ webext-uninstall-confirmation-title = Деинсталирај { $extension }
 webext-uninstall-confirmation-message = Проширувањто “{ $extension }” бара да се деинсталира. Што би сакале да направите?
 webext-uninstall-confirmation-button-uninstall = Деинсталирај
 webext-uninstall-confirmation-button-keep = Задржи
+
+## Colorway theme migration
+
+webext-colorway-theme-migration-notification-message = <b>Вашата тема со бои беше отстранета.</b> { -brand-shorter-name } ја ажурираше својата колекција на бои. Можете да ги најдете најновите верзии на местото за додатоци.
+webext-colorway-theme-migration-notification-button = Набави ажурирани теми со бои
