@@ -269,6 +269,11 @@ windows-10-eos-feature-toast-title = Los onglets verticals e los grops d’ongle
 etp-strict-exceptions-infobar-not-now = Pas ara
     .accesskey = P
 
+## Nova Early Access Infobar
+
+nova-early-access-infobar-primary-button = Plan comprés
+    .accesskey = P
+
 ## Refresh Firefox infobar
 ##
 ## Shown at startup when the profile has not been used in over 60 days, or when

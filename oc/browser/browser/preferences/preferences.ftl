@@ -1023,6 +1023,8 @@ permissions-notification2 =
 
 ## Privacy Section - Data Collection
 
+settings-redesign-promo-dismiss-button =
+    .label = Plan comprés
 privacy-segmentation-section-header = Foncionalitats novèlas per melhorar vòstra navegacion
 privacy-segmentation-section-description = Quand propausam foncionalitats qu’utilizan vòstras donadas per vos provesir una experiéncia mai personala :
 privacy-segmentation-radio-off =

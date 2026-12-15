@@ -13,6 +13,10 @@ ipprotection-feature-introduction-button-secondary-not-now-menuitem =
 
 ipprotection-site-settings-callout-button = Plan comprés
 
+## VPN for Android promo callout
+
+ipprotection-android-promo-callout-primary-button = Plan comprés
+
 ## Feature discovery callout message advertising a feature where the user can turn on the VPN for specific sites only
 
 ipprotection-site-inclusions-callout-secondary-button-existing-users = Pas ara
@@ -25,6 +29,10 @@ ipprotection-recommended-location-badge = NÒU
 
 ipprotection-connection-status-generic-error-description = Tornatz ensajar d’aquí pauc.
 ipprotection-connection-status-generic-error-try-again = Mercés de tornar ensajar mai tard.
+
+## IP Protection bandwidth reset callout
+
+ipprotection-bandwidth-reset-button = Plan comprés
 
 ## IP Protection alerts
 

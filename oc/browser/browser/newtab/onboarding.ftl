@@ -338,3 +338,7 @@ onboarding-personalization-title = Personalizatz vòstra experiéncia { -brand-s
 ## Onboarding 2026 brand refresh
 
 onboarding-refresh-onboarding-addons-subtitle = Las extensions son de pichonas aplicacions que vos permeton de personalizar { -brand-short-name }. Pòdon reforzar vòstra confidencialitat, melhorar la productivitat, cambiar l'aparéncia de { -brand-short-name }, e fòrça mai.
+
+## Smart Window Sidebar Auto-Open Pref
+
+smartwindow-sidebar-auto-open-callout-rejected-title = Plan comprés
