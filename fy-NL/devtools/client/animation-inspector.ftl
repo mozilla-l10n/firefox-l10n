@@ -18,7 +18,7 @@ animation-inspector-no-animation =
 
 # Variables:
 #   $duration (String) - The duration of the animation.
-animation-inspector-tooltip-duration = Djoer: { $duration }
+animation-inspector-tooltip-duration = Doer: { $duration }
 # Variables:
 #   $delay (String) - The delay of the animation.
 animation-inspector-tooltip-delay = Fertraging: { $delay }
@@ -69,9 +69,9 @@ animation-inspector-some-properties-on-compositor = Guon animaasje-eigenskippen 
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
-animation-inspector-css-animation-name = { $name } - CSS-animaasje
-animation-inspector-css-transition-name = { $name } - CSS-oergong
-animation-inspector-script-animation-name = { $name } - Scriptanimaasje
+animation-inspector-css-animation-name = { $name } – CSS-animaasje
+animation-inspector-css-transition-name = { $name } – CSS-oergong
+animation-inspector-script-animation-name = { $name } – Scriptanimaasje
 animation-inspector-script-animation-unnamed = Scriptanimaasje
 
 ##

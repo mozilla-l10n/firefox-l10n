@@ -70,6 +70,17 @@ neterror-search-cta-learn-more = Дознајте повеќе
 ##
 
 neterror-pref-reset = Се чини дека Вашите поставки за мрежна безбедност се причина за ова. Дали сакате да се вратат стандардните поставки?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } не може да ја вчита оваа адреса.
+
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+neterror-sslkeylogging-warning =
+    .heading = Вашата врска можеби не е приватна
+    .message = Апликација или услуга може да го види вашиот шифриран сообраќај од ова место.
 
 ## Short descriptions of page load errors
 
@@ -88,6 +99,7 @@ neterror-short-desc-csp-blocked = Оваа страница има полити�
 neterror-short-desc-xfo-blocked = Оваа страница има политика X-Frame-Options што спречува нејзино вчитување во овој контекст.
 neterror-short-desc-inadequate-security = Мрежното место се обиде да преговара со несоодветно ниво на безбедност.
 neterror-short-desc-network-protocol-error = На { -brand-short-name } му се случи прекршување на мрежниот протокол кое што не може да се поправи.
+neterror-short-desc-http-auth-scheme-disabled = Начинот за автентикација што го бара местото е оневозможен од вашите поставки за поврзување.
 neterror-short-desc-basic-http-auth-disabled = Некој што се преправа дека е ова место можеби се обидува да украде Ваши информации. Или можеби Вашите поставки за поврзување не се правилно поставени.
 neterror-short-desc-denied-port-access = Пристапот до наведениот порт е оневозможен од безбедносни причини.
 neterror-short-desc-coop-coep = Оваа страница не е вчитана бидејќи личи дека нејзината безбедносна конигурација не е иста таа на претходната страница.
@@ -148,10 +160,25 @@ neterror-dns-not-found-hint-header = <strong>Ако ја внесовте точ
 neterror-dns-not-found-hint-try-again = Обидете се повторно подоцна
 neterror-dns-not-found-hint-check-network = Проверете ја Вашата мрежна врска
 neterror-dns-not-found-hint-firewall = Проверете дали { -brand-short-name } има дозвола за пристап до мрежата (можеби сте поврзани, но зад заштитен ѕид)
+neterror-dns-not-found-hint-check-network-2 = Проверете ја вашата мрежна врска.
+neterror-dns-not-found-hint-firewall-2 = Проверете дали { -brand-short-name } има дозвола за пристап до интернет (можеби сте поврзани, но зад заштитен ѕид).
 neterror-dns-not-found-offline-hint-header = <strong>Што можете да направите во врска со тоа?</strong>
 neterror-dns-not-found-offline-hint-different-device = Обидете се да се поврзете со друг уред.
 neterror-dns-not-found-offline-hint-modem = Проверете го вашиот модем или рутер.
 neterror-dns-not-found-offline-hint-reconnect = Исклучете се и повторно поврзете се на Wi-Fi.
+
+## Hints shown, as one list of steps, when a connection to this computer
+## (localhost) is refused.
+## Variables:
+##   $port (String) - The port number the connection was refused on.
+
+neterror-loopback-refused-not-running = Ништо не прифаќа врски на портата { $port }. Проверете дали вашиот локален сервер работи.
+# "it" is the local server that the user is trying to reach.
+neterror-loopback-refused-wrong-port = Ако работи, проверете дали користи порт { $port }.
+# "this address" is the IP address of the page that failed to load, for example
+# 127.0.0.1 or [::1]. Do not translate or reformat the literal addresses [::1]
+# and 127.0.0.1 in the text.
+neterror-loopback-refused-address = Проверете дали серверот прифаќа врски на оваа адреса. Некои сервери слушаат само на [::1] или само на 127.0.0.1.
 
 ## TRR-only specific messages
 ## Variables:
@@ -194,6 +221,7 @@ neterror-unsafe-content-type = Контактирајте со сопствен�
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } не му верува на { $hostname } бидејќи врската не е безбедна. Обидете се да го промените URL-то во HTTPS.
+neterror-http-auth-scheme-disabled = Доколку треба да се најавите на ова место, контактирајте го вашиот системски администратор.
 neterror-nss-failure-not-verified = Страницата што се обидувате да ја видите не може да се прикаже бидејќи автентичноста на примените податоци не може да се потврди.
 neterror-nss-failure-contact-website = Контактирајте со сопствениците на мрежното место за да ги информирате за овој проблем.
 # Variables:
@@ -264,6 +292,7 @@ fp-neterror-offline-body-title = Изгледа како да има пробл�
 
 fp-neterror-connection-intro = { -brand-short-name } не може да креира безбедна врска со серверот на { $hostname }.
 fp-neterror-offline-intro = { -brand-short-name } не може да се поврзе со серверот на <strong>{ $hostname } </strong>
+fp-neterror-offline-intro-2 = { -brand-short-name } не може да се поврзе со серверот на <strong>{ $hostname } </strong>.
 fp-neterror-net-timeout-intro = Серверот на <strong>{ $hostname }</strong> одговара предолго.
 # Variables:
 #   $hostname (String) - Hostname of the website to which the user was trying to connect.
@@ -278,6 +307,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } не ја вчита ова�
 fp-neterror-blocked-by-policy-intro = Вашата организација го блокираше пристапот до оваа страница или мрежно место.
 fp-neterror-http-auth-disabled-intro = Некој што се преправа дека е ова мрежно место би можел да се обиде да украде работи како што се вашето корисничко име, лозинка или е-пошта.
 fp-neterror-http-auth-disabled-secure-connection = Оваа страница бара безбедна врска и не можете да направите исклучок за да ја посетите.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> бара да се најавите користејќи начин кој е исклучен во вашите поставки за поврзување.
 fp-neterror-why-did-this-happen = Зошто се случи ова?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Изгледа дека оваа страница користи стар софтвер со познати безбедносни проблеми.
@@ -290,5 +322,10 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Пробајте да го
 fp-neterror-coop-coep-why-did-this-happen-body = Понекогаш мрежните места поставуваат заштита за себе од несакани интеракции со други страници.
 fp-learn-more-about-https-connections = Дознајте повеќе за HTTPS врските
 fp-neterror-vpn-error-title = Не може да се направи врска со VPN
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Обидете се повторно да се поврзете. Без поврзан VPN, { $hostname } може да ја види вашата локација.
 fp-neterror-vpn-error-description = Обидете се повторно за неколку минути.
+fp-neterror-vpn-error-continue-button = Продолжи без VPN
+    .accesskey = П
 fp-neterror-denied-port-access = Оваа адреса користи мрежна порта која нормално се користи за цели различни од прелистување. { -brand-short-name } го откажа барањето заради ваша безбедност.

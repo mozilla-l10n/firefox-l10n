@@ -399,7 +399,7 @@ smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } kie
 smartwindow-onboarding-model-mistral-description = Goed as jo yn meardere talen chatte en sneupe
 smartwindow-onboarding-model-gemini-description = Flugge antwurden as jo fluch foarút wolle
 smartwindow-onboarding-memories-label = Kies hoe’t { -smart-window-brand-name } jo leart kennen
-smartwindow-onboarding-memories-description = { -smart-window-brand-name } kin leare fan jo chats, navigaasje, of beide, om oantinkens te meitsjen. Se meitsje antwurden yn de rin fan de tiid nuttiger.
+smartwindow-onboarding-memories-description = { -smart-window-brand-name } kin leare fan jo chats, navigaasje, of beide, om oantinkens te meitsjen. It brûkt se om jo ûnderfining yn de rin fan de tiid oan te passen.
 smartwindow-onboarding-memories-both = Chats en navigaasje
 smartwindow-onboarding-memories-browsing = Allinnich navigaasje
 smartwindow-onboarding-memories-chats = Allinnich chats
@@ -439,7 +439,7 @@ ai-smart-form-fill-edit-sources-button = Boarnen bewurkje
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Boarnen bewurkje
 ai-smart-form-fill-suggested-tabs-heading = Foarstelde ljepblêden
-ai-smart-form-fill-other-tabs-heading = Oare ljeplêden
+ai-smart-form-fill-other-tabs-heading = Oare ljepblêden
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
