@@ -52,6 +52,12 @@ about-private-browsing-pin-promo-link-text =
     }
 about-private-browsing-pin-promo-title = Нема снимени колачиња или историја, директно од Вашата работна површина. Прелистувајте како никој да не Ве гледа.
 
+## Strings used in a promotion message for Firefox Relay
+
+about-private-browsing-relay-promo-header = Помогнете да се спречи примање на спам пораки со маски за е-пошта ....
+about-private-browsing-relay-promo-title = Скријте ја вашата вистинска адреса со маска за е-пошта кога се регистрирате, купувате или ја споделувате адресата на интернет.
+about-private-browsing-relay-promo-link-text = Пробајте ги маските за е-пошта
+
 ## Strings used in a promotion message for cookie banner reduction
 
 # Simplified version of the headline if the original text doesn't work
@@ -64,3 +70,14 @@ about-private-browsing-cookie-banners-promo-body = Сега автоматски
 about-private-browsing-felt-privacy-v1-info-header = Не оставај траги на овој уред
 about-private-browsing-felt-privacy-v1-info-body = { -brand-short-name } ги брише вашите колачиња, историја и податоци од страницата кога ќе ги затворите сите Ваши приватни прозорци.
 about-private-browsing-felt-privacy-v1-info-link = Кој би можел да ја види мојата активност?
+
+## Strings for the Nova redesign of about:privatebrowsing
+
+about-private-browsing-nova-info-body = Затворањето на сите ваши приватни прозорци ги брише вашите колачиња, историјата и податоците на страницата.
+about-private-browsing-nova-info-link = Кој сè уште може да ја види мојата активност?
+about-private-browsing-private-window-basics-link = Основи за приватниот прозорец
+about-private-browsing-private-window-redesign-subheader = { -brand-short-name } е дизајниран да ја заштити вашата приватност додека сурфате, со вградена заштита од следење. Затворањето на овој прозорец ја брише неговата историја, колачињата и податоците на страницата за вашето сурфање  да остане приватно од другите корисници на овој уред.
+# "You're off the record" is an English idiom meant to communicate that you
+# are not being recorded. If there is not a comparable phrase in the locale,
+# fall back to "Your browsing will be deleted"
+about-private-browsing-nova-info-header = Никој не ве снима сега
