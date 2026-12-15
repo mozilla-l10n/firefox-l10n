@@ -2003,6 +2003,16 @@ notifications-option-never =
 notifications-option-allow =
     .label = Αποδοχή
 
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = Το { $site } ορίστηκε σε «Πάντα»
+notifications-announce-never = Το { $site } ορίστηκε σε «Ποτέ»
+notifications-announce-removed = Το { $site } αφαιρέθηκε
+
 ## Privacy Section - Data Collection
 
 backup-multi-profile-warning-message =
