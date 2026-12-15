@@ -40,6 +40,9 @@ dom-connection-interrupted = La connessione con { $url } è stata terminata in m
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Richiesta di passare alla modalità schermo intero rifiutata in quanto le relative API sono state disattivate nelle preferenze dell’utente.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Richiesta di passare alla modalità schermo intero rifiutata in quanto l’elemento si trova in una finestra Document Picture-in-Picture.
+dom-fullscreen-denied-hidden = Richiesta di passare alla modalità schermo intero rifiutata in quanto il documento non è più visibile.
 # Do not translate "<dialog>".
 dom-fullscreen-denied-html-dialog = Richiesta di passare alla modalità schermo intero rifiutata in quanto generata da un elemento <dialog>.
 # Do not translate "iframe" and "allowfullscreen".
@@ -56,5 +59,6 @@ dom-fullscreen-denied-lost-window = Richiesta di passare alla modalità schermo 
 dom-fullscreen-denied-popover-open = Richiesta di passare alla modalità schermo intero rifiutata in quanto l’elemento è già aperto come popover.
 dom-fullscreen-denied-subdocument-fullscreen = Richiesta di passare alla modalità schermo intero rifiutata in quanto un sottodocumento del documento che l’ha generata è già in modalità schermo intero.
 dom-fullscreen-denied-not-focused-tab = Richiesta di passare alla modalità schermo intero rifiutata in quanto l’elemento che l’ha generata non si trova nella scheda attualmente selezionata.
+dom-fullscreen-denied-permissions-policy = Richiesta di passare alla modalità schermo intero rifiutata a causa delle direttive Permissions Policy.
 dom-fullscreen-exit-window-focus = Abbandonata la modalità schermo intero in quanto una finestra è stata selezionata (focused).
 dom-fullscreen-element-removed = Abbandonata la modalità schermo intero in quanto l’elemento full-screen è stato rimosso dal documento.
