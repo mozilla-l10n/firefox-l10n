@@ -60,6 +60,7 @@ webext-perms-optional-perms-deny =
     .label = Одбиј
     .accesskey = О
 webext-perms-host-description-all-urls = Пристапува до вашите податоци за сите мрежни места
+webext-perms-host-description-file-urls = Пристап до локални датотеки на вашиот компјутер
 # Variables:
 #   $domain (String): will be replaced by the DNS domain for which a webextension is requesting access (e.g., mozilla.org)
 webext-perms-host-description-wildcard = Пристапува до вашите податоци за места во домејнот { $domain }
