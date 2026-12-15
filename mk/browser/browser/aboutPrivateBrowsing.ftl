@@ -81,3 +81,25 @@ about-private-browsing-private-window-redesign-subheader = { -brand-short-name }
 # are not being recorded. If there is not a comparable phrase in the locale,
 # fall back to "Your browsing will be deleted"
 about-private-browsing-nova-info-header = Никој не ве снима сега
+about-private-browsing-nova-info-subheader2 = Ќе ги избришеме сите пребарувања и најавувања кога ќе ги затворите сите ваши приватни прозорци. Вградените заштити на { -brand-short-name }, како што е блокирањето на тракери, се вклучени и овде.
+
+## Strings for the Private Window basics spotlight
+
+about-private-browsing-spotlight-basics-title = Основи за приватниот прозорец
+about-private-browsing-spotlight-basics-subtitle = Приватните прозорци помага вашето прелистување да остане приватно од другите кориосници на овој уред. Но, тие не ве прават анонимни, ниту ги бришат сите ваши податоци.
+# This is a section header in the Private Window basics spotlight dialog,
+# introducing information about what users should know about Private Windows.
+about-private-browsing-spotlight-basics-what-to-know = Што треба да знаете
+about-private-browsing-spotlight-basics-activity-seen = Некои активности може сè уште да бидат видливи од местата, пребарувачите, интернет провајдерите или вашиот работодавач.
+about-private-browsing-spotlight-basics-bookmarks-downloads = Обележувачите и преземањата остануваат на вашиот уред и може да се појават во адресната лента.
+# This is a section header in the Private Window basics spotlight dialog,
+# introducing additional privacy protection features available in { -brand-short-name }.
+about-private-browsing-spotlight-basics-more-privacy = Повеќе заштита на приватноста
+about-private-browsing-spotlight-basics-malware-alerts = { -brand-short-name } автоматски ве известува за злонамерен софтвер и измамнички страници.
+# "Participating sites" refers to websites that honor Global Privacy Control (GPC) signals, either voluntarily or where legally required.
+about-private-browsing-spotlight-basics-no-sell-data = { -brand-short-name } автоматски бара од страниците учеснички да не ги продаваат или споделуваат вашите лични податоци.
+about-private-browsing-spotlight-basics-vpn = Користете вградена VPN за да го отежните следењето на вашата локација.
+# "Strict" refers to the Strict level of Enhanced Tracking Protection settings.
+# Translations should be consistent with the existing "Strict" string in about:preferences.
+about-private-browsing-spotlight-basics-strict-tracking = Префрлете се на „Строго“ во поставките за посилна заштита од следење.
+about-private-browsing-spotlight-basics-learn-more = Дознајте повеќе

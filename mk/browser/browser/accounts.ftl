@@ -28,6 +28,7 @@ account-manage-devices-titlecase = Управувај уреди…
 ## and the Sync account is unverified. Redirects to the Sync preferences page.
 
 account-send-tab-to-device-verify-status = Сметката не е потврдена
+account-send-tab-to-device-verify2 = Потврдете ја вашата сметка
 
 ## These strings are used in a notification shown when a new device joins the Firefox account.
 
