@@ -72,6 +72,10 @@ about-networking-ssl-tokens-new =
 about-networking-ssl-tokens-expired =
     .alt = Έληξε
     .title = Έληξε
+# $tokenLength (Number) - Size in bytes of the raw TLS resumption token
+# $payloadLength (Number) - Size in bytes of the token as stored, without its certificates
+about-networking-ssl-tokens-stored-size = { $payloadLength } B
+    .title = Διακριτικό: { $tokenLength } B.
 # $tokenLength (Number) - Total size in bytes of the raw TLS resumption token(s)
 # $decompressedLength (Number) - Total size in bytes before compression
 # $compressedLength (Number) - Total size in bytes after compression
@@ -117,9 +121,14 @@ about-networking-networkid = ID δικτύου
 about-networking-networkid-id = ID δικτύου
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Αυτή η σελίδα έχει μετακινηθεί στο <a data-l10n-name="about-logging-url">about:logging</a>.
+about-networking-ssl-tokens-show-expired =
+    .label = Εμφάνιση ληγμένων διακριτικών
+about-networking-ssl-tokens-expand-tokens =
+    .label = Ανάπτυξη όλων των διακριτικών
 
 ## Headers of the per-row table listing each token.
 
+about-networking-ssl-tokens-token-column = Διακριτικό
 # Header of the column with the application protocol (such as h2 or h3) of the
 # connection each token is from
 about-networking-ssl-tokens-protocol-column = Πρωτόκολλο
@@ -130,6 +139,8 @@ about-networking-ssl-tokens-compression-column = Συμπίεση
 
 about-networking-ssl-tokens-certs-heading = Πιστοποιητικά
 about-networking-ssl-tokens-cert-subject = Θέμα
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = Όχι μετά
 # Header of the column with the number of times tokens use each certificate
 about-networking-ssl-tokens-cert-references = Αναφορές
 # Header of the column with the cache space each certificate takes

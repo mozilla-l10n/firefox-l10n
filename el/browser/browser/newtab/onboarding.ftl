@@ -575,6 +575,7 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Ένα παράθυρο προγράμματος περιήγησης που εμφανίζει τις καρτέλες ως μικρά εικονίδια κατά μήκος της πλευράς της οθόνης, σε μια ελαχιστοποιημένη πλαϊνή γραμμή.
+onboarding-refresh-primary-button-save-start = Αποθήκευση και έναρξη περιήγησης
 
 ## Smart window switcher callout
 
