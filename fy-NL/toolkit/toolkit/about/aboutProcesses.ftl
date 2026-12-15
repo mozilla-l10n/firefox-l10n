@@ -69,10 +69,10 @@ about-processes-column-memory-resident = Unthâld
 about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab2 = CPU
-    .title = % fan totale CPU-kapasiteit oer alle kearnen. Gearfoege ljepblêden toane in skat oandiel.
+    .title = % fan totale CPU-kapasiteit oer alle kearnen. Gearfoege ljepblêden toane in skatte oandiel.
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
 about-processes-column-memory-resident-tab2 = RAM
-    .title = Gearfoege ljepblêden toane in skat oandiel fan harren ûnthâld.
+    .title = Gearfoege ljepblêden toane in skatte oandiel fan harren ûnthâld.
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % fan totale CPU-kapasiteit oer alle kearnen

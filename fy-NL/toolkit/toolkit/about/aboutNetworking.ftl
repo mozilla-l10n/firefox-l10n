@@ -66,7 +66,7 @@ about-networking-ssl-tokens-tokens-stored = { $payloadLength } B bewarre
 # $compressedLength (Number) - Total size in bytes of this row's tokens after compression
 # $saved (Number) - Percentage of space saved by compression
 about-networking-ssl-tokens-tokens-size = { $compressedLength } B ({ $saved }% besparre)
-    .title = Tokens: { $tokenLength } B. Fersifere: { $decompressedLength } → { $compressedLength } B.
+    .title = Tokens: { $tokenLength } B. Kodearre: { $decompressedLength } → { $compressedLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->

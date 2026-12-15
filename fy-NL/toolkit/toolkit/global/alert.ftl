@@ -15,4 +15,4 @@ notification-default-dismiss = Slute
 notification-settings-with-brand = { -brand-short-name }-meldingsynstellingen
 # Item in the "..." menu of a Windows notification that arrived while the
 # browser was closed. Turns off notifications while the browser is closed.
-notification-disable-when-closed = My net ynformearje as { -brand-short-name } sletten wurdt
+notification-disable-when-closed = My net ynformearje as { -brand-short-name } sletten is

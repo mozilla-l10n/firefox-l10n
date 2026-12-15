@@ -82,7 +82,7 @@ a11y-role-tooltip = tooltip
 a11y-role-separator = skiedingsteken
 a11y-role-tab-panel = ljepblêdpaniel
 # The role description for the HTML mark element.
-a11y-role-highlight = markearje
+a11y-role-highlight = markearring
 # The role description for the HTML details element.
 a11y-role-details = details
 # The role description for the HTML summary element.

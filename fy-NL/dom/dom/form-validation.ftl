@@ -41,7 +41,7 @@ dom-form-validation-date-time-range-underflow = Selektearje in wearde dy’t net
 # Variables:
 #   $lowValue (String) - The nearest valid value below the entered one. It can be a number, a date or a time.
 #   $highValue (String) - The nearest valid value above the entered one. It can be a number, a date or a time.
-dom-form-validation-step-mismatch = Selektearje in falide wearde. De twa tichtstbykommende falide weardes binne { $lowValue } en { $highValue }.
+dom-form-validation-step-mismatch = Selektearje in jildige wearde. De twa tichtstbykommende jildige weardes binne { $lowValue } en { $highValue }.
 # Used instead of dom-form-validation-step-mismatch when there is only one nearest valid value.
 # Variables:
 #   $value (String) - The nearest valid value. It can be a number, a date or a time.
@@ -57,7 +57,7 @@ dom-form-validation-bad-input-number = Fier in getal yn.
 #   $textLength (String) - Number of characters currently in the field, as digits.
 dom-form-validation-text-too-long =
     { $maxLength ->
-        [one] Koartsje dizze tekst yn oant { $maxLengthText } teken (aktuele lingte: { $textLength }).
+        [one] Koartsje dizze tekst yn oant { $maxLengthText } teken of minder (aktuele lingte: { $textLength }).
        *[other] Koartsje dizze tekst yn oant { $maxLengthText } tekens of minder (aktuele lingte: { $textLength }).
     }
 # Variables:

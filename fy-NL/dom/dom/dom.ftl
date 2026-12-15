@@ -33,5 +33,5 @@ dom-svg-reference-chain-length-exceeded = In SVG <{ $tagName }>-referinsjeketen 
 ## Variables:
 ##   $url (String) - The URL of the connection.
 
-dom-connection-failure = De ferbining mei { $url } wurde wegere.
+dom-connection-failure = De ferbining mei { $url } waard wegere.
 dom-connection-interrupted = De ferbining mei { $url } is ûnferwachts beëinige. Guon ynformaasje is mooglik ferstjoerd.
