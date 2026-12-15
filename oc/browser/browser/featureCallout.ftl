@@ -80,6 +80,12 @@ vertical-tabs-callout-1-subtitle = Ensajatz nòstra novèla disposicion d'onglet
 vertical-tabs-callout-1-cta-button = Ensajar los onglets verticals
 vertical-tabs-callout-2-title = Gardatz fòrça onglets dobèrts ? Ensajatz los onglets verticals.
 
+## Pinning Tabs Strings
+
+pin-tabs-callout-cta-1-button = Penjar aqueste onglet
+pin-tabs-callout-cta-2-button = Penjar aqueste onglet
+pin-tabs-callout-4-title = Penjatz los sites que visitatz mai sovent
+
 ## Sidebar Onboarding Strings
 
 sidebar-customization-callout-callout-button = Personalizar la barra laterala

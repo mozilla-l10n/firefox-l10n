@@ -326,6 +326,10 @@ onboarding-checklist-sign-up = Crear un compte o vos connectar
 
 multi-profile-callout-cta = Crear un perfil
 
+## Restore from Backup Flow about:welcome screens
+
+restore-from-backup-secondary-top-button = Restaurar a partir d’una salvagarda
+
 ## Restored from Backup spotlight
 
 restored-from-backup-success-with-checklist-primary-button = Enregistrar e contunhar
