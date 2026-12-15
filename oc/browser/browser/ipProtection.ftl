@@ -9,6 +9,10 @@ ipprotection-feature-introduction-button-secondary-not-now = Pas ara
 ipprotection-feature-introduction-button-secondary-not-now-menuitem =
     .label = Pas ara
 
+## Site settings callout
+
+ipprotection-site-settings-callout-button = Plan comprés
+
 ## Feature discovery callout message advertising a feature where the user can turn on the VPN for specific sites only
 
 ipprotection-site-inclusions-callout-secondary-button-existing-users = Pas ara

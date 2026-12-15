@@ -57,6 +57,14 @@ split-dismiss-button-show-fewer-option =
 split-dismiss-button-manage-settings-option =
     .label = Gerir los paramètres
 
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-2a-primary-button-label = Plan comprés
+
+## Perplexity callout strings
+
+perplexity-callout-secondary-label-2 = Plan comprés
+
 ## Windows 10 EoS Sync messages group 1 callouts
 
 windows-10-eos-sync-split-dismiss-button-show-fewer-option =
@@ -89,3 +97,4 @@ sidebar-callout-survey-strongly-disagree = Pas del tot d’acòrd
 sidebar-callout-survey-submit = Mandar
 splitview-onboarding-callout-cta-2 = Ensajatz la vista dividida
 unified-search-callout-primary-label = Seguent
+unified-search-engines-callout-primary-label = Plan comprés

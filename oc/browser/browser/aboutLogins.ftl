@@ -23,6 +23,7 @@ about-logins-menu-menuitem-import-from-another-browser = Importar d’un autre n
 about-logins-menu-menuitem-import-from-a-file = Importar d’un fichièr…
 about-logins-menu-menuitem-export-logins2 = Exportar los senhals…
 about-logins-menu-menuitem-remove-all-logins2 = Suprimir totes los senhals…
+about-logins-menu-menuitem-delete-all-logins = Suprimir totes los senhals…
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] Opcions
@@ -89,6 +90,7 @@ about-logins-intro-import3 = Seleccionatz lo boton amb lo signe plus per apondre
 about-logins-login-item-new-login-title = Apondre un senhal
 login-item-edit-button = Modificar
 about-logins-login-item-remove-button = Suprimir
+about-logins-login-item-delete-button = Suprimir
 login-item-origin-label = Adreça web
 about-logins-origin-tooltip2 = Picatz l’adreça exacta e asseguratz-vos que correspond exactament a çò de la connexion.
 # Variables
@@ -166,6 +168,8 @@ about-logins-confirm-delete-dialog-title = Suprimir lo senhal ?
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = Se pòt pas anullar aquesta accion.
 about-logins-confirm-remove-dialog-confirm-button = Suprimir
+# Confirm button for the modal to delete one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-confirm-button = Suprimir
 
 ## Variables
 ##   $count (number) - Number of items
@@ -175,6 +179,13 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [1] Suprimir
         [one] Lo suprimir
        *[other] O suprimir tot
+    }
+# Confirm button for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-confirm-button-label =
+    { $count ->
+        [1] Suprimir
+        [one] Suprimir tot
+       *[other] Suprimir tot
     }
 # Checkbox for modal to confirm the removal of saved passwords
 about-logins-confirm-remove-all-dialog-checkbox-label2 =
