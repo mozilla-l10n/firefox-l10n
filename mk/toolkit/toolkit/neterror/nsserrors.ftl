@@ -327,6 +327,7 @@ mozilla-pkix-error-empty-issuer-name = Серверот презентираше
 mozilla-pkix-error-additional-policy-constraint-failed = Дополнително ограничување на политиката не успеа при валидацијата на овој сертификат.
 mozilla-pkix-error-self-signed-cert = На сертификатот не му се верува бидејќи е само-потпишан.
 mozilla-pkix-error-insufficient-certificate-transparency = Серверот прикажа недоволни информации за транспарентност на сертификатот. Неговиот сертификат можеби не е јавно објавен и можеби е погрешно издаден.
+mozilla-pkix-error-issuer-no-longer-trusted = Органот за сертификати што го издал сертификатот бил недоверлив пред да биде издаден сертификатот.
 xp-java-remove-principal-error = Управителот не може да се отстрани
 xp-java-delete-privilege-error = Привилегијата не може да се избрише
 xp-java-cert-not-exists-error = Управителот не поседува сертификат
