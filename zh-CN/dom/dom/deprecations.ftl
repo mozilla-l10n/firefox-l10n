@@ -31,6 +31,12 @@ dom-deprecated-mathml-mo-explicit-accent = 对 mo 元素设置 accent 属性的�
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = MathML 长度值“{ $value }”已弃用，并且即将被移除。
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = MathML 元素“mathvariant='{ $value }'”已弃用，未来将被移除。
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
