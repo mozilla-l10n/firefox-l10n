@@ -25,6 +25,8 @@ notification-box-close-button-tooltip = Close this message
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Danevelliñ un draen
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
