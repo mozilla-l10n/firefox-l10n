@@ -32,6 +32,8 @@ dom-deprecated-components = Components பொருள் வழக்கழி�
 dom-deprecated-node-iterator-detach = ஒரு NodeIterator இல் detach() ஐ அழைக்க இப்போது விளைவு ஏற்படாது.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = [LenientThis] ஐக் கொண்டுள்ள பண்பின் get அல்லது set ஐப் புறக்கணிக்கிறது, ஏனெனில் "this" பொருள் சரியானதல்ல.
+dom-deprecated-window-controllers = window.controllers/Controllers வழக்கொழிந்துவிட்டது. UA கண்டறிதலுக்கு இதைப் பயன்படுத்த வேண்டாம்.
+dom-deprecated-import-xul-into-content = XUL நோடுகளை இறக்குமதி செய்வது வழக்கற்றுப் போனது. விரைவுல் இந்தச் செயல் நீக்கப்படும்.
 
 ## Deprecated device sensors.
 
