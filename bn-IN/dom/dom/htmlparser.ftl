@@ -9,6 +9,7 @@ html-parser-encoding-no-declaration-frame = The character encoding of a framed d
 html-parser-encoding-meta-unsupported = An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.
 html-parser-encoding-protocol-unsupported = An unsupported character encoding was declared on the transfer protocol level. The declaration was ignored.
 html-parser-encoding-meta-utf16 = A meta tag was used to declare the character encoding as UTF-16. This was interpreted as an UTF-8 declaration instead.
+html-parser-encoding-meta-user-defined = একটি মেটা ট্যাগ অক্ষর এনকোডিং ঘোষণাতে ব্যবহৃত হয় এক্স ব্যবহারকারী সংজ্ঞায়িত হিসাবে। এর ব্যাখ্যা হল একটি উইন্ডোজ-1252 ঘোষণাপত্রের পরিবর্তে ইচ্ছাকৃতভাবে ভুল - এনকোড লিগ্যাসি ফন্টের সঙ্গে সামঞ্জস্য হিসাবে। এই সাইটটি ইউনিকোড থেকে মাইগ্রেট করা উচিত।
 
 ## Tokenizer errors
 ## The bulk of the messages below are derived from
