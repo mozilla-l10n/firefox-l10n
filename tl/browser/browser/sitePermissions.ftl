@@ -20,10 +20,19 @@ site-permissions-state-allowed-for-session = Pinapayagan para sa Session
 site-permissions-state-allowed-temporarily = Pinahintulutan Pansamantala
 site-permissions-state-blocked-temporarily = Pansamantalang Hinarang
 site-permissions-state-blocked = Naka-block
+site-permissions-state-always-ask = Laging magtanong
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Laging Magtanong
+site-permissions-option-allow =
+    .label = Payagan
+site-permissions-option-allow-for-session =
+    .label = Payagan para sa Session
+site-permissions-option-block =
+    .label = I-block
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
