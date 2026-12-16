@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Zbyt długi łańcuch odniesień znacz
 
 dom-connection-failure = Połączenie zostało odrzucone podczas próby kontaktu z serwerem „{ $url }”.
 dom-connection-interrupted = Połączenie z „{ $url }” zostało nieoczekiwanie zakończone. Część danych mogła zostać przesłana.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Żądanie przejścia w tryb pełnoekranowy zostało odrzucone, ponieważ API trybu pełnoekranowego zostało wyłączone w ustawieniach użytkownika.
