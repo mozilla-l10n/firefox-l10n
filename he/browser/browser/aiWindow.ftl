@@ -518,3 +518,58 @@ smartwindow-tasks-notification-match-body =
         [1] ‏{ -smart-window-brand-name } מצא התאמה בדף שנמצא במעקב.
        *[other] ‏{ -smart-window-brand-name } מצא התאמה בדפים שנמצאים במעקב.
     }
+smartwindow-tasks-notification-snooze = נמנום
+smartwindow-tasks-notification-dismiss = סגירה
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = כעת במעקב אחר { $site }. תתקבל התרעה כמו זו כשתהיה התאמה.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] כעת במעקב אחר { $site } ודף אחד נוסף. תתקבל התרעה כמו זו כשתהיה התאמה.
+       *[other] כעת במעקב אחר { $site } ו־{ $extraCount } דפים נוספים. תתקבל התרעה כמו זו כשתהיה התאמה.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] משימה זו הושהתה באופן אוטומטי לאחר יום אחד ללא התאמה. ניתן לחדש אותה בכל עת.
+       *[other] משימה זו הושהתה באופן אוטומטי לאחר { $days } ימים ללא התאמה. ניתן לחדש אותה בכל עת.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] משימה זו הושהתה באופן אוטומטי לאחר יום אחד. ניתן לחדש אותה בכל עת.
+       *[other] משימה זו הושהתה באופן אוטומטי לאחר { $days } ימים. ניתן לחדש אותה בכל עת.
+    }
+smartwindow-tasks-notification-resume = המשך
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = לא ניתן היה להפעיל משימה זו. נא לבדוק.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = שם משימה
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = נא לתאר בפירוט את השינוי שברצונך לעקוב אחריו.
+    .label = להודיע לי כאשר
+    .placeholder =
+        דוגמאות:
+        אוזניות JBL Tune 670NC חדשות בפחות מ־50 דולר (לא מחודשות).
+        מתכון ללזניה מופיע בבלוג הבית.
