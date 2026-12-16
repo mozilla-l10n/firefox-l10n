@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Aperir paginas correlate a iste form
 ai-smart-form-fill-close-review-button =
     .label = Clauder
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } fonte
+       *[other] { $count } fontes
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -444,6 +451,10 @@ ai-smart-form-fill-other-tabs-heading = Altere schedas
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Activar/disactivar selection de scheda pro “{ $tabTitle }”
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Activar/disactivar selection de adresses salvate pro “{ $address }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Cancellar
 ai-smart-form-fill-accept-tab-select-button =
@@ -484,6 +495,27 @@ ai-smart-form-fill-error-heading = Le suggestiones non era addite
 ai-smart-form-fill-error-description = Alco errate eveniva. Pro retentar, selige un campo del formulario e elige Plenar ab le fontes.
 ai-smart-form-fill-try-again-button =
     .label = Retentar
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Cargas
+    .tooltiptext = Cargas
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Cargas
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nove correspondentias
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Recente
+smartwindow-tasks-panel-empty-title = Passa minus tempore a controlar
+smartwindow-tasks-panel-empty-description = Describe un cambiamento a surveliar sur paginas de tu election. { -smart-window-brand-name } te avisara quando illo lo trovara.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Survelia iste pagina
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Correspondentia
+smartwindow-tasks-panel-result-no-match = Necun correspondentia
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.

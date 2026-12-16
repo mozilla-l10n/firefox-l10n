@@ -778,3 +778,37 @@ smartwindow-tasks-chat-watching-weekly = אבדוק את { $monitorName } מדי
 smartwindow-tasks-chat-deleted = הפסקתי לעקוב אחר { $monitorName } והסרתי את המשימה הזו.
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-tasks-chat-canceled = בוטל. האם יש משהו נוסף שאוכל לעזור לך בו?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = בדקתי, לא עמדתי במשימה שלך. נא לבדוק שוב מאוחר יותר.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = למחוק את המשימה הזו?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } לא יעקוב יותר אחר דפים אלה. כדי להפסיק את המעקב באופן זמני, יש להשהות במקום.
+smartwindow-tasks-delete-dialog-confirm-button = מחיקה
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = התאמה
+    .title = התאמה
+smartwindow-tasks-last-result-no-match = אין התאמה
+    .title = אין התאמה
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = לא ניתן היה לבדוק
+    .title = לא ניתן היה לבדוק
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = התאמה
+smartwindow-tasks-history-no-match = אין התאמה
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = לא ניתן היה לבדוק
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = ‏{ -smart-window-brand-name } לא הצליח להתחבר לדף זה, לכן לא בוצעה השוואה. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+smartwindow-tasks-history-error-timeout = הדף לקח יותר מדי זמן להגיב. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+smartwindow-tasks-history-error-budget = ‏{ -smart-window-brand-name } הגיע למגבלת הבדיקה השבועית שלו. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+smartwindow-tasks-history-error-rate-limit = ‏{ -smart-window-brand-name } הגיע למגבלת הבדיקה הבקשה שלו. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+smartwindow-tasks-history-error-too-large = היה יותר מדי תוכן בדף מכדי להשוות בבדיקה אחת. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
