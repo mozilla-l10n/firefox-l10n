@@ -32,6 +32,11 @@ dom-deprecated-components = Diamzeret eo an ergorenn « Components ». Dilamet e
 dom-deprecated-node-iterator-detach = Ur c'halv da z/detach() war NodeIterator n'eus ket efedoù ken.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Laosket eo bet a-gostez ar c'haout (get) pe kemm (set) ar perzhioù eus [LenientThis] rak direizh eo an ergorenn "this".
+dom-deprecated-window-controllers = Diamzeret eo window.controllers/Controllers. Na arverit ket anezhañ evit dinoiñ ar Gwezher arveriad.
+dom-deprecated-import-xul-into-content = Diamzeret eo enporzhiañ klomoù XUL e-barzh un teul. Lamet e vo ar c'heweriuster-mañ a-benn nebeut.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia a zo bet amsavet gant navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = Diamzeret eo an RTCPeerConnection.getLocalStreams/getRemoteStreams. Arverit RTCPeerConnection.getSenders/getReceivers e plas.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Diamzeret eo ImageBitmapRenderingContext.transferImageBitmap ah lamet e vo kuit a-benn nebeut amzer. Arverit ImageBitmapRenderingContext.transferFromImageBitmap e plas.
 
 ## Deprecated device sensors.
 
