@@ -10,6 +10,8 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (dianav)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
@@ -37,6 +39,8 @@ app-error-boundary-file-bug-button = Danevelliñ un draen
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
+tree-node-collapse-button-title = Collapse
+tree-node-expand-button-title = Dispakañ
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
