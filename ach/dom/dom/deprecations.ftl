@@ -32,6 +32,9 @@ dom-deprecated-components = Jami me kit ma ocwene kwede konye odugu nok. Koni ki
 dom-deprecated-node-iterator-detach = Lwongo detach() ikom NodeIterator pe dong tye ki teko mo.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Cayo jami tic me kwany onyo ter ma tye ki [LenientThis] pien gin me "man" pe tye kakare.
+dom-deprecated-window-controllers = window.controllers konye odugu nok woko. Pe i tii kwede pi neno UA.
+dom-deprecated-import-xul-into-content = Kelo kakube me XUL kiwoko i gin acoya manonge iye dong pe tiyo. Tic man mogo ki bikwanyo woko cok coki.
+dom-deprecated-navigator-get-user-media = kileyo kaka navigator.mozGetUserMedia ki navigator.mediaDevices.getUserMedia
 
 ## Deprecated device sensors.
 
