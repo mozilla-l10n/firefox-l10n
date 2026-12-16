@@ -10,14 +10,20 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (no cognossût)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = Visualize sorzint tal strument pal debug → { $url }
+frame-view-source-in-style-editor = Visualize sorzint tal editôr di stîl → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
+# Tooltip of the button used to close a notification.
+notification-box-close-button-tooltip = Siere chest messaç
 
 ## Displayed in place of a DevTools panel when it crashes.
 
