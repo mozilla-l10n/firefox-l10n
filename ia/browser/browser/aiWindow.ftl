@@ -738,6 +738,19 @@ smartwindow-tasks-details-pages = Paginas a surveliar
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = Avisa me quando
 
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Controlar cata die a { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Controlar septimanalmente le dominica a { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Controlar septimanalmente le lunedi a { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Controlar septimanalmente le martedi a { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Controlar septimanalmente le mercuridi a { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Controlar septimanalmente le jovedi a { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Controlar septimanalmente le venerdi a { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Controlar septimanalmente le sabbato a { DATETIME($time, timeStyle: "short") }
+
 ## Status chip shown on a task
 
 smartwindow-tasks-status-active = Active
@@ -755,8 +768,33 @@ smartwindow-tasks-chat-limit-reached =
         [one] Tu ha recipite { $count } carga de surveliantia active, que es le limite actual.  Pro crear un nove carga, va a <a data-l10n-name="cargas">re:smartwindowtasks</a> e dele un que tu non plus besonia.
        *[other] Tu ha recipite { $count } cargas de surveliantia active, que es le limite actual. Pro crear un nove carga, va a <a data-l10n-name="cargas">re:smartwindowtasks</a> e dele un que tu non plus besonia.
     }
+smartwindow-tasks-chat-setup = Que nos crea un carga pro surveliar iste pagina. Quanto plus detalios tu include re lo que tu cerca, tanto melior sera le resultatos.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Io non pote surveliar iste pagina, le surveliantia functiona sur paginas web regular, non sur paginas proprietari de { -brand-short-name }.<br/>
+    Aperi le pagina que tu vole controlate e typa { $commanda } illac.
 # Fallback name used for $monitorName when the watched page has no title.
 smartwindow-tasks-chat-default-name = Surveliantia de pagina
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Io controlara { $monitorName } cata die a { DATETIME($time, hour: "numeric", minute: "2-digit") }. Io te avisara quando io trovara contento correspondente a tu carga. Vide o modifica iste carga quandocunque a <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Io controlara { $monitorName } septimanalmente le { DATETIME($time, hour: "numeric", minute: "2-digit") }. Io te avisara quando io trovara contento correspondente a tu carga. Vide o modifica iste carga quandocunque a <a data-l10n-name="tasks">about:smartwindowtasks</a>.
 
 ## Alert deletion confirmation
 
