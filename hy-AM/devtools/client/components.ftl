@@ -25,6 +25,8 @@ notification-box-close-button-tooltip = Փակել հաղորդագրությո�
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Զեկուցել ֆայլի վրիպակի մասին
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
