@@ -30,6 +30,9 @@ site-permissions-option-block =
 ## popup.
 
 site-permissions-name-cookie = Teelto Kukiije
+site-permissions-name-desktop-notification = Neldu tintine
+site-permissions-name-camera = Huutoro Kameraa oo
+site-permissions-name-microphone = Huutoro Mikkoroo oo
 site-permissions-name-screen = Lollin Yaynirde
 site-permissions-name-install = Aaf Ɓeyditte
 site-permissions-name-geo = Yah to Nokkuure maa
