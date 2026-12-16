@@ -10,6 +10,8 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (unknown)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
@@ -25,10 +27,20 @@ notification-box-close-button-tooltip = Close this message
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = The { $panel } panel has crashed.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = File Bug Report
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Close and reopen the toolbox to clear this error.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Use Regular Expression
+search-modifier-case-sensitive = Match Case
+search-modifier-whole-word = Match Whole Word
 
 ## Filter box, used in several panels.
 
