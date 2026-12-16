@@ -30,6 +30,8 @@ dom-deprecated-release-events = releaseEvents()ஐ பயன்படுத்�
 
 dom-deprecated-components = Components பொருள் வழக்கழிந்தது. விரைவில் அது நீக்கப்படும்.
 dom-deprecated-node-iterator-detach = ஒரு NodeIterator இல் detach() ஐ அழைக்க இப்போது விளைவு ஏற்படாது.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = [LenientThis] ஐக் கொண்டுள்ள பண்பின் get அல்லது set ஐப் புறக்கணிக்கிறது, ஏனெனில் "this" பொருள் சரியானதல்ல.
 
 ## Deprecated device sensors.
 
