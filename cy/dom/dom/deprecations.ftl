@@ -40,6 +40,8 @@ dom-deprecated-components = Mae'r gwrthrych Cydran yn anghymarus. Bydd yn cael e
 dom-deprecated-node-iterator-detach = Nid yw galw detach() ar NodeIterator yn creu effaith bellach.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Anwybyddu get neu set priodoledd sy'n cynnwys [LenientThis] oherwydd bod y gwrthrych “this” yn anghywir.
+dom-deprecated-window-controllers = Mae window.controllers/Controllers yn anghymeradwy. Peidiwch a'i ddefnyddio ar gyfer canfod UA.
+dom-deprecated-import-xul-into-content = Mae mewnforio nodau XUL i ddogfen cynnwys yn anghymeradwy. Bydd y swyddogaeth yma'n cael ei dynnu'n fuan.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Mae ImageBitmapRenderingContext.transferImageBitmap yn anghymeradwy a bydd yn cael ei dynnu cyn bo hir. Defnyddiwch ImageBitmapRenderingContext.transferFromImageBitmap yn lle hynny.
 
 ## Deprecated device sensors.
