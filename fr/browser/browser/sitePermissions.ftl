@@ -17,6 +17,11 @@ site-permissions-unblock-redirect = Débloquer les redirections tierces…
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Autorisé
+site-permissions-state-allowed-for-session = Autorisé pour cette session
+site-permissions-state-allowed-temporarily = Autorisé temporairement
+site-permissions-state-blocked-temporarily = Bloqué temporairement
+site-permissions-state-blocked = Bloqué
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -28,4 +33,11 @@ site-permissions-unblock-redirect = Débloquer les redirections tierces…
 site-permissions-name-camera = Utiliser la caméra
 site-permissions-name-microphone = Utiliser le microphone
 site-permissions-name-screen = Partager l’écran
+site-permissions-name-shortcuts = Remplacer les raccourcis clavier
 site-permissions-name-focus-tab-by-prompt = Basculer vers cet onglet
+site-permissions-name-persistent-storage = Stocker des données dans le stockage persistant
+site-permissions-name-canvas = Extraire les informations de canvas
+site-permissions-name-midi = Accéder aux appareils MIDI
+site-permissions-name-midi-sysex = Accéder aux appareils MIDI prenant en charge SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Ouvrir des applications
