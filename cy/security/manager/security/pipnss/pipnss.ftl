@@ -25,6 +25,14 @@ pipnss-fips140-slot-description = Gwasanaethau Tystysgrif ac Allwedd Cryptograff
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $commonName }'s { $caName } ID
+pipnss-p12-default-nickname = Tystysgrif wedi ei Fewnforio
+pipnss-cert-no-email-address = (dim cyfeiriad e-bost)
+pipnss-cert-org-unknown = (Anhysbys)
+pipnss-cert-not-stored = (Heb ei Storio)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Mae'r dystysgrif wedi ei gosod fel awdurdod tystysgrif.
+pipnss-not-a-ca-cert = Nid tystysgrif awdurdod tystysgrif yw hon, felly nid oes modd ei fewnforio i restr awdurdod tystysgrif.
+pipnss-user-cert-ignored-no-private-key = Nid oes modd gosod eich tystysgrif bersonol am nad chi yw perchennog yr allwedd breifat gyfatebol grëwyd pan ofynnwyd am y dystysgrif.
+pipnss-user-cert-imported = Mae eich tystysgrif bersonol wedi ei gosod. Dylech gadw copi wrth gefn ohoni.
