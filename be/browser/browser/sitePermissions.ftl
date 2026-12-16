@@ -19,6 +19,7 @@ site-permissions-unblock-redirect = Разблакаваць старонняе 
 ## screen space).
 
 site-permissions-state-allowed = Дазволена
+site-permissions-state-always-ask = Заўсёды пытаць
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -41,3 +42,4 @@ site-permissions-name-persistent-storage = Захоўваць дадзеныя �
 # cleared when the browser closes, for users who clear data on shutdown.
 site-permissions-name-persist-data-on-shutdown = Захоўваць звесткі сайтаў пры закрыцці
 site-permissions-name-canvas = Вымаць дадзеныя Canvas
+site-permissions-name-midi = Доступ да прылад MIDI
