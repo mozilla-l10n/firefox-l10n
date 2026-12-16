@@ -25,9 +25,24 @@ dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() es obso
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
 dom-deprecated-mathml-mo-explicit-accent = El uso del atributo accent en elementos mo está obsoleto. En su lugar, usa el atributo “{ $attribute }” en “{ $element }”.
+# Variables:
+#   $element (String) - Name of the MathML element: “mover” or “munderover”.
+dom-deprecated-mathml-mover-non-explicit-accent = Inferir la propiedad accent del operador principal está obsoleto. Considera agregar un atributo accent explícito a “{ $element }”.
+# Variables:
+#   $element (String) - Name of the MathML element: “munder” or “munderover”.
+dom-deprecated-mathml-munder-non-explicit-accentunder = Inferir la propiedad accentunder del operador principal está obsoleto. Considera agregar un atributo accentunder explícito a “{ $element }”.
+# Variables:
+#   $element (String) - Name of the MathML element with the href attribute.
+dom-deprecated-mathml-href-on-non-anchor-element = El atributo href del elemento MathML <{ $element }> está obsoleto. Considera usar un elemento <a> en su lugar.
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = El valor de longitud de MathML “{ $value }” está obsoleto y se eliminará en una fecha futura.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” en elementos MathML está obsoleto y se eliminará en una fecha futura.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -55,6 +70,10 @@ dom-deprecated-moz-fullscreen-error = onmozfullscreenerror es obsoleto.
 dom-deprecated-window-full-screen = El atributo Window.fullScreen está obsoleto y se eliminará en el futuro.
 dom-deprecated-add-search-provider = AddSearchProvider es obsoleto.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure está obsoleto. Use PointerEvent.pressure en su lugar.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource está en desuso. Utilice PointerEvent.pointerType en su lugar.
+dom-deprecated-init-mouse-event = initMouseEvent() está en desuso. Utilice el constructor MouseEvent() en su lugar.
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() está en desuso. Utilice el constructor MouseEvent() en su lugar.
+dom-deprecated-form-submission-untrusted-event = El envío de formularios a través de un evento de envío no confiable es obsoleto y se eliminará en una fecha futura.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() está obsoleto. Usa OffscreenCanvas.convertToBlob() en su lugar.
 dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll está en desuso porque duplica la funcionalidad de la API de selección.
 dom-deprecated-idb-object-store-create-index-locale = La opción ’locale’ para IDBObjectStore.createIndex() está en desuso.
