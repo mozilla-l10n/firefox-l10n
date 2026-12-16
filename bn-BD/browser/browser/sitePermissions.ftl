@@ -1,0 +1,29 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = অনুমোদিত
+site-permissions-state-allowed-for-session = সেশনের জন্য অনুমোদিত
+site-permissions-state-allowed-temporarily = সাময়িকভাবে অনুমোদিত
+site-permissions-state-blocked-temporarily = সাময়িকভাবে ব্লক রয়েছে
+site-permissions-state-blocked = ব্লক করা হয়েছে
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-camera = ক্যামেরা ব্যবহার করুন
+site-permissions-name-microphone = মাইক্রোফোন ব্যবহার করুন
+site-permissions-name-screen = স্ক্রিন শেয়ার
+site-permissions-name-install = অ্যাড-অন ইনস্টল
+site-permissions-name-geo = আপনার অবস্থান উপলব্ধি
+site-permissions-name-focus-tab-by-prompt = এই ট্যাবে সুইচ করুন
+site-permissions-name-persistent-storage = পার্সিস্টেন্ট স্টোরেজে ডাটা স্টোর করুন
