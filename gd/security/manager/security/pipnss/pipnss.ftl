@@ -5,6 +5,7 @@
 
 ## Password prompts
 
+pipnss-primary-password-prompt = Cuir a-steach am prìomh fhacal-faire agad.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
