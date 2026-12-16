@@ -20,3 +20,6 @@ site-permissions-state-blocked = અવરોધિત
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-screen = સ્ક્રીન વહેંચો
+site-permissions-name-install = ઍડ-ઓન સ્થાપિત કરો
+site-permissions-name-geo = તમારાં સ્થાનમાં પ્રવેશો
