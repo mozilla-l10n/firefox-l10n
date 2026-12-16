@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Слишком длинная цепо
 
 dom-connection-failure = В соединении с { $url } отказано.
 dom-connection-interrupted = Соединение с { $url } было неожиданно прервано. Возможно, также была прервана передача данных.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = В запросе полноэкранного режима было отказано, так как Fullscreen API было отключено в настройках пользователя.
