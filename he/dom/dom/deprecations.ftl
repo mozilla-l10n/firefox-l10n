@@ -32,6 +32,8 @@ dom-deprecated-components = העצם Components הוצא משימוש ויוסר
 dom-deprecated-node-iterator-detach = Calling detach() on a NodeIterator no longer has an effect.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoring get or set of property that has [LenientThis] because the "this" object is incorrect.
+dom-deprecated-window-controllers = הופסק השימוש ב־window.controllers/Controllers. אין להשתמש בו לצורך זיהוי סוכן משתמש.
+dom-deprecated-import-xul-into-content = ייבוא צמתי XUL לתוך מסמך תוכן הופסק. תכונה זו כנראה תוסר בקרוב.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia הוחלפה ב־navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = הופסק השימוש ב־RTCPeerConnection.getLocalStreams/getRemoteStreams. נא להשתמש ב־RTCPeerConnection.getSenders/getReceivers במקום.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = הופסק השימוש ב־ImageBitmapRenderingContext.transferImageBitmap והתכונה תוסר בקרוב. נא להשתמש ב־ImageBitmapRenderingContext.transferFromImageBitmap במקום.
