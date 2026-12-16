@@ -15,6 +15,11 @@ site-permissions-open-blocked-popups =
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Autorizat
+site-permissions-state-allowed-for-session = Autorizar pendent la session
+site-permissions-state-allowed-temporarily = Autorizar temporariament
+site-permissions-state-blocked-temporarily = Blocar temporariament
+site-permissions-state-blocked = Blocat
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
