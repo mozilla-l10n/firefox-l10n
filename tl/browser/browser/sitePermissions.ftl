@@ -16,6 +16,10 @@ site-permissions-open-blocked-popups =
 ## screen space).
 
 site-permissions-state-allowed = Pinayagan
+site-permissions-state-allowed-for-session = Pinapayagan para sa Session
+site-permissions-state-allowed-temporarily = Pinahintulutan Pansamantala
+site-permissions-state-blocked-temporarily = Pansamantalang Hinarang
+site-permissions-state-blocked = Naka-block
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
