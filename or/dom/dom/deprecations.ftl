@@ -32,6 +32,7 @@ dom-deprecated-components = ଏହି ଉପାଦାନର ବସ୍ତୁ ପ�
 dom-deprecated-node-iterator-detach = Calling detach() on a NodeIterator no longer has an effect.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoring get or set of property that has [LenientThis] because the "this" object is incorrect.
+dom-deprecated-import-xul-into-content = ବିଷୟବସ୍ତୁ ଦଲିଲ ମଧ୍ଯକୁ XUL ନୋଡକୁ ଆମଦାନି କରିବା ପୁରୁଣା ହୋଇଛି। ଏହି ବିଶେଷତାକୁ ଅତିଶିଘ୍ର ବାହାର କରିଦିଆଯିବ।
 
 ## Deprecated device sensors.
 
