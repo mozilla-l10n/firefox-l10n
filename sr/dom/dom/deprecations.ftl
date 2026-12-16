@@ -38,6 +38,8 @@ dom-deprecated-mathml-mo-explicit-accent = Постављање атрибута
 dom-deprecated-node-iterator-detach = Позивање detach() на NodeIterator више нема ефеката.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Игноришем get или set особине које има [LenientThis] зато што је "this" објекат неисправан.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia је замењен са navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams су застарели. Користите RTCPeerConnection.getSenders/getReceivers.
 
 ## Deprecated device sensors.
 
