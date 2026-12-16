@@ -564,15 +564,15 @@ smartwindow-tasks-notification-created-body =
 #   $days (Number) - Number of days the monitor ran without a match
 smartwindow-tasks-notification-expired-no-match-body =
     { $days ->
-        [one] Iste carga era automaticamente pausate post { $dies } die sin correspondentia. Tu pote resumer lo quandocunque.
-       *[other] Iste carga era automaticamente pausate post { $dies } dies sin correspondentia. Tu pote resumer lo quandocunque.
+        [one] Iste carga era automaticamente pausate post { $days } die sin correspondentia. Tu pote resumer lo quandocunque.
+       *[other] Iste carga era automaticamente pausate post { $days } dies sin correspondentia. Tu pote resumer lo quandocunque.
     }
 # Variables:
 #   $days (Number) - Number of days the monitor has been running
 smartwindow-tasks-notification-expired-max-age-body =
     { $days ->
-        [one] Iste carga era automaticamente pausate post { $dies } die sin correspondentia. Tu pote resumer lo quandocunque.
-       *[other] Iste carga era automaticamente pausate post { $dies } dies sin correspondentia. Tu pote resumer lo quandocunque.
+        [one] Iste carga era automaticamente pausate post { $days } die sin correspondentia. Tu pote resumer lo quandocunque.
+       *[other] Iste carga era automaticamente pausate post { $days } dies sin correspondentia. Tu pote resumer lo quandocunque.
     }
 smartwindow-tasks-notification-resume = Resumer
 # Desktop notification shown when a task's check could not run at all, for
@@ -765,8 +765,8 @@ smartwindow-tasks-status-paused = Pausate
 #   $count (number) - The maximum number of watch tasks allowed
 smartwindow-tasks-chat-limit-reached =
     { $count ->
-        [one] Tu ha recipite { $count } carga de surveliantia active, que es le limite actual.  Pro crear un nove carga, va a <a data-l10n-name="cargas">re:smartwindowtasks</a> e dele un que tu non plus besonia.
-       *[other] Tu ha recipite { $count } cargas de surveliantia active, que es le limite actual. Pro crear un nove carga, va a <a data-l10n-name="cargas">re:smartwindowtasks</a> e dele un que tu non plus besonia.
+        [one] Tu ha recipite { $count } carga de surveliantia active, que es le limite actual.  Pro crear un nove carga, va a <a data-l10n-name="tasks">about:smartwindowtasks</a> e dele un que tu non plus besonia.
+       *[other] Tu ha recipite { $count } cargas de surveliantia active, que es le limite actual. Pro crear un nove carga, va a <a data-l10n-name="tasks">about:smartwindowtasks</a> e dele un que tu non plus besonia.
     }
 smartwindow-tasks-chat-setup = Que nos crea un carga pro surveliar iste pagina. Quanto plus detalios tu include re lo que tu cerca, tanto melior sera le resultatos.
 # Shown when the user runs the watch command from a page that has no address
@@ -778,7 +778,7 @@ smartwindow-tasks-chat-setup = Que nos crea un carga pro surveliar iste pagina. 
 #     e.g. "/watch".
 smartwindow-tasks-chat-page-not-watchable =
     Io non pote surveliar iste pagina, le surveliantia functiona sur paginas web regular, non sur paginas proprietari de { -brand-short-name }.<br/>
-    Aperi le pagina que tu vole controlate e typa { $commanda } illac.
+    Aperi le pagina que tu vole controlate e typa { $command } illac.
 # Fallback name used for $monitorName when the watched page has no title.
 smartwindow-tasks-chat-default-name = Surveliantia de pagina
 # Task confirmation shown in chat after the user creates a task to watch a page.
@@ -788,13 +788,6 @@ smartwindow-tasks-chat-default-name = Surveliantia de pagina
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time
 smartwindow-tasks-chat-watching-daily = Io controlara { $monitorName } cata die a { DATETIME($time, hour: "numeric", minute: "2-digit") }. Io te avisara quando io trovara contento correspondente a tu carga. Vide o modifica iste carga quandocunque a <a data-l10n-name="tasks">about:smartwindowtasks</a>.
-# Task confirmation shown in chat after the user creates a task to watch a page.
-# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
-# the page address; keep it and the element (with its name) unchanged.
-# Variables:
-#   $monitorName (string) - The name of the page or target being watched
-#   $time (date) - The scheduled check time, on the scheduled day of the week
-smartwindow-tasks-chat-watching-weekly = Io controlara { $monitorName } septimanalmente le { DATETIME($time, hour: "numeric", minute: "2-digit") }. Io te avisara quando io trovara contento correspondente a tu carga. Vide o modifica iste carga quandocunque a <a data-l10n-name="tasks">about:smartwindowtasks</a>.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched

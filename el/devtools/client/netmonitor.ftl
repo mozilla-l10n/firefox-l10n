@@ -57,6 +57,9 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = Αντιγραφή δεδομένων { $method }
     .accesskey = δ
+network-request-list-copy-data-as-text =
+    .label = Αντιγραφή ως κείμενο
+    .accesskey = τ
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =

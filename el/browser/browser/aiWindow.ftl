@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Ανοίξτε σελίδες που
 ai-smart-form-fill-close-review-button =
     .label = Κλείσιμο
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } πηγή
+       *[other] { $count } πηγές
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,6 +444,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Επεξεργασία πηγών
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Επεξεργασία πηγών
+ai-smart-form-fill-saved-addresses-heading = Αποθηκευμένες διευθύνσεις
 ai-smart-form-fill-suggested-tabs-heading = Προτεινόμενες καρτέλες
 ai-smart-form-fill-other-tabs-heading = Άλλες καρτέλες
 # Variables:
@@ -483,3 +491,84 @@ ai-smart-form-fill-error-heading = Δεν προστέθηκαν προτάσε�
 ai-smart-form-fill-error-description = Κάτι πήγε στραβά. Για να δοκιμάσετε ξανά, επιλέξτε ένα πεδίο φόρμας και επιλέξτε «Συμπλήρωση από πηγές».
 ai-smart-form-fill-try-again-button =
     .label = Δοκιμή ξανά
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Εργασίες
+    .tooltiptext = Εργασίες
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Εργασίες
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Νέες αντιστοιχίσεις
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Πρόσφατα
+smartwindow-tasks-panel-create = Δημιουργία εργασίας
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Δημιουργία εργασίας
+smartwindow-tasks-panel-manage = Διαχείριση εργασιών
+
+## AI Tasks
+
+smartwindow-tasks-notification-snooze = Αναβολή
+smartwindow-tasks-notification-dismiss = Απόρριψη
+smartwindow-tasks-notification-resume = Συνέχιση
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Όνομα εργασίας
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Κυριακή
+smartwindow-tasks-form-weekday-monday =
+    .label = Δευτέρα
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Τρίτη
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Τετάρτη
+smartwindow-tasks-form-weekday-thursday =
+    .label = Πέμπτη
+smartwindow-tasks-form-weekday-friday =
+    .label = Παρασκευή
+smartwindow-tasks-form-weekday-saturday =
+    .label = Σάββατο
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Δημιουργία
+smartwindow-tasks-form-cancel-button = Ακύρωση
+smartwindow-tasks-form-save-button = Αποθήκευση αλλαγών
+smartwindow-tasks-delete-button =
+    .aria-label = Διαγραφή εργασίας
+smartwindow-tasks-edit-button = Επεξεργασία
+smartwindow-tasks-pause-button = Παύση
+smartwindow-tasks-resume-button = Συνέχιση
+smartwindow-tasks-check-now-button =
+    .label = Έλεγχος τώρα
+
+## Page Content - Strings displayed on the task alerts page
+
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Εμφάνιση λιγότερων
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-form-add-page =
+    .aria-label = Προσθήκη σελίδας
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Αποτέλεσμα
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-paused = Σε παύση
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-confirm-button = Διαγραφή
