@@ -41,6 +41,13 @@ site-permissions-option-autoplay-block-all =
     .label = Estä ääni ja video
 site-permissions-option-autoplay-allow-all =
     .label = Salli ääni ja video
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Tyhjennä suljettaessa
+site-permissions-option-persist-data-on-shutdown =
+    .label = Säilytä aina sivuston tiedot
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -54,7 +61,12 @@ site-permissions-name-screen = Jaa näyttö
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Valitse kaiuttimet
 site-permissions-name-install = Asenna lisäosia
+site-permissions-name-popup-only = Avaa ponnahdusikkunat
+site-permissions-name-popup-and-framebusting = Ponnahdusikkunat ja kolmannen osapuolen uudelleenohjaukset
+site-permissions-name-framebusting-only = Kolmannen osapuolen uudelleenohjaukset
 site-permissions-name-geo = Käytä sijaintiasi
+site-permissions-name-localhost = Käytä tätä laitetta
+site-permissions-name-local-network = Käytä paikallisverkon laitteita
 site-permissions-name-xr = Käytä virtuaalitodellisuuslaitteita
 site-permissions-name-shortcuts = Korvaa pikanäppäimiä
 site-permissions-name-focus-tab-by-prompt = Siirry tähän välilehteen
@@ -65,5 +77,6 @@ site-permissions-name-persist-data-on-shutdown = Säilytä sivuston tiedot sulje
 site-permissions-name-canvas = Lue kanvaksen sisältöä
 site-permissions-name-midi = Käytä MIDI-laitteita
 site-permissions-name-midi-sysex = Käytä MIDI-laitteita SysEx-tuella
+site-permissions-name-serial = Käytä sarjaportteja
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Avaa sovelluksia
