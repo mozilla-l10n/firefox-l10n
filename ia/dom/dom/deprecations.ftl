@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Le uso de captureEvents() es obsolete. Pro actua
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Le uso de releaseEvents() es obsolete. Pro actualisar tu codice, usa le methodo DOM 2 removeEventListener(). Pro major auxilio { $url }
+dom-deprecated-sync-xml-http-request = Le XMLHttpRequest synchrone sur le argumento principal es obsolete a causa de su effectos detrimental al experientia del usator final. Pro major auxilio { $url }
 dom-deprecated-draw-window = Le uso del methodo drawWindow ex CanvasRenderingContext2D es obsolete. Usa in vice le API pro le extensiones tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Element.setCapture() es obsolete. Usa Element.setPointerCapture() in su loco. Pro saper plus: { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() es obsolete. Usa Element.releasePointerCapture() in su loco. Pro saper plus: { $url }
@@ -78,6 +79,8 @@ dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerN
 dom-deprecated-node-iterator-detach = Appellar detach() sur un NodeIterator non ha plus ulle effecto.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Lectura o definition de proprietates con [LenientThis] ignorate perque le objecto “this” non es correcte.
+dom-deprecated-window-controllers = window.controllers/Controllers es obsolete. Non usar lo pro revelar le agente utilisator (UA).
+dom-deprecated-import-xul-into-content = Le importation de nodos XUL in un documento contente es obsolete. Iste functionalitate pote ser tosto removite.
 dom-deprecated-install-trigger = InstallTrigger es obsolete e essera removite in futuro.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia esseva replaciate per navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams es obsolete. Usar RTCPeerConnection.getSenders/getReceivers in vice.
