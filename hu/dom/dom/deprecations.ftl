@@ -43,6 +43,12 @@ dom-deprecated-lenient-this = A [LenientThis] tartalmú tulajdonság get vagy se
 dom-deprecated-window-controllers = A window.controllers/Controllers elavult. Ne használja felhasználói ügynök észlelésre.
 dom-deprecated-import-xul-into-content = A XUL csomópontok tartalomdokumentumba importálása elavult. Ez a funkcionalitás hamarosan eltávolításra kerülhet.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Az ImageBitmapRenderingContext.transferImageBitmap elavult, és hamarosan eltávolításra kerül. Helyette használja az ImageBitmapRenderingContext.transferFromImageBitmap metódust.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = A CanvasRenderingContext2D használata a createImageBitmap metódusban elavult.
+dom-deprecated-mouse-event-moz-pressure = A MouseEvent.mozPressure elavult. Használja helyette a PointerEvent.pressure tulajdonságot.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = A mozgásérzékelő használata elavult.
+dom-deprecated-orientation-event = A tájolásérzékelő használata elavult.
+dom-deprecated-proximity-event = A közelségérzékelő használata elavult.
+dom-deprecated-ambient-light-event = A környezeti fény érzékelő használata elavult.
