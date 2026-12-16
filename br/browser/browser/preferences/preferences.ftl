@@ -137,6 +137,8 @@ preferences-manage-profiles-button =
     .label = Merañ ar profiloù
 tabs-group-header2 =
     .label = Ivinelloù
+tabs-containers-heading =
+    .label = Endalc’herioù
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab evit mont d'an ivinell implijet da ziwezhañ
     .accesskey = T
@@ -179,6 +181,10 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Leuskel gweredekaet
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Dilemel an endalc’her { $name }?
 containers-remove-alert-title = Lemel an endalc'had kuit?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -536,6 +542,23 @@ search-engine-group =
     .label = Keflusker enklask dre ziouer
 search-default-engine =
     .aria-label = Keflusker enklask dre ziouer
+
+## Containers Section
+
+containers-section-header2 =
+    .heading = Arventennoù an endalc’herioù
+containers-add-button2 =
+    .label = Ouzhpennañ un endalc’her nevez
+    .accesskey = a
+containers-list =
+    .aria-label = Endalc’herioù
+containers-new-tab-check3 =
+    .label = Diuzit un endalc’her evit pep ivinell nevez
+    .accesskey = D
+# The dropdown that picks which container a site opens in.
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-container-select = Endalc’her evit { $site }
 
 ## Account and sync
 

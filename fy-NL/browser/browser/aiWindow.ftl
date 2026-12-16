@@ -557,13 +557,55 @@ smartwindow-tasks-notification-created-body =
         [one] { $site } en { $extraCount } oare side wurdt no folge. Jo ûntfange in melding as dizze as der in oerienkomst is.
        *[other] { $site } en { $extraCount } oare siden wurde no folge. Jo ûntfange in melding as dizze as der in oerienkomst is.
     }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Dizze taak wurdt nei { $days } dei sûnder oerienkomst automatysk pauzearre. Jo kinne dizze op elk winske momint ferfetsje.
+       *[other] Dizze taak wurdt nei { $days } dagen sûnder oerienkomst automatysk pauzearre. Jo kinne dizze op elk winske momint ferfetsje.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Dizze taak wurdt nei { $days } dei automatysk pauzearre. Jo kinne dizze op elk winske momint ferfetsje.
+       *[other] Dizze taak wurdt nei { $days } dagen automatysk pauzearre. Jo kinne dizze op elk winske momint ferfetsje.
+    }
 smartwindow-tasks-notification-resume = Ferfetsje
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Dizze taak koe net útfierd wurde. Kontrolearje dizze.
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
 
 smartwindow-tasks-form-name =
     .label = Taaknamme
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Beskriuw de wiziging wêrop jo lette wolle yn detail.
+    .label = My warskôgje wannear
+    .placeholder =
+        Foarbylden:
+        Nije JBL Tune 670NC-koptelefoans ûnder €50 (net opknapt).
+        Lasagneresept ferskynt op startside fan blog.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Foegje maksimaal { $maxPages } side ta.
+           *[other] Foegje maksimaal { $maxPages } siden ta.
+        }
+    .label = Te folgjen siden
+    .placeholder = https://www.example.com
 smartwindow-tasks-form-frequency-label = Kontrôlefrekwinsje
 smartwindow-tasks-form-time-label = Kontrôletiid
 smartwindow-tasks-form-day-label = Dei
@@ -625,7 +667,11 @@ smartwindow-tasks-form-required-note = * Fereaske
 
 smartwindow-tasks-page-title = Taken
 smartwindow-tasks-page-create-button = Taak oanmeitsje
+smartwindow-tasks-page-description = { -smart-window-brand-name } kin prizen en ynhâld besjen op siden dy’t jo kieze. Jo krije in melding as it in oerienkomst fynt.
+smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name }-taken binne net beskikber yn jo regio
 smartwindow-tasks-page-unavailable-message = Mear ynfo <a data-l10n-name="smart-window-link">oer { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = { -smart-window-brand-name }-taken binne blokkearre yn AI-betsjinningseleminten
+smartwindow-tasks-page-empty-description = Meitsje in taak oan om prizen of ynhâld op siden dy't jo kieze te folgjen. Jo krije in melding as { -smart-window-brand-name } in oerienkomst fynt.
 smartwindow-tasks-page-empty-title = Hâld yn ’e gaten wat telt
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktyf
@@ -664,6 +710,16 @@ smartwindow-tasks-form-error-invalid-url = Fier in jildige URL yn.
 smartwindow-tasks-form-error-duplicate-url = Dizze URL is al tafoege.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = Foegje op syn minst ien side ta om te folgjen.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Jo kinne maksimaal { $maxUrls } side besjen. Smyt dizze fuort om in oare ta te foegjen.
+       *[other] Jo kinne maksimaal { $maxUrls } siden besjen. Smyt der ien fuort om in oare ta te foegjen.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Jo hawwe it maksimaal oantal aktive taken berikt. Pauzearje of smyt in taak fuort om in oare ta te foegjen of te ferfetsjen.
 # Shown next to the "Write it for me" button when no suggestion could be written
 smartwindow-tasks-form-error-suggestion-failed = Kin gjin suggestje skriuwe. Probearje it opnij.
 
@@ -677,6 +733,7 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Resultaat
+smartwindow-tasks-details-history-description = De resultaten toane wat { -smart-window-brand-name } op it momint fan elke kontrôle fûn hat. Iepenje de side om te befêstigjen.
 smartwindow-tasks-details-pages = Te folgjen siden
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = My warskôgje wannear

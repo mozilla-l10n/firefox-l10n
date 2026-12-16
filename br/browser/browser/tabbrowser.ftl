@@ -35,6 +35,11 @@ tabbrowser-close-tabs-button =
             [many] Serriñ { $tabCount } a ivinelloù
            *[other] Serriñ { $tabCount } ivinell
         }
+# Used for the "Add to Group" submenu when opened on a split view.
+# The split view's two tabs are added to the group together.
+tab-context-add-split-view-to-group =
+    .label = Ouzhpennañ an ivinelloù d’ur strollad
+    .accesskey = p
 
 ## Tooltips for tab audio control
 ## Variables:
@@ -284,6 +289,28 @@ tab-context-move-tab-to-new-group =
            *[other] Ouzhpennañ an ivinelloù d’ur strollad nevez
         }
     .accesskey = O
+tab-context-add-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Ouzhpennañ d’ur strollad
+            [one] Ouzhpennañ { $tabCount } ivinell d’ur strollad
+            [two] Ouzhpennañ { $tabCount } ivinell d’ur strollad
+            [few] Ouzhpennañ { $tabCount } ivinell d’ur strollad
+            [many] Ouzhpennañ { $tabCount } ivinell d’ur strollad
+           *[other] Ouzhpennañ { $tabCount } ivinell d’ur strollad
+        }
+    .accesskey = p
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Ouzhpennañ an ivinell d’ur strollad
+            [one] Ouzhpennañ an ivinell d’ur strollad
+            [two] Ouzhpennañ an ivinelloù d’ur strollad
+            [few] Ouzhpennañ an ivinelloù d’ur strollad
+            [many] Ouzhpennañ an ivinelloù d’ur strollad
+           *[other] Ouzhpennañ an ivinelloù d’ur strollad
+        }
+    .accesskey = p
 tab-group-editor-action-new-tab =
     .label = Ivinell nevez er strollad
 tab-group-editor-action-new-window =

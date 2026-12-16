@@ -7,7 +7,7 @@ crashreporter-apology = Lo sentimos
 crashreporter-crashed-and-restore = { -brand-short-name } tuvo un problema y se cerró inesperadamente. Intentaremos restaurar tus pestañas y ventanas cuando se reinicie.
 crashreporter-plea = Ayúdanos a diagnosticar el problema para poder repararlo enviando el reporte de fallos generado.
 crashreporter-information = Esta aplicación se ejecuta después de un fallo para informar del problema a { -vendor-short-name }. No debe ejecutarse directamente.
-crashreporter-error = { -brand-short-name } tuvo un problema y se cerró inesperadamente. Desafortunadamente, el reportero de fallos no puede enviar un informe para este fallo.
+crashreporter-error = { -brand-short-name } tuvo un problema y se cerró inesperadamente. Desafortunadamente, no se puede enviar un informe para este fallo.
 crashreporter-error-details-header = Detalles:
 crashreporter-no-run-message = Esta aplicación se está ejecutando después de un fallo para reportarlo con su creador. No deberías ejecutarlo directamente.
 crashreporter-button-details = Detalles…
@@ -32,9 +32,6 @@ crashreporter-button-close = Cerrar
 crashreporter-crash-identifier = ID del fallo: { $id }
 # $url (String) - the url which the user can use to view the submitted crash report
 crashreporter-crash-details = Puede ver los detalles de este fallo en { $url }.
-
-# Error strings
-
 # $path (String) - the file path
 crashreporter-error-opening-file = No se pudo abrir el archivo ({ $path })
 # $path (String) - the file path

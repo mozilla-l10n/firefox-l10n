@@ -573,3 +573,85 @@ smartwindow-tasks-notification-error-body = Diese Aufgabe konnte nicht ausgefüh
 
 smartwindow-tasks-form-name =
     .label = Name der Aufgabe
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Beschreiben Sie ausführlich die Änderung, auf die Sie achten möchten.
+    .label = Mich benachrichtigen, wenn
+    .placeholder =
+        Beispiele:
+        Neue JBL Tune 970NC-Kopfhörer unter 50 € (nicht überholt).
+        Das Rezept für Lasagne wird auf der Startseite des Blogs angezeigt.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] { $maxPages } Seite hinzufügen.
+           *[other] Bis zu { $maxPages } Seiten hinzufügen.
+        }
+    .label = Zu beobachtende Seiten
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Wie oft soll überprüft werden
+smartwindow-tasks-form-time-label = Prüfzeitpunkt
+smartwindow-tasks-form-day-label = Tag
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Täglich
+smartwindow-tasks-form-schedule-weekly =
+    .label = Wöchentlich
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Sonntag
+smartwindow-tasks-form-weekday-monday =
+    .label = Montag
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Dienstag
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Mittwoch
+smartwindow-tasks-form-weekday-thursday =
+    .label = Donnerstag
+smartwindow-tasks-form-weekday-friday =
+    .label = Freitag
+smartwindow-tasks-form-weekday-saturday =
+    .label = Samstag
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Erstellen
+smartwindow-tasks-form-cancel-button = Abbrechen
+smartwindow-tasks-form-save-button = Änderungen speichern
+smartwindow-tasks-delete-button =
+    .aria-label = Aufgabe löschen
+smartwindow-tasks-edit-button = Bearbeiten
+smartwindow-tasks-pause-button = Pausieren
+smartwindow-tasks-resume-button = Fortfahren
+smartwindow-tasks-check-now-button =
+    .label = Jetzt überprüfen
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Vorschlag erstellen
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Wird erstellt…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Erneut versuchen
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Eine Aufgabe erstellen
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Pflichtfeld
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Aufgaben
+smartwindow-tasks-page-create-button = Aufgabe erstellen

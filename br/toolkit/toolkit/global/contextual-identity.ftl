@@ -32,8 +32,11 @@ user-context-shopping2 =
 user-context-manage-containers =
     .label = Merañ an endalc'herioù
     .accesskey = e
+user-context-add-container2 =
+    .label = Ouzhpennañ un endalc’her nevez
 user-context-manage-containers2 =
     .label = Merañ an endalc'herioù
+user-context-add-container2-panel-item = Ouzhpennañ un endalc’her nevez
 user-context-manage-containers2-panel-item = Merañ an endalc'herioù
 
 ## Container colors, shown as selectable swatches in the container creation/edit dialog.

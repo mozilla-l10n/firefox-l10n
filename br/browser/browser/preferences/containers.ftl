@@ -7,3 +7,12 @@ containers-window-close =
 containers-dialog =
     .buttonlabelaccept = Mat eo
     .buttonaccesskeyaccept = M
+
+## Dialog that binds a website to a container.
+
+containers-site-container-label =
+    .label = Endalc’her
+
+## Container creation panel, anchored to the URL bar.
+
+containers-panel-title = Ouzhpennañ un endalc’her nevez

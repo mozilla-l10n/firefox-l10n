@@ -409,6 +409,7 @@ newtab-widget-wrexhamafc-menu-view = نما
 
 newtab-widget-wrexhamafc-view-matches = بازیا
 newtab-widget-wrexhamafc-view-table = جدول رده‌بندی
+newtab-widget-wrexhamafc-view-fixtures = برنومه بازیا
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = کاقز دیواری یل
 
@@ -417,6 +418,7 @@ newtab-widget-wrexhamafc-menu-wallpapers = کاقز دیواری یل
 
 newtab-spaces-tab-stories = داستانا
 newtab-spaces-tab-widgets = ویجتا
+newtab-spaces-tab-activity = فعالیتا
 
 ## Search box component.
 
@@ -628,6 +630,12 @@ newtab-carousel-previous =
 # Button that goes to the next carousel slide.
 newtab-carousel-next =
     .aria-label = بئڌی
+# Button that pauses autoplay on the carousel.
+newtab-carousel-pause =
+    .aria-label = واڌاشتن پشک خوتکار
+# Button that resumes autoplay on the carousel.
+newtab-carousel-play =
+    .aria-label = ناهاڌن دووارته پا پشک خوتکار
 
 ## Error Fallback Content.
 ## This message and suggested action link are shown in each section of UI that fails to render.
@@ -681,6 +689,11 @@ newtab-custom-widget-search-toggle =
 # and car rentals.
 newtab-custom-widget-travel-toggle =
     .label = سفر
+# Solitaire is a widget on New Tab where you can play solitaire, a card game
+# for one player, also known as patience.
+# Game displays within an iframe with name “Yahoo Solitaire”
+newtab-custom-widget-solitaire-toggle =
+    .label = ی نفره
 newtab-custom-widget-section-title = ویجتا
 newtab-custom-widget-section-toggle =
     .label = ویجتا
@@ -697,6 +710,13 @@ newtab-custom-settings = دؽوۉداری سامووا قلوه
 
 # Title of the browser theme ("Appearance") section in the customize panel.
 newtab-custom-appearance-section-title = شؽوات
+# Button that opens the full browser theme selection view.
+newtab-appearance-more-themes-button =
+    .label = سیل کردن زمینه یل قلوه
+# Title of the full theme selection sub-panel, also used as its back button label.
+newtab-appearance-manage-title = تما { -brand-product-name }
+# Header for the list of the user's already-installed themes in the full theme panel.
+newtab-appearance-your-themes-header = تما ایسا
 # Button that enables an already-installed theme.
 newtab-appearance-enable-theme-button =
     .label = فعال کردن
@@ -737,6 +757,7 @@ newtab-wallpaper-dark-fox-anniversary = رۊوایی ری پیاڌه راو نه
 ## can be a file they uploaded, a Picture of the Day they chose to keep, or a
 ## Firefox wallpaper kept for them when it was retired.
 
+newtab-wallpaper-your-images = شؽوات ایسا
 # Read by screen readers for a saved image that has a name of its own: a kept
 # Picture of the Day, or a Firefox wallpaper kept when it was retired. An image
 # someone added themselves is numbered instead, see the string below.
@@ -1056,6 +1077,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = وا پرداخت کۊنین یا اشتراک داشته بۊین
 newtab-report-content-requires-payment-subscription-learn-more = قلوه دووسته بۊین
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = گوزارش
 newtab-report-cancel = لقو
 newtab-report-submit = فشناڌن
 newtab-toast-thanks-for-reporting =
