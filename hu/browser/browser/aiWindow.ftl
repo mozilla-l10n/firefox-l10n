@@ -504,3 +504,43 @@ smartwindow-tasks-panel-title = Feladatok
 smartwindow-tasks-panel-new-matches = Új találatok
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Legutóbbi
+smartwindow-tasks-panel-empty-title = Töltsön kevesebb időt ellenőrzéssel
+smartwindow-tasks-panel-empty-description = Írja le, milyen változást kellene figyelni a kiválasztott oldalakon. Az { -smart-window-brand-name(case: "lower") } értesíti, ha észleli.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Oldal figyelése
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Találat
+smartwindow-tasks-panel-result-no-match = Nincs találat
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Nem sikerült ellenőrizni
+smartwindow-tasks-panel-create = Feladat létrehozása
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Feladat létrehozása
+    .title = Elérte az aktív feladatok korlátját. Szüneteltesse vagy törölje az egyiket egy másik hozzáadásához.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Feladat létrehozása
+smartwindow-tasks-panel-manage = Feladatok kezelése
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Találat
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] Az { -smart-window-brand-name(case: "lower") } egyezést talált egy általa figyelt oldalon.
+        [one] Az { -smart-window-brand-name(case: "lower") } egyezést talált egy általa figyelt oldalon.
+       *[other] Az { -smart-window-brand-name(case: "lower") } egyezést talált egy általa figyelt oldalakon.
+    }
+smartwindow-tasks-notification-snooze = Szundi
+smartwindow-tasks-notification-dismiss = Eltüntetés
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Figyeli a(z) { $site } oldalt. Ehhez hasonló értesítést fog kapni, ha találat van.

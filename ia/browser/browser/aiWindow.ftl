@@ -552,6 +552,8 @@ smartwindow-tasks-notification-created-single-body = Ora surveliante { $site }. 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
 
+smartwindow-tasks-form-frequency-label = Quanto sovente verificar
+smartwindow-tasks-form-time-label = Intervallo de verification
 smartwindow-tasks-form-day-label = Die
 
 ## Day labels for dropdown list for weekly scheduling
