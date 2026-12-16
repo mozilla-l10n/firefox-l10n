@@ -10,11 +10,15 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (ناشناخته)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = مشاهدهٔ منبع در اشکال‌زدا ← { $url }
+frame-view-source-in-style-editor = مشاهدهٔ منبع در ویرایشگر سبک ← { $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -85,3 +89,6 @@ source-search-key = CmdOrCtrl+F
 
 ## Split view
 
+# Accessible label of the bar separating the two panels of a split view. It can
+# be moved with the arrow keys to give more room to either panel.
+splitter-label = تغییر اندازهٔ قاب‌ها
