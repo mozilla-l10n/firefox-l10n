@@ -47,6 +47,7 @@ site-permissions-option-autoplay-allow-all =
 
 site-permissions-name-autoplay = Otomatik oynatma
 site-permissions-name-cookie = Çerez bırakabilir
+site-permissions-name-desktop-notification = Bildirim gönderebilir
 site-permissions-name-camera = Kamerayı kullanabilir
 site-permissions-name-microphone = Mikrofonu kullanabilir
 site-permissions-name-screen = Ekranı paylaşabilir
