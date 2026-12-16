@@ -32,6 +32,9 @@ dom-deprecated-components = اجزا آبجیکٹ فرسودہ ہے۔ یے جل�
 dom-deprecated-node-iterator-detach = detach() کو  NodeIterator پر بولانے کا اب کوئی  اثر نہیں ہے.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = حاصل یا ہے کہ [ادار یہ] کیونکہ جائیداد کا سیٹ نظر انداز کرتے ہوئے "یہ" اعتراض غلط ہے.
+dom-deprecated-import-xul-into-content = XUL نوڈس کو دستاویزی مواد میں درامد کرنا فرسودہ پے۔اس فعالیت کو جلد ختم کیا جا سکتاہے.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia کو navigator.mediaDevices.getUserMedia سے بدل دیا گیا ہیں۔
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams / getRemoteStreams فرسودہ کر رہے ہیں. بجائے RTCPeerConnection.getSenders / getReceivers استعمال کریں.
 dom-deprecated-add-search-provider = AddSearchProvider فرسودہ  ہے۔
 
 ## Deprecated device sensors.
