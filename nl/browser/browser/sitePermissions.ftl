@@ -51,7 +51,11 @@ site-permissions-name-desktop-notification = Notificaties verzenden
 site-permissions-name-camera = Camera gebruiken
 site-permissions-name-microphone = Microfoon gebruiken
 site-permissions-name-screen = Scherm delen
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Luidsprekers selecteren
+site-permissions-name-install = Add-ons installeren
 site-permissions-name-geo = Uw locatie benaderen
+site-permissions-name-xr = Virtual-reality-apparaten benaderen
 site-permissions-name-shortcuts = Sneltoetsen vervangen
 site-permissions-name-focus-tab-by-prompt = Wisselen naar dit tabblad
 site-permissions-name-persistent-storage = Gegevens in permanente opslag bewaren
@@ -61,3 +65,5 @@ site-permissions-name-persist-data-on-shutdown = Websitegegevens behouden bij sl
 site-permissions-name-canvas = Canvas-gegevens ophalen
 site-permissions-name-midi = MIDI-apparaten benaderen
 site-permissions-name-midi-sysex = MIDI-apparaten met SysEx-ondersteuning benaderen
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Toepassingen openen
