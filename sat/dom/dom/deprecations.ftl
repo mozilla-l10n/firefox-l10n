@@ -14,9 +14,18 @@ dom-deprecated-capture-events = captureEvents() ᱨᱮᱭᱟᱜ ᱵᱮᱵᱷᱟ�
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() ᱨᱮᱭᱟᱜ ᱵᱮᱵᱷᱟᱨ ᱫᱚ ᱵᱚᱸᱫ ᱠᱟᱱᱟ ᱾ ᱟᱢᱟᱜ ᱠᱳᱰ ᱞᱟᱦᱟ ᱦᱚᱪᱚ ᱞᱟᱹᱜᱤᱫ, DOM removeEventListener() ᱱᱤᱭᱚᱢ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱾ ᱰᱷᱮᱨ ᱜᱚᱲᱚ ᱧᱟᱢ ᱞᱟᱹᱜᱤᱫ { $url } ᱧᱮᱞ ᱢᱮ
 dom-deprecated-draw-window = CanvasRenderingContext2D ᱠᱷᱚᱱ drawWindow ᱢᱮᱛᱷᱚᱰ ᱵᱮᱵᱷᱟᱨ ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾  tabs.captureTab ᱮᱠᱥᱴᱮᱱᱥᱚᱱ API ᱵᱮᱵᱷᱟᱨ ᱢᱮ { $url }
+dom-deprecated-element-set-capture = Element.setCapture() ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾ Element.setPointerCapture() ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱚᱱᱟ ᱵᱚᱫᱚᱞ ᱛᱮ ᱾ ᱡᱟᱹᱥᱛᱤ ᱜᱚᱲᱚ ᱧᱟᱢ ᱞᱟᱹᱜᱤᱫ { $url } ᱯᱟᱧᱡᱟᱭ ᱢᱮ
+dom-deprecated-element-release-capture = Element.releaseCapture() ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾ Element.releasePointerCapture() ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱚᱱᱟ ᱵᱚᱫᱚᱞ ᱛᱮ ᱾ ᱡᱟᱹᱥᱛᱤ ᱜᱚᱲᱚ ᱧᱟᱢ ᱞᱟᱹᱜᱤᱫ { $url } ᱯᱟᱧᱡᱟᱭ ᱢᱮ
+dom-deprecated-document-release-capture = Document.releaseCapture() ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾ Element.releasePointerCapture() ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱚᱱᱟ ᱵᱚᱫᱚᱞ ᱛᱮ ᱾ ᱡᱟᱹᱥᱛᱤ ᱜᱚᱲᱚ ᱧᱟᱢ ᱞᱟᱹᱜᱤᱫ { $url } ᱯᱟᱧᱡᱟᱭ ᱢᱮ
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = MathML ᱡᱤᱞᱤᱧ ᱮᱞ “{ $value }” ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱟᱨ ᱱᱚᱶᱟ ᱫᱚ ᱵᱷᱚᱵᱤᱥᱚᱛ ᱨᱮ ᱚᱪᱚᱜᱚᱜᱼᱟ ᱾
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = MathML ᱨᱮ ᱱᱟᱹᱢᱩᱱᱟ “mathvariant='{ $value }'” ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱟᱨ ᱱᱚᱶᱟ ᱫᱚ ᱵᱷᱚᱵᱤᱥᱚᱛ ᱨᱮ ᱚᱪᱚᱜᱚᱜᱼᱟ ᱾
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -38,6 +47,7 @@ dom-deprecated-node-iterator-detach = NodeIterator ᱨᱮ Calling detach() ᱯ�
 dom-deprecated-lenient-this = ᱜᱩᱱ ᱨᱮᱭᱟᱜ ᱟᱨ ᱵᱟᱝ ᱥᱟᱡᱟᱣ ᱟᱲᱟᱝ ᱠᱟᱜ ᱢᱮ ᱚᱠᱟ ᱨᱮ [LenientThis] ᱢᱮᱱᱟᱜᱼᱟ ᱪᱮᱫᱟᱜ ᱡᱮ “ᱱᱚᱶᱟ” ᱡᱤᱱᱤᱥ ᱫᱚ ᱵᱟᱝ ᱴᱷᱤᱠ ᱟ ᱾
 dom-deprecated-window-controllers = window.controllers/Controllers ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾UA ᱪᱤᱱᱦᱟᱹᱯ ᱨᱮ ᱟᱞᱚᱢ ᱵᱮᱵᱷᱟᱨ ᱟ ᱾
 dom-deprecated-import-xul-into-content = ᱢᱤᱫ ᱵᱤᱥᱚᱭ ᱫᱚᱞᱤᱞ ᱨᱮ XUL ᱜᱟᱸᱴᱷ ᱠᱚ ᱟᱹᱜᱩ ᱵᱤᱨᱩᱫᱼᱟ ᱾ ᱱᱚᱶᱟ ᱠᱟᱹᱢᱤᱭᱟᱜ ᱫᱚ ᱞᱚᱜᱚᱱ ᱛᱮ ᱚᱪᱚᱜ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾
+dom-deprecated-install-trigger = InstallTrigger ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱟᱨ ᱵᱷᱚᱵᱤᱥᱚᱛ ᱨᱮ ᱚᱪᱚᱜᱚᱜᱼᱟ ᱾
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ᱫᱚ navigator.mediaDevices.getUserMedia ᱛᱮ ᱵᱚᱫᱚᱞ ᱮᱱᱟ
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams ᱠᱚᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾RTCPeerConnection.getSenders/getReceivers ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱵᱟᱝᱠᱷᱟᱱ ᱾
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = createImageBitmap ᱨᱮ CanvasRenderingContext2D ᱨᱮᱭᱟᱜ ᱵᱮᱵᱷᱟᱨ ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾
@@ -49,6 +59,8 @@ dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure ᱫᱚ ᱵᱤ�
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSourceᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾ PointerEvent.pointerType ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱵᱟᱝᱠᱷᱟᱱ ᱾
 dom-deprecated-init-mouse-event = initMouseEvent() ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾ MouseEvent() ᱠᱚᱱᱥᱴᱨᱚᱠᱴᱚᱨ ᱚᱱᱟ ᱵᱚᱫᱚᱞᱛᱮ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱾
 dom-deprecated-init-ns-mouse-event = initNSMouseEvent() ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾ MouseEvent() ᱠᱚᱱᱥᱴᱨᱚᱠᱴᱚᱨ ᱚᱱᱟ ᱵᱚᱫᱚᱞᱛᱮ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱾
+dom-deprecated-form-submission-untrusted-event = ᱵᱤᱱ ᱵᱷᱚᱨᱥᱟ ᱯᱟᱨᱥᱟᱞ ᱠᱟᱹᱢᱤᱦᱚᱨᱟ ᱛᱮ ᱯᱷᱚᱨᱢ ᱯᱟᱨᱥᱟᱞ ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱟᱨ ᱱᱚᱶᱟ ᱫᱚ ᱵᱷᱚᱵᱤᱥᱚᱛ ᱨᱮ ᱚᱪᱚᱜᱚᱜᱼᱟ ᱾
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾ OffscreenCanvas.convertToBlob() ᱵᱟᱝᱠᱷᱟᱱ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱾
 
 ## Deprecated device sensors.
 
