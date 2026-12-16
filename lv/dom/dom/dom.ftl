@@ -35,3 +35,30 @@ dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> atsauces ķēde, ka
 
 dom-connection-failure = Savienojums tika atteikts, mēģinot sazināties ar { $url }.
 dom-connection-interrupted = Savienojums ar { $url } negaidīti pārtrūka. Daļa datu, iespējams, tika pārraidīti.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Pilnekrāna pieprasījums tika noraidīts, jo pilnekrāna API ir deaktivēts lietotāja iestatījumos.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Pilnekrāna režīma pieprasījums tika noraidīts, jo elements atrodas dokumenta attēla attēlā logā.
+dom-fullscreen-denied-hidden = Pilnekrāna pieprasījums tika noraidīts, jo dokuments vairs nav pieejams.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Pilnekrāna režīma pieprasījums tika noraidīts, jo pieprasītais elements ir <dialog> elements.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Pilnekrāna pieprasījums tika noraidīts, jo vismaz vienas dokumenta elements nav iframe vai tam nav uzstādīts "allowfullscreen" atribūts.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Pilnekrāna pieprasījums tika noraidīts, jo Element.requestFullScreen() izsaukums nenotika no īsas darbības lietotāja veidota notikumu apstrādātāja.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Pilnekrāna režīma pieprasījums tika noraidīts, jo Element.requestFullscreen() tika izsaukts no peles notikumu apstrādātāja iekšienes, ko neaktivizēja peles kreisā poga.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Pilnekrāna pieprasījums tika noraidīts, jo izsaucošais elements nav <svg>, <math>, vai HTML elements.
+dom-fullscreen-denied-not-in-document = Pilnekrāna pieprasījums tika noraidīts, jo izsaucošais elements vairs neatrodas savā dokumentā.
+dom-fullscreen-denied-moved-document = Pilnekrāna pieprasījums tika noraidīts, jo izsaucošais elements ir pārvietojis dokumentu.
+dom-fullscreen-denied-lost-window = Pilnekrāna pieprasījums tika noraidīts, jo mums vairs nav loga.
+dom-fullscreen-denied-popover-open = Pilnekrāna režīma pieprasījums tika noraidīts, jo elements jau ir atvērts kā uznirstošais logs.
+dom-fullscreen-denied-subdocument-fullscreen = Pilnekrāna pieprasījums tika noraidīts, jo dokumenta apakšdokuments jau atrodas pilnekrāna režīmā.
+dom-fullscreen-denied-not-focused-tab = Pilnekrāna pieprasījums tika noraidīts, jo elements neatrodas šobrīd redzamajā cilnē.
+dom-fullscreen-denied-permissions-policy = Pilnekrāna pieprasījums tika noraidīts atļauju pamatnostādņu direktīvu dēļ.
+dom-fullscreen-exit-window-focus = Iziets no pilnekrāna režīma, jo bija fokusēts logs.
+dom-fullscreen-element-removed = Pilnekrāns tika aizvērts, jo no dokumenta tika noņemts pilnekrāna elements.
