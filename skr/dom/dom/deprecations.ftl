@@ -46,6 +46,7 @@ dom-deprecated-install-trigger = InstallTrigger فرسودہ ہے تے اینک�
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap فرسودہ ہے تے ستت ای ہٹا ݙتا ویسے۔ ایندے بجائے ImageBitmapRenderingContext.transferFromImageBitmap استعمال کرو۔
 dom-deprecated-window-full-screen = Window.fullScreen ایٹریبیوٹ فرسودہ ہے تے مستقبل وچ ہٹا ݙتا ویسی۔
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() فرسودہ ہے۔ ایندے بجائے OffscreenCanvas.convertToBlob() استعمال کرو۔
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll فرسودہ ہِے کیوں جو اِیہ سلیکشن اے پی آئی کنوں فعالیت کوں نقل کرین٘دا ہِے۔
 
 ## Deprecated device sensors.
 
