@@ -13,6 +13,7 @@ dom-deprecated-capture-events = captureEvents() の使用は推奨されませ�
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() の使用は推奨されません。DOM 2 の removeEventListener() メソッドを使用するコードに書き換えてください。詳しくは { $url } を参照してください。
+dom-deprecated-sync-xml-http-request = ユーザー体験に対して好ましくない影響があるため、メインスレッドでの同期 XMLHttpRequest は推奨されません。詳しくは { $url } を参照してください。
 dom-deprecated-draw-window = CanvasRenderingContext2D からの drawWindow メソッドの使用は推奨されません。代わりに tabs.captureTab 拡張 API を使用してください。詳しくは { $url } を参照してください。
 dom-deprecated-element-set-capture = Element.setCapture() は推奨されません。代わりに Element.setPointerCapture() を使用してください。詳しくは { $url } を参照してください。
 dom-deprecated-element-release-capture = Element.releaseCapture() は推奨されません。代わりに Element.releasePointerCapture() を使用してください。詳しくは { $url } を参照してください。
