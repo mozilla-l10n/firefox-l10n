@@ -40,3 +40,25 @@ dom-connection-interrupted = A kapcsolat a(z) { $url } kiszolgálóhoz váratlan
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = A teljes képernyő kérése megtagadva, mert a felhasználói beállításokban a teljes képernyős API le van tiltva.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = A teljes képernyő kérése megtagadva, mert az elem kép a képben módú ablakban van.
+dom-fullscreen-denied-hidden = A teljes képernyő kérése megtagadva, mert a dokumentum már nem látható.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = A teljes képernyő kérése elutasításra került, mert a kért elem egy <dialog> elem.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = A teljes képernyő kérése megtagadva, mert a dokumentumot tartalmazó elemek legalább egyike nem iframe vagy nem rendelkezik az „allowfullscreen” attribútummal.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = A teljes képernyő kérése megtagadva, mert az Element.requestFullscreen() nem egy rövid ideig futó, felhasználó által generált eseménykezelőből lett hívva.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = A teljes képernyő kérése megtagadva, mert az Element.requestFullscreen() egy olyan eseménykezelőből lett hívva, melyet nem a bal egérgomb indított el.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = A teljes képernyő kérése megtagadva, mert a kérő elem nem <svg>, <math> vagy HTML elem.
+dom-fullscreen-denied-not-in-document = A teljes képernyő kérése megtagadva, mert a kérő elem már nincs a dokumentumában.
+dom-fullscreen-denied-moved-document = A teljes képernyő kérése megtagadva, mert a kérő elem dokumentumot váltott.
+dom-fullscreen-denied-lost-window = A teljes képernyő kérése megtagadva, mert már nincs ablak.
+dom-fullscreen-denied-popover-open = A teljes képernyő kérése megtagadva, mert az elem már nyitva van felugró ablakként.
+dom-fullscreen-denied-subdocument-fullscreen = A teljes képernyő kérése megtagadva, mert a teljes képernyőt kérő dokumentum egy részdokumentuma már teljes képernyős.
+dom-fullscreen-denied-not-focused-tab = A teljes képernyő kérése megtagadva, mert a kérő elem nem a fókuszban lévő lapon van.
+dom-fullscreen-denied-permissions-policy = A teljes képernyő kérése az engedélyházirend-direktívák miatt elutasítva.
+dom-fullscreen-exit-window-focus = Kilépés a teljes képernyőből, mert egy ablak került fókuszba.
+dom-fullscreen-element-removed = Kilépés a teljes képernyőből, mert a teljes képernyős elem el lett távolítva a dokumentumból.
