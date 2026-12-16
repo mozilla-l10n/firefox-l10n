@@ -486,3 +486,35 @@ smartwindow-tasks-panel-title = משימות
 smartwindow-tasks-panel-new-matches = התאמות חדשות
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = אחרונים
+smartwindow-tasks-panel-empty-title = להשקיע פחות זמן בבדיקה
+smartwindow-tasks-panel-empty-description = יש לתאר שינוי שיש לשים לב אליו בדפים נבחרים. { -smart-window-brand-name } יודיע לך כאשר הוא ימצא אותו.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = מעקב אחר דף זה
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = התאמה
+smartwindow-tasks-panel-result-no-match = אין התאמה
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = לא ניתן היה לבדוק
+smartwindow-tasks-panel-create = יצירת משימה
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = יצירת משימה
+    .title = הגעת למגבלת המשימות הפעילות. יש להשהות או למחוק אחת כדי להוסיף משימה נוספת.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = יצירת משימה
+smartwindow-tasks-panel-manage = ניהול משימות
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = נמצאה התאמה
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] ‏{ -smart-window-brand-name } מצא התאמה בדף שנמצא במעקב.
+       *[other] ‏{ -smart-window-brand-name } מצא התאמה בדפים שנמצאים במעקב.
+    }

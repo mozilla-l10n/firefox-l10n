@@ -437,6 +437,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Modificar fontes
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Modificar fontes
+ai-smart-form-fill-saved-addresses-heading = Adresses salvate
 ai-smart-form-fill-suggested-tabs-heading = Schedas suggerite
 ai-smart-form-fill-other-tabs-heading = Altere schedas
 # Variables:
@@ -483,3 +484,77 @@ ai-smart-form-fill-error-heading = Le suggestiones non era addite
 ai-smart-form-fill-error-description = Alco errate eveniva. Pro retentar, selige un campo del formulario e elige Plenar ab le fontes.
 ai-smart-form-fill-try-again-button =
     .label = Retentar
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-day-label = Die
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Dominica
+smartwindow-tasks-form-weekday-monday =
+    .label = Lunedi
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Martedi
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Mercuridi
+smartwindow-tasks-form-weekday-thursday =
+    .label = Jovedi
+smartwindow-tasks-form-weekday-friday =
+    .label = Venerdi
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sabbato
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Crear
+smartwindow-tasks-form-cancel-button = Cancellar
+smartwindow-tasks-form-save-button = Salvar le cambiamentos
+smartwindow-tasks-edit-button = Modificar
+smartwindow-tasks-pause-button = Pausar
+smartwindow-tasks-check-now-button =
+    .label = Controlar ora
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Retentar
+
+## Page Content - Strings displayed on the task alerts page
+
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Pausate
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } de { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Monstrar { $count } plus
+       *[other] Monstrar { $count } plus
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Monstrar minus
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Insere un URL valide.
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-paused = Pausate
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-confirm-button = Deler
