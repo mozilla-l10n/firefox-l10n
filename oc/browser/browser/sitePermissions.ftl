@@ -10,3 +10,21 @@ site-permissions-open-blocked-popups =
         [one] Dobrir { $count } fenèstra sorgissenta blocada…
        *[other] Dobrir { $count } fenèstras sorgissentas blocadas…
     }
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-camera = Utilizar la camèra
+site-permissions-name-microphone = Utilizar lo microfòn
+site-permissions-name-screen = Partejar l'ecran
+site-permissions-name-geo = Accedir a vòstra posicion
+site-permissions-name-xr = Accedir als periferics de realitat virtuala
