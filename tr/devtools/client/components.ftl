@@ -15,6 +15,8 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = Kaynağı hata ayıklayıcıda gör → { $url }
+frame-view-source-in-style-editor = Kaynağı stil editöründe görüntüle → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
