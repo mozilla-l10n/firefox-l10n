@@ -28,6 +28,12 @@ dom-deprecated-mathml-mo-explicit-accent = Nastavenie atribútu accent na elemen
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = Hodnota dĺžky MathML “{ $value }” je zastaraná a v budúcnosti bude odstránená.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = Používanie “mathvariant='{ $value }'” na prvkoch MathML je zastarané a v budúcnosti bude odstránené.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -54,7 +60,12 @@ dom-deprecated-moz-fullscreen-change = Použitie onmozfullscreenchange je zastar
 dom-deprecated-moz-fullscreen-error = Použitie onmozfullscreenerror je zastarané.
 dom-deprecated-add-search-provider = Použitie AddSearchProvider je zastarané.
 dom-deprecated-mouse-event-moz-pressure = Udalosť MouseEvent.mozPressure je zastaraná. Namiesto toho použite PointerEvent.pressure.
+dom-deprecated-mouse-event-moz-input-source = Udalosť MouseEvent.mozInputSource je zastaraná. Namiesto nej použite PointerEvent.pointerType.
+dom-deprecated-init-mouse-event = Metóda initMouseEvent() je zastaraná. Namiesto nej použite konštruktor MouseEvent().
+dom-deprecated-init-ns-mouse-event = Metóda initNSMouseEvent() je zastaraná. Namiesto nej použite konštruktor MouseEvent().
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() je zastarané. Namiesto toho použite OffscreenCanvas.convertToBlob().
+dom-deprecated-svg-deselect-all = Metóda SVGSVGElement.deselectAll je zastaraná, pretože duplikuje funkčnosť z rozhrania Selection API.
+dom-deprecated-idb-object-store-create-index-locale = Možnosť ‘locale’ je pre IDBObjectStore.createIndex() zastaraná.
 
 ## Deprecated device sensors.
 
