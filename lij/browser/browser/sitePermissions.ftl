@@ -20,14 +20,26 @@ site-permissions-unblock-redirect = Sblòcca redireçioin de terse parte…
 site-permissions-state-allowed = Permisso
 site-permissions-state-allowed-for-session = Permisso pe-a Sescion
 site-permissions-state-allowed-temporarily = Permisso temporaneamente
+site-permissions-state-blocked-temporarily = Blocòu temporaneamente
+site-permissions-state-blocked = Blocòu
+site-permissions-state-always-ask = Domanda de longo
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Domanda de longo
+site-permissions-option-allow =
+    .label = Permetti
+site-permissions-option-allow-for-session =
+    .label = Permetti pe-a sescion
+site-permissions-option-block =
+    .label = Blòcca
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-cookie = Inpostâ cookie
 site-permissions-name-desktop-notification = Manda notifiche
 site-permissions-name-camera = Deuviâ a fòtocamera
 site-permissions-name-microphone = Deuviâ o micròfono
