@@ -17,6 +17,14 @@
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $commonName }'s { $caName } ID
+pipnss-p12-default-nickname = આયાત થયેલ પ્રમાણપત્ર
+pipnss-cert-no-email-address = (કોઈ ઈમેલ સરનામું નથી)
+pipnss-cert-org-unknown = (અજ્ઞાત)
+pipnss-cert-not-stored = (સંગ્રહાયયેલ નથી)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = આ પ્રમાણપત્ર એ પ્રમાણપત્ર સત્તા તરીકે પહેલાથી જ સ્થાપિત થયેલ છે.
+pipnss-not-a-ca-cert = આ પ્રમાણપત્ર સત્તા પ્રમાણપત્ર નથી, તેથી તે પ્રમાણપત્ર સત્તા યાદીમાં આયાત કરી શકાતું નથી.
+pipnss-user-cert-ignored-no-private-key = આ વ્યક્તિગત પ્રમાણપત્ર સ્થાપિત કરી શકાશે નહિં કારણ કે તમે ખાનગી કીની માલિકીના નથી કે જે જ્યારે પ્રમાણપત્રની અરજી થઈ હતી ત્યારે બનાવાયું હતું.
+pipnss-user-cert-imported = તમારું વ્યક્તિગત પ્રમાણપત્ર સ્થાપિત થઈ ગયેલ છે. તમારે આ પ્રમાણપત્રની બેકઅપ નકલ રાખવી જોઈએ.
