@@ -40,6 +40,10 @@ dom-deprecated-import-xul-into-content = Mengimport nod XUL kepada kandungan dok
 dom-deprecated-navigator-get-user-media = pengemudi. mozGetUserMedia telah diganti oleh pengemudi. mediaDevicesmediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams tidak sesuai. Sebaliknya, gunakan RTCPeerConnection.getSenders/getReceivers.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap tidak sesuai dan akan dialih keluar. Guna ImageBitmapRenderingContext.transferFromImageBitmap.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Penggunaan CanvasRenderingContext2D dalam createImageBitmap tidak lagi sesuai.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() tidak dapat digunakan.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange tidak dapat digunakan.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror tidak dapat digunakan.
 
 ## Deprecated device sensors.
 
