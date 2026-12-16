@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Póśěgowy rjeśazk wobznamjenja <{ $
 
 dom-connection-failure = Pśi wopyśe se z { $url } do zwiska stajiś, jo se zwisk wótpokazał.
 dom-connection-interrupted = Zwisk z { $url } jo se napśisko pśetergnuł. Někotare daty su se snaź pśenjasli.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž API połneje wobrazowki jo se pśez wužywaŕske nastajenje znjemóžnił.
