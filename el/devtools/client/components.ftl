@@ -15,6 +15,7 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = Προβολή πηγαίου κώδικα στον Έλεγχο σφαλμάτων → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -23,13 +24,26 @@ notification-box-close-button-tooltip = Κλείσιμο μηνύματος
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = Ο πίνακας «{ $panel }» κατέρρευσε.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Υποβολή αναφοράς σφάλματος
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Κλείστε και ανοίξτε ξανά την εργαλειοθήκη για να διαγράψετε αυτό το σφάλμα.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Χρήση κανονικής έκφρασης
+search-modifier-case-sensitive = Συμφωνία πεζών-κεφαλαίων
+search-modifier-whole-word = Αντιστοιχία ολόκληρης λέξης
 
 ## Filter box, used in several panels.
 
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Απαλοιφή εισόδου φίλτρου
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
