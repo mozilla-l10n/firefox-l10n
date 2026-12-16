@@ -489,3 +489,50 @@ smartwindow-tasks-panel-create-at-limit = Emoheñói tembiaporã
 # Panel title while the user is filling in the create form
 smartwindow-tasks-panel-create-title = Emoheñói tembiaporã
 smartwindow-tasks-panel-manage = Eñangareko tembiaporã
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Juehegua juhupyre
+smartwindow-tasks-notification-snooze = Embohasa
+smartwindow-tasks-notification-dismiss = Emboyke
+smartwindow-tasks-notification-resume = Ku’ejey
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Ko tembiaporã ndaikatúi emboguata. Ikatúpa ehechajey.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Tembiaporã réra
+smartwindow-tasks-form-frequency-label = Araka’épa ehechajeýta
+smartwindow-tasks-form-time-label = Ehechajeyma’arã
+smartwindow-tasks-form-day-label = Ára
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Peteĩ aragua
+smartwindow-tasks-form-schedule-weekly =
+    .label = Arapokõindygua
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Arateĩ
+smartwindow-tasks-form-weekday-monday =
+    .label = Arakõi
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Araapy
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Ararundy
+smartwindow-tasks-form-weekday-thursday =
+    .label = Arapo
+smartwindow-tasks-form-weekday-friday =
+    .label = Arapoteĩ
+smartwindow-tasks-form-weekday-saturday =
+    .label = Arapokõi
