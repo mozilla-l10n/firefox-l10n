@@ -15,6 +15,8 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = Titz'et b'itz'ib' pa chojmirisanel  → { $url }
+frame-view-source-in-style-editor = Titz'et xe'el pa ri Runuk'unel B'anikil → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -23,10 +25,18 @@ notification-box-close-button-tooltip = Titz'apïx re rutzijol taqoj re'
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = Xtane' rusamaj ri pas { $panel }.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Ruyakb'al Kitzijol Sachoj
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Titz'apïx chuqa' tajaqa' chik ri rukajtz'ik samajib'äl richin niyuj re sachoj.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-case-sensitive = Na'onel chi ke taq nimatz'ib'
 
 ## Filter box, used in several panels.
 
