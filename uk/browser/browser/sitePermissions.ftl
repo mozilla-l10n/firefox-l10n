@@ -13,3 +13,30 @@ site-permissions-open-blocked-popups =
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = Розблокувати стороннє переспрямування…
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = Дозволено
+site-permissions-state-allowed-for-session = Дозволено на сеанс
+site-permissions-state-allowed-temporarily = Дозволено тимчасово
+site-permissions-state-blocked-temporarily = Заблоковано тимчасово
+site-permissions-state-blocked = Заблоковано
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Вибір пристрою виведення звуку
+site-permissions-name-install = Встановлення додатків
+site-permissions-name-xr = Доступ до пристроїв віртуальної реальності
+site-permissions-name-shortcuts = Перевизначення комбінацій клавіш
+site-permissions-name-focus-tab-by-prompt = Перемикання на цю вкладку
+site-permissions-name-persistent-storage = Зберігання даних у постійному сховищі
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Відкриття програм
