@@ -14,6 +14,10 @@ dom-deprecated-capture-events = Use of captureEvents() is deprecated. To upgrade
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }
 dom-deprecated-sync-xml-http-request = Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user’s experience. For more help { $url }
+dom-deprecated-draw-window = Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }
+dom-deprecated-element-set-capture = Element.setCapture() is deprecated. Use Element.setPointerCapture() instead. For more help { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() is deprecated. Use IDBObjectStore.getAll() instead.
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -24,6 +28,12 @@ dom-deprecated-mathml-mo-explicit-accent = Setting the accent attribute on mo el
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = MathML length value “{ $value }” is deprecated and will be removed at a future date.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” on MathML elements is deprecated and will be removed at a future date.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -42,7 +52,19 @@ dom-deprecated-node-iterator-detach = Calling detach() on a NodeIterator no long
 dom-deprecated-lenient-this = Ignoring get or set of property that has [LenientThis] because the "this" object is incorrect.
 dom-deprecated-window-controllers = window.controllers/Controllers is deprecated. Do not use it for UA detection.
 dom-deprecated-import-xul-into-content = Importing XUL nodes into a content document is deprecated. This functionality may be removed soon.
+dom-deprecated-install-trigger = InstallTrigger is deprecated and will be removed in the future.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap is deprecated and will be removed soon. Use ImageBitmapRenderingContext.transferFromImageBitmap instead.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() is deprecated.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange is deprecated.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror is deprecated.
+dom-deprecated-add-search-provider = AddSearchProvider is deprecated.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure is deprecated. Use PointerEvent.pressure instead.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource is deprecated. Use PointerEvent.pointerType instead.
+dom-deprecated-init-mouse-event = initMouseEvent() is deprecated. Use the MouseEvent() constructor instead.
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() is deprecated. Use the MouseEvent() constructor instead.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() is deprecated. Use OffscreenCanvas.convertToBlob() instead.
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll is deprecated as it duplicates functionality from the Selection API.
+dom-deprecated-idb-object-store-create-index-locale = The ‘locale’ option for IDBObjectStore.createIndex() is deprecated.
 
 ## Deprecated device sensors.
 
