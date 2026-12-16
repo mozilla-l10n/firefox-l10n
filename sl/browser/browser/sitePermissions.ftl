@@ -19,6 +19,11 @@ site-permissions-unblock-redirect = Odblokiraj preusmeritev tretje strani ...
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Dovoljeno
+site-permissions-state-allowed-for-session = Dovoljeno za to sejo
+site-permissions-state-allowed-temporarily = Začasno dovoljeno
+site-permissions-state-blocked-temporarily = Začasno zavrnjeno
+site-permissions-state-blocked = Zavrnjeno
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -29,3 +34,13 @@ site-permissions-unblock-redirect = Odblokiraj preusmeritev tretje strani ...
 
 site-permissions-name-cookie = Nastavi piškotke
 site-permissions-name-screen = Deli zaslon
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Izberite zvočnike
+site-permissions-name-install = Namesti dodatke
+site-permissions-name-focus-tab-by-prompt = Preklopi na ta zavihek
+site-permissions-name-persistent-storage = Shrani podatke v trajno shrambo
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Ob zapiranju obdrži podatke strani
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Odpri programe
