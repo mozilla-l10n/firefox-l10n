@@ -22,10 +22,19 @@ site-permissions-state-allowed-for-session = Permess per questa sesida
 site-permissions-state-allowed-temporarily = Permess temporarmain
 site-permissions-state-blocked-temporarily = Bloccà temporarmain
 site-permissions-state-blocked = Bloccà
+site-permissions-state-always-ask = Adina dumandar
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Adina dumandar
+site-permissions-option-allow =
+    .label = Permetter
+site-permissions-option-allow-for-session =
+    .label = Permetter per questa sesida
+site-permissions-option-block =
+    .label = Bloccar
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -35,6 +44,7 @@ site-permissions-name-camera = Utilisar la camera
 site-permissions-name-microphone = Utilisar il microfon
 site-permissions-name-screen = Cundivider il visur
 site-permissions-name-geo = Acceder a tia posiziun geografica
+site-permissions-name-shortcuts = Surscriver las scursanidas da tastas
 site-permissions-name-focus-tab-by-prompt = Midar a quest tab
 site-permissions-name-persistent-storage = Memorisar datas en la memoria durabla
 site-permissions-name-canvas = Extrair las infurmaziuns da canvas
