@@ -37,6 +37,9 @@ dom-deprecated-components = Objekt Components je zastarel in bo kmalu odstranjen
 dom-deprecated-node-iterator-detach = Klic detach() na NodeIteratorju nima več učinka.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Get ali set lastnosti, ki ima [LenientThis], je prezrt, ker je objekt "this" napačen.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia je zamenjal navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams sta zastarela. Uporabite RTCPeerConnection.getSenders/getReceivers.
+dom-deprecated-svg-deselect-all = Metoda SVGSVGElement.deselectAll je zastarela, saj podvaja funkcionalnost iz API-ja Selection.
 
 ## Deprecated device sensors.
 
