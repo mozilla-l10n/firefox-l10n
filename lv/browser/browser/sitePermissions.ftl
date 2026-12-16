@@ -18,6 +18,8 @@ site-permissions-unblock-redirect = Atļaut trešo pušu pārvirzīšanu…
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Atļauts
+site-permissions-state-allowed-for-session = Atļauts šai sesijai
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -26,5 +28,12 @@ site-permissions-unblock-redirect = Atļaut trešo pušu pārvirzīšanu…
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = Sūtīt paziņojumus
 site-permissions-name-camera = Izmantot kameru
 site-permissions-name-microphone = Izmantot mikrofonu
+site-permissions-name-screen = Koplietot ekrānu
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Izvēlieties skaļruņus
+site-permissions-name-shortcuts = Pārrakstīt tastatūras saīsnes
+site-permissions-name-persistent-storage = Glabāt datus pastāvīgajā krātuvē
+site-permissions-name-midi = Piekļuve MIDI ierīcēm
