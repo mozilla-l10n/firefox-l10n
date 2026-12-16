@@ -28,8 +28,11 @@ dom-deprecated-release-events = releaseEvents()-ന്റെ ഉപയോഗം 
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = കോംപണന്റ്സ് ഒബ്ജക്ട് നിര്‍ത്തിയിരിയ്ക്കുന്നു. ഇതു് വളരെ പെട്ടെന്നു് നീക്കം ചെയ്യപ്പെടും.
+dom-deprecated-node-iterator-detach = NodeIterator-ല്‍ detach() ലഭ്യമാക്കുന്നതു് ഇനി പ്രയോജനകരമല്ല.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = [LenientThis]  ഉള്ള വിശേഷത ലഭ്യമാക്കുന്നതു് അല്ലെങ്കില്‍ സജ്ജമാക്കുന്നതു് ഉപേക്ഷിയ്ക്കുന്നു, കാരണം "this" വസ്തു തെറ്റാണു്.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia എന്നതു് navigator.mediaDevices.getUserMedia കൊണ്ട് മാറ്റിയിരിക്കുന്നു
 
 ## Deprecated device sensors.
 
