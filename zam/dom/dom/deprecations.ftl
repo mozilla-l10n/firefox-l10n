@@ -31,6 +31,9 @@ dom-deprecated-release-events = El uso de releaseEvents() es obsoleto. Para actu
 dom-deprecated-node-iterator-detach = Brés detach() en NodeIterator ya no tiene efecto.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.
+dom-deprecated-import-xul-into-content = Importar nodos XUL en un documento de contenido está desaprobado. Esta funcionalidad puede desaparecer pronto.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia mxhey loo navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams are deprecated. Use RTCPeerConnection.getSenders/getReceivers instead.
 
 ## Deprecated device sensors.
 
