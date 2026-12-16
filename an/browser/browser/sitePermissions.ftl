@@ -15,6 +15,11 @@ site-permissions-open-blocked-popups =
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Permitiu
+site-permissions-state-allowed-for-session = Permitiu durant la sesión
+site-permissions-state-allowed-temporarily = Permitir temporalment
+site-permissions-state-blocked-temporarily = Permitir temporalment
+site-permissions-state-blocked = Blocau
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -25,3 +30,7 @@ site-permissions-open-blocked-popups =
 
 site-permissions-name-camera = Fer servir a camara
 site-permissions-name-microphone = Fer servir o microfono
+site-permissions-name-screen = Compartir la pantalla
+site-permissions-name-install = Instalar os complementos
+site-permissions-name-geo = Accedir a la suya localización
+site-permissions-name-xr = Acceder a los dispositivos de realidat virtual
