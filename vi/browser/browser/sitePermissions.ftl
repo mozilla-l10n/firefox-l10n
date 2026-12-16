@@ -30,5 +30,6 @@ site-permissions-state-always-ask = Luôn hỏi
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = Gửi thông báo
 site-permissions-name-screen = Chia sẻ màn hình
 site-permissions-name-canvas = Trích xuất dữ liệu canvas
