@@ -36,6 +36,8 @@ dom-deprecated-mathml-mo-explicit-accent = Postavljanje atributa „accent” na
 ## Deprecated web APIs.
 
 dom-deprecated-components = Components objekt je zastarjela metoda. Uskoro će biti uklonjena.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Ignoriranje get ili set svojstva koje ima [LenientThis] zato što je "this" objekt netočan.
 
 ## Deprecated device sensors.
 
