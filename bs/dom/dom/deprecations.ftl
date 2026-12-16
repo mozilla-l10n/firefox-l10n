@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Upotreba captureEvents() nije odobrena. Da biste
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Upotreba releaseEvents() nije odobrena. Da biste nadogradili svoj kod, koristite DOM 2 removeEventListener() metodu. Za više informacija posjetite { $url }
+dom-deprecated-sync-xml-http-request = Sinhroni XMLHttpRequest u glavnoj niti je zastario zbog štetnog utjecaja na korisničko iskustvo. Za više pomoći posjetite { $url }
 dom-deprecated-draw-window = Korištenje metode drawWindow iz CanvasRenderingContext2D je zastarjelo. Umjesto toga koristite API ekstenzija tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Element.setCapture() je zastario. Umjesto toga koristite Element.setPointerCapture(). Za više pomoći { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() je zastario. Umjesto toga koristite Element.releasePointerCapture(). Za više pomoći { $url }
