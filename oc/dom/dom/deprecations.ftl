@@ -29,6 +29,7 @@ dom-deprecated-release-events = L'utilizacion de la foncion « releaseEvents()�
 ## Deprecated web APIs.
 
 dom-deprecated-components = L'objècte « Components » es obsolet. Serà lèu suprimit.
+dom-deprecated-node-iterator-detach = Apelar detach() sus un NodeIterator a pas mai cap d'efèit.
 
 ## Deprecated device sensors.
 
