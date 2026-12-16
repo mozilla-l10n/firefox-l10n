@@ -42,6 +42,7 @@ dom-deprecated-node-iterator-detach = Llamar a detach() en un NodeIterator ya no
 dom-deprecated-lenient-this = Ignorando get o set de la propiedad que tiene [LenientThis] porque el objeto "this" es incorrecto.
 dom-deprecated-window-controllers = window.controllers/Controllers es obsoleto. No se debe usar para detección de UA.
 dom-deprecated-import-xul-into-content = Importar nodos XUL en un documento de contenido es obsoleto. Esta funcionalidad será eliminada pronto.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap está en desuso y se eliminará pronto. Utilice ImageBitmapRenderingContext.transferFromImageBitmap en su lugar.
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource es obsoleto. Use PointerEvent.pointerType en su lugar.
 dom-deprecated-init-mouse-event = initMouseEvent() es obsoleto. Use el constructor MouseEvent() en su lugar.
 dom-deprecated-init-ns-mouse-event = initNSMouseEvent() es obsoleto. Use el constructor MouseEvent() en su lugar.
