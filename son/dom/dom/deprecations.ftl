@@ -32,6 +32,8 @@ dom-deprecated-components = "Components" hayaa nakaši. A ga kaa ka dogandi.
 dom-deprecated-node-iterator-detach = Ka ma detach() cee NodeIterator ga ši nda almaana koyne.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Duuyan muray wala mayray kuray kaŋ goo nda [LenientThis] zama "this" haya ši cum.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia n' ka barmay nda navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams n' ka nakaši. Goy nda RTCPeerConnection.getSenders/getReceivers dogoo ra.
 
 ## Deprecated device sensors.
 
