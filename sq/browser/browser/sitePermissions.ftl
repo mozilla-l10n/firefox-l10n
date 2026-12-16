@@ -12,3 +12,60 @@ site-permissions-open-blocked-popups =
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = Zhbllokoni ridrejtim pale të tretë…
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = E lejuar
+site-permissions-state-allowed-for-session = E lejuar për Sesion
+site-permissions-state-allowed-temporarily = E lejuar Përkohësisht
+site-permissions-state-blocked-temporarily = E bllokuar Përkohësisht
+site-permissions-state-blocked = E bllokuar
+site-permissions-state-always-ask = Pyet Përherë
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+site-permissions-option-always-ask =
+    .label = Pyet Përherë
+site-permissions-option-allow =
+    .label = Lejoje
+site-permissions-option-allow-for-session =
+    .label = Lejoje për Sesionin
+site-permissions-option-block =
+    .label = Bllokoje
+site-permissions-option-autoplay-block-audio =
+    .label = Blloko Audion
+site-permissions-option-autoplay-block-all =
+    .label = Blloko Audio dhe Video
+site-permissions-option-autoplay-allow-all =
+    .label = Lejo Audio dhe Video
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-autoplay = Të vetëluajë
+site-permissions-name-cookie = Të depozitojë “Cookies”
+site-permissions-name-desktop-notification = Të Dërgojë Njoftime
+site-permissions-name-camera = Të përdorë Kamerën
+site-permissions-name-microphone = Të përdorë Mikrofonin
+site-permissions-name-screen = Të përdorë Ekranin
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Përzgjidhni altoparlantë
+site-permissions-name-install = Të instalojë Shtesa
+site-permissions-name-geo = Të njohë dhe përdorë vendndodhjen tuaj
+site-permissions-name-xr = Të hyjë Në Pajisje Realiteti Virtual
+site-permissions-name-shortcuts = Të Anashkalojë Shkurtore Tastiere
+site-permissions-name-focus-tab-by-prompt = Të Kalojë te kjo Skedë
+site-permissions-name-persistent-storage = Të Depozitojë të Dhëna në Depo të Qëndrueshme
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Mbaj të dhëna sajti gjatë mbylljes
+site-permissions-name-canvas = Të Përftojë të Dhëna Kanavace
+site-permissions-name-midi = Të përdorë pajisje MIDI
+site-permissions-name-midi-sysex = Të përdorë pajisje MIDI me Mbulim për SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Të hapë aplikacione
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Të kërkojë të hapë lidhje aplikacionesh
