@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Занадта доўгі рэферэ
 
 dom-connection-failure = Было адмоўлена ў злучэнні ў час спробы звязацца з { $url }.
 dom-connection-interrupted = Злучэнне з { $url } было нечакана скончана. Магчыма, частка дадзеных была перанесена.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Запыт пераходу да поўнага экрану адхілены, таму што API поўнага экрану выключана ў настаўленнях карыстальніка.
