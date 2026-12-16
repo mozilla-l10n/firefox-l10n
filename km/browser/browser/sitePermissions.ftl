@@ -17,3 +17,8 @@
 
 site-permissions-name-camera = ប្រើ​ម៉ាស៊ីន​ថត
 site-permissions-name-microphone = ប្រើ​មីក្រូហ្វូន
+site-permissions-name-screen = ចែករំលែក​អេក្រង់
+site-permissions-name-install = ដំឡើង​កម្មវិធី​បន្ថែម
+site-permissions-name-geo = ចូល​ប្រើ​ទីតាំង​របស់​អ្នក
+site-permissions-name-focus-tab-by-prompt = ប្ដូរ​ទៅ​ផ្ទាំង​នេះ
+site-permissions-name-persistent-storage = ផ្ទុក​ទិន្នន័យ​នៅ​កន្លែង​ផ្ទុក​អចិន្ត្រៃយ៍
