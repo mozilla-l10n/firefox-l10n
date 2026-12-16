@@ -51,6 +51,7 @@ site-permissions-name-microphone = Използване на микрофона
 site-permissions-name-screen = Споделяне на екрана
 site-permissions-name-install = Инсталиране на добавки
 site-permissions-name-geo = Достъп до местоположението
+site-permissions-name-local-network = Достъп до устройства в локалната мрежа
 site-permissions-name-xr = Достъп до устройства за виртуална реалност
 site-permissions-name-shortcuts = Замяна на клавишни комбинации
 site-permissions-name-focus-tab-by-prompt = Превключване към раздела
