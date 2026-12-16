@@ -827,6 +827,14 @@ smartwindow-tasks-history-no-match = Necun correspondentia
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = Impossibile verificar
 
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } non poteva connecter se a iste pagina, assi nihil era comparate. Iste carga retentara a su tempore programmate successive.
+smartwindow-tasks-history-error-timeout = Le pagina prendeva troppo de tempore pro responder. Iste carga retentara a su tempore programmate successive.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } ha attingite su limite de controlos septimanal. Iste carga retentara a su tempore programmate successive.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } ha attingite su limite de requestas al momento. Iste carga retentara a su tempore programmate successive.
+
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
 
