@@ -32,6 +32,7 @@ dom-deprecated-components = थाफानाय-मुवा बेसाद�
 dom-deprecated-node-iterator-detach = NodeIterator आव detach() खौ कल खालामोब्ला गोहोम गोग्लैनाय नङा।
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = मोननो नेवसिनानै एबा आखुथायनि जथायहा [LenientThis] दं, मानोना "बे" बेसादआ गोरोन्थि।
+dom-deprecated-import-xul-into-content = XUL न'डखौ मोनसे थानाय-आयदा फोरमान बिलाइआव लाबोनायखौ हेंथा होबाय। बे खामानि मावनायगोहोखौ थाबैनो बोखारगोन।
 
 ## Deprecated device sensors.
 
