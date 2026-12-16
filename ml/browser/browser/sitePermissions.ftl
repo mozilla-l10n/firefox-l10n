@@ -15,10 +15,24 @@ site-permissions-open-blocked-popups =
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = അനുവദനീയം
+site-permissions-state-allowed-for-session = സെഷനുവേണ്ടി അനുവദിച്ചു
+site-permissions-state-allowed-temporarily = താൽക്കാലികമായി അനുവദിച്ചു
+site-permissions-state-blocked-temporarily = താൽക്കാലികമായി തടഞ്ഞു
+site-permissions-state-blocked = തടഞ്ഞു
+site-permissions-state-always-ask = എപ്പോഴും ചോദിക്കുക
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = എപ്പോഴും ചോദിയ്ക്കുക
+site-permissions-option-allow =
+    .label = അനുവദിക്കുക
+site-permissions-option-allow-for-session =
+    .label = ഈ സെഷന്‍ അനുവദിക്കുക
+site-permissions-option-block =
+    .label = തടയുക
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
