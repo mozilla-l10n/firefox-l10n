@@ -2,28 +2,28 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-crashreporter-branded-title = { -brand-short-name } Reportero de fallos
+crashreporter-branded-title = Herramienta de informe de fallos { -brand-short-name }
 crashreporter-apology = Lo sentimos
 crashreporter-crashed-and-restore = { -brand-short-name } tuvo un problema y se cerró inesperadamente. Intentaremos restaurar tus pestañas y ventanas cuando se reinicie.
-crashreporter-plea = Ayúdanos a diagnosticar el problema para poder repararlo enviando el reporte de fallos generado.
+crashreporter-plea = Puedes enviarnos un informe de fallo para ayudarnos a diagnosticar y solucionar el problema.
 crashreporter-information = Esta aplicación se ejecuta después de un fallo para informar del problema a { -vendor-short-name }. No debe ejecutarse directamente.
 crashreporter-error = { -brand-short-name } tuvo un problema y se cerró inesperadamente. Desafortunadamente, no se puede enviar un informe para este fallo.
 crashreporter-error-details-header = Detalles:
-crashreporter-no-run-message = Esta aplicación se está ejecutando después de un fallo para reportarlo con su creador. No deberías ejecutarlo directamente.
+crashreporter-no-run-message = Esta aplicación se ejecuta después de un fallo para informar al creador de la aplicación. No debe ejecutarse directamente.
 crashreporter-button-details = Detalles…
 crashreporter-loading-details = Cargando…
 crashreporter-view-report-title = Contenido del reporte
 crashreporter-comment-prompt = Ingresa tu comentario (público)
-crashreporter-report-info = Este reporte también contiene información técnica sobre el estado de la aplicación al ocurrir el fallo.
+crashreporter-report-info = Este informe también contiene información técnica sobre el estado de la aplicación cuando ocurrió el fallo.
 crashreporter-checkbox-test-hardware = Comprueba si hay problemas de hardware y configuración en mi dispositivo.
 crashreporter-checkbox-send-report = Informar a { -vendor-short-name } sobre este fallo para que puedan solucionarlo.
 crashreporter-checkbox-include-url = Incluye la dirección de la página en la que estaba.
-crashreporter-submit-status = Tu reporte de fallo se enviará antes que salgas o reinicies.
+crashreporter-submit-status = Tu informe de fallo se enviará al cerrar o reiniciar.
 crashreporter-submit-waiting-hardware-tests = Comprobando problemas de hardware y configuración...
-crashreporter-submit-in-progress = Enviando el reporte de fallos…
-crashreporter-submit-success = Reporte enviado satisfactoriamente
-crashreporter-submit-failure = Ocurrió un problema al enviar el reporte de fallos.
-crashreporter-resubmit-status = Enviando reportes de fallos pendientes…
+crashreporter-submit-in-progress = Enviando el informe de fallo…
+crashreporter-submit-success = ¡Informe enviado!
+crashreporter-submit-failure = Ocurrió un problema al enviar el informe de fallos.
+crashreporter-resubmit-status = Enviando informes de fallos pendientes…
 crashreporter-button-quit = Salir de { -brand-short-name }
 crashreporter-button-restart = Reiniciar { -brand-short-name }
 crashreporter-button-ok = Aceptar

@@ -32,10 +32,16 @@ user-context-shopping2 =
 user-context-manage-containers =
     .label = Merañ an endalc'herioù
     .accesskey = e
+user-context-new-tab =
+    .label = Ivinell nevez
+    .accesskey = I
+user-context-new-tab2 =
+    .label = Ivinell nevez
 user-context-add-container2 =
     .label = Ouzhpennañ un endalc’her nevez
 user-context-manage-containers2 =
     .label = Merañ an endalc'herioù
+user-context-new-tab2-panel-item = Ivinell nevez
 user-context-add-container2-panel-item = Ouzhpennañ un endalc’her nevez
 user-context-manage-containers2-panel-item = Merañ an endalc'herioù
 

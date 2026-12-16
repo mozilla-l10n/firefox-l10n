@@ -759,12 +759,55 @@ smartwindow-tasks-status-paused = Pauzearre
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Jo hawwe { $count } aktive folchtaak, wat de hjoeddeistige limyt is. Gean nei <a data-l10n-name="tasks">about:smartwindowtasks</a> om in taak  dy’t jo net mear brûke fuort te smiten en in nije taak oan te meitsjen.
+       *[other] Jo hawwe { $count } aktive folchtaken, wat de hjoeddeistige limyt is. Gean nei <a data-l10n-name="tasks">about:smartwindowtasks</a> om in taak  dy’t jo net mear brûke fuort te smiten en in nije taak oan te meitsjen.
+    }
+smartwindow-tasks-chat-setup = Lit ús in taak oanmeitsje om dizze side te folgjen. Hoe mear details jo opnimme oer wat jo sykje, hoe better.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Ik kin dizze side net folgje – folgjen wurket op reguliere websiden, net op eigen skermen fan { -brand-short-name }.<br/>
+    Iepenje de side dy’t jo kontrolearje wolle en typ dêr { $command }.
 # Fallback name used for $monitorName when the watched page has no title.
 smartwindow-tasks-chat-default-name = Side folgje
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Ik kontrolearje { $monitorName } deistich om { DATETIME($time, hour: "numeric", minute: "2-digit") }. Ik lit jo witte wannear’t ik ynhâld fyn dy’t mei jo taak oerienkomt. Besjoch of bewurkje dizze taak op elk winske momint ûnder <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Ik kontrolearje { $monitorName } wykliks op { DATETIME($time, weekday: "long") } om { DATETIME($time, hour: "numeric", minute: "2-digit") }. Ik lit jo witte wannear’t ik ynhâld fyn dy’t mei jo taak oerienkomt. Besjoch of bewurkje dizze taak op elk winske momint ûnder <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Ik bin stoppe mei it folgjen fan { $monitorName } en haw dizze taak fuortsmiten.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Annulearre. Is der noch wat oars wêrmei’t ik jo helpe kin?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Kontrolearre, foldie net oan jo taak. Kontrolearje it letter opnij.
 
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Dit taak fuortsmite?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } sil dizze siden net mear folgje. Pauzearje yn stee derfan om tydlik te stopjen mei folgjen.
 smartwindow-tasks-delete-dialog-confirm-button = Fuortsmite
 
 ## Used in the header to show the last check result
@@ -783,6 +826,11 @@ smartwindow-tasks-history-match = Oerienkomst
 smartwindow-tasks-history-no-match = Gjin oerienkomst
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = Koe net kontrolearje
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } koe gjin ferbining meitsje mei dizze side, dus is neat fergelike. Dizze taak sil it opnij op de folgjende plande tiid probearje.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

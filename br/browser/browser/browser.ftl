@@ -633,6 +633,16 @@ urlbar-result-action-search-actions = Klask
 #  $group (String): the name of the tab group to re-open
 urlbar-result-action-open-saved-tabgroup = Digeriñ { $group }
 
+## Used in the menu of a urlbar result.
+
+urlbar-view-context-menu-open-in-tab =
+    .label = Digeriñ e-barzh un ivinell nevez
+    .accesskey = D
+urlbar-view-context-menu-open-in-tab2 = Digeriñ e-barzh un ivinell nevez
+    .accesskey = D
+urlbar-view-context-menu-search-in-tab = Klask e-barzh un ivinell nevez
+    .accesskey = K
+
 ## Labels shown above groups of urlbar results
 
 # A label shown above the "Firefox Suggest" (bookmarks/history) group in the

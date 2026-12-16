@@ -1297,7 +1297,7 @@ plugin-crashed-notification-reload-button =
     .label = Recargar la página
     .accesskey = R
 plugin-crashed-notification-submit-button =
-    .label = Enviar un reporte del fallo
+    .label = Enviar un informe del fallo
     .accesskey = E
 
 ## Notification bar shown after the user chooses to visit a site flagged by Safe Browsing

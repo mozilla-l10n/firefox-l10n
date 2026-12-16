@@ -6,6 +6,7 @@
 ## Added shortcuts:
 
 customkeys-search = Klask:
+customkeys-file-unload-tab = Diskargañ an ivinell
 
 ## Sidebar
 

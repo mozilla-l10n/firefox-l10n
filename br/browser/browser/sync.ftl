@@ -17,6 +17,19 @@ fxa-menu-turn-on-sync =
 fxa-menu-turn-on-sync-default = Gweredekaat ar c’houbredañ
 fxa-menu-connect-another-device =
     .label = Kennaskañ un trevnad all…
+# Variables:
+#   $tabCount (Number): The number of tabs sent to the device.
+# The following string intentionally omits the word "tab" from the singular and includes it in the plural.
+fxa-menu-send-to-mobile =
+    .label =
+        { $tabCount ->
+            [1] Kas d’ur pellgomzer hezoug
+            [one] Kas d’ur pellgomzer hezoug
+            [two] Kas { $tabCount } ivinell d’ur pellgomzer hezoug
+            [few] Kas { $tabCount } ivinell d’ur pellgomzer hezoug
+            [many] Kas { $tabCount } ivinell d’ur pellgomzer hezoug
+           *[other] Kas { $tabCount } ivinell d’ur pellgomzer hezoug
+        }
 # This is shown dynamically within "Send tab to device" in fxa menu.
 fxa-menu-send-tab-to-device-syncnotready =
     .label = Trevnadoù o c'houbredañ...

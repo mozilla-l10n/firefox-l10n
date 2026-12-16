@@ -130,3 +130,32 @@ tab-context-move-tabs =
            *[other] Dilec'hiañ an ivinelloù
         }
     .accesskey = D
+# The following string intentionally omits the word "Tab" from the singular and includes it in the plural.
+tab-context-send-to-mobile =
+    .label =
+        { $tabCount ->
+            [1] Kas d’ur pellgomzer hezoug
+            [one] Kas d’ur pellgomzer hezoug
+            [two] Kas { $tabCount } ivinell d’ur pellgomzer hezoug
+            [few] Kas { $tabCount } ivinell d’ur pellgomzer hezoug
+            [many] Kas { $tabCount } ivinell d’ur pellgomzer hezoug
+           *[other] Kas { $tabCount } ivinell d’ur pellgomzer hezoug
+        }
+    .accesskey = l
+# Variables:
+#  $tabCount (Number): the number of tabs that are affected by the action.
+tab-context-unload-n-tabs =
+    .label =
+        { $tabCount ->
+            [1] Diskargañ an ivinell
+            [one] Diskargañ an ivinell
+            [two] Diskargañ { $tabCount } ivinell
+            [few] Diskargañ { $tabCount } ivinell
+            [many] Diskargañ { $tabCount } ivinell
+           *[other] Diskargañ { $tabCount } ivinell
+        }
+    .accesskey = i
+# Context menu option, alternate label for unloading the content of 1 or more tabs to reduce memory usage
+tab-context-unload-tabs =
+    .label = Diskargañ
+    .accesskey = i

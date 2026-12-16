@@ -165,6 +165,12 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Embann ar sined…
     .tooltiptext = Embann ar sined -{ $shortcut })
+main-context-menu-open-link-new-tab-2 =
+    .label = Digeriñ e-barzh un ivinell nevez
+    .accesskey = D
+main-context-menu-open-link-container-tab-2 =
+    .label = Digeriñ en un ivinell nevez
+    .accesskey = D
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -350,6 +356,9 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Kas ar restr klevet dre bostel…
     .accesskey = K
+main-context-menu-send-to-mobile-2 =
+    .label = Kas d’ur pellgomzer hezoug
+    .accesskey = K
 
 ##
 
@@ -372,6 +381,9 @@ main-context-menu-add-engine =
 main-context-menu-link-send-to-device =
     .label = Kas an ere d’an trevnad
     .accesskey = t
+main-context-menu-link-send-to-mobile =
+    .label = Kas an ere d’ur pellgomzer hezoug
+    .accesskey = l
 main-context-menu-frame =
     .label = Ar frammad-se
     .accesskey = f

@@ -14,6 +14,13 @@ about-processes-shutdown-process =
     .title = Diskargañ an ivinelloù ha lazhañ an argerzh
 about-processes-shutdown-tab =
     .title = Serriñ an ivinell
+about-processes-unload-tab =
+    .title = Diskargañ an ivinell
+# See about-processes-expand-site for what a site is.
+# Variables:
+#   $site (String) The site’s name, e.g. example.com.
+about-processes-unload-site =
+    .title = Diskargañ an ivinelloù eus { $site }
 
 ## Column headers
 
@@ -57,6 +64,10 @@ about-processes-thread-name-and-id = { $name }
 # Variables:
 #   $name (String) The name of the tab (typically the title of the page, might be the url while the page is loading).
 about-processes-tab-name = Ivinell: { $name }
+# Bulk-action bar button: unloads every selected tab's content without
+# closing the tabs (see about-processes-unload-tab for the per-row version).
+about-processes-bulk-unload-tabs =
+    .label = Diskargañ
 
 ## Utility process actor names
 
