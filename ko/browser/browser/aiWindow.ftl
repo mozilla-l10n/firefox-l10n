@@ -791,10 +791,26 @@ smartwindow-tasks-history-error-budget = { -smart-window-brand-name }의 주간 
 smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name }의 일시적인 요청 한도에 도달했습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
 smartwindow-tasks-history-error-too-large = 한 번에 비교하기에는 페이지 콘텐츠가 너무 많습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
 smartwindow-tasks-history-error-capacity = { -smart-window-brand-name }의 처리 용량이 가득 찼습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name }에서 일시적으로 너무 많은 요청을 처리하고 있습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name }에서 현재 연결의 요청을 일시적으로 차단했습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name }에서 보안상의 이유로 이 요청을 차단했습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name }에서 이 요청을 처리할 수 없습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name }의 사용량 한도에 도달했습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name }에서 { -mozilla-account-brand-name(capitalization: "sentence") }에 로그인해야 하므로 비교가 이루어지지 않았습니다. 로그인하면 다음 확인부터 정상적으로 작동합니다.
+smartwindow-tasks-history-error-content-extraction = 이 페이지를 읽을 수 없습니다. 페이지가 이동되었거나 삭제되었을 수 있습니다. 이 작업에 저장된 주소를 확인하세요.
+smartwindow-tasks-history-error-canceled = 확인이 완료되기 전에 중지하여 비교가 이루어지지 않았습니다.
+smartwindow-tasks-history-error-interrupted = 이 확인이 실행되는 동안 { -brand-short-name } 브라우저가 종료되어 비교가 이루어지지 않았습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name }에서 페이지를 읽는 서비스에 연결할 수 없습니다. 비교가 이루어지지 않았습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name }에서 이 확인의 지침을 불러올 수 없어 비교가 이루어지지 않았습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-unknown = 서버 측에 문제가 발생하여 이 확인이 실행되지 않았습니다. 비교가 이루어지지 않았습니다.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
 
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = 작업
 # Comma separated list of keywords that start the watch command, which creates
 # a task that watches a page for changes. The user types a keyword after "/",
 # for example "/watch". Each keyword must be a single word with no spaces and
@@ -802,3 +818,7 @@ smartwindow-tasks-history-error-capacity = { -smart-window-brand-name }의 처�
 # English keyword "watch" always works in addition to these, and it's fine to
 # include it, for example in English locales.
 smartbar-command-watch-keywords = 감시
+smartbar-command-watch-description = 페이지가 변경될 때 알림 받기
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = 더 다양한 유형의 작업이 곧 추가됩니다

@@ -19,6 +19,7 @@ about-logging-copy-as-url = 현재 설정을 URL로 복사
 about-logging-url-copied = 로깅 설정이 프리셋 URL로 클립보드에 복사됨
 about-logging-buttons-disabled = 환경 변수를 통해 구성된 로깅, 동적 구성을 사용할 수 없습니다.
 about-logging-some-elements-disabled = URL을 통해 구성된 로깅, 일부 구성 옵션을 사용할 수 없습니다.
+about-logging-log-modules-required = 로깅을 시작할 로깅 프리셋을 선택하거나 로그 모듈을 입력하세요.
 about-logging-info = 정보:
 about-logging-log-modules-selection = 로그 모듈 선택
 about-logging-new-log-modules = 새 로그 모듈:

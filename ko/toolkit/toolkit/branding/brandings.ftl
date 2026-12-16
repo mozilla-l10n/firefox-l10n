@@ -61,3 +61,10 @@
         [true] 스마트 창
        *[false] 스마트 창
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Mozilla 계정
+       *[title] Mozilla 계정
+    }
