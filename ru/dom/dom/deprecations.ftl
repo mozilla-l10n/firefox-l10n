@@ -14,6 +14,9 @@ dom-deprecated-capture-events = Метод captureEvents() является ус
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Метод releaseEvents() является устаревшим. Для его замены используйте метод DOM 2 removeEventListener(). Более подробная информация доступна на { $url }
 dom-deprecated-draw-window = Использование метода drawWindow из CanvasRenderingContext2D является устаревшим. Для его замены используйте метод tabs.captureTab из API расширений { $url }
+dom-deprecated-element-set-capture = Вызов Element.setCapture() является устаревшим. Для его замены используйте Element.setPointerCapture(). Для получения информации обратитесь к { $url }
+dom-deprecated-element-release-capture = Вызов Element.releaseCapture() является устаревшим. Для его замены используйте Element.releasePointerCapture(). Для получения информации обратитесь к { $url }
+dom-deprecated-document-release-capture = Вызов Document.releaseCapture() является устаревшим. Для его замены используйте Element.releasePointerCapture(). Для получения информации обратитесь к { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() устарела. Используйте вместо этого IDBObjectStore.getAll().
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -24,6 +27,12 @@ dom-deprecated-mathml-mo-explicit-accent = Установка атрибута a
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = Значение длины MathML «{ $value }» устарело и будет удалено в будущем.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = Параметр «mathvariant='{ $value }'» в элементах MathML устарел и будет в будущем удалён.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -36,12 +45,15 @@ dom-deprecated-mathml-mo-explicit-accent = Установка атрибута a
 
 ## Deprecated web APIs.
 
+dom-deprecated-window-controllers = window.controllers/Controllers является устаревшим. Не используйте его для определения UA.
+dom-deprecated-import-xul-into-content = Импорт узлов XUL в содержимое документа является устаревшим. Эта функциональность может быть скоро удалена.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Использование CanvasRenderingContext2D в createImageBitmap является устаревшим.
 dom-deprecated-moz-request-full-screen = Метод mozRequestFullScreen() является устаревшим.
 dom-deprecated-moz-fullscreen-change = Событие onmozfullscreenchange является устаревшим.
 dom-deprecated-moz-fullscreen-error = Событие onmozfullscreenerror является устаревшим.
 dom-deprecated-add-search-provider = Метод AddSearchProvider является устаревшим.
 dom-deprecated-mouse-event-moz-pressure = Свойство MouseEvent.mozPressure является устаревшим. Для его замены используйте PointerEvent.pressure.
+dom-deprecated-offscreen-canvas-to-blob = Применение OffscreenCanvas.toBlob() является устаревшим. Вместо него используйте OffscreenCanvas.convertToBlob().
 
 ## Deprecated device sensors.
 
