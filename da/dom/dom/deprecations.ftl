@@ -68,6 +68,7 @@ dom-deprecated-init-mouse-event = initMouseEvent() er forældet. Brug the MouseE
 dom-deprecated-init-ns-mouse-event = initNSMouseEvent() er forældet. Brug the MouseEvent() constructor i stedet.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() er forældet. Brug OffscreenCanvas.convertToBlob() i stedet.
 dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll er forældet eftersom den kopierer funktionalitet fra Selection API.
+dom-deprecated-idb-object-store-create-index-locale = Indstillingen 'locale' for IDBObjectStore.createIndex() er forældet.
 
 ## Deprecated device sensors.
 
