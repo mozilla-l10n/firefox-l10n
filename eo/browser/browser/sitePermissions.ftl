@@ -41,6 +41,13 @@ site-permissions-option-autoplay-block-all =
     .label = Bloki sonon kaj videon
 site-permissions-option-autoplay-allow-all =
     .label = Permesi sonon kaj videon
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Viŝi dum fermo
+site-permissions-option-persist-data-on-shutdown =
+    .label = Ĉiam gardi retejajn datumojn
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -54,6 +61,12 @@ site-permissions-name-screen = Dividi la ekranon
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Elekti soneligilojn
 site-permissions-name-install = Instali aldonaĵojn
+site-permissions-name-popup-only = Malfermi ŝprucfenestrojn
+site-permissions-name-popup-and-framebusting = Ŝprucaĵoj kaj redirektoj al aliaj retejoj
+site-permissions-name-framebusting-only = Redirektoj de aliaj
+site-permissions-name-geo = Aliri vian pozicion
+site-permissions-name-localhost = Aliri tiun ĉi aparaton
+site-permissions-name-local-network = Aliri aparatojn en la loka reto
 site-permissions-name-xr = Aliri aparatojn de virtuala realo
 site-permissions-name-shortcuts = Superregi klavarajn ŝparvojojn
 site-permissions-name-focus-tab-by-prompt = Iri al tiu ĉi langeto
@@ -64,5 +77,8 @@ site-permissions-name-persist-data-on-shutdown = Gardi retejajn datumojn dum fer
 site-permissions-name-canvas = Eltiri datumojn el kanvaso
 site-permissions-name-midi = Aliri aparatojn MIDI
 site-permissions-name-midi-sysex = Aliri aparatojn MIDI kun subteno por SysEx
+site-permissions-name-serial = Aliri seriajn konektojn
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Malfermi programojn
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Demandi ĉu malfermi ligilojn al programoj
