@@ -35,3 +35,30 @@ dom-svg-reference-chain-length-exceeded = Μια αλυσίδα αναφοράς
 
 dom-connection-failure = Η σύνδεση απορρίφθηκε κατά την απόπειρα επικοινωνίας με το { $url }.
 dom-connection-interrupted = Η σύνδεση με το { $url } τερματίστηκε απρόσμενα. Ορισμένα δεδομένα ενδέχεται να μην έχουν μεταφερθεί.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό επειδή το Fullscreen API είναι απενεργοποιημένο από τις προτιμήσεις του χρήστη.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό επειδή το στοιχείο βρίσκεται σε ένα παράθυρο Document Picture-in-Picture.
+dom-fullscreen-denied-hidden = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό επειδή το έγγραφο δεν είναι πλέον ορατό.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Το αίτημα για πλήρη οθόνη απορρίφθηκε επειδή το στοιχείο αιτήματος είναι στοιχείο <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό, επειδή τουλάχιστον ένα από τα στοιχεία-περιέκτες του εγγράφου δεν είναι iframe ή δεν διαθέτει την ιδιότητα «allowfullscreen».
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό, επειδή η κλήση του Element.requestFullscreen() δεν έγινε μέσα από βραχύβιο χειριστή συμβάντος χρήστη.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό, επειδή η κλήση του Element.requestFullscreen() έγινε μέσα από έναν χειριστή συμβάντος ποντικιού, που δεν προκλήθηκε από το αριστερό κουμπί του ποντικιού.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό επειδή το αιτούν στοιχείο δεν είναι <svg>, <math> ή στοιχείο HTML.
+dom-fullscreen-denied-not-in-document = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό επειδή το αιτούν στοιχείο δεν βρίσκεται πλέον στο έγγραφο του.
+dom-fullscreen-denied-moved-document = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό επειδή το αιτούν στοιχείο έχει μετακινήσει το έγγραφο.
+dom-fullscreen-denied-lost-window = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό επειδή δεν υπάρχει πλέον παράθυρο.
+dom-fullscreen-denied-popover-open = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό επειδή το στοιχείο είναι ήδη ανοικτό ως αναδυόμενο.
+dom-fullscreen-denied-subdocument-fullscreen = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό επειδή ένα υπό-έγγραφο του αιτούντος εγγράφου βρίσκεται ήδη σε πλήρη οθόνη.
+dom-fullscreen-denied-not-focused-tab = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό επειδή το αιτούν στοιχείο δεν βρίσκεται στην τρέχουσα εστιασμένη καρτέλα.
+dom-fullscreen-denied-permissions-policy = Το αίτημα για πλήρη οθόνη δεν έγινε δεκτό λόγω των οδηγιών του Permissions Policy.
+dom-fullscreen-exit-window-focus = Η πλήρης οθόνη τερματίστηκε επειδή έγινε εστίαση σε παράθυρο.
+dom-fullscreen-element-removed = Η πλήρης οθόνη τερματίστηκε επειδή το στοιχείο πλήρους οθόνης αφαιρέθηκε από το έγγραφο.
