@@ -47,8 +47,19 @@ site-permissions-option-autoplay-allow-all =
 
 site-permissions-name-autoplay = Erreprodukzio automatikoa
 site-permissions-name-cookie = Cookieak ezartzea
+site-permissions-name-desktop-notification = Jakinarazpenak bidaltzea
 site-permissions-name-camera = Kamera erabiltzea
 site-permissions-name-microphone = Mikrofonoa erabiltzea
 site-permissions-name-screen = Pantaila partekatzea
+site-permissions-name-xr = Errealitate birtualeko gailuen sarbidea
+site-permissions-name-shortcuts = Teklatuaren lasterbideak gainidaztea
+site-permissions-name-focus-tab-by-prompt = Fitxa honetara aldatzea
+site-permissions-name-persistent-storage = Datuak biltegiratze iraunkorrean gordetzea
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Mantendu gunearen datuak ixtean
+site-permissions-name-canvas = Canvas-etik datuak erauztea
 site-permissions-name-midi = MIDI gailuak atzitzea
 site-permissions-name-midi-sysex = SysEx euskarridun MIDI gailuak atzitzea
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Aplikazioak irekitzea
