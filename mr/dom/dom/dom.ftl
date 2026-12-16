@@ -26,3 +26,21 @@ dom-svg-reference-chain-length-exceeded = अति लांब अशी SVG <
 
 dom-connection-failure = { $url } शी संपर्क साधतेवेळी जोडणी नकारण्यात आली.
 dom-connection-interrupted = { $url } करता जोडणी अनपेक्षितरित्या पूर्ण झाली. काहीक माहिती स्थानांतरित झाली असावी.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Fullscreen करीता विनंती नाकारली कारण वापरकर्ता पसंतीप्रमाणे Fullscreen API बंद केले आहे.
+dom-fullscreen-denied-hidden = fullscreen करीता विनंती नाकारली कारण दस्तऐवजाचे अवलोकन अशक्य आहे.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = fullscreen साठीची विनंती नाकारण्यात आली आहे कारण घटक असणाऱ्या दस्तवेजांपैकी किमान एक तरी घटक iframe नाही किंवा त्या घटकाला "allowfullscreen" वैशिष्ट्य नाही.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = fullscreen करीता विनंती नाकारली कारण कार्यरत वापरकर्ता-निर्मीत इव्हेंट हँडलरपासून Element.mozRequestFullScreen() कॉल केले गेले नाही.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = पडदाभरकरीता विनंती नाकारली कारण विनंती केलेले एलिमेंट <svg>, <math> किंवा HTML यापैकी नाहीत.
+dom-fullscreen-denied-not-in-document = fullscreen करीता विनंती नाकारली कारण दस्तऐवजात विनंती केलेले घटक यापुढे आढळले नाही.
+dom-fullscreen-denied-moved-document = fullscreen करीता विनंती नाकारली कारण विनंती करणाऱ्या घटकाने दस्तऐवज हलवले आहे.
+dom-fullscreen-denied-lost-window = fullscreen करीता विनंती नाकारली कारण पटल आढळले नाही.
+dom-fullscreen-denied-subdocument-fullscreen = fullscreen करीता विनंती नाकारली कारण fullscreen करिता विनंती करणारे दस्तऐवज आधिपासूनच fullscreen आहे.
+dom-fullscreen-denied-not-focused-tab = fullscreen करीता विनंती नाकारली कारण विनंती केलेले घटक सध्या केंद्रित टॅबमध्ये आढळले नाही.
+dom-fullscreen-element-removed = fullscreen पासून बाहेर पडले कारण दस्तऐवजातून fullscreen घटक काढून टाकले आहे.
