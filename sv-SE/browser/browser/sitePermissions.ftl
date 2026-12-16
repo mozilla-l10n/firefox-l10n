@@ -46,6 +46,7 @@ site-permissions-option-autoplay-allow-all =
 ## popup.
 
 site-permissions-name-autoplay = Automatisk uppspelning
+site-permissions-name-cookie = Ställ in kakor
 site-permissions-name-desktop-notification = Skicka aviseringar
 site-permissions-name-camera = Använda kameran
 site-permissions-name-microphone = Använda mikrofonen
