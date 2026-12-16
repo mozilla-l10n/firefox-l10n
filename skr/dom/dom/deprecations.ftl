@@ -43,6 +43,7 @@ dom-compat-hack-old-ze = ZE رچ ٹیکسٹ ایڈیٹر دے پراݨے ورژ�
 ## Deprecated web APIs.
 
 dom-deprecated-install-trigger = InstallTrigger فرسودہ ہے تے اینکوں مستقبل وِچ ہٹا ݙتا ویسے۔
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap فرسودہ ہے تے ستت ای ہٹا ݙتا ویسے۔ ایندے بجائے ImageBitmapRenderingContext.transferFromImageBitmap استعمال کرو۔
 dom-deprecated-window-full-screen = Window.fullScreen ایٹریبیوٹ فرسودہ ہے تے مستقبل وچ ہٹا ݙتا ویسی۔
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() فرسودہ ہے۔ ایندے بجائے OffscreenCanvas.convertToBlob() استعمال کرو۔
 
