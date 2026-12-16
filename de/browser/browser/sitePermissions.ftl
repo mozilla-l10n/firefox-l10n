@@ -56,3 +56,6 @@ site-permissions-name-persistent-storage = Daten im dauerhaften Speicher speiche
 site-permissions-name-persist-data-on-shutdown = Website-Daten beim Schließen behalten
 site-permissions-name-canvas = Canvas-Daten abfragen
 site-permissions-name-midi = Auf MIDI-Geräte zugreifen
+site-permissions-name-midi-sysex = Auf MIDI-Geräte mit SysEx-Unterstützung zugreifen
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Anwendungen öffnen
