@@ -12,3 +12,29 @@ site-permissions-open-blocked-popups =
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = Malbloki redirektojn al aliaj retejoj…
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+site-permissions-option-autoplay-block-audio =
+    .label = Bloki sonon
+site-permissions-option-autoplay-block-all =
+    .label = Bloki sonon kaj videon
+site-permissions-option-autoplay-allow-all =
+    .label = Permesi sonon kaj videon
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-autoplay = Aŭtomata ludado
+site-permissions-name-cookie = Difini kuketojn
+site-permissions-name-desktop-notification = Sendi sciigojn
+site-permissions-name-camera = Uzi la filmilon
+site-permissions-name-microphone = Uzi la mikrofonon
+site-permissions-name-screen = Dividi la ekranon
+site-permissions-name-midi-sysex = Aliri aparatojn MIDI kun subteno por SysEx
