@@ -29,6 +29,8 @@ dom-deprecated-release-events = Ukusetyenziswa kwe-releaseEvents() akwamkelekang
 ## Deprecated web APIs.
 
 dom-deprecated-node-iterator-detach = Ukutsalela i-detach() kwi-NodeIterator akusasebenzi.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Ukungahoyi iseti yepropati ene-[LenientThis] ngenxa yokuba "this" ayichananga.
 
 ## Deprecated device sensors.
 
