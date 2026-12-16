@@ -41,6 +41,13 @@ site-permissions-option-autoplay-block-all =
     .label = Bloca àudio i vídeo
 site-permissions-option-autoplay-allow-all =
     .label = Permet àudio i vídeo
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Neteja en tancar
+site-permissions-option-persist-data-on-shutdown =
+    .label = Conserva sempre les dades dels llocs
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -73,3 +80,5 @@ site-permissions-name-midi-sysex = Accés a dispositius MIDI compatibles amb Sys
 site-permissions-name-serial = Accedeix als ports en sèrie
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Obrir aplicacions
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Demanar obrir enllaços d'aplicacions
