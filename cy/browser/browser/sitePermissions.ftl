@@ -21,10 +21,19 @@ site-permissions-unblock-redirect = Dad-rwystro ailgyfeirio trydydd parti…
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-always-ask = Gofyn Bob Tro
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Gofyn Bob Tro
+site-permissions-option-allow =
+    .label = Caniatáu
+site-permissions-option-allow-for-session =
+    .label = Caniatáu ar gyfer y Sesiwn
+site-permissions-option-block =
+    .label = Rhwystro
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -32,7 +41,11 @@ site-permissions-unblock-redirect = Dad-rwystro ailgyfeirio trydydd parti…
 site-permissions-name-camera = Defnyddio'r Camera
 site-permissions-name-microphone = Defnyddio'r Meicroffon
 site-permissions-name-screen = Rhannu'r Sgrin
+site-permissions-name-shortcuts = Gwrthwneud Llwybrau Byr Bysellfwrdd
 site-permissions-name-persistent-storage = Cadw Data mewn Storfa Barhaus
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
 # cleared when the browser closes, for users who clear data on shutdown.
 site-permissions-name-persist-data-on-shutdown = Cadw data gwefan wrth gau
+site-permissions-name-canvas = Tynnu Data Canvas
+site-permissions-name-midi = Mynediad at ddyfeisiau MIDI
+site-permissions-name-midi-sysex = Mynediad at ddyfeisiau MIDI sydd â Chefnogaeth SysEx
