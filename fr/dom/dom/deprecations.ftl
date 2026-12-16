@@ -28,6 +28,12 @@ dom-deprecated-mathml-mo-explicit-accent = L’application de l’attribut accen
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = La valeur de longueur « { $value } » pour MathML est obsolète et sera supprimée à une date ultérieure.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = « mathvariant='{ $value }' » sur l’élément MathML est obsolète et sera supprimé à une date ultérieure.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -55,7 +61,12 @@ dom-deprecated-moz-fullscreen-change = onmozfullscreenchange est obsolète.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror est obsolète.
 dom-deprecated-add-search-provider = AddSearchProvider est obsolète.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure est obsolète. Veuillez utiliser plutôt PointerEvent.pressure.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource est obsolète. Veuillez utiliser plutôt PointerEvent.pointerType.
+dom-deprecated-init-mouse-event = initMouseEvent() est obsolète. Veuillez utiliser plutôt le constructeur MouseEvent().
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() est obsolète. Veuillez utiliser plutôt le constructeur MouseEvent().
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() est obsolète. Utilisez OffscreenCanvas.convertToBlob() à la place.
+dom-deprecated-svg-deselect-all = La méthode SVGSVGElement.deselectAll est obsolète, car elle duplique la fonctionnalité de l’API de sélection.
+dom-deprecated-idb-object-store-create-index-locale = L’option « locale » pour IDBObjectStore.createIndex() est obsolète.
 
 ## Deprecated device sensors.
 
