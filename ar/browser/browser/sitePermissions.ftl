@@ -45,16 +45,32 @@ site-permissions-option-autoplay-block-all =
     .label = احجب الصوت والڤِديو
 site-permissions-option-autoplay-allow-all =
     .label = اسمح بالصوت والڤِديو
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = امحُ عند الإغلاق
+site-permissions-option-persist-data-on-shutdown =
+    .label = احتفظ دائمًا ببيانات الموقع
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = التشغيل التلقائي
+site-permissions-name-cookie = إضافة كعكات
+site-permissions-name-desktop-notification = إرسال الإشعارات
 site-permissions-name-camera = استخدام الكمرة
 site-permissions-name-microphone = استخدام الميكروفون
 site-permissions-name-screen = شارك الشاشة
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = حدد السماعات
 site-permissions-name-install = تثبيت إضافات
+site-permissions-name-popup-only = فتح النوافذ المنبثقة
+site-permissions-name-popup-and-framebusting = النوافذ المنبثقة وإعادة التوجيه من جهات خارجية
+site-permissions-name-framebusting-only = إعادة التوجيه من جهات خارجية
+site-permissions-name-geo = الوصول إلى موقعك
+site-permissions-name-localhost = الوصول إلى هذا الجهاز
+site-permissions-name-local-network = الوصول إلى أجهزة الشبكة المحلية
 site-permissions-name-xr = الوصول إلى أجهزة الواقع الافتراضي
 site-permissions-name-shortcuts = تخطي اختصارات لوحة المفاتيح
 site-permissions-name-focus-tab-by-prompt = الانتقال لهذا اللسان
@@ -65,5 +81,6 @@ site-permissions-name-persist-data-on-shutdown = احتفظ ببيانات ال�
 site-permissions-name-canvas = استخراج بيانات رقعة الرسم
 site-permissions-name-midi = الوصول إلى أجهزة MIDI
 site-permissions-name-midi-sysex = الوصول إلى أجهزة MIDI التي تدعم SysEx
+site-permissions-name-serial = منافذ الوصول التسلسلي
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = فتح التطبيقات
