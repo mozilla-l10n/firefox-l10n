@@ -10,3 +10,19 @@ site-permissions-open-blocked-popups =
         [one] Buksan ang isang naka-block na pop-up…
        *[other] Buksan ang { $count } mga naka-block na pop-up…
     }
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = Pinayagan
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Buksan ang mga aplikasyon
