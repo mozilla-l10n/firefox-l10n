@@ -32,6 +32,7 @@ dom-deprecated-components = കോംപണന്റ്സ് ഒബ്ജക്
 dom-deprecated-node-iterator-detach = NodeIterator-ല്‍ detach() ലഭ്യമാക്കുന്നതു് ഇനി പ്രയോജനകരമല്ല.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = [LenientThis]  ഉള്ള വിശേഷത ലഭ്യമാക്കുന്നതു് അല്ലെങ്കില്‍ സജ്ജമാക്കുന്നതു് ഉപേക്ഷിയ്ക്കുന്നു, കാരണം "this" വസ്തു തെറ്റാണു്.
+dom-deprecated-import-xul-into-content = ഒരു ഉള്ളടക്ക രേഖയിലേക്ക് XUL നോഡുകൾ ചേർക്കുന്നത് കാലഹരണപ്പെട്ടിരിക്കുന്നു. ഇത് വൈകാതെ തന്നെ നീക്കം ചെയ്യപ്പെട്ടേക്കാം
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia എന്നതു് navigator.mediaDevices.getUserMedia കൊണ്ട് മാറ്റിയിരിക്കുന്നു
 
 ## Deprecated device sensors.
