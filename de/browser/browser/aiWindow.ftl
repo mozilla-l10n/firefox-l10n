@@ -738,3 +738,58 @@ smartwindow-tasks-details-schedule-weekly-wednesday = Wöchentlich am Mittwoch u
 smartwindow-tasks-details-schedule-weekly-thursday = Wöchentlich am Donnerstag um { DATETIME($time, timeStyle: "short") } prüfen
 smartwindow-tasks-details-schedule-weekly-friday = Wöchentlich am Freitag um { DATETIME($time, timeStyle: "short") } prüfen
 smartwindow-tasks-details-schedule-weekly-saturday = Wöchentlich am Samstag um { DATETIME($time, timeStyle: "short") } prüfen
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Aktiv
+smartwindow-tasks-status-paused = Pausiert
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Sie haben { $count } aktive Überwachungsaufgabe und damit das aktuelle Limit erreicht. Um eine neue Aufgabe zu erstellen, öffnen Sie <a data-l10n-name="tasks">about:smartwindowtasks</a> und löschen Sie eine nicht mehr benötigte Aufgabe.
+       *[other] Sie haben { $count } aktive Überwachungsaufgaben und damit das aktuelle Limit erreicht. Um eine neue Aufgabe zu erstellen, öffnen Sie <a data-l10n-name="tasks">about:smartwindowtasks</a> und löschen Sie eine nicht mehr benötigte Aufgabe.
+    }
+smartwindow-tasks-chat-setup = Erstellen wir eine Aufgabe, um diese Seite zu überwachen. Je genauer Sie beschreiben, wonach Sie suchen, desto besser.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Ich kann diese Seite nicht überwachen – das funktioniert nur auf normalen Webseiten, nicht auf den internen Seiten von { -brand-short-name }.<br/>
+    Öffnen Sie die gewünschte Seite und geben Sie dort { $command } ein.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Ich überprüfe { $monitorName } täglich um { DATETIME($time, hour: "numeric", minute: "2-digit") }. Sobald ich Inhalte finde, die Ihrer Aufgabe entsprechen, benachrichtige ich Sie. Sie können diese Aufgabe jederzeit unter <a data-l10n-name="tasks">about:smartwindowtasks</a> ansehen oder bearbeiten.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Ich prüfe { $monitorName } jede Woche am { DATETIME($time, weekday: "long") } um { DATETIME($time, hour: "numeric", minute: "2-digit") }. Sobald ich Inhalte finde, die Ihrer Aufgabe entsprechen, benachrichtige ich Sie. Sie können diese Aufgabe jederzeit unter <a data-l10n-name="tasks">about:smartwindowtasks</a> ansehen oder bearbeiten.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Ich überwache { $monitorName } nicht mehr und habe diese Aufgabe entfernt.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Abgebrochen. Kann ich Ihnen noch bei etwas Anderem helfen?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Überprüft, entsprach nicht Ihrer Aufgabe. Später erneut prüfen.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Diese Aufgabe löschen?

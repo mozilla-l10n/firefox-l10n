@@ -271,6 +271,9 @@ tab-group-editor-color-selector2-gray = Loued
     .title = Loued
 tab-group-editor-color-selector2-red = Ruz
     .title = Ruz
+tab-group-menu-closed-tab-group =
+    .label = { $tabGroupName }
+    .title = { $tabGroupName } — Serret
 tab-group-description = { $tabGroupName } — Strollad ivinelloù
 tab-context-unnamed-group =
     .label = Strollad dizanv
@@ -311,10 +314,24 @@ tab-context-move-tab-to-group =
            *[other] Ouzhpennañ an ivinelloù d’ur strollad
         }
     .accesskey = p
+tab-context-move-tab-to-group-saved-groups =
+    .label = Strolladoù serret
 tab-group-editor-action-new-tab =
     .label = Ivinell nevez er strollad
 tab-group-editor-action-new-window =
     .label = Dilec’hiañ ar strollad en ur prenestr nevez
+# Variables:
+#  $linkCount (Number): the number of shareable links in the group.
+tab-group-editor-action-copy-links =
+    .label =
+        { $linkCount ->
+            [1] Eilañ liamm ar strollad
+            [one] Eilañ liamm ar strollad
+            [two] Eilañ { $linkCount } liamm ar strollad
+            [few] Eilañ { $linkCount } liamm ar strollad
+            [many] Eilañ { $linkCount } liamm ar strollad
+           *[other] Eilañ { $linkCount } liamm ar strollad
+        }
 tab-group-editor-action-save =
     .label = Enrollañ ha serriñ ar strollad
 tab-group-editor-action-ungroup =

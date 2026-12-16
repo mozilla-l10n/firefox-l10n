@@ -96,6 +96,21 @@ sidebar-customize-title = Personelaat ar varrenn gostez
 sidebar-history-title = Roll istor
 sidebar-syncedtabs-title = Ivinelloù an trevnadoù all
 
+## Labels for the synced tabs panel
+
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] Eilañ liamm ar strollad
+            [one] Eilañ liamm ar strollad
+            [two] Eilañ { $linkCount } liamm ar strollad
+            [few] Eilañ { $linkCount } liamm ar strollad
+            [many] Eilañ { $linkCount } liamm ar strollad
+           *[other] Eilañ { $linkCount } liamm ar strollad
+        }
+
 ## Context for closing synced tabs when hovering over the items
 
 # Context for hovering over the close tab button that will

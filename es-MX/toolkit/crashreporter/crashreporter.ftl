@@ -2,7 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-crashreporter-branded-title = Herramienta de informe de fallos { -brand-short-name }
+crashreporter-branded-title = Herramienta de informe de fallos de { -brand-short-name }
 crashreporter-apology = Lo sentimos
 crashreporter-crashed-and-restore = { -brand-short-name } tuvo un problema y se cerró inesperadamente. Intentaremos restaurar tus pestañas y ventanas cuando se reinicie.
 crashreporter-plea = Puedes enviarnos un informe de fallo para ayudarnos a diagnosticar y solucionar el problema.
@@ -31,7 +31,7 @@ crashreporter-button-close = Cerrar
 # $id (String) - the crash id from the server, typically a UUID
 crashreporter-crash-identifier = ID del fallo: { $id }
 # $url (String) - the url which the user can use to view the submitted crash report
-crashreporter-crash-details = Puede ver los detalles de este fallo en { $url }.
+crashreporter-crash-details = Puedes ver los detalles de este fallo en { $url }.
 # $path (String) - the file path
 crashreporter-error-opening-file = No se pudo abrir el archivo ({ $path })
 # $path (String) - the file path
@@ -42,5 +42,5 @@ crashreporter-error-no-home-dir = Falta el directorio de inicio
 # $from (String) - the source path
 # $to (String) - the destination path
 crashreporter-error-moving-path = No se pudo mover { $from } a { $to }
-crashreporter-error-version-eol = Fin de vida útil de la versión: los informes de fallos ya no son aceptados.
+crashreporter-error-version-eol = Fin de la vida útil de la versión: ya no se aceptan informes de fallos.
 crashreporter-error-failed-to-generate-minidump = No se pudo generar la información del fallo de la aplicación.

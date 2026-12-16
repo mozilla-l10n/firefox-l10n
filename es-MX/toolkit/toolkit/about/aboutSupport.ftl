@@ -4,11 +4,11 @@
 
 page-title = Información para solucionar problemas
 page-subtitle = Esta página presenta información técnica que puede ser de ayuda si necesitas resolver un problema. Para obtener respuestas a preguntas comunes sobre { -brand-short-name } visita nuestro <a data-l10n-name="support-link">sitio web de soporte</a>.
-crashes-title = Reporte de fallos
-crashes-id = ID del reporte
+crashes-title = Informes de fallos
+crashes-id = ID del informe
 crashes-send-date = Enviado
 crashes-all-reports = Todos los informes de fallos
-crashes-no-config = Esta aplicación no ha sido configurada para mostrar reportes de fallos.
+crashes-no-config = Esta aplicación no ha sido configurada para mostrar informes de fallos.
 support-addons-title = Complementos
 support-addons-name = Nombre
 support-addons-type = Tipo

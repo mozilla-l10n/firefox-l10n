@@ -831,6 +831,7 @@ smartwindow-tasks-history-could-not-check = Koe net kontrolearje
 ## One per failure the run can produce.
 
 smartwindow-tasks-history-error-network = { -smart-window-brand-name } koe gjin ferbining meitsje mei dizze side, dus is neat fergelike. Dizze taak sil it opnij op de folgjende plande tiid probearje.
+smartwindow-tasks-history-error-timeout = It duorre te lang eardat de side reagearre. Dizze taak sil it op it folgjende plande tiid opnij probearje.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
