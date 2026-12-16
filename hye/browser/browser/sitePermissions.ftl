@@ -55,3 +55,5 @@ site-permissions-name-persistent-storage = Պահպանեք տուեալները
 site-permissions-name-canvas = Դուրս բերել կտաւների տուեալը
 site-permissions-name-midi = Մատչել MIDI սարքերին
 site-permissions-name-midi-sysex = Մատչել MIDI սարքերին SysEx աջակցմամբ
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Բացել յաւելուածները
