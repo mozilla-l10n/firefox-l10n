@@ -35,10 +35,18 @@ site-permissions-option-allow-for-session =
     .label = Toestaan voor sessie
 site-permissions-option-block =
     .label = Blokkeren
+site-permissions-option-autoplay-block-audio =
+    .label = Audio blokkeren
+site-permissions-option-autoplay-block-all =
+    .label = Audio en video blokkeren
+site-permissions-option-autoplay-allow-all =
+    .label = Audio en video toestaan
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Automatisch afspelen
+site-permissions-name-cookie = Cookies instellen
 site-permissions-name-desktop-notification = Notificaties verzenden
 site-permissions-name-camera = Camera gebruiken
 site-permissions-name-microphone = Microfoon gebruiken
