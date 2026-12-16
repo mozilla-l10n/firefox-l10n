@@ -47,6 +47,9 @@ dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” в елем�
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface є інтерфейсом лише для тестування і це його тестове повідомлення про застарілість.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() є методом лише для тестування і це його тестове повідомлення про застарілість.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute є методом лише для тестування і це його тестове повідомлення про застарілість.
 
 ## Deprecated web APIs.
 
@@ -57,6 +60,12 @@ dom-deprecated-lenient-this = Ігнорується отримання чи в�
 dom-deprecated-window-controllers = window.controllers/Controllers є застарілим. Не використовуйте його для виявлення UA.
 dom-deprecated-import-xul-into-content = Імпорт вузлів XUL до вмісту документа є застарілим. Ця можливість може бути незабаром вилучена.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap є застарілим і буде невдовзі вилучений. Використовуйте натомість ImageBitmapRenderingContext.transferFromImageBitmap.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Використання CanvasRenderingContext2D в createImageBitmap є застарілим.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() є застарілим.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange є застарілим.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror є застарілим.
+dom-deprecated-add-search-provider = AddSearchProvider є застарілим.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure є застарілим. Використовуйте натомість PointerEvent.pressure.
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource застарів. Використовуйте натомість PointerEvent.pointerType.
 dom-deprecated-init-mouse-event = initMouseEvent() застарів. Використовуйте натомість конструктор MouseEvent().
 dom-deprecated-init-ns-mouse-event = initNSMouseEvent() застарів. Використовуйте натомість конструктор MouseEvent().
@@ -66,3 +75,7 @@ dom-deprecated-idb-object-store-create-index-locale = Параметр ‘locale
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Використання сенсора руху є застарілим.
+dom-deprecated-orientation-event = Використання сенсора розташування є застарілим.
+dom-deprecated-proximity-event = Використання сенсора наближення є застарілим.
+dom-deprecated-ambient-light-event = Використання сенсора освітлення є застарілим.
