@@ -17,6 +17,11 @@ site-permissions-unblock-redirect = Malbloki redirektojn al aliaj retejoj…
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Permesita
+site-permissions-state-allowed-for-session = Permesita dum seanco
+site-permissions-state-allowed-temporarily = Provizore permesita
+site-permissions-state-blocked-temporarily = Provizore blokita
+site-permissions-state-blocked = Blokita
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -37,4 +42,5 @@ site-permissions-name-desktop-notification = Sendi sciigojn
 site-permissions-name-camera = Uzi la filmilon
 site-permissions-name-microphone = Uzi la mikrofonon
 site-permissions-name-screen = Dividi la ekranon
+site-permissions-name-focus-tab-by-prompt = Iri al tiu ĉi langeto
 site-permissions-name-midi-sysex = Aliri aparatojn MIDI kun subteno por SysEx
