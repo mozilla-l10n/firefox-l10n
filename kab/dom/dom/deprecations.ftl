@@ -32,6 +32,10 @@ dom-deprecated-components = Taɣawsa Components ţaqburt. ad yettwakkes akka kra
 dom-deprecated-node-iterator-detach = Asiwel n detach() ɣef NodeIterator ur yesɛi ara asemdu.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Aggway neɣ tabadut n tmezliyin yesɛan [LenientThis] ttwanfent acku taɣawsa this mačči d tameɣtut.
+dom-deprecated-window-controllers = Aseqdec n window.controllers/Controllers d aqbuṛ. Ur t-seqdac ara i tuṭṭfa n UA.
+dom-deprecated-import-xul-into-content = Akter n tkerras XUL ɣer ugbur n isemli d aqbuiṛ. Tamahilt-agi ad tettwakkes ɣer zdat.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ittusemselsi s navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams d iqbuṛen. Seqdec RTCPeerConnection.getSenders/getReceivers deg umḍiq-is.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap d aqbur u ad yettwakes akka kra n wakud. Seqdec ImageBitmapRenderingContext.transferFromImageBitmap deg umḍiq-is.
 
 ## Deprecated device sensors.
