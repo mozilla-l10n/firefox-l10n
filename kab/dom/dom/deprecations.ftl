@@ -28,6 +28,10 @@ dom-deprecated-release-events = Aseqdec n releaseEvents() d-aqbuṛ. I Uleqqem n
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = Taɣawsa Components ţaqburt. ad yettwakkes akka kra n wakud kan.
+dom-deprecated-node-iterator-detach = Asiwel n detach() ɣef NodeIterator ur yesɛi ara asemdu.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Aggway neɣ tabadut n tmezliyin yesɛan [LenientThis] ttwanfent acku taɣawsa this mačči d tameɣtut.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap d aqbur u ad yettwakes akka kra n wakud. Seqdec ImageBitmapRenderingContext.transferFromImageBitmap deg umḍiq-is.
 
 ## Deprecated device sensors.
