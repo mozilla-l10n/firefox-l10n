@@ -26,3 +26,21 @@ dom-svg-reference-chain-length-exceeded = Ina cadenn-a de referense do SVG <{ $t
 
 dom-connection-failure = A conescion a l'é stæta scancelâ quande eo apreuvo a contatâ { $url }.
 dom-connection-interrupted = A conescion a { $url } a l'é terminâ pe un ero. Quarche dæto peu ese stæto trasferio.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Domanda pe-o schermo intrego negâ perché e API a tutto schemo en dizabilitæ da e teu preferense.
+dom-fullscreen-denied-hidden = A domanda pe anâ a tutto schermo a l'é stæta negâ perché o documento o no l'é ciù vixibile.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = A domanda pe anâ a tutto schermo a l'é stæta negâ perché o documento o contegne almeno un elemento ch'o no l'à l'atributo “allowfullscreen”.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = A domanda pe anâ a tutto schermo a l'é stæta negâ perché Element.requestFullscreen() o no l'é stæto ciamou da drento un evento curto generou da l'utente.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = A domanda pe anâ a tutto schermo a l'é stæta negâ perché l'elemento o no l'é <svg>, <math>, ò 'n elemento HTML.
+dom-fullscreen-denied-not-in-document = A domanda pe anâ a tutto schermo a l'é stæta negâ perché l'elemento ch'o domandava o no l'é ciù into seu documento.
+dom-fullscreen-denied-moved-document = A domanda pe anâ a tutto schermo a l'é stæta negâ perché l'elemento ch'o domandava o l'é stæto mesciou d'into seu documento.
+dom-fullscreen-denied-lost-window = A domanda pe anâ a tutto schermo a l'é stæta negâ perché o no gh'à ciù 'n barcon.
+dom-fullscreen-denied-subdocument-fullscreen = A domanda pe anâ a tutto schermo a l'é stæta negâ perché un sotto-documento ch'o domandava d'anaghe o l'é za a tutto schermo.
+dom-fullscreen-denied-not-focused-tab = A domanda pe anâ a tutto schermo a l'é stæta negâ perché l'elemento ch'o voeiva anaghe o no l'é inte 'n feuggio a feugo.
+dom-fullscreen-element-removed = Sciortio da-o mòddo a tutto schermo perché l'elemento a tutto schermo o l'é stæto scancelou da-o documento.
