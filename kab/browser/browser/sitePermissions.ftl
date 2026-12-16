@@ -49,6 +49,9 @@ site-permissions-name-desktop-notification = Azen ilɣa
 site-permissions-name-camera = Seqdec takamiṛat
 site-permissions-name-microphone = Seqdec asawaḍ
 site-permissions-name-screen = Bḍu agdil-a
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Fren wid yettmeslayen
+site-permissions-name-install = Sbadu izegrar imarnan
 site-permissions-name-geo = Kcem ɣer ideg wadeg-inek
 site-permissions-name-xr = Kcem ɣer yibenkan n tilawt tuhlist
 site-permissions-name-shortcuts = Suref i inegzumen n unasiw
@@ -56,3 +59,5 @@ site-permissions-name-focus-tab-by-prompt = Ddu ɣer yiccer-a
 site-permissions-name-persistent-storage = Err-d isefka deg uselkim
 site-permissions-name-midi = Kcem ibenkan MIDI
 site-permissions-name-midi-sysex = Kcem ibenkan MIDI s tallelt SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Ldi tisuffaɣ
