@@ -39,9 +39,11 @@ site-permissions-option-block =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = Lähetä ilmoituksia
 site-permissions-name-camera = Käytä kameraa
 site-permissions-name-microphone = Käytä mikrofonia
 site-permissions-name-screen = Jaa näyttö
+site-permissions-name-geo = Käytä sijaintiasi
 site-permissions-name-shortcuts = Korvaa pikanäppäimiä
 site-permissions-name-focus-tab-by-prompt = Siirry tähän välilehteen
 site-permissions-name-persistent-storage = Tallenna tietoja pysyvään tallennustilaan
@@ -50,3 +52,6 @@ site-permissions-name-persistent-storage = Tallenna tietoja pysyvään tallennus
 site-permissions-name-persist-data-on-shutdown = Säilytä sivuston tiedot suljettaessa
 site-permissions-name-canvas = Lue kanvaksen sisältöä
 site-permissions-name-midi = Käytä MIDI-laitteita
+site-permissions-name-midi-sysex = Käytä MIDI-laitteita SysEx-tuella
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Avaa sovelluksia
