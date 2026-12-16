@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Penggunaan captureEvents() sudah usang. Untuk me
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Penggunaan releaseEvents() sudah usangi. Untuk memperbaiki kode program Anda, gunakan metode DOM 2 removeEventListener(). Untuk bantuan kunjungi { $url }
+dom-deprecated-draw-window = Penggunaan metode drawWindow dari CanvasRenderingContext2D sudah usang. Gunakan API ekstensi tab.captureTab sebagai gantinya { $url }
 # Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
@@ -46,6 +47,9 @@ dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia telah digant
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams telah usang. Gunakan RTCPeerConnection.getSenders/getReceivers.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap sudah usang dan akan segera dihapus. Gunakan ImageBitmapRenderingContext.transferFromImageBitmap sebagai gantinya.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Penggunaan CanvasRenderingContext2D dalam createImageBitmap telah usang.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() telah usang.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange telah usang.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror telah usang.
 dom-deprecated-add-search-provider = AddSearchProvider dibantah.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure sudah usang. Gunakan PointerEvent.pressure.
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource usang. Gunakan PointerEvent.pointerType sebagai gantinya.
