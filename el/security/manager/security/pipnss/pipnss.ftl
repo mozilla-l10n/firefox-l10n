@@ -5,6 +5,7 @@
 
 ## Password prompts
 
+pipnss-primary-password-prompt = Εισαγάγετε τον κύριο κωδικό πρόσβασής σας.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
@@ -25,6 +26,14 @@ pipnss-fips140-slot-description = FIPS 140 Cryptographic, Key and Certificate Se
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = Αναγνωριστικό { $caName } του { $commonName }
+pipnss-p12-default-nickname = Εισηγμένο πιστοποιητικό
+pipnss-cert-no-email-address = (χωρίς ηλεκτρονική διεύθυνση)
+pipnss-cert-org-unknown = (Άγνωστο)
+pipnss-cert-not-stored = (Μη αποθηκευμένο)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Αυτό το πιστοποιητικό έχει ήδη εγκατασταθεί ως αρχή πιστοποίησης.
+pipnss-not-a-ca-cert = Αυτό δεν είναι ένα πιστοποιητικό αρχής πιστοποίησης, και έτσι δεν μπορεί να εισαχθεί στη λίστα πιστοποιητικών αρχών πιστοποίησης.
+pipnss-user-cert-ignored-no-private-key = Αυτό το προσωπικό πιστοποιητικό δεν μπορεί να εγκατασταθεί επειδή δεν κατέχετε το αντίστοιχο ιδιωτικό κλειδί που δημιουργήθηκε μαζί με το πιστοποιητικό.
+pipnss-user-cert-imported = Το προσωπικό σας πιστοποιητικό έχει ήδη εγκατασταθεί. Θα πρέπει να κάνετε ένα αντίγραφο ασφαλείας αυτού του πιστοποιητικού.
