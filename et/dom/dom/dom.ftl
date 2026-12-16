@@ -31,3 +31,26 @@ dom-svg-reference-chain-length-exceeded = An SVG <{ $tagName }> reference chain 
 
 dom-connection-failure = Ühendusest aadressiga { $url } keelduti.
 dom-connection-interrupted = Ühendus aadressiga { $url } katkestati ootamatult. Andmed võidi osaliselt üle kanda.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Request for fullscreen was denied because Fullscreen API is disabled by user preference.
+dom-fullscreen-denied-hidden = Request for fullscreen was denied because the document is no longer visible.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Request for fullscreen was denied because requesting element is a <dialog> element.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Request for fullscreen was denied because at least one of the document's containing elements is not an iframe or does not have an "allowfullscreen" attribute.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Request for fullscreen was denied because Element.requestFullscreen() was called from inside a mouse event handler not triggered by left mouse button.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Request for fullscreen was denied because requesting element is not <svg>, <math>, or an HTML element.
+dom-fullscreen-denied-not-in-document = Request for fullscreen was denied because requesting element is no longer in its document.
+dom-fullscreen-denied-moved-document = Request for fullscreen was denied because requesting element has moved document.
+dom-fullscreen-denied-lost-window = Request for fullscreen was denied because we no longer have a window.
+dom-fullscreen-denied-subdocument-fullscreen = Request for fullscreen was denied because a subdocument of the document requesting fullscreen is already fullscreen.
+dom-fullscreen-denied-not-focused-tab = Request for fullscreen was denied because requesting element is not in the currently focused tab.
+dom-fullscreen-exit-window-focus = Exited fullscreen because a window was focused.
+dom-fullscreen-element-removed = Exited fullscreen because fullscreen element was removed from document.
