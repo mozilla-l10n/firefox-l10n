@@ -533,3 +533,12 @@ smartwindow-tasks-panel-manage = Behandle oppgaver
 # a user-created task in Smart Window that watches a web page and alerts the
 # user when a condition they described is met.
 smartwindow-tasks-notification-match-title = Treff funnet
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } fant et treff på en side du følger med på.
+       *[other] { -smart-window-brand-name } fant et treff på sider du følger med på.
+    }
+smartwindow-tasks-notification-snooze = Slumre
+smartwindow-tasks-notification-dismiss = Ignorer

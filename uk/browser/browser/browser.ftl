@@ -36,6 +36,34 @@ urlbar-identity-button2 =
             [few] Переглянути інформацію про сайт (заблоковано { $count } вистежувачі)
            *[many] Переглянути інформацію про сайт (заблоковано { $count } вистежувачів)
         }
+# Caption shown in the native macOS share picker for the items being shared.
+# Variables:
+#   $count (Number) - The number of links being shared.
+menu-share-links =
+    .label =
+        { $count ->
+            [one] { $count } посилання
+            [few] { $count } посилання
+           *[many] { $count } посилань
+        }
+# macOS-only item that opens the system share picker, used when a single link
+# is shared. "AirDrop" and "Messages" are names of macOS apps, so they should
+# match the macOS translation of those names where possible.
+menu-share-mac-picker-single =
+    .label = AirDrop, повідомлення тощо…
+    .accesskey = п
+# macOS-only item that opens the system share picker, used when more than one
+# link is shared. AirDrop is not mentioned here because it can only share a
+# single URL. "Messages" and "Mail" are names of macOS apps, so they should
+# match the macOS translation of those names where possible.
+menu-share-mac-picker-multiple =
+    .label = Повідомлення, пошта тощо…
+    .accesskey = о
+# Share entry in the addressbar context menu. Opens the macOS share picker
+# directly, hence the ellipsis.
+urlbar-share-url =
+    .label = Поділитися…
+    .accesskey = я
 urlbar-identity-button =
     .aria-label = Перегляд інформації про сайт
 
@@ -101,6 +129,8 @@ urlbar-result-menu-tip-get-help2 = Отримати допомогу
     .accesskey = г
 urlbar-result-menu-dismiss-suggestion2 = Відхилити цю пропозицію
     .accesskey = х
+urlbar-result-menu-remove-top-site = Вилучити цей популярний сайт
+    .accesskey = ч
 urlbar-result-menu-manage-firefox-suggest2 = Керувати { -firefox-suggest-brand-name }
     .accesskey = К
 # Some urlbar suggestions show the user's approximate location as automatically
@@ -234,6 +264,9 @@ urlbar-split-view-button =
 urlbar-menuitem-paste-and-go =
     .label = Вставити і перейти
     .accesskey = В
+urlbar-menuitem-paste-and-search =
+    .label = Вставити й шукати
+    .accesskey = с
 
 ## Searchbar context menu
 
@@ -438,6 +471,9 @@ bookmark-panel-remove =
 bookmark-panel-show-editor-checkbox =
     .label = Показувати редактор під час збереження
     .accesskey = к
+bookmark-panel-save-button2 =
+    .label = Зберегти
+    .accesskey = б
 bookmark-panel-save-button =
     .label = Зберегти
 # Width of the bookmark panel.
@@ -881,6 +917,66 @@ urlbar-result-dates-today = { $name } · Сьогодні
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Завершується сьогодні
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = Не показувати пропозиції щодо статусу рейсу
+    .accesskey = е
+urlbar-result-flight-status-status-ontime = За розкладом
+urlbar-result-flight-status-status-inflight = У польоті
+urlbar-result-flight-status-status-arrived = Прибув
+urlbar-result-flight-status-status-cancelled = Скасовано
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Затримується до { $departureEstimatedTime }
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = Залишилося { $timeLeft }
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = Пропозиції щодо статусу рейсу
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } проти { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date }, { $time }
+urlbar-result-sports-status-live = Наживо
+urlbar-result-sports-status-final = Фінал
+urlbar-result-menu-dont-show-sports = Не показувати спортивні пропозиції
+    .accesskey = с
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Спортивні пропозиції
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -978,6 +1074,10 @@ urlbar-view-context-menu-open-in-window2 = Відкрити в новому ві
     .accesskey = н
 urlbar-view-context-menu-open-in-private-window2 = Відкрити в приватному вікні
     .accesskey = п
+urlbar-view-context-menu-search-in-tab = Пошук у новій вкладці
+    .accesskey = л
+urlbar-view-context-menu-search-in-container-tab = Пошук у новій вкладці контейнера
+    .accesskey = к
 
 ## Labels shown above groups of urlbar results
 
