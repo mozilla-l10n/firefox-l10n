@@ -9,9 +9,21 @@
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = Gömülü Kök Modülü
+pipnss-manufacturer-id = Mozilla.org
+pipnss-token-description = Genel Şifreleme Hizmetleri
+pipnss-private-token-description = Yazılım Güvenlik Aygıtı
+pipnss-slot-description = PSM Dahili Şifreleme Hizmetleri
+pipnss-private-slot-description = PSM Özel Anahtarlar
+pipnss-fips140-slot-description = FIPS 140 Şifreleme, Anahtar ve Onay Belgesi Hizmetleri
 
 ## Certificates
 
+# Default nickname of a certificate imported without one.
+# Variables:
+#   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
+#   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
+pipnss-cert-nickname = { $commonName } içün { $caName } kimligi
 pipnss-p12-default-nickname = Aktarılan Onay Belgesi
 pipnss-cert-no-email-address = (e-posta adresi yok)
 pipnss-cert-org-unknown = (Bilinmey)
