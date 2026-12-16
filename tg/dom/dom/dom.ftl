@@ -31,3 +31,8 @@ dom-svg-reference-chain-length-exceeded = Занҷири истинодҳои SV
 
 dom-connection-failure = Ҳангоми кӯшиши алоқабандӣ бо { $url } пайвастшавӣ рад карда шуд.
 dom-connection-interrupted = Пайвастшавӣ бо { $url } ногаҳон қатъ карда шуд. Эҳтимол, баъзе маълумот интиқол дода шуд.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки API-и экрани пурра дар танзимоти корбар ғайрифаъол шудааст.
