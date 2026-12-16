@@ -13,6 +13,10 @@ dom-deprecated-capture-events = Zaharkituta dago captureEvents() erabiltzea. Zur
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Zaharkituta dago releaseEvents() erabiltzea. Zure kodea eguneratzeko, erabili removeEventListener() DOM 2 metodoa. Laguntza gehiagorako: { $url }
+dom-deprecated-draw-window = Zaharkituta dago CanvasRenderingContext2D-ko drawWindow metodoa erabiltzea. Erabili tabs.captureTab hedapenen APIa horren ordez { $url }
+dom-deprecated-element-set-capture = Zaharkituta dago Element.setCapture(). Erabili Element.setPointerCapture() horren ordez. Laguntza gehiagorako { $url }
+dom-deprecated-element-release-capture = Zaharkituta dago Element.releaseCapture(). Erabili Element.releasePointerCapture() horren ordez. Laguntza gehiagorako { $url }
+dom-deprecated-document-release-capture = Zaharkituta dago Dcoument.releaseCapture(). Erabili Element.releasePointerCapture() horren ordez. Laguntza gehiagorako { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = Zaharkituta dago IDBObjectStore.mozGetAll() erabiltzea. Erabili IDBObjectStore.getAll() horren ordez.
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -47,14 +51,19 @@ dom-deprecated-node-iterator-detach = NodeIterator batean detach() deitzeak ez d
 dom-deprecated-lenient-this = [LenientThis] duen propietatearen 'get' edo 'set' ezikusten, "this" objektua baliogabea delako.
 dom-deprecated-window-controllers = Zaharkituta dago window.controllers/Controllers. Ez ezazu erabili erabiltzaile-agentearen detekziorako.
 dom-deprecated-import-xul-into-content = Zaharkituta dago XUL nodoak eduki-dokumentu batean inportatzea. Litekeena da eginbide hau laster kentzea.
+dom-deprecated-install-trigger = Zaharkituta dago InstallTrigger eta etorkizunean kendu egingo da.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia navigator.mediaDevices.getUserMedia-gatik ordezkatu da
 dom-deprecated-rtc-peer-connection-get-streams = Zaharkituta daude RTCPeerConnection.getLocalStreams/getRemoteStreams. Erabili RTCPeerConnection.getSenders/getReceivers horren ordez.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Zaharkituta dago ImageBitmapRenderingContext.transferImageBitmap eta kendu egingo da laster. Erabili ImageBitmapRenderingContext.transferFromImageBitmap horren ordez.
+dom-deprecated-moz-request-full-screen = Zaharkituta dago mozRequestFullScreen().
+dom-deprecated-moz-fullscreen-change = Zaharkituta dago onmozfullscreenchange.
+dom-deprecated-moz-fullscreen-error = Zaharkituta dago onmozfullscreenerror.
 dom-deprecated-add-search-provider = Zaharkituta dago 'AddSearchProvider'.
 dom-deprecated-mouse-event-moz-pressure = Zaharkituta dago 'MouseEvent.mozPressure'. Erabili 'PointerEvent.pressure' horren ordez.
 dom-deprecated-mouse-event-moz-input-source = Zaharkituta dago MouseEvent.mozInputSource. Erabili PointerEvent.pointerType horren ordez.
 dom-deprecated-init-mouse-event = Zaharkituta dago initMouseEvent(). Erabili MouseEvent() eraikitzailea horren ordez.
 dom-deprecated-init-ns-mouse-event = Zaharkituta dago initNSMouseEvent(). Erabili MouseEvent() eraikitzailea horren ordez.
+dom-deprecated-offscreen-canvas-to-blob = Zaharktituta dago OffscreenCanvas.toBlob(). Erabili OffscreenCanvas.convertToBlob() horren ordez.
 dom-deprecated-svg-deselect-all = Zaharkituta dago SVGSVGElement.deselectAll Selection APIaren eginbideak bikoizten dituelako.
 
 ## Deprecated device sensors.
