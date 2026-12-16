@@ -32,6 +32,14 @@ dom-deprecated-components = L'obchecto Components ye obsoleto. Será eliminau lu
 dom-deprecated-node-iterator-detach = Clamar a la función detach() en un NodeIterator ya no tien garra efecto.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = S'ha ignorau a recuperación (get) u asignación (set) d'una propiedat que tien [LenientThis] porque l'obchecto "this" ye incorrecto.
+dom-deprecated-window-controllers = window.controllers/Controllers ye obsoleta. No la fagas servir pa detección d'UA.
+dom-deprecated-import-xul-into-content = No se recomienda importar nodos XUL en un documento de conteniu. Ista funcionalidat puede desapareixer luego.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia s'ha reemplazau por navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams son ya obsoletos. Usa en cuenta RTCPeerConnection.getSenders/getReceivers.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = L'uso d'o sensor de movimiento ye obsoleto.
+dom-deprecated-orientation-event = L'uso d'o sensor d'orientación ye obsoleto.
+dom-deprecated-proximity-event = L'uso d'o sensor de proximidat ye obsoleto.
+dom-deprecated-ambient-light-event = L'uso d'o sensor de luz ambient ye obsoleto.
