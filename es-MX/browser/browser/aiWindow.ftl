@@ -385,10 +385,16 @@ smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } eli
 smartwindow-onboarding-memories-both = Chats y navegación
 smartwindow-onboarding-memories-browsing = Solo navegación
 smartwindow-onboarding-memories-chats = Solo chats
+smartwindow-onboarding-memories-none = No aprender de mi actividad
+smartwindow-onboarding-save =
+    .label = Guardar y continuar
 
 ## Smart Form Fill
 ## Generates values for form fields from tabs and saved addresses.
 
+ai-smart-form-fill-autocomplete-loading = Cargando
+ai-smart-form-fill-autocomplete-choose-tabs = Abre o selecciona páginas relacionadas con este formulario para recibir sugerencias de autocompletado
+ai-smart-form-fill-autocomplete-open-tabs = Abre páginas relacionadas con este formulario para obtener sugerencias de autocompletado
 ai-smart-form-fill-close-review-button =
     .label = Cerrar
 # Variables:

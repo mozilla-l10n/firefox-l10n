@@ -36,6 +36,33 @@ urlbar-identity-button2 =
             [one] Ver información del sitio ({ $count } rastreador bloqueado)
            *[other] Ver información del sitio ({ $count } rastreadores bloqueados)
         }
+# Caption shown in the native macOS share picker for the items being shared.
+# Variables:
+#   $count (Number) - The number of links being shared.
+menu-share-links =
+    .label =
+        { $count ->
+            [one] { $count } enlace
+           *[other] { $count } enlaces
+        }
+# macOS-only item that opens the system share picker, used when a single link
+# is shared. "AirDrop" and "Messages" are names of macOS apps, so they should
+# match the macOS translation of those names where possible.
+menu-share-mac-picker-single =
+    .label = AirDrop, mensajes y más…
+    .accesskey = A
+# macOS-only item that opens the system share picker, used when more than one
+# link is shared. AirDrop is not mentioned here because it can only share a
+# single URL. "Messages" and "Mail" are names of macOS apps, so they should
+# match the macOS translation of those names where possible.
+menu-share-mac-picker-multiple =
+    .label = Mensajes, correo electrónico y más…
+    .accesskey = M
+# Share entry in the addressbar context menu. Opens the macOS share picker
+# directly, hence the ellipsis.
+urlbar-share-url =
+    .label = Compartir…
+    .accesskey = C
 urlbar-identity-button =
     .aria-label = Ver información de sitio
 
@@ -101,6 +128,8 @@ urlbar-result-menu-tip-get-help2 = Obtener ayuda
     .accesskey = O
 urlbar-result-menu-dismiss-suggestion2 = Ignorar esta sugerencia
     .accesskey = D
+urlbar-result-menu-remove-top-site = Quitar de sitios principales
+    .accesskey = Q
 urlbar-result-menu-manage-firefox-suggest2 = Administrar { -firefox-suggest-brand-name }
     .accesskey = M
 # Some urlbar suggestions show the user's approximate location as automatically
@@ -233,6 +262,9 @@ urlbar-split-view-button =
 
 urlbar-menuitem-paste-and-go =
     .label = Pegar e ir
+    .accesskey = P
+urlbar-menuitem-paste-and-search =
+    .label = Pegar y buscar
     .accesskey = P
 
 ## Searchbar context menu
@@ -877,6 +909,20 @@ urlbar-result-dates-today = { $name } · Hoy
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Termina hoy
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+urlbar-result-flight-status-status-cancelled = Cancelado
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Sugerencias de deportes
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -902,7 +948,7 @@ urlbar-searchmode-button-no-engine2 =
 urlbar-searchmode-no-keyword2 =
     .title = La búsqueda de palabras clave está deshabilitada
 urlbar-searchmode-dropmarker2 =
-    .title = Elige un Motor de Búsqueda
+    .title = Elige un motor de búsqueda
 urlbar-searchmode-bookmarks4 = Marcadores
 urlbar-searchmode-tabs4 = Pestañas
 urlbar-searchmode-history4 = Historial
@@ -974,6 +1020,14 @@ urlbar-view-context-menu-open-in-window2 = Abrir en una nueva ventana
     .accesskey = N
 urlbar-view-context-menu-open-in-private-window2 = Abrir en una nueva ventana privada
     .accesskey = P
+urlbar-view-context-menu-search-in-tab = Buscar en nueva pestaña
+    .accesskey = p
+urlbar-view-context-menu-search-in-container-tab = Buscar en nueva pestaña en contenedor
+    .accesskey = c
+urlbar-view-context-menu-search-in-window = Buscar en nueva ventana
+    .accesskey = n
+urlbar-view-context-menu-search-in-private-window = Buscar en nueva ventana privada
+    .accesskey = r
 
 ## Labels shown above groups of urlbar results
 

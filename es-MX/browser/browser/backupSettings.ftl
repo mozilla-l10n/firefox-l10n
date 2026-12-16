@@ -177,6 +177,7 @@ change-backup-encryption-header = Cambiar la contraseña de respaldo
 
 password-rules-header = Requisitos de contraseña
 password-rules-length-description = Al menos 8 caracteres
+password-rules-email-description2 = No es una dirección de correo electrónico
 password-rules-email-description = No es tu dirección de correo electrónico
 password-rules-disclaimer = Mantente a seguro — no reutilices las contraseñas. Consulta más sugerencias para <a data-l10n-name="password-support-link">crear contraseñas seguras</a>.
 password-validity-has-email = No puede ser una dirección de correo electrónico

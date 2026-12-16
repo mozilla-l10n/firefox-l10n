@@ -479,6 +479,11 @@ main-context-menu-bidi-switch-page =
 main-context-menu-inspect =
     .label = Inspeccionar
     .accesskey = Q
+# This item only shows for DevTools users, so its access key may be the same
+# as another item's, such as "Copy Image".
+main-context-menu-inspect-a11y-properties2 =
+    .label = Inspeccionar propiedades de accesibilidad
+    .accesskey = I
 main-context-menu-inspect-a11y-properties =
     .label = Inspeccionar propiedades de accesibilidad
 main-context-menu-eme-learn-more =
@@ -494,6 +499,8 @@ main-context-menu-reveal-password =
     .accesskey = v
 # The label of a badge shown in menu items to call out new features.
 main-context-menu-new-feature-badge = Nuevo
+# The label of a badge shown in menu items to call out features that are in beta.
+main-context-menu-beta-feature-badge = Beta
 main-context-menu-pdfjs-copy-page2 =
     .label = Copiar página
     .accesskey = C

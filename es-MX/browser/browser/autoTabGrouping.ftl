@@ -20,6 +20,9 @@ smartwindow-group-tabs-panel-heading = Organizar pestañas
 smartwindow-group-tabs-loading = Buscando pestañas con grupos útiles…
 # Shown when clustering produced no group worth suggesting.
 smartwindow-group-tabs-empty = No hay grupos de pestañas para sugerir en este momento. Vuelva a intentarlo más tarde.
+# Shown in place of suggestions when every group the model found has already
+# been created.
+smartwindow-group-tabs-all-sorted = Buen trabajo organizando tus pestañas.
 # Action that opens a list of the tab groups the user already has, both the open
 # ones and the ones they saved by closing them. Only shown when at least one
 # such group exists.
@@ -27,3 +30,12 @@ smartwindow-group-tabs-view-tab-groups = Ver grupos de pestañas
 # Accessible name for the list of existing tab groups the row above opens.
 smartwindow-group-tabs-groups-list =
     .aria-label = Grupos de pestañas
+# Action that closes this window's duplicate tabs, keeping the most recently
+# used tab of each set. Only shown when there are duplicates to close.
+# Variables:
+#   $tabCount (Number) - Number of duplicate tabs that activating it closes
+smartwindow-group-tabs-close-duplicates =
+    { $tabCount ->
+        [one] Cerrar { $tabCount } pestaña duplicada
+       *[other] Cerrar { $tabCount } pestañas duplicadas
+    }
