@@ -33,3 +33,6 @@ site-permissions-name-cookie = કુકી સુયોજિત કરો
 site-permissions-name-screen = સ્ક્રીન વહેંચો
 site-permissions-name-install = ઍડ-ઓન સ્થાપિત કરો
 site-permissions-name-geo = તમારાં સ્થાનમાં પ્રવેશો
+site-permissions-name-shortcuts = કીબોર્ડ શૉર્ટકટને ઑવરરાઇડ કરો
+site-permissions-name-focus-tab-by-prompt = આ ટૅબ પર બદલો
+site-permissions-name-persistent-storage = સ્થાયી સંગ્રહમાં ડેટા સંગ્રહ કરો
