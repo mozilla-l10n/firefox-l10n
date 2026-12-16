@@ -16,7 +16,7 @@ safeb-blocked-addon-page-short-desc = { -brand-short-name } bloķēja šo lapu, 
 #   $advisoryname (string) - Name of the advisory entity
 safeb-palm-advisory-desc = Ieteikumus nodrošina <a data-l10n-name='advisory_provider'>{ $advisoryname }</a>.
 safeb-palm-accept-label = Doties atpakaļ
-safeb-palm-see-details-label = Sīkāka informācija
+safeb-palm-see-details-label = Apskatīt informāciju
 
 ## Variables
 ##  $sitename (string) - Domain name for the blocked page

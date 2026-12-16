@@ -128,9 +128,9 @@ addon-category-discover-title =
 addon-category-extension = Papildinājumi
 addon-category-extension-title =
     .title = Papildinājumi
-addon-category-theme = Motīvi
+addon-category-theme = Tēmas
 addon-category-theme-title =
-    .title = Motīvi
+    .title = Tēmas
 addon-category-plugin = Spraudņi
 addon-category-plugin-title =
     .title = Spraudņi
@@ -297,11 +297,11 @@ addon-options-button =
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
-    Paplašinājumi un motīvi ļauj pielāgot { -brand-product-name }. Tie var uzlabot privātumu,
-    uzlabot produktivitāti, uzlabot multivides saturu, mainīt { -brand-product-name } izskatu un
-    daudz ko citu. Šīs mazās programmatūras bieži vien izstrādā trešā puse. Šeit ir
-    Firefox <a data-l10n-name="learn-more-trigger">ieteikumu</a> izlase, kas nodrošina
-    izcilu drošību, veiktspēju un funkcionalitāti.
+    Paplašinājumi un tēmas ļauj pielāgot { -brand-product-name }. Tie var uzlabot privātumu,
+    uzlabot ražīgumu, uzlabot informācijas nesējus, mainīt { -brand-product-name } izskatu
+    un tik daudz ko citu. Šīs mazās programmas bieži vien izstrādā trešās puses.
+    Šeit ir Firefox <a data-l10n-name="learn-more-trigger">ieteikumu</a> izlase,
+    kas nodrošina izcilu drošību, veiktspēju un izmantojamību.
 
 ## Add-on actions
 
@@ -320,7 +320,7 @@ preferences-addon-button =
         [windows] Iespējas
        *[other] Izvēles
     }
-details-addon-button = Sīkāka informācija
+details-addon-button = Informācija
 release-notes-addon-button = Laidiena piezīmes
 permissions-addon-button = Atļaujas
 extension-enabled-heading = Iespējots
@@ -330,7 +330,7 @@ theme-enabled-heading2 =
 theme-disabled-heading3 =
     .heading = Saglabātās tēmas
 theme-enabled-heading = Iespējots
-theme-disabled-heading2 = Saglabātie motīvi
+theme-disabled-heading2 = Saglabātās tēmas
 plugin-enabled-heading = Iespējots
 plugin-disabled-heading = Deaktivētas
 dictionary-enabled-heading = Iespējots
@@ -447,7 +447,7 @@ addon-permissions-managed-by-policy = Dažas atļaujas pārvalda jūsu organizā
 recommended-extensions-heading = Ieteicamie paplašinājumi
 recommended-themes-card-heading =
     .heading = Ieteicamās tēmas
-recommended-themes-heading = Ieteicamie motīvi
+recommended-themes-heading = Ieteicamās tēmas
 # Variables:
 #   $hostname (string) - Host where the permissions are granted
 addon-sitepermissions-required = Piešķir <span data-l10n-name="hostname">{ $hostname }</span> šādas spējas:
@@ -608,7 +608,7 @@ themes-mode =
     .aria-label = Izskats
 # Heading for the in-product themes picker section in about:addons
 aboutaddons-themes-picker-heading =
-    .heading = { -brand-product-name } motīvi
+    .heading = { -brand-product-name } tēmas
 # Heading for the section of the themes picker listing the classic themes
 # (a selection of official Firefox themes from previous Firefox releases,
 # for users who prefer a gradient-free look).

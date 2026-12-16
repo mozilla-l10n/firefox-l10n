@@ -6,7 +6,7 @@
 elevation-update-wizard =
     .title = Programmatūras atjaunināšana
 elevation-details-link-label =
-    .value = Sīkāka informācija
+    .value = Informācija
 elevation-error-manual = Varat pašrocīgi atjaunināt { -brand-short-name }, dodoties uz šo saiti un lejupielādējot jaunāko versiju.
 elevation-finished-page = Atjauninājumi ir gatavi uzstādīšanai
 elevation-finished-background-page = { -brand-short-name } drošības un noturības atjauninājums ir lejupielādēts un gatavs uzstādīšanai.

@@ -20,7 +20,7 @@ options-select-additional-tools-label = Papildinājumu instalētie izstrādātā
 # tool buttons.
 options-select-enabled-toolbox-buttons-label = Pieejamās rīku kastes pogas
 # The label for the heading of the radiobox corresponding to the theme
-options-select-dev-tools-theme-label = Motīvi
+options-select-dev-tools-theme-label = Tēmas
 
 ## Inspector section
 

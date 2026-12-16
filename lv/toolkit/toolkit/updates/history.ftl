@@ -18,7 +18,7 @@ state-header = Stāvoklis
 #   $name (string) - Name of the update
 #   $buildID (string) - Build identifier from the local updates.xml
 update-full-build-name = { $name } ({ $buildID })
-update-details = Sīkāka informācija
+update-details = Informācija
 # Variables:
 #   $date (string) - Date the last update was installed
 update-installed-on = Uzstādīts: { $date }

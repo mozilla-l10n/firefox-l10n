@@ -59,7 +59,7 @@ webext-perms-optional-perms-allow =
 webext-perms-optional-perms-deny =
     .label = Neatļaut
     .accesskey = N
-webext-perms-host-description-all-urls = Piekļuve visiem datiem visās tīmekļvietnēs
+webext-perms-host-description-all-urls = piekļuve visiem datiem visās tīmekļvietnēs
 webext-perms-host-description-file-urls = Piekļūt vietējām datnēm datorā
 # Variables:
 #   $domain (String): will be replaced by the DNS domain for which a webextension is requesting access (e.g., mozilla.org)
