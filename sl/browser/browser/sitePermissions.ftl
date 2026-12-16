@@ -37,15 +37,26 @@ site-permissions-option-allow-for-session =
     .label = Dovoli za to sejo
 site-permissions-option-block =
     .label = Zavrni
+site-permissions-option-autoplay-block-audio =
+    .label = Zavrni zvok
+site-permissions-option-autoplay-block-all =
+    .label = Zavrni zvok in video
+site-permissions-option-autoplay-allow-all =
+    .label = Dovoli zvok in video
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Samodejno predvajanje
 site-permissions-name-cookie = Nastavi piškotke
+site-permissions-name-desktop-notification = Pošiljaj obvestila
+site-permissions-name-camera = Uporabi kamero
+site-permissions-name-microphone = Uporabi mikrofon
 site-permissions-name-screen = Deli zaslon
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Izberite zvočnike
 site-permissions-name-install = Namesti dodatke
+site-permissions-name-xr = Dostop do naprav navidezne resničnosti
 site-permissions-name-shortcuts = Ne upoštevaj bližnjic na tipkovnici
 site-permissions-name-focus-tab-by-prompt = Preklopi na ta zavihek
 site-permissions-name-persistent-storage = Shrani podatke v trajno shrambo
