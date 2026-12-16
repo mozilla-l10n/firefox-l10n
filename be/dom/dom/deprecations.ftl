@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Ужыванне captureEvents() асуджан�
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Ужыванне releaseEvents() асуджана. Каб узняць ваш код, скарыстайцеся метадам DOM 2 removeEventListener(). Болей падрабязна на { $url }
+dom-deprecated-draw-window = Выкарыстанне метада drawWindow з CanvasRenderingContext2D састарэла. Замест гэтага выкарыстоўвайце API пашырэнняў tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Element.setCapture() састарэў. Выкарыстоўвайце Element.setPointerCapture() замест. Больш інфармацыі: { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() састарэў. Выкарыстоўвайце Element.releasePointerCapture() замест. Больш інфармацыі: { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() састарэў. Выкарыстоўвайце Element.releasePointerCapture() замест. Больш інфармацыі: { $url }
@@ -55,6 +56,10 @@ dom-deprecated-import-xul-into-content = Імпартаванне вузлоў X
 dom-deprecated-install-trigger = InstallTrigger састарэлы і будзе выдалены ў будучыні.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap састарэла і хутка будзе выдалена. Выкарыстоўвайце ImageBitmapRenderingContext.transferFromImageBitmap замест.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Выкарыстанне CanvasRenderingContext2D ў createImageBitmap пазначана састарэлым.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() пазначаны састарэлым.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange пазначаны састарэлым.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror пазначаны састарэлым.
+dom-deprecated-add-search-provider = AddSearchProvider пазначаны састарэлым.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure састарэла. Выкарыстоўвайце PointerEvent.pressure замест.
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource састарэў. Выкарыстоўвайце PointerEvent.pointerType замест.
 dom-deprecated-init-mouse-event = initMouseEvent() састарэў. Выкарыстоўвайце замест гэтага канструктар MouseEvent().
