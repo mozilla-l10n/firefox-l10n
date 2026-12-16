@@ -37,6 +37,8 @@ dom-deprecated-mathml-mo-explicit-accent = mo elemanlarında accent özniteliği
 
 dom-deprecated-components = Components nesnesi eskimiştir ve yakında kaldırılacaktır.
 dom-deprecated-node-iterator-detach = NodeIterator üzerinde detach() çağrısı yapmak artık etkisizdir.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = “this” nesnesi yanlış olduğundan [LenientThis] içeren özelliğin get veya set’i yok sayılıyor.
 
 ## Deprecated device sensors.
 
