@@ -9,6 +9,9 @@
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = Motšule wa Medu ye e Agetšwego ka Gare
+pipnss-manufacturer-id = Mozilla.org
+pipnss-token-description = Ditirelo tša Kriptho ya Kakaretšo
 pipnss-private-token-description = Setlabelo sa tšhireletšo ya lenaneotirišo la khomphutha
 pipnss-slot-description = Ditirelo tša go kripthokerafiki ya ka gare tša PSM
 pipnss-private-slot-description = Dikhii tša praebete tša PSM
