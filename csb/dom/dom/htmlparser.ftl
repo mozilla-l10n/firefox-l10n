@@ -5,6 +5,10 @@
 
 ## Encoding warnings and errors
 
+html-parser-encoding-no-declaration-frame = Nie nalazło deklaracje kòdowaniô w ramkòwim dokùmence HTML. Nen dokùment bãdze wëzdrził jinaczi przë wëskrzënienim bez ramczi.
+html-parser-encoding-meta-unsupported = Zdeklarowónô niewspieróné kòdowanié céchów dokùmentu HTML w cechòwnikù meta. Deklaracjô òsta zignorowónô.
+html-parser-encoding-protocol-unsupported = Zdeklarowónô niewspieróné kòdowanié céchów dlô protokołu trasnpòrtu. Deklaracjô òsta zignorowónô.
+html-parser-encoding-meta-utf16 = Zdeklarowano kòdowanié céchów òrtu UTF-16 w znakòwnikù meta. Zjiterpretowano to jakno deklaracjô UTF-8.
 
 ## Tokenizer errors
 ## The bulk of the messages below are derived from
@@ -13,6 +17,10 @@
 ## Element names, attribute names, keywords and markup between quotes,
 ## like “head”, “SYSTEM”, or “</”, should not be translated.
 
+html-parser-error-garbage-after-lt-slash = Smiecé za „</”.
+html-parser-error-lt-slash-gt = Napòtkano „</>”. Mòżlëwòtë: Òtemkłé „<” (òsłoni jakno „&lt;”) abò lëterówka w zamkniãcym znakòwnika.
+html-parser-error-char-ref-lacks-semicolon = Wërażenié nie òstało zamkniãté strzenikã.
+html-parser-error-no-digits-in-ncr = Felënk cyfrów w numericznym wërażenim.
 html-parser-error-gt-in-system-id = „>” w identifikatorze systemòwim
 html-parser-error-gt-in-public-id = „>” w identifikatorze pùblicznym.
 html-parser-error-nameless-doctype = Doctype bez miona.
