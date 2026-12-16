@@ -112,6 +112,10 @@ ipprotection-holiday-promo-primary-button = Embojuruja VPN
 ipprotection-holiday-promo-secondary-button = Emboyke
 ipprotection-holiday-promo-title-1 = Ereko VPN opa’ỹva 31 jasyteĩ peve
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Mba’ekuaarãita VPN hu’ã’ỹva opáta 31 jasyteĩme
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -220,6 +224,8 @@ ipprotection-connection-status-generic-error-try-again = Eha’ã jey ag̃amieve
 ipprotection-connection-status-network-error-title-1 = Ehecha oiko porãpa ne ñanduti
     .aria-label = Ehecha oiko porãpa ne ñanduti
 ipprotection-connection-status-network-error-description = Eike ñandutípe, upéi ikatukuaáma emyady upe VPN.
+ipprotection-connection-status-blocked-error-title-2 = Ndaikatúi oñembojoaju VPN rehe
+    .aria-label = Ndaikatúi oñembojoaju VPN rehe
 ipprotection-connection-status-blocked-error-title-1 = VPN ndojeporukuaái
     .aria-label = VPN ndojeporukuaái
 ipprotection-connection-status-blocked-error-description = Umi léi tendaguáva nomboykéi pe VPN mba’eporu ko tenda guasúpe. <a data-l10n-name="learn-more-link">Eikuaave</a>
@@ -245,6 +251,11 @@ ipprotection-come-back-title = Ejevy eiporu hag̃ua VPN jehe’apype
 ipprotection-connection-status-generic-error-title-1 = Ndaikatúi eike VPN-pe
     .aria-label = Ndaikatúi eike VPN-pe
 ipprotection-connection-status-try-again-button = Eha’ã jey
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Embogue VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Oikehína…
+    .aria-label = Oikehína…
 
 ## IP Protection bandwidth callouts
 

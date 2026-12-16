@@ -561,6 +561,9 @@ onboarding-refresh-fro-tab-layout-title = Eiporavo tendayke rendarã pyahu
 onboarding-refresh-tab-layout-top = Yvate
 onboarding-refresh-tab-layout-side = Peteĩ yképe
 onboarding-refresh-tab-layout-minimal = Jeporu’ive
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = IA ndete eiporavóta
+onboarding-refresh-ai-killswitch-use-label = Eiporu IA rembiapoite { -brand-short-name } rehegua
 onboarding-refresh-ai-killswitch-block-notice-link = Mba’emimive
 
 ## Smart window switcher callout

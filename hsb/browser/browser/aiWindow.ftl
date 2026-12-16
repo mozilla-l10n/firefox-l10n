@@ -514,3 +514,112 @@ smartwindow-tasks-panel-title = Nadawki
 smartwindow-tasks-panel-new-matches = Nowe wotpowědniki
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Najnowši
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Tutu stronu wobkedźbować
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Wotpowědnik
+smartwindow-tasks-panel-result-no-match = Žadyn wotpowědnik
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Njeda so kontrolować
+smartwindow-tasks-panel-create = Nadawk wutworić
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Nadawk wutworić
+smartwindow-tasks-panel-manage = Nadawki rjadować
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Wotpowědnik namakany
+smartwindow-tasks-notification-snooze = Drěmać
+smartwindow-tasks-notification-dismiss = Zaćisnyć
+smartwindow-tasks-notification-resume = Pokročować
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Mjeno nadawka
+smartwindow-tasks-form-day-label = Dźeń
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Kóždy dźeń
+smartwindow-tasks-form-schedule-weekly =
+    .label = Kóždy tydźeń
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Njedźela
+smartwindow-tasks-form-weekday-monday =
+    .label = Póndźela
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Wutora
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Srjeda
+smartwindow-tasks-form-weekday-thursday =
+    .label = Štwórtk
+smartwindow-tasks-form-weekday-friday =
+    .label = Pjatk
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sobota
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Wutworić
+smartwindow-tasks-form-cancel-button = Přetorhnyć
+smartwindow-tasks-form-save-button = Změny składować
+smartwindow-tasks-delete-button =
+    .aria-label = Nadawk zhašeć
+smartwindow-tasks-edit-button = Wobdźěłać
+smartwindow-tasks-pause-button = Přestawka
+smartwindow-tasks-resume-button = Pokročować
+smartwindow-tasks-check-now-button =
+    .label = Nětko kontrolować
+
+## Page Content - Strings displayed on the task alerts page
+
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Aktiwny
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Podrobnosće nadawka pokazać
+smartwindow-tasks-form-add-page =
+    .aria-label = Stronu přidać
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Wuslědk
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Aktiwny
+smartwindow-tasks-status-paused = Zastajeny
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Tutón nadawk zhašeć?
+smartwindow-tasks-delete-dialog-confirm-button = Zhašeć
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Wotpowědnik
+    .title = Wotpowědnik
+smartwindow-tasks-last-result-no-match = Žadyn wotpowědnik
+    .title = Žadyn wotpowědnik
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Njeda so kontrolować
+    .title = Njeda so kontrolować
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Wotpowědnik
+smartwindow-tasks-history-no-match = Žadyn wotpowědnik
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Njeda so kontrolować
