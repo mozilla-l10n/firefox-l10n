@@ -5,6 +5,21 @@
 
 ## Encoding warnings and errors
 
+html-parser-encoding-no-declaration-frame = Kodiranje znakov za uokvirjeni dokument ni določeno. Dokument je lahko videti drugačen, če je prikazan brez dokumenta, v katerega je uokvirjen.
+html-parser-encoding-xml-decl = Kodiranje znakov dokumenta HTML je bilo določeno z določitveno skladnjo XML. To ni v skladu s standardi in učinkovitejša je določitev kodiranja z metaoznako v začetnem delu glave.
+html-parser-encoding-meta-too-late = Metaoznaka, ki je poskušala določiti kodiranje znakov, je bila odkrita prepozno in kodiranje je bilo namesto tega uganjeno iz vsebine. Metaoznako je treba premakniti na začetek glave dokumenta.
+html-parser-encoding-meta-too-late-frame = Metaoznaka, ki je poskušala določiti kodiranje znakov, je bila odkrita prepozno in namesto tega je bilo uporabljeno kodiranje nadrejenega dokumenta. Metaoznako je treba premakniti na začetek glave dokumenta.
+html-parser-encoding-meta-after-head-in-kilobyte = Metaoznaka, ki določa kodiranje znakov v dokumentu, bi morala biti na začetku glave dokumenta.
+html-parser-encoding-no-decl = Kodiranje znakov v dokumentu ni določeno, zato je bilo uganjeno iz vsebine. Kodiranje znakov je treba navesti v glavi HTTP Content-Type z metaoznako ali z oznako za vrstni red bajtov.
+html-parser-encoding-no-decl-plain = Kodiranje znakov v dokumentu ni določeno, zato je bilo uganjeno iz vsebine. Kodiranje znakov je treba navesti v glavi HTTP Content-Type ali z oznako za vrstni red bajtov.
+html-parser-encoding-meta-unsupported = Kodiranje znakov dokumenta HTML, definirano s pomočjo oznake meta, ni podprto.
+html-parser-encoding-protocol-unsupported = Kodiranje znakov dokumenta HTML, definirano v protokolu prenosa, ni podprto. Najava je prezrta.
+html-parser-encoding-meta-utf16 = V oznaki meta je bilo najavljeno kodiranje znakov UTF-16. Najava je obravnavana kot UTF-8.
+html-parser-encoding-meta-user-defined = V oznaki meta je bilo najavljeno kodiranje znakov x-user-defined. Najava je bila obravnavana kot windows-1252 zaradi združljivosti z napačno kodiranimi mednarodnimi starejšimi pisavami. Na strani priporočamo uporabo Unicode.
+html-parser-encoding-meta-replacement = Kodiranje določa metaoznaka, ki ustvarja ranljivost za napade XSS. Namesto nje je bila uporabljena nadomestna oznaka.
+html-parser-encoding-detector-reload = Kodiranje znakov v dokumentu ni določeno, iz vsebine pa ga je bilo mogoče ugibati šele pozneje, zato se je dokument znova naložil. Kodiranje znakov je treba navesti v glavi HTTP Content-Type z metaoznako ali z oznako za vrstni red bajtov.
+html-parser-encoding-detector-reload-plain = Kodiranje znakov v dokumentu ni določeno, iz vsebine pa ga je bilo mogoče ugibati šele pozneje, zato se je dokument znova naložil. Kodiranje znakov je treba navesti v glavi HTTP Content-Type ali z oznako za vrstni red bajtov.
+html-parser-encoding-speculation-fail-meta = Začetek dokumenta je bil ponovno razčlenjen, ker so pred metaoznako, ki je določila kodiranje, bili znaki, ki niso ASCII. Meta mora biti prvi podrejeni element glave brez komentarjev, ki niso ASCII.
 # The audience of the following message isn't the author of the document but other people debugging browser behavior.
 html-parser-encoding-speculation-fail-2022 = Začetek dokumenta je bil ponovno razčlenjen, ker je ISO-2022-JP kodiranje, ki ni združljivo z ASCII.
 
