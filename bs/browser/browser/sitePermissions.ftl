@@ -34,10 +34,19 @@ site-permissions-option-allow-for-session =
     .label = Dozvoli za sesiju
 site-permissions-option-block =
     .label = Blokiraj
+site-permissions-option-autoplay-block-audio =
+    .label = Blokiraj zvuk
+site-permissions-option-autoplay-block-all =
+    .label = Blokiraj zvuk i video
+site-permissions-option-autoplay-allow-all =
+    .label = Dozvoli zvuk i video
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Automatska reprodukcija
+site-permissions-name-cookie = Postavi kolačiće
+site-permissions-name-desktop-notification = Pošalji obavještenja
 site-permissions-name-camera = Koristi kameru
 site-permissions-name-microphone = Koristi mikrofon
 site-permissions-name-screen = Podijeli ekran
