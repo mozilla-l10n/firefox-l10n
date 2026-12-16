@@ -13,6 +13,7 @@ dom-deprecated-capture-events = captureEvents() тәсілі ескірген. �
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() тәсілі ескірген. Кодты жаңарту үшін, DOM 2 removeEventListener() тәсілін қолданыңыз. Көбірек білу үшін, { $url }
+dom-deprecated-sync-xml-http-request = Синхронды XMLHttpRequest басты ағында қолдану ескірген, өйткені ол түпкі пайдаланушы жұмысына зиянды әсер етеді. Көбірек білу үшін { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() ескірген. Оның орнына IDBObjectStore.getAll() пайдаланыңыз.
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -39,6 +40,11 @@ dom-deprecated-components = Components қолдану ескірген. Ол ж�
 dom-deprecated-node-iterator-detach = NodeIterator үшін detach() шақыруы ешнәрсе жасамайды.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Құрамында [LenientThis] бар қасиетті алу не орнатуды елемеу, өйткені "this" объекті дұрыс емес.
+dom-deprecated-window-controllers = window.controllers/Controllers ескірген. Оны пайдаланушы агентін (UA) анықтау үшін қолданбаңыз.
+dom-deprecated-import-xul-into-content = XUL тораптарын құрамалық құжатқа импорттау ескірген. Бұл мүмкіндік жақында өшірілуі мүмкін.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia орнын navigator.mediaDevices.getUserMedia басқан
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams ескірген. Оның орнына RTCPeerConnection.getSenders/getReceivers қолданыңыз.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap ескірген және жақын арада өшірілетін болады. Оның орнына ImageBitmapRenderingContext.transferFromImageBitmap қолданыңыз.
 
 ## Deprecated device sensors.
 
