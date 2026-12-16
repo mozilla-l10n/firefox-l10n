@@ -65,6 +65,9 @@ site-permissions-name-popup-only = Embojuruja ovetã apysẽ
 site-permissions-name-popup-and-framebusting = Ovetã apysẽ ha ñemoma’ẽ mohapyháva gotyo
 site-permissions-name-framebusting-only = Ñemoma’ẽ mohapyháva gotyo
 site-permissions-name-geo = Eike nerendaitépe
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Emoñe’ẽ kuatiajokoha
 site-permissions-name-localhost = Eike ko mba’e’okápe
 site-permissions-name-local-network = Eike ñanduti mba’e’oka reheguápe
 site-permissions-name-xr = Eike añetegua ñanduti mba’e’okápe

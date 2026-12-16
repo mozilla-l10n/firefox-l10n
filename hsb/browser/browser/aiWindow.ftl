@@ -523,6 +523,10 @@ smartwindow-tasks-panel-result-no-match = Žadyn wotpowědnik
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-tasks-panel-result-could-not-check = Njeda so kontrolować
 smartwindow-tasks-panel-create = Nadawk wutworić
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Nadawk wutworić
+    .title = Sće limit aktiwnych nadawkow docpěł. Zastajće abo zhašejće jedyn, zo byšće dalši přidał.
 # Panel title while the user is filling in the create form
 smartwindow-tasks-panel-create-title = Nadawk wutworić
 smartwindow-tasks-panel-manage = Nadawki rjadować
@@ -546,6 +550,18 @@ smartwindow-tasks-notification-error-body = Tutón nadawk njeda so wuwjesć. Pro
 
 smartwindow-tasks-form-name =
     .label = Mjeno nadawka
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Přidajće hač do { $maxPages } strony.
+            [two] Přidajće hač do { $maxPages } stronow.
+            [few] Přidajće hač do { $maxPages } stronow.
+           *[other] Přidajće hač do { $maxPages } stronow.
+        }
+    .label = Strony, kotrež so maja wobkedźbować
+    .placeholder = https://www.example.com
 smartwindow-tasks-form-day-label = Dźeń
 
 ## Schedule Options - Strings for scheduling task alert frequency

@@ -1889,6 +1889,18 @@ notifications-list-header-state = Emoneĩ ñemomarandu
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Ñanduti rogueita
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Momarandu { $site }-pe g̃uarã
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Emboguete { $site }
+    .title = Mboguete
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1922,6 +1934,17 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Emoneĩ
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } oñemboheko Tapiaguávarõ
+notifications-announce-allow = { $site } oñemboheko Moneĩguávarõ
+notifications-announce-never = { $site } oñemboheko Araka’eveguávarõ
+notifications-announce-removed = { $site } mboguepyre
 
 ## Privacy Section - Data Collection
 
@@ -2128,6 +2151,9 @@ preferences-doh-fallback-label =
     .label = Emombe’úke pe DNS hekorosãva ndoikóiramo
 preferences-doh-status-item-off =
     .message = DNS HTTPS rehegua ojepe’a
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS HTTPS rehegua ojepe’a
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2161,6 +2187,12 @@ preferences-doh-custom-provider-label =
     .aria-label = Emoinge URL me’ẽhára mboavapyréva
 preferences-doh-header2 =
     .heading = DNS HTTPS rehegua
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-vpn = Peteĩ VPN ojeporuhína.
+preferences-doh-heuristic-proxy = Peteĩ proxy ojeporuhína.
 
 ## Connection and software security section
 

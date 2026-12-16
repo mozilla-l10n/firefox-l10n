@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Nyisson meg az űrlaphoz kapcsolód�
 ai-smart-form-fill-close-review-button =
     .label = Bezárás
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } forrás
+       *[other] { $count } forrás
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,6 +444,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Források szerkesztése
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Források szerkesztése
+ai-smart-form-fill-saved-addresses-heading = Mentett címek
 ai-smart-form-fill-suggested-tabs-heading = Javasolt lapok
 ai-smart-form-fill-other-tabs-heading = Más lapok
 # Variables:
@@ -483,3 +491,16 @@ ai-smart-form-fill-error-heading = A javaslatok nem lettek hozzáadva
 ai-smart-form-fill-error-description = Hiba történt. Az újbóli próbálkozáshoz jelöljön ki egy űrlapmezőt, majd válassza a Kitöltés forrásokból lehetőséget.
 ai-smart-form-fill-try-again-button =
     .label = Próbálja újra
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Feladatok
+    .tooltiptext = Feladatok
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Feladatok
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Új találatok
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Legutóbbi
