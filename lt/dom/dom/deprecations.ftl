@@ -32,6 +32,11 @@ dom-deprecated-components = „Components“ objektas yra nenaudotinas. Netrukus
 dom-deprecated-node-iterator-detach = „NodeIterator“ objekto „detach()“ metodo kvietimas nebeturi prasmės.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Nepaisoma bandymo nustatyti ar nuskaityti savybę, turinčią „[LentientThis]“, nes netinkamas „this“ objektas.
+dom-deprecated-window-controllers = „window.controllers/Controllers“ yra nenaudotinas. Nenaudokite jo naršyklei aptikti.
+dom-deprecated-import-xul-into-content = XUL elementai į turinio dokumentus neimportuotini. Šis funkcionalumas netrukus bus pašalintas.
+dom-deprecated-navigator-get-user-media = „navigator.mozGetUserMedia“ buvo pakeista į „navigator.mediaDevices.getUserMedia“
+dom-deprecated-rtc-peer-connection-get-streams = „RTCPeerConnection.getLocalStreams/getRemoteStreams“ yra nenaudotini. Vietoje jų naudokite „RTCPeerConnection.getSenders/getReceivers“.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = „ImageBitmapRenderingContext.transferImageBitmap“ yra nenaudotina ir netrukus bus panaikinta. Vietoje jos naudokite „ImageBitmapRenderingContext.transferFromImageBitmap“.
 
 ## Deprecated device sensors.
 
