@@ -28,3 +28,4 @@ site-permissions-unblock-redirect = Odblokiraj preusmeritev tretje strani ...
 ## popup.
 
 site-permissions-name-cookie = Nastavi piškotke
+site-permissions-name-screen = Deli zaslon
