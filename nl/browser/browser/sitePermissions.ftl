@@ -17,13 +17,39 @@ site-permissions-unblock-redirect = Omleiding van derden deblokkeren…
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Toegestaan
+site-permissions-state-allowed-for-session = Toegestaan voor sessie
+site-permissions-state-allowed-temporarily = Tijdelijk toegestaan
+site-permissions-state-blocked-temporarily = Tijdelijk geblokkeerd
+site-permissions-state-blocked = Geblokkeerd
+site-permissions-state-always-ask = Altijd vragen
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Altijd vragen
+site-permissions-option-allow =
+    .label = Toestaan
+site-permissions-option-allow-for-session =
+    .label = Toestaan voor sessie
+site-permissions-option-block =
+    .label = Blokkeren
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = Notificaties verzenden
 site-permissions-name-camera = Camera gebruiken
 site-permissions-name-microphone = Microfoon gebruiken
+site-permissions-name-screen = Scherm delen
+site-permissions-name-geo = Uw locatie benaderen
+site-permissions-name-shortcuts = Sneltoetsen vervangen
+site-permissions-name-focus-tab-by-prompt = Wisselen naar dit tabblad
+site-permissions-name-persistent-storage = Gegevens in permanente opslag bewaren
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Websitegegevens behouden bij sluiten
+site-permissions-name-canvas = Canvas-gegevens ophalen
+site-permissions-name-midi = MIDI-apparaten benaderen
+site-permissions-name-midi-sysex = MIDI-apparaten met SysEx-ondersteuning benaderen
