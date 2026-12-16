@@ -52,6 +52,9 @@ site-permissions-name-desktop-notification = Kas rebuzadurioù
 site-permissions-name-camera = Arverañ ar c'hamera
 site-permissions-name-microphone = Arverañ ar glevell
 site-permissions-name-screen = Rannañ ar skramm
+site-permissions-name-shortcuts = Flastrañ berradennoù ar c’hlavier
 site-permissions-name-focus-tab-by-prompt = Mont d'an ivinell-mañ
 site-permissions-name-persistent-storage = Kadavin roadennoù er c'hadaviñ diastal
 site-permissions-name-canvas = Eztennañ roadennoù ar steuenn
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Digeriñ an arloadoù
