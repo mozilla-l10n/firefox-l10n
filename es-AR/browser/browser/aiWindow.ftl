@@ -426,6 +426,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Abrir páginas relacionadas con este
 ai-smart-form-fill-close-review-button =
     .label = Cerrar
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } fuente
+       *[other] { $count } fuentes
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -436,6 +443,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Editar fuentes
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Editar fuentes
+ai-smart-form-fill-saved-addresses-heading = Direcciones guardadas
 ai-smart-form-fill-suggested-tabs-heading = Pestañas sugeridas
 ai-smart-form-fill-other-tabs-heading = Otras pestañas
 ai-smart-form-fill-cancel-tab-select-button =
@@ -472,3 +480,39 @@ ai-smart-form-fill-error-heading = Las sugerencias no fueron agregadas
 ai-smart-form-fill-error-description = Algo salió mal. Para volver a intentarlo, seleccione un campo de formulario y elija Llenar desde las fuentes.
 ai-smart-form-fill-try-again-button =
     .label = Intentar nuevamente
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Tareas
+    .tooltiptext = Tareas
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Tareas
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nuevas coincidencias
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Reciente
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Seguir esta página
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Coincidencia
+smartwindow-tasks-panel-result-no-match = Sin coincidencia
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = No se pudo verificar
+smartwindow-tasks-panel-create = Crear tarea
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Crear tarea
+    .title = Se alcanzó el límite de tareas activas. Se debe pausar o borrar una para agregar otra.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Crear una tarea
+smartwindow-tasks-panel-manage = Administrar tareas
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Coincidencia encontrada
