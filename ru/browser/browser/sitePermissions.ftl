@@ -42,6 +42,13 @@ site-permissions-option-autoplay-block-all =
     .label = Блокировать аудио и видео
 site-permissions-option-autoplay-allow-all =
     .label = Разрешить аудио и видео
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Очищать при закрытии
+site-permissions-option-persist-data-on-shutdown =
+    .label = Всегда хранить данные сайтов
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -55,6 +62,15 @@ site-permissions-name-screen = Иметь доступ к экрану
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Выбирать динамики
 site-permissions-name-install = Устанавливать дополнения
+site-permissions-name-popup-only = Открывать всплывающие окна
+site-permissions-name-popup-and-framebusting = Всплывающие окна и сторонние перенаправления
+site-permissions-name-framebusting-only = Сторонние перенаправления
+site-permissions-name-geo = Знать ваше местоположение
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Чтение буфера обмена
+site-permissions-name-localhost = Доступ к этому устройству
+site-permissions-name-local-network = Доступ к устройствам локальной сети
 site-permissions-name-xr = Доступ к устройствам виртуальной реальности
 site-permissions-name-shortcuts = Переопределять сочетания клавиш
 site-permissions-name-focus-tab-by-prompt = Переключаться на эту вкладку
@@ -65,5 +81,8 @@ site-permissions-name-persist-data-on-shutdown = Сохранять данные
 site-permissions-name-canvas = Извлекать данные Canvas
 site-permissions-name-midi = Иметь доступ к MIDI-устройствам
 site-permissions-name-midi-sysex = Иметь доступ к MIDI-устройствам с поддержкой SysEx
+site-permissions-name-serial = Доступ к последовательным портам
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Открывать приложения
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Запрашивать открытие ссылок на приложения
