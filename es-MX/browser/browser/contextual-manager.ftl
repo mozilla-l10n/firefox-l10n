@@ -105,6 +105,13 @@ contextual-manager-passwords-remove-all-title =
         [one] ¿Eliminar { $total } contraseña?
        *[other] ¿Eliminar { $total } contraseñas?
     }
+# Confirm the deletion of all saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-title =
+    { $total ->
+        [one] ¿Eliminar { $total } contraseña?
+       *[other] ¿Eliminar { $total } contraseñas?
+    }
 # Checkbox label to confirm the removal of saved passwords
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-confirm =
@@ -119,6 +126,13 @@ contextual-manager-passwords-remove-all-confirm-button =
         [1] Eliminar
         [one] Eliminar
        *[other] Eliminar todas
+    }
+# Button label to confirm deletion of saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-confirm-button =
+    { $total ->
+        [one] Eliminar contraseña
+       *[other] Eliminar contraseñas
     }
 # Message to confirm the removal of all saved passwords when user DOES NOT HAVE SYNC
 #   $total (number) - Total number of passwords
@@ -179,6 +193,8 @@ contextual-manager-passwords-radiobutton-all = Todo ({ $total })
 contextual-manager-passwords-radiobutton-alerts = Alertas ({ $total })
 # This message is displayed to make sure that a user wants to delete an existing login.
 contextual-manager-passwords-remove-login-card-title = ¿Eliminar contraseña?
+# This message is displayed to make sure that a user wants to delete an existing login when per-device sync is enabled.
+contextual-manager-passwords-delete-login-card-title = ¿Eliminar contraseña?
 # This message warns the user that deleting a login is permanent.
 contextual-manager-passwords-remove-login-card-message = No puedes deshacer esto.
 # This message gives the user an option to go back to the edit login form.
@@ -336,6 +352,13 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [1] Sí, eliminar la contraseña
         [one] Sí, eliminar la contraseña
        *[other] Sí, eliminar las contraseñas
+    }
+# Checkbox label to confirm the deletion of saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-passwords-checkbox =
+    { $total ->
+        [one] Sí, eliminar contraseña
+       *[other] Sí, eliminar contraseñas
     }
 # This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
 contextual-manager-primary-password-reauth-header = Para ver tus contraseñas guardadas, ingresa tu contraseña principal.

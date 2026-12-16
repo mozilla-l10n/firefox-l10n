@@ -31,6 +31,11 @@ autocomplete-insecure-login-warning = Esta conexión no es segura. Inicios de se
 autocomplete-edit-password = Editar esta contraseña
 autocomplete-delete-password = Eliminar esta contraseña
 autocomplete-edit-address = Editar esta dirección
+# Tooltip for the trash button on an address row.
+autocomplete-delete-address = Eliminar esta dirección
+autocomplete-edit-payment-method = Editar este método de pago
+# Tooltip for the trash button on a payment method row.
+autocomplete-delete-payment-method = Eliminar este método de pago
 # Tooltip for the trash button on a form history entry.
 autocomplete-delete-entry = Eliminar
 # aria-label for the trash button on a form history entry.
