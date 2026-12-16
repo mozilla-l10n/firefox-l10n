@@ -692,7 +692,28 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = 결과
+smartwindow-tasks-details-history-description = 결과에는 각 확인 시점에 { -smart-window-brand-name }에서 찾은 내용이 표시됩니다. 직접 페이지를 열어 확인하세요.
 smartwindow-tasks-details-pages = 감시할 페이지
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = 알림 시점
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = 매일 { DATETIME($time, timeStyle: "short") }에 확인
+smartwindow-tasks-details-schedule-weekly-sunday = 매주 일요일 { DATETIME($time, timeStyle: "short") }에 확인
+smartwindow-tasks-details-schedule-weekly-monday = 매주 월요일 { DATETIME($time, timeStyle: "short") }에 확인
+smartwindow-tasks-details-schedule-weekly-tuesday = 매주 화요일 { DATETIME($time, timeStyle: "short") }에 확인
+smartwindow-tasks-details-schedule-weekly-wednesday = 매주 수요일 { DATETIME($time, timeStyle: "short") }에 확인
+smartwindow-tasks-details-schedule-weekly-thursday = 매주 목요일 { DATETIME($time, timeStyle: "short") }에 확인
+smartwindow-tasks-details-schedule-weekly-friday = 매주 금요일 { DATETIME($time, timeStyle: "short") }에 확인
+smartwindow-tasks-details-schedule-weekly-saturday = 매주 토요일 { DATETIME($time, timeStyle: "short") }에 확인
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = 활성화
+smartwindow-tasks-status-paused = 일시 중지됨
 
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
@@ -715,14 +736,61 @@ smartwindow-tasks-chat-page-not-watchable =
     확인하고 싶은 페이지를 연 다음, 그곳에서 { $command } 명령어를 입력해 보세요.
 # Fallback name used for $monitorName when the watched page has no title.
 smartwindow-tasks-chat-default-name = 페이지 감시
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = 매일 { DATETIME($time, hour: "numeric", minute: "2-digit") }에 { $monitorName } 페이지를 확인하겠습니다. 작업 내용과 일치하는 콘텐츠를 찾으면 알림을 보내드립니다. 언제든지 <a data-l10n-name="tasks">about:smartwindowtasks</a>에서 이 작업을 보거나 편집하세요.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = 매주 { DATETIME($time, weekday: "long") } { DATETIME($time, hour: "numeric", minute: "2-digit") }에 { $monitorName } 페이지를 확인하겠습니다. 작업 내용과 일치하는 콘텐츠를 찾으면 알림을 보내드립니다. 언제든지 <a data-l10n-name="tasks">about:smartwindowtasks</a>에서 이 작업을 보거나 편집하세요.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched
 smartwindow-tasks-chat-deleted = { $monitorName } 페이지의 감시를 중지하고 이 작업을 삭제했습니다.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = 취소되었습니다. 다른 도움이 필요하신가요?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = 확인을 완료했으나 작업 조건과 일치하지 않습니다. 나중에 다시 확인하겠습니다.
 
 ## Alert deletion confirmation
 
+smartwindow-tasks-delete-dialog-title = 이 작업을 삭제하시겠습니까?
 smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name }에서 더 이상 이 페이지들을 감시하지 않습니다. 감시를 잠시 중단하려면 대신 일시 중지하세요.
+smartwindow-tasks-delete-dialog-confirm-button = 삭제
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = 일치
+    .title = 일치
+smartwindow-tasks-last-result-no-match = 일치 없음
+    .title = 일치 없음
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = 확인할 수 없음
+    .title = 확인할 수 없음
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = 일치
+smartwindow-tasks-history-no-match = 일치 없음
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = 확인할 수 없음
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name }에서 이 페이지에 연결할 수 없어 비교가 이루어지지 않았습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-timeout = 페이지 응답 시간이 초과되었습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name }의 주간 확인 한도에 도달했습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name }의 일시적인 요청 한도에 도달했습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-too-large = 한 번에 비교하기에는 페이지 콘텐츠가 너무 많습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name }의 처리 용량이 가득 찼습니다. 이 작업은 다음 예약된 시간에 다시 시도됩니다.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
