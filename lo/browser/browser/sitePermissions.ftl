@@ -29,7 +29,29 @@ site-permissions-option-allow-for-session =
     .label = ອະນຸຍາດສຳລັບເຊສຊັນນີ້
 site-permissions-option-block =
     .label = ບັອກ
+site-permissions-option-autoplay-block-audio =
+    .label = ບລັອກສຽງ
+site-permissions-option-autoplay-block-all =
+    .label = ບລັອກສຽງ ແລະ ວິດີໂອ
+site-permissions-option-autoplay-allow-all =
+    .label = ອະນຸຍາດສຽງ ແລະ ວິດີໂອ
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = ຫຼິ້ນອັດຕະໂນມັດ
+site-permissions-name-cookie = ຕັ້ງຄຸກກີ້
+site-permissions-name-desktop-notification = ສົ່ງການແຈ້ງເຕືອນ
+site-permissions-name-camera = ໃຊ້ກ້ອງ
+site-permissions-name-microphone = ໃຊ້ໄມໂຄຣໂຟນ
+site-permissions-name-screen = ແບ່ງປັນຫນ້າຈໍ
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = ເລືອກລຳໂພງ
+site-permissions-name-install = ຕິດຕັ້ງ Add-ons
+site-permissions-name-geo = ເຂົ້າເຖິງຕຳແໜ່ງທີ່ຕັ້ງຂອງທ່ານ
+site-permissions-name-xr = ເຂົ້າເຖິງອຸປະກອນສະເໝືອນຈິງ
+site-permissions-name-shortcuts = ຂຽນທັບປຸ່ມລັດແປ້ນພິມ
+site-permissions-name-focus-tab-by-prompt = ຍ້າຍໄປຫາແທັບນີ້
+site-permissions-name-persistent-storage = ຈັດເກັບຂໍ້ມູນໃນບ່ອນເກັບຂໍ້ມູນຖາວອນ
+site-permissions-name-canvas = ສົ່ງອອກຂໍ້ມູນ Canvas
+site-permissions-name-midi = ເຂົ້າເຖິງອຸປະກອນ MIDI
