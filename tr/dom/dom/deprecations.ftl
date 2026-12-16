@@ -36,6 +36,7 @@ dom-deprecated-mathml-mo-explicit-accent = mo elemanlarında accent özniteliği
 ## Deprecated web APIs.
 
 dom-deprecated-components = Components nesnesi eskimiştir ve yakında kaldırılacaktır.
+dom-deprecated-node-iterator-detach = NodeIterator üzerinde detach() çağrısı yapmak artık etkisizdir.
 
 ## Deprecated device sensors.
 
