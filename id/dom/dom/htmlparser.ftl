@@ -5,6 +5,8 @@
 
 ## Encoding warnings and errors
 
+# The audience of the following message isn't the author of the document but other people debugging browser behavior.
+html-parser-encoding-speculation-fail-2022 = Awal dokumen telah diuraikan ulang, karena ISO-2022-JP adalah pengodean yang tidak kompatibel dengan ASCII.
 
 ## Tokenizer errors
 ## The bulk of the messages below are derived from
