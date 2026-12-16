@@ -17,13 +17,35 @@ site-permissions-unblock-redirect = Desbloquear redireccionamiento de terceros�
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Permitido
+site-permissions-state-allowed-for-session = Permitido por esta sesión
+site-permissions-state-allowed-temporarily = Permitido temporalmente
+site-permissions-state-blocked-temporarily = Bloqueado temporalmente
+site-permissions-state-blocked = Bloqueado
+site-permissions-state-always-ask = Preguntar siempre
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Preguntar siempre
+site-permissions-option-allow =
+    .label = Permitir
+site-permissions-option-allow-for-session =
+    .label = Permitir por esta sesión
+site-permissions-option-block =
+    .label = Bloquear
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
 site-permissions-name-camera = Usar la cámara
 site-permissions-name-microphone = Usar el micrófono
+site-permissions-name-screen = Compartir esta pantalla
+site-permissions-name-focus-tab-by-prompt = Cambiar a esta pestaña
+site-permissions-name-persistent-storage = Guardar datos en almacenamiento persistente
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Mantener los datos del sitio al cerrar
+site-permissions-name-canvas = Extraer datos de canvas
+site-permissions-name-midi = Acceder dispositivos MIDI
