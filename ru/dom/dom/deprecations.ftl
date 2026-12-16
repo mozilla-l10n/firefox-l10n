@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Метод captureEvents() является ус
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Метод releaseEvents() является устаревшим. Для его замены используйте метод DOM 2 removeEventListener(). Более подробная информация доступна на { $url }
+dom-deprecated-sync-xml-http-request = Синхронный XMLHttpRequest в основном потоке устарел из-за его вредоносного воздействия на работу конечного пользователя. Для получения дополнительной помощи прочитайте { $url }
 dom-deprecated-draw-window = Использование метода drawWindow из CanvasRenderingContext2D является устаревшим. Для его замены используйте метод tabs.captureTab из API расширений { $url }
 dom-deprecated-element-set-capture = Вызов Element.setCapture() является устаревшим. Для его замены используйте Element.setPointerCapture(). Для получения информации обратитесь к { $url }
 dom-deprecated-element-release-capture = Вызов Element.releaseCapture() является устаревшим. Для его замены используйте Element.releasePointerCapture(). Для получения информации обратитесь к { $url }
