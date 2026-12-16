@@ -14,3 +14,9 @@ dom-document-write-ignored = A call to document.write() from an asynchronously-l
 
 dom-connection-failure = कनेक्शन { $url }  केँ संपर्क क दौरान अस्वीकृत कएल गेल था.
 dom-connection-interrupted = { $url } कनेक्शन अप्रत्याशित रूप सँ बन्न हो गेल. किछु आंकड़ा हस्तांतरित हो सकैत  अछि .
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = पूर्ण स्क्रीन कलेल अनुरोध इनकार कए देल गेल अछि किएक कम सँ कम एक दस्तावेज़ सम्मिलित तत्व आईफ्रेम नहि अछि या "पूर्णस्क्रीन अनुमति" विशेषता नहि अछि.
