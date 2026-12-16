@@ -32,6 +32,10 @@ dom-deprecated-components = I ogetti Components en deprecæ. Saian fito scancel�
 dom-deprecated-node-iterator-detach = A ciamâ de detach() in sce 'n NodeIterator o no l'à ciù efetto.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = L'asegnaçion ò a letua de 'na propietæ con [LenientThis] a l'é stæta ignorâ perché l'ogetto 'this' o no l'é coretto.
+dom-deprecated-window-controllers = window.controllers/Controllerso l'é deprecou. No deuvialo pe riconiçion UA.
+dom-deprecated-import-xul-into-content = L’importaçion de groppi XUL into contegnuo de 'n documento a l'é deprecâ. Sta fonçion a porieiva ese scancelâ fito.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia o l'é sostitoio da navigator.medeaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams en deprecæ. Deuvia RTCPeerConnection.getSenders/getReceivers in cangio.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() o l'é deprecou.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange o l'é deprecou.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerroro o l'é deprecou.
