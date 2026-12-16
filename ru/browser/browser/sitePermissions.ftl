@@ -13,3 +13,45 @@ site-permissions-open-blocked-popups =
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = Разблокировать стороннее перенаправление…
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = Разрешено
+site-permissions-state-allowed-for-session = Разрешено на сессию
+site-permissions-state-allowed-temporarily = Временно разрешено
+site-permissions-state-blocked-temporarily = Временно заблокировано
+site-permissions-state-blocked = Заблокировано
+site-permissions-state-always-ask = Всегда спрашивать
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+site-permissions-option-always-ask =
+    .label = Всегда спрашивать
+site-permissions-option-allow =
+    .label = Разрешить
+site-permissions-option-allow-for-session =
+    .label = Разрешить на сессию
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-camera = Использовать камеру
+site-permissions-name-microphone = Использовать микрофон
+site-permissions-name-screen = Иметь доступ к экрану
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Выбирать динамики
+site-permissions-name-install = Устанавливать дополнения
+site-permissions-name-shortcuts = Переопределять сочетания клавиш
+site-permissions-name-focus-tab-by-prompt = Переключаться на эту вкладку
+site-permissions-name-persistent-storage = Хранить данные в постоянном хранилище
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Сохранять данные сайтов при закрытии
+site-permissions-name-canvas = Извлекать данные Canvas
+site-permissions-name-midi = Иметь доступ к MIDI-устройствам
+site-permissions-name-midi-sysex = Иметь доступ к MIDI-устройствам с поддержкой SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Открывать приложения
