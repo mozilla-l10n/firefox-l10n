@@ -52,6 +52,7 @@ dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” MathML eleme
 
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = get vai set īpašībai, kam ir [LenientThis] tiek ignorētas, jo "this" objekts nav pareizs.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap is deprecated and will be removed soon. Use ImageBitmapRenderingContext.transferFromImageBitmap instead.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = CanvasRenderingContext2D izmantošana createImageBitmap ir novecojusi.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() is deprecated.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange is deprecated.
