@@ -12,14 +12,29 @@ site-permissions-state-allowed-for-session = Yamiraa e ndee rogere
 site-permissions-state-allowed-temporarily = Yamiraa e mudda
 site-permissions-state-blocked-temporarily = Faddo e mudda
 site-permissions-state-blocked = Faddaa
+site-permissions-state-always-ask = Naamndo daañaa
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Naamno daañaa
+site-permissions-option-allow =
+    .label = Yamir
+site-permissions-option-allow-for-session =
+    .label = Yamir e Naatol
+site-permissions-option-block =
+    .label = Falo
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-cookie = Teelto Kukiije
 site-permissions-name-screen = Lollin Yaynirde
 site-permissions-name-install = Aaf Ɓeyditte
 site-permissions-name-geo = Yah to Nokkuure maa
+site-permissions-name-shortcuts = Fawtoro Codorɗe Tappirde
+site-permissions-name-focus-tab-by-prompt = Faatu to ndee tabbere
+site-permissions-name-persistent-storage = Daɗndu keɓe e mooftirde duumiinde
+site-permissions-name-canvas = Aafto Keɓe Keertol ngol
+site-permissions-name-midi = Yetto Kaɓirɗe MIDI
