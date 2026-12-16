@@ -13,6 +13,7 @@ dom-deprecated-capture-events = El uso de captureEvents() está desaprobado. Par
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = El uso de releaseEvents() está desaprobado. Para actualizar su código, use el método removeEventListener() de DOM2. Para más información visite  { $url }
+dom-deprecated-sync-xml-http-request = Un XMLHttpRequest síncrono en el hilo principal está desaprobado por sus efectos negativos en la experiencia del usuario final. Para más ayuda vea { $url }
 dom-deprecated-draw-window = El uso del método drawWindow desde CanvasRenderingContext2D es obsoleto. En su lugar usar el API para extensiones tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Element.setCapture() está obsoleto. Utilice Element.setPointerCapture() en su lugar. Para más información { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() está obsoleto. Utilice Element.releasePointerCapture() en su lugar. Para más información { $url }
@@ -68,7 +69,11 @@ dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerN
 dom-deprecated-node-iterator-detach = Invocar detach() en un NodeIterator ya no tiene efecto.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Se ignora la recuperación (get) o asignación (set) de una propiedad que tiene [LenientThis] porque el objeto "this" es incorrecto.
+dom-deprecated-window-controllers = window.controllers/Controllers está desaprobado. No lo use para detectar el agente de usuario.
+dom-deprecated-import-xul-into-content = Importar nodos XUL en un documento de contenido está desaprobado. Esta funcionalidad puede desaparecer pronto.
 dom-deprecated-install-trigger = InstallTrigger está obsoleto y será eliminado en el futuro.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ha sido reemplazado por navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams están desaprobados. Use RTCPeerConnection.getSenders/getReceivers en su lugar.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap es obsoleto y se eliminará pronto. Utilice ImageBitmapRenderingContext.transferFromImageBitmap en su lugar.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = El uso de CanvasRenderingContext2D en createImageBitmap está obsoleto.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() está obsoleto.
