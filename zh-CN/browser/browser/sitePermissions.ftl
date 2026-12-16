@@ -32,10 +32,18 @@ site-permissions-option-allow-for-session =
     .label = 在此次浏览期间允许
 site-permissions-option-block =
     .label = 阻止
+site-permissions-option-autoplay-block-audio =
+    .label = 阻止音频
+site-permissions-option-autoplay-block-all =
+    .label = 阻止音频和视频
+site-permissions-option-autoplay-allow-all =
+    .label = 允许音频和视频
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = 自动播放
+site-permissions-name-cookie = 设置 Cookie
 site-permissions-name-desktop-notification = 发送通知
 site-permissions-name-camera = 使用摄像头
 site-permissions-name-microphone = 使用麦克风
