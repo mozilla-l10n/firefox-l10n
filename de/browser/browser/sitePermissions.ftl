@@ -45,6 +45,7 @@ site-permissions-option-autoplay-allow-all =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = Benachrichtigungen senden
 site-permissions-name-camera = Kamera verwenden
 site-permissions-name-microphone = Mikrofon verwenden
 site-permissions-name-screen = Auf Bildschirm zugreifen
