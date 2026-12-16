@@ -516,6 +516,9 @@ smartwindow-tasks-panel-empty-watch =
 # Shown when the task's condition was met on its last check
 smartwindow-tasks-panel-result-match = Correspondentia
 smartwindow-tasks-panel-result-no-match = Necun correspondentia
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Impossibile verificar
+smartwindow-tasks-panel-create = Crear carga
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
