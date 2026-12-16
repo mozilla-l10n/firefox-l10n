@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Åpne sider relatert til dette skjem
 ai-smart-form-fill-close-review-button =
     .label = Lukk
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } kilde
+       *[other] { $count } kilder
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,12 +444,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Rediger kilder
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Rediger kilder
+ai-smart-form-fill-saved-addresses-heading = Lagrede adresser
 ai-smart-form-fill-suggested-tabs-heading = Foreslåtte faner
 ai-smart-form-fill-other-tabs-heading = Andre faner
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Aktiver/deaktiver fanevalg for «{ $tabTitle }»
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Slå av eller på valg av den lagrede adressen «{ $address }»
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Avbryt
 ai-smart-form-fill-accept-tab-select-button =
@@ -483,3 +495,41 @@ ai-smart-form-fill-error-heading = Forslagene ble ikke lagt til
 ai-smart-form-fill-error-description = Noe gikk galt. For å prøve på nytt, velg et skjemafelt og velg «Fyll ut fra kilder».
 ai-smart-form-fill-try-again-button =
     .label = Prøv igjen
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Oppgaver
+    .tooltiptext = Oppgaver
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Oppgaver
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nye treff
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Nylig
+smartwindow-tasks-panel-empty-title = Bruk mindre tid på å sjekke
+smartwindow-tasks-panel-empty-description = Beskriv en endring du vil følge med på på nettsider du velger. { -smart-window-brand-name } varsler deg når den oppdager endringen.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Følg med på denne siden
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Treff
+smartwindow-tasks-panel-result-no-match = Ingen treff
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Kunne ikke sjekke
+smartwindow-tasks-panel-create = Opprett oppgave
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Opprett oppgave
+    .title = Du har nådd grensen for antall aktive oppgaver. Sett en oppgave på pause eller slett den for å legge til en ny.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Opprett en oppgave
+smartwindow-tasks-panel-manage = Behandle oppgaver
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Treff funnet

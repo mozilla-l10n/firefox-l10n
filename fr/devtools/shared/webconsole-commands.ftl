@@ -27,7 +27,7 @@ webconsole-commands-copy-value-to-clipboard = La chaîne a été copiée dans le
 # function name and should not be translated.
 # Variables:
 #   $error (String) - The original error message.
-webconsole-commands-copy-error = Échec de la commande « copier », l’objet ne peut pas être converti en chaîne : { $error }
+webconsole-commands-copy-error = Échec de la commande « copy », l’objet ne peut pas être converti en chaîne : { $error }
 # Displayed when the :block command is successful.
 # Variables:
 #   $url (String) - The URL filter.

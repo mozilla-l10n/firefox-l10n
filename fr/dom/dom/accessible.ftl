@@ -9,7 +9,7 @@
 
 a11y-action-jump = Sauter
 a11y-action-press = Appuyer
-a11y-action-check = Sélectionner
+a11y-action-check = Cocher
 a11y-action-uncheck = Désélectionner
 a11y-action-select = Sélectionner
 a11y-action-open = Ouvrir
@@ -23,7 +23,7 @@ a11y-action-cycle = Boucler
 # An action provided to accessibility clients such as screen readers to allow
 # them to click an element when the click will be handled by a container
 # (ancestor) element. This is not normally reported to users.
-a11y-action-click-ancestor = Cliquez sur le parent
+a11y-action-click-ancestor = Cliquer sur le parent
 
 ## These messages are reported by accessibility clients such as screen readers to
 ## indicate landmarks, which are significant sections of a document to which
@@ -73,7 +73,7 @@ a11y-role-figure = illustration
 # https://w3c.github.io/aria/core-aam/core-aam.html#role-map-heading
 a11y-role-heading = titre
 a11y-role-log = journal
-a11y-role-marquee = rectancle de sélection
+a11y-role-marquee = rectangle de sélection
 a11y-role-math = mathématiques
 a11y-role-note = note
 a11y-role-status = état de l’application
@@ -110,7 +110,7 @@ a11y-android-role-rowheader = en-tête de ligne
 a11y-android-role-link = lien
 a11y-android-role-outline = plan
 a11y-android-role-outlineitem = élément de plan
-a11y-android-role-propertypage = propriété de page
+a11y-android-role-propertypage = page de propriétés
 a11y-android-role-combobox = liste déroulante
 a11y-android-role-spinbutton = bouton à deux positions
 a11y-android-role-diagram = diagramme
