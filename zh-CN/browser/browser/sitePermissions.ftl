@@ -36,6 +36,7 @@ site-permissions-option-block =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = 发送通知
 site-permissions-name-camera = 使用摄像头
 site-permissions-name-microphone = 使用麦克风
 site-permissions-name-screen = 共享屏幕
