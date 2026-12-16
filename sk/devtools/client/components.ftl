@@ -36,12 +36,20 @@ app-error-boundary-reload-panel-info = Zatvorením a opätovným otvorením okna
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Použiť regulárny výraz
+search-modifier-case-sensitive = Rozlišovať veľké/malé písmená
+search-modifier-whole-word = Len celé slová
 
 ## Filter box, used in several panels.
 
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Vymazať vstup filtra
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
+tree-node-collapse-button-title = Zbaliť
+tree-node-expand-button-title = Rozbaliť
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
