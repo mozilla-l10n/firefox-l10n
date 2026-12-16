@@ -40,6 +40,14 @@ dom-deprecated-components = El objeto Components es obsoleto. Pronto será elimi
 dom-deprecated-node-iterator-detach = Llamar a detach() en un NodeIterator ya no tiene más efecto.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignorando get o set de la propiedad que tiene [LenientThis] porque el objeto "this" es incorrecto.
+dom-deprecated-window-controllers = window.controllers/Controllers es obsoleto. No se debe usar para detección de UA.
+dom-deprecated-import-xul-into-content = Importar nodos XUL en un documento de contenido es obsoleto. Esta funcionalidad será eliminada pronto.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource es obsoleto. Use PointerEvent.pointerType en su lugar.
+dom-deprecated-init-mouse-event = initMouseEvent() es obsoleto. Use el constructor MouseEvent() en su lugar.
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() es obsoleto. Use el constructor MouseEvent() en su lugar.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() es obsoleto. Use OffscreenCanvas.convertToBlob() en su lugar.
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll es obsoleto porque duplica la funcionalidad de la API Selection.
+dom-deprecated-idb-object-store-create-index-locale = La opción ‘locale’ para IDBObjectStore.createIndex() es obsoleta.
 
 ## Deprecated device sensors.
 
