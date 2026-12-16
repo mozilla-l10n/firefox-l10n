@@ -13,6 +13,7 @@ dom-deprecated-capture-events = captureEvents() دا استعمال فرسودہ
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() دا استعمال فرسودہ ہے۔ اپݨے کوڈ کوں اپ گریڈ کرݨ کیتے، DOM 2 removeEventListener() طریقہ استعمال کرو۔ ودھیک مدد کیتے { $url }
+dom-deprecated-sync-xml-http-request = مرکزی تھریڈ تے مطابقت پذیر XMLHttpRequest کوں فرسودہ کر ݙتا ڳیا ہے کیوں جو ایندے اختتامی صارف دے تجربے تے مضر اثرات مرتب تھیندے ہن۔ ودھیک مدد کیتے { $url }
 dom-deprecated-draw-window = CanvasRenderingContext2D سے drawWindow طریقہ دا استعمال فرسودہ ہے۔ ایندے بجائے tabs.captureTab ایکسٹینشن API استعمال کرو { $url }
 dom-deprecated-element-set-capture = Element.setCapture() فرسودہ ہے۔ ایندے بجائے Element.setPointerCapture() استعمال کرو۔ ودھیک مدد کیتے { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() فرسودہ ہے۔ ایندے بجائے Element.releasePointerCapture() استعمال کرو۔ ودھیک مدد کیتے { $url }
@@ -73,7 +74,11 @@ dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerN
 dom-deprecated-node-iterator-detach = NodeIterator تے detach () کوں کال کرݨ دا ہݨ کوئی اثر کائنا تھیسے۔
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = حاصل یا پراپرٹی دے سیٹ کوں نظر انداز کرݨ جیندے وِچ [LenientThis] ہے کیوں جو "ایہ" آبجیکٹ غلط ہے۔
+dom-deprecated-window-controllers = window.controllers/Controllers فرسودہ ہے۔ ایندے UA دا پتہ لاوݨ کیتے استعمال نہ کرو۔
+dom-deprecated-import-xul-into-content = مواد دی دستاویز وِچ XUL نوڈز درآمد کرݨ فرسودہ ہے۔ ایں فعالیت کوں ستت ای ہٹایا ونڄ سڳدا ہے۔
 dom-deprecated-install-trigger = InstallTrigger فرسودہ ہے تے اینکوں مستقبل وِچ ہٹا ݙتا ویسے۔
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia دی جاہ navigator.mediaDevices.getUserMedia گھن گھدی ہے۔
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams فرسودہ ہن۔ ایندے بجائے RTCPeerConnection.getSenders/getReceivers استعمال کرو۔
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap فرسودہ ہے تے ستت ای ہٹا ݙتا ویسے۔ ایندے بجائے ImageBitmapRenderingContext.transferFromImageBitmap استعمال کرو۔
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = CreateImageBitmap وِچ CanvasRenderingContext2D دا استعمال فرسودہ ہے۔
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() فرسودہ ہے۔
