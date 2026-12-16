@@ -12,14 +12,24 @@ site-permissions-state-allowed-for-session = સત્ર માટે મંજ
 site-permissions-state-allowed-temporarily = અસ્થાયી રૂપે મંજૂર
 site-permissions-state-blocked-temporarily = અસ્થાયી રૂપે અવરોધિત
 site-permissions-state-blocked = અવરોધિત
+site-permissions-state-always-ask = હંમેશા પૂછો
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = હંમેશા પૂછો
+site-permissions-option-allow =
+    .label = પરવાનગી આપો
+site-permissions-option-allow-for-session =
+    .label = સત્ર માટે પરવાનગી આપો
+site-permissions-option-block =
+    .label = બ્લોક
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-cookie = કુકી સુયોજિત કરો
 site-permissions-name-screen = સ્ક્રીન વહેંચો
 site-permissions-name-install = ઍડ-ઓન સ્થાપિત કરો
 site-permissions-name-geo = તમારાં સ્થાનમાં પ્રવેશો
