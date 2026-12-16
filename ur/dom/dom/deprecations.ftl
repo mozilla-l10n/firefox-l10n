@@ -32,6 +32,7 @@ dom-deprecated-components = اجزا آبجیکٹ فرسودہ ہے۔ یے جل�
 dom-deprecated-node-iterator-detach = detach() کو  NodeIterator پر بولانے کا اب کوئی  اثر نہیں ہے.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = حاصل یا ہے کہ [ادار یہ] کیونکہ جائیداد کا سیٹ نظر انداز کرتے ہوئے "یہ" اعتراض غلط ہے.
+dom-deprecated-add-search-provider = AddSearchProvider فرسودہ  ہے۔
 
 ## Deprecated device sensors.
 
