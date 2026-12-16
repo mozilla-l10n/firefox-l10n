@@ -29,6 +29,9 @@ dom-deprecated-release-events = Penggunaan releaseEvents() dihapuskan. Untuk men
 ## Deprecated web APIs.
 
 dom-deprecated-components = Objek Komponen dikecam. Ia akan dikeluarkan tidak lama lagi.
+dom-deprecated-node-iterator-detach = Memanggil detach() pada NodeIterator tidak lagi ada kesan.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Mengabaikan dapatkan atau tetapkan ciri yang mempunyai [LenientThis] kerana objek "this" tidak betul.
 
 ## Deprecated device sensors.
 
