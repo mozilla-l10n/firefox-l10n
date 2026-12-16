@@ -41,3 +41,4 @@ site-permissions-name-focus-tab-by-prompt = આ ટૅબ પર બદલો
 site-permissions-name-persistent-storage = સ્થાયી સંગ્રહમાં ડેટા સંગ્રહ કરો
 site-permissions-name-canvas = કેનવાસ ડેટાને બહાર કાઢો
 site-permissions-name-midi = MIDI ઉપકરણોને ઍક્સેસ કરો
+site-permissions-name-midi-sysex = SysEx ના આધાર સાથે MIDI ઉપકરણોને મેળવો
