@@ -41,6 +41,13 @@ site-permissions-option-autoplay-block-all =
     .label = Ejoko mba’epu ha ta’ãngamýi
 site-permissions-option-autoplay-allow-all =
     .label = Emoneĩ mba’epu ha ta’ãngamýi
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Hesakã embotykuévo
+site-permissions-option-persist-data-on-shutdown =
+    .label = Erekomeme tenda mba’ekuaarã
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -54,9 +61,24 @@ site-permissions-name-screen = Emoherakuã mba’erechaha
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Eiporavo ñe’ẽatãha
 site-permissions-name-install = Moĩmbaha ñemohenda
+site-permissions-name-popup-only = Embojuruja ovetã apysẽ
+site-permissions-name-popup-and-framebusting = Ovetã apysẽ ha ñemoma’ẽ mohapyháva gotyo
+site-permissions-name-framebusting-only = Ñemoma’ẽ mohapyháva gotyo
+site-permissions-name-geo = Eike nerendaitépe
+site-permissions-name-localhost = Eike ko mba’e’okápe
+site-permissions-name-local-network = Eike ñanduti mba’e’oka reheguápe
 site-permissions-name-xr = Eike añetegua ñanduti mba’e’okápe
 site-permissions-name-shortcuts = Embyekovia Tairenda Mbopya’eha
 site-permissions-name-focus-tab-by-prompt = Emoambue ko tendayképe
 site-permissions-name-persistent-storage = Mba’ekuaarã ñembyaty, ñembyaty hi’arekuaávape
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Eheja tenda mba’ekuaarã embotývo
+site-permissions-name-canvas = Enohẽ Canvas Kuaapy
+site-permissions-name-midi = Eike MIDI mba’e’okápe
+site-permissions-name-midi-sysex = Eike MIDI mba’e’okápe SysEx jokoha ndive
+site-permissions-name-serial = Eike mbojuajuhaite hysýivape
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Tembiporu’i ijurujáva
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Ejerure taijuruja tembiporu’i juajuha
