@@ -688,6 +688,9 @@ smartwindow-tasks-history-could-not-check = Nem sikerült ellenőrizni
 ## One per failure the run can produce.
 
 smartwindow-tasks-history-error-network = Az { -smart-window-brand-name(case: "lower") } nem tudott kapcsolódni ehhez az oldalhoz, így semmi sem lett összehasonlítva. A feladat újrapróbálkozik a következő ütemezett alkalommal.
-smartwindow-tasks-history-error-timeout = Az oldal nem válaszolt időben. A feladat a következő ütemezett időpontban újra megpróbálja.
-smartwindow-tasks-history-error-budget = Az { -smart-window-brand-name(case: "lower") } elérte a heti ellenőrzési keretet. A feladat a következő ütemezett időpontban újra megpróbálja.
-smartwindow-tasks-history-error-rate-limit = Az { -smart-window-brand-name(case: "lower") } elérte a kérési keretet. A feladat a következő ütemezett időpontban újra megpróbálja.
+smartwindow-tasks-history-error-timeout = Az oldal nem válaszolt időben. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+smartwindow-tasks-history-error-budget = Az { -smart-window-brand-name(case: "lower") } elérte a heti ellenőrzési keretet. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+smartwindow-tasks-history-error-rate-limit = Az { -smart-window-brand-name(case: "lower") } elérte a kérési keretet. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+smartwindow-tasks-history-error-capacity = Az { -smart-window-brand-name(case: "lower") } elérte a keretet. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+smartwindow-tasks-history-error-upstream-rate-limit = Az { -smart-window-brand-name(case: "lower") } ideiglenesen túl sok kérést kezel. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+smartwindow-tasks-history-error-connection-blocked = Az { -smart-window-brand-name(case: "lower") } ideiglenesen blokkolta a kapcsolatából származó kéréseket. A feladat újrapróbálkozik a következő ütemezett alkalommal.

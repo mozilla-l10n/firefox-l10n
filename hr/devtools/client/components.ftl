@@ -88,3 +88,9 @@ source-search-placeholder = Pronađi u datoteci …
 # Keyboard shortcut used to search within the file currently open in the
 # editor. Modifier names (CmdOrCtrl) must not be translated.
 source-search-key = CmdOrCtrl+F
+
+## Split view
+
+# Accessible label of the bar separating the two panels of a split view. It can
+# be moved with the arrow keys to give more room to either panel.
+splitter-label = Promijeni veličinu ploče

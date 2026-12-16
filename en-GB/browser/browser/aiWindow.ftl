@@ -645,11 +645,109 @@ smartwindow-tasks-pause-button = Pause
 smartwindow-tasks-resume-button = Resume
 smartwindow-tasks-check-now-button =
     .label = Check now
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Write it for me
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Generating…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Retry
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Create a task
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Required
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Tasks
+smartwindow-tasks-page-create-button = Create task
+smartwindow-tasks-page-description = { -smart-window-brand-name } can watch prices and content on pages you choose. You’ll get notified when it finds a match.
+smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name } tasks aren’t available in your region
+smartwindow-tasks-page-unavailable-message = Learn more <a data-l10n-name="smart-window-link">about { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = { -smart-window-brand-name } tasks are blocked in AI controls
+smartwindow-tasks-page-empty-description = Create a task to track prices or content on pages you choose. You’ll get notified when { -smart-window-brand-name } finds a match.
+smartwindow-tasks-page-empty-title = Watch what matters
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Active
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Paused
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } of { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Show { $count } more
+       *[other] Show { $count } more
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Show less
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Enter a name for this task.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Enter what you want to watch for.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Enter a valid URL.
+smartwindow-tasks-form-error-duplicate-url = This URL has already been added.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Add at least one page to watch.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] You can watch up to { $maxUrls } page. Delete it to add another.
+       *[other] You can watch up to { $maxUrls } pages. Delete one to add another.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = You’ve reached the limit of active tasks. Pause or delete one to add or resume another.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Couldn’t write a suggestion. Try again.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Show task details
+smartwindow-tasks-form-add-page =
+    .aria-label = Add page
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Result
+smartwindow-tasks-details-history-description = Results show what { -smart-window-brand-name } found at the time of each check. Open the page to confirm.
+smartwindow-tasks-details-pages = Pages to watch
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Notify me when
 
 ## Schedule shown on a task's details
 ## Variables:
 ##   $time (DateTime) - The time to be formatted based on locale
 
+smartwindow-tasks-details-schedule-daily = Check daily at { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Check weekly on Sunday at { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Check weekly on Monday at { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Check weekly on Tuesday at { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Check weekly on Wednesday at { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Check weekly on Thursday at { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Check weekly on Friday at { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-saturday = Check weekly on Saturday at { DATETIME($time, timeStyle: "short") }
 
 ## Status chip shown on a task
@@ -702,3 +800,69 @@ smartwindow-tasks-chat-watching-weekly = I’ll check { $monitorName } weekly on
 smartwindow-tasks-chat-deleted = I’ve stopped watching { $monitorName } and removed this task.
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-tasks-chat-canceled = Cancelled. Is there anything else I can assist you with?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Checked, didn’t meet your task. Check again later.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Delete this task?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } won’t watch these pages any more. To stop watching temporarily, pause instead.
+smartwindow-tasks-delete-dialog-confirm-button = Delete
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Match
+    .title = Match
+smartwindow-tasks-last-result-no-match = No match
+    .title = No match
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Couldn’t check
+    .title = Couldn’t check
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Match
+smartwindow-tasks-history-no-match = No match
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Couldn’t check
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } couldn’t connect to this page, so nothing was compared. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-timeout = The page took too long to respond. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } has reached its weekly check limit. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } has reached its request limit for now. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-too-large = There was too much page content to compare in one check. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } is at capacity. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } is temporarily handling too many requests. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } temporarily blocked requests from your connection. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } blocked this request for security reasons. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } couldn’t process this request. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } has reached its usage limit. This task will try again at its next scheduled time.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } needs you to sign in to your { -mozilla-account-brand-name(capitalization: "sentence") }, so nothing was compared. Once you sign in, the next check should work.
+smartwindow-tasks-history-error-content-extraction = This page couldn’t be read — it may have moved or been deleted. Check the address saved on this task.
+smartwindow-tasks-history-error-canceled = You stopped this check before it finished, so nothing was compared.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } closed while this check was running, so nothing was compared. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } couldn’t reach the service that reads pages. Nothing was compared. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } couldn’t load the instructions for this check, so nothing was compared. This task will try again at its next scheduled time.
+smartwindow-tasks-history-error-unknown = Something went wrong on our side and this check didn’t run. Nothing was compared.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Tasks
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = watch
+smartbar-command-watch-description = Get notified when pages change
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = More types of tasks are coming soon

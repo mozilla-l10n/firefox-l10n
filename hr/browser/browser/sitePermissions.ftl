@@ -42,6 +42,8 @@ site-permissions-option-autoplay-block-all =
     .label = Blokiraj zvuk i video
 site-permissions-option-autoplay-allow-all =
     .label = Dozvoli zvuk i video
+site-permissions-option-persist-data-on-shutdown =
+    .label = Uvijek sačuvaj podatke web-stranice
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -73,3 +75,5 @@ site-permissions-name-midi = Pristupite MIDI uređajima
 site-permissions-name-midi-sysex = Pristupite MIDI uređajima sa SysEx podrškom
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Otvori programe
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Upitaj za otvaranje poveznica aplikacije
