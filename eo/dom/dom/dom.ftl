@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Referenca ĉeno de SVG <{ $tagName }> 
 
 dom-connection-failure = La konekto estis rifuzita dum la klopodo konekti al { $url }.
 dom-connection-interrupted = La konekto al { $url } neatendite finiĝis. Kelkaj datumoj povus esti senditaj/ricevitaj.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Request for fullscreen was denied because Fullscreen API is disabled by user preference.
