@@ -47,7 +47,12 @@ dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = 在 createImage
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() 已弃用。
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange 已弃用。
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror 已弃用。
+dom-deprecated-add-search-provider = AddSearchProvider 已弃用。
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure 已弃用。请改用 PointerEvent.pressure。
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = 运动传感器已弃用。
+dom-deprecated-orientation-event = 方向传感器已弃用。
+dom-deprecated-proximity-event = 接近传感器已弃用。
+dom-deprecated-ambient-light-event = 环境光传感器已弃用。
