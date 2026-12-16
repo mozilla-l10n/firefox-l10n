@@ -40,6 +40,9 @@ dom-deprecated-components = A Components objektum elavult. Hamarosan eltávolít
 dom-deprecated-node-iterator-detach = A detach() hívása egy NodeIterator objektumon már hatástalan.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = A [LenientThis] tartalmú tulajdonság get vagy set metódusának mellőzése, mert a „this” objektum helytelen
+dom-deprecated-window-controllers = A window.controllers/Controllers elavult. Ne használja felhasználói ügynök észlelésre.
+dom-deprecated-import-xul-into-content = A XUL csomópontok tartalomdokumentumba importálása elavult. Ez a funkcionalitás hamarosan eltávolításra kerülhet.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Az ImageBitmapRenderingContext.transferImageBitmap elavult, és hamarosan eltávolításra kerül. Helyette használja az ImageBitmapRenderingContext.transferFromImageBitmap metódust.
 
 ## Deprecated device sensors.
 
