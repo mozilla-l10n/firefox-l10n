@@ -5,6 +5,11 @@
 
 ## Password prompts
 
+# Variables:
+#   $tokenName (String) - The name of the PKCS#11 security device (token)
+#   requesting authentication (e.g. "OS Client Cert Token (Modern)").
+pipnss-security-device-authentication-prompt = Authentica te al dispositivo de securitate ({ $tokenName }).
+pipnss-primary-password-prompt = Insere tu contrasigno primari.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
@@ -27,9 +32,12 @@ pipnss-fips140-slot-description = Servicios cryptographic, de clave e de certifi
 pipnss-cert-nickname = ID { $caName } de { $commonName }
 pipnss-p12-default-nickname = Certificato importate
 pipnss-cert-no-email-address = (sin adresse de e-mail)
+pipnss-cert-org-unknown = (Incognite)
+pipnss-cert-not-stored = (Non salvate)
 
 ## Certificate import alerts
 
 pipnss-ca-cert-exists = Iste certificato es jam installate como un autoritate de certification.
 pipnss-not-a-ca-cert = Isto non es un certificato de un autoritate de certification, alora illo non pote esser importate in le lista de autoritates de certification.
 pipnss-user-cert-ignored-no-private-key = Iste certificato personal non pote esser installate perque tu non possede le clave private correspondente que esseva create quando le certificato esseva requestate.
+pipnss-user-cert-imported = Tu certificato personal ha essite installate. Tu deberea mantener un copia de securitate de iste certificato.
