@@ -532,10 +532,26 @@ smartwindow-tasks-notification-created-single-body = 이제 { $site } 페이지�
 #   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
 #   $extraCount (Number) - How many more pages the monitor watches besides $site
 smartwindow-tasks-notification-created-body = 이제 { $site }외 { $extraCount }개의 다른 페이지를 감시합니다. 일치하는 항목이 발견되면 이와 같은 알림이 표시됩니다.
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body = { $days }일 동안 일치하는 항목이 없어 이 작업이 자동으로 일시 중지되었습니다. 언제든지 다시 시작할 수 있습니다.
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body = { $days }일이 지나 이 작업이 자동으로 일시 중지되었습니다. 언제든지 다시 시작할 수 있습니다.
+smartwindow-tasks-notification-resume = 다시 시작
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = 이 작업을 실행할 수 없습니다. 확인하세요.
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
 
+smartwindow-tasks-form-name =
+    .label = 작업 이름
 # The line breaks in .placeholder are kept on display. Keep "Examples:" and
 # each example on its own line. Adapt the examples to your locale: use a
 # local currency and price, and products or dishes that are familiar to users
@@ -557,6 +573,32 @@ smartwindow-tasks-form-pages =
         }
     .label = 감시할 페이지
     .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = 확인 주기
+smartwindow-tasks-form-time-label = 확인 시간
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = 매일
+smartwindow-tasks-form-schedule-weekly =
+    .label = 매주
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = 일요일
+smartwindow-tasks-form-weekday-monday =
+    .label = 월요일
+smartwindow-tasks-form-weekday-tuesday =
+    .label = 화요일
+smartwindow-tasks-form-weekday-wednesday =
+    .label = 수요일
+smartwindow-tasks-form-weekday-thursday =
+    .label = 목요일
+smartwindow-tasks-form-weekday-friday =
+    .label = 금요일
+smartwindow-tasks-form-weekday-saturday =
+    .label = 토요일
 
 ## Page Content - Strings displayed on the task alerts page
 
@@ -576,6 +618,36 @@ smartwindow-tasks-form-error-max-urls = 최대 { $maxUrls }개 페이지까지 �
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-pages = 감시할 페이지
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached = 현재 활성 감시 작업이 최대 한도인 { $count }개에 도달했습니다. 새 작업을 만들려면 <a data-l10n-name="tasks">about:smartwindowtasks</a>로 이동해 더 이상 필요하지 않은 작업을 삭제하세요.
+smartwindow-tasks-chat-setup = 이 페이지를 감시하는 작업을 만들어 볼까요? 찾고 있는 내용을 자세히 알려주실수록 더 정확하게 확인할 수 있어요.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    이 페이지는 감시할 수 없습니다. 감시 기능은 { -brand-short-name } 자체 화면이 아닌 일반 웹 페이지에서만 작동합니다.<br/>
+    확인하고 싶은 페이지를 연 다음, 그곳에서 { $command } 명령어를 입력해 보세요.
+# Fallback name used for $monitorName when the watched page has no title.
+smartwindow-tasks-chat-default-name = 페이지 감시
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = { $monitorName } 페이지의 감시를 중지하고 이 작업을 삭제했습니다.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name }에서 더 이상 이 페이지들을 감시하지 않습니다. 감시를 잠시 중단하려면 대신 일시 중지하세요.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
