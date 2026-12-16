@@ -21,6 +21,7 @@
 ## Deprecated web APIs.
 
 dom-deprecated-components = كائن Components صار مهجورًا. سيُزال قريبًا.
+dom-deprecated-node-iterator-detach = نداء detach()‎ على NodeIterator لم يعد له أيّ تأثير.
 
 ## Deprecated device sensors.
 
