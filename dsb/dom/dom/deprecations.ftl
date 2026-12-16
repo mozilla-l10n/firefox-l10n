@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Wužywanje captureEvents() jo zestarjone. Aby wy
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Wužywanje releaseEvents() jo zestarjone. Aby wy swój kod aktualizěrował, wužyjśo DOM2-metodu removeEventListener(). Za wěcej pomocy glejśo { $url }
+dom-deprecated-sync-xml-http-request = Synchrony XMLHttpRequest na głownej nitce jo zestarjony skódnych efektow na dožywjenje kóńcnego wužywarja dla. Za dalšnu pomoc glejśo { $url }
 dom-deprecated-draw-window = Wužywanje metody drawWindow z CanvasRenderingContext2D jo zestarjete. Wužywajśo API rozšyrjenjow tabs.captureTab město togo: { $url }
 dom-deprecated-element-set-capture = Element.setCapture() jo zestarjety. Wužywajśo Element.setPointerCapture() město togo. Za wěcej pomocy glejśo { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() jo zestarjety. Wužywajśo Element.releasePointerCapture() město togo. Za wěcej pomocy glejśo { $url }
