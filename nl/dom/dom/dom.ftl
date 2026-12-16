@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Een SVG <{ $tagName }>-referentieketen
 
 dom-connection-failure = De verbinding met { $url } werd geweigerd.
 dom-connection-interrupted = De verbinding met { $url } is onverwachts beëindigd. Sommige gegevens kunnen zijn verzonden.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Verzoek voor volledig scherm is geweigerd, omdat de Fullscreen-API is uitgeschakeld door de gebruikersvoorkeuren.
