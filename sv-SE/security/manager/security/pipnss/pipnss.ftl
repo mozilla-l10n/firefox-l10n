@@ -25,6 +25,14 @@ pipnss-fips140-slot-description = FIPS 140 kryptografi, nyckel och certifikattj�
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $commonName }’s { $caName } ID
+pipnss-p12-default-nickname = Importerade certifikat
+pipnss-cert-no-email-address = (ingen e-postadress)
+pipnss-cert-org-unknown = (Okänd)
+pipnss-cert-not-stored = (Ej lagrad)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Det här certifikatet är redan installerat som en certifikatutfärdares certifikat.
+pipnss-not-a-ca-cert = Det här är inte ett certifikatutfärdares certifikat och kan därför inte importeras till listan för certifikatutfärdare.
+pipnss-user-cert-ignored-no-private-key = Det här personliga certifikatet kan inte installeras eftersom du inte äger den tillhörande hemliga nyckel som skapades när certifikatet beställdes.
+pipnss-user-cert-imported = Ditt personliga certifikat har installerats. Du bör göra en säkerhetskopia av det här certifikatet.
