@@ -9,10 +9,19 @@
 #   $tokenName (String) - The name of the PKCS#11 security device (token)
 #   requesting authentication (e.g. "OS Client Cert Token (Modern)").
 pipnss-security-device-authentication-prompt = لطفاً برای دستگاه امنیتی ({ $tokenName }) احراز هویت کنید.
+pipnss-primary-password-prompt = لطفاً گذرواژهٔ اصلی خود را وارد کنید.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = واحد ریشه‌های توکار
+pipnss-manufacturer-id = Mozilla.org
+pipnss-token-description = خدمات رمز عام
+pipnss-private-token-description = Software Security Device
+pipnss-slot-description = خدمات رمزنگاری داخلی PSM
+pipnss-private-slot-description = کلیدهای خصوصی PSM
+pipnss-fips140-token-description = Software Security Device (FIPS)
+pipnss-fips140-slot-description = FIPS 140 Cryptographic, Key and Certificate Services
 
 ## Certificates
 
