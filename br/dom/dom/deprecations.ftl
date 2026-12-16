@@ -3,11 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Deprecation warnings. They are reported to the Web Console, and may also be
-## exposed to web pages through the Reporting API. Don't format numbers or dates
-## using Fluent in these messages, as that could expose the user's regional
-## preferences to web pages: pass numbers as strings, unless they're only used
-## to select a plural form, and don't use NUMBER() or DATETIME().
+## Deprecated MathML features. Don't translate “MathML”.
 
 # Do not translate "captureEvents()" or "addEventListener()".
 # Variables:
@@ -17,3 +13,25 @@ dom-deprecated-capture-events = Diamzeret eo arver eus captureEvents(). Arverit 
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Diamzeret eo arver eus releaseEvents(). Arverit an hentenn DOM 2 removeEventListener() evit hizivaat ho tarzh. Sellit ouzh { $url } evit kaout muioc'h a ditouroù.
+
+## Deprecated MathML features. Don't translate “MathML”.
+
+
+## Messages reported when the browser alters its behavior for compatibility
+## with web applications that detect it incorrectly. Don't translate the names
+## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
+## “Synology File Station”.
+
+
+## Testing-only messages. There's no need to translate them.
+
+
+## Deprecated web APIs.
+
+dom-deprecated-components = Diamzeret eo an ergorenn « Components ». Dilamet e vo a-benn nebeut.
+dom-deprecated-node-iterator-detach = Ur c'halv da z/detach() war NodeIterator n'eus ket efedoù ken.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Laosket eo bet a-gostez ar c'haout (get) pe kemm (set) ar perzhioù eus [LenientThis] rak direizh eo an ergorenn "this".
+
+## Deprecated device sensors.
+
