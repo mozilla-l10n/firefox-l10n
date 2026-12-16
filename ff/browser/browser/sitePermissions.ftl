@@ -41,3 +41,4 @@ site-permissions-name-focus-tab-by-prompt = Faatu to ndee tabbere
 site-permissions-name-persistent-storage = Daɗndu keɓe e mooftirde duumiinde
 site-permissions-name-canvas = Aafto Keɓe Keertol ngol
 site-permissions-name-midi = Yetto Kaɓirɗe MIDI
+site-permissions-name-midi-sysex = Yetto Kaɓirɗe MIDI wonndude e Wallitorde SysEx
