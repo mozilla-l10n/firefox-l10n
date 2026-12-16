@@ -35,10 +35,18 @@ site-permissions-option-allow-for-session =
     .label = Ceadaich fad an t-seisein
 site-permissions-option-block =
     .label = Cuir bacadh air
+site-permissions-option-autoplay-block-audio =
+    .label = Bac fuaimean
+site-permissions-option-autoplay-block-all =
+    .label = Bac fuaimean is videothan
+site-permissions-option-autoplay-allow-all =
+    .label = Ceadaich fuaimean is videothan
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Fèin-chluich
+site-permissions-name-cookie = Suidhich briosgaidean
 site-permissions-name-desktop-notification = Cuir brathan
 site-permissions-name-camera = Cleachd an camara
 site-permissions-name-microphone = Cleachd am micreofon
