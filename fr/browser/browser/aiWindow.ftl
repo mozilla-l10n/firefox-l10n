@@ -505,11 +505,11 @@ smartwindow-tasks-button =
 # Title of the panel opened by the toolbar button above
 smartwindow-tasks-panel-title = Tâches
 # Label above tasks that newly met their condition since the panel was last opened
-smartwindow-tasks-panel-new-matches = Nouvelles occurrences
+smartwindow-tasks-panel-new-matches = Nouvelles correspondances
 # Label above the list of tasks the user has running
-smartwindow-tasks-panel-recent = Récents
+smartwindow-tasks-panel-recent = Tâches récentes
 smartwindow-tasks-panel-empty-title = Passez moins de temps à vérifier
-smartwindow-tasks-panel-empty-description = Décrivez un changement à surveiller sur les pages de votre choix. { -smart-window-brand-name } vous avertira lorsqu’il le trouvera.
+smartwindow-tasks-panel-empty-description = Indiquez le changement à surveiller sur les pages de votre choix. La { -smart-window-brand-name(form: "lower-singular") } vous préviendra dès qu’elle le détectera.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Surveiller cette page
@@ -517,12 +517,12 @@ smartwindow-tasks-panel-empty-watch =
 smartwindow-tasks-panel-result-match = Correspondances
 smartwindow-tasks-panel-result-no-match = Aucune correspondance
 # Shown when the most recent check failed, so there is no match to report.
-smartwindow-tasks-panel-result-could-not-check = Impossible de vérifier
+smartwindow-tasks-panel-result-could-not-check = Échec de la vérification
 smartwindow-tasks-panel-create = Créer une tâche
 # Create button when the limit of active tasks has been reached. The tooltip
 # explains why the button is disabled. Paused tasks don’t count toward the limit.
 smartwindow-tasks-panel-create-at-limit = Créer une tâche
-    .title = Vous avez atteint la limite de tâches actives. Mettez en pause ou supprimez-en un pour en ajouter un autre.
+    .title = Vous avez atteint la limite de tâches actives. Mettez en pause ou supprimez-en une pour en ajouter une autre.
 # Panel title while the user is filling in the create form
 smartwindow-tasks-panel-create-title = Créer une tâche
 smartwindow-tasks-panel-manage = Gérer les tâches
@@ -532,7 +532,7 @@ smartwindow-tasks-panel-manage = Gérer les tâches
 # Desktop notification shown when a AI Tasks fires. A "monitor" is
 # a user-created task in Smart Window that watches a web page and alerts the
 # user when a condition they described is met.
-smartwindow-tasks-notification-match-title = Correspondance trouvée
+smartwindow-tasks-notification-match-title = Correspondance détectée
 # Variables:
 #   $pageCount (Number) - How many pages the monitor watches
 smartwindow-tasks-notification-match-body =
