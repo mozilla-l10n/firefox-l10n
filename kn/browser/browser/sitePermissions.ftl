@@ -25,3 +25,4 @@ site-permissions-name-microphone = ಮೈಕ್ರೋಫೋನ್ ಅನ್ನ�
 site-permissions-name-screen = ‍ಪರದೆ‍ಯನ್ನು ಹಂಚು‍
 site-permissions-name-install = ಆಡ್-ಆನ್ ಅನ್ನು ಅನುಸ್ಥಾಪಿಸು
 site-permissions-name-geo = ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ನಿಲುಕಿಸಿಕೊಳ್ಳಿ
+site-permissions-name-focus-tab-by-prompt = ಈ ಹಾಳೆಗೆ ಬದಲಾಯಿಸು
