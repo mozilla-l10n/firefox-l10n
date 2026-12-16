@@ -25,6 +25,14 @@ pipnss-fips140-slot-description = FIPS 140 Dulkóðunar, lykla og skilríkja þj
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $commonName } { $caName } auðkenni
+pipnss-p12-default-nickname = Innflutt skilríki
+pipnss-cert-no-email-address = (ekkert netfang)
+pipnss-cert-org-unknown = (Óþekkt)
+pipnss-cert-not-stored = (Ekki geymt)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Þetta skilríki er þegar uppsett sem skilríki vottunarstöðvar.
+pipnss-not-a-ca-cert = Þetta skilríki er ekki skilríki vottunarstöðvar þannig að ekki er hægt að flytja það inn í vottunarlistann.
+pipnss-user-cert-ignored-no-private-key = Ekki er hægt að setja inn þetta persónulega skilríki því þú átt ekki samsvarandi einkalykil sem var búinn til þegar beðið var um skilríkið.
+pipnss-user-cert-imported = Þitt persónulega skilríki er núna uppsett. Þú ættir að geyma öryggisafrit af þessu skilríki.
