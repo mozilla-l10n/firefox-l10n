@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Истифодаи «captureEvents()» куҳн�
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Истифодаи «releaseEvents()» куҳна шудааст. Барои такмил додани рамзи худ, аз усули «DOM 2 removeEventListener()» истифода баред. Барои кумаки иловагӣ ба сомонаи зерин нигаред: { $url }
+dom-deprecated-sync-xml-http-request = Дархости «XMLHttpRequest»-и ҳамзамон дар ҷараёни асосӣ куҳна шудааст, зеро ки он ба кори корбари ниҳоӣ зарар мерасонад. Барои кумаки иловагӣ ба сомонаи зерин нигаред: { $url }
 dom-deprecated-draw-window = Истифодаи тарзи «drawWindow» аз «CanvasRenderingContext2D» куҳна шудааст. Ба ҷояш аз васеъшавиҳои «tabs.captureTab» тавассути API истифода баред: { $url }
 dom-deprecated-element-set-capture = «Element.setCapture()» куҳна шудааст. Ба ҷояш аз «Element.setPointerCapture()» истифода баред. Барои кумаки иловагӣ ба сомонаи зерин нигаред: { $url }
 dom-deprecated-element-release-capture = «Element.releaseCapture()» куҳна шудааст. Ба ҷояш аз «Element.releasePointerCapture()» истифода баред. Барои кумаки иловагӣ ба сомонаи зерин нигаред: { $url }
@@ -62,6 +63,8 @@ dom-deprecated-components = Объекти унсурҳо куҳна шудаа�
 dom-deprecated-node-iterator-detach = Дархости «detach()» дигар барои «NodeIterator» кор намекунад.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Радкунии қимати «get» ё »set» дар хусусияте, ки дорои [LenientThis] мебошад, зеро ки объекти «this» нодуруст аст.
+dom-deprecated-window-controllers = «window.controllers/Controllers» куҳна шудааст. Онро барои муайянкунии «UA» истифода набаред.
+dom-deprecated-import-xul-into-content = Воридкунии гиреҳҳои XUL дохили муҳтавои ҳуҷҷат куҳна шудааст. Ин вазифа метавонад ба наздикӣ нест карда шавад.
 dom-deprecated-install-trigger = «InstallTrigger» куҳна шудааст ва дар оянда нест карда мешавад.
 dom-deprecated-navigator-get-user-media = «navigator.mozGetUserMedia» бо «navigator.mediaDevices.getUserMedia» иваз карда шуд
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams куҳна шудаанд. Ба ҷояш аз RTCPeerConnection.getSenders/getReceivers истифода баред.
