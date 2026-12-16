@@ -46,10 +46,18 @@ site-permissions-option-autoplay-allow-all =
 ## popup.
 
 site-permissions-name-autoplay = Ինքնանվագարկում
+site-permissions-name-cookie = Սահմանել թխուկներ
+site-permissions-name-desktop-notification = Ուղարկել ծանուցումներ
+site-permissions-name-camera = Օգտագործել տեսախցիկը
+site-permissions-name-microphone = Օգտագործել խոսափողը
 site-permissions-name-screen = Համօգտագործել էկրանը
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Ընտրեք բարձրախոսները
 site-permissions-name-install = Տեղադրել հավելումներ
+site-permissions-name-popup-only = Բացել թռուցիկ պատուհաններ
+site-permissions-name-popup-and-framebusting = Թռուցիկներ և երրորդ կողմի վերահասցեավորումներ
+site-permissions-name-geo = Մատչել ձեր տեղադրությանը
+site-permissions-name-xr = Մատչում թվացյալ իրականության սարքեր
 site-permissions-name-shortcuts = Վերագրել ստեղնաշարի դյուրանցումները
 site-permissions-name-focus-tab-by-prompt = Փոխարկել այս ներդիրին
 site-permissions-name-persistent-storage = Պահել տվյալները Մշտական պահեստում
