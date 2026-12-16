@@ -36,6 +36,9 @@ dom-deprecated-mathml-mo-explicit-accent = Accent-attributten på mo-elementer b
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface er et interface udelukkende til test-formål, og dette er en test-forældelses-besked.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() er en metode udelukkende til test-formål, og dette er en test-forældelses-besked.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute er en attribut udelukkende til test-formål, og dette er en test-forældelses-besked.
 
 ## Deprecated web APIs.
 
@@ -45,6 +48,11 @@ dom-deprecated-node-iterator-detach = Kald af detach() på en NodeIterator har i
 dom-deprecated-lenient-this = Ignorerer get og set af egenskab, der benytter [LenientThis], fordi objektet "this" er ugyldigt.
 dom-deprecated-install-trigger = InstallTrigger er forældet og vil blive fjernet i fremtiden.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap er forældet og vil snart blive fjernet. Brug i stedet ImageBitmapRenderingContext.transferFromImageBitmap.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Brug af CanvasRenderingContext2D i createImageBitmap er forældet.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Brug af motion sensor er forældet.
+dom-deprecated-orientation-event = Brug af orientation sensor er forældet.
+dom-deprecated-proximity-event = Brug af proximity sensor er forældet.
+dom-deprecated-ambient-light-event = Brug af ambient light sensor er forældet.
