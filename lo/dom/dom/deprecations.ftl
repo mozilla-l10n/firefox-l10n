@@ -32,6 +32,8 @@ dom-deprecated-components = ອັອບເຈັກ Components ໄດ້ຖື�
 dom-deprecated-node-iterator-detach = ການເອີ້ນໃຊ້ detach() ໃນ NodeIterator ບໍ່ມີຜົນຍັງອີກຕໍ່ໄປ.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = ຍອມຮັບການຮັບຄ່າ ຫລື ຕັ້ງຄ່າຂອງຄຸນສົມບັດທີ່ມີ [LenientThis] ເພາະວ່າການໃຊ້ອັອບເຈັກ "this" ບໍ່ຖືກຕ້ອງ.
+dom-deprecated-import-xul-into-content = ການນຳໃຊ້ການນຳເຂົ້າໂຫນດ XUL ເຂົ້າໄປໃສ່ໃນເນື້ອຫາຂອງເອກະສານໄດ້ຖືກຍົກເລີກນຳໃຊ້ແລ້ວ. ຟັງຊັນນີ້ອາດຈະຖືກລຶບອອກໃນໄວໆນີ້.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ໄດ້ຖືກແທນທີ່ໂດຍ navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams ໄດ້ຖືກຍົກເລີກນຳໃຊ້ແລ້ວ. RTCPeerConnection.getSenders/getReceivers ໄດ້ຖືກນຳມາໃຊ້ແທນ.
 
 ## Deprecated device sensors.
