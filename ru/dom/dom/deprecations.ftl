@@ -47,13 +47,19 @@ dom-deprecated-mathml-math-variant = Параметр «mathvariant='{ $value }'
 
 dom-deprecated-window-controllers = window.controllers/Controllers является устаревшим. Не используйте его для определения UA.
 dom-deprecated-import-xul-into-content = Импорт узлов XUL в содержимое документа является устаревшим. Эта функциональность может быть скоро удалена.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap является устаревшим и скоро будет удалён. Вместо него используйте ImageBitmapRenderingContext.transferFromImageBitmap.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Использование CanvasRenderingContext2D в createImageBitmap является устаревшим.
 dom-deprecated-moz-request-full-screen = Метод mozRequestFullScreen() является устаревшим.
 dom-deprecated-moz-fullscreen-change = Событие onmozfullscreenchange является устаревшим.
 dom-deprecated-moz-fullscreen-error = Событие onmozfullscreenerror является устаревшим.
 dom-deprecated-add-search-provider = Метод AddSearchProvider является устаревшим.
 dom-deprecated-mouse-event-moz-pressure = Свойство MouseEvent.mozPressure является устаревшим. Для его замены используйте PointerEvent.pressure.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource устарел. Вместо этого используйте PointerEvent.pointerType.
+dom-deprecated-init-mouse-event = initMouseEvent() устарела. Вместо этого используйте конструктор MouseEvent().
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() устарела. Вместо этого используйте конструктор MouseEvent().
 dom-deprecated-offscreen-canvas-to-blob = Применение OffscreenCanvas.toBlob() является устаревшим. Вместо него используйте OffscreenCanvas.convertToBlob().
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll устарел, поскольку он дублирует функциональность Selection API.
+dom-deprecated-idb-object-store-create-index-locale = Опция «locale» для IDBObjectStore.createIndex() является устаревшей.
 
 ## Deprecated device sensors.
 
