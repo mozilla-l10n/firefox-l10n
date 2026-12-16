@@ -31,3 +31,8 @@ dom-svg-reference-chain-length-exceeded = Una cadena de referencias <{ $tagName 
 
 dom-connection-failure = Se rechazó la conexión al intentar conectar con { $url }.
 dom-connection-interrupted = La conexión con { $url } ha terminado inesperadamente. Algunos datos pueden haberse transferido.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = La solicitud de pantalla completa ha sido denegada porque la API de pantalla completa está desactivada en las preferencias de usuario.
