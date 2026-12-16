@@ -10,11 +10,14 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (ບໍ່ຮູ້ຈັກ)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = ເບິ່ງແຫຼ່ງທີ່ມາໃນ Debugger → { $url }
 frame-view-source-in-style-editor = ເບິ່ງແຫຼ່ງທີ່ມາໃນ Style Editor → { $url }
 
 ## Notification box, displayed at the top of some panels.
