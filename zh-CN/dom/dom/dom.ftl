@@ -31,3 +31,8 @@ dom-svg-reference-chain-length-exceeded = 已放弃 ID为“{ $tagName }”的�
 
 dom-connection-failure = 当试图与 { $url } 联系时，连接被拒绝。
 dom-connection-interrupted = 到 { $url } 的连接已经意外终止。可能已经传送了部分数据。
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = 请求全屏已拒绝，全屏 API 已按用户首选项禁用。
