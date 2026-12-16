@@ -32,6 +32,7 @@ dom-deprecated-components = វត្ថុ​សមាសភាគ​ត្រ�
 dom-deprecated-node-iterator-detach = ការ​ហៅ detach() នៅ​លើ NodeIterator មិន​មាន​ឥទ្ធិពល​ទៀត​ទេ។
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = មិន​អើពើ​នឹង​ការ​ទទួល ឬ​កំណត់​លក្ខណសម្បត្តិ​ដែល​មាន [LenientThis] ព្រោះ​វត្ថុ "នេះ" មិន​ត្រឹមត្រូវ។
+dom-deprecated-import-xul-into-content = ការ​នាំចូល​ថ្នាំង XUL ទៅ​កាន់​ឯកសារ​មាតិកា​ត្រូវ​បាន​បដិសេធ។ មុខងារ​នេះ​អាច​ត្រូវ​បាន​លុប​ចេញ​ឆាប់ៗ។
 
 ## Deprecated device sensors.
 
