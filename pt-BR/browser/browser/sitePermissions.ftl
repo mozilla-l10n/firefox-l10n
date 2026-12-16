@@ -22,10 +22,19 @@ site-permissions-state-allowed-for-session = Permitido nesta sessão
 site-permissions-state-allowed-temporarily = Permitido temporariamente
 site-permissions-state-blocked-temporarily = Bloqueado temporariamente
 site-permissions-state-blocked = Bloqueado
+site-permissions-state-always-ask = Sempre perguntar
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Sempre perguntar
+site-permissions-option-allow =
+    .label = Permitir
+site-permissions-option-allow-for-session =
+    .label = Permitir nesta sessão
+site-permissions-option-block =
+    .label = Bloquear
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
