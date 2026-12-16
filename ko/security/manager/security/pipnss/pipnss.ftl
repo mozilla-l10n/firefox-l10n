@@ -5,6 +5,11 @@
 
 ## Password prompts
 
+# Variables:
+#   $tokenName (String) - The name of the PKCS#11 security device (token)
+#   requesting authentication (e.g. "OS Client Cert Token (Modern)").
+pipnss-security-device-authentication-prompt = 보안 장치({ $tokenName })로 인증해 주세요.
+pipnss-primary-password-prompt = 기본 비밀번호를 입력하세요.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
