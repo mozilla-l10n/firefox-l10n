@@ -13,6 +13,10 @@ dom-deprecated-capture-events = Metodas „captureEvents()“ nenaudotinas. Viet
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Metodas „releaseEvents()“ nenaudotinas. Vietoje jo derėtų naudoti DOM 2 metodą „removeEventListener()“. Daugiau informacijos – adresu { $url }
+dom-deprecated-draw-window = Metodas „drawWindow“ iš „CanvasRenderingContext2D“ yra nenaudotinas. Vietoje jo naudokite „tabs.captureTab“ priedų API: { $url }
+dom-deprecated-element-set-capture = Element.setCapture() yra nenaudotinas. Vietoje jo naudokite Element.setPointerCapture(). Daugiau informacijos rasite { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() yra nenaudotinas. Vietoje jo naudokite Element.releasePointerCapture(). Daugiau informacijos rasite { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() yra nenaudotinas. Vietoje jo naudokite Element.releasePointerCapture(). Daugiau informacijos rasite { $url }
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
@@ -25,6 +29,9 @@ dom-deprecated-release-events = Metodas „releaseEvents()“ nenaudotinas. Viet
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface is a testing-only interface and this is its testing deprecation message.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.
 
 ## Deprecated web APIs.
 
@@ -37,6 +44,18 @@ dom-deprecated-import-xul-into-content = XUL elementai į turinio dokumentus nei
 dom-deprecated-navigator-get-user-media = „navigator.mozGetUserMedia“ buvo pakeista į „navigator.mediaDevices.getUserMedia“
 dom-deprecated-rtc-peer-connection-get-streams = „RTCPeerConnection.getLocalStreams/getRemoteStreams“ yra nenaudotini. Vietoje jų naudokite „RTCPeerConnection.getSenders/getReceivers“.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = „ImageBitmapRenderingContext.transferImageBitmap“ yra nenaudotina ir netrukus bus panaikinta. Vietoje jos naudokite „ImageBitmapRenderingContext.transferFromImageBitmap“.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = „CanvasRenderingContext2D“ yra nenaudotina „createImageBitmap“ viduje.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() yra nenaudotina.
+dom-deprecated-moz-fullscreen-change = „onmozfullscreenchange“ yra nenaudotina.
+dom-deprecated-moz-fullscreen-error = „onmozfullscreenerror“ yra nenaudotina.
+dom-deprecated-add-search-provider = „AddSearchProvider“ yra nenaudotinas
+dom-deprecated-mouse-event-moz-pressure = „MouseEvent.mozPressure“ yra nenaudotinas. Vietoje jo naudokite „PointerEvent.pressure“.
+dom-deprecated-form-submission-untrusted-event = Formų pateikimas per nepatikimą „submit“ įvykį yra nenaudotinas, ir ateityje bus panaikintas.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() yra nenaudotinas. Vietoje jo naudokite OffscreenCanvas.convertToBlob().
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Judesio jutiklis yra nenaudotinas.
+dom-deprecated-orientation-event = Orientacijos jutiklis yra nenaudotinas.
+dom-deprecated-proximity-event = Atstumo jutiklis yra nenaudotinas.
+dom-deprecated-ambient-light-event = Aplinkos šviesos jutiklis yra nenaudotinas.
