@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Bruk av captureEvents() er frårådd. For å opp
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Bruk av releaseEvents() er frårådd. For å oppgradera koden, bruk DOM 2 removeEventListener()-metoden. Sjå òg { $url }
+dom-deprecated-sync-xml-http-request = Synkron XMLHttpRequest på hovudtråden er frårådd fordi det kan ha negativ verknad på opplevinga til brukaren. Les meir på { $url }
 dom-deprecated-draw-window = Bruk av drawWindow-metoden frå CanvasRenderingContext2D er forelda. Bruk tabs.captureTab-utvidings-API-en i staden { $url }
 dom-deprecated-element-set-capture = Element.setCapture() er forelda. Bruk Element.setPointerCapture() i staden. For meir hjelp, sjå { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() er forelda. Bruk Element.releasePointerCapture() i staden. For meir hjelp, sjå { $url }
