@@ -18,8 +18,19 @@ dom-deprecated-draw-window = A utilização do método drawWindow de CanvasRende
 dom-deprecated-element-set-capture = Element.setCapture () está obsoleto. Como alternativa, utilize Element.setPointerCapture(). Para obter mais ajuda, consulte { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture () está obsoleto. Como alternativa, utilize Element.releasePointerCapture(). Para obter mais ajuda, consulte { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture () está obsoleto. Como alternativa, utilize Element.releasePointerCapture(). Para obter mais ajuda, consulte { $url }
+dom-deprecated-svg-use-inline-event-handler = Os processadores de eventos inline em elementos clonados por um elemento SVG <use> não são interoperáveis. Veja { $url }
+dom-deprecated-xslt = XSLT será removido deste navegador em breve. Consulte { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() foi descontinuado. Use IDBObjectStore.getAll() em vez disso.
+dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() foi descontinuado. Use IDBIndex.getAll() em vez disso.
+dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() foi descontinuado. Use IDBIndex.getAllKeys() em vez disso.
+dom-deprecated-moz-orientation = mozOrientation foi descontinuado. Como alternativa, utilize orientation.type.
+dom-deprecated-moz-orientation-change = onmozorientationchange está obsoleto. Como alternativa, utilize orientation.onchange.
+dom-deprecated-moz-lock-orientation = mozLockOrientation() foi descontinuado. Como alternativa, utilize orientation.lock().
+dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() foi descontinuado. Como alternativa, utilize orientation.unlock().
+dom-deprecated-gamepad-hand = Gamepad.hand não é standard e foi descontinuado.
+dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators não é standard e foi descontinuado.
+dom-deprecated-gamepad-pose = Gamepad.pose não é standard e foi descontinuado.
 # Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
@@ -49,6 +60,11 @@ dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” em elementos
 ## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
 ## “Synology File Station”.
 
+dom-compat-hack-ckeditor4 = Temporização do evento de carregamento do iframe alterada para garantir compatibilidade com a deteção do navegador pelo CKEditor 4
+dom-compat-hack-gwt-rich-text-area = Temporização do evento de carregamento do iframe alterada para garantir compatibilidade com a deteção do navegador pelo GWT RichTextArea
+dom-compat-hack-old-ze = Temporização do evento de carregamento do iframe alterada para garantir compatibilidade com uma versão antiga do editor de texto rico ZE
+# Do not translate “application/x-moz-file” (a MIME type).
+dom-compat-hack-synology-file-station = Adicionado application/x-moz-file a DataTransfer.types para garantir a compatibilidade com a deteção do navegador do Synology File Station
 
 ## Testing-only messages. There's no need to translate them.
 
@@ -59,6 +75,7 @@ dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribut
 ## Deprecated web APIs.
 
 dom-deprecated-components = O objeto Components foi descontinuado. Brevemente será removido.
+dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerName e CSSContainerRule.containerQuery não suportam múltiplas condições. Como alternativa, utilize CSSContainerRule.conditions.
 dom-deprecated-node-iterator-detach = A invocação de detach() em NodeIterator já não tem efeito.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = A ignorar obtenção ou definição da propriedade que tem [LenientThis] porque o objeto "this" está incorreto.
@@ -72,6 +89,7 @@ dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = A utilização 
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() foi descontinuado.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange foi descontinuado.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror foi descontinuado.
+dom-deprecated-window-full-screen = O atributo Window.fullScreen está obsoleto e será removido no futuro.
 dom-deprecated-add-search-provider = AddSearchProvider foi descontinuado.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure foi descontinuado. Em alternativa, utilize PointerEvent.pressure.
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource está obsoleto. Utilize PointerEvent.pointerType em substituição.
@@ -80,6 +98,7 @@ dom-deprecated-init-ns-mouse-event = initNSMouseEvent() está obsoleto. Utilize 
 dom-deprecated-form-submission-untrusted-event = O envio de formulários através de um evento de submissão não confiável está obsoleto e será removido no futuro.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() está obsoleto. Como alternativa utilize OffscreenCanvas.convertToBlob().
 dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll foi descontinuado porque duplica a funcionalidade da API de seleção.
+dom-deprecated-idb-object-store-create-index-locale = A opção ‘locale’ para IDBObjectStore.createIndex() foi descontinuada.
 
 ## Deprecated device sensors.
 
