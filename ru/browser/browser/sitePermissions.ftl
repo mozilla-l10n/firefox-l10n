@@ -34,16 +34,28 @@ site-permissions-option-allow =
     .label = Разрешить
 site-permissions-option-allow-for-session =
     .label = Разрешить на сессию
+site-permissions-option-block =
+    .label = Блокировать
+site-permissions-option-autoplay-block-audio =
+    .label = Блокировать аудио
+site-permissions-option-autoplay-block-all =
+    .label = Блокировать аудио и видео
+site-permissions-option-autoplay-allow-all =
+    .label = Разрешить аудио и видео
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Автовоспроизведение
+site-permissions-name-cookie = Устанавливать куки
+site-permissions-name-desktop-notification = Отправлять уведомления
 site-permissions-name-camera = Использовать камеру
 site-permissions-name-microphone = Использовать микрофон
 site-permissions-name-screen = Иметь доступ к экрану
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Выбирать динамики
 site-permissions-name-install = Устанавливать дополнения
+site-permissions-name-xr = Доступ к устройствам виртуальной реальности
 site-permissions-name-shortcuts = Переопределять сочетания клавиш
 site-permissions-name-focus-tab-by-prompt = Переключаться на эту вкладку
 site-permissions-name-persistent-storage = Хранить данные в постоянном хранилище
