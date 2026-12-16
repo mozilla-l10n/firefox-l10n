@@ -39,6 +39,7 @@ site-permissions-option-block =
 
 site-permissions-name-camera = Seqdec takamiṛat
 site-permissions-name-microphone = Seqdec asawaḍ
+site-permissions-name-screen = Bḍu agdil-a
 site-permissions-name-geo = Kcem ɣer ideg wadeg-inek
 site-permissions-name-shortcuts = Suref i inegzumen n unasiw
 site-permissions-name-focus-tab-by-prompt = Ddu ɣer yiccer-a
