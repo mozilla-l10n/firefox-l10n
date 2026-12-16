@@ -24,9 +24,21 @@ dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() is depr
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
 dom-deprecated-mathml-mo-explicit-accent = Setting the accent attribute on mo elements is deprecated. Use the “{ $attribute }” attribute on “{ $element }” instead.
+# Variables:
+#   $element (String) - Name of the MathML element: “mover” or “munderover”.
+dom-deprecated-mathml-mover-non-explicit-accent = Inferring the accent property from the core operator is deprecated. Consider adding an explicit accent attribute to “{ $element }”.
+# Variables:
+#   $element (String) - Name of the MathML element: “munder” or “munderover”.
+dom-deprecated-mathml-munder-non-explicit-accentunder = Inferring the accentunder property from the core operator is deprecated. Consider adding an explicit accentunder attribute to “{ $element }”.
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = MathML length value “{ $value }” is deprecated and will be removed at a future date.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” on MathML elements is deprecated and will be removed at a future date.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -48,6 +60,7 @@ dom-deprecated-node-iterator-detach = Kall til detach() på ein NodeIterator har
 dom-deprecated-lenient-this = Ignorer get eller set på eigenskap som har [LenientThis] fordi "this"-objektet er feil.
 dom-deprecated-window-controllers = window.controllers/Controllers er forelda. Ikkje bruk det til UA-detektering.
 dom-deprecated-import-xul-into-content = Import av XUL-noder til eit innhaldsdokument er frårådd. Denne funksjonen kan snart verta fjerna.
+dom-deprecated-install-trigger = InstallTrigger er forelda og vil bli fjerna i framtida.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap er forelda og vil bli fjerna snart. Bruk ImageBitmapRenderingContext.transferFromImageBitmap i staden.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Bruk av CanvasRenderingContext2D i createImageBitmap er forelda.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() er forelda.
@@ -55,7 +68,11 @@ dom-deprecated-moz-fullscreen-change = onmozfullscreenchange er forelda.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror er forelda.
 dom-deprecated-add-search-provider = AddSearchProvider er forelda.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure er forelda. Bruk PointerEvent.pressure i staden.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource is deprecated. Use PointerEvent.pointerType instead.
+dom-deprecated-init-mouse-event = initMouseEvent() is deprecated. Use the MouseEvent() constructor instead.
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() is deprecated. Use the MouseEvent() constructor instead.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() er forelda. Bruk OffscreenCanvas.convertToBlob() i staden.
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll is deprecated as it duplicates functionality from the Selection API.
 
 ## Deprecated device sensors.
 
