@@ -13,6 +13,10 @@ dom-deprecated-capture-events = Cha mholamaid cleachdadh captureEvents() tuillea
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Cha mholamaid cleachdadh releaseEvents() tuilleadh. Cleachd am modh DOM 2 removeEventListener() gus an còd agad ùrachadh. Cuir sùil air an duilleag seo airson barrachd fiosrachaidh { $url }
+dom-deprecated-draw-window = Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }
+dom-deprecated-element-set-capture = Element.setCapture() is deprecated. Use Element.setPointerCapture() instead. For more help { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
@@ -37,9 +41,18 @@ dom-deprecated-node-iterator-detach = Chan eil buaidh air gairm detach() air Nod
 dom-deprecated-lenient-this = A' leigeil seachad "get" no "set" na roghainn aig a bheil [LenientThis] a chionn 's gu bheil an t-oibseact "This" cearr.
 dom-deprecated-window-controllers = window.controllers/Controllers is deprecated. Do not use it for UA detection.
 dom-deprecated-import-xul-into-content = Importing XUL nodes into a content document is deprecated. This functionality may be removed soon.
+dom-deprecated-install-trigger = InstallTrigger is deprecated and will be removed in the future.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia has been replaced by navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams are deprecated. Use RTCPeerConnection.getSenders/getReceivers instead.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap is deprecated and will be removed soon. Use ImageBitmapRenderingContext.transferFromImageBitmap instead.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Use of CanvasRenderingContext2D in createImageBitmap is deprecated.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() is deprecated.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange is deprecated.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror is deprecated.
+dom-deprecated-add-search-provider = AddSearchProvider is deprecated.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure is deprecated. Use PointerEvent.pressure instead.
+dom-deprecated-form-submission-untrusted-event = Form submission via untrusted submit event is deprecated and will be removed at a future date.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() is deprecated. Use OffscreenCanvas.convertToBlob() instead.
 
 ## Deprecated device sensors.
 
