@@ -36,9 +36,15 @@ app-error-boundary-reload-panel-info = Fermez puis rouvrez la boîte à outils p
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Utiliser une expression régulière
+search-modifier-case-sensitive = Respecter la casse
+search-modifier-whole-word = Mot entier
 
 ## Filter box, used in several panels.
 
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Supprimer le filtre
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
