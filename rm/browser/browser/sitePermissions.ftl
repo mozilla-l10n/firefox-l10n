@@ -12,3 +12,30 @@ site-permissions-open-blocked-popups =
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = Debloccar ils renviaments da terzas partidas…
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = Permess
+site-permissions-state-allowed-for-session = Permess per questa sesida
+site-permissions-state-allowed-temporarily = Permess temporarmain
+site-permissions-state-blocked-temporarily = Bloccà temporarmain
+site-permissions-state-blocked = Bloccà
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-cookie = Deponer cookies
+site-permissions-name-camera = Utilisar la camera
+site-permissions-name-microphone = Utilisar il microfon
+site-permissions-name-screen = Cundivider il visur
+site-permissions-name-geo = Acceder a tia posiziun geografica
+site-permissions-name-focus-tab-by-prompt = Midar a quest tab
+site-permissions-name-persistent-storage = Memorisar datas en la memoria durabla
+site-permissions-name-canvas = Extrair las infurmaziuns da canvas
+site-permissions-name-midi = Acceder als apparats MIDI
