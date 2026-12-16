@@ -429,6 +429,14 @@ ai-smart-form-fill-autocomplete-open-tabs = Atver ar šo veidlapu saistītās la
 ai-smart-form-fill-close-review-button =
     .label = Aizvērt
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } avots
+        [zero] { $count } avoti
+       *[other] { $count } avoti
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -440,12 +448,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Labot avotus
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Labot avotus
+ai-smart-form-fill-saved-addresses-heading = Saglabātās adreses
 ai-smart-form-fill-suggested-tabs-heading = Ieteiktās cilnes
 ai-smart-form-fill-other-tabs-heading = Citas cilnes
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Pārslēgt “{ $tabTitle }” cilnes atlasi
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Pārslēgt saglabātās adreses atlasi adresei “{ $address }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Atcelt
 ai-smart-form-fill-accept-tab-select-button =
@@ -487,3 +500,26 @@ ai-smart-form-fill-error-heading = Ieteikumi netika pievienoti
 ai-smart-form-fill-error-description = Kaut kas nogāja greizi. Lai mēģinātu vēlreiz, jāatlasa veidlapas lauks un jāizvēlas “Aizpildīt no avotiem”.
 ai-smart-form-fill-try-again-button =
     .label = Mēģināt vēlreiz
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Uzdevumi
+    .tooltiptext = Uzdevumi
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Uzdevumi
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Jaunas sakritības
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Nesen
+smartwindow-tasks-panel-empty-title = Pavadiet mazāk laika pārbaudei
+smartwindow-tasks-panel-empty-description = Aprakstiet izmaiņas, kurām pievērst uzmanību izvēlētajās lapās. { -smart-window-brand-name } jūs informēs, kad tās atradīs.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Skatiet šo lapu
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Atbilstība
+smartwindow-tasks-panel-result-no-match = Nav atbilstības
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Nevarēja pārbaudīt
