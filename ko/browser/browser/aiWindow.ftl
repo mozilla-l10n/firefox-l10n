@@ -575,6 +575,7 @@ smartwindow-tasks-form-pages =
     .placeholder = https://www.example.com
 smartwindow-tasks-form-frequency-label = 확인 주기
 smartwindow-tasks-form-time-label = 확인 시간
+smartwindow-tasks-form-day-label = 요일
 
 ## Schedule Options - Strings for scheduling task alert frequency
 
@@ -600,23 +601,97 @@ smartwindow-tasks-form-weekday-friday =
 smartwindow-tasks-form-weekday-saturday =
     .label = 토요일
 
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = 생성
+smartwindow-tasks-form-cancel-button = 취소
+smartwindow-tasks-form-save-button = 변경 내용 저장
+smartwindow-tasks-delete-button =
+    .aria-label = 작업 삭제
+smartwindow-tasks-edit-button = 편집
+smartwindow-tasks-pause-button = 일시 중지
+smartwindow-tasks-resume-button = 다시 시작
+smartwindow-tasks-check-now-button =
+    .label = 지금 확인
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = 자동으로 작성
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = 생성 중…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = 다시 시도
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = 작업 생성
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * 필수
+
 ## Page Content - Strings displayed on the task alerts page
 
+smartwindow-tasks-page-title = 작업
+smartwindow-tasks-page-create-button = 작업 생성
 smartwindow-tasks-page-description = { -smart-window-brand-name }에서 선택한 페이지의 가격과 콘텐츠를 감시할 수 있습니다. 일치하는 항목을 찾으면 알림을 보내드립니다.
+smartwindow-tasks-page-unavailable-title = 현재 지역에서는 { -smart-window-brand-name } 작업을 사용할 수 없습니다
+smartwindow-tasks-page-unavailable-message = <a data-l10n-name="smart-window-link">{ -smart-window-brand-name }</a>에 대해 더 알아보세요.
+smartwindow-tasks-page-blocked-title = AI 제어에서 { -smart-window-brand-name } 작업이 차단되었습니다
+smartwindow-tasks-page-empty-description = 선택한 페이지의 가격이나 콘텐츠를 추적할 작업을 만드세요. { -smart-window-brand-name }에서 일치하는 항목을 찾으면 알림을 보내드립니다.
 smartwindow-tasks-page-empty-title = 중요한 정보를 감시하세요
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = 활성화
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = 일시 중지
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } / { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more = { $count }개 더 보기
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = 간단히 보기
 
 ## Error Messages - Validation and error messages for task alert creation
 
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = 이 작업의 이름을 입력하세요.
 # Shown under the "Notify me when" field when it is left empty on submit
 smartwindow-tasks-form-error-condition-required = 감시할 내용을 입력하세요.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = 올바른 URL을 입력하세요.
+smartwindow-tasks-form-error-duplicate-url = 이 URL은 이미 추가되었습니다.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = 감시할 페이지를 하나 이상 추가하세요.
 # Variables:
 #   $maxUrls (number) - Maximum number of pages allowed per task
 smartwindow-tasks-form-error-max-urls = 최대 { $maxUrls }개 페이지까지 감시할 수 있습니다. 새 페이지를 추가하려면 기존 페이지를 삭제하세요.
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = 활성 작업 한도에 도달했습니다. 다른 작업을 추가하거나 다시 시작하려면 기존 작업을 일시 중지하거나 삭제하세요.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = 추천 내용을 작성할 수 없습니다. 다시 시도하세요.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = 작업 상세 정보 보기
+smartwindow-tasks-form-add-page =
+    .aria-label = 페이지 추가
 
 ## Task Alert Display - Strings used when displaying task alert details
 
+smartwindow-tasks-details-history = 결과
 smartwindow-tasks-details-pages = 감시할 페이지
 
 ## AI Window Agent chat messages
