@@ -59,6 +59,7 @@ dom-deprecated-init-mouse-event = Το initMouseEvent() είναι παρωχη�
 dom-deprecated-init-ns-mouse-event = Το initNSMouseEvent() είναι παρωχημένο. Χρησιμοποιήστε τον κονστράκτορα MouseEvent().
 dom-deprecated-offscreen-canvas-to-blob = Το OffscreenCanvas.toBlob() είναι παρωχημένο. Χρησιμοποιήστε το OffscreenCanvas.convertToBlob().
 dom-deprecated-svg-deselect-all = Το SVGSVGElement.deselectAll είναι παρωχημένο καθώς αντιγράφει λειτουργίες από το Selection API.
+dom-deprecated-idb-object-store-create-index-locale = Η επιλογή «locale» για το IDBObjectStore.createIndex() είναι παρωχημένη.
 
 ## Deprecated device sensors.
 
