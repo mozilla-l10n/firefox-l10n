@@ -14,6 +14,10 @@ dom-deprecated-capture-events = A captureEvents() használata elavult. Frissíts
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = A releaseEvents() használata elavult. Frissítse a kódját, használja a DOM 2 removeEventListener() metódust. További segítség: { $url }
 dom-deprecated-sync-xml-http-request = A szinkron XMLHttpRequest a fő szálon elavult, mert rontja a felhasználói élményt. További segítségért lásd: { $url }
+dom-deprecated-draw-window = A CanvasRenderingContext2D drawWindow metódusának használata elavult. Helyette használja a tabs.captureTab kiegészítő API-t: { $url }
+dom-deprecated-element-set-capture = Az Element.setCapture() elavult. Használja helyette az Element.setPointerCapture() metódust. További súgó: { $url }
+dom-deprecated-element-release-capture = Az Element.releaseCapture() elavult. Használja helyette az Element.releasePointerCapture() metódust. További súgó: { $url }
+dom-deprecated-document-release-capture = A Document.releaseCapture() elavult. Használja helyette az Element.releasePointerCapture() metódust. További súgó: { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = Az IDBObjectStore.mozGetAll() elavult. Használja helyette az IDBObjectStore.getAll() metódust.
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -24,6 +28,12 @@ dom-deprecated-mathml-mo-explicit-accent = Az accent attribútum beállítása a
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = A(z) „{ $value }” MathML hosszérték elavult, és a jövőben eltávolításra fog kerülni.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = A MathML-elemek „mathvariant='{ $value }'” attribútuma elavult, és a jövőben el lesz távolítva.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -42,10 +52,20 @@ dom-deprecated-node-iterator-detach = A detach() hívása egy NodeIterator objek
 dom-deprecated-lenient-this = A [LenientThis] tartalmú tulajdonság get vagy set metódusának mellőzése, mert a „this” objektum helytelen
 dom-deprecated-window-controllers = A window.controllers/Controllers elavult. Ne használja felhasználói ügynök észlelésre.
 dom-deprecated-import-xul-into-content = A XUL csomópontok tartalomdokumentumba importálása elavult. Ez a funkcionalitás hamarosan eltávolításra kerülhet.
+dom-deprecated-install-trigger = Az InstallTrigger elavult, és a jövőben eltávolításra kerül.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Az ImageBitmapRenderingContext.transferImageBitmap elavult, és hamarosan eltávolításra kerül. Helyette használja az ImageBitmapRenderingContext.transferFromImageBitmap metódust.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = A CanvasRenderingContext2D használata a createImageBitmap metódusban elavult.
+dom-deprecated-moz-request-full-screen = A mozRequestFullScreen() elavult.
+dom-deprecated-moz-fullscreen-change = Az onmozfullscreenchange elavult.
+dom-deprecated-moz-fullscreen-error = Az onmozfullscreenerror elavult.
 dom-deprecated-add-search-provider = Az AddSearchProvider elavult.
 dom-deprecated-mouse-event-moz-pressure = A MouseEvent.mozPressure elavult. Használja helyette a PointerEvent.pressure tulajdonságot.
+dom-deprecated-mouse-event-moz-input-source = A MouseEvent.mozInputSource elavult. Használja helyette a PointerEvent.pointerType tulajdonságot.
+dom-deprecated-init-mouse-event = Az initMouseEvent() elavult. Használja helyette a MouseEvent() konstruktort.
+dom-deprecated-init-ns-mouse-event = Az initNSMouseEvent() elavult. Használja helyette a MouseEvent() konstruktort.
+dom-deprecated-offscreen-canvas-to-blob = Az OffscreenCanvas.toBlob() elavult. Helyette használja az OffscreenCanvas.convertToBlob() metódust.
+dom-deprecated-svg-deselect-all = Az SVGSVGElement.deselectAll elavult, mert a Selection API funkcionalitását kettőzi meg.
+dom-deprecated-idb-object-store-create-index-locale = Az IDBObjectStore.createIndex() „locale” paramétere elavult.
 
 ## Deprecated device sensors.
 
