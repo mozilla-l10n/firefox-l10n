@@ -40,8 +40,16 @@ dom-deprecated-components = L’objet « Components » est obsolète. Il sera 
 dom-deprecated-node-iterator-detach = Appeler detach() sur un NodeIterator n’a plus aucun effet.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Lecture ou assignation des propriétés possédant [LenientThis] ignorées car l’objet « this » est incorrect.
+dom-deprecated-window-controllers = window.controllers/Controllers est obsolète. Veuillez ne pas l’utiliser pour détecter l’agent utilisateur (UA).
+dom-deprecated-import-xul-into-content = L’importation de nœuds XUL dans le contenu d’un document est obsolète. Cette fonctionnalité pourrait être bientôt retirée.
+dom-deprecated-install-trigger = InstallTrigger est obsolète et sera supprimé prochainement.
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams sont obsolètes. Veuillez utiliser RTCPeerConnection.getSenders/getReceivers à la place.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap est obsolète et sera bientôt supprimé. Utilisez ImageBitmapRenderingContext.transferFromImageBitmap à la place.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() est obsolète. Utilisez OffscreenCanvas.convertToBlob() à la place.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = L’utilisation du détecteur de mouvement n’est plus permise.
+dom-deprecated-orientation-event = L’utilisation du capteur d’orientation n’est plus permise.
+dom-deprecated-proximity-event = L’utilisation du capteur de proximité n’est plus permise.
+dom-deprecated-ambient-light-event = L’utilisation du capteur de lumière ambiante n’est plus permise.
