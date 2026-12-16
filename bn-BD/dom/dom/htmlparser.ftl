@@ -6,6 +6,8 @@
 ## Encoding warnings and errors
 
 html-parser-encoding-no-declaration-frame = একটি প্রণীত ডকুমেন্টের অক্ষর এনকোডিং ঘোষণা করা হয়নি। ডকুমেন্ট ফ্রেমিং করা না হলে ডকুমেন্টটি ভিন্ন ভাবে প্রদর্শিত হতে পারে।
+html-parser-encoding-meta-unsupported = মেটা ট্যাগ ব্যবহারের ফলে HTML নথির জন্য অসমর্থিত অক্ষরের এনকোডিং পাওয়া গিয়েছে। ঘোষণা অগ্রাহ্য করা হল।
+html-parser-encoding-protocol-unsupported = স্থানান্তরণ প্রোটোকল স্তরে অসমর্থিত অক্ষরের এনকোডিং পাওয়া গিয়েছে। ঘোষণা অগ্রাহ্য করা হল।
 html-parser-encoding-meta-utf16 = অক্ষরের এনকোডিং UTF-16 এ মেটা ট্যাগ বব্যহার করা হয়েছে । এটি UTF-8 এ ঘোষণা করা ছিল।
 html-parser-encoding-meta-user-defined = একটি মেটা ট্যাগ x-user-defined এ অক্ষর এনকোডিং বিবৃতিতে ব্যবহৃত হয়। এটি উইন্ডোজ-1252 এর বিবৃতির ব্যাখ্যা যা ইচ্ছাকৃতভাবে mis-encoded legacy ফন্টের সঙ্গে সামঞ্জস্যের পরিবর্তে আছে। এই সাইটটি ইউনিকোড থেকে মাইগ্রেট করা উচিত।
 
@@ -88,6 +90,28 @@ html-parser-error-unclosed-elements-cell = একটি টেবিল সে�
 html-parser-error-stray-doctype = খাপছাড়া ডকুমেন্ট ধরণ।
 html-parser-error-almost-standards-doctype = প্রায় সকল মানের মোডের ডকুমেন্টের ধরণ। প্রত্যাশিত “<!DOCTYPE html>”।
 html-parser-error-quirky-doctype = অদ্ভূত ডকুমেন্ট ধরণ। প্রত্যাশিত “<!DOCTYPE html>”।
+html-parser-error-non-space-in-trailer = পাতা ট্রেইলারে ফাঁকাস্থান বিহীন অক্ষর।
+html-parser-error-non-space-after-frameset = “frameset” এরপর ফাঁকাস্থান নেই।
+html-parser-error-non-space-in-frameset = “frameset” এ ফাঁকাস্থান নেই।
+html-parser-error-non-space-after-body = বডির পর ফাঁকাস্থান বিহীন অক্ষর।
+html-parser-error-non-space-in-colgroup-in-fragment = “colgroup” ফাঁকাস্থান বিহীন যখন ফ্র্যাগমেন্ট পার্স করা হয়।
+html-parser-error-non-space-in-noscript-in-head = “head” ভেতরে “noscript” এর মধ্যে ফাঁকাস্থানবিহীন অক্ষর।
+html-parser-error-foo-between-head-and-body = “head” এবং “body” এর মাঝে “{ $name }” উপাদান।
+html-parser-error-start-tag-without-doctype = প্রথমে একটি ডকুমেন্ট ধরণ দেখা ব্যতীত ট্যাগ দেখা শুরু করুন। প্রত্যাশিত “<!DOCTYPE html>”।
+html-parser-error-no-select-in-table-scope = টেবিলের পরিধির মধ্যে “select” নেই।
+html-parser-error-start-select-where-end-select-expected = “select” ট্যাগ শুরু করুন যেখানে শেষ ট্যাগ প্রত্যাশিত।
+html-parser-error-start-tag-with-select-open = “select” খোলার সাথে “{ $name }” ট্যাগ শুরু করুন।
+html-parser-error-image = “image” শুরুর ট্যাগ দেখেছিলেন।
+html-parser-error-heading-when-heading-open = একটি শিরোনাম অন্য একটি শিরোনামের চাইল্ড হতে পারে না।
+html-parser-error-frameset-start = “frameset” শুরুর ট্যাগ দেখেছেন।
+html-parser-error-no-cell-to-close = বন্ধ করার জন্য কোনো সেল নেই।
+html-parser-error-start-tag-in-table = টেবিলে “{ $name }” শুরুর ট্যাগ দেখেছেন।
+html-parser-error-form-when-form-open = “form” শুরুর ট্যাগ দেখেছিলেন, কিন্তু তার আগেই একটি সক্রিয় "ফর্ম" উপাদান ছিল। নেস্টেড ফর্ম অনুমোদিত নয়। ট্যাগ উপেক্ষা করুন।
+html-parser-error-table-seen-while-table-open = “table” এর জন্য শুরুর ট্যাগ দেখেছেন কিন্তু পূর্ববর্তী “table” এখনো উন্মুক্ত।
+html-parser-error-start-tag-in-table-body = টেবিল বডিতে “{ $name }” শুরুর ট্যাগ।
+html-parser-error-end-tag-seen-without-doctype = প্রথমে ডকুমেন্ট ধরণ দেখা ব্যতীত শেষ ট্যাগ দেখেছেন। প্রত্যাশিত “<!DOCTYPE html>”
+html-parser-error-end-tag-after-body = “body” বন্ধ হওয়ার পর শেষ ট্যাগ দেখেছেন।
+html-parser-error-end-tag-seen-with-select-open = “select” খোলার সাথে “{ $name }” শেষ ট্যাগ।
 html-parser-error-garbage-in-colgroup = “colgroup” ফ্র্যাগমেন্ট এর মধ্যে গারবেজ।
 html-parser-error-end-tag-br = শেষ ট্যাগ “br”।
 html-parser-error-no-element-to-close-but-end-tag-seen = পরিধির মধ্যে “{ $name }” উপাদান নেই কিন্তু একটি “{ $name }” শেষ ট্যাগ দেখা গিয়েছে।
