@@ -127,6 +127,21 @@ taskbar-tabs-media-callout-subtitle = Inicia tus sitios de streaming como una ap
 taskbar-tabs-value-prop-callout-title = Agrega este sitio a tu barra de tareas
 taskbar-tabs-value-prop-callout-subtitle = Ejecútalo en su propia ventana y en una interfaz simplificada con un solo clic.
 
+## Taskbar Tabs callout strings (treatment B copy variants)
+##
+## In the subtitles below, a "streamlined window" is a taskbar tab: the site
+## opens in its own dedicated window with a simplified interface, without the
+## usual browser tabs and toolbars.
+
+# Treatment B changes only the title for chat; the subtitle is unchanged from
+# treatment A, so this variant reuses taskbar-tabs-chat-callout-subtitle.
+taskbar-tabs-chat-callout-title-v3 = Mantente conectado desde tu barra de tareas
+taskbar-tabs-email-callout-title-v3 = Mantén tu bandeja de entrada en la barra de tareas
+taskbar-tabs-email-callout-subtitle-v3 = Abre tus servicios de correo como si fueran apps, en una ventana simplificada protegida por { -brand-short-name }.
+taskbar-tabs-media-callout-title-v3 = Mantén tu contenido en streaming en la barra de tareas
+taskbar-tabs-media-callout-subtitle-v3 = Abre tus sitios multimedia como una app en una ventana simplificada y protegida por { -brand-short-name }.
+taskbar-tabs-value-prop-callout-title-v3 = Fija tus sitios favoritos en la barra de tareas
+
 ## Windows 10 EoS Sync messages group 1 callouts
 
 windows-10-eos-sync-urgency-title-1 = No pierdas todo lo que hayas guardado al migrar a Windows 11.
