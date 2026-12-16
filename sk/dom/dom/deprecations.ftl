@@ -44,7 +44,12 @@ dom-deprecated-node-iterator-detach = Zavolanie detach() na NodeIterator už nem
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoruje sa vlastnosť get alebo set, ktorá má [LenientThis], pretože objekt "this" je nesprávny.
 dom-deprecated-install-trigger = Rozhranie InstallTrigger je zastarané a v budúcnosti bude odstránené.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Funkcia ImageBitmapRenderingContext.transferImageBitmap je zastaraná a bude onedlho odstránená. Použite radšej ImageBitmapRenderingContext.transferFromImageBitmap.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() je zastarané. Namiesto toho použite OffscreenCanvas.convertToBlob().
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Použitie senzora pohybu je zastarané.
+dom-deprecated-orientation-event = Použitie senzora orientácie je zastarané.
+dom-deprecated-proximity-event = Použitie senzora priblíženia je zastarané.
+dom-deprecated-ambient-light-event = Použitie senzora okolitého svetla je zastarané.
