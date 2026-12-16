@@ -52,6 +52,9 @@ site-permissions-option-autoplay-allow-all =
 site-permissions-name-camera = استخدام الكمرة
 site-permissions-name-microphone = استخدام الميكروفون
 site-permissions-name-screen = شارك الشاشة
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = حدد السماعات
+site-permissions-name-install = تثبيت إضافات
 site-permissions-name-xr = الوصول إلى أجهزة الواقع الافتراضي
 site-permissions-name-shortcuts = تخطي اختصارات لوحة المفاتيح
 site-permissions-name-focus-tab-by-prompt = الانتقال لهذا اللسان
