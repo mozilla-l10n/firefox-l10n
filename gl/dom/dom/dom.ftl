@@ -31,3 +31,27 @@ dom-svg-reference-chain-length-exceeded = Unha cadea de referencia SVG <{ $tagNa
 
 dom-connection-failure = Rexeitouse a conexión ao tentar conectar con { $url }.
 dom-connection-interrupted = A conexión con { $url } rematou inesperadamente. É posíbel que algúns datos fosen transferidos.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Denegouse a solicitude para cambiar ao modo de pantalla completa porque a súa API foi desactivada nas preferencias do usuario.
+dom-fullscreen-denied-hidden = Denegouse a solicitude para cambiar ao modo de pantalla completa porque o documento xa non é visíbel.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Denegouse a solicitude de pantalla completa porque a solicitude de elemento é un elemento <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Denegouse a solicitude para cambiar ao modo de pantalla completa porque polo menos un dos elementos que contén o documento non é un iframe ou non ten un atributo «allowfullscreen».
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Denegouse a solicitude para cambiar ao modo de pantalla completa porque a función Element.requestFullscreen() non foi chamada dende dentro dun manipulador de eventos xerado polo usuario de execución curta.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = A solicitude de pantalla completa foi denegada porque se chamou a Element.requestFullscreen() desde dentro dun controlador de eventos do rato que non se activou co botón esquerdo do rato.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Denegouse a solicitude para cambiar ao modo de pantalla completa porque o elemento que a solicitou non é <svg>, <math>, nin un elemento HTML.
+dom-fullscreen-denied-not-in-document = Denegouse a solicitude para cambiar ao modo de pantalla completa porque o elemento que a solicitou xa non existe no documento.
+dom-fullscreen-denied-moved-document = Denegouse a solicitude para cambiar ao modo de pantalla completa porque o elemento que a solicitou xa non está dispoñíbel no documento.
+dom-fullscreen-denied-lost-window = Denegouse a solicitude para cambiar ao modo de pantalla completa porque unha xanela xa non está dispoñíbel.
+dom-fullscreen-denied-popover-open = Rexeitouse a solicitude de pantalla completa porque o elemento xa está aberto como xanela emerxente.
+dom-fullscreen-denied-subdocument-fullscreen = Denegouse a solicitude para cambiar ao modo de pantalla completa porque un sub-documento do documento que a solicitou xa se atopa no modo de pantalla completa.
+dom-fullscreen-denied-not-focused-tab = Denegouse a solicitude para cambiar ao modo de pantalla completa porque o elemento que a solicitou non se atopa na lapela seleccionada actualmente.
+dom-fullscreen-exit-window-focus = Saíu da pantalla completa porque estaba enfocada unha xanela.
+dom-fullscreen-element-removed = Saíuse do modo de pantalla completa porque o elemento de pantalla completa retirouse do documento.
