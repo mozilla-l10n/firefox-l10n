@@ -489,7 +489,6 @@ smartwindow-tasks-panel-new-matches = 새 일치 항목
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = 최근
 smartwindow-tasks-panel-empty-title = 직접 확인하는 시간을 줄여보세요
-smartwindow-tasks-panel-empty-description = 선택한 페이지에서 감지할 변경 사항을 설명해 주세요. { -smart-window-brand-name }에서 찾으면 알려드립니다.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = 이 페이지 감지
@@ -513,3 +512,22 @@ smartwindow-tasks-panel-manage = 작업 관리
 # a user-created task in Smart Window that watches a web page and alerts the
 # user when a condition they described is met.
 smartwindow-tasks-notification-match-title = 일치 찾음
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name }에서 감지 중인 페이지에서 일치하는 항목을 찾았습니다.
+       *[other] { -smart-window-brand-name }에서 감지 중인 페이지에서 일치하는 항목을 찾았습니다.
+    }
+smartwindow-tasks-notification-snooze = 다시 알림
+smartwindow-tasks-notification-dismiss = 닫기
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = 이제 { $site } 페이지를 감지합니다. 일치하는 항목이 발견되면 이와 같은 알림이 표시됩니다.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body = 이제 { $site }외 { $extraCount }개의 다른 페이지를 감지합니다. 일치하는 항목이 발견되면 이와 같은 알림이 표시됩니다.
