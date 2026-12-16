@@ -47,6 +47,7 @@ dom-deprecated-mathml-math-variant = Параметр «mathvariant='{ $value }'
 
 dom-deprecated-window-controllers = window.controllers/Controllers является устаревшим. Не используйте его для определения UA.
 dom-deprecated-import-xul-into-content = Импорт узлов XUL в содержимое документа является устаревшим. Эта функциональность может быть скоро удалена.
+dom-deprecated-install-trigger = InstallTrigger устарел и будет удалён в будущем.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap является устаревшим и скоро будет удалён. Вместо него используйте ImageBitmapRenderingContext.transferFromImageBitmap.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Использование CanvasRenderingContext2D в createImageBitmap является устаревшим.
 dom-deprecated-moz-request-full-screen = Метод mozRequestFullScreen() является устаревшим.
