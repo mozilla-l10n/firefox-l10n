@@ -1028,6 +1028,12 @@ urlbar-view-context-menu-search-in-window = Buscar en nueva ventana
     .accesskey = n
 urlbar-view-context-menu-search-in-private-window = Buscar en nueva ventana privada
     .accesskey = r
+# A checkable menu item that controls whether pressing the Tab key while
+# navigating the address bar results stops on each result's menu button. When
+# checked, the Tab key moves straight from one result to the next, skipping the
+# menu button that opens this menu.
+urlbar-view-context-menu-skip-menu-with-tab = Omitir este menú al usar la tecla Tab
+    .accesskey = O
 
 ## Labels shown above groups of urlbar results
 
@@ -1478,6 +1484,9 @@ tabs-toolbar =
     .aria-label = Pestañas del navegador
 tabs-toolbar-new-tab =
     .label = Nueva pestaña
+tabs-toolbar-list-all-tabs-2 =
+    .label = Buscar y gestionar pestañas
+    .tooltiptext = Buscar y gestionar pestañas
 tabs-toolbar-list-all-tabs =
     .label = Mostrar todas las pestañas
     .tooltiptext = Mostrar todas las pestañas
@@ -1495,6 +1504,17 @@ restore-session-startup-suggestion-button = Mostrar cómo
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
 
 filepicker-blocked-infobar = Su organización ha bloqueado el acceso a archivos locales en esta computadora
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
+urlbar-addons-shortcut-moved-title = Las búsquedas con { $searchTabsShortcut } ahora incluyen pestañas
+urlbar-addons-shortcut-moved-description = Para abrir extensiones y temas, utiliza { $addonsShortcut }.
+urlbar-addons-shortcut-moved-change-shortcuts = Administrar accesos directos
+urlbar-addons-shortcut-moved-dismiss = Entendido
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -1520,6 +1540,10 @@ private-browsing-info-panel-description = Esto ayuda a mantener tu navegación o
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-indicator-tooltip =
     .tooltiptext = Prevención de pérdida de datos (DLP) por { $agentName }. Haga click para saber más información.
+content-analysis-panel-title2 = Protección contra la pérdida de datos
+# Variables:
+#   $agentName (String): The name of the DLP agent that is connected
+content-analysis-panel-text-styled2 = Tu organización usa <b>{ $agentName }</b> para controlar cómo se pueden compartir los datos sensibles. <a data-l10n-name="info">Más información</a>
 content-analysis-panel-title = Protección de datos
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
@@ -1559,6 +1583,7 @@ unified-extensions-button-blocklisted =
 ## Private browsing reset button
 
 reset-pbm-panel-heading2 = ¿Borrar datos y abrir una nueva sesión privada?
+reset-pbm-panel-description3 = Esto borra tu historial y las cookies, además de cerrar tus sesiones en los sitios web. También cierra tus ventanas privadas y abre una nueva.
 reset-pbm-panel-description2 = Esto borra el historial, las cookies y todos los demás datos de sitios sin cerrar tu ventana privada.
 reset-pbm-panel-always-ask-checkbox =
     .label = Preguntarme siempre
@@ -1577,6 +1602,9 @@ reset-pbm-toolbar-button2 =
 ## Fire button. Clears the whole browsing session, then closes every window and
 ## opens a new one.
 
+fire-button-panel-heading = ¿Eliminar todos los datos de navegación?
+fire-button-panel-description = Esto elimina el historial, las cookies y los datos de los sitios. Se cerrarán tus sesiones en los sitios web. Esta ventana se cerrará y { -brand-short-name } abrirá una nueva.
+fire-button-panel-choose-description = Si no quieres eliminar todo, selecciona datos específicos a eliminar.
 # Opens the "Delete browsing data" dialog, where the user picks
 # which kinds of data to delete. The trailing ellipsis marks that a dialog
 # follows rather than the action happening immediately.
@@ -1588,6 +1616,9 @@ fire-button-panel-confirm-button =
     .label = Eliminar todo
     .accesskey = D
 fire-button-panel-complete = Se eliminaron los datos de navegación
+fire-button-toolbar-button2 =
+    .label = Eliminar algunos o todos los datos
+    .tooltiptext = Eliminar algunos o todos tus datos de navegación
 
 ## Autorefresh blocker
 
