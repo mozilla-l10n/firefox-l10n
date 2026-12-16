@@ -33,11 +33,19 @@ site-permissions-option-allow-for-session =
     .label = سیشن کے لیے اجازت دیں
 site-permissions-option-block =
     .label = بلاک کریں
+site-permissions-option-autoplay-block-audio =
+    .label = آڈیو کو مسدود کریں۔
+site-permissions-option-autoplay-block-all =
+    .label = آڈیو اور ویڈیو کو مسدود کریں
+site-permissions-option-autoplay-allow-all =
+    .label = آڈیو اور ویڈیو کی اجازت دیں
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = آٹو پلے
 site-permissions-name-cookie = کوکیز سیٹ کریں
+site-permissions-name-desktop-notification = اطلاعات بھیجیں
 site-permissions-name-camera = کیمرہ استعمال کریں
 site-permissions-name-microphone = مائیکروفون استعمال کریں
 site-permissions-name-screen = ‌سکرین کو شیئر کریں
