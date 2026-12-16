@@ -17,6 +17,14 @@
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $commonName } యొక్క { $caName } ఐడి
+pipnss-p12-default-nickname = దిగుమతి  చేయబడిన  ధృవీకరణపత్రం
+pipnss-cert-no-email-address = (ఇమెయిల్  చిరునామాకాదు)
+pipnss-cert-org-unknown = (తెలియని)
+pipnss-cert-not-stored = (నిల్వవుంచబడి లేదు)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = ఈ ధృవీకరణపత్రం ఇప్పటికే ధృవీకరణ అధికారిగా స్థాపించబడింది.
+pipnss-not-a-ca-cert = ఇది  ధృవీకరణపత్రం  అధారిటీ యొక్క  ధృవీకరణపత్రం కాదు, అందుచేత  ఇది  ధృవీకరణపత్ర  అధికారిక  జాబితాలోకి  దిగుమతి  కాబడదు.
+pipnss-user-cert-ignored-no-private-key = ఈ వ్యక్తిగత ధృవీకరణపత్రం స్థాపించబడదు ఎంచేతంటే మీరు ధృవీకరణపత్రం అభ్యర్దించబడినప్పుడు సృష్టించబడిన సంబంధిత ప్రయివేటు కీ మీ వద్ద లేదు.
+pipnss-user-cert-imported = మీ వ్యక్తగత ధృవీకరణపత్రం స్థాపించబడింది. మీరు ఈ ధృవీకరణపత్రపు బ్యాక్అప్ కాపీని ఉంచుకోండి.
