@@ -32,6 +32,8 @@ dom-deprecated-components = সামগ্রী বস্তুর অবচ�
 dom-deprecated-node-iterator-detach = নোডেলটারের উপর detach() ডেকে কোন কাজ হবে না।
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = [LenientThis]-র প্রপার্টি পেতে বা সেট করতে উপেক্ষা করা হচ্ছে কারন এটি ভুল।
+dom-deprecated-import-xul-into-content = "Dead" দিয়ে শুরু KeyboardEvent.কী ভ্যালু গুলি অকেজো হয়ে গেছে এবং শুধুমাত্র "Dead" এর মধ্যে মার্জ করা হবে। আরো জানতে https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent.key
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia প্রতিস্থাপিত হয়েছে navigator.mediaDevices.getUserMedia-এর সাথে
 
 ## Deprecated device sensors.
 
