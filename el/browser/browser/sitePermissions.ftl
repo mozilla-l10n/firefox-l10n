@@ -12,3 +12,25 @@ site-permissions-open-blocked-popups =
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = Άρση φραγής ανακατεύθυνσης τρίτων…
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = Επιτρέπεται
+site-permissions-state-allowed-for-session = Επιτρέπεται για τη συνεδρία
+site-permissions-state-allowed-temporarily = Επιτρέπεται προσωρινά
+site-permissions-state-blocked-temporarily = Απαγορεύεται προσωρινά
+site-permissions-state-blocked = Απαγορεύεται
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+site-permissions-option-block =
+    .label = Φραγή
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-screen = Κοινή χρήση οθόνης
+site-permissions-name-shortcuts = Παράκαμψη συντομεύσεων πληκτρολογίου
