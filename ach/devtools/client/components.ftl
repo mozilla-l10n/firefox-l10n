@@ -10,6 +10,8 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (pe ngene)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
