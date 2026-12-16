@@ -40,3 +40,25 @@ dom-connection-interrupted = Die Verbindung mit { $url } wurde unerwartet abgebr
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Anfrage für Vollbildmodus wurde abgelehnt, weil die Vollbildmodus-Schnittstelle auf Benutzerwunsch deaktiviert wurde.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Anfrage für Vollbildmodus wurde abgelehnt, weil das Element in einem Dokument-Bild-im-Bild-Fenster ist.
+dom-fullscreen-denied-hidden = Anfrage für Vollbildmodus wurde abgelehnt, weil das Dokument nicht mehr sichtbar ist.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Anfrage für Vollbildmodus wurde abgelehnt, weil das anfragende Element ein <dialog>-Element ist.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Anfrage für Vollbildmodus wurde abgelehnt, weil zumindest eines der Elemente, die dieses Dokument enthalten, kein iframe ist oder kein "allowfullscreen"-Attribut besitzt.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Anfrage für Vollbildmodus wurde abgelehnt, weil Element.mozRequestFullScreen() nicht aus einem kurz laufenden Benutzer-generierten Ereignis-Handler aufgerufen wurde.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Anfrage für Vollbildmodus wurde abgelehnt, weil Element.requestFullscreen() aus einem Ereignis-Handler für einen Mausklick heraus aufgerufen wurde, der nicht durch die linke Maustaste ausgelöst wurde.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Anfrage für Vollbildmodus wurde abgelehnt, weil das anfragende Element nicht <svg>, <math>, oder ein HTML-Element ist.
+dom-fullscreen-denied-not-in-document = Anfrage für Vollbildmodus wurde abgelehnt, weil das anfragende Element nicht mehr in seinem Dokument ist.
+dom-fullscreen-denied-moved-document = Anfrage für Vollbildmodus wurde abgelehnt, weil das anfragende Element das Dokument gewechselt hat.
+dom-fullscreen-denied-lost-window = Anfrage für Vollbildmodus wurde abgelehnt, weil kein Fenster mehr verfügbar ist.
+dom-fullscreen-denied-popover-open = Anfrage für Vollbildmodus wurde abgelehnt, weil das Element bereits als Pop-over geöffnet ist.
+dom-fullscreen-denied-subdocument-fullscreen = Anfrage für Vollbildmodus wurde abgelehnt, weil bereits ein Unterdokument des Dokuments, das um den Vollbildmodus anfragt, selbst im Vollbildmodus ist.
+dom-fullscreen-denied-not-focused-tab = Anfrage für Vollbildmodus wurde abgelehnt, weil das anfragende Element nicht im aktuell fokussierten Tab ist.
+dom-fullscreen-denied-permissions-policy = Die Anfrage zum Wechsel in den Vollbildmodus wurde aufgrund von Berechtigungsrichtlinien abgelehnt.
+dom-fullscreen-exit-window-focus = Vollbildmodus wurde verlassen, weil ein Fenster fokussiert wurde.
+dom-fullscreen-element-removed = Vollbildmodus wurde verlassen, weil das Vollbild-Element aus dem Dokument entfernt wurde.
