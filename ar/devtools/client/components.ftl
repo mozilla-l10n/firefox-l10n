@@ -15,6 +15,8 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = اعرض المصدر في المنقح ← ‎{ $url }‎
+frame-view-source-in-style-editor = اعرض المصدر في محرّر الأنماط ← ‎{ $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -23,6 +25,9 @@ notification-box-close-button-tooltip = أغلق هذه الرسالة
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = انهارت اللوحة { $panel }.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
