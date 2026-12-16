@@ -11,6 +11,9 @@
 
 pipnss-private-token-description = Cîhaza Ewlekariya Bernameyê
 pipnss-slot-description = Serfîsên Krîprografîk ên Hundirîn ên PSM
+pipnss-private-slot-description = Kilîtên Taybet yên PSM
+pipnss-fips140-token-description = Cîhaza Ewlekariyê ya Nivîsbariyê (FIPS)
+pipnss-fips140-slot-description = Xizmetên Kilîtkirin, Nasnavkirin û Belgeya Pejirandinê ên FIPS 140
 
 ## Certificates
 
