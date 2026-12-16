@@ -5,6 +5,11 @@
 
 ## Encoding warnings and errors
 
+html-parser-encoding-no-declaration-frame = ફ્રેમ થયેલ દસ્તાવેજનું અક્ષર એનકોડીંગની રજૂઆત થયેલ ન હતી. દસ્તાવેજ વિવિધ રીતે દેખાઇ શકે છે જો દસ્તાવેજ તેને ફ્રેમ કર્યા વગર જુએ.
+html-parser-encoding-meta-unsupported = બિનઆધારભૂત અક્ષર એનકોડીંગ મેટા ટૅગની મદદથી HTML દસ્તાવેજ માટે રજૂ થયેલ હતુ. રજૂઆત અવગણેલ હતી.
+html-parser-encoding-protocol-unsupported = બિનઆધારભૂત અક્ષર એનકોડીંગ પરિવહન પ્રોટોકોલ સ્તર પર રજૂઆત થયેલ હતુ. રજૂઆત અવગણેલ હતી.
+html-parser-encoding-meta-utf16 = UTF-16 તરીકે અક્ષર એનકોડીંગની રજૂઆત કરવા માટે મેટા ટૅગને વાપરેલ હતુ. આ તેને બદલે UTF-8 રજૂઆત તરીકે અર્થઘટન કરવામાં આવ્યુ હતુ.
+html-parser-encoding-meta-user-defined = x-user-defined ને અક્ષર સંગ્રહપદ્ધતિ જાહેર કરવા માટે મેટા ટૅગ વપરાયો હતો. હેતુસર ખોટી રીતે-સંગ્રહપદ્ધતિ થયેલ લૅગસી ફોન્ટ સાથેની સુસંગતતાની જગ્યાએ આ windows-1252 તરીકે સમજવામાં આવ્યો છે. આ સાઇટ યુનિકોડમાં ફેરવાઇ જવી જોઇએ.
 
 ## Tokenizer errors
 ## The bulk of the messages below are derived from
