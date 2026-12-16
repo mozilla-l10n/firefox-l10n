@@ -5,6 +5,10 @@
 
 ## Password prompts
 
+# Variables:
+#   $tokenName (String) - The name of the PKCS#11 security device (token)
+#   requesting authentication (e.g. "OS Client Cert Token (Modern)").
+pipnss-security-device-authentication-prompt = Κάντε ταυτοποίηση στη συσκευή ασφαλείας ({ $tokenName }).
 pipnss-primary-password-prompt = Εισαγάγετε τον κύριο κωδικό πρόσβασής σας.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
