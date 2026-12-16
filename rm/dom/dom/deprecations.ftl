@@ -34,6 +34,7 @@ dom-deprecated-node-iterator-detach = Clamar detach() sin in NodeIterator n'ha n
 dom-deprecated-lenient-this = get u set da la caracteristica che ha [LenientThis] vegn ignorà, perquai che l'object "this" è nuncorrect.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia è vegnì remplazzà cun navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams èn obsolets. Utilisescha RTCPeerConnection.getSenders/getReceivers.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap è obsolet e vegn bainprest allontanà. Utilisar ImageBitmapRenderingContext.transferFromImageBitmap.
 
 ## Deprecated device sensors.
 
