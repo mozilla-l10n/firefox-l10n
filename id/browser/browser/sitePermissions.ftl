@@ -50,3 +50,5 @@ site-permissions-name-desktop-notification = Mengirim Notifikasi
 site-permissions-name-camera = Menggunakan Kamera
 site-permissions-name-microphone = Menggunakan Mikrofon
 site-permissions-name-screen = Membagikan Layar
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Buka aplikasi
