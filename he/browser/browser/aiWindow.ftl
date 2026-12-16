@@ -687,3 +687,61 @@ smartwindow-tasks-form-error-invalid-url = נא להכניס כתובת חוקי
 smartwindow-tasks-form-error-duplicate-url = כתובת זו כבר נוספה.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = יש להוסיף לפחות דף אחד למעקב.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] באפשרותך לעקוב אחר דף אחד לכל היותר. יש למחוק אחד כדי להוסיף דף אחר.
+       *[other] באפשרותך לעקוב אחר { $maxUrls } דפים לכל היותר. יש למחוק אחד כדי להוסיף דף אחר.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = הגעת למגבלת המשימות הפעילות. יש להשהות או למחוק אחת כדי להוסיף או לחדש אחרת.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = לא ניתן היה לכתוב הצעה. נא לנסות שוב.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = הצגת פרטי המשימה
+smartwindow-tasks-form-add-page =
+    .aria-label = הוספת דף
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = תוצאה
+smartwindow-tasks-details-history-description = התוצאות מראות מה { -smart-window-brand-name } מצא בזמן כל בדיקה. יש לפתוח את הדף כדי לאמת.
+smartwindow-tasks-details-pages = דפים למעקב
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = להודיע לי כאשר
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = בדיקה באופן יומי ב־{ DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = בדיקה באופן שבועי ביום ראשון ב־{ DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = בדיקה באופן שבועי ביום שני ב־{ DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = בדיקה באופן שבועי ביום שלישי ב־{ DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = בדיקה באופן שבועי ביום רביעי ב־{ DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = בדיקה באופן שבועי ביום חמישי ב־{ DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = בדיקה באופן שבועי ביום שישי ב־{ DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = בדיקה באופן שבועי ביום שבת ב־{ DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = פעיל
+smartwindow-tasks-status-paused = מושהה
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] יש לך משימת מעקב פעילה אחת, וזוהי המגבלה הנוכחית. כדי ליצור משימה חדשה, יש לעבור אל <a data-l10n-name="tasks">about:smartwindowtasks</a> ולמחוק משימה שאין לך צורך בה עוד.
+       *[other] יש לך { $count } משימות מעקב פעילות, וזוהי המגבלה הנוכחית. כדי ליצור משימה חדשה, יש לעבור אל <a data-l10n-name="tasks">about:smartwindowtasks</a> ולמחוק משימה שאין לך צורך בה עוד.
+    }
