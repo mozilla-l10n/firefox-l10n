@@ -31,3 +31,8 @@ dom-svg-reference-chain-length-exceeded = Une cjadene di riferiments SVG <{ $tag
 
 dom-connection-failure = La conession e je stade refudade cuant che si à cirût di contatâ { $url }.
 dom-connection-interrupted = La conession cun { $url } e je stade terminade in mût inspietât. Po stâi che cualchi part dai dâts e sedi stade trasferide.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = La richieste pe modalitât plen visôr e je stade dineade parcè che la API pal plen visôr e je stade disativade des preferencis dal utent.
