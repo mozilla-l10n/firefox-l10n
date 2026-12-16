@@ -12,3 +12,26 @@ site-permissions-open-blocked-popups =
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = Արգելափակել երրորդ կողմի վերահասցեավորումը…
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = Թույլատրված
+site-permissions-state-allowed-for-session = Թույլատրված աշխատաշրջանում
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-screen = Համօգտագործել էկրանը
+site-permissions-name-focus-tab-by-prompt = Փոխարկել այս ներդիրին
+site-permissions-name-persistent-storage = Պահել տվյալները Մշտական պահեստում
+site-permissions-name-canvas = Դուրս բերել կտավի տվյալը
+site-permissions-name-midi = Մատչել MIDI սարքերին
+site-permissions-name-midi-sysex = Մատչել MIDI սարքերին SysEx աջակցմամբ
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Բացել հավելվածները
