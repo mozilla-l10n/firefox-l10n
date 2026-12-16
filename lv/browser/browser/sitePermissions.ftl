@@ -37,3 +37,7 @@ site-permissions-name-speaker = Izvēlieties skaļruņus
 site-permissions-name-shortcuts = Pārrakstīt tastatūras saīsnes
 site-permissions-name-persistent-storage = Glabāt datus pastāvīgajā krātuvē
 site-permissions-name-midi = Piekļuve MIDI ierīcēm
+site-permissions-name-midi-sysex = Piekļuve MIDI ierīcēm ar SysEx atbalstu
+site-permissions-name-serial = Piekļuve seriālajiem portiem
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Atvērt lietotnes
