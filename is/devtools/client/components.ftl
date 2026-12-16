@@ -15,6 +15,7 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = Skoða grunnkóða í villuleit → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -35,6 +36,8 @@ app-error-boundary-file-bug-button = Senda inn villuskýrslu
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
+tree-node-collapse-button-title = Fella saman
+tree-node-expand-button-title = Þenja út
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
