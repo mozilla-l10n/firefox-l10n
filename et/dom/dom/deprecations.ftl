@@ -29,6 +29,9 @@ dom-deprecated-document-release-capture = Document.releaseCapture() is deprecate
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface is a testing-only interface and this is its testing deprecation message.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.
 
 ## Deprecated web APIs.
 
@@ -36,6 +39,7 @@ dom-deprecated-components = The Components object is deprecated. It will soon be
 dom-deprecated-node-iterator-detach = Calling detach() on a NodeIterator no longer has an effect.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoring get or set of property that has [LenientThis] because the "this" object is incorrect.
+dom-deprecated-install-trigger = InstallTrigger is deprecated and will be removed in the future.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia has been replaced by navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams are deprecated. Use RTCPeerConnection.getSenders/getReceivers instead.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap is deprecated and will be removed soon. Use ImageBitmapRenderingContext.transferFromImageBitmap instead.
@@ -50,3 +54,7 @@ dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() is deprecated
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Use of the motion sensor is deprecated.
+dom-deprecated-orientation-event = Use of the orientation sensor is deprecated.
+dom-deprecated-proximity-event = Use of the proximity sensor is deprecated.
+dom-deprecated-ambient-light-event = Use of the ambient light sensor is deprecated.
