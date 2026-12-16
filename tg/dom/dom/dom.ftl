@@ -31,3 +31,29 @@ dom-svg-reference-chain-length-exceeded = Занҷири истинодҳои SV
 
 dom-connection-failure = Ҳангоми кӯшиши алоқабандӣ бо { $url } пайвастшавӣ рад карда шуд.
 dom-connection-interrupted = Пайвастшавӣ бо { $url } ногаҳон қатъ карда шуд. Эҳтимол, баъзе маълумот интиқол дода шуд.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки API-и экрани пурра дар танзимоти корбар ғайрифаъол шудааст.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки унсур дар равзанаи ҳуҷҷат бо реҷаи «Расм-дар-расм» қарор дорад.
+dom-fullscreen-denied-hidden = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки ҳуҷҷат дигар намоён намебошад.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки унсури дархосткунанда унсури <dialog> мебошад.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки ақаллан яке аз унсурҳое, ки дорои ҳуҷҷат мебошад, «iframe» намебошад ё дорои сифати «allowfullscreen» намебошад.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки «Element.requestFullscreen()» аз дохили коркарди рӯйдодҳои кӯтоҳмуддати корбарӣ дархост карда нашуд.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки «Element.requestFullscreen()» аз дохили коркарди рӯйдоди муше, ки ба воситаи тугмаи чапи муш дархост нашудааст, дархост карда шуд.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки унсури дархосткунанда унсури <svg>, <math> ё HTML намебошад.
+dom-fullscreen-denied-not-in-document = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки унсури дархосткунанда дигар дохили ҳуҷҷати худ намебошад.
+dom-fullscreen-denied-moved-document = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки унсури дархосткунанда ҳуҷҷатро интиқол кард.
+dom-fullscreen-denied-lost-window = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки мо дигар ягон равзана надорем.
+dom-fullscreen-denied-popover-open = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки унсур аллакай дар равзанаи зоҳиршаванда кушода аст.
+dom-fullscreen-denied-subdocument-fullscreen = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки зерҳуҷҷат дар ҳуҷҷати дархосткунандаи экрани пурра аллақаи дар реҷаи экрани пурра мебошад.
+dom-fullscreen-denied-not-focused-tab = Дархост барои гузариш ба реҷаи экрани пурра рад карда шуд, зеро ки унсури дархосткунанда дохили варақаи марказонидашудаи ҷорӣ намебошад.
+dom-fullscreen-exit-window-focus = Аз реҷаи экрани пурра баромад, зеро ки равзана мутамарказ шуда буд.
+dom-fullscreen-element-removed = Аз реҷаи экрани пурра баромад, зеро ки унсури экрани пурра аз ҳуҷҷат хориҷ карда шуд.

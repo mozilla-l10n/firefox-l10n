@@ -35,3 +35,30 @@ dom-svg-reference-chain-length-exceeded = زنجیرهٔ ارجاع بسیار �
 
 dom-connection-failure = هنگام تلاش برای وصل شدن به «‪{ $url }‬» از اتصال خودداری شد.
 dom-connection-interrupted = اتصال به «‪{ $url }‬» به صورت غیر منتظره پایان یافت. ممکن است بعضی از داده‌ها منتقل شده باشند.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = درخواست تمام‌صفحه رد شد زیرا Fullscreen API بر اساس ترجیحات کاربر غیرفعال است.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = درخواست تمام‌صفحه رد شد زیرا عنصر در پنجرهٔ تصویر-در-تصویر (Document Picture-in-Picture) قرار دارد.
+dom-fullscreen-denied-hidden = درخواست تمام‌صفحه رد شد زیرا سند دیگر قابل مشاهده نیست.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = درخواست تمام‌صفحه رد شد زیرا عنصر درخواست‌کننده یک عنصر <dialog> است.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = درخواست تمام‌صفحه رد شد زیرا حداقل یکی از عناصر دربرگیرندهٔ سند یک iframe نیست یا ویژگی «allowfullscreen» را ندارد.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = درخواست تمام‌صفحه رد شد زیرا Element.requestFullscreen() از درون یک هندلر رویداد کوتاه کاربری فراخوانی نشده بود.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = درخواست تمام‌صفحه رد شد زیرا Element.requestFullscreen() از درون یک هندلر رویداد ماوس فراخوانی شد که توسط دکمهٔ چپ ماوس اجرا نشده بود.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = درخواست تمام‌صفحه رد شد زیرا عنصر درخواست‌کننده <svg>، <math> یا یک عنصر HTML نیست.
+dom-fullscreen-denied-not-in-document = درخواست تمام‌صفحه رد شد زیرا عنصر درخواست‌کننده دیگر در سند وجود ندارد.
+dom-fullscreen-denied-moved-document = درخواست تمام‌صفحه رد شد زیرا سندِ عنصر درخواست‌کننده جابه‌جا شده است.
+dom-fullscreen-denied-lost-window = درخواست تمام‌صفحه رد شد زیرا پنجره دیگر وجود ندارد.
+dom-fullscreen-denied-popover-open = درخواست تمام‌صفحه رد شد زیرا عنصر هم‌اکنون به‌صورت یک Popover باز است.
+dom-fullscreen-denied-subdocument-fullscreen = درخواست تمام‌صفحه رد شد زیرا یکی از زیرسندهایِ سندِ درخواست‌کننده هم‌اکنون در وضعیت تمام‌صفحه است.
+dom-fullscreen-denied-not-focused-tab = درخواست تمام‌صفحه رد شد زیرا عنصر درخواست‌کننده در زبانهٔ فعال و دارای فوکوس قرار ندارد.
+dom-fullscreen-denied-permissions-policy = درخواست تمام‌صفحه به دلیل دستورهای Permissions Policy رد شد.
+dom-fullscreen-exit-window-focus = به دلیل فوکوس روی یک پنجره، از حالت تمام‌صفحه خارج شد.
+dom-fullscreen-element-removed = به دلیل حذف عنصر تمام‌صفحه از سند، از حالت تمام‌صفحه خارج شد.

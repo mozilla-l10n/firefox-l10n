@@ -26,3 +26,21 @@ dom-svg-reference-chain-length-exceeded = Callalal tuugorde SVG <{ $tagName }> j
 
 dom-connection-failure = Ceŋol ngol salaama tuma nde etaa jokkondiral e { $url }.
 dom-connection-interrupted = Seŋagol e { $url } dartinaama e bettere. Won keɓe keɓi ɓennineede.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Ɗaɓɓitannde njaajeendi yaynirde salaama sabu API njaajeendi yaynirde ko daaƴaaɗo iwde e cuɓoraaɗe kuutoro.
+dom-fullscreen-denied-hidden = Ɗaɓɓitannde njaajeendi yaynirde salaama sabu fiilannde ndee nattii yiyaade.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Ɗaɓɓitannde njaajeendi yaynirde salaama sabu ko famɗi wootere e iframes loowooji fiilannde ndee alaa joopol "allowfullscreen".
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = "mozallowfullscreen"
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Ɗaɓɓitannde njaajeendi yaynirde salaama sabu geɗel ɗaɓɓitowel ngel wonaa <svg>, <math>, walla geɗel HTML.
+dom-fullscreen-denied-not-in-document = Ɗaɓɓitannde njaajeendi yaynirde salaama sabu geɗel ngel nattii wonde e fiilannde mum.
+dom-fullscreen-denied-moved-document = Ɗaɓɓitannde njaajeendi yaynirde salaama sabu geɗel ngel eggii fiilannde mum.
+dom-fullscreen-denied-lost-window = Ɗaɓɓitannde njaajeendi yaynirde salaama sabu en nattii jogaade henorde.
+dom-fullscreen-denied-subdocument-fullscreen = Ɗaɓɓitannde njaajeendi yaynirde salaama sabu fiilannde soomiinde e fiilannde ɗaɓɓitnde njaajeendi yaynirde oni ko e njaajeendi yaynirde haa gasi.
+dom-fullscreen-denied-not-focused-tab = Ɗaɓɓitannde njaajeendi yaynirde salaama sabu geɗel ngel wonaani e tabbere toɓɓiinde jooni ndee.
+dom-fullscreen-element-removed = Yaltii e njaajeendi yaynirde sabu geɗel njaajeendi yaynirde ittaama e fiilannde ndee.

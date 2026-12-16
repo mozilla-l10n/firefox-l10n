@@ -31,3 +31,27 @@ dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> referentni lanac ko
 
 dom-connection-failure = Veza je odbijena prilikom pokušaja kontaktiranja { $url }.
 dom-connection-interrupted = Veza sa { $url } je neočekivano prekinuta. Neki podaci su možda preneseni.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Zahtjev za prikaz preko cijelog ekrana je odbijen jer je API za prikaz preko cijelog ekrana onemogućen u korisničkim postavkama.
+dom-fullscreen-denied-hidden = Zahtjev za prikaz preko cijelog ekrana je odbijen jer dokument više nije vidljiv.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Zahtjev za prikaz preko cijelog ekrana je odbijen jer je traženi element element <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Zahtjev za prikazom preko cijelog ekrana je odbijen jer barem jedan od sadržajnih elemenata  u dokumentu nije iframe ili nema "allowfullscreen" atribut.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Zahtjev za prikaz preko cijelog ekrana je odbijen jer Element.requestFullscreen() nije pozvan iz korisnički-generisanog upravljača događajima.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Zahtjev za prikaz preko cijelog ekrana je odbijen jer je Element.requestFullscreen() pozvan iz programa za obradu događaja miša, a nije ga aktivirao lijevi taster miša.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Zahtjev za prikaz preko cijelog ekrana je odbijen jer zahtijevani element nije <svg>, <math>, ili HTML element.
+dom-fullscreen-denied-not-in-document = Zahtjev za prikaz preko cijelog ekrana je odbijen jer zahtijevani element više nije u svom dokumentu.
+dom-fullscreen-denied-moved-document = Zahtjev za prikaz preko cijelog ekrana je odbijen jer je zahtijevani element promijenio dokument.
+dom-fullscreen-denied-lost-window = Zahtjev za prikaz preko cijelog ekrana je odbijen jer više nemamo prozora.
+dom-fullscreen-denied-popover-open = Zahtjev za prikaz preko cijelog ekrana je odbijen jer je element već otvoren kao iskačući prozor.
+dom-fullscreen-denied-subdocument-fullscreen = Zahtjev za prikaz preko cijelog ekrana je odbijen jer je poddokument dokumenta koji zahtijeva prikaz preko cijelog ekrana već prikazan preko cijelog ekrana.
+dom-fullscreen-denied-not-focused-tab = Zahtjev za prikaz preko cijelog ekrana je odbijen jer element nije u trenutno fokusiranom tabu.
+dom-fullscreen-exit-window-focus = Izlaz iz punog ekrana jer je prozor bio u fokusu.
+dom-fullscreen-element-removed = Napušten je prikaz preko cijelog ekrana jer je element koji je zahtijevao prikaz preko cijelog ekrana uklonjen iz dokumenta.

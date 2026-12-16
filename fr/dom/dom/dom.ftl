@@ -35,3 +35,30 @@ dom-svg-reference-chain-length-exceeded = Une chaîne de références SVG <{ $ta
 
 dom-connection-failure = Connexion refusée lors de la tentative de contact de { $url }.
 dom-connection-interrupted = La connexion à { $url } a été coupée brusquement. Des données peuvent avoir été transmises.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = La requête d’accès au plein écran a été refusée, car l’API « full-screen » est désactivée dans les préférences utilisateur.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = La requête d’accès au plein écran a été refusée, car l’élément se trouve dans une fenêtre Document Picture-in-Picture.
+dom-fullscreen-denied-hidden = La requête d’accès au plein écran a été refusée, car le document n’est plus visible.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = La requête d’accès au plein écran a été refusée, car son origine est un élément <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = La requête d’accès au plein écran a été refusée, car au moins l’un des éléments contenus dans le document n’est pas un iframe ou ne possède pas l’attribut « allowfullscreen ».
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = La requête d’accès au plein écran a été refusée, car Element.requestFullScreen() n’a pas été appelée à l’intérieur d’un gestionnaire d’évènement généré par l’utilisateur.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = La demande d’accès au plein écran a été refusée, car la fonction Element.requestFullscreen() a été appelée à l’intérieur d’un gestionnaire d’évènement de souris qui n’a pas été déclenché par le bouton gauche de la souris.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = La requête d’accès au plein écran a été refusée, car l’élément ayant effectué la demande n’est pas un élément <svg>, <math>, ni un élément HTML.
+dom-fullscreen-denied-not-in-document = La requête d’accès au plein écran a été refusée, car l’élément à l’origine de la requête n’est plus dans son document.
+dom-fullscreen-denied-moved-document = La requête d’accès au plein écran a été refusée, car l’élément à l’origine de la requête a déplacé le document.
+dom-fullscreen-denied-lost-window = La requête d’accès au plein écran a été refusée, car il n’y a plus de fenêtre.
+dom-fullscreen-denied-popover-open = La demande de plein écran a été refusée parce que l’élément est déjà ouvert comme popover.
+dom-fullscreen-denied-subdocument-fullscreen = La requête d’accès au plein écran a été refusée, car un sous-document du document à l’origine de la requête est déjà en plein écran.
+dom-fullscreen-denied-not-focused-tab = La requête d’accès au plein écran a été refusée, car l’élément à l’origine de la requête n’est pas dans l’onglet actuellement sélectionné.
+dom-fullscreen-denied-permissions-policy = La demande de plein écran a été refusée en raison des directives Permissions Policy.
+dom-fullscreen-exit-window-focus = Sortie du mode plein écran, car une fenêtre a été sélectionnée.
+dom-fullscreen-element-removed = Sortie du mode plein écran, car l’élément plein écran a été supprimé du document.

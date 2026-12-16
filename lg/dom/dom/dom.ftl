@@ -14,3 +14,11 @@ dom-document-write-ignored = Okuyita document.write() okuva mu kiwandiko kyebira
 
 dom-connection-failure = Okugatibwaako kwagaana nga tugezaako okweyunga ku { $url }.
 dom-connection-interrupted = Enkwanaganya ku { $url } kulekedde awo nga tetutegedde. Ebiwandiiko  ebimu byandiba nga byawerezeddwa.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Okusaaba sikulini enzijuvu kuganiddwa kubanga ekimu ku biwandkiko ekirimu Iframes tekirina kisanirizo kya "mozallowfullscreen".
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Okusaaba sikulini enzijuvu kuganiddwa kubanga ekisaba si <svg>, <math> oba nga kitundu kya HTML.

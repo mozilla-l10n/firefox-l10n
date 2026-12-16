@@ -35,3 +35,30 @@ dom-svg-reference-chain-length-exceeded = <{ $tagName }> SVG тым үлкен �
 
 dom-connection-failure = { $url } адресімен байланысу кезінде байланыс үзілді.
 dom-connection-interrupted = { $url } адресімен байланыс күтпегенде үзілген. Кейбір мәлімет тасымалданбаған болуы мүмкін.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Толық экранға сұраным блокталды, өйткені пайдаланушы баптауларында Fullscreen API-і сөндірілген.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Толық экран режиміне өту сұрауы қабылданбады, себебі бұл элемент «Суреттегі сурет» құжат терезесінде орналасқан.
+dom-fullscreen-denied-hidden = Толық экранға сұраным блокталды, өйткені құжат енді көрінбейді.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Толық экранға сұраным блокталды, өйткені сұраған элемент <dialog> элементі болып тұр.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Толық экранға сұраным блокталды, өйткені құжат элементтерінің кем дегенде біреуі iframe емес немесе оның "allowfullscreen" атрибуты жоқ.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Толық экранға сұраным блокталды, өйткені Element.mozRequestFullScreen() пайдаланушы жасаған оқиға талдаушысы ішінен емес шақырылған.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Толық экранға сұраным блокталды, өйткені Element.requestFullscreen() сол жақ тышқан батырмасы жасамаған тышқан оқиғаларын өңдеушісімен шақырылған.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Толық экранға сұраным блокталды, өйткені сұраған элемент <svg>, <math> емес, немесе HTML элементі емес.
+dom-fullscreen-denied-not-in-document = Толық экранға сұраным блокталды, өйткені сұраған элемент құжатта енді жоқ.
+dom-fullscreen-denied-moved-document = Толық экранға сұраным блокталды, өйткені сұраған элемент құжатты қозғалтты.
+dom-fullscreen-denied-lost-window = Толық экранға сұраным блокталды, өйткені бізде енді терезе жоқ.
+dom-fullscreen-denied-popover-open = Толық экранға сұраным блокталды, өйткені элемент қалқымалы терезе ретінде ашылған болып тұр.
+dom-fullscreen-denied-subdocument-fullscreen = Толық экранға сұраным блокталды, өйткені толық экранды сұрайтын құжаттың ішкі құжаттарының бірі толық экранда болып тұр.
+dom-fullscreen-denied-not-focused-tab = Толық экранға сұраным блокталды, өйткені сұраған элемент ағымдағы фокустағы бетте емес.
+dom-fullscreen-denied-permissions-policy = Толық экран режиміне сұрау рұқсаттар саясатының директиваларына байланысты қабылданбады.
+dom-fullscreen-exit-window-focus = Толық экраннан шықтық, өйткені терезе фокусты алды.
+dom-fullscreen-element-removed = Толық экраннан шықтық, өйткені толық экранды сұрайтын элемент құжаттан өшірілді.

@@ -35,3 +35,30 @@ dom-svg-reference-chain-length-exceeded = Cafodd gadwyn cyfeirio SVG <{ $tagName
 
 dom-connection-failure = Gwrthodwyd y cyswllt wrth geisio cysylltu â { $url }.
 dom-connection-interrupted = Daeth y cyswllt a { $url } i be yn annisgwyl. Mae peth data wedi ei drosglwyddo.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Gwrthodwyd cais am sgrin lawn oherwydd mae'r API Sgrin Llawn wedi ei analluogi yn newisiadau'r defnyddiwr.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Gwrthodwyd y cais am sgrin lawn oherwydd bod yr elfen eisoes ar agor fel ffenestr Dogfen Llun-mewn-Llun.
+dom-fullscreen-denied-hidden = Gwrthodwyd y cais am y sgrin lawn am nad yw'r ddogfen bellach yn weladwy.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Gwrthodwyd y cais am sgrin lawn oherwydd mae'r elfen yn elfen <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Gwrthodwyd cais am sgrin lawn gan nad yw o leiaf un o'r ddogfennau yn cynnwys elfennau nad yw'n iframes nac yn cynnwys priodwedd "allowfullscreen".
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Gwrthodwyd cais am sgrin lawn gan nad oedd Element.requestFullscreen() wedi ei alw o fewn triniwr digwyddiad rhedeg yn fyr gynhyrchwyd gan y defnyddiwr.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Gwrthodwyd cais am sgrin lawn gan fod Element.requestFullscreen() wedi ei alw o fewn triniwr digwyddiad llygoden nad oedd wedi ei gychwyn gan fotwm chwith y llygoden.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Gwrthodwyd cais am sgrin lawn gan nad yw'r elfen oedd yn gofyn amdano yn <svg>, <math>, neu elfen HTML.
+dom-fullscreen-denied-not-in-document = Gwrthodwyd cais am sgrin lawn gan nad yw'r elfen oedd yn gofyn amdano bellach o fewn ei ddogfen.
+dom-fullscreen-denied-moved-document = Gwrthodwyd y cais am sgrin lawn oherwydd roedd mae'r elfen oedd yn gofyn wedi symud dogfen.
+dom-fullscreen-denied-lost-window = Gwrthodwyd y cais am sgrin lawn oherwydd nad oes gennym ffenestr.
+dom-fullscreen-denied-popover-open = Gwrthodwyd y cais am sgrin lawn oherwydd bod yr elfen eisoes ar agor fel llamlen.
+dom-fullscreen-denied-subdocument-fullscreen = Gwrthodwyd y cais am sgrin lawn oherwydd mae'r isddogfen y ddogfen sy'n gofyn am sgrin lawn eisoes yn sgrin lawn.
+dom-fullscreen-denied-not-focused-tab = Gwrthodwyd cais am sgrin lawn oherwydd nad oedd yr elfen o fewn y tab canolbwyntio cyfredol.
+dom-fullscreen-denied-permissions-policy = Gwrthodwyd y cais am sgrin lawn oherwydd cyfarwyddebau Polisi Caniatâd.
+dom-fullscreen-exit-window-focus = Wedi gadael y sgrin lawn oherwydd bod ffenestr wedi'i ffocysu.
+dom-fullscreen-element-removed = Gadawyd y sgrin llawn gan i'r elfen sgrin llawn gael ei dynnu o'r ddogfen.

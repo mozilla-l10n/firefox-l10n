@@ -26,3 +26,21 @@ dom-svg-reference-chain-length-exceeded = Çox uzun olan <{ $tagName }> SVG isti
 
 dom-connection-failure = { $url } ilə bağlantı qurmaq istəyi rədd edildi.
 dom-connection-interrupted = { $url } ilə bağlantı kəsildi. Bəzi məlumatların ötürülməsi baş tutdu.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Tam ekran istəyi rədd edildi, çünki tam ekran API-si istifadəçi seçimlərində söndürülmüşdür.
+dom-fullscreen-denied-hidden = Tam ekran istəyi rədd edildi, çünki sənəd artıq görünməzdir.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Tam ekran sorğusu rədd edildi, çünki ən azından bir sənədin məzmunundakı element iframe deyil və ya "allowfullscreen" atributu yoxdur.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Tam ekran istəyi rədd edildi, çünki Element.mozRequestFullScreen() qısa işləyən istifadəçi təyinli hadisə tutucusunun içindən çağırılmadı.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Tam ekran istəyi rədd edildi, çünki istək göndərən element <svg>, <math> və ya HTML elementi deyil.
+dom-fullscreen-denied-not-in-document = Tam ekran istəyi rədd edildi, çünki istək göndərən element artıq sənədin içində mövcud deyil.
+dom-fullscreen-denied-moved-document = Tam ekran istəyi rədd edildi, çünki istək göndərən element sənədin yerini dəyişdirdi.
+dom-fullscreen-denied-lost-window = Tam ekran istəyi rədd edildi, çünki artıq pəncərə yoxdur.
+dom-fullscreen-denied-subdocument-fullscreen = Tam ekran istəyi rədd edildi, çünki istək göndərən sənədin bir alt sənədi hazırda tam ekrandadır.
+dom-fullscreen-denied-not-focused-tab = Tam ekran istəyi rədd edildi, çünki istək göndərən element hazırda fokusda olan vərəq deyil.
+dom-fullscreen-element-removed = Tam ekrandan çıxıldı, çünki element sənəddən silinib.

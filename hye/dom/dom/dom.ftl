@@ -31,3 +31,26 @@ dom-svg-reference-chain-length-exceeded = SVG «{ $tagName }» յղման շղթ
 
 dom-connection-failure = Կապակցումը մերժուել է { $url }­-ին միանալուց:
 dom-connection-interrupted = { $url }ի հետ կապակցումը կէսից խախտուել է. Որոշ տուեալներ  հաւանաբար փոխանցուել են։
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Լիեկրանի հարցումը մերժուել է, որովհետեւ լիեկրան API բաղադրիչն անջատուած է աւգտատիրոջ կարգաւորումներում։
+dom-fullscreen-denied-hidden = Լիեկրանի հարցումը մերժուել է, որովհետեւ փաստաթուղթն այլեւս տեսանելի չէ:
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Լիեկրանի հարցումը մերժուել է, որովհետեւ պահանջուող տարրը <dialog> է։
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Լիեկրանի հարցումը մերժուել է, որովհետեւ փաստաթուղթը կազմող տարրերից  առնուազն մեկը iframe չէ կամ չունի «allowfullscreen» յատկանիշը:
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Լիեկրանի հարցումը մերժուել է, որովհետեւ Element.mozrequestFullscreen() չի կանչուել  կարճատեւ աւգտատիրոջ իրադարձութիւնների մշակչի ներսից:
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Լիեկրանի հարցումը մերժուել է, քանի որ Element։requestFullscreen() կանչուել է մկնիկի իրադարձութեան մշակչի ներսից, որը չի կանչուել մկնիկի ձախ սեղմումով։
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Լիեկրանի հարցումը մերժուել է, որովհետեւ հարցուող տարրը <svg>,<math> կամ HTML չէ:
+dom-fullscreen-denied-not-in-document = Լիեկրանի հարցումը մերժուել է, որովհետեւ հարցուող տարրն այլեւս իր փաստաթղթի մէջ չէ:
+dom-fullscreen-denied-moved-document = Լիեկրանի հարցումը մերժուել է, որովհետեւ հարցուող տարրը տեղափոխել է փաստաթուղթը:
+dom-fullscreen-denied-lost-window = Լիեկրանի հարցումը մերժուել է, որովհետեւ մենք այլեւս պատուհան չունենք:
+dom-fullscreen-denied-subdocument-fullscreen = Լիեկրանի հարցումը մերժուել է, որովհետեւ լիեկրան պահանջող փաստաթղթի ենթափաստաթուղթն արդէն լիաէկրանի մէջ է:
+dom-fullscreen-denied-not-focused-tab = Լիեկրանի հարցումը մերժուել է, որովհետեւ հարցուող տարրը ընթացիկ կենտրոնական ներդիրում չէ:
+dom-fullscreen-exit-window-focus = Ելաւ լիեկրանից, քանի որ կենտրոնացած էր պատուհանը:
+dom-fullscreen-element-removed = Ելաւ լիեկրանից, քանի որ լիեկրան տարրը ջնջուել է փաստաթղթից:

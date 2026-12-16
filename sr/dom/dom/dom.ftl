@@ -35,3 +35,30 @@ dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> референта�
 
 dom-connection-failure = Веза је одбијена при контактирању са { $url }.
 dom-connection-interrupted = Веза са { $url } је неочекивано прекинута. Неки подаци су можда пренети.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Захтев за приказ преко целог екрана је одбијен зато што је API за приказ преко целог екрана онемогућен од стране поставки корисника.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Захтев за цео екран је одбијен јер се елемент налази у Document Picture-in-Picture прозору.
+dom-fullscreen-denied-hidden = Захтев за приказ преко целог екрана је одбијен зато што документ више није видљив.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Захтев за приказ преко целог екрана је одбијен зато што је захтевани елемент <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Захтев за приказ преко целог екрана је одбијен зато што бар један од докумената није iframe или нема "allowfullscreen" атрибут.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Захтев за приказ преко целог екрана је одбијен зато што Element.mozRequestFullScreen() није био позван из унутрашњости руководиоца догађаја кратког извршавања који је генерисан од стране корисника.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Захтев за приступ преко целог екрана је одбијен, јер се функција Element.requestFullscreen() позвала унутар алата за управљање догађајима која није покренута левим тастером миша.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Захтев за приказ преко целог екрана је одбијен зато што захтевани елемент није <svg>, <math> или HTML елемент.
+dom-fullscreen-denied-not-in-document = Захтев за приказ преко целог екрана је одбијен зато што захтевани елемент више није у свом документу.
+dom-fullscreen-denied-moved-document = Захтев за приказ преко целог екрана је одбијен зато што је захтевани елемент преместио документ.
+dom-fullscreen-denied-lost-window = Захтев за приказ преко целог екрана је одбијен зато што више немамо прозор.
+dom-fullscreen-denied-popover-open = Захтев за приказ преко целог екрана је одбијен зато што је елемент већ отворен у искачућем прозору.
+dom-fullscreen-denied-subdocument-fullscreen = Захтев за приказ преко целог екрана је одбијен зато што поддокумент овог документа који захтева приказ преко целог екрана је већ приказан преко целог екрана.
+dom-fullscreen-denied-not-focused-tab = Захтев за прелазак у режим целог екрана је одбијен јер тражени елемент није у активном језичку.
+dom-fullscreen-denied-permissions-policy = Захтев за приказ преко целог екрана је одбијен због директива Политике дозвола.
+dom-fullscreen-exit-window-focus = Приказа целог екрана је прекинут јер је један прозор био фокусиран.
+dom-fullscreen-element-removed = Изашао сам из приказа преко целог екрана зато што је елемент за приказ преко целог екрана уклоњен из документа.

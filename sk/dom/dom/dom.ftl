@@ -35,3 +35,30 @@ dom-svg-reference-chain-length-exceeded = Reťazec odkazu SVG <{ $tagName }>, kt
 
 dom-connection-failure = Pri pokuse o kontaktovanie servera { $url } došlo k odmietnutiu spojenia.
 dom-connection-interrupted = Pripojenie k { $url } bolo počas načítavania stránky prerušené. Mohlo byť prenesených niekoľko údajov.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože API tohto režimu nie je povolené.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Požiadavka na zobrazenie na celú obrazovku bola zamietnutá, pretože prvok sa nachádza v okne dokumentu v režime obraz v obraze.
+dom-fullscreen-denied-hidden = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože dokument už nie je viditeľný.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Žiadosť o zobrazenie na celú obrazovku bola zamietnutá, pretože žiadajúcim prvkom je prvok <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože minimálne jeden prvok dokumentu nie je iframe alebo nemá nastavený atribút “allowfullscreen”.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože metóda Element.requestFullscreen() nebola volaná v rámci krátko bežiaceho používateľom vygenerovaného spracovateľa udalosti.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Žiadosť o zobrazenie na celú obrazovku bola zamietnutá, pretože metóda Element.requestFullscreen() bola volaná z vnútra obslužnej rutiny udalosti myši, ktorá nebola spustená ľavým tlačidlom myši.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože požadovaný prvok nie je <svg>, <math> ani prvok HTML.
+dom-fullscreen-denied-not-in-document = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože prvok, ktorý o to požiadal, sa už v dokumente nenachádza.
+dom-fullscreen-denied-moved-document = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože prvok, ktorý o to požiadal, presunul dokument.
+dom-fullscreen-denied-lost-window = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože nie je aktívne žiadne okno.
+dom-fullscreen-denied-popover-open = Požiadavka na spustenie režimu Na celú obrazovku bola zamietnutá, pretože prvok je už otvorený ako kontextové okno.
+dom-fullscreen-denied-subdocument-fullscreen = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože poddokument dokumentu, ktorý o to požiadal, už je v režime celej obrazovky.
+dom-fullscreen-denied-not-focused-tab = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože prvok, ktorý o to požiadal, sa nenachádza na práve aktívnej karte.
+dom-fullscreen-denied-permissions-policy = Žiadosť o režim celej obrazovky bola zamietnutá na základe direktív politiky oprávnení.
+dom-fullscreen-exit-window-focus = Režim Na celú obrazovku bol ukončený, preto v popredí je práve okno.
+dom-fullscreen-element-removed = Režim celej obrazovky bol ukončený, pretože prvok režimu bol odstránený z dokumentu.

@@ -14,3 +14,9 @@ dom-document-write-ignored = یک طرف آیہ تراونْہ اکھ کال ڈ�
 
 dom-connection-failure = رئبطہ  خئطرئ اوس رد كرنئ آمُت یل۪ی { $url }  سئتھ رئبطئ كرنئچ كوشش كئر
 dom-connection-interrupted = { $url } کُن کنیکشن چُھ ختم گومُت غیر متوقع طریقس منز۔ کینہ ڈاٹا ما آسہ ٹرانسفر کرنْہ آمُت۔
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = فُل سکرین باپت درخواستس آو انکار کرنْہ کیاز کِہ کم از کم اکھ تمن دستاویزن منز  یمن منز آی فریم چھ، تس چُھ نْہ      "فُل سکرینس دِیو اجازت" ایٹریبیوٹ۔

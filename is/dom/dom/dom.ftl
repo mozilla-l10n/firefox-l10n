@@ -29,3 +29,22 @@ dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> tilvísunarkeðja v
 
 dom-connection-failure = Tengingu var hafnað við tengingu við { $url }.
 dom-connection-interrupted = Tengingin við { $url } var rofin óvænt. Einhver gögn gætu hafa tapast.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Beiðni um að fylla skjá var hafnað vegna þess að Fullscreen API er óvirkt vegna notandastillinga.
+dom-fullscreen-denied-hidden = Beiðni um að fylla skjá var hafnað vegna þess að síðan er ekki lengur sýnileg.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Beiðni um að fylla skjá var hafnað vegna þess að minnsta kosti ein síða sem inniheldur einindið er ekki iframe eða hefur ekki “allowfullscreen” eiginleika.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Beiðni um að fylla skjá var hafnað vegna þess að ekki var kallað á Element.requestFullScreen() innan í stuttum fljótkeyrðum notanda atburð.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Beiðni um að fylla skjá var hafnað vegna þess að einindið sem bað um aðgerðina er ekki <svg>, <math>, eða HTML einindi.
+dom-fullscreen-denied-not-in-document = Beiðni um að fylla skjá var hafnað vegna þess að einindið sem bað um aðgerðina er ekki lengur í skjalinu.
+dom-fullscreen-denied-moved-document = Beiðni um að fylla skjá var hafnað vegna þess að einindið sem bað um aðgerðina hefur fært skjalið.
+dom-fullscreen-denied-lost-window = Beiðni um að fylla skjá var hafnað vegna þess að ekki er lengur til gluggi.
+dom-fullscreen-denied-subdocument-fullscreen = Beiðni um að fylla skjá var hafnað vegna þess að undirskjal á skjalinu er þegar með fullan skjá.
+dom-fullscreen-denied-not-focused-tab = Beiðni um að fylla skjá var hafnað vegna þess að einindið er ekki í núverandi flipa.
+dom-fullscreen-exit-window-focus = Hætti við að fylla skjá vegna þess að gluggi varð virkur.
+dom-fullscreen-element-removed = Hætti við að fylla skjá vegna þess að einindið var fjarlægt úr skjalinu.

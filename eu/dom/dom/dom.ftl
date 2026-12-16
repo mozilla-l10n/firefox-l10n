@@ -35,3 +35,30 @@ dom-svg-reference-chain-length-exceeded = Luzeegia den <{ $tagName }> SVG elemen
 
 dom-connection-failure = Konexioa ukatu egin da { $url }(r)ekin kontaktatzen saiatzerakoan.
 dom-connection-interrupted = { $url }(r)ekin konexioa eten egin da ustekabean. Baliteke datu batzuk transferitu izana.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Pantaila osoaren eskaera debekatu egin da erabiltzaile-hobespenak pantaila osoaren APIa desgaitu duelako.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Pantaila osoaren eskaera debekatu egin da elementua "bideoa beste leiho batean" moduko leihoan dagoelako.
+dom-fullscreen-denied-hidden = Pantaila osoaren eskaera debekatu egin da dokumentua ez dagoelako ikusgai.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Pantaila osoaren eskaera debekatu egin da elementu eskatzailea <dialog> elementua delako.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Pantaila osoaren eskaera debekatu egin da dokumentuaren elementu edukitzaileetako bat gutxienez ez delako iframe-a edo ez duelako "allowfullscreen" atributua.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Pantaila osoaren eskaera debekatu egin da Element.requestFullScreen() ez delako deitu erabiltzaileak sortutako exekuzio laburreko gertaera-maneiatzaile baten barrutik.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Pantaila osoaren eskaera debekatu egin da saguaren ezker-botoiak abiatu ez duen saguaren gertaera-maneiatzaile baten barrutik deitu delako Element.requestFullScreen().
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Pantaila osoaren eskaera debekatu egin da elementu eskatzailea ez delako <svg>, <math> edo HTML elementu bat.
+dom-fullscreen-denied-not-in-document = Pantaila osoaren eskaera debekatu egin da elementu eskatzailea dagoeneko ez dagoelako dokumentuan.
+dom-fullscreen-denied-moved-document = Pantaila osoaren eskaera debekatu egin da elementu eskatzaileak dokumentua lekuz aldatu duelako.
+dom-fullscreen-denied-lost-window = Pantaila osoaren eskaera debekatu egin da dagoeneko leihorik ez dagoelako.
+dom-fullscreen-denied-popover-open = Pantaila osoaren eskaera debekatu egin da elementua dagoeneko bista gainerakor gisa irekita dagoelako.
+dom-fullscreen-denied-subdocument-fullscreen = Pantaila osoaren eskaera debekatu egin da pantaila osoa eskatu duen dokumentuaren azpidokumentu bat dagoeneko pantaila osoan dagoelako.
+dom-fullscreen-denied-not-focused-tab = Pantaila osoaren eskaera debekatu egin da elementu eskatzailea ez dagoelako unean fokua duen fitxan.
+dom-fullscreen-denied-permissions-policy = Pantaila osoaren eskaera debekatu egin da Permissions Policy direktibak direla eta.
+dom-fullscreen-exit-window-focus = Pantaila osotik irten da leiho batek fokua hartu duelako.
+dom-fullscreen-element-removed = Pantaila osotik irten da pantaila osoaren elementua dokumentutik kendu delako.

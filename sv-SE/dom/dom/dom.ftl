@@ -35,3 +35,30 @@ dom-svg-reference-chain-length-exceeded = En SVG <{ $tagName }> referenskedja so
 
 dom-connection-failure = Anslutningen avvisades vid försöket att kontakta { $url }.
 dom-connection-interrupted = Anslutningen till { $url } avslutades oväntat. Viss data kan ha överförts.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Begäran om helskärm nekades eftersom helskärms-API har inaktiverats av användarens inställningar.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Begäran om helskärmsläge nekades eftersom elementet finns i ett bild-i-bild-fönster för dokumentet.
+dom-fullscreen-denied-hidden = Begäran om helskärm nekades eftersom dokumentet inte längre är synligt.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Begäran om helskärm avslogs eftersom begärande element är ett <dialog>-element.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Begäran om helskärm nekades eftersom åtminstone en av det dokument som innehåller elementen inte är en iframe eller inte har ett “allowfullscreen”-attribut.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Begäran om helskärm nekades eftersom Element.requestFullscreen() inte anropas inifrån en användargenererad händelsehanterare.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Begäran om fullskärm nekades eftersom Element.requestFullscreen() kallades inifrån en mushändelseshandlare som inte utlöses av vänster musknapp.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Begäran om helskärm nekades eftersom elementet som gjorde begäran inte är ett <svg>, <math> eller ett HTML-element.
+dom-fullscreen-denied-not-in-document = Begäran om helskärm nekades eftersom elementet som gjorde begäran inte längre finns i dokumentet.
+dom-fullscreen-denied-moved-document = Begäran om helskärm nekades eftersom elementet som gjorde begäran har flyttat dokumentet.
+dom-fullscreen-denied-lost-window = Begäran om helskärm nekades eftersom vi inte längre har ett fönster.
+dom-fullscreen-denied-popover-open = Begäran om helskärm nekades eftersom elementet redan är öppet som en ruta.
+dom-fullscreen-denied-subdocument-fullscreen = Begäran om helskärm nekades eftersom ett deldokument i dokumentet som gjorde begäran redan är i helskärm.
+dom-fullscreen-denied-not-focused-tab = Begäran om helskärm nekades eftersom elementet som gjorde begäran inte finns i fliken som för närvarande har fokus.
+dom-fullscreen-denied-permissions-policy = Begäran om helskärmsläge avvisades på grund av direktiv i behörighetspolicyn.
+dom-fullscreen-exit-window-focus = Lämnat helskärm eftersom ett fönster var fokuserat.
+dom-fullscreen-element-removed = Avslutade helskärmsläget eftersom helskärmselementet togs bort från dokumentet.

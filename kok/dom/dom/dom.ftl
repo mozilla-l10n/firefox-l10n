@@ -14,3 +14,9 @@ dom-document-write-ignored = असिंक्रोनसली-लोडे�
 
 dom-connection-failure = { $url } कडेन संपर्क करपाचो यत्न करतना जुळणी न्हयकारली.
 dom-connection-interrupted = { $url } ची जोडणी अनपेक्षित तरेन काडल्या. काय डेटा हस्तांतर जाला आसत.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = पुराय पड्ड्याची विनंती न्हयकारल्या कारण iframes आशिल्ल्या एकातरी दस्तावेजान "पुराय पड्ड्याक परवानगी दियात" गुणधर्म ना.

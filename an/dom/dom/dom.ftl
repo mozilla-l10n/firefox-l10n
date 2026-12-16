@@ -22,3 +22,23 @@ dom-svg-reference-chain-length-exceeded = Una cadena de referencia SVG <{ $tagNa
 
 dom-connection-failure = S'a refusau a connexión en intentar connectar con { $url }.
 dom-connection-interrupted = A connexión con { $url } s'ha rematau inasperadament. Talment s'han transferiu qualques datos.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = S'ha denegau a solicitut de pantalla completa porque l'API de pantalla completa ye desactivada por preferencias de l'usuario.
+dom-fullscreen-denied-hidden = S'ha denegau a solicitut de pantalla completa porque o documento ya no ye visible.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = S'ha denegau la solicitut de pantalla completa perque l'elemento que la ha solicitau ye un elemento <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = S'ha deneganu a solicitut de plantalla completa, porque a lo menos uno d'os documentos que contién no ye un iframe u no tien un atributo "allowfullscreen".
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = S'ha denegau a solicitut de pantalla completa porque a función Element.mozRequestFullScreen() no s'ha cridau dende un chestor d'eventos cheneraus por l'usuario.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = S'ha denegau a solicitut de pantalla completa porque l'elemento que la ha solicitada no ye <svg>, <math>, ni garra elemento HTML.
+dom-fullscreen-denied-not-in-document = S'ha denegau a solicitut de pantalla completa porque l'elemento que la ha solicitau ya no existe en o documento.
+dom-fullscreen-denied-moved-document = S'ha denegau a solicitut de pantalla completa porque l'elemento que la ha solicitau ha moviu o documento.
+dom-fullscreen-denied-lost-window = S'ha denegau a solicitut de pantalla completa porque ya no i hai garra finestra.
+dom-fullscreen-denied-subdocument-fullscreen = S'ha denegau a solicitut de pantalla completa porque un subdocumento d'o documento que la ha solicitau ya ye a pantalla completa.
+dom-fullscreen-denied-not-focused-tab = S'ha denegau a solicitut de pantalla completa porque l'elemento que la ha solicitau no ye en a pestanya que actualment tiene o foco.
+dom-fullscreen-element-removed = S'ha saliu d'a pantalla completa porque l'elemento en pantalla completa s'ha moviu d'o documento.

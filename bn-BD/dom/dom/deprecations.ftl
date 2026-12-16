@@ -3,11 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Deprecation warnings. They are reported to the Web Console, and may also be
-## exposed to web pages through the Reporting API. Don't format numbers or dates
-## using Fluent in these messages, as that could expose the user's regional
-## preferences to web pages: pass numbers as strings, unless they're only used
-## to select a plural form, and don't use NUMBER() or DATETIME().
+## Deprecated MathML features. Don't translate “MathML”.
 
 # Do not translate "captureEvents()" or "addEventListener()".
 # Variables:
@@ -17,3 +13,33 @@ dom-deprecated-capture-events = captureEvents() এর ব্যবহার অ
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() এর ব্যবহার অবলোপ করা হয়েছে। আপনার কোড আপগ্রেড করতে DOM 2 removeEventListener() মেথড ব্যবহার করুন। আরও তথ্যের জন্য { $url } দেখুন
+
+## Deprecated MathML features. Don't translate “MathML”.
+
+
+## Messages reported when the browser alters its behavior for compatibility
+## with web applications that detect it incorrectly. Don't translate the names
+## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
+## “Synology File Station”.
+
+
+## Testing-only messages. There's no need to translate them.
+
+
+## Deprecated web APIs.
+
+dom-deprecated-components = উপাদানের অবজেক্ট অবচিত হয়েছে। এটি শীঘ্রই মুছে ফেলা হবে।
+dom-deprecated-node-iterator-detach = NodeIterator এ detach() কে কল করার কোন প্রভাব নেই।
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = যেহেতু "this" অবজেক্টটি ভুল তাই যে সমস্ত বৈশিষ্ট্যে [LenientThis] আছে সেগুলো get বা set উপেক্ষা করা হচ্ছে।
+dom-deprecated-window-controllers = window.controllers/Controllers অপ্রচলিত। UA সনাক্তকরণে এটা ব্যবহার করবেন না।
+dom-deprecated-import-xul-into-content = কন্টেন্ট ডকুমেন্ট এ XUL নোড ইম্পোর্ট অবচিত হয়েছে। এটি শীঘ্রই মুছে ফেলা হবে।
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia navigator.mediaDevices.getUserMedia এর মাধ্যমে প্রতিস্থাপিত হয়েছে।
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams অসমর্থিত। পরিবর্তে RTCPeerConnection.getSenders/getReceivers ব্যবহার করুন।
+
+## Deprecated device sensors.
+
+dom-deprecated-motion-event = মোশন সেন্সরের ব্যবহার পুরনো হয়েছে।
+dom-deprecated-orientation-event = ওরিয়েন্টেসন সেন্সরের ব্যবহার পুরনো হয়েছে।
+dom-deprecated-proximity-event = প্রক্সিমিটি সেন্সরের ব্যবহার পুরনো হয়েছে।
+dom-deprecated-ambient-light-event = এম্বিয়েন্ট লাইট সেন্সরের ব্যবহার পুরনো হয়েছে।

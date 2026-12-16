@@ -31,3 +31,26 @@ dom-svg-reference-chain-length-exceeded = Azrar n tmeselγut SVG <{ $tagName }> 
 
 dom-connection-failure = Tuqqna tgguma a ţteddu ma teɛreḍ a ţnermes { $url }.
 dom-connection-interrupted = Tuqqna ɣer { $url } Tegzem akken ur terǧiḍ. Ahat ad ilin kra n isefka ig ţwaznen yakan.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Asuter n ugdil aččuṛan yegdel acku API n ugdil aččuṛan yensa deg ismenyifen n useqdac.
+dom-fullscreen-denied-hidden = Asuter n unekcum ɣer ugdil aččuṛan yegdel acku isemli ur d-ittban ara.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Asuter n ugdil aččuran ur yettwaqbal ara acku aferdis n usuter d aferdis n<dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Asuter n unekcum ɣer ugdil aččuṛan yegdel acku xerṣum yiwen seg ismal igebren iferdisen mačči d aferdis iframe neɣ ur ɣur-s ara imyerr "allowfullscreen".
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Tuttra n unekcum ɣer ugdil aččuṛan tettwagdel acku Element.requestFullscreen() ur d-ittusawel ara seg ugensu n umsefrak n tedyanin i d-yessarew useqdac.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Tuttra n unekcum ɣer ugdil aččuṛan tettwagdel acku Element.requestFullscreen() sawel-as-d seg ugensu n umsefrak n yineḍruyen n ɣerdayt ur yekkiren ara seg tqeffalt tazelmadt n tɣerdayt.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Asuter n unekcum ɣer ugdil aččuṛan yegdel acku aferdis yettusutren mačči d aferdis <svg>, <math>, neɣ HTML.
+dom-fullscreen-denied-not-in-document = Asuter n unekcum ɣer ugdil aččuṛan yegdel acku aferdis yettusutren ulac-it ɣef ismal ines.
+dom-fullscreen-denied-moved-document = Asuter n unekcum ɣer ugdil aččuṛan yegdel acku aferdis isutren anekcum isenkez isemli.
+dom-fullscreen-denied-lost-window = Asuter n unekcum ɣer ugdil aččuṛan yegdel acku ur ɣur-s ara asfaylu.
+dom-fullscreen-denied-subdocument-fullscreen = Asuter n unekcum ɣer ugdil aččuṛan yegdel acku adisemli n isemli isutren agdil aččuṛan, atan yakan deg ugdil aččuṛan.
+dom-fullscreen-denied-not-focused-tab = Asuter n unekcum ɣer ugdil aččuṛan yegdel acku aferdis isutren anekcum ulac-it deg yiccer ittufernen.
+dom-fullscreen-exit-window-focus = Tuffɣa seg uskar agdil aččuṛan acku yella usfaylu yettwafren.
+dom-fullscreen-element-removed = Tuffɣa seg uskar agdil aččuṛan acku aferdis agdil aččuṛan yettwakkes seg isemli.

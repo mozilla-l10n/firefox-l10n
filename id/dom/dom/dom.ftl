@@ -31,3 +31,29 @@ dom-svg-reference-chain-length-exceeded = Sebuah rantai referensi SVG <{ $tagNam
 
 dom-connection-failure = Sambungan ditolak saat mencoba menghubungi { $url }.
 dom-connection-interrupted = Sambungan ke { $url } terhenti tiba-tiba. Kemungkinan sebagian data telah ditransfer.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Permintaan layar penuh ditolak karena API Fullscreen dinonaktifkan oleh preferensi pengguna.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Permintaan layar penuh ditolak karena elemen ada di jendela Gambar-dalam-Gambar Dokumen.
+dom-fullscreen-denied-hidden = Permintaan layar penuh ditolak karena dokumen tidak lagi tampak.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Permintaan layar penuh ditolak karena elemen yang meminta adalah elemen <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Permintaan layar penuh ditolak karena paling tidak ada satu dokumen yang mengandung elemen yang bukan iframe atau tidak memiliki atribut "mozallowfullscreen".
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Permintaan layar penuh ditolak karena Element.requestFullScreen() tidak dipanggil dari dalam penangan event buatan pengguna yang pendek.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Permintaan layar penuh ditolak karena Element.requestFullscreen() tidak dipanggil dari dalam penangan event tetikus bukan dipicu oleh tombol kiri tetikus.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Permintaan layar penuh ditolak karena elemen yang diminta bukan elemen <svg>, <math>, atau HTML.
+dom-fullscreen-denied-not-in-document = Permintaan layar penuh ditolak karena elemen yang meminta tidak lagi dalam dokumennya.
+dom-fullscreen-denied-moved-document = Permintaan layar penuh ditolak karena elemen yang meminta memiliki dokumen yang berpindah.
+dom-fullscreen-denied-lost-window = Permintaan layar penuh ditolak karena kami tidak lagi punya jendela.
+dom-fullscreen-denied-popover-open = Permintaan layar penuh ditolak karena elemen sudah terbuka sebagai popover.
+dom-fullscreen-denied-subdocument-fullscreen = Permintaan layar penuh ditolak subdokumen dari dokumen yang meminta layar penuh sudah dalam layar penuh.
+dom-fullscreen-denied-not-focused-tab = Permintaan layar penuh ditolak karena elemen yang meminta bukan pada tab yang menjadi fokus saat ini.
+dom-fullscreen-exit-window-focus = Keluar dari layar penuh karena jendela sedang dalam fokus.
+dom-fullscreen-element-removed = Keluar dari layar penuh karena elemen layar penuh dibuang dari dokumen.

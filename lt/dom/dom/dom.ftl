@@ -31,3 +31,26 @@ dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> nuorodų grandinė,
 
 dom-connection-failure = Programai nepavyko užmegzti ryšio su serveriu { $url }.
 dom-connection-interrupted = Įkeliant tinklalapį buvo nutrauktas ryšys su { $url }.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Užklausa naudoti visą ekraną atmesta, nes šis funkcionalumas išjungtas naudotojo pageidavimu.
+dom-fullscreen-denied-hidden = Užklausa naudoti visą ekraną atmesta, nes dokumentas jau yra nematomas.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Užklausa naudoti visą ekraną atmesta, nes ją pateikęs elementas yra <dialog> elementas.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Užklausa naudoti visą ekraną atmesta, nes bent vienas aukštesniojo lygio elementas nėra „iframe“ tipo arba neturi „allowfullscreen“ atributo.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Užklausa naudoti visą ekraną atmesta, nes „Element.requestFullscreen()“ metodas iškviestas ne iš trumpai veikiančios naudotojo veiksmą apdorojančios funkcijos.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Užklausa naudoti visą ekraną atmesta, nes „Element.requestFullscreen()“ metodas iškviestas iš pelės įvykius apdorojančios funkcijos, kurios neiššaukė kairys pelės mygtukas.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Užklausa naudoti visą ekraną atmesta, nes ją pateikęs elementas nėra <svg>, <math>, ar HTML elementas.
+dom-fullscreen-denied-not-in-document = Užklausa naudoti visą ekraną atmesta, nes ją pateikusio elemento jau nebėra jo dokumente.
+dom-fullscreen-denied-moved-document = Užklausa naudoti visą ekraną atmesta, nes ją pateikęs elementas persikėlė į kitą dokumentą.
+dom-fullscreen-denied-lost-window = Užklausa naudoti visą ekraną atmesta, nes nebėra lango.
+dom-fullscreen-denied-subdocument-fullscreen = Užklausa naudoti visą ekraną atmesta, nes ją pateikusio dokumento podokumentis jau naudoja visą ekraną.
+dom-fullscreen-denied-not-focused-tab = Užklausa naudoti visą ekraną atmesta, nes ją pateikęs elementas yra ne dabar aktyvioje kortelėje.
+dom-fullscreen-exit-window-focus = Išeita iš viso ekrano veiksenos, nes aktyviu tapo langas.
+dom-fullscreen-element-removed = Išeita iš viso ekrano veiksenos, nes elementas, kuriam ji buvo suteikta, pašalintas iš dokumento.

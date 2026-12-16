@@ -26,3 +26,21 @@ dom-svg-reference-chain-length-exceeded = એક SVG <{ $tagName }> સંદર
 
 dom-connection-failure = { $url } સાથે સંપર્ક કરતી વખતે જોડાણ તૂટી ગયુ.
 dom-connection-interrupted = { $url } સાથેનું જોડાણ અનિચ્છિત રીતે તૂટી ગયુ. થોડી માહિતીનું કદાચ વહન થયુ હશે.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = પૂર્ણસ્ક્રીન માટે વિનંતી નકારાઈ હતી કારણ કે વપરાશકર્તા પસંદગી દ્વારા પૂર્ણસ્ક્રીન API અક્ષમ કરેલું છે.
+dom-fullscreen-denied-hidden = પૂર્ણસ્ક્રીન માટે વિનંતી નકારવામાં આવી હતી કારણ કે દસ્તાવેજ હવે દૃશ્યમાન નથી.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = સંપૂર્ણ-સ્ક્રીન માટે સૂચના નામંજૂર થયેલ છે કારણ કે ઓછામાં ઓછુ એક iframes ને સમાવતા દસ્તાવેજ પાસે "allowfullscreen" ગુણધર્મ નથી.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = પૂર્ણસ્ક્રીન માટે વિનંતી નકારાઈ કારણ કે Element.requestFullscreen() ટૂંકા રનિંગ વપરાશકર્તા-જનરેટેડ ઇવેન્ટ હેન્ડલરની કોલ કરાઇ નથી.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = પૂર્ણસ્ક્રીન માટે વિનંતી નકારાઈ કારણ કે તત્વની વિનંતી <svg>, <math>, અથવા HTML તત્વ નથી.
+dom-fullscreen-denied-not-in-document = પૂર્ણસ્ક્રીન માટે વિનંતી નકારાઈ કારણ કે તત્વની વિનંતી તેના દસ્તાવેજમાં હવે નથી.
+dom-fullscreen-denied-moved-document = પૂર્ણસ્ક્રીન માટે વિનંતી નકારવામાં આવી હતી કારણ કે તત્વની વિનંતી દસ્તાવેજથી બીજે ખસેડવામાં આવી છે.
+dom-fullscreen-denied-lost-window = પૂર્ણસ્ક્રીન માટે વિનંતી નકારાઈ હતી કારણ કે અમારી પાસે હવે વિન્ડો નથી.
+dom-fullscreen-denied-subdocument-fullscreen = પૂર્ણસ્ક્રીન માટેની વિનંતિ નકારવામાં આવી હતી કારણ કે પૂર્ણસ્ક્રીનની વિનંતી કરતા દસ્તાવેજના પેટાદસ્તાવેજ પહેલાથી જ પૂર્ણસ્ક્રીન છે.
+dom-fullscreen-denied-not-focused-tab = પૂર્ણસ્ક્રીન માટે વિનંતી નકારાઈ કારણ કે તત્વની વિનંતી હાલમાં ફોકસ કરેલ ટૅબમાં નથી.
+dom-fullscreen-element-removed = પૂર્ણ સ્ક્રીનમાંથી બહાર આવ્યું કારણ કે દસ્તાવેજથી પૂર્ણસ્ક્રીન ઘટક દૂર કરવામાં આવ્યો હતો.

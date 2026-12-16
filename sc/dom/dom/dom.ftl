@@ -21,3 +21,14 @@ dom-svg-reference-chain-length-exceeded = Una cadena de referèntzias SVG <{ $ta
 
 dom-connection-failure = Sa connessione est istada refudada durante s'intentu de connessione cun { $url }.
 dom-connection-interrupted = Sa connessione cun { $url } s'est firmada in manera disabetada. Podet dare chi datos ispetzìficos siant istados tramudados.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Sa rechesta de ischermu intreu est istada dennegada ca s'elementu chi dd'at rechestu no est <svg>, <math> o un'elementu HTML.
+dom-fullscreen-denied-not-in-document = Sa rechesta de ischermu intreu est istada dennegada ca s'elementu chi dd'at rechestu no est prus in su documentu suo.
+dom-fullscreen-denied-moved-document = Sa rechesta de ischermu intreu est istada dennegada ca s'elementu chi dd'at rechestu at ispostadu su documentu.
+dom-fullscreen-denied-lost-window = Sa rechesta de ischermu intreu est istada dennegada ca non ddoe at prus ventana.
+dom-fullscreen-denied-subdocument-fullscreen = Sa rechesta de ischermu intreu est istada dennegada ca unu subdocumentu de su documentu chi at rechestu s'ischermu intreu est giai a ischermu intreu.
+dom-fullscreen-element-removed = Ischermu intreu abbandonadu ca s'elementu a ischermu intreu est istadu cantzelladu dae su documentu.
