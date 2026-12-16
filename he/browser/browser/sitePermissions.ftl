@@ -27,4 +27,6 @@ site-permissions-unblock-redirect = ביטול חסימה של הפניות מצ
 
 site-permissions-name-camera = שימוש במצלמה
 site-permissions-name-microphone = שימוש במיקרופון
+site-permissions-name-screen = שיתוף המסך
 site-permissions-name-focus-tab-by-prompt = מעבר ללשונית זו
+site-permissions-name-midi = גישה להתקני MIDI
