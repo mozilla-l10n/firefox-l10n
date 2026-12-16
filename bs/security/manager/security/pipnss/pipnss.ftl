@@ -5,13 +5,27 @@
 
 ## Password prompts
 
+pipnss-primary-password-prompt = Molimo unesite svoju primarnu lozinku.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = Ugrađeni korjenski modul
+pipnss-manufacturer-id = Mozilla.org
+pipnss-token-description = Generički Kripto Servisi
+pipnss-private-token-description = Uređaj za bezbjednost softvera
+pipnss-slot-description = PSM Interni Kriptografski Servisi
+pipnss-private-slot-description = PSM privatni ključevi
+pipnss-fips140-token-description = Software Security uređaj (FIPS)
+pipnss-fips140-slot-description = FIPS 140 kriptografske, ključevne i certifikatske usluge
 
 ## Certificates
 
+# Default nickname of a certificate imported without one.
+# Variables:
+#   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
+#   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
+pipnss-cert-nickname = { $commonName } { $caName } ID
 pipnss-p12-default-nickname = Uvezeni certifikati
 pipnss-cert-no-email-address = (nema email adrese)
 pipnss-cert-org-unknown = (nepoznato)
