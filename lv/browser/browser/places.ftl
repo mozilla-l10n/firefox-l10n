@@ -135,8 +135,8 @@ places-create-bookmark =
         }
     .accesskey = g
 places-untag-bookmark =
-    .label = Izņemt tagu
-    .accesskey = I
+    .label = Noņemt birku
+    .accesskey = r
 places-manage-bookmarks =
     .label = Pārvaldīt grāmatzīmes
     .accesskey = m

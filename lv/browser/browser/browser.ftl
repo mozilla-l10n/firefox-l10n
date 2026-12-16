@@ -122,7 +122,7 @@ urlbar-result-menu-button-feedback = Atsauksmes
     .title = Atvērt izvēlni
 urlbar-result-menu-learn-more2 = Uzzināt vairāk
     .accesskey = U
-urlbar-result-menu-remove-from-history2 = Izņemt no vēstures
+urlbar-result-menu-remove-from-history2 = Noņemt no vēstures
     .accesskey = r
 urlbar-result-menu-tip-get-help2 = Iegūt palīdzību
     .accesskey = p
@@ -151,13 +151,13 @@ urlbar-input-dismiss-autofill =
 # Shown in the urlbar input field context menu to remove an adaptive autofill
 # URL from history.
 urlbar-input-remove-from-history =
-    .label = Izņemt no vēstures
+    .label = Noņemt no vēstures
     .accesskey = e
 urlbar-result-menu-learn-more =
     .label = Uzzināt vairāk
     .accesskey = U
 urlbar-result-menu-remove-from-history =
-    .label = Izņemt no vēstures
+    .label = Noņemt no vēstures
     .accesskey = r
 urlbar-result-menu-tip-get-help =
     .label = Iegūt palīdzību
@@ -279,7 +279,7 @@ page-action-manage-extension2 =
     .label = Pārvaldīt paplašinājumu…
     .accesskey = P
 page-action-remove-extension2 =
-    .label = Izņemt paplašinājumu
+    .label = Noņemt paplašinājumu
     .accesskey = z
 
 ## Auto-hide Context Menu

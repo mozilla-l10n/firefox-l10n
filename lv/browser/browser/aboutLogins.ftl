@@ -22,7 +22,7 @@ menu =
 about-logins-menu-menuitem-import-from-another-browser = Ievietot datus no cita pārlūka…
 about-logins-menu-menuitem-import-from-a-file = Ievietot no datnes…
 about-logins-menu-menuitem-export-logins2 = Izgūt paroles…
-about-logins-menu-menuitem-remove-all-logins2 = Izņemt visas paroles…
+about-logins-menu-menuitem-remove-all-logins2 = Noņemt visas paroles…
 about-logins-menu-menuitem-delete-all-logins = Izdzēst visas paroles…
 menu-menuitem-preferences =
     { PLATFORM() ->
@@ -177,7 +177,7 @@ confirmation-dialog-cancel-button = Atcelt
 confirmation-dialog-dismiss-button =
     .title = Atcelt
 # Title for modal to confirm the removal of one saved password
-about-logins-confirm-delete-dialog-title = Izņemt paroli?
+about-logins-confirm-delete-dialog-title = Noņemt paroli?
 # Title for modal to confirm the deletion of one saved password when per-device sync is enabled
 about-logins-confirm-delete-dialog-title2 = Izdzēst paroli?
 # Message for modal to confirm the removal of one saved password
@@ -209,10 +209,10 @@ about-logins-confirm-delete-all-dialog-confirm-button-label =
 # Checkbox for modal to confirm the removal of saved passwords
 about-logins-confirm-remove-all-dialog-checkbox-label2 =
     { $count ->
-        [1] Jā, izņemt paroli
-        [zero] Jā, izņemt paroles
-        [one] Jā, izņemt paroles
-       *[other] Jā, izņemt paroles
+        [1] Jā, noņemt paroli
+        [zero] Jā, noņemt paroles
+        [one] Jā, noņemt paroles
+       *[other] Jā, noņemt paroles
     }
 # Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
 about-logins-confirm-delete-all-dialog-checkbox-label =
@@ -225,9 +225,9 @@ about-logins-confirm-delete-all-dialog-checkbox-label =
 # Title for modal to confirm the removal of all saved passwords when user is NOT synced
 about-logins-confirm-remove-all-dialog-title2 =
     { $count ->
-        [zero] Izņemt { $count } paroli?
-        [one] Izņemt { $count } paroles?
-       *[other] Izņemt { $count } paroļu?
+        [zero] Noņemt { $count } paroļu?
+        [one] Noņemt { $count } paroli?
+       *[other] Noņemt { $count } paroles?
     }
 # Message for modal to confirm the removal of saved passwords when user is NOT synced
 about-logins-confirm-remove-all-dialog-message2 =

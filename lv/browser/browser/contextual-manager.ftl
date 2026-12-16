@@ -118,10 +118,10 @@ contextual-manager-passwords-delete-all-title =
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-confirm =
     { $total ->
-        [1] Jā, izņemt paroli
-        [zero] Jā, izņemt paroles
-        [one] Jā, izņemt paroles
-       *[other] Jā, izņemt paroles
+        [1] Jā, noņemt paroli
+        [zero] Jā, noņemt paroles
+        [one] Jā, noņemt paroles
+       *[other] Jā, noņemt paroles
     }
 # Button label to confirm removal of saved passwords
 #   $total (number) - Total number of passwords
@@ -211,7 +211,7 @@ contextual-manager-passwords-radiobutton-all = Visas ({ $total })
 #   $total (number) - Total number of alerts
 contextual-manager-passwords-radiobutton-alerts = Brīdinājumi ({ $total })
 # This message is displayed to make sure that a user wants to delete an existing login.
-contextual-manager-passwords-remove-login-card-title = Izņemt paroli?
+contextual-manager-passwords-remove-login-card-title = Noņemt paroli?
 # This message is displayed to make sure that a user wants to delete an existing login when per-device sync is enabled.
 contextual-manager-passwords-delete-login-card-title = Izdzēst paroli?
 # This message warns the user that deleting a login is permanent.
@@ -370,10 +370,10 @@ contextual-manager-passwords-discard-changes-go-back-button = Doties atpakaļ
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-passwords-checkbox =
     { $total ->
-        [1] Jā, izņemt paroli
-        [zero] Jā, izņemt paroles
-        [one] Jā, izņemt paroli
-       *[other] Jā, izņemt paroles
+        [1] Jā, noņemt paroli
+        [zero] Jā, noņemt paroles
+        [one] Jā, noņemt paroles
+       *[other] Jā, noņemt paroles
     }
 # Checkbox label to confirm the deletion of saved passwords when per-device sync is enabled
 #   $total (number) - Total number of passwords

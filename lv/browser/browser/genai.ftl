@@ -302,4 +302,4 @@ link-preview-onboarding-close = Aizvērt
 # Title for the first-time setup modal
 link-preview-first-time-setup-title = Pirmās reizes iestatīšana
 # Message for the first-time setup modal
-link-preview-first-time-setup-message = Tas var aizņemt brīdi. Nākamreiz galvenos punktus redzēsiet ātrāk.
+link-preview-first-time-setup-message = Tas var aizņemt kādu brīdi. Nākamreiz galvenos punktus redzēsi ātrāk.

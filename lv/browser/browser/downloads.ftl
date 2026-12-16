@@ -142,23 +142,23 @@ downloads-cmd-unblock =
     .accesskey = a
 # This is the tooltip of the action button shown when malware is blocked.
 downloads-cmd-remove-file =
-    .tooltiptext = Izņemt datni
+    .tooltiptext = Noņemt datni
 downloads-cmd-remove-file-panel =
-    .aria-label = Izņemt datni
+    .aria-label = Noņemt datni
 # This is the tooltip of the action button shown when potentially unwanted
 # downloads are blocked. This opens a dialog where the user can choose
 # whether to unblock or remove the download. Removing is the default option.
 downloads-cmd-choose-unblock =
-    .tooltiptext = Izņemt datni vai atļaut lejupielādi
+    .tooltiptext = Noņemt datni vai atļaut lejupielādi
 downloads-cmd-choose-unblock-panel =
-    .aria-label = Izņemt datni vai atļaut lejupielādi
+    .aria-label = Noņemt datni vai atļaut lejupielādi
 # This is the tooltip of the action button shown when uncommon downloads are
 # blocked.This opens a dialog where the user can choose whether to open the
 # file or remove the download. Opening is the default option.
 downloads-cmd-choose-open =
-    .tooltiptext = Atvērt vai izņemt datni
+    .tooltiptext = Atvērt vai noņemt datni
 downloads-cmd-choose-open-panel =
-    .aria-label = Atvērt vai izņemt datni
+    .aria-label = Atvērt vai noņemt datni
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
 downloads-show-more-information-2 = Rādīt vairāk informācijas

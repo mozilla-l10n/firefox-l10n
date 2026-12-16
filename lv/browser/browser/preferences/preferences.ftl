@@ -328,7 +328,7 @@ containers-delete-alert-history-checkbox =
         [zero] No šī konteinera izdzēst arī pārlūkošanas vēsturi ({ $pageCount } lapu)
        *[other] No šī konteinera izdzēst arī pārlūkošanas vēsturi ({ $pageCount } lapas)
     }
-containers-remove-alert-title = Vai izņemt šo konteineri?
+containers-remove-alert-title = Noņemt šo konteineru?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
 containers-remove-alert-msg =
@@ -1044,8 +1044,8 @@ search-restore-default =
     .label = Atjaunot noklusējuma meklētājus
     .accesskey = n
 search-remove-engine =
-    .label = Izņemt
-    .accesskey = z
+    .label = Noņemt
+    .accesskey = o
 search-add-engine =
     .label = Pievienot
     .accesskey = v

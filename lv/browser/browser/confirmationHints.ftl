@@ -5,7 +5,7 @@
 
 ## Confirmation hints
 
-confirmation-hint-password-removed = Parole izņemta!
+confirmation-hint-password-removed = Parole noņemta.
 confirmation-hint-page-bookmarked = Saglabāts grāmatzīmēs
 confirmation-hint-password-created = Parole saglabāta
 confirmation-hint-password-updated = Parole atjaunināta
