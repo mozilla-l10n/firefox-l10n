@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Použití captureEvents() je zastaralé. Pro akt
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Použití releaseEvents() je zastaralé. Pro aktualizaci vašeho kódu použijte metodu removeEventListener() z DOM 2. Pro více nápovědy navštivte { $url }
+dom-deprecated-sync-xml-http-request = Synchronní XMLHttpRequest v hlavním vlákně je zastaralý, protože má škodlivé účinky na práci koncového uživatele. Další nápovědu naleznete na adrese { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = Metoda IDBObjectStore.mozGetAll() je zastaralá. Místo toho použijte IDBObjectStore.getAll().
 # Do not translate "accent" and "mo" (the name of a MathML element).
