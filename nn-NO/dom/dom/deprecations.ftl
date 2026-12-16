@@ -39,6 +39,8 @@ dom-deprecated-components = Components-objektet er forelda. Det vert snart fjern
 dom-deprecated-node-iterator-detach = Kall til detach() på ein NodeIterator har ikkje lenger nokon verknad.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignorer get eller set på eigenskap som har [LenientThis] fordi "this"-objektet er feil.
+dom-deprecated-window-controllers = window.controllers/Controllers er forelda. Ikkje bruk det til UA-detektering.
+dom-deprecated-import-xul-into-content = Import av XUL-noder til eit innhaldsdokument er frårådd. Denne funksjonen kan snart verta fjerna.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap er forelda og vil bli fjerna snart. Bruk ImageBitmapRenderingContext.transferFromImageBitmap i staden.
 
 ## Deprecated device sensors.
