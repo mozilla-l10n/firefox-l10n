@@ -5,6 +5,11 @@
 
 ## Password prompts
 
+# Variables:
+#   $tokenName (String) - The name of the PKCS#11 security device (token)
+#   requesting authentication (e.g. "OS Client Cert Token (Modern)").
+pipnss-security-device-authentication-prompt = Proszę uwierzytelnić się do urządzenia zabezpieczającego ({ $tokenName }).
+pipnss-primary-password-prompt = Wprowadź hasło główne
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
@@ -25,6 +30,14 @@ pipnss-fips140-slot-description = Usługi kryptograficzne, kluczy i certyfikat�
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $commonName } — ID w { $caName }
+pipnss-p12-default-nickname = Zaimportowany certyfikat
+pipnss-cert-no-email-address = (brak adresu e-mail)
+pipnss-cert-org-unknown = (nieznana)
+pipnss-cert-not-stored = (nieprzechowywany)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Ten certyfikat jest już zainstalowany jako certyfikat organu certyfikacji.
+pipnss-not-a-ca-cert = To nie jest certyfikat organu certyfikacji, nie może więc zostać zaimportowany do listy organów certyfikacji.
+pipnss-user-cert-ignored-no-private-key = Nie można zainstalować tego certyfikatu osobistego, ponieważ użytkownik nie ma odpowiedniego klucza prywatnego, który został utworzony, kiedy zażądano certyfikatu.
+pipnss-user-cert-imported = Zainstalowano osobisty certyfikat użytkownika. Zaleca się zachowanie kopii zapasowej tego certyfikatu.
