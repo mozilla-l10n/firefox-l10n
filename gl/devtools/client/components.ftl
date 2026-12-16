@@ -24,6 +24,13 @@ notification-box-close-button-tooltip = Pechar esta mensaxe
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = O panel { $panel } quebrou.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Enviar informe de erro
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Peche e reabra a caixa de ferramentas para limpar este erro.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
