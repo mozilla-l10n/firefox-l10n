@@ -32,14 +32,27 @@ dom-deprecated-mathml-mo-explicit-accent = Постављање атрибута
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface је интерфејс искључиво за тестирање и ово је његова порука за уклањање теста.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() је метода искључиво за тестирање и ово је његова порука уклањање теста.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute је атрибут искључиво за тестирање и ово је његова порука за уклањање теста.
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = Објекат Components је застарео. Ускоро ће бити уклоњен.
 dom-deprecated-node-iterator-detach = Позивање detach() на NodeIterator више нема ефеката.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Игноришем get или set особине које има [LenientThis] зато што је "this" објекат неисправан.
+dom-deprecated-window-controllers = window.controllers/Controllers је застарео. Немојте га користити за UA детектовање.
+dom-deprecated-import-xul-into-content = Увожење XUL nodes у садржај документа је застарело. Ова функционалност ће бити уклоњена ускоро.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia је замењен са navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams су застарели. Користите RTCPeerConnection.getSenders/getReceivers.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Коришћење CanvasRenderingContext2D у createImageBitmap је застарела.
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll је застарело јер дуплира функционалност из Selection API-ја.
+dom-deprecated-idb-object-store-create-index-locale = Опција „locale“ за IDBObjectStore.createIndex() је застарела.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Употреба сензора покрета је застарела.
+dom-deprecated-orientation-event = Употреба сензора оријентације је застарела.
+dom-deprecated-proximity-event = Употреба сензора близине је застарела.
+dom-deprecated-ambient-light-event = Употреба сензора амбијенталног осветљења је застарела.
