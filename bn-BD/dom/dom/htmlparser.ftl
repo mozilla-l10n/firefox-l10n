@@ -14,6 +14,12 @@ html-parser-encoding-no-declaration-frame = একটি প্রণীত ড�
 ## Element names, attribute names, keywords and markup between quotes,
 ## like “head”, “SYSTEM”, or “</”, should not be translated.
 
+html-parser-error-garbage-after-lt-slash = আবর্জনার পরে “</”.
+html-parser-error-lt-slash-gt = “</>” দেখেছিলেন । সম্ভাব্য কারণ: আনএস্কেপ “<” (“&lt;” হিসেবে এস্কেপ) অথবা শেষ ট্যাগে ভুল ভাবে টাইপ করা হয়েছিল।
+html-parser-error-char-ref-lacks-semicolon = একটি সেমিকোলন দ্বারা অক্ষর রেফারেন্স বাতিল হয়নি।
+html-parser-error-no-digits-in-ncr = সাংখ্যিক অক্ষর রেফারেন্সে কোন সংখ্যা নেই।
+html-parser-error-gt-in-system-id = “>” সিস্টেম সনাক্তকারীর মধ্যে।
+html-parser-error-gt-in-public-id = “>” পাবলিক সনাক্তকারীর মধ্যে।
 html-parser-error-nameless-doctype = নামহীন ডকুমেন্টের ধরণ।
 html-parser-error-consecutive-hyphens = মন্তব্যে পরপর হাইফেন বব্যহার করা হয়নি। “--” মন্তব্যে অনুমোদিত নয়, কিন্তু “- -” অনুমোদিত।
 html-parser-error-premature-end-of-comment = মন্তব্যের অকাল সমাপ্তি।মন্তব্য যথাযথভাবে সমাপ্ত করতে “-->” ব্যবহার করুন।
