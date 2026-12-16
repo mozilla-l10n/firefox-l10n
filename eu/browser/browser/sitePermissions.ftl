@@ -41,6 +41,13 @@ site-permissions-option-autoplay-block-all =
     .label = Blokeatu audioa eta bideoa
 site-permissions-option-autoplay-allow-all =
     .label = Baimendu audioa eta bideoa
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Garbitu ixtean
+site-permissions-option-persist-data-on-shutdown =
+    .label = Mantendu beti gunearen datuak
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -51,6 +58,18 @@ site-permissions-name-desktop-notification = Jakinarazpenak bidaltzea
 site-permissions-name-camera = Kamera erabiltzea
 site-permissions-name-microphone = Mikrofonoa erabiltzea
 site-permissions-name-screen = Pantaila partekatzea
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Bozgorailuak hautatzea
+site-permissions-name-install = Gehigarriak instalatzea
+site-permissions-name-popup-only = Laster-leihoak irekitzea
+site-permissions-name-popup-and-framebusting = Laster-leihoak eta hirugarrenek eragindako birbideratzeak
+site-permissions-name-framebusting-only = Hirugarrenek eragindako birbideratzeak
+site-permissions-name-geo = Zure kokapena atzitzea
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Irakurri zure arbela
+site-permissions-name-localhost = Gailu hau atzitzea
+site-permissions-name-local-network = Sare lokaleko gailuak atzitzea
 site-permissions-name-xr = Errealitate birtualeko gailuen sarbidea
 site-permissions-name-shortcuts = Teklatuaren lasterbideak gainidaztea
 site-permissions-name-focus-tab-by-prompt = Fitxa honetara aldatzea
@@ -61,5 +80,8 @@ site-permissions-name-persist-data-on-shutdown = Mantendu gunearen datuak ixtean
 site-permissions-name-canvas = Canvas-etik datuak erauztea
 site-permissions-name-midi = MIDI gailuak atzitzea
 site-permissions-name-midi-sysex = SysEx euskarridun MIDI gailuak atzitzea
+site-permissions-name-serial = Serieko atakak atzitzea
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Aplikazioak irekitzea
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Galdetu aplikazio-loturak irekitzeko
