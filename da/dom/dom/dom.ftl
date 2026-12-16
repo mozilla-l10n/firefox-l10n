@@ -36,3 +36,24 @@ dom-connection-interrupted = Forbindelsen til { $url } er blevet afbrudt uventet
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Fuld skærm blev nægtet, fordi fuldskærms-API'et er slået fra i brugerindstillingerne.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Fuld skærm blev nægtet, fordi elementet befinder sig i et Document Picture-in-Picture-vindue.
+dom-fullscreen-denied-hidden = Fuld skærm blev nægtet, fordi dokumentet ikke længere er synligt.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Fuld skærm blev nægtet, fordi det forespørgende element er et <dialog>-element.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Fuld skærm blev nægtet, fordi mindst et af dokumentets indeholdende elementer ikke er en iframe eller ikke har sat "allowfullscreen"-attributten.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Fuld skærm blev nægtet, fordi  Element.requestFullscreen() ikke blev kaldt fra en hurtig, brugergenereret event handler.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Forespørgsel om fuld skærm blev nægtet, fordi Element.requestFullscreen() blev kaldt inde fra en event handler for musen, der ikke udløses af venstre museknap.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Fuld skærm blev nægtet, fordi elementet bag forespørgslen ikke er et <svg>-, <math>- eller HTML-element.
+dom-fullscreen-denied-not-in-document = Fuld skærm blev nægtet, fordi det forespurgte element ikke længere er end del af dets dokument.
+dom-fullscreen-denied-moved-document = Fuld skærm blev nægtet, fordi det forespurgte element er flyttet til et andet dokument.
+dom-fullscreen-denied-lost-window = Fuld skærm blev nægtet, fordi vi ikke længere har et vindue.
+dom-fullscreen-denied-popover-open = Fuld skærm blev nægtet, fordi elementet allerede er åbnet som en popover.
+dom-fullscreen-denied-subdocument-fullscreen = Fuld skærm blev nægtet, fordi et underdokument af det forespurgte dokument allerede har fuld skærm.
+dom-fullscreen-denied-not-focused-tab = Fuld skærm blev nægtet, fordi det forespurgte element ikke er i det fokuserede faneblad.
+dom-fullscreen-exit-window-focus = Forlod fuld skærm fordi et vindue kom i fokus.
+dom-fullscreen-element-removed = Forlod fuld skærm fordi fuldskærmselementet blev fjernet fra dets dokument.
