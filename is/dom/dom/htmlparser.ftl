@@ -5,6 +5,11 @@
 
 ## Encoding warnings and errors
 
+html-parser-encoding-no-declaration-frame = Stafasett rammaskjalsins var ekki skilgreint. Skjalið gæti birst öðruvísi ef það er skoðað án þess að það sé rammað inn.
+html-parser-encoding-meta-unsupported = Skilgreint var stafasett með meta-merki fyrir HTML skjalið sem er ekki hægt að nota. Skilgreiningin var hunsuð.
+html-parser-encoding-protocol-unsupported = Skilgreint var stafasett á samskiptalagi sem er ekki hægt að nota. Skilgreiningin var hunsuð.
+html-parser-encoding-meta-utf16 = Fann meta-merki sem skilgreindi stafasett sem UTF-16. Túlkaði þetta sem UTF-8 skilgreiningu í staðinn.
+html-parser-encoding-meta-user-defined = Lýsimerki var notað til að skilgreina stafakóðun sem x-user-defined. Þetta var túlkað sem windows-1252 skilgreining í staðinn fyrir samhæfni við úreltar leturgerðir. Þetta vefsvæði ætti að færa sig yfir í Unicode.
 # The audience of the following message isn't the author of the document but other people debugging browser behavior.
 html-parser-encoding-speculation-fail-2022 = Upphaf skjalsins var endurtekið, vegna þess að ISO-2022-JP er stafakóðun sem ekki samræmist ASCII.
 
