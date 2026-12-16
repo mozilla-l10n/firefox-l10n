@@ -16,6 +16,11 @@ site-permissions-open-blocked-popups =
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Leisti
+site-permissions-state-allowed-for-session = Leisti šį seansą
+site-permissions-state-allowed-temporarily = Leisti laikinai
+site-permissions-state-blocked-temporarily = Blokuoti laikinai
+site-permissions-state-blocked = Blokuoti
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -26,3 +31,9 @@ site-permissions-open-blocked-popups =
 
 site-permissions-name-camera = Prieiga prie kameros
 site-permissions-name-microphone = Prieiga prie mikrofono
+site-permissions-name-screen = Suteikti prieigą prie ekrano vaizdo
+site-permissions-name-install = Priedų diegimas
+site-permissions-name-geo = Jūsų buvimo vietos nustatymas
+site-permissions-name-focus-tab-by-prompt = Pereiti į šią kortelę
+site-permissions-name-persistent-storage = Saugoti duomenis išliekančioje atmintyje
+site-permissions-name-canvas = Išgauti drobės duomenis
