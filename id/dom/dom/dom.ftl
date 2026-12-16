@@ -31,3 +31,8 @@ dom-svg-reference-chain-length-exceeded = Sebuah rantai referensi SVG <{ $tagNam
 
 dom-connection-failure = Sambungan ditolak saat mencoba menghubungi { $url }.
 dom-connection-interrupted = Sambungan ke { $url } terhenti tiba-tiba. Kemungkinan sebagian data telah ditransfer.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Permintaan layar penuh ditolak karena API Fullscreen dinonaktifkan oleh preferensi pengguna.
