@@ -14,6 +14,9 @@ dom-deprecated-capture-events = El uso de captureEvents() es obsoleto. Para actu
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = El uso de releaseEvents() es obsoleto. Para actualizar tu código, usa el método removeEventListener() de DOM 2. Para obtener más información visita { $url }
 dom-deprecated-sync-xml-http-request = XMLHttpRequest síncrono en el hilo principal está en desuso debido a sus efectos perjudiciales para la experiencia del usuario final. Para obtener más ayuda { $url }
+dom-deprecated-element-set-capture = Element.setCapture() está obsoleto. Utiliza Element.setPointerCapture() en su lugar. Para obtener más ayuda { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() está obsoleto. Usa Element.releasePointerCapture() en su lugar. Para más ayuda { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() está obsoleto. Usa Element.releasePointerCapture() en su lugar. Para más ayuda { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() es obsoleto. En su lugar, utiliza IDBObjectStore.getAll().
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -38,14 +41,24 @@ dom-deprecated-mathml-mo-explicit-accent = El uso del atributo accent en element
 
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignorando los get o set de la propiedad que tiene [LenientThis] porque el obejto "this" no es correcto.
+dom-deprecated-window-controllers = window.controllers/Controllers está obsoleto. No lo uses para detectar al agente de usuario (UA por sus siglas en inglés).
+dom-deprecated-import-xul-into-content = Importar nodos XUL en un documento de contenido está desaprobado. Esta funcionalidad puede desaparecer pronto.
+dom-deprecated-install-trigger = InstallTrigger está obsoleto y será eliminado en el futuro.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ha sido remplazado por navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams son obsoletos. Usa RTCPeerConnection.getSenders/getReceivers en su lugar.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap está desuso y será eliminado pronto. Usa ImageBitmapRenderingContext.transferFromImageBitmap en su lugar.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() es obsoleto.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange es obsoleto.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror es obsoleto.
+dom-deprecated-window-full-screen = El atributo Window.fullScreen está obsoleto y se eliminará en el futuro.
 dom-deprecated-add-search-provider = AddSearchProvider es obsoleto.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure está obsoleto. Use PointerEvent.pressure en su lugar.
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll está en desuso porque duplica la funcionalidad de la API de selección.
+dom-deprecated-idb-object-store-create-index-locale = La opción ’locale’ para IDBObjectStore.createIndex() está en desuso.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = El uso del sensor de movimiento está obsoleto.
+dom-deprecated-orientation-event = El uso del sensor de orientación está obsoleto.
+dom-deprecated-proximity-event = El uso del sensor de proximidad está obsoleto.
+dom-deprecated-ambient-light-event = El uso del sensor de luz ambiente es obsoleto.
