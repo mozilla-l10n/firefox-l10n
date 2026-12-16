@@ -51,6 +51,9 @@ site-permissions-name-desktop-notification = Bildirim gönderebilir
 site-permissions-name-camera = Kamerayı kullanabilir
 site-permissions-name-microphone = Mikrofonu kullanabilir
 site-permissions-name-screen = Ekranı paylaşabilir
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Ses aygıtını seçebilir
+site-permissions-name-install = Eklenti yükleyebilir
 site-permissions-name-xr = Sanal gerçeklik cihazlarına erişebilir
 site-permissions-name-shortcuts = Klavye kısayollarının üstüne yazabilir
 site-permissions-name-focus-tab-by-prompt = Bu sekmeye geçebilir
@@ -58,6 +61,7 @@ site-permissions-name-persistent-storage = Kalıcı depolamaya veri kaydedebilir
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
 # cleared when the browser closes, for users who clear data on shutdown.
 site-permissions-name-persist-data-on-shutdown = Kapatırken site verilerini tut
+site-permissions-name-canvas = Canvas verilerini ayıklayabilir
 site-permissions-name-midi = MIDI cihazlarına erişebilir
 site-permissions-name-midi-sysex = SysEx destekli MIDI cihazlarına erişebilir
 # Open as a verb. "This site may open applications".
