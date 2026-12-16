@@ -34,6 +34,11 @@ dom-deprecated-node-iterator-detach = Wala nang epekto ang pagtawag ng detach() 
 dom-deprecated-lenient-this = Hindi pinapansin ang get o set ng property na may [LenientThis] dahil mali ang “this” object.
 dom-deprecated-navigator-get-user-media = Ang navigator.mozGetUserMedia ay napalitan na ng navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = Ang RTCPeerConnection.getLocalStreams/getRemoteStreams ay deprecated na. Sa halip, gamitin ang RTCPeerConnection.getSenders/getReceivers.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Ang ImageBitmapRenderingContext.transferImageBitmap ay deprecate na at malapit nang tanggalin. Sa halip, gamitin ang ImageBitmapRenderingContext.transferFromImageBitmap.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Ang paggamit ng motion sensor ay deprecated na.
+dom-deprecated-orientation-event = Ang paggamit ng orientation sensor ay deprecated na.
+dom-deprecated-proximity-event = Ang paggamit ng proximity sensor ay deprecated na.
+dom-deprecated-ambient-light-event = Ang paggamit ng ambient light sensor ay deprecated na.
