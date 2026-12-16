@@ -37,6 +37,7 @@ site-permissions-option-block =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = Azen ilɣa
 site-permissions-name-camera = Seqdec takamiṛat
 site-permissions-name-microphone = Seqdec asawaḍ
 site-permissions-name-screen = Bḍu agdil-a
@@ -45,3 +46,4 @@ site-permissions-name-shortcuts = Suref i inegzumen n unasiw
 site-permissions-name-focus-tab-by-prompt = Ddu ɣer yiccer-a
 site-permissions-name-persistent-storage = Err-d isefka deg uselkim
 site-permissions-name-midi = Kcem ibenkan MIDI
+site-permissions-name-midi-sysex = Kcem ibenkan MIDI s tallelt SysEx
