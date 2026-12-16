@@ -35,6 +35,12 @@ site-permissions-option-allow-for-session =
     .label = Leyfa í þessari vafralotu
 site-permissions-option-block =
     .label = Loka á
+site-permissions-option-autoplay-block-audio =
+    .label = Loka á hljóð
+site-permissions-option-autoplay-block-all =
+    .label = Loka á hljóð og myndskeið
+site-permissions-option-autoplay-allow-all =
+    .label = Leyfa hljóð og myndskeið
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
