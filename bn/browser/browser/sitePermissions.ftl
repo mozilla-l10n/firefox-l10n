@@ -37,10 +37,14 @@ site-permissions-option-autoplay-block-audio =
     .label = অডিও ব্লক করুন
 site-permissions-option-autoplay-block-all =
     .label = অডিও এবং ভিডিও ব্লক করুন
+site-permissions-option-autoplay-allow-all =
+    .label = অডিও ও ভিডিও অনুমোদন দিন
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = স্বয়ংক্রিয় চালু
+site-permissions-name-cookie = কুকি নির্ধারণ
 site-permissions-name-desktop-notification = নোটিফিকেশন পাঠান
 site-permissions-name-camera = ক্যামেরা ব্যবহার করুন
 site-permissions-name-microphone = মাইক্রোফোন ব্যবহার করুন
