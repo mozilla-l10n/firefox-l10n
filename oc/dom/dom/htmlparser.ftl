@@ -5,6 +5,26 @@
 
 ## Encoding warnings and errors
 
+html-parser-encoding-no-declaration-frame = L'encodatge de caractèrs d'un document dins un quadre es pas estat declarat. Lo document pòt aparéisser diferent s'es visionat sens lo document que l'enquadra.
+html-parser-encoding-xml-decl = L’encodatge de caractèrs d’un document HTML foguèt declarat en utilizant la sintaxi XML. Aquò es pas conforme e declarar l’encodatge en utilizant una balisa meta a la debuta de la seccion head es mai eficaç.
+html-parser-encoding-meta-too-late = Una balisa meta provant de declarar l’encodatge de caractèrs es estada trobada tròp tard, es estat devinat a partir del contengut a la plaça. La balisa meta requerís un desplaçament a la debuta de la seccion head del document.
+html-parser-encoding-meta-too-late-frame = Una balisa meta provant de declarar l’encodatge de caractèrs es estada trobada tròp tard, es estat devinat a partir del document parent. La balisa meta requerís un desplaçament a la debuta de la seccion head del document.
+html-parser-encoding-meta-after-head-in-kilobyte = La balisa meta que conten la declaracion de l’encodatge de caractèr deuriá èsser desplaçada a la debuta de la seccion head del document.
+html-parser-encoding-no-decl = L’encodatge del document foguèt pas declarat e es estat devinat a partir del contengut. Cal declarar l’encodatge de caractèrs dins l’entèsta HTTP Content-Type, dins la balisa meta o per l’usatge de l’indicator d’òrdre dels octets (BOM).
+html-parser-encoding-no-decl-plain = L’encodatge del document foguèt pas declarat e es estat devinat a partir del contengut. Cal declarar l’encodatge de caractèrs dins l’entèsta HTTP Content-Type o per l’usatge de l’indicator d’òrdre dels octets (BOM).
+html-parser-encoding-meta-unsupported = Un encodatge de caractèrs pas gerit es estat declarat pel document HTML en utilizant una balisa « meta ». La declaracion es estada ignorada.
+html-parser-encoding-protocol-unsupported = Un encodatge de caractèrs pas gerit es estat declarat al nivèl del protocòl de transferiment. La declaracion es estada ignorada.
+html-parser-encoding-meta-utf16 = Una balisa « meta » es estada utilizada per declarar l'encodatge de caractèrs UTF-16. Aquò es estat interpretat coma una declaracion UTF-8.
+html-parser-encoding-meta-user-defined = Una balisa « meta » es estada utilizada per declarar l'encodatge de caractèrs x-user-defined. Aquò es estat interpretat coma una declaracion windows-1252 per de rasons de compatibilitat amb las polissas obsolètas volontàriament mal encodadas. Aqueste site deuriá migrar cap a Unicode.
+html-parser-encoding-meta-replacement = Una balisa meta foguèt utilizada per declarar un encodatge riscat que permet de scripts intersites. Un encodatge de remplaçament es estat utilizat a la plaça.
+html-parser-encoding-protocol-replacement = Un encodatge riscat que permet a de scripts foguèt declarat al nivèl del protocòl de transferiment. Un encodatge de remplaçament es estat utilizat a la plaça.
+html-parser-encoding-detector-reload = L’encodatge del document foguèt pas declarat e doncas es estat devinat a partir del contengut solament d’un biais tardièr. Aquò mena a un recargament del document. Cal declarar l’encodatge de caractèrs dins l’entèsta HTTP Content-Type, dins la balisa meta o per l’usatge de l’indicator d’òrdre dels octets (BOM).
+html-parser-encoding-detector-reload-plain = L’encodatge del document foguèt pas declarat e doncas es estat devinat a partir del contengut solament d’un biais tardièr. Aquò mena a un recargament del document. Cal declarar l’encodatge de caractèrs dins l’entèsta HTTP Content-Type o per l’usatge de l’indicator d’òrdre dels octets (BOM).
+html-parser-encoding-error = Lo flux d’octets èra erronèu respècte a l’encodatge de caractèrs declarat. La declaracion d’encodatge de caractèrs èra benlèu incorrècte.
+html-parser-encoding-error-frame = Lo flux d’octet èra erronèu respècte a l’encodatge de caractèrs eretat del document parent. Cal declarar l’encodatge de caractèrs dins l’entèsta HTTP Content-Type, via una balisa meta o via l’utilizacion de l’indicador d’òrdre dels octets (BOM).
+html-parser-encoding-error-frame-plain = Lo flux d’octet èra erronèu respècte a l’encodatge de caractèrs eretat del document parent. Cal declarar l’encodatge de caractèrs dins l’entèsta HTTP Content-Type o via l’utilizacion de l’indicador d’òrdre dels octets (BOM).
+html-parser-encoding-speculation-fail-meta = La debuta del document es estada analisada de nòu pr’amor que se trobavan de caractèrs non ASCII abans la balisa meta que declara l’encodatge. Aquesta balisa deuriá èsser lo primièr enfant de la seccion head sens cap de comentaris non ASCII.
+html-parser-encoding-speculation-fail-xml = La debuta del document es estada analisa de nòu pr’amor que se trobavan de caractèrs non ASCII dins la part del document ont la recèrca d’una balisa meta s’es trobada infructuosa abans de provar la sintaxi de declaracion XML. Una balisa meta a la debuta de la seccion head deuriá èsser utilizada allòc de la sintaxi de declaracion XML.
 # The audience of the following message isn't the author of the document but other people debugging browser behavior.
 html-parser-encoding-speculation-fail-2022 = La debuta del document es estada analisada de nòu, perque l’encodatge ISO-2022-JP es pas compatible amb l’ASCII.
 
