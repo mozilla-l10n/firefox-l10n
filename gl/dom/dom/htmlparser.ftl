@@ -5,6 +5,26 @@
 
 ## Encoding warnings and errors
 
+html-parser-encoding-no-declaration-frame = Non se declarou a codificación de caracteres dun documento dentro dun marco. O documento pode amosarse diferente se é visto sen o documento enmarcándoo.
+html-parser-encoding-xml-decl = A codificación de caracteres dun documento HTML declarouse mediante a sintaxe de declaración XML. Isto non é conforme e declarar a codificación mediante unha metaetiqueta ao comezo da parte da cabeza é máis eficiente.
+html-parser-encoding-meta-too-late = Atopouse demasiado tarde unha metaetiqueta que tentaba declarar a declaración de codificación de caracteres e, no seu lugar, adiviñouse a codificación a partir do contido. A metaetiqueta debe moverse ao inicio da parte principal do documento.
+html-parser-encoding-meta-too-late-frame = Atopouse demasiado tarde unha metaetiqueta que tentaba declarar a declaración de codificación de caracteres e utilizouse no seu lugar a codificación do documento principal. A metaetiqueta debe moverse ao inicio da parte principal do documento.
+html-parser-encoding-meta-after-head-in-kilobyte = A metaetiqueta que declara a codificación de caracteres do documento debería moverse ao inicio da parte principal do documento.
+html-parser-encoding-no-decl = Non se declarou a codificación de caracteres do documento, polo que a codificación adiviñouse a partir do contido. A codificación de caracteres debe declararse na cabeceira HTTP Content-Type, mediante unha metaetiqueta ou unha marca de orde de bytes.
+html-parser-encoding-no-decl-plain = Non se declarou a codificación de caracteres do documento, polo que a codificación adiviñouse a partir do contido. A codificación de caracteres debe declararse na cabeceira HTTP Content-Type, mediante unha metaetiqueta ou unha marca de orde de bytes.
+html-parser-encoding-meta-unsupported = Declarouse unha codificación de caracteres non admitida para o documento HTML usando a etiqueta "meta". Ignorouse a declaración.
+html-parser-encoding-protocol-unsupported = Declarouse unha codificación de caracteres non admitida no nivel do protocolo de transferencia. Ignorouse a declaración.
+html-parser-encoding-meta-utf16 = Usouse a etiqueta "meta" para declarar a codificación de caracteres como UTF-16. No seu lugar esta interpretouse como unha declaración de UTF-8.
+html-parser-encoding-meta-user-defined = Usouse a etiqueta "meta" para declarar a codificación de caracteres como x-user-defined. No seu lugar esta interpretouse como unha declaración windows-1252 por compatibilidade con tipos de letra herdadas intencionadamente codificadas de modo incorrecto. Debería migrarse este sitio a Unicode.
+html-parser-encoding-meta-replacement = Empregouse unha metaetiqueta para declarar unha codificación que supón un perigo de creación de scripts entre sitios. No seu lugar utilizouse a codificación de substitución.
+html-parser-encoding-protocol-replacement = Declarouse unha codificación que supón un perigo de creación de secuencias de ordes entre sitios no nivel do protocolo de transferencia. No seu lugar empregouse a codificación de substitución.
+html-parser-encoding-detector-reload = A codificación de caracteres do documento non foi declarada, e a codificación foi adiviñable a partir do contido xa moi tarde. Isto fixo que se recargase o documento. A codificación de caracteres debe declararse na cabeceira HTTP Content-Type, mediante unha metaetiqueta ou unha marca de orde de bytes.
+html-parser-encoding-detector-reload-plain = A codificación de caracteres do documento non foi declarada, e a codificación foi adiviñable a partir do contido xa moi tarde. Isto fixo que se recargase o documento. A codificación de caracteres debe declararse na cabeceira HTTP Content-Type, mediante unha metaetiqueta ou unha marca de orde de bytes.
+html-parser-encoding-error = O fluxo de bytes era erróneo segundo a codificación de caracteres que se declarou. A declaración de codificación de caracteres pode ser incorrecta.
+html-parser-encoding-error-frame = O fluxo de bytes era erróneo segundo a codificación de caracteres que se herdou do documento principal. A codificación de caracteres debe declararse na cabeceira HTTP Content-Type, mediante unha metaetiqueta ou unha marca de orde de bytes.
+html-parser-encoding-error-frame-plain = O fluxo de bytes era erróneo segundo a codificación de caracteres que se herdou do documento principal. A codificación de caracteres debe declararse na cabeceira HTTP Content-Type ou empregando unha marca de orde de bytes.
+html-parser-encoding-speculation-fail-meta = Analizouse o inicio do documento porque había caracteres non ASCII antes da metaetiqueta que declaraba a codificación. O meta debe ser o primeiro fillo de cabeza sen comentarios non ASCII antes.
+html-parser-encoding-speculation-fail-xml = Analizouse o inicio do documento porque había caracteres non ASCII na parte do documento que se buscou sen éxito para unha metaetiqueta antes de volver á sintaxe de declaración XML. Debe utilizarse unha metaetiqueta ao comezo da parte head en lugar da sintaxe da declaración XML.
 # The audience of the following message isn't the author of the document but other people debugging browser behavior.
 html-parser-encoding-speculation-fail-2022 = Analizouse o inicio do documento de novo porque ISO-2022-JP é unha codificación incompatíbel con ASCII.
 
