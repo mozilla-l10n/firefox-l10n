@@ -36,3 +36,25 @@ dom-connection-interrupted = Lidhja me { $url } është përfunduar papritmas. N
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Kërkesa për “Sa krejt ekrani” u hodh poshtë, ngaqë API Fullscreen është e çaktivizuar nga parapëlqimet e përdoruesit.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Kërkesa për “sa krejt ekrani” u mohua, ngaqë elementi gjendet në një dritare Dokument “Picture-in-Picture”.
+dom-fullscreen-denied-hidden = Kërkesa për “Sa krejt ekrani” u mohua, ngaqë dokumenti s’është më i passhëm.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Kërkesa për “Sa krejt ekrani” u mohua, ngaqë elementi i kërkuar është një element <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Kërkesa për “Sa krejt ekrani” u mohua, ngaqë të paktën një prej elementëve që përmban dokumenti s’është iframe ose s’ka atribut "allowfullscreen".
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Kërkesa për “Sa krejt ekrani” u mohua, ngaqë Element.requestFullScreen() s’u thirr nga brenda trajtuesi me xhirim të shkurtër aktesh të prodhuara nga përdoruesi.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Kërkesa për “Sa krejt ekrani” u hodh poshtë, ngaqë Element.requestFullscreen() u thirr që brenda një trajtuesi aktesh miu të vënë në punë jo nga butoni i majtë i miut.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Kërkesa për “Sa krejt ekrani” u mohua, ngaqë elementi kërkues s’është <svg>, <math>, ose element HTML.
+dom-fullscreen-denied-not-in-document = Kërkesa për “Sa krejt ekrani” u mohua, ngaqë elementi i kërkuar s’gjendet më në dokument.
+dom-fullscreen-denied-moved-document = Kërkesa për ekran-të-plotë u mohua, ngaqë elementi i kërkuar është hequr nga dokumenti.
+dom-fullscreen-denied-lost-window = Kërkesa për “Sa krejt ekrani” u mohua, ngaqë s’kemi më dritare.
+dom-fullscreen-denied-popover-open = Kërkesa për “Sa krejt ekrani” u mohua, ngaqë elementi është i hapur tashmë si një dritare flluskë.
+dom-fullscreen-denied-subdocument-fullscreen = Kërkesa për “Sa krejt ekrani” u mohua, ngaqë një nëndokument i dokumentit që kërkon ekran-të-plotë gjendet tashmë nën “Sa krejt ekrani”.
+dom-fullscreen-denied-not-focused-tab = Kërkesa për “Sa krejt ekrani” u mohua, ngaqë elementi kërkues s’është në skedën që ka fokusin tani.
+dom-fullscreen-denied-permissions-policy = Kërkesa për “Sa krejt ekrani” u mohua për shkak direktivash prej Rregulla Lejesh.
+dom-fullscreen-exit-window-focus = U dol nga mënyra “Sa krejt ekrani”, ngaqë një dritare qe e fokusuar.
+dom-fullscreen-element-removed = U dol nga mënyra “Sa krejt ekrani”, ngaqë elementi qe hequr nga dokumenti.
