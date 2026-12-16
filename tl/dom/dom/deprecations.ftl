@@ -25,6 +25,9 @@ dom-deprecated-release-events = Use of releaseEvents() is deprecated. To upgrade
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = Ang TestingDeprecatedInterface ay isang pang-testing lang na interface at ito ang kanyang testing deprecation message.
+dom-deprecated-testing-method = Ang TestingDeprecatedInterface.deprecatedMethod() ay isang pang-test lang na method at ito ang kanyang testing deprecation message.
+dom-deprecated-testing-attribute = Ang TestingDeprecatedInterface.deprecatedAttribute ay isang pang-test lang na attribute at ito ang kanyang testing deprecation message.
 
 ## Deprecated web APIs.
 
@@ -35,6 +38,12 @@ dom-deprecated-lenient-this = Hindi pinapansin ang get o set ng property na may 
 dom-deprecated-navigator-get-user-media = Ang navigator.mozGetUserMedia ay napalitan na ng navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = Ang RTCPeerConnection.getLocalStreams/getRemoteStreams ay deprecated na. Sa halip, gamitin ang RTCPeerConnection.getSenders/getReceivers.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Ang ImageBitmapRenderingContext.transferImageBitmap ay deprecate na at malapit nang tanggalin. Sa halip, gamitin ang ImageBitmapRenderingContext.transferFromImageBitmap.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Use of CanvasRenderingContext2D in createImageBitmap is deprecated.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() is deprecated.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange is deprecated.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror is deprecated.
+dom-deprecated-add-search-provider = AddSearchProvider is deprecated.
+dom-deprecated-mouse-event-moz-pressure = Ang MouseEvent.mozPressure ay deprecated na. Sa halip, gamitin ang PointerEvent.pressure.
 
 ## Deprecated device sensors.
 
