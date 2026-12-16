@@ -62,3 +62,7 @@ site-permissions-name-persist-data-on-shutdown = Beholde webstedsdata ved luknin
 site-permissions-name-canvas = Ekstrahere canvas-data
 site-permissions-name-midi = Tilgå MIDI-enheder
 site-permissions-name-midi-sysex = Tilgå MIDI-enheder med SysEx-understøttelse
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Åbne programmer
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Spørge om at åbne app-links
