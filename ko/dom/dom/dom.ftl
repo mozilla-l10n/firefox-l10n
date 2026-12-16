@@ -40,3 +40,25 @@ dom-connection-interrupted = { $url }에 대한 연결이 예기치 않게 종�
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = 사용자 설정에 의해 Fullscreen API가 비활성화되었기 때문에 전체화면 요청이 거부되었습니다.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = 요소가 문서 화면 속 화면 창 내에 있기 때문에 전체 화면 요청이 거부되었습니다.
+dom-fullscreen-denied-hidden = 문서가 더 이상 보이지 않기 때문에 전체화면 요청이 거부되었습니다.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = 요청한 요소가 <dialog> 요소이므로 전체 화면 표시 요청이 거부되었습니다.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = 최소한 하나의 문서를 포함하는 요소가 iframe이 아니거나 "allowfullscreen" 속성이 없기 때문에 전체화면 요청이 거부되었습니다.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Element.requestFullscreen()이 짧게 실행되는 사용자 생성 이벤트 핸들러의 내부로부터 호출되지 않았기 때문에 전체화면 요청이 거부되었습니다.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = 왼쪽 마우스 버튼으로 트리거되지 않은 마우스 이벤트 핸들러 내부에서 Element.requestFullscreen()이 호출되었기 때문에 전체화면 요청이 거부되었습니다.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = 요청하는 요소가 <svg>나 <math>, HTML 요소가 아니기 때문에 전체화면 요청이 거부되었습니다.
+dom-fullscreen-denied-not-in-document = 전체화면을 요청한 요소가 더 이상 문서 내에 존재하지 않기 때문에 전체화면 요청이 거부되었습니다.
+dom-fullscreen-denied-moved-document = 전체화면을 요청한 요소가 문서에서 움직였기 때문에 전체화면 요청이 거부되었습니다.
+dom-fullscreen-denied-lost-window = 창이 존재하지 않기 때문에 전체화면 요청이 거부되었습니다.
+dom-fullscreen-denied-popover-open = 요소가 이미 팝오버로 열려 있기 때문에 전체화면 요청이 거부되었습니다.
+dom-fullscreen-denied-subdocument-fullscreen = 전체화면을 요청한 문서의 하위 문서가 이미 전체화면이기 때문에 전체화면 요청이 거부되었습니다.
+dom-fullscreen-denied-not-focused-tab = 전체화면을 요청한 요소가 현재 포커스된 탭이 아니기 때문에 전체화면 요청이 거부되었습니다.
+dom-fullscreen-denied-permissions-policy = 권한 정책 지시로 인해 전체 화면 요청이 거부되었습니다.
+dom-fullscreen-exit-window-focus = 창에 초점이 맞춰져 전체 화면을 종료했습니다.
+dom-fullscreen-element-removed = 전체화면 요소가 문서로부터 삭제되었기 때문에 전체화면을 종료합니다.
