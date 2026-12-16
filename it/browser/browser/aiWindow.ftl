@@ -774,7 +774,8 @@ smartwindow-tasks-chat-setup = Creiamo un’attività per monitorare questa pagi
 smartwindow-tasks-chat-page-not-watchable =
     Non posso monitorare questa pagina: il monitoraggio funziona con le normali pagine web, non con le schermate interne di { -brand-short-name }.<br/>
     Apri la pagina che vuoi controllare e digita { $command }.
-# Fallback name used for $monitorName when the watched page has no title.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Monitoraggio pagina
 # Task confirmation shown in chat after the user creates a task to watch a page.
 # The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
