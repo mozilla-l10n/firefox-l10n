@@ -15,6 +15,9 @@ dom-deprecated-capture-events = captureEvents() yöntemi eskidi. Kodunuzu günce
 dom-deprecated-release-events = releaseEvents() kullanımı eskidi. Kodunuzu güncellemek için DOM 2 removeEventListener() yöntemini kullanın. Konu hakkında detaylı bilgiler için: { $url }
 dom-deprecated-sync-xml-http-request = Son kullanıcı deneyimi üzerindeki olumsuz etkileri nedeniyle ana işlemde senkronize XMLHttpRequest kullanımı tercih edilmemektedir. Daha fazla bilgi için { $url }
 dom-deprecated-draw-window = CanvasRenderingContext2D üzerinden drawWindow yönteminin kullanımı kaldırılmıştır. Onun yerine tabs.captureTab uzantıları API’sini kullanın. { $url }
+dom-deprecated-element-set-capture = Element.setCapture() kullanımdan kaldırıldı. Bunun yerine Element.setPointerCapture() fonksiyonunu kullanabilirsiniz. Daha fazla yardım için { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() kullanımdan kaldırıldı. Bunun yerine Element.releasePointerCapture() fonksiyonunu kullanabilirsiniz. Daha fazla yardım için { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() kullanımdan kaldırıldı. Bunun yerine Element.releasePointerCapture() fonksiyonunu kullanabilirsiniz. Daha fazla yardım için { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() kullanımdan kaldırılmıştır. Onun yerine IDBObjectStore.getAll() kullanın.
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -25,6 +28,12 @@ dom-deprecated-mathml-mo-explicit-accent = mo elemanlarında accent özniteliği
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = MathML uzunluk değeri “{ $value }” kullanımdan kaldırılmıştır ve ileride desteği tamamen sonlanacaktır.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = MathML elemanlarındaki “mathvariant='{ $value }'” kullanımdan kaldırılmıştır ve ileride desteği tamamen sonlanacaktır.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -55,6 +64,9 @@ dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure kullanımdan ka
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource kullanımdan kaldırıldı. Onun yerine PointerEvent.pointerType kullanın.
 dom-deprecated-init-mouse-event = initMouseEvent() kullanımdan kaldırıldı. Onun yerine MouseEvent() constructor’ını kullanın.
 dom-deprecated-init-ns-mouse-event = initNSMouseEvent() kullanımdan kaldırıldı. Onun yerine MouseEvent() constructor’ını kullanın.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() kullanımdan kaldırıldı. Bunun yerine OffscreenCanvas.convertToBlob() fonksiyonunu kullanabilirsiniz.
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll, Selection API’sindeki işlevle benzer olduğu için kullanımdan kaldırılmıştır.
+dom-deprecated-idb-object-store-create-index-locale = IDBObjectStore.createIndex() için ‘locale’ seçeneği kullanımdan kaldırılmıştır.
 
 ## Deprecated device sensors.
 
