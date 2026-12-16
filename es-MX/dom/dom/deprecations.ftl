@@ -18,8 +18,15 @@ dom-deprecated-draw-window = El uso del método drawWindow de CanvasRenderingCon
 dom-deprecated-element-set-capture = Element.setCapture() está obsoleto. Utiliza Element.setPointerCapture() en su lugar. Para obtener más ayuda { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() está obsoleto. Usa Element.releasePointerCapture() en su lugar. Para más ayuda { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() está obsoleto. Usa Element.releasePointerCapture() en su lugar. Para más ayuda { $url }
+dom-deprecated-xslt = XSLT será eliminado pronto de este navegador web. Consulta { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() es obsoleto. En su lugar, utiliza IDBObjectStore.getAll().
+dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() es obsoleto. En su lugar, usa IDBIndex.getAll().
+dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() es obsoleto. En su lugar, usa IDBIndex.getAllKeys().
+dom-deprecated-moz-orientation = mozOrientation está obsoleto. Utiliza orientation.type en su lugar.
+dom-deprecated-moz-orientation-change = onmozorientationchange está obsoleto. Usa orientation.onchange en su lugar.
+dom-deprecated-moz-lock-orientation = mozLockOrientation() está obsoleto. Usa orientation.lock() en su lugar.
+dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() está obsoleto. Utiliza orientation.unlock() en su lugar.
 # Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
@@ -49,12 +56,21 @@ dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” en elementos
 ## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
 ## “Synology File Station”.
 
+dom-compat-hack-ckeditor4 = Se modificó el tiempo del evento de carga de iframe para compatibilidad con la detección del navegador de CKEditor 4
+dom-compat-hack-gwt-rich-text-area = Se modificó la sincronización del evento de carga del iframe para que sea compatible con la detección del navegador de GWT RichTextArea
+dom-compat-hack-old-ze = Se modificó la sincronización del evento de carga del iframe para garantizar la compatibilidad con una versión anterior del editor de texto enriquecido ZE
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface es una interfase solamente para pruebas este es el mensaje de prueba obsoleto.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() es un método solamente de prueba y este es el mensaje de prueba obsoleto.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute es un atributo solamente de prueba y este es el mensaje de prueba obsoleto.
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = El objeto Components es obsoleto. Pronto será removido.
+dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerName y CSSContainerRule.containerQuery no admiten múltiples condiciones. En su lugar, utiliza CSSContainerRule.conditions.
+dom-deprecated-node-iterator-detach = Llamar a detach() en NodeIterator ya no tiene efecto.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignorando los get o set de la propiedad que tiene [LenientThis] porque el obejto "this" no es correcto.
 dom-deprecated-window-controllers = window.controllers/Controllers está obsoleto. No lo uses para detectar al agente de usuario (UA por sus siglas en inglés).
