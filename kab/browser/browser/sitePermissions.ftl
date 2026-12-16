@@ -33,10 +33,14 @@ site-permissions-option-allow-for-session =
     .label = Sireg i tɣimit-a
 site-permissions-option-block =
     .label = Sewḥel
+site-permissions-option-autoplay-block-audio =
+    .label = Sewḥel imesli
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Taɣuri tawurmant
+site-permissions-name-cookie = Sbadu inagan n tuqqna
 site-permissions-name-desktop-notification = Azen ilɣa
 site-permissions-name-camera = Seqdec takamiṛat
 site-permissions-name-microphone = Seqdec asawaḍ
