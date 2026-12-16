@@ -95,3 +95,4 @@ dom-deprecated-motion-event = L’utilizzo del sensore di movimento è deprecato
 dom-deprecated-orientation-event = L’utilizzo del sensore di orientamento è deprecato.
 dom-deprecated-proximity-event = L’utilizzo del sensore di prossimità è deprecato.
 dom-deprecated-ambient-light-event = L’utilizzo del sensore di luce ambientale è deprecato.
+

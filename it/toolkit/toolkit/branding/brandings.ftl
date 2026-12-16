@@ -70,3 +70,4 @@
        *[lowercase] account Mozilla
         [uppercase] Account Mozilla
     }
+

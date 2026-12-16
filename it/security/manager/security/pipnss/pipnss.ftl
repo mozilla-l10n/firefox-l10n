@@ -41,3 +41,4 @@ pipnss-ca-cert-exists = Questo certificato risulta già installato come certific
 pipnss-not-a-ca-cert = Questo non è un certificato di un’autorità di certificazione, quindi non può essere importato nell’elenco delle autorità di certificazione.
 pipnss-user-cert-ignored-no-private-key = Questo certificato personale non può essere installato poiché non si possiede la corrispondente chiave privata generata all’atto della richiesta del certificato.
 pipnss-user-cert-imported = Il certificato personale è stato installato. Si consiglia di effettuarne una copia di sicurezza.
+
