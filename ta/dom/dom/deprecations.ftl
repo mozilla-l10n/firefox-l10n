@@ -29,6 +29,7 @@ dom-deprecated-release-events = releaseEvents()ஐ பயன்படுத்�
 ## Deprecated web APIs.
 
 dom-deprecated-components = Components பொருள் வழக்கழிந்தது. விரைவில் அது நீக்கப்படும்.
+dom-deprecated-node-iterator-detach = ஒரு NodeIterator இல் detach() ஐ அழைக்க இப்போது விளைவு ஏற்படாது.
 
 ## Deprecated device sensors.
 
