@@ -32,10 +32,13 @@ notification-box-close-button-tooltip = এই বার্তা বন্ধ �
 app-error-boundary-description = { $panel } প্যানেলটি ক্র্যাশ করেছে।
 # Label of the button opening Bugzilla to report the crash.
 app-error-boundary-file-bug-button = বাগ রিপোর্ট ফাইল করুন
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = এই ত্রুটিটি সরিয়ে নিতে টুলবক্সটি বন্ধ করুন এবং পুনরায় খুলুন।
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = রেগুলার এক্সপ্রেশন ব্যবহার করুন
 search-modifier-case-sensitive = ম্যাচ কেস
 search-modifier-whole-word = পুরো শব্দ মেলাও
 
