@@ -14,6 +14,10 @@ dom-deprecated-capture-events = L’utilisation de « captureEvents() » est d
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = L’utilisation de « releaseEvents() » est déconseillée. Pour mettre à jour votre code, utilisez la méthode « removeEventListener() » du DOM 2. Pour plus de détails, consultez { $url }
 dom-deprecated-sync-xml-http-request = L’utilisation d’XMLHttpRequest de façon synchrone sur le fil d’exécution principal est obsolète à cause de son impact négatif sur la navigation de l’utilisateur final. Consulter { $url } pour plus d’informations.
+dom-deprecated-draw-window = L’utilisation de la méthode drawWindow de CanvasRenderingContext2D est obsolète. Utilisez l’API tabs.captureTab pour les extensions à la place { $url }
+dom-deprecated-element-set-capture = Element.setCapture() est obsolète. Utilisez Element.setPointerCapture() à la place. Pour plus d’informations { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() est obsolète. Utilisez Element.releasePointerCapture() à la place. Pour plus d’informations { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() est obsolète. Utilisez Element.releasePointerCapture() à la place. Pour plus d’informations { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() est obsolète. Utilisez plutôt IDBObjectStore.getAll().
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -46,6 +50,11 @@ dom-deprecated-install-trigger = InstallTrigger est obsolète et sera supprimé 
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams sont obsolètes. Veuillez utiliser RTCPeerConnection.getSenders/getReceivers à la place.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap est obsolète et sera bientôt supprimé. Utilisez ImageBitmapRenderingContext.transferFromImageBitmap à la place.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = L’utilisation de CanvasRenderingContext2D dans createImageBitmap est obsolète.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() est obsolète.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange est obsolète.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror est obsolète.
+dom-deprecated-add-search-provider = AddSearchProvider est obsolète.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure est obsolète. Veuillez utiliser plutôt PointerEvent.pressure.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() est obsolète. Utilisez OffscreenCanvas.convertToBlob() à la place.
 
 ## Deprecated device sensors.
