@@ -14,3 +14,9 @@ dom-document-write-ignored = এটা অসংমিহলিতভাৱে �
 
 dom-connection-failure = { $url } ৰ সৈতে সংযোগ স্থাপন কৰাৰ চেষ্টাত সংযোগ মনা নহল।
 dom-connection-interrupted = { $url } লৈ সংযোগ অপ্ৰত্যাশিতভাবে অন্ত হ'ল। কিছুমান তথ্য গমন কৰা হ'বও পাৰে।
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = পূৰ্ণ-পৰ্দাৰ বাবে অনুৰোধ নাকচ কৰা হৈছিল কাৰণ iframes অন্তৰ্ভুক্ত দস্তাবেজসমূহৰ অন্তত এটাৰ এটা "allowfullscreen" বৈশিষ্ট নাই।
