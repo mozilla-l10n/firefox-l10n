@@ -36,3 +36,24 @@ dom-connection-interrupted = Jeikekatu { $url } ndive opa ha’eñorei. Heta mba
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Jerure mba’erechaha tuichavéva noñemoneĩri pe API mba’erechaha tuichavéva oñembogue rupi poruhára oguerohoryvévape.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Mba’erechaha tuichavéva mba’ejerure noñemoneĩri pe mba’eporurã oĩgui ovetã Picture-in-Picture-pe.
+dom-fullscreen-denied-hidden = Mba’erechaha tuichavévare mba’ejerure noñemoneĩri pe kuatia ndaiporivéima rupi ojehecha hag̃uáme.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Mba’erechaha tuichavéva mba’ejerure noñemoneĩri mba’eporu jerurepy ha’e <dialog> mba’eporu.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Mba’erechaha tuichavévare mba’ejerure noñemoneĩri oĩgui peteĩ jepe orekóva kuatia mba’eporu ndaha’éiva iframe rehegua térã ndoguerekói tekome’ẽ “allowfullscreen”.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Mba’erechaha tuichavéva mba’ejerure noñemoneĩri pe Element.requestFullscreen()  noñehenói rupi peteĩ tembiaporã ñangarekohára ryepýgui omoñepyrũva pe poruhára oñemongu’e mbykýva rupi.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Oñembotove pe mba’ejerure mba’erechaha tuichavévape oñehenói rupi Element.requestFullscreen() ryepýguio peteĩ ñangarekoha atyapoha anguja rehegua oñemyandy’ỹva pe votõ anguja asuguávape.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Mba’erechaha tuichavévare mba’ejerure noñemoneĩri pe mba’eporu rejeruréva ndaha’éi rupi <svg>, <math>, ýrõ peteĩ HTML remimoĩ.
+dom-fullscreen-denied-not-in-document = Mba’erechaha tuichavévare mba’ejerure noñemoneĩri pe mba’eporu rejeruréva ndaiporivéima rupi nde kuatiápe.
+dom-fullscreen-denied-moved-document = Mba’erechaha tuichavéva mba’ejerure noñemoneĩri pe mba’eporu ojeruréva omongu’éma kuatia.
+dom-fullscreen-denied-lost-window = Mba’erechaha tuichavévare mba’ejerure noñemoneĩri ndaiporivéima rupi pe ovetã.
+dom-fullscreen-denied-popover-open = Mba’erechaha tuichavévare mba’ejerure noñemoneĩri kuatia noĩvéima rupi ojehecha hag̃uáme.
+dom-fullscreen-denied-subdocument-fullscreen = Mba’erechaha tuichavévare mba’ejerure noñemoneĩri kuatia’i mba’erechaha tuichavéva ojeruréva kuatia oĩmagui isaja guasúpe.
+dom-fullscreen-denied-not-focused-tab = Mba’erechaha tuichavévare mba’ejerure noñemoneĩri mba’eporu ojeruréva noĩri rupi tendayke hendýva ko’ag̃aitépe.
+dom-fullscreen-exit-window-focus = Osẽ mba’erechaha tuichavévagui oma’ẽte rupi ovetã rehe.
+dom-fullscreen-element-removed = Esẽma mba’erechaha tuichavévagui pe mba’eporu mba’erechaha tuichavéva pegua oñemboguéma kuatiágui.
