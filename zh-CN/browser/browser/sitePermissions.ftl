@@ -16,6 +16,9 @@ site-permissions-unblock-redirect = 取消拦截第三方重定向…
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = 已允许
+site-permissions-state-blocked-temporarily = 已临时阻止
+site-permissions-state-blocked = 已阻止
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -26,4 +29,12 @@ site-permissions-unblock-redirect = 取消拦截第三方重定向…
 
 site-permissions-name-camera = 使用摄像头
 site-permissions-name-microphone = 使用麦克风
+site-permissions-name-screen = 共享屏幕
 site-permissions-name-geo = 获取您的位置
+site-permissions-name-shortcuts = 覆盖键盘快捷键
+site-permissions-name-focus-tab-by-prompt = 切换到此标签页
+site-permissions-name-persistent-storage = 在持久存储中存储数据
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = 关闭时保留网站数据
+site-permissions-name-midi = 访问 MIDI 设备
