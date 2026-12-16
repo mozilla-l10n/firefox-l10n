@@ -37,6 +37,7 @@ site-permissions-option-block =
 ## popup.
 
 site-permissions-name-screen = Համօգտագործել էկրանը
+site-permissions-name-shortcuts = Վերագրել ստեղնաշարի դյուրանցումները
 site-permissions-name-focus-tab-by-prompt = Փոխարկել այս ներդիրին
 site-permissions-name-persistent-storage = Պահել տվյալները Մշտական պահեստում
 site-permissions-name-canvas = Դուրս բերել կտավի տվյալը
