@@ -44,3 +44,4 @@ site-permissions-name-microphone = Usar o microfone
 site-permissions-name-screen = Compartilhar a tela
 site-permissions-name-shortcuts = Sobrepor atalhos de teclado
 site-permissions-name-canvas = Extrair dados da tela
+site-permissions-name-midi = Acessar dispositivos MIDI
