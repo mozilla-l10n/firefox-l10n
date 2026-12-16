@@ -41,6 +41,13 @@ site-permissions-option-autoplay-block-all =
     .label = Audio en fideo blokkearje
 site-permissions-option-autoplay-allow-all =
     .label = Audio en fideo tastean
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Wiskje by sluten
+site-permissions-option-persist-data-on-shutdown =
+    .label = Websitegegevens altyd bewarje
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -54,6 +61,15 @@ site-permissions-name-screen = It skerm diele
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Lûdsprekkers selektearje
 site-permissions-name-install = Add-ons ynstallearje
+site-permissions-name-popup-only = Pop-upfinsters iepenje
+site-permissions-name-popup-and-framebusting = Pop-ups en omliedingen fan tredden
+site-permissions-name-framebusting-only = Omliedingen fan tredden
+site-permissions-name-geo = Tagong ta jo lokaasje
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Jo klamboerd lêze
+site-permissions-name-localhost = Dit apparaat benaderje
+site-permissions-name-local-network = Lokale netwurkapparaten benaderje
 site-permissions-name-xr = Virtual-reality-apparaten benaderje
 site-permissions-name-shortcuts = Fluchtoetsen ferfange
 site-permissions-name-focus-tab-by-prompt = Wikselje nei dit ljepblêd
@@ -64,5 +80,8 @@ site-permissions-name-persist-data-on-shutdown = Websitegegevens behâlde by slu
 site-permissions-name-canvas = Canvas-gegevens ophelje
 site-permissions-name-midi = MIDI-apparaten benaderje
 site-permissions-name-midi-sysex = MIDI-apparaten mei SysEx-stipe benaderje
+site-permissions-name-serial = Seriële poarten benaderje
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Tapassingen iepenje
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Freegje om app-keppelingen te iepenjen
