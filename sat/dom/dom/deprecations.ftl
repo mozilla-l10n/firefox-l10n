@@ -13,6 +13,7 @@ dom-deprecated-capture-events = captureEvents() ᱨᱮᱭᱟᱜ ᱵᱮᱵᱷᱟ�
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() ᱨᱮᱭᱟᱜ ᱵᱮᱵᱷᱟᱨ ᱫᱚ ᱵᱚᱸᱫ ᱠᱟᱱᱟ ᱾ ᱟᱢᱟᱜ ᱠᱳᱰ ᱞᱟᱦᱟ ᱦᱚᱪᱚ ᱞᱟᱹᱜᱤᱫ, DOM removeEventListener() ᱱᱤᱭᱚᱢ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱾ ᱰᱷᱮᱨ ᱜᱚᱲᱚ ᱧᱟᱢ ᱞᱟᱹᱜᱤᱫ { $url } ᱧᱮᱞ ᱢᱮ
+dom-deprecated-sync-xml-http-request = ᱢᱩᱞ ᱥᱩᱛ ᱨᱮᱭᱟᱜ ᱟᱹᱭᱩᱨ ᱢᱤᱫ XMLHttpRequest ᱫᱚ ᱵᱚᱸᱫ ᱠᱟᱱᱟ ᱪᱮᱫᱟᱜ ᱡᱮ ᱢᱩᱪᱟᱹᱫ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱪᱮᱛᱟᱱ ᱨᱮ ᱠᱷᱟᱨᱟᱯ ᱯᱨᱚᱵᱷᱟᱣ ᱯᱚᱠᱟᱣᱮᱫᱟᱭ ᱾ ᱰᱷᱮᱨ ᱜᱚᱲᱚ ᱧᱟᱢ ᱞᱟᱹᱜᱤᱫ { $url } ᱧᱮᱞ ᱯᱮ
 dom-deprecated-draw-window = CanvasRenderingContext2D ᱠᱷᱚᱱ drawWindow ᱢᱮᱛᱷᱚᱰ ᱵᱮᱵᱷᱟᱨ ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾  tabs.captureTab ᱮᱠᱥᱴᱮᱱᱥᱚᱱ API ᱵᱮᱵᱷᱟᱨ ᱢᱮ { $url }
 dom-deprecated-element-set-capture = Element.setCapture() ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾ Element.setPointerCapture() ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱚᱱᱟ ᱵᱚᱫᱚᱞ ᱛᱮ ᱾ ᱡᱟᱹᱥᱛᱤ ᱜᱚᱲᱚ ᱧᱟᱢ ᱞᱟᱹᱜᱤᱫ { $url } ᱯᱟᱧᱡᱟᱭ ᱢᱮ
 dom-deprecated-element-release-capture = Element.releaseCapture() ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾ Element.releasePointerCapture() ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱚᱱᱟ ᱵᱚᱫᱚᱞ ᱛᱮ ᱾ ᱡᱟᱹᱥᱛᱤ ᱜᱚᱲᱚ ᱧᱟᱢ ᱞᱟᱹᱜᱤᱫ { $url } ᱯᱟᱧᱡᱟᱭ ᱢᱮ
