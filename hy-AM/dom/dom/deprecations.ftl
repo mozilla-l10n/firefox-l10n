@@ -29,6 +29,8 @@ dom-deprecated-release-events = releaseEvents() մեթոդը այլևս չի ս�
 ## Deprecated web APIs.
 
 dom-deprecated-node-iterator-detach = Փակագծերի կանչը() NodeIterator-ում այլևս արդյունք չունի:
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = [LenientThis] հատկության ստանալու կամ ներդնելու մերժում, որովհետեւ"Սա" ռբյեկտը թերի է
 
 ## Deprecated device sensors.
 
