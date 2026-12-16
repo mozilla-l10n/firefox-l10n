@@ -42,6 +42,7 @@ dom-deprecated-window-controllers = เลิกใช้ window.controllers/Con
 dom-deprecated-import-xul-into-content = เลิกใช้การนำเข้าโหนด XUL สู่เอกสารเนื้อหาแล้ว อาจเอาฟังก์ชันการทำงานนี้ออกในเร็ว ๆ นี้
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ได้ถูกแทนที่โดย navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams เลิกใช้แล้ว ใช้ RTCPeerConnection.getSenders/getReceivers แทน
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = เลิกใช้ ImageBitmapRenderingContext.transferImageBitmap แล้วและจะถูกเอาออกในไม่ช้า ใช้ ImageBitmapRenderingContext.transferFromImageBitmap แทน
 
 ## Deprecated device sensors.
 
