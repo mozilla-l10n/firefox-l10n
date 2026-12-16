@@ -3,11 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Deprecation warnings. They are reported to the Web Console, and may also be
-## exposed to web pages through the Reporting API. Don't format numbers or dates
-## using Fluent in these messages, as that could expose the user's regional
-## preferences to web pages: pass numbers as strings, unless they're only used
-## to select a plural form, and don't use NUMBER() or DATETIME().
+## Deprecated MathML features. Don't translate “MathML”.
 
 # Do not translate "captureEvents()" or "addEventListener()".
 # Variables:
@@ -17,6 +13,7 @@ dom-deprecated-capture-events = 所用的 captureEvents() 已弃用。请改为�
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() 已弃用。请改用 DOM 2 removeEventListener() 方法。可访问 { $url } 详细了解
+dom-deprecated-sync-xml-http-request = 主线程中同步的 XMLHttpRequest 已弃用，因其对终端用户的用户体验存在负面影响。可访问 { $url } 详细了解
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() 已弃用，请改用 IDBObjectStore.getAll() 。
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -24,3 +21,25 @@ dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() 已弃�
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
 dom-deprecated-mathml-mo-explicit-accent = 对 mo 元素设置 accent 属性的做法已弃用。请改为对“{ $element }”使用“{ $attribute }”属性。
+
+## Deprecated MathML features. Don't translate “MathML”.
+
+
+## Messages reported when the browser alters its behavior for compatibility
+## with web applications that detect it incorrectly. Don't translate the names
+## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
+## “Synology File Station”.
+
+
+## Testing-only messages. There's no need to translate them.
+
+
+## Deprecated web APIs.
+
+dom-deprecated-components = Components 对象已弃用，它很快就会被移除。
+dom-deprecated-node-iterator-detach = 在 NodeIterator 调用 detach() 不再有效。
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = 忽略了对含 [LenientThis] 的属性进行获取或设置，因为“this”对象不正确。
+
+## Deprecated device sensors.
+
