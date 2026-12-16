@@ -61,3 +61,10 @@
         [true] Smart Windows
        *[false] Smart Window
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $case ->
+        [the] חשבון ה־Mozilla
+       *[a] חשבון Mozilla
+    }

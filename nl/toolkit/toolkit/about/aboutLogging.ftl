@@ -21,6 +21,7 @@ about-logging-copy-as-url = Huidige instellingen als URL kopiëren
 about-logging-url-copied = Logboekinstellingen als een vooraf ingestelde URL naar het klembord gekopieerd
 about-logging-buttons-disabled = Logging geconfigureerd via omgevingsvariabelen, dynamische configuratie niet beschikbaar.
 about-logging-some-elements-disabled = Logging geconfigureerd via URL, sommige configuratie-opties zijn niet beschikbaar
+about-logging-log-modules-required = Selecteer een voorinstelling voor logboekregistratie of voer logboekmodules in om de logboekregistratie te starten.
 about-logging-info = Info:
 about-logging-log-modules-selection = Logboekmoduleselectie
 about-logging-new-log-modules = Nieuwe logboekmodules:

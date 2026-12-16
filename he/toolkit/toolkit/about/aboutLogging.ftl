@@ -19,6 +19,7 @@ about-logging-copy-as-url = העתקת ההגדרות הנוכחיות ככתו�
 about-logging-url-copied = הגדרות הרישום הועתקו ללוח העריכה ככתובת
 about-logging-buttons-disabled = הרישום מוגדר באמצעות משתני סביבה ולכן הגדרה דינמית אינה זמינה.
 about-logging-some-elements-disabled = הרישום מוגדר באמצעות כתובת URL, חלק מאפשרויות התצורה אינן זמינות
+about-logging-log-modules-required = יש לבחור בערכת רישום או להכניס מודולי רישום כדי להתחיל ברישום.
 about-logging-info = מידע:
 about-logging-log-modules-selection = בחירת מודול רישום
 about-logging-new-log-modules = מודולי רישום חדשים:

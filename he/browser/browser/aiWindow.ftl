@@ -816,3 +816,30 @@ smartwindow-tasks-history-error-upstream-rate-limit = ‏{ -smart-window-brand-n
 smartwindow-tasks-history-error-connection-blocked = ‏{ -smart-window-brand-name } חסם באופן זמני בקשות מהחיבור שלך. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
 smartwindow-tasks-history-error-request-blocked = ‏{ -smart-window-brand-name } חסם את בקשה זו מטעמי אבטחה. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
 smartwindow-tasks-history-error-request = ‏{ -smart-window-brand-name } לא הצליח לעבד את הבקשה הזו. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+smartwindow-tasks-history-error-service-budget = ‏{ -smart-window-brand-name } הגיע למגבלת השימוש שלו. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = ‏{ -smart-window-brand-name } דורש ממך להיכנס ל{ -mozilla-account-brand-name(case: "the") } שלך, כך שלא בוצעה השוואה. לאחר הכניסה, הבדיקה הבאה אמורה לעבוד.
+smartwindow-tasks-history-error-content-extraction = לא ניתן היה לקרוא דף זה - ייתכן שהוא הועבר או נמחק. נא לבדוק את הכתובת שנשמרה במשימה זו.
+smartwindow-tasks-history-error-canceled = עצרת את הבדיקה הזו לפני שהיא הסתיימה, כך שלא הושווה דבר.
+smartwindow-tasks-history-error-interrupted = ‏{ -brand-short-name } נסגר בזמן שהבדיקה הזו פעלה, כך שלא בוצעה השוואה. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+smartwindow-tasks-history-error-model = ‏{ -smart-window-brand-name } לא הצליח להגיע לשירות שקורא דפים. לא בוצעה השוואה. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+smartwindow-tasks-history-error-prompt-load = ‏{ -smart-window-brand-name } לא הצליח לטעון את ההנחיות עבור בדיקה זו, לכן לא בוצעה השוואה. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+smartwindow-tasks-history-error-unknown = משהו השתבש בצד שלנו והבדיקה הזו לא בוצעה. שום דבר לא הושווה.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = משימות
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = watch,לעקוב,מעקב
+smartbar-command-watch-description = קבלת התרעה כאשר דפים משתנים
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = בקרוב יהיו עוד סוגי משימות

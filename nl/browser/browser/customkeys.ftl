@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Deze toets is al toegewezen aan { $conflict }. Wil
 customkeys-reset-all-confirm = Weet u zeker dat u alle sneltoetsen wilt terugzetten naar de standaardwaarden?
 customkeys-file-duplicate-tab = Tabblad dupliceren
 customkeys-file-copy-tab-url = Tabblad-URL kopiëren
+customkeys-file-unload-tab = Tabblad lossen
 customkeys-file-focus-search = De zoekbalk focussen
 customkeys-history-reopen-tab = Laatst gesloten tabblad opnieuw openen
 customkeys-history-reopen-window = Laatst gesloten venster opnieuw openen
