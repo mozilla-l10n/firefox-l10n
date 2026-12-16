@@ -41,6 +41,7 @@ dom-deprecated-window-controllers = window.controllers/Controllers està en des�
 dom-deprecated-import-xul-into-content = La importació de nodes XUL en un document de contingut està en desús. Aquesta funcionalitat s'eliminarà aviat.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia s'ha reemplaçat per navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams estan en desús. Utilitzeu RTCPeerConnection.getSenders/getReceivers.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = «ImageBitmapRenderingContext.transferImageBitmap» està en desús i aviat s'eliminarà. Utilitzeu «ImageBitmapRenderingContext.transferFromImageBitmap».
 
 ## Deprecated device sensors.
 
