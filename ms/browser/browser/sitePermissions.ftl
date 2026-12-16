@@ -41,3 +41,4 @@ site-permissions-name-focus-tab-by-prompt = Tukar ke Tab ini
 site-permissions-name-persistent-storage = Simpan Data dalam Storan Kekal
 site-permissions-name-canvas = Ekstrak Data Kanvas
 site-permissions-name-midi = Akses Peranti MIDI
+site-permissions-name-midi-sysex = Akses Peranti MIDI dengan Sokongan SysEx
