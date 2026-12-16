@@ -67,3 +67,10 @@
         [lowercase-plural-accusative] intelligente Fenster
        *[uppercase-singular] Intelligentes Fenster
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Mozilla-Konto
+       *[title] Mozilla-Konto
+    }

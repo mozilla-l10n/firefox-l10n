@@ -451,6 +451,10 @@ ai-smart-form-fill-other-tabs-heading = Andere Tabs
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Tab-Auswahl für „{ $tabTitle }“ umschalten
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Auswahl der gespeicherten Adresse “{ $address }” ein-/ausschalten
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Abbrechen
 ai-smart-form-fill-accept-tab-select-button =

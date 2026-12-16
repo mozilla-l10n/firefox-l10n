@@ -19,6 +19,7 @@ about-logging-copy-as-url = Aktuelle Einstellungen als Adresse kopieren
 about-logging-url-copied = Protokollierungseinstellungen als voreingestellte Adresse in die Zwischenablage kopiert
 about-logging-buttons-disabled = Protokollierung über Umgebungsvariablen konfiguriert, dynamische Konfiguration nicht verfügbar.
 about-logging-some-elements-disabled = Protokollierung über URL konfiguriert, einige Konfigurationsoptionen sind nicht verfügbar
+about-logging-log-modules-required = Wählen Sie eine Protokollierungs-Voreinstellung oder geben Sie die Protokoll-Module ein, um die Protokollierung zu starten.
 about-logging-info = Info:
 about-logging-log-modules-selection = Auswahl der zu protokollierenden Module
 about-logging-new-log-modules = Neue zu protokollierende Module:
