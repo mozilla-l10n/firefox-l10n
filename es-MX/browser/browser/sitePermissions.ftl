@@ -51,6 +51,8 @@ site-permissions-name-desktop-notification = Enviar notificaciones
 site-permissions-name-camera = Usar la cámara
 site-permissions-name-microphone = Usar el micrófono
 site-permissions-name-screen = Compartir la pantalla
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Seleccionar altavoces
 site-permissions-name-install = Instalar complementos
 site-permissions-name-xr = Acceso a dispositivos de realidad virtual
 site-permissions-name-shortcuts = Sobreponer atajos del teclado
