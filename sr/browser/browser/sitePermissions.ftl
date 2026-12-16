@@ -19,10 +19,19 @@ site-permissions-unblock-redirect = Одблокирај преусмерава�
 ## screen space).
 
 site-permissions-state-allowed = Дозвољено
+site-permissions-state-always-ask = Увек питај
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Увек питај
+site-permissions-option-allow =
+    .label = Дозволи
+site-permissions-option-allow-for-session =
+    .label = Дозволи док траје сесија
+site-permissions-option-block =
+    .label = Блокирај
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
