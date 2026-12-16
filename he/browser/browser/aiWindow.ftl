@@ -429,6 +429,10 @@ ai-smart-form-fill-other-tabs-heading = לשוניות אחרות
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = החלפת מצב של בחירת לשונית עבור ״{ $tabTitle }״
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = שינוי מצב הבחירה של הכתובת השמורה עבור ״{ $address }״
 ai-smart-form-fill-cancel-tab-select-button =
     .label = ביטול
 ai-smart-form-fill-accept-tab-select-button =
@@ -469,3 +473,16 @@ ai-smart-form-fill-error-heading = לא נוספו הצעות
 ai-smart-form-fill-error-description = משהו השתבש. כדי לנסות שוב, יש לבחור בשדה בטופס ולבחור באפשרות מילוי ממקורות.
 ai-smart-form-fill-try-again-button =
     .label = ניסיון חוזר
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = משימות
+    .tooltiptext = משימות
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = משימות
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = התאמות חדשות
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = אחרונים
