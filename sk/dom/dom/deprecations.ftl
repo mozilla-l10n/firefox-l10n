@@ -14,6 +14,7 @@ dom-deprecated-capture-events = Používanie captureEvents() je zavrhnuté. Aktu
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Používanie releaseEvents() je zavrhnuté. Aktualizujte svoj kód a používajte radšej metódu removeEventListener() zo špecifikácie DOM 2. Ďalšie informácie nájdete na stránke { $url }
 dom-deprecated-sync-xml-http-request = Synchrónna požiadavka XMLHttpRequest je v hlavnom vlákne zavrhnutá kvôli jej nežiaducim účinkom na koncového používateľa. Ďalšie informácie nájdete na { $url }
+dom-deprecated-draw-window = Použitie metódy drawWindow z CanvasRenderingContext2D je zastarané. Namiesto toho použite API pre rozšírenia tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Metóda Element.setCapture() je zavrhnutá. Namiesto nej použite Element.setPointerCapture(). Ďalšie informácie získate na stránke { $url }
 dom-deprecated-element-release-capture = Metóda Element.releaseCapture() je zavrhnutá. Namiesto nej použite Element.releasePointerCapture(). Ďalšie informácie získate na stránke { $url }
 dom-deprecated-document-release-capture = Metóda Document.releaseCapture() je zavrhnutá. Namiesto nej použite Element.releasePointerCapture(). Ďalšie informácie získate na stránke { $url }
@@ -43,8 +44,16 @@ dom-deprecated-components = Objekt Components je zavrhnutý. Čoskoro bude odstr
 dom-deprecated-node-iterator-detach = Zavolanie detach() na NodeIterator už nemá žiadny efekt.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoruje sa vlastnosť get alebo set, ktorá má [LenientThis], pretože objekt "this" je nesprávny.
+dom-deprecated-window-controllers = Používanie window.controllers/Controllers je zastarané. Nepoužívajte ju na detekciu UA.
+dom-deprecated-import-xul-into-content = Importovanie uzlov XUL do obsahu dokumentu je zavrhnuté. Táto funkcionalita bude čoskoro odstránená.
 dom-deprecated-install-trigger = Rozhranie InstallTrigger je zastarané a v budúcnosti bude odstránené.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Funkcia ImageBitmapRenderingContext.transferImageBitmap je zastaraná a bude onedlho odstránená. Použite radšej ImageBitmapRenderingContext.transferFromImageBitmap.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Použitie CanvasRenderingContext2D v createImageBitmap je zastarané.
+dom-deprecated-moz-request-full-screen = Použitie mozRequestFullScreen() je zastarané.
+dom-deprecated-moz-fullscreen-change = Použitie onmozfullscreenchange je zastarané.
+dom-deprecated-moz-fullscreen-error = Použitie onmozfullscreenerror je zastarané.
+dom-deprecated-add-search-provider = Použitie AddSearchProvider je zastarané.
+dom-deprecated-mouse-event-moz-pressure = Udalosť MouseEvent.mozPressure je zastaraná. Namiesto toho použite PointerEvent.pressure.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() je zastarané. Namiesto toho použite OffscreenCanvas.convertToBlob().
 
 ## Deprecated device sensors.
