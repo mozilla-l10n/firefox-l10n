@@ -17,13 +17,52 @@ site-permissions-unblock-redirect = Desbloquear redirecciones de terceros…
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Permitido
+site-permissions-state-allowed-for-session = Permitido por la sesión
+site-permissions-state-allowed-temporarily = Permitido temporalmente
+site-permissions-state-blocked-temporarily = Bloqueado temporalmente
+site-permissions-state-blocked = Bloqueado
+site-permissions-state-always-ask = Preguntar siempre
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Preguntar siempre
+site-permissions-option-allow =
+    .label = Permitir
+site-permissions-option-allow-for-session =
+    .label = Permitir por la sesión
+site-permissions-option-block =
+    .label = Bloquear
+site-permissions-option-autoplay-block-audio =
+    .label = Bloquear audio
+site-permissions-option-autoplay-block-all =
+    .label = Bloquear audio y video
+site-permissions-option-autoplay-allow-all =
+    .label = Permitir audio y video
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Autoreproducción
+site-permissions-name-cookie = Elegir cookies
+site-permissions-name-desktop-notification = Enviar notificaciones
 site-permissions-name-camera = Usar la cámara
 site-permissions-name-microphone = Usar el micrófono
+site-permissions-name-screen = Compartir la pantalla
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Seleccionar parlantes
+site-permissions-name-install = Instalar complementos
+site-permissions-name-xr = Acceder a dispositivos de realidad virtual
+site-permissions-name-shortcuts = Anular los atajos del teclado
+site-permissions-name-focus-tab-by-prompt = Cambiar a esta pestaña
+site-permissions-name-persistent-storage = Almacenar datos en almacenamiento persistente
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Conservar los datos del sitio al cerrarlo
+site-permissions-name-canvas = Extraer datos del canvas
+site-permissions-name-midi = Acceder a dispositivos MIDI
+site-permissions-name-midi-sysex = Acceder a dispositivos MIDI con soporte para SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Abrir aplicaciones
