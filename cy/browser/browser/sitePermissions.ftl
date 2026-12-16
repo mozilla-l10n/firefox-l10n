@@ -16,3 +16,19 @@ site-permissions-open-blocked-popups =
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = Dad-rwystro ailgyfeirio trydydd parti…
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-camera = Defnyddio'r Camera
+site-permissions-name-microphone = Defnyddio'r Meicroffon
+site-permissions-name-screen = Rhannu'r Sgrin
