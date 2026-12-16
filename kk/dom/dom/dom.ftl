@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = <{ $tagName }> SVG тым үлкен �
 
 dom-connection-failure = { $url } адресімен байланысу кезінде байланыс үзілді.
 dom-connection-interrupted = { $url } адресімен байланыс күтпегенде үзілген. Кейбір мәлімет тасымалданбаған болуы мүмкін.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Толық экранға сұраным блокталды, өйткені пайдаланушы баптауларында Fullscreen API-і сөндірілген.
