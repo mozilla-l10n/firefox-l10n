@@ -32,6 +32,7 @@ site-permissions-option-always-ask =
 site-permissions-name-cookie = ფუნთუშების გამოყენება
 site-permissions-name-camera = კამერის გამოყენება
 site-permissions-name-microphone = მიკროფონის გამოყენება
+site-permissions-name-screen = ეკრანის გაზიარება
 site-permissions-name-install = დამატებების ჩადგმა
 site-permissions-name-shortcuts = კლავიატურის მალსახმობების უგულებელყოფა
 site-permissions-name-focus-tab-by-prompt = ჩანართზე გადასვლა
