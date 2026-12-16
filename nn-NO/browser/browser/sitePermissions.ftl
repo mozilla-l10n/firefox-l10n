@@ -51,6 +51,8 @@ site-permissions-name-desktop-notification = Sende varsel
 site-permissions-name-camera = Bruk kameraet
 site-permissions-name-microphone = Bruk mikrofonen
 site-permissions-name-screen = Del skjermen
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Vel høgtalarar
 site-permissions-name-install = Installer tillegg
 site-permissions-name-geo = Sjå plasseringa di
 site-permissions-name-xr = Få tilgang til virtuelle røyndomseiningar
