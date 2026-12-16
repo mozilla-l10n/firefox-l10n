@@ -409,6 +409,8 @@ ai-smart-form-fill-cancel-tab-select-button =
     .label = لقو
 ai-smart-form-fill-accept-tab-select-button =
     .label = ٱنجوم وابی
+ai-smart-form-fill-fill-form-button =
+    .label = پور کردن فورم
 # Used when a field of the form being filled in doesn’t have a name to use as
 # its label.
 ai-smart-form-fill-field-fallback-label =
@@ -427,6 +429,11 @@ smartwindow-tasks-notification-resume = ز سر گرؽڌن
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
 
 smartwindow-tasks-form-day-label = رۊز
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = رۊزووه
 
 ## Task Alert Actions - Button labels for task alert management
 

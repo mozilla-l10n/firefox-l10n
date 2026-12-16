@@ -580,11 +580,59 @@ smartwindow-tasks-pause-button = Přestawka
 smartwindow-tasks-resume-button = Pokročować
 smartwindow-tasks-check-now-button =
     .label = Nětko kontrolować
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Generuje so…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Hišće raz spytać
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Nadawk wutworić
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Trěbny
 
 ## Page Content - Strings displayed on the task alerts page
 
+smartwindow-tasks-page-title = Nadawki
+smartwindow-tasks-page-create-button = Nadawk wutworić
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktiwny
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Zastajeny
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } z { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] { $count } wjace pokazać
+        [two] { $count } wjace pokazać
+        [few] { $count } wjace pokazać
+       *[other] { $count } wjace pokazać
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Mjenje pokazać
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Zapodajće mjeno za tutón nadawk.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Zapodajće płaćiwy URL.
+smartwindow-tasks-form-error-duplicate-url = Tutón URL je so hižo přidał.
 
 ## Accessibility - ARIA labels and accessibility text
 
@@ -596,11 +644,18 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Wuslědk
+smartwindow-tasks-details-pages = Strony, kotrež so maja wobkedźbować
 
 ## Status chip shown on a task
 
 smartwindow-tasks-status-active = Aktiwny
 smartwindow-tasks-status-paused = Zastajeny
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# Fallback name used for $monitorName when the watched page has no title.
+smartwindow-tasks-chat-default-name = Stronu wobkedźbować
 
 ## Alert deletion confirmation
 
@@ -623,3 +678,19 @@ smartwindow-tasks-history-match = Wotpowědnik
 smartwindow-tasks-history-no-match = Žadyn wotpowědnik
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = Njeda so kontrolować
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Nadawki
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = wobkedźbować
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Wjace nadawkowych typow bórze přińdźe

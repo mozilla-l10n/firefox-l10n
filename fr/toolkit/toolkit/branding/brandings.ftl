@@ -67,6 +67,6 @@
 # and kept in English.
 -mozilla-account-brand-name =
     { $capitalization ->
-        [sentence] Compte Mozilla
-       *[title] Compte Mozilla
+        [uppercase] Compte Mozilla
+       *[lowercase] compte Mozilla
     }
