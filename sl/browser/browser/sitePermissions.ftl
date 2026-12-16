@@ -46,6 +46,7 @@ site-permissions-name-screen = Deli zaslon
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Izberite zvočnike
 site-permissions-name-install = Namesti dodatke
+site-permissions-name-shortcuts = Ne upoštevaj bližnjic na tipkovnici
 site-permissions-name-focus-tab-by-prompt = Preklopi na ta zavihek
 site-permissions-name-persistent-storage = Shrani podatke v trajno shrambo
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
