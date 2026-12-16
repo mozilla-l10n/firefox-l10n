@@ -5,6 +5,7 @@
 
 ## Password prompts
 
+pipnss-primary-password-prompt = Pakilagay ang iyong Primary Password.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
