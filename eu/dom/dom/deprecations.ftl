@@ -39,6 +39,11 @@ dom-deprecated-components = Zaharkituta dago Components objektua. Kendu egingo d
 dom-deprecated-node-iterator-detach = NodeIterator batean detach() deitzeak ez du dagoeneko eraginik.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = [LenientThis] duen propietatearen 'get' edo 'set' ezikusten, "this" objektua baliogabea delako.
+dom-deprecated-window-controllers = Zaharkituta dago window.controllers/Controllers. Ez ezazu erabili erabiltzaile-agentearen detekziorako.
+dom-deprecated-import-xul-into-content = Zaharkituta dago XUL nodoak eduki-dokumentu batean inportatzea. Litekeena da eginbide hau laster kentzea.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia navigator.mediaDevices.getUserMedia-gatik ordezkatu da
+dom-deprecated-rtc-peer-connection-get-streams = Zaharkituta daude RTCPeerConnection.getLocalStreams/getRemoteStreams. Erabili RTCPeerConnection.getSenders/getReceivers horren ordez.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Zaharkituta dago ImageBitmapRenderingContext.transferImageBitmap eta kendu egingo da laster. Erabili ImageBitmapRenderingContext.transferFromImageBitmap horren ordez.
 
 ## Deprecated device sensors.
 
