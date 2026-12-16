@@ -842,3 +842,14 @@ smartwindow-tasks-history-error-unknown = Bei uns ist ein Fehler aufgetreten, da
 
 # Group header for the agent task commands (for example, /watch).
 smartbar-command-tasks-header = Aufgaben
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = überwachen
+smartbar-command-watch-description = Bei Änderungen an Seiten benachrichtigen lassen
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Weitere Aufgabentypen folgen in Kürze

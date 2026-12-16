@@ -85,8 +85,8 @@ unified-extensions-mb-blocklist-warning-multiple2 =
 unified-extensions-mb-blocklist-error-multiple =
     .heading =
         { $extensionsCount ->
-           *[other] { $extensionsCount } extensions disabled
+           *[other] { $extensionsCount } кеңейту сөндірілген
         }
-    .message = { $extensionsCount } кеңейту сөндірілді
+    .message = Кейбір кеңейтулеріңіз Mozilla саясатын бұзғаны үшін сөндірілген.
 unified-extensions-notice-safe-mode =
     .message = Барлық кеңейтулер Мәселелерді шешу режимімен сөндірілген.

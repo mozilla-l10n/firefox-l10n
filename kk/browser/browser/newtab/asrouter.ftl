@@ -414,7 +414,7 @@ windows-10-eos-global-infobar-learn-more-link = Көбірек білу
 ## issues. The infobar offers users the option to apply automatic exceptions
 ## to fix common site breakage by unblocking essential elements.
 
-etp-strict-exceptions-infobar-message = <strong>Қатаң бақылаудан қорғау режимi сайттардың жұмысын бұзуы мүмкін.</strong> Бақылаушылары болуы мүмкін маңызды элементтерді бұғаттан шығару арқылы жиі кездесетін мәселелерді түзетіңіз.
+etp-strict-exceptions-infobar-message = <strong>Қатаң бақылаудан қорғау режимі сайттардың жұмысын бұзуы мүмкін.</strong> Бақылаушылары болуы мүмкін маңызды элементтерді бұғаттан шығару арқылы жиі кездесетін мәселелерді түзетіңіз.
 etp-strict-exceptions-infobar-learn-more = Көбірек білу
 etp-strict-exceptions-infobar-button = Түзетулерді іске асыру
     .accesskey = а
