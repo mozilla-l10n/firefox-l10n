@@ -21,14 +21,24 @@ site-permissions-state-allowed-for-session = Sesi Diizinkan
 site-permissions-state-allowed-temporarily = Diizinkan sementara
 site-permissions-state-blocked-temporarily = Diblokir Sementara
 site-permissions-state-blocked = Diblokir
+site-permissions-state-always-ask = Tanyakan Selalu
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Tanyakan Selalu
+site-permissions-option-allow =
+    .label = Izinkan
+site-permissions-option-allow-for-session =
+    .label = Izinkan Sesi
+site-permissions-option-block =
+    .label = Blokir
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Memutar Otomatis
 site-permissions-name-cookie = Menyetel Kuki
 site-permissions-name-desktop-notification = Mengirim Notifikasi
 site-permissions-name-camera = Menggunakan Kamera
