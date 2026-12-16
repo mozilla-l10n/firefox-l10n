@@ -12,10 +12,19 @@ site-permissions-state-allowed-for-session = सत्रको लागि अ
 site-permissions-state-allowed-temporarily = अस्थायी रुपमा अनुमति दिइएको
 site-permissions-state-blocked-temporarily = अस्थायी रुपमा अबरुद्द गरिएको
 site-permissions-state-blocked = अबरुद्द गरिएको
+site-permissions-state-always-ask = सँधै सोध्नुहोस्
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = सधै सोध्नुहोस्
+site-permissions-option-allow =
+    .label = अनुमति दिनुहोस्
+site-permissions-option-allow-for-session =
+    .label = सत्रको लागि अनुमति दिनुहोस्
+site-permissions-option-block =
+    .label = रोक्नुहोस्
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -28,3 +37,4 @@ site-permissions-name-screen = स्क्रिन साझेदारी �
 site-permissions-name-install = एडअनहरू स्थापना गर्नुहोस्
 site-permissions-name-geo = तपाईँको स्थान हेर्न
 site-permissions-name-focus-tab-by-prompt = यो ट्याबमा स्विच गर्नुहोस्
+site-permissions-name-persistent-storage = डाटालाई लगातार भण्डारणमा राख्नुहोस्
