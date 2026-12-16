@@ -45,6 +45,13 @@ site-permissions-option-autoplay-block-all =
     .label = Rhwystro Sain a Fideo
 site-permissions-option-autoplay-allow-all =
     .label = Caniatáu Sain a Fideo
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Clirio wrth gau
+site-permissions-option-persist-data-on-shutdown =
+    .label = Cadw data gwefan bob tro
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -58,7 +65,15 @@ site-permissions-name-screen = Rhannu'r Sgrin
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Dewiswch seinyddion
 site-permissions-name-install = Gosod Ychwanegion
+site-permissions-name-popup-only = Agor ffenestri llamlenni
+site-permissions-name-popup-and-framebusting = Llamlenni ac ailgyfeiriadau trydydd parti
+site-permissions-name-framebusting-only = Ailgyfeiriadau trydydd parti
 site-permissions-name-geo = Mynediad i'ch lleoliad
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Darllen eich clipfwrdd
+site-permissions-name-localhost = Mynediad at y ddyfais hon
+site-permissions-name-local-network = Mynediad i ddyfeisiau rhwydwaith lleol
 site-permissions-name-xr = Cael Mynediad at Ddyfeisiau Rhithrealaeth
 site-permissions-name-shortcuts = Gwrthwneud Llwybrau Byr Bysellfwrdd
 site-permissions-name-focus-tab-by-prompt = Symud i'r tab hwn
@@ -69,5 +84,8 @@ site-permissions-name-persist-data-on-shutdown = Cadw data gwefan wrth gau
 site-permissions-name-canvas = Tynnu Data Canvas
 site-permissions-name-midi = Mynediad at ddyfeisiau MIDI
 site-permissions-name-midi-sysex = Mynediad at ddyfeisiau MIDI sydd â Chefnogaeth SysEx
+site-permissions-name-serial = Mynediad i byrth cyfresol
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Agor rhaglenni
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Gofyn i agor dolenni ap
