@@ -36,6 +36,9 @@ dom-deprecated-mathml-mo-explicit-accent = Setarea atributului accent pe element
 ## Deprecated web APIs.
 
 dom-deprecated-components = Obiectul Components este perimat. Acesta va fi eliminat în curând.
+dom-deprecated-node-iterator-detach = Calling detach() on a NodeIterator no longer has an effect.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Se ignoră preluarea sau setarea unei proprietăți care include [LenientThis] deoarece obiectul „this” este incorect.
 
 ## Deprecated device sensors.
 
