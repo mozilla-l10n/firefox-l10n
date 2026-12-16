@@ -13,9 +13,19 @@ dom-deprecated-capture-events = Betg pli duvrar captureEvents(), utilisear la me
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Betg pli duvrar releaseEvents(), utilisar la metoda removeEventListener() da DOM 2. Ulteriuras infurmaziuns sut { $url }.
+dom-deprecated-draw-window = L'utilisaziun da la metoda drawWindow da CanvasRenderingContext2D è obsoleta. Utilisescha l'API per extensiuns tabs.captureTab: { $url }
+dom-deprecated-element-set-capture = Element.setCapture() è antiquà. Utilisar Element.setPointerCapture(). Per ulteriuras infurmaziuns { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() è antiquà. Utilisar Element.releasePointerCapture(). Per ulteriuras infurmaziuns { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() è antiquà. Utilisar Element.releasePointerCapture(). Per ulteriuras infurmaziuns { $url }
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = La valur da lunghezza «{ $value }» da MathML è obsoleta e vegn allontanada en l'avegnir.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = «mathvariant='{ $value }'» sin elements MathML è obsolet e vegn allontanà en l'avegnir.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -25,6 +35,9 @@ dom-deprecated-release-events = Betg pli duvrar releaseEvents(), utilisar la met
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface is a testing-only interface and this is its testing deprecation message.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.
 
 ## Deprecated web APIs.
 
@@ -32,9 +45,27 @@ dom-deprecated-components = Betg pli duvrar l'object 'Components', el vegn prest
 dom-deprecated-node-iterator-detach = Clamar detach() sin in NodeIterator n'ha nagin effect pli.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = get u set da la caracteristica che ha [LenientThis] vegn ignorà, perquai che l'object "this" è nuncorrect.
+dom-deprecated-install-trigger = InstallTrigger è obsolet e vegn allontanà en l'avegnir.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia è vegnì remplazzà cun navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams èn obsolets. Utilisescha RTCPeerConnection.getSenders/getReceivers.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap è obsolet e vegn bainprest allontanà. Utilisar ImageBitmapRenderingContext.transferFromImageBitmap.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = CanvasRenderingContext2D en createImageBitmap na duess betg pli vegnir utilisà.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() è obsolet.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange è obsolet.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror è obsolet.
+dom-deprecated-add-search-provider = AddSearchProvider è obsolet.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure è obsolet. Utilisescha PointerEvent.pressure.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource è obsolet. Utilisar PointerEvent.pointerType.
+dom-deprecated-init-mouse-event = initMouseEvent() è obsolet. Utilisar il constructur MouseEvent().
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() è obsolet. Utilisar il constructur MouseEvent().
+dom-deprecated-form-submission-untrusted-event = La spediziun dad in formular via in eveniment «submit» betg fidà è obsoleta e vegn allontanada en l'avegnir.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() è obsolet. Utilisar OffscreenCanvas.convertToBlob().
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll è obsolet perquai che Selection API ha la medema funcziunalitad.
+dom-deprecated-idb-object-store-create-index-locale = L’opziun «locale» per IDBObjectStore.createIndex() è obsoleta.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Il sensur da moviment na duess betg pli vegnir utilisà.
+dom-deprecated-orientation-event = Il sensur d'orientaziun na duess betg pli vegnir utilisà.
+dom-deprecated-proximity-event = Il sensur da proximitad na duess betg pli vegnir utilisà.
+dom-deprecated-ambient-light-event = Il sensur da glisch da l'ambient na duess betg pli vegnir utilisà.
