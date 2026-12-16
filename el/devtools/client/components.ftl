@@ -47,6 +47,8 @@ search-box-clear-button-title = Απαλοιφή εισόδου φίλτρου
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
+tree-node-collapse-button-title = Σύμπτυξη
+tree-node-expand-button-title = Ανάπτυξη
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
