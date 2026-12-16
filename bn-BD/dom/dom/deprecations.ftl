@@ -29,6 +29,8 @@ dom-deprecated-release-events = releaseEvents() এর ব্যবহার অ
 ## Deprecated web APIs.
 
 dom-deprecated-node-iterator-detach = NodeIterator এ detach() কে কল করার কোন প্রভাব নেই।
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = যেহেতু "this" অবজেক্টটি ভুল তাই যে সমস্ত বৈশিষ্ট্যে [LenientThis] আছে সেগুলো get বা set উপেক্ষা করা হচ্ছে।
 
 ## Deprecated device sensors.
 
