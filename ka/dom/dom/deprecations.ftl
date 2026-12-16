@@ -41,6 +41,7 @@ dom-deprecated-node-iterator-detach = NodeIterator-ზე detach()-ის გა
 dom-deprecated-lenient-this = თვისებაზე get ან set-ს გამოყენება, რომელსაც გააჩნია [LenientThis] უგულებელყოფილია, რადგან "this" ობიექტი არასწორია.
 dom-deprecated-window-controllers = window.controllers/Controllers მოძველებულია. აღარ გამოიყენოთ მომხ. წარმდგენის ამოსაცნობად.
 dom-deprecated-import-xul-into-content = XUL-კვანძების დოკუმენტის შიგთავსში შეტანა მოძველებულია. ეს შესაძლებლობა, ალბათ, მალე მოცილდება.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap მოძველებულია და მალე მოაცილებენ. მის ნაცვლად, გამოიყენეთ ImageBitmapRenderingContext.transferFromImageBitmap.
 
 ## Deprecated device sensors.
 
