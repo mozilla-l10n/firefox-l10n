@@ -26,3 +26,21 @@ dom-svg-reference-chain-length-exceeded = Твърде дълга верига �
 
 dom-connection-failure = Свързването беше отказано при опит за достъп до { $url }.
 dom-connection-interrupted = Връзката с { $url } беше прекъсната неочаквано. Някои данни може да са предадени.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Отказана е заявка за цял екран, защото API-то за цял екран е изключено с потребителска настройка.
+dom-fullscreen-denied-hidden = Отказана е заявка за цял екран, защото документът повече не е видим.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Отказана е заявка за цял екран, защото поне един от елементите на документа не е iframe или не съдържа атрибута „allowfullscreen“.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Отказана е заявка за цял екран, защото методът Element.requestFullscreen() не е извикан в кратковременен обработчик на генерирано от потребител събитие.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Отказана е заявка за цял екран, защото искащият елемент не е елемент от <svg>, <math> или HTML.
+dom-fullscreen-denied-not-in-document = Отказана е заявка за цял екран, защото искащият елемент вече не е в документа.
+dom-fullscreen-denied-moved-document = Отказана е заявка за цял екран, защото искащият елемент беше преместен в друг документ.
+dom-fullscreen-denied-lost-window = Отказана е заявка за цял екран, защото вече нямаме прозорец.
+dom-fullscreen-denied-subdocument-fullscreen = Отказана е заявка за цял екран, защото поддокумент на документа, искащ цял екран, вече е в цял екран.
+dom-fullscreen-denied-not-focused-tab = Отказана е заявка за цял екран, защото искащият елемент не е в активния раздел.
+dom-fullscreen-element-removed = Излизане от цял екран, защото елементът с цял екран беше премахнат от документа.
