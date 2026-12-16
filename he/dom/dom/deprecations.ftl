@@ -30,6 +30,7 @@ dom-deprecated-release-events = השיטה releaseEvents()‎ הוצאה משי�
 
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia הוחלפה ב־navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = הופסק השימוש ב־RTCPeerConnection.getLocalStreams/getRemoteStreams. נא להשתמש ב־RTCPeerConnection.getSenders/getReceivers במקום.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = הופסק השימוש ב־ImageBitmapRenderingContext.transferImageBitmap והתכונה תוסר בקרוב. נא להשתמש ב־ImageBitmapRenderingContext.transferFromImageBitmap במקום.
 
 ## Deprecated device sensors.
 
