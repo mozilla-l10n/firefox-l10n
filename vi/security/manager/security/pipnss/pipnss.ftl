@@ -9,9 +9,22 @@
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = Mô-đun gốc dựng sẵn
+pipnss-manufacturer-id = Mozilla.org
+pipnss-token-description = Generic Crypto Services
+pipnss-private-token-description = Software Security Device
+pipnss-slot-description = PSM Internal Cryptographic Services
+pipnss-private-slot-description = Khóa cá nhân PSM
+pipnss-fips140-token-description = Software Security Device (FIPS)
+pipnss-fips140-slot-description = Dịch vụ mã hóa FIPS 140, khóa và chứng chỉ mật mã
 
 ## Certificates
 
+# Default nickname of a certificate imported without one.
+# Variables:
+#   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
+#   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
+pipnss-cert-nickname = ID { $commonName }’s { $caName }
 pipnss-p12-default-nickname = Chứng chỉ đã nhập
 pipnss-cert-no-email-address = (không địa chỉ email)
 pipnss-cert-org-unknown = (Không rõ)
