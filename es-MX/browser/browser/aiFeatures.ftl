@@ -112,3 +112,6 @@ smart-window-model-qwen =
 smart-window-model-mistral =
     .description = Ideal si chateas y navegas en varios idiomas. Nombre completo: { $model } de { $ownerName }
     .label = { $shortName }
+smart-window-model-gemini =
+    .description = Respuestas rápidas cuando tienes prisa. Nombre completo: { $model } de { $ownerName }
+    .label = { $shortName }

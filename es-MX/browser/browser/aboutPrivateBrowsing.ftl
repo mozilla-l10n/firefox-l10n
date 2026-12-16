@@ -101,5 +101,5 @@ about-private-browsing-spotlight-basics-no-sell-data = { -brand-short-name } sol
 about-private-browsing-spotlight-basics-vpn = Utiliza la VPN integrada para dificultar el rastreo de tu ubicación.
 # "Strict" refers to the Strict level of Enhanced Tracking Protection settings.
 # Translations should be consistent with the existing "Strict" string in about:preferences.
-about-private-browsing-spotlight-basics-strict-tracking = Seleccione la opción "Estricto" en la configuración para obtener una mayor protección contra el rastreo.
+about-private-browsing-spotlight-basics-strict-tracking = Selecciona la opción “Estricto” en la configuración para obtener una mayor protección contra el rastreo.
 about-private-browsing-spotlight-basics-learn-more = Más información
