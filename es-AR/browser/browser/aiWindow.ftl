@@ -670,6 +670,16 @@ smartwindow-tasks-form-error-invalid-url = Ingresar una URL válida.
 smartwindow-tasks-form-error-duplicate-url = Esta URL ya fue agregada.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = Agregar al menos una página para seguir.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Se pueden seguir hasta { $maxUrls } página. Se debe borrar para agregar otra.
+       *[other] Se pueden seguir hasta { $maxUrls } páginas. Se debe borrar una para agregar otra.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Se alcanzó el límite de tareas activas. Hay que pausar o borrar una para agregar o reanudar otra.
 
 ## Accessibility - ARIA labels and accessibility text
 
@@ -717,3 +727,20 @@ smartwindow-tasks-history-no-match = Sin coincidencia
 
 smartwindow-tasks-history-error-timeout = La página tardó demasiado en responder. Esta tarea volverá a intentarlo en el próximo horario programado.
 smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } alcanzó su límite de capacidad. Esta tarea volverá a intentarlo en el próximo horario programado.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Tareas
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = seguir
+smartbar-command-watch-description = Recibir notificaciones cuando cambien las páginas
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Pronto se agregarán más tipos de tareas

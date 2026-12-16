@@ -419,18 +419,26 @@ ai-smart-form-fill-autocomplete-open-tabs = 자동 채우기 제안을 받으려
 ai-smart-form-fill-close-review-button =
     .label = 닫기
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count = 소스 { $count }개
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count = 탭 { $tabs }개
 # Button in the autocomplete row that opens the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-button = 소스 편집
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = 소스 편집
+ai-smart-form-fill-saved-addresses-heading = 저장된 주소
 ai-smart-form-fill-suggested-tabs-heading = 제안된 탭
 ai-smart-form-fill-other-tabs-heading = 기타 탭
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = “{ $tabTitle }” 탭 선택 토글
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = “{ $address }” 저장된 주소 선택 전환
 ai-smart-form-fill-cancel-tab-select-button =
     .label = 취소
 ai-smart-form-fill-accept-tab-select-button =
@@ -467,3 +475,41 @@ ai-smart-form-fill-error-heading = 제안이 추가되지 않음
 ai-smart-form-fill-error-description = 무언가 잘못되었습니다. 다시 시도하려면, 서식 필드를 선택하고 소스에서 채우기를 선택하세요.
 ai-smart-form-fill-try-again-button =
     .label = 다시 시도
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = 작업
+    .tooltiptext = 작업
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = 작업
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = 새 일치 항목
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = 최근
+smartwindow-tasks-panel-empty-title = 직접 확인하는 시간을 줄여보세요
+smartwindow-tasks-panel-empty-description = 선택한 페이지에서 감지할 변경 사항을 설명해 주세요. { -smart-window-brand-name }에서 찾으면 알려드립니다.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = 이 페이지 감지
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = 일치
+smartwindow-tasks-panel-result-no-match = 일치 없음
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = 확인할 수 없음
+smartwindow-tasks-panel-create = 작업 생성
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = 작업 생성
+    .title = 활성 작업 한도에 도달했습니다. 새 작업을 추가하려면 기존 작업을 일시 중지하거나 삭제하세요.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = 작업 생성
+smartwindow-tasks-panel-manage = 작업 관리
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = 일치 찾음
