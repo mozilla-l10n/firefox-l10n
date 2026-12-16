@@ -33,6 +33,10 @@ site-permissions-option-allow-for-session =
     .label = সেশনের জন্য অনুমোদন
 site-permissions-option-block =
     .label = প্রতিরোধ করা হবে
+site-permissions-option-autoplay-block-audio =
+    .label = অডিও ব্লক করুন
+site-permissions-option-autoplay-block-all =
+    .label = অডিও এবং ভিডিও ব্লক করুন
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
