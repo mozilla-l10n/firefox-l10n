@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = A túl hosszú SVG <{ $tagName }> refe
 
 dom-connection-failure = A(z) { $url } kiszolgálóhoz való kapcsolódási kísérlet el lett utasítva.
 dom-connection-interrupted = A kapcsolat a(z) { $url } kiszolgálóhoz váratlanul megszakadt. Bizonyos adatok esetleg mégis átjutottak.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = A teljes képernyő kérése megtagadva, mert a felhasználói beállításokban a teljes képernyős API le van tiltva.
