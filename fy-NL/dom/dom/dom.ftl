@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = In SVG <{ $tagName }>-referinsjeketen 
 
 dom-connection-failure = De ferbining mei { $url } waard wegere.
 dom-connection-interrupted = De ferbining mei { $url } is ûnferwachts beëinige. Guon ynformaasje is mooglik ferstjoerd.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Fersyk foar folslein skerm is wegere, omdat Fullscreean-API útskeakele is troch de brûkersfoarkarren.
