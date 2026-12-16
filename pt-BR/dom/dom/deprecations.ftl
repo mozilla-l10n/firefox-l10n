@@ -40,6 +40,8 @@ dom-deprecated-components = O objeto Components está obsoleto. Será removido e
 dom-deprecated-node-iterator-detach = Chamar detach() em um NodeIterator não produz mais efeito.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignorando get ou set de propriedade que tem [LenientThis] porque o objeto “this” está incorreto.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia foi substituído por navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams está obsoleto. Em vez disso, use RTCPeerConnection.getSenders/getReceivers.
 
 ## Deprecated device sensors.
 
