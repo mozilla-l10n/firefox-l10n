@@ -14,6 +14,9 @@ dom-deprecated-capture-events = Uporaba captureEvents() je zastarela. Uporabljaj
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Uporaba releaseEvents() je zastarela. Uporabljajte metodo DOM 2 removeEventListener(). Za več informacij si oglejte { $url }
 dom-deprecated-draw-window = Uporaba metode drawWindow iz CanvasRenderingContext2D je zastarela. Namesto nje extensions API tabs.captureTab { $url }
+dom-deprecated-element-set-capture = Element.setCapture() je zastarel. Namesto njega uporabite Element.setPointerCapture(). Za pomoč glejte { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() je zastarel. Namesto njega uporabite Element.releasePointerCapture(). Za pomoč glejte { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() je zastarel. Namesto njega uporabite Element.releasePointerCapture(). Za pomoč glejte { $url }
 # Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
