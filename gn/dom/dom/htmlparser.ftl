@@ -5,6 +5,26 @@
 
 ## Encoding warnings and errors
 
+html-parser-encoding-no-declaration-frame = Ñembopapapy pe kuatia tai’aty peteĩ kora pegua noñemoesakãmbái. Pe kuatia ikatu rupi ojehechaukakuaa ambueháicha ojehecháramo pe kuatia’ỹre he’ihápe koraha.
+html-parser-encoding-xml-decl = Pe tai’aty ñembopapapy HTML kuatiaite he’i oiporuha XML ñe’ẽjuajungatu je’epyréva. Kóva ndaha’éi oĩmbaitéva ha iporãkuaa emombe’u pe mbopapapy oiporúvo teramoĩ meta oñepyrũhápe pe tuichaveha.
+html-parser-encoding-meta-too-late = Peteĩ teramoĩ meta omombe’uséva tai’aty ñembopapapy ojejuhu hasýpe ha pe ñembopapapy ojeikuaa oñema’ẽvo tetepýre. Pe teramoĩ meta oikotevẽ oñemongu’e ñepyrũhápe pe kuatiaite moakãhápe.
+html-parser-encoding-meta-too-late-frame = Peteĩ teramoĩ meta omombe’uséva tai’aty ñembopapapy e ojejuhu hasypeterei ha ojeporu ñembopapapy kuatiaite tuichavévape. Pe teramoĩ meta oikotevẽ oñemongu’e ñepyrũhápe pe kuatiaite moakãhápe.
+html-parser-encoding-meta-after-head-in-kilobyte = Pe teramoĩ meta ohechaukáva tai’aty ñembopapapy oku’eva’erã oñepyrũhápe pe kuatia ñemoakãha.
+html-parser-encoding-no-decl = Pe kuatiaite tai’aty ñembopapapy noñemombe’úi, noñehesa’ỹijói rupi tetepy. Pe tai’aty ñembopapapy oñemombe’uva’erã HTTP Content-Type moakãhápe, oiporúvo teramoĩ peteĩ marca byte ndive.
+html-parser-encoding-no-decl-plain = Pe kuatiaite tai’aty ñembopapapy noñemombe’úi, noñehesa’ỹijói rupi tetepy. Pe tai’aty ñembopapapy oñemombe’uva’erã HTTP Content-Type moakãhápe, oiporúvo teramoĩ peteĩ marca byte ndive.
+html-parser-encoding-meta-unsupported = Je’epyre ñembopapapy tai’aty noñemoneĩriva pe kuatia HTML-pe oiporu teramoĩ ñepyrũguáva. Oñemboykéma je’pyre.
+html-parser-encoding-protocol-unsupported = Je’epyre ñembopapapy tai’aty noñemoneĩriva taperekoite mbohasapyréva. Oñemboykéma pe je’epyre.
+html-parser-encoding-meta-utf16 = Ojeporúkuri peteĩ teramoĩetéva oñemboaje hag̃ua tai mbopapapy UTF-16-ramo. Oñeikũmby pe je’epyre ha’eramoguáicha UTF-8.
+html-parser-encoding-meta-user-defined = Ojeporu peteĩ teramoĩ meta ojehechauka hag̃ua tai’aty mbopapapy x-user-defined ramo. Upéicharõ jepe, oñeikumbýma peteĩ je’epyrérõ windows-1252 ojogueraháva tai’atygua itujáva mbopapapypyréva oiko’ỹ hag̃uáicha oipotaguivoi péicha. Ko tenda ohasava’erã Unicode-pe.
+html-parser-encoding-meta-replacement = Ojeporu teramoĩ meta omombe’uséva tai’aty mbopapapy script ivaikuaáva tenda ojuasáva rehegua. Hendaguépe ojeporu mbopapapy myengoviaháva.
+html-parser-encoding-protocol-replacement = Oje’e taperekoite rupive ñembopapapy script ivaikuaáva tenda ojuasáva rehegua. Hendaguépe ojeporukuaa ñembopapapy myengoviaháva.
+html-parser-encoding-detector-reload = Pe kuatiaite tai’aty ñembopapapy noñemombe’úi gueteri, noñehesa’ỹijói rupi pe tetepy. Kóva rupi pe kuatiaite oñemyanyhẽjey. Pe tai’aty ñembopapapy oñemombe’uva’erã HTTP Content-Type moakãhápe, oiporúvo teramoĩ peteĩ marca jejaporã byte ndive.
+html-parser-encoding-detector-reload-plain = Pe kuatiaite tai’aty ñembopapapy noñemombe’úi gueteri, noñehesa’ỹijói rupi pe tetepy. Kóva rupi pe kuatiaite oñemyanyhẽjey. Pe tai’aty ñembopapapy oñemombe’uva’erã HTTP Content-Type moakãhápe, térã peteĩ marca jejaporã byte ndive.
+html-parser-encoding-error = Pe bytes jeku’e ojavy he’iháicha tai’aty ñembopapapy mombe’upyre. Pe tai’aty ñembopapapy ñemombe’u ikatu hína ndoikói.
+html-parser-encoding-error-frame = Pe byte ñemongu’e ojavy he’iháicha kuatiaite tai’aty ñembopapapy oúva kuatiaite tuichavévagui. Pe tai’aty ñembopapapy oñemombe’uva’erã HTTP Content-Type moakãhápe, oiporúvo pe teramoĩ meta térã peteĩ marca jeporurã byte ndive.
+html-parser-encoding-error-frame-plain = Pe byte ñemongu’e ojavy he’iháicha kuatiaite tai’aty ñembopapapy oúva kuatiaite tuichavévagui. Pe tai’aty ñembopapapy oñemombe’uva’erã HTTP Content-Type moakãhápe térã peteĩ marca jeporurã byte ndive.
+html-parser-encoding-speculation-fail-meta = Oñehesa’ỹijojey pe kuatiaite ñepyrũha, oĩ rehe tai’aty ndaha’éiva ASCII teramoĩ meta mboyve omombe’uséva ñembopapapy. Pe teramoĩ meta ha’e moakãha ñepyrũgua mba’eje’e’ỹre ndaha’éiva ASCII tai’aty.
+html-parser-encoding-speculation-fail-xml = Oñehesa’ỹijojey kuatiaite ñepyrũ, oĩ haguére tai’aty ndaha’éiva ASCII rehegua pe kuatiaite ojehechajeýva ojejuhu’ỹre teramoĩ meta ojeporu mboyve ñe’ẽjuajungatu XML je’epyre mokõihávaramo. Ojeporuva’erã teramoĩ meta tembiapo ñepyrũ head ñe’ẽjuajungatu XML je’epyrerãngue.
 # The audience of the following message isn't the author of the document but other people debugging browser behavior.
 html-parser-encoding-speculation-fail-2022 = Oñehesa’ỹijojey kuatia ñepyrũha ISO-2022-JP ha’ére peteĩ ñembopapapy ndojokupytýiva ASCII ndive.
 
