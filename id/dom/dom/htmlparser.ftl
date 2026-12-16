@@ -5,6 +5,26 @@
 
 ## Encoding warnings and errors
 
+html-parser-encoding-no-declaration-frame = Pengodean karakter dokumen yang dibingkai tidak dideklarasikan. Mungkin dokumen akan tampil berbeda jika dilihat tanpa dokumen yang membingkainya.
+html-parser-encoding-xml-decl = Pengodean karakter dokumen HTML dideklarasikan menggunakan sintaks deklarasi XML. Ini tidak sesuai, dan menyatakan pengodean menggunakan tag meta pada awal bagian kepala lebih efisien.
+html-parser-encoding-meta-too-late = Tag meta yang mencoba untuk mendeklarasikan deklarasi pengodean karakter ditemukan terlambat, dan pengodean tidak dapat diharapkan dari konten. Tag meta harus dipindahkan ke awal bagian utama dokumen.
+html-parser-encoding-meta-too-late-frame = Tag meta mencoba untuk mendeklarasikan deklarasi pengodean karakter ditemukan terlambat, dan pengodean dokumen induk digunakan. Tag meta harus dipindahkan ke awal bagian utama dokumen.
+html-parser-encoding-meta-after-head-in-kilobyte = Tag meta yang menyatakan pengodean karakter dokumen harus dipindahkan ke awal bagian kepala dokumen.
+html-parser-encoding-no-decl = Pengodean karakter dokumen tidak dideklarasikan, sehingga pengodean tidak dapat ditebak dari konten. Pengodean karakter harus dideklarasikan pada header HTTP Content-Type, menggunakan tag meta, atau menggunakan tanda urutan byte.
+html-parser-encoding-no-decl-plain = Pengodean karakter dokumen tidak dideklarasikan, sehingga pengodean tidak dapat ditebak dari konten. Pengodean karakter harus dideklarasikan pada header HTTP Content-Type atau menggunakan tanda urutan byte.
+html-parser-encoding-meta-unsupported = Pengodean karakter yang tidak didukung dideklarasikan dalam dokumen HTML dengan menggunakan tag meta. Deklarasi diabaikan.
+html-parser-encoding-protocol-unsupported = Pengodean karakter yang tidak didukung dideklarasikan pada tingkat protokol transfer. Deklarasi diabaikan.
+html-parser-encoding-meta-utf16 = Tag meta digunakan untuk mendeklarasikan pengodean karakter sebagai UTF-16. Hal ini telah diinterpretasikan sebagai deklarasi UTF-8.
+html-parser-encoding-meta-user-defined = Tag meta digunakan untuk mendeklarasikan pengodean karakter sebagai x-user-defined. Hal ini telah diinterpretasikan sebagai deklarasi pengodean karakter windows-1252 bukan kompatibilitas untuk huruf lawas yang dengan sengaja dienkodekan secara salah. Situs ini harus dimigrasikan untuk menggunakan Unicode.
+html-parser-encoding-meta-replacement = Tag meta digunakan untuk mendeklarasikan pengodean yang merupakan berbahaya skrip lintas situs. Pengodean pengganti digunakan.
+html-parser-encoding-protocol-replacement = Pengodean yang merupakan bahaya skrip lintas situs dinyatakan pada tingkat protokol transfer. Pengodean pengganti digunakan.
+html-parser-encoding-detector-reload = Pengodean karakter dokumen tidak dideklarasikan, dan pengkodean hanya dapat ditebak dari konten terlambat. Hal ini menyebabkan dokumen harus dimuat ulang. Pengodean karakter perlu dideklarasikan di header HTTP Content-Type, menggunakan tag meta, atau tanda urutan byte.
+html-parser-encoding-detector-reload-plain = Pengodean karakter dokumen tidak dideklarasikan, dan pengkodean hanya dapat ditebak dari konten terlambat. Hal ini menyebabkan dokumen harus dimuat ulang. Pengodean karakter perlu dideklarasikan di header HTTP Content-Type atau menggunakan tanda urutan byte.
+html-parser-encoding-error = Aliran byte salah menurut pengodean karakter yang dideklarasikan. Deklarasi pengodean karakter mungkin salah.
+html-parser-encoding-error-frame = Aliran byte salah menurut pengodean karakter yang diwariskan dari dokumen induk. Pengodean karakter harus dideklarasikan pada header HTTP Content-Type, menggunakan tag meta, atau menggunakan tanda urutan byte.
+html-parser-encoding-error-frame-plain = Aliran byte salah menurut pengodean karakter yang diwariskan dari dokumen induk. Pengodean karakter harus dideklarasikan pada header HTTP Content-Type atau menggunakan tanda urutan byte.
+html-parser-encoding-speculation-fail-meta = Awal dokumen diuraikan ulang, karena ada karakter non-ASCII sebelum tag meta yang mendeklarasikan pengodean. Meta harus menjadi anak pertama tanpa komentar non-ASCII sebelumnya.
+html-parser-encoding-speculation-fail-xml = Awal dokumen diuraikan ulang, karena ada karakter non-ASCII pada bagian dokumen yang tidak berhasil dicari untuk tag meta sebelum mundur ke sintaks deklarasi XML. Tag meta pada awal bagian kepala harus digunakan daripada sintaks deklarasi XML.
 # The audience of the following message isn't the author of the document but other people debugging browser behavior.
 html-parser-encoding-speculation-fail-2022 = Awal dokumen telah diuraikan ulang, karena ISO-2022-JP adalah pengodean yang tidak kompatibel dengan ASCII.
 
