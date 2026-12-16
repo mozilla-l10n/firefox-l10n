@@ -57,7 +57,12 @@ dom-deprecated-moz-fullscreen-change = onmozfullscreenchange 已弃用。
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror 已弃用。
 dom-deprecated-add-search-provider = AddSearchProvider 已弃用。
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure 已弃用。请改用 PointerEvent.pressure。
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource 已弃用，请改用 PointerEvent.pointerType。
+dom-deprecated-init-mouse-event = initMouseEvent() 已弃用，请改用 MouseEvent() 构造函数。
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() 已弃用，请改用 MouseEvent() 构造函数。
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() 已弃用，请改用 OffscreenCanvas.convertToBlob()。
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll 已弃用，因为其功能与 Selection API 重复。
+dom-deprecated-idb-object-store-create-index-locale = IDBObjectStore.createIndex() 的“locale”选项已弃用。
 
 ## Deprecated device sensors.
 
