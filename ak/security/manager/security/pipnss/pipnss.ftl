@@ -20,6 +20,12 @@ pipnss-fips140-slot-description = FIPS 140 Kryptografik, Safoa ne Abodin krataa 
 
 ## Certificates
 
+# Default nickname of a certificate imported without one.
+# Variables:
+#   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
+#   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
+pipnss-cert-nickname = { $commonName }'s { $caName } ID
+pipnss-p12-default-nickname = Imported Certificate
 pipnss-cert-no-email-address = (tewali ndagiriro wafunirwa na kusindikira bubaka ku mutimbagano)
 pipnss-cert-org-unknown = (Nnim)
 pipnss-cert-not-stored = (Teterekeddwa)
