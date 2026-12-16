@@ -48,8 +48,15 @@ site-permissions-name-cookie = Küpsiste salvestamine
 site-permissions-name-desktop-notification = Teavituste saatmine
 site-permissions-name-camera = Kaamera kasutamine
 site-permissions-name-microphone = Mikrofoni kasutamine
+site-permissions-name-screen = Ekraani jagamine
+site-permissions-name-install = Lisade paigaldamine
+site-permissions-name-geo = Asukoha avaldamine
+site-permissions-name-xr = Ligipääs virtuaalreaalsuse seadmetele
+site-permissions-name-shortcuts = Kiirklahvide ümbermääramine
 site-permissions-name-focus-tab-by-prompt = Sellele kaardile lülitumine
 site-permissions-name-persistent-storage = Andmete püsivalt salvestamine
 site-permissions-name-canvas = Kanvaa andmete ekstraktimine
 site-permissions-name-midi = Ligipääsemine MIDI-seadmetele
 site-permissions-name-midi-sysex = Ligipääsemine MIDI-seadmetele SysEx toega
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Rakenduste avamine
