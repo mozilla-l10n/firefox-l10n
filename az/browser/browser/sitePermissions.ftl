@@ -43,8 +43,11 @@ site-permissions-name-microphone = Mikrofondan istifadə et
 site-permissions-name-screen = Ekranı Paylaş
 site-permissions-name-install = Əlavələr Qur
 site-permissions-name-geo = Sizin Məkanınızı Öyrənsin
+site-permissions-name-shortcuts = Klaviatura qısayollarının üzərinə yaz
 site-permissions-name-focus-tab-by-prompt = Bu vərəqə keç
 site-permissions-name-persistent-storage = Məlumatı Qalıcı Yaddaşda Saxla
 site-permissions-name-canvas = Lövhə (canvas) məlumatını çıxartma
 site-permissions-name-midi = MIDI cihazları işlədə bilər
 site-permissions-name-midi-sysex = MIDI cihazlarını SysEx dəstəyi ilə işlədə bilər
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Linkləri açmaq üçün soruş
