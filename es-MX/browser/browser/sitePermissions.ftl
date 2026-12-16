@@ -17,6 +17,11 @@ site-permissions-unblock-redirect = Desbloquear redirecciones de terceros…
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Permitido
+site-permissions-state-allowed-for-session = Permitido para la sesión
+site-permissions-state-allowed-temporarily = Permitido temporalmente
+site-permissions-state-blocked-temporarily = Bloqueado temporalmente
+site-permissions-state-blocked = Bloqueado
 site-permissions-state-always-ask = Preguntar siempre
 
 ## Options to choose the state of a permission, used in the page info dialog
@@ -43,5 +48,12 @@ site-permissions-name-screen = Compartir la pantalla
 site-permissions-name-install = Instalar complementos
 site-permissions-name-xr = Acceso a dispositivos de realidad virtual
 site-permissions-name-shortcuts = Sobreponer atajos del teclado
+site-permissions-name-focus-tab-by-prompt = Cambiar a esta pestaña
+site-permissions-name-persistent-storage = Almacenar datos en almacenamiento persistente
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Conservar los datos del sitio al cerrar
+site-permissions-name-canvas = Extraer información de lienzo
+site-permissions-name-midi = Acceder a dispositivos MIDI
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Abrir aplicaciones
