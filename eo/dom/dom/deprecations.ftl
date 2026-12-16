@@ -14,6 +14,10 @@ dom-deprecated-capture-events = La uzo de captureEvents() estas kaduka. Por ĝis
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = La uzo de releaseEvents() estas kaduka. Por ĝisdatigi vian kodon, uzu la metodon removeEventListener() de DOM2. Pli da helpo ĉe { $url }
 dom-deprecated-sync-xml-http-request = Sinkrona XMLHttpRequest en la ĉefa fadeno estas kadukaĵo, pro tio ke ĝi malbonigas la sperton de la uzanto. Pli da informo ĉe { $url }
+dom-deprecated-draw-window = Uzo de la metodo drawWindow el CanvasRenderingContext2D estas kaduka. Uzu la etenditan API tabs.captureTab anstataŭe { $url }
+dom-deprecated-element-set-capture = Element.setCapture() estas kaduka. Uzu Element.setPointerCapture() anstataŭe. Pli da informo troveblas ĉe { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() estas kaduka. Uzu Element.releasePointerCapture() anstataŭe. Pli da informo troveblas ĉe { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() estas kaduka. Uzu Element.releasePointerCapture() anstataŭe. Pli da informo troveblas ĉe { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() estas kaduka. Uzu IDBObjectStore.getAll() anstataŭe.
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -24,6 +28,12 @@ dom-deprecated-mathml-mo-explicit-accent = La asigno de la atributo accent en el
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = La valoro de longo “{ $value }” de MathML estas kaduka kaj estos forigita en la estonteco.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” en elementoj MathML estas kaduka kaj estos forigita en la estonteco.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -41,14 +51,22 @@ dom-deprecated-components = La objekto Components estas kaduka. Ĝi estos balda�
 dom-deprecated-lenient-this = Ĉar la objekto «this» estas malĝusta, la difino aŭ akiro de atributo kiu havas [LenientThis] estos ignorita.
 dom-deprecated-window-controllers = window.controllers/Controllers estas kaduka. Bonvolu ne uzi ĝin por eltrovo de UA.
 dom-deprecated-import-xul-into-content = Importing XUL nodes into a content document is deprecated. This functionality may be removed soon.
+dom-deprecated-install-trigger = InstallTrigger estas kaduka kaj estos forigita estontece.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia estis anstataŭigita de navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams estas kadukaj. Uzu RTCPeerConnection.getSenders/getReceivers anstataŭe.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap estas kaduka kaj baldaŭ forigota. Anstataŭe uzu ImageBitmapRenderingContext.transferFromImageBitmap.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = La uzo de CanvasRenderingContext2D en createImageBitmap estas kaduka.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() estas kaduka.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange estas kaduka.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror estas kaduka.
 dom-deprecated-add-search-provider = AddSearchProvider estas kaduka.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure estas kaduka. Anstataŭe uzu PointerEvent.pressure.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource estas kaduka. Anstataŭe uzu PointerEvent.pointerType.
+dom-deprecated-init-mouse-event = initMouseEvent() estas kaduka. Anstataŭe uzu la konstruilon de MouseEvent().
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() estas kaduka. Anstataŭe uzu la konstruilon de MouseEvent().
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() estas kaduka. Uzu OffscreenCanvas.convertToBlob() anstataŭe.
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll estas kaduka, ĉar ĝi duobligas funkcion de la API por elektaĵoj.
+dom-deprecated-idb-object-store-create-index-locale = La elekteblo ‘locale’ por IDBObjectStore.createIndex() estas kaduka.
 
 ## Deprecated device sensors.
 
