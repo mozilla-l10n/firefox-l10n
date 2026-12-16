@@ -32,6 +32,7 @@ dom-deprecated-components = Komponentlar obyekti eskirgan. U tezda o‘chirib ta
 dom-deprecated-node-iterator-detach = NodeIterator’da detach() ni chaqirish endi ishlamaydi.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = [LenientThis] bor xossani o‘rnatish yoki olish rad qilinmoqda, chunki "ushbu" obyekt noto‘g‘ri.
+dom-deprecated-import-xul-into-content = XUL ulamlarni hujjat tarkibiga import qilish eskirgan. Ushbu xususiyat tezda o‘chirilishi mumkin.
 
 ## Deprecated device sensors.
 
