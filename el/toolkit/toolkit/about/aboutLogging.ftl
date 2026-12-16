@@ -19,6 +19,7 @@ about-logging-copy-as-url = Αντιγραφή τρεχουσών ρυθμίσε
 about-logging-url-copied = Οι ρυθμίσεις καταγραφής αντιγράφηκαν στο πρόχειρο ως προκαθορισμένο URL
 about-logging-buttons-disabled = Η καταγραφή διαμορφώθηκε μέσω μεταβλητών περιβάλλοντος, η δυναμική διαμόρφωση δεν είναι διαθέσιμη.
 about-logging-some-elements-disabled = Η καταγραφή διαμορφώθηκε μέσω URL, ορισμένες επιλογές δεν είναι διαθέσιμες
+about-logging-log-modules-required = Επιλέξτε μια προεπιλογή καταγραφής ή εισαγάγετε μονάδες καταγραφής για να ξεκινήσει η καταγραφή.
 about-logging-info = Πληροφορίες:
 about-logging-log-modules-selection = Επιλογή μονάδας καταγραφής
 about-logging-new-log-modules = Νέες μονάδες καταγραφής:

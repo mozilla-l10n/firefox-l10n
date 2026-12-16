@@ -575,6 +575,16 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Ένα παράθυρο προγράμματος περιήγησης που εμφανίζει τις καρτέλες ως μικρά εικονίδια κατά μήκος της πλευράς της οθόνης, σε μια ελαχιστοποιημένη πλαϊνή γραμμή.
+onboarding-refresh-ai-killswitch-use-body = Ενσωματωμένες μεταφράσεις, ευκολότερη οργάνωση καρτελών και πολλά άλλα.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Ενσωματωμένες μεταφράσεις, ευκολότερη οργάνωση καρτελών και πολλά άλλα.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Ενσωματωμένες μεταφράσεις, ευκολότερη οργάνωση καρτελών και πολλά άλλα.
+onboarding-refresh-ai-killswitch-block-body = Αποκρύπτει τις λειτουργίες ΤΝ και τα αναδυόμενα παράθυρα που τις προωθούν.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Αποκρύπτει τις λειτουργίες ΤΝ και τα αναδυόμενα παράθυρα που τις προωθούν.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Αποκρύπτει τις λειτουργίες ΤΝ και τα αναδυόμενα παράθυρα που τις προωθούν.
 onboarding-refresh-primary-button-save-start = Αποθήκευση και έναρξη περιήγησης
 
 ## Smart window switcher callout

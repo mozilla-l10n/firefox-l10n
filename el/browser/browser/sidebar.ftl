@@ -360,6 +360,14 @@ sidebar-bookmarks-title = Σελιδοδείκτες
 # Label for a tab group from another device that has no name.
 sidebar-syncedtabs-tab-group-unnamed =
     .label = Ομάδα χωρίς όνομα
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] Αντιγραφή συνδέσμου στην ομάδα
+           *[other] Αντιγραφή { $linkCount } συνδέσμων στην ομάδα
+        }
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.
 # Variables:
