@@ -475,3 +475,17 @@ smartwindow-tasks-panel-title = Tembiaporãita
 smartwindow-tasks-panel-new-matches = Juehegua pyahu
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Angete
+smartwindow-tasks-panel-empty-title = Sa’ive aravo eiporu ehechajey hag̃ua
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Juehegua
+smartwindow-tasks-panel-result-no-match = Ojuehegua’ỹva
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Jehechajey’ỹva
+smartwindow-tasks-panel-create = Emoheñói tembiaporã
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Emoheñói tembiaporã
+    .title = Eg̃uahẽma tembiaporã ru’ãme. Epytu’u térã embogue peteĩva emoĩve hag̃ua ambuéva.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Emoheñói tembiaporã
+smartwindow-tasks-panel-manage = Eñangareko tembiaporã
