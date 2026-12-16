@@ -27,3 +27,4 @@ site-permissions-unblock-redirect = Odblokovat přesměrování třetí strany�
 ## popup.
 
 site-permissions-name-camera = Používat kameru
+site-permissions-name-screen = Sdílet obrazovku
