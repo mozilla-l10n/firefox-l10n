@@ -7,10 +7,24 @@
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = মঞ্জুরিপ্রাপ্ত
+site-permissions-state-allowed-for-session = সেশানের জন্য অনুমোদিত
+site-permissions-state-allowed-temporarily = সাময়িকভাবে অনুমোদিত
+site-permissions-state-blocked-temporarily = সাময়িকভাবে অবরুদ্ধ করা আছে
+site-permissions-state-blocked = অবরুদ্ধ করা আছে
+site-permissions-state-always-ask = সর্বদা জিজ্ঞাসা করা হবে
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = সর্বদা জিজ্ঞাসা করা হবে
+site-permissions-option-allow =
+    .label = অনুমোদন করুন
+site-permissions-option-allow-for-session =
+    .label = সেশানের জন্য অনুমতি প্রদান করা হবে
+site-permissions-option-block =
+    .label = অবরুদ্ধ করুন
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
