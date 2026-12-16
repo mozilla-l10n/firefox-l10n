@@ -59,3 +59,6 @@ dom-fullscreen-denied-lost-window = Request for fullscreen was denied because we
 dom-fullscreen-denied-popover-open = Request for fullscreen was denied because the element is already open as a popover.
 dom-fullscreen-denied-subdocument-fullscreen = Request for fullscreen was denied because a subdocument of the document requesting fullscreen is already fullscreen.
 dom-fullscreen-denied-not-focused-tab = Request for fullscreen was denied because requesting element is not in the currently focused tab.
+dom-fullscreen-denied-permissions-policy = Request for fullscreen was denied because of Permissions Policy directives.
+dom-fullscreen-exit-window-focus = Exited fullscreen because a window was focused.
+dom-fullscreen-element-removed = Exited fullscreen because fullscreen element was removed from document.
