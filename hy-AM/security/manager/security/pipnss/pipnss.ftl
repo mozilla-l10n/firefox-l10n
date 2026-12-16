@@ -12,9 +12,20 @@ pipnss-primary-password-prompt = Մուտքագրեք Հիմնական գաղտ�
 
 pipnss-root-cert-module-name = Արմատների Ներդրված Բաղադրիչ
 pipnss-manufacturer-id = Mozilla.org
+pipnss-token-description = Generic Crypto Services
+pipnss-private-token-description = Software Security Device
+pipnss-slot-description = PSM Internal Cryptographic Services
+pipnss-private-slot-description = PSM անձնական բանալիներ
+pipnss-fips140-token-description = Software Security Device (FIPS)
+pipnss-fips140-slot-description = FIPS 140 կոդ. բանալ.-ի և Վկայագրման ծառ.
 
 ## Certificates
 
+# Default nickname of a certificate imported without one.
+# Variables:
+#   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
+#   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
+pipnss-cert-nickname = { $commonName }-ի { $caName } ID-ին
 pipnss-p12-default-nickname = Ներմուծված վկայագիր
 pipnss-cert-no-email-address = (առանձ էլ-փոստ հասցե)
 
