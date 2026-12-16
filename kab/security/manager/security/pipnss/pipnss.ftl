@@ -25,6 +25,14 @@ pipnss-fips140-slot-description = Tanfiwin tsura d yiselkinen uwgelhen agensan P
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = Asulay { $commonName }'s { $caName }
+pipnss-p12-default-nickname = Aselkin yettwakter
+pipnss-cert-no-email-address = (ulac tansa imayl)
+pipnss-cert-org-unknown = (Arussin)
+pipnss-cert-not-stored = (Ur iţuksles ara)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Aselkin-agi yebded yakan am udabu n uselken.
+pipnss-not-a-ca-cert = Wa mačči d aselkin n udabu n uselken, ihi ur izmir ara ad ittukter ɣer tebdart n iduba n uselken.
+pipnss-user-cert-ignored-no-private-key = Aselkin-agi udmawan ur yizmir ara ad yebded acku ur ɣur-k ara tasarutt tusligt tanmeɣrut i yernan makken aselkin isra.
+pipnss-user-cert-imported = Aselkin-inek udmawan yebded. Issefk aţḥerezeḍ anɣel n uselkin-agi.
