@@ -42,7 +42,16 @@ dom-deprecated-import-xul-into-content = Uvažanje vozlišč XUL v dokument z vs
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia je zamenjal navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams sta zastarela. Uporabite RTCPeerConnection.getSenders/getReceivers.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Uporaba ImageBitmapRenderingContext.transferImageBitmap je zastarela in bo kmalu odstranjena. Uporabite ImageBitmapRenderingContext.transferFromImageBitmap.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() je zastarel.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange je zastarel.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror je zastarel.
+dom-deprecated-add-search-provider = AddSearchProvider je zastarel.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure je zastarel. Uporabite PointerEvent.pressure.
 dom-deprecated-svg-deselect-all = Metoda SVGSVGElement.deselectAll je zastarela, saj podvaja funkcionalnost iz API-ja Selection.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Uporaba senzorja gibanja je zastarela.
+dom-deprecated-orientation-event = Uporaba senzorja usmerjenosti je zastarela.
+dom-deprecated-proximity-event = Uporaba senzorja bližine je zastarela.
+dom-deprecated-ambient-light-event = Uporaba senzorja svetlobe je zastarela.
