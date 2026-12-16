@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Cafodd gadwyn cyfeirio SVG <{ $tagName
 
 dom-connection-failure = Gwrthodwyd y cyswllt wrth geisio cysylltu â { $url }.
 dom-connection-interrupted = Daeth y cyswllt a { $url } i be yn annisgwyl. Mae peth data wedi ei drosglwyddo.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Gwrthodwyd cais am sgrin lawn oherwydd mae'r API Sgrin Llawn wedi ei analluogi yn newisiadau'r defnyddiwr.
