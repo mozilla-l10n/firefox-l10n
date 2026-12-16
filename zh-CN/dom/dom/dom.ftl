@@ -36,3 +36,24 @@ dom-connection-interrupted = 到 { $url } 的连接已经意外终止。可能�
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = 请求全屏已拒绝，全屏 API 已按用户首选项禁用。
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = 请求全屏已拒绝，因为元素位于文档画中画窗口中。
+dom-fullscreen-denied-hidden = 请求全屏已拒绝，该文档目前不可见。
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = 请求全屏已拒绝，因为请求元素是 <dialog> 元素。
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = 请求全屏已拒绝，至少一个文档包含的元素不是一个 iframe，或没有"allowfullscreen"属性。
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = 请求全屏已拒绝，Element.requestFullscreen() 不是从短期运行的用户生成的事件处理函数中调用。
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = 请求全屏已拒绝，因为 Element.requestFullscreen() 不是由鼠标左键触发，而是从鼠标事件处理程序内部调用。
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = 请求全屏已拒绝，请求元素不是 <svg>、<math> 或一个 HTML 元素。
+dom-fullscreen-denied-not-in-document = 请求全屏已拒绝，请求元素不再位于它的文档中。
+dom-fullscreen-denied-moved-document = 请求全屏已拒绝，请求元素已转移文档。
+dom-fullscreen-denied-lost-window = 请求全屏被拒绝，因为窗口已消失。
+dom-fullscreen-denied-popover-open = 全屏请求被拒绝，因为该元素已弹出打开。
+dom-fullscreen-denied-subdocument-fullscreen = 请求全屏已拒绝，请求全屏的文档有一个子文档已经全屏。
+dom-fullscreen-denied-not-focused-tab = 请求全屏已拒绝，请求元素不在当前有焦点的标签页中。
+dom-fullscreen-exit-window-focus = 已退出全屏，因一个窗口已获焦点。
+dom-fullscreen-element-removed = 已退出全屏，全屏元素已从文档中移除。
