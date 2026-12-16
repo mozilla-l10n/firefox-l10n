@@ -17,6 +17,11 @@ site-permissions-unblock-redirect = Desbloquear redirecionamento de terceiros…
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Permitido
+site-permissions-state-allowed-for-session = Permitido nesta sessão
+site-permissions-state-allowed-temporarily = Permitido temporariamente
+site-permissions-state-blocked-temporarily = Bloqueado temporariamente
+site-permissions-state-blocked = Bloqueado
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -27,3 +32,6 @@ site-permissions-unblock-redirect = Desbloquear redirecionamento de terceiros…
 
 site-permissions-name-camera = Usar a câmera
 site-permissions-name-microphone = Usar o microfone
+site-permissions-name-screen = Compartilhar a tela
+site-permissions-name-shortcuts = Sobrepor atalhos de teclado
+site-permissions-name-canvas = Extrair dados da tela
