@@ -41,6 +41,13 @@ site-permissions-option-autoplay-block-all =
     .label = Hang és videó blokkolása
 site-permissions-option-autoplay-allow-all =
     .label = Hang és videó engedélyezése
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Törlés bezáráskor
+site-permissions-option-persist-data-on-shutdown =
+    .label = Webhelyadatok megtartása mindig
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -54,6 +61,15 @@ site-permissions-name-screen = Képernyő megosztása
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Hangszórók kiválasztása
 site-permissions-name-install = Kiegészítők telepítése
+site-permissions-name-popup-only = Felugró ablakok megnyitása
+site-permissions-name-popup-and-framebusting = Felugró ablakok és külső átirányítások
+site-permissions-name-framebusting-only = Harmadik fél általi átirányítások
+site-permissions-name-geo = Földrajzi hely adatainak elérése
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Vágólap tartalmának olvasása
+site-permissions-name-localhost = Eszköz elérése
+site-permissions-name-local-network = Helyi hálózati eszközök elérése
 site-permissions-name-xr = Virtuális valóság eszközök elérése
 site-permissions-name-shortcuts = Gyorsbillentyűk felülbírálása
 site-permissions-name-focus-tab-by-prompt = Váltás erre a lapra
@@ -64,5 +80,8 @@ site-permissions-name-persist-data-on-shutdown = Webhelyadatok megtartása bezá
 site-permissions-name-canvas = Vászonadatok kinyerése
 site-permissions-name-midi = MIDI eszközök elérése
 site-permissions-name-midi-sysex = MIDI eszközök elérése SysEx támogatással
+site-permissions-name-serial = Soros portok elérése
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Alkalmazások megnyitása
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Rákérdezés az alkalmazáshivatkozások megnyitására
