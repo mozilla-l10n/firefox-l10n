@@ -1750,6 +1750,7 @@ onboarding-aw-finish-setup-button =
 
 trustpanel-etp-label-enabled = La protección mejorada contra el rastreo está activada
 trustpanel-etp-label-disabled = La protección mejorada contra el rastreo está desactivada
+trustpanel-etp-label-redesign = Protección mejorada contra el rastreo
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =

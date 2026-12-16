@@ -300,6 +300,9 @@ newtab-stocks-ticker-status-flat = { $name }, sin cambios, { $change }, { $price
 
 ## Strings for the Picture of the Day widget
 
+# Title shown at the top of the widget, with the source name appended.
+# "Wikimedia Commons" is a brand name and should not be translated.
+newtab-picture-header = Imagen del día · Wikimedia Commons
 # Shorter title shown at the top of the widget, without the source name.
 newtab-picture-header-main = Imagen del día
 # Attribution line shown under the title once a picture loads: an author
@@ -315,8 +318,15 @@ newtab-picture-attribution-source-link = Wikimedia Commons
 # $license (string) - the name of the license.
 newtab-picture-attribution-license =
     .aria-label = Ver licencia { $license }
+# Context menu item that opens the New Tab customization panel.
+newtab-picture-menu-manage-wallpaper = Ajustes de fondo de pantalla
 # Context menu item linking to more information about the widget.
 newtab-picture-menu-learn-more = Más información
+# Shown when there is no new picture to display yet.
+newtab-picture-check-back = Vuelve mañana para descubrir una nueva imagen
+# Screen-reader text alternative for the picture; fallback used when the source
+# provides no localized description.
+newtab-picture-image-alt = Imagen del día de Wikimedia Commons
 
 ## Strings for the Search widget
 
@@ -1090,6 +1100,12 @@ newtab-widget-menu-move-left = Izquierda
 # Submenu item under "Move"; moves the widget one position to the right.
 # RTL locales should translate this as "Left".
 newtab-widget-menu-move-right = Derecha
+# Submenu item under "Move"; pins the widget to Home, the New Tab space the
+# page opens on.
+newtab-widget-menu-move-to-home = Inicio
+# Submenu item under "Move"; moves the widget from Home back to the Widgets
+# space, the New Tab space that holds every widget not pinned to Home.
+newtab-widget-menu-move-to-widgets = Widgets
 newtab-widget-size-small = Pequeño
 newtab-widget-size-medium = Mediano
 newtab-widget-size-large = Grande
@@ -1523,6 +1539,9 @@ newtab-clock-widget-edit-clock-form =
 # It means "results of the search", not "search within the results".
 newtab-clock-widget-search-results =
     .aria-label = Resultados de búsqueda
+# Fallback row in the search results that lets the user add a city that is
+# not in the list. $city (String) is the text the user has typed.
+newtab-clock-widget-add-custom = Agregar “{ $city }” como reloj personalizado
 # Text field for the display name of a user-added custom clock.
 newtab-clock-widget-custom-city-input =
     .aria-label = Nombre de la ciudad

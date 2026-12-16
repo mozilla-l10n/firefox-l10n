@@ -406,6 +406,9 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Encuentra tus gru
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = Vuelve a abrir tus grupos de pestañas desde el menú «Listar todas las pestañas» en cualquier momento.
 tab-groups-onboarding-dismiss = Aceptar
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
+tab-groups-onboarding-auto-saved-title = Los grupos de pestañas se guardan automáticamente. Encuéntralos aquí.
 
 ## Multi Profiles feature onboarding messages
 
@@ -571,7 +574,7 @@ smartwindow-sidebar-auto-open-callout-body = Podrás abrirlo cuando lo necesites
 smartwindow-sidebar-auto-open-callout-accept = Sí, mantener cerrado
 smartwindow-sidebar-auto-open-callout-dismiss = No, gracias
 smartwindow-sidebar-auto-open-callout-accepted-title = El asistente permanecerá cerrado
-smartwindow-sidebar-auto-open-callout-accepted-subtitle = Usa la opción “Preguntar“ para abrirlo desde cualquier página. Puedes cambiar esta preferencia en <a data-l10n-name="settings">Ajustes</a>.
+smartwindow-sidebar-auto-open-callout-accepted-subtitle = Usa la opción “Preguntar” para abrirlo desde cualquier página. Puedes cambiar esta preferencia en <a data-l10n-name="settings">Ajustes</a>.
 smartwindow-sidebar-auto-open-callout-rejected-title = Entendido
 smartwindow-sidebar-auto-open-callout-rejected-subtitle = Si cambias de opinión, puedes cambiar la configuración predeterminada en <a data-l10n-name="settings">Ajustes</a>.
 
