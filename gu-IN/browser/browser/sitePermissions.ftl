@@ -36,3 +36,5 @@ site-permissions-name-geo = તમારાં સ્થાનમાં પ્�
 site-permissions-name-shortcuts = કીબોર્ડ શૉર્ટકટને ઑવરરાઇડ કરો
 site-permissions-name-focus-tab-by-prompt = આ ટૅબ પર બદલો
 site-permissions-name-persistent-storage = સ્થાયી સંગ્રહમાં ડેટા સંગ્રહ કરો
+site-permissions-name-canvas = કેનવાસ ડેટાને બહાર કાઢો
+site-permissions-name-midi = MIDI ઉપકરણોને ઍક્સેસ કરો
