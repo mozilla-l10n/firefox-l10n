@@ -16,6 +16,11 @@ site-permissions-unblock-redirect = Buka blokir pengalihan pihak ketiga…
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Diizinkan
+site-permissions-state-allowed-for-session = Sesi Diizinkan
+site-permissions-state-allowed-temporarily = Diizinkan sementara
+site-permissions-state-blocked-temporarily = Diblokir Sementara
+site-permissions-state-blocked = Diblokir
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
