@@ -17,12 +17,34 @@ site-permissions-unblock-redirect = …ਤੀਜੀ-ਧਿਰ ਰੀ-ਡਾਇ�
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = ਇਜਾਜ਼ਤ ਦਿੱਤੀ
+site-permissions-state-allowed-for-session = ਸ਼ੈਸ਼ਨ ਲਈ ਇਜਾਜ਼ਤ ਦਿੱਤੀ
+site-permissions-state-allowed-temporarily = ਆਰਜ਼ੀ ਤੌਰ 'ਤੇ ਇਜਾਜ਼ਤ ਦਿੱਤੀ
+site-permissions-state-blocked-temporarily = ਆਰਜ਼ੀ ਤੌਰ 'ਤੇ ਪਾਬੰਦੀ ਲਗਾਈ
+site-permissions-state-blocked = ਪਾਬੰਦੀ ਲਗਾਈ
+site-permissions-state-always-ask = ਹਮੇਸ਼ਾਂ ਪੁੱਛੋ
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = ਹਮੇਸ਼ਾਂ ਪੁੱਛੋ
+site-permissions-option-allow =
+    .label = ਇਜ਼ਾਜ਼ਤ ਦਿਓ
+site-permissions-option-allow-for-session =
+    .label = ਸ਼ੈਸ਼ਨ ਲਈ ਇਜਾਜ਼ਤ ਦਿਓ
+site-permissions-option-block =
+    .label = ਪਾਬੰਦੀ ਲਗਾਓ
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
 site-permissions-name-cookie = ਕੂਕੀਜ਼ ਨੂੰ ਸੈੱਟ ਕਰੋ
+site-permissions-name-shortcuts = ਕੀਬੋਰਡ ਸ਼ਾਰਟਕੱਟਾਂ ਨੂੰ ਅਣਡਿੱਠਾ ਕਰੋ
+site-permissions-name-focus-tab-by-prompt = ਇਸ ਟੈਬ ਲਈ ਬਦਲੋ
+site-permissions-name-persistent-storage = ਸਥਿਰ ਸਟੋਰੇਜ਼ ਵਿੱਚ ਡਾਟਾ ਸਟੋਰ ਕਰੋ
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = ਬੰਦ ਕਰਨ ਦੌਰਾਨ ਸਾਈਟ ਡਾਟੇ ਨੂੰ ਰੱਖੋ
+site-permissions-name-canvas = ਕੈਨਵਸ ਡਾਟਾ ਕੱਢੋ
+site-permissions-name-midi = MIDI ਡਿਵਾਈਸਾਂ ਲਈ ਪਹੁੰਚ
