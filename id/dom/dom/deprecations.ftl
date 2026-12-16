@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Penggunaan captureEvents() sudah usang. Untuk me
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Penggunaan releaseEvents() sudah usangi. Untuk memperbaiki kode program Anda, gunakan metode DOM 2 removeEventListener(). Untuk bantuan kunjungi { $url }
+dom-deprecated-sync-xml-http-request = XMLHttpRequest sinkron pada utas utama sudah usang karena efeknya yang merugikan pada pengalaman pengguna akhir. Untuk bantuan lebih lanjut { $url }
 dom-deprecated-draw-window = Penggunaan metode drawWindow dari CanvasRenderingContext2D sudah usang. Gunakan API ekstensi tab.captureTab sebagai gantinya { $url }
 dom-deprecated-element-set-capture = Element.setCapture() sudah usang. Gunakan Element.setPointerCapture() saja. Untuk bantuan lebih lanjut, { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() sudah usang. Gunakan Element.releasePointerCapture() saja. Untuk bantuan lebih lanjut, { $url }
@@ -22,9 +23,21 @@ dom-deprecated-document-release-capture = Document.releaseCapture() sudah usang.
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
 dom-deprecated-mathml-mo-explicit-accent = Menyetel atribut aksen pada elemen mo sudah usang. Gunakan atribut “{ $attribute }” pada “{ $element }” sebagai pengganti.
+# Variables:
+#   $element (String) - Name of the MathML element: “mover” or “munderover”.
+dom-deprecated-mathml-mover-non-explicit-accent = Menyimpulkan properti aksen dari operator inti sudah usang. Pertimbangkan untuk menambahkan atribut aksen eksplisit ke “{ $element }”.
+# Variables:
+#   $element (String) - Name of the MathML element: “munder” or “munderover”.
+dom-deprecated-mathml-munder-non-explicit-accentunder = Menyimpulkan properti accentunder dari operator inti sudah usang. Pertimbangkan untuk menambahkan atribut aksen di bawah eksplisit ke “{ $element }”.
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = Nilai panjang MathML “{ $value }” sudah usang dan akan dihapus di masa mendatang.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” pada elemen MathML sudah usang dan akan dihapus di masa mendatang.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -54,10 +67,16 @@ dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Penggunaan Canv
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() telah usang.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange telah usang.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror telah usang.
+dom-deprecated-window-full-screen = Atribut Window.fullScreen sudah usang dan akan dihapus di masa mendatang.
 dom-deprecated-add-search-provider = AddSearchProvider dibantah.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure sudah usang. Gunakan PointerEvent.pressure.
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource usang. Gunakan PointerEvent.pointerType sebagai gantinya.
+dom-deprecated-init-mouse-event = initMouseEvent() sudah usang. Gunakan konstruktor MouseEvent() sebagai gantinya.
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() sudah usang. Gunakan konstruktor MouseEvent() sebagai gantinya.
+dom-deprecated-form-submission-untrusted-event = Pengiriman formulir melalui event pengiriman tidak tepercaya sudah usang dan tidak akan didukung di masa mendatang.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() sudah usang. Gunakan OffscreenCanvas.convertToBlob() saja.
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll tidak lagi digunakan karena fungsinya telah digantikan oleh Selection API.
+dom-deprecated-idb-object-store-create-index-locale = Opsi 'locale' untuk IDBObjectStore.createIndex() usang.
 
 ## Deprecated device sensors.
 
