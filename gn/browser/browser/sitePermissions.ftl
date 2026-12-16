@@ -37,3 +37,4 @@ site-permissions-option-block =
 ## popup.
 
 site-permissions-name-cookie = Kookie jeguereko
+site-permissions-name-desktop-notification = Emondo marandu’ikuéra
