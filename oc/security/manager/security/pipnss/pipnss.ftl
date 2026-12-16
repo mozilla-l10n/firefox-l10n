@@ -5,6 +5,7 @@
 
 ## Password prompts
 
+pipnss-primary-password-prompt = Mercés de picar lo senhal màger.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
