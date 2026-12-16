@@ -15,6 +15,7 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = නිදොස්කරණයෙහි මූලාශ්‍රය බලන්න → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
