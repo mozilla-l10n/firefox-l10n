@@ -36,6 +36,7 @@ site-permissions-name-microphone = মাইক্রোফোন ব্যব�
 site-permissions-name-screen = স্ক্রিন শেয়ার
 site-permissions-name-install = অ্যাড-অন ইনস্টল
 site-permissions-name-geo = আপনার অবস্থান উপলব্ধি
+site-permissions-name-shortcuts = ওভাররাইড কীবোর্ড শর্টকাট
 site-permissions-name-focus-tab-by-prompt = এই ট্যাবে সুইচ করুন
 site-permissions-name-persistent-storage = পার্সিস্টেন্ট স্টোরেজে ডাটা স্টোর করুন
 site-permissions-name-canvas = ক্যানভাস ডাটা এক্সট্র্যাক্ট করুন
