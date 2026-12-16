@@ -27,3 +27,4 @@ site-permissions-unblock-redirect = Avblockera omdirigering från tredje part…
 
 site-permissions-name-camera = Använda kameran
 site-permissions-name-microphone = Använda mikrofonen
+site-permissions-name-screen = Dela skärmen
