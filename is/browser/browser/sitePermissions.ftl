@@ -46,11 +46,21 @@ site-permissions-option-autoplay-allow-all =
 ## popup.
 
 site-permissions-name-autoplay = Sjálfvirk spilun
+site-permissions-name-cookie = Setja vefkökur
 site-permissions-name-desktop-notification = Senda tilkynningar
 site-permissions-name-camera = Nota myndavél
 site-permissions-name-microphone = Nota hljóðnema
 site-permissions-name-screen = Deila skjánum
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Veldu hátalara
+site-permissions-name-install = Setja inn viðbót
+site-permissions-name-geo = Fá aðgang að staðsetningu
+site-permissions-name-xr = Fá aðgang að sýndarveruleikatækjum
 site-permissions-name-shortcuts = Hunsa flýtilykla lyklaborðs
 site-permissions-name-focus-tab-by-prompt = Skipta yfir í flipa
 site-permissions-name-persistent-storage = Geyma gögn í varanlegri gagnageymslu
 site-permissions-name-canvas = Ná í gluggagögn
+site-permissions-name-midi = Tengjast við MIDI-tæki
+site-permissions-name-midi-sysex = Tengjast við MIDI-tæki með SysEx stuðningi
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Opna forrit
