@@ -32,6 +32,10 @@ dom-deprecated-components = L'objecte Components està en desús. Prompte s'elim
 dom-deprecated-node-iterator-detach = Cridar detach() en un NodeIterator ja no té cap efecte.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = S'ignora l'obtenció o l'assignació de la propietat que té [LenientThis] perquè l'objecte «this» és incorrecte.
+dom-deprecated-window-controllers = window.controllers/Controllers està en desús. No l'utilitzeu per a la detecció de l'agent d'usuari (UA).
+dom-deprecated-import-xul-into-content = La importació de nodes XUL en un document de contingut està en desús. Esta funcionalitat s'eliminarà prompte.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia s'ha reemplaçat per navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams estan en desús. Utilitzeu RTCPeerConnection.getSenders/getReceivers.
 
 ## Deprecated device sensors.
 
