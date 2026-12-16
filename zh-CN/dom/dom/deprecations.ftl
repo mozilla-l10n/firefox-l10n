@@ -40,6 +40,8 @@ dom-deprecated-components = Components 对象已弃用，它很快就会被移�
 dom-deprecated-node-iterator-detach = 在 NodeIterator 调用 detach() 不再有效。
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = 忽略了对含 [LenientThis] 的属性进行获取或设置，因为“this”对象不正确。
+dom-deprecated-window-controllers = window.controllers/Controllers 已弃用。不要用它进行 UA 检测。
+dom-deprecated-import-xul-into-content = 导入 XUL 节点到一个内容文档的方式已弃用。此功能可能在不久后被移除。
 
 ## Deprecated device sensors.
 
