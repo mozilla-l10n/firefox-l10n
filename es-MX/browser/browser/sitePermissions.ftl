@@ -25,4 +25,6 @@ site-permissions-unblock-redirect = Desbloquear redirecciones de terceros…
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-camera = Usar la cámara
+site-permissions-name-microphone = Usar el micrófono
 site-permissions-name-install = Instalar complementos
