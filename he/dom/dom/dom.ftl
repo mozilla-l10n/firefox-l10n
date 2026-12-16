@@ -42,3 +42,5 @@ dom-fullscreen-denied-moved-document = הבקשה למסך מלא נדחתה כ�
 dom-fullscreen-denied-lost-window = הבקשה למסך מלא נדחתה כיוון שכבר אין לנו חלון.
 dom-fullscreen-denied-subdocument-fullscreen = הבקשה למסך מלא נדחתה כיוון שתת־מסמך של המסמך שמבקש מסך מלא כבר מוצג במסך מלא.
 dom-fullscreen-denied-not-focused-tab = הבקשה למסך מלא נדחתה כיוון שהרכיב שמבקש אינו בלשונית שכרגע המיקוד עליה.
+dom-fullscreen-denied-permissions-policy = הבקשה למסך מלא נדחתה עקב ההנחיות שב־Permissions Policy.
+dom-fullscreen-element-removed = בוצעה יציאה ממצב מסך מלא כיוון שרכיב המסך המלא הוסר מהמסמך.
