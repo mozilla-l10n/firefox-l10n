@@ -30,6 +30,9 @@ site-permissions-option-block =
 ## popup.
 
 site-permissions-name-cookie = કુકી સુયોજિત કરો
+site-permissions-name-desktop-notification = સૂચનાઓ મોકલો
+site-permissions-name-camera = કૅમેરા વાપરો
+site-permissions-name-microphone = માઇક્રોફોન વાપરો
 site-permissions-name-screen = સ્ક્રીન વહેંચો
 site-permissions-name-install = ઍડ-ઓન સ્થાપિત કરો
 site-permissions-name-geo = તમારાં સ્થાનમાં પ્રવેશો
