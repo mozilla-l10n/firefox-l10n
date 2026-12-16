@@ -31,3 +31,27 @@ dom-svg-reference-chain-length-exceeded = Ina chadaina da referenza SVG <{ $tagN
 
 dom-connection-failure = Cun empruvar da contactar { $url } è la connexiun vegnida refusada.
 dom-connection-interrupted = La connexiun cun { $url } è vegnida interrutta nunspetgadamain. Ina part da las datas è eventualmain vegnida transferida.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = La dumonda per in maletg entir è vegnida refusada perquai che l'API per maletg entir è deactivà en las preferenzas da l'utilisader.
+dom-fullscreen-denied-hidden = La dumonda per in maletg entir è vegnida refusada perquai ch'il document n'è betg pli visibel.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = La dumonda per in maletg entir è vegnida refusada perquai che l'element che ha dumandà è in element <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = La dumonda per in maletg entir è vegnida refusada perquai che almain in dals elements che cuntegnan il document n'è betg in iframe u na cuntegna betg l'attribut «allowfullscreen».
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = La dumonda per in maletg entir è vegnida refusada perquai che Element.requestFullscreen() n'è betg vegnì dumandà entaifer in gestiunari d'eveniments generà da l'utilisader.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = La dumonda per in maletg entir è vegnida refusada perquai che Element.requestFullscreen() è vegnì dumandà entaifer in gestiunari d'eveniments da la mieur senza esser incità da la tasta sanestra da la mieur.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = La dumonda da maletg entir è vegnida refusada perquai che l'element che dumonda n'è betg in element <svg>, <math> u HTML.
+dom-fullscreen-denied-not-in-document = La dumonda per in maletg entir è vegnida refusada perquai che l'element che ha dumandà n'è betg pli en ses document.
+dom-fullscreen-denied-moved-document = La dumonda per in maletg entir è vegnida refusada perquai che l'element che ha dumandà ha midà document.
+dom-fullscreen-denied-lost-window = La dumonda per in maletg entir è vegnida refusada perquai ch'i na dat nagina fanestra pli.
+dom-fullscreen-denied-popover-open = La dumonda da midar a maletg entir è vegnida refusada perquai che l'element è gia avert sco popover.
+dom-fullscreen-denied-subdocument-fullscreen = La dumonda per in maletg entir è vegnida refusada perquai ch'in subdocument dal document che dumonda in maletg entir è gia en il modus da maletg entir.
+dom-fullscreen-denied-not-focused-tab = La dumonda per in maletg entir è vegnida refusada perquai che l'element che ha dumandà n'è betg en il tab focussà.
+dom-fullscreen-exit-window-focus = Sortì dal modus da maletg entir perquai ch'ina fanestra è vegnida fucussada.
+dom-fullscreen-element-removed = Sortì dal modus da maletg entir perquai che l'element da maletg entir è vegnì allontanà dal document.
