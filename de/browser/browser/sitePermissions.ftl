@@ -49,6 +49,8 @@ site-permissions-name-desktop-notification = Benachrichtigungen senden
 site-permissions-name-camera = Kamera verwenden
 site-permissions-name-microphone = Mikrofon verwenden
 site-permissions-name-screen = Auf Bildschirm zugreifen
+site-permissions-name-xr = Auf VR-Geräte zugreifen (Virtuelle Realität)
+site-permissions-name-shortcuts = Tastenkombinationen überschreiben
 site-permissions-name-focus-tab-by-prompt = Zu diesem Tab wechseln
 site-permissions-name-persistent-storage = Daten im dauerhaften Speicher speichern
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
