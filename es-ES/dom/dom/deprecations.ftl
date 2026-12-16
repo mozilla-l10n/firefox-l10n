@@ -46,6 +46,7 @@ dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribut
 
 ## Deprecated web APIs.
 
+dom-deprecated-install-trigger = InstallTrigger está obsoleto y será eliminado en el futuro.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap es obsoleto y se eliminará pronto. Utilice ImageBitmapRenderingContext.transferFromImageBitmap en su lugar.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = El uso de CanvasRenderingContext2D en createImageBitmap está obsoleto.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() está obsoleto.
