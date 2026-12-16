@@ -48,6 +48,7 @@ site-permissions-option-autoplay-allow-all =
 
 site-permissions-name-autoplay = Automaticky přehrávat média
 site-permissions-name-cookie = Ukládat cookies
+site-permissions-name-desktop-notification = Zasílat oznámení
 site-permissions-name-camera = Používat kameru
 site-permissions-name-microphone = Používat mikrofon
 site-permissions-name-screen = Sdílet obrazovku
