@@ -42,6 +42,7 @@ site-permissions-option-block =
 site-permissions-name-camera = Usar la cámara
 site-permissions-name-microphone = Usar el micrófono
 site-permissions-name-screen = Compartir esta pantalla
+site-permissions-name-shortcuts = Anular los atajos de teclado
 site-permissions-name-focus-tab-by-prompt = Cambiar a esta pestaña
 site-permissions-name-persistent-storage = Guardar datos en almacenamiento persistente
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
