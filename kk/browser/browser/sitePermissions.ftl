@@ -41,6 +41,13 @@ site-permissions-option-autoplay-block-all =
     .label = Аудио мен видеоны блоктау
 site-permissions-option-autoplay-allow-all =
     .label = Аудио мен видеоны рұқсат ету
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Жабылған кезде тазарту
+site-permissions-option-persist-data-on-shutdown =
+    .label = Сайт деректерін әрқашан сақтау
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -54,6 +61,15 @@ site-permissions-name-screen = Экранмен бөлісу
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Динамиктерді таңдау
 site-permissions-name-install = Қосымшаларды орнату
+site-permissions-name-popup-only = Қалқымалы терезелерді ашу
+site-permissions-name-popup-and-framebusting = Қалқымалы терезелер және үшінші тарап қайта бағыттаулары
+site-permissions-name-framebusting-only = Үшінші тарап қайта бағыттаулары
+site-permissions-name-geo = Орналасуыңызды анықтау
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Алмасу буферін оқу
+site-permissions-name-localhost = Бұл құрылғыға қол жеткізу
+site-permissions-name-local-network = Жергілікті желі құрылғыларына қол жеткізу
 site-permissions-name-xr = Виртуалды шынайылық құрылғыларына қатынау
 site-permissions-name-shortcuts = Пернетақта жарлықтарын үстінен басу
 site-permissions-name-focus-tab-by-prompt = Бұл бетке ауысу
@@ -64,5 +80,8 @@ site-permissions-name-persist-data-on-shutdown = Жабу кезінде сай�
 site-permissions-name-canvas = Canvas деректерін тарқату
 site-permissions-name-midi = MIDI құрылғыларына қатынау
 site-permissions-name-midi-sysex = SysEx қолдауы бар MIDI құрылғыларына қатынау
+site-permissions-name-serial = Тізбекті порттарға қол жеткізу
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Қолданбаларды ашу
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Қолданба сілтемелерін ашуды сұрау
