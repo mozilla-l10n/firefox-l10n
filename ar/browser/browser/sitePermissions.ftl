@@ -23,10 +23,19 @@ site-permissions-unblock-redirect = إلغِ حظر إعادة التوجيه م
 
 site-permissions-state-blocked-temporarily = محجوب مؤقتًا
 site-permissions-state-blocked = محجوب
+site-permissions-state-always-ask = اسأل دائمًا
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = اسأل دائمًا
+site-permissions-option-allow =
+    .label = اسمح
+site-permissions-option-allow-for-session =
+    .label = اسمح لهذه الجلسة
+site-permissions-option-block =
+    .label = احجب
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -34,6 +43,7 @@ site-permissions-state-blocked = محجوب
 site-permissions-name-camera = استخدام الكمرة
 site-permissions-name-microphone = استخدام الميكروفون
 site-permissions-name-screen = شارك الشاشة
+site-permissions-name-shortcuts = تخطي اختصارات لوحة المفاتيح
 site-permissions-name-focus-tab-by-prompt = الانتقال لهذا اللسان
 site-permissions-name-persistent-storage = حفظ البيانات في مساحة تخزين دائمة
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
