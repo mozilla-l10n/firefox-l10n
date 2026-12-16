@@ -573,6 +573,75 @@ smartwindow-tasks-pause-button = Pauzearje
 smartwindow-tasks-resume-button = Ferfetsje
 smartwindow-tasks-check-now-button =
     .label = No kontrolearje
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Foar my skriuwe
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Oanmeitsje…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Opnij probearje
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = In taak oanmeitsje
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Fereaske
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Taken
+smartwindow-tasks-page-create-button = Taak oanmeitsje
+smartwindow-tasks-page-unavailable-message = Mear ynfo <a data-l10n-name="smart-window-link">oer { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-empty-title = Hâld yn ’e gaten wat telt
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Aktyf
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Pauzearre
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } fan { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Noch { $count } toane
+       *[other] Noch { $count } toane
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Minder toane
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Fier in namme foar dizze taak yn
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Fier yn wêrop jo lette wolle.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Fier in jildige URL yn.
+smartwindow-tasks-form-error-duplicate-url = Dizze URL is al tafoege.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Foegje op syn minst ien side ta om te folgjen.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Kin gjin suggestje skriuwe. Probearje it opnij.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Taakdetails toane
+smartwindow-tasks-form-add-page =
+    .aria-label = Side tafoegje
 
 ## Task Alert Display - Strings used when displaying task alert details
 
@@ -581,7 +650,65 @@ smartwindow-tasks-details-pages = Te folgjen siden
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = My warskôgje wannear
 
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Deistich kontrolearje om { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Elke snein kontrolearje om { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Elke moandei kontrolearje om { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Elke tiisdei kontrolearje om { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Elke woansdei kontrolearje om { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Elke tongersdei kontrolearje om { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Elke freed kontrolearje om { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Elke sneon kontrolearje om { DATETIME($time, timeStyle: "short") }
+
 ## Status chip shown on a task
 
 smartwindow-tasks-status-active = Aktyf
 smartwindow-tasks-status-paused = Pauzearre
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# Fallback name used for $monitorName when the watched page has no title.
+smartwindow-tasks-chat-default-name = Side folgje
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Dit taak fuortsmite?
+smartwindow-tasks-delete-dialog-confirm-button = Fuortsmite
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Oerienkomst
+    .title = Oerienkomst
+smartwindow-tasks-last-result-no-match = Gjin oerienkomst
+    .title = Gjin oerienkomst
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Koe net kontrolearje
+    .title = Koe net kontrolearje
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Oerienkomst
+smartwindow-tasks-history-no-match = Gjin oerienkomst
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Koe net kontrolearje
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Taken
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = folgje
+smartbar-command-watch-description = Untfang in melding as siden wizigje
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Ynkoarten folgje mear soarten taken

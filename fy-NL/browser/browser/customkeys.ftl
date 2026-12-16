@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Dizze toets is al tawiisd oan { $conflict }. Wolle
 customkeys-reset-all-confirm = Binne jo wis dat jo alle fluchtoetsen weromsette wolle nei de standertynstellingen?
 customkeys-file-duplicate-tab = Ljepblêd duplisearje
 customkeys-file-copy-tab-url = Ljepblêd-URL kopiearje
+customkeys-file-unload-tab = Ljepblêd losse
 customkeys-file-focus-search = Fokus op de sykbalke
 customkeys-history-reopen-tab = Lêst sletten ljepblêd opnij iepenje
 customkeys-history-reopen-window = Lêst sletten finster opnij iepenje

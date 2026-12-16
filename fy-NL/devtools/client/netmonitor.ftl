@@ -57,6 +57,15 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = { $method } gegevens kopiearje
     .accesskey = g
+network-request-list-copy-data-as-text =
+    .label = As tekst kopiearje
+    .accesskey = t
+network-request-list-copy-data-as-b64 =
+    .label = As Base64 kopiearje
+    .accesskey = A
+network-request-list-copy-data-as-hex =
+    .label = As HEX kopiearje
+    .accesskey = H
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =

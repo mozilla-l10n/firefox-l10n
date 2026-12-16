@@ -577,3 +577,42 @@ smartwindow-tasks-page-unavailable-title = Tembiaporãita { -smart-window-brand-
 
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-tasks-chat-canceled = Jehejapyre. ¿Oĩpa mba’e ikatuha roipytyvõ?
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = ¿Embogue ko tembiaporã?
+smartwindow-tasks-delete-dialog-confirm-button = Mboguete
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Juehegua
+    .title = Juehegua
+smartwindow-tasks-last-result-no-match = Ojuehegua’ỹva
+    .title = Ojuehegua’ỹva
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Jehechajey’ỹva
+    .title = Jehechajey’ỹva
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Juehegua
+smartwindow-tasks-history-no-match = Ojuehegua’ỹva
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Jehechajey’ỹva
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Tembiaporã
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = hecha
+smartbar-command-watch-description = Eñemomarandu iñambuévo kuatiarogue
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Pya’e oñemoĩĩvéta tembiaporãnguéra

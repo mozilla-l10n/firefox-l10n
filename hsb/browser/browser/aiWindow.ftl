@@ -431,6 +431,15 @@ ai-smart-form-fill-autocomplete-open-tabs = Wočińće strony, kotrež so na tut
 ai-smart-form-fill-close-review-button =
     .label = Začinić
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } žórło
+        [two] { $count } žórle
+        [few] { $count } žórła
+       *[other] { $count } žórłow
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -443,6 +452,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Žórła wobdźěłać
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Žórła wobdźěłać
+ai-smart-form-fill-saved-addresses-heading = Składowane adresy
 ai-smart-form-fill-suggested-tabs-heading = Namjetowane rajtarki
 ai-smart-form-fill-other-tabs-heading = Druhe rajtarki
 # Variables:
@@ -491,3 +501,16 @@ ai-smart-form-fill-error-heading = Namjety njejsu so přidali
 ai-smart-form-fill-error-description = Něšto je so nimokuliło. Spytajće hišće raz, wubjerće formularowe polo a potom Ze žórłow zapisać.
 ai-smart-form-fill-try-again-button =
     .label = Hišće raz spytać
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Nadawki
+    .tooltiptext = Nadawki
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Nadawki
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nowe wotpowědniki
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Najnowši
