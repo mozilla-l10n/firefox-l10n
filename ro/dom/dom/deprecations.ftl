@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Folosirea captureEvents() este perimată. Pentru
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Folosirea releaseEvents() este perimată. Pentru actualizarea codului, folosește metoda removeEventListener() DOM 2. Pentru asistență suplimentară { $url }
+dom-deprecated-sync-xml-http-request = HTMLHttpReqest sincron pe firul de execuție principal este perimat din cauza efectelor negative asupra experienței utilizatorului final. Pentru mai multe detalii, intră pe { $url }
 dom-deprecated-draw-window = Folosirea metodei drawWindow din CanvasRenderingContext2D este perimată. Folosește în schimb API de extensii tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Element.setCapture() este perimat. Folosește în schimb Element.setPointerCapture(). Pentru mai mult ajutor, intră pe { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() este perimat. Folosește în schimb Element.releasePointerCapture(). Pentru mai mult ajutor, intră pe { $url }
