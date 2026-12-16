@@ -30,6 +30,12 @@ site-permissions-state-always-ask = Uvijek pitaj
 
 site-permissions-option-always-ask =
     .label = Uvijek pitaj
+site-permissions-option-allow =
+    .label = Dozvoli
+site-permissions-option-allow-for-session =
+    .label = Dozvoli za ovu sesiju
+site-permissions-option-block =
+    .label = Blokiraj
 site-permissions-option-autoplay-block-audio =
     .label = Blokiraj zvuk
 site-permissions-option-autoplay-block-all =
@@ -46,6 +52,15 @@ site-permissions-name-desktop-notification = Šalji obavijesti
 site-permissions-name-camera = Koristi kameru
 site-permissions-name-microphone = Koristi mikrofon
 site-permissions-name-screen = Dijeljenje ekrana
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Odaberi zvučnike
+site-permissions-name-install = Instaliraj dodatke
+site-permissions-name-geo = Pristupi tvom mjestu
 site-permissions-name-xr = Pristup uređajima virtualne stvarnosti
+site-permissions-name-focus-tab-by-prompt = Prijeđi na ovu karticu
+site-permissions-name-persistent-storage = Spremi podatke u trajnom spremištu
+site-permissions-name-canvas = Izdvoji podatke platna
 site-permissions-name-midi = Pristupite MIDI uređajima
 site-permissions-name-midi-sysex = Pristupite MIDI uređajima sa SysEx podrškom
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Otvori programe
