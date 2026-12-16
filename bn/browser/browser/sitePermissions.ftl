@@ -56,3 +56,5 @@ site-permissions-name-persistent-storage = পার্সিস্টেন্�
 site-permissions-name-canvas = ক্যানভাস ডাটা এক্সট্র্যাক্ট করুন
 site-permissions-name-midi = MIDI ডিভাইসে প্রবেশ করুন
 site-permissions-name-midi-sysex = MIDI ডিভাইসে SysEx সার্পোট সহ প্রবেশ করুন
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = অ্যাপ্লিকেশন খুলুন
