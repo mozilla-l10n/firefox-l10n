@@ -28,8 +28,12 @@ dom-deprecated-release-events = releaseEvents() ನ ಬಳಕೆಯು ಅಸಮ
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = ಘಟಕಗಳ ವಸ್ತು ಬಳಕೆಯಲ್ಲಿಲ್ಲ. ಇದನ್ನು ಆದಷ್ಟು ಬೇಗ ತೆಗೆದು ಹಾಕಲಾಗುವುದು.
+dom-deprecated-node-iterator-detach = NodeIterator ನ ಮೇಲೆ detach() ಕರೆಯುವುದು ಯಾವುದೇ ಪರಿಣಾಮ ಬೀರುವುದಿಲ್ಲ.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = [LenientThis] ಇರುವ ಗೆಟ್ ಮತ್ತು ಸೆಟ್ ಗುಣಗಳನ್ನು ಕಡೆಗಣಿಸಲಾಗುತ್ತಿದೆ ಏಕೆಂದರೆ "ಥಿಸ್" ವಸ್ತು ತಪ್ಪಾಗಿದೆ.
+dom-deprecated-navigator-get-user-media = navigator.mediaDevices.getUserMedia ವು navigator.mozGetUserMedia ಅನ್ನು ಬದಲಾಯಿಸಿದೆ
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams ಗಳನ್ನು ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಬದಲಿಗೆ RTCPeerConnection.getSenders/getReceivers ಬಳಸಿ.
 
 ## Deprecated device sensors.
 
