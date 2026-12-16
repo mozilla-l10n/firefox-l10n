@@ -55,3 +55,6 @@ site-permissions-name-focus-tab-by-prompt = ຍ້າຍໄປຫາແທັບ
 site-permissions-name-persistent-storage = ຈັດເກັບຂໍ້ມູນໃນບ່ອນເກັບຂໍ້ມູນຖາວອນ
 site-permissions-name-canvas = ສົ່ງອອກຂໍ້ມູນ Canvas
 site-permissions-name-midi = ເຂົ້າເຖິງອຸປະກອນ MIDI
+site-permissions-name-midi-sysex = ເຂົ້າເຖິງອຸປະກອນ MIDI ພ້ອມການສະຫນັບສະຫນູນ SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = ເປີດແອັບພລິເຄຊັນ
