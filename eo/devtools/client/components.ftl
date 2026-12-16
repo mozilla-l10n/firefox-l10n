@@ -25,16 +25,31 @@ notification-box-close-button-tooltip = Fermi tiun ĉi mesaĝon
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = La panelo { $panel } paneis.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Raporti problemon
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Fermi kaj remalfermi la ilaron por viŝi tiun ĉi eraron.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Uzi regulan esprimon
+search-modifier-case-sensitive = Kongruigi kaj majusklojn kaj minusklojn
+search-modifier-whole-word = Kongruigi tutan vorton
 
 ## Filter box, used in several panels.
 
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Viŝi filtrilon
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
+tree-node-collapse-button-title = Faldi
+tree-node-expand-button-title = Malfaldi
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
