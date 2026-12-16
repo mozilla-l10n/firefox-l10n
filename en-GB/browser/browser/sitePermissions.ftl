@@ -22,11 +22,26 @@ site-permissions-state-allowed-for-session = Allowed for Session
 site-permissions-state-allowed-temporarily = Allowed Temporarily
 site-permissions-state-blocked-temporarily = Blocked Temporarily
 site-permissions-state-blocked = Blocked
+site-permissions-state-always-ask = Always Ask
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Always Ask
+site-permissions-option-allow =
+    .label = Allow
+site-permissions-option-allow-for-session =
+    .label = Allow for Session
+site-permissions-option-block =
+    .label = Block
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Autoplay
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Select speakers
+site-permissions-name-install = Install add-ons
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Open applications
