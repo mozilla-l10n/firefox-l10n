@@ -12,3 +12,27 @@ site-permissions-open-blocked-popups =
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = Opna fyrir endurbeiningar utanaðkomandi aðila…
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = Leyft
+site-permissions-state-allowed-for-session = Leyfa í þessari vafralotu
+site-permissions-state-allowed-temporarily = Leyfa tímabundið
+site-permissions-state-blocked-temporarily = Loka á tímabundið
+site-permissions-state-blocked = Lokað á
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-camera = Nota myndavél
+site-permissions-name-microphone = Nota hljóðnema
+site-permissions-name-screen = Deila skjánum
+site-permissions-name-focus-tab-by-prompt = Skipta yfir í flipa
+site-permissions-name-persistent-storage = Geyma gögn í varanlegri gagnageymslu
+site-permissions-name-canvas = Ná í gluggagögn
