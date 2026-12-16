@@ -46,6 +46,11 @@ site-permissions-option-autoplay-allow-all =
 ## popup.
 
 site-permissions-name-autoplay = Autoplay
+site-permissions-name-cookie = Set cookies
+site-permissions-name-desktop-notification = Send notifications
+site-permissions-name-camera = Use the camera
+site-permissions-name-microphone = Use the microphone
+site-permissions-name-screen = Share the screen
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Select speakers
 site-permissions-name-install = Install add-ons
