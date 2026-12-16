@@ -39,6 +39,7 @@ site-permissions-option-block =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = Senda tilkynningar
 site-permissions-name-camera = Nota myndavél
 site-permissions-name-microphone = Nota hljóðnema
 site-permissions-name-screen = Deila skjánum
