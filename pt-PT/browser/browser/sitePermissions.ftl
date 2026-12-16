@@ -59,3 +59,5 @@ site-permissions-name-canvas = Extrair dados da tela
 site-permissions-name-midi = Aceder a dispositivos MIDI
 site-permissions-name-midi-sysex = Aceder a dispositivos MIDI com suporte SysEx
 site-permissions-name-serial = Aceder a portas de série
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Abrir aplicações
