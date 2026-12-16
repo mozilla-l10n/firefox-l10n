@@ -13,6 +13,10 @@ dom-deprecated-capture-events = captureEvents() đã dừng phát triển. Để
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() đã dừng phát triển. Để nâng cấp mã của bạn, hãy dùng phương pháp DOM 2 removeEventListener(). Xem thêm trợ giúp ở { $url }
+dom-deprecated-draw-window = Phương thức drawWindow từ CanvasRenderingContext2D đã dừng phát triển. Sử dụng API tiện ích mở rộng tabs.captureTab để thay thế { $url }
+dom-deprecated-element-set-capture = Element.setCapture() đã dừng phát triển. Sử dụng Element.setPointerCapture() để thay thế. Để thêm trợ giúp, hãy xem { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() đã dừng phát triển. Sử dụng Element.releasePointerCapture() để thay thế. Để thêm trợ giúp, hãy xem { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() đã dừng phát triển. Sử dụng Element.releasePointerCapture() để thay thế. Để thêm trợ giúp, hãy xem { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() đã dừng phát triển. Thay vào đó hãy sử dụng IDBObjectStore.getAll().
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -23,6 +27,12 @@ dom-deprecated-mathml-mo-explicit-accent = Việc đặt thuộc tính accent tr
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = Giá trị độ dài MathML “{ $value }” không còn được dùng nữa và sẽ bị xóa trong tương lai.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” trong phần tử MathML không còn được dùng nữa và sẽ bị xóa trong tương lai.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -37,6 +47,16 @@ dom-deprecated-mathml-mo-explicit-accent = Việc đặt thuộc tính accent tr
 
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Bỏ qua nhận hoặc tập hợp các thuộc tính có [LenientThis] bởi vì đối tượng “this” có thể không chính xác.
+dom-deprecated-install-trigger = InstallTrigger đã dừng phát triển và sẽ bị xóa trong tương lai.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() đã dừng phát triển.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange đã dừng phát triển.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror đã dừng phát triển.
+dom-deprecated-add-search-provider = AddSearchProvider đã dừng phát triển.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure đã dừng phát triển. Sử dụng PointerEvent.pressure để thay thế.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource không còn được dùng nữa. Thay vào đó hãy sử dụng PointerEvent.pointerType.
+dom-deprecated-init-mouse-event = initMouseEvent() không còn được dừng nữa. Thay vào đó hãy sử dụng constructor MouseEvent().
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() không còn được dùng nữa. Thay vào đó hãy sử dụng constructor MouseEvent().
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() đã dừng phát triển. Sử dụng OffscreenCanvas.convertToBlob() để thay thế.
 
 ## Deprecated device sensors.
 
