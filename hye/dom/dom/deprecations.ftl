@@ -39,7 +39,11 @@ dom-deprecated-components = Բաղադրիչների սարքն հնացել է�
 dom-deprecated-node-iterator-detach = Փակագծերի կանչը() NodeIterator-ում այլեւս ազդեցութիւն չունի:
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = [LenientThis] յատկութեան ստանալու կամ ներդնելու մերժում, որովհետեւ “այս” աւբյեկտը թերի է
+dom-deprecated-window-controllers = window.controllers/Controllers ֊ը հնացել է։։ Մի աւգտագործէք այն UA յայտնաբերման համար։
+dom-deprecated-import-xul-into-content = XUL հանգոյցների ներմուծումը բովանդակութեան մէջ հնացած է: Այն շուտով կը հեռացուի:
 dom-deprecated-install-trigger = InstallTrigger հնացած է եւ հետագայում կհեռացուի:
+dom-deprecated-navigator-get-user-media = ուղղորդիչ․mozGetUserMedia֊ն փոխարինուել է ուղղորդիչ mediaDevices․getUserMedia֊ ով
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams հնցած են։ Փոխարէնը աւգտագործէք RTCPeerConnection.getSenders/getReceivers։
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext․transferImageBitmap֊ը  հնացած է եւ շուտով կը հեռացուի։Փոխարէնը աւգտագործէք ImageBitmapRenderingContext․transferFromImageBitmap։
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = CanvasRenderingContext2D֊ի աւգտագործումը createImageBitmap֊ում հնացած է։
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen()֊ը հնացած է։
