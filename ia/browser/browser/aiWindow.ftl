@@ -519,6 +519,20 @@ smartwindow-tasks-panel-result-no-match = Necun correspondentia
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-tasks-panel-result-could-not-check = Impossibile verificar
 smartwindow-tasks-panel-create = Crear carga
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Crear carga
+    .title = Tu ha attingite le limite de cargas active. Pausa o dele un pro adder un altere.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Crear un carga
+smartwindow-tasks-panel-manage = Gerer cargas
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Correspondentia detecte
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.

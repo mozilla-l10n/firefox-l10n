@@ -812,3 +812,7 @@ smartwindow-tasks-history-error-timeout = הדף לקח יותר מדי זמן �
 smartwindow-tasks-history-error-budget = ‏{ -smart-window-brand-name } הגיע למגבלת הבדיקה השבועית שלו. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
 smartwindow-tasks-history-error-rate-limit = ‏{ -smart-window-brand-name } הגיע למגבלת הבדיקה הבקשה שלו. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
 smartwindow-tasks-history-error-too-large = היה יותר מדי תוכן בדף מכדי להשוות בבדיקה אחת. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+smartwindow-tasks-history-error-upstream-rate-limit = ‏{ -smart-window-brand-name } מטפל באופן זמני ביותר מדי בקשות. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+smartwindow-tasks-history-error-connection-blocked = ‏{ -smart-window-brand-name } חסם באופן זמני בקשות מהחיבור שלך. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+smartwindow-tasks-history-error-request-blocked = ‏{ -smart-window-brand-name } חסם את בקשה זו מטעמי אבטחה. משימה זו תנסה שוב במועד המתוכנן הבא שלה.
+smartwindow-tasks-history-error-request = ‏{ -smart-window-brand-name } לא הצליח לעבד את הבקשה הזו. משימה זו תנסה שוב במועד המתוכנן הבא שלה.

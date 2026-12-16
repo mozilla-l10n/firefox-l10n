@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Aan dit formulier gerelateerde pagin
 ai-smart-form-fill-close-review-button =
     .label = Sluiten
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } bron
+       *[other] { $count } bronnen
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,12 +444,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Bronnen bewerken
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Bronnen bewerken
+ai-smart-form-fill-saved-addresses-heading = Opgeslagen adressen
 ai-smart-form-fill-suggested-tabs-heading = Voorgestelde tabbladen
 ai-smart-form-fill-other-tabs-heading = Overige tabbladen
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Tabbladselectie in-/uitschakelen voor ‘{ $tabTitle }’
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Selectie van opgeslagen adres voor ‘{ $address }’ in-/uitschakelen
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Annuleren
 ai-smart-form-fill-accept-tab-select-button =
@@ -483,3 +495,24 @@ ai-smart-form-fill-error-heading = Er zijn geen suggesties toegevoegd
 ai-smart-form-fill-error-description = Er is iets misgegaan. Selecteer een formulierveld en kies Invullen vanuit bronnen om het opnieuw te proberen.
 ai-smart-form-fill-try-again-button =
     .label = Opnieuw proberen
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Taken
+    .tooltiptext = Taken
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Taken
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nieuwe overeenkomsten
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Recent
+smartwindow-tasks-panel-empty-title = Besteed minder tijd aan controleren
+smartwindow-tasks-panel-empty-description = Beschrijf op pagina’s van uw keuze een wijziging om op te letten. { -smart-window-brand-name } laat het u weten zodra deze wordt gevonden.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Deze pagina volgen
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Overeenkomst
+smartwindow-tasks-panel-result-no-match = Geen overeenkomst
