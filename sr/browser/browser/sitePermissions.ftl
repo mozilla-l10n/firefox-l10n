@@ -32,6 +32,12 @@ site-permissions-option-allow-for-session =
     .label = Дозволи док траје сесија
 site-permissions-option-block =
     .label = Блокирај
+site-permissions-option-autoplay-block-audio =
+    .label = Блокирај звук
+site-permissions-option-autoplay-block-all =
+    .label = Блокирај звук и видео
+site-permissions-option-autoplay-allow-all =
+    .label = Дозволи звук и видео
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
