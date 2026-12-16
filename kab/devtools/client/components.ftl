@@ -25,16 +25,31 @@ notification-box-close-button-tooltip = Mdel izen-agi
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = Agalis { $panel } yeɣli.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Aneqqis n wabug n ufaylu
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Mdel syen ales tawaledyawt n tbewwaḍt n yifecka i usfaḍ n tuccḍa-a.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Seqdec tanfalit aslagan
+search-modifier-case-sensitive = Qadeṛ amasal n isekkilen
+search-modifier-whole-word = Amtawi ummid n wawal
 
 ## Filter box, used in several panels.
 
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Kkes imsizdeg
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
+tree-node-collapse-button-title = Fneẓ
+tree-node-expand-button-title = Snefli
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
