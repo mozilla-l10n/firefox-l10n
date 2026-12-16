@@ -9,6 +9,8 @@
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = Արմատների Ներդրված Բաղադրիչ
+pipnss-manufacturer-id = Mozilla.org
 
 ## Certificates
 
