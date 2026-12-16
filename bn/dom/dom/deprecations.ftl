@@ -37,6 +37,12 @@ dom-deprecated-import-xul-into-content = কন্টেন্ট ডকুম�
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia navigator.mediaDevices.getUserMedia এর মাধ্যমে প্রতিস্থাপিত হয়েছে।
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams অসমর্থিত। পরিবর্তে RTCPeerConnection.getSenders/getReceivers ব্যবহার করুন।
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap বাতিল করা হয়েছে এবং শীঘ্রই সরানো হবে। পরিবর্তে ImageBitmapRenderingContext.transferFromImageBitmap ব্যবহার করুন।
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = CreateImageBitmap-এ CanvasRenderingContext2D-এর ব্যবহার বাতিল করা হয়েছে।
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() বাতিল করা হয়েছে।
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange বাতিল করা হয়েছে।
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror বাতিল করা হয়েছে।
+dom-deprecated-add-search-provider = AddSearchProvider বাতিল করা হয়েছে।
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure বাতিল করা হয়েছে। পরিবর্তে PointerEvent.pressure ব্যবহার করুন।
 
 ## Deprecated device sensors.
 
