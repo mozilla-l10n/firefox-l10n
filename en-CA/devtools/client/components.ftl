@@ -10,6 +10,8 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (unknown)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
@@ -54,6 +56,20 @@ tree-node-expand-button-title = Expand
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
 
+# Summary of the search results, when one of them is selected, e.g. “5 of 10 results”.
+# Variables:
+#   $current (Number): The position of the selected result.
+#   $total (Number): The total number of results.
+source-search-selected-result =
+    { $total ->
+        [one] { $current } of { $total } result
+       *[other] { $current } of { $total } results
+    }
+source-search-no-results = No results found
+# Tooltip of the button used to select the next result.
+source-search-next-result = Next result
+# Tooltip of the button used to select the previous result.
+source-search-previous-result = Previous result
 
 ## Split view
 
