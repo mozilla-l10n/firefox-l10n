@@ -36,6 +36,9 @@ app-error-boundary-reload-panel-info = Luk og åbn værktøjskassen igen for at 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Brug regulært udtryk
+search-modifier-case-sensitive = Forskel på store og små bogstaver
+search-modifier-whole-word = Hele ord
 
 ## Filter box, used in several panels.
 
