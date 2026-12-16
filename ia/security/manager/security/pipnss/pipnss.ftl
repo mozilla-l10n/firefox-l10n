@@ -25,6 +25,11 @@ pipnss-fips140-slot-description = Servicios cryptographic, de clave e de certifi
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = ID { $caName } de { $commonName }
+pipnss-p12-default-nickname = Certificato importate
+pipnss-cert-no-email-address = (sin adresse de e-mail)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Iste certificato es jam installate como un autoritate de certification.
+pipnss-not-a-ca-cert = Isto non es un certificato de un autoritate de certification, alora illo non pote esser importate in le lista de autoritates de certification.
+pipnss-user-cert-ignored-no-private-key = Iste certificato personal non pote esser installate perque tu non possede le clave private correspondente que esseva create quando le certificato esseva requestate.
