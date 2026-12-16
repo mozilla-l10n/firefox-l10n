@@ -19,6 +19,7 @@ about-logging-copy-as-url = Copiar parametros actual como URL
 about-logging-url-copied = Parametros de registration copiate al area de transferentia como URL predefinite
 about-logging-buttons-disabled = Registration configurate via variabiles ambiente, configuration dynamic indisponibile.
 about-logging-some-elements-disabled = Registration configurate via URL, alcun optiones de configuration es indisponibile.
+about-logging-log-modules-required = Selige un registration predefinite o insere modulos de registro pro initiar le registration.
 about-logging-info = Info:
 about-logging-log-modules-selection = Selection de modulo de registro
 about-logging-new-log-modules = Nove modulos de registro:

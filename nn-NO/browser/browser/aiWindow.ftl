@@ -483,3 +483,120 @@ ai-smart-form-fill-error-heading = Forslaga vart ikkje lagde til
 ai-smart-form-fill-error-description = Noko gjekk gale. For å prøve på nytt, vel eit skjemafelt og vel «Fyll ut frå kjelder».
 ai-smart-form-fill-try-again-button =
     .label = Prøv igjen
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Oppgåver
+    .tooltiptext = Oppgåver
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Oppgåver
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nye treff
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Nyleg
+smartwindow-tasks-panel-empty-title = Bruk mindre tid på å sjekke
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Følg med på denne sida
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Treff
+smartwindow-tasks-panel-result-no-match = Ingen treff
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Klarte ikkje å sjekke
+smartwindow-tasks-panel-create = Opprett oppgåve
+smartwindow-tasks-panel-manage = Handsam oppgåver
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Treff funne
+smartwindow-tasks-notification-snooze = Slumre
+smartwindow-tasks-notification-resume = Fortset
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-day-label = Dag
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Kvar dag
+smartwindow-tasks-form-schedule-weekly =
+    .label = Kvar veke
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Sundag
+smartwindow-tasks-form-weekday-monday =
+    .label = Måndag
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Tysdag
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Onsdag
+smartwindow-tasks-form-weekday-thursday =
+    .label = Torsdag
+smartwindow-tasks-form-weekday-friday =
+    .label = Fredag
+smartwindow-tasks-form-weekday-saturday =
+    .label = Laurdag
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Opprett
+smartwindow-tasks-form-cancel-button = Avbryt
+smartwindow-tasks-form-save-button = Lagre endringar
+smartwindow-tasks-delete-button =
+    .aria-label = Slett oppgåve
+smartwindow-tasks-edit-button = Rediger
+smartwindow-tasks-pause-button = Pause
+smartwindow-tasks-resume-button = Fortset
+smartwindow-tasks-check-now-button =
+    .label = Kontroller no
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Prøv igjen
+
+## Dialog Headers - Titles for task alert dialogs
+
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Påkravd
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Oppgåver
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Aktiv
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Pause
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } av { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-form-add-page =
+    .aria-label = Legg til side
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Resultat
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Oppgåver

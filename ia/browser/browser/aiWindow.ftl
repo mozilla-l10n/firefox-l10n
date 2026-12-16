@@ -839,7 +839,19 @@ smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } attingev
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } temporarimente gere tro de requestas. Iste carga retentara a su tempore programmate successive.
 smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } temporarimente blocava le requestas ab tu connexion. Iste carga retentara a su tempore programmate successive.
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } blocava iste requesta pro rationes de securitate. Iste carga retentara a su tempore programmate successive.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } non poteva tractar iste requesta. Iste carga retentara a su tempore programmate successive.
+smartwindow-tasks-history-error-service-budget =
+    { -smart-window-brand-name } ha attingite su limite de uso. 
+    Iste carga retentara a su tempore programmate successive.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } te besonia pro acceder a tu { -mozilla-account-brand-name(capitalization: "sentence") }, assi nihil era comparate. Un vice que tu accede, le controlo successive deberea functionar.
+smartwindow-tasks-history-error-content-extraction = Iste pagina non poteva esser legite, illo pote haber se movite o essite delite. Controla le adresse salvate sur iste carga.
+smartwindow-tasks-history-error-canceled = Tu stoppava iste controlo ante que illo finiva, assi nihil era comparate.
 smartwindow-tasks-history-error-interrupted = { -brand-short-name } claudeva dum iste controlo era exequite, assi nihil era comparate. Iste carga retentara a su tempore programmate successive.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } non poteva attinger le servicio que lege le paginas. Nihil era comparate. Iste carga retentara a su tempore programmate successive.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } non poteva cargar le instructiones pro iste controlo, assi nihil era comparate. Iste carga retentara a su tempore programmate successive.
+smartwindow-tasks-history-error-unknown = Alco errate eveniva sur nostre latere e iste controlo non functionava. Nihil era comparate.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
@@ -853,3 +865,7 @@ smartbar-command-tasks-header = Cargas
 # English keyword "watch" always works in addition to these, and it's fine to
 # include it, for example in English locales.
 smartbar-command-watch-keywords = correspondentia
+smartbar-command-watch-description = Recipe avisos quando le paginas cambia
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Altere typos de cargas veni tosto
