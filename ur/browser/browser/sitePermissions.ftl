@@ -54,3 +54,5 @@ site-permissions-name-geo = اپنے محل وقوع تک رسائی کریں
 site-permissions-name-xr = ورچوئل رئیلٹی آلات تک رسائی حاصل کریں
 site-permissions-name-focus-tab-by-prompt = اس ٹیب پر سوئچ کریں
 site-permissions-name-midi = MIDI آلات تک رسائی حاصل کریں
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = ایپلی کیشنیں کھولیں
