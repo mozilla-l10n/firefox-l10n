@@ -25,16 +25,31 @@ notification-box-close-button-tooltip = Close this message
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = The { $panel } panel has crashed.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = File Bug Report
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Close and reopen the toolbox to clear this error.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Use Regular Expression
+search-modifier-case-sensitive = Match Case
+search-modifier-whole-word = Match Whole Word
 
 ## Filter box, used in several panels.
 
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Clear filter input
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
+tree-node-collapse-button-title = Collapse
+tree-node-expand-button-title = Expand
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
