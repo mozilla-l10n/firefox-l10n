@@ -523,3 +523,158 @@ smartwindow-tasks-panel-result-match = Atbilstība
 smartwindow-tasks-panel-result-no-match = Nav atbilstības
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-tasks-panel-result-could-not-check = Nevarēja pārbaudīt
+smartwindow-tasks-panel-create = Izveidot uzdevumu
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Izveidot uzdevumu
+    .title = Jūs esat sasniedzis aktīvo uzdevumu ierobežojumu. Lai pievienotu citu, apturiet vai izdzēsiet vienu uzdevumu.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Izveidot uzdevumu
+smartwindow-tasks-panel-manage = Pārvaldīt uzdevumus
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Atrasta atbilstība
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } atrada atbilstību lapā, kuru skatāties.
+        [zero] { -smart-window-brand-name } atrada atbilstību lapās, kuras skatāties.
+        [one] { -smart-window-brand-name } atrada atbilstību lapās, kuras skatāties.
+       *[other] { -smart-window-brand-name } atrada atbilstību lapās, kuras skatāties.
+    }
+smartwindow-tasks-notification-snooze = Atlikt
+smartwindow-tasks-notification-dismiss = Noraidīt
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Tagad skatos { $site }. Jūs saņemsiet šādu paziņojumu, kad būs sakritība.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Tagad skatos { $site } un vēl { $extraCount } lapu. Jūs saņemsiet šādu paziņojumu, kad būs atbilstība.
+        [zero] Tagad skatos { $site } un { $extraCount } citas lapas. Jūs saņemsiet šādu paziņojumu, kad būs atbilstība.
+       *[other] Tagad skatos { $site } un { $extraCount } citas lapas. Jūs saņemsiet šādu paziņojumu, kad būs atbilstība.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Šis uzdevums tika automātiski apturēts pēc { $days } dienas bez atbilstības. To var atsākt jebkurā laikā.
+        [zero] Šis uzdevums tika automātiski apturēts pēc { $days } dienām bez atbilstības. To var atsākt jebkurā laikā.
+       *[other] Šis uzdevums tika automātiski apturēts pēc { $days } dienām bez atbilstības. To var atsākt jebkurā laikā.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Šis uzdevums tika automātiski apturēts pēc { $days } dienas. To var atsākt jebkurā laikā.
+        [zero] Šis uzdevums tika automātiski apturēts pēc { $days } dienām. To var atsākt jebkurā laikā.
+       *[other] Šis uzdevums tika automātiski apturēts pēc { $days } dienām. To var atsākt jebkurā laikā.
+    }
+smartwindow-tasks-notification-resume = Turpināt
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Šo uzdevumu nevarēja izpildīt. Lūdzu, pārbaudiet.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Uzdevuma nosaukums
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Detalizēti aprakstiet izmaiņas, kuras vēlaties novērot.
+    .label = Paziņot man, kad
+    .placeholder = Piemēri: Jaunas JBL Tune 670NC austiņas par mazāk nekā 50 USD (nav atjaunotas). Lazanjas recepte ir atrodama emuāra sākumlapā.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Pievienojiet līdz { $maxPages } lapai.
+            [zero] Pievienojiet līdz { $maxPages } lapām.
+           *[other] Pievienojiet līdz { $maxPages } lapām.
+        }
+    .label = Lapas, kuras vērts vērot
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Cik bieži pārbaudīt
+smartwindow-tasks-form-time-label = Laiks pārbaudīt
+smartwindow-tasks-form-day-label = Diena
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Ik dienas
+smartwindow-tasks-form-schedule-weekly =
+    .label = Reizi nedēļā
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Svētdiena
+smartwindow-tasks-form-weekday-monday =
+    .label = Pirmdiena
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Otrdiena
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Trešdiena
+smartwindow-tasks-form-weekday-thursday =
+    .label = Ceturtdiena
+smartwindow-tasks-form-weekday-friday =
+    .label = Piektdiena
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sestdiena
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Izveidot
+smartwindow-tasks-form-cancel-button = Atcelt
+smartwindow-tasks-form-save-button = Saglabāt izmaiņas
+smartwindow-tasks-delete-button =
+    .aria-label = Dzēst uzdevumu
+smartwindow-tasks-edit-button = Labot
+smartwindow-tasks-pause-button = Apturēt
+smartwindow-tasks-resume-button = Turpināt
+smartwindow-tasks-check-now-button =
+    .label = Pārbaudīt tagad
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-weekly-saturday = Pārbaudiet katru nedēļu sestdienā plkst. { DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Aktīvs
+smartwindow-tasks-status-paused = Apturēta
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Jums ir { $count } aktīvs vērošanas uzdevums, kas ir pašreizējais ierobežojums. Lai izveidotu jaunu uzdevumu, dodieties uz <a data-l10n-name="tasks">about:smartwindowtasks</a> un izdzēsiet to uzdevumu, kas vairs nav nepieciešams.
+        [zero] Jums ir { $count } aktīvi vērošanas uzdevumi, kas ir pašreizējais ierobežojums. Lai izveidotu jaunu uzdevumu, dodieties uz <a data-l10n-name="tasks">about:smartwindowtasks</a> un izdzēsiet to uzdevumu, kas vairs nav nepieciešams.
+       *[other] Jums ir { $count } aktīvi vērošanas uzdevumi, kas ir pašreizējais ierobežojums. Lai izveidotu jaunu uzdevumu, dodieties uz <a data-l10n-name="tasks">about:smartwindowtasks</a> un izdzēsiet to uzdevumu, kas vairs nav nepieciešams.
+    }
