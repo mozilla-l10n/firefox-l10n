@@ -41,6 +41,13 @@ site-permissions-option-autoplay-block-all =
     .label = Audio en video blokkeren
 site-permissions-option-autoplay-allow-all =
     .label = Audio en video toestaan
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Wissen bij sluiten
+site-permissions-option-persist-data-on-shutdown =
+    .label = Websitegegevens altijd bewaren
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -54,7 +61,15 @@ site-permissions-name-screen = Scherm delen
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Luidsprekers selecteren
 site-permissions-name-install = Add-ons installeren
+site-permissions-name-popup-only = Pop-upvensters openen
+site-permissions-name-popup-and-framebusting = Pop-ups en omleidingen van derden
+site-permissions-name-framebusting-only = Omleidingen van derden
 site-permissions-name-geo = Uw locatie benaderen
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Uw klembord lezen
+site-permissions-name-localhost = Dit apparaat benaderen
+site-permissions-name-local-network = Lokale netwerkapparaten benaderen
 site-permissions-name-xr = Virtual-reality-apparaten benaderen
 site-permissions-name-shortcuts = Sneltoetsen vervangen
 site-permissions-name-focus-tab-by-prompt = Wisselen naar dit tabblad
@@ -65,5 +80,8 @@ site-permissions-name-persist-data-on-shutdown = Websitegegevens behouden bij sl
 site-permissions-name-canvas = Canvas-gegevens ophalen
 site-permissions-name-midi = MIDI-apparaten benaderen
 site-permissions-name-midi-sysex = MIDI-apparaten met SysEx-ondersteuning benaderen
+site-permissions-name-serial = Seriële poorten benaderen
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Toepassingen openen
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Vragen om app-koppelingen te openen
