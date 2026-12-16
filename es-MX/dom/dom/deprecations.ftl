@@ -55,6 +55,7 @@ dom-deprecated-moz-fullscreen-error = onmozfullscreenerror es obsoleto.
 dom-deprecated-window-full-screen = El atributo Window.fullScreen está obsoleto y se eliminará en el futuro.
 dom-deprecated-add-search-provider = AddSearchProvider es obsoleto.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure está obsoleto. Use PointerEvent.pressure en su lugar.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() está obsoleto. Usa OffscreenCanvas.convertToBlob() en su lugar.
 dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll está en desuso porque duplica la funcionalidad de la API de selección.
 dom-deprecated-idb-object-store-create-index-locale = La opción ’locale’ para IDBObjectStore.createIndex() está en desuso.
 
