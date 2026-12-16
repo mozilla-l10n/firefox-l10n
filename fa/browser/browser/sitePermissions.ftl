@@ -25,6 +25,7 @@ site-permissions-unblock-redirect = رفع انسداد تغییر مسیر شخ
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = ارسال اعلان‌ها
 site-permissions-name-camera = استفاده از دوربین
 site-permissions-name-microphone = استفاده از میکروفون
 site-permissions-name-screen = هم‌رسانی صفحهٔ نمایش
