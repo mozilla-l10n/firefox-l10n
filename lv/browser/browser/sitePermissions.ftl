@@ -24,6 +24,8 @@ site-permissions-state-allowed-for-session = Atļauts šai sesijai
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-autoplay-allow-all =
+    .label = Atļaut audio un video
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
