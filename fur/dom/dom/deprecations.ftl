@@ -13,9 +13,15 @@ dom-deprecated-capture-events = L'ûs di captureEvents() al è deplorât. Par in
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = L'ûs di releaseEvents() al è deplorât. Par inzornâ il to codiç, dopre il metodi DOM 2 removeEventListener().  Par altris informazions { $url }
+dom-deprecated-draw-window = La utilizazion dal metodi drawWindow di CanvasRenderingContext2D e je deplorade. Dopre al so puest la API des estensions tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Element.setCapture() al è deplorât. Al so puest dopre Element.setPointerCapture() . Par vê plui informazions consulte { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() al è deplorât. Al so puest dopre Element.releasePointerCapture() . Par vê plui informazions consulte { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() al è deplorât. Al so puest dopre Element.releasePointerCapture() . Par vê plui informazions consulte { $url }
+dom-deprecated-xslt = Ca di pôc XSLT al vignarà gjavât di chest navigadôr. Par vê altris informazions viôt { $url }
+dom-deprecated-moz-orientation = mozOrientation al è deplorât. Al so puest dopre orientation.type.
+dom-deprecated-moz-orientation-change = onmozorientationchange al è deplorât. Al so puest dopre orientation.onchange.
+dom-deprecated-moz-lock-orientation = mozLockOrientation() al è deplorât. Al so puest dopre orientation.lock().
+dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() al è deplorât. Al so puest dopre orientation.unlock().
 # Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
@@ -42,19 +48,35 @@ dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” al è deplor
 ## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
 ## “Synology File Station”.
 
+dom-compat-hack-ckeditor4 = Modificât il timp dal event di cjariament dal iframe par compatibilitât cul rilevament dal navigadôr di CKEditor 4
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface e je une interface doprade dome pes provis e chest al è il so messaç di prove pes funzionalitâts deploradis.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() al è un metodi doprât dome pes provis e chest al è il so messaç di prove pes funzionalitâts deploradis.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute al è un atribût doprât dome pes provis e chest al è il so messaç di prove pes funzionalitâts deploradis.
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = L'ogjet Components al è deplorât. Chi di pôc al vignarà gjavât.
+dom-deprecated-node-iterator-detach = La clamade detach() suntun NodeIterator no à plui efiets.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Si ignore la leture o la impostazion de proprietât che e à [LenientThis] parcè che l'ogjet “this” nol è just.
 dom-deprecated-install-trigger = InstallTrigger al è deplorât e un domant al vignarà gjavât.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap al è deplorât e chi di pôc al vignarà gjavât. Dopre ImageBitmapRenderingContext.transferFromImageBitmap al so puest.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = La utilizazion di CanvasRenderingContext2D in createImageBitmap e je deplorade.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() al è deplorât deprecated.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange al è deplorât.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror al è deplorât.
+dom-deprecated-window-full-screen = L’atribût window.fullScreen al è deplorât e un doman al vignarà gjavât.
+dom-deprecated-add-search-provider = AddSearchProvider al è deplorât.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure al è deplorât. Al so puest dopre PointerEvent.pressure .
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource al è deplorât. Doprâ al so puest PointerEvent.pointerType.
 dom-deprecated-init-mouse-event = initMouseEvent() al è deplorât. Doprâ al so puest il costrutôr MouseEvent().
 dom-deprecated-init-ns-mouse-event = initNSMouseEvent() al è deplorât. Doprâ al so puest il costrutôr MouseEvent().
 dom-deprecated-form-submission-untrusted-event = Il mandâ un formulari a mieç di un event di inviament no fidât al è deplorât e un doman al vignarà gjavât.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() al è deplorât. Dopre al so puest OffscreenCanvas.convertToBlob().
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll al è deplorât stant che al dupliche funzions disponibilis tes Selection API.
 dom-deprecated-idb-object-store-create-index-locale = La opzion “locale” par IDBObjectStore.createIndex() e je deplorade.
 
 ## Deprecated device sensors.
