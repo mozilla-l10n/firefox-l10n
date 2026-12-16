@@ -32,3 +32,7 @@ site-permissions-unblock-redirect = Dad-rwystro ailgyfeirio trydydd parti…
 site-permissions-name-camera = Defnyddio'r Camera
 site-permissions-name-microphone = Defnyddio'r Meicroffon
 site-permissions-name-screen = Rhannu'r Sgrin
+site-permissions-name-persistent-storage = Cadw Data mewn Storfa Barhaus
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Cadw data gwefan wrth gau
