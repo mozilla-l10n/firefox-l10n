@@ -17,13 +17,36 @@ site-permissions-unblock-redirect = Poista kolmannen osapuolen uudelleenohjaukse
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Sallittu
+site-permissions-state-allowed-for-session = Sallittu istunnon ajaksi
+site-permissions-state-allowed-temporarily = Sallittu väliaikaisesti
+site-permissions-state-blocked-temporarily = Estetty väliaikaisesti
+site-permissions-state-blocked = Estetty
+site-permissions-state-always-ask = Kysy aina
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Kysy aina
+site-permissions-option-allow =
+    .label = Salli
+site-permissions-option-allow-for-session =
+    .label = Salli istunnon ajaksi
+site-permissions-option-block =
+    .label = Estä
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
 site-permissions-name-camera = Käytä kameraa
 site-permissions-name-microphone = Käytä mikrofonia
+site-permissions-name-screen = Jaa näyttö
+site-permissions-name-shortcuts = Korvaa pikanäppäimiä
+site-permissions-name-focus-tab-by-prompt = Siirry tähän välilehteen
+site-permissions-name-persistent-storage = Tallenna tietoja pysyvään tallennustilaan
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Säilytä sivuston tiedot suljettaessa
+site-permissions-name-canvas = Lue kanvaksen sisältöä
+site-permissions-name-midi = Käytä MIDI-laitteita
