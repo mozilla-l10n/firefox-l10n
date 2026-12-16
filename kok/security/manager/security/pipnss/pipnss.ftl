@@ -9,6 +9,14 @@
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = भितल्ली मुळां स्थिती
+pipnss-manufacturer-id = मॉझीला. ओआरजी
+pipnss-token-description = जेनेरिक क्रिप्टो सेवा
+pipnss-private-token-description = सॉफ्टवेर सुरक्षा उपकरण
+pipnss-slot-description = पीएसएम भितल्ल्यो क्रिप्टोग्राफिक सेवा
+pipnss-private-slot-description = पीएसएम खासगी चावयो
+pipnss-fips140-token-description = सॉफ्टवॅर सुरक्षा डिव्हायस (एफआयपीएस)
+pipnss-fips140-slot-description = एफआयपीएस 140 क्रिप्टोग्राफिक, की आनी प्रमाणपत्र सेवा
 
 ## Certificates
 
