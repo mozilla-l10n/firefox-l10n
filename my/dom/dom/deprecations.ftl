@@ -28,6 +28,7 @@ dom-deprecated-release-events = Use of releaseEvents() is deprecated. To upgrade
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = The Components object is deprecated. It will soon be removed.
 dom-deprecated-node-iterator-detach = Calling detach() on a NodeIterator no longer has an effect.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoring get or set of property that has [LenientThis] because the "this" object is incorrect.
