@@ -12,6 +12,11 @@
 
 ## Certificates
 
+# Default nickname of a certificate imported without one.
+# Variables:
+#   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
+#   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
+pipnss-cert-nickname = { $commonName }'s { $caName } ID
 pipnss-p12-default-nickname = Imported Certificate
 pipnss-cert-no-email-address = (no email address)
 pipnss-cert-org-unknown = (Unknown)
