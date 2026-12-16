@@ -25,6 +25,14 @@ pipnss-fips140-slot-description = FIPS 140 servoj pri ĉifrado, ŝlosiloj kaj at
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $caName } ID de { $commonName }
+pipnss-p12-default-nickname = Atestilo importita
+pipnss-cert-no-email-address = (neniu retpoŝta adreso)
+pipnss-cert-org-unknown = (ne konata)
+pipnss-cert-not-stored = (ne konservita)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Tiu ĉi atestilo jam estas instalita kiel atestilo de aŭtoritato.
+pipnss-not-a-ca-cert = Tiu ĉi ne estas atestilo de atestila aŭtoritato do ĝi ne povas esti importita en la lista de aŭtoritataj atestiloj.
+pipnss-user-cert-ignored-no-private-key = Tiu ĉi persona atestilo ne povas esti instalita ĉar vi ne posedas la kongruan privatan ŝlosilon kiu estis kreita dum la peto de la atestilo.
+pipnss-user-cert-imported = Via persona atestilo estis instalita. Vi devus konservi sekurkopion de tiu ĉi atestilo.
