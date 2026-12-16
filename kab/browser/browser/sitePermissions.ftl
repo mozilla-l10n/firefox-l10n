@@ -20,10 +20,19 @@ site-permissions-state-allowed-for-session = Sireg i tɣimit-a
 site-permissions-state-allowed-temporarily = Sireg s wudem askudan
 site-permissions-state-blocked-temporarily = Sireg s wudem askudan
 site-permissions-state-blocked = Ittwaḥder
+site-permissions-state-always-ask = Sutur yal tikelt
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Sutur yal tikelt
+site-permissions-option-allow =
+    .label = Sireg
+site-permissions-option-allow-for-session =
+    .label = Sireg i tɣimit-a
+site-permissions-option-block =
+    .label = Sewḥel
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -31,3 +40,7 @@ site-permissions-state-blocked = Ittwaḥder
 site-permissions-name-camera = Seqdec takamiṛat
 site-permissions-name-microphone = Seqdec asawaḍ
 site-permissions-name-geo = Kcem ɣer ideg wadeg-inek
+site-permissions-name-shortcuts = Suref i inegzumen n unasiw
+site-permissions-name-focus-tab-by-prompt = Ddu ɣer yiccer-a
+site-permissions-name-persistent-storage = Err-d isefka deg uselkim
+site-permissions-name-midi = Kcem ibenkan MIDI
