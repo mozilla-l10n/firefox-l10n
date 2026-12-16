@@ -629,10 +629,16 @@ smartwindow-tasks-page-group-show-less = Mjenje pokazać
 
 # Shown under the task name field when it is left empty on submit
 smartwindow-tasks-form-error-name-required = Zapodajće mjeno za tutón nadawk.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Zapodajće, štož chceće wobkedźbować.
 # Shown under the page field for input that isn't a web address. A missing
 # scheme is filled in with https automatically
 smartwindow-tasks-form-error-invalid-url = Zapodajće płaćiwy URL.
 smartwindow-tasks-form-error-duplicate-url = Tutón URL je so hižo přidał.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Přidajće znajmjeńša jednu stronu, kotraž so ma wobkedźbować.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Njeda so namjet pisać. Spytajće hišće raz.
 
 ## Accessibility - ARIA labels and accessibility text
 
