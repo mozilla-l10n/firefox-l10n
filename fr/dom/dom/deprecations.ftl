@@ -45,6 +45,7 @@ dom-deprecated-import-xul-into-content = L’importation de nœuds XUL dans le c
 dom-deprecated-install-trigger = InstallTrigger est obsolète et sera supprimé prochainement.
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams sont obsolètes. Veuillez utiliser RTCPeerConnection.getSenders/getReceivers à la place.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap est obsolète et sera bientôt supprimé. Utilisez ImageBitmapRenderingContext.transferFromImageBitmap à la place.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = L’utilisation de CanvasRenderingContext2D dans createImageBitmap est obsolète.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() est obsolète. Utilisez OffscreenCanvas.convertToBlob() à la place.
 
 ## Deprecated device sensors.
