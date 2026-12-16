@@ -537,9 +537,8 @@ smartwindow-tasks-notification-match-title = Correspondance détectée
 #   $pageCount (Number) - How many pages the monitor watches
 smartwindow-tasks-notification-match-body =
     { $pageCount ->
-        [1] { -smart-window-brand-name } a trouvé une page que vous surveillez.
-        [one] { -smart-window-brand-name } a trouvé une correspondance sur les pages que vous surveillez.
-       *[other] { -smart-window-brand-name } a trouvé une correspondance sur les pages que vous surveillez.
+        [1] La { -smart-window-brand-name(form: "lower-singular") } a détecté une correspondance sur une page que vous surveillez.
+       *[other] La { -smart-window-brand-name(form: "lower-singular") } a détecté une correspondance sur des pages que vous surveillez.
     }
 smartwindow-tasks-notification-snooze = Répétition
 smartwindow-tasks-notification-dismiss = Ignorer
