@@ -35,6 +35,12 @@ site-permissions-option-allow-for-session =
     .label = Permitter pro le session
 site-permissions-option-block =
     .label = Blocar
+site-permissions-option-autoplay-block-audio =
+    .label = Blocar audio
+site-permissions-option-autoplay-block-all =
+    .label = Blocar audio e video
+site-permissions-option-autoplay-allow-all =
+    .label = Permitter audio e video
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -46,8 +52,13 @@ site-permissions-name-screen = Compartir le schermo
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Elige altoparlatores
 site-permissions-name-install = Installar additivos
+site-permissions-name-xr = Acceder a apparatos de realitate virtual
 site-permissions-name-shortcuts = Supplantar le claves de accesso directe
 site-permissions-name-focus-tab-by-prompt = Commutar a iste scheda
+site-permissions-name-persistent-storage = Stockar datos in le immagazinage persistente
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Mantener datos de sito al clausura
 site-permissions-name-canvas = Extraher le datos del tela
 site-permissions-name-midi = Acceder al apparatos MIDI
 site-permissions-name-midi-sysex = Accede al apparatos MIDI que admitte SysEx
