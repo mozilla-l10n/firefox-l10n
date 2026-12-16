@@ -17,6 +17,11 @@ site-permissions-unblock-redirect = Opphev blokkering av tredjepartvideresending
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Tillatt
+site-permissions-state-allowed-for-session = Tillat for programøkten
+site-permissions-state-allowed-temporarily = Tillat midlertidig
+site-permissions-state-blocked-temporarily = Blokkert midlertidig
+site-permissions-state-blocked = Blokkert
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -27,3 +32,4 @@ site-permissions-unblock-redirect = Opphev blokkering av tredjepartvideresending
 
 site-permissions-name-camera = Bruk kameraet
 site-permissions-name-microphone = Bruk mikrofonen
+site-permissions-name-screen = Del skjermen
