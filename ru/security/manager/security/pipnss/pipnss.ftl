@@ -25,6 +25,14 @@ pipnss-fips140-slot-description = FIPS 140 Службы крипто, ключе
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = ID { $caName } от { $commonName }
+pipnss-p12-default-nickname = Импортированный сертификат
+pipnss-cert-no-email-address = (нет адреса)
+pipnss-cert-org-unknown = (неизвестен)
+pipnss-cert-not-stored = (не сохранён)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Этот сертификат уже установлен в качестве сертификата центра сертификации.
+pipnss-not-a-ca-cert = Этот сертификат не является сертификатом центра сертификации, поэтому он не может быть импортирован в список этих сертификатов.
+pipnss-user-cert-ignored-no-private-key = Установка этого личного сертификата не может быть произведена, так как вы не владеете соответствующим закрытым ключом, созданным при выработке запроса на сертификат.
+pipnss-user-cert-imported = Ваш личный сертификат успешно установлен. Пожалуйста, создайте резервную копию этого сертификата.
