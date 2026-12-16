@@ -32,6 +32,10 @@ dom-deprecated-components = Components objekts ir nūvacuojs. Dreizumā tys tiks
 dom-deprecated-node-iterator-detach = detach() izsaukumam prīkš NodeIterator vairs nav nikaida efekta.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = get voi set eipašeibai, kam ir [LenientThis] tīk ignoreitys, kam "this" objekts nav pareizs.
+dom-deprecated-window-controllers = window.controllers/Controllers is deprecated. Do not use it for UA detection.
+dom-deprecated-import-xul-into-content = Importing XUL nodes into a content document is deprecated. This functionality may be removed soon.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia has been replaced by navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams ir nūvacuojuši. Izmontojit RTCPeerConnection.getSenders/getReceivers.
 
 ## Deprecated device sensors.
 
