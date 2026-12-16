@@ -33,15 +33,27 @@ csp-report-only-wasm-eval-violation = Content-Security-Policy: (Criterio Report-
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
 
+csp-trusted-types-policy-violation = Content-Security-Policy: Le impostazioni della pagina hanno bloccato la creazione di un criterio Trusted Types in quanto viola la seguente direttiva: “{ $directive }“
+csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Criterio Report-Only) Le impostazioni della pagina bloccherebbero la creazione di un criterio Trusted Types in quanto viola la seguente direttiva: “{ $directive }“
 
 ##
 
+csp-trusted-types-sink-violation = Content-Security-Policy: Le impostazioni della pagina hanno bloccato l’assegnazione di un injection sink in quanto viola la seguente direttiva: “require-trusted-types-for ’script’“
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Criterio Report-Only) Le impostazioni della pagina bloccherebbero l’assegnazione di un injection sink in quanto viola la seguente direttiva: “require-trusted-types-for ’script’“
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: Le impostazioni della pagina hanno bloccato l’applicazione di uno stile ({ $effectiveDirective }) da { $source } in quanto viola la seguente direttiva: “{ $directive }”
+csp-report-only-style-violation = Content-Security-Policy: (Criterio Report-Only) Le impostazioni della pagina bloccherebbero l’applicazione di uno stile ({ $effectiveDirective }) da { $source } in quanto viola la seguente direttiva: “{ $directive }”
+csp-script-violation = Content-Security-Policy: Le impostazioni della pagina hanno bloccato l’esecuzione di uno script ({ $effectiveDirective }) da { $source } in quanto viola la seguente direttiva: “{ $directive }”
+csp-report-only-script-violation = Content-Security-Policy: (Criterio Report-Only) Le impostazioni della pagina bloccherebbero l’esecuzione di uno script ({ $effectiveDirective }) da { $source } in quanto viola la seguente direttiva: “{ $directive }”
+csp-worker-violation = Content-Security-Policy: Le impostazioni della pagina hanno bloccato l’esecuzione di un worker script ({ $effectiveDirective }) da { $source } in quanto viola la seguente direttiva: “{ $directive }”
+csp-report-only-worker-violation = Content-Security-Policy: (Criterio Report-Only) Le impostazioni della pagina bloccherebbero l’esecuzione di un worker script ({ $effectiveDirective }) da { $source } in quanto viola la seguente direttiva: “{ $directive }”
+csp-generic-violation = Content-Security-Policy: Le impostazioni della pagina hanno bloccato il caricamento di una risorsa ({ $effectiveDirective }) da { $source } in quanto viola la seguente direttiva: “{ $directive }”
+csp-report-only-generic-violation = Content-Security-Policy: (Criterio Report-Only) Le impostazioni della pagina bloccherebbero il caricamento di una risorsa ({ $effectiveDirective }) da { $source } in quanto viola la seguente direttiva: “{ $directive }”
 
 ## Violation reports.
 
@@ -55,6 +67,9 @@ csp-report-uri-parse-error = Content-Security-Policy: Impossibile analizzare rep
 # Variables:
 #   $uri (String) - The report URI that isn’t HTTP or HTTPS.
 csp-report-uri-not-http = Content-Security-Policy: Il report URI ({ $uri }) dovrebbe essere un indirizzo HTTP o HTTPS.
+# Variables:
+#   $origin (String) - Origin of the page with the policy.
+csp-report-only-without-reporting = Content-Security-Policy: Questo sito ({ $origin }) ha un criterio Report-Only senza una direttiva report-uri né una direttiva report-to. CSP non bloccherà e non potrà segnalare violazioni di questo criterio.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -93,6 +108,7 @@ csp-ignoring-duplicate-source = Content-Security-Policy: Ignorata origine duplic
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignorato “{ $source }” in { $directive }: è stato specificato nonce-source o hash-source
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorato “{ $source }” in { $directive }: è stato specificato “strict-dynamic”
 csp-ignoring-strict-dynamic = Content-Security-Policy: Ignorata origine “{ $source }” (supportata solo all’interno di script-src).
+csp-unrecognized-source = Content-Security-Policy: Impossibile analizzare origine non riconosciuta { $source }
 csp-invalid-source = Content-Security-Policy: Impossibile analizzare origine non valida { $source }
 csp-invalid-port = Content-Security-Policy: Impossibile analizzare la porta in { $source }
 
