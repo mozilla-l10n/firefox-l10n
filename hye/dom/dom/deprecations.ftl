@@ -29,10 +29,19 @@ dom-deprecated-document-release-capture = Document.releaseCapture()-ը հնաց�
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface֊ը միայն փորձարկման համար միջերես է, եւ սա իր մաշուածութեան ստուգման վերաբերեալ հաղորդագրութիւնը։
+dom-deprecated-testing-method = TestingDeprecatedInterface․deprecatedMethod֊ը միայն փորձարարական կերպ է, եւ սա իր մաշուածութեան ստուգման վերաբերեալ հաղորդագրութիւնն է։
+dom-deprecated-testing-attribute = TestingDeprecatedInterface․deprecatedAttribute֊ը միայն փորձարկման համար յատկանիշ է, եւ սա իր մաշուածութեան ստուգման վերաբերեալ հաղորդագրութիւնն է։։
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = Բաղադրիչների սարքն հնացել է։ Այն շուտով կը ջնջուի:
+dom-deprecated-node-iterator-detach = Փակագծերի կանչը() NodeIterator-ում այլեւս ազդեցութիւն չունի:
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = [LenientThis] յատկութեան ստանալու կամ ներդնելու մերժում, որովհետեւ “այս” աւբյեկտը թերի է
 dom-deprecated-install-trigger = InstallTrigger հնացած է եւ հետագայում կհեռացուի:
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext․transferImageBitmap֊ը  հնացած է եւ շուտով կը հեռացուի։Փոխարէնը աւգտագործէք ImageBitmapRenderingContext․transferFromImageBitmap։
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = CanvasRenderingContext2D֊ի աւգտագործումը createImageBitmap֊ում հնացած է։
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen()֊ը հնացած է։
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange֊ը հնացած է։
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror-ը հնացած է։
@@ -43,3 +52,7 @@ dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() հնացել 
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Շարժման ցուցիչի աւգտագործումը հնացել է։
+dom-deprecated-orientation-event = Ուղղորդման ցուցիչի աւգտագործումը հնացած է։
+dom-deprecated-proximity-event = Հեռաչափ սենսորի աւգտագործումը հնացած է։
+dom-deprecated-ambient-light-event = Լոյսի միջավայրի սենսորի աւգտագործումը հնացած է։
