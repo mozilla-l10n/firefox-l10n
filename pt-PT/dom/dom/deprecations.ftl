@@ -45,6 +45,16 @@ dom-deprecated-import-xul-into-content = A importação de nós XUL no conteúdo
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia foi substituído por navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams foram descontinuadas. Em alternativa, utilize RTCPeerConnection.getSenders/getReceivers.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap foi descontinuado e será removido brevemente. Em alternativa, utilize ImageBitmapRenderingContext.transferFromImageBitmap.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = A utilização de CanvasRenderingContext2D em createImageBitmap foi descontinuada.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() foi descontinuado.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange foi descontinuado.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror foi descontinuado.
+dom-deprecated-add-search-provider = AddSearchProvider foi descontinuado.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure foi descontinuado. Em alternativa, utilize PointerEvent.pressure.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Utilização de sensor de movimento está obsoleta.
+dom-deprecated-orientation-event = Utilização de sensor de orientação está obsoleta.
+dom-deprecated-proximity-event = Utilização de sensor de proximidade está obsoleta.
+dom-deprecated-ambient-light-event = Utilização de sensor de luz de ambiente está obsoleta.
