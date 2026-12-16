@@ -46,3 +46,5 @@ site-permissions-option-autoplay-allow-all =
 ## popup.
 
 site-permissions-name-autoplay = Autoplay
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Open applications
