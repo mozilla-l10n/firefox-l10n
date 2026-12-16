@@ -34,6 +34,12 @@ site-permissions-option-allow-for-session =
     .label = Izinkan Sesi
 site-permissions-option-block =
     .label = Blokir
+site-permissions-option-autoplay-block-audio =
+    .label = Blokir Audio
+site-permissions-option-autoplay-block-all =
+    .label = Blokir Audio dan Video
+site-permissions-option-autoplay-allow-all =
+    .label = Izinkan Audio dan Video
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
