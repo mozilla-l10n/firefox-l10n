@@ -39,10 +39,34 @@ site-permissions-option-autoplay-block-all =
     .label = Bloca àudio e vìdeu
 site-permissions-option-autoplay-allow-all =
     .label = Permìtere àudio e vìdeu
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Cantzella comente serras su navigadore
+site-permissions-option-persist-data-on-shutdown =
+    .label = Mantene semper is datos de is sitos
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Riproduire elementos multimediales in automàticu
+site-permissions-name-cookie = Definire testimòngios (cookies)
+site-permissions-name-desktop-notification = Imbiare notìficas
+site-permissions-name-camera = Impreare sa càmera
+site-permissions-name-microphone = Impreare su micròfonu
+site-permissions-name-screen = Cumpartzire s'ischermu
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Seletziona altoparlantes
 site-permissions-name-install = Installare cumplementos
+site-permissions-name-popup-only = Aberi ventanas a cumparsa
+site-permissions-name-geo = Atzèdere a sa positzione tua
+site-permissions-name-xr = Atzèdere a dispositivos de realidade virtuale
+site-permissions-name-shortcuts = Sostituire curtzadòrgios de tecladu
+site-permissions-name-focus-tab-by-prompt = Passare a custa ischeda
+site-permissions-name-persistent-storage = Sarvare datos in s'archiviatzione permanente
+site-permissions-name-canvas = Atzèdere a is datos de is canvas
+site-permissions-name-midi = Atzèdere a dispositivos MIDI
+site-permissions-name-midi-sysex = Atzèdere a dispositivos MIDI cumpatìbiles cun SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Abèrrere aplicatziones
