@@ -25,6 +25,9 @@ dom-deprecated-release-events = Aseqdec n releaseEvents() d-aqbuṛ. I Uleqqem n
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface d agrudem kan n usekyed, d wa i d izen-is aqbuṛ n usekyed.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() d tarrayt kan n usekyed, d wa i d izen-is aqbuṛ n usekyed.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute d imyerr kan n usekyed, d wa i d izen-is aqbuṛ n usekyed.
 
 ## Deprecated web APIs.
 
@@ -37,6 +40,7 @@ dom-deprecated-import-xul-into-content = Akter n tkerras XUL ɣer ugbur n isemli
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ittusemselsi s navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams d iqbuṛen. Seqdec RTCPeerConnection.getSenders/getReceivers deg umḍiq-is.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap d aqbur u ad yettwakes akka kra n wakud. Seqdec ImageBitmapRenderingContext.transferFromImageBitmap deg umḍiq-is.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Aseqdec n CanvasRenderingContext2D deg createImageBitmap d aqbur.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() d aqbuṛ.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange is deprecated.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror d aqbuṛ.
@@ -46,3 +50,7 @@ dom-deprecated-form-submission-untrusted-event = Tuzna n tferkit s tedyant n tuz
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Aseqdec n umaṭṭaf n umussu d aqbuṛ.
+dom-deprecated-orientation-event = Aseqdec n umaṭṭaf n tnila ur yettwasireg ara.
+dom-deprecated-proximity-event = Aseqdec n umaṭṭaf n lqerban d aqbuṛ.
+dom-deprecated-ambient-light-event = Aseqdec n umaṭṭaf n tafat fessusen d aqbuṛ.
