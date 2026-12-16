@@ -21,6 +21,9 @@ site-permissions-unblock-redirect = إلغِ حظر إعادة التوجيه م
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = مسموح به
+site-permissions-state-allowed-for-session = مسموح به لهذه الجلسة
+site-permissions-state-allowed-temporarily = مسموح به مؤقتًا
 site-permissions-state-blocked-temporarily = محجوب مؤقتًا
 site-permissions-state-blocked = محجوب
 site-permissions-state-always-ask = اسأل دائمًا
@@ -36,6 +39,12 @@ site-permissions-option-allow-for-session =
     .label = اسمح لهذه الجلسة
 site-permissions-option-block =
     .label = احجب
+site-permissions-option-autoplay-block-audio =
+    .label = احجب الصوت
+site-permissions-option-autoplay-block-all =
+    .label = احجب الصوت والڤِديو
+site-permissions-option-autoplay-allow-all =
+    .label = اسمح بالصوت والڤِديو
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -43,9 +52,15 @@ site-permissions-option-block =
 site-permissions-name-camera = استخدام الكمرة
 site-permissions-name-microphone = استخدام الميكروفون
 site-permissions-name-screen = شارك الشاشة
+site-permissions-name-xr = الوصول إلى أجهزة الواقع الافتراضي
 site-permissions-name-shortcuts = تخطي اختصارات لوحة المفاتيح
 site-permissions-name-focus-tab-by-prompt = الانتقال لهذا اللسان
 site-permissions-name-persistent-storage = حفظ البيانات في مساحة تخزين دائمة
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
 # cleared when the browser closes, for users who clear data on shutdown.
 site-permissions-name-persist-data-on-shutdown = احتفظ ببيانات الموقع عند الإغلاق
+site-permissions-name-canvas = استخراج بيانات رقعة الرسم
+site-permissions-name-midi = الوصول إلى أجهزة MIDI
+site-permissions-name-midi-sysex = الوصول إلى أجهزة MIDI التي تدعم SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = فتح التطبيقات
