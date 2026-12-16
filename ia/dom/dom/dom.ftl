@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Un catena de referentia SVG <{ $tagNam
 
 dom-connection-failure = Connexion declinate al tentativa de entrar in contacto con { $url }.
 dom-connection-interrupted = Le connexion { $url } esseva terminate inexpectatemente. Alun datos pote haber essite transferite.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Le requesta de plen schermo ha essite refusate perque le API Fullscreen es disactivate per preferentia de usator.
