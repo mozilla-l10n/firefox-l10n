@@ -31,6 +31,11 @@ dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribut
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = Components nesnesi eskirgendir. Yaqında çetleştirilecektir.
+dom-deprecated-node-iterator-detach = Bir NodeIterator üzerine detach() çağırışı artıq tesirsizdir.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = [LenientThis] saibi hasiyetniñ alımı yaki qoyumı ihmal etile çünki “this” nesnesi doğru degildir.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap taqbih etilgendir ve yaqında çetleştirilecek. Yerine ImageBitmapRenderingContext.transferFromImageBitmap qullanıñız.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = createImageBitmap içinde CanvasRenderingContext2D qullanımı taqbih etilgendir.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() taqbih etilgendir.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange taqbih etilgendir.
