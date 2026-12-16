@@ -43,6 +43,7 @@ dom-deprecated-node-iterator-detach = Volání detach() na NodeIterator už nen�
 dom-deprecated-lenient-this = Získání nebo nastavení vlastnosti s [LenientThis] bylo ignorováno, protože objekt „this“ není platný.
 dom-deprecated-window-controllers = Použití window.controllers/Controllers je zastaralé. Nepoužívejte je pro detekci UA.
 dom-deprecated-import-xul-into-content = Import uzlů XULu do obsahu dokumentu je zastaralé. Tato funkcionalita může být brzy odebrána.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap je zastaralá a bude brzy odebrána. Použijte raději ImageBitmapRenderingContext.transferFromImageBitmap.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Použití CanvasRenderingContext2D v createImageBitmap je zastaralé.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() je zastaralé.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange je zastaralé.
