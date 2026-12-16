@@ -38,6 +38,7 @@ dom-deprecated-node-iterator-detach = Calling detach() on a NodeIterator no long
 dom-deprecated-lenient-this = Ignoring get or set of property that has [LenientThis] because the "this" object is incorrect.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia has been replaced by navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams are deprecated. Use RTCPeerConnection.getSenders/getReceivers instead.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap is deprecated and will be removed soon. Use ImageBitmapRenderingContext.transferFromImageBitmap instead.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Use of CanvasRenderingContext2D in createImageBitmap is deprecated.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() is deprecated.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange is deprecated.
