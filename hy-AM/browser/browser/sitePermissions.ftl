@@ -47,6 +47,9 @@ site-permissions-option-autoplay-allow-all =
 
 site-permissions-name-autoplay = Ինքնանվագարկում
 site-permissions-name-screen = Համօգտագործել էկրանը
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Ընտրեք բարձրախոսները
+site-permissions-name-install = Տեղադրել հավելումներ
 site-permissions-name-shortcuts = Վերագրել ստեղնաշարի դյուրանցումները
 site-permissions-name-focus-tab-by-prompt = Փոխարկել այս ներդիրին
 site-permissions-name-persistent-storage = Պահել տվյալները Մշտական պահեստում
