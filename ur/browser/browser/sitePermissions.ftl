@@ -17,10 +17,19 @@ site-permissions-open-blocked-popups =
 
 site-permissions-state-allowed = اجازت ہے
 site-permissions-state-allowed-for-session = سیشن کے لیے اجازت ہے
+site-permissions-state-always-ask = ہمیشہ پوچھیں
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = ہمیشہ پوچھیں
+site-permissions-option-allow =
+    .label = اجازت دیں
+site-permissions-option-allow-for-session =
+    .label = سیشن کے لیے اجازت دیں
+site-permissions-option-block =
+    .label = بلاک کریں
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
