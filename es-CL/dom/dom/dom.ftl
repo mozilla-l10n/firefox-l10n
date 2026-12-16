@@ -40,3 +40,25 @@ dom-connection-interrupted = La conexión con { $url } ha terminado inesperadame
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = El pedido de pantalla completa fue denegado porque la API de pantalla completa fue deshabilitada por una preferencia del usuario.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = La solicitud de pantalla completa fue denegada porque el elemento está en una ventana de imagen en imagen de documento.
+dom-fullscreen-denied-hidden = El pedido de pantalla completa fue denegado porque el documento ya no es visible.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = El pedido de pantalla completa fue denegado porque el elemento solicitante es un elemento <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = El pedido de pantalla completa fue denegado por que a lo menos uno de los elementos contenidos por el documentos no es un iframe o no tiene un atributo "allowfullscreen".
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = El pedido de pantalla completa fue denegado porque Element.requestFullscreen() no fue llamado desde dentro de un gestionador de eventos generado por el usuario.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = El pedido de pantalla completa fue denegado porque Element.requestFullscreen() fue llamado desde dentro de un gestionador de eventos del ratón no generado por el botón izquierdo.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = El pedido de pantalla completa fue denegado porque el elemento solicitante no es un elemento <svg>,<math> o HTML.
+dom-fullscreen-denied-not-in-document = El pedido de pantalla completa fue denegado porque el elemento solicitante ya no está en su documento.
+dom-fullscreen-denied-moved-document = El pedido de pantalla completa fue denegado porque el elemento solicitante ha movido el documento.
+dom-fullscreen-denied-lost-window = El pedido de pantalla completa fue denegado porque ya no hay más una ventana.
+dom-fullscreen-denied-popover-open = El pedido de pantalla completa fue denegado porque el elemento ya se encuentra abierto como una ventana emergente.
+dom-fullscreen-denied-subdocument-fullscreen = El pedido de pantalla completa fue denegado porque un subdocumento del documento solicitante ya está en pantalla completa.
+dom-fullscreen-denied-not-focused-tab = El pedido de pantalla completa fue denegado porque el elemento solicitante no está en la pestaña que tiene el foco actualmente.
+dom-fullscreen-denied-permissions-policy = La solicitud de pantalla completa fue denegada debido a las directivas de la política de permisos.
+dom-fullscreen-exit-window-focus = Se salió de pantalla completa porque una ventana recibió el foco.
+dom-fullscreen-element-removed = Saliendo de pantalla completa porque el elemento full-screen fue eliminado del documento.
