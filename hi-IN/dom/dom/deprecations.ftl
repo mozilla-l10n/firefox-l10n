@@ -32,6 +32,13 @@ dom-deprecated-components = अवयव वस्तु पदावनत क�
 dom-deprecated-node-iterator-detach = NodeIterator पर detach() कॉलिंग को अब कोई प्रभाव नहीं पड़ता है.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = पाना या सेट गुण को अनदेखा कर रहा है जो [LenientThis] रखता है क्योंकि "यह" वस्तु गलत है.
+dom-deprecated-window-controllers = window.controllers/Controllers बहिष्कृत है. UA का पता लगाने के लिए इसका प्रयोग ना करें.
+dom-deprecated-import-xul-into-content = XUL नोड को अंतर्वस्तु दस्तावेज़ में आयात किया जाना असमर्थित है. इस प्रकार्यता को जल्द ही हटा दिया जाएगा.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia navigator.mediaDevices.getUserMedia द्वारा प्रतिस्थापित किया गया है
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams अवमानित हैं. उसके बदले में RTCPeerConnection.getSenders/getReceivers का ‌उपयोग करें.‌‌‌
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = गति संवेदक का उपयोग बहिष्कृत है.
+dom-deprecated-orientation-event = दिशानिर्देश संवेदक का उपयोग बहिष्कृत है.
+dom-deprecated-proximity-event = सामीप्य संवेदक का उपयोग बहिष्कृत है.
