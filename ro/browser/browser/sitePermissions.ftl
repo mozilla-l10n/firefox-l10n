@@ -31,7 +31,26 @@ site-permissions-option-allow-for-session =
     .label = Permite pentru sesiune
 site-permissions-option-block =
     .label = Blochează
+site-permissions-option-autoplay-block-audio =
+    .label = Blochează audio
+site-permissions-option-autoplay-block-all =
+    .label = Blochează audio și video
+site-permissions-option-autoplay-allow-all =
+    .label = Permite audio și video
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Să redea automat conținut media
+site-permissions-name-cookie = Să seteze cookie-uri
+site-permissions-name-desktop-notification = Să trimită notificări
+site-permissions-name-camera = Să folosească camera
+site-permissions-name-microphone = Să folosească microfonul
+site-permissions-name-screen = Să partajeze ecranul
+site-permissions-name-persistent-storage = Să stocheze date în spațiul de stocare persistent
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Păstrează datele site-urilor la închidere
+site-permissions-name-canvas = Să extragă date canvas
+site-permissions-name-midi = Să acceseze dispozitive MIDI
+site-permissions-name-midi-sysex = Să acceseze dispozitive MIDI cu suport SysEx
