@@ -30,6 +30,8 @@ dom-deprecated-release-events = Notkun á releaseEvents() er óæskileg. Til að
 
 dom-deprecated-components = Components object er úrelt. Verður fljótlega fjarlægt.
 dom-deprecated-node-iterator-detach = Að kalla á detach() í NodeIterator hefur ekki lengur nein áhrif.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Mun hunsa að setja eða ná í eiginleika sem er með [LenientThis] þar sem “this” hlutur er rangur.
 
 ## Deprecated device sensors.
 
