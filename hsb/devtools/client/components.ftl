@@ -15,6 +15,8 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = Žórłowy tekst w pytanju za zmylkami pokazać → { $url }
+frame-view-source-in-style-editor = Žórłowy tekst w stilowym editorje pokazać → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -23,16 +25,31 @@ notification-box-close-button-tooltip = Tutu zdźělenku začinić
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = Wobłuk { $panel } je spadnył.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Rozprawu wo programowym zmylku zapodać
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Začińće nastrojowy kašćik a wočińće jón znowa, zo byšće tutón zmylk porjedźił.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Regularny wuraz wužiwać
+search-modifier-case-sensitive = Na wulkopisanje dźiwać
+search-modifier-whole-word = Na cyłe słowo dźiwać
 
 ## Filter box, used in several panels.
 
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Filtrowe zapodaće zhašeć
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
+tree-node-collapse-button-title = Schować
+tree-node-expand-button-title = Pokazać
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
