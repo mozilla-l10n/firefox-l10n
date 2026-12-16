@@ -35,6 +35,8 @@ dom-deprecated-components = The Components object is deprecated. It will soon be
 dom-deprecated-node-iterator-detach = NodeIterator üzərində detach() çağırmağın artıq heç bir effekti yoxdur.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = "this" obyekti yanlış olduğuna görə tərkibində [LenientThis] olan xüsusiyyətin get vəya set-i nəzərə alınmır.
+dom-deprecated-window-controllers = window.controllers/Controllers köhnəlmişdir. UA aşkarlamaq üçün bunu istifadə etməyin.
+dom-deprecated-import-xul-into-content = XUL düyümlərinin məzmun sənədinə daxil edilməsi köhnəlmişdir. Bu funksiya tezliklə silinə bilər.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia, navigator.mediaDevices.getUserMedia ilə dəyişdirilib
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams köhnəliblər. Əvəzinə RTCPeerConnection.getSenders/getReceivers işlədin.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap köhnəlib və tezliklə qaldırılacaq. Əvəzinə ImageBitmapRenderingContext.transferFromImageBitmap işlədin.
