@@ -7,6 +7,11 @@
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = अनुमति दिइएको
+site-permissions-state-allowed-for-session = सत्रको लागि अनुमति दिइएको
+site-permissions-state-allowed-temporarily = अस्थायी रुपमा अनुमति दिइएको
+site-permissions-state-blocked-temporarily = अस्थायी रुपमा अबरुद्द गरिएको
+site-permissions-state-blocked = अबरुद्द गरिएको
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
