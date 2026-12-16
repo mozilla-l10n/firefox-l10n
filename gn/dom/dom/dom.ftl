@@ -31,3 +31,8 @@ dom-svg-reference-chain-length-exceeded = Joajuha rysýi ha’etéva SVG <{ $tag
 
 dom-connection-failure = Oñembotove jeikekatu oha’ãvo oike { $url } ndive.
 dom-connection-interrupted = Jeikekatu { $url } ndive opa ha’eñorei. Heta mba’ekuaarã ikatu kuri ova ambue hendápe.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Jerure mba’erechaha tuichavéva noñemoneĩri pe API mba’erechaha tuichavéva oñembogue rupi poruhára oguerohoryvévape.
