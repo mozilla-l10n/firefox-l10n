@@ -50,6 +50,8 @@ dom-deprecated-testing-attribute = Атрыбут TestingDeprecatedInterface.dep
 
 ## Deprecated web APIs.
 
+dom-deprecated-window-controllers = window.controllers/Controllers не рэкамендаваны. Не выкарыстоўвайце яго для выяўлення агента карыстальніка (UA).
+dom-deprecated-import-xul-into-content = Імпартаванне вузлоў XUL у змястоўны дакумент пазначана састарэлым. Гэта функцыянальнасць можа быць хутка выдалена.
 dom-deprecated-install-trigger = InstallTrigger састарэлы і будзе выдалены ў будучыні.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap састарэла і хутка будзе выдалена. Выкарыстоўвайце ImageBitmapRenderingContext.transferFromImageBitmap замест.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Выкарыстанне CanvasRenderingContext2D ў createImageBitmap пазначана састарэлым.
