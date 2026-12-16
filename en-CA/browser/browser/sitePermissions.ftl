@@ -65,6 +65,9 @@ site-permissions-name-popup-only = Open pop-up windows
 site-permissions-name-popup-and-framebusting = Pop-ups and third-party redirects
 site-permissions-name-framebusting-only = Third-party redirects
 site-permissions-name-geo = Access your location
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Read your clipboard
 site-permissions-name-localhost = Access this device
 site-permissions-name-local-network = Access local network devices
 site-permissions-name-xr = Access virtual reality devices
@@ -80,3 +83,5 @@ site-permissions-name-midi-sysex = Access MIDI devices with SysEx support
 site-permissions-name-serial = Access serial ports
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Open applications
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Ask to open app links
