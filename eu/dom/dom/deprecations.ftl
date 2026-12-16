@@ -23,6 +23,12 @@ dom-deprecated-mathml-mo-explicit-accent = Zaharkituta dago accent atributua eza
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = Zaharkituta dago MathML luzeraren "{ $value }" balioa eta kendu egingo da etorkizunean.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = Zaharkituta dago "mathvariant='{ $value }'" MathML elementuetan eta kendu egingo da etorkizunean.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -44,6 +50,16 @@ dom-deprecated-import-xul-into-content = Zaharkituta dago XUL nodoak eduki-dokum
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia navigator.mediaDevices.getUserMedia-gatik ordezkatu da
 dom-deprecated-rtc-peer-connection-get-streams = Zaharkituta daude RTCPeerConnection.getLocalStreams/getRemoteStreams. Erabili RTCPeerConnection.getSenders/getReceivers horren ordez.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Zaharkituta dago ImageBitmapRenderingContext.transferImageBitmap eta kendu egingo da laster. Erabili ImageBitmapRenderingContext.transferFromImageBitmap horren ordez.
+dom-deprecated-add-search-provider = Zaharkituta dago 'AddSearchProvider'.
+dom-deprecated-mouse-event-moz-pressure = Zaharkituta dago 'MouseEvent.mozPressure'. Erabili 'PointerEvent.pressure' horren ordez.
+dom-deprecated-mouse-event-moz-input-source = Zaharkituta dago MouseEvent.mozInputSource. Erabili PointerEvent.pointerType horren ordez.
+dom-deprecated-init-mouse-event = Zaharkituta dago initMouseEvent(). Erabili MouseEvent() eraikitzailea horren ordez.
+dom-deprecated-init-ns-mouse-event = Zaharkituta dago initNSMouseEvent(). Erabili MouseEvent() eraikitzailea horren ordez.
+dom-deprecated-svg-deselect-all = Zaharkituta dago SVGSVGElement.deselectAll Selection APIaren eginbideak bikoizten dituelako.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Zaharkituta dago mugimendu-sentsorea erabiltzea.
+dom-deprecated-orientation-event = Zaharkituta dago orientazio-sentsorea erabiltzea.
+dom-deprecated-proximity-event = Zaharkituta dago gertutasun-sentsorea erabiltzea.
+dom-deprecated-ambient-light-event = Zaharkituta dago giro-argiaren sentsorea erabiltzea.
