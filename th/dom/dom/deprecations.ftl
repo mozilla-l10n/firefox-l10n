@@ -34,6 +34,7 @@ dom-deprecated-mathml-mo-explicit-accent = การตั้งค่าแอ�
 ## Deprecated web APIs.
 
 dom-deprecated-components = เลิกใช้วัตถุ Components แล้ว จะเอาออกในเร็ว ๆ นี้
+dom-deprecated-node-iterator-detach = การร้องเรียก detach() บน NodeIterator ไม่มีผล
 
 ## Deprecated device sensors.
 
