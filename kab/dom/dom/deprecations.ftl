@@ -37,6 +37,12 @@ dom-deprecated-import-xul-into-content = Akter n tkerras XUL ɣer ugbur n isemli
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ittusemselsi s navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams d iqbuṛen. Seqdec RTCPeerConnection.getSenders/getReceivers deg umḍiq-is.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap d aqbur u ad yettwakes akka kra n wakud. Seqdec ImageBitmapRenderingContext.transferFromImageBitmap deg umḍiq-is.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() d aqbuṛ.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange is deprecated.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror d aqbuṛ.
+dom-deprecated-add-search-provider = AddSearchProvider d aqbur.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressured aqbur. Ttxil-k seqdec PointerEvent.pressure.
+dom-deprecated-form-submission-untrusted-event = Tuzna n tferkit s tedyant n tuzna ur nettwaman ara ur tɛedda ara, ad tettwakkes deg wussan i d-iteddun.
 
 ## Deprecated device sensors.
 
