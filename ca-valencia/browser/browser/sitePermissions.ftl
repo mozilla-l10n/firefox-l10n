@@ -58,3 +58,5 @@ site-permissions-name-persistent-storage = Guardar dades en l'emmagatzematge per
 site-permissions-name-canvas = Extraure dades del llenç
 site-permissions-name-midi = Accés a dispositius MIDI
 site-permissions-name-midi-sysex = Accés a dispositius MIDI compatibles amb SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Obrir aplicacions
