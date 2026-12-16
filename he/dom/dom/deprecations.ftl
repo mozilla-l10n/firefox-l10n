@@ -35,6 +35,15 @@ dom-deprecated-lenient-this = Ignoring get or set of property that has [LenientT
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia הוחלפה ב־navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = הופסק השימוש ב־RTCPeerConnection.getLocalStreams/getRemoteStreams. נא להשתמש ב־RTCPeerConnection.getSenders/getReceivers במקום.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = הופסק השימוש ב־ImageBitmapRenderingContext.transferImageBitmap והתכונה תוסר בקרוב. נא להשתמש ב־ImageBitmapRenderingContext.transferFromImageBitmap במקום.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = השימוש ב־CanvasRenderingContext2D תחת createImageBitmap הופסק.
+dom-deprecated-moz-request-full-screen = השימוש ב־mozRequestFullScreen()‎ הופסק.
+dom-deprecated-moz-fullscreen-change = השימוש ב־onmozfullscreenchange הופסק.
+dom-deprecated-moz-fullscreen-error = השימוש ב־onmozfullscreenerror הופסק.
+dom-deprecated-add-search-provider = השימוש ב־AddSearchProvider הופסק.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = השימוש בחיישן התנועה אינו זמין עוד.
+dom-deprecated-orientation-event = השימוש בחיישן הכיווניות אינו זמין עוד.
+dom-deprecated-proximity-event = השימוש בחיישן המרחק אינו זמין עוד.
+dom-deprecated-ambient-light-event = השימוש בחיישן התאורה אינו זמין עוד.
