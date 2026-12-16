@@ -35,6 +35,10 @@ site-permissions-option-block =
     .label = Sewḥel
 site-permissions-option-autoplay-block-audio =
     .label = Sewḥel imesli
+site-permissions-option-autoplay-block-all =
+    .label = Sewḥel ameslaw d uvidyu
+site-permissions-option-autoplay-allow-all =
+    .label = Sireg ameslaw d uvidyu
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -46,6 +50,7 @@ site-permissions-name-camera = Seqdec takamiṛat
 site-permissions-name-microphone = Seqdec asawaḍ
 site-permissions-name-screen = Bḍu agdil-a
 site-permissions-name-geo = Kcem ɣer ideg wadeg-inek
+site-permissions-name-xr = Kcem ɣer yibenkan n tilawt tuhlist
 site-permissions-name-shortcuts = Suref i inegzumen n unasiw
 site-permissions-name-focus-tab-by-prompt = Ddu ɣer yiccer-a
 site-permissions-name-persistent-storage = Err-d isefka deg uselkim
