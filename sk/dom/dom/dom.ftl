@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Reťazec odkazu SVG <{ $tagName }>, kt
 
 dom-connection-failure = Pri pokuse o kontaktovanie servera { $url } došlo k odmietnutiu spojenia.
 dom-connection-interrupted = Pripojenie k { $url } bolo počas načítavania stránky prerušené. Mohlo byť prenesených niekoľko údajov.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože API tohto režimu nie je povolené.
