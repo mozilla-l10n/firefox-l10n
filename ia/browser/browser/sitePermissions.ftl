@@ -41,10 +41,19 @@ site-permissions-option-autoplay-block-all =
     .label = Blocar audio e video
 site-permissions-option-autoplay-allow-all =
     .label = Permitter audio e video
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Cancellar al clausura
+site-permissions-option-persist-data-on-shutdown =
+    .label = Sempre retener datos del sitos
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Autoreproduction
+site-permissions-name-cookie = Definir le cookies
 site-permissions-name-desktop-notification = Inviar notificationes
 site-permissions-name-camera = Usar le camera
 site-permissions-name-microphone = Usar le microphono
@@ -52,6 +61,15 @@ site-permissions-name-screen = Compartir le schermo
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Elige altoparlatores
 site-permissions-name-install = Installar additivos
+site-permissions-name-popup-only = Aperir quadros resaltante
+site-permissions-name-popup-and-framebusting = Quadros resaltante e re-directiones de tertie-partes
+site-permissions-name-framebusting-only = Re-directiones de tertie-partes
+site-permissions-name-geo = Acceder a tu geolocalisation
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Leger tu area de transferentia
+site-permissions-name-localhost = Acceder a iste apparato
+site-permissions-name-local-network = Acceder a apparatos de rete local
 site-permissions-name-xr = Acceder a apparatos de realitate virtual
 site-permissions-name-shortcuts = Supplantar le claves de accesso directe
 site-permissions-name-focus-tab-by-prompt = Commutar a iste scheda
@@ -62,5 +80,8 @@ site-permissions-name-persist-data-on-shutdown = Mantener datos de sito al claus
 site-permissions-name-canvas = Extraher le datos del tela
 site-permissions-name-midi = Acceder al apparatos MIDI
 site-permissions-name-midi-sysex = Accede al apparatos MIDI que admitte SysEx
+site-permissions-name-serial = Acceder al portas serial
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Aperir applicationes
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Demanda aperir ligamines del applicationes
