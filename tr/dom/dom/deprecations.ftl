@@ -13,6 +13,7 @@ dom-deprecated-capture-events = captureEvents() yöntemi eskidi. Kodunuzu günce
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() kullanımı eskidi. Kodunuzu güncellemek için DOM 2 removeEventListener() yöntemini kullanın. Konu hakkında detaylı bilgiler için: { $url }
+dom-deprecated-sync-xml-http-request = Son kullanıcı deneyimi üzerindeki olumsuz etkileri nedeniyle ana işlemde senkronize XMLHttpRequest kullanımı tercih edilmemektedir. Daha fazla bilgi için { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() kullanımdan kaldırılmıştır. Onun yerine IDBObjectStore.getAll() kullanın.
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -39,6 +40,10 @@ dom-deprecated-components = Components nesnesi eskimiştir ve yakında kaldırı
 dom-deprecated-node-iterator-detach = NodeIterator üzerinde detach() çağrısı yapmak artık etkisizdir.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = “this” nesnesi yanlış olduğundan [LenientThis] içeren özelliğin get veya set’i yok sayılıyor.
+dom-deprecated-window-controllers = window.controllers/Controllers artık eski. UA algılamada kullanmayın.
+dom-deprecated-import-xul-into-content = XUL düğümlerini içerik belgesine aktarmak eskimiştir. Bu işlev yakında kaldırılacaktır.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia’nın yerini navigator.mediaDevices.getUserMedia almıştır
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams eskimiştir. Onların yerine RTCPeerConnection.getSenders/getReceivers kullanın.
 
 ## Deprecated device sensors.
 
