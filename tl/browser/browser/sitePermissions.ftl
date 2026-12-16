@@ -41,6 +41,7 @@ site-permissions-name-desktop-notification = Magpadala ng Mga Abiso
 site-permissions-name-camera = Gamitin ang Camera
 site-permissions-name-microphone = Gamitin ang Mikropono
 site-permissions-name-screen = Ibahagi ang Screen
+site-permissions-name-canvas = Kunin ang Canvas Data
 site-permissions-name-midi = I-Access ang mga MIDI Device
 site-permissions-name-midi-sysex = I-access ang mga MIDI Device na may SysEx Support
 # Open as a verb. "This site may open applications".
