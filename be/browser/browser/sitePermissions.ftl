@@ -19,6 +19,10 @@ site-permissions-unblock-redirect = Разблакаваць старонняе 
 ## screen space).
 
 site-permissions-state-allowed = Дазволена
+site-permissions-state-allowed-for-session = Дазволена на сеанс
+site-permissions-state-allowed-temporarily = Дазволена часова
+site-permissions-state-blocked-temporarily = Заблакавана часова
+site-permissions-state-blocked = Заблакавана
 site-permissions-state-always-ask = Заўсёды пытаць
 
 ## Options to choose the state of a permission, used in the page info dialog
@@ -32,14 +36,34 @@ site-permissions-option-allow-for-session =
     .label = Дазволіць на сеанс
 site-permissions-option-block =
     .label = Блакаваць
+site-permissions-option-autoplay-block-audio =
+    .label = Блакаваць гук
+site-permissions-option-autoplay-block-all =
+    .label = Блакаваць гук і відэа
+site-permissions-option-autoplay-allow-all =
+    .label = Дазваляць гук і відэа
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Аўтапрайграванне
+site-permissions-name-cookie = Усталёўваць кукі
+site-permissions-name-desktop-notification = Даваць абвесткі
+site-permissions-name-camera = Выкарыстоўваць камеру
+site-permissions-name-microphone = Выкарыстоўваць мікрафон
 site-permissions-name-screen = Даць доступ да экрана
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Выбіраць дынамікі
+site-permissions-name-install = Усталёўваць дадаткі
+site-permissions-name-xr = Доступ да прылад віртуальнай рэальнасці
+site-permissions-name-shortcuts = Перавызначаць спалучэнні клавіш
+site-permissions-name-focus-tab-by-prompt = Пераключацца на гэту картку
 site-permissions-name-persistent-storage = Захоўваць дадзеныя ў пастаянным сховішчы
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
 # cleared when the browser closes, for users who clear data on shutdown.
 site-permissions-name-persist-data-on-shutdown = Захоўваць звесткі сайтаў пры закрыцці
 site-permissions-name-canvas = Вымаць дадзеныя Canvas
 site-permissions-name-midi = Доступ да прылад MIDI
+site-permissions-name-midi-sysex = Доступ да прылад MIDI з падтрымкаю SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Адкрываць праграмы
