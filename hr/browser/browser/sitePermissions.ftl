@@ -55,8 +55,17 @@ site-permissions-name-screen = Dijeljenje ekrana
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Odaberi zvučnike
 site-permissions-name-install = Instaliraj dodatke
+site-permissions-name-popup-only = Otvori skočne prozore
+site-permissions-name-popup-and-framebusting = Skočni prozori i preusmjeravanja trećih strana
+site-permissions-name-framebusting-only = Preusmjeravanja trećih strana
 site-permissions-name-geo = Pristupi tvom mjestu
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Čitaj tvoj međuspremnik
+site-permissions-name-localhost = Pristupi ovom uređaju
+site-permissions-name-local-network = Pristupi uređajima u lokalnoj mreži
 site-permissions-name-xr = Pristup uređajima virtualne stvarnosti
+site-permissions-name-shortcuts = Zamijeni tipkovničke prečace
 site-permissions-name-focus-tab-by-prompt = Prijeđi na ovu karticu
 site-permissions-name-persistent-storage = Spremi podatke u trajnom spremištu
 site-permissions-name-canvas = Izdvoji podatke platna
