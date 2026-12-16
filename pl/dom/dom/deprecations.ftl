@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Korzystanie z metody „captureEvents()” jest
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Korzystanie z metody „releaseEvents()” jest przestarzałe. Aby uaktualnić kod, użyj metody DOM 2 „removeEventListener()”. Więcej informacji: { $url }
+dom-deprecated-sync-xml-http-request = Użycie synchronicznej wersji metody XMLHttpRequest w głównym wątku jest przestarzałe z powodu szkodliwych efektów ubocznych. Więcej informacji można znaleźć na stronie { $url }
 dom-deprecated-draw-window = Korzystanie z metody drawWindow z CanvasRenderingContext2D jest przestarzałe. Zamiast niej należy używać API rozszerzeń tabs.captureTab. Więcej informacji: { $url }
 dom-deprecated-element-set-capture = Element.setCapture() jest przestarzałe. Zamiast tego należy używać Element.setPointerCapture(). Więcej informacji: { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() jest przestarzałe. Zamiast tego należy używać Element.releasePointerCapture(). Więcej informacji: { $url }
@@ -76,6 +77,8 @@ dom-deprecated-css-container-rule-single-condition = „CSSContainerRule.contain
 dom-deprecated-node-iterator-detach = Wywołanie „detach()” na obiekcie typu NodeIterator jest obecnie bezskuteczne.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Zignorowano pobranie lub ustawienie własności mającej „[LenientThis]”, ponieważ obiekt „this” jest nieprawidłowy.
+dom-deprecated-window-controllers = Metoda „window.controllers”/„Controllers” jest przestarzała. Nie należy używać jej do wykrywania agenta użytkownika.
+dom-deprecated-import-xul-into-content = Importowanie węzłów XUL do treści dokumentu jest przestarzałe — funkcja może zostać wkrótce usunięta.
 dom-deprecated-install-trigger = InstallTrigger jest przestarzałe i zostanie usunięte w przyszłości.
 dom-deprecated-navigator-get-user-media = Metoda „navigator.mozGetUserMedia” została zastąpiona przez „navigator.mediaDevices.getUserMedia”.
 dom-deprecated-rtc-peer-connection-get-streams = Metody „RTCPeerConnection.getLocalStreams/getRemoteStreams” są przestarzałe. Należy używać „RTCPeerConnection.getSenders/getReceivers”.
