@@ -48,3 +48,6 @@ site-permissions-name-xr = മിഥ്യുണ്മ ഉപകരണങ്ങ�
 site-permissions-name-shortcuts = കട്ടപ്പലക കുറുക്കുവഴികൾ അസാധുവാക്കുക
 site-permissions-name-focus-tab-by-prompt = ഈ ടാബിലേക്ക് മാറുക
 site-permissions-name-persistent-storage = ഡാറ്റ പെര്‍സിസ്റ്റന്റ് സ്റ്റോറേജില്‍ സംഭരിക്കുക
+site-permissions-name-canvas = കാന്‍വാസ് ഡാറ്റ വേര്‍തിരിച്ചെടുക്കുക
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = പ്രയോഗങ്ങൾ തുറക്കുക
