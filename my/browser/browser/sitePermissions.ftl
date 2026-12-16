@@ -17,5 +17,8 @@
 
 site-permissions-name-camera = ကင်မရာအားသုံးပါ
 site-permissions-name-microphone = မိုက်ကရိုဖုန်းအားသုံးပါ
+site-permissions-name-screen = မျက်နှာပြင်ကို မျှဝေရန်
 site-permissions-name-install = အတ်အွန် အားတပ်ဆင်
 site-permissions-name-geo = သင့်တည်နေရာအားအသိပေးမည်
+site-permissions-name-focus-tab-by-prompt = ယခုတပ်ဗ်သို့ ပြောင်းပါ
+site-permissions-name-persistent-storage = အမြဲသိမ်း သိုလှောင် နေရာတွင် သိမ်းမည်
