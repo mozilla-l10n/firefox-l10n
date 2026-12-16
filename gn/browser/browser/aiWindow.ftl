@@ -410,6 +410,13 @@ ai-smart-form-fill-autocomplete-sources-label = Emyanyhẽ teñoiha guive
 ai-smart-form-fill-close-review-button =
     .label = Emboty
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } reñoiha
+       *[other] { $count } reñoihaita
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -420,6 +427,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Embosako’i teñoiha
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Embosako’i teñoiha
+ai-smart-form-fill-saved-addresses-heading = Kundaharape ñongatupyre
 ai-smart-form-fill-suggested-tabs-heading = Tendayke je’epyre
 ai-smart-form-fill-other-tabs-heading = Ambue tendayke
 # Variables:
@@ -454,3 +462,16 @@ ai-smart-form-fill-error-try-again-heading = Ñemoñe’ẽ noñembojuajúi myan
 ai-smart-form-fill-error-heading = Ñemoñe’ẽita noñembojuajúi
 ai-smart-form-fill-try-again-button =
     .label = Eha’ã jey
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Tembiaporã
+    .tooltiptext = Tembiaporãita
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Tembiaporãita
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Juehegua pyahu
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Angete

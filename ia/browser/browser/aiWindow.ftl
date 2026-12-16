@@ -543,6 +543,11 @@ smartwindow-tasks-notification-match-body =
     }
 smartwindow-tasks-notification-snooze = Differer
 smartwindow-tasks-notification-dismiss = Clauder
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Ora surveliante { $site }. Tu recipera un aviso como isto quando il habera un correspondentia.
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
