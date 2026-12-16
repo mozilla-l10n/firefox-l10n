@@ -47,6 +47,7 @@ dom-deprecated-moz-fullscreen-error = onmozifullscreenerror ætti ekki lengur a�
 dom-deprecated-add-search-provider = AddSearchProvider er úrelt.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure er úrelt. Notaðu PointerEvent.pressure í staðinn.
 dom-deprecated-form-submission-untrusted-event = Innsending eyðublaða í gegnum ótraustan sendingarviðburð er úrelt og verður fjarlægt síðar.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() er úrelt. Notaðu OffscreenCanvas.convertToBlob() í staðinn.
 
 ## Deprecated device sensors.
 
