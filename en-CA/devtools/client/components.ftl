@@ -65,11 +65,30 @@ source-search-selected-result =
         [one] { $current } of { $total } result
        *[other] { $current } of { $total } results
     }
+# Summary of the search results, when none of them is selected. Also used in
+# the project search of the Debugger.
+# Variables:
+#   $count (Number): The total number of results.
+source-search-results-summary =
+    { $count ->
+        [one] { $count } result
+       *[other] { $count } results
+    }
 source-search-no-results = No results found
 # Tooltip of the button used to select the next result.
 source-search-next-result = Next result
 # Tooltip of the button used to select the previous result.
 source-search-previous-result = Previous result
+# Tooltip of the button used to close the search bar.
+source-search-close = Close search
+# Placeholder of the search input.
+source-search-placeholder = Find in file…
+# Keyboard shortcut used to search within the file currently open in the
+# editor. Modifier names (CmdOrCtrl) must not be translated.
+source-search-key = CmdOrCtrl+F
 
 ## Split view
 
+# Accessible label of the bar separating the two panels of a split view. It can
+# be moved with the arrow keys to give more room to either panel.
+splitter-label = Resize panels
