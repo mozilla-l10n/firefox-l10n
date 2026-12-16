@@ -25,10 +25,15 @@ site-permissions-option-allow-for-session =
     .label = सत्र के लिए अनुमति दें
 site-permissions-option-block =
     .label = रोकें
+site-permissions-option-autoplay-allow-all =
+    .label = ऑडियो और वीडियो की अनुमति दें
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = स्वचलित
+site-permissions-name-cookie = कुकी सेट करें
+site-permissions-name-desktop-notification = सूचनाएँ भेजें
 site-permissions-name-camera = कैमरे का उपयोग करें
 site-permissions-name-microphone = माइक्रोफ़ोन का उपयोग करें
 site-permissions-name-screen = स्क्रीन शेयर करें
