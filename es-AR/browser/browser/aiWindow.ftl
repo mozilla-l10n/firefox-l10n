@@ -526,6 +526,37 @@ smartwindow-tasks-notification-match-body =
     }
 smartwindow-tasks-notification-snooze = Posponer
 smartwindow-tasks-notification-dismiss = Descartar
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Ahora siguiendo { $site }. Llegará una notificación como esta cuando haya una coincidencia.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Ahora siguiendo { $site } y { $extraCount } página más. Llegará una notificación como esta cuando haya una coincidencia.
+       *[other] Ahora siguiendo { $site } y { $extraCount } páginas más. Llegará una notificación como esta cuando haya una coincidencia.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Esta tarea fue pausada automáticamente después de { $days } día sin una coincidencia. Se puede reanudar en cualquier momento.
+       *[other] Esta tarea fue pausada automáticamente después de { $days } días sin una coincidencia. Se puede reanudar en cualquier momento.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Esta tarea fue pausada automáticamente después de { $days } día. Se puede reanudar en cualquier momento.
+       *[other] Esta tarea fue pausada automáticamente después de { $days } días. Se puede reanudar en cualquier momento.
+    }
 smartwindow-tasks-notification-resume = Continuar
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
@@ -575,9 +606,47 @@ smartwindow-tasks-form-weekday-saturday =
 smartwindow-tasks-form-create-button = Crear
 smartwindow-tasks-form-cancel-button = Cancelar
 smartwindow-tasks-form-save-button = Guardar cambios
+smartwindow-tasks-delete-button =
+    .aria-label = Borrar tarea
+smartwindow-tasks-edit-button = Editar
+smartwindow-tasks-pause-button = Pausar
+smartwindow-tasks-resume-button = Continuar
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Generando…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Reintentar
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Crear una tarea
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Requerido
 
 ## Page Content - Strings displayed on the task alerts page
 
+smartwindow-tasks-page-title = Tareas
+smartwindow-tasks-page-create-button = Crear tarea
+smartwindow-tasks-page-description = { -smart-window-brand-name } puede seguir los precios y el contenido en las páginas elegidas. Llegará una notificación cuando se encuentre una coincidencia.
+smartwindow-tasks-page-unavailable-title = Las tareas de { -smart-window-brand-name } no están disponibles en su región
+smartwindow-tasks-page-unavailable-message = Conocer más <a data-l10n-name="smart-window-link">sobre { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = Las tareas de { -smart-window-brand-name } están bloqueadas en los controles de IA
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Activa
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Pausada
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } de { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
 # Button below a group of tasks that shows the rest of the group.
 # Variables:
 #   $count (number) - The number of tasks currently hidden
@@ -593,6 +662,8 @@ smartwindow-tasks-page-group-show-less = Mostrar menos
 
 # Shown under the task name field when it is left empty on submit
 smartwindow-tasks-form-error-name-required = Ingresar un nombre para esta tarea.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Ingrese lo que quiera seguir.
 # Shown under the page field for input that isn't a web address. A missing
 # scheme is filled in with https automatically
 smartwindow-tasks-form-error-invalid-url = Ingresar una URL válida.
