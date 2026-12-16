@@ -20,6 +20,11 @@ pipnss-fips140-slot-description = Ùsłëżnota szifrowaniô FIPS 140, kluczów 
 
 ## Certificates
 
+# Default nickname of a certificate imported without one.
+# Variables:
+#   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
+#   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
+pipnss-cert-nickname = { $commonName }'s { $caName } numer
 pipnss-p12-default-nickname = Zaimpòrtowóny certifikat
 pipnss-cert-no-email-address = (feleje adresu e-mailowégò)
 pipnss-cert-org-unknown = (Nieznóny)
