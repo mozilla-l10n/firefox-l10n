@@ -15,6 +15,9 @@ dom-deprecated-capture-events = Use of captureEvents() is deprecated. To upgrade
 dom-deprecated-release-events = Use of releaseEvents() is deprecated. To upgrade your code, use the DOM 2 removeEventListener() method. For more help { $url }
 dom-deprecated-sync-xml-http-request = Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user’s experience. For more help { $url }
 dom-deprecated-draw-window = Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }
+dom-deprecated-element-set-capture = Element.setCapture() is deprecated. Use Element.setPointerCapture() instead. For more help { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() is deprecated. Use IDBObjectStore.getAll() instead.
 # Do not translate "accent" and "mo" (the name of a MathML element).
