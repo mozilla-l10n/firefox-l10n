@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Betg pli duvrar captureEvents(), utilisear la me
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Betg pli duvrar releaseEvents(), utilisar la metoda removeEventListener() da DOM 2. Ulteriuras infurmaziuns sut { $url }.
+dom-deprecated-sync-xml-http-request = XMLHttpRequest sincron sin il thread principal na duessan betg pli vegnir duvrads pervia dals effects negativs per l'utilisaziun. Ulteriur agid: { $url }
 dom-deprecated-draw-window = L'utilisaziun da la metoda drawWindow da CanvasRenderingContext2D è obsoleta. Utilisescha l'API per extensiuns tabs.captureTab: { $url }
 dom-deprecated-element-set-capture = Element.setCapture() è antiquà. Utilisar Element.setPointerCapture(). Per ulteriuras infurmaziuns { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() è antiquà. Utilisar Element.releasePointerCapture(). Per ulteriuras infurmaziuns { $url }
@@ -45,6 +46,8 @@ dom-deprecated-components = Betg pli duvrar l'object 'Components', el vegn prest
 dom-deprecated-node-iterator-detach = Clamar detach() sin in NodeIterator n'ha nagin effect pli.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = get u set da la caracteristica che ha [LenientThis] vegn ignorà, perquai che l'object "this" è nuncorrect.
+dom-deprecated-window-controllers = window.controllers/Controllers è obsolet. Betg utilisar per detectar l'user agent (UA).
+dom-deprecated-import-xul-into-content = L'import da nufs da XUL en in document da cuntegn na vegn betg pli sustegnì. Questa funcziun vegn proximamain allontanada.
 dom-deprecated-install-trigger = InstallTrigger è obsolet e vegn allontanà en l'avegnir.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia è vegnì remplazzà cun navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams èn obsolets. Utilisescha RTCPeerConnection.getSenders/getReceivers.
