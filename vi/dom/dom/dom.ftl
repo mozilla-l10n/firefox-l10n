@@ -40,3 +40,25 @@ dom-connection-interrupted = Kết nối tới { $url } đã bị ngắt đột 
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Yêu cầu toàn màn hình đã bị từ chối vì API toàn màn hình bị tắt theo ưu tiên của người dùng.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Yêu cầu hiển thị toàn màn hình đã bị từ chối vì phần tử nằm trong cửa sổ hình trong hình của document.
+dom-fullscreen-denied-hidden = Yêu cầu toàn màn hình đã bị từ chối vì tài liệu không còn hiển thị.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Yêu cầu toàn màn hình đã bị từ chối vì phần tử yêu cầu là phần tử <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Yêu cầu hiển thị toàn màn hình bị từ chối vì có ít nhất một phần tử chứa tài liệu không phải là iframe hoặc không có thuộc tính “allowfullscreen”.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Yêu cầu toàn màn hình đã bị từ chối vì Element.requestFullscreen() không được gọi từ bên trong trình xử lý sự kiện do người dùng tạo.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Yêu cầu toàn màn hình đã bị từ chối vì hàm Element.requestFullscreen() được gọi từ bên trong một trình xử lý sự kiện chuột mà không được kích hoạt bằng nút chuột trái.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Yêu cầu chế độ toàn màn hình bị từ chối vì phần tử được yêu cầu không phải là <svg>, <math>, hay một phần tử HTML.
+dom-fullscreen-denied-not-in-document = Yêu cầu toàn màn hình đã bị từ chối vì không còn yêu cầu yếu tố trong tài liệu của nó.
+dom-fullscreen-denied-moved-document = Yêu cầu toàn màn hình đã bị từ chối vì yêu cầu yếu tố đã di chuyển tài liệu.
+dom-fullscreen-denied-lost-window = Yêu cầu toàn màn hình đã bị từ chối vì chúng tôi không còn một cửa sổ.
+dom-fullscreen-denied-popover-open = Yêu cầu bật toàn màn hình bị từ chối bởi vì phần tử đó đã được mở thành một popover.
+dom-fullscreen-denied-subdocument-fullscreen = Yêu cầu toàn màn hình đã bị từ chối vì một tài liệu con của tài liệu yêu cầu toàn màn hình đã ở chế độ toàn màn hình.
+dom-fullscreen-denied-not-focused-tab = Yêu cầu toàn màn hình đã bị từ chối vì yếu tố yêu cầu không nằm trong thẻ hiện đang chọn.
+dom-fullscreen-denied-permissions-policy = Yêu cầu toàn màn hình đã bị từ chối vì directive Permissions Policy.
+dom-fullscreen-exit-window-focus = Thoát toàn màn hình vì một cửa sổ đã được chọn.
+dom-fullscreen-element-removed = Đã thoát toàn màn hình vì yếu tố toàn màn hình đã bị xóa khỏi tài liệu.
