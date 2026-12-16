@@ -148,3 +148,11 @@ a11y-android-role-superscript = jehai jo’a
 a11y-android-heading-level = moakãha { $level } rehegua
 a11y-android-state-required = oñeikotevẽva
 a11y-android-state-partially-checked = vore ñembosa’y
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
+# The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
+a11y-key-command = Mbohapeha
+# The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
+a11y-key-option = Jeporavorã
