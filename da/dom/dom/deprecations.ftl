@@ -14,6 +14,7 @@ dom-deprecated-capture-events = Brug af captureEvents() er forældet. Opgrader d
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Brug af releaseEvents() er forældet. Opgrader din kode til at bruge DOM 2 removeEventListener()-metoden i stedet. Læs mere på { $url }
 dom-deprecated-sync-xml-http-request = Brug af synkron XMLHttpRequest i hovedtråden er forældet på grund af dens skadelige effekt på brugeroplevelsen. Læs mere på { $url }
+dom-deprecated-draw-window = Brug af drawWindow-metoden fra CanvasRenderingContext2D er forældet. Brug udvidelses-API'en tabs.capturetab i stedet. { $url }
 dom-deprecated-element-set-capture = Element.setCapture() er forældet. Brug Element.setPointerCapture() i stedet. Læs mere på { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() er forældet. Brug Element.releasePointerCapture() i stedet. Læs mere på { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() er forældet. Brug Element.releasePointerCapture() i stedet. Læs mere på { $url }
@@ -27,6 +28,12 @@ dom-deprecated-mathml-mo-explicit-accent = Accent-attributten på mo-elementer b
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = MathML-længdeværdien "{ $value }" er forældet og vil blive fjernet i fremtiden.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = "mathvariant='{ $value }'" for MathML-elementer er forældet og vil blive fjernet i fremtiden.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -46,9 +53,20 @@ dom-deprecated-components = Components-objektet er forældet. Understøttelse vi
 dom-deprecated-node-iterator-detach = Kald af detach() på en NodeIterator har ikke længere en effekt.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignorerer get og set af egenskab, der benytter [LenientThis], fordi objektet "this" er ugyldigt.
+dom-deprecated-window-controllers = window.controllers/Controllers er forældet. Undlad at bruge det til UA-detection.
+dom-deprecated-import-xul-into-content = Importering af XUL-noder ind i et indholdsdokument er forældet. Muligheden vil måske snart blive fjernet.
 dom-deprecated-install-trigger = InstallTrigger er forældet og vil blive fjernet i fremtiden.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap er forældet og vil snart blive fjernet. Brug i stedet ImageBitmapRenderingContext.transferFromImageBitmap.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Brug af CanvasRenderingContext2D i createImageBitmap er forældet.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() er forældet.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange er forældet.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror er forældet.
+dom-deprecated-add-search-provider = AddSearchProvider er forældet.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure er forældet. Brug PointerEvent.pressure i stedet.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource er forældet. Brug PointerEvent.pointerType i stedet.
+dom-deprecated-init-mouse-event = initMouseEvent() er forældet. Brug the MouseEvent() constructor i stedet.
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() er forældet. Brug the MouseEvent() constructor i stedet.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() er forældet. Brug OffscreenCanvas.convertToBlob() i stedet.
 
 ## Deprecated device sensors.
 
