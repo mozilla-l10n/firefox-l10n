@@ -22,10 +22,19 @@ site-permissions-state-allowed-for-session = Leyfa í þessari vafralotu
 site-permissions-state-allowed-temporarily = Leyfa tímabundið
 site-permissions-state-blocked-temporarily = Loka á tímabundið
 site-permissions-state-blocked = Lokað á
+site-permissions-state-always-ask = Spyrja alltaf
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Spyrja alltaf
+site-permissions-option-allow =
+    .label = Leyfa
+site-permissions-option-allow-for-session =
+    .label = Leyfa í þessari vafralotu
+site-permissions-option-block =
+    .label = Loka á
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -33,6 +42,7 @@ site-permissions-state-blocked = Lokað á
 site-permissions-name-camera = Nota myndavél
 site-permissions-name-microphone = Nota hljóðnema
 site-permissions-name-screen = Deila skjánum
+site-permissions-name-shortcuts = Hunsa flýtilykla lyklaborðs
 site-permissions-name-focus-tab-by-prompt = Skipta yfir í flipa
 site-permissions-name-persistent-storage = Geyma gögn í varanlegri gagnageymslu
 site-permissions-name-canvas = Ná í gluggagögn
