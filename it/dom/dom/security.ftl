@@ -18,3 +18,5 @@ security-external-data-error = Errore di sicurezza: i contenuti in { $source } h
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Permesso rifiutato per la creazione di un wrapper per l’oggetto di classe { $className }
+security-create-wrapper-denied-for-origin = Permesso rifiutato a <{ $origin }> per la creazione di un wrapper per l’oggetto di classe { $className }
