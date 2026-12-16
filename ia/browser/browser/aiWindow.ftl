@@ -548,13 +548,74 @@ smartwindow-tasks-notification-dismiss = Clauder
 # Variables:
 #   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
 smartwindow-tasks-notification-created-single-body = Ora surveliante { $site }. Tu recipera un aviso como isto quando il habera un correspondentia.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Ora surveliante { $site } e { $extraCount } altere pagina. Tu recipera un aviso como isto quando il habera un correspondentia.
+       *[other] Ora surveliante { $site } e { $extraCount } altere paginas. Tu recipera un aviso como isto quando il habera un correspondentia.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Iste carga era automaticamente pausate post { $dies } die sin correspondentia. Tu pote resumer lo quandocunque.
+       *[other] Iste carga era automaticamente pausate post { $dies } dies sin correspondentia. Tu pote resumer lo quandocunque.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Iste carga era automaticamente pausate post { $dies } die sin correspondentia. Tu pote resumer lo quandocunque.
+       *[other] Iste carga era automaticamente pausate post { $dies } dies sin correspondentia. Tu pote resumer lo quandocunque.
+    }
+smartwindow-tasks-notification-resume = Resumer
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Iste carga non poteva functionar. Verifica.
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
 
+smartwindow-tasks-form-name =
+    .label = Nomine de carga
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Describe in detalios le modification que tu vole surveliar.
+    .label = Avisa me quando
+    .placeholder =
+        Examplos:
+        Nove auriculares Melodia JBL 670NC sub $50 (non restaurate).
+        Le recepta de lasagne que appare sur le pagina principal del blog.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Adder usque { $maxPages } pagina.
+           *[other] Adder usque { $maxPages } paginas.
+        }
+    .label = Paginas a surveliar
+    .placeholder = https://www.example.com
 smartwindow-tasks-form-frequency-label = Quanto sovente verificar
 smartwindow-tasks-form-time-label = Intervallo de verification
 smartwindow-tasks-form-day-label = Die
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Cata die
+smartwindow-tasks-form-schedule-weekly =
+    .label = Septimanalmente
 
 ## Day labels for dropdown list for weekly scheduling
 
@@ -578,16 +639,42 @@ smartwindow-tasks-form-weekday-saturday =
 smartwindow-tasks-form-create-button = Crear
 smartwindow-tasks-form-cancel-button = Cancellar
 smartwindow-tasks-form-save-button = Salvar le cambiamentos
+smartwindow-tasks-delete-button =
+    .aria-label = Deler carga
 smartwindow-tasks-edit-button = Modificar
 smartwindow-tasks-pause-button = Pausar
+smartwindow-tasks-resume-button = Resumer
 smartwindow-tasks-check-now-button =
     .label = Controlar ora
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Scribe lo pro me
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Generar…
 # Label of the "Write it for me" button once it has filled in the form.
 # Pressing it again writes a new suggestion.
 smartwindow-tasks-form-suggest-retry-button = Retentar
 
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Crear un carga
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Obligatori
+
 ## Page Content - Strings displayed on the task alerts page
 
+smartwindow-tasks-page-title = Cargas
+smartwindow-tasks-page-create-button = Crear carga
+smartwindow-tasks-page-description = { -smart-window-brand-name } pote surveliar precios e contento sur le paginas de tu election. Tu sera avisate quando illo trovara un correspondentia.
+smartwindow-tasks-page-unavailable-title = Le cargas de { -smart-window-brand-name } non es disponibile in tu region
+smartwindow-tasks-page-unavailable-message = Pro saper plus <a data-l10n-name="smart-window-link">re { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = Le cargas de { -smart-window-brand-name } es blocate in le controlos de IA
+smartwindow-tasks-page-empty-description = Crea un carga pro traciar precios e contento sur le paginas de tu election. Tu sera avisate quando { -smart-window-brand-name } trovara un correspondentia.
+smartwindow-tasks-page-empty-title = Survelia lo que es importante
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Active
 # Heading for the group of paused tasks on the Tasks page.
 smartwindow-tasks-page-group-paused = Pausate
 # Shown next to a group heading.
@@ -613,13 +700,53 @@ smartwindow-tasks-page-group-show-less = Monstrar minus
 
 ## Error Messages - Validation and error messages for task alert creation
 
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Insere un nomine pro iste carga.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Insere lo que tu vole surveliar.
 # Shown under the page field for input that isn't a web address. A missing
 # scheme is filled in with https automatically
 smartwindow-tasks-form-error-invalid-url = Insere un URL valide.
+smartwindow-tasks-form-error-duplicate-url = Iste URL ha jam essite addite.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Adde al minus un pagina a surveliar.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Tu pote surveliar usque { $maxUrls } pagina.
+       *[other] Dele lo pro adder un altere.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Tu ha attingite le limite de cargas active. Pause or delete one to add or resume another. Pausa o dele un pro adder un altere.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = impossibile scriber un suggestion. Retenta.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Monstrar detalios del carga
+smartwindow-tasks-form-add-page =
+    .aria-label = Adder pagina
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Resultato
+smartwindow-tasks-details-history-description = Le resultatos monstra lo que { -smart-window-brand-name } trovava al tempore de cata controlo. Aperir le pagina pro confirmar.
+smartwindow-tasks-details-pages = Paginas a surveliar
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Avisa me quando
 
 ## Status chip shown on a task
 
 smartwindow-tasks-status-paused = Pausate
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# Fallback name used for $monitorName when the watched page has no title.
+smartwindow-tasks-chat-default-name = Surveliantia de pagina
 
 ## Alert deletion confirmation
 
