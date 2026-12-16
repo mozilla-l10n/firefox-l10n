@@ -5,6 +5,7 @@
 
 ## Password prompts
 
+pipnss-primary-password-prompt = Tab'ana' utzil tatz'ib'aj ri Nab'ey Ewan Atzij.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
