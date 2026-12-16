@@ -46,10 +46,13 @@ inspector-emulation-panel-color-scheme-none = Sin emulación
     .aria-label = Desactivar la emulación de esquema de color
 # A label text for the reduced motion emulation radio button option.
 inspector-emulation-panel-reduced-motion-reduce = Reducir
-    .aria-label = Habilitar la reducción de emulación de movimiento
+    .aria-label = Habilitar la emulación de reducción de movimiento
 # A label text for the no preference for reduced motion emulation radio button option.
 inspector-emulation-panel-reduced-motion-no-preference = Sin preferencia
-    .aria-label = Habilitar la emulación de movimiento sin preferencia de reducción
+    .aria-label = No indicar una preferencia de emulación de reducción de movimiento
+# A label text for the no reduced motion emulation radio button option (uses user's preference).
+inspector-emulation-panel-reduced-motion-none = Sin emulación
+    .aria-label = Deshabilitar la emulación de reducción de movimiento
 
 ## Context menu of the Rules and Computed views
 

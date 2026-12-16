@@ -31,7 +31,7 @@ webconsole-commands-copy-error = El comando `copy` ha fallado, el objeto no se p
 # Displayed when the :block command is successful.
 # Variables:
 #   $url (String) - The URL filter.
-webconsole-commands-blocked-url = Las solicitudes de URL que contengan "{ $url }" ahora están bloqueadas
+webconsole-commands-blocked-url = Las solicitudes de URL que contengan “{ $url }” ahora están bloqueadas
 # Displayed when the :unblock command is successful.
 # Variables:
 #   $url (String) - The URL filter.

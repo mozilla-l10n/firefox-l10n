@@ -43,7 +43,7 @@ download-cert-window2 =
 download-cert-message = Se le ha pedido que confíe en una nueva Autoridad Certificadora (CA).
 # Variables:
 #   $caName (string) - The name of the Certificate Authority
-download-cert-trust-header = ¿Quieres confiar en "{ $caName }" para los siguientes propósitos?
+download-cert-trust-header = ¿Quieres confiar en “{ $caName }” para los siguientes propósitos?
 # Used as $caName in download-cert-trust-header when the Certificate Authority has no name
 download-cert-unnamed-ca = Autoridad certificadora (sin nombre)
 download-cert-trust-ssl =

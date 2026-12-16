@@ -94,7 +94,7 @@ webconsole-warning-group-message-count =
 webconsole-selfxss-ok-string = permitir pegar
 # Variables:
 #   $okString (String) - The text to type, from webconsole-selfxss-ok-string.
-webconsole-selfxss-message = Advertencia de fraude: Ten cuidado cuando pegues cosas que no comprendes. Esto podría permitir a los atacantes robar tu identidad o tomar el control de tu equipo. Escribe '{ $okString }' debajo (no hace falta pulsar Enter) para poder pegar.
+webconsole-selfxss-message = Advertencia de fraude: Ten cuidado si estás pegando texto que no comprendes. Este texto podría permitir a los atacantes robar tu identidad o tomar el control de tu equipo. Para permitir pegar, escribe '{ $okString }' abajo (no hace falta pulsar Enter).
 
 ##
 

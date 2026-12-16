@@ -10,7 +10,7 @@ delete-unsubmitted-description = Esto eliminará todos los reportes de errores n
 delete-submitted-description = Esto eliminará la lista de reportes de errores enviados pero no eliminará los datos enviados. No se puede deshacer.
 crashes-unsubmitted-label = Informes de fallos no enviados
 id-heading = ID del reporte
-date-crashed-heading = La fecha falló
+date-crashed-heading = Fecha de fallo
 submit-crash-button-label = Enviar
 # This text is used to replace the label of the crash submit button
 # if the crash submission fails.

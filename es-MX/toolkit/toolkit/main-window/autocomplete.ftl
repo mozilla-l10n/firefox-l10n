@@ -28,6 +28,9 @@ autocomplete-insecure-login-warning = Esta conexión no es segura. Inicios de se
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
+autocomplete-edit-password = Editar esta contraseña
+autocomplete-delete-password = Eliminar esta contraseña
+autocomplete-edit-address = Editar esta dirección
 # Tooltip for the trash button on a form history entry.
 autocomplete-delete-entry = Eliminar
 # aria-label for the trash button on a form history entry.
