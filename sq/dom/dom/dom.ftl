@@ -31,3 +31,8 @@ dom-svg-reference-chain-length-exceeded = Te elementi me ID “{ $tagName }” u
 
 dom-connection-failure = Nuk u pranua lidhja gjatë përpjekjes për t’u lidhur me { $url }.
 dom-connection-interrupted = Lidhja me { $url } është përfunduar papritmas. Një pjesë e të dhënave mund të jenë shpërngulur.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Kërkesa për “Sa krejt ekrani” u hodh poshtë, ngaqë API Fullscreen është e çaktivizuar nga parapëlqimet e përdoruesit.
