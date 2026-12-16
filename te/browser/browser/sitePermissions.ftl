@@ -12,6 +12,7 @@ site-permissions-state-allowed-for-session = సెషన్‌కు అను�
 site-permissions-state-allowed-temporarily = తాత్కాలికంగా అనుమతించబడినది
 site-permissions-state-blocked-temporarily = తాత్కాలికంగా నిరోధించబడింది
 site-permissions-state-blocked = నిరోధించబడ్డాయి
+site-permissions-state-always-ask = ఎల్లప్పుడూ అడుగు
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
