@@ -35,11 +35,24 @@ site-permissions-option-allow-for-session =
     .label = ਸ਼ੈਸ਼ਨ ਲਈ ਇਜਾਜ਼ਤ ਦਿਓ
 site-permissions-option-block =
     .label = ਪਾਬੰਦੀ ਲਗਾਓ
+site-permissions-option-autoplay-block-audio =
+    .label = ਆਡੀਓ ਤੇ ਪਾਬੰਦੀ ਲਾਓ
+site-permissions-option-autoplay-block-all =
+    .label = ਆਡੀਓ ਅਤੇ ਵੀਡਿਓ ਤੇ ਪਾਬੰਦੀ ਲਾਓ
+site-permissions-option-autoplay-allow-all =
+    .label = ਆਡੀਓ ਅਤੇ ਵੀਡਿਓ ਦੀ ਆਗਿਆ ਦਿਓ
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
 site-permissions-name-cookie = ਕੂਕੀਜ਼ ਨੂੰ ਸੈੱਟ ਕਰੋ
+site-permissions-name-desktop-notification = ਸੂਚਨਾਵਾਂ ਭੇਜੋ
+site-permissions-name-camera = ਕੈਮਰੇ ਨੂੰ ਵਰਤੋਂ
+site-permissions-name-microphone = ਮਾਈਕਰੋਫ਼ੋਨ ਨੂੰ ਵਰਤੋਂ
+site-permissions-name-screen = ਸਕਰੀਨ ਸਾਂਝੀ ਕਰੋ
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = ਸਪੀਕਰ ਚੁਣੋ
+site-permissions-name-install = ਐਡ-ਆਨ ਨੂੰ ਇੰਸਟਾਲ ਕਰੋ
 site-permissions-name-shortcuts = ਕੀਬੋਰਡ ਸ਼ਾਰਟਕੱਟਾਂ ਨੂੰ ਅਣਡਿੱਠਾ ਕਰੋ
 site-permissions-name-focus-tab-by-prompt = ਇਸ ਟੈਬ ਲਈ ਬਦਲੋ
 site-permissions-name-persistent-storage = ਸਥਿਰ ਸਟੋਰੇਜ਼ ਵਿੱਚ ਡਾਟਾ ਸਟੋਰ ਕਰੋ
@@ -48,3 +61,6 @@ site-permissions-name-persistent-storage = ਸਥਿਰ ਸਟੋਰੇਜ਼ �
 site-permissions-name-persist-data-on-shutdown = ਬੰਦ ਕਰਨ ਦੌਰਾਨ ਸਾਈਟ ਡਾਟੇ ਨੂੰ ਰੱਖੋ
 site-permissions-name-canvas = ਕੈਨਵਸ ਡਾਟਾ ਕੱਢੋ
 site-permissions-name-midi = MIDI ਡਿਵਾਈਸਾਂ ਲਈ ਪਹੁੰਚ
+site-permissions-name-midi-sysex = SysEx ਸਹਿਯੋਗ ਲਈ MIDI ਡਿਵਾਈਸਾਂ ਲਈ ਪਹੁੰਚ
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = ਐਪਲੀਕੇਸ਼ਨਾਂ ਖੋਲ੍ਹੋ
