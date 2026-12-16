@@ -35,6 +35,10 @@ dom-deprecated-components = ઘટક ઑબ્જેક્ટ અપ્રચ�
 dom-deprecated-node-iterator-detach = NodeIterator પર કોલીંગ detach() એ લાંબા સમય સુધી અસર કરતુ નથી.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = ગુણધર્મનું સુયોજન અથવા તેને મેળવવાનું અવગણી રહ્યા છે કે જેની પાસે [LenientThis] છે કારણ કે "આ" ઑબ્જેક્ટ અયોગ્ય છે.
+dom-deprecated-window-controllers = window.controllers/Controllers દૂર કરવામાં આવેલ છે. UA શોધ માટે તેનો ઉપયોગ કરશો નહીં.
+dom-deprecated-import-xul-into-content = સમાવિષ્ટ દસ્તાવેજમાં XUL નોડને આયાત કરી રહ્યા છે. આ કાર્યક્ષમતાને ઝલ્દી દૂર કરી શકાશે.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia અે navigator.mediaDevices.getUserMedia દ્વારા બદલવામાં આવ્યો છે
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams નાપસંદ થયેલ છે. તેના બદલે RTCPeerConnection.getSenders/getReceivers નો ઉપયોગ કરો.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap ના પસંદ થયેલ છે અને ટૂંક સમયમાં જ દૂર કરવામાં આવશે. તેના બદલે ImageBitmapRenderingContext.transferFromImageBitmap નો ઉપયોગ કરો.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = createimageBitmap માં CanvasRenderingContext2D નો ઉપયોગ અવગણવામાં આવ્યો છે.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() નાપસંદ થયેલ છે.
