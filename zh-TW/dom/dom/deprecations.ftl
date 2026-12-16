@@ -40,6 +40,7 @@ dom-deprecated-components = 已棄用 Components 物件，很快就會被移除�
 dom-deprecated-node-iterator-detach = 對 NodeIterator 呼叫 detach() 將不再有效。
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = 將忽略取得或設定包含 [LenientThis] 的屬性請求，因為「this」物件不正確。
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap 已被棄用，即將移除，請改用 ImageBitmapRenderingContext.transferFromImageBitmap。
 
 ## Deprecated device sensors.
 
