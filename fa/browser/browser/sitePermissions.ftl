@@ -38,3 +38,16 @@ site-permissions-name-popup-only = باز کردن پنجره‌های پاپ‌
 site-permissions-name-popup-and-framebusting = پنجره‌های پاپ‌آپ و تغییر مسیر شخص ثالث
 site-permissions-name-framebusting-only = تغییر مسیر شخص ثالث
 site-permissions-name-geo = دسترسی به مکان شما
+site-permissions-name-xr = دسترسی به دستگاه‌های واقعیت مجازی
+site-permissions-name-shortcuts = نادیده گرفتن کلیدهای میانبر صفحه‌کلید
+site-permissions-name-focus-tab-by-prompt = رفتن به این زبانه
+site-permissions-name-persistent-storage = ذخیرهٔ داده‌ها در حافظهٔ پایدار
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = نگه‌داشتن داده‌های سایت هنگام بستن
+site-permissions-name-canvas = استخراج داده‌های Canvas
+site-permissions-name-midi = دسترسی به دستگاه‌های MIDI
+site-permissions-name-midi-sysex = دسترسی به دستگاه‌های MIDI با پشتیبانی از SysEx
+site-permissions-name-serial = دسترسی به درگاه‌های سریال
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = باز کردن برنامه‌ها
