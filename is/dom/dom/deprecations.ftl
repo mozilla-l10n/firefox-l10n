@@ -25,6 +25,9 @@ dom-deprecated-release-events = Notkun á releaseEvents() er óæskileg. Til að
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface er prófunarviðmót og þetta eru prófunarskilaboð þess.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() er prófunaraðferð og þetta eru prófunarskilaboðin.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute er prófunareigindi og þetta eru prófunarskilaboðin.
 
 ## Deprecated web APIs.
 
@@ -37,6 +40,17 @@ dom-deprecated-import-xul-into-content = Innflutningur á XUL nóðum í innihal
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia hefur verið skipt út fyrir navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams eru úreld. Notaðu RTCPeerConnection.getSenders/getReceivers í staðinn.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap er úrelt og verður fjarlægt bráðlega. Notaðu ImageBitmapRenderingContext.transferFromImageBitmap í staðinn.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = CanvasRenderingContext2D í createImageBitmap ætti ekki lengur að nota.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() ætti ekki lengur að nota.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange ætti ekki lengur að nota.
+dom-deprecated-moz-fullscreen-error = onmozifullscreenerror ætti ekki lengur að nota.
+dom-deprecated-add-search-provider = AddSearchProvider er úrelt.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure er úrelt. Notaðu PointerEvent.pressure í staðinn.
+dom-deprecated-form-submission-untrusted-event = Innsending eyðublaða í gegnum ótraustan sendingarviðburð er úrelt og verður fjarlægt síðar.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Hreyfiskynjara ætti ekki lengur að nota.
+dom-deprecated-orientation-event = Stefnuskynjara ætti ekki lengur að nota.
+dom-deprecated-proximity-event = FJarlægðarskynjara ætti ekki lengur að nota.
+dom-deprecated-ambient-light-event = Umhverfisskynjara ætti ekki lengur að nota.
