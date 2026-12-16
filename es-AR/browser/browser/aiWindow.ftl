@@ -516,3 +516,133 @@ smartwindow-tasks-panel-manage = Administrar tareas
 # a user-created task in Smart Window that watches a web page and alerts the
 # user when a condition they described is met.
 smartwindow-tasks-notification-match-title = Coincidencia encontrada
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } encontró una coincidencia en una página que se está siguiendo.
+        [one] { -smart-window-brand-name } encontró una coincidencia en una página que se está siguiendo.
+       *[other] { -smart-window-brand-name } encontró una coincidencia en páginas que se están siguiendo.
+    }
+smartwindow-tasks-notification-snooze = Posponer
+smartwindow-tasks-notification-dismiss = Descartar
+smartwindow-tasks-notification-resume = Continuar
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Nombre de tarea
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Agregar hasta { $maxPages } página.
+           *[other] Agregar hasta { $maxPages } páginas.
+        }
+    .label = Páginas para seguir
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Cada cuánto verificar
+smartwindow-tasks-form-day-label = Día
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Diariamente
+smartwindow-tasks-form-schedule-weekly =
+    .label = Semanalmente
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Domingo
+smartwindow-tasks-form-weekday-monday =
+    .label = Lunes
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Martes
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Miércoles
+smartwindow-tasks-form-weekday-thursday =
+    .label = Jueves
+smartwindow-tasks-form-weekday-friday =
+    .label = Viernes
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sábado
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Crear
+smartwindow-tasks-form-cancel-button = Cancelar
+smartwindow-tasks-form-save-button = Guardar cambios
+
+## Page Content - Strings displayed on the task alerts page
+
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Mostrar { $count } más
+       *[other] Mostrar { $count } más
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Mostrar menos
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Ingresar un nombre para esta tarea.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Ingresar una URL válida.
+smartwindow-tasks-form-error-duplicate-url = Esta URL ya fue agregada.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Agregar al menos una página para seguir.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Mostrar detalles de la tarea
+smartwindow-tasks-form-add-page =
+    .aria-label = Agregar página
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Resultado
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Notificarme cuando
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Activa
+smartwindow-tasks-status-paused = Pausada
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Cancelada. ¿Hay algo más en lo que pueda ayudar?
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = ¿Borrar esta tarea?
+smartwindow-tasks-delete-dialog-confirm-button = Borrar
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Coincidencia
+    .title = Coincidencia
+smartwindow-tasks-last-result-no-match = Sin coincidencia
+    .title = Sin coincidencia
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Coincidencia
+smartwindow-tasks-history-no-match = Sin coincidencia
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-timeout = La página tardó demasiado en responder. Esta tarea volverá a intentarlo en el próximo horario programado.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } alcanzó su límite de capacidad. Esta tarea volverá a intentarlo en el próximo horario programado.
