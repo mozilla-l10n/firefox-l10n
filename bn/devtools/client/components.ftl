@@ -15,6 +15,8 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = ডিবাগারে উৎস প্রদর্শন করুন → { $url }
+frame-view-source-in-style-editor = স্টাইল এডিটরে উৎস প্রদর্শন করুন → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
