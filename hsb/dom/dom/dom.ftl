@@ -40,3 +40,25 @@ dom-connection-interrupted = Zwisk z { $url } je so nadobo přetorhnył. Někotr
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž API połneje wobrazowki je so přez wužiwarske nastajenje znjemóžnił.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž dokument je we woknje Wobraz-we-wobrazu.
+dom-fullscreen-denied-hidden = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž dokument hižo widźomny njeje.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž naprašowacy element je element <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Naprašowanje za połnej wobrazowku je so wotpokazało, dokelž znajmjeńša jedyn z elementow dokumenta njeje iframe abo nima atribut "allowfullscreen".
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž Element.requestFullscreen() njeje so znutřka krótkeho běžaceho podawkoweho zahibaka wutworjeneho wot wužiwarja wołał.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž Element.requestFullscreen() je so znutřka běžaceho podawkoweho zahibaka, kotryž njeje so přez lěwe tłóčatko myški zahibał.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž naprašowacy element <svg>, <math> abo HTML-element njeje.
+dom-fullscreen-denied-not-in-document = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž naprašowacy element hižo w swojim dokumenće njeje.
+dom-fullscreen-denied-moved-document = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž naprašowacy element ma přesunjeny dokument.
+dom-fullscreen-denied-lost-window = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž hižo nimamy wokno.
+dom-fullscreen-denied-popover-open = Naprašowanje za połnej wobrazowku je so wotpokazało, dokelž element je hižo jako kontekstowe wokno wočinjeny.
+dom-fullscreen-denied-subdocument-fullscreen = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž poddokument dokumenta, kotryž je połnu wobrazowku naprašował, hižo je w połnej wobrazowce.
+dom-fullscreen-denied-not-focused-tab = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž naprašowacy element njeje w rajtarku, kotryž ma tuchwilu fokus.
+dom-fullscreen-denied-permissions-policy = Požadanje za połnej wobrazowku je so direktiwow prawniskich prawidłow dla wotpokazało.
+dom-fullscreen-exit-window-focus = Połna wobrazowka je so wopušćiła, dokelž wokno je fokus dóstał.
+dom-fullscreen-element-removed = Połna wobrazowka je so wopušćiła, dokelž element z połnej wobrazowku je so z dokumenta wotstronił.
