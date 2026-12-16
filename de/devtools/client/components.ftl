@@ -42,6 +42,9 @@ search-modifier-whole-word = Nur ganzes Wort
 
 ## Filter box, used in several panels.
 
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Filtereingabe löschen
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
