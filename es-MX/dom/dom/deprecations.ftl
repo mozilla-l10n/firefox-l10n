@@ -41,6 +41,11 @@ dom-deprecated-lenient-this = Ignorando los get o set de la propiedad que tiene 
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ha sido remplazado por navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams son obsoletos. Usa RTCPeerConnection.getSenders/getReceivers en su lugar.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap está desuso y será eliminado pronto. Usa ImageBitmapRenderingContext.transferFromImageBitmap en su lugar.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() es obsoleto.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange es obsoleto.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror es obsoleto.
+dom-deprecated-add-search-provider = AddSearchProvider es obsoleto.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure está obsoleto. Use PointerEvent.pressure en su lugar.
 
 ## Deprecated device sensors.
 
