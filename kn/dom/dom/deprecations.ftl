@@ -32,6 +32,7 @@ dom-deprecated-components = ಘಟಕಗಳ ವಸ್ತು ಬಳಕೆಯಲ�
 dom-deprecated-node-iterator-detach = NodeIterator ನ ಮೇಲೆ detach() ಕರೆಯುವುದು ಯಾವುದೇ ಪರಿಣಾಮ ಬೀರುವುದಿಲ್ಲ.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = [LenientThis] ಇರುವ ಗೆಟ್ ಮತ್ತು ಸೆಟ್ ಗುಣಗಳನ್ನು ಕಡೆಗಣಿಸಲಾಗುತ್ತಿದೆ ಏಕೆಂದರೆ "ಥಿಸ್" ವಸ್ತು ತಪ್ಪಾಗಿದೆ.
+dom-deprecated-import-xul-into-content = XUL ನೋಡ್‌ಗಳನ್ನು ಕಂಟೆಟ್ ಡಾಕ್ಯುಮೆಂಟ್‌ಗೆ ಆಮದು ಮಾಡುವುದನ್ನು ಬಳಕೆಯಲ್ಲಿಲ್ಲ. ಈ ಕ್ರಿಯಾಶೀಲತೆಯನ್ನು ಸದ್ಯದಲ್ಲಿಯೆ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ.
 dom-deprecated-navigator-get-user-media = navigator.mediaDevices.getUserMedia ವು navigator.mozGetUserMedia ಅನ್ನು ಬದಲಾಯಿಸಿದೆ
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams ಗಳನ್ನು ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಬದಲಿಗೆ RTCPeerConnection.getSenders/getReceivers ಬಳಸಿ.
 
