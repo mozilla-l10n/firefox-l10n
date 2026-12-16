@@ -12,14 +12,25 @@ site-permissions-state-allowed-for-session = সেশনের জন্য অ
 site-permissions-state-allowed-temporarily = সাময়িকভাবে অনুমোদিত
 site-permissions-state-blocked-temporarily = সাময়িকভাবে ব্লক রয়েছে
 site-permissions-state-blocked = ব্লক করা হয়েছে
+site-permissions-state-always-ask = সর্বদা জিজ্ঞাসা কর
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = সর্বদা জিজ্ঞাসা কর
+site-permissions-option-allow =
+    .label = অনুমোদন
+site-permissions-option-allow-for-session =
+    .label = সেশনের জন্য অনুমোদন
+site-permissions-option-block =
+    .label = প্রতিরোধ করা হবে
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-cookie = কুকি নির্ধারণ
+site-permissions-name-desktop-notification = নোটিফিকেশন পাঠান
 site-permissions-name-camera = ক্যামেরা ব্যবহার করুন
 site-permissions-name-microphone = মাইক্রোফোন ব্যবহার করুন
 site-permissions-name-screen = স্ক্রিন শেয়ার
@@ -27,3 +38,5 @@ site-permissions-name-install = অ্যাড-অন ইনস্টল
 site-permissions-name-geo = আপনার অবস্থান উপলব্ধি
 site-permissions-name-focus-tab-by-prompt = এই ট্যাবে সুইচ করুন
 site-permissions-name-persistent-storage = পার্সিস্টেন্ট স্টোরেজে ডাটা স্টোর করুন
+site-permissions-name-canvas = ক্যানভাস ডাটা এক্সট্র্যাক্ট করুন
+site-permissions-name-midi-sysex = MIDI ডিভাইসে SysEx সার্পোট সহ প্রবেশ করুন
