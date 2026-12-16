@@ -10,11 +10,14 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (അപരിചിതം)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = സ്രോതസ്സ് ഡീബഗ്ഗറില്‍ കാണുക → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -37,6 +40,8 @@ notification-box-close-button-tooltip = സന്ദേശം അടയ്ക്
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
 
+# Tooltip of the button used to close the search bar.
+source-search-close = തിരച്ചിൽ അടയ്ക്കുക
 
 ## Split view
 
