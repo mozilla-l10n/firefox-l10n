@@ -50,5 +50,16 @@ site-permissions-name-desktop-notification = Mengirim Notifikasi
 site-permissions-name-camera = Menggunakan Kamera
 site-permissions-name-microphone = Menggunakan Mikrofon
 site-permissions-name-screen = Membagikan Layar
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Pilih pengeras suara
+site-permissions-name-install = Memasang Pengaya
+site-permissions-name-geo = Mengakses Data Lokasi Anda
+site-permissions-name-xr = Mengakses Perangkat Realitas Virtual
+site-permissions-name-shortcuts = Menimpa Pintasan Papan Ketik
+site-permissions-name-focus-tab-by-prompt = Berpindah ke Tab ini
+site-permissions-name-persistent-storage = Menyimpan Data di Penyimpanan Persisten
+site-permissions-name-canvas = Mengekstrak Data Canvas
+site-permissions-name-midi = Mengakses Perangkat MIDI
+site-permissions-name-midi-sysex = Mengakses Peranti MIDI dengan Dukungan SysEx
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Buka aplikasi
