@@ -16,6 +16,7 @@
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
 frame-view-source-in-debugger = Ipakita ang source sa Debugger → { $url }
+frame-view-source-in-style-editor = Tingnan ang source sa Style Editor → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
