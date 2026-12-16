@@ -533,6 +533,14 @@ smartwindow-tasks-panel-manage = Aufgaben verwalten
 # a user-created task in Smart Window that watches a web page and alerts the
 # user when a condition they described is met.
 smartwindow-tasks-notification-match-title = Übereinstimmung gefunden
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } hat eine Übereinstimmung mit einer Seite gefunden, die Sie beobachten.
+        [one] { -smart-window-brand-name } hat eine Übereinstimmung mit einer Seite gefunden, die Sie beobachten.
+       *[other] { -smart-window-brand-name } hat eine Übereinstimmung mit Seiten gefunden, die Sie beobachten.
+    }
 smartwindow-tasks-notification-snooze = Später erinnern
 smartwindow-tasks-notification-dismiss = Schließen
 # Desktop notification shown right after the user creates a monitor that
@@ -771,6 +779,8 @@ smartwindow-tasks-chat-setup = Erstellen wir eine Aufgabe, um diese Seite zu üb
 smartwindow-tasks-chat-page-not-watchable =
     Ich kann diese Seite nicht überwachen – das funktioniert nur auf normalen Webseiten, nicht auf den internen Seiten von { -brand-short-name }.<br/>
     Öffnen Sie die gewünschte Seite und geben Sie dort { $command } ein.
+# Fallback name used for $monitorName when the watched page has no title.
+smartwindow-tasks-chat-default-name = Überwachte Seite
 # Task confirmation shown in chat after the user creates a task to watch a page.
 # The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
 # the page address; keep it and the element (with its name) unchanged.
