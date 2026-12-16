@@ -33,18 +33,32 @@ site-permissions-option-allow-for-session =
     .label = Tiya' q'ij pa re molojri'ïl re'
 site-permissions-option-block =
     .label = Tiq'eleb'ëx
+site-permissions-option-autoplay-block-audio =
+    .label = Tiq'at K'oxom
+site-permissions-option-autoplay-block-all =
+    .label = Keq'at K'oxom chuqa' Silowäch
+site-permissions-option-autoplay-allow-all =
+    .label = Tiya' q'ij chi ke ri K'oxom chuqa' Silowäch
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Ruyon titzijtäj
 site-permissions-name-cookie = Kejikib'äx taq kaxlanwey
+site-permissions-name-desktop-notification = Ketaq taq Rutzijol
 site-permissions-name-camera = Tokisäx ri elesäy wachib'äl
 site-permissions-name-microphone = Tokisäx ri q'asäy ch'ab'äl
 site-permissions-name-screen = Tikomonïx ri ruwäch
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Ticha' q'asäy ch'ab'äl
 site-permissions-name-install = Keyak ri taq tz'aqat
 site-permissions-name-geo = Katok pan ak'ojlib'al
+site-permissions-name-xr = Okem pa Rokisaxel Achik'al K'ojlemal
 site-permissions-name-shortcuts = Keyuj ri taq Ruq'a' Rokem Pitz'b'äl
 site-permissions-name-focus-tab-by-prompt = Tijalwachïx rik'in re ruwi' re'
 site-permissions-name-persistent-storage = Keyak taq Tzij pa Jutaqil Yakoj
 site-permissions-name-canvas = Ke'elesäx Kiperaj taq Tzij
 site-permissions-name-midi = Tok pa MIDI taq Okisaxel
+site-permissions-name-midi-sysex = Tok pa MIDI Okisaxel rik'in SysEx To'ïk
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Kejaq chokoy
