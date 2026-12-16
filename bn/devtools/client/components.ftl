@@ -10,6 +10,8 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (অজানা)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
@@ -34,6 +36,8 @@ app-error-boundary-file-bug-button = বাগ রিপোর্ট ফাই�
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-case-sensitive = ম্যাচ কেস
+search-modifier-whole-word = পুরো শব্দ মেলাও
 
 ## Filter box, used in several panels.
 
