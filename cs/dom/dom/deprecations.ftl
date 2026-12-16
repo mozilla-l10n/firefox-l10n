@@ -15,6 +15,9 @@ dom-deprecated-capture-events = Použití captureEvents() je zastaralé. Pro akt
 dom-deprecated-release-events = Použití releaseEvents() je zastaralé. Pro aktualizaci vašeho kódu použijte metodu removeEventListener() z DOM 2. Pro více nápovědy navštivte { $url }
 dom-deprecated-sync-xml-http-request = Synchronní XMLHttpRequest v hlavním vlákně je zastaralý, protože má škodlivé účinky na práci koncového uživatele. Další nápovědu naleznete na adrese { $url }
 dom-deprecated-draw-window = Použití metody drawWindow z CanvasRenderingContext 2D je zastaralé. Na místo toho použijte API pro rozšíření tabs.captureTab { $url }
+dom-deprecated-element-set-capture = Metoda Element.setCapture() je zavržena. Namísto ní použijte Element.setPointerCapture(). Další informace získáte na stránce { $url }
+dom-deprecated-element-release-capture = Metoda Element.releaseCapture() je zavržena. Namísto ní použijte Element.releasePointerCapture(). Další informace získáte na stránce { $url }
+dom-deprecated-document-release-capture = Metoda Document.releaseCapture() je zavržena. Namísto ní použijte Element.releasePointerCapture(). Další informace získáte na stránce { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = Metoda IDBObjectStore.mozGetAll() je zastaralá. Místo toho použijte IDBObjectStore.getAll().
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -25,6 +28,12 @@ dom-deprecated-mathml-mo-explicit-accent = Nastavení atributu accent u prvků m
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = Hodnota délky MathML „{ $value }“ je zastaralá a bude v budoucnu odstraněna.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = Používání "mathvariant='{ $value }'" u prvků MathML je zastaralé a bude v budoucnu odstraněno.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -50,6 +59,11 @@ dom-deprecated-moz-fullscreen-change = onmozfullscreenchange je zastaralé.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror je zastaralé.
 dom-deprecated-add-search-provider = AddSearchProvider je zastaralý.
 dom-deprecated-mouse-event-moz-pressure = Událost MouseEvent.mozPressure je zastaralá. Použijte místo toho PointerEvent.pressure.
+dom-deprecated-mouse-event-moz-input-source = Událost MouseEvent.mozInputSource je zastaralá. Místo toho použijte PointerEvent.pointerType.
+dom-deprecated-init-mouse-event = Metoda initMouseEvent() je zastaralá. Místo toho použijte konstruktor MouseEvent().
+dom-deprecated-init-ns-mouse-event = Metoda initNSMouseEvent() je zastaralá. Místo toho použijte konstruktor MouseEvent().
+dom-deprecated-svg-deselect-all = Metoda SVGSVGElement.deselectAll je zastaralá, protože duplikuje funkčnost z rozhraní Selection API.
+dom-deprecated-idb-object-store-create-index-locale = Volba ‘locale’ pro IDBObjectStore.createIndex() je zastaralá.
 
 ## Deprecated device sensors.
 
