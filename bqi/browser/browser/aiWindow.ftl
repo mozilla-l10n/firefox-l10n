@@ -402,6 +402,7 @@ ai-smart-form-fill-close-review-button =
 ai-smart-form-fill-edit-sources-button = آلشت بونچکا
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = آلشت بونچکا
+ai-smart-form-fill-saved-addresses-heading = نشۊویا زفت وابیڌه
 ai-smart-form-fill-suggested-tabs-heading = بلگه یل پؽشنهاڌی
 ai-smart-form-fill-other-tabs-heading = بلگه یل دیری
 ai-smart-form-fill-cancel-tab-select-button =
@@ -416,3 +417,38 @@ ai-smart-form-fill-cancel-review-button =
     .label = لقو
 ai-smart-form-fill-try-again-button =
     .label = قپ ریت دووارته
+
+## AI Tasks
+
+smartwindow-tasks-notification-dismiss = رڌ کردن
+smartwindow-tasks-notification-resume = ز سر گرؽڌن
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-day-label = رۊز
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = وورکل
+smartwindow-tasks-form-cancel-button = لقو
+smartwindow-tasks-form-save-button = زفت آلشتکاریا
+smartwindow-tasks-pause-button = واڌاشتن
+smartwindow-tasks-resume-button = ز سر گرؽڌن
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = قپ ریت دووارته
+
+## Page Content - Strings displayed on the task alerts page
+
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = فعال
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = واڌاشتن
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = نشووݩ داڌن کمتر
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = فعال
+smartwindow-tasks-status-paused = واڌاشتن
