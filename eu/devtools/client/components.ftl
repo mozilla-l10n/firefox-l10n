@@ -10,11 +10,15 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (ezezaguna)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = Ikusi iturburua araztailean → { $url }
+frame-view-source-in-style-editor = Ikusi iturburua estilo-editorean → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -23,16 +27,31 @@ notification-box-close-button-tooltip = Itxi mezu hau
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = { $panel } panelak huts egin du.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Jakinarazi programa-errorea
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Errore hau garbitzeko, itxi eta berriro ireki tresna-kutxa.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Erabili adierazpen erregularra
+search-modifier-case-sensitive = Bereizi maiuskulak/minuskulak
+search-modifier-whole-word = Hitz osoak
 
 ## Filter box, used in several panels.
 
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Garbitu iragazkietan idatzitakoa
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
+tree-node-collapse-button-title = Tolestu
+tree-node-expand-button-title = Zabaldu
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
