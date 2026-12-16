@@ -38,6 +38,14 @@ dom-deprecated-mathml-mo-explicit-accent = Postavljanje atributa „accent” na
 dom-deprecated-components = Components objekt je zastarjela metoda. Uskoro će biti uklonjena.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoriranje get ili set svojstva koje ima [LenientThis] zato što je "this" objekt netočan.
+dom-deprecated-window-controllers = window.controllers/Controllers je zastarjelo. Ne koristi ih za otkrivanje korisničkog agenta.
+dom-deprecated-import-xul-into-content = Uvoz XUL čvorova u dokument sadržaja je zastarjelo. Ova funkcionalnost bi ubrzo mogla biti uklonjena.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia je zamijenjen sa navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams je zastario. Umjesto toga koristite RTCPeerConnection.getSenders/getReceivers.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Upotreba senzora za pokret je zastarjela.
+dom-deprecated-orientation-event = Upotreba senzora za usmjeravanje je zastarjela.
+dom-deprecated-proximity-event = Upotreba senzora za blizinu je zastarjela.
+dom-deprecated-ambient-light-event = Upotreba senzora za svjetlinu okoline je zastarjela.
