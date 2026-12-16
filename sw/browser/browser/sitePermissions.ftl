@@ -11,8 +11,17 @@
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Kila wakati Uliza
+site-permissions-option-allow =
+    .label = Ruhusu
+site-permissions-option-allow-for-session =
+    .label = Ruhusu kwa Kipindi
+site-permissions-option-block =
+    .label = Zuia
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-cookie = Weka Vidakuzi
 site-permissions-name-geo = Pata Eneo Lako
