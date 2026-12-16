@@ -42,6 +42,8 @@ dom-deprecated-components = L'objècte « Components » es obsolet. Serà lèu
 dom-deprecated-node-iterator-detach = Apelar detach() sus un NodeIterator a pas mai cap d'efèit.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Obtencion o definicion de las proprietats que possedisson [LenientThis] ignoradas perque l'objècte « this » es incorrècte.
+dom-deprecated-window-controllers = window.controllers/Controllers es obsolèt. L’utilizetz pas per detectar l’agent utilizaire (UA).
+dom-deprecated-import-xul-into-content = L'importacion de noses XUL dins lo contengut d'un document es obsolèt. Aquesta foncionalitat poiriá èsser lèu levada.
 dom-deprecated-install-trigger = InstallTrigger es obsolèt e serà lèu suprimit.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia es estat remplaçat per navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams son obsolèts. Puslèu utilizatz RTCPeerConnection.getSenders/getReceivers.
