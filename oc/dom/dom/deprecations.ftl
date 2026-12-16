@@ -30,6 +30,8 @@ dom-deprecated-release-events = L'utilizacion de la foncion « releaseEvents()�
 
 dom-deprecated-components = L'objècte « Components » es obsolet. Serà lèu suprimit.
 dom-deprecated-node-iterator-detach = Apelar detach() sus un NodeIterator a pas mai cap d'efèit.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Obtencion o definicion de las proprietats que possedisson [LenientThis] ignoradas perque l'objècte « this » es incorrècte.
 
 ## Deprecated device sensors.
 
