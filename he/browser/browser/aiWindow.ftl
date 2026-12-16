@@ -573,3 +573,117 @@ smartwindow-tasks-form-condition =
         דוגמאות:
         אוזניות JBL Tune 670NC חדשות בפחות מ־50 דולר (לא מחודשות).
         מתכון ללזניה מופיע בבלוג הבית.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] אפשר להוסיף עד דף אחד.
+           *[other] אפשר להוסיף עד { $maxPages } דפים.
+        }
+    .label = דפים למעקב
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = באיזו תדירות לבדוק
+smartwindow-tasks-form-time-label = זמן לבדיקה
+smartwindow-tasks-form-day-label = יום
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = יומי
+smartwindow-tasks-form-schedule-weekly =
+    .label = שבועי
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = יום ראשון
+smartwindow-tasks-form-weekday-monday =
+    .label = יום שני
+smartwindow-tasks-form-weekday-tuesday =
+    .label = יום שלישי
+smartwindow-tasks-form-weekday-wednesday =
+    .label = יום רביעי
+smartwindow-tasks-form-weekday-thursday =
+    .label = יום חמישי
+smartwindow-tasks-form-weekday-friday =
+    .label = יום שישי
+smartwindow-tasks-form-weekday-saturday =
+    .label = שבת
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = יצירה
+smartwindow-tasks-form-cancel-button = ביטול
+smartwindow-tasks-form-save-button = שמירת שינויים
+smartwindow-tasks-delete-button =
+    .aria-label = מחיקת משימה
+smartwindow-tasks-edit-button = עריכה
+smartwindow-tasks-pause-button = השהייה
+smartwindow-tasks-resume-button = המשך
+smartwindow-tasks-check-now-button =
+    .label = ביצוע בדיקה כעת
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = כתוב את זה עבורי
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = בתהליך ייצור…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = ניסיון חוזר
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = יצירת משימה
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * נדרש
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = משימות
+smartwindow-tasks-page-create-button = יצירת משימה
+smartwindow-tasks-page-description = ‏{ -smart-window-brand-name } יכול לעקוב אחר מחירים ותכנים בדפים שייבחרו. תתקבל התרעה כאשר תימצא התאמה.
+smartwindow-tasks-page-unavailable-title = משימות של { -smart-window-brand-name } אינן זמינות באזור שלך
+smartwindow-tasks-page-unavailable-message = מידע נוסף <a data-l10n-name="smart-window-link">על { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = משימות של { -smart-window-brand-name } חסומות בבקרות בינה מלאכותית
+smartwindow-tasks-page-empty-description = ניתן ליצור משימה לעקוב אחר מחירים או תכנים בדפים שייבחרו. תתקבל התרעה כאשר { -smart-window-brand-name } ימצא התאמה.
+smartwindow-tasks-page-empty-title = לעקוב אחרי מה שחשוב
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = פעיל
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = מושהה
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } מתוך { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] להציג אחד נוסף
+       *[other] להציג { $count } נוספים
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = להציג פחות
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = נא להכניס שם עבור משימה זו.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = נא להכניס את מה שברצונך לעקוב אחריו.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = נא להכניס כתובת חוקית.
+smartwindow-tasks-form-error-duplicate-url = כתובת זו כבר נוספה.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = יש להוסיף לפחות דף אחד למעקב.
