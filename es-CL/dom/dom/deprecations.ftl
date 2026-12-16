@@ -13,6 +13,7 @@ dom-deprecated-capture-events = El uso de captureEvents() está desaprobado. Par
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = El uso de releaseEvents() está desaprobado. Para actualizar su código, use el método removeEventListener() de DOM 2. Para más ayuda, { $url }
+dom-deprecated-sync-xml-http-request = El uso de XMLHttpRequest sincrónico en el proceso principal está desaprobado debido a sus efectos perjudiciales en la experiencia del usuario final. Para más ayuda { $url }
 dom-deprecated-draw-window = El uso del método drawWindow de CanvasRenderingContext2D está obsoleto. Use la API de extensiones tabs.captureTab en su lugar { $url }
 dom-deprecated-element-set-capture = Element.setCapture() está obsoleto. Utiliza Element.setPointerCapture() en su lugar. Para obtener más ayuda { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() está obsoleto. Usa Element.releasePointerCapture() en su lugar. Para más ayuda { $url }
