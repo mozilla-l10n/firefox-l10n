@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Řetězec referencí SVG <{ $tagName }
 
 dom-connection-failure = Při pokusu o kontakt { $url } bylo spojení odmítnuto.
 dom-connection-interrupted = Spojení s { $url } neočekávaně skončilo. Některá data nemusela být přenesena.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Požadavek na režim celé obrazovky byl zamítnut, protože API tohoto režimu není povoleno.
