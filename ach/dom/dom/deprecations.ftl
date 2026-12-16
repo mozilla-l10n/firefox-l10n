@@ -29,6 +29,9 @@ dom-deprecated-release-events = Tic pa releaseEvents() konye odugu nok woko. Pi 
 ## Deprecated web APIs.
 
 dom-deprecated-components = Jami me kit ma ocwene kwede konye odugu nok. Koni ki bikwanyo woko.
+dom-deprecated-node-iterator-detach = Lwongo detach() ikom NodeIterator pe dong tye ki teko mo.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Cayo jami tic me kwany onyo ter ma tye ki [LenientThis] pien gin me "man" pe tye kakare.
 
 ## Deprecated device sensors.
 
