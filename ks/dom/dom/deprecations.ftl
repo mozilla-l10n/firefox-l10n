@@ -32,6 +32,7 @@ dom-deprecated-components = یہ کمپونینٹ اوبجکٹْہ چُھ ناپ
 dom-deprecated-node-iterator-detach = ڈیٹیچ() کال کرُن چُھ نْہ وْنئ کانہہ اثر تھاوان  نوڈ آیٹریٹرس پیٹھ۔
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = یک طرف تراوان گیٹ یا پراپرٹی ہُند سیٹ یتھ ذن   [LenientThis] کیازِ کہ  "this"  اوبجکٹْہ چُھ غلط۔
+dom-deprecated-import-xul-into-content = ایکْس یو ایل نوڈ  أکس کنٹینٹ دستاویزس منز اِمپورٹ کرُن چُھ ناپسند۔ یہ فنکشینیلٹی یِیہ جلدی ہٹاونْہ۔
 
 ## Deprecated device sensors.
 
