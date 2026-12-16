@@ -14,6 +14,9 @@ dom-deprecated-capture-events = Penggunaan captureEvents() sudah usang. Untuk me
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Penggunaan releaseEvents() sudah usangi. Untuk memperbaiki kode program Anda, gunakan metode DOM 2 removeEventListener(). Untuk bantuan kunjungi { $url }
 dom-deprecated-draw-window = Penggunaan metode drawWindow dari CanvasRenderingContext2D sudah usang. Gunakan API ekstensi tab.captureTab sebagai gantinya { $url }
+dom-deprecated-element-set-capture = Element.setCapture() sudah usang. Gunakan Element.setPointerCapture() saja. Untuk bantuan lebih lanjut, { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() sudah usang. Gunakan Element.releasePointerCapture() saja. Untuk bantuan lebih lanjut, { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() sudah usang. Gunakan Element.releasePointerCapture() saja. Untuk bantuan lebih lanjut, { $url }
 # Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
