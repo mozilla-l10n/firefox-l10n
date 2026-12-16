@@ -740,6 +740,7 @@ smartwindow-tasks-details-condition = Avisa me quando
 
 ## Status chip shown on a task
 
+smartwindow-tasks-status-active = Active
 smartwindow-tasks-status-paused = Pausate
 
 ## AI Window Agent chat messages
@@ -751,3 +752,33 @@ smartwindow-tasks-chat-default-name = Surveliantia de pagina
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-confirm-button = Deler
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Correspondentia
+    .title = Correspondentia
+smartwindow-tasks-last-result-no-match = Necun correspondentia
+    .title = Necun correspondentia
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Impossibile verificar
+    .title = Impossibile verificar
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Correspondentia
+smartwindow-tasks-history-no-match = Necun correspondentia
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Impossibile verificar
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Cargas
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = correspondentia
