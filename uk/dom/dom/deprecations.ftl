@@ -59,6 +59,7 @@ dom-deprecated-node-iterator-detach = Виклик detach() для NodeIterator 
 dom-deprecated-lenient-this = Ігнорується отримання чи встановлення властивості, яка має [LenientThis], оскільки об'єкт “this” є некоректним.
 dom-deprecated-window-controllers = window.controllers/Controllers є застарілим. Не використовуйте його для виявлення UA.
 dom-deprecated-import-xul-into-content = Імпорт вузлів XUL до вмісту документа є застарілим. Ця можливість може бути незабаром вилучена.
+dom-deprecated-install-trigger = InstallTrigger застарів і буде вилучений у майбутньому.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap є застарілим і буде невдовзі вилучений. Використовуйте натомість ImageBitmapRenderingContext.transferFromImageBitmap.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Використання CanvasRenderingContext2D в createImageBitmap є застарілим.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() є застарілим.
@@ -70,6 +71,7 @@ dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource заст
 dom-deprecated-init-mouse-event = initMouseEvent() застарів. Використовуйте натомість конструктор MouseEvent().
 dom-deprecated-init-ns-mouse-event = initNSMouseEvent() застарів. Використовуйте натомість конструктор MouseEvent().
 dom-deprecated-form-submission-untrusted-event = Надсилання форми через ненадійну подію подання застаріло і буде вилучено в майбутньому.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() нерекомендований. Натомість використовуйте OffscreenCanvas.convertToBlob().
 dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll є застарілим, оскільки він дублює функції Selection API.
 dom-deprecated-idb-object-store-create-index-locale = Параметр ‘locale’ для IDBObjectStore.createIndex() застарілий.
 
