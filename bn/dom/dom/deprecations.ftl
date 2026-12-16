@@ -46,3 +46,7 @@ dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure বাতিল
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = মোশন সেন্সরের ব্যবহার পুরনো হয়েছে।
+dom-deprecated-orientation-event = ওরিয়েন্টেসন সেন্সরের ব্যবহার পুরনো হয়েছে।
+dom-deprecated-proximity-event = প্রক্সিমিটি সেন্সরের ব্যবহার পুরনো হয়েছে।
+dom-deprecated-ambient-light-event = এম্বিয়েন্ট লাইট সেন্সরের ব্যবহার পুরনো হয়েছে।
