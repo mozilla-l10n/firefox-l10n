@@ -9,6 +9,11 @@
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = Igice shingiro
+pipnss-token-description = Ibikorwa rusange bya Crypto
+pipnss-private-token-description = Igice gishinzwe porogaramu y'umutekano
+pipnss-slot-description = Ibikorwa by'imbere bya Crypto PSM
+pipnss-private-slot-description = Imfunguzo zihariye za PSM
 
 ## Certificates
 
