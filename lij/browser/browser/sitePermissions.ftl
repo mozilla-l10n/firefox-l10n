@@ -28,7 +28,15 @@ site-permissions-state-allowed-temporarily = Permisso temporaneamente
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = Manda notifiche
+site-permissions-name-camera = Deuviâ a fòtocamera
+site-permissions-name-microphone = Deuviâ o micròfono
+site-permissions-name-screen = Condividdi o schermo
 site-permissions-name-install = Installa conponenti azonti
+site-permissions-name-geo = Accesso a-a poxiçion
 site-permissions-name-shortcuts = Cangia scorsaieu de tastea
 site-permissions-name-focus-tab-by-prompt = Vanni a sto feuggio
 site-permissions-name-persistent-storage = Sarva dæti inta memöia persistente
+site-permissions-name-canvas = Dæti Canvas extra
+site-permissions-name-midi = Accesso a-i dispoxitivi MIDI
+site-permissions-name-midi-sysex = Accesso a-i dispoxitivi MIDI con sopòrto SysEx
