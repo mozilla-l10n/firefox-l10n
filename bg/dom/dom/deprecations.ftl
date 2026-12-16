@@ -13,6 +13,9 @@ dom-deprecated-capture-events = Методът captureEvents() е изведен
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Методът releaseEvents() е изведен от употреба. За да обновите кода си използвайте метода removeEventListener() от DOM 2. За повече помощ { $url }
+dom-deprecated-gamepad-hand = Gamepad.hand е нестандартен и изведен от употреба.
+dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators е нестандартен и изведен от употреба.
+dom-deprecated-gamepad-pose = Gamepad.pose е нестандартен и изведен от употреба.
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
