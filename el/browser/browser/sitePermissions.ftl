@@ -26,6 +26,10 @@ site-permissions-state-blocked = Απαγορεύεται
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-allow =
+    .label = Αποδοχή
+site-permissions-option-allow-for-session =
+    .label = Αποδοχή για τη συνεδρία
 site-permissions-option-block =
     .label = Φραγή
 
@@ -34,3 +38,9 @@ site-permissions-option-block =
 
 site-permissions-name-screen = Κοινή χρήση οθόνης
 site-permissions-name-shortcuts = Παράκαμψη συντομεύσεων πληκτρολογίου
+site-permissions-name-persistent-storage = Αποθήκευση δεδομένων στην επίμονη αποθήκευση
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Διατήρηση των δεδομένων ιστοτόπων κατά το κλείσιμο
+site-permissions-name-canvas = Εξαγωγή δεδομένων καμβά
+site-permissions-name-midi = Πρόσβαση σε συσκευές MIDI
