@@ -21,6 +21,11 @@ pipnss-fips140-slot-description = Shërbime Kyçesh dhe Dëshmish, FIPS 140 Krip
 
 ## Certificates
 
+# Default nickname of a certificate imported without one.
+# Variables:
+#   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
+#   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
+pipnss-cert-nickname = ID { $caName } për { $commonName }
 pipnss-p12-default-nickname = Dëshmi e Importuar
 pipnss-cert-no-email-address = (pa adresë email)
 pipnss-cert-org-unknown = (E panjohur)
