@@ -41,6 +41,13 @@ site-permissions-option-autoplay-block-all =
     .label = ხმისა და ვიდეოს შეზღუდვა
 site-permissions-option-autoplay-allow-all =
     .label = ხმისა და ვიდეოს ნებართვა
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = გასუფთავება დახურვისას
+site-permissions-option-persist-data-on-shutdown =
+    .label = მონაცემთა შენარჩუნება ყოველთვის
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -54,7 +61,13 @@ site-permissions-name-screen = ეკრანის გაზიარება
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = დინამიკების არჩევა
 site-permissions-name-install = დამატებების ჩადგმა
+site-permissions-name-popup-only = ამომხტომების ჩვენება
+site-permissions-name-popup-and-framebusting = ამომხტომები და გარეშე მხარის მიერ გადამისამართებები
+site-permissions-name-framebusting-only = გარეშე მხარის გადამისამართებები
 site-permissions-name-geo = მდებარეობის მონაცემებთან წვდომა
+site-permissions-name-localhost = წვდომა ამ მოწყობილობასთან
+site-permissions-name-local-network = წვდომა შიდა ქსელში მოწყობილობებთან
+site-permissions-name-xr = წარმოსახვითი სინამდვილის მოწყობილობებთან წვდომა
 site-permissions-name-shortcuts = კლავიატურის მალსახმობების უგულებელყოფა
 site-permissions-name-focus-tab-by-prompt = ჩანართზე გადასვლა
 site-permissions-name-persistent-storage = მონაცემების მუდმივ მეხსიერებაზე შენახვა
@@ -64,5 +77,8 @@ site-permissions-name-persist-data-on-shutdown = მონაცემთა შ
 site-permissions-name-canvas = გრაფიკის გამოსახვის მონაცემებთან წვდომა
 site-permissions-name-midi = წვდომა MIDI-მოწყობილობებთან
 site-permissions-name-midi-sysex = წვდომა MIDI-მოწყობილობებთან SysEx-მხარდაჭერით
+site-permissions-name-serial = წვდომა მიმდევრობით საერთებლებთან
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = პროგრამების გახსნა
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = მოთხოვნა პროგრამული ბმულების გასახსნელად
