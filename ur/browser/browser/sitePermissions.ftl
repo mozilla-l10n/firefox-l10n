@@ -17,6 +17,9 @@ site-permissions-open-blocked-popups =
 
 site-permissions-state-allowed = اجازت ہے
 site-permissions-state-allowed-for-session = سیشن کے لیے اجازت ہے
+site-permissions-state-allowed-temporarily = عارضی طور پر اجازت دیں
+site-permissions-state-blocked-temporarily = عارضی طور پر روکا ہے
+site-permissions-state-blocked = بلاک کیا گیا
 site-permissions-state-always-ask = ہمیشہ پوچھیں
 
 ## Options to choose the state of a permission, used in the page info dialog
@@ -34,6 +37,7 @@ site-permissions-option-block =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-cookie = کوکیز سیٹ کریں
 site-permissions-name-camera = کیمرہ استعمال کریں
 site-permissions-name-microphone = مائیکروفون استعمال کریں
 site-permissions-name-screen = ‌سکرین کو شیئر کریں
