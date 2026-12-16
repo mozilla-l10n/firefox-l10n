@@ -533,9 +533,9 @@ smartwindow-tasks-notification-match-title = Találat
 #   $pageCount (Number) - How many pages the monitor watches
 smartwindow-tasks-notification-match-body =
     { $pageCount ->
-        [1] Az { -smart-window-brand-name(case: "lower") } egyezést talált egy általa figyelt oldalon.
-        [one] Az { -smart-window-brand-name(case: "lower") } egyezést talált egy általa figyelt oldalon.
-       *[other] Az { -smart-window-brand-name(case: "lower") } egyezést talált egy általa figyelt oldalakon.
+        [1] Az { -smart-window-brand-name(case: "lower") } találatot észlelt egy általa figyelt oldalon.
+        [one] Az { -smart-window-brand-name(case: "lower") } találatot észlelt egy általa figyelt oldalon.
+       *[other] Az { -smart-window-brand-name(case: "lower") } találatot észlelt egy általa figyelt oldalakon.
     }
 smartwindow-tasks-notification-snooze = Szundi
 smartwindow-tasks-notification-dismiss = Eltüntetés
@@ -544,3 +544,40 @@ smartwindow-tasks-notification-dismiss = Eltüntetés
 # Variables:
 #   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
 smartwindow-tasks-notification-created-single-body = Figyeli a(z) { $site } oldalt. Ehhez hasonló értesítést fog kapni, ha találat van.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Figyeli a(z) { $site } és még { $extraCount } további oldalt. Ehhez hasonló értesítést fog kapni, ha találat van.
+       *[other] Figyeli a(z) { $site } és még { $extraCount } további oldalt. Ehhez hasonló értesítést fog kapni, ha találat van.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Ez a feladat { $days } találat nélküli nap után automatikusan szüneteltetve lett. Bármikor folytathatja.
+       *[other] Ez a feladat { $days } találat nélküli nap után automatikusan szüneteltetve lett. Bármikor folytathatja.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Ez a feladat { $days } nap után automatikusan szüneteltetve lett. Bármikor folytathatja.
+       *[other] Ez a feladat { $days } nap után automatikusan szüneteltetve lett. Bármikor folytathatja.
+    }
+smartwindow-tasks-notification-resume = Folytatás
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = A feladat nem futott le. Ellenőrizze.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Feladat neve

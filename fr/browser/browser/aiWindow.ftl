@@ -454,7 +454,7 @@ ai-smart-form-fill-tab-select-toggle =
 # Variables:
 #   $address (string) - Name and street of the saved address
 ai-smart-form-fill-address-select-toggle =
-    .aria-label = Activer/Désactiver la sélection d’adresses enregistrée pour « { $address } »
+    .aria-label = Sélectionner ou désélectionner l’adresse enregistrée « { $address } »
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Annuler
 ai-smart-form-fill-accept-tab-select-button =

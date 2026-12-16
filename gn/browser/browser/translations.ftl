@@ -186,6 +186,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = Emoñe’ẽasa juajuha retepy { $language }-pe
     .accesskey = n
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = Emoñe’ẽasa kuatiarogue…
+    .accesskey = I
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = Emoñe’ẽasa kuatiarogue { $language }-pe
+    .accesskey = I
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Ñemoñe’ẽasa
 # Text displayed above the from-language dropdown menu.
