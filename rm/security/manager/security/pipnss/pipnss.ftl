@@ -25,6 +25,14 @@ pipnss-fips140-slot-description = FIPS 140 Servetschs da criptografia, clavs e c
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $caName } ID da { $commonName }
+pipnss-p12-default-nickname = Certificat importà
+pipnss-cert-no-email-address = (nagina adressa dad e-mail)
+pipnss-cert-org-unknown = <nunenconuschent>
+pipnss-cert-not-stored = (betg memorisà)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Quest certificat è gia installà sco post da certificaziun.
+pipnss-not-a-ca-cert = Quai n'è betg in certificat per in post da certificaziun e na po perquai betg vegnir importà en la glista da posts da certificaziun.
+pipnss-user-cert-ignored-no-private-key = Impussibel d'installar quest certificat persunal, perquai che ti na possedas betg la clav privata necessaria ch'è vegnida creada cun dumandar il certificat.
+pipnss-user-cert-imported = Tes certificat persunal è vegnì installà. Ti duessas tegnair en salv ina copia da segirezza da quest certificat.
