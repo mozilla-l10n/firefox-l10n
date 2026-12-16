@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Η χρήση του captureEvents() είναι 
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Η χρήση του releaseEvents() είναι παρωχημένη. Για να αναβαθμίσετε τον κώδικά σας, χρησιμοποιήστε τη μέθοδο DOM 2 removeEventListener(). Για περισσότερη βοήθεια: { $url }
+dom-deprecated-sync-xml-http-request = Το σύγχρονο XMLHttpRequest στο κύριο νήμα είναι παρωχημένο εξαιτίας των καταστροφικών του επιπτώσεων στην εμπειρία του τελικού χρήστη. Για περισσότερη βοήθεια: { $url }
 dom-deprecated-draw-window = Η χρήση της μεθόδου drawWindow από το CanvasRenderingContext2D είναι παρωχημένη. Χρησιμοποιήστε το API επεκτάσεων tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Το Element.setCapture() είναι παρωχημένο. Χρησιμοποιήστε το Element.setPointerCapture(). Για περισσότερη βοήθεια, δείτε εδώ: { $url }
 dom-deprecated-element-release-capture = Το Element.releaseCapture() είναι παρωχημένο. Χρησιμοποιήστε το Element.releasePointerCapture(). Για περισσότερη βοήθεια, δείτε εδώ: { $url }
