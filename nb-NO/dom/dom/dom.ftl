@@ -40,3 +40,25 @@ dom-connection-interrupted = Tilkoblingen til { $url } ble brutt. Noen data kan 
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Forespørsel om fullskjerm ble avvist fordi fullskjerm-API er avslått i brukerinnstillingene.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Request for fullscreen was denied because the element is in a Document Picture-in-Picture window.
+dom-fullscreen-denied-hidden = Forespørsel om fullskjerm ble avvist fordi dokumentet ikke lenger er synlig.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Forespørsel om fullskjerm ble avvist fordi det forespørrende elementet er et <dialog>-element.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Forespørsel om fullskjerm ble avvist fordi minst ett av elementene som dokumentet er i, ikke er en iframe eller ikke har en "allowfullscreen"-attributt.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Forespørsel om fullskjerm ble avvist fordi Element.requestFullscreen() ikke ble kalt fra innenfor en kort kjørende bruker-generert hendelseshåndterer.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Forespørsel om fullskjerm ble nektet fordi Element.requestFullscreen() ble kalt fra innsiden av en mushendelseshåndterer som ikke ble utløst av venstre museknapp.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Forespørsel om fullskjerm ble avvist fordi elementet ikke er <svg>, <math>, eller et HTML-element.
+dom-fullscreen-denied-not-in-document = Forespørsel om fullskjerm ble avvist fordi elementet ikke lenger er i dokumentet.
+dom-fullscreen-denied-moved-document = Forespørsel om fullskjerm ble avvist fordi det forespørrende elementet har flyttet til et annet dokument.
+dom-fullscreen-denied-lost-window = Forespørsel om fullskjerm ble avvist fordi vi ikke lenger har et vindu.
+dom-fullscreen-denied-popover-open = Request for fullscreen was denied because the element is already open as a popover.
+dom-fullscreen-denied-subdocument-fullscreen = Forespørsel om fullskjerm ble avvist fordi et underdokument av dokumentet som ber om fullskjerm allerede er i fullskjerm.
+dom-fullscreen-denied-not-focused-tab = Forespørsel om fullskjerm ble avvist fordi det forespørrende elementet ikke er i den nåværende fokuserte fanen.
+dom-fullscreen-denied-permissions-policy = Request for fullscreen was denied because of Permissions Policy directives.
+dom-fullscreen-exit-window-focus = Avsluttet fullskjerm fordi et vindu har fokus.
+dom-fullscreen-element-removed = Avsluttet fullskjerm fordi fullskjerm-elementet ble fjernet fra dokumentet.
