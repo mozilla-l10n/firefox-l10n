@@ -10,3 +10,26 @@ site-permissions-open-blocked-popups =
         [one] { $count } بلاک شدہ پوپ اپ کھولیں…
        *[other] { $count } بلاک شدہ پوپ اپ کھولیں…
     }
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = اجازت ہے
+site-permissions-state-allowed-for-session = سیشن کے لیے اجازت ہے
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-camera = کیمرہ استعمال کریں
+site-permissions-name-microphone = مائیکروفون استعمال کریں
+site-permissions-name-screen = ‌سکرین کو شیئر کریں
+site-permissions-name-install = ایڈ اون تنصیب کریں
+site-permissions-name-geo = اپنے محل وقوع تک رسائی کریں
+site-permissions-name-xr = ورچوئل رئیلٹی آلات تک رسائی حاصل کریں
+site-permissions-name-focus-tab-by-prompt = اس ٹیب پر سوئچ کریں
+site-permissions-name-midi = MIDI آلات تک رسائی حاصل کریں
