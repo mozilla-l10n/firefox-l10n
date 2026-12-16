@@ -10,11 +10,14 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (неизвестно)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = Преглед на изходния код в дебъгера → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -23,6 +26,8 @@ notification-box-close-button-tooltip = Затваряне на съобщени
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Подаване на доклад за дефект
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
