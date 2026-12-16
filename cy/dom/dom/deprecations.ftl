@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Mae'r defnydd o captureEvents() yn anghymeradwy.
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Mae'r defnydd o releaseEvents() yn anghymeradwy. I ddiweddaru eich cod defnyddiwch y dull DOM 2 removeEventListener(). Am gymorth pellach gw. { $url }
+dom-deprecated-sync-xml-http-request = Mae XMLHttpRequest cydamseredig ar y prif edafedd yn anghydnaws oherwydd ei effeithiau negyddol i brofiad y defnyddiwr. Am ragor o gymorth gweler { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = Mae IDBObjectStore.mozGetAll() yn anghymeradwy. Defnyddiwch IDBObjectStore.getAll() yn ei le.
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -39,6 +40,7 @@ dom-deprecated-components = Mae'r gwrthrych Cydran yn anghymarus. Bydd yn cael e
 dom-deprecated-node-iterator-detach = Nid yw galw detach() ar NodeIterator yn creu effaith bellach.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Anwybyddu get neu set priodoledd sy'n cynnwys [LenientThis] oherwydd bod y gwrthrych “this” yn anghywir.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Mae ImageBitmapRenderingContext.transferImageBitmap yn anghymeradwy a bydd yn cael ei dynnu cyn bo hir. Defnyddiwch ImageBitmapRenderingContext.transferFromImageBitmap yn lle hynny.
 
 ## Deprecated device sensors.
 
