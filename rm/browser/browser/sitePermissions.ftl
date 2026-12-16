@@ -35,17 +35,32 @@ site-permissions-option-allow-for-session =
     .label = Permetter per questa sesida
 site-permissions-option-block =
     .label = Bloccar
+site-permissions-option-autoplay-block-audio =
+    .label = Bloccar audio
+site-permissions-option-autoplay-block-all =
+    .label = Bloccar audio e video
+site-permissions-option-autoplay-allow-all =
+    .label = Permetter audio e video
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Reproducziun automatica
 site-permissions-name-cookie = Deponer cookies
+site-permissions-name-desktop-notification = Trametter communicaziuns
 site-permissions-name-camera = Utilisar la camera
 site-permissions-name-microphone = Utilisar il microfon
 site-permissions-name-screen = Cundivider il visur
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Tscherner ils autpledaders
+site-permissions-name-install = Intallar supplements
 site-permissions-name-geo = Acceder a tia posiziun geografica
+site-permissions-name-xr = Acceder als apparats da realitad virtuala
 site-permissions-name-shortcuts = Surscriver las scursanidas da tastas
 site-permissions-name-focus-tab-by-prompt = Midar a quest tab
 site-permissions-name-persistent-storage = Memorisar datas en la memoria durabla
 site-permissions-name-canvas = Extrair las infurmaziuns da canvas
 site-permissions-name-midi = Acceder als apparats MIDI
+site-permissions-name-midi-sysex = Acceder als apparats MIDI cun sustegn da SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Avrir applicaziuns
