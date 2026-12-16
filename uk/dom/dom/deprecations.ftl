@@ -18,6 +18,11 @@ dom-deprecated-draw-window = Використання методу drawWindow з
 dom-deprecated-element-set-capture = Element.setCapture() є застарілим. Використовуйте натомість Element.setPointerCapture(). Докладніша інформація { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() є застарілим. Використовуйте натомість Element.releasePointerCapture(). Докладніша інформація { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() є застарілим. Використовуйте натомість Element.releasePointerCapture(). Докладніша інформація { $url }
+dom-deprecated-xslt = XSLT невдовзі буде вилучено з цього браузера. Див. { $url }
+dom-deprecated-moz-orientation = mozOrientation є застарілим. Використовуйте натомість orientation.type.
+dom-deprecated-moz-orientation-change = onmozorientationchange є застарілим. Використовуйте натомість orientation.onchange.
+dom-deprecated-moz-lock-orientation = mozLockOrientation() є застарілим. Використовуйте натомість orientation.lock().
+dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() є застарілим. Використовуйте натомість orientation.unlock().
 # Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
@@ -44,6 +49,7 @@ dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” в елем�
 ## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
 ## “Synology File Station”.
 
+dom-compat-hack-ckeditor4 = Змінено час події завантаження iframe для сумісності з виявленням браузера в CKEditor 4
 
 ## Testing-only messages. There's no need to translate them.
 
@@ -60,11 +66,14 @@ dom-deprecated-lenient-this = Ігнорується отримання чи в�
 dom-deprecated-window-controllers = window.controllers/Controllers є застарілим. Не використовуйте його для виявлення UA.
 dom-deprecated-import-xul-into-content = Імпорт вузлів XUL до вмісту документа є застарілим. Ця можливість може бути незабаром вилучена.
 dom-deprecated-install-trigger = InstallTrigger застарів і буде вилучений у майбутньому.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia було замінено на navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams є застарілими. Використовуйте натомість RTCPeerConnection.getSenders/getReceivers.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap є застарілим і буде невдовзі вилучений. Використовуйте натомість ImageBitmapRenderingContext.transferFromImageBitmap.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Використання CanvasRenderingContext2D в createImageBitmap є застарілим.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() є застарілим.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange є застарілим.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror є застарілим.
+dom-deprecated-window-full-screen = Атрибут Window.fullScreen застарів і невдовзі буде вилучений.
 dom-deprecated-add-search-provider = AddSearchProvider є застарілим.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure є застарілим. Використовуйте натомість PointerEvent.pressure.
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource застарів. Використовуйте натомість PointerEvent.pointerType.
