@@ -40,3 +40,25 @@ dom-connection-interrupted = Conexiunea cu { $url } s-a întrerupt. Este posibil
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Cererea pentru ecran complet a fost refuzată deoarece API-ul Fullscreen e dezactivat de o preferință de utilizator.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Cererea de afișare pe tot ecranul a fost respinsă deoarece elementul se află într-o fereastră de tip imagine-în-imagine a documentului.
+dom-fullscreen-denied-hidden = Cererea pentru ecran complet a fost refuzată deoarece documentul nu mai este vizibil.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Cererea pentru ecran complet a fost refuzată deoarece elementul care o cerea este un element <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Cererea pentru ecran complet a fost refuzată deoarece cel puțin unul din iframe-urile conținute în document nu are un atribut „allowfullscreen”.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Cererea pentru ecran complet a fost refuzată deoarece Element.requestFullscreen() nu a fost apelat dintr-un manager de evenimente de scurtă durată generate de utilizator.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Cererea pentru ecran complet a fost refuzată deoarece Element.requestFullscreen() a fost apelat dintr-un manager de evenimente pentru mouse nedeclanșat din butonul din stânga al mouse-ului.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Cererea pentru ecran complet a fost refuzată deoarece elementul care o cerea nu este <svg>, <math> sau un element HTML.
+dom-fullscreen-denied-not-in-document = Cererea pentru ecran complet a fost refuzată deoarece elementul care o cerea nu mai există în document.
+dom-fullscreen-denied-moved-document = Cererea pentru ecran complet a fost refuzată deoarece elementul care o cerea a mutat documentul.
+dom-fullscreen-denied-lost-window = Cererea pentru ecran complet a fost refuzată deoarece nu mai avem o fereastră.
+dom-fullscreen-denied-popover-open = Solicitarea pentru ecran complet a fost refuzată pentru că elementul este deja deschis ca popover.
+dom-fullscreen-denied-subdocument-fullscreen = Cererea pentru ecran complet a fost refuzată deoarece un subdocument al acestuia este deja în ecran complet.
+dom-fullscreen-denied-not-focused-tab = Cererea pentru ecran complet a fost refuzată deoarece elementul care o cerea nu este în fila focalizată în prezent.
+dom-fullscreen-denied-permissions-policy = Cererea pentru ecran complet a fost refuzată din cauza directivelor Politicii de permisiuni.
+dom-fullscreen-exit-window-focus = S-a ieșit din modul ecran complet deoarece a fost focalizată o fereastră.
+dom-fullscreen-element-removed = S-a ieșit din ecran complet pentru că elementul care cerea ecran complet a fost eliminat din document.
