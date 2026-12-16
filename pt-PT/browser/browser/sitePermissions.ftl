@@ -22,16 +22,39 @@ site-permissions-state-allowed-for-session = Permitir para a sessão
 site-permissions-state-allowed-temporarily = Permitir temporariamente
 site-permissions-state-blocked-temporarily = Bloqueado temporariamente
 site-permissions-state-blocked = Bloqueado
+site-permissions-state-always-ask = Perguntar sempre
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Perguntar sempre
+site-permissions-option-allow =
+    .label = Permitir
+site-permissions-option-allow-for-session =
+    .label = Permitir para a sessão
+site-permissions-option-block =
+    .label = Bloquear
+site-permissions-option-autoplay-block-audio =
+    .label = Bloquear áudio
+site-permissions-option-autoplay-block-all =
+    .label = Bloquear áudio e vídeo
+site-permissions-option-autoplay-allow-all =
+    .label = Permitir áudio e vídeo
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Reprodução automática
 site-permissions-name-cookie = Definir cookies
+site-permissions-name-desktop-notification = Enviar notificações
 site-permissions-name-camera = Utilizar a câmara
+site-permissions-name-microphone = Utilizar o microfone
 site-permissions-name-screen = Partilhar o ecrã
+site-permissions-name-shortcuts = Sobrepor atalhos de teclado
 site-permissions-name-focus-tab-by-prompt = Trocar para este separador
 site-permissions-name-persistent-storage = Armazenar dados em armazenamento persistente
+site-permissions-name-canvas = Extrair dados da tela
+site-permissions-name-midi = Aceder a dispositivos MIDI
+site-permissions-name-midi-sysex = Aceder a dispositivos MIDI com suporte SysEx
+site-permissions-name-serial = Aceder a portas de série
