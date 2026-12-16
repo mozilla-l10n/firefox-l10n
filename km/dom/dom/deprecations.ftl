@@ -29,6 +29,7 @@ dom-deprecated-release-events = បដិសេធ​ក្នុង​ការ
 ## Deprecated web APIs.
 
 dom-deprecated-components = វត្ថុ​សមាសភាគ​ត្រូវ​បាន​បដិសេធ ។ វា​នឹង​ត្រូវ​បាន​យកចេញ​នៅ​ពេល​ឆាប់ៗ ។
+dom-deprecated-node-iterator-detach = ការ​ហៅ detach() នៅ​លើ NodeIterator មិន​មាន​ឥទ្ធិពល​ទៀត​ទេ។
 
 ## Deprecated device sensors.
 
