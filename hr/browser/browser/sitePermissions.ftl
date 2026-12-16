@@ -23,10 +23,13 @@ site-permissions-state-allowed-for-session = Dozvoljeno za ovu sesiju
 site-permissions-state-allowed-temporarily = Privremeno dozvoljeno
 site-permissions-state-blocked-temporarily = Privremeno blokirano
 site-permissions-state-blocked = Blokirano
+site-permissions-state-always-ask = Uvijek pitaj
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Uvijek pitaj
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
