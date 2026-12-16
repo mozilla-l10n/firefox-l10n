@@ -36,12 +36,20 @@ dom-deprecated-mathml-mo-explicit-accent = Postavljanje atributa „accent” na
 ## Deprecated web APIs.
 
 dom-deprecated-components = Components objekt je zastarjela metoda. Uskoro će biti uklonjena.
+dom-deprecated-node-iterator-detach = Pozivanje detach() na NodeIterator više nema učinka.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoriranje get ili set svojstva koje ima [LenientThis] zato što je "this" objekt netočan.
 dom-deprecated-window-controllers = window.controllers/Controllers je zastarjelo. Ne koristi ih za otkrivanje korisničkog agenta.
 dom-deprecated-import-xul-into-content = Uvoz XUL čvorova u dokument sadržaja je zastarjelo. Ova funkcionalnost bi ubrzo mogla biti uklonjena.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia je zamijenjen sa navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams je zastario. Umjesto toga koristite RTCPeerConnection.getSenders/getReceivers.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Upotreba CanvasRenderingContext2D u createImageBitmap je zastarjela.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() je zastarjelo.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange je zastarjelo.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror je zastarjelo.
+dom-deprecated-add-search-provider = AddSearchProvider je zastarjelo.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure je zastarjelo. Umjesto toga koristi PointerEvent.pressure.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() je zastarjelo. Umjesto toga koristi OffscreenCanvas.convertToBlob().
 
 ## Deprecated device sensors.
 
