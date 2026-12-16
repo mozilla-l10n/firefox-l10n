@@ -20,9 +20,24 @@ dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() vairs n
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
 dom-deprecated-mathml-mo-explicit-accent = Accent pazīmes iestatīšana mo elementiem ir novecojusi. Tā vietā jāizmanto pazīme “{ $attribute }” “{ $element }” elementā.
+# Variables:
+#   $element (String) - Name of the MathML element: “mover” or “munderover”.
+dom-deprecated-mathml-mover-non-explicit-accent = Akcenta atribūta izsecināšana no galvenā operatora ir novecojusi. Apsveriet iespēju pievienot skaidru akcenta atribūtu “{ $element }”.
+# Variables:
+#   $element (String) - Name of the MathML element: “munder” or “munderover”.
+dom-deprecated-mathml-munder-non-explicit-accentunder = Īpašības accentunder izsecināšana no galvenā operatora ir novecojusi. Apsveriet iespēju pievienot skaidru accentunder atribūtu “{ $element }”.
+# Variables:
+#   $element (String) - Name of the MathML element with the href attribute.
+dom-deprecated-mathml-href-on-non-anchor-element = MathML <{ $element }> elementa href atribūts vairs netiek atbalstīts. Apsveriet iespēju tā vietā izmantot <a> elementu.
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = MathML garuma vērtība “{ $value }” ir novecojusi un tiks noņemta nākotnē.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” MathML elementos ir novecojis un tiks noņemts nākotnē.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -37,6 +52,17 @@ dom-deprecated-mathml-mo-explicit-accent = Accent pazīmes iestatīšana mo elem
 
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = get vai set īpašībai, kam ir [LenientThis] tiek ignorētas, jo "this" objekts nav pareizs.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = CanvasRenderingContext2D izmantošana createImageBitmap ir novecojusi.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() is deprecated.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange is deprecated.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror is deprecated.
+dom-deprecated-add-search-provider = AddSearchProvider vairs netiek atbalstīts.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure vairs netiek atbalstīts. Tā vietā izmantojiet PointerEvent.pressure.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource vairs netiek atbalstīts. Tā vietā izmantojiet PointerEvent.pointerType.
+dom-deprecated-init-mouse-event = initMouseEvent() vairs netiek atbalstīts. Tā vietā izmantojiet MouseEvent() konstruktoru.
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() vairs netiek atbalstīts. Tā vietā izmantojiet konstruktoru MouseEvent().
+dom-deprecated-form-submission-untrusted-event = Veidlapu iesniegšana, izmantojot neuzticamu iesniegšanas notikumu, ir novecojusi un tiks noņemta nākotnē.
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll vairs netiek atbalstīts, jo tas dublē Selection API funkcionalitāti.
 
 ## Deprecated device sensors.
 
