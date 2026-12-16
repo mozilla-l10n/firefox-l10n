@@ -36,12 +36,20 @@ app-error-boundary-reload-panel-info = Close and reopen the toolbox to clear thi
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Use Regular Expression
+search-modifier-case-sensitive = Skil mellom store og små bokstavar
+search-modifier-whole-word = Match Whole Word
 
 ## Filter box, used in several panels.
 
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Clear filter input
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
+tree-node-collapse-button-title = Collapse
+tree-node-expand-button-title = Expand
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
