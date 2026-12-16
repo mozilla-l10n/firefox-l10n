@@ -14,3 +14,10 @@ dom-document-write-ignored = आलादा-आलादा समाव डा
 
 dom-connection-failure = { $url } जों फोनांजाब खालामनो नाजानायाव फोनांजाबखौ नेवसिनाय जादोंमोन।
 dom-connection-interrupted = { $url } जों फोनांजाबआ हरखाबै थाद'बाय। माखासे डाटाखौ दैथाय हरबाय जानो हागौ।
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = आबुं-स्क्रिननि थाखाय खावलायनायखौ नेवसिबाय मानोना खमैबो मोनसे फोरमान बिलाइनि iframes आव "allowfullscreen" एट्‌ट्रिबिउट गैया
+dom-fullscreen-denied-lost-window = आबुं-स्क्रिननि थाखाय खावलायनायखौ नेवसिबाय मानोना जोंहा मोनसे उइन्ड' गैलिया।
