@@ -18,6 +18,7 @@ dom-deprecated-draw-window = Use of drawWindow method from CanvasRenderingContex
 dom-deprecated-element-set-capture = Element.setCapture() is deprecated. Use Element.setPointerCapture() instead. For more help { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }
+dom-deprecated-svg-use-inline-event-handler = Inline event handlers on elements cloned by an SVG <use> element are not interoperable. See { $url }
 dom-deprecated-xslt = XSLT will be removed from this web browser soon. See { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() is deprecated. Use IDBObjectStore.getAll() instead.
@@ -27,6 +28,9 @@ dom-deprecated-moz-orientation = mozOrientation is deprecated. Use orientation.t
 dom-deprecated-moz-orientation-change = onmozorientationchange is deprecated. Use orientation.onchange instead.
 dom-deprecated-moz-lock-orientation = mozLockOrientation() is deprecated. Use orientation.lock() instead.
 dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() is deprecated. Use orientation.unlock() instead.
+dom-deprecated-gamepad-hand = Gamepad.hand is non-standard and deprecated.
+dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators is non-standard and deprecated.
+dom-deprecated-gamepad-pose = Gamepad.pose is non-standard and deprecated.
 # Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
@@ -94,6 +98,7 @@ dom-deprecated-init-ns-mouse-event = initNSMouseEvent() is deprecated. Use the M
 dom-deprecated-form-submission-untrusted-event = Form submission via untrusted submit event is deprecated and will be removed at a future date.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() is deprecated. Use OffscreenCanvas.convertToBlob() instead.
 dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll is deprecated as it duplicates functionality from the Selection API.
+dom-deprecated-idb-object-store-create-index-locale = The ‘locale’ option for IDBObjectStore.createIndex() is deprecated.
 
 ## Deprecated device sensors.
 
