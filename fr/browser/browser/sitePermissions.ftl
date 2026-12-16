@@ -35,10 +35,17 @@ site-permissions-option-allow-for-session =
     .label = Autoriser pour la session
 site-permissions-option-block =
     .label = Bloquer
+site-permissions-option-autoplay-block-audio =
+    .label = Bloquer l’audio
+site-permissions-option-autoplay-block-all =
+    .label = Bloquer l’audio et la vidéo
+site-permissions-option-autoplay-allow-all =
+    .label = Autoriser l’audio et la vidéo
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = Envoyer des notifications
 site-permissions-name-camera = Utiliser la caméra
 site-permissions-name-microphone = Utiliser le microphone
 site-permissions-name-screen = Partager l’écran
