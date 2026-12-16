@@ -50,8 +50,8 @@ toolbar-context-menu-manage-extension =
     .label = Pārvaldīt paplašinājumu
     .accesskey = P
 toolbar-context-menu-remove-extension =
-    .label = Izņemt paplašinājumu
-    .accesskey = m
+    .label = Noņemt paplašinājumu
+    .accesskey = n
 # This label is used in the extensions toolbar buttons context menus,
 # a user can use this command to submit to Mozilla an abuse report
 # related to that extension. "Report" is a verb.

@@ -22,8 +22,8 @@ site-data-column-last-used =
 # This label is used in the "Host" column for local files, which have no host.
 site-data-local-file-host = (vietēja datnes)
 site-data-remove-selected =
-    .label = Izņemt izvēlēto
-    .accesskey = I
+    .label = Noņemt atlasīto
+    .accesskey = o
 site-data-settings-dialog =
     .buttonlabelaccept = Saglabāt izmaiņas
     .buttonaccesskeyaccept = a

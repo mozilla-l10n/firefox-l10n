@@ -147,11 +147,11 @@ memory-heap-no-allocation-stacks = Nav izsaukumu steku. Ierakstiet izsaukumus pi
 ## Column headers of the Aggregate, Dominators and individual objects views
 
 memory-heap-field-bytes = Baiti
-    .title = Grupas aizņemto bitu skaits, neskaitot apakšgrupas
+    .title = Šīs kopas aizņemto bitu skaits, neskaitot apakškopas
 memory-heap-field-count = Skaits
     .title = Sasniedzamo objektu skaits grupā, neskaitot apakšgrupas
-memory-heap-field-total-bytes = Kopā baiti
-    .title = Grupas aizņemto bitu skaits, ieskaitot apakšgrupas
+memory-heap-field-total-bytes = Baiti pavisam
+    .title = Šīs kopas aizņemto bitu skaits, ieskaitot apakškopas
 memory-heap-field-total-count = Kopā skaits
     .title = Sasniedzamo objektu skaits grupā, ieskaitot apakšgrupas
 memory-heap-field-name = Grupa
