@@ -25,6 +25,10 @@ site-permissions-option-allow-for-session =
     .label = सत्र के लिए अनुमति दें
 site-permissions-option-block =
     .label = रोकें
+site-permissions-option-autoplay-block-audio =
+    .label = ऑडियो ब्लॉक करें
+site-permissions-option-autoplay-block-all =
+    .label = ऑडियो और वीडियो ब्लॉक करें
 site-permissions-option-autoplay-allow-all =
     .label = ऑडियो और वीडियो की अनुमति दें
 
