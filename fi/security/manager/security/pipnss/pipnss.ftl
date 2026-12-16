@@ -25,6 +25,14 @@ pipnss-fips140-slot-description = FIPS 140 -salakirjoitus-, avain ja varmennuspa
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $commonName }:n { $caName }-tunniste
+pipnss-p12-default-nickname = Tuotu varmenne
+pipnss-cert-no-email-address = (ei sähköpostiosoitetta)
+pipnss-cert-org-unknown = (Tuntematon)
+pipnss-cert-not-stored = (Ei tallennettu)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Varmenne on jo asennettu varmentajana.
+pipnss-not-a-ca-cert = Varmenne ei ole varmentajan varmenne, jonka vuoksi sitä ei voi lisätä varmentajien listalle.
+pipnss-user-cert-ignored-no-private-key = Henkilökohtaista varmennetta ei voida asentaa, koska et omista varmennetta luodessa tehtyä ja siihen kuuluvaa salaista avainta.
+pipnss-user-cert-imported = Henkilökohtainen varmenteesi on asennettu. On hyvä idea säilyttää varmuuskopiota varmenteesta.
