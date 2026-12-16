@@ -23,3 +23,5 @@ site-permissions-state-blocked = अवरूद्ध
 site-permissions-name-camera = कैमरे का उपयोग करें
 site-permissions-name-microphone = माइक्रोफ़ोन का उपयोग करें
 site-permissions-name-screen = स्क्रीन शेयर करें
+site-permissions-name-install = सहयुक्ति संस्थापित करें
+site-permissions-name-geo = अपना स्थान तक पहुचें
