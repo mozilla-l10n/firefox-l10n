@@ -55,6 +55,13 @@ site-permissions-name-screen = Condividi il schermi
 site-permissions-name-speaker = Selezionâ lis cassis
 site-permissions-name-install = Instalâ i components adizionâi
 site-permissions-name-geo = Acedi ae tô posizion
+site-permissions-name-localhost = Acedi a chest dispositîf
+site-permissions-name-local-network = Acedi ai dispositîfs de rêt locâl
+site-permissions-name-xr = Acedi ai dispositîfs di realtât virtuâl
+site-permissions-name-shortcuts = Sorplantâ lis scurtis di tastiere
+site-permissions-name-focus-tab-by-prompt = Passâ a cheste schede
+site-permissions-name-persistent-storage = Memorizâ i dâts intal archivi persistent
+site-permissions-name-canvas = Tirâ fûr dâts canvas
 site-permissions-name-midi = Acedi ai dispositîfs MIDI
 site-permissions-name-midi-sysex = Acedi ai dispositîfs MIDI cun supuart SysEx
 # Open as a verb. "This site may open applications".
