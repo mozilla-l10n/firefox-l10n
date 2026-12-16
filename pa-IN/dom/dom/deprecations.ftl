@@ -32,6 +32,7 @@ dom-deprecated-components = Components ਆਬਜੈਕਟ ਨੂੰ ਬਰਤਰ
 dom-deprecated-node-iterator-detach = NodeIterator ਉੱਤੇ detach() ਨੂੰ ਕਾਲ ਕਰਨ ਦਾ ਹੁਣ ਅਸਰ ਨਹੀਂ ਰਿਹਾ ਹੈ।
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = [LenientThis] ਵਾਲੀ ਵਿਸ਼ੇਸ਼ਤਾ ਦੇ get ਜਾਂ set ਨੂੰ ਅਣਡਿੱਠਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ, ਕਿਉਂਕਿ "this" ਆਬਜੈਕਟ ਗਲਤ ਹੈ।
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams ਨੂੰ ਬਰਤਰਫ਼ ਕੀਤਾ ਹੈ। ਇਸ ਦੀ ਬਜਾਏ RTCPeerConnection.getSenders/getReceivers ਨੂੰ ਵਰਤੋਂ।
 
 ## Deprecated device sensors.
 
