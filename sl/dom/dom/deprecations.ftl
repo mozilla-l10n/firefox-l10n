@@ -13,10 +13,16 @@ dom-deprecated-capture-events = Uporaba captureEvents() je zastarela. Uporabljaj
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Uporaba releaseEvents() je zastarela. Uporabljajte metodo DOM 2 removeEventListener(). Za več informacij si oglejte { $url }
+dom-deprecated-sync-xml-http-request = Sinhron XMLHttpRequest na glavni niti je zastarel zaradi škodljivih vplivov na uporabniško izkušnjo. Za več informacij si oglejte { $url }
 dom-deprecated-draw-window = Uporaba metode drawWindow iz CanvasRenderingContext2D je zastarela. Namesto nje extensions API tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Element.setCapture() je zastarel. Namesto njega uporabite Element.setPointerCapture(). Za pomoč glejte { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() je zastarel. Namesto njega uporabite Element.releasePointerCapture(). Za pomoč glejte { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() je zastarel. Namesto njega uporabite Element.releasePointerCapture(). Za pomoč glejte { $url }
+dom-deprecated-xslt = XSLT bo kmalu odstranjen iz tega brskalnika. Glejte { $url }
+dom-deprecated-moz-orientation = Lastnost mozOrientation je zastarela. Namesto nje uporabite orientation.type.
+dom-deprecated-moz-orientation-change = Lastnost onmozorientationchange je zastarela. Namesto nje uporabite orientation.onchange.
+dom-deprecated-moz-lock-orientation = Lastnost mozLockOrientation() je zastarela. Namesto nje uporabite orientation.lock().
+dom-deprecated-moz-unlock-orientation = Lastnost mozUnlockOrientation() je zastarela. Namesto nje uporabite orientation.unlock().
 # Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
@@ -50,6 +56,7 @@ dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribut
 ## Deprecated web APIs.
 
 dom-deprecated-components = Objekt Components je zastarel in bo kmalu odstranjen.
+dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerName in CSSContainerRule.containerQuery ne podpirata večjega števila pogojev. Namesto njiju uporabite CSSContainerRule.conditions.
 dom-deprecated-node-iterator-detach = Klic detach() na NodeIteratorju nima več učinka.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Get ali set lastnosti, ki ima [LenientThis], je prezrt, ker je objekt "this" napačen.
@@ -63,6 +70,7 @@ dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Uporaba CanvasR
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() je zastarel.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange je zastarel.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror je zastarel.
+dom-deprecated-window-full-screen = Atribut Window.fullScreen je zastarel in bo v prihodnosti odstranjen.
 dom-deprecated-add-search-provider = AddSearchProvider je zastarel.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure je zastarel. Uporabite PointerEvent.pressure.
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource je zastarel. Uporabite PointerEvent.pointerType.
