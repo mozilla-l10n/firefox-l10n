@@ -28,6 +28,10 @@ dom-deprecated-release-events = Use of releaseEvents() is deprecated. To upgrade
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = Ang Components object ay deprecated na. Malapit na itong tanggalin.
+dom-deprecated-node-iterator-detach = Wala nang epekto ang pagtawag ng detach() sa NodeIterator.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Hindi pinapansin ang get o set ng property na may [LenientThis] dahil mali ang “this” object.
 dom-deprecated-navigator-get-user-media = Ang navigator.mozGetUserMedia ay napalitan na ng navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = Ang RTCPeerConnection.getLocalStreams/getRemoteStreams ay deprecated na. Sa halip, gamitin ang RTCPeerConnection.getSenders/getReceivers.
 
