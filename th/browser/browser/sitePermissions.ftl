@@ -46,6 +46,9 @@ site-permissions-name-desktop-notification = ส่งการแจ้งเ�
 site-permissions-name-camera = ใช้กล้อง
 site-permissions-name-microphone = ใช้ไมโครโฟน
 site-permissions-name-screen = แบ่งปันหน้าจอ
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = เลือกลำโพง
+site-permissions-name-install = ติดตั้งส่วนเสริม
 site-permissions-name-xr = เข้าถึงอุปกรณ์ความจริงเสมือน
 site-permissions-name-shortcuts = เขียนทับแป้นพิมพ์ลัด
 site-permissions-name-focus-tab-by-prompt = สลับไปยังแท็บนี้
@@ -53,3 +56,5 @@ site-permissions-name-persistent-storage = จัดเก็บข้อมู�
 site-permissions-name-canvas = ส่งออกข้อมูลผืนผ้าใบ
 site-permissions-name-midi = เข้าถึงอุปกรณ์ MIDI
 site-permissions-name-midi-sysex = เข้าถึงอุปกรณ์ MIDI พร้อมการสนับสนุน SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = เปิดแอปพลิเคชัน
