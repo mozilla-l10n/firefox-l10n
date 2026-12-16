@@ -54,6 +54,7 @@ site-permissions-name-screen = Partager l’écran
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Sélectionner les haut-parleurs
 site-permissions-name-install = Installer des modules complémentaires
+site-permissions-name-xr = Accéder aux appareils de réalité virtuelle
 site-permissions-name-shortcuts = Remplacer les raccourcis clavier
 site-permissions-name-focus-tab-by-prompt = Basculer vers cet onglet
 site-permissions-name-persistent-storage = Stocker des données dans le stockage persistant
