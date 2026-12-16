@@ -37,9 +37,15 @@ containers-site-label =
     .placeholder = example.com
 containers-site-container-label =
     .label = Θεματική ενότητα
+containers-site-include-subdomains =
+    .description = Παράδειγμα: blog.mozilla.org
+    .label = Συμπερίληψη υποτομέων
 containers-site-dialog =
     .buttonlabelaccept = Αποθήκευση
     .buttonaccesskeyaccept = Α
+# Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = Εισαγάγετε έναν έγκυρο τομέα ή υποτομέα, όπως example.com ή blog.example.com
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Εισαγάγετε έναν έγκυρο, ασφαλή ιστότοπο

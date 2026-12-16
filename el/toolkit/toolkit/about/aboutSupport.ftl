@@ -369,6 +369,7 @@ sandbox-proc-type-content = περιεχόμενο
 sandbox-proc-type-file = περιεχόμενο αρχείου
 sandbox-proc-type-media-plugin = άρθρωμα πολυμέσων
 sandbox-proc-type-data-decoder = αποκωδικοποιητής δεδομένων
+sandbox-proc-type-utility = βοηθητική διεργασία
 startup-cache-title = Κρυφή μνήμη εκκίνησης
 startup-cache-disk-cache-path = Διαδρομή κρυφής μνήμης δίσκου
 startup-cache-ignore-disk-cache = Παράβλεψη κρυφής μνήμης δίσκου

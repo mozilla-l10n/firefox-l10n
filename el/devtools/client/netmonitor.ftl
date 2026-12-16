@@ -60,6 +60,9 @@ network-request-list-copy-request-data =
 network-request-list-copy-data-as-text =
     .label = Αντιγραφή ως κείμενο
     .accesskey = τ
+network-request-list-copy-data-as-b64 =
+    .label = Αντιγραφή ως Base64
+    .accesskey = B
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =

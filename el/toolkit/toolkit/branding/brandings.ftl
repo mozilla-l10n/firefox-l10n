@@ -87,3 +87,10 @@
         [lowerPluralGen] έξυπνων παραθύρων
        *[upperSingularNom] Έξυπνο παράθυρο
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Λογαριασμός Mozilla
+       *[title] Λογαριασμός Mozilla
+    }

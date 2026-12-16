@@ -134,6 +134,9 @@ about-networking-ssl-tokens-token-column = Διακριτικό
 about-networking-ssl-tokens-protocol-column = Πρωτόκολλο
 # Header of the column with the space saved by compressing each token
 about-networking-ssl-tokens-compression-column = Συμπίεση
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Άγνωστο
 
 ## Table of the certificates stored for the TLS tokens, each once.
 

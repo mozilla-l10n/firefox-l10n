@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = Δεν μπορεί να διαβάζει και να αλλάζει δεδομένα σε αυτόν τον ιστότοπο
 origin-controls-state-quarantined = Δεν επιτρέπεται από τη { -vendor-short-name } σε αυτόν τον ιστότοπο
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = Δεν επιτρέπεται από τον οργανισμό σας σε αυτόν τον ιστότοπο
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = Δεν επιτρέπεται από τη { -vendor-short-name } σε αυτόν τον ιστότοπο
 origin-controls-state-always-on = Μπορεί πάντα να διαβάζει και να αλλάζει δεδομένα σε αυτόν τον ιστότοπο
 origin-controls-state-when-clicked = Απαιτείται άδεια για ανάγνωση και αλλαγή δεδομένων
 origin-controls-state-hover-run-visit-only = Εκτέλεση μόνο για αυτήν την επίσκεψη
