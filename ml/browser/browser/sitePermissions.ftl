@@ -33,10 +33,19 @@ site-permissions-option-allow-for-session =
     .label = ഈ സെഷന്‍ അനുവദിക്കുക
 site-permissions-option-block =
     .label = തടയുക
+site-permissions-option-autoplay-block-audio =
+    .label = ശ്രാവ്യം തടയുക
+site-permissions-option-autoplay-block-all =
+    .label = ശ്രാവ്യവും ദൃശ്യവും തടയുക
+site-permissions-option-autoplay-allow-all =
+    .label = ശബ്ദവും ദൃശ്യവും അനുവദിക്കുക
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = തന്നെതാനെ പ്ലേ ചെയ്യുക
+site-permissions-name-cookie = കുക്കികള്‍ സജ്ജമാക്കുക
+site-permissions-name-desktop-notification = അറിയിപ്പുകൾ അയക്കുക
 site-permissions-name-camera = ക്യാമറാ ഉപയോഗിയ്ക്കുക
 site-permissions-name-microphone = മൈക്രോഫോണ്‍ ഉപയോഗിയ്ക്കുക
 site-permissions-name-screen = പ്രതലം പങ്കിടുക
