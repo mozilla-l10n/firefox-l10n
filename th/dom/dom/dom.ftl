@@ -31,3 +31,8 @@ dom-svg-reference-chain-length-exceeded = โซ่อ้างอิง SVG <{ 
 
 dom-connection-failure = การเชื่อมต่อถูกปฏิเสธขณะพยายามติดต่อไปยัง { $url }
 dom-connection-interrupted = การเชื่อมต่อไปยัง { $url } ถูกยกเลิกอย่างไม่คาดคิด ข้อมูลบางส่วนอาจถูกโอนไปแล้ว
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = การร้องขอการแสดงผลเต็มหน้าจอถูกปฏิเสธเนื่องจาก API แบบเต็มหน้าจอถูกปิดใช้งานโดยค่าปรับแต่งผู้ใช้
