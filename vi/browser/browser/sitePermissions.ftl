@@ -40,6 +40,13 @@ site-permissions-option-autoplay-block-all =
     .label = Chặn âm thanh và video
 site-permissions-option-autoplay-allow-all =
     .label = Cho phép âm thanh và video
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Xóa khi đóng
+site-permissions-option-persist-data-on-shutdown =
+    .label = Luôn luôn giữ dữ liệu trang web
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -53,6 +60,15 @@ site-permissions-name-screen = Chia sẻ màn hình
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Chọn loa
 site-permissions-name-install = Cài đặt tiện ích
+site-permissions-name-popup-only = Mở cửa sổ bật lên
+site-permissions-name-popup-and-framebusting = Cửa sổ bật lên và chuyển hướng của bên thứ ba
+site-permissions-name-framebusting-only = Chuyển hướng của bên thứ ba
+site-permissions-name-geo = Truy cập vị trí của bạn
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Đọc nội dung trong bộ nhớ tạm của bạn
+site-permissions-name-localhost = Truy cập thiết bị này
+site-permissions-name-local-network = Truy cập các thiết bị mạng cục bộ
 site-permissions-name-xr = Truy cập thiết bị thực tế ảo
 site-permissions-name-shortcuts = Ghi đè các phím tắt
 site-permissions-name-focus-tab-by-prompt = Chuyển sang thẻ này
@@ -63,5 +79,8 @@ site-permissions-name-persist-data-on-shutdown = Giữ lại dữ liệu trang w
 site-permissions-name-canvas = Trích xuất dữ liệu canvas
 site-permissions-name-midi = Truy cập thiết bị MIDI
 site-permissions-name-midi-sysex = Truy cập thiết bị MIDI với hỗ trợ SysEx
+site-permissions-name-serial = Truy cập cổng nối tiếp
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Mở ứng dụng
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Hỏi để mở liên kết trong ứng dụng
