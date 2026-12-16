@@ -43,6 +43,12 @@ dom-deprecated-window-controllers = window.controllers/Controllers는 더 이상
 dom-deprecated-import-xul-into-content = Importing XUL 노드를 콘텐트 문서로 가져오는 기능은 더 이상 사용되지 않습니다. 이 기능은 곧 삭제됩니다.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap은 더 이상 사용되지 않고 곧 삭제될 것입니다. 대신 ImageBitmapRenderingContext.transferFromImageBitmap을 사용하세요.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = createImageBitmap에서 CanvasRenderingContext2D는 더 이상 사용하지 않습니다.
+dom-deprecated-add-search-provider = AddSearchProvider는 더 이상 사용되지 않습니다.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure는 더 이상 사용되지 않습니다. 대신 PointerEvent.pressure를 사용하세요.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = 모션 센서의 사용은 중단되었습니다.
+dom-deprecated-orientation-event = 방향 센서의 사용은 중단되었습니다.
+dom-deprecated-proximity-event = 근접 센서의 사용은 중단되었습니다.
+dom-deprecated-ambient-light-event = 주변 광선 센서의 사용은 중단되었습니다.
