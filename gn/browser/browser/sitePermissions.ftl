@@ -19,6 +19,9 @@ site-permissions-unblock-redirect = Emosãso ñemoma’ẽ mohapyha gotyo…
 
 site-permissions-state-allowed = Moneĩpyre
 site-permissions-state-allowed-for-session = Ko tendápe ñemoneĩ
+site-permissions-state-allowed-temporarily = Moneĩpyre hi’are’ỹva
+site-permissions-state-blocked-temporarily = Jejoko hi’are’ỹva
+site-permissions-state-blocked = Jejoko
 site-permissions-state-always-ask = Akóinte Eporandu
 
 ## Options to choose the state of a permission, used in the page info dialog
@@ -32,9 +35,28 @@ site-permissions-option-allow-for-session =
     .label = Ko tendápe ñemoneĩ
 site-permissions-option-block =
     .label = Jokoha
+site-permissions-option-autoplay-block-audio =
+    .label = Ejoko mba’epu
+site-permissions-option-autoplay-block-all =
+    .label = Ejoko mba’epu ha ta’ãngamýi
+site-permissions-option-autoplay-allow-all =
+    .label = Emoneĩ mba’epu ha ta’ãngamýi
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Mbohetajehegui
 site-permissions-name-cookie = Kookie jeguereko
 site-permissions-name-desktop-notification = Emondo marandu’ikuéra
+site-permissions-name-camera = Ta’ãngamýi jeporu
+site-permissions-name-microphone = Ñe’ẽatãha jeporu
+site-permissions-name-screen = Emoherakuã mba’erechaha
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Eiporavo ñe’ẽatãha
+site-permissions-name-install = Moĩmbaha ñemohenda
+site-permissions-name-xr = Eike añetegua ñanduti mba’e’okápe
+site-permissions-name-shortcuts = Embyekovia Tairenda Mbopya’eha
+site-permissions-name-focus-tab-by-prompt = Emoambue ko tendayképe
+site-permissions-name-persistent-storage = Mba’ekuaarã ñembyaty, ñembyaty hi’arekuaávape
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Tembiporu’i ijurujáva
