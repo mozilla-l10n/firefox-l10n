@@ -16,14 +16,34 @@ site-permissions-unblock-redirect = เลิกปิดกั้นการ�
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = อนุญาตแล้ว
+site-permissions-state-always-ask = ถามเสมอ
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = ถามเสมอ
+site-permissions-option-allow =
+    .label = อนุญาต
+site-permissions-option-allow-for-session =
+    .label = อนุญาตในเซสชัน
+site-permissions-option-block =
+    .label = ปิดกั้น
+site-permissions-option-autoplay-allow-all =
+    .label = อนุญาตเสียงและวิดีโอ
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
 site-permissions-name-cookie = ตั้งคุกกี้
+site-permissions-name-desktop-notification = ส่งการแจ้งเตือน
 site-permissions-name-camera = ใช้กล้อง
 site-permissions-name-microphone = ใช้ไมโครโฟน
+site-permissions-name-screen = แบ่งปันหน้าจอ
+site-permissions-name-shortcuts = เขียนทับแป้นพิมพ์ลัด
+site-permissions-name-focus-tab-by-prompt = สลับไปยังแท็บนี้
+site-permissions-name-persistent-storage = จัดเก็บข้อมูลในที่เก็บข้อมูลถาวร
+site-permissions-name-canvas = ส่งออกข้อมูลผืนผ้าใบ
+site-permissions-name-midi = เข้าถึงอุปกรณ์ MIDI
+site-permissions-name-midi-sysex = เข้าถึงอุปกรณ์ MIDI พร้อมการสนับสนุน SysEx
