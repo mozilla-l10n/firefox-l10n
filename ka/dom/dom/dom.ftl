@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> მიმართ�
 
 dom-connection-failure = კავშირი უარყოფილია { $url } სერვერთან დაკავშირების მცდელობისას.
 dom-connection-interrupted = კავშირი საიტთან { $url } მოულოდნელად შეწყდა. მონაცემების ნაწილი შესაძლოა, გადაიცა.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = სრული ეკრანის მოთხოვნა უარყოფილია, ვინაიდან მომხმარებლის მითითებით, სრული ეკრანის API გამორთულია.
