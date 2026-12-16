@@ -32,6 +32,10 @@ dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribut
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = ᱜᱷᱚᱴᱚᱠ ᱡᱤᱱᱤᱥ ᱠᱚ ᱵᱚᱸᱫ ᱠᱟᱱᱟ ᱾ ᱱᱚᱶᱟ ᱫᱚ ᱞᱚᱜᱚᱱ ᱛᱮ ᱚᱪᱚᱜᱚᱜᱼᱟ ᱾
+dom-deprecated-node-iterator-detach = NodeIterator ᱨᱮ Calling detach() ᱯᱨᱚᱵᱷᱟᱣ ᱫᱚ ᱵᱟᱹᱱᱩᱜᱼᱟ ᱾
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = ᱜᱩᱱ ᱨᱮᱭᱟᱜ ᱟᱨ ᱵᱟᱝ ᱥᱟᱡᱟᱣ ᱟᱲᱟᱝ ᱠᱟᱜ ᱢᱮ ᱚᱠᱟ ᱨᱮ [LenientThis] ᱢᱮᱱᱟᱜᱼᱟ ᱪᱮᱫᱟᱜ ᱡᱮ “ᱱᱚᱶᱟ” ᱡᱤᱱᱤᱥ ᱫᱚ ᱵᱟᱝ ᱴᱷᱤᱠ ᱟ ᱾
 dom-deprecated-window-controllers = window.controllers/Controllers ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾UA ᱪᱤᱱᱦᱟᱹᱯ ᱨᱮ ᱟᱞᱚᱢ ᱵᱮᱵᱷᱟᱨ ᱟ ᱾
 dom-deprecated-import-xul-into-content = ᱢᱤᱫ ᱵᱤᱥᱚᱭ ᱫᱚᱞᱤᱞ ᱨᱮ XUL ᱜᱟᱸᱴᱷ ᱠᱚ ᱟᱹᱜᱩ ᱵᱤᱨᱩᱫᱼᱟ ᱾ ᱱᱚᱶᱟ ᱠᱟᱹᱢᱤᱭᱟᱜ ᱫᱚ ᱞᱚᱜᱚᱱ ᱛᱮ ᱚᱪᱚᱜ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ᱫᱚ navigator.mediaDevices.getUserMedia ᱛᱮ ᱵᱚᱫᱚᱞ ᱮᱱᱟ
