@@ -10,6 +10,8 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (නොදන්නා)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
@@ -43,6 +45,18 @@ search-box-clear-button-title = පෙරහන් ආදානය මකන්�
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
 
+source-search-no-results = ප්‍රතිඵල හමු නොවුණි
+# Tooltip of the button used to select the next result.
+source-search-next-result = ඊළඟ ප්‍රතිඵලය
+# Tooltip of the button used to select the previous result.
+source-search-previous-result = කලින් ප්‍රතිඵලය
+# Tooltip of the button used to close the search bar.
+source-search-close = සෙවුම වසන්න
+# Placeholder of the search input.
+source-search-placeholder = ගොනුවේ සොයන්න…
+# Keyboard shortcut used to search within the file currently open in the
+# editor. Modifier names (CmdOrCtrl) must not be translated.
+source-search-key = CmdOrCtrl+F
 
 ## Split view
 
