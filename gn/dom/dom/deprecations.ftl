@@ -13,6 +13,7 @@ dom-deprecated-capture-events = captureEvents() jeporu noñemoneĩri. Embohekopy
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() jeporu noñemoneĩri. Embohekopyahu hag̃ua ijayvu, eiporu ha’ãha removeEventListener() DOM 2 mba’éva. Eikuaasevéramo eike { $url }
+dom-deprecated-sync-xml-http-request = XMLHttpRequest ojuehetéva tembiaporã rapépe ndojeporuvéima hekomarã rupi poruhára pahápe g̃uarã. Eñepytyvõve hag̃ua rekávo ehecha { $url }
 dom-deprecated-draw-window = Pe drawWindow rapereko jeporu CanvasRenderingContext2D guive ndoikovéima. Eiporu tendayke.captureTab extensions API { $url } rendaguépe
 dom-deprecated-element-set-capture = Element.setCapture() ndoikovéima. Eiporu Element.setPointerCapture() hendaguépe. Eñemomaranduve { $url } -pe
 dom-deprecated-element-release-capture = Element.releaseCapture() ndoikovéima. Eiporu Element.releasePointerCapture() hendaguépe. Eñemomaranduve { $url } -pe
