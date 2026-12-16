@@ -46,6 +46,8 @@ site-permissions-option-autoplay-allow-all =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Lenn emgefreek
+site-permissions-name-cookie = Arventennañ an toupinoù
 site-permissions-name-desktop-notification = Kas rebuzadurioù
 site-permissions-name-camera = Arverañ ar c'hamera
 site-permissions-name-microphone = Arverañ ar glevell
