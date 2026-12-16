@@ -40,3 +40,25 @@ dom-connection-interrupted = Zwisk z { $url } jo se napśisko pśetergnuł. Ně
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž API połneje wobrazowki jo se pśez wužywaŕske nastajenje znjemóžnił.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž dokument jo we woknje Wobraz-we wobrazu.
+dom-fullscreen-denied-hidden = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž dokument wěcej njejo widobny.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž napšašujucy element jo element <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž nanejmjenjej jaden z elementow dokumenta njejo iframe abo njama atribut "allowfullscreen".
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž Element.requestFullscreen() njejo se wołał z krotkego běžecego tšojeńskego zapušćaka napóranego wót wužywarja.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž Element.requestFullscreen() jo se wołał w běžecem tšojeńskem zapušćaku, kótaryž njejo se zapušćił pśez lěwy tłocašk myški.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž napšašujucy element njejo element <svg>, <math> abo HTML.
+dom-fullscreen-denied-not-in-document = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž napšašujucy element wěcej njejo w swójom dokumenśe.
+dom-fullscreen-denied-moved-document = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž napšašujucy element jo dokument pśesunuł.
+dom-fullscreen-denied-lost-window = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž wěcej njamamy wokno.
+dom-fullscreen-denied-popover-open = Napšašowanje za połneju wobrazowku jo se wótpokazało, dokulaž element jo južo ako kontekstowe wokno wócynjony.
+dom-fullscreen-denied-subdocument-fullscreen = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž póddokument dokumenta, kótaryž jo połnu wobrazowku napšašował, južo jo w połnej wobrazowce.
+dom-fullscreen-denied-not-focused-tab = Napšašowanje za połnu wobrazowku jo se wótpokazało, dokulaž napšašujucy element njejo w rejtariku, kótaryž ma tuchylu fokus.
+dom-fullscreen-denied-permissions-policy = Pominanje za połneju wobrazowku jo se wótpokazało direktiwow Permissions Policy dla.
+dom-fullscreen-exit-window-focus = Połna wobrazowka jo se spušćiła, dokulaž wokno jo dostał fokus.
+dom-fullscreen-element-removed = Połna wobrazowka jo se spušćiła, dokulaž element z połneju wobrazowku jo se z dokumenta wótpórał.
