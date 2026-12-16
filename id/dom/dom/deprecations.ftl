@@ -41,6 +41,7 @@ dom-deprecated-node-iterator-detach = Pemanggilan detach() pada NodeIterator tid
 dom-deprecated-lenient-this = Mengabaikan properti get atau set yang memiliki [LenientThis] karena objek "this" salah.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia telah diganti dengan navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams telah usang. Gunakan RTCPeerConnection.getSenders/getReceivers.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap sudah usang dan akan segera dihapus. Gunakan ImageBitmapRenderingContext.transferFromImageBitmap sebagai gantinya.
 
 ## Deprecated device sensors.
 
