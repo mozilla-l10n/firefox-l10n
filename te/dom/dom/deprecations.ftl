@@ -32,6 +32,8 @@ dom-deprecated-components = మూలకాల యొక్క ఆబ్జక�
 dom-deprecated-node-iterator-detach = NodeIterator పైన detach()  ను పిలుచుట యెటువంటి ప్రభావంలేదు.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = "this" ఆబ్జక్టు సరికానిది అవుటచే [LenientThis] కలిగివున్న లక్షణం యొక్క get లేదా set విస్మరించడమైంది.
+dom-deprecated-window-controllers = Window.controllers/Controllersకి కాలం చెల్లింది. UAను తెలుసుకోవడం కోసం దీన్ని వాడకండి.
+dom-deprecated-import-xul-into-content = XUL నోడ్లను కాంటెంట్ పత్రమునకు దిగుమతిచేయుట నిలిపివేయబడింది. త్వరలో ఈ విశేషణం తీసివేయవచ్చు.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia అనేది navigator.mediaDevices.getUserMedia చే భర్తీచేయబడెను
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams / getRemoteStreams తక్కువ చేయబడ్డాయి. బదులుగా RTCPeerConnection.getSenders / getReceivers ఉపయోగించండి.
 
