@@ -42,6 +42,13 @@ site-permissions-option-autoplay-block-all =
     .label = Blokuj dźwięk i wideo
 site-permissions-option-autoplay-allow-all =
     .label = Zezwalaj na dźwięk i wideo
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Usuwaj dane witryny podczas zamykania
+site-permissions-option-persist-data-on-shutdown =
+    .label = Nigdy nie usuwaj danych witryny
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -55,6 +62,12 @@ site-permissions-name-screen = Udostępnianie ekranu
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Wybieranie głośników
 site-permissions-name-install = Instalowanie dodatków
+site-permissions-name-popup-only = Otwieranie wyskakujących okien
+site-permissions-name-popup-and-framebusting = Wyskakujące okna i zewnętrzne przekierowania
+site-permissions-name-framebusting-only = Zewnętrzne przekierowania
+site-permissions-name-geo = Uzyskiwanie informacji o położeniu
+site-permissions-name-localhost = Dostęp do tego urządzenia
+site-permissions-name-local-network = Dostęp do urządzeń w sieci lokalnej
 site-permissions-name-xr = Dostęp do urządzeń rzeczywistości wirtualnej
 site-permissions-name-shortcuts = Zastępowanie skrótów klawiaturowych
 site-permissions-name-focus-tab-by-prompt = Przełączanie aktywnej karty na własną
@@ -65,5 +78,8 @@ site-permissions-name-persist-data-on-shutdown = Nie usuwaj danych witryny podcz
 site-permissions-name-canvas = Odczytywanie danych canvas
 site-permissions-name-midi = Dostęp do urządzeń MIDI
 site-permissions-name-midi-sysex = Dostęp do urządzeń MIDI z obsługą SysEx
+site-permissions-name-serial = Dostęp do portów szeregowych
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Otwieranie aplikacji
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Proszenie o otwieranie odnośników w aplikacjach
