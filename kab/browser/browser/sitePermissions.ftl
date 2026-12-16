@@ -57,6 +57,7 @@ site-permissions-name-xr = Kcem ɣer yibenkan n tilawt tuhlist
 site-permissions-name-shortcuts = Suref i inegzumen n unasiw
 site-permissions-name-focus-tab-by-prompt = Ddu ɣer yiccer-a
 site-permissions-name-persistent-storage = Err-d isefka deg uselkim
+site-permissions-name-canvas = Ssef isefka n ubeckil
 site-permissions-name-midi = Kcem ibenkan MIDI
 site-permissions-name-midi-sysex = Kcem ibenkan MIDI s tallelt SysEx
 # Open as a verb. "This site may open applications".
