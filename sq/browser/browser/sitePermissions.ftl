@@ -41,6 +41,13 @@ site-permissions-option-autoplay-block-all =
     .label = Blloko Audio dhe Video
 site-permissions-option-autoplay-allow-all =
     .label = Lejo Audio dhe Video
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Spastroje gjatë mbylljes
+site-permissions-option-persist-data-on-shutdown =
+    .label = Mbaj përherë të dhëna sajti
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -54,7 +61,12 @@ site-permissions-name-screen = Të përdorë Ekranin
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Përzgjidhni altoparlantë
 site-permissions-name-install = Të instalojë Shtesa
+site-permissions-name-popup-only = Të hapë dritare flluskë
+site-permissions-name-popup-and-framebusting = Flluska dhe ridrejtime nga palë të treta
+site-permissions-name-framebusting-only = Ridrejtime nga palë të treta
 site-permissions-name-geo = Të njohë dhe përdorë vendndodhjen tuaj
+site-permissions-name-localhost = Të hyjë në këtë pajisje
+site-permissions-name-local-network = Të hyjë në pajisje rrjeti vendor
 site-permissions-name-xr = Të hyjë Në Pajisje Realiteti Virtual
 site-permissions-name-shortcuts = Të Anashkalojë Shkurtore Tastiere
 site-permissions-name-focus-tab-by-prompt = Të Kalojë te kjo Skedë
@@ -65,6 +77,7 @@ site-permissions-name-persist-data-on-shutdown = Mbaj të dhëna sajti gjatë mb
 site-permissions-name-canvas = Të Përftojë të Dhëna Kanavace
 site-permissions-name-midi = Të përdorë pajisje MIDI
 site-permissions-name-midi-sysex = Të përdorë pajisje MIDI me Mbulim për SysEx
+site-permissions-name-serial = Të përdorë porta seriale
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Të hapë aplikacione
 # Whether the site may ask to open app links for you, like email (mailto:) links.
