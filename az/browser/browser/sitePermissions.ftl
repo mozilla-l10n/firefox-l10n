@@ -7,6 +7,11 @@
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = İcazə verilib
+site-permissions-state-allowed-for-session = Bu seans üçün icazə verilib
+site-permissions-state-allowed-temporarily = Müvəqqəti İcazə verilib
+site-permissions-state-blocked-temporarily = Müvəqqəti Əngəllənib
+site-permissions-state-blocked = Əngəllənib
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
