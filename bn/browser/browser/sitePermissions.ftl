@@ -45,4 +45,5 @@ site-permissions-name-shortcuts = ওভাররাইড কীবোর্ড
 site-permissions-name-focus-tab-by-prompt = এই ট্যাবে সুইচ করুন
 site-permissions-name-persistent-storage = পার্সিস্টেন্ট স্টোরেজে ডাটা স্টোর করুন
 site-permissions-name-canvas = ক্যানভাস ডাটা এক্সট্র্যাক্ট করুন
+site-permissions-name-midi = MIDI ডিভাইসে প্রবেশ করুন
 site-permissions-name-midi-sysex = MIDI ডিভাইসে SysEx সার্পোট সহ প্রবেশ করুন
