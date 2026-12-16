@@ -42,6 +42,13 @@ site-permissions-option-autoplay-block-all =
     .label = Блокирај звук и видео
 site-permissions-option-autoplay-allow-all =
     .label = Дозволи звук и видео
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Очисти при затварању
+site-permissions-option-persist-data-on-shutdown =
+    .label = Увек чувајте податке
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -55,6 +62,9 @@ site-permissions-name-screen = Дељење екрана
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Одабир звучника
 site-permissions-name-install = Инсталирање додатака
+site-permissions-name-popup-only = Отварање искачућих прозора
+site-permissions-name-popup-and-framebusting = Искачући прозори и преусмерења трећих страна
+site-permissions-name-framebusting-only = Преусмерења трећих страна
 site-permissions-name-geo = Приступ локацији
 site-permissions-name-localhost = Приступ овом уређају
 site-permissions-name-local-network = Приступ уређајима на локалној мрежи
@@ -68,5 +78,6 @@ site-permissions-name-persist-data-on-shutdown = Сачувај податке �
 site-permissions-name-canvas = Издвајање података из canvas-а
 site-permissions-name-midi = Приступ MIDI уређајима
 site-permissions-name-midi-sysex = Приступ MIDI уређајима са подршком за SysEx
+site-permissions-name-serial = Приступ серијским портовима
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Отварање програма
