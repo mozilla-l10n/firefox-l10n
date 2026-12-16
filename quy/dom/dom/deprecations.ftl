@@ -32,6 +32,9 @@ dom-deprecated-components = Components nisqaqa manañan chaskikunchu .kayqa  utq
 dom-deprecated-node-iterator-detach = detach() nisqata waqyay NodeIterator nisqapin manaña kanchu miraynin.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = [LenientThis]  nisqa  mana muchaq munay chay get utaq set kikinpa kasqanta "this" nisqa mana allinchu.
+dom-deprecated-import-xul-into-content = nodos XUL nisqata apamunki chayqa imakaqtawqa kaskasqaraphikunan mana chaskisqakuna.chaymi kayqa utqaymanmi chinkanman.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia nisqan kuyuchisqa kasqa navigator.mediaDevices.getUserMedia nisqawan.
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams are deprecated. Use RTCPeerConnection.getSenders/getReceivers instead. nisqa
 
 ## Deprecated device sensors.
 
