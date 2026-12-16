@@ -45,6 +45,7 @@ dom-deprecated-import-xul-into-content = Mengimpor node XUL ke dokumen konten ti
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia telah diganti dengan navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams telah usang. Gunakan RTCPeerConnection.getSenders/getReceivers.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap sudah usang dan akan segera dihapus. Gunakan ImageBitmapRenderingContext.transferFromImageBitmap sebagai gantinya.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Penggunaan CanvasRenderingContext2D dalam createImageBitmap telah usang.
 dom-deprecated-add-search-provider = AddSearchProvider dibantah.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure sudah usang. Gunakan PointerEvent.pressure.
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource usang. Gunakan PointerEvent.pointerType sebagai gantinya.
