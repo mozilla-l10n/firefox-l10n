@@ -60,6 +60,42 @@ html-parser-error-equals-sign-before-attribute-name = 属性名であるべき�
 html-parser-error-bad-char-after-lt = "<" の後に不正な文字が見つかりました。"<" を "&lt;" にエスケープし忘れている可能性があります。
 html-parser-error-lt-gt = "<>" が見つかりました。"<" を "&lt;" のようにエスケープできていないか、開始タグのタイプミスの可能性があります。
 html-parser-error-processing-instruction = "<?" が見つかりました。XML 処理命令を HTML で使用しようとしている可能性があります。HTML では XML 処理命令はサポートされません。
+html-parser-error-eof-in-processing-instruction = 処理命令内にファイルの終端があります。
+html-parser-error-invalid-first-character-of-processing-instruction-target = 処理命令ターゲットの最初の文字が不正です。この処理命令をコメントとして扱います。
+html-parser-error-invalid-processing-instruction-target = 処理命令ターゲット内に不正な文字があります。この処理命令をコメントとして扱います。
+html-parser-error-disallowed-processing-instruction-target = 処理命令ターゲットの “xml” および “xml-stylesheet” は許可されていません。この処理命令をコメントとして扱います。
+html-parser-error-unescaped-ampersand-interpreted-as-character-reference = "&" に続く文字は文字参照として解釈されます。"&" を "&amp;" にエスケープし忘れている可能性があります。
+html-parser-error-not-semicolon-terminated = 文字実体参照がセミコロンで終了していません。あるいは "&" を "&amp;" にエスケープし忘れている可能性があります。
+html-parser-error-no-named-character-match = "&" が実体参照の開始以外で使われています。"&" を "&amp;" にエスケープし忘れている可能性があります。
+html-parser-error-quote-before-attribute-name = 属性名であるべきところに引用符が見つかりました。直前の "=" が抜け落ちている可能性があります。
+html-parser-error-lt-in-attribute-name = 属性名中に "<" が含まれています。直前の ">" が抜け落ちている可能性があります。
+html-parser-error-quote-in-attribute-name = 属性名中に引用符が含まれています。どこかそれ以前の引用符の対応関係が間違っている可能性があります。
+html-parser-error-expected-public-id = 文書型宣言に公開識別子が指定されていません。
+html-parser-error-bogus-doctype = 不正な文書型宣言が見つかりました。
+html-parser-maybe-error-attributes-on-end-tag = 終了タグに属性値が含まれています。
+html-parser-maybe-error-slash-in-end-tag = 終了タグの最後に "/" が見つかりました。
+html-parser-error-ncr-surrogate = サロゲートに展開される文字参照が見つかりました。
+html-parser-error-ncr-in-c1-range = C1 制御領域に展開される数値文字参照が見つかりました。
+html-parser-error-eof-in-public-id = 公開識別子がの前にファイル終端に達しました。
+html-parser-error-eof-in-comment = コメントの途中でファイル終端に達しました。
+html-parser-error-eof-in-doctype = 文書型宣言の途中でファイル終端に達しました。
+html-parser-error-eof-in-attribute-value = 属性値の途中でファイル終端に達しました。タグは無視されます。
+html-parser-error-eof-in-attribute-name = 属性名の途中でファイル終端に達しました。タグは無視されます。
+html-parser-error-eof-without-gt = タグが ">" で閉じられる前にファイル終端に達しました。タグは無視されます。
+html-parser-error-eof-in-tag-name = タグ名の途中でファイル終端に達しました。タグは無視されます。
+html-parser-error-eof-in-end-tag = 終了タグの前にファイル終端に達しました。タグは無視されます。
+html-parser-error-eof-after-lt = タグが "<" で開かれた後でファイル終端に達しました。タグは無視されます。
+html-parser-error-ncr-out-of-range = Unicode で許可されている範囲外の文字参照が見つかりました。
+html-parser-error-ncr-unassigned = 文字が割り当てられないコードポイントに展開される文字参照が見つかりました。
+html-parser-error-duplicate-attribute = 属性が重複しています。
+html-parser-error-eof-in-system-id = システム識別子の途中でファイル終端に達しました。
+html-parser-error-expected-system-id = 文書型宣言にシステム識別子が指定されていません。
+html-parser-error-missing-space-before-doctype-name = 文書型名の前に空白がありません。
+html-parser-error-nested-comment = コメント内に “<!--” があります。コメントの入れ子は許可されていないため問題の原因となる可能性があります。
+html-parser-error-ncr-zero = ゼロに展開される文字参照が見つかりました。
+html-parser-error-no-space-between-doctype-system-keyword-and-quote = 文書型宣言の "SYSTEM" キーワードと引用符の間に空白がありません。
+html-parser-error-no-space-between-public-and-system-ids = 文書型宣言の公開識別子とシステム識別子の間に空白がありません。
+html-parser-error-no-space-between-doctype-public-keyword-and-quote = 文書型宣言の "PUBLIC" キーワードと引用符の間に空白がありません。
 
 ## Tree builder errors
 ## Element names, attribute names, keywords and markup between quotes,
