@@ -22,13 +22,33 @@ site-permissions-state-allowed-for-session = Saiorako baimenduta
 site-permissions-state-allowed-temporarily = Behin-behinean baimenduta
 site-permissions-state-blocked-temporarily = Behin-behinean blokeatuta
 site-permissions-state-blocked = Blokeatuta
+site-permissions-state-always-ask = Galdetu beti
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Galdetu beti
+site-permissions-option-allow =
+    .label = Baimendu
+site-permissions-option-allow-for-session =
+    .label = Baimendu saio honetarako
+site-permissions-option-block =
+    .label = Blokeatu
+site-permissions-option-autoplay-block-audio =
+    .label = Blokeatu audioa
+site-permissions-option-autoplay-block-all =
+    .label = Blokeatu audioa eta bideoa
+site-permissions-option-autoplay-allow-all =
+    .label = Baimendu audioa eta bideoa
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Erreprodukzio automatikoa
+site-permissions-name-cookie = Cookieak ezartzea
 site-permissions-name-camera = Kamera erabiltzea
 site-permissions-name-microphone = Mikrofonoa erabiltzea
+site-permissions-name-screen = Pantaila partekatzea
+site-permissions-name-midi = MIDI gailuak atzitzea
+site-permissions-name-midi-sysex = SysEx euskarridun MIDI gailuak atzitzea
