@@ -14,6 +14,7 @@ dom-deprecated-capture-events = captureEvents() yöntemi eskidi. Kodunuzu günce
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() kullanımı eskidi. Kodunuzu güncellemek için DOM 2 removeEventListener() yöntemini kullanın. Konu hakkında detaylı bilgiler için: { $url }
 dom-deprecated-sync-xml-http-request = Son kullanıcı deneyimi üzerindeki olumsuz etkileri nedeniyle ana işlemde senkronize XMLHttpRequest kullanımı tercih edilmemektedir. Daha fazla bilgi için { $url }
+dom-deprecated-draw-window = CanvasRenderingContext2D üzerinden drawWindow yönteminin kullanımı kaldırılmıştır. Onun yerine tabs.captureTab uzantıları API’sini kullanın. { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() kullanımdan kaldırılmıştır. Onun yerine IDBObjectStore.getAll() kullanın.
 # Do not translate "accent" and "mo" (the name of a MathML element).
