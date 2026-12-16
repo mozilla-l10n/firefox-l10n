@@ -9,9 +9,22 @@
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = Modúl Insuite na bhFréamhacha
+pipnss-manufacturer-id = Mozilla.org
+pipnss-token-description = Seirbhísí Ginear. Cript.
+pipnss-private-token-description = Gléas Slándála Bogearraí
+pipnss-slot-description = Seirbhísí inmheánacha criptiúcháin PSM
+pipnss-private-slot-description = Eochracha príobháideacha PSM
+pipnss-fips140-token-description = Gléas Slándála Bog. (FIPS)
+pipnss-fips140-slot-description = Seirbhísí Cript., Eochrach agus Teastais FIPS 140
 
 ## Certificates
 
+# Default nickname of a certificate imported without one.
+# Variables:
+#   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
+#   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
+pipnss-cert-nickname = Aitheantas { $caName } { $commonName }
 pipnss-p12-default-nickname = Teastas arna iompórtáil
 pipnss-cert-no-email-address = (gan seoladh ríomhphoist)
 pipnss-cert-org-unknown = (Anaithnid)
