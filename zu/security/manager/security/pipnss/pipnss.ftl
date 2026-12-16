@@ -9,6 +9,11 @@
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = Imojuli Enomsuka Ongaphakathi
+pipnss-manufacturer-id = Mozilla.org
+pipnss-token-description = Izinsiza Zombhalo Ocashile Ovamile
+pipnss-slot-description = Izinsiza Zokubhala Ngokucashile Ngaphakathi Ze-PSM
+pipnss-private-slot-description = Izinkinobho Zangasese Ze-PSM
 pipnss-fips140-token-description = Okokuvikela Uhlaka Olusetshenziswayo
 
 ## Certificates
