@@ -53,5 +53,7 @@ site-permissions-name-persistent-storage = Shrani podatke v trajno shrambo
 # cleared when the browser closes, for users who clear data on shutdown.
 site-permissions-name-persist-data-on-shutdown = Ob zapiranju obdrži podatke strani
 site-permissions-name-canvas = Izvleci podatke platna
+site-permissions-name-midi = Uporabi naprave MIDI
+site-permissions-name-midi-sysex = Uporabi naprave MIDI s podporo SysEx
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Odpri programe
