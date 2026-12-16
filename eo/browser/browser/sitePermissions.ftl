@@ -51,6 +51,10 @@ site-permissions-name-desktop-notification = Sendi sciigojn
 site-permissions-name-camera = Uzi la filmilon
 site-permissions-name-microphone = Uzi la mikrofonon
 site-permissions-name-screen = Dividi la ekranon
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Elekti soneligilojn
+site-permissions-name-install = Instali aldonaĵojn
+site-permissions-name-xr = Aliri aparatojn de virtuala realo
 site-permissions-name-shortcuts = Superregi klavarajn ŝparvojojn
 site-permissions-name-focus-tab-by-prompt = Iri al tiu ĉi langeto
 site-permissions-name-persistent-storage = Konservi datumojn en daŭra konservejo
@@ -60,3 +64,5 @@ site-permissions-name-persist-data-on-shutdown = Gardi retejajn datumojn dum fer
 site-permissions-name-canvas = Eltiri datumojn el kanvaso
 site-permissions-name-midi = Aliri aparatojn MIDI
 site-permissions-name-midi-sysex = Aliri aparatojn MIDI kun subteno por SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Malfermi programojn
