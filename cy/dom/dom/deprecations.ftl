@@ -37,6 +37,8 @@ dom-deprecated-mathml-mo-explicit-accent = Mae gosod priodoledd acen ar elfennau
 
 dom-deprecated-components = Mae'r gwrthrych Cydran yn anghymarus. Bydd yn cael ei dynnu cyn bo hir.
 dom-deprecated-node-iterator-detach = Nid yw galw detach() ar NodeIterator yn creu effaith bellach.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Anwybyddu get neu set priodoledd sy'n cynnwys [LenientThis] oherwydd bod y gwrthrych “this” yn anghywir.
 
 ## Deprecated device sensors.
 
