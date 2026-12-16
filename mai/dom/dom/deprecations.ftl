@@ -32,6 +32,7 @@ dom-deprecated-components = The Components object is deprecated. It will soon be
 dom-deprecated-node-iterator-detach = Calling detach() on a NodeIterator no longer has an effect.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoring get or set of property that has [LenientThis] because the "this" object is incorrect.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia केँ navigator.mediaDevices.getUserMedia द्वारा प्रतिस्थापित कएल गेल अछि
 
 ## Deprecated device sensors.
 
