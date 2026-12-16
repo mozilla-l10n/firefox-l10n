@@ -3,6 +3,11 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Chrome
+
+smartwindow-fullpage-heading = { -smart-window-brand-name }
+smartwindow-document-title = Ivinell nevez
+
 ## Input CTA
 
 aiwindow-input-cta-submit-label-search = Klask

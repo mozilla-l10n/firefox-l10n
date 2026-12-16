@@ -4,6 +4,12 @@
 
 restart-required-title = Adloc’hañ dleet
 restart-required-why-now-question = Perak bremañ?
+restart-required-more-details-heading = Muioc’h a munudoù
+restart-button-label2 = Adloc’hañ
+# Expands the "More details" section below the buttons.
+restart-required-see-more-button = Gwelout muioc’h
+# Collapses the "More details" section below the buttons.
+restart-required-see-less-button = Gwelet nebeutoc’h
 restart-required-heading = Adloc'hit evit kenderc'hel da arverañ { -brand-short-name }
 restart-required-intro = Kroget eo un hizivadenn eus { -brand-short-name } en drekleur. Ret e vo deoc'h adloc'hañ evit echuiñ an hizivadenn.
 window-restoration-info = Assavet e vo ho prenestroù hag hoc'h ivinelloù, met ket ar re brevez.

@@ -8,6 +8,8 @@ profile-card =
     .aria-label = Digeriñ { $profileName }
     .title = Digeriñ { $profileName }
 edit-profile-page-profile-name-label = Anv ar profil
+new-profile-page-title = Profil nevez
+new-profile-page-header = Personelait ho profil nevez
 profile-window-logo =
     .alt = Logo { -brand-short-name }
 
@@ -16,3 +18,7 @@ profile-window-logo =
 # Variables
 #   $profilename (String) - The name of the profile.
 delete-profile-header = Dilemel ar profil { $profilename }?
+
+## Tooltips for default avatar icons
+
+profiles-appmenu-callout-tour-title = Prest eo ho profil nevez

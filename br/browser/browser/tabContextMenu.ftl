@@ -88,6 +88,8 @@ tab-context-new-tab-open =
 tab-context-new-group =
     .label = Strollad nevez
     .accesskey = S
+tab-context-add-tab-to-group-new-group =
+    .label = Strollad nevez
 
 ## Variables:
 ##  $tabCount (Number): the number of tabs that are affected by the action.

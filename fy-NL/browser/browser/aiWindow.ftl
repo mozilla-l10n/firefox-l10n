@@ -451,6 +451,10 @@ ai-smart-form-fill-other-tabs-heading = Oare ljepblêden
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Ljepblêdseleksje yn-/útskeakelje foar ‘{ $tabTitle }’
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Seleksje fan bewarre adres foar ‘{ $address }’ yn-/útskeakelje
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Annulearje
 ai-smart-form-fill-accept-tab-select-button =
@@ -505,6 +509,7 @@ smartwindow-tasks-panel-new-matches = Nije oerienkomsten
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Resint
 smartwindow-tasks-panel-empty-title = Besteegje minder tiid oan kontrolearjen
+smartwindow-tasks-panel-empty-description = Beskriuw op siden fan jo kar in wiziging om op te letten. { -smart-window-brand-name } lit it jo witte sa gau as it fûn wurdt.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Dizze side folgje
@@ -514,6 +519,10 @@ smartwindow-tasks-panel-result-no-match = Gjin oerienkomst
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-tasks-panel-result-could-not-check = Koe net kontrolearje
 smartwindow-tasks-panel-create = Taak oanmeitsje
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Taak oanmeitsje
+    .title = Jo hawwe de limyt fan aktive taken berikt. Pauzearje of smyt der ien fuort om in oare ta te foegjen.
 # Panel title while the user is filling in the create form
 smartwindow-tasks-panel-create-title = In taak oanmeitsje
 smartwindow-tasks-panel-manage = Taken beheare
@@ -524,8 +533,30 @@ smartwindow-tasks-panel-manage = Taken beheare
 # a user-created task in Smart Window that watches a web page and alerts the
 # user when a condition they described is met.
 smartwindow-tasks-notification-match-title = Oerienkomst fûn
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } hat in oerienkomst fûn op in side dy’t jo besjogge.
+        [one] { -smart-window-brand-name } hat in oerienkomst fûn op in side dy’t jo besjogge.
+       *[other] { -smart-window-brand-name } hat in oerienkomst fûn op siden dy’t jo besjogge.
+    }
 smartwindow-tasks-notification-snooze = Slommerje
 smartwindow-tasks-notification-dismiss = Slute
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = { $site } wurdt no folge. By in oerienkomst ûntfange jo in melding lykas dizze.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] { $site } en { $extraCount } oare side wurdt no folge. Jo ûntfange in melding as dizze as der in oerienkomst is.
+       *[other] { $site } en { $extraCount } oare siden wurde no folge. Jo ûntfange in melding as dizze as der in oerienkomst is.
+    }
 smartwindow-tasks-notification-resume = Ferfetsje
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog

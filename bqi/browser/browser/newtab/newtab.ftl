@@ -140,6 +140,11 @@ home-prefs-mission-message-learn-more-link-srd = بجۊرین ک چتاور
 
 # Context menu item linking to more information about the Privacy widget.
 newtab-privacy-menu-learn-more = قلوه دووسته بۊین
+# Tooltip and screen reader label for the icon-only button that opens the
+# widget's menu.
+newtab-privacy-widget-open-menu-button =
+    .aria-label = گۊشیڌن نومگه هریم سیخومی
+    .title = گۊشیڌن نومگه هریم سیخومی
 # Accessible name for the Privacy widget container. The widget shows no visible
 # title, so screen readers rely on this label to identify it.
 newtab-privacy-widget-label =
@@ -186,6 +191,7 @@ newtab-privacy-message-info-6-cta = قلوه دووسته بۊین
 newtab-privacy-message-info-7-cta = نیشتن زفت وابیڌنا
 newtab-privacy-message-info-8-cta = قلوه دووسته بۊین
 newtab-privacy-message-info-9-cta = سامووݩ و عونوان پؽش فرز
+newtab-privacy-message-info-10-cta = رئڌن و رزما
 newtab-privacy-message-info-11-cta = قلوه دووسته بۊین
 newtab-privacy-message-info-12-cta = نیشتن زفت وابیڌنا
 newtab-privacy-message-info-13-cta = نیشتن زفت وابیڌنا
@@ -381,6 +387,8 @@ newtab-travel-menu-learn-more = قلوه دووسته بۊین
 ## can play solitaire, a card game for one player, also known as patience.
 ## Game displays within an iframe with name “Yahoo Solitaire”
 
+# Widget heading; also the widget's accessible name.
+newtab-solitaire-widget-title = ی نفره
 # Context menu item linking to more information about the widget.
 newtab-solitaire-menu-learn-more = قلوه دووسته بۊین
 
@@ -399,6 +407,8 @@ newtab-widget-wrexhamafc-menu-view = نما
 ## standings of the teams in the club’s league; and “Fixtures” lists the club’s
 ## upcoming scheduled matches.
 
+newtab-widget-wrexhamafc-view-matches = بازیا
+newtab-widget-wrexhamafc-view-table = جدول رده‌بندی
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = کاقز دیواری یل
 

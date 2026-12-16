@@ -3,8 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Error messages in the chat content
+
+smartwindow-retry-btn = Klask en-dro
+smartwindow-signin-btn = Kennaskañ
+
 ## Assistant Message footer
 
+aiwindow-memories-learn-more = Gouzout hiroc’h
+aiwindow-retry =
+    .aria-label = Klask en-dro
+    .tooltiptext = Klask en-dro
 aiwindow-copy-message =
     .aria-label = Eilañ ar gemennadenn
     .tooltiptext = Eilañ
@@ -94,6 +103,17 @@ smart-window-confirm-group-tabs =
         [many] Strollañ { $count } ivinell
        *[other] Strollañ { $count } ivinell
     }
+# Button label - "Open" is a verb (action to open, then group, tabs)
+smart-window-confirm-open-tab = Digeriñ
+# Button label - "Open" is a verb (action to open, then group, tabs)
+smart-window-confirm-open-tabs =
+    { $count ->
+        [one] Digeriñ { $count } ivinell
+        [two] Digeriñ { $count } ivinell
+        [few] Digeriñ { $count } ivinell
+        [many] Digeriñ { $count } ivinell
+       *[other] Digeriñ { $count } ivinell
+    }
 # Action result labels for grouped tabs
 # Variables
 #   $count (number) - Number of tabs grouped
@@ -105,6 +125,9 @@ smart-window-grouped-tabs-label =
         [many] Strollet { $count } ivinell
        *[other] Strollet { $count } ivinell
     }
+# Fallback name used in place of $label above when the model didn't provide
+# one for the tab group.
+smart-window-default-tab-group-label = Strollad ivinelloù
 # Variables
 #   $count (number) - Number of tabs grouped
 #   $label (string) - The label of the tab group
@@ -117,6 +140,28 @@ smart-window-grouped-tabs-summary =
        *[other] Krouet ar strollad “{ $label }” hag ouzhpennet { $count } ivinell
     }
 smart-window-grouped-tabs-row-label = Ivinelloù strollet
+# Action result labels for opened (and grouped) tabs
+# Variables
+#   $count (number) - Number of tabs opened
+smart-window-opened-tabs-label =
+    { $count ->
+        [one] { $count } ivinell digoret
+        [two] { $count } ivinell digoret
+        [few] { $count } ivinell digoret
+        [many] { $count } ivinell digoret
+       *[other] { $count } ivinell digoret
+    }
+# Variables
+#   $count (number) - Number of tabs opened
+smart-window-opened-tabs-summary-single =
+    { $count ->
+        [one] { $count } ivinell digoret.
+        [two] { $count } ivinell digoret.
+        [few] { $count } ivinell digoret.
+        [many] { $count } ivinell digoret.
+       *[other] { $count } ivinell digoret.
+    }
+smart-window-opened-tabs-row-label = Ivinelloù digoret
 # Action result labels for ungrouped tabs
 smart-window-grouped-and-ungrouped-label = Ivinell distrollet
 # Variables

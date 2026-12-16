@@ -40,3 +40,13 @@ smart-window-model-learn-link = Gouzout hiroc'h a-zivout ar patromoù
 
 smart-window-model-custom =
     .label = Personelaet: Implijit ho LLM deoc'h c'hwi
+ai-window-delete-all-memories-button =
+    .label = Dilemel pep tra
+ai-window-delete-all-memories-title = Dilemel an holl eñvorioù?
+ai-window-delete-all-memories-confirm = Dilemel
+ai-window-delete-all-memories-cancel = Nullañ
+# Variables:
+#   $label (String) - The memory summary text that will be deleted
+ai-window-memory-delete-button =
+    .aria-label = Dilemel { $label }
+    .title = Dilemel an eñvor
