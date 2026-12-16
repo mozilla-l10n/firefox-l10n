@@ -32,6 +32,11 @@ dom-deprecated-components = Components object er úrelt. Verður fljótlega fjar
 dom-deprecated-node-iterator-detach = Að kalla á detach() í NodeIterator hefur ekki lengur nein áhrif.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Mun hunsa að setja eða ná í eiginleika sem er með [LenientThis] þar sem “this” hlutur er rangur.
+dom-deprecated-window-controllers = window.controllers/Controllers er úrelt. Ekki skal nota það fyrir að bera kennsl á UA.
+dom-deprecated-import-xul-into-content = Innflutningur á XUL nóðum í innihald skjals er úreld. Þessi aðgerð verður hugsanlega fjarlægð bráðlega.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia hefur verið skipt út fyrir navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams eru úreld. Notaðu RTCPeerConnection.getSenders/getReceivers í staðinn.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap er úrelt og verður fjarlægt bráðlega. Notaðu ImageBitmapRenderingContext.transferFromImageBitmap í staðinn.
 
 ## Deprecated device sensors.
 
