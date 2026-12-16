@@ -19,6 +19,7 @@ about-logging-copy-as-url = Copier les paramètres actuels comme URL
 about-logging-url-copied = Les paramètres de journalisation ont été copiés dans le presse-papiers en tant qu’URL prédéfinie
 about-logging-buttons-disabled = La journalisation est configurée par les variables d’environnement, la configuration dynamique n’est pas disponible.
 about-logging-some-elements-disabled = La journalisation est configurée par URL, certaines options de configuration ne sont pas disponibles
+about-logging-log-modules-required = Sélectionnez un paramètre de journalisation ou saisissez des modules de journalisation pour démarrer la journalisation.
 about-logging-info = Informations :
 about-logging-log-modules-selection = Sélection des modules de journalisation
 about-logging-new-log-modules = Nouveaux modules de journalisation :

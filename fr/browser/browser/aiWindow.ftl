@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Ouvrez des pages en rapport avec ce 
 ai-smart-form-fill-close-review-button =
     .label = Fermer
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } source
+       *[other] { $count } sources
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,12 +444,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Modifier les sources
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Modifier les sources
+ai-smart-form-fill-saved-addresses-heading = Adresses enregistrées
 ai-smart-form-fill-suggested-tabs-heading = Onglets suggérés
 ai-smart-form-fill-other-tabs-heading = Autres onglets
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Activer/Désactiver la sélection de l’onglet pour « { $tabTitle } »
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Activer/Désactiver la sélection d’adresses enregistrée pour « { $address } »
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Annuler
 ai-smart-form-fill-accept-tab-select-button =
@@ -483,3 +495,370 @@ ai-smart-form-fill-error-heading = Les suggestions n’ont pas été ajoutées
 ai-smart-form-fill-error-description = Une erreur s’est produite. Pour réessayer, sélectionnez un champ du formulaire, puis choisissez Renseigner à partir des sources.
 ai-smart-form-fill-try-again-button =
     .label = Réessayer
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Tâches
+    .tooltiptext = Tâches
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Tâches
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nouvelles occurrences
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Récents
+smartwindow-tasks-panel-empty-title = Passez moins de temps à vérifier
+smartwindow-tasks-panel-empty-description = Décrivez un changement à surveiller sur les pages de votre choix. { -smart-window-brand-name } vous avertira lorsqu’il le trouvera.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Surveiller cette page
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Correspondances
+smartwindow-tasks-panel-result-no-match = Aucune correspondance
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Impossible de vérifier
+smartwindow-tasks-panel-create = Créer une tâche
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Créer une tâche
+    .title = Vous avez atteint la limite de tâches actives. Mettez en pause ou supprimez-en un pour en ajouter un autre.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Créer une tâche
+smartwindow-tasks-panel-manage = Gérer les tâches
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Correspondance trouvée
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } a trouvé une page que vous surveillez.
+        [one] { -smart-window-brand-name } a trouvé une correspondance sur les pages que vous surveillez.
+       *[other] { -smart-window-brand-name } a trouvé une correspondance sur les pages que vous surveillez.
+    }
+smartwindow-tasks-notification-snooze = Répétition
+smartwindow-tasks-notification-dismiss = Ignorer
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Surveiller { $site } en ce moment. Vous recevez une notification comme celle-ci lorsqu’il y a une correspondance.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Surveillez actuellement { $site } et { $extraCount } autre page. Vous recevez une notification comme celle-ci lorsqu’il y a une correspondance.
+       *[other] Surveillez { $site } et { $extraCount } autres pages en ce moment. Vous recevez une notification comme celle-ci lorsqu’il y a une correspondance.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Cette tâche a été automatiquement mise en pause au bout de { $days } jour sans correspondance. Vous pouvez le reprendre à tout moment.
+       *[other] Cette tâche a été automatiquement mise en pause au bout de { $days } jours sans correspondance. Vous pouvez le reprendre à tout moment.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Cette tâche a été automatiquement mise en pause au bout de { $days } jours. Vous pouvez le reprendre à tout moment.
+       *[other] Cette tâche a été automatiquement mise en pause après { $days } jours. Vous pouvez le reprendre à tout moment.
+    }
+smartwindow-tasks-notification-resume = Reprendre
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Cette tâche n’a pas pu s’exécuter. Veuillez vérifier.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Nom de la tâche
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Décrivez en détail le changement que vous souhaitez surveiller.
+    .label = M’avertir lorsque
+    .placeholder = Exemples : casque JBL Tune 67NC neuf à moins de 50 € (non reconditionné). La recette de lasagne apparaît sur l’accueil du blog.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Ajoutez jusqu'à { $maxPages } page.
+           *[other] Ajoutez jusqu’à { $maxPages } pages.
+        }
+    .label = Pages à regarder
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Fréquence de vérification
+smartwindow-tasks-form-time-label = C’est le moment de vérifier
+smartwindow-tasks-form-day-label = Jour
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Daily
+smartwindow-tasks-form-schedule-weekly =
+    .label = Hebdomadaire
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Dimanche
+smartwindow-tasks-form-weekday-monday =
+    .label = Lundi
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Mardi
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Mercredi
+smartwindow-tasks-form-weekday-thursday =
+    .label = Jeudi
+smartwindow-tasks-form-weekday-friday =
+    .label = Vendredi
+smartwindow-tasks-form-weekday-saturday =
+    .label = Samedi
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Créer
+smartwindow-tasks-form-cancel-button = Annuler
+smartwindow-tasks-form-save-button = Enregistrer les modifications
+smartwindow-tasks-delete-button =
+    .aria-label = Supprimer la tâche
+smartwindow-tasks-edit-button = Modifier
+smartwindow-tasks-pause-button = Pause
+smartwindow-tasks-resume-button = Reprendre
+smartwindow-tasks-check-now-button =
+    .label = Vérifier maintenant
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Écrivez-le pour moi
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Génération…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Réessayer
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Créer une tâche
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Obligatoire
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Tâches
+smartwindow-tasks-page-create-button = Créer une tâche
+smartwindow-tasks-page-description = { -smart-window-brand-name } peut surveiller les prix et le contenu des pages de votre choix. Vous recevez une notification lorsqu’une correspondance est trouvée.
+smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name } aucune tâche disponible dans votre région
+smartwindow-tasks-page-unavailable-message = En savoir plus <a data-l10n-name="smart-window-link">sur { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = { -smart-window-brand-name } tâches sont bloquées dans AI Controls
+smartwindow-tasks-page-empty-description = Créez une tâche pour suivre les prix ou le contenu des pages de votre choix. Vous recevez une notification lorsque { -smart-window-brand-name } trouve une correspondance.
+smartwindow-tasks-page-empty-title = Faites attention à ce qui compte
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Actif
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = En pause
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } sur { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] En afficher { $count } de plus
+       *[other] En afficher { $count } de plus
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Afficher moins
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Entrez un nom pour cette tâche.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Saisissez ce que vous souhaitez surveiller.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Veuillez saisir une URL correcte.
+smartwindow-tasks-form-error-duplicate-url = Cette URL a déjà été ajoutée.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Ajoutez au moins une page à surveiller.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Vous pouvez regarder jusqu’à { $maxUrls } de pages. Supprimez-le pour en ajouter un autre.
+       *[other] Vous pouvez regarder jusqu’à { $maxUrls } pages. Supprimez-en un pour en ajouter un autre.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Vous avez atteint la limite de tâches actives. Mettez en pause ou supprimez-en un pour en ajouter ou en reprendre un autre.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Impossible d’écrire une suggestion. Veuillez réessayer.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Afficher les détails de la tâche
+smartwindow-tasks-form-add-page =
+    .aria-label = Ajouter une page
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Résultat
+smartwindow-tasks-details-history-description = Les résultats affichent ce que { -smart-window-brand-name } a trouvé au moment de chaque vérification. Ouvrez la page pour confirmer.
+smartwindow-tasks-details-pages = Pages à regarder
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = M’avertir lorsque
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Chèque quotidien à { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Chèque hebdomadaire le dimanche à { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Chèque hebdomadaire le lundi à { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Chèque hebdomadaire le mardi à { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Chèque hebdomadaire le mercredi à { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Chèque hebdomadaire le jeudi à { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Chèque hebdomadaire le vendredi à { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Chèque hebdomadaire le samedi à { DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Actif
+smartwindow-tasks-status-paused = En pause
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Vous avez { $count } tâches espionnes actives, ce qui est la limite actuelle. Pour créer une nouvelle tâche, accédez à <a data-l10n-name="tasks">about:smartwindowtasks</a> et supprimez celles dont vous n’avez plus besoin.
+       *[other] Vous avez { $count } tâches surveillées actives, ce qui est la limite actuelle. Pour créer une nouvelle tâche, accédez à <a data-l10n-name="tasks">about:smartwindowtasks</a> et supprimez celles dont vous n’avez plus besoin.
+    }
+smartwindow-tasks-chat-setup = Créons une tâche pour surveiller cette page. Plus vous incluez de détails sur ce que vous recherchez, mieux c’est.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable = Je ne peux pas regarder cette page. Je regarde des œuvres sur des pages web normales, pas sur les écrans de { -brand-short-name }.<br/> Ouvrez la page en question et saisissez { $command }.
+# Fallback name used for $monitorName when the watched page has no title.
+smartwindow-tasks-chat-default-name = Page surveillée
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Je vérifierai { $monitorName } quotidiennement à { DATETIME($time, hour: "numeric", minute: "2-digit") }. Je vous alerte lorsque je trouve du contenu correspondant à votre tâche. Vous pouvez consulter ou modifier cette tâche à tout moment via <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Je vérifierai { $monitorName } par semaine le { DATETIME($time, weekday: "long") } à { DATETIME($time, hour: "numeric", minute: "2-digit") }. Je vous alerte lorsque je trouve du contenu correspondant à votre tâche. Vous pouvez consulter ou modifier cette tâche à tout moment via <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = J’ai arrêté de surveiller { $monitorName } et supprimé cette tâche.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Annulée. Y a-t-il autre chose que je puisse vous aider ?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Coché, cela ne correspond pas à votre tâche. Vérifier plus tard.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Supprimer cette tâche ?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } ne regardera plus ces pages. Pour arrêter temporairement le visionnage, suspendez votre lecture.
+smartwindow-tasks-delete-dialog-confirm-button = Supprimer
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Correspondances
+    .title = Correspondances
+smartwindow-tasks-last-result-no-match = Aucune correspondance
+    .title = Aucune correspondance
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Impossible de vérifier
+    .title = Impossible de vérifier
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Correspondances
+smartwindow-tasks-history-no-match = Aucune correspondance
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Impossible de vérifier
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } n’a pas pu se connecter à cette page, aucune comparaison n’a donc été effectuée. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-timeout = La page a mis trop de temps à répondre. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } a atteint sa limite de vérification hebdomadaire. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } a atteint sa limite de requêtes pour l’instant. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-too-large = Il y avait trop de contenu de la page pour pouvoir le comparer en une seule vérification. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } est saturé. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } traite temporairement trop de requêtes. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } a temporairement bloqué des requêtes depuis votre connexion. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } a bloqué cette requête pour des raisons de sécurité. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } n’a pas pu traiter cette requête. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } a atteint sa limite d’utilisation. Cette tâche sera réessayer à la prochaine heure prévue.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } a besoin que vous vous connectiez à votre { -mozilla-account-brand-name(capitalization: "sentence") }, donc aucune comparaison n’a été effectuée. Une fois connecté·e, la vérification suivante devrait fonctionner.
+smartwindow-tasks-history-error-content-extraction = Cette page n’a pas pu être lue — elle a peut-être été déplacée ou supprimée. Vérifier l’adresse enregistrée pour cette tâche.
+smartwindow-tasks-history-error-canceled = Vous avez arrêté cette vérification avant la fin. Aucune comparaison n’a donc été effectuée.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } fermée pendant que cette vérification était en cours, donc rien n’a été comparé. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } n’a pas pu joindre le service qui lit les pages. Rien n’a été comparé. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } n’a pas pu charger les instructions pour cette vérification, aucune comparaison n’a donc été effectuée. Cette tâche sera réessayer à la prochaine heure prévue.
+smartwindow-tasks-history-error-unknown = Une erreur s’est produite de notre côté et cette vérification n’a pas été exécutée. Rien n’a été comparé.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Tâches
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = surveiller
+smartbar-command-watch-description = Recevoir une notification lorsque les pages sont modifiées
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Plus de types de tâches seront bientôt disponibles
