@@ -23,7 +23,16 @@ site-permissions-state-allowed = Дазволена
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Заўжды пытацца
+site-permissions-option-allow =
+    .label = Дазволіць
+site-permissions-option-allow-for-session =
+    .label = Дазволіць на сеанс
+site-permissions-option-block =
+    .label = Блакаваць
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-screen = Даць доступ да экрана
