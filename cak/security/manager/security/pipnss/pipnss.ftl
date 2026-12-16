@@ -25,6 +25,14 @@ pipnss-fips140-slot-description = FIPS 140 Chib'äl, Xe'el chuqa' Iqitzijib'äl 
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $commonName }'s { $caName } ID
+pipnss-p12-default-nickname = Jik'on taq ruwujil b'i'aj
+pipnss-cert-no-email-address = (majun rochochib'al taqoya'l)
+pipnss-cert-org-unknown = (Me'etaman ruwäch)
+pipnss-cert-not-stored = (Man yakon ta)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Yakon chik re ruwujil b'i'aj re' achi'el jun Taqanel ya'öl ruwujil b'i'aj.
+pipnss-not-a-ca-cert = Re re' man jun ta taqanel ya'öl ruwujil b'i'aj, ruma ri' man tikirel ta nijik' pe pa kicholb'al taqanel ya'öl ruwujil b'i'aj.
+pipnss-user-cert-ignored-no-private-key = Man tikirel ta niyak re jun ichinan ruwujil b'i'aj re', ruma chi manäq awik'in ri ichinan ewan tzij xnük toq xk'utüx re ruwujil b'i'aj.
+pipnss-user-cert-imported = Xyak ri ichinan ruwujil ab'i'. Ütz ta ri' naköl jun ruwachib'enik rujikonal re re'.
