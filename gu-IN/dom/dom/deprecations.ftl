@@ -33,6 +33,11 @@ dom-deprecated-node-iterator-detach = NodeIterator પર કોલીંગ det
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = ગુણધર્મનું સુયોજન અથવા તેને મેળવવાનું અવગણી રહ્યા છે કે જેની પાસે [LenientThis] છે કારણ કે "આ" ઑબ્જેક્ટ અયોગ્ય છે.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap ના પસંદ થયેલ છે અને ટૂંક સમયમાં જ દૂર કરવામાં આવશે. તેના બદલે ImageBitmapRenderingContext.transferFromImageBitmap નો ઉપયોગ કરો.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = createimageBitmap માં CanvasRenderingContext2D નો ઉપયોગ અવગણવામાં આવ્યો છે.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() નાપસંદ થયેલ છે.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange નાપસંદ થયેલ છે.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror નાપસંદ થયેલ છે.
+dom-deprecated-add-search-provider = AddSearchProvider નાપસંદ થયેલ છે.
 
 ## Deprecated device sensors.
 
