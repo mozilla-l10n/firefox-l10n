@@ -44,6 +44,8 @@ site-permissions-option-autoplay-allow-all =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Automatinis grojimas
+site-permissions-name-cookie = Slapukų įrašymas
 site-permissions-name-desktop-notification = Siųsti pranešimus
 site-permissions-name-camera = Prieiga prie kameros
 site-permissions-name-microphone = Prieiga prie mikrofono
