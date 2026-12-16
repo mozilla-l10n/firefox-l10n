@@ -793,3 +793,52 @@ smartwindow-tasks-chat-history-no-match = Überprüft, entsprach nicht Ihrer Auf
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Diese Aufgabe löschen?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } beobachtet diese Seiten dann nicht mehr. Wenn Sie die Beobachtung nur vorübergehend aussetzen möchten, pausieren Sie sie stattdessen.
+smartwindow-tasks-delete-dialog-confirm-button = Löschen
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Übereinstimmung
+    .title = Übereinstimmung
+smartwindow-tasks-last-result-no-match = Keine Übereinstimmung
+    .title = Keine Übereinstimmung
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Überprüfung nicht möglich
+    .title = Überprüfung nicht möglich
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Übereinstimmung
+smartwindow-tasks-history-no-match = Keine Übereinstimmung
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Überprüfung nicht möglich
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } konnte keine Verbindung zu dieser Seite herstellen, daher fand kein Vergleich statt. Die Aufgabe wird zum nächsten geplanten Zeitpunkt erneut ausgeführt.
+smartwindow-tasks-history-error-timeout = Die Seite hat nicht rechtzeitig geantwortet. Die Aufgabe wird zum nächsten geplanten Zeitpunkt erneut ausgeführt.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } hat das wöchentliche Limit für Überprüfungen erreicht. Diese Aufgabe wird zum nächsten geplanten Zeitpunkt erneut ausgeführt.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } hat im Moment sein Anfragelimit erreicht. Diese Aufgabe wird es zur nächsten festgelegten Zeit erneut versuchen.
+smartwindow-tasks-history-error-too-large = Der Seiteninhalt war zu umfangreich, um ihn in einem Durchgang zu vergleichen. Diese Aufgabe versucht es zum nächsten geplanten Zeitpunkt erneut.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } ist ausgelastet. Diese Aufgabe wird zum nächsten geplanten Zeitpunkt erneut ausgeführt.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } verarbeitet derzeit zu viele Anfragen. Diese Aufgabe wird zum nächsten geplanten Zeitpunkt erneut ausgeführt.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } hat Anfragen über Ihre Verbindung vorübergehend blockiert. Diese Aufgabe wird zum nächsten geplanten Zeitpunkt erneut ausgeführt.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } hat diese Anfrage aus Sicherheitsgründen blockiert. Die Aufgabe wird zum nächsten geplanten Zeitpunkt erneut ausgeführt.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } konnte diese Anfrage nicht verarbeiten. Die Aufgabe wird zum nächsten geplanten Zeitpunkt erneut ausgeführt.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } hat das Nutzungslimit erreicht. Diese Aufgabe wird zum nächsten geplanten Zeitpunkt erneut ausgeführt.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } benötigt Ihre Anmeldung bei Ihrem { -mozilla-account-brand-name(capitalization: "sentence") }, daher wurde nichts verglichen. Sobald Sie sich angemeldet haben, sollte die nächste Überprüfung funktionieren.
+smartwindow-tasks-history-error-content-extraction = Diese Seite konnte nicht gelesen werden – möglicherweise wurde sie verschoben oder gelöscht. Überprüfen Sie die für diese Aufgabe gespeicherte Adresse.
+smartwindow-tasks-history-error-canceled = Sie haben diese Prüfung vorzeitig abgebrochen, daher wurde nichts verglichen.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } wurde während dieser Überprüfung geschlossen, sodass kein Vergleich durchgeführt wurde. Die Aufgabe wird zum nächsten geplanten Zeitpunkt erneut ausgeführt.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } konnte den Dienst zum Auslesen von Seiten nicht erreichen. Daher wurde kein Vergleich durchgeführt. Die Aufgabe wird zum nächsten geplanten Zeitpunkt erneut ausgeführt.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } konnte die Anweisungen für diese Prüfung nicht laden, sodass kein Vergleich durchgeführt wurde. Die Aufgabe versucht es zum nächsten geplanten Zeitpunkt erneut.
+smartwindow-tasks-history-error-unknown = Bei uns ist ein Fehler aufgetreten, daher wurde diese Prüfung nicht ausgeführt. Es wurde nichts verglichen.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Aufgaben
