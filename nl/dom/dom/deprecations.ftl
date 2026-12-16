@@ -13,6 +13,10 @@ dom-deprecated-capture-events = Gebruik van captureEvents() wordt niet meer onde
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Gebruik van releaseEvents() wordt niet meer ondersteund. Gebruik de DOM 2-methode removeEventListener() om uw code bij te werken. Zie { $url } voor meer informatie
+dom-deprecated-draw-window = Het gebruik van de methode drawWindow van CanvasRenderingContext2D is verouderd. Gebruik in plaats hiervan de extensie-API tabs.captureTab { $url }
+dom-deprecated-element-set-capture = Element.setCapture() is verouderd. Gebruik in plaats hiervan Element.setPointerCapture(). Zie voor meer hulp { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() is verouderd. Gebruik in plaats hiervan Element.releasePointerCapture(). Zie voor meer hulp { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() is verouderd. Gebruik in plaats hiervan Element.releasePointerCapture(). Zie voor meer hulp { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() wordt niet meer ondersteund. Gebruik in plaats daarvan IDBObjectStore.getAll().
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -23,6 +27,12 @@ dom-deprecated-mathml-mo-explicit-accent = Het instellen van het accent-attribuu
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = De MathML-lengtewaarde ‘{ $value }’ wordt niet meer ondersteund en wordt in de toekomst verwijderd.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = ‘mathvariant='{ $value }'’ op MathML-elementen wordt niet meer ondersteund en wordt in de toekomst verwijderd.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -35,12 +45,20 @@ dom-deprecated-mathml-mo-explicit-accent = Het instellen van het accent-attribuu
 
 ## Deprecated web APIs.
 
+dom-deprecated-install-trigger = InstallTrigger is verouderd en zal in de toekomst worden verwijderd.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap wordt niet meer ondersteund en zal binnenkort worden verwijderd. Gebruik in plaats daarvan ImageBitmapRenderingContext.transferFromImageBitmap.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Gebruik van CanvasRenderingContext2D in createImageBitmap wordt niet meer ondersteund.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() wordt niet meer ondersteund.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange wordt niet meer ondersteund.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror wordt niet meer ondersteund.
 dom-deprecated-add-search-provider = AddSearchProvider wordt niet meer ondersteund.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure wordt niet meer ondersteund. Gebruik in plaats daarvan PointerEvent.pressure.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource wordt niet meer ondersteund. Gebruik in plaats daarvan PointerEvent.pointerType.
+dom-deprecated-init-mouse-event = initMouseEvent() wordt niet meer ondersteund. Gebruik in plaats daarvan de MouseEvent()-constructor.
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() wordt niet meer ondersteund. Gebruik in plaats daarvan de MouseEvent()-constructor.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() is verouderd. Gebruik in plaats daarvan OffscreenCanvas.convertToBlob().
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll is verouderd, omdat het functionaliteit van de selectie-API dupliceert.
+dom-deprecated-idb-object-store-create-index-locale = De ‘locale’-optie voor IDBObjectStore.createIndex() is verouderd.
 
 ## Deprecated device sensors.
 
