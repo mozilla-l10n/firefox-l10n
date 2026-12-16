@@ -59,3 +59,6 @@ dom-fullscreen-denied-lost-window = Pantaila osoaren eskaera debekatu egin da da
 dom-fullscreen-denied-popover-open = Pantaila osoaren eskaera debekatu egin da elementua dagoeneko bista gainerakor gisa irekita dagoelako.
 dom-fullscreen-denied-subdocument-fullscreen = Pantaila osoaren eskaera debekatu egin da pantaila osoa eskatu duen dokumentuaren azpidokumentu bat dagoeneko pantaila osoan dagoelako.
 dom-fullscreen-denied-not-focused-tab = Pantaila osoaren eskaera debekatu egin da elementu eskatzailea ez dagoelako unean fokua duen fitxan.
+dom-fullscreen-denied-permissions-policy = Pantaila osoaren eskaera debekatu egin da Permissions Policy direktibak direla eta.
+dom-fullscreen-exit-window-focus = Pantaila osotik irten da leiho batek fokua hartu duelako.
+dom-fullscreen-element-removed = Pantaila osotik irten da pantaila osoaren elementua dokumentutik kendu delako.
