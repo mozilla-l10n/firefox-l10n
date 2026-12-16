@@ -25,6 +25,14 @@ pipnss-fips140-slot-description = Mba’epytyvõrã papapy, ñemigua ha mboajepy
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $commonName }’s { $caName } ID
+pipnss-p12-default-nickname = Mboajepyre jeguerupýva
+pipnss-cert-no-email-address = (ñandutiveve kundaharape’ỹ)
+pipnss-cert-org-unknown = (Ojekuaa’ỹva)
+pipnss-cert-not-stored = (Oñeñongatu’ỹva)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Ko mboajepyréva oñemohendáma mboajepyre moakãháramo.
+pipnss-not-a-ca-cert = Kóva ndaha’éi peteĩ moakãha mboajepyréva, péicha rupi ndaikatúi ojegueru moakãha mboajepyréva rysýipe.
+pipnss-user-cert-ignored-no-private-key = Ko mboajepyréva mba’etéva ndaikatúi oñemohenda ndereguerekói rupi heseguáva ñe’ẽ ñemiguáva oñemoheñoiva’ekue ojejeruréramo guare pe mboajepyréva.
+pipnss-user-cert-imported = Nde kuatia mboajepyre oñemohendáma. Eñongatuguyva’erã ko mboajepyre kuatia.
