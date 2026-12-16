@@ -18,6 +18,11 @@ site-permissions-unblock-redirect = Deblochează redirecționarea către terți�
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Permis(ă)
+site-permissions-state-allowed-for-session = Permis(ă) pentru sesiune
+site-permissions-state-allowed-temporarily = Permis(ă) temporar
+site-permissions-state-blocked-temporarily = Blocat(ă) temporar
+site-permissions-state-blocked = Blocat(ă)
 site-permissions-state-always-ask = Întreabă întotdeauna
 
 ## Options to choose the state of a permission, used in the page info dialog
