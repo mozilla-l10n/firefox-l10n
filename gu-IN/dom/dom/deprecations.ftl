@@ -25,6 +25,9 @@ dom-deprecated-release-events = releaseEvents() નો ઉપયોગ જૂન
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface એ એકમાત્ર-પરીક્ષણ ઈન્ટરફેસ છે અને આ તેનું પરીક્ષણ નિરાકરણ સંદેશ છે.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() એક પરીક્ષણ-માત્ર પદ્ધતિ છે અને આ તેનું પરીક્ષણ નાપસંદગી સંદેશ છે.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute એ ફક્ત-પરીક્ષણ attribute છે અને આ તેનું પરીક્ષણ નાપસંદગી સંદેશ છે.
 
 ## Deprecated web APIs.
 
@@ -41,3 +44,7 @@ dom-deprecated-add-search-provider = AddSearchProvider નાપસંદ થય
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = ગતિ સેન્સરનો ઉપયોગ દૂર કરવામાં આવેલ છે.
+dom-deprecated-orientation-event = ઓરિએન્ટેશન સેન્સરનો ઉપયોગ દૂર કરવામાં આવ્યો છે.
+dom-deprecated-proximity-event = નિકટતા સેન્સરનો ઉપયોગ દૂર કરવામાં આવેલ છે.
+dom-deprecated-ambient-light-event = એમ્બિયન્ટ લાઇટ સેન્સરનો ઉપયોગ દૂર કરવામાં આવેલ છે.
