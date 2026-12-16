@@ -36,3 +36,24 @@ dom-connection-interrupted = Povezava s stranjo { $url } se je nepričakovano un
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Zahteva za celoten zaslon je bila zavrnjena, ker je programski vmesnik zanj onemogočen v uporabniških nastavitvah.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Zahteva za celoten zaslon je bila zavrnjena, ker se element nahaja v oknu dokumenta slike v sliki.
+dom-fullscreen-denied-hidden = Zahteva za celoten zaslon je bila zavrnjena, ker dokument ni več viden.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Zahteva za celoten zaslon je bila zavrnjena, ker je zahtevajoči element element <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Zahteva za celoten zaslon je bila zavrnjena, ker najmanj eden izmed elementov dokumenta ni iframe ali je brez atributa "allowfullscreen".
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Zahteva za celoten zaslon je bila zavrnjena, ker Element.mozRequestFullScreen() ni bil klican znotraj uporabnikovega kratkotrajnega upravljavca dogodkov.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Zahteva za celoten zaslon je bila zavrnjena, ker je bil Element.requestFullscreen() klican znotraj upravljalca dogodkov, ki ga ni sprožil levi gumb miške.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Zahteva za celoten zaslon je bila zavrnjena, ker zahtevajoči element ni <svg>, <math> ali element HTML.
+dom-fullscreen-denied-not-in-document = Zahteva za celoten zaslon je bila zavrnjena, ker zahtevajoči element ni več v njegovem dokumentu.
+dom-fullscreen-denied-moved-document = Zahteva za celoten zaslon je bila zavrnjena, ker je zahtevajoči element premaknil dokument.
+dom-fullscreen-denied-lost-window = Zahteva za celoten zaslon je bila zavrnjena, ker nimamo več okna.
+dom-fullscreen-denied-popover-open = Zahteva za celoten zaslon je bila zavrnjena, ker je element že odprt kot pojavno okno.
+dom-fullscreen-denied-subdocument-fullscreen = Zahteva za celoten zaslon je bila zavrnjena, ker je poddokument dokumenta, ki zahteva celoten zaslon, že prikazan na celotnem zaslonu.
+dom-fullscreen-denied-not-focused-tab = Zahteva za celoten zaslon je bila zavrnjena, ker zahtevajoči element ni v trenutno osredotočenem se zavihku.
+dom-fullscreen-exit-window-focus = Celoten zaslon končan, ker je bilo okno osredotočeno.
+dom-fullscreen-element-removed = Celoten zaslon končan, ker je bil element celotnega zaslona odstranjen iz dokumenta.
