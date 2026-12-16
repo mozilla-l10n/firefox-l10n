@@ -31,3 +31,8 @@ dom-svg-reference-chain-length-exceeded = Predolga veriga sklicev SVG <{ $tagNam
 
 dom-connection-failure = Pri vzpostavljanju povezave s stranjo { $url } je bila zahteva zavrnjena.
 dom-connection-interrupted = Povezava s stranjo { $url } se je nepričakovano uničila. Nekaj podatkov pa se je morda vendarle preneslo.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Zahteva za celoten zaslon je bila zavrnjena, ker je programski vmesnik zanj onemogočen v uporabniških nastavitvah.
