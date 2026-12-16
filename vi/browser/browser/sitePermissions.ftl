@@ -16,6 +16,12 @@ site-permissions-unblock-redirect = Bỏ chặn chuyển hướng của bên th�
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Đã cho phép
+site-permissions-state-allowed-for-session = Cho phép theo phiên
+site-permissions-state-allowed-temporarily = Cho phép tạm thời
+site-permissions-state-blocked-temporarily = Chặn tạm thời
+site-permissions-state-blocked = Đã bị chặn
+site-permissions-state-always-ask = Luôn hỏi
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -25,3 +31,4 @@ site-permissions-unblock-redirect = Bỏ chặn chuyển hướng của bên th�
 ## popup.
 
 site-permissions-name-screen = Chia sẻ màn hình
+site-permissions-name-canvas = Trích xuất dữ liệu canvas
