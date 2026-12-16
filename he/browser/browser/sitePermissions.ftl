@@ -49,6 +49,11 @@ site-permissions-name-desktop-notification = שליחת התרעות
 site-permissions-name-camera = שימוש במצלמה
 site-permissions-name-microphone = שימוש במיקרופון
 site-permissions-name-screen = שיתוף המסך
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = בחירת רמקולים
+site-permissions-name-install = התקנת תוספות
+site-permissions-name-geo = גישה לנתוני המיקום שלך
+site-permissions-name-xr = גישה למכשירי מציאות מדומה
 site-permissions-name-shortcuts = דריסת קיצורי מקלדת
 site-permissions-name-focus-tab-by-prompt = מעבר ללשונית זו
 site-permissions-name-persistent-storage = שמירת נתונים באחסון קבוע
@@ -58,3 +63,5 @@ site-permissions-name-persist-data-on-shutdown = לשמור את נתוני הא
 site-permissions-name-canvas = חילוץ נתוני משטחי ציור
 site-permissions-name-midi = גישה להתקני MIDI
 site-permissions-name-midi-sysex = גישה להתקני MIDI עם תמיכה ב־SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = פתיחת יישומים
