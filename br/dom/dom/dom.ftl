@@ -28,3 +28,24 @@ dom-svg-reference-chain-length-exceeded = Ur chadenn dave SAV <{ $tagName }> a o
 
 dom-connection-failure = N'hall ket Firefox sevel ur c'hennask ouzh an dafariad e { $url }.
 dom-connection-interrupted = Troc'het eo bet ar c'hennask ouzh { $url } e-pad ma oa ar bajennad o vezañ karget.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Nac'het eo bet goulenn ar mod skramm a-bezh rak gweredekaet eo an API « skramm a-bezh » e-barzh gwellvezioù an arveriad.
+dom-fullscreen-denied-hidden = Nac'het eo bet goulenn ar mod skramm a-bezh rak n'eo ket mui gwelus an teul.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Nac'het eo bet goulenn ar mod skramm a-bezh rak unan eus elfennoù endalc'had an teul n'eo ket un iframe pe n'eus ket an doareenn "allowfullscreen" ganti.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Nac'het eo bet goulenn ar mod skramm a-bezh rak n'eo ket bet galvet Element.requestFullscreen() diouzh un ardoer degouezh krouet gant an arveriad
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Nac'het eo bet ar goulenn skramm a-bezh peogwir eo bet galvet Element.requestFullscreen() adalek un ardoer darvoudoù logodenn n'eo ket bet delusket gant an afell logodenn kleiz.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Nac'het eo bet goulenn ar mod skramm a-bezh rak n'eo ket mui <svg>, <math> pe un elfenn HTML an elfenn he deus graet ar goulenn.
+dom-fullscreen-denied-not-in-document = Nac'het eo bet goulenn ar mod skramm a-bezh rak n'eo ket mui e-barzh he zeul an elfenn he deus graet ar goulenn.
+dom-fullscreen-denied-moved-document = Nac'het eo bet goulenn ar mod skramm a-bezh rak dilec'hiet eo bet an teul gant an elfenn he deus graet ar goulenn.
+dom-fullscreen-denied-lost-window = Nac'het eo bet goulenn ar mod skramm a-bezh rak n'eus ket mui prenestr ebet.
+dom-fullscreen-denied-subdocument-fullscreen = Nac'het eo bet goulenn ar mod skramm a-bezh rak skrammet eo an teul a c'houlenn ar skramm a-bezh war ar skramm a-bezh endeo.
+dom-fullscreen-denied-not-focused-tab = Nac'het eo bet goulenn ar mod skramm a-bezh rak an elfenn he deus graet ar goulenn n'eo ket e-barzh an ivinell bremanel.
+dom-fullscreen-exit-window-focus = O kuitaat ar skramm a-bezh rak stiet eo bet ur prenestr.
+dom-fullscreen-element-removed = Kuitaet eo bet ar mod skramm a-bezh rak lamet eo bet an elfenn skrammet eus an teul.
