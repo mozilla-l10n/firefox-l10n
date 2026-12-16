@@ -56,5 +56,7 @@ site-permissions-name-shortcuts = Flastrañ berradennoù ar c’hlavier
 site-permissions-name-focus-tab-by-prompt = Mont d'an ivinell-mañ
 site-permissions-name-persistent-storage = Kadavin roadennoù er c'hadaviñ diastal
 site-permissions-name-canvas = Eztennañ roadennoù ar steuenn
+site-permissions-name-midi = Haeziñ ouzh an trobarzhelloù MIDI
+site-permissions-name-midi-sysex = Haeziñ ouzh an trobarzhelloù MIDI gant skor SysEx
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Digeriñ an arloadoù
