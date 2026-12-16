@@ -51,6 +51,9 @@ site-permissions-name-desktop-notification = Értesítések küldése
 site-permissions-name-camera = Kamera használata
 site-permissions-name-microphone = Mikrofon használata
 site-permissions-name-screen = Képernyő megosztása
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Hangszórók kiválasztása
+site-permissions-name-install = Kiegészítők telepítése
 site-permissions-name-xr = Virtuális valóság eszközök elérése
 site-permissions-name-shortcuts = Gyorsbillentyűk felülbírálása
 site-permissions-name-focus-tab-by-prompt = Váltás erre a lapra
@@ -61,3 +64,5 @@ site-permissions-name-persist-data-on-shutdown = Webhelyadatok megtartása bezá
 site-permissions-name-canvas = Vászonadatok kinyerése
 site-permissions-name-midi = MIDI eszközök elérése
 site-permissions-name-midi-sysex = MIDI eszközök elérése SysEx támogatással
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Alkalmazások megnyitása
