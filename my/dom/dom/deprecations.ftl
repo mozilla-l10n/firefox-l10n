@@ -32,6 +32,7 @@ dom-deprecated-components = The Components object is deprecated. It will soon be
 dom-deprecated-node-iterator-detach = Calling detach() on a NodeIterator no longer has an effect.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoring get or set of property that has [LenientThis] because the "this" object is incorrect.
+dom-deprecated-import-xul-into-content = အကြောင်းအရာမှတ်တမ်းအတွင်းသို့ XUL အခက်အလက်များ ထည့်သွင်းခြင်း နောင်တွင် မပါဝင်နိုင်ပါ။ ယင်းဆောင်ရွက်ချက်ကို မကြာမီကာလတွင် ဖယ်ရှားနိုင်ပါသည်။
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ကို navigator.mediaDevices.getUserMedia ဖြင့် အစားထိုးထားပါသည်။
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams တို့ကို အသုံးပြု၍ မရတော့ပါ။ ၎င်းတို့အစား RTCPeerConnection.getSenders/getReceivers တို့ကို အသုံးပြုပါ။
 
