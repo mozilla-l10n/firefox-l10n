@@ -15,6 +15,8 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = Ver fuente en depurador → { $url }
+frame-view-source-in-style-editor = Ver fuente en el Editor de estilos →{ $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -23,6 +25,13 @@ notification-box-close-button-tooltip = Cerrar este mensaje
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = Falló el panel { $panel }
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Enviar informe de fallo
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Cerrar y reabrir la caja de herramientas para eliminar este error.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
