@@ -18,13 +18,33 @@ dom-deprecated-draw-window = CanvasRenderingContext2D ішінен drawWindow ә
 dom-deprecated-element-set-capture = Element.setCapture() ескірген. Оның орнына Element.setPointerCapture() қолданыңыз. Көбірек білу үшін { $url } шолыңыз
 dom-deprecated-element-release-capture = Element.releaseCapture() ескірген. Оның орнына Element.releasePointerCapture() қолданыңыз. Көбірек білу үшін { $url } шолыңыз
 dom-deprecated-document-release-capture = Document.releaseCapture() ескірген. Оның орнына Element.releasePointerCapture() қолданыңыз. Көбірек білу үшін { $url } шолыңыз
+dom-deprecated-svg-use-inline-event-handler = SVG <use> элементі арқылы клондалған элементтердегі жолішілік оқиға өңдегіштері үйлесімді жұмыс істемейді. { $url } қараңыз
+dom-deprecated-xslt = XSLT жақын арада осы веб-браузерден өшіріледі. { $url } қараңыз
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() ескірген. Оның орнына IDBObjectStore.getAll() пайдаланыңыз.
+dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() ескірген. Оның орнына IDBIndex.getAll() пайдаланыңыз.
+dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() ескірген. Оның орнына IDBIndex.getAllKeys() пайдаланыңыз.
+dom-deprecated-moz-orientation = mozOrientation ескірген. Оның орнына orientation.type қолданыңыз.
+dom-deprecated-moz-orientation-change = onmozorientationchange ескірген. Оның орнына orientation.onchange қолданыңыз.
+dom-deprecated-moz-lock-orientation = mozLockOrientation() ескірген. Оның орнына orientation.lock() қолданыңыз.
+dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() ескірген. Оның орнына orientation.unlock() қолданыңыз.
+dom-deprecated-gamepad-hand = Gamepad.hand стандартты емес және ескірген.
+dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators стандартты емес және ескірген.
+dom-deprecated-gamepad-pose = Gamepad.pose стандартты емес және ескірген.
 # Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
 dom-deprecated-mathml-mo-explicit-accent = mo элементіне accent атрибутын орнату ескірген. “{ $element }” элементінде “{ $attribute }” атрибутын қолдану ұсынылады.
+# Variables:
+#   $element (String) - Name of the MathML element: “mover” or “munderover”.
+dom-deprecated-mathml-mover-non-explicit-accent = accent қасиетін негізгі оператордан анықтау ескірген. “{ $element }” элементінде нақты accent атрибутын көрсету ұсынылады.
+# Variables:
+#   $element (String) - Name of the MathML element: “munder” or “munderover”.
+dom-deprecated-mathml-munder-non-explicit-accentunder = accentunder қасиетін негізгі оператордан анықтау ескірген. “{ $element }” элементінде нақты accentunder атрибутын көрсету ұсынылады.
+# Variables:
+#   $element (String) - Name of the MathML element with the href attribute.
+dom-deprecated-mathml-href-on-non-anchor-element = MathML <{ $element }> элементіндегі href атрибуты ескірген. Оның орнына <a> элементін пайдалануды қарастырыңыз.
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
@@ -40,13 +60,20 @@ dom-deprecated-mathml-math-variant = MathML элементтеріндегі "ma
 ## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
 ## “Synology File Station”.
 
+dom-compat-hack-ckeditor4 = CKEditor 4 браузерді анықтау механизмімен үйлесімділік үшін iframe load оқиғасының орындалу уақыты өзгертілді
+dom-compat-hack-gwt-rich-text-area = GWT RichTextArea браузерді анықтау механизмімен үйлесімділік үшін iframe load оқиғасының орындалу уақыты өзгертілді
+dom-compat-hack-old-ze = ZE мүмкіндіктері көп мәтіндік редакторының ескі нұсқасымен үйлесімділік үшін iframe жүктеу оқиғасының уақытын өзгертті
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface тек сынау интерфейсі болып табылады, және де бұл - оның ескіруі туралы сынау хабарламасы.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() тек сынау тәсілі болып табылады, және де бұл - оның ескіруі туралы сынау хабарламасы.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute тек сынау атрибуты болып табылады, және де бұл - оның ескіруі туралы сынау хабарламасы.
 
 ## Deprecated web APIs.
 
 dom-deprecated-components = Components қолдану ескірген. Ол жақын арада өшіріледі.
+dom-deprecated-css-container-rule-single-condition = CSSSContainerRule.containerName және CSSSContainerRule.containerQuery бірден бірнеше шартты қолдамайды. Оның орнына CSSSContainerRule.conditions пайдаланыңыз.
 dom-deprecated-node-iterator-detach = NodeIterator үшін detach() шақыруы ешнәрсе жасамайды.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Құрамында [LenientThis] бар қасиетті алу не орнатуды елемеу, өйткені "this" объекті дұрыс емес.
@@ -66,6 +93,7 @@ dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure ескірге�
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource ескірген. Орнына PointerEvent.pointerType қолданыңыз.
 dom-deprecated-init-mouse-event = initMouseEvent() ескірген. Орнына MouseEvent() конструкторын қолданыңыз.
 dom-deprecated-init-ns-mouse-event = initNSMouseEvent() ескірген. Орнына MouseEvent() конструкторын қолданыңыз.
+dom-deprecated-form-submission-untrusted-event = Форманы сенімсіз жіберу оқиғасы арқылы жіберу әрекеті ескірген және болашақта өшірілетін болады.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() ескірген. Оның орнына OffscreenCanvas.convertToBlob() қолданыңыз.
 dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll ескірген, себебі ол Selection API функционалдығын қайталайды.
 dom-deprecated-idb-object-store-create-index-locale = IDBObjectStore.createIndex() үшін "locale" опциясы ескірген.
