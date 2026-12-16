@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Chuỗi tham chiếu SVG <{ $tagName }
 
 dom-connection-failure = Đã thử kết nối tới { $url } và bị từ chối.
 dom-connection-interrupted = Kết nối tới { $url } đã bị ngắt đột ngột. Tuy nhiên, một số dữ liệu có thể đã được truyền tải xong.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Yêu cầu toàn màn hình đã bị từ chối vì API toàn màn hình bị tắt theo ưu tiên của người dùng.
