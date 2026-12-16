@@ -14,6 +14,9 @@ dom-deprecated-capture-events = Používanie captureEvents() je zavrhnuté. Aktu
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Používanie releaseEvents() je zavrhnuté. Aktualizujte svoj kód a používajte radšej metódu removeEventListener() zo špecifikácie DOM 2. Ďalšie informácie nájdete na stránke { $url }
 dom-deprecated-sync-xml-http-request = Synchrónna požiadavka XMLHttpRequest je v hlavnom vlákne zavrhnutá kvôli jej nežiaducim účinkom na koncového používateľa. Ďalšie informácie nájdete na { $url }
+dom-deprecated-element-set-capture = Metóda Element.setCapture() je zavrhnutá. Namiesto nej použite Element.setPointerCapture(). Ďalšie informácie získate na stránke { $url }
+dom-deprecated-element-release-capture = Metóda Element.releaseCapture() je zavrhnutá. Namiesto nej použite Element.releasePointerCapture(). Ďalšie informácie získate na stránke { $url }
+dom-deprecated-document-release-capture = Metóda Document.releaseCapture() je zavrhnutá. Namiesto nej použite Element.releasePointerCapture(). Ďalšie informácie získate na stránke { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = Funkcia IDBObjectStore.mozGetAll() je zastaraná. Namiesto nej použite IDBObjectStore.getAll().
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -40,6 +43,8 @@ dom-deprecated-components = Objekt Components je zavrhnutý. Čoskoro bude odstr
 dom-deprecated-node-iterator-detach = Zavolanie detach() na NodeIterator už nemá žiadny efekt.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoruje sa vlastnosť get alebo set, ktorá má [LenientThis], pretože objekt "this" je nesprávny.
+dom-deprecated-install-trigger = Rozhranie InstallTrigger je zastarané a v budúcnosti bude odstránené.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() je zastarané. Namiesto toho použite OffscreenCanvas.convertToBlob().
 
 ## Deprecated device sensors.
 
