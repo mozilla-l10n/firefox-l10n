@@ -33,4 +33,10 @@ site-permissions-name-desktop-notification = 알림 보내기
 site-permissions-name-camera = 카메라 사용
 site-permissions-name-microphone = 마이크 사용
 site-permissions-name-screen = 화면 공유
+site-permissions-name-focus-tab-by-prompt = 이 탭으로 전환
+site-permissions-name-persistent-storage = 영구 저장소에 데이터 저장
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = 닫을 때 사이트 데이터 유지
+site-permissions-name-canvas = 캔버스 데이터 추출
 site-permissions-name-midi = MIDI 기기 접근
