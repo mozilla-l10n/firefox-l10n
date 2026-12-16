@@ -48,6 +48,9 @@ site-permissions-name-desktop-notification = 发送通知
 site-permissions-name-camera = 使用摄像头
 site-permissions-name-microphone = 使用麦克风
 site-permissions-name-screen = 共享屏幕
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = 选择音频输出设备
+site-permissions-name-install = 安装附加组件
 site-permissions-name-geo = 获取您的位置
 site-permissions-name-xr = 使用虚拟现实设备
 site-permissions-name-shortcuts = 覆盖键盘快捷键
@@ -58,5 +61,6 @@ site-permissions-name-persistent-storage = 在持久存储中存储数据
 site-permissions-name-persist-data-on-shutdown = 关闭时保留网站数据
 site-permissions-name-canvas = 获取 Canvas 数据
 site-permissions-name-midi = 访问 MIDI 设备
+site-permissions-name-midi-sysex = 访问支持 SysEx 的 MIDI 设备
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = 打开应用程序
