@@ -22,10 +22,19 @@ site-permissions-state-allowed-for-session = Permesita dum seanco
 site-permissions-state-allowed-temporarily = Provizore permesita
 site-permissions-state-blocked-temporarily = Provizore blokita
 site-permissions-state-blocked = Blokita
+site-permissions-state-always-ask = Ĉiam demandi
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Ĉiam demandi
+site-permissions-option-allow =
+    .label = Permesi
+site-permissions-option-allow-for-session =
+    .label = Permesi dum seanco
+site-permissions-option-block =
+    .label = Bloki
 site-permissions-option-autoplay-block-audio =
     .label = Bloki sonon
 site-permissions-option-autoplay-block-all =
@@ -42,5 +51,12 @@ site-permissions-name-desktop-notification = Sendi sciigojn
 site-permissions-name-camera = Uzi la filmilon
 site-permissions-name-microphone = Uzi la mikrofonon
 site-permissions-name-screen = Dividi la ekranon
+site-permissions-name-shortcuts = Superregi klavarajn ŝparvojojn
 site-permissions-name-focus-tab-by-prompt = Iri al tiu ĉi langeto
+site-permissions-name-persistent-storage = Konservi datumojn en daŭra konservejo
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Gardi retejajn datumojn dum fermo
+site-permissions-name-canvas = Eltiri datumojn el kanvaso
+site-permissions-name-midi = Aliri aparatojn MIDI
 site-permissions-name-midi-sysex = Aliri aparatojn MIDI kun subteno por SysEx
