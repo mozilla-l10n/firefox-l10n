@@ -25,6 +25,13 @@ notification-box-close-button-tooltip = Fermer ce message
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = Le panneau { $panel } a planté.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Envoyer un rapport de bug
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Fermez puis rouvrez la boîte à outils pour effacer cette erreur.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
@@ -35,6 +42,8 @@ notification-box-close-button-tooltip = Fermer ce message
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
+tree-node-collapse-button-title = Réduire
+tree-node-expand-button-title = Développer
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
