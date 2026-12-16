@@ -12,3 +12,53 @@ site-permissions-open-blocked-popups =
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = Fjern blokering af tredjeparts-omdirigeringer…
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = Tilladt
+site-permissions-state-allowed-for-session = Tilladt for sessionen
+site-permissions-state-allowed-temporarily = Midlertidigt tilladt
+site-permissions-state-blocked-temporarily = Midlertidigt blokeret
+site-permissions-state-blocked = Blokeret
+site-permissions-state-always-ask = Spørg altid
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+site-permissions-option-always-ask =
+    .label = Spørg altid
+site-permissions-option-allow =
+    .label = Tillad
+site-permissions-option-allow-for-session =
+    .label = Tillad for sessionen
+site-permissions-option-block =
+    .label = Bloker
+site-permissions-option-autoplay-block-audio =
+    .label = Bloker lyd
+site-permissions-option-autoplay-block-all =
+    .label = Bloker lyd og video
+site-permissions-option-autoplay-allow-all =
+    .label = Tillad lyd og video
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-autoplay = Automatisk afspilning
+site-permissions-name-cookie = Sætte cookies
+site-permissions-name-desktop-notification = Sende beskeder
+site-permissions-name-camera = Bruge kameraet
+site-permissions-name-microphone = Bruge mikrofonen
+site-permissions-name-screen = Dele skærmen
+site-permissions-name-geo = Se min position
+site-permissions-name-xr = Tilgå virtual reality-enheder
+site-permissions-name-shortcuts = Tilsidesætte tastaturgenveje
+site-permissions-name-focus-tab-by-prompt = Skifte til dette faneblad
+site-permissions-name-persistent-storage = Gemme data i vedvarende lager
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Beholde webstedsdata ved lukning
+site-permissions-name-canvas = Ekstrahere canvas-data
+site-permissions-name-midi = Tilgå MIDI-enheder
+site-permissions-name-midi-sysex = Tilgå MIDI-enheder med SysEx-understøttelse
