@@ -3,11 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Deprecation warnings. They are reported to the Web Console, and may also be
-## exposed to web pages through the Reporting API. Don't format numbers or dates
-## using Fluent in these messages, as that could expose the user's regional
-## preferences to web pages: pass numbers as strings, unless they're only used
-## to select a plural form, and don't use NUMBER() or DATETIME().
+## Deprecated MathML features. Don't translate “MathML”.
 
 # Do not translate "captureEvents()" or "addEventListener()".
 # Variables:
@@ -17,3 +13,24 @@ dom-deprecated-capture-events = captureEvents() üsulu köhnəlib. Kodunuzu yük
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() üsulu köhnəlib. Kodunuzu yüksəltmək üçün DOM 2 removeEventListener() üsulundan istifadə edin. Daha çox məlumat üçün: { $url }
+
+## Deprecated MathML features. Don't translate “MathML”.
+
+
+## Messages reported when the browser alters its behavior for compatibility
+## with web applications that detect it incorrectly. Don't translate the names
+## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
+## “Synology File Station”.
+
+
+## Testing-only messages. There's no need to translate them.
+
+
+## Deprecated web APIs.
+
+dom-deprecated-node-iterator-detach = NodeIterator üzərində detach() çağırmağın artıq heç bir effekti yoxdur.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = "this" obyekti yanlış olduğuna görə tərkibində [LenientThis] olan xüsusiyyətin get vəya set-i nəzərə alınmır.
+
+## Deprecated device sensors.
+
