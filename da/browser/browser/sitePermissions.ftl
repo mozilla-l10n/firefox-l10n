@@ -41,6 +41,13 @@ site-permissions-option-autoplay-block-all =
     .label = Bloker lyd og video
 site-permissions-option-autoplay-allow-all =
     .label = Tillad lyd og video
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Ryd ved lukning
+site-permissions-option-persist-data-on-shutdown =
+    .label = Behold altid webstedsdata
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -51,7 +58,15 @@ site-permissions-name-desktop-notification = Sende beskeder
 site-permissions-name-camera = Bruge kameraet
 site-permissions-name-microphone = Bruge mikrofonen
 site-permissions-name-screen = Dele skærmen
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Vælge højtalere
+site-permissions-name-install = Installere tilføjelser
+site-permissions-name-popup-only = Åbne pop op-vinduer
+site-permissions-name-popup-and-framebusting = Pop op-vinduer og tredjeparts-omdirigeringer
+site-permissions-name-framebusting-only = Tredjeparts-omdirigeringer
 site-permissions-name-geo = Se min position
+site-permissions-name-localhost = Få adgang til denne enhed
+site-permissions-name-local-network = Få adgang til enheder på lokalt netværk
 site-permissions-name-xr = Tilgå virtual reality-enheder
 site-permissions-name-shortcuts = Tilsidesætte tastaturgenveje
 site-permissions-name-focus-tab-by-prompt = Skifte til dette faneblad
@@ -62,6 +77,7 @@ site-permissions-name-persist-data-on-shutdown = Beholde webstedsdata ved luknin
 site-permissions-name-canvas = Ekstrahere canvas-data
 site-permissions-name-midi = Tilgå MIDI-enheder
 site-permissions-name-midi-sysex = Tilgå MIDI-enheder med SysEx-understøttelse
+site-permissions-name-serial = Tilgå serielle porte
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Åbne programmer
 # Whether the site may ask to open app links for you, like email (mailto:) links.
