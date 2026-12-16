@@ -39,9 +39,14 @@ site-permissions-option-block =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = Enviar notificaciones
 site-permissions-name-camera = Usar la cámara
 site-permissions-name-microphone = Usar el micrófono
 site-permissions-name-screen = Compartir la pantalla
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Seleccionar altavoces
+site-permissions-name-install = Instalar complementos
+site-permissions-name-xr = Acceso a dispositivos de realidad virtual
 site-permissions-name-shortcuts = Sustituir atajos de teclado
 site-permissions-name-focus-tab-by-prompt = Cambiar a esta pestaña
 site-permissions-name-persistent-storage = Guardar datos en almacenamiento persistente
@@ -50,3 +55,7 @@ site-permissions-name-persistent-storage = Guardar datos en almacenamiento persi
 site-permissions-name-persist-data-on-shutdown = Conservar los datos del sitio al cerrar
 site-permissions-name-canvas = Extraer datos de canvas
 site-permissions-name-midi = Acceder a dispositivos MIDI
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Abrir aplicaciones
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Preguntar para abrir enlaces de aplicaciones
