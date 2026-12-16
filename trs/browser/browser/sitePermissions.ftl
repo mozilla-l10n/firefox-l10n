@@ -25,10 +25,17 @@ site-permissions-option-allow-for-session =
     .label = Ga'nïn' riña sesiôn na
 site-permissions-option-block =
     .label = Garun'
+site-permissions-option-autoplay-block-audio =
+    .label = Yi'nïn' nanèe
+site-permissions-option-autoplay-block-all =
+    .label = Yi'nïn' nanèe nī sa ni'io'
+site-permissions-option-autoplay-allow-all =
+    .label = Ga'nïn nanèe ngà sa ni'io'
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Gachrā man'an man
 site-permissions-name-cookie = Ganahui' kookies
 site-permissions-name-desktop-notification = Ga'ni' sa ataj na'anj
 site-permissions-name-camera = Garasu' kamara
