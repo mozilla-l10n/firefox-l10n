@@ -30,6 +30,10 @@ site-permissions-option-allow-for-session =
     .label = อนุญาตในเซสชัน
 site-permissions-option-block =
     .label = ปิดกั้น
+site-permissions-option-autoplay-block-audio =
+    .label = ปิดกั้นเสียง
+site-permissions-option-autoplay-block-all =
+    .label = ปิดกั้นเสียงและวิดีโอ
 site-permissions-option-autoplay-allow-all =
     .label = อนุญาตเสียงและวิดีโอ
 
