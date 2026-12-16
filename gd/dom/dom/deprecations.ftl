@@ -29,6 +29,7 @@ dom-deprecated-release-events = Cha mholamaid cleachdadh releaseEvents() tuillea
 ## Deprecated web APIs.
 
 dom-deprecated-components = Cha mholar an t-oibseact Components tuilleadh is thèid a thoirt air falbh a dh'aithghearr.
+dom-deprecated-node-iterator-detach = Chan eil buaidh air gairm detach() air NodeIterator tuilleadh.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = A' leigeil seachad "get" no "set" na roghainn aig a bheil [LenientThis] a chionn 's gu bheil an t-oibseact "This" cearr.
 
