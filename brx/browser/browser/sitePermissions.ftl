@@ -7,6 +7,8 @@
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = गनायथि होयो
+site-permissions-state-blocked = ब्लक खालामबाय
 site-permissions-state-always-ask = अरायबो सों
 
 ## Options to choose the state of a permission, used in the page info dialog
