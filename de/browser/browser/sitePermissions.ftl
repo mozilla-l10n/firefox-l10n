@@ -17,6 +17,11 @@ site-permissions-unblock-redirect = Drittanbieter-Weiterleitung nicht mehr block
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Erlaubt
+site-permissions-state-allowed-for-session = Erlaubt für Sitzung
+site-permissions-state-allowed-temporarily = Temporär erlaubt
+site-permissions-state-blocked-temporarily = Temporär blockiert
+site-permissions-state-blocked = Blockiert
 site-permissions-state-always-ask = Immer fragen
 
 ## Options to choose the state of a permission, used in the page info dialog
