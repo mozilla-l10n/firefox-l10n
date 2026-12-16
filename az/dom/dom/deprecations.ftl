@@ -25,15 +25,28 @@ dom-deprecated-release-events = releaseEvents() üsulu köhnəlib. Kodunuzu yük
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface ancaq test üçündür və bu onun vaxtı çıxma mesajıdır.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() ancaq test üçün olan funksiyadır və bu onun vaxtı çıxma mesajıdır.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute ancaq test üçün olan atributdur və bu onun vaxtı çıxma mesajıdır.
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = The Components object is deprecated. It will soon be removed.
 dom-deprecated-node-iterator-detach = NodeIterator üzərində detach() çağırmağın artıq heç bir effekti yoxdur.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = "this" obyekti yanlış olduğuna görə tərkibində [LenientThis] olan xüsusiyyətin get vəya set-i nəzərə alınmır.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia, navigator.mediaDevices.getUserMedia ilə dəyişdirilib
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams köhnəliblər. Əvəzinə RTCPeerConnection.getSenders/getReceivers işlədin.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap köhnəlib və tezliklə qaldırılacaq. Əvəzinə ImageBitmapRenderingContext.transferFromImageBitmap işlədin.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = createImageBitmap üzərində CanvasRenderingContext2D istifadəsi köhnəlib.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() istifadəsi köhnəlib.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange istifadəsi köhnəlib.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror istifadəsi köhnəlib.
+dom-deprecated-add-search-provider = AddSearchProvider köhnəlib.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Hərəkət sensorunun istifadəsi köhnəlib.
+dom-deprecated-orientation-event = Oriyentasiya sensorunun istifadəsi köhnəlib.
+dom-deprecated-proximity-event = Yaxınlıq sensorunun istifadəsi köhnəlib.
+dom-deprecated-ambient-light-event = Ətraf işığı sensorunun istifadəsi köhnəlib.
