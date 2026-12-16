@@ -52,6 +52,11 @@ site-permissions-name-desktop-notification = Kas rebuzadurioù
 site-permissions-name-camera = Arverañ ar c'hamera
 site-permissions-name-microphone = Arverañ ar glevell
 site-permissions-name-screen = Rannañ ar skramm
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Diuzañ ar selaouelloù
+site-permissions-name-install = Staliañ askouezhioù
+site-permissions-name-geo = Haeziñ d'ho lec'hiadur
+site-permissions-name-xr = Haeziñ ouzh an trobarzhelloù gwirvoud galloudel
 site-permissions-name-shortcuts = Flastrañ berradennoù ar c’hlavier
 site-permissions-name-focus-tab-by-prompt = Mont d'an ivinell-mañ
 site-permissions-name-persistent-storage = Kadavin roadennoù er c'hadaviñ diastal
