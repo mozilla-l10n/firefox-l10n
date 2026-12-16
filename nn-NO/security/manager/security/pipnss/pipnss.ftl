@@ -9,6 +9,14 @@
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = innebygd Roots-modul
+pipnss-manufacturer-id = Mozilla.org
+pipnss-token-description = Generiske kryptotenester
+pipnss-private-token-description = Programtryggingseininga
+pipnss-slot-description = PSM interne kryptotenester
+pipnss-private-slot-description = PSM privatnøklar
+pipnss-fips140-token-description = Programtryggingseininga (FIPS)
+pipnss-fips140-slot-description = FIPS-140 kryptografisk, nykel- og sertifikat-teneste
 
 ## Certificates
 
