@@ -22,6 +22,9 @@
 
 dom-deprecated-components = كائن Components صار مهجورًا. سيُزال قريبًا.
 dom-deprecated-node-iterator-detach = نداء detach()‎ على NodeIterator لم يعد له أيّ تأثير.
+dom-deprecated-window-controllers = أصبحت window.controllers/Controllers بائدة. لا تستخدمها لاكتشاف وكيل المستخدم.
+dom-deprecated-import-xul-into-content = استيراد عُقَد XUL إلى محتوى مستند صار مهجورًا. قد تُزال هذه الوظيفة قريبًا.
+dom-deprecated-navigator-get-user-media = استُبدلت navigator.mozGetUserMedia إلى navigator.mediaDevices.getUserMedia
 
 ## Deprecated device sensors.
 
