@@ -489,9 +489,10 @@ smartwindow-tasks-panel-new-matches = 새 일치 항목
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = 최근
 smartwindow-tasks-panel-empty-title = 직접 확인하는 시간을 줄여보세요
+smartwindow-tasks-panel-empty-description = 선택한 페이지에서 감시할 변경 사항을 설명해 주세요. { -smart-window-brand-name }에서 찾으면 알려드립니다.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
-    .label = 이 페이지 감지
+    .label = 이 페이지 감시
 # Shown when the task's condition was met on its last check
 smartwindow-tasks-panel-result-match = 일치
 smartwindow-tasks-panel-result-no-match = 일치 없음
@@ -516,8 +517,8 @@ smartwindow-tasks-notification-match-title = 일치 찾음
 #   $pageCount (Number) - How many pages the monitor watches
 smartwindow-tasks-notification-match-body =
     { $pageCount ->
-        [1] { -smart-window-brand-name }에서 감지 중인 페이지에서 일치하는 항목을 찾았습니다.
-       *[other] { -smart-window-brand-name }에서 감지 중인 페이지에서 일치하는 항목을 찾았습니다.
+        [1] { -smart-window-brand-name }에서 감시 중인 페이지에서 일치하는 항목을 찾았습니다.
+       *[other] { -smart-window-brand-name }에서 감시 중인 페이지에서 일치하는 항목을 찾았습니다.
     }
 smartwindow-tasks-notification-snooze = 다시 알림
 smartwindow-tasks-notification-dismiss = 닫기
@@ -525,9 +526,64 @@ smartwindow-tasks-notification-dismiss = 닫기
 # watches a single page. The notification title is the monitor's name.
 # Variables:
 #   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
-smartwindow-tasks-notification-created-single-body = 이제 { $site } 페이지를 감지합니다. 일치하는 항목이 발견되면 이와 같은 알림이 표시됩니다.
+smartwindow-tasks-notification-created-single-body = 이제 { $site } 페이지를 감시합니다. 일치하는 항목이 발견되면 이와 같은 알림이 표시됩니다.
 # Same as above, for a monitor that watches more than one page.
 # Variables:
 #   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
 #   $extraCount (Number) - How many more pages the monitor watches besides $site
-smartwindow-tasks-notification-created-body = 이제 { $site }외 { $extraCount }개의 다른 페이지를 감지합니다. 일치하는 항목이 발견되면 이와 같은 알림이 표시됩니다.
+smartwindow-tasks-notification-created-body = 이제 { $site }외 { $extraCount }개의 다른 페이지를 감시합니다. 일치하는 항목이 발견되면 이와 같은 알림이 표시됩니다.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = 감시할 변경 사항을 자세히 설명해 주세요.
+    .label = 알림
+    .placeholder =
+        예시:
+        새 JBL Tune 670NC 헤드폰 7만 원 이하 (리퍼 제품 제외)
+        블로그 홈에 김치찌개 레시피가 올라올 때.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] 최대 { $maxPages }개 페이지까지 추가.
+           *[other] 최대 { $maxPages }개 페이지까지 추가.
+        }
+    .label = 감시할 페이지
+    .placeholder = https://www.example.com
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-description = { -smart-window-brand-name }에서 선택한 페이지의 가격과 콘텐츠를 감시할 수 있습니다. 일치하는 항목을 찾으면 알림을 보내드립니다.
+smartwindow-tasks-page-empty-title = 중요한 정보를 감시하세요
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = 감시할 내용을 입력하세요.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = 감시할 페이지를 하나 이상 추가하세요.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls = 최대 { $maxUrls }개 페이지까지 감시할 수 있습니다. 새 페이지를 추가하려면 기존 페이지를 삭제하세요.
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-pages = 감시할 페이지
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = 감시
