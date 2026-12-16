@@ -40,6 +40,11 @@ dom-deprecated-components = O objeto Components foi descontinuado. Brevemente se
 dom-deprecated-node-iterator-detach = A invocação de detach() em NodeIterator já não tem efeito.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = A ignorar obtenção ou definição da propriedade que tem [LenientThis] porque o objeto "this" está incorreto.
+dom-deprecated-window-controllers = window.controllers/Controllers foi descontinuado. Não o utilize para a deteção de UA.
+dom-deprecated-import-xul-into-content = A importação de nós XUL no conteúdo de um documento foi descontinuado. Esta funcionalidade será removida brevemente.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia foi substituído por navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams foram descontinuadas. Em alternativa, utilize RTCPeerConnection.getSenders/getReceivers.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap foi descontinuado e será removido brevemente. Em alternativa, utilize ImageBitmapRenderingContext.transferFromImageBitmap.
 
 ## Deprecated device sensors.
 
