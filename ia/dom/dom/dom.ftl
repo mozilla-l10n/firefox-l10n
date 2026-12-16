@@ -40,3 +40,25 @@ dom-connection-interrupted = Le connexion { $url } esseva terminate inexpectatem
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Le requesta de plen schermo ha essite refusate perque le API Fullscreen es disactivate per preferentia de usator.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Le requesta de schermo plen era negate perque le elemento es in un fenestra annidate.
+dom-fullscreen-denied-hidden = Le requesta de plen schermo ha essite refusate perque le documento non es plus visibile.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Requesta de plen schermo refusate perque generate per un elemento de <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Le requesta de plen schermo ha essite refusate perque al minus un del elementos que contine le documento non es un iframe o non ha un attributo “allowfullscreen”.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Le requesta de plen schermo ha essite refusate perque Element.requestFullscreen() non ha essite appellate ab intra un gestor de eventos de execution curte generate per le usator.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Le requesta de plen schermo ha essite refusate perque Element.requestFullscreen() se appellava ab un gestor de evento de mus non actionate per le clave sinistre del mus.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Le requesta de plen schermo ha essite refusate perque le elemento requestator non es <svg>, <math> o un elemento HTML.
+dom-fullscreen-denied-not-in-document = Le requesta de plen schermo ha essite refusate perque le elemento requestator non es plus in su documento.
+dom-fullscreen-denied-moved-document = Le requesta de plen schermo ha essite refusate perque le elemento requestator se ha displaciate a un altere documento.
+dom-fullscreen-denied-lost-window = Le requesta de plen schermo ha essite refusate perque il non ha plus un fenestra.
+dom-fullscreen-denied-popover-open = Le requesta de plen schermo ha essite refusate perque le elemento es jam aperte como popover.
+dom-fullscreen-denied-subdocument-fullscreen = Le requesta de plen schermo ha essite refusate perque un subdocumento del documento que requestava plen schermo es jam in plen schermo.
+dom-fullscreen-denied-not-focused-tab = Le requesta de plen schermo ha essite refusate perque le elemento requestator non es in le scheda que actualmente ha le foco.
+dom-fullscreen-denied-permissions-policy = Le requesta de schermo plen era negate per directivas de regulamento del permissos.
+dom-fullscreen-exit-window-focus = Exito del plen schermo perque un fenestra habeva le foco.
+dom-fullscreen-element-removed = Exito del plen schermo perque le elemento in plen schermo ha essite removite del documento.
