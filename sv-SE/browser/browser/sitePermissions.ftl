@@ -50,7 +50,11 @@ site-permissions-name-desktop-notification = Skicka aviseringar
 site-permissions-name-camera = Använda kameran
 site-permissions-name-microphone = Använda mikrofonen
 site-permissions-name-screen = Dela skärmen
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Välj högtalare
+site-permissions-name-install = Installera tillägg
 site-permissions-name-geo = Åtkomst till din position
+site-permissions-name-xr = Få tillgång till enheter för Virtuell verklighet
 site-permissions-name-shortcuts = Åsidosätt tangentbordsgenvägar
 site-permissions-name-focus-tab-by-prompt = Växla till denna flik
 site-permissions-name-persistent-storage = Lagra data i beständig lagring
