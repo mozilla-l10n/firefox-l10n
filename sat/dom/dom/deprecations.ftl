@@ -50,6 +50,7 @@ dom-deprecated-import-xul-into-content = ᱢᱤᱫ ᱵᱤᱥᱚᱭ ᱫᱚᱞᱤ�
 dom-deprecated-install-trigger = InstallTrigger ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱟᱨ ᱵᱷᱚᱵᱤᱥᱚᱛ ᱨᱮ ᱚᱪᱚᱜᱚᱜᱼᱟ ᱾
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ᱫᱚ navigator.mediaDevices.getUserMedia ᱛᱮ ᱵᱚᱫᱚᱞ ᱮᱱᱟ
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams ᱠᱚᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾RTCPeerConnection.getSenders/getReceivers ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱵᱟᱝᱠᱷᱟᱱ ᱾
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap ᱫᱚ ᱵᱤᱱᱟ ᱮᱱᱟ ᱟᱨ ᱞᱚᱜᱚᱱ ᱜᱮ ᱚᱪᱚᱜᱚᱜᱼᱟ ᱾ ImageBitmapRenderingContext.transferFromImageBitmap ᱵᱮᱵᱷᱟᱨᱢᱮ ᱵᱟᱝᱠᱷᱟᱱ ᱾
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = createImageBitmap ᱨᱮ CanvasRenderingContext2D ᱨᱮᱭᱟᱜ ᱵᱮᱵᱷᱟᱨ ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾
