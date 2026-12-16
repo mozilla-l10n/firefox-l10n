@@ -35,6 +35,8 @@ dom-deprecated-components = Ang Components object ay deprecated na. Malapit na i
 dom-deprecated-node-iterator-detach = Wala nang epekto ang pagtawag ng detach() sa NodeIterator.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Hindi pinapansin ang get o set ng property na may [LenientThis] dahil mali ang “this” object.
+dom-deprecated-window-controllers = Deprecated na ang window.controllers/Controllers. Huwag na itong gamitin para sa UA detection.
+dom-deprecated-import-xul-into-content = Ang pag-import ng mga XUL node sa content document ay deprecated na. Maaari itong tanggalin anumang oras.
 dom-deprecated-navigator-get-user-media = Ang navigator.mozGetUserMedia ay napalitan na ng navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = Ang RTCPeerConnection.getLocalStreams/getRemoteStreams ay deprecated na. Sa halip, gamitin ang RTCPeerConnection.getSenders/getReceivers.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Ang ImageBitmapRenderingContext.transferImageBitmap ay deprecate na at malapit nang tanggalin. Sa halip, gamitin ang ImageBitmapRenderingContext.transferFromImageBitmap.
