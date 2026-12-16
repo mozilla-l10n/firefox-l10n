@@ -35,3 +35,7 @@ dom-deprecated-lenient-this = L'asegnaçion ò a letua de 'na propietæ con [Len
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = L'uzo do sensô de mesciamento o l'é deprecou.
+dom-deprecated-orientation-event = L'uzo do sensô de òrientamento o l'é deprecou.
+dom-deprecated-proximity-event = L'uzo do sensô de proscimitæ o l'é deprecou.
+dom-deprecated-ambient-light-event = L'uzo do sensô de luxe anbientale o l'é deprecou.
