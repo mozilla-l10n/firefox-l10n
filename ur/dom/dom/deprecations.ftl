@@ -30,6 +30,8 @@ dom-deprecated-release-events = ()releaseEvents کا استعمال فرسودہ
 
 dom-deprecated-components = اجزا آبجیکٹ فرسودہ ہے۔ یے جلد ہی ہٹا دیا جایے گا۔
 dom-deprecated-node-iterator-detach = detach() کو  NodeIterator پر بولانے کا اب کوئی  اثر نہیں ہے.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = حاصل یا ہے کہ [ادار یہ] کیونکہ جائیداد کا سیٹ نظر انداز کرتے ہوئے "یہ" اعتراض غلط ہے.
 
 ## Deprecated device sensors.
 
