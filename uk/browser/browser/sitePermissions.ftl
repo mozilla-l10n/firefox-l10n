@@ -23,14 +23,30 @@ site-permissions-state-allowed-for-session = Дозволено на сеанс
 site-permissions-state-allowed-temporarily = Дозволено тимчасово
 site-permissions-state-blocked-temporarily = Заблоковано тимчасово
 site-permissions-state-blocked = Заблоковано
+site-permissions-state-always-ask = Завжди питати
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Завжди питати
+site-permissions-option-allow =
+    .label = Дозволити
+site-permissions-option-allow-for-session =
+    .label = Дозволити на сеанс
+site-permissions-option-block =
+    .label = Блокувати
+site-permissions-option-autoplay-block-audio =
+    .label = Блокувати аудіо
+site-permissions-option-autoplay-block-all =
+    .label = Блокувати аудіо та відео
+site-permissions-option-autoplay-allow-all =
+    .label = Дозволити аудіо та відео
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Автовідтворення
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Вибір пристрою виведення звуку
 site-permissions-name-install = Встановлення додатків
