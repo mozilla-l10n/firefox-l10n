@@ -14,6 +14,7 @@ dom-deprecated-capture-events = 所用的 captureEvents() 已弃用。请改为�
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() 已弃用。请改用 DOM 2 removeEventListener() 方法。可访问 { $url } 详细了解
 dom-deprecated-sync-xml-http-request = 主线程中同步的 XMLHttpRequest 已弃用，因其对终端用户的用户体验存在负面影响。可访问 { $url } 详细了解
+dom-deprecated-draw-window = 已弃用 CanvasRenderingContext2D 中的 drawWindow 方法。请改用 tabs.captureTab 的扩展 API { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() 已弃用，请改用 IDBObjectStore.getAll() 。
 # Do not translate "accent" and "mo" (the name of a MathML element).
