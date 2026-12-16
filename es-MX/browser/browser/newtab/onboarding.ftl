@@ -583,3 +583,15 @@ smartwindow-sidebar-auto-open-callout-rejected-subtitle = Si cambias de opinión
 onboarding-theme-picker-title = Elige un tema
 onboarding-theme-picker-subtitle = Dale un toque de color a { -brand-short-name }.
 onboarding-theme-picker-button-label = Guardar y continuar
+
+## New Tab Onboarding cards
+
+hnt-card-import-header = Configura { -brand-short-name } en segundos
+hnt-card-import-body = Transfiere tus marcadores, contraseñas y más desde otro navegador.
+hnt-card-import-primary-button = Importa tus datos
+hnt-card-default-body = { -brand-product-name } es el único de los navegadores principales creado para protegerte, no para rastrearte.
+hnt-card-default-primary-button = Abrir enlaces con { -brand-short-name }
+hnt-card-pin-header = Abre { -brand-short-name } en un solo clic
+hnt-card-mobile-header = Disfruta de las protecciones integradas también en tu teléfono
+hnt-card-mobile-body = Descarga { -brand-product-name } para dispositivos móviles y disfruta de mayor privacidad dondequiera que vayas.
+hnt-card-wallpaper-header = Elige un fondo de pantalla nuevo
