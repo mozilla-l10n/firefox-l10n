@@ -99,9 +99,6 @@ translations-panel-choose-language =
     .label = Sielç une lenghe
 translations-panel-restore-button =
     .label = Mostre origjinâl
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = Traduzions
 translations-manage-settings-button =
     .label = Impostazions…

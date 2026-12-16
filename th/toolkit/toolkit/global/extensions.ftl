@@ -140,7 +140,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = เพิ่ม { $extension } หรือไม่? ส่วนขยายนี้จะมอบความสามารถต่อไปนี้ให้กับ { $hostname }:
 webext-site-perms-header-unsigned-with-perms = เพิ่ม { $extension } หรือไม่? ส่วนขยายนี้ยังไม่ได้ผ่านการยืนยัน ส่วนขยายที่ประสงค์ร้ายอาจขโมยข้อมูลส่วนบุคคลของคุณหรือคุกคามคอมพิวเตอร์ของคุณได้ ให้เพิ่มก็ต่อเมื่อคุณเชื่อถือแหล่งที่มาเท่านั้น ส่วนขยายนี้จะมอบความสามารถต่อไปนี้ให้กับ { $hostname }:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = เข้าถึงอุปกรณ์ MIDI
 webext-site-perms-midi-sysex = เข้าถึงอุปกรณ์ MIDI พร้อมการรองรับ SysEx

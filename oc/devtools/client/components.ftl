@@ -42,17 +42,7 @@ search-modifier-regexp = Utilizar una expression racionala
 search-modifier-case-sensitive = Respectar la cassa
 search-modifier-whole-word = Mot entièr
 
-## Filter box, used in several panels.
-
-
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
 tree-node-collapse-button-title = Plegar
 tree-node-expand-button-title = Desplegar
-
-## Search bar used to find text in the source editor, e.g. in the Debugger or
-## in the response of a request in the Network Monitor.
-
-
-## Split view
-

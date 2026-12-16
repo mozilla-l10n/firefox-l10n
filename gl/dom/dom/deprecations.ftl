@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = O uso de captureEvents() está desfasado. Para anovar o seu código, use o método addEventListener() de DOM 2. Para obter máis axuda { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = O uso de releaseEvents() está desfasado. Para anovar o seu código, use use o método removeEventListener() de DOM 2. Para obter máis axuda { $url }
 dom-deprecated-sync-xml-http-request = Un XMLHttpRequest sincrónico no fío principal está en desuso debido aos seus efectos negativos na experiencia do usuario final. Para obter máis axuda { $url }
 dom-deprecated-draw-window = O uso do método drawWindow de CanvasRenderingContext2D é obsoleto. Empregue a API de extensións tabs.captureTab no seu lugar { $url }
@@ -27,12 +21,6 @@ dom-deprecated-mathml-math-space-value = O valor de lonxitude de MathML «{ $val
 # Variables:
 #   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
 dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” nos elementos MathML está obsoleto e eliminarase no futuro.
-
-## Messages reported when the browser alters its behavior for compatibility
-## with web applications that detect it incorrectly. Don't translate the names
-## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
-## “Synology File Station”.
-
 
 ## Testing-only messages. There's no need to translate them.
 

@@ -121,7 +121,7 @@ webext-site-perms-header-with-gated-perms-midi-sysex = Azegrir-a yettmuddu anekc
 webext-site-perms-header-with-perms = Rnu { $extension }? Asiɣzef-a tettmuddu tizemmar-a i { $hostname }:
 webext-site-perms-header-unsigned-with-perms = Rnu { $extension }? Asiɣzef-a ur yettwasenqed ara. Yir iseɣzaf zemren ad akren talɣut-ik·im tusligt neɣ ad d-glun s wayen n dir i uselkim-ik·im. Rnu-t kan ma yella tettekleḍ ɣef uɣbalu-ines. Asiɣzef-a ad yettmuddu tizemmar-a i { $hostname }:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Kcem ibenkan MIDI
 webext-site-perms-midi-sysex = Kcem ɣer yibenkan MIDI s tallelt SysEx

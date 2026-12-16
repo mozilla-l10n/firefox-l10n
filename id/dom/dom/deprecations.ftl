@@ -5,20 +5,13 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Penggunaan captureEvents() sudah usang. Untuk memperbaiki kode program Anda, gunakan metode DOM 2 addEventListener(). Untuk bantuan kunjungi { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Penggunaan releaseEvents() sudah usangi. Untuk memperbaiki kode program Anda, gunakan metode DOM 2 removeEventListener(). Untuk bantuan kunjungi { $url }
 dom-deprecated-sync-xml-http-request = XMLHttpRequest sinkron pada utas utama sudah usang karena efeknya yang merugikan pada pengalaman pengguna akhir. Untuk bantuan lebih lanjut { $url }
 dom-deprecated-draw-window = Penggunaan metode drawWindow dari CanvasRenderingContext2D sudah usang. Gunakan API ekstensi tab.captureTab sebagai gantinya { $url }
 dom-deprecated-element-set-capture = Element.setCapture() sudah usang. Gunakan Element.setPointerCapture() saja. Untuk bantuan lebih lanjut, { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() sudah usang. Gunakan Element.releasePointerCapture() saja. Untuk bantuan lebih lanjut, { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() sudah usang. Gunakan Element.releasePointerCapture() saja. Untuk bantuan lebih lanjut, { $url }
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
@@ -38,12 +31,6 @@ dom-deprecated-mathml-math-space-value = Nilai panjang MathML “{ $value }” s
 # Variables:
 #   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
 dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” pada elemen MathML sudah usang dan akan dihapus di masa mendatang.
-
-## Messages reported when the browser alters its behavior for compatibility
-## with web applications that detect it incorrectly. Don't translate the names
-## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
-## “Synology File Station”.
-
 
 ## Testing-only messages. There's no need to translate them.
 

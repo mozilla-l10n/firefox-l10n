@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = El uso de captureEvents() está desaprobado. Para actualizar su código, use el método addEventListener() de DOM2. Para más información visite  { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = El uso de releaseEvents() está desaprobado. Para actualizar su código, use el método removeEventListener() de DOM2. Para más información visite  { $url }
 dom-deprecated-sync-xml-http-request = Un XMLHttpRequest síncrono en el hilo principal está desaprobado por sus efectos negativos en la experiencia del usuario final. Para más ayuda vea { $url }
 dom-deprecated-draw-window = El uso del método drawWindow desde CanvasRenderingContext2D es obsoleto. En su lugar usar el API para extensiones tabs.captureTab { $url }
@@ -23,7 +17,6 @@ dom-deprecated-moz-orientation = mozOrientation está obsoleto. Use orientation.
 dom-deprecated-moz-orientation-change = onmozorientationchange está obsoleto. Use orientation.onchange en su lugar.
 dom-deprecated-moz-lock-orientation = mozLockOrientation() está obsoleto. Use orientation.lock() en su lugar.
 dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() está obsoleto. Use orientation.unlock() en su lugar.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

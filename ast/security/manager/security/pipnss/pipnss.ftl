@@ -11,9 +11,3 @@ pipnss-primary-password-prompt = Introduz la contraseña primaria, por favor.
 ## Device Manager.
 
 pipnss-manufacturer-id = Mozilla.org
-
-## Certificates
-
-
-## Certificate import alerts
-

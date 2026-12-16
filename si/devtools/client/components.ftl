@@ -29,18 +29,11 @@ notification-box-close-button-tooltip = මෙම පණිවිඩය වස�
 # Label of the button opening Bugzilla to report the crash.
 app-error-boundary-file-bug-button = දෝෂ වාර්තාව සපයන්න
 
-## Tooltips of the buttons used to toggle search options, displayed in the
-## search input of the Debugger and the Network Monitor.
-
-
 ## Filter box, used in several panels.
 
 # Tooltip of the button used to clear the filter box. It’s only displayed when
 # the input is not empty.
 search-box-clear-button-title = පෙරහන් ආදානය මකන්න
-
-## Tooltips of the button used to expand or collapse a node in a tree.
-
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
@@ -57,6 +50,3 @@ source-search-placeholder = ගොනුවේ සොයන්න…
 # Keyboard shortcut used to search within the file currently open in the
 # editor. Modifier names (CmdOrCtrl) must not be translated.
 source-search-key = CmdOrCtrl+F
-
-## Split view
-

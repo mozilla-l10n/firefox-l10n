@@ -144,7 +144,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = Hozzáadja a(z) { $extension } kiegészítőt? Ez a kiegészítő a következő lehetőségeket biztosítja a(z) { $hostname } számára:
 webext-site-perms-header-unsigned-with-perms = Hozzáadja a(z) { $extension } kiegészítőt? A kiegészítő nem ellenőrzött. A kártékony kiegészítők ellophatják a személyes adatait, vagy veszélyeztethetik a számítógépét. Csak akkor adja hozzá ezt a kiegészítőt, ha megbízik a forrásban. A kiegészítő a következő lehetőségeket biztosítja a(z) { $hostname } számára:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = MIDI eszközök elérése
 webext-site-perms-midi-sysex = MIDI eszközök elérése SysEx támogatással

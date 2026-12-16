@@ -590,9 +590,6 @@ data-collection-health-report-telemetry-disabled =
     .message = អ្នកលែងអនុញ្ញាតឱ្យ { -vendor-short-name } ចាប់យកទិន្នន័យបច្ចេកទេស និងអន្តរកម្មទៀតហើយ។ ទិន្នន័យពីមុនទាំងអស់នឹងត្រូវបានលុបចោលក្នុងរយៈពេល 30 ថ្ងៃ។
 
 ## Privacy Section - Security
-##
-## It is important that wording follows the guidelines outlined on this page:
-## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 security-header = សុវត្ថិភាព
 security-enable-safe-browsing =

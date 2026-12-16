@@ -144,7 +144,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = Adder { $extension }? Iste extension forni a { $hostname } le capacitates sequente:
 webext-site-perms-header-unsigned-with-perms = Adder { $extension }? Iste extension non es verificate. Extensiones maligne pote robar tu informationes private o compromitter tu computator. Solo adde lo si tu te fide del fonte. Iste extension forni a { $hostname } le capacitates sequente:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Acceder al apparatos MIDI
 webext-site-perms-midi-sysex = Acceder al apparatos MIDI que supporta SysEx

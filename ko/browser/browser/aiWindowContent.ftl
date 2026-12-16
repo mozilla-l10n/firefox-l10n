@@ -169,8 +169,6 @@ action-log-completed-steps = { $count } 단계 완료됨
 # Variables
 #   $model (String) - name of the model that answered
 action-log-picked-model = 작업을 위해 선택된 모델: { $model }
-# Header of the assistant action log while the assistant picks the model for the response.
-action-log-deciding-model = 최적의 모델 결정 중
 
 ## Assistant Loader
 

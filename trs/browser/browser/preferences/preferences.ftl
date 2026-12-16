@@ -641,9 +641,6 @@ data-collection-studies-link =
     .label = Ni'io' nej sa digi'ñun { -brand-short-name }
 
 ## Privacy Section - Security
-##
-## It is important that wording follows the guidelines outlined on this page:
-## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 security-header = Sa arrán riña yi'ìi
 security-enable-safe-browsing =

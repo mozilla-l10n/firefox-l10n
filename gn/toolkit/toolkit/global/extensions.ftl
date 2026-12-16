@@ -137,7 +137,7 @@ webext-site-perms-description-gated-perms-midi =
 webext-site-perms-header-with-perms = ¿Embojuaju { $extension }? Ko jepysokue ome’ẽ ko’ã pokatu { $hostname }-pe:
 webext-site-perms-header-unsigned-with-perms = ¿Embojuaju { $extension }? Ko jepysokue ndojehechajeýi. Umi jepysokue imarãva omondakuaa ne marandu ñemigua térã omoapañuái ne mohendaha. Emohenda moĩmbaha ejeroviáramo hese. Ko jepysokue ome’ẽta ko’ã apokuaareko { $hostname }-pe:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Eike MIDI mba’e’okápe
 webext-site-perms-midi-sysex = Eike MIDI mba’e’okápe SysEx pytyvõha ndive

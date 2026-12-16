@@ -12,31 +12,3 @@
 
 # Displayed instead of the filename when the source of a frame is unknown.
 frame-unknown-source = (ye' ootzimal)
-
-## Tooltips displayed when hovering a link to a source location.
-## Variables:
-##   $url (String): The URL of the source, possibly followed by the line and column.
-
-
-## Notification box, displayed at the top of some panels.
-
-
-## Displayed in place of a DevTools panel when it crashes.
-
-
-## Tooltips of the buttons used to toggle search options, displayed in the
-## search input of the Debugger and the Network Monitor.
-
-
-## Filter box, used in several panels.
-
-
-## Tooltips of the button used to expand or collapse a node in a tree.
-
-
-## Search bar used to find text in the source editor, e.g. in the Debugger or
-## in the response of a request in the Network Monitor.
-
-
-## Split view
-

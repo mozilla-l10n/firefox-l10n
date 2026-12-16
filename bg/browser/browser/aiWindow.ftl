@@ -68,8 +68,7 @@ aiwindow-history-menu-settings = настройки на { -smart-window-brand-n
 smartwindow-switch-to-smart-window = Превключете към { -smart-window-brand-name }
 
 ## Smart Form Fill
-## Generates values for form fields from one or more sources, which are tabs
-## selected by the user.
+## Generates values for form fields from tabs and saved addresses.
 
 # Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill

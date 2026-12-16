@@ -25,16 +25,10 @@ frame-view-source-in-style-editor = Mostra el codi font en l'Editor d'estils →
 # Tooltip of the button used to close a notification.
 notification-box-close-button-tooltip = Tanca aquest missatge
 
-## Displayed in place of a DevTools panel when it crashes.
-
-
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
 search-modifier-case-sensitive = Distingeix entre majúscules i minúscules
-
-## Filter box, used in several panels.
-
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 

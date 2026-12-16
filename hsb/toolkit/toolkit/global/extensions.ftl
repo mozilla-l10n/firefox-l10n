@@ -146,7 +146,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = { $extension } přidać? Tute rozšěrjenje { $hostname } slědowace kmanosće garantuje:
 webext-site-perms-header-unsigned-with-perms = { $extension } přidać? Tute rozšěrjenje je njepřepruwowane. Złóstne rozšěrjenja móža waše priwatne daty kradnyć abo wašemu ličakej škodźić. Přidajće jo jenož, hdyž žórłu dowěrjeće. Tute rozšěrjenje { $hostname } slědowace kmanosće garantuje:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Přistup k MIDI-gratam
 webext-site-perms-midi-sysex = Přistup k MIDI-gratam z podpěru za SysEx

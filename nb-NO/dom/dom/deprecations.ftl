@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Bruk av captureEvents() er frarådet. For å oppgradere koden, bruk DOM 2 addEventListener()-metoden. Se også { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Bruk av releaseEvents() er frarådet. For å oppgradere koden, bruk DOM 2 removeEventListener()-metoden. Se også { $url }
 dom-deprecated-sync-xml-http-request = Synkron XMLHttpRequest på hovedtråden er frarådet fordi det kan ha negativ virkning på brukerens opplevelse. Les mer på { $url }
 dom-deprecated-draw-window = Bruk av drawWindow-metoden fra CanvasRenderingContext2D er foreldet. Bruk tabs.captureTab-utvidelses-API-en i stedet { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = Element.releaseCapture() er foreldet. B
 dom-deprecated-document-release-capture = Document.releaseCapture() er foreldet. Bruk Element.releasePointerCapture() i stedet. For mer hjelp, se { $url }
 dom-deprecated-svg-use-inline-event-handler = Inline event handlers on elements cloned by an SVG <use> element are not interoperable. See { $url }
 dom-deprecated-xslt = XSLT will be removed from this web browser soon. See { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() is deprecated. Use IDBObjectStore.getAll() instead.
 dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() is deprecated. Use IDBIndex.getAll() instead.
 dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() is deprecated. Use IDBIndex.getAllKeys() instead.
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() is deprecated. Us
 dom-deprecated-gamepad-hand = Gamepad.hand is non-standard and deprecated.
 dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators is non-standard and deprecated.
 dom-deprecated-gamepad-pose = Gamepad.pose is non-standard and deprecated.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

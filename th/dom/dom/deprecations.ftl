@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = เลิกใช้ captureEvents() แล้ว เพื่ออัปเกรดโค้ดของคุณ ให้ใช้วิธีการ addEventListener() ของ DOM 2 สำหรับความช่วยเหลือเพิ่มเติม { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = เลิกใช้ releaseEvents() แล้ว เพื่ออัปเกรดโค้ดของคุณ ให้ใช้วิธีการ removeEventListener() ของ DOM 2 สำหรับความช่วยเหลือเพิ่มเติม { $url }
 dom-deprecated-sync-xml-http-request = Synchronous XMLHttpRequest บนเธรดหลักถูกเลิกใช้แล้วเนื่องจากก่อผลกระทบที่ค่อนข้างร้ายแรงต่อประสบการณ์ผู้ใช้ปลายทาง สำหรับข้อมูลเพิ่มเติมให้ดู { $url }
 dom-deprecated-draw-window = การใช้วิธี drawWindow จากCanvasRenderingContext2D เลิกใช้แล้ว ใช้ tabs.captureTab ของ API ของส่วนขยายแทน { $url }
@@ -23,7 +17,6 @@ dom-deprecated-moz-orientation = mozOrientation เลิกใช้แล้�
 dom-deprecated-moz-orientation-change = onmozorientationchange เลิกใช้แล้ว ให้ใช้ orientation.onchange แทน
 dom-deprecated-moz-lock-orientation = mozLockOrientation() เลิกใช้แล้ว ให้ใช้ orientation.lock() แทน
 dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() เลิกใช้แล้ว ให้ใช้ orientation.unlock() แทน
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

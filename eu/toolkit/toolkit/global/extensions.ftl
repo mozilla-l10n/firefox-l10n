@@ -144,7 +144,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = { $extension } gehitu? Hedapen honek ondorengo gaitasunak ematen dizkio { $hostname }(r)i:
 webext-site-perms-header-unsigned-with-perms = { $extension } gehitu? Hedapen hau egiaztatu gabe dago. Asmo txarreko hedapenek zure informazio pertsonala lapurtu edo zure ordenagailua arriskuan jar dezakete. Instalatu soilik iturburu fidagarrikoa bada. Hedapen honek ondorengo baimenak ematen dizkio { $hostname }(r)i:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = MIDI gailuak atzitzea
 webext-site-perms-midi-sysex = SysEx euskarria duten MIDI gailuak atzitzea

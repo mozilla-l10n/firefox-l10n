@@ -337,9 +337,6 @@ permissions-notification2 =
     .label = Bangandiyaney
 
 ## Privacy Section - Security
-##
-## It is important that wording follows the guidelines outlined on this page:
-## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 security-header = Saajaw
 security-enable-safe-browsing =

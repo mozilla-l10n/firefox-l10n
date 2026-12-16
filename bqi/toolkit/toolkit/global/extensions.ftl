@@ -58,7 +58,7 @@ webext-perms-description-data-none = برنومه نویس اگو ای وردن�
 #   $extension (String): replaced with the localized name of the extension.
 webext-perms-optional-text-with-data-collection = { $extension } درخاست سامووا بیشتری ن داره
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = دسرسی و دسگا یل MIDI
 webext-site-perms-midi-sysex = دسرسی و دسگا یل MIDI وا لادراری ز SysEx

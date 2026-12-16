@@ -74,9 +74,6 @@ translations-panel-choose-language =
     .label = ເລືອກພາສາ
 translations-panel-restore-button =
     .label = ສະແດງຕົ້ນສະບັບ
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = ການແປ
 translations-manage-settings-button =
     .label = ການຕັ້ງຄ່າ…

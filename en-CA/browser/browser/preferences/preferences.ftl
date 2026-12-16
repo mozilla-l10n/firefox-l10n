@@ -1994,8 +1994,8 @@ notifications-site-select =
 # Variables:
 #   $site (string) - Host of the website to remove, e.g. "example.com".
 notifications-site-remove-button =
-    .title = Remove
     .aria-label = Remove { $site }
+    .title = Remove
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2041,6 +2041,7 @@ notifications-option-allow =
 ## match the option chosen in the dropdown.
 ## Variables:
 ##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 notifications-announce-always = { $site } set to Always
 notifications-announce-allow = { $site } set to Allow
 notifications-announce-when-open = { $site } set to When { -brand-short-name } is open
@@ -2110,9 +2111,6 @@ data-collection-usage-ping =
     .accesskey = u
 
 ## Privacy Section - Security
-##
-## It is important that wording follows the guidelines outlined on this page:
-## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 security-header = Security
 browsing-protection-group2 =

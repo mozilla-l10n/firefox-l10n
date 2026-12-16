@@ -5,29 +5,11 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Методът captureEvents() е изведен от употреба. За да обновите кода си използвайте метода addEventListener() от DOM 2. За помощ { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Методът releaseEvents() е изведен от употреба. За да обновите кода си използвайте метода removeEventListener() от DOM 2. За повече помощ { $url }
 dom-deprecated-gamepad-hand = Gamepad.hand е нестандартен и изведен от употреба.
 dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators е нестандартен и изведен от употреба.
 dom-deprecated-gamepad-pose = Gamepad.pose е нестандартен и изведен от употреба.
-
-## Deprecated MathML features. Don't translate “MathML”.
-
-
-## Messages reported when the browser alters its behavior for compatibility
-## with web applications that detect it incorrectly. Don't translate the names
-## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
-## “Synology File Station”.
-
-
-## Testing-only messages. There's no need to translate them.
-
 
 ## Deprecated web APIs.
 

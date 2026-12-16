@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Η χρήση του captureEvents() είναι παρωχημένη. Για να αναβαθμίσετε τον κώδικά σας, χρησιμοποιήστε τη μέθοδο DOM 2 addEventListener(). Για περισσότερη βοήθεια: { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Η χρήση του releaseEvents() είναι παρωχημένη. Για να αναβαθμίσετε τον κώδικά σας, χρησιμοποιήστε τη μέθοδο DOM 2 removeEventListener(). Για περισσότερη βοήθεια: { $url }
 dom-deprecated-sync-xml-http-request = Το σύγχρονο XMLHttpRequest στο κύριο νήμα είναι παρωχημένο εξαιτίας των καταστροφικών του επιπτώσεων στην εμπειρία του τελικού χρήστη. Για περισσότερη βοήθεια: { $url }
 dom-deprecated-draw-window = Η χρήση της μεθόδου drawWindow από το CanvasRenderingContext2D είναι παρωχημένη. Χρησιμοποιήστε το API επεκτάσεων tabs.captureTab { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = Το Element.releaseCapture() είνα�
 dom-deprecated-document-release-capture = Το Document.releaseCapture() είναι παρωχημένο. Χρησιμοποιήστε το Element.releasePointerCapture(). Για περισσότερη βοήθεια, δείτε εδώ: { $url }
 dom-deprecated-svg-use-inline-event-handler = Οι ενσωματωμένοι χειριστές συμβάντων σε στοιχεία που έχουν κλωνοποιηθεί από ένα στοιχείο SVG <use> δεν είναι διαλειτουργικοί. Ανατρέξτε στο { $url }
 dom-deprecated-xslt = Το XSLT θα αφαιρεθεί σύντομα από αυτό το πρόγραμμα περιήγησης. Δείτε το { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = Το IDBObjectStore.mozGetAll() είναι παρωχημένο. Χρησιμοποιήστε το IDBObjectStore.getAll().
 dom-deprecated-idb-index-moz-get-all = Το IDBIndex.mozGetAll() είναι παρωχημένο. Χρησιμοποιήστε το IDBIndex.getAll().
 dom-deprecated-idb-index-moz-get-all-keys = Το IDBIndex.mozGetAllKeys() είναι παρωχημένο. Χρησιμοποιήστε το IDBIndex.getAllKeys().
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = Το mozUnlockOrientation() είναι �
 dom-deprecated-gamepad-hand = Το Gamepad.hand δεν είναι τυπικό και είναι παρωχημένο.
 dom-deprecated-gamepad-haptic-actuators = Το Gamepad.hapticActuators δεν είναι τυπικό και είναι παρωχημένο.
 dom-deprecated-gamepad-pose = Το Gamepad.pose δεν είναι τυπικό και είναι παρωχημένο.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

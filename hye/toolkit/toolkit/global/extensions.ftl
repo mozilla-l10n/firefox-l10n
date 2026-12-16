@@ -57,7 +57,7 @@ webext-save-as-pdf-dialog-title = Պահպանել որպէս
 webext-site-perms-header-with-perms = Աւելացնե՞լ { $extension }-ը։ Այս յաւելումը տալիս է { $hostname }-ին հետեւեալ հնարաւորութիւնները.
 webext-site-perms-header-unsigned-with-perms = Աւելացնե՞լ { $extension }-ը։ Յաւելումը հաստատուած չէ։ Խնդրահարոյց յաւելումները կարող են գողանալ ձեր տուեալները։ Աւելացնել միայն աղբեւրին վստահելու դէպքում։ Այս յաւելումը { $hostname }-ին տալիս է հետեւեալ հնարաւորութիւնները.
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Ստանալ հասանելիութիւն MIDI սարքերին
 webext-site-perms-midi-sysex = Ստանալ հասանելիութիւն MIDI սարքերին SysEx֊ի աջակցութեամբ

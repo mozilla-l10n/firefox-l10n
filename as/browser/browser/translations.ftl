@@ -99,9 +99,6 @@ translations-panel-choose-language =
     .label = এটা ভাষা বাছি লওক
 translations-panel-restore-button =
     .label = মূলটো দেখুৱাওক
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = অনুবাদবোৰ
 translations-manage-settings-button =
     .label = ছেটিংছ…

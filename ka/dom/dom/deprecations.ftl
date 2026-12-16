@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = ბრძანება captureEvents() მოძველებულია. თქვენი კოდის გასაახლებლად გამოიყენეთ მეთოდი DOM 2 addEventListener(). ვრცლად იხილეთ: { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = ბრძანება releaseEvents() მოძველებულია. თქვენი კოდის გასაახლებლად გამოიყენეთ მეთოდი DOM 2 removeEventListener(). ვრცლად იხილეთ: { $url }
 dom-deprecated-sync-xml-http-request = სინქრონული XMLHttpRequest მთავარ ნაკადზე მოძველებულია მომხმარებლისთვის არასასურველი ზემოქმედების გამო. ვრცლად იხილეთ { $url }
 dom-deprecated-draw-window = drawWindow მეთოდი CanvasRenderingContext2D-ისთვის მოძველებულია. სანაცვლოდ გამოიყენება tabs.captureTab extensions API { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = Element.releaseCapture() მოძვ�
 dom-deprecated-document-release-capture = Document.releaseCapture() მოძველებულია. გამოიყენეთ Element.releasePointerCapture() სანაცვლოდ. ვრცლად იხილეთ { $url }
 dom-deprecated-svg-use-inline-event-handler = ხდომილების ხაზშიდა დამმუშავებლები ელემენტებზე, რომელთაც აორკეცებს SVG მონიშვნით <use>, არაა საყოველთაოდ თავსებადი. იხილეთ { $url }
 dom-deprecated-xslt = XSLT მალე მოცილდება ამ ბრაუზერიდან. იხილეთ { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() მოძველებულია. გამოიყენეთ IDBObjectStore.getAll() სანაცვლოდ.
 dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() მოძველებულია. გამოიყენეთ IDBIndex.getAll() სანაცვლოდ.
 dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() მოძველებულია. გამოიყენეთ IDBIndex.getAllKeys() სანაცვლოდ.
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() მოძვე�
 dom-deprecated-gamepad-hand = Gamepad.hand უჩვეულო სახისაა და მოძველებულია.
 dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators უჩვეულო სახისაა და მოძველებულია.
 dom-deprecated-gamepad-pose = Gamepad.pose უჩვეულო სახისაა და მოძველებულია.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

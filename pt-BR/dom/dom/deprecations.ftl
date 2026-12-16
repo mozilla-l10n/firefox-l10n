@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = O uso de captureEvents() está obsoleto. Para atualizar seu código, use o método addEventListener() do DOM 2. Mais informações em { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = O uso de releaseEvents() está obsoleto. Para atualizar seu código, use o método removeEventListener() do DOM 2. Mais informações em { $url }
 dom-deprecated-sync-xml-http-request = XMLHttpRequest síncrono no thread principal está obsoleto devido a seus efeitos prejudiciais para a experiência do usuário final. Consulte mais informações em { $url }
 dom-deprecated-draw-window = O uso do método drawWindow de CanvasRenderingContext2D está obsoleto. Ao invés disso, use tabs.captureTab da API de extensões { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = Element.releaseCapture() está obsoleto
 dom-deprecated-document-release-capture = Document.releaseCapture() está obsoleto. Em vez disso, use Element.releasePointerCapture(). Mais ajuda em { $url }
 dom-deprecated-svg-use-inline-event-handler = Manipuladores de eventos inline em elementos clonados por um elemento <use> de SVG não são interoperáveis. Consulte { $url }
 dom-deprecated-xslt = XSLT será removido deste navegador em breve. Consulte { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() está obsoleto. Em vez disso, use IDBObjectStore.getAll().
 dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() está obsoleto. Em vez disso, use IDBIndex.getAll().
 dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() está obsoleto. Em vez disso, use IDBIndex.getAllKeys().
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() está obsoleto. E
 dom-deprecated-gamepad-hand = Gamepad.hand não é padrão e está obsoleto.
 dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators não é padrão e está obsoleto.
 dom-deprecated-gamepad-pose = Gamepad.pose não é padrão e está obsoleto.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

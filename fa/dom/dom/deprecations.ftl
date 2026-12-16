@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = استفاده از captureEvents() منسوخ شده است. برای ارتقای کد خود از متد DOM 2 به نام addEventListener() استفاده کنید. راهنمایی بیشتر: { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = استفاده از releaseEvents() منسوخ شده است. برای ارتقای کد خود از متد DOM 2 به نام removeEventListener() استفاده کنید. راهنمایی بیشتر: { $url }
 dom-deprecated-sync-xml-http-request = استفاده از XMLHttpRequest به‌صورت همگام (Synchronous) روی رشتهٔ اصلی (Main Thread) به دلیل تأثیرات منفی روی تجربهٔ کاربری نهایی منسوخ شده است. راهنمایی بیشتر: { $url }
 dom-deprecated-draw-window = استفاده از متد drawWindow متعلق به CanvasRenderingContext2D منسوخ شده است. به‌جای آن از رابط برنامه‌نویسی افزونه‌ها tabs.captureTab استفاده کنید { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = متد Element.releaseCapture() منس�
 dom-deprecated-document-release-capture = متد Document.releaseCapture() منسوخ شده است. به‌جای آن از Element.releasePointerCapture() استفاده کنید. راهنمایی بیشتر: { $url }
 dom-deprecated-svg-use-inline-event-handler = کنترل‌گرهای رویداد درون‌خطی روی عناصری که با عنصر SVG <use> همانندسازی شده‌اند هم‌کنش‏‌پذیر نیستند. به { $url } مراجعه کنید
 dom-deprecated-xslt = فناوری XSLT به‌زودی از این مرورگر وب حذف خواهد شد. نشانی: { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = متد IDBObjectStore.mozGetAll() منسوخ شده است. به‌جای آن از IDBObjectStore.getAll() استفاده کنید.
 dom-deprecated-idb-index-moz-get-all = متد IDBIndex.mozGetAll() منسوخ شده است. به‌جای آن از IDBIndex.getAll() استفاده کنید.
 dom-deprecated-idb-index-moz-get-all-keys = متد IDBIndex.mozGetAllKeys() منسوخ شده است. به‌جای آن از IDBIndex.getAllKeys() استفاده کنید.
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = متد mozUnlockOrientation() منسوخ
 dom-deprecated-gamepad-hand = Gamepad.hand غیراستاندارد و منسوخ است.
 dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators غیراستاندارد و منسوخ است.
 dom-deprecated-gamepad-pose = Gamepad.pose غیراستاندارد و منسوخ است.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

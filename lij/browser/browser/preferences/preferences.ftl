@@ -572,9 +572,6 @@ data-collection-studies-link =
     .label = Amia i studde de { -brand-short-name }
 
 ## Privacy Section - Security
-##
-## It is important that wording follows the guidelines outlined on this page:
-## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 security-header = Seguessa
 security-enable-safe-browsing =

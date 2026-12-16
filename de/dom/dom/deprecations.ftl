@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = captureEvents() sollte nicht mehr verwendet werden. Um Ihren Code zu aktualisieren, verwenden Sie die addEventListener()-Methode aus DOM 2. Weitere Hilfe auf { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() sollte nicht mehr verwendet werden. Um Ihren Code zu aktualisieren, verwenden Sie die removeEventListener()-Methode aus DOM 2. Weitere Hilfe auf { $url }
 dom-deprecated-sync-xml-http-request = Synchrone XMLHttpRequests am Haupt-Thread sollte nicht mehr verwendet werden, weil es nachteilige Effekte für das Erlebnis der Endbenutzer hat. Für weitere Hilfe siehe { $url }
 dom-deprecated-draw-window = Die drawWindow-Methode von CanvasRenderingContext2D ist veraltet. Verwenden Sie stattdessen die Erweiterungs-API tabs.captureTab { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = Element.releaseCapture() sollte nicht m
 dom-deprecated-document-release-capture = Document.releaseCapture() sollte nicht mehr verwendet werden. Verwenden Sie Element.releasePointerCapture() stattdessen. Weitere Informationen unter { $url }
 dom-deprecated-svg-use-inline-event-handler = Inline-Event-Handler für Elemente, die durch ein SVG-<use>-Element geklont wurden, sind nicht browserübergreifend kompatibel. Siehe { $url }
 dom-deprecated-xslt = XSLT wird bald aus diesem Webbrowser entfernt. Siehe { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() sollte nicht mehr verwendet werden. Verwenden Sie stattdessen IDBObjectStore.getAll().
 dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() sollte nicht mehr verwendet werden. Verwenden Sie stattdessen IDBIndex.getAll().
 dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() sollte nicht mehr verwendet werden. Verwenden Sie stattdessen IDBIndex.getAllKeys().
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() ist veraltet. Ver
 dom-deprecated-gamepad-hand = Gamepad.hand ist nicht standardisiert und veraltet.
 dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators ist nicht standardisiert und veraltet.
 dom-deprecated-gamepad-pose = Gamepad.pose ist nicht standardisiert und veraltet.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

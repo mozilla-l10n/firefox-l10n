@@ -145,7 +145,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = Дадаць { $extension }? Гэта пашырэнне дае { $hostname } наступныя магчымасці:
 webext-site-perms-header-unsigned-with-perms = Дадаць { $extension }? Гэта пашырэнне неправерана. Зламысныя пашырэнні могуць выкрадаць вашу асабістую інфармацыю або кампраметаваць ваш камп'ютар. Дадавайце толькі калі давяраеце яго паходжанню. Гэта пашырэнне дае { $hostname } наступныя магчымасці:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Доступ да прылад MIDI
 webext-site-perms-midi-sysex = Доступ да прылад MIDI з падтрымкаю SysEx

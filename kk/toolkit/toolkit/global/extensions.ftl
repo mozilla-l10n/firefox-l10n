@@ -144,7 +144,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = { $extension } қосу керек пе? Бұл кеңейту { $hostname } үшін келесі мүмкіндіктерді береді:
 webext-site-perms-header-unsigned-with-perms = { $extension } қосу керек пе? Бұл кеңейту расталмаған. Зиянкес кеңейтулер сіздің жеке деректеріңізді ұрлай алады. Бұны тек шыққан көзіне сенсеңіз, орнатуға болады. Бұл кеңейту { $hostname } үшін келесі мүмкіндіктерді береді:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = MIDI құрылғыларына қатынау
 webext-site-perms-midi-sysex = SysEx қолдауы бар MIDI құрылғыларына қатынау

@@ -5,26 +5,8 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = captureEvents()ஐ பயன்படுத்துவது வழக்கொழிந்தது. உங்களு்டைய குறிகளை புதுப்பிக்க DOM 2 addEventListener() முறையை பயன்படுத்தவும். மேலும் உதவிக்கு { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents()ஐ பயன்படுத்துவது வழக்கொழிந்தது. உங்களு்டைய குறிகளை புதுப்பிக்க DOM 2 removeEventListener()முறையை பயன்படுத்தவும். மேலும் உதவிக்கு { $url }
-
-## Deprecated MathML features. Don't translate “MathML”.
-
-
-## Messages reported when the browser alters its behavior for compatibility
-## with web applications that detect it incorrectly. Don't translate the names
-## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
-## “Synology File Station”.
-
-
-## Testing-only messages. There's no need to translate them.
-
 
 ## Deprecated web APIs.
 
@@ -34,6 +16,3 @@ dom-deprecated-node-iterator-detach = ஒரு NodeIterator இல் detach() 
 dom-deprecated-lenient-this = [LenientThis] ஐக் கொண்டுள்ள பண்பின் get அல்லது set ஐப் புறக்கணிக்கிறது, ஏனெனில் "this" பொருள் சரியானதல்ல.
 dom-deprecated-window-controllers = window.controllers/Controllers வழக்கொழிந்துவிட்டது. UA கண்டறிதலுக்கு இதைப் பயன்படுத்த வேண்டாம்.
 dom-deprecated-import-xul-into-content = XUL நோடுகளை இறக்குமதி செய்வது வழக்கற்றுப் போனது. விரைவுல் இந்தச் செயல் நீக்கப்படும்.
-
-## Deprecated device sensors.
-

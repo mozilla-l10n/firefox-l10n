@@ -3,9 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Encoding warnings and errors
-
-
 ## Tokenizer errors
 ## The bulk of the messages below are derived from
 ## https://hg.mozilla.org/projects/htmlparser/file/1f633cef7de7/src/nu/validator/htmlparser/impl/ErrorReportingTokenizer.java
@@ -41,11 +38,3 @@ html-parser-error-processing-instruction = Saw “<?”. Probable cause: Attempt
 html-parser-error-unescaped-ampersand-interpreted-as-character-reference = The string following “&” was interpreted as a character reference. (“&” probably should have been escaped as “&amp;”.)
 html-parser-error-quote-before-attribute-name = " elabiddwa nga elinya lya attribute yesubirwa. Kwekyinza okuva: Tewali “=” ngatona tukawo.
 html-parser-error-duplicate-attribute = ebisanyizzo ekididdwamu.
-
-## Tree builder errors
-## Element names, attribute names, keywords and markup between quotes,
-## like “head”, “SYSTEM”, or “</”, should not be translated.
-## Variables:
-##   $name (String) - The name of an element, e.g. “div”.
-##   $otherName (String) - The name of another element, e.g. “p”.
-

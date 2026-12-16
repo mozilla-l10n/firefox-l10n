@@ -353,8 +353,7 @@ aiwindow-starter-dismiss =
     .title = ปิด { $text }
 
 ## Smart Form Fill
-## Generates values for form fields from one or more sources, which are tabs
-## selected by the user.
+## Generates values for form fields from tabs and saved addresses.
 
 ai-smart-form-fill-accept-tab-select-button =
     .label = เสร็จสิ้น

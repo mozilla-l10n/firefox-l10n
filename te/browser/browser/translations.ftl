@@ -12,7 +12,9 @@ translations-panel-learn-more-link = ఇంకా తెలుసుకోండ
 translations-panel-error-load-languages-hint-button =
     .label = మళ్ళీ ప్రయత్నించు
 
-## Firefox Translations language management in about:preferences.
+## The translation panel appears from the url bar, and this view is the "restore" view
+## that lets a user restore a page to the original language, or translate into another
+## language.
 
 translations-manage-header = అనువాదాలు
 translations-manage-settings-button =

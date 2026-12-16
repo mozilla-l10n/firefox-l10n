@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = captureEvents() тәсілі ескірген. Кодты жаңарту үшін, DOM 2 addEventListener() тәсілін қолданыңыз. Көбірек білу үшін, { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() тәсілі ескірген. Кодты жаңарту үшін, DOM 2 removeEventListener() тәсілін қолданыңыз. Көбірек білу үшін, { $url }
 dom-deprecated-sync-xml-http-request = Синхронды XMLHttpRequest басты ағында қолдану ескірген, өйткені ол түпкі пайдаланушы жұмысына зиянды әсер етеді. Көбірек білу үшін { $url }
 dom-deprecated-draw-window = CanvasRenderingContext2D ішінен drawWindow әдісін пайдалану ескірген. Оның орнына tabs.captureTab кеңейтулері API-ін пайдаланыңыз { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = Element.releaseCapture() ескірге
 dom-deprecated-document-release-capture = Document.releaseCapture() ескірген. Оның орнына Element.releasePointerCapture() қолданыңыз. Көбірек білу үшін { $url } шолыңыз
 dom-deprecated-svg-use-inline-event-handler = SVG <use> элементі арқылы клондалған элементтердегі жолішілік оқиға өңдегіштері үйлесімді жұмыс істемейді. { $url } қараңыз
 dom-deprecated-xslt = XSLT жақын арада осы веб-браузерден өшіріледі. { $url } қараңыз
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() ескірген. Оның орнына IDBObjectStore.getAll() пайдаланыңыз.
 dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() ескірген. Оның орнына IDBIndex.getAll() пайдаланыңыз.
 dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() ескірген. Оның орнына IDBIndex.getAllKeys() пайдаланыңыз.
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() ескірген.
 dom-deprecated-gamepad-hand = Gamepad.hand стандартты емес және ескірген.
 dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators стандартты емес және ескірген.
 dom-deprecated-gamepad-pose = Gamepad.pose стандартты емес және ескірген.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

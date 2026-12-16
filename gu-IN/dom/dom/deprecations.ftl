@@ -5,23 +5,8 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = captureEvents() નો ઉપયોગ જૂનો થઇ ગયો છે. તમારો કોડ સુધારવા માટે, DOM 2 addEventListener() પદ્ધતિ વાપરો. વધુ મદદ માટે { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() નો ઉપયોગ જૂનો થઇ ગયો છે. તમારો કોડ સુધારવા માટે, DOM 2 removeEventListener() પદ્ધતિ વાપરો. વધુ મદદ માટે { $url }
-
-## Deprecated MathML features. Don't translate “MathML”.
-
-
-## Messages reported when the browser alters its behavior for compatibility
-## with web applications that detect it incorrectly. Don't translate the names
-## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
-## “Synology File Station”.
-
 
 ## Testing-only messages. There's no need to translate them.
 

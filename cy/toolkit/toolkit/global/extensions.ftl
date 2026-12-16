@@ -148,7 +148,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = Ychwanegu { $extension }? Mae'r estyniad hwn yn rhoi'r galluoedd canlynol i { $hostname }:
 webext-site-perms-header-unsigned-with-perms = Ychwanegu { $extension }? Nid yw'r estyniad hwn wedi'i wirio. Gall estyniadau maleisus ddwyn eich manylion preifat neu gyfaddawdu eich cyfrifiadur. Ychwanegwch ef dim ond os ydych chi'n ymddiried yn y ffynhonnell. Mae'r estyniad hwn yn rhoi'r galluoedd canlynol i { $hostname }:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Mynediad at ddyfeisiau MIDI
 webext-site-perms-midi-sysex = Mynediad at ddyfeisiau MIDI sydd â Chefnogaeth SysEx

@@ -41,16 +41,3 @@ app-error-boundary-reload-panel-info = Close and reopen the toolbox to clear thi
 search-modifier-regexp = Use Regular Expression
 search-modifier-case-sensitive = Match Case
 search-modifier-whole-word = Match Whole Word
-
-## Filter box, used in several panels.
-
-
-## Tooltips of the button used to expand or collapse a node in a tree.
-
-
-## Search bar used to find text in the source editor, e.g. in the Debugger or
-## in the response of a request in the Network Monitor.
-
-
-## Split view
-

@@ -3,9 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Password prompts
-
-
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
@@ -21,6 +18,3 @@ pipnss-fips140-slot-description = Ufichamishi FIPS 140, Huduma za Cheti na Ufung
 ## Certificates
 
 pipnss-cert-org-unknown = (Isiyojulikana)
-
-## Certificate import alerts
-

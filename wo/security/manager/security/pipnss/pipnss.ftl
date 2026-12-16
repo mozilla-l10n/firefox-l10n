@@ -3,9 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Password prompts
-
-
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
@@ -23,6 +20,3 @@ pipnss-fips140-token-description = Ndombo kaarange (FIPS)
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = ID { $caName } ci { $commonName }
 pipnss-cert-org-unknown = (Xameesuko)
-
-## Certificate import alerts
-

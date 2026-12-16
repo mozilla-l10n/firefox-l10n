@@ -5,27 +5,12 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Aseqdec n captureEvents() d aqbuṛ. I uleqqem n tengalt-ik, seqdec tarrayt DOM 2 addEventListener() . Ugar n telɣut, ddu ɣer { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Aseqdec n releaseEvents() d-aqbuṛ. I Uleqqem n tengalt-inek, seqdec tarrayt removeEventListener() n DOM 2. I wugar n telɣut, ddu ɣer { $url }
 dom-deprecated-draw-window = Aseqdec n tarrayt drawWindow seg CanvasRenderingContext2D d taqburt. Seqdec n yiseɣzan API tabs.captureTab deg ubdil n  { $url }
 dom-deprecated-element-set-capture = Element.setCapture() d aqdim. Seqdec Element.setPointerCapture() deg wadeg-is. I wugar n talɣut { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() d aqdim. Seqdec Element.releasePointerCapture() deg ubdil-is. I wugar n talɣut { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() d aqdim. Seqdec Element.releasePointerCapture() deg ubdil-is. I wugar n talɣut { $url }
-
-## Deprecated MathML features. Don't translate “MathML”.
-
-
-## Messages reported when the browser alters its behavior for compatibility
-## with web applications that detect it incorrectly. Don't translate the names
-## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
-## “Synology File Station”.
-
 
 ## Testing-only messages. There's no need to translate them.
 

@@ -248,8 +248,7 @@ aiwindow-feedback-preview-report = Дидани тафсилоти суҳбат
 aiwindow-feedback-preview-report-with-page = Дидани тафсилоти суҳбат ва саҳифа
 
 ## Smart Form Fill
-## Generates values for form fields from one or more sources, which are tabs
-## selected by the user.
+## Generates values for form fields from tabs and saved addresses.
 
 ai-smart-form-fill-close-review-button =
     .label = Пӯшидан

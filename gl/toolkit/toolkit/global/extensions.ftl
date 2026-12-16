@@ -136,7 +136,7 @@ webext-site-perms-description-gated-perms-midi =
 webext-site-perms-header-with-perms = Engadir { $extension }? Esta extensión permite a { $hostname }:
 webext-site-perms-header-unsigned-with-perms = Engadir { $extension }? Esta extensión non está verificada. As extensións maliciosas poden roubar a túa información persoal ou comprometer o teu computador. Engádea só se confías en quen cha forneceu. Esta extensión permite a { $hostname }:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Acceder a dispositivos MIDI
 webext-site-perms-midi-sysex = Acceder a dispositivos MIDI compatíbeis con SysEx

@@ -856,9 +856,6 @@ data-collection-studies-link =
     .label = Դիտել { -brand-short-name }-ի հետազոտութիւնները
 
 ## Privacy Section - Security
-##
-## It is important that wording follows the guidelines outlined on this page:
-## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 security-header = Անվտանգութիւն
 security-enable-safe-browsing =

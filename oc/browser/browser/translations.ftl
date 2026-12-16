@@ -98,9 +98,6 @@ translations-panel-choose-language =
     .label = Causir una lenga
 translations-panel-restore-button =
     .label = Veire la pagina originala
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = Traduccions
 translations-manage-settings-button =
     .label = Paramètres…

@@ -259,8 +259,7 @@ smartwindow-onboarding-save =
     .label = Gem og fortsæt
 
 ## Smart Form Fill
-## Generates values for form fields from one or more sources, which are tabs
-## selected by the user.
+## Generates values for form fields from tabs and saved addresses.
 
 ai-smart-form-fill-autocomplete-loading = Indlæser
 ai-smart-form-fill-close-review-button =

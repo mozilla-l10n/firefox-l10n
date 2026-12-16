@@ -52,10 +52,3 @@ search-box-clear-button-title = Obriši unos filtera
 
 tree-node-collapse-button-title = Sažmi
 tree-node-expand-button-title = Proširi
-
-## Search bar used to find text in the source editor, e.g. in the Debugger or
-## in the response of a request in the Network Monitor.
-
-
-## Split view
-

@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Folosirea captureEvents() este perimată. Pentru actualizarea codului, folosește metoda addEventListener() DOM 2. Pentru asistență suplimentară { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Folosirea releaseEvents() este perimată. Pentru actualizarea codului, folosește metoda removeEventListener() DOM 2. Pentru asistență suplimentară { $url }
 dom-deprecated-sync-xml-http-request = HTMLHttpReqest sincron pe firul de execuție principal este perimat din cauza efectelor negative asupra experienței utilizatorului final. Pentru mai multe detalii, intră pe { $url }
 dom-deprecated-draw-window = Folosirea metodei drawWindow din CanvasRenderingContext2D este perimată. Folosește în schimb API de extensii tabs.captureTab { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = Element.releaseCapture() este perimat. 
 dom-deprecated-document-release-capture = Document.releaseCapture() este perimat. Folosește în schimb Element.releasePointerCapture(). Pentru mai mult ajutor, intră pe { $url }
 dom-deprecated-svg-use-inline-event-handler = Gestionarii de evenimente înglobați în elemente clonate de un element SVG <use> nu sunt interoperabili. Vezi { $url }
 dom-deprecated-xslt = XSLT va fi eliminat în curând din acest browser web. Vezi { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() este perimat. Folosește în schimb IDBObjectStore.getAll().
 dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() este perimat. Folosește în schimb IDBIndex.getAll().
 dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() este perimat. Folosește în schimb IDBIndex.getAllKeys().
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() este depreciat. F
 dom-deprecated-gamepad-hand = Gamepad.hand nu este standard și este perimat.
 dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators nu este standard și este perimat.
 dom-deprecated-gamepad-pose = Gamepad.pose nu este standard și este perimat.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

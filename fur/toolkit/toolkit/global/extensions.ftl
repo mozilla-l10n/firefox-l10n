@@ -136,7 +136,7 @@ webext-site-perms-description-gated-perms-midi =
 webext-site-perms-header-with-perms = Zontâ { $extension }? Cheste estension e da a { $hostname } chestis funzionalitâts:
 webext-site-perms-header-unsigned-with-perms = Zontâ { $extension }? Cheste estension no je verificade. Lis estensions malevulis a puedin robâ lis tôs informazions privadis o comprometi il computer. Zontile dome se tu ti fidis de sorzint. Cheste estension e da a { $hostname } chestis funzionalitâts:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Acedi a dispositîfs MIDI
 webext-site-perms-midi-sysex = Acedi a dispositîfs MIDI cun supuart SysEx

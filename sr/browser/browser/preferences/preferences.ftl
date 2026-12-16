@@ -1904,9 +1904,6 @@ data-collection-usage-ping =
     .accesskey = д
 
 ## Privacy Section - Security
-##
-## It is important that wording follows the guidelines outlined on this page:
-## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 security-header = Безбедност
 browsing-protection-group2 =

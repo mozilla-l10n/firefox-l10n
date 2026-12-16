@@ -34,20 +34,3 @@ app-error-boundary-description = Polangis „{ $panel }“ užstrigo.
 app-error-boundary-file-bug-button = Pranešti apie klaidą
 # Instructions displayed below the description of the crash.
 app-error-boundary-reload-panel-info = Užverkite ir atverkite įrankinę, norėdami išvalyti šią klaidą.
-
-## Tooltips of the buttons used to toggle search options, displayed in the
-## search input of the Debugger and the Network Monitor.
-
-
-## Filter box, used in several panels.
-
-
-## Tooltips of the button used to expand or collapse a node in a tree.
-
-
-## Search bar used to find text in the source editor, e.g. in the Debugger or
-## in the response of a request in the Network Monitor.
-
-
-## Split view
-

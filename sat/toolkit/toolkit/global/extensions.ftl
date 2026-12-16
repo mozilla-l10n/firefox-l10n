@@ -77,7 +77,7 @@ webext-site-perms-description-gated-perms-midi =
 webext-site-perms-header-with-perms = { $extension } ᱥᱮᱞᱮᱫ ᱟᱢ ᱥᱮ? { $hostname } ᱛᱮ ᱱᱚᱶᱟ ᱠᱚ ᱦᱚᱠ ᱱᱚᱶᱟ ᱮᱠᱥᱴᱮᱱᱥᱚᱱ ᱮᱢᱟᱭ ᱞᱟᱹᱜᱤᱫ:
 webext-site-perms-header-unsigned-with-perms = { $extension } ᱥᱮᱞᱮᱫ ᱟᱢ ᱥᱮ? ᱱᱚᱶᱟ ᱯᱟᱥᱱᱟᱣ ᱫᱚ ᱵᱟᱝ ᱯᱩᱥᱴᱟᱹᱣ ᱠᱟᱱᱟ ᱾ ᱵᱟᱹᱲᱤᱡ ᱥᱚᱯᱷᱴᱣᱮᱨ ᱫᱚ ᱟᱢᱟᱜ ᱱᱤᱡᱚᱨ ᱠᱷᱚᱵᱚᱨ ᱥᱮ ᱟᱢᱟᱜ ᱠᱚᱢᱯᱩᱴᱚᱨ ᱨᱮᱭᱟᱜ ᱠᱷᱚᱵᱚᱨ ᱯᱟᱥᱱᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ ᱾ ᱡᱩᱫᱤ ᱱᱚᱶᱟ ᱥᱟᱭᱤᱴ ᱵᱷᱚᱨᱥᱟ ᱵᱩᱡᱷᱟᱹᱣᱜ ᱠᱟᱱ ᱠᱷᱚᱱ ᱥᱮᱞᱮᱫ ᱢᱮ ᱾ { $hostname } ᱛᱮ ᱱᱚᱶᱟ ᱠᱚ ᱦᱚᱠ ᱱᱚᱶᱟ ᱮᱠᱥᱴᱮᱱᱥᱚᱱ ᱮᱢᱟᱭ ᱞᱟᱹᱜᱤᱫ:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = MIDI ᱥᱟᱫᱷᱚᱱ ᱠᱚ ᱟᱫᱮᱨ ᱢᱮ
 webext-site-perms-midi-sysex = SysEx ᱥᱚᱦᱚᱫ ᱥᱟᱞᱟᱜ ᱛᱮ MIDI ᱥᱟᱫᱷᱚᱱ ᱟᱫᱮᱨ ᱢᱮ

@@ -15,7 +15,3 @@ site-permissions-state-blocked = Majel ve't ivatz
 
 site-permissions-option-block =
     .label = Maja
-
-## Names of permissions, used in the page info dialog and in the site identity
-## popup.
-

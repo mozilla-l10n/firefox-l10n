@@ -289,8 +289,6 @@ action-log-completed-steps =
 # Variables
 #   $model (String) - name of the model that answered
 action-log-picked-model = Model wedi'i ddewis ar gyfer tasg: { $model }
-# Header of the assistant action log while the assistant picks the model for the response.
-action-log-deciding-model = Penderfynu ar y model gorau
 
 ## Assistant Loader
 

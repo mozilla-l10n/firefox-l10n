@@ -144,7 +144,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = آیا { $extension } را اضافه کنید؟ این افزونه قابلیت‌های زیر را به { $hostname } اعطا می‌کند:
 webext-site-perms-header-unsigned-with-perms = آیا { $extension } را اضافه کنید؟ این افزونه تایید نشده است. افزونه‌های مخرب می‌توانند اطلاعات خصوصی شما را سرقت کنند یا رایانه شما را به خطر بیندازند. فقط در صورتی که به منبع اعتماد دارید آن را اضافه کنید. این افزونه قابلیت‌های زیر را به { $hostname } اعطا می‌کند:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = دسترسی به دستگاه‌های MIDI
 webext-site-perms-midi-sysex = دسترسی به دستگاه‌های MIDI با پشتیبانی از SysEx

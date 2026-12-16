@@ -172,8 +172,6 @@ action-log-completed-steps = Đã hoàn thành { $count } bước
 # Variables
 #   $model (String) - name of the model that answered
 action-log-picked-model = Đã chọn mô hình cho tác vụ: { $model }
-# Header of the assistant action log while the assistant picks the model for the response.
-action-log-deciding-model = Đang lựa chọn mô hình tốt nhất
 
 ## Assistant Loader
 

@@ -20,7 +20,3 @@ site-permissions-option-allow =
     .label = Peuijin
 site-permissions-option-block =
     .label = Tham
-
-## Names of permissions, used in the page info dialog and in the site identity
-## popup.
-

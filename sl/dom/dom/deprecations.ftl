@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Uporaba captureEvents() je zastarela. Uporabljajte metodo DOM 2 addEventListener(). Za več informacij si oglejte { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Uporaba releaseEvents() je zastarela. Uporabljajte metodo DOM 2 removeEventListener(). Za več informacij si oglejte { $url }
 dom-deprecated-sync-xml-http-request = Sinhron XMLHttpRequest na glavni niti je zastarel zaradi škodljivih vplivov na uporabniško izkušnjo. Za več informacij si oglejte { $url }
 dom-deprecated-draw-window = Uporaba metode drawWindow iz CanvasRenderingContext2D je zastarela. Namesto nje extensions API tabs.captureTab { $url }
@@ -23,7 +17,6 @@ dom-deprecated-moz-orientation = Lastnost mozOrientation je zastarela. Namesto n
 dom-deprecated-moz-orientation-change = Lastnost onmozorientationchange je zastarela. Namesto nje uporabite orientation.onchange.
 dom-deprecated-moz-lock-orientation = Lastnost mozLockOrientation() je zastarela. Namesto nje uporabite orientation.lock().
 dom-deprecated-moz-unlock-orientation = Lastnost mozUnlockOrientation() je zastarela. Namesto nje uporabite orientation.unlock().
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
@@ -40,12 +33,6 @@ dom-deprecated-mathml-math-space-value = Vrednost dolžine MathML "{ $value }" j
 # Variables:
 #   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
 dom-deprecated-mathml-math-variant = Uporaba "mathvariant='{ $value }'" v MathML je zastarela in bo v prihodnosti odstranjena.
-
-## Messages reported when the browser alters its behavior for compatibility
-## with web applications that detect it incorrectly. Don't translate the names
-## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
-## “Synology File Station”.
-
 
 ## Testing-only messages. There's no need to translate them.
 

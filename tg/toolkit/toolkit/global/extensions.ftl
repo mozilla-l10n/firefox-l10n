@@ -135,7 +135,7 @@ webext-site-perms-description-gated-perms-midi =
 webext-site-perms-header-with-perms = { $extension }-ро илова мекунед? Ин васеъшавӣ тавонмандиҳои зеринро ба { $hostname } таъмин менамояд:
 webext-site-perms-header-unsigned-with-perms = { $extension }-ро илова мекунед? Ин васеъшавӣ тасдиқнашуда аст. Васеъшавиҳои зараррасон метавонанд маълумоти шахсии шуморо дуздӣ кунанд ё компютери шуморо зери хатар гузоранд. Онро он гоҳ илова кунед, агар ба манбаъ эътимод дошта бошед. Ин васеъшавӣ тавонмандиҳои зеринро ба { $hostname } таъмин менамояд:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Дастрасӣ ба дастгоҳҳои MIDI
 webext-site-perms-midi-sysex = Дастрасӣ ба дастгоҳҳои MIDI бо дастгирии SysEx

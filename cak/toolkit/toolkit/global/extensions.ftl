@@ -48,7 +48,7 @@ webext-perms-host-description-one-site = Katok pa taq atzij richin { $domain }
 # Title of the file picker opened when an extension saves a page as PDF.
 webext-save-as-pdf-dialog-title = Tiyak Achi'el
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Tok pa MIDI taq okisaxel
 webext-site-perms-midi-sysex = Tok pa MIDI okisaxel rik'in SysEx to'ïk

@@ -41,16 +41,3 @@ app-error-boundary-reload-panel-info = ປິດ ແລະ ເປີດກ່ອ
 search-modifier-regexp = ໃຊ້ Regular Expression
 search-modifier-case-sensitive = ກໍລະນີທີ່ກົງກັນ
 search-modifier-whole-word = ກົງກັບຄໍາທັງຫມົດ
-
-## Filter box, used in several panels.
-
-
-## Tooltips of the button used to expand or collapse a node in a tree.
-
-
-## Search bar used to find text in the source editor, e.g. in the Debugger or
-## in the response of a request in the Network Monitor.
-
-
-## Split view
-

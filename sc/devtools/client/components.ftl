@@ -13,11 +13,6 @@
 # Displayed instead of the filename when the source of a frame is unknown.
 frame-unknown-source = (disconnotu)
 
-## Tooltips displayed when hovering a link to a source location.
-## Variables:
-##   $url (String): The URL of the source, possibly followed by the line and column.
-
-
 ## Notification box, displayed at the top of some panels.
 
 # Tooltip of the button used to close a notification.
@@ -67,6 +62,3 @@ source-search-placeholder = Chirca in s’archìviu…
 # Keyboard shortcut used to search within the file currently open in the
 # editor. Modifier names (CmdOrCtrl) must not be translated.
 source-search-key = CmdOrCtrl+F
-
-## Split view
-

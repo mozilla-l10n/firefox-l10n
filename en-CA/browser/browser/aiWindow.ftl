@@ -415,8 +415,8 @@ smartwindow-onboarding-save =
     .label = Save and go
 
 ## Smart Form Fill
-## Generates values for form fields from one or more sources, which are tabs
-## selected by the user.
+## Generates values for form fields from tabs and saved addresses.
+
 # Accessible name for the Smart Form Fill autocomplete row, read by screen
 # readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
 ai-smart-form-fill-autocomplete-label = Fill from sources
@@ -462,8 +462,8 @@ ai-smart-form-fill-review-description =
 ai-smart-form-fill-field-fallback-label =
     .label = Field
 ai-smart-form-fill-jump-to-bottom =
-    .tooltiptext = Jump to bottom
     .aria-label = Jump to bottom of suggestions
+    .tooltiptext = Jump to bottom
 ai-smart-form-fill-cancel-review-button =
     .label = Cancel
 ai-smart-form-fill-finding-suggestions = Finding suggestions

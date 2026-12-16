@@ -8,27 +8,6 @@
 ### display a link to a source.
 
 
-## Links to a source location, e.g. in stack traces or in the Rules view.
-
-
-## Tooltips displayed when hovering a link to a source location.
-## Variables:
-##   $url (String): The URL of the source, possibly followed by the line and column.
-
-
-## Notification box, displayed at the top of some panels.
-
-
-## Displayed in place of a DevTools panel when it crashes.
-
-
-## Tooltips of the buttons used to toggle search options, displayed in the
-## search input of the Debugger and the Network Monitor.
-
-
-## Filter box, used in several panels.
-
-
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
 tree-node-collapse-button-title = کۊتال کردن
@@ -42,6 +21,3 @@ source-search-placeholder = جوستن من فایل…
 # Keyboard shortcut used to search within the file currently open in the
 # editor. Modifier names (CmdOrCtrl) must not be translated.
 source-search-key = CmdOrCtrl+F
-
-## Split view
-

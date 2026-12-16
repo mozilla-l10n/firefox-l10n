@@ -41,16 +41,3 @@ app-error-boundary-reload-panel-info = ᱱᱚᱶᱟ ᱵᱷᱩᱞ ᱢᱮᱴᱟᱣ
 search-modifier-regexp = ᱨᱮᱜᱩᱞᱟᱨ ᱮᱠᱥᱯᱨᱮᱥᱚᱱ ᱵᱮᱵᱷᱟᱨ ᱢᱮ
 search-modifier-case-sensitive = ᱢᱟᱨᱟᱝ ᱦᱩᱰᱤᱧ ᱚᱠᱷᱚᱨ ᱢᱮᱲᱟᱣ ᱢᱮ
 search-modifier-whole-word = ᱯᱩᱨᱟᱹ ᱟᱹᱲᱟᱹ ᱢᱮᱲᱟᱣ ᱢᱮ
-
-## Filter box, used in several panels.
-
-
-## Tooltips of the button used to expand or collapse a node in a tree.
-
-
-## Search bar used to find text in the source editor, e.g. in the Debugger or
-## in the response of a request in the Network Monitor.
-
-
-## Split view
-

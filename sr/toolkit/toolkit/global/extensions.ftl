@@ -145,7 +145,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = Додати { $extension }? Овај додатак пружа следеће могућности { $hostname }-у:
 webext-site-perms-header-unsigned-with-perms = Додати { $extension }? Овај додатак није верификован. Злонамеран додатак може да украде ваше личне податке или да угрози ваш рачунар. Додајте само ако верујете његовом извору. Овај додатак пружа следеће могућности { $hostname }-у:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Приступ MIDI уређајима
 webext-site-perms-midi-sysex = Приступ MIDI уређајима са SysEx подршком

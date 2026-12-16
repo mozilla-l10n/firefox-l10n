@@ -57,7 +57,7 @@ webext-save-as-pdf-dialog-title = Salvestamine
 webext-site-perms-header-with-perms = Kas lisada laiendus { $extension }? See laiendus annab domeenile { $hostname } järgmised võimalused:
 webext-site-perms-header-unsigned-with-perms = Kas lisada laiendus { $extension }? see laiendus pole verifitseeritud. Pahatahtlikud laiendused võivad varastada sinu andmeid või kompromiteerida sinu arvuti. Paigalda see laiendus ainult siis, kui usaldad allikat, kust see pärineb. Laiendus annab domeenile { $hostname } järgmised õigused:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Ligipääsemine MIDI-seadmetele
 webext-site-perms-midi-sysex = Ligipääsemine MIDI-seadmetele SysEx toega

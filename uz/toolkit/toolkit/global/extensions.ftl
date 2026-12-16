@@ -46,6 +46,6 @@ webext-perms-optional-perms-deny =
 webext-site-perms-header-with-perms = { $extension } qoʻshilsinmi? Bu kengaytma { $hostname }ga quyidagi imkoniyatlarni beradi:
 webext-site-perms-header-unsigned-with-perms = { $extension } qoʻshilsinmi? Bu kengaytma tekshiruvdan oʻtmagan. Zararli kengaytmalar shaxsiy maʼlumotlaringizni oʻgʻirlashi yoki kompyuteringizni buzishi mumkin. Manbaga ishonsangiz, uni qoʻshing. Bu kengaytma { $hostname }ga quyidagi imkoniyatlarni beradi:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = MIDI qurilmalariga kirish

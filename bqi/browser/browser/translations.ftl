@@ -94,9 +94,6 @@ translations-panel-restore-button =
 # to be translated differently from translations-panel-to-label to convey that
 # selecting a language will translate the page again.
 translations-panel-revisit-to-label = ولرنیڌن و
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = ولرنیڌنا
 translations-manage-settings-button =
     .label = سامووا…

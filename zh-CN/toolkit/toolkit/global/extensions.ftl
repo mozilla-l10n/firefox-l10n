@@ -140,7 +140,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = 要安装“{ $extension }”吗？此扩展将授予 { $hostname } 以下功能：
 webext-site-perms-header-unsigned-with-perms = 要安装“{ $extension }”吗？此扩展未经验证。恶意的扩展可能会窃取您的私密信息或损坏您的计算机。请仅在信任其来源时才安装。此扩展将授予 { $hostname } 以下功能：
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = 访问 MIDI 设备
 webext-site-perms-midi-sysex = 访问支持 SysEx 的 MIDI 设备

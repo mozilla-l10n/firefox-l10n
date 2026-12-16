@@ -548,9 +548,6 @@ data-collection-studies-link =
     .label = { -brand-short-name }လေ့လာမှု ကြည့်ရန်
 
 ## Privacy Section - Security
-##
-## It is important that wording follows the guidelines outlined on this page:
-## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 security-header = လုံခြုံရေး
 security-enable-safe-browsing =

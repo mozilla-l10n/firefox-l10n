@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = L'utilizacion de la foncion « captureEvents() » es desconselhada. Per metre a jorn vòstre còdi, utilizatz lo metòde addEventListener() del DOM 2. Per mai de detalhs, consultatz { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = L'utilizacion de la foncion « releaseEvents() » es desconselhada. Per metre a jorn vòstre còdi, utilizatz lo metòde removeEventListener() del DOM 2. Per mai de detalhs, consultatz { $url }
 dom-deprecated-draw-window = L’utilizacion del metòde drawWindow de CanvasRenderingContext2D es obsolèta. Utilizatz l’API tabs.captureTab per las extensions a la plaça { $url }
 dom-deprecated-element-set-capture = Element.setCapture() es obsolèt. Utilizatz Element.setPointerCapture() a la plaça. Per mai d’informacions { $url }
@@ -23,12 +17,6 @@ dom-deprecated-document-release-capture = Document.releaseCapture() es obsolèt.
 # Variables:
 #   $value (String) - The deprecated length value, for example “thinmathspace”.
 dom-deprecated-mathml-math-space-value = La valor de longor MathML « { $value } » es obsolèt e serà benlèu suprimit dins lo futur.
-
-## Messages reported when the browser alters its behavior for compatibility
-## with web applications that detect it incorrectly. Don't translate the names
-## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
-## “Synology File Station”.
-
 
 ## Testing-only messages. There's no need to translate them.
 

@@ -169,8 +169,6 @@ action-log-completed-steps = 已完成 { $count } 个步骤
 # Variables
 #   $model (String) - name of the model that answered
 action-log-picked-model = 为任务选用的模型：{ $model }
-# Header of the assistant action log while the assistant picks the model for the response.
-action-log-deciding-model = 正在选择最佳模型
 
 ## Assistant Loader
 

@@ -55,7 +55,7 @@ webext-perms-host-description-one-site = Dostymp do twojich danych do { $domain 
 webext-site-perms-header-with-perms = Przidać { $extension }? Te rozszyrzynie dowo strōnie { $hostname } takie fōnkcyje:
 webext-site-perms-header-unsigned-with-perms = Przidać { $extension }? Te rozszyrzynie je niyzweryfikowane. Ôszydne rozszyrzynia mogōm kraść twoje prywatne dane abo zakażować kōmputer. Zainsztaluj te rozszyrzynie, ino jak wierzisz jego żdrzōdłu. Te rozszyrzynie dowo strōnie { $hostname } zgoda, coby:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Dostymp do maszin MIDI
 webext-site-perms-midi-sysex = Dostymp do maszin MIDI z ôbsugōm SysEx

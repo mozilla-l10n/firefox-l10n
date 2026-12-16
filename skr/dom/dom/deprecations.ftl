@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = captureEvents() دا استعمال فرسودہ ہے۔ اپݨے کوڈ کوں اپ گریڈ کرݨ کیتے، DOM 2 addEventListener() طریقہ استعمال کرو۔ ودھیک مدد کیتے { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() دا استعمال فرسودہ ہے۔ اپݨے کوڈ کوں اپ گریڈ کرݨ کیتے، DOM 2 removeEventListener() طریقہ استعمال کرو۔ ودھیک مدد کیتے { $url }
 dom-deprecated-sync-xml-http-request = مرکزی تھریڈ تے مطابقت پذیر XMLHttpRequest کوں فرسودہ کر ݙتا ڳیا ہے کیوں جو ایندے اختتامی صارف دے تجربے تے مضر اثرات مرتب تھیندے ہن۔ ودھیک مدد کیتے { $url }
 dom-deprecated-draw-window = CanvasRenderingContext2D سے drawWindow طریقہ دا استعمال فرسودہ ہے۔ ایندے بجائے tabs.captureTab ایکسٹینشن API استعمال کرو { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = Element.releaseCapture() فرسودہ �
 dom-deprecated-document-release-capture = Document.releaseCapture() فرسودہ ہے۔ ایندے بجائے Element.releasePointerCapture() استعمال کرو۔ ودھیک مدد کیتے { $url }
 dom-deprecated-svg-use-inline-event-handler = SVG <use> ایلیمنٹ ولّوں کلون کیتے گئے ایلیمنٹاں تے ان لائن ایونٹ ہینڈلر آپس وچ کم نہیں کریندے۔ ویکھو { $url }
 dom-deprecated-xslt = XSLT جلد ہی ایں ویب براؤزر توں ہٹا ݙتی ویسی۔ ویکھو { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() فرسودہ ہے۔ ایندے بجائے IDBObjectStore.getAll() استعمال کرو۔
 dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() فرسودہ ہے۔ ایندے بجائے IDBIndex.getAll() استعمال کرو۔
 dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() فرسودہ ہے۔ ایندے بجائے IDBIndex.getAllKeys() استعمال کرو۔
@@ -28,7 +21,6 @@ dom-deprecated-moz-orientation = mozOrientation فرسودہ ہے۔ ایندے �
 dom-deprecated-moz-orientation-change = onmozorientationchange فرسودہ ہے۔ ایندے بجائے orientation.onchange استعمال کرو۔
 dom-deprecated-moz-lock-orientation = mozLockOrientation() فرسودہ ہے۔ ایندے بجائے orientation.lock() استعمال کرو۔
 dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() فرسودہ ہے۔ ایندے بجائے orientation.unlock() استعمال کرو۔
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

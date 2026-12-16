@@ -3,9 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Password prompts
-
-
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
@@ -24,6 +21,3 @@ pipnss-private-slot-description = Amaqhosha e-PSM Abucala
 pipnss-cert-nickname = { $commonName }'s { $caName } ID
 pipnss-p12-default-nickname = Isatifikethi Esithathwe Ngaphandle
 pipnss-cert-no-email-address = (akukho dilesi yemeyile)
-
-## Certificate import alerts
-

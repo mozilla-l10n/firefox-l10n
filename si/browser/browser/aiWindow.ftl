@@ -198,8 +198,7 @@ smartwindow-onboarding-save =
     .label = සුරකින්න සහ ඉදිරියට
 
 ## Smart Form Fill
-## Generates values for form fields from one or more sources, which are tabs
-## selected by the user.
+## Generates values for form fields from tabs and saved addresses.
 
 ai-smart-form-fill-autocomplete-loading = පූරණය වෙමින්
 ai-smart-form-fill-autocomplete-sources-label = මූලාශ්‍රවලින් පුරවන්න

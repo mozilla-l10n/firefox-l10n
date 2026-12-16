@@ -52,10 +52,3 @@ search-box-clear-button-title = Kkes imsizdeg
 
 tree-node-collapse-button-title = Fneẓ
 tree-node-expand-button-title = Snefli
-
-## Search bar used to find text in the source editor, e.g. in the Debugger or
-## in the response of a request in the Network Monitor.
-
-
-## Split view
-

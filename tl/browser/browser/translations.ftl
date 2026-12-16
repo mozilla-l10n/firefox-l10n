@@ -23,7 +23,9 @@ translations-panel-translate-button =
 translations-panel-from-label = Isalin mula
 translations-panel-to-label = Isalin sa
 
-## Firefox Translations language management in about:preferences.
+## The translation panel appears from the url bar, and this view is the "restore" view
+## that lets a user restore a page to the original language, or translate into another
+## language.
 
 translations-manage-intro-2 = Itakda ang iyong mga kagustuhan sa wika at pagsasalin ng site at pamahalaan ang mga wikang na-download para sa pagsasalin offline.
 translations-manage-download-description = Mag-download ng mga wika para sa offline na pagsasalin

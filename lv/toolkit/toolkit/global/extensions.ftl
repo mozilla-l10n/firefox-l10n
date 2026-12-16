@@ -145,7 +145,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = Pievienot { $extension }? Šis paplašinājums nodrošina { $hostname } šādas spējas:
 webext-site-perms-header-unsigned-with-perms = Vai pievienot { $extension }? Šis paplašinājums nav apliecināts. Ļaunprātīgi paplašinājumi var nozagt privātu informāciju vai apdraudēt datoru. Pievieno to tikai tad, ja uzticies avotam! Šis paplašinājums piešķir { $hostname } šādas spējas:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Piekļuve MIDI ierīcēm
 webext-site-perms-midi-sysex = Piekļūstiet MIDI ierīcēm, izmantojot SysEx atbalstu

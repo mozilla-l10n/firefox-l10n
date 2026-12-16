@@ -17,7 +17,3 @@ site-permissions-option-always-ask =
     .label = Tojòrn demandar
 site-permissions-option-allow =
     .label = Pèrmetre
-
-## Names of permissions, used in the page info dialog and in the site identity
-## popup.
-

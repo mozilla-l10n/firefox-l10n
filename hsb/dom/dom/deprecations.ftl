@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Wužiwanje captureEvents() je zestarjene. Zo byšće swój kod aktualizował, wužijće DOM2-metodu addEventListener(). Za wjace pomocy hlejće { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Wužiwanje releaseEvents() je zestarjene. Zo byšće swój kod aktualizował, wužijće DOM2-metodu removeEventListener(). Za wjace pomocy hlejće { $url }
 dom-deprecated-sync-xml-http-request = Synchrony XMLHttpRequest na hłownej nitce je zestarjeny skódnych efektow na dožiwjenje kónčneho wužiwarja dla. Za dalšu pomoc hlejće { $url }
 dom-deprecated-draw-window = Wužiwanje metody drawWindow z CanvasRenderingContext2D je zestarjene. Wužiwajće API rozšěrjenjow tabs.captureTab město toho: { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = Element.releaseCapture() je zestarjeny.
 dom-deprecated-document-release-capture = Document.releaseCapture() je zestarjeny. Wužiwajće Element.releasePointerCapture() město toho. Za wjace pomocy hlejće { $url }
 dom-deprecated-svg-use-inline-event-handler = Podawkowe předźěłaki inline na elementach, kotrež su so přez element SVG <use> klonowali, interoperabelne njejsu. Hlejće { $url }
 dom-deprecated-xslt = XSLT so bórze z tutoho webwobhladowaka wotstroni. Hlejće { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() je zestarjena. Wužiwajće IDBObjectStore.getAll() město toho.
 dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() je zestarjena. Wužiwajće IDBIndex.getAll() město toho.
 dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() je zestarjena. Wužiwajće IDBIndex.getAllKeys() město toho.
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() je zestarjeny. Wu
 dom-deprecated-gamepad-hand = Gamepad.hand standard njeje a je zestarjeny.
 dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators standard njeje a je zestarjeny.
 dom-deprecated-gamepad-pose = Gamepad.pose standard njeje a je zestarjeny.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

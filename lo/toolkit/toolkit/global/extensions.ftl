@@ -67,7 +67,7 @@ webext-site-perms-header-with-gated-perms-midi-sysex = ສ່ວນເສີມ�
 webext-site-perms-header-with-perms = ເພີ່ມ { $extension } ບໍ? ສ່ວນຂະຫຍາຍນີ້ໃຫ້ຄວາມສາມາດຕໍ່ໄປນີ້ແກ່ { $hostname }:
 webext-site-perms-header-unsigned-with-perms = ເພີ່ມ { $extension } ບໍ? ສ່ວນຂະຫຍາຍນີ້ບໍ່ໄດ້ຖືກຢືນຢັນ. ສ່ວນຂະຫຍາຍທີ່ເປັນອັນຕະລາຍສາມາດລັກເອົາຂໍ້ມູນສ່ວນຕົວຂອງເຈົ້າ ຫຼືທໍາລາຍຄອມພິວເຕີຂອງທ່ານໄດ້. ພຽງແຕ່ເພີ່ມມັນຖ້າທ່ານໄວ້ວາງໃຈແຫຼ່ງ. ສ່ວນຂະຫຍາຍນີ້ໃຫ້ຄວາມສາມາດຕໍ່ໄປນີ້ແກ່ { $hostname }:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = ເຂົ້າເຖິງອຸປະກອນ MIDI
 webext-site-perms-midi-sysex = ເຂົ້າເຖິງອຸປະກອນ MIDI ດ້ວຍການຮອງຮັບ SysEx

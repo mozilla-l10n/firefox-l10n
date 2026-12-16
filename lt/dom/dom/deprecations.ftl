@@ -5,27 +5,12 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Metodas „captureEvents()“ nenaudotinas. Vietoje jo derėtų naudoti DOM 2 metodą „addEventListener()“. Daugiau informacijos – adresu { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Metodas „releaseEvents()“ nenaudotinas. Vietoje jo derėtų naudoti DOM 2 metodą „removeEventListener()“. Daugiau informacijos – adresu { $url }
 dom-deprecated-draw-window = Metodas „drawWindow“ iš „CanvasRenderingContext2D“ yra nenaudotinas. Vietoje jo naudokite „tabs.captureTab“ priedų API: { $url }
 dom-deprecated-element-set-capture = Element.setCapture() yra nenaudotinas. Vietoje jo naudokite Element.setPointerCapture(). Daugiau informacijos rasite { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() yra nenaudotinas. Vietoje jo naudokite Element.releasePointerCapture(). Daugiau informacijos rasite { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() yra nenaudotinas. Vietoje jo naudokite Element.releasePointerCapture(). Daugiau informacijos rasite { $url }
-
-## Deprecated MathML features. Don't translate “MathML”.
-
-
-## Messages reported when the browser alters its behavior for compatibility
-## with web applications that detect it incorrectly. Don't translate the names
-## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
-## “Synology File Station”.
-
 
 ## Testing-only messages. There's no need to translate them.
 

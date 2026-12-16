@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = 已棄用 captureEvents()。請改用 DOM 2 的 addEventListener() 方法。更多說明請見 { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = 已棄用 releaseEvents()。請改用 DOM 2 的 removeEventListener() 方法。更多說明請見 { $url }
 dom-deprecated-sync-xml-http-request = 因為會影響終端使用者的體驗，已棄用主執行緒中的同步 XMLHttpRequest。若需更多資訊請參考 { $url }
 dom-deprecated-draw-window = CanvasRenderingContext2D 當中的 drawWindow 用法已遭棄用，請改用 tabs.captureTab 的擴充套件 API。{ $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = 已棄用 Element.releaseCapture()，�
 dom-deprecated-document-release-capture = 已棄用 Document.releaseCapture()，請改用 Element.releasePointerCapture()。若需更多資訊，請參考 { $url }
 dom-deprecated-svg-use-inline-event-handler = 由 SVG <use> 元素所複製，元素中的行內事件處理常式不具互通性。請參閱 { $url }
 dom-deprecated-xslt = 此瀏覽器即將移除 XSLT 功能，請參考 { $url }。
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = 已棄用 IDBObjectStore.mozGetAll()，請改用 IDBObjectStore.getAll()。
 dom-deprecated-idb-index-moz-get-all = 已棄用 IDBIndex.mozGetAll()，請改用 IDBIndex.getAll()。
 dom-deprecated-idb-index-moz-get-all-keys = 已棄用 IDBIndex.mozGetAllKeys()，請改用 IDBIndex.getAllKeys()。
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = 已棄用 mozUnlockOrientation()，請�
 dom-deprecated-gamepad-hand = Gamepad.hand 不是標準屬性，已遭淘汰。
 dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators 不是標準屬性，已遭淘汰。
 dom-deprecated-gamepad-pose = Gamepad.pose 不是標準屬性，已遭淘汰。
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

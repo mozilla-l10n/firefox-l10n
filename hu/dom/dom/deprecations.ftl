@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = A captureEvents() használata elavult. Frissítse a kódját, használja a DOM 2 addEventListener() metódust. További segítség: { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = A releaseEvents() használata elavult. Frissítse a kódját, használja a DOM 2 removeEventListener() metódust. További segítség: { $url }
 dom-deprecated-sync-xml-http-request = A szinkron XMLHttpRequest a fő szálon elavult, mert rontja a felhasználói élményt. További segítségért lásd: { $url }
 dom-deprecated-draw-window = A CanvasRenderingContext2D drawWindow metódusának használata elavult. Helyette használja a tabs.captureTab kiegészítő API-t: { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = Az Element.releaseCapture() elavult. Ha
 dom-deprecated-document-release-capture = A Document.releaseCapture() elavult. Használja helyette az Element.releasePointerCapture() metódust. További súgó: { $url }
 dom-deprecated-svg-use-inline-event-handler = Az SVG <use> elemével klónozott elemek beágyazott eseménykezelői nem működnek egymással. Lásd: { $url }
 dom-deprecated-xslt = Az XSLT hamarosan eltávolításra kerül ebből a böngészőből. Lásd: { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = Az IDBObjectStore.mozGetAll() elavult. Használja helyette az IDBObjectStore.getAll() metódust.
 dom-deprecated-idb-index-moz-get-all = Az IDBIndex.mozGetAll() elavult. Használja helyette az IDBIndex.getAll() metódust.
 dom-deprecated-idb-index-moz-get-all-keys = Az IDBIndex.mozGetAllKeys() elavult. Használja helyette az IDBIndex.getAllKeys() metódust.
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = A mozUnlockOrientation() elavult. Haszn�
 dom-deprecated-gamepad-hand = A Gamepad.hand nem szabványos és elavult.
 dom-deprecated-gamepad-haptic-actuators = A Gamepad.hapticActuators nem szabványos és elavult.
 dom-deprecated-gamepad-pose = A Gamepad.pose nem szabványos és elavult.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

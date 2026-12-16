@@ -132,7 +132,7 @@ webext-site-perms-description-gated-perms-midi =
 webext-site-perms-header-with-perms = Boles agiùnghere { $extension }? Custa estensione cuntzedet a { $hostname } is capatzidades imbenientes:
 webext-site-perms-header-unsigned-with-perms = Boles agiùnghere { $extension }? Custa estensione no est averguada. Is estensiones malas ti nde podent furare is informatziones riservadas o pònnere s'elaboradore in perìgulu. Agiunghe isceti si ti fidas de s'orìgine. Custa estensione cuntzedet a { $hostname } is capatzidades imbenientes:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Atzèdere a dispositivos MIDI
 webext-site-perms-midi-sysex = Atzèdere a dispositivos MIDI cumpatìbiles cun SysEx

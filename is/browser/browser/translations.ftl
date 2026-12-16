@@ -99,9 +99,6 @@ translations-panel-choose-language =
     .label = Veldu tungumál
 translations-panel-restore-button =
     .label = Sýna upphaflegt
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = Þýðingar
 translations-manage-settings-button =
     .label = Stillingar…

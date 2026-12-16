@@ -99,9 +99,6 @@ translations-panel-choose-language =
     .label = Tscherna ina lingua
 translations-panel-restore-button =
     .label = Mussar l'original
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = Translaziuns
 translations-manage-settings-button =
     .label = Parameters…

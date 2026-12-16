@@ -41,16 +41,3 @@ app-error-boundary-reload-panel-info = এই ত্রুটিটি সরি
 search-modifier-regexp = রেগুলার এক্সপ্রেশন ব্যবহার করুন
 search-modifier-case-sensitive = ম্যাচ কেস
 search-modifier-whole-word = পুরো শব্দ মেলাও
-
-## Filter box, used in several panels.
-
-
-## Tooltips of the button used to expand or collapse a node in a tree.
-
-
-## Search bar used to find text in the source editor, e.g. in the Debugger or
-## in the response of a request in the Network Monitor.
-
-
-## Split view
-

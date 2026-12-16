@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Метод captureEvents() є застарілим. Щоб оновити свій код, використайте метод DOM 2 addEventListener(). Докладніше { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Метод releaseEvents() є застарілим. Щоб оновити свій код, використайте метод DOM 2 removeEventListener(). Докладніше { $url }
 dom-deprecated-sync-xml-http-request = Синхронний XMLHttpRequest в основному потоці застарів, оскільки він згубно впливає на роботу користувача. Для докладних відомостей відвідайте { $url }
 dom-deprecated-draw-window = Використання методу drawWindow з CanvasRenderingContext2D є застарілим. Використовуйте натомість API розширення tabs.captureTab { $url }
@@ -23,7 +17,6 @@ dom-deprecated-moz-orientation = mozOrientation є застарілим. Вик�
 dom-deprecated-moz-orientation-change = onmozorientationchange є застарілим. Використовуйте натомість orientation.onchange.
 dom-deprecated-moz-lock-orientation = mozLockOrientation() є застарілим. Використовуйте натомість orientation.lock().
 dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() є застарілим. Використовуйте натомість orientation.unlock().
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

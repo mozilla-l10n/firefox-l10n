@@ -143,7 +143,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = Voleu afegir { $extension }? Aquesta extensió concedeix els permisos següents a { $hostname }:
 webext-site-perms-header-unsigned-with-perms = Voleu afegir { $extension }? Aquesta extensió no està verificada. Les extensions malicioses podrien robar informació privada o posar l'ordinador en risc. Instal·leu-la únicament si confieu en la font. Aquesta extensió concedeix els permisos següents a { $hostname }:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Accés a dispositius MIDI
 webext-site-perms-midi-sysex = Accés a dispositius MIDI compatibles amb SysEx

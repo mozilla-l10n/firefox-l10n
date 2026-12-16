@@ -5,26 +5,8 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = L'uzo de captureEvents() o l'é deprecou. Pe agiornâ o teu còdece, adeuvia o metodo DOM 2 addEventListener(). Pe avei ciù agiutto vanni chi { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = L'uzo de releaseEvents() o l'é deprecou. Pe agiornâ o teu còdece, adeuvia o metodo DOM 2 removeEventListener(). Pe avei ciù agiutto vanni chi { $url }
-
-## Deprecated MathML features. Don't translate “MathML”.
-
-
-## Messages reported when the browser alters its behavior for compatibility
-## with web applications that detect it incorrectly. Don't translate the names
-## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
-## “Synology File Station”.
-
-
-## Testing-only messages. There's no need to translate them.
-
 
 ## Deprecated web APIs.
 

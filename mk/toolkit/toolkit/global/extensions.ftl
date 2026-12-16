@@ -144,7 +144,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = Додај{ $extension }? Ова проширување му ги доделува следниве можности на { $hostname }:
 webext-site-perms-header-unsigned-with-perms = Додај { $extension }? Ова проширување не е проверено. Злонамерните проширувања можат да ги украдат вашите приватни информации или да го компромитираат вашиот компјутер. Додадете го само ако му верувате на изворот. Ова проширување му ги доделува следниве можности на { $hostname }:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Пристап до музички уреди
 webext-site-perms-midi-sysex = Пристап до музички уреди со поддршка за SysEx

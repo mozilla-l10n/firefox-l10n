@@ -74,9 +74,6 @@ translations-panel-choose-language =
     .label = Wybier jynzyk
 translations-panel-restore-button =
     .label = Pokoż ôryginalny
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = Przekłady
 translations-manage-settings-button =
     .label = Sztalōnki…

@@ -57,7 +57,7 @@ webext-save-as-pdf-dialog-title = Įrašyti kaip
 webext-site-perms-header-with-perms = Pridėti „{ $extension }“? Šis priedas suteikia šias galimybes { $hostname }:
 webext-site-perms-header-unsigned-with-perms = Pridėti „{ $extension }“? Šis priedas yra nepatikrintas. Kenkėjiški priedai gali pavogti jūsų asmeninę informaciją, arba apkrėsti kompiuterį. Pridėkite tik jei pasitikite šaltiniu. Šis priedas suteikia tokias galimybes { $hostname }:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Naudoti MIDI įrenginius
 webext-site-perms-midi-sysex = Naudoti MIDI įrenginius su „SysEx“ palaikymu

@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = captureEvents()는 더 이상 사용되지 않습니다. DOM 2의 addEventListener() 메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents()는 더 이상 사용되지 않습니다. DOM 2의 removeEventListener() 메소드를 사용하는 코드로 바꾸세요. 자세한 내용은 { $url } 를 참조하세요.
 dom-deprecated-sync-xml-http-request = 메인 스레드에서의 동기화된 XMLHttpRequest는 사용자 경험에 안좋은 영향을 미치기 때문에 더 이상 사용되지 않습니다. 더 자세한 사항은 { $url } 을 참고하세요.
 dom-deprecated-draw-window = CanvasRenderingContext2D의 drawWindow 메서드는 더 이상 사용되지 않습니다. 대신 tabs.captureTab 확장 API를 사용하세요: { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = Element.releaseCapture()는 더 이상 
 dom-deprecated-document-release-capture = Document.releaseCapture()는 더 이상 사용되지 않습니다. 대신 releasePointerCapture()를 사용하세요. 자세한 도움말은 { $url } 를 참조하세요.
 dom-deprecated-svg-use-inline-event-handler = SVG <use> 요소에 의해 복제된 요소의 인라인 이벤트 핸들러는 상호 운용되지 않습니다. { $url } 을 참고하세요
 dom-deprecated-xslt = XSLT가 웹 브라우저에서 곧 제거됩니다. { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll()은 더 이상 사용되지 않습니다. 대신 IDBObjectStore.getAll()을 사용하세요.
 dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll()은 더 이상 사용되지 않습니다. 대신 IDBIndex.getAll()을 사용하세요.
 dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys()는 더 이상 사용되지 않습니다. 대신 IDBIndex.getAllKeys()를 사용하세요.
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = mozUnlockOrientation()은 더 이상 사
 dom-deprecated-gamepad-hand = Gamepad.hand는 표준이 아니며 더 이상 사용되지 않습니다.
 dom-deprecated-gamepad-haptic-actuators = Gamepad.haptricActuator는 표준이 아니며 더 이상 사용되지 않습니다.
 dom-deprecated-gamepad-pose = Gamepad.pose는 표준이 아니며 더 이상 사용되지 않습니다.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

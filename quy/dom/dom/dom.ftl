@@ -8,11 +8,6 @@
 dom-get-element-by-id-empty-param = Chusaq siqinchasqan haywasqa  getElementById(). nisqaman .
 dom-document-write-ignored = .write()nisqa kaskasqarapikunaman waqyaqtiyki () hawa tupanasqa huntapasqa   qatiqatikamaqmantapacha mana chaskisqachu kan.
 
-## Messages reported when a WebSocket or EventSource connection fails.
-## Variables:
-##   $url (String) - The URL of the connection.
-
-
 ## Messages reported when a request for fullscreen is denied, or when
 ## fullscreen is exited.
 

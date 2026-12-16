@@ -99,9 +99,6 @@ translations-panel-choose-language =
     .label = ᱢᱤᱫᱴᱟᱝ ᱯᱟᱹᱨᱥᱤ ᱵᱟᱪᱷᱟᱣ ᱢᱮ
 translations-panel-restore-button =
     .label = ᱢᱩᱞᱟᱜ ᱫᱮᱠᱷᱟᱣ ᱢᱮ
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = ᱛᱚᱨᱡᱚᱢᱟᱠᱚ
 translations-manage-settings-button =
     .label = ᱥᱟᱡᱟᱣᱠᱚ…

@@ -62,6 +62,3 @@ source-search-placeholder = ابحث في الملف…
 # Keyboard shortcut used to search within the file currently open in the
 # editor. Modifier names (CmdOrCtrl) must not be translated.
 source-search-key = CmdOrCtrl+F
-
-## Split view
-

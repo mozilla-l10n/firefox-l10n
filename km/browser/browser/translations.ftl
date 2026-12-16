@@ -9,7 +9,9 @@
 translations-panel-translate-cancel =
     .label = បោះបង់
 
-## Firefox Translations language management in about:preferences.
+## The translation panel appears from the url bar, and this view is the "restore" view
+## that lets a user restore a page to the original language, or translate into another
+## language.
 
 select-translations-panel-cancel-button =
     .label = បោះបង់

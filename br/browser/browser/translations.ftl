@@ -93,9 +93,6 @@ translations-panel-choose-language =
     .label = Dibab ur yezh
 translations-panel-restore-button =
     .label = Diskouez an destenn orin
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = Troidigezhioù
 translations-manage-settings-button =
     .label = Arventennoù…

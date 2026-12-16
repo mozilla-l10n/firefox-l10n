@@ -61,7 +61,7 @@ webext-perms-optional-text-with-data-collection-only = { $extension } අති�
 
 webext-site-perms-header-unsigned-with-perms = { $extension } එක් කරන්නද? මෙම දිගුව සත්‍යාපනය කර නැත. අනිෂ්ට දිගු මගින් ඔබගේ පෞද්ගලික තොරතුරු සොරකම් කිරීමට හෝ ඔබගේ පරිගණකය බිඳ හෙළීමට හැකිය. ඔබ මූලාශ්‍රය විශ්වාස කරන්නේ නම් පමණක් මෙය එක් කරන්න. මෙම දිගුව { $hostname } වෙත පහත ශක්‍යතා ලබා දෙයි:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = MIDI උපාංග ප්‍රවේශය
 webext-site-perms-midi-sysex = SysEx සහාය සහිතව MIDI උපාංග වෙත ප්‍රවේශය

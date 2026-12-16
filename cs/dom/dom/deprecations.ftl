@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Použití captureEvents() je zastaralé. Pro aktualizaci vašeho kódu použijte metodu addEventListener() z DOM 2. Pro více nápovědy navštivte { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Použití releaseEvents() je zastaralé. Pro aktualizaci vašeho kódu použijte metodu removeEventListener() z DOM 2. Pro více nápovědy navštivte { $url }
 dom-deprecated-sync-xml-http-request = Synchronní XMLHttpRequest v hlavním vlákně je zastaralý, protože má škodlivé účinky na práci koncového uživatele. Další nápovědu naleznete na adrese { $url }
 dom-deprecated-draw-window = Použití metody drawWindow z CanvasRenderingContext 2D je zastaralé. Na místo toho použijte API pro rozšíření tabs.captureTab { $url }
@@ -20,7 +14,6 @@ dom-deprecated-element-release-capture = Metoda Element.releaseCapture() je zavr
 dom-deprecated-document-release-capture = Metoda Document.releaseCapture() je zavržena. Namísto ní použijte Element.releasePointerCapture(). Další informace získáte na stránce { $url }
 dom-deprecated-svg-use-inline-event-handler = Obslužné rutiny událostí zapsané přímo u prvků klonovaných pomocí SVG prvku <use> nejsou interoperabilní. Viz { $url }
 dom-deprecated-xslt = XSLT bude z tohoto prohlížeče brzy odstraněno. Podívejte se na { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = Metoda IDBObjectStore.mozGetAll() je zastaralá. Místo toho použijte IDBObjectStore.getAll().
 dom-deprecated-idb-index-moz-get-all = Metoda IDBIndex.mozGetAll() je zastaralá. Místo toho použijte IDBIindex.getAll().
 dom-deprecated-idb-index-moz-get-all-keys = Metoda IDBIndex.mozGetAllKeys() je zastaralá. Místo toho použijte IDBIindex.getAllKeys().
@@ -31,7 +24,6 @@ dom-deprecated-moz-unlock-orientation = Funkce mozUnlockOrientation() je zastara
 dom-deprecated-gamepad-hand = Gamepad.hand je nestandardní a je považováno za zastaralé.
 dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators je nestandardní a je označeno jako zastaralé.
 dom-deprecated-gamepad-pose = Gamepad.pose není standardní a jeho používání se nedoporučuje.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

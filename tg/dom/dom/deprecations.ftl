@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Истифодаи «captureEvents()» куҳна шудааст. Барои такмил додани рамзи худ, аз усули «DOM 2 addEventListener()» истифода баред. Барои кумаки иловагӣ ба сомонаи зерин нигаред: { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Истифодаи «releaseEvents()» куҳна шудааст. Барои такмил додани рамзи худ, аз усули «DOM 2 removeEventListener()» истифода баред. Барои кумаки иловагӣ ба сомонаи зерин нигаред: { $url }
 dom-deprecated-sync-xml-http-request = Дархости «XMLHttpRequest»-и ҳамзамон дар ҷараёни асосӣ куҳна шудааст, зеро ки он ба кори корбари ниҳоӣ зарар мерасонад. Барои кумаки иловагӣ ба сомонаи зерин нигаред: { $url }
 dom-deprecated-draw-window = Истифодаи тарзи «drawWindow» аз «CanvasRenderingContext2D» куҳна шудааст. Ба ҷояш аз васеъшавиҳои «tabs.captureTab» тавассути API истифода баред: { $url }
@@ -23,7 +17,6 @@ dom-deprecated-moz-orientation = Истифодаи «mozOrientation» тарз�
 dom-deprecated-moz-orientation-change = Истифодаи «onmozorientationchange» тарзи куҳна мебошад. Ба ивазаш аз «orientation.onchange» истифода баред.
 dom-deprecated-moz-lock-orientation = Истифодаи «mozLockOrientation()» тарзи куҳна мебошад. Ба ивазаш аз «orientation.lock()» истифода баред.
 dom-deprecated-moz-unlock-orientation = Истифодаи «mozUnlockOrientation()» тарзи куҳна мебошад. Ба ивазаш аз «orientation.unlock()» истифода баред.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

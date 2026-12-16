@@ -92,7 +92,7 @@ webext-site-perms-description-gated-perms-midi =
 webext-site-perms-header-with-perms = Agiuntar { $extension }? Questa extensiun permetta a { $hostname } il suandant:
 webext-site-perms-header-unsigned-with-perms = Agiuntar { $extension }? Questa extensiun n'è betg verifitgada. Extensiuns donnegiusas pon engular tias infurmaziuns privatas u cumprometter tes computer. L'installescha mo sche ti ta fidas da la funtauna. Questa extensiun permetta ad { $hostname } dad utilisar las suandantas funcziuns:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Acceder als apparats MIDI
 webext-site-perms-midi-sysex = Acceder als apparats MIDI cun sustegn da SysEx

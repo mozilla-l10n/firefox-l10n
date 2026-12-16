@@ -861,9 +861,6 @@ data-collection-studies-link =
     .label = Vaata { -brand-short-name }i uuringuid
 
 ## Privacy Section - Security
-##
-## It is important that wording follows the guidelines outlined on this page:
-## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 security-header = Turvalisus
 security-enable-safe-browsing =

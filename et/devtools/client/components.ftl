@@ -34,20 +34,3 @@ app-error-boundary-description = The { $panel } panel has crashed.
 app-error-boundary-file-bug-button = File Bug Report
 # Instructions displayed below the description of the crash.
 app-error-boundary-reload-panel-info = Close and reopen the toolbox to clear this error.
-
-## Tooltips of the buttons used to toggle search options, displayed in the
-## search input of the Debugger and the Network Monitor.
-
-
-## Filter box, used in several panels.
-
-
-## Tooltips of the button used to expand or collapse a node in a tree.
-
-
-## Search bar used to find text in the source editor, e.g. in the Debugger or
-## in the response of a request in the Network Monitor.
-
-
-## Split view
-

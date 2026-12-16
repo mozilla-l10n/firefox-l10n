@@ -99,9 +99,6 @@ translations-panel-choose-language =
     .label = Fren tutlayt
 translations-panel-restore-button =
     .label = Sken aɣbalu
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = Tisuqilin
 translations-manage-settings-button =
     .label = Iɣewwaren…

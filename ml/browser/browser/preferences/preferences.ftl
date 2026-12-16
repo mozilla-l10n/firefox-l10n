@@ -865,9 +865,6 @@ permissions-notification2 =
 data-collection-link = സ്വകാര്യത അറിയിപ്പു് കാണുക
 
 ## Privacy Section - Security
-##
-## It is important that wording follows the guidelines outlined on this page:
-## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 security-header = സുരക്ഷ
 security-enable-safe-browsing =

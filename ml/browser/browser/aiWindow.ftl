@@ -20,8 +20,7 @@ smart-window-confirm-close-tab = അടയ്ക്കുക
 smartwindow-close-tab-callout-title = ടാബ് അടച്ചു
 
 ## Smart Form Fill
-## Generates values for form fields from one or more sources, which are tabs
-## selected by the user.
+## Generates values for form fields from tabs and saved addresses.
 
 ai-smart-form-fill-close-review-button =
     .label = അടയ്ക്കുക

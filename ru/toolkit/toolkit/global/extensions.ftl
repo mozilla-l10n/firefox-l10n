@@ -145,7 +145,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = Добавить «{ $extension }»? Это расширение предоставляет { $hostname } следующие возможности:
 webext-site-perms-header-unsigned-with-perms = Добавить «{ $extension }»? Это расширение не проверено. Вредоносные расширения могут украсть вашу личную информацию или подвергнуть риску ваш компьютер. Устанавливайте его, только если вы доверяете его источнику. Это расширение предоставляет { $hostname } следующие возможности:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Доступ к MIDI-устройствам
 webext-site-perms-midi-sysex = Доступ к MIDI-устройствам с поддержкой SysEx

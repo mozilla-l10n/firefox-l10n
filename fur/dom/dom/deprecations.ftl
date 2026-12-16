@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = L'ûs di captureEvents() al è deplorât. Par inzornâ il to codiç, dopre il metodi DOM 2 addEventListener(). Par altris informazions  { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = L'ûs di releaseEvents() al è deplorât. Par inzornâ il to codiç, dopre il metodi DOM 2 removeEventListener().  Par altris informazions { $url }
 dom-deprecated-sync-xml-http-request = La richieste XMLHttpRequest sincrone sul thread principâl e je deplorade par vie di efiets negatîfs su la esperience utent. Par vê altris informazions viôt { $url }
 dom-deprecated-draw-window = La utilizazion dal metodi drawWindow di CanvasRenderingContext2D e je deplorade. Dopre al so puest la API des estensions tabs.captureTab { $url }
@@ -23,7 +17,6 @@ dom-deprecated-moz-orientation = mozOrientation al è deplorât. Al so puest dop
 dom-deprecated-moz-orientation-change = onmozorientationchange al è deplorât. Al so puest dopre orientation.onchange.
 dom-deprecated-moz-lock-orientation = mozLockOrientation() al è deplorât. Al so puest dopre orientation.lock().
 dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() al è deplorât. Al so puest dopre orientation.unlock().
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

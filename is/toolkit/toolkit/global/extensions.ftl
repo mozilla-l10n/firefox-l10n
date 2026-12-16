@@ -134,7 +134,7 @@ webext-site-perms-description-gated-perms-midi =
 webext-site-perms-header-with-perms = Bæta við { $extension }? Þessi forritsauki veitir { $hostname } eftirfarandi eiginleika:
 webext-site-perms-header-unsigned-with-perms = Bæta við { $extension }? Þessi forritsauki er óstaðfestur. Skaðlegir forritsaukar geta stolið einkaupplýsingunum þínum eða berskjaldað tölvuna þína. Bættu honum aðeins við ef þú treystir upprunanum. Þessi forritsauki veitir { $hostname } eftirfarandi eiginleika:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Tengjast við MIDI-tæki
 webext-site-perms-midi-sysex = Tengjast við MIDI-tæki með stuðning við SysEx

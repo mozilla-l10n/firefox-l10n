@@ -143,7 +143,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = Vill du lägga till { $extension }? Det här tillägget ger { $hostname } följande funktioner:
 webext-site-perms-header-unsigned-with-perms = Vill du lägga till { $extension }? Det här tillägget är overifierat. Skadliga tillägg kan stjäla din privata information eller äventyra din dator. Lägg bara till det om du litar på källan. Det här tillägget ger { $hostname } följande funktioner:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Åtkomst till MIDI-enheter
 webext-site-perms-midi-sysex = Åtkomst till MIDI-enheter med SysEx-stöd

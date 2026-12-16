@@ -384,8 +384,7 @@ smartwindow-onboarding-model-recommended = Recomendado
 smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } elige el mejor modelo para tu tarea
 
 ## Smart Form Fill
-## Generates values for form fields from one or more sources, which are tabs
-## selected by the user.
+## Generates values for form fields from tabs and saved addresses.
 
 ai-smart-form-fill-close-review-button =
     .label = Cerrar

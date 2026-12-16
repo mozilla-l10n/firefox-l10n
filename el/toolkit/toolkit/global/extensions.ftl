@@ -143,7 +143,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = Προσθήκη του «{ $extension }»; Αυτή η επέκταση παραχωρεί τις εξής δυνατότητες στο { $hostname }:
 webext-site-perms-header-unsigned-with-perms = Προσθήκη του { $extension }; Αυτό το πρόσθετο δεν είναι επαληθευμένο. Τα κακόβουλα πρόσθετα μπορούν να υποκλέψουν προσωπικές πληροφορίες ή να θέσουν σε κίνδυνο τον υπολογιστή σας. Προσθέστε το μόνο αν εμπιστεύεστε την προέλευσή του. Αυτή η επέκταση δίνει τις ακόλουθες δυνατότητες στο { $hostname }:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Πρόσβαση σε συσκευές MIDI
 webext-site-perms-midi-sysex = Πρόσβαση σε συσκευές MIDI με υποστήριξη SysEx

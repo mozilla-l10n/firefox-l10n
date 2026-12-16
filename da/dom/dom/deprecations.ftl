@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Brug af captureEvents() er forældet. Opgrader din kode til at bruge DOM 2 addEventListener()-metoden i stedet. Læs mere på { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Brug af releaseEvents() er forældet. Opgrader din kode til at bruge DOM 2 removeEventListener()-metoden i stedet. Læs mere på { $url }
 dom-deprecated-sync-xml-http-request = Brug af synkron XMLHttpRequest i hovedtråden er forældet på grund af dens skadelige effekt på brugeroplevelsen. Læs mere på { $url }
 dom-deprecated-draw-window = Brug af drawWindow-metoden fra CanvasRenderingContext2D er forældet. Brug udvidelses-API'en tabs.capturetab i stedet. { $url }
@@ -19,7 +13,6 @@ dom-deprecated-element-set-capture = Element.setCapture() er forældet. Brug Ele
 dom-deprecated-element-release-capture = Element.releaseCapture() er forældet. Brug Element.releasePointerCapture() i stedet. Læs mere på { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() er forældet. Brug Element.releasePointerCapture() i stedet. Læs mere på { $url }
 dom-deprecated-xslt = XLST bliver snart fjernet fra denne webbrowser. Se { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() er forældet. Brug IDBObjectStore.getAll() i stedet.
 dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() er forældet. Brug IDBIndex.getAll() i stedet.
 dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() er forældet. Brug IDBIndex.getAllKeys() i stedet.
@@ -27,7 +20,6 @@ dom-deprecated-moz-orientation = mozOrientation er forældet. Brug orientation.t
 dom-deprecated-moz-orientation-change = onmozorientationchange er forældet. Brug orientation.onchange i stedet.
 dom-deprecated-moz-lock-orientation = mozLockOrientation() er forældet. Brug orientation.lock() i stedet.
 dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() er forældet. Brug orientation.unlock() i stedet.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

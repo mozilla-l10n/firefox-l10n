@@ -137,7 +137,7 @@ webext-site-perms-description-gated-perms-midi =
 webext-site-perms-header-with-perms = Dodati { $extension }? Ova ekstenzija daje sljedeće mogućnosti hostu { $hostname }:
 webext-site-perms-header-unsigned-with-perms = Dodati { $extension }? Ova ekstenzija nije verifikovana. Zlonamjerne ekstenzije mogu ukrasti vaše privatne podatke ili ugroziti vaš računar. Dodajte je samo ako vjerujete izvoru. Ova ekstenzija daje sljedeće mogućnosti hostu { $hostname }:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Pristupite MIDI uređajima
 webext-site-perms-midi-sysex = Pristupite MIDI uređajima sa SysEx podrškom

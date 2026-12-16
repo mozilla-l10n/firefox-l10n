@@ -99,9 +99,6 @@ translations-panel-choose-language =
     .label = Ընտրել լեզու
 translations-panel-restore-button =
     .label = Ցուցադրել բնօրինակը
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = Թարգմանություններ
 translations-manage-settings-button =
     .label = Կարգավորումներ...

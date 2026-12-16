@@ -3,16 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Password prompts
-
-
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
 pipnss-root-cert-module-name = Módulo de certificados raíz
-
-## Certificates
-
-
-## Certificate import alerts
-

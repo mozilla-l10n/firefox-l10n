@@ -120,9 +120,6 @@ translations-panel-restore-button =
 # to be translated differently from translations-panel-to-label to convey that
 # selecting a language will translate the page again.
 translations-panel-revisit-to-label = Translate to
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = Translations
 translations-manage-settings-button =
     .label = Settings…
@@ -256,4 +253,3 @@ select-translations-panel-open-translations-settings-menuitem =
     .label = Translation settings
 # An announcement made to assistive technology when the translation is complete
 select-translations-panel-translation-complete-announcement = Translation complete
-

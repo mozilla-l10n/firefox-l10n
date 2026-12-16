@@ -144,7 +144,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = { $extension } شامل کرو؟ ایہ توسیع { $hostname } کوں ہیٹھ درج صلاحیتاں فراہم کریندی ہے:
 webext-site-perms-header-unsigned-with-perms = { $extension } شامل کرو؟ ایہ توسیع غیر تصدیق شدہ ہے۔ خینسی ایکسٹینشنز تہاݙی نجی معلومات چوری کر سڳدیاں ہن یا تہاݙے کمپیوٹر نال سمجھوتہ کر سڳدیاں ہن۔ اینکوں صرف اوں صورت وِچ شامل کرو جݙآں تہاکوں ماخذ تے بھروسہ ہووے۔ ایہ توسیع { $hostname } کوں ہیٹھ درج صلاحیتاں فراہم کریندی ہے:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = MIDI  ڈیوائیساں تک اپڑو
 webext-site-perms-midi-sysex = SysEx سپورٹ دے نال MIDI آلات تک رسائی حاصل کرو۔

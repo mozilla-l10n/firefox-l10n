@@ -99,9 +99,6 @@ translations-panel-choose-language =
     .label = Забонеро интихоб кунед
 translations-panel-restore-button =
     .label = Нишон додани матни аслӣ
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = Тарҷумаҳо
 translations-manage-settings-button =
     .label = Танзимот…

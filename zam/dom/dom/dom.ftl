@@ -8,11 +8,6 @@
 dom-get-element-by-id-empty-param = Yent kuan nak lént getElementById()
 dom-document-write-ignored = Se ha ignorado una llamada a document.write() desde un script externo cargado asíncronamente.
 
-## Messages reported when a WebSocket or EventSource connection fails.
-## Variables:
-##   $url (String) - The URL of the connection.
-
-
 ## Messages reported when a request for fullscreen is denied, or when
 ## fullscreen is exited.
 

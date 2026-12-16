@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = captureEvents() ᱨᱮᱭᱟᱜ ᱵᱮᱵᱷᱟᱨ ᱫᱚ ᱵᱚᱸᱫ ᱠᱟᱱᱟ ᱾ ᱟᱢᱟᱜ ᱠᱳᱰ ᱞᱟᱦᱟ ᱦᱚᱪᱚ ᱞᱟᱹᱜᱤᱫ, DOM 2 addEventListener() ᱱᱤᱭᱚᱢ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱾ ᱰᱷᱮᱨ ᱜᱚᱲᱚ ᱧᱟᱢ ᱞᱟᱹᱜᱤᱫ { $url } ᱧᱮᱞ ᱢᱮ
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() ᱨᱮᱭᱟᱜ ᱵᱮᱵᱷᱟᱨ ᱫᱚ ᱵᱚᱸᱫ ᱠᱟᱱᱟ ᱾ ᱟᱢᱟᱜ ᱠᱳᱰ ᱞᱟᱦᱟ ᱦᱚᱪᱚ ᱞᱟᱹᱜᱤᱫ, DOM removeEventListener() ᱱᱤᱭᱚᱢ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱾ ᱰᱷᱮᱨ ᱜᱚᱲᱚ ᱧᱟᱢ ᱞᱟᱹᱜᱤᱫ { $url } ᱧᱮᱞ ᱢᱮ
 dom-deprecated-sync-xml-http-request = ᱢᱩᱞ ᱥᱩᱛ ᱨᱮᱭᱟᱜ ᱟᱹᱭᱩᱨ ᱢᱤᱫ XMLHttpRequest ᱫᱚ ᱵᱚᱸᱫ ᱠᱟᱱᱟ ᱪᱮᱫᱟᱜ ᱡᱮ ᱢᱩᱪᱟᱹᱫ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱪᱮᱛᱟᱱ ᱨᱮ ᱠᱷᱟᱨᱟᱯ ᱯᱨᱚᱵᱷᱟᱣ ᱯᱚᱠᱟᱣᱮᱫᱟᱭ ᱾ ᱰᱷᱮᱨ ᱜᱚᱲᱚ ᱧᱟᱢ ᱞᱟᱹᱜᱤᱫ { $url } ᱧᱮᱞ ᱯᱮ
 dom-deprecated-draw-window = CanvasRenderingContext2D ᱠᱷᱚᱱ drawWindow ᱢᱮᱛᱷᱚᱰ ᱵᱮᱵᱷᱟᱨ ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱾  tabs.captureTab ᱮᱠᱥᱴᱮᱱᱥᱚᱱ API ᱵᱮᱵᱷᱟᱨ ᱢᱮ { $url }
@@ -27,12 +21,6 @@ dom-deprecated-mathml-math-space-value = MathML ᱡᱤᱞᱤᱧ ᱮᱞ “{ $val
 # Variables:
 #   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
 dom-deprecated-mathml-math-variant = MathML ᱨᱮ ᱱᱟᱹᱢᱩᱱᱟ “mathvariant='{ $value }'” ᱫᱚ ᱵᱤᱫᱟ ᱮᱱᱟ ᱟᱨ ᱱᱚᱶᱟ ᱫᱚ ᱵᱷᱚᱵᱤᱥᱚᱛ ᱨᱮ ᱚᱪᱚᱜᱚᱜᱼᱟ ᱾
-
-## Messages reported when the browser alters its behavior for compatibility
-## with web applications that detect it incorrectly. Don't translate the names
-## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
-## “Synology File Station”.
-
 
 ## Testing-only messages. There's no need to translate them.
 

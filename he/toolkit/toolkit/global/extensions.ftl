@@ -140,7 +140,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = להוסיף את { $extension }? הרחבה זו מעניקה ל־{ $hostname } את היכולות הבאות:
 webext-site-perms-header-unsigned-with-perms = להוסיף את { $extension }? הרחבה זו אינה מאומתת. הרחבות זדוניות יכולות לגנוב מידע אישי או לסכן את המחשב שלך. יש להוסיף אותה רק אם הגיעה ממקור מהימן. הרחבה זו מעניקה ל־{ $hostname } את היכולות הבאות:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = גישה להתקני MIDI
 webext-site-perms-midi-sysex = גישה להתקני MIDI עם תמיכה ב־SysEx

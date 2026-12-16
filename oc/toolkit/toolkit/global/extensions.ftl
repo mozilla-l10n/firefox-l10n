@@ -106,7 +106,7 @@ webext-site-perms-header-with-gated-perms-midi-sysex = Aqueste modul complementa
 webext-site-perms-header-with-perms = Apondre { $extension } ? Aquesta extensions aurà las possibilitats seguentas { $hostname } :
 webext-site-perms-header-unsigned-with-perms = Apondre { $extension } ? Aquesta extension foguèt pas verificada. Las extensions malvolentas pòdon prendre vòstras donadas personalas o far perilh a vòstre ordenador. L’apondètz sonque se vos fisatz de la font. Aquesta extension aurà las permissions de { $hostname } :
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Accedir als periferics MIDI
 webext-site-perms-midi-sysex = Accedir als periferics MIDI compatibles amb SysEx

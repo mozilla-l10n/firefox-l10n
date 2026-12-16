@@ -111,9 +111,6 @@ translations-panel-restore-button =
 # to be translated differently from translations-panel-to-label to convey that
 # selecting a language will translate the page again.
 translations-panel-revisit-to-label = Преведи на
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = Преводи
 translations-manage-settings-button =
     .label = Подешавања…

@@ -22,6 +22,3 @@ pipnss-cert-nickname = { $commonName }’s { $caName } ID
 pipnss-cert-no-email-address = (nae email address)
 pipnss-cert-org-unknown = (Unkent)
 pipnss-cert-not-stored = (No Stored)
-
-## Certificate import alerts
-

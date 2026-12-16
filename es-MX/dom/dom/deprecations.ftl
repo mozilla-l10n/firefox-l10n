@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = El uso de captureEvents() es obsoleto. Para actualizar tu código, usa el método addEventListener() de DOM 2. Para obtener más información visita { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = El uso de releaseEvents() es obsoleto. Para actualizar tu código, usa el método removeEventListener() de DOM 2. Para obtener más información visita { $url }
 dom-deprecated-sync-xml-http-request = XMLHttpRequest síncrono en el hilo principal está en desuso debido a sus efectos perjudiciales para la experiencia del usuario final. Para obtener más ayuda { $url }
 dom-deprecated-draw-window = El uso del método drawWindow de CanvasRenderingContext2D está obsoleto. Usa la API de extensiones tabs.captureTab en su lugar { $url }
@@ -19,7 +13,6 @@ dom-deprecated-element-set-capture = Element.setCapture() está obsoleto. Utiliz
 dom-deprecated-element-release-capture = Element.releaseCapture() está obsoleto. Usa Element.releasePointerCapture() en su lugar. Para más ayuda { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() está obsoleto. Usa Element.releasePointerCapture() en su lugar. Para más ayuda { $url }
 dom-deprecated-xslt = XSLT será eliminado pronto de este navegador web. Consulta { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() es obsoleto. En su lugar, utiliza IDBObjectStore.getAll().
 dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() es obsoleto. En su lugar, usa IDBIndex.getAll().
 dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() es obsoleto. En su lugar, usa IDBIndex.getAllKeys().
@@ -27,7 +20,6 @@ dom-deprecated-moz-orientation = mozOrientation está obsoleto. Utiliza orientat
 dom-deprecated-moz-orientation-change = onmozorientationchange está obsoleto. Usa orientation.onchange en su lugar.
 dom-deprecated-moz-lock-orientation = mozLockOrientation() está obsoleto. Usa orientation.lock() en su lugar.
 dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() está obsoleto. Utiliza orientation.unlock() en su lugar.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

@@ -29,21 +29,7 @@ notification-box-close-button-tooltip = Close this message
 # Label of the button opening Bugzilla to report the crash.
 app-error-boundary-file-bug-button = Senda inn villuskýrslu
 
-## Tooltips of the buttons used to toggle search options, displayed in the
-## search input of the Debugger and the Network Monitor.
-
-
-## Filter box, used in several panels.
-
-
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
 tree-node-collapse-button-title = Fella saman
 tree-node-expand-button-title = Þenja út
-
-## Search bar used to find text in the source editor, e.g. in the Debugger or
-## in the response of a request in the Network Monitor.
-
-
-## Split view
-

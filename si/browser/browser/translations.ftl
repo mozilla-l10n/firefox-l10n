@@ -102,9 +102,6 @@ translations-panel-choose-language =
     .label = භාෂාවක් තෝරන්න
 translations-panel-restore-button =
     .label = මුල් පිටපත පෙන්වන්න
-
-## Firefox Translations language management in about:preferences.
-
 translations-manage-header = පරිවර්තන
 translations-manage-settings-button =
     .label = සැකසුම්…

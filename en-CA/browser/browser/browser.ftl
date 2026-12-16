@@ -911,6 +911,7 @@ urlbar-result-dates-ends-today = { $name } · Ends today
 ## These strings are used for flight status suggestions in the urlbar.
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
+
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-flight-status = Don’t show flight status suggestions
     .accesskey = n
@@ -943,6 +944,7 @@ urlbar-result-aria-group-flight-status =
 
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
+
 # This string is shown for a scheduled future game. Please list $homeTeam before
 # $awayTeam so that the ordering of teams in the string matches the ordering of
 # the team icons in the suggestion UI. Without violating the team ordering,
@@ -1983,17 +1985,20 @@ trustpanel-blocker-section-header2 =
     }
 
 ## Feature callout shown the first time the tracker count appears in the URL bar
+
 urlbar-trust-icon-tracker-count-callout-title = Privacy that works for you
 urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } makes it harder for companies to keep tabs on you. Open the shield to see what trackers we blocked.
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.
+
 trustpanel-site-issue-step-extensions = Extensions
 trustpanel-site-issue-step-vpn = Built-in VPN
 trustpanel-site-issue-step-etp = Enhanced Tracking Protection
 
 ##  $count (String): the number of trackers blocked.
+
 trustpanel-blocker-section-header2-redesign =
     { $count ->
         [one] { -brand-short-name } blocked <span data-l10n-name="count">{ $count }</span> tracker on this site

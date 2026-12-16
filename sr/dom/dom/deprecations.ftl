@@ -5,13 +5,7 @@
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
-# Do not translate "captureEvents()" or "addEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-capture-events = Употреба captureEvents() је застарела. Да надоградите код, користите DOM 2 addEventListener() методу. За помоћ { $url }
-# Do not translate "releaseEvents()" or "removeEventListener()".
-# Variables:
-#   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Употреба releaseEvents() је застарела. Да надоградите код, користите DOM 2 removeEventListener() методу. За помоћ { $url }
 dom-deprecated-sync-xml-http-request = Синхрони XMLHttpRequest на главној нити је застарео због својих штетних ефеката на корисничко искуство. За више помоћи: { $url }
 dom-deprecated-draw-window = Коришћење drawWindow методе из CanvasRenderingContext2D је застарело. Користите tabs.captureTab API додатке уместо { $url }
@@ -19,7 +13,6 @@ dom-deprecated-element-set-capture = Element.setCapture() је застарео.
 dom-deprecated-element-release-capture = Element.releaseCapture() је застарео. Користите Element.releasePointerCapture() уместо њега. За помоћ посетите { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() је застарео. Користите Element.releasePointerCapture() уместо њега. За помоћ посетите { $url }
 dom-deprecated-xslt = XSLT ће ускоро бити уклоњен из овог веб прегледача. Погледајте { $url }
-# Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = Функција IDBObjectStore.mozGetAll() је застарела. Уместо ње користите IDBObjectStore.getAll().
 dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() је застарео. Уместо њега користите IDBIndex.getAll().
 dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() је застарео. Уместо њега користите IDBIndex.getAllKeys().
@@ -27,7 +20,6 @@ dom-deprecated-moz-orientation = mozOrientation је застарело. Кор�
 dom-deprecated-moz-orientation-change = onmozorientationchange је застарело. Користите orientation.onchange уместо тога.
 dom-deprecated-moz-lock-orientation = mozLockOrientation() је застарело. Користите orientation.lock() уместо тога.
 dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() је застарело. Користите orientation.unlock() уместо тога.
-# Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

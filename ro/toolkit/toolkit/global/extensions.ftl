@@ -145,7 +145,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = Adaugi { $extension }? Această extensie acordă următoarele capabilități { $hostname }:
 webext-site-perms-header-unsigned-with-perms = Adaugi { $extension }? Această extensie este neverificată. Extensiile rău intenționate îți pot fura informațiile private sau îți pot compromite calculatorul. Adaug-o numai dacă ai încredere în sursă. Extensia acordă următoarele capabilități { $hostname }:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = Să acceseze dispozitive MIDI
 webext-site-perms-midi-sysex = Să acceseze dispozitive MIDI cu suport SysEx
