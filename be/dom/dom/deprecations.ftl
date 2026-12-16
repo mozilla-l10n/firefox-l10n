@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Ужыванне captureEvents() асуджан�
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Ужыванне releaseEvents() асуджана. Каб узняць ваш код, скарыстайцеся метадам DOM 2 removeEventListener(). Болей падрабязна на { $url }
+dom-deprecated-sync-xml-http-request = Сінхронны XMLHttpRequest у галоўным патоку састарэў, бо мае шкодны ўплыў на досвед карыстальніка. Падрабязней на { $url }
 dom-deprecated-draw-window = Выкарыстанне метада drawWindow з CanvasRenderingContext2D састарэла. Замест гэтага выкарыстоўвайце API пашырэнняў tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Element.setCapture() састарэў. Выкарыстоўвайце Element.setPointerCapture() замест. Больш інфармацыі: { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() састарэў. Выкарыстоўвайце Element.releasePointerCapture() замест. Больш інфармацыі: { $url }
