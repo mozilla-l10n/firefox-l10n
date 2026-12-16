@@ -40,3 +40,4 @@ site-permissions-name-focus-tab-by-prompt = Puorīt iz cilni
 site-permissions-name-persistent-storage = Store Data in Persistent Storage
 site-permissions-name-canvas = Izģiut canvas datus
 site-permissions-name-midi = Pīkļuve MIDI īreicem
+site-permissions-name-midi-sysex = Pīkļuve MIDI īreicem ar SysEx atbolstu
