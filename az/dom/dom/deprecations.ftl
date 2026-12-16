@@ -31,6 +31,9 @@ dom-deprecated-release-events = releaseEvents() üsulu köhnəlib. Kodunuzu yük
 dom-deprecated-node-iterator-detach = NodeIterator üzərində detach() çağırmağın artıq heç bir effekti yoxdur.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = "this" obyekti yanlış olduğuna görə tərkibində [LenientThis] olan xüsusiyyətin get vəya set-i nəzərə alınmır.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia, navigator.mediaDevices.getUserMedia ilə dəyişdirilib
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams köhnəliblər. Əvəzinə RTCPeerConnection.getSenders/getReceivers işlədin.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap köhnəlib və tezliklə qaldırılacaq. Əvəzinə ImageBitmapRenderingContext.transferFromImageBitmap işlədin.
 
 ## Deprecated device sensors.
 
