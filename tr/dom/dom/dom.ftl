@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Çok uzun olan { $tagName } SVG başvu
 
 dom-connection-failure = { $url } ile bağlantı kurma isteği reddedildi.
 dom-connection-interrupted = { $url } ile bağlantı ansızın kesildi. Bazı verilerin aktarımı gerçekleşti.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Tam ekran isteği reddedildi çünkü Fullscreen API’si kullanıcı tercihlerinde devre dışı bırakılmış.
