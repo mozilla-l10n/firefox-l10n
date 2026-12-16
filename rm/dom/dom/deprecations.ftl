@@ -32,6 +32,8 @@ dom-deprecated-components = Betg pli duvrar l'object 'Components', el vegn prest
 dom-deprecated-node-iterator-detach = Clamar detach() sin in NodeIterator n'ha nagin effect pli.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = get u set da la caracteristica che ha [LenientThis] vegn ignorà, perquai che l'object "this" è nuncorrect.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia è vegnì remplazzà cun navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams èn obsolets. Utilisescha RTCPeerConnection.getSenders/getReceivers.
 
 ## Deprecated device sensors.
 
