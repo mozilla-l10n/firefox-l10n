@@ -24,17 +24,42 @@ site-permissions-state-allowed-for-session = Za posedźenje dowolić
 site-permissions-state-allowed-temporarily = Nachwilu dowoleny
 site-permissions-state-blocked-temporarily = Nachwilu zablokowany
 site-permissions-state-blocked = Zablokowany
+site-permissions-state-always-ask = Přeco so prašeć
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Přeco so prašeć
+site-permissions-option-allow =
+    .label = Dowolić
+site-permissions-option-allow-for-session =
+    .label = Za posedźenje dowolić
+site-permissions-option-block =
+    .label = Blokować
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Awtomatiske wothrawanje
+site-permissions-name-cookie = Placki stajić
+site-permissions-name-desktop-notification = Zdźělenki pósłać
+site-permissions-name-camera = Kameru wužiwać
+site-permissions-name-microphone = Mikrofon wužiwać
 site-permissions-name-screen = Wobrazowku dźělić
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Wótřerěčaki wubrać
+site-permissions-name-install = Přidatki instalować
+site-permissions-name-geo = Přistup k wašemu stejnišću
+site-permissions-name-xr = Přistup ke gratam wirtuelneje reality
+site-permissions-name-shortcuts = Tastowe skrótšenki přepisać
 site-permissions-name-focus-tab-by-prompt = K tutomu rajtarkej přeńć
 site-permissions-name-persistent-storage = Daty w trajnym składowaku składować
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
 # cleared when the browser closes, for users who clear data on shutdown.
 site-permissions-name-persist-data-on-shutdown = Sydłowe daty při začinjenju wobchować
+site-permissions-name-canvas = Canvasowe daty wućahnyć
+site-permissions-name-midi = Přistup k MIDI-gratam
+site-permissions-name-midi-sysex = Přistup k MIDI-gratam z podpěru za SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Nałoženja wočinić
