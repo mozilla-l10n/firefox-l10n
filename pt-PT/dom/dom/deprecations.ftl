@@ -15,6 +15,9 @@ dom-deprecated-capture-events = A utilização de captureEvents() foi descontinu
 dom-deprecated-release-events = A utilização de releaseEvents() foi descontinuada. Para atualizar o seu código, utilize o método DOM 2 removeEventListener(). Para mais ajuda, consulte { $url }
 dom-deprecated-sync-xml-http-request = XMLHttpRequest síncrono na thread principal está obsoleto devido aos seus efeitos prejudiciais à experiência do utilizador final. Para mais ajuda { $url }
 dom-deprecated-draw-window = A utilização do método drawWindow de CanvasRenderingContext2D está obsoleto. Como alternativa, utilize a API de extensões tabs.captureTab { $url }
+dom-deprecated-element-set-capture = Element.setCapture () está obsoleto. Como alternativa, utilize Element.setPointerCapture(). Para obter mais ajuda, consulte { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture () está obsoleto. Como alternativa, utilize Element.releasePointerCapture(). Para obter mais ajuda, consulte { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture () está obsoleto. Como alternativa, utilize Element.releasePointerCapture(). Para obter mais ajuda, consulte { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() foi descontinuado. Use IDBObjectStore.getAll() em vez disso.
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -61,6 +64,7 @@ dom-deprecated-node-iterator-detach = A invocação de detach() em NodeIterator 
 dom-deprecated-lenient-this = A ignorar obtenção ou definição da propriedade que tem [LenientThis] porque o objeto "this" está incorreto.
 dom-deprecated-window-controllers = window.controllers/Controllers foi descontinuado. Não o utilize para a deteção de UA.
 dom-deprecated-import-xul-into-content = A importação de nós XUL no conteúdo de um documento foi descontinuado. Esta funcionalidade será removida brevemente.
+dom-deprecated-install-trigger = O InstallTrigger está obsoleto e será removido no futuro.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia foi substituído por navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams foram descontinuadas. Em alternativa, utilize RTCPeerConnection.getSenders/getReceivers.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap foi descontinuado e será removido brevemente. Em alternativa, utilize ImageBitmapRenderingContext.transferFromImageBitmap.
