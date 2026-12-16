@@ -59,3 +59,6 @@ dom-fullscreen-denied-lost-window = درخواست تمام‌صفحه رد شد
 dom-fullscreen-denied-popover-open = درخواست تمام‌صفحه رد شد زیرا عنصر هم‌اکنون به‌صورت یک Popover باز است.
 dom-fullscreen-denied-subdocument-fullscreen = درخواست تمام‌صفحه رد شد زیرا یکی از زیرسندهایِ سندِ درخواست‌کننده هم‌اکنون در وضعیت تمام‌صفحه است.
 dom-fullscreen-denied-not-focused-tab = درخواست تمام‌صفحه رد شد زیرا عنصر درخواست‌کننده در زبانهٔ فعال و دارای فوکوس قرار ندارد.
+dom-fullscreen-denied-permissions-policy = درخواست تمام‌صفحه به دلیل دستورهای Permissions Policy رد شد.
+dom-fullscreen-exit-window-focus = به دلیل فوکوس روی یک پنجره، از حالت تمام‌صفحه خارج شد.
+dom-fullscreen-element-removed = به دلیل حذف عنصر تمام‌صفحه از سند، از حالت تمام‌صفحه خارج شد.
