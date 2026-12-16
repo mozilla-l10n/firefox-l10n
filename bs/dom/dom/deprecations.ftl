@@ -62,6 +62,8 @@ dom-deprecated-init-mouse-event = Funkcija initMouseEvent() je zastarjela. Umjes
 dom-deprecated-init-ns-mouse-event = Funkcija initNSMouseEvent() je zastarjela. Umjesto nje koristite konstruktor MouseEvent().
 dom-deprecated-form-submission-untrusted-event = Slanje obrasca putem nepouzdanog događaja slanja je zastarjelo i bit će uklonjeno u budućnosti.
 dom-deprecated-offscreen-canvas-to-blob = Funkcija OffscreenCanvas.toBlob() je zastarjela. Umjesto nje koristite OffscreenCanvas.convertToBlob().
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll je zastario jer duplicira funkcionalnost iz Selection API-ja.
+dom-deprecated-idb-object-store-create-index-locale = Opcija ‘locale’ za IDBObjectStore.createIndex() je zastarjela.
 
 ## Deprecated device sensors.
 
