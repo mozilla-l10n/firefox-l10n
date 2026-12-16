@@ -533,6 +533,16 @@ smartwindow-tasks-panel-manage = Gerer cargas
 # a user-created task in Smart Window that watches a web page and alerts the
 # user when a condition they described is met.
 smartwindow-tasks-notification-match-title = Correspondentia detecte
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } trovava un correspondentia sur un pagina que tu survelia.
+        [one] { -smart-window-brand-name } trovava un correspondentia sur un pagina que tu survelia.
+       *[other] { -smart-window-brand-name } trovava un correspondentia sur paginas que tu survelia.
+    }
+smartwindow-tasks-notification-snooze = Differer
+smartwindow-tasks-notification-dismiss = Clauder
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
