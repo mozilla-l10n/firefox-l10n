@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Un lanț de referință SVG <{ $tagNam
 
 dom-connection-failure = Conexiunea a fost refuzată la încercarea de contactare { $url }.
 dom-connection-interrupted = Conexiunea cu { $url } s-a întrerupt. Este posibil să se fi transferat ceva date.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Cererea pentru ecran complet a fost refuzată deoarece API-ul Fullscreen e dezactivat de o preferință de utilizator.
