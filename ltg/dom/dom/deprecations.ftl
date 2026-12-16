@@ -35,3 +35,7 @@ dom-deprecated-lenient-this = get voi set eipašeibai, kam ir [LenientThis] tīk
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Kusteibys sensora izmontōšona ir nūvacojuse.
+dom-deprecated-orientation-event = Žiroskopa izmontōšona ir nūvacojuse.
+dom-deprecated-proximity-event = Tōļuma sensora izmontōšona ir nūvacojuse.
+dom-deprecated-ambient-light-event = Ōrejō apgaismōjuma sensora izmontōšona ir nūvacojuse.
