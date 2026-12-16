@@ -28,6 +28,7 @@ dom-deprecated-release-events = releaseEvents() యొక్క ఉపయోగ�
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = మూలకాల యొక్క ఆబ్జక్టు తీసివేయబడెను. అది త్వరలో తొలగించబడును.
 dom-deprecated-node-iterator-detach = NodeIterator పైన detach()  ను పిలుచుట యెటువంటి ప్రభావంలేదు.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = "this" ఆబ్జక్టు సరికానిది అవుటచే [LenientThis] కలిగివున్న లక్షణం యొక్క get లేదా set విస్మరించడమైంది.
