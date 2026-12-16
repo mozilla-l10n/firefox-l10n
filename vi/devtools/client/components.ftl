@@ -10,6 +10,8 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (không xác định)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
@@ -54,6 +56,31 @@ tree-node-expand-button-title = Mở rộng
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
 
+# Summary of the search results, when one of them is selected, e.g. “5 of 10 results”.
+# Variables:
+#   $current (Number): The position of the selected result.
+#   $total (Number): The total number of results.
+source-search-selected-result = { $current } trong số { $total } kết quả
+# Summary of the search results, when none of them is selected. Also used in
+# the project search of the Debugger.
+# Variables:
+#   $count (Number): The total number of results.
+source-search-results-summary = { $count } kết quả
+source-search-no-results = Không tìm thấy kết quả nào
+# Tooltip of the button used to select the next result.
+source-search-next-result = Kết quả tiếp theo
+# Tooltip of the button used to select the previous result.
+source-search-previous-result = Kết quả trước
+# Tooltip of the button used to close the search bar.
+source-search-close = Đóng tìm kiếm
+# Placeholder of the search input.
+source-search-placeholder = Tìm trong tập tin…
+# Keyboard shortcut used to search within the file currently open in the
+# editor. Modifier names (CmdOrCtrl) must not be translated.
+source-search-key = CmdOrCtrl+F
 
 ## Split view
 
+# Accessible label of the bar separating the two panels of a split view. It can
+# be moved with the arrow keys to give more room to either panel.
+splitter-label = Thay đổi kích thước bảng điều khiển
