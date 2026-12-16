@@ -14,6 +14,7 @@ dom-deprecated-capture-events = A utilização de captureEvents() foi descontinu
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = A utilização de releaseEvents() foi descontinuada. Para atualizar o seu código, utilize o método DOM 2 removeEventListener(). Para mais ajuda, consulte { $url }
 dom-deprecated-sync-xml-http-request = XMLHttpRequest síncrono na thread principal está obsoleto devido aos seus efeitos prejudiciais à experiência do utilizador final. Para mais ajuda { $url }
+dom-deprecated-draw-window = A utilização do método drawWindow de CanvasRenderingContext2D está obsoleto. Como alternativa, utilize a API de extensões tabs.captureTab { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() foi descontinuado. Use IDBObjectStore.getAll() em vez disso.
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -21,9 +22,24 @@ dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() foi des
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
 dom-deprecated-mathml-mo-explicit-accent = A utilização do atributo accent em elementos mo está obsoleta. Em vez disso, utilize o atributo “{ $attribute }” em “{ $element }”.
+# Variables:
+#   $element (String) - Name of the MathML element: “mover” or “munderover”.
+dom-deprecated-mathml-mover-non-explicit-accent = Inferir a propriedade accent do operador principal está obsoleto. Considere adicionar um atributo de acento explícito a “{ $element }”.
+# Variables:
+#   $element (String) - Name of the MathML element: “munder” or “munderover”.
+dom-deprecated-mathml-munder-non-explicit-accentunder = A inferir a propriedade accentunder do operador principal está obsoleta. Considere adicionar um atributo accentunder explícito a “{ $element }”.
+# Variables:
+#   $element (String) - Name of the MathML element with the href attribute.
+dom-deprecated-mathml-href-on-non-anchor-element = O atributo href no elemento MathML <{ $element }> foi descontinuado. Considere utilizar um elemento <a> como alternativa.
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = Valor de comprimento MathML “{ $value }” está obsoleto e será removido numa data futura.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” em elementos MathML está obsoleto e será removido numa data futura.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -33,6 +49,9 @@ dom-deprecated-mathml-mo-explicit-accent = A utilização do atributo accent em 
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface is a testing-only interface and this is its testing deprecation message.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.
 
 ## Deprecated web APIs.
 
@@ -51,6 +70,11 @@ dom-deprecated-moz-fullscreen-change = onmozfullscreenchange foi descontinuado.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror foi descontinuado.
 dom-deprecated-add-search-provider = AddSearchProvider foi descontinuado.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure foi descontinuado. Em alternativa, utilize PointerEvent.pressure.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource está obsoleto. Utilize PointerEvent.pointerType em substituição.
+dom-deprecated-init-mouse-event = initMouseEvent() está obsoleto. Utilize o construtor MouseEvent() em substituição.
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() está obsoleto. Utilize o construtor MouseEvent() em substituição.
+dom-deprecated-form-submission-untrusted-event = O envio de formulários através de um evento de submissão não confiável está obsoleto e será removido no futuro.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() está obsoleto. Como alternativa utilize OffscreenCanvas.convertToBlob().
 
 ## Deprecated device sensors.
 
