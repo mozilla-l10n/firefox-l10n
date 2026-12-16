@@ -13,3 +13,24 @@ site-permissions-open-blocked-popups =
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = Odblokiraj preusmjeravanje treće strane …
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = Dozvoljeno
+site-permissions-state-allowed-for-session = Dozvoljeno za ovu sesiju
+site-permissions-state-allowed-temporarily = Privremeno dozvoljeno
+site-permissions-state-blocked-temporarily = Privremeno blokirano
+site-permissions-state-blocked = Blokirano
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-camera = Koristi kameru
+site-permissions-name-microphone = Koristi mikrofon
+site-permissions-name-screen = Dijeljenje ekrana
