@@ -35,6 +35,8 @@ dom-deprecated-mathml-mo-explicit-accent = การตั้งค่าแอ�
 
 dom-deprecated-components = เลิกใช้วัตถุ Components แล้ว จะเอาออกในเร็ว ๆ นี้
 dom-deprecated-node-iterator-detach = การร้องเรียก detach() บน NodeIterator ไม่มีผล
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = ไม่สนการรับค่าหรือตั้งค่าของคุณสมบัติที่มี [LenientThis] เพราะว่าการใช้อ็อบเจ็คต์ "this" ไม่ถูกต้อง
 
 ## Deprecated device sensors.
 
