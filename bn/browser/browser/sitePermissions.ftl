@@ -49,6 +49,10 @@ site-permissions-name-desktop-notification = নোটিফিকেশন প�
 site-permissions-name-camera = ক্যামেরা ব্যবহার করুন
 site-permissions-name-microphone = মাইক্রোফোন ব্যবহার করুন
 site-permissions-name-screen = স্ক্রিন শেয়ার
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = স্পিকার নির্বাচন করুন
+site-permissions-name-install = অ্যাড-অন ইনস্টল
+site-permissions-name-geo = আপনার অবস্থান উপলব্ধি
 site-permissions-name-xr = ভার্চুয়াল রিয়েলিটি যন্ত্রসমূহ ব্যবহার করুন
 site-permissions-name-shortcuts = ওভাররাইড কীবোর্ড শর্টকাট
 site-permissions-name-focus-tab-by-prompt = এই ট্যাবে সুইচ করুন
