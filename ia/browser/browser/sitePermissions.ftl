@@ -17,6 +17,11 @@ site-permissions-unblock-redirect = Disblocar re-directiones de tertie-partes…
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Permittite
+site-permissions-state-allowed-for-session = Permittite pro le session
+site-permissions-state-allowed-temporarily = Permittite temporarimente
+site-permissions-state-blocked-temporarily = Blocate temporarimente
+site-permissions-state-blocked = Blocate
 site-permissions-state-always-ask = Sempre questionar
 
 ## Options to choose the state of a permission, used in the page info dialog
@@ -34,5 +39,17 @@ site-permissions-option-block =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = Inviar notificationes
+site-permissions-name-camera = Usar le camera
+site-permissions-name-microphone = Usar le microphono
+site-permissions-name-screen = Compartir le schermo
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Elige altoparlatores
+site-permissions-name-install = Installar additivos
 site-permissions-name-shortcuts = Supplantar le claves de accesso directe
 site-permissions-name-focus-tab-by-prompt = Commutar a iste scheda
+site-permissions-name-canvas = Extraher le datos del tela
+site-permissions-name-midi = Acceder al apparatos MIDI
+site-permissions-name-midi-sysex = Accede al apparatos MIDI que admitte SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Aperir applicationes
