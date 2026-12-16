@@ -13,6 +13,7 @@ dom-deprecated-capture-events = L'ûs di captureEvents() al è deplorât. Par in
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = L'ûs di releaseEvents() al è deplorât. Par inzornâ il to codiç, dopre il metodi DOM 2 removeEventListener().  Par altris informazions { $url }
+dom-deprecated-sync-xml-http-request = La richieste XMLHttpRequest sincrone sul thread principâl e je deplorade par vie di efiets negatîfs su la esperience utent. Par vê altris informazions viôt { $url }
 dom-deprecated-draw-window = La utilizazion dal metodi drawWindow di CanvasRenderingContext2D e je deplorade. Dopre al so puest la API des estensions tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Element.setCapture() al è deplorât. Al so puest dopre Element.setPointerCapture() . Par vê plui informazions consulte { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() al è deplorât. Al so puest dopre Element.releasePointerCapture() . Par vê plui informazions consulte { $url }
@@ -62,7 +63,11 @@ dom-deprecated-components = L'ogjet Components al è deplorât. Chi di pôc al v
 dom-deprecated-node-iterator-detach = La clamade detach() suntun NodeIterator no à plui efiets.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Si ignore la leture o la impostazion de proprietât che e à [LenientThis] parcè che l'ogjet “this” nol è just.
+dom-deprecated-window-controllers = window.controllers/Controllers al è deplorât. No sta doprâlu pal rilevament dal UA (agjent utent).
+dom-deprecated-import-xul-into-content = La importazion dai grops XUL intun document di contignût al è deplorât. Al è pussibil che cheste funzionalitât e vignarà gjavade chi di pôc.
 dom-deprecated-install-trigger = InstallTrigger al è deplorât e un domant al vignarà gjavât.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia al è stât sostituît di navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams a son deplorâts. Dopre invezit RTCPeerConnection.getSenders/getReceivers.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap al è deplorât e chi di pôc al vignarà gjavât. Dopre ImageBitmapRenderingContext.transferFromImageBitmap al so puest.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = La utilizazion di CanvasRenderingContext2D in createImageBitmap e je deplorade.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() al è deplorât deprecated.
