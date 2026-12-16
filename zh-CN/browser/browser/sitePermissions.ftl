@@ -58,3 +58,5 @@ site-permissions-name-persistent-storage = 在持久存储中存储数据
 site-permissions-name-persist-data-on-shutdown = 关闭时保留网站数据
 site-permissions-name-canvas = 获取 Canvas 数据
 site-permissions-name-midi = 访问 MIDI 设备
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = 打开应用程序
