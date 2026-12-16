@@ -19,6 +19,7 @@ about-logging-copy-as-url = 將目前設定複製成網址
 about-logging-url-copied = 已將記錄設定做為預設網址，複製到剪貼簿
 about-logging-buttons-disabled = 已透過環境變數設定記錄功能，無法動態調整。
 about-logging-some-elements-disabled = 已透過網址設定記錄功能，無法動態調整某些設定。
+about-logging-log-modules-required = 請選擇記錄預設組態，或輸入要記錄的模組以開始記錄。
 about-logging-info = 資訊：
 about-logging-log-modules-selection = 選擇記錄模組
 about-logging-new-log-modules = 新記錄模組：

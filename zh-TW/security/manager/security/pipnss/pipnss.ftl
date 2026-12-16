@@ -20,7 +20,7 @@ pipnss-token-description = 通用密碼服務
 pipnss-private-token-description = 軟體安全裝置
 pipnss-slot-description = PSM 內部密碼服務
 pipnss-private-slot-description = PSM 私密金鑰
-pipnss-fips140-token-description = 軟體安全裝置 (FIPS)
+pipnss-fips140-token-description = 軟體安全裝置（FIPS）
 pipnss-fips140-slot-description = FIPS 140 密碼編譯、金鑰及憑證服務
 
 ## Certificates
@@ -30,8 +30,8 @@ pipnss-fips140-slot-description = FIPS 140 密碼編譯、金鑰及憑證服務
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $commonName } 的 { $caName } ID
-pipnss-p12-default-nickname = 已匯入憑證
-pipnss-cert-no-email-address = (無 Email 地址)
+pipnss-p12-default-nickname = 匯入的憑證
+pipnss-cert-no-email-address = （無 Email 地址）
 pipnss-cert-org-unknown = （未知）
 pipnss-cert-not-stored = （未儲存）
 
