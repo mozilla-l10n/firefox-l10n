@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = En SVG <{ $tagName }> referenskedja so
 
 dom-connection-failure = Anslutningen avvisades vid försöket att kontakta { $url }.
 dom-connection-interrupted = Anslutningen till { $url } avslutades oväntat. Viss data kan ha överförts.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Begäran om helskärm nekades eftersom helskärms-API har inaktiverats av användarens inställningar.
