@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = Poćahowy rjećazk znački <{ $tagName
 
 dom-connection-failure = Při pospyće so z { $url } do zwiska stajić, bu zwisk wotpokazany.
 dom-connection-interrupted = Zwisk z { $url } je so nadobo přetorhnył. Někotre daty su so snadź přenjesli.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Naprašowanje za połnu wobrazowku je so wotpokazało, dokelž API połneje wobrazowki je so přez wužiwarske nastajenje znjemóžnił.
