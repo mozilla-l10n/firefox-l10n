@@ -61,3 +61,10 @@
         [true] Паметни прозорци
        *[false] Паметен прозорец
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Сметка на Mozilla
+       *[title] Сметка на Mozilla
+    }
