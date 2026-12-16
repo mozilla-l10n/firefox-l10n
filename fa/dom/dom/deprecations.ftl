@@ -76,6 +76,7 @@ dom-deprecated-mouse-event-moz-input-source = ویژگی MouseEvent.mozInputSour
 dom-deprecated-init-mouse-event = متد initMouseEvent() منسوخ شده است. به‌جای آن از سازندهٔ MouseEvent() استفاده کنید.
 dom-deprecated-init-ns-mouse-event = متد initNSMouseEvent() منسوخ شده است. به‌جای آن از سازندهٔ MouseEvent() استفاده کنید.
 dom-deprecated-form-submission-untrusted-event = ارسال فرم از طریق رویداد submit غیرقابل‌اعتماد (Untrusted) منسوخ شده است و در آینده حذف خواهد شد.
+dom-deprecated-svg-deselect-all = متد SVGSVGElement.deselectAll منسوخ شده است زیرا عملکردی موازی با Selection API ارائه می‌دهد.
 
 ## Deprecated device sensors.
 
