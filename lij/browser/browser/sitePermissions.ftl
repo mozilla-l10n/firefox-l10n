@@ -28,3 +28,7 @@ site-permissions-state-allowed-temporarily = Permisso temporaneamente
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-install = Installa conponenti azonti
+site-permissions-name-shortcuts = Cangia scorsaieu de tastea
+site-permissions-name-focus-tab-by-prompt = Vanni a sto feuggio
+site-permissions-name-persistent-storage = Sarva dæti inta memöia persistente
