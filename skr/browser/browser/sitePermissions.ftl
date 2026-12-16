@@ -12,3 +12,49 @@ site-permissions-open-blocked-popups =
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = تھرڈ پارٹی ری ڈائریکٹ دی بلاک ہٹاؤ…
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = اجازت ݙتے ہوئے
+site-permissions-state-allowed-for-session = سیشن کیتے اجازت ہے
+site-permissions-state-allowed-temporarily = عارضی طور تے اجازت ݙیو
+site-permissions-state-blocked-temporarily = عارضی طور تے رکیا ہے
+site-permissions-state-blocked = بلاک تھی ڳیا
+site-permissions-state-always-ask = ہمیشاں پچھو
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+site-permissions-option-always-ask =
+    .label = ہمیشاں پچھو
+site-permissions-option-allow =
+    .label = اجازت ݙیوو
+site-permissions-option-allow-for-session =
+    .label = سیشن کیتے اجازت ݙیوو
+site-permissions-option-block =
+    .label = بلاک کرو
+site-permissions-option-autoplay-block-audio =
+    .label = آڈیو کوں روکو
+site-permissions-option-autoplay-block-all =
+    .label = آڈیو تے ویڈیو کوں بلاک کرو
+site-permissions-option-autoplay-allow-all =
+    .label = آڈیو تے ویڈیو دی اجازت ݙیوو
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-focus-tab-by-prompt = ایں ٹیب تے سوئچ کرو
+site-permissions-name-persistent-storage = ڈیٹا کوں مستقل سٹوریج وِچ سٹور کرو
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = بند کرݨ تے سائٹ دا ڈیٹا رکھو
+site-permissions-name-canvas = کینوس دا ڈیٹا کڈھو
+site-permissions-name-midi = MIDI  ڈیوائیساں تائیں اپڑو
+site-permissions-name-midi-sysex = SysEx سپورٹ دے نال MIDI آلات تائیں رسائی حاصل کرو۔
+site-permissions-name-serial = سیریل پورٹس تک رسائی
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = ایپلی کیشنز کھولو
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = ایپ لنک کھولݨ کیتے پچھو
