@@ -10,11 +10,14 @@
 
 ## Links to a source location, e.g. in stack traces or in the Rules view.
 
+# Displayed instead of the filename when the source of a frame is unknown.
+frame-unknown-source = (తెలియనిది)
 
 ## Tooltips displayed when hovering a link to a source location.
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = డీబగ్గర్ లో మూలం దర్శించు → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -37,6 +40,15 @@ notification-box-close-button-tooltip = ఈ సందేశాన్ని మ�
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
 
+# Summary of the search results, when none of them is selected. Also used in
+# the project search of the Debugger.
+# Variables:
+#   $count (Number): The total number of results.
+source-search-results-summary =
+    { $count ->
+        [one] { $count } ఫలితం
+       *[other] { $count } ఫలితాలు
+    }
 
 ## Split view
 
