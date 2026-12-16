@@ -42,3 +42,8 @@ site-permissions-option-autoplay-allow-all =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Одабир звучника
+site-permissions-name-install = Инсталирање додатака
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Отварање програма
