@@ -22,19 +22,42 @@ site-permissions-state-allowed-for-session = Engedélyezve a munkamenetben
 site-permissions-state-allowed-temporarily = Engedélyezve ideiglenesen
 site-permissions-state-blocked-temporarily = Blokkolva ideiglenesen
 site-permissions-state-blocked = Blokkolt
+site-permissions-state-always-ask = Rákérdezés mindig
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Rákérdezés mindig
+site-permissions-option-allow =
+    .label = Engedélyezés
+site-permissions-option-allow-for-session =
+    .label = Engedélyezés a munkamenetben
+site-permissions-option-block =
+    .label = Tiltás
+site-permissions-option-autoplay-block-audio =
+    .label = Hang blokkolása
+site-permissions-option-autoplay-block-all =
+    .label = Hang és videó blokkolása
+site-permissions-option-autoplay-allow-all =
+    .label = Hang és videó engedélyezése
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Automatikus lejátszás
+site-permissions-name-cookie = Süti elhelyezése
+site-permissions-name-desktop-notification = Értesítések küldése
 site-permissions-name-camera = Kamera használata
 site-permissions-name-microphone = Mikrofon használata
 site-permissions-name-screen = Képernyő megosztása
+site-permissions-name-xr = Virtuális valóság eszközök elérése
+site-permissions-name-shortcuts = Gyorsbillentyűk felülbírálása
 site-permissions-name-focus-tab-by-prompt = Váltás erre a lapra
 site-permissions-name-persistent-storage = Adatok tárolása az állandó tárban
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
 # cleared when the browser closes, for users who clear data on shutdown.
 site-permissions-name-persist-data-on-shutdown = Webhelyadatok megtartása bezáráskor
+site-permissions-name-canvas = Vászonadatok kinyerése
+site-permissions-name-midi = MIDI eszközök elérése
+site-permissions-name-midi-sysex = MIDI eszközök elérése SysEx támogatással
