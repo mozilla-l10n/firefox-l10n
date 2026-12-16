@@ -1,0 +1,25 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Password prompts
+
+
+## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
+## Device Manager.
+
+
+## Certificates
+
+pipnss-p12-default-nickname = ইমপোর্ট করা সার্টিফিকেট
+pipnss-cert-no-email-address = (কোনো ইমেইল ঠিকানা নেই)
+pipnss-cert-org-unknown = (অজ্ঞাত)
+pipnss-cert-not-stored = (সংরক্ষিত নয়)
+
+## Certificate import alerts
+
+pipnss-ca-cert-exists = এই সার্টিফিকেটটি বর্তমানে সার্টিফিকেট কর্তৃপক্ষ রূপে ইনস্টল করা হয়েছে।
+pipnss-not-a-ca-cert = এটি সার্টিফিকেট কর্তৃপক্ষর সার্টিফিকেট না হওয়ার ফলে সার্টিফিকেট কর্তৃপক্ষর তালিকায় অন্তর্ভুক্ত করা সম্ভব নয়।
+pipnss-user-cert-ignored-no-private-key = সার্টিফিকেট অনুরোধকালে নির্মিত প্রাইভেট কী আপনার নিজস্ব না হওয়ার ফলে এই ব্যক্তিগত সার্টিফিকেটটি ইনস্টল করা সম্ভব নয়।
+pipnss-user-cert-imported = আপনার ব্যক্তিগত সার্টিফিকেট ইনস্টল করা হয়েছে। এই সার্টিফিকেটের জন্য একটি কপি সংরক্ষণ করা আবশ্যক।
