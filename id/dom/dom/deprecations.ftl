@@ -56,6 +56,7 @@ dom-deprecated-moz-fullscreen-error = onmozfullscreenerror telah usang.
 dom-deprecated-add-search-provider = AddSearchProvider dibantah.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure sudah usang. Gunakan PointerEvent.pressure.
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource usang. Gunakan PointerEvent.pointerType sebagai gantinya.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() sudah usang. Gunakan OffscreenCanvas.convertToBlob() saja.
 
 ## Deprecated device sensors.
 
