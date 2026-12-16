@@ -39,6 +39,8 @@ dom-deprecated-components = Obiectul Components este perimat. Acesta va fi elimi
 dom-deprecated-node-iterator-detach = Calling detach() on a NodeIterator no longer has an effect.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Se ignoră preluarea sau setarea unei proprietăți care include [LenientThis] deoarece obiectul „this” este incorect.
+dom-deprecated-window-controllers = window.controllers/Controllers este perimat. Nu-l folosi pentru detecția UA.
+dom-deprecated-import-xul-into-content = Importarea nodurilor XUL în conținutul unui document este descurajată. Aceste funcții pot fi eliminate în curând.
 
 ## Deprecated device sensors.
 
