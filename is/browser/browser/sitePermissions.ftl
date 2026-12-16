@@ -45,6 +45,7 @@ site-permissions-option-autoplay-allow-all =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Sjálfvirk spilun
 site-permissions-name-desktop-notification = Senda tilkynningar
 site-permissions-name-camera = Nota myndavél
 site-permissions-name-microphone = Nota hljóðnema
