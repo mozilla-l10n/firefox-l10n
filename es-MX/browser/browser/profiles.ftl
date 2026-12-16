@@ -96,7 +96,7 @@ delete-profile-logins = Contraseñas
 delete-profile-page-title-2 = Eliminar el perfil “{ $profilename }”
 # Variables
 #   $profilename (String) - The name of the profile.
-delete-profile-header-2 = ¿Eliminar el perfil “{ $profilename }“?
+delete-profile-header-2 = ¿Eliminar el perfil “{ $profilename }”?
 
 ##
 

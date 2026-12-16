@@ -71,8 +71,8 @@ warn-disk-space =
     
     Haz clic en Aceptar para seleccionar una ubicación diferente.
 warn-min-supported-osver-msg = Lo sentimos, { $BrandShortName } no se puede instalar. Esta versión de { $BrandShortName } requiere { $MinSupportedVer } o superior. Haz clic en el botón Aceptar para más información.
-warn-min-supported-cpu-msg = Lo sentimos, { $BrandShortName } no puede ser instalado. Esta versión de { $BrandShortName } requiere un procesador con soporte { $MinSupportedCPU } . Por favor, haz clic en el botón Aceptar para información adicional.
-warn-min-supported-osver-cpu-msg = Lo sentimos, { $BrandShortName } no puede ser instalado. Esta versión de { $BrandShortName } requiere { $MinSupportedVer } o posterior y un procesador con soporte { $MinSupportedCPU } . Por favor, haz clic en el botón Aceptar para información adicional.
+warn-min-supported-cpu-msg = Lo sentimos, no es posible instalar { $BrandShortName }. Esta versión de { $BrandShortName } requiere un procesador con soporte { $MinSupportedCPU }. Por favor, haz clic en el botón Aceptar para más información.
+warn-min-supported-osver-cpu-msg = Lo sentimos, no es posible instalar { $BrandShortName }. Esta versión de { $BrandShortName } requiere { $MinSupportedVer } o posterior y un procesador con soporte { $MinSupportedCPU }. Por favor, haz clic en el botón Aceptar para información adicional.
 warn-restart-required-uninstall = Debes reiniciar tu equipo para completar la desinstalación de { $BrandShortName }. ¿Quieres hacerlo ahora?
 warn-restart-required-upgrade = Debes reiniciar tu equipo para completar la actualización de { $BrandShortName }. ¿Quieres hacerlo ahora?
 error-create-directory-prefix = Error al crear la carpeta:

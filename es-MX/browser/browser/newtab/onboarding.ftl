@@ -595,3 +595,7 @@ hnt-card-pin-header = Abre { -brand-short-name } en un solo clic
 hnt-card-mobile-header = Disfruta de las protecciones integradas también en tu teléfono
 hnt-card-mobile-body = Descarga { -brand-product-name } para dispositivos móviles y disfruta de mayor privacidad dondequiera que vayas.
 hnt-card-wallpaper-header = Elige un fondo de pantalla nuevo
+hnt-card-wallpaper-body = Siéntete en casa con tu fondo de pantalla favorito.
+hnt-card-wallpaper-primary-button = Personalizar
+hnt-card-taskbar-tabs-header = Agrega tus sitios favoritos a la barra de tareas de Windows
+hnt-card-taskbar-tabs-body = Abre tus sitios favoritos como si fueran apps, pero con toda la protección de { -brand-product-name }.

@@ -56,6 +56,7 @@ policy-DisableFirefoxScreenshots = Deshabilitar la función de Firefox Screensho
 policy-DisableFirefoxStudies = Evitar que { -brand-short-name } ejecute estudios.
 policy-DisableForgetButton = Evitar el acceso al botón Olvidar.
 policy-DisableFormHistory = No recordar la búsqueda y el historial de formularios.
+policy-DisableLaunchOnLogin = Impedir que { -brand-short-name } se inicie automáticamente cuando el usuario inicie sesión.
 policy-DisablePrimaryPasswordCreation = Si es cierto, no se puede crear una contraseña maestra
 policy-DisablePrivateBrowsing = Deshabilitar Navegación Privada.
 policy-DisableProfileImport = Deshabilitar el comando de menú para importar datos desde otro navegador.
