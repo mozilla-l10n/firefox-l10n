@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = ID “{ $tagName }” を持つ要素�
 
 dom-connection-failure = { $url } へのネットワーク接続を試みましたが接続を拒否されました。
 dom-connection-interrupted = { $url } への接続が途中で切断されてしまいました。データの一部だけが転送されている可能性があります。
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = ユーザー設定により Fullscreen API が無効化されているため、フルスクリーンの要求が拒否されました。
