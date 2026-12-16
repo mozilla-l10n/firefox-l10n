@@ -42,6 +42,11 @@ dom-deprecated-node-iterator-detach = Der Aufruf von detach() auf einem NodeIter
 dom-deprecated-lenient-this = "get" oder "set" einer Eigenschaft mit [LenientThis] ignoriert, weil das "this"-Objekt fehlerhaft ist.
 dom-deprecated-window-controllers = window.controllers/Controllers sollte nicht mehr verwendet werden. Verwenden Sie es nicht für die Browser-Erkennung.
 dom-deprecated-import-xul-into-content = Importieren von XUL-Knoten in ein Inhaltsdokument sollte nicht mehr verwendet werden. Diese Funktionalität könnte bald entfernt werden.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap sollte nicht mehr verwendet werden und wird demnächst entfernt. Verwenden Sie stattdessen ImageBitmapRenderingContext.transferFromImageBitmap.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Der Bewegungssensor sollte nicht mehr verwendet werden.
+dom-deprecated-orientation-event = Der Orientierungssensor sollte nicht mehr verwendet werden.
+dom-deprecated-proximity-event = Der Nähesensor sollte nicht mehr verwendet werden.
+dom-deprecated-ambient-light-event = Der Umgebungslichtsensor sollte nicht mehr verwendet werden.
