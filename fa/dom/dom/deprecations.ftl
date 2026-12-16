@@ -13,6 +13,7 @@ dom-deprecated-capture-events = استفاده از captureEvents() منسوخ �
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = استفاده از releaseEvents() منسوخ شده است. برای ارتقای کد خود از متد DOM 2 به نام removeEventListener() استفاده کنید. راهنمایی بیشتر: { $url }
+dom-deprecated-sync-xml-http-request = استفاده از XMLHttpRequest به‌صورت همگام (Synchronous) روی رشتهٔ اصلی (Main Thread) به دلیل تأثیرات منفی روی تجربهٔ کاربری نهایی منسوخ شده است. راهنمایی بیشتر: { $url }
 dom-deprecated-draw-window = استفاده از متد drawWindow متعلق به CanvasRenderingContext2D منسوخ شده است. به‌جای آن از رابط برنامه‌نویسی افزونه‌ها tabs.captureTab استفاده کنید { $url }
 dom-deprecated-element-set-capture = متد Element.setCapture() منسوخ شده است. به‌جای آن از Element.setPointerCapture() استفاده کنید. راهنمایی بیشتر: { $url }
 dom-deprecated-element-release-capture = متد Element.releaseCapture() منسوخ شده است. به‌جای آن از Element.releasePointerCapture() استفاده کنید. راهنمایی بیشتر: { $url }
