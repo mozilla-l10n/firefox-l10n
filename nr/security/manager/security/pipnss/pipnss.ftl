@@ -9,9 +9,20 @@
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = Imojuli Yemirabho Eyakhelwe ngaphakathi
+pipnss-manufacturer-id = Mozilla.org
+pipnss-token-description = Isizo Elijayelekileko nelifihlakeleko
+pipnss-private-token-description = Isisetjenziswa Sehlelo Esivikelekileko
+pipnss-slot-description = Isizo langaphakathi Elifihlakeleko lePSM
+pipnss-private-slot-description = Iinkhiya Ezifihlakeleko ze-PSM
 
 ## Certificates
 
+# Default nickname of a certificate imported without one.
+# Variables:
+#   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
+#   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
+pipnss-cert-nickname = { $commonName }'s { $caName } ID
 pipnss-p12-default-nickname = Isitifikhethi Esingeniswe Ngaphakathi
 pipnss-cert-no-email-address = (akunakheli le-email)
 
