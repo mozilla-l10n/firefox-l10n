@@ -405,6 +405,13 @@ ai-smart-form-fill-autocomplete-open-tabs = יש לפתוח דפים הקשור�
 ai-smart-form-fill-close-review-button =
     .label = סגירה
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] מקור אחד
+       *[other] { $count } מקורות
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -415,6 +422,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = עריכת מקורות
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = עריכת מקורות
+ai-smart-form-fill-saved-addresses-heading = כתובות שמורות
 ai-smart-form-fill-suggested-tabs-heading = לשוניות מוצעות
 ai-smart-form-fill-other-tabs-heading = לשוניות אחרות
 # Variables:
