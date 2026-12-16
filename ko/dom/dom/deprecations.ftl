@@ -41,6 +41,7 @@ dom-deprecated-node-iterator-detach = NodeIterator에 detach()를 호출하여�
 dom-deprecated-lenient-this = “this” 객체가 올바르지 않으므로 [LenientThis]가 있는 속성을 가져오거나 설정하는 것은 무시됩니다.
 dom-deprecated-window-controllers = window.controllers/Controllers는 더 이상 사용되지 않습니다. UA 감지에 사용하지 마세요.
 dom-deprecated-import-xul-into-content = Importing XUL 노드를 콘텐트 문서로 가져오는 기능은 더 이상 사용되지 않습니다. 이 기능은 곧 삭제됩니다.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap은 더 이상 사용되지 않고 곧 삭제될 것입니다. 대신 ImageBitmapRenderingContext.transferFromImageBitmap을 사용하세요.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = createImageBitmap에서 CanvasRenderingContext2D는 더 이상 사용하지 않습니다.
 
 ## Deprecated device sensors.
