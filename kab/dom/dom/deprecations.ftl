@@ -13,6 +13,10 @@ dom-deprecated-capture-events = Aseqdec n captureEvents() d aqbuṛ. I uleqqem n
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Aseqdec n releaseEvents() d-aqbuṛ. I Uleqqem n tengalt-inek, seqdec tarrayt removeEventListener() n DOM 2. I wugar n telɣut, ddu ɣer { $url }
+dom-deprecated-draw-window = Aseqdec n tarrayt drawWindow seg CanvasRenderingContext2D d taqburt. Seqdec n yiseɣzan API tabs.captureTab deg ubdil n  { $url }
+dom-deprecated-element-set-capture = Element.setCapture() d aqdim. Seqdec Element.setPointerCapture() deg wadeg-is. I wugar n talɣut { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() d aqdim. Seqdec Element.releasePointerCapture() deg ubdil-is. I wugar n talɣut { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() d aqdim. Seqdec Element.releasePointerCapture() deg ubdil-is. I wugar n talɣut { $url }
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
@@ -37,6 +41,7 @@ dom-deprecated-node-iterator-detach = Asiwel n detach() ɣef NodeIterator ur yes
 dom-deprecated-lenient-this = Aggway neɣ tabadut n tmezliyin yesɛan [LenientThis] ttwanfent acku taɣawsa this mačči d tameɣtut.
 dom-deprecated-window-controllers = Aseqdec n window.controllers/Controllers d aqbuṛ. Ur t-seqdac ara i tuṭṭfa n UA.
 dom-deprecated-import-xul-into-content = Akter n tkerras XUL ɣer ugbur n isemli d aqbuiṛ. Tamahilt-agi ad tettwakkes ɣer zdat.
+dom-deprecated-install-trigger = InstallTrigger d aqbur, ad yettwakkes sya ɣer sdat.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ittusemselsi s navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams d iqbuṛen. Seqdec RTCPeerConnection.getSenders/getReceivers deg umḍiq-is.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap d aqbur u ad yettwakes akka kra n wakud. Seqdec ImageBitmapRenderingContext.transferFromImageBitmap deg umḍiq-is.
@@ -47,6 +52,7 @@ dom-deprecated-moz-fullscreen-error = onmozfullscreenerror d aqbuṛ.
 dom-deprecated-add-search-provider = AddSearchProvider d aqbur.
 dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressured aqbur. Ttxil-k seqdec PointerEvent.pressure.
 dom-deprecated-form-submission-untrusted-event = Tuzna n tferkit s tedyant n tuzna ur nettwaman ara ur tɛedda ara, ad tettwakkes deg wussan i d-iteddun.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() d aqbur. Seqdec OffscreenCanvas.convertToBlob() deg wadeg-is.
 
 ## Deprecated device sensors.
 
