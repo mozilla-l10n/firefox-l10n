@@ -5,10 +5,23 @@
 
 ## Password prompts
 
+# Variables:
+#   $tokenName (String) - The name of the PKCS#11 security device (token)
+#   requesting authentication (e.g. "OS Client Cert Token (Modern)").
+pipnss-security-device-authentication-prompt = ਸੁਰੱਖਿਆ ਡਿਵਾਈਸ ({ $tokenName }) ਨਾਲ ਪਰਮਾਣਿਤ ਕਰੋ ਜੀ।
+pipnss-primary-password-prompt = ਆਪਣਾ ਮੁੱਖ ਪਾਸਵਰਡ ਦਿਓ ਜੀ।
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = Builtin Roots Module
+pipnss-manufacturer-id = Mozilla.org
+pipnss-token-description = Generic Crypto Services
+pipnss-private-token-description = Software Security Device
+pipnss-slot-description = PSM Internal Cryptographic Services
+pipnss-private-slot-description = PSM Private Keys
+pipnss-fips140-token-description = Software Security Device (FIPS)
+pipnss-fips140-slot-description = FIPS 140 Cryptographic, Key and Certificate Services
 
 ## Certificates
 
