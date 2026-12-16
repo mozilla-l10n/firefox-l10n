@@ -44,6 +44,7 @@ dom-deprecated-window-controllers = A window.controllers/Controllers elavult. Ne
 dom-deprecated-import-xul-into-content = A XUL csomópontok tartalomdokumentumba importálása elavult. Ez a funkcionalitás hamarosan eltávolításra kerülhet.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = Az ImageBitmapRenderingContext.transferImageBitmap elavult, és hamarosan eltávolításra kerül. Helyette használja az ImageBitmapRenderingContext.transferFromImageBitmap metódust.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = A CanvasRenderingContext2D használata a createImageBitmap metódusban elavult.
+dom-deprecated-add-search-provider = Az AddSearchProvider elavult.
 dom-deprecated-mouse-event-moz-pressure = A MouseEvent.mozPressure elavult. Használja helyette a PointerEvent.pressure tulajdonságot.
 
 ## Deprecated device sensors.
