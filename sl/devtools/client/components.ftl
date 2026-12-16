@@ -15,6 +15,8 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = Pokaži vir v razhroščevalniku → { $url }
+frame-view-source-in-style-editor = Prikaži izvorno kodo v urejevalniku sloga → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
