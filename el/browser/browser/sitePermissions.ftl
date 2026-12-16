@@ -22,25 +22,47 @@ site-permissions-state-allowed-for-session = Επιτρέπεται για τη 
 site-permissions-state-allowed-temporarily = Επιτρέπεται προσωρινά
 site-permissions-state-blocked-temporarily = Απαγορεύεται προσωρινά
 site-permissions-state-blocked = Απαγορεύεται
+site-permissions-state-always-ask = Ερώτηση πάντα
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Ερώτηση πάντα
 site-permissions-option-allow =
     .label = Αποδοχή
 site-permissions-option-allow-for-session =
     .label = Αποδοχή για τη συνεδρία
 site-permissions-option-block =
     .label = Φραγή
+site-permissions-option-autoplay-block-audio =
+    .label = Φραγή ήχου
+site-permissions-option-autoplay-block-all =
+    .label = Φραγή ήχου και βίντεο
+site-permissions-option-autoplay-allow-all =
+    .label = Αποδοχή ήχου και βίντεο
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Αυτόματη αναπαραγωγή
+site-permissions-name-cookie = Τοποθέτηση cookie
+site-permissions-name-desktop-notification = Αποστολή ειδοποιήσεων
+site-permissions-name-camera = Χρήση κάμερας
+site-permissions-name-microphone = Χρήση μικροφώνου
 site-permissions-name-screen = Κοινή χρήση οθόνης
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Επιλογή ηχείων
+site-permissions-name-install = Εγκατάσταση προσθέτων
+site-permissions-name-xr = Πρόσβαση σε συσκευές εικονικής πραγματικότητας
 site-permissions-name-shortcuts = Παράκαμψη συντομεύσεων πληκτρολογίου
+site-permissions-name-focus-tab-by-prompt = Εναλλαγή σε αυτήν την καρτέλα
 site-permissions-name-persistent-storage = Αποθήκευση δεδομένων στην επίμονη αποθήκευση
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
 # cleared when the browser closes, for users who clear data on shutdown.
 site-permissions-name-persist-data-on-shutdown = Διατήρηση των δεδομένων ιστοτόπων κατά το κλείσιμο
 site-permissions-name-canvas = Εξαγωγή δεδομένων καμβά
 site-permissions-name-midi = Πρόσβαση σε συσκευές MIDI
+site-permissions-name-midi-sysex = Πρόσβαση σε συσκευές MIDI με υποστήριξη SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Άνοιγμα εφαρμογών
