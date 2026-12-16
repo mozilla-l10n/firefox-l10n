@@ -32,6 +32,7 @@ dom-deprecated-components = Izinto zeKhomponenti azamkelwanga. Ziza kushenxiswa 
 dom-deprecated-node-iterator-detach = Ukutsalela i-detach() kwi-NodeIterator akusasebenzi.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ukungahoyi iseti yepropati ene-[LenientThis] ngenxa yokuba "this" ayichananga.
+dom-deprecated-import-xul-into-content = Ukuthunyelwa kweenowudi ze-XUL kuxwebhu lwesiqulatho kwaliwe. Le ndawo isenokushenxiswa kungekudala.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ithathelwe indawo yinavigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams zehlelwe lixabiso. Sebenzisa RTCPeerConnection.getSenders/getReceivers endaweni yayo.
 
