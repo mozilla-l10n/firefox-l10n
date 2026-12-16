@@ -42,6 +42,13 @@ site-permissions-option-autoplay-block-all =
     .label = Блакаваць гук і відэа
 site-permissions-option-autoplay-allow-all =
     .label = Дазваляць гук і відэа
+# Used to label the two states of the "keep site data when closing" permission
+# in the page info dialog. "clear-data-on-shutdown" is the default (the site's
+# data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
+site-permissions-option-clear-data-on-shutdown =
+    .label = Ачысціць пры закрыцці
+site-permissions-option-persist-data-on-shutdown =
+    .label = Заўсёды захоўваць звесткі сайтаў
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
@@ -55,6 +62,12 @@ site-permissions-name-screen = Даць доступ да экрана
 # Short form for (permission to) "Choose and change audio output devices".
 site-permissions-name-speaker = Выбіраць дынамікі
 site-permissions-name-install = Усталёўваць дадаткі
+site-permissions-name-popup-only = Адкрываць выплыўныя вокны
+site-permissions-name-popup-and-framebusting = Выплыўныя вокны і староннія перанакіраванні
+site-permissions-name-framebusting-only = Староннія перанакіраванні
+site-permissions-name-geo = Даведвацца пра ваша месцазнаходжанне
+site-permissions-name-localhost = Доступ да гэтай прылады
+site-permissions-name-local-network = Доступ да прылад лакальнай сеткі
 site-permissions-name-xr = Доступ да прылад віртуальнай рэальнасці
 site-permissions-name-shortcuts = Перавызначаць спалучэнні клавіш
 site-permissions-name-focus-tab-by-prompt = Пераключацца на гэту картку
@@ -65,5 +78,8 @@ site-permissions-name-persist-data-on-shutdown = Захоўваць звестк
 site-permissions-name-canvas = Вымаць дадзеныя Canvas
 site-permissions-name-midi = Доступ да прылад MIDI
 site-permissions-name-midi-sysex = Доступ да прылад MIDI з падтрымкаю SysEx
+site-permissions-name-serial = Доступ да паслядоўных партоў
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Адкрываць праграмы
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Запытваць адкрыццё спасылак на праграмы
