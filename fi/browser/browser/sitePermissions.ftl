@@ -55,6 +55,7 @@ site-permissions-name-screen = Jaa näyttö
 site-permissions-name-speaker = Valitse kaiuttimet
 site-permissions-name-install = Asenna lisäosia
 site-permissions-name-geo = Käytä sijaintiasi
+site-permissions-name-xr = Käytä virtuaalitodellisuuslaitteita
 site-permissions-name-shortcuts = Korvaa pikanäppäimiä
 site-permissions-name-focus-tab-by-prompt = Siirry tähän välilehteen
 site-permissions-name-persistent-storage = Tallenna tietoja pysyvään tallennustilaan
