@@ -36,6 +36,7 @@ dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribut
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = Penggunaan objek Components sudah usang dan akan segera dihapus.
 dom-deprecated-node-iterator-detach = Pemanggilan detach() pada NodeIterator tidak lagi mengakibatkan apa pun.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Mengabaikan properti get atau set yang memiliki [LenientThis] karena objek "this" salah.
