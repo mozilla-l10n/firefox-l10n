@@ -31,3 +31,27 @@ dom-svg-reference-chain-length-exceeded = An SVG <{ $tagName }> reference chain 
 
 dom-connection-failure = Chaidh an ceangal a dhiùltadh nuair a dh'iarradh inntrigeadh gu { $url }.
 dom-connection-interrupted = Bhris an ceangal ri { $url } gu h-obann. Dh'fhaodadh gun deach cuid dhen dàta a thoirt seachad.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Chaidh iarrtas airson làn-sgrìn a dhiùltadh a chionn ’s gun deach an API làn-sgrìn a chur à comas leis a’ chleachdaiche.
+dom-fullscreen-denied-hidden = Chaidh iarrtas airson làn-sgrìn a dhiùltadh a chionn ’s nach eil an sgrìobhainn ri fhaicinn tuilleadh.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Request for fullscreen was denied because requesting element is a <dialog> element.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Request for fullscreen was denied because at least one of the document's containing elements is not an iframe or does not have an "allowfullscreen" attribute.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Request for fullscreen was denied because Element.requestFullscreen() was called from inside a mouse event handler not triggered by left mouse button.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Chaidh an t-iarrtas airson làn-sgrìn a dhiùltadh a chionn ’s nach eil an eileamaid a dh’iarr e ’na eileamaid <svg>, <math> no HTML.
+dom-fullscreen-denied-not-in-document = Chaidh iarrtas airson làn-sgrìn a dhiùltadh a chionn ’s nach eil an eileamaid a dh'iarr e san sgrìobhainn tuilleadh.
+dom-fullscreen-denied-moved-document = Chaidh iarrtas airson làn-sgrìn a dhiùltadh a chionn ’s gun do ghluais an eileamaid a dh’iarr e.
+dom-fullscreen-denied-lost-window = Chaidh iarrtas airson làn-sgrìn a dhiùltadh a chionn ’s nach eil uinneag againn tuilleadh.
+dom-fullscreen-denied-popover-open = Chaidh iarrtas airson làn-sgrìn a dhiùltadh a chionn ’s gu bheil an eileamaid fosgailte mar popover mu thràth.
+dom-fullscreen-denied-subdocument-fullscreen = Chaidh iarrtas airson làn-sgrìn a dhiùltadh a chionn ’s gu bheil fo-sgrìobhainn na sgrìobhainne a tha ag iarraidh làn-sgrìn ’na làn-sgrìn mu thràth.
+dom-fullscreen-denied-not-focused-tab = Chaidh iarrtas airson làn-sgrìn a dhiùltadh a chionn ’s nach eil an eileamaid a dh’iarr e air an taba air a bheil fòcas an-dràsta.
+dom-fullscreen-exit-window-focus = Exited fullscreen because a window was focused.
+dom-fullscreen-element-removed = Chaidh an làn-sgrìn fhàgail a chionn ’s gun deach an eileamaid làn-sgrìn a thoirt air falbh on sgrìobhainn.
