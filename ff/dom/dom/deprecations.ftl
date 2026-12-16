@@ -40,6 +40,10 @@ dom-deprecated-import-xul-into-content = Jiggaade noodde XUL e loowdi fiilannde 
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia wontii navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams hiiɗtinaama. Huutoro RTCPeerConnection.getSenders/getReceivers instead.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap koko ruumti tee maa momte ko neeɓaani. Lomtinir ɗum ImageBitmapRenderingContext.transferFromImageBitmap.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Kuutoragol CanvasRenderingContext2D nder createImageBitmap ko duumtungol.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() ko buntuɗo.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange ko buntuɗo.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror ko buntuɗo.
 
 ## Deprecated device sensors.
 
