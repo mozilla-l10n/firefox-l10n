@@ -38,7 +38,7 @@ site-permissions-option-block =
 site-permissions-option-autoplay-block-audio =
     .label = 封鎖音訊
 site-permissions-option-autoplay-block-all =
-    .label = 封鎖影音內容
+    .label = 封鎖自動播放影音內容
 site-permissions-option-autoplay-allow-all =
     .label = 允許自動播放影音內容
 # Used to label the two states of the "keep site data when closing" permission

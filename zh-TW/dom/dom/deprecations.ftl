@@ -7,7 +7,7 @@
 
 dom-deprecated-capture-events = 已棄用 captureEvents()。請改用 DOM 2 的 addEventListener() 方法。更多說明請見 { $url }
 dom-deprecated-release-events = 已棄用 releaseEvents()。請改用 DOM 2 的 removeEventListener() 方法。更多說明請見 { $url }
-dom-deprecated-sync-xml-http-request = 因為會影響終端使用者的體驗，已棄用主執行緒中的同步 XMLHttpRequest。若需更多資訊請參考 { $url }
+dom-deprecated-sync-xml-http-request = 因為會影響終端使用者的體驗，已棄用主執行緒中的同步 XMLHttpRequest。若需更多資訊，請參考 { $url }
 dom-deprecated-draw-window = CanvasRenderingContext2D 當中的 drawWindow 用法已遭棄用，請改用 tabs.captureTab 的擴充套件 API。{ $url }
 dom-deprecated-element-set-capture = 已棄用 Element.setCapture()，請改用 Element.setPointerCapture()。若需更多資訊，請參考 { $url }
 dom-deprecated-element-release-capture = 已棄用 Element.releaseCapture()，請改用 Element.releasePointerCapture()。若需更多資訊，請參考 { $url }
@@ -21,9 +21,9 @@ dom-deprecated-moz-orientation = 已棄用 mozOrientation，請改用 orientatio
 dom-deprecated-moz-orientation-change = 已棄用 onmozorientationchange，請改用 orientation.onchange。
 dom-deprecated-moz-lock-orientation = 已棄用 mozLockOrientation()，請改用 orientation.lock()。
 dom-deprecated-moz-unlock-orientation = 已棄用 mozUnlockOrientation()，請改用 orientation.unlock()。
-dom-deprecated-gamepad-hand = Gamepad.hand 不是標準屬性，已遭淘汰。
-dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators 不是標準屬性，已遭淘汰。
-dom-deprecated-gamepad-pose = Gamepad.pose 不是標準屬性，已遭淘汰。
+dom-deprecated-gamepad-hand = Gamepad.hand 不是標準屬性，已棄用。
+dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators 不是標準屬性，已棄用。
+dom-deprecated-gamepad-pose = Gamepad.pose 不是標準屬性，已棄用。
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.

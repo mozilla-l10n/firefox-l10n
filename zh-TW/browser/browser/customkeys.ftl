@@ -18,6 +18,7 @@ customkeys-conflict-confirm = 此快速鍵已分配給「{ $conflict }」功能�
 customkeys-reset-all-confirm = 您確定要將所有快速鍵重設回預設值嗎？
 customkeys-file-duplicate-tab = 複製分頁
 customkeys-file-copy-tab-url = 複製分頁網址
+customkeys-file-unload-tab = 卸載分頁
 customkeys-file-focus-search = 聚焦於搜尋列
 customkeys-history-reopen-tab = 回復關閉的分頁
 customkeys-history-reopen-window = 回復關閉的視窗

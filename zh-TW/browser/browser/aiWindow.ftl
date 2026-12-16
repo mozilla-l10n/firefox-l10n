@@ -657,6 +657,12 @@ smartwindow-tasks-status-paused = 已暫停
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# Fallback name used for $monitorName when the watched page has no title.
+smartwindow-tasks-chat-default-name = 頁面監控
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = 我已經停止監控 { $monitorName }，並移除此任務。
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-tasks-chat-canceled = 已取消，還有其他我能協助的地方嗎？
 # Change-history row on a monitor card in chat when the check did not meet the task.
@@ -689,3 +695,14 @@ smartwindow-tasks-history-could-not-check = 無法檢查
 
 # Group header for the agent task commands (for example, /watch).
 smartbar-command-tasks-header = 任務
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = watch
+smartbar-command-watch-description = 網頁內容發生變動時通知我
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = 即將推出更多類型的任務
