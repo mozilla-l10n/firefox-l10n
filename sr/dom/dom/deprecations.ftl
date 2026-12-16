@@ -46,6 +46,7 @@ dom-deprecated-window-controllers = window.controllers/Controllers је заст
 dom-deprecated-import-xul-into-content = Увожење XUL nodes у садржај документа је застарело. Ова функционалност ће бити уклоњена ускоро.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia је замењен са navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams су застарели. Користите RTCPeerConnection.getSenders/getReceivers.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap је застарео и ускоро ће бити уклоњен. Користите ImageBitmapRenderingContext.transferFromImageBitmap уместо њега.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Коришћење CanvasRenderingContext2D у createImageBitmap је застарела.
 dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll је застарело јер дуплира функционалност из Selection API-ја.
 dom-deprecated-idb-object-store-create-index-locale = Опција „locale“ за IDBObjectStore.createIndex() је застарела.
