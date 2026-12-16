@@ -13,6 +13,7 @@ dom-deprecated-capture-events = A utilização de captureEvents() foi descontinu
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = A utilização de releaseEvents() foi descontinuada. Para atualizar o seu código, utilize o método DOM 2 removeEventListener(). Para mais ajuda, consulte { $url }
+dom-deprecated-sync-xml-http-request = XMLHttpRequest síncrono na thread principal está obsoleto devido aos seus efeitos prejudiciais à experiência do utilizador final. Para mais ajuda { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() foi descontinuado. Use IDBObjectStore.getAll() em vez disso.
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -37,6 +38,8 @@ dom-deprecated-mathml-mo-explicit-accent = A utilização do atributo accent em 
 
 dom-deprecated-components = O objeto Components foi descontinuado. Brevemente será removido.
 dom-deprecated-node-iterator-detach = A invocação de detach() em NodeIterator já não tem efeito.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = A ignorar obtenção ou definição da propriedade que tem [LenientThis] porque o objeto "this" está incorreto.
 
 ## Deprecated device sensors.
 
