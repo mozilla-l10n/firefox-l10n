@@ -79,6 +79,7 @@ dom-deprecated-init-mouse-event = initMouseEvent() está obsoleto. Utilize o con
 dom-deprecated-init-ns-mouse-event = initNSMouseEvent() está obsoleto. Utilize o construtor MouseEvent() em substituição.
 dom-deprecated-form-submission-untrusted-event = O envio de formulários através de um evento de submissão não confiável está obsoleto e será removido no futuro.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() está obsoleto. Como alternativa utilize OffscreenCanvas.convertToBlob().
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll foi descontinuado porque duplica a funcionalidade da API de seleção.
 
 ## Deprecated device sensors.
 
