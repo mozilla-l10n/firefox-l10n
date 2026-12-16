@@ -13,6 +13,10 @@ dom-deprecated-capture-events = Употреба captureEvents() је заста
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Употреба releaseEvents() је застарела. Да надоградите код, користите DOM 2 removeEventListener() методу. За помоћ { $url }
+dom-deprecated-draw-window = Коришћење drawWindow методе из CanvasRenderingContext2D је застарело. Користите tabs.captureTab API додатке уместо { $url }
+dom-deprecated-element-set-capture = Element.setCapture() је застарео. Користите Element.setPointerCapture() уместо њега. За помоћ посетите { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() је застарео. Користите Element.releasePointerCapture() уместо њега. За помоћ посетите { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() је застарео. Користите Element.releasePointerCapture() уместо њега. За помоћ посетите { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = Функција IDBObjectStore.mozGetAll() је застарела. Уместо ње користите IDBObjectStore.getAll().
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -20,9 +24,21 @@ dom-deprecated-idb-object-store-moz-get-all = Функција IDBObjectStore.mo
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
 dom-deprecated-mathml-mo-explicit-accent = Постављање атрибута accent на mo елементима је застарело. Уместо тога користите атрибут „{ $attribute }“ на „{ $element }“.
+# Variables:
+#   $element (String) - Name of the MathML element: “mover” or “munderover”.
+dom-deprecated-mathml-mover-non-explicit-accent = Извођење својства accent из основног оператора је застарело. Размислите о додавању експлицитног атрибута accent за „{ $element }“.
+# Variables:
+#   $element (String) - Name of the MathML element: “munder” or “munderover”.
+dom-deprecated-mathml-munder-non-explicit-accentunder = Извођење својства accentunder из основног оператора је застарело. Размислите о додавању експлицитног атрибута accentunder за „{ $element }“.
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = MathML вредност дужине „{ $value }“ је застарела и биће уклоњена у будућности.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = „mathvariant='{ $value }'“ на MathML елементима је застарело и биће уклоњено у будућности.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -44,10 +60,21 @@ dom-deprecated-node-iterator-detach = Позивање detach() на NodeIterato
 dom-deprecated-lenient-this = Игноришем get или set особине које има [LenientThis] зато што је "this" објекат неисправан.
 dom-deprecated-window-controllers = window.controllers/Controllers је застарео. Немојте га користити за UA детектовање.
 dom-deprecated-import-xul-into-content = Увожење XUL nodes у садржај документа је застарело. Ова функционалност ће бити уклоњена ускоро.
+dom-deprecated-install-trigger = InstallTrigger је застарео и биће уклоњен у будућности.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia је замењен са navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams су застарели. Користите RTCPeerConnection.getSenders/getReceivers.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap је застарео и ускоро ће бити уклоњен. Користите ImageBitmapRenderingContext.transferFromImageBitmap уместо њега.
 dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Коришћење CanvasRenderingContext2D у createImageBitmap је застарела.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() је застарела.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange је застарела.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror је застарео.
+dom-deprecated-window-full-screen = Атрибут Window.fullScreen је застарео и биће уклоњен у будућности.
+dom-deprecated-add-search-provider = AddSearchProvider је застарео.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure је застарео. Користите PointerEvent.pressure уместо њега.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource је застарело. Уместо тога користите PointerEvent.pointerType.
+dom-deprecated-init-mouse-event = initMouseEvent() је застарело. Уместо тога користите MouseEvent() конструктор.
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() је застарело. Уместо тога користите MouseEvent() конструктор.
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() је застарео. Користите OffscreenCanvas.convertToBlob() уместо њега.
 dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll је застарело јер дуплира функционалност из Selection API-ја.
 dom-deprecated-idb-object-store-create-index-locale = Опција „locale“ за IDBObjectStore.createIndex() је застарела.
 
