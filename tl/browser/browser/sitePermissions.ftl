@@ -37,5 +37,11 @@ site-permissions-option-block =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-desktop-notification = Magpadala ng Mga Abiso
+site-permissions-name-camera = Gamitin ang Camera
+site-permissions-name-microphone = Gamitin ang Mikropono
+site-permissions-name-screen = Ibahagi ang Screen
+site-permissions-name-midi = I-Access ang mga MIDI Device
+site-permissions-name-midi-sysex = I-access ang mga MIDI Device na may SysEx Support
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Buksan ang mga aplikasyon
