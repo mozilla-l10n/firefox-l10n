@@ -49,3 +49,5 @@ site-permissions-name-desktop-notification = Enviar notificacións
 site-permissions-name-camera = Usar a cámara
 site-permissions-name-microphone = Usar o micrófono
 site-permissions-name-screen = Compartir a pantalla
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Abrir aplicacións
