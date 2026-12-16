@@ -2,3 +2,26 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = ಅನುಮತಿಸಲಾದ‍
+site-permissions-state-allowed-for-session = ಅಧಿವೇಶನಕ್ಕೆ ಅನುಮತಿಸು‍
+site-permissions-state-allowed-temporarily = ತಾತ್ಕಾಲಿಕವಾಗಿ ಅನುಮತಿಸಲಾಗಿದೆ
+site-permissions-state-blocked-temporarily = ತಾತ್ಕಾಲಿಕವಾಗಿ ಪ್ರತಿಬಂಧಿತ‍ವಾಗಿದೆ
+site-permissions-state-blocked = ನಿರ್ಬಂಧಿಸಲಾದ‍
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-camera = ಕ್ಯಾಮೆರಾವನ್ನು ಬಳಸು
+site-permissions-name-microphone = ಮೈಕ್ರೋಫೋನ್ ಅನ್ನು ಬಳಸು
+site-permissions-name-screen = ‍ಪರದೆ‍ಯನ್ನು ಹಂಚು‍
+site-permissions-name-install = ಆಡ್-ಆನ್ ಅನ್ನು ಅನುಸ್ಥಾಪಿಸು
+site-permissions-name-geo = ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ನಿಲುಕಿಸಿಕೊಳ್ಳಿ
