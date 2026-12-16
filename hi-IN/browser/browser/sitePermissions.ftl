@@ -2,3 +2,24 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+## Current state of a permission. These labels are used to display active
+## permission states in the site identity popup (which does not have a lot of
+## screen space).
+
+site-permissions-state-allowed = अनुमति मिली
+site-permissions-state-allowed-for-session = सत्र के लिए अनुमति मिली
+site-permissions-state-allowed-temporarily = अस्थाई रूप में अनुमति मिली
+site-permissions-state-blocked-temporarily = अस्थायी रूप से अवरुद्ध
+site-permissions-state-blocked = अवरूद्ध
+
+## Options to choose the state of a permission, used in the page info dialog
+## and in the site identity popup.
+
+
+## Names of permissions, used in the page info dialog and in the site identity
+## popup.
+
+site-permissions-name-camera = कैमरे का उपयोग करें
+site-permissions-name-microphone = माइक्रोफ़ोन का उपयोग करें
+site-permissions-name-screen = स्क्रीन शेयर करें
