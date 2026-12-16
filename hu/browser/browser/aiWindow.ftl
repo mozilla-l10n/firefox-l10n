@@ -581,3 +581,95 @@ smartwindow-tasks-notification-error-body = A feladat nem futott le. Ellenőrizz
 
 smartwindow-tasks-form-name =
     .label = Feladat neve
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Írja le részletesen a figyelendő változást.
+    .label = Értesítést kérek, ha
+    .placeholder =
+        Példák:
+        Új JBL Tune 670NC fejhallgató 20 000 Ft alatt (nem felújított).
+        A lasagne recept megjelenik a blog kezdőlapján.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Adjon hozzá akár { $maxPages } oldalt.
+           *[other] Adjon hozzá akár { $maxPages } oldalt.
+        }
+    .label = Figyelendő oldalak
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Ellenőrzés gyakorisága
+smartwindow-tasks-form-time-label = Ellenőrzés időpontja
+smartwindow-tasks-form-day-label = Nap
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Naponta
+smartwindow-tasks-form-schedule-weekly =
+    .label = Hetente
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Vasárnap
+smartwindow-tasks-form-weekday-monday =
+    .label = Hétfő
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Kedd
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Szerda
+smartwindow-tasks-form-weekday-thursday =
+    .label = Csütörtök
+smartwindow-tasks-form-weekday-friday =
+    .label = Péntek
+smartwindow-tasks-form-weekday-saturday =
+    .label = Szombat
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Létrehozás
+smartwindow-tasks-form-cancel-button = Mégse
+smartwindow-tasks-form-save-button = Változások mentése
+smartwindow-tasks-delete-button =
+    .aria-label = Feladat törlése
+smartwindow-tasks-edit-button = Szerkesztés
+smartwindow-tasks-pause-button = Szünet
+smartwindow-tasks-resume-button = Folytatás
+smartwindow-tasks-check-now-button =
+    .label = Ellenőrzés most
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-weekly-friday = Heti ellenőrzés péntekenként, { DATETIME($time, timeStyle: "short") }-kor
+smartwindow-tasks-details-schedule-weekly-saturday = Heti ellenőrzés szombatonként, { DATETIME($time, timeStyle: "short") }-kor
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Aktív
+smartwindow-tasks-status-paused = Szüneteltetve
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# Fallback name used for $monitorName when the watched page has no title.
+smartwindow-tasks-chat-default-name = Oldalfigyelés
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Törli ezt a feladatot?
+smartwindow-tasks-delete-dialog-message = Az { -smart-window-brand-name(case: "lower") } többé nem fogja követni ezeket az oldalakat. A megtekintés ideiglenes leállításához inkább szüneteltesse.
+smartwindow-tasks-delete-dialog-confirm-button = Törlés
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Találat
+    .title = Találat
+smartwindow-tasks-last-result-no-match = Nincs találat
+    .title = Nincs találat

@@ -43,6 +43,8 @@ a11y-landmark-navigation = kundaha
 a11y-landmark-search = heka
 # The role description for a section footer.
 a11y-role-section-footer = kuatiarogue yvy gotyo
+# The role description for a section header.
+a11y-role-section-header = myakãha voreguáva
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
 ## (TalkBack).
