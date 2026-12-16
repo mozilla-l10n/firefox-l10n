@@ -332,6 +332,14 @@ ai-smart-form-fill-autocomplete-open-tabs = Otvori stranice povezane s ovim obra
 ai-smart-form-fill-close-review-button =
     .label = Zatvori
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } izvor
+        [few] { $count } izvora
+       *[other] { $count } izvora
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -343,12 +351,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Uredi izvore
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Uredi izvore
+ai-smart-form-fill-saved-addresses-heading = Spremljene adrese
 ai-smart-form-fill-suggested-tabs-heading = Predložene kartice
 ai-smart-form-fill-other-tabs-heading = Druge kartice
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Uključi/isključi odabir kartice za „{ $tabTitle }”
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Uključi/isključi odabir spremljene adrese za „{ $address }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Odustani
 ai-smart-form-fill-accept-tab-select-button =
@@ -390,3 +403,134 @@ ai-smart-form-fill-error-heading = Prijedlozi nisu dodani
 ai-smart-form-fill-error-description = Dogodila se greška. Za ponovni pokušaj odaberi polje obrasca i odaberi „Ispuni iz izvora”.
 ai-smart-form-fill-try-again-button =
     .label = Pokušaj ponovo
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Zadaci
+    .tooltiptext = Zadaci
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Zadaci
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nova podudaranja
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Nedavni
+smartwindow-tasks-panel-create = Stvori zadatak
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Stvori zadatak
+smartwindow-tasks-panel-manage = Upravljaj zadacima
+
+## AI Tasks
+
+smartwindow-tasks-notification-dismiss = Odbaci
+smartwindow-tasks-notification-resume = Nastavi
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Ovaj zadatak se nije mogao pokrenuti. Provjeri.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Ime zadatka
+smartwindow-tasks-form-day-label = Dan
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Dnevno
+smartwindow-tasks-form-schedule-weekly =
+    .label = Tjedno
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Nedjelja
+smartwindow-tasks-form-weekday-monday =
+    .label = Ponedjeljak
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Utorak
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Srijeda
+smartwindow-tasks-form-weekday-thursday =
+    .label = Četvrtak
+smartwindow-tasks-form-weekday-friday =
+    .label = Petak
+smartwindow-tasks-form-weekday-saturday =
+    .label = Subota
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Stvori
+smartwindow-tasks-form-cancel-button = Odustani
+smartwindow-tasks-form-save-button = Spremi promjene
+smartwindow-tasks-delete-button =
+    .aria-label = Izbriši zadatak
+smartwindow-tasks-edit-button = Uredi
+smartwindow-tasks-pause-button = Zaustavi
+smartwindow-tasks-resume-button = Nastavi
+smartwindow-tasks-check-now-button =
+    .label = Provjeri sada
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Generiranje …
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Pokušaj ponovo
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Stvori zadatak
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Obavezno
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Zadaci
+smartwindow-tasks-page-create-button = Stvori zadatak
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } od { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Prikaži još { $count }
+        [few] Prikaži još { $count }
+       *[other] Prikaži još { $count }
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Prikaži manje
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Upiši ime za ovaj zadatak.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Unesite valjani URL.
+smartwindow-tasks-form-error-duplicate-url = Ovaj je URL već dodan.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Dodaj barem jednu stranicu za praćenje.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Prikaži detalje zadatka
+smartwindow-tasks-form-add-page =
+    .aria-label = Dodaj stranicu
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Rezultat

@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Open pages related to this form to g
 ai-smart-form-fill-close-review-button =
     .label = Close
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } source
+       *[other] { $count } sources
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,12 +444,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Edit sources
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Edit sources
+ai-smart-form-fill-saved-addresses-heading = Saved addresses
 ai-smart-form-fill-suggested-tabs-heading = Suggested tabs
 ai-smart-form-fill-other-tabs-heading = Other tabs
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Toggle tab selection for “{ $tabTitle }”
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Toggle saved address selection for “{ $address }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Cancel
 ai-smart-form-fill-accept-tab-select-button =
@@ -483,3 +495,210 @@ ai-smart-form-fill-error-heading = Suggestions weren’t added
 ai-smart-form-fill-error-description = Something went wrong. To try again, select a form field and choose Fill from sources.
 ai-smart-form-fill-try-again-button =
     .label = Try again
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Tasks
+    .tooltiptext = Tasks
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Tasks
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = New matches
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Recent
+smartwindow-tasks-panel-empty-title = Spend less time checking
+smartwindow-tasks-panel-empty-description = Describe a change to watch for on pages you choose. { -smart-window-brand-name } will notify you when it finds it.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Watch this page
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Match
+smartwindow-tasks-panel-result-no-match = No match
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Couldn’t check
+smartwindow-tasks-panel-create = Create Task
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Create Task
+    .title = You’ve reached the limit of active tasks. Pause or delete one to add another.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Create a task
+smartwindow-tasks-panel-manage = Manage Tasks
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Match found
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } found a match on a page you’re watching.
+       *[other] { -smart-window-brand-name } found a match on pages you’re watching.
+    }
+smartwindow-tasks-notification-snooze = Snooze
+smartwindow-tasks-notification-dismiss = Dismiss
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Now watching { $site }. You’ll get a notification like this one when there’s a match.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Now watching { $site } and { $extraCount } other page. You’ll get a notification like this one when there’s a match.
+       *[other] Now watching { $site } and { $extraCount } other pages. You’ll get a notification like this one when there’s a match.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] This task was automatically paused after { $days } day without a match. You can resume it at any time.
+       *[other] This task was automatically paused after { $days } days without a match. You can resume it at any time.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] This task was automatically paused after { $days } day. You can resume it at any time.
+       *[other] This task was automatically paused after { $days } days. You can resume it at any time.
+    }
+smartwindow-tasks-notification-resume = Resume
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = This task couldn’t run. Please check.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Task name
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Describe in detail the change you want to watch for.
+    .label = Notify me when
+    .placeholder =
+        Examples:
+        New JBL Tune 670NC headphones under £40 (not refurbished).
+        Lasagna recipe appears on blog home.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Add up to { $maxPages } page.
+           *[other] Add up to { $maxPages } pages.
+        }
+    .label = Pages to watch
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = How often to check
+smartwindow-tasks-form-time-label = Time to check
+smartwindow-tasks-form-day-label = Day
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Daily
+smartwindow-tasks-form-schedule-weekly =
+    .label = Weekly
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Sunday
+smartwindow-tasks-form-weekday-monday =
+    .label = Monday
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Tuesday
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Wednesday
+smartwindow-tasks-form-weekday-thursday =
+    .label = Thursday
+smartwindow-tasks-form-weekday-friday =
+    .label = Friday
+smartwindow-tasks-form-weekday-saturday =
+    .label = Saturday
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Create
+smartwindow-tasks-form-cancel-button = Cancel
+smartwindow-tasks-form-save-button = Save changes
+smartwindow-tasks-delete-button =
+    .aria-label = Delete task
+smartwindow-tasks-edit-button = Edit
+smartwindow-tasks-pause-button = Pause
+smartwindow-tasks-resume-button = Resume
+smartwindow-tasks-check-now-button =
+    .label = Check now
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-weekly-saturday = Check weekly on Saturday at { DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Active
+smartwindow-tasks-status-paused = Paused
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] You’ve got { $count } active watch task, which is the current limit. To create a new task, go to <a data-l10n-name="tasks">about:smartwindowtasks</a> and delete one you no longer need.
+       *[other] You’ve got { $count } active watch tasks, which is the current limit. To create a new task, go to <a data-l10n-name="tasks">about:smartwindowtasks</a> and delete one you no longer need.
+    }
+smartwindow-tasks-chat-setup = Let’s create a task to watch this page. The more detail you include about what you’re looking for, the better.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    I can’t watch this page — watching works on regular web pages, not { -brand-short-name }’s own screens.<br/>
+    Open the page you want checked and type { $command } there.
+# Fallback name used for $monitorName when the watched page has no title.
+smartwindow-tasks-chat-default-name = Page Watch
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = I’ll check { $monitorName } daily at { DATETIME($time, hour: "numeric", minute: "2-digit") }. I’ll notify you when I find content matching your task. View or edit this task anytime at <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = I’ll check { $monitorName } weekly on { DATETIME($time, weekday: "long") } at { DATETIME($time, hour: "numeric", minute: "2-digit") }. I’ll notify you when I find content matching your task. View or edit this task at any time at <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = I’ve stopped watching { $monitorName } and removed this task.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Cancelled. Is there anything else I can assist you with?
