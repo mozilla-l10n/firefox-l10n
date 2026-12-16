@@ -19,10 +19,19 @@ site-permissions-unblock-redirect = Emosãso ñemoma’ẽ mohapyha gotyo…
 
 site-permissions-state-allowed = Moneĩpyre
 site-permissions-state-allowed-for-session = Ko tendápe ñemoneĩ
+site-permissions-state-always-ask = Akóinte Eporandu
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Porandu meme
+site-permissions-option-allow =
+    .label = Moneĩ
+site-permissions-option-allow-for-session =
+    .label = Ko tendápe ñemoneĩ
+site-permissions-option-block =
+    .label = Jokoha
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
