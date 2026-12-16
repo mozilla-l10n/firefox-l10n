@@ -32,6 +32,10 @@ dom-deprecated-components = I ogetti Components en deprecæ. Saian fito scancel�
 dom-deprecated-node-iterator-detach = A ciamâ de detach() in sce 'n NodeIterator o no l'à ciù efetto.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = L'asegnaçion ò a letua de 'na propietæ con [LenientThis] a l'é stæta ignorâ perché l'ogetto 'this' o no l'é coretto.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() o l'é deprecou.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange o l'é deprecou.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerroro o l'é deprecou.
+dom-deprecated-add-search-provider = AddSearchProvider o l'é deprecou.
 
 ## Deprecated device sensors.
 
