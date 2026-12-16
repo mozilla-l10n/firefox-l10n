@@ -5,6 +5,7 @@
 
 ## Password prompts
 
+pipnss-primary-password-prompt = Endatescha p.pl. tes pled-clav universal.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
