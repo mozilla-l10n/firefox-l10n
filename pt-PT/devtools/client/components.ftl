@@ -15,6 +15,8 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = Ver fonte no depurador → { $url }
+frame-view-source-in-style-editor = Ver código fonte no editor de estilos → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
