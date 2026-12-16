@@ -15,5 +15,7 @@
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-camera = ကင်မရာအားသုံးပါ
+site-permissions-name-microphone = မိုက်ကရိုဖုန်းအားသုံးပါ
 site-permissions-name-install = အတ်အွန် အားတပ်ဆင်
 site-permissions-name-geo = သင့်တည်နေရာအားအသိပေးမည်
