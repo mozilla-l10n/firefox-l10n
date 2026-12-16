@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Folosirea captureEvents() este perimată. Pentru
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Folosirea releaseEvents() este perimată. Pentru actualizarea codului, folosește metoda removeEventListener() DOM 2. Pentru asistență suplimentară { $url }
+dom-deprecated-draw-window = Folosirea metodei drawWindow din CanvasRenderingContext2D este perimată. Folosește în schimb API de extensii tabs.captureTab { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() este perimat. Folosește în schimb IDBObjectStore.getAll().
 # Do not translate "accent" and "mo" (the name of a MathML element).
@@ -41,6 +42,13 @@ dom-deprecated-node-iterator-detach = Calling detach() on a NodeIterator no long
 dom-deprecated-lenient-this = Se ignoră preluarea sau setarea unei proprietăți care include [LenientThis] deoarece obiectul „this” este incorect.
 dom-deprecated-window-controllers = window.controllers/Controllers este perimat. Nu-l folosi pentru detecția UA.
 dom-deprecated-import-xul-into-content = Importarea nodurilor XUL în conținutul unui document este descurajată. Aceste funcții pot fi eliminate în curând.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Folosirea lui CanvasRenderingContext2D în createImageBitmap este perimată.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() este perimat.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange este perimat.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror este perimat.
+dom-deprecated-add-search-provider = AddSearchProvider este perimat.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure este perimat. Folosește, în schimb, PointerEvent.pressure.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource este perimat. Folosește în schimb PointerEvent.pointerType.
 
 ## Deprecated device sensors.
 
