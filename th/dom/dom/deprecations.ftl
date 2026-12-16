@@ -13,6 +13,7 @@ dom-deprecated-capture-events = เลิกใช้ captureEvents() แล้�
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = เลิกใช้ releaseEvents() แล้ว เพื่ออัปเกรดโค้ดของคุณ ให้ใช้วิธีการ removeEventListener() ของ DOM 2 สำหรับความช่วยเหลือเพิ่มเติม { $url }
+dom-deprecated-sync-xml-http-request = Synchronous XMLHttpRequest บนเธรดหลักถูกเลิกใช้แล้วเนื่องจากก่อผลกระทบที่ค่อนข้างร้ายแรงต่อประสบการณ์ผู้ใช้ปลายทาง สำหรับข้อมูลเพิ่มเติมให้ดู { $url }
 # Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
@@ -37,6 +38,10 @@ dom-deprecated-components = เลิกใช้วัตถุ Components แ�
 dom-deprecated-node-iterator-detach = การร้องเรียก detach() บน NodeIterator ไม่มีผล
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = ไม่สนการรับค่าหรือตั้งค่าของคุณสมบัติที่มี [LenientThis] เพราะว่าการใช้อ็อบเจ็คต์ "this" ไม่ถูกต้อง
+dom-deprecated-window-controllers = เลิกใช้ window.controllers/Controllers แล้ว อย่าใช้เพื่อตรวจหา UA
+dom-deprecated-import-xul-into-content = เลิกใช้การนำเข้าโหนด XUL สู่เอกสารเนื้อหาแล้ว อาจเอาฟังก์ชันการทำงานนี้ออกในเร็ว ๆ นี้
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ได้ถูกแทนที่โดย navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams เลิกใช้แล้ว ใช้ RTCPeerConnection.getSenders/getReceivers แทน
 
 ## Deprecated device sensors.
 
