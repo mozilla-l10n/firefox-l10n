@@ -35,15 +35,25 @@ site-permissions-option-allow-for-session =
     .label = Tillat for programøkta
 site-permissions-option-block =
     .label = Blokker
+site-permissions-option-autoplay-block-audio =
+    .label = Blokker lyd
+site-permissions-option-autoplay-block-all =
+    .label = Blokker lyd og video
+site-permissions-option-autoplay-allow-all =
+    .label = Tillat lyd og video
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Automatisk avspeling
+site-permissions-name-cookie = Vel infokapslar
+site-permissions-name-desktop-notification = Sende varsel
 site-permissions-name-camera = Bruk kameraet
 site-permissions-name-microphone = Bruk mikrofonen
 site-permissions-name-screen = Del skjermen
 site-permissions-name-install = Installer tillegg
 site-permissions-name-geo = Sjå plasseringa di
+site-permissions-name-xr = Få tilgang til virtuelle røyndomseiningar
 site-permissions-name-focus-tab-by-prompt = Byt til denne fana
 site-permissions-name-persistent-storage = Lagre data i vedvarande lagring
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
@@ -51,3 +61,6 @@ site-permissions-name-persistent-storage = Lagre data i vedvarande lagring
 site-permissions-name-persist-data-on-shutdown = Behald nettstaddataa når du lèt att
 site-permissions-name-canvas = Trekk ut canvas-data
 site-permissions-name-midi = Tilgang til MIDI-einingar
+site-permissions-name-midi-sysex = Tilgang til MIDI-einingar med SysEx-støtte
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Opne applikasjonar
