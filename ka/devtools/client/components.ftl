@@ -50,10 +50,45 @@ search-box-clear-button-title = Clear filter input
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
+tree-node-collapse-button-title = Collapse
+tree-node-expand-button-title = Expand
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
 
+# Summary of the search results, when one of them is selected, e.g. “5 of 10 results”.
+# Variables:
+#   $current (Number): The position of the selected result.
+#   $total (Number): The total number of results.
+source-search-selected-result =
+    { $total ->
+        [one] { $current } of { $total } result
+       *[other] { $current } of { $total } results
+    }
+# Summary of the search results, when none of them is selected. Also used in
+# the project search of the Debugger.
+# Variables:
+#   $count (Number): The total number of results.
+source-search-results-summary =
+    { $count ->
+        [one] { $count } result
+       *[other] { $count } results
+    }
+source-search-no-results = No results found
+# Tooltip of the button used to select the next result.
+source-search-next-result = Next result
+# Tooltip of the button used to select the previous result.
+source-search-previous-result = Previous result
+# Tooltip of the button used to close the search bar.
+source-search-close = საძიებოს დახურვა
+# Placeholder of the search input.
+source-search-placeholder = Find in file…
+# Keyboard shortcut used to search within the file currently open in the
+# editor. Modifier names (CmdOrCtrl) must not be translated.
+source-search-key = CmdOrCtrl+F
 
 ## Split view
 
+# Accessible label of the bar separating the two panels of a split view. It can
+# be moved with the arrow keys to give more room to either panel.
+splitter-label = Resize panels
