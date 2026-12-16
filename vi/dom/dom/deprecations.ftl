@@ -48,6 +48,7 @@ dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” trong phần
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Bỏ qua nhận hoặc tập hợp các thuộc tính có [LenientThis] bởi vì đối tượng “this” có thể không chính xác.
 dom-deprecated-install-trigger = InstallTrigger đã dừng phát triển và sẽ bị xóa trong tương lai.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap đã dừng phát triển và sẽ sớm bị xóa. Sử dụng ImageBitmapRenderingContext.transferFromImageBitmap để thay thế.
 dom-deprecated-moz-request-full-screen = mozRequestFullScreen() đã dừng phát triển.
 dom-deprecated-moz-fullscreen-change = onmozfullscreenchange đã dừng phát triển.
 dom-deprecated-moz-fullscreen-error = onmozfullscreenerror đã dừng phát triển.
@@ -57,6 +58,7 @@ dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource không c
 dom-deprecated-init-mouse-event = initMouseEvent() không còn được dừng nữa. Thay vào đó hãy sử dụng constructor MouseEvent().
 dom-deprecated-init-ns-mouse-event = initNSMouseEvent() không còn được dùng nữa. Thay vào đó hãy sử dụng constructor MouseEvent().
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() đã dừng phát triển. Sử dụng OffscreenCanvas.convertToBlob() để thay thế.
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll đã bị loại bỏ vì nó trùng lặp chức năng với Selection API.
 
 ## Deprecated device sensors.
 
