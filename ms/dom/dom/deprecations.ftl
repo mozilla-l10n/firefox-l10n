@@ -32,6 +32,8 @@ dom-deprecated-components = Objek Komponen dikecam. Ia akan dikeluarkan tidak la
 dom-deprecated-node-iterator-detach = Memanggil detach() pada NodeIterator tidak lagi ada kesan.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Mengabaikan dapatkan atau tetapkan ciri yang mempunyai [LenientThis] kerana objek "this" tidak betul.
+dom-deprecated-navigator-get-user-media = pengemudi. mozGetUserMedia telah diganti oleh pengemudi. mediaDevicesmediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams tidak sesuai. Sebaliknya, gunakan RTCPeerConnection.getSenders/getReceivers.
 
 ## Deprecated device sensors.
 
