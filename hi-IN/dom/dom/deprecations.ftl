@@ -29,6 +29,7 @@ dom-deprecated-release-events = releaseEvents() का उपयोग अवम
 ## Deprecated web APIs.
 
 dom-deprecated-components = अवयव वस्तु पदावनत किया जा रहा है. यह जल्द ही हटा दिया जाएगा.
+dom-deprecated-node-iterator-detach = NodeIterator पर detach() कॉलिंग को अब कोई प्रभाव नहीं पड़ता है.
 
 ## Deprecated device sensors.
 
