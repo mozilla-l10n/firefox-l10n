@@ -73,3 +73,7 @@ about-private-browsing-nova-info-link = Piv a c'hallfe c'hoazh gwelet ma oberian
 # are not being recorded. If there is not a comparable phrase in the locale,
 # fall back to "Your browsing will be deleted"
 about-private-browsing-nova-info-header = Ne vo ket enrollet ho roll istor merdeiñ
+
+## Strings for the Private Window basics spotlight
+
+about-private-browsing-spotlight-basics-learn-more = Gouzout hiroc’h

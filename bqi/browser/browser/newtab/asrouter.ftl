@@ -159,6 +159,7 @@ fxa-sync-cfr-secondary = دینداتر وا ویروم بیار
 ## Device Migration FxA Spotlight
 
 device-migration-fxa-spotlight-heavy-user-primary-button = ناهاڌن پا کار
+device-migration-fxa-spotlight-older-device-primary-button = وورکل هساو منتوری
 device-migration-fxa-spotlight-sync-primary-button = ناهاڌن پا کار
 
 ## Set as Default PDF Reader Infobar
@@ -284,6 +285,8 @@ set-default-menu-message-primary-button-variant = سامووݩ و عونوان �
 
 ## Firefox Relay 50 Masks Announcement
 
+relay-50-masks-announcement-primary-button = رئڌن و { -relay-brand-name }
+    .accesskey = ر
 relay-50-masks-announcement-secondary-button = رڌ کردن
     .accesskey = D
 

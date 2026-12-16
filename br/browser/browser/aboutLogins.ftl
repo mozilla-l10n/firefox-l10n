@@ -95,6 +95,7 @@ about-logins-intro-import3 = Dibabit ar bouton MUI a-us evit ouzhpennañ ur ger-
 about-logins-login-item-new-login-title = Ouzhpennañ ur ger-tremen
 login-item-edit-button = Embann
 about-logins-login-item-remove-button = Dilemel
+about-logins-login-item-delete-button = Dilemel
 login-item-origin-label = Chomlec’h al lec’hienn
 about-logins-origin-tooltip2 = Enankit ar chomlec'h klok ha bezit sur eo rik heñvel pa kennaskit.
 # Variables
@@ -180,9 +181,13 @@ confirmation-dialog-dismiss-button =
     .title = Nullañ
 # Title for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-title = Dilemel ar ger-tremen?
+# Title for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-title2 = Dilemel ar ger-tremen?
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = Ne c’hallit ket dizober kement-se.
 about-logins-confirm-remove-dialog-confirm-button = Dilemel
+# Confirm button for the modal to delete one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-confirm-button = Dilemel
 
 ## Variables
 ##   $count (number) - Number of items
@@ -196,8 +201,28 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [many] Dilemel pep tra
        *[other] Dilemel pep tra
     }
+# Confirm button for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-confirm-button-label =
+    { $count ->
+        [1] Dilemel
+        [one] Dilemel pep tra
+        [two] Dilemel pep tra
+        [few] Dilemel pep tra
+        [many] Dilemel pep tra
+       *[other] Dilemel pep tra
+    }
 # Checkbox for modal to confirm the removal of saved passwords
 about-logins-confirm-remove-all-dialog-checkbox-label2 =
+    { $count ->
+        [1] Ya, dilemel ar ger-tremen
+        [one] Ya, dilemel ar gerioù-tremen
+        [two] Ya, dilemel ar gerioù-tremen
+        [few] Ya, dilemel ar gerioù-tremen
+        [many] Ya, dilemel ar gerioù-tremen
+       *[other] Ya, dilemel ar gerioù-tremen
+    }
+# Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-checkbox-label =
     { $count ->
         [1] Ya, dilemel ar ger-tremen
         [one] Ya, dilemel ar gerioù-tremen
@@ -233,6 +258,15 @@ about-logins-confirm-remove-all-sync-dialog-title2 =
         [few] Dilemel { $count } ger-tremen eus an holl drevnadoù?
         [many] Dilemel { $count } a c'herioù-tremen eus an holl drevnadoù?
        *[other] Dilemel { $count } ger-tremen eus an holl drevnadoù?
+    }
+# Title for modal to confirm the deletion of all saved passwords when user IS SYNCED with per-device sync
+about-logins-confirm-delete-all-sync-dialog-title =
+    { $count ->
+        [one] Dilemel { $count } ger-tremen?
+        [two] Dilemel { $count } c’her-tremen?
+        [few] Dilemel { $count } ger-tremen?
+        [many] Dilemel { $count } ger-tremen?
+       *[other] Dilemel { $count } ger-tremen?
     }
 # Message for modal to confirm the removal of saved passwords when user IS synced.
 about-logins-confirm-remove-all-sync-dialog-message3 =

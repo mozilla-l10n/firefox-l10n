@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Für Vorschläge zum automatischen A
 ai-smart-form-fill-close-review-button =
     .label = Schließen
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } Quelle
+       *[other] { $count } Quellen
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,6 +444,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Quellen bearbeiten
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Quellen bearbeiten
+ai-smart-form-fill-saved-addresses-heading = Gespeicherte Adressen
 ai-smart-form-fill-suggested-tabs-heading = Vorgeschlagene Tabs
 ai-smart-form-fill-other-tabs-heading = Andere Tabs
 # Variables:
@@ -483,3 +491,21 @@ ai-smart-form-fill-error-heading = Vorschläge wurden nicht hinzugefügt
 ai-smart-form-fill-error-description = Ein Fehler ist aufgetreten. Wählen Sie ein Formularfeld und dann Aus Quellen einfügen, um es erneut zu versuchen.
 ai-smart-form-fill-try-again-button =
     .label = Erneut versuchen
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Aufgaben
+    .tooltiptext = Aufgaben
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Aufgaben
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Neue Übereinstimmungen
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Kürzlich verwendet
+smartwindow-tasks-panel-empty-title = Weniger Zeit mit Überprüfen verbringen
+smartwindow-tasks-panel-empty-description = Beschreiben Sie eine Änderung, auf die { -smart-window-brand-name } auf den von Ihnen ausgewählten Seiten achten soll. Sobald sie erkannt wird, werden Sie benachrichtigt.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Diese Seite beobachten
