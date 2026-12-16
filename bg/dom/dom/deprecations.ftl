@@ -28,8 +28,18 @@ dom-deprecated-release-events = Методът releaseEvents() е изведен
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = Обектът Components е изведен от употреба. Скоро ще бъде премахнат.
+dom-deprecated-node-iterator-detach = Извикването на detach() върху NodeIterator вече няма ефект.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Пренебрегване на взимане или задаване на свойство, имащо [LenientThis], защото обектът „this“ е некоректен.
+dom-deprecated-window-controllers = Свойството window.controllers/Controllers е изведено от употреба. Не го използвайте за откриване на потребителския агент.
+dom-deprecated-import-xul-into-content = Внасянето на възли от XUL в съдържание на документи е изведено от употреба. Тази функционалност скоро ще бъде премахната.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia е заменен от navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams са излезли от употреба. Вместо това използвайте RTCPeerConnection.getSenders/getReceivers.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Използването на сензора за движение е изведено от употреба.
+dom-deprecated-orientation-event = Използването на сензора за пространствено положение е изведено от употреба.
+dom-deprecated-proximity-event = Използването на сензора за близост е изведено от употреба.
+dom-deprecated-ambient-light-event = Използването на сензора за околна светлина е изведено от употреба.
