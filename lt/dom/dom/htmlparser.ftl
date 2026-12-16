@@ -5,6 +5,17 @@
 
 ## Encoding warnings and errors
 
+html-parser-encoding-no-declaration-frame = Kadre esančio dokumento koduotė nenurodyta. Jeigu būtų atvertas ne kadre, šis dokumentas galbūt atrodytų kitaip.
+html-parser-encoding-xml-decl = HTML dokumento koduotė buvo nurodyta naudojantis XML aprašo sintakse. Tai neatitinka standartų, o geresnis būdas koduotei nurodyti yra naudojantis „meta“ gaire, „head“ dalies pradžioje.
+html-parser-encoding-meta-too-late = Koduotei nurodyti skirta „meta“ gairė buvo rasta per vėlai, tad vietoje jos koduotė buvo nuspėta pagal turinį. „meta“ gairė turi būti perkelta į dokumento „head“ dalį.
+html-parser-encoding-meta-too-late-frame = Koduotei nurodyti skirta „meta“ gairė buvo rasta per vėlai, tad vietoje jos koduotė buvo parinkta pagal tėvinį dokumentą. „meta“ gairė turi būti perkelta į dokumento „head“ dalį.
+html-parser-encoding-meta-after-head-in-kilobyte = Dokumento koduotę nurodanti „meta“ gairė turi būti perkelta į dokumento „head“ dalį.
+html-parser-encoding-no-decl = Dokumento koduotė nebuvo nurodyta, tad ji buvo nuspėta pagal turinį. Koduotė turi būti nurodyta „Content-Type“ HTTP antraštėje, naudojantis „meta“ gaire, arba naudojantis baitų eiliškumo ženklu.
+html-parser-encoding-no-decl-plain = Dokumento koduotė nebuvo nurodyta, tad ji buvo nuspėta pagal turinį. Koduotė turi būti nurodyta „Content-Type“ HTTP antraštėje, arba naudojantis baitų eiliškumo ženklu.
+html-parser-encoding-meta-unsupported = „meta“ gairėje deklaruota nepalaikoma HTML dokumento koduotė. Ši deklaracija ignoruota.
+html-parser-encoding-protocol-unsupported = Protokolo antraštėse deklaruota nepalaikoma HTML dokumento koduotė. Ši deklaracija ignoruota.
+html-parser-encoding-meta-utf16 = „meta“ gairėje bandyta deklaruoti UTF-16 koduotę. Deklaracija interpretuota kaip nurodanti UTF-8 koduotę.
+html-parser-encoding-meta-user-defined = „meta“ gairėje bandyta deklaruoti „x-user-defined“ koduotę. Deklaracija interpretuota kaip nurodanti Windows-1252 koduotę vardan suderinamumo su plačiai paplitusiais senais neteisingai užkoduotais šriftais. Šią svetainę derėtų migruoti į unikodą.
 
 ## Tokenizer errors
 ## The bulk of the messages below are derived from
