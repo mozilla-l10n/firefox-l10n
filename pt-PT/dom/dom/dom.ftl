@@ -40,3 +40,25 @@ dom-connection-interrupted = A ligação a { $url } terminou abruptamente. Algun
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = O pedido de ecrã completo foi negado porque a Fullscreen API foi desativada por preferência do utilizador.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = O pedido de ecrã completo foi negado porque o elemento está numa janela flutuante do documento.
+dom-fullscreen-denied-hidden = O pedido de ecrã completo foi negado porque o documento já não está visível.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = O pedido de ecrã completo foi negado porque o elemento que o solicitou é um elemento <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = O pedido de ecrã completo foi negado porque, pelo menos, um dos elementos do documento não é um iframe ou não tem um atributo “allowfullscreen”.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = O pedido de ecrã completo foi negado porque Element.requestFullscreen() não foi invocado dentro de um processador de eventos de execução curta gerado pelo utilizador.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = O pedido de ecrã completo foi negado porque Element.requestFullscreen() foi invocado dentro do negociador de eventos do rato não acionado pelo botão esquerdo do rato.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = O pedido de ecrã completo foi negado porque o elemento solicitador não é um elemento <svg>, <math>, ou HTML.
+dom-fullscreen-denied-not-in-document = O pedido de ecrã completo foi negado porque o elemento solicitador já não existe no documento.
+dom-fullscreen-denied-moved-document = O pedido de ecrã completo foi negado porque o elemento solicitador foi movido do documento.
+dom-fullscreen-denied-lost-window = O pedido de ecrã completo foi negado porque já não temos uma janela.
+dom-fullscreen-denied-popover-open = O pedido de ecrã completo foi negado porque o elemento já está aberto como um popover.
+dom-fullscreen-denied-subdocument-fullscreen = O pedido de ecrã completo foi negado porque um subdocumento do documento que solicita o ecrã completo já está neste modo.
+dom-fullscreen-denied-not-focused-tab = O pedido de ecrã completo foi negado porque o elemento solicitador não está no separador focado.
+dom-fullscreen-denied-permissions-policy = O pedido para ecrã inteiro foi recusado devido às diretivas da Política de Permissões.
+dom-fullscreen-exit-window-focus = Saiu do modo de ecrã completo porque uma janela foi focada.
+dom-fullscreen-element-removed = Saiu do modo de ecrã completo porque um elemento foi removido do documento.
