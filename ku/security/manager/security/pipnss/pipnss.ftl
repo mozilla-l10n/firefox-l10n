@@ -17,6 +17,19 @@ pipnss-fips140-slot-description = Xizmetên Kilîtkirin, Nasnavkirin û Belgeya 
 
 ## Certificates
 
+# Default nickname of a certificate imported without one.
+# Variables:
+#   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
+#   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
+pipnss-cert-nickname = { $caName } ID a { $commonName }
+pipnss-p12-default-nickname = Sertîfîkaya hetiye vehûhêztin
+pipnss-cert-no-email-address = (navnîşana e-peyamê tune)
+pipnss-cert-org-unknown = (Nayê zanîn)
+pipnss-cert-not-stored = (Ne tomarkirî ye)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Ev sertîfîka jixwe wekî peywirdara sertîfîkayê hatiye sazkirin.
+pipnss-not-a-ca-cert = Ev ne sertîfîkayeke peywirdar e. Nikare bikeve lîsteya sertîfîkayên peywirdar.
+pipnss-user-cert-ignored-no-private-key = Ji ber ku ev kilît û kilîta dema ku sertîfîkakirinê xwestibû hatibû afirandin, hev nagirin, ev sertîfîkaya kesane nayê sazkirin.
+pipnss-user-cert-imported = Sertîfîkaya te ya kesane hat sazkirin. Diviyabû te copiyeke vê serrtîfîkayê hildabûya.
