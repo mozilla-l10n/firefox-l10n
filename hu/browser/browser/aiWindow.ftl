@@ -673,3 +673,21 @@ smartwindow-tasks-last-result-match = Találat
     .title = Találat
 smartwindow-tasks-last-result-no-match = Nincs találat
     .title = Nincs találat
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Nem sikerült ellenőrizni
+    .title = Nem sikerült ellenőrizni
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Találat
+smartwindow-tasks-history-no-match = Nincs találat
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Nem sikerült ellenőrizni
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = Az { -smart-window-brand-name(case: "lower") } nem tudott kapcsolódni ehhez az oldalhoz, így semmi sem lett összehasonlítva. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+smartwindow-tasks-history-error-timeout = Az oldal nem válaszolt időben. A feladat a következő ütemezett időpontban újra megpróbálja.
+smartwindow-tasks-history-error-budget = Az { -smart-window-brand-name(case: "lower") } elérte a heti ellenőrzési keretet. A feladat a következő ütemezett időpontban újra megpróbálja.
+smartwindow-tasks-history-error-rate-limit = Az { -smart-window-brand-name(case: "lower") } elérte a kérési keretet. A feladat a következő ütemezett időpontban újra megpróbálja.

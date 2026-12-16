@@ -153,7 +153,7 @@ about-networking-ssl-tokens-cert-issuer = Шығарушы
 # Header of the column with the end of each certificate's validity period
 about-networking-ssl-tokens-cert-not-after = Кейін емес
 # Header of the column with the number of times tokens use each certificate
-about-networking-ssl-tokens-cert-references = Сiлтемелер
+about-networking-ssl-tokens-cert-references = Сілтемелер
 # Header of the column with the cache space each certificate takes
 about-networking-ssl-tokens-cert-size-column = Өлшемі
 # $size (Number) - Cache space taken by the certificate, in bytes

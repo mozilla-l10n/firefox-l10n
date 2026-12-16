@@ -40,7 +40,7 @@ about-reader-toolbar-savetopocket = { -pocket-brand-name } ішіне сақта
 ## Reader View colors menu
 
 about-reader-colors-menu-header = Тема
-about-reader-fxtheme-tab = Үнсiз келiсiм бойынша
+about-reader-fxtheme-tab = Үнсіз келісім бойынша
 about-reader-customtheme-tab = Таңдауыңызша
 
 ## These are used as labels for the custom theme color pickers.

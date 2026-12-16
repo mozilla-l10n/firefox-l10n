@@ -746,6 +746,15 @@ smartwindow-tasks-status-paused = Pausate
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Tu ha recipite { $count } carga de surveliantia active, que es le limite actual.  Pro crear un nove carga, va a <a data-l10n-name="cargas">re:smartwindowtasks</a> e dele un que tu non plus besonia.
+       *[other] Tu ha recipite { $count } cargas de surveliantia active, que es le limite actual. Pro crear un nove carga, va a <a data-l10n-name="cargas">re:smartwindowtasks</a> e dele un que tu non plus besonia.
+    }
 # Fallback name used for $monitorName when the watched page has no title.
 smartwindow-tasks-chat-default-name = Surveliantia de pagina
 

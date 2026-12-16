@@ -50,7 +50,7 @@ appearance-browser-icon-pin-button =
 ## Icon names
 
 appearance-browser-icon-default =
-    .label = Үнсiз келiсiм бойынша
+    .label = Үнсіз келісім бойынша
 appearance-browser-icon-retro2004 =
     .label = Ретро 2004
 appearance-browser-icon-retro2017 =
