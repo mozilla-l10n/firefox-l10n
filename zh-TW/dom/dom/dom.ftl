@@ -35,3 +35,8 @@ dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> 的參照鏈太長�
 
 dom-connection-failure = 嘗試連線到 { $url } 時被拒絕。
 dom-connection-interrupted = 與 { $url } 的連線中斷。可能只有部份資料傳送成功。
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = 已拒絕進入全螢幕模式的要求，因為使用者偏好設定中已關閉 Fullscreen API。
