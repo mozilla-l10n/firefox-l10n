@@ -40,3 +40,25 @@ dom-connection-interrupted = Злучэнне з { $url } было нечака�
 ## fullscreen is exited.
 
 dom-fullscreen-denied-disabled = Запыт пераходу да поўнага экрану адхілены, таму што API поўнага экрану выключана ў настаўленнях карыстальніка.
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = Запыт на поўнаэкранны рэжым быў адхілены, бо элемент знаходзіцца ў акне дакумента ў рэжыме «выява ў выяве».
+dom-fullscreen-denied-hidden = Запыт пераходу да поўнага экрану адхілены, таму што дакумент больш не бачны.
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = Запыт на поўнаэкранны рэжым адхілены, бо элемент, які робіць запыт, з’яўляецца элементам <dialog>.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Запыт пераходу да поўнага экрану адхілены, таму што мінімум адзін элемент, які ўтрымлівае дакумент, не iframe, ці не мае атрыбута “allowfullscreen”.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Запыт пераходу да поўнага экрану адхілены, таму што Element.requestFullscreen() не быў выкліканы знутры кароткачасова запушчанага апрацоўшчыка падзей, створанага карыстальнікам.
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Запыт пераходу да поўнага экрану адхілены, таму што Element.requestFullscreen() быў выкліканы знутры апрацоўшчыка падзей мышы, не выкліканага левай копкай мышы.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Запыт пераходу да поўнага экрану адхілены, таму што элемент, які запытвае - не <svg>, <math>, ці HTML-элемент.
+dom-fullscreen-denied-not-in-document = Запыт пераходу да поўнага экрану адхілены, таму што элемент, які запытвае, больш не належыць свайму дакументу.
+dom-fullscreen-denied-moved-document = Запыт пераходу да поўнага экрану адхілены, таму што элемент, які запытвае, перанёс дакумент.
+dom-fullscreen-denied-lost-window = Запыт пераходу да поўнага экрану адхілены, таму што ў нас больш няма акна.
+dom-fullscreen-denied-popover-open = Запыт пераходу да поўнага экрану адхілены, таму што элемент ужо адкрыты як выплыўное акно.
+dom-fullscreen-denied-subdocument-fullscreen = Запыт пераходу да поўнага экрану адхілены, таму што паддакумент дакумента, які запытаў поўны экран, ужо на ўвесь экран.
+dom-fullscreen-denied-not-focused-tab = Запыт пераходу да поўнага экрану адхілены, таму што элемент, які запытвае, не ў сфакусаванай зараз картцы.
+dom-fullscreen-denied-permissions-policy = Запыт на паўнаэкранны рэжым адхілены з-за дырэктыў палітыкі дазволаў.
+dom-fullscreen-exit-window-focus = Выйшлі з поўнага экрану, таму што акно атрымала фокус.
+dom-fullscreen-element-removed = Выйшлі з поўнага экрану, таму што поўнаэкранны элемент выдалены з дакумента.
