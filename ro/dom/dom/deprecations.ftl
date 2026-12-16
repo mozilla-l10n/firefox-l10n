@@ -33,6 +33,9 @@ dom-deprecated-mathml-mo-explicit-accent = Setarea atributului accent pe element
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface is a testing-only interface and this is its testing deprecation message.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.
 
 ## Deprecated web APIs.
 
@@ -52,3 +55,7 @@ dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource este per
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Folosirea senzorului de mișcare este perimată.
+dom-deprecated-orientation-event = Folosirea senzorului de orientare este perimată.
+dom-deprecated-proximity-event = Folosirea senzorului de proximitate este perimată.
+dom-deprecated-ambient-light-event = Folosirea senzorului de lumină ambientală este perimată.
