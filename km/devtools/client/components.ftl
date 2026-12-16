@@ -15,6 +15,8 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = មើល​ប្រភព​ក្នុង​កម្មវិធី​បំបាត់​កំហុស → { $url }
+frame-view-source-in-style-editor = មើលប្រភពក្នុងកម្មវិធីនិពន្ធរចនាប័ទ្ម → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
