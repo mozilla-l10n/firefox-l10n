@@ -17,8 +17,15 @@ dom-deprecated-draw-window = Коришћење drawWindow методе из Can
 dom-deprecated-element-set-capture = Element.setCapture() је застарео. Користите Element.setPointerCapture() уместо њега. За помоћ посетите { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() је застарео. Користите Element.releasePointerCapture() уместо њега. За помоћ посетите { $url }
 dom-deprecated-document-release-capture = Document.releaseCapture() је застарео. Користите Element.releasePointerCapture() уместо њега. За помоћ посетите { $url }
+dom-deprecated-xslt = XSLT ће ускоро бити уклоњен из овог веб прегледача. Погледајте { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = Функција IDBObjectStore.mozGetAll() је застарела. Уместо ње користите IDBObjectStore.getAll().
+dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() је застарео. Уместо њега користите IDBIndex.getAll().
+dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() је застарео. Уместо њега користите IDBIndex.getAllKeys().
+dom-deprecated-moz-orientation = mozOrientation је застарело. Користите orientation.type уместо тога.
+dom-deprecated-moz-orientation-change = onmozorientationchange је застарело. Користите orientation.onchange уместо тога.
+dom-deprecated-moz-lock-orientation = mozLockOrientation() је застарело. Користите orientation.lock() уместо тога.
+dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() је застарело. Користите orientation.unlock() уместо тога.
 # Do not translate "accent" and "mo" (the name of a MathML element).
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
@@ -30,6 +37,9 @@ dom-deprecated-mathml-mover-non-explicit-accent = Извођење својст�
 # Variables:
 #   $element (String) - Name of the MathML element: “munder” or “munderover”.
 dom-deprecated-mathml-munder-non-explicit-accentunder = Извођење својства accentunder из основног оператора је застарело. Размислите о додавању експлицитног атрибута accentunder за „{ $element }“.
+# Variables:
+#   $element (String) - Name of the MathML element with the href attribute.
+dom-deprecated-mathml-href-on-non-anchor-element = Особина href на елементу MathML <{ $element }> је застарела. Размислите о коришћењу елемента <a> уместо њега.
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
@@ -45,6 +55,9 @@ dom-deprecated-mathml-math-variant = „mathvariant='{ $value }'“ на MathML 
 ## of these applications: “CKEditor”, “GWT RichTextArea”, “ZE” and
 ## “Synology File Station”.
 
+dom-compat-hack-ckeditor4 = Измењено време догађаја учитавања iframe-а ради компатибилности са детекцијом прегледача у CKEditor 4
+dom-compat-hack-gwt-rich-text-area = Измењено време догађаја учитавања iframe-а ради компатибилности са детекцијом прегледача у GWT RichTextArea
+dom-compat-hack-old-ze = Измењено време догађаја учитавања iframe-а ради компатибилности са старом верзијом ZE уређивача богатог текста
 
 ## Testing-only messages. There's no need to translate them.
 
@@ -55,6 +68,7 @@ dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribut
 ## Deprecated web APIs.
 
 dom-deprecated-components = Објекат Components је застарео. Ускоро ће бити уклоњен.
+dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerName и CSSContainerRule.containerQuery не подржавају вишеструке услове. Уместо њих користите CSSContainerRule.conditions.
 dom-deprecated-node-iterator-detach = Позивање detach() на NodeIterator више нема ефеката.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Игноришем get или set особине које има [LenientThis] зато што је "this" објекат неисправан.
@@ -74,6 +88,7 @@ dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure је заста
 dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource је застарело. Уместо тога користите PointerEvent.pointerType.
 dom-deprecated-init-mouse-event = initMouseEvent() је застарело. Уместо тога користите MouseEvent() конструктор.
 dom-deprecated-init-ns-mouse-event = initNSMouseEvent() је застарело. Уместо тога користите MouseEvent() конструктор.
+dom-deprecated-form-submission-untrusted-event = Слање образаца путем непоузданог догађаја за слање је застарело и биће уклоњено у будућности.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() је застарео. Користите OffscreenCanvas.convertToBlob() уместо њега.
 dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll је застарело јер дуплира функционалност из Selection API-ја.
 dom-deprecated-idb-object-store-create-index-locale = Опција „locale“ за IDBObjectStore.createIndex() је застарела.
