@@ -5,6 +5,26 @@
 
 ## Encoding warnings and errors
 
+html-parser-encoding-no-declaration-frame = Tegnkodningen for et dokument i en frame er ikke deklareret. Dokumentet kan se anderledes ud, hvis det vises uden for en frame.
+html-parser-encoding-xml-decl = Et HTML-dokuments tegnkodning blev deklareret ved brug af XML-deklarations-syntaksen. Dette er ikke i overensstemmelse med gængs praksis, og det er mere effektivt at bruge et meta-tag i starten af head-sektionen.
+html-parser-encoding-meta-too-late = Et meta-tag, der forsøgte at deklarere tegnkodningen, blev fundet for sent. Kodningen blev derfor udledt af indholdet i stedet. Meta-tag'et skal flyttes til starten af dokumentets head-sektion.
+html-parser-encoding-meta-too-late-frame = Et meta-tag, der forsøgte at deklarere tegnkodningen, blev fundet for sent. Kodningen blev derfor udledt af forældre-dokumentets kodning i stedet. Meta-tag'et skal flyttes til starten af dokumentets head-sektion.
+html-parser-encoding-meta-after-head-in-kilobyte = Det meta-tag, der deklarerer dokumentets tegnkodning, skal flyttes til starten af dokumentets head-sektion.
+html-parser-encoding-no-decl = Dokumentets tegnkodning blev ikke deklareret, så kodning blev udledt af indholdet. Tegnkodningen skal deklareres i Content-Type-HTTP-headeren, ved at bruge et meta-tag eller ved at bruge et byte order mark.
+html-parser-encoding-no-decl-plain = Dokumentets tegnkodning blev ikke deklareret, så kodning blev udledt af indholdet. Tegnkodning skal deklareres i Content-Type HTTP-headeren eller ved at bruge et byte order mark.
+html-parser-encoding-meta-unsupported = Den deklarerede tegnkodning for HTML-dokumentet er ikke understøttet, så deklarationen blev derfor ignoreret.
+html-parser-encoding-protocol-unsupported = Den deklarerede tegnkodning i transfer-protokollen er ikke understøttet, så deklarationen blev derfor ignoreret.
+html-parser-encoding-meta-utf16 = Et meta-tag blev brugt til at deklarere tegnkodningen som UTF-16. Dette blev fortolket som en UTF-8-deklaration i stedet.
+html-parser-encoding-meta-user-defined = Et meta-tag blev brugt til at angive tegnkodning som x-user-defined. Dette blev fortolket som en angivelse af windows-1252 af hensyn til kompatibilitet med bevidst forkerte fonte. Dette websted bør skifte til Unicode-tegnkodning.
+html-parser-encoding-meta-replacement = Et meta-tag blev brugt til at deklarere en tegnkodning, der udgør en fare for cross-site-scripting. En erstatning for kodningen blev brugt i stedet.
+html-parser-encoding-protocol-replacement = En tegnkodning, der udgør en fare for cross-site-scripting, blev deklareret på transfer-protokol-niveau. En erstatning for kodningen blev brugt i stedet.
+html-parser-encoding-detector-reload = Dokumentets tegnkodning blev ikke deklareret, og det var først sent muligt at gætte kodningen på baggrund af indholdet. Dette medførte, at dokumentet blev indlæst igen. Tegnkodningen skal deklareres i Content-Type-HTTP-headeren, ved at bruge et meta-tag eller ved at bruge et byte order mark.
+html-parser-encoding-detector-reload-plain = Dokumentets tegnkodning blev ikke deklareret, og det var først sent muligt at gætte kodningen på baggrund af indholdet. Dette medførte, at dokumentet blev indlæst igen. Tegnkodningen skal deklareres i Content-Type-HTTP-headeren eller ved at bruge et byte order mark.
+html-parser-encoding-error = Byte-strømmen var fejlagtig ifølge den deklarerede tegnkodningen. Tegnkodnings-deklarationen kan være forkert.
+html-parser-encoding-error-frame = Byte-strømmen var fejlagtig ifølge tegnkodning, der blev nedarvet fra forældre-dokumentet. Tegnkodningen skal deklareres i Content-Type-HTTP-headeren, ved at bruge et meta-tag eller ved at bruge et byte order mark.
+html-parser-encoding-error-frame-plain = Byte-strømmen var fejlagtig ifølge tegnkodning, der blev nedarvet fra forældre-dokumentet. Tegnkodningen skal deklareres i Content-Type-HTTP-headeren eller ved at bruge et byte order mark.
+html-parser-encoding-speculation-fail-meta = Starten på dokumentet blev genfortolket, fordi der fandtes ikke-ASCII-tegn før meta-tag'et deklarerede tegnkodningen. Meta-elementet skal være det første barn af head uden nogen ikke-ASCII-kommentarer inden.
+html-parser-encoding-speculation-fail-xml = Starten på dokumentet blev genfortolket, fordi der fandtes ikke-ASCII-tegn i den del af dokumentet, der uden held blev gennemsøgt for et meta-tag. XML-deklarations-syntaksen blev brugt i stedet. Brug et meta-tag i starten af head-sektionen i stedet for XML-deklarations-syntaksen.
 # The audience of the following message isn't the author of the document but other people debugging browser behavior.
 html-parser-encoding-speculation-fail-2022 = Starten på dokumentet blev genfortolket, fordi ISO-2022-JP ikke er en ASCII-kompatibel tegnkodning.
 
