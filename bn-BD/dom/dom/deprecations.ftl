@@ -28,9 +28,14 @@ dom-deprecated-release-events = releaseEvents() এর ব্যবহার অ
 
 ## Deprecated web APIs.
 
+dom-deprecated-components = উপাদানের অবজেক্ট অবচিত হয়েছে। এটি শীঘ্রই মুছে ফেলা হবে।
 dom-deprecated-node-iterator-detach = NodeIterator এ detach() কে কল করার কোন প্রভাব নেই।
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = যেহেতু "this" অবজেক্টটি ভুল তাই যে সমস্ত বৈশিষ্ট্যে [LenientThis] আছে সেগুলো get বা set উপেক্ষা করা হচ্ছে।
+dom-deprecated-window-controllers = window.controllers/Controllers অপ্রচলিত। UA সনাক্তকরণে এটা ব্যবহার করবেন না।
+dom-deprecated-import-xul-into-content = কন্টেন্ট ডকুমেন্ট এ XUL নোড ইম্পোর্ট অবচিত হয়েছে। এটি শীঘ্রই মুছে ফেলা হবে।
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia navigator.mediaDevices.getUserMedia এর মাধ্যমে প্রতিস্থাপিত হয়েছে।
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams অসমর্থিত। পরিবর্তে RTCPeerConnection.getSenders/getReceivers ব্যবহার করুন।
 
 ## Deprecated device sensors.
 
