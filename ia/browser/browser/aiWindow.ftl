@@ -839,6 +839,7 @@ smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } attingev
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } temporarimente gere tro de requestas. Iste carga retentara a su tempore programmate successive.
 smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } temporarimente blocava le requestas ab tu connexion. Iste carga retentara a su tempore programmate successive.
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } blocava iste requesta pro rationes de securitate. Iste carga retentara a su tempore programmate successive.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } claudeva dum iste controlo era exequite, assi nihil era comparate. Iste carga retentara a su tempore programmate successive.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

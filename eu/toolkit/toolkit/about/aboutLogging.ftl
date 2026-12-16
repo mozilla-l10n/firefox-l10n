@@ -19,6 +19,7 @@ about-logging-copy-as-url = Kopiatu uneko ezarpenak URL gisa
 about-logging-url-copied = Erregistroaren ezarpenak arbelean kopiatu dira aurrezarpen URL gisa
 about-logging-buttons-disabled = Erregistroa ingurune-aldagaien bidez konfiguratuta, konfigurazio dinamikoa ez dago erabilgarri.
 about-logging-some-elements-disabled = Erregistroa URL bidez konfiguratuta, zenbait konfigurazio-aukera ez daude erabilgarri
+about-logging-log-modules-required = Hautatu erregistroaren aurrezarpena edo idatzi erregistratu beharreko erregistro-moduluak.
 about-logging-info = Info:
 about-logging-log-modules-selection = Erregistratu modulu hautapena
 about-logging-new-log-modules = Erregistro-modulu berriak:
