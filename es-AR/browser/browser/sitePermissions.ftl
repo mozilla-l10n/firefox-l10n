@@ -35,13 +35,26 @@ site-permissions-option-allow-for-session =
     .label = Permitir por esta sesión
 site-permissions-option-block =
     .label = Bloquear
+site-permissions-option-autoplay-block-audio =
+    .label = Bloquear audio
+site-permissions-option-autoplay-block-all =
+    .label = Bloquear audio y video
+site-permissions-option-autoplay-allow-all =
+    .label = Permitir audio y video
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Reproducción automática
+site-permissions-name-cookie = Establecer cookies
+site-permissions-name-desktop-notification = Enviar las Notificaciones
 site-permissions-name-camera = Usar la cámara
 site-permissions-name-microphone = Usar el micrófono
 site-permissions-name-screen = Compartir esta pantalla
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Seleccionar altavoces
+site-permissions-name-install = Instalar complementos
+site-permissions-name-xr = Acceso a dispositivos de realidad virtual
 site-permissions-name-shortcuts = Anular los atajos de teclado
 site-permissions-name-focus-tab-by-prompt = Cambiar a esta pestaña
 site-permissions-name-persistent-storage = Guardar datos en almacenamiento persistente
@@ -50,3 +63,6 @@ site-permissions-name-persistent-storage = Guardar datos en almacenamiento persi
 site-permissions-name-persist-data-on-shutdown = Mantener los datos del sitio al cerrar
 site-permissions-name-canvas = Extraer datos de canvas
 site-permissions-name-midi = Acceder dispositivos MIDI
+site-permissions-name-midi-sysex = Acceder dispositivos MIDI con soporte SysEx
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Aplicaciones abiertas
