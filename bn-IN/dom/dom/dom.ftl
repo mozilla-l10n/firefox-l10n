@@ -14,3 +14,9 @@ dom-document-write-ignored = অ্যাসিংক্রোনাস পদ�
 
 dom-connection-failure = { $url }-র সাথে যোগাযোগ করার সময় সংযোগ বিচ্ছিন্ন হয়েছে।
 dom-connection-interrupted = { $url }-র সাথে অপ্রত্যাশিতভাবে সংযোগ বিচ্ছিন্ন করা হয়েছে। সম্ভবত কিছু তথ্য আদান-প্রদান করা হয়েছে।
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = সম্পূর্ণ পর্দাজুড়ে প্রদর্শনের অনুরোধ অস্বীকার করা হল কারণ ডকুমেন্টের অন্তরধারণ করা iframes এর একটিরও "allowfullscreen" বৈশিষ্ট্যটি নেই।
