@@ -18,6 +18,11 @@ site-permissions-open-blocked-popups =
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Aotreet
+site-permissions-state-allowed-for-session = Aotren evit an estez
+site-permissions-state-allowed-temporarily = Aotren ent padennek
+site-permissions-state-blocked-temporarily = Stanket ent padennek
+site-permissions-state-blocked = Stanket
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -27,3 +32,6 @@ site-permissions-open-blocked-popups =
 ## popup.
 
 site-permissions-name-camera = Arverañ ar c'hamera
+site-permissions-name-screen = Rannañ ar skramm
+site-permissions-name-focus-tab-by-prompt = Mont d'an ivinell-mañ
+site-permissions-name-persistent-storage = Kadavin roadennoù er c'hadaviñ diastal
