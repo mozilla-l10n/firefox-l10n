@@ -419,18 +419,26 @@ ai-smart-form-fill-autocomplete-open-tabs = 開啟與此表單相關的頁面，
 ai-smart-form-fill-close-review-button =
     .label = 關閉
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count = { $count } 個來源
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count = { $tabs } 個分頁
 # Button in the autocomplete row that opens the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-button = 編輯來源
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = 編輯來源
+ai-smart-form-fill-saved-addresses-heading = 已存地址
 ai-smart-form-fill-suggested-tabs-heading = 建議的分頁
 ai-smart-form-fill-other-tabs-heading = 其他分頁
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = 切換「{ $tabTitle }」分頁的選擇狀態
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = 切換選擇「{ $address }」的已儲存地址
 ai-smart-form-fill-cancel-tab-select-button =
     .label = 取消
 ai-smart-form-fill-accept-tab-select-button =
@@ -467,3 +475,25 @@ ai-smart-form-fill-error-heading = 未加入建議內容
 ai-smart-form-fill-error-description = 有些東西不對勁。若要重試，請選擇表單欄位，然後選擇「從其他來源填寫」。
 ai-smart-form-fill-try-again-button =
     .label = 重試
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = 任務
+    .tooltiptext = 任務
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = 任務
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = 新的符合項目
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = 近期
+smartwindow-tasks-panel-empty-title = 減少檢查時間
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = 監控此頁面
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = 符合
+smartwindow-tasks-panel-result-no-match = 不符合
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = 無法檢查
