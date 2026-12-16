@@ -15,6 +15,8 @@
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
+frame-view-source-in-debugger = Rodyti pirminį tekstą derintuvėje → { $url }
+frame-view-source-in-style-editor = Rodyti pirminį tekstą stilių rengyklėje → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -23,6 +25,13 @@ notification-box-close-button-tooltip = Užverti šį pranešimą
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = Polangis „{ $panel }“ užstrigo.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Pranešti apie klaidą
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Užverkite ir atverkite įrankinę, norėdami išvalyti šią klaidą.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
