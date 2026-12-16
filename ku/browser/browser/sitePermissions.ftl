@@ -11,6 +11,14 @@
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Her tim bipirse
+site-permissions-option-allow =
+    .label = Destûrê bide
+site-permissions-option-allow-for-session =
+    .label = Ji bo daniştinê destûrê bidê
+site-permissions-option-block =
+    .label = Asteng Bike
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
