@@ -20,10 +20,19 @@ site-permissions-state-allowed-for-session = Allooed fur Session
 site-permissions-state-allowed-temporarily = Allooed Fur The Noo
 site-permissions-state-blocked-temporarily = Blockit Fur The Noo
 site-permissions-state-blocked = Blockit
+site-permissions-state-always-ask = Ayeweys Speir
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Ayeweys Speir
+site-permissions-option-allow =
+    .label = Alloo
+site-permissions-option-allow-for-session =
+    .label = Alloo fur Session
+site-permissions-option-block =
+    .label = Block
 site-permissions-option-autoplay-block-audio =
     .label = Block Soond
 site-permissions-option-autoplay-block-all =
