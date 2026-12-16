@@ -29,6 +29,9 @@ dom-deprecated-release-events = Huutoraade releaseEvents() ena nefee. Ngam hesɗ
 ## Deprecated web APIs.
 
 dom-deprecated-components = Huulnde «Terɗe» ko firnde. Ɓooyataa nde ittee.
+dom-deprecated-node-iterator-detach = Ɓooyataa noddugol detach() nder NodeIterator battina.
+# Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
+dom-deprecated-lenient-this = Faalkiso keertine [LenientThis] sibu "this" hulnde ndee sellaani.
 
 ## Deprecated device sensors.
 
