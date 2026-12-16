@@ -25,6 +25,14 @@ pipnss-fips140-slot-description = FIPS 140 криптографске услуг
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = ID { $caName } { $commonName }
+pipnss-p12-default-nickname = Увежени сертификат
+pipnss-cert-no-email-address = (нема е-поште)
+pipnss-cert-org-unknown = (Непознато)
+pipnss-cert-not-stored = (Није сачуван)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Овај сертификат је већ инсталиран као сертификационо тело.
+pipnss-not-a-ca-cert = Овај сертификат не потиче од сертификационог тела, па не може да буде увезен на списак сертификационог тела.
+pipnss-user-cert-ignored-no-private-key = Овај лични сертификат није могуће инсталирати јер не поседујете одговарајући приватни кључ који је направљен када је сертификат потражен.
+pipnss-user-cert-imported = Ваш лични сертификат је инсталиран. Сачувајте резервни примерак овог сертификата.
