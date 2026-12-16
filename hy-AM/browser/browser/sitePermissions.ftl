@@ -19,10 +19,19 @@ site-permissions-unblock-redirect = Արգելափակել երրորդ կողմ
 
 site-permissions-state-allowed = Թույլատրված
 site-permissions-state-allowed-for-session = Թույլատրված աշխատաշրջանում
+site-permissions-state-always-ask = Միշտ հարցնել
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Միշտ հարցնել
+site-permissions-option-allow =
+    .label = Թույլատրել
+site-permissions-option-allow-for-session =
+    .label = Թույլատրել աշխատաշրջանում
+site-permissions-option-block =
+    .label = Արգելափակել
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
