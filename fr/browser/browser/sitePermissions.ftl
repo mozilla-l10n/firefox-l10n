@@ -45,10 +45,15 @@ site-permissions-option-autoplay-allow-all =
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Lire automatiquement des médias
+site-permissions-name-cookie = Définir des cookies
 site-permissions-name-desktop-notification = Envoyer des notifications
 site-permissions-name-camera = Utiliser la caméra
 site-permissions-name-microphone = Utiliser le microphone
 site-permissions-name-screen = Partager l’écran
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Sélectionner les haut-parleurs
+site-permissions-name-install = Installer des modules complémentaires
 site-permissions-name-shortcuts = Remplacer les raccourcis clavier
 site-permissions-name-focus-tab-by-prompt = Basculer vers cet onglet
 site-permissions-name-persistent-storage = Stocker des données dans le stockage persistant
