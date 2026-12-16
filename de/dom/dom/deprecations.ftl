@@ -63,6 +63,7 @@ dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource sollte n
 dom-deprecated-init-mouse-event = initMouseEvent() sollte nicht mehr verwendet werden. Verwenden Sie stattdessen den MouseEvent()-Konstruktor.
 dom-deprecated-init-ns-mouse-event = initNSMouseEvent() sollte nicht mehr verwendet werden. Verwenden Sie stattdessen den MouseEvent()-Konstruktor.
 dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() ist veraltet. Verwenden Sie stattdessen OffscreenCanvas.convertToBlob().
+dom-deprecated-svg-deselect-all = SVGSVGElement.deselectAll sollte nicht mehr verwendet werden, da es Funktionen der Auswahl-API dupliziert.
 dom-deprecated-idb-object-store-create-index-locale = Die 'locale'-Option für IDBObjectStore.createIndex() sollte nicht mehr verwendet werden.
 
 ## Deprecated device sensors.
