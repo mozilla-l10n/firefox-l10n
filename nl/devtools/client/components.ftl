@@ -16,6 +16,7 @@
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
 frame-view-source-in-debugger = Bron weergeven in Debugger → { $url }
+frame-view-source-in-style-editor = Bron in Style Editor bekijken → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -24,13 +25,26 @@ notification-box-close-button-tooltip = Dit bericht sluiten
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = Het paneel { $panel } is gecrasht.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Bugrapport indienen
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Sluit de toolbox en heropen deze om deze fout te wissen.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Reguliere expressie gebruiken
+search-modifier-case-sensitive = Hoofdlettergevoelig
+search-modifier-whole-word = Gehele woord overeenkomen
 
 ## Filter box, used in several panels.
 
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Filterinvoer wissen
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
