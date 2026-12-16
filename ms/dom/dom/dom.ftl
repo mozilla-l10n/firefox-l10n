@@ -26,3 +26,21 @@ dom-svg-reference-chain-length-exceeded = Rantai rujukan SVG <{ $tagName }> yang
 
 dom-connection-failure = Sambungan telah dinafikan ketika cubaan untuk menghubungi { $url }.
 dom-connection-interrupted = Sambungan kepada { $url } telah dihentikan tanpa dijangka. Terdapat data yang telah dipindahkan.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Permintaan untuk skrin penuh ditolak kerana API Skrin penuh dinyahdayakan dalam keutamaan pengguna.
+dom-fullscreen-denied-hidden = Permintaan untuk skrin penuh ditolak kerana dokumen tidak lagi dipapar.
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = Meminta kepada skrin penuh telah dihentikan kerana sekurangnya satu daripada satu dokumen mengandungi iframes yang tidak mempunyai satu atribut "allowfullscreen".
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Permintaan untuk format ditolak kerana Element.requestFullscreen() tidak dipanggil dari dalam pengendali peristiwa jangka pendek user-generated.
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = Permintaan skrin penuh ditolak kerana elemen yang meminta bukan <svg>, <math>, atau HTML.
+dom-fullscreen-denied-not-in-document = Permintaan untuk skrin penuh ditolak kerana elemen yang meminta tiada lagi dalam dokumen.
+dom-fullscreen-denied-moved-document = Permintaan untuk skrin penuh ditolak kerana elemen yang meminta telah memindahkan dokumen.
+dom-fullscreen-denied-lost-window = Permintaan skrin penuh ditolak kerana kami tidak lagi ada tetingkap.
+dom-fullscreen-denied-subdocument-fullscreen = Permintaan skrin penuh ditolak kerana subdokumen kepada dokumen yang meminta skrin penuh sudah pun skrin penuh.
+dom-fullscreen-denied-not-focused-tab = Permintaan skrin penuh ditolak kerana elemen yang meminta bukanlah tab yang sedang ditumpukan sekarang.
+dom-fullscreen-element-removed = Terkeluar skrin penuh kerana elemen skrin penuh telah dibuang dari dokumen.
