@@ -36,3 +36,8 @@ site-permissions-option-block =
 ## popup.
 
 site-permissions-name-screen = Даць доступ да экрана
+site-permissions-name-persistent-storage = Захоўваць дадзеныя ў пастаянным сховішчы
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Захоўваць звесткі сайтаў пры закрыцці
+site-permissions-name-canvas = Вымаць дадзеныя Canvas
