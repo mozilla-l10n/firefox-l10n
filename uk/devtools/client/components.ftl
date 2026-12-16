@@ -25,6 +25,13 @@ notification-box-close-button-tooltip = Закрити це повідомлен
 
 ## Displayed in place of a DevTools panel when it crashes.
 
+# Variables:
+#   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
+app-error-boundary-description = Стався збій панелі { $panel }.
+# Label of the button opening Bugzilla to report the crash.
+app-error-boundary-file-bug-button = Повідомити про помилку
+# Instructions displayed below the description of the crash.
+app-error-boundary-reload-panel-info = Закрийте і знову відкрийте панель інструментів, щоб очистити цю помилку.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
@@ -35,6 +42,9 @@ search-modifier-whole-word = Слово цілком
 
 ## Filter box, used in several panels.
 
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Очистити введене до фільтра
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
