@@ -49,5 +49,16 @@ site-permissions-name-desktop-notification = Enviar notificacións
 site-permissions-name-camera = Usar a cámara
 site-permissions-name-microphone = Usar o micrófono
 site-permissions-name-screen = Compartir a pantalla
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Seleccionar altofalantes
+site-permissions-name-install = Instalar os complementos
+site-permissions-name-geo = Acceder a súa localización
+site-permissions-name-xr = Acceder a dispositivos de realidade virtual
+site-permissions-name-shortcuts = Substituír atallos de teclado
+site-permissions-name-focus-tab-by-prompt = Cambiar a esta lapela
+site-permissions-name-persistent-storage = Gardar datos en almacenamento persistente
+site-permissions-name-canvas = Extraer datos de lenzos
+site-permissions-name-midi = Acceder a dispositivos MIDI
+site-permissions-name-midi-sysex = Acceder a dispositivos MIDI con compatibilidade para SysEx
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Abrir aplicacións
