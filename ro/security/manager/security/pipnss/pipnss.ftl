@@ -25,6 +25,11 @@ pipnss-fips140-slot-description = Servicii criptografice interne PSM FIPS-140-1
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = ID { $caName } pentru { $commonName }
+pipnss-p12-default-nickname = Certificat importat
+pipnss-cert-no-email-address = (fără adresă de e-mail)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Acest certificat este deja instalat ca și autoritate de certificare.
+pipnss-not-a-ca-cert = Aceasta nu este o autoritate de certificare, deci nu poate fi importată în lista de autorități de certificare.
+pipnss-user-cert-ignored-no-private-key = Acest certificat personal nu poate fi instalat deoarece nu ai cheia privată corespunzătoare lui, cheie creată când s-a cerut certificatul.
