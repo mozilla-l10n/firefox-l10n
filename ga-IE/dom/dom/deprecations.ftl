@@ -32,6 +32,10 @@ dom-deprecated-components = Ní mholtar réad Components a úsáid a thuilleadh.
 dom-deprecated-node-iterator-detach = Tá glao detach() ar NodeIterator gan éifeacht anois.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ag déanamh neamhaird de “get” nó “set” ar airí a bhfuil [LenientThis] socraithe, toisc go bhfuil an réad “this” mícheart.
+dom-deprecated-window-controllers = Ní mholtar window.controllers/Controllers a úsáid a thuilleadh. Ná húsáid é chun an UA a dhéanamh amach.
+dom-deprecated-import-xul-into-content = Ní mholtar nóid XUL a iompórtáil isteach i gcáipéis inneachair. Seans nach mbeidh an fheidhmíocht seo ar fáil i leagan amach anseo.
+dom-deprecated-navigator-get-user-media = Cuireadh navigator.mediaDevices.getUserMedia in ionad navigator.mozGetUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = Ní mholtar RTCPeerConnection.getLocalStreams/getRemoteStreams a úsáid a thuilleadh. Bain úsáid as RTCPeerConnection.getSenders/getReceivers ina n-ionad.
 
 ## Deprecated device sensors.
 
