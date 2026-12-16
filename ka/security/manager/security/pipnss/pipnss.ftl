@@ -5,6 +5,7 @@
 
 ## Password prompts
 
+pipnss-primary-password-prompt = გთხოვთ, შეიყვანოთ მთავარი პაროლი.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
@@ -25,6 +26,14 @@ pipnss-fips140-slot-description = FIPS 140 Cryptographic, Key and Certificate Se
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $commonName }'s { $caName } ID
+pipnss-p12-default-nickname = გადმოტანილი სერტიფიკატი
+pipnss-cert-no-email-address = (ელფოსტის გარეშე)
+pipnss-cert-org-unknown = (უცნობია)
+pipnss-cert-not-stored = (არ შენახულა)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = ეს სერტიფიკატი უკვე დაყენებულია სერტიფიკატის გამცემის სახით.
+pipnss-not-a-ca-cert = ეს არ გახლავთ სერტიფიკატის გამცემის მიერ გამოშვებული სერტიფიკატი და მისი შეტანა სერტიფიკატების გამცემების სიაში ვერ მოხერხდება.
+pipnss-user-cert-ignored-no-private-key = თქვენი პირადი სერტიფიკატის ჩადგმა ვერ ხერხდება, რადგან არ გაგაჩნიათ შესაბამისი პირადი გასაღები, რომელიც სერტიფიკატის მოთხოვნისას შეიქმნა.
+pipnss-user-cert-imported = თქვენი პირადი სერტიფიკატი ჩადგმულია. ამ სერტიფიკატის ასლი უნდა შეინახოთ.
