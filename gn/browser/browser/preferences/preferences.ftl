@@ -160,7 +160,7 @@ extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> oma’ẽ
 search-results-header = Jehekakue rehegua
 # `<span data-l10n-name="query"></span>` will be replaced by the search term.
 search-results-empty-message2 = ¡Rombyasy! ndaipóri tapykuere “<span data-l10n-name="query"></span>” peg̃uarã moĩporãme.
-search-results-help-link = ¿Eokitevẽpa pytyvõ? Eoke <a data-l10n-name="url">{ -brand-short-name } Ñepytyvõ</a> pe
+search-results-help-link = ¿Eikotevẽpa pytyvõ? Eike <a data-l10n-name="url">{ -brand-short-name } Ñepytyvõ</a> pe
 
 ## General Section
 
