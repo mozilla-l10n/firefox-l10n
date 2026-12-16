@@ -36,6 +36,9 @@ app-error-boundary-reload-panel-info = Cierra y vuelve a abrir la caja de herram
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
+search-modifier-regexp = Usar expresión regular
+search-modifier-case-sensitive = Coincidir mayúsculas
+search-modifier-whole-word = Coincidir palabras completas
 
 ## Filter box, used in several panels.
 
