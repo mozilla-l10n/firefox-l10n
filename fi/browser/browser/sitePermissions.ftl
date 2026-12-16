@@ -35,14 +35,25 @@ site-permissions-option-allow-for-session =
     .label = Salli istunnon ajaksi
 site-permissions-option-block =
     .label = Estä
+site-permissions-option-autoplay-block-audio =
+    .label = Estä ääni
+site-permissions-option-autoplay-block-all =
+    .label = Estä ääni ja video
+site-permissions-option-autoplay-allow-all =
+    .label = Salli ääni ja video
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Automaattinen toisto
+site-permissions-name-cookie = Aseta evästeitä
 site-permissions-name-desktop-notification = Lähetä ilmoituksia
 site-permissions-name-camera = Käytä kameraa
 site-permissions-name-microphone = Käytä mikrofonia
 site-permissions-name-screen = Jaa näyttö
+# Short form for (permission to) "Choose and change audio output devices".
+site-permissions-name-speaker = Valitse kaiuttimet
+site-permissions-name-install = Asenna lisäosia
 site-permissions-name-geo = Käytä sijaintiasi
 site-permissions-name-shortcuts = Korvaa pikanäppäimiä
 site-permissions-name-focus-tab-by-prompt = Siirry tähän välilehteen
