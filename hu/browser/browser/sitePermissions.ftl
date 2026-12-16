@@ -17,6 +17,11 @@ site-permissions-unblock-redirect = Külső átirányítások tiltásának felol
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-allowed = Engedélyezett
+site-permissions-state-allowed-for-session = Engedélyezve a munkamenetben
+site-permissions-state-allowed-temporarily = Engedélyezve ideiglenesen
+site-permissions-state-blocked-temporarily = Blokkolva ideiglenesen
+site-permissions-state-blocked = Blokkolt
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
@@ -27,3 +32,9 @@ site-permissions-unblock-redirect = Külső átirányítások tiltásának felol
 
 site-permissions-name-camera = Kamera használata
 site-permissions-name-microphone = Mikrofon használata
+site-permissions-name-screen = Képernyő megosztása
+site-permissions-name-focus-tab-by-prompt = Váltás erre a lapra
+site-permissions-name-persistent-storage = Adatok tárolása az állandó tárban
+# Lets a site keep its data (cookies, cache, history, etc.) instead of being
+# cleared when the browser closes, for users who clear data on shutdown.
+site-permissions-name-persist-data-on-shutdown = Webhelyadatok megtartása bezáráskor
