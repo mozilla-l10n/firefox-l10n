@@ -13,6 +13,7 @@ dom-deprecated-capture-events = captureEvents() izmantošana ir novecojusi. Lai 
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = releaseEvents() izmantošana ir novecojusi. Lai jauninātu savu kodu, jāizmanto DOM 2 removeEventListener() metode. Vairāk var uzzināt { $url }
+dom-deprecated-sync-xml-http-request = Sinhronais XMLHttpRequest galvenajā pavedienā ir novecojis tā negatīvās ietekmes uz lietotāja pieredzi dēļ. Lai saņemtu papildu palīdzību, apmeklējiet vietni { $url }
 dom-deprecated-draw-window = CanvasRenderingContext2D metodes drawWindow izmantošana vairs nav ieteicama. Tā vietā izmantojiet tabs.captureTab paplašinājumu API { $url }
 dom-deprecated-element-set-capture = Element.setCapture() vairs netiek atbalstīts. Tā vietā izmantojiet Element.setPointerCapture(). Lai saņemtu papildu palīdzību, apmeklējiet vietni { $url }
 dom-deprecated-element-release-capture = Funkcija Element.releaseCapture() vairs netiek atbalstīta. Tā vietā izmantojiet funkciju Element.releasePointerCapture(). Lai saņemtu papildu palīdzību, apmeklējiet vietni { $url }
@@ -78,6 +79,8 @@ dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerN
 dom-deprecated-node-iterator-detach = detach() izsaukumam priekš NodeIterator vairs nav nekāda efekta.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = get vai set īpašībai, kam ir [LenientThis] tiek ignorētas, jo "this" objekts nav pareizs.
+dom-deprecated-window-controllers = window.controllers/Controllers is deprecated. Do not use it for UA detection.
+dom-deprecated-import-xul-into-content = XUL mezglu ievietošana satura dokumentā nav ieteicama. Šī iespēja drīzumā tiks noņemta.
 dom-deprecated-install-trigger = InstallTrigger vairs netiek atbalstīts un nākotnē tiks noņemts.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia has been replaced by navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams ir novecojuši. Izmantojiet RTCPeerConnection.getSenders/getReceivers.
