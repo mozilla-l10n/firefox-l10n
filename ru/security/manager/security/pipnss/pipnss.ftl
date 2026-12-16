@@ -9,6 +9,14 @@
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
+pipnss-root-cert-module-name = Модуль встроенных корневых серт.
+pipnss-manufacturer-id = Mozilla.org
+pipnss-token-description = Общ. криптослужбы
+pipnss-private-token-description = Модуль защиты
+pipnss-slot-description = Внутренние криптослужбы PSM
+pipnss-private-slot-description = Закрытые ключи PSM
+pipnss-fips140-token-description = Модуль защиты (FIPS)
+pipnss-fips140-slot-description = FIPS 140 Службы крипто, ключей, сертиф.
 
 ## Certificates
 
