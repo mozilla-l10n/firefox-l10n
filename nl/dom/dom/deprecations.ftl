@@ -13,6 +13,7 @@ dom-deprecated-capture-events = Gebruik van captureEvents() wordt niet meer onde
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = Gebruik van releaseEvents() wordt niet meer ondersteund. Gebruik de DOM 2-methode removeEventListener() om uw code bij te werken. Zie { $url } voor meer informatie
+dom-deprecated-sync-xml-http-request = Synchrone XMLHttpRequest op de hoofdthread wordt niet meer ondersteund vanwege de nadelige effecten op de eindgebruikerservaring. Zie { $url } voor meer hulp
 dom-deprecated-draw-window = Het gebruik van de methode drawWindow van CanvasRenderingContext2D is verouderd. Gebruik in plaats hiervan de extensie-API tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Element.setCapture() is verouderd. Gebruik in plaats hiervan Element.setPointerCapture(). Zie voor meer hulp { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() is verouderd. Gebruik in plaats hiervan Element.releasePointerCapture(). Zie voor meer hulp { $url }
@@ -78,6 +79,8 @@ dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerN
 dom-deprecated-node-iterator-detach = detach() op een NodeIterator aanroepen heeft geen effect meer.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Opvragen of instellen van eigenschap met [LenientThis] is genegeerd, omdat het ‘this’-object onjuist is.
+dom-deprecated-window-controllers = Gebruik van window.controllers/Controllers wordt niet meer ondersteund. Gebruik dit niet voor UA-detectie.
+dom-deprecated-import-xul-into-content = Het importeren van XUL-nodes in een inhoudsdocument wordt niet meer ondersteund. Deze functionaliteit kan binnenkort worden verwijderd.
 dom-deprecated-install-trigger = InstallTrigger is verouderd en zal in de toekomst worden verwijderd.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia is vervangen door navigator.mediaDevices.getUserMedia
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams wordt niet meer ondersteund. Gebruik in plaats daarvan RTCPeerConnection.getSenders/getReceivers.
