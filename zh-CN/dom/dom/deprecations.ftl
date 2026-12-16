@@ -43,6 +43,7 @@ dom-deprecated-lenient-this = 忽略了对含 [LenientThis] 的属性进行获�
 dom-deprecated-window-controllers = window.controllers/Controllers 已弃用。不要用它进行 UA 检测。
 dom-deprecated-import-xul-into-content = 导入 XUL 节点到一个内容文档的方式已弃用。此功能可能在不久后被移除。
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap 已弃用，并将很快被移除。请改用 ImageBitmapRenderingContext.transferFromImageBitmap。
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure 已弃用。请改用 PointerEvent.pressure。
 
 ## Deprecated device sensors.
 
