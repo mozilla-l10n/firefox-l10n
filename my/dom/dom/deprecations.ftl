@@ -31,6 +31,8 @@ dom-deprecated-release-events = Use of releaseEvents() is deprecated. To upgrade
 dom-deprecated-node-iterator-detach = Calling detach() on a NodeIterator no longer has an effect.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoring get or set of property that has [LenientThis] because the "this" object is incorrect.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ကို navigator.mediaDevices.getUserMedia ဖြင့် အစားထိုးထားပါသည်။
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams တို့ကို အသုံးပြု၍ မရတော့ပါ။ ၎င်းတို့အစား RTCPeerConnection.getSenders/getReceivers တို့ကို အသုံးပြုပါ။
 
 ## Deprecated device sensors.
 
