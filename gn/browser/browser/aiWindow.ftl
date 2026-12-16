@@ -571,3 +571,9 @@ smartwindow-tasks-form-required-note = * Tekotevẽva
 smartwindow-tasks-page-title = Tembiaporã
 smartwindow-tasks-page-create-button = Emoheñói tembiaporã
 smartwindow-tasks-page-unavailable-title = Tembiaporãita { -smart-window-brand-name } ndojeporukuaái emegápe
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Jehejapyre. ¿Oĩpa mba’e ikatuha roipytyvõ?

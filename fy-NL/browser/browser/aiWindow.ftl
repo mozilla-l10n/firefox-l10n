@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Oan dit formulier relatearre siden i
 ai-smart-form-fill-close-review-button =
     .label = Slute
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } boarne
+       *[other] { $count } boarnen
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,6 +444,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Boarnen bewurkje
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Boarnen bewurkje
+ai-smart-form-fill-saved-addresses-heading = Bewarre adressen
 ai-smart-form-fill-suggested-tabs-heading = Foarstelde ljepblêden
 ai-smart-form-fill-other-tabs-heading = Oare ljepblêden
 # Variables:
@@ -483,3 +491,97 @@ ai-smart-form-fill-error-heading = Der binne gjin suggestjes tafoege
 ai-smart-form-fill-error-description = Der is wat misgien. Selektearje in formulierfjild en kies Ynfolje fan boarnen út om it opnij te probearjen.
 ai-smart-form-fill-try-again-button =
     .label = Opnij probearje
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Taken
+    .tooltiptext = Taken
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Taken
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nije oerienkomsten
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Resint
+smartwindow-tasks-panel-empty-title = Besteegje minder tiid oan kontrolearjen
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Dizze side folgje
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Oerienkomst
+smartwindow-tasks-panel-result-no-match = Gjin oerienkomst
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Koe net kontrolearje
+smartwindow-tasks-panel-create = Taak oanmeitsje
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = In taak oanmeitsje
+smartwindow-tasks-panel-manage = Taken beheare
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Oerienkomst fûn
+smartwindow-tasks-notification-snooze = Slommerje
+smartwindow-tasks-notification-dismiss = Slute
+smartwindow-tasks-notification-resume = Ferfetsje
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Taaknamme
+smartwindow-tasks-form-frequency-label = Kontrôlefrekwinsje
+smartwindow-tasks-form-time-label = Kontrôletiid
+smartwindow-tasks-form-day-label = Dei
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Deistich
+smartwindow-tasks-form-schedule-weekly =
+    .label = Wykliks
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = snein
+smartwindow-tasks-form-weekday-monday =
+    .label = moandei
+smartwindow-tasks-form-weekday-tuesday =
+    .label = tiisdei
+smartwindow-tasks-form-weekday-wednesday =
+    .label = woansdei
+smartwindow-tasks-form-weekday-thursday =
+    .label = tongersdei
+smartwindow-tasks-form-weekday-friday =
+    .label = freed
+smartwindow-tasks-form-weekday-saturday =
+    .label = sneon
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Oanmeitsje
+smartwindow-tasks-form-cancel-button = Annulearje
+smartwindow-tasks-form-save-button = Wizigingen bewarje
+smartwindow-tasks-delete-button =
+    .aria-label = Taak fuortsmite
+smartwindow-tasks-edit-button = Bewurkje
+smartwindow-tasks-pause-button = Pauzearje
+smartwindow-tasks-resume-button = Ferfetsje
+smartwindow-tasks-check-now-button =
+    .label = No kontrolearje
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Resultaat
+smartwindow-tasks-details-pages = Te folgjen siden
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = My warskôgje wannear
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Aktyf
+smartwindow-tasks-status-paused = Pauzearre
