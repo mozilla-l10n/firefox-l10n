@@ -795,9 +795,19 @@ smartwindow-tasks-chat-watching-daily = Io controlara { $monitorName } cata die 
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time, on the scheduled day of the week
 smartwindow-tasks-chat-watching-weekly = Io controlara { $monitorName } septimanalmente le { DATETIME($time, hour: "numeric", minute: "2-digit") }. Io te avisara quando io trovara contento correspondente a tu carga. Vide o modifica iste carga quandocunque a <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Io ha cessate de observar { $monitorName } e removite iste carga.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Ha il alco con que alteremente io pote assister te?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Controlate, non correspondeva tu carga. Controla ancora plus tarde.
 
 ## Alert deletion confirmation
 
+smartwindow-tasks-delete-dialog-title = Deler iste carga?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } non plus surveliara iste paginas. Pro cessar de observar temporarimente, pausa in vice.
 smartwindow-tasks-delete-dialog-confirm-button = Deler
 
 ## Used in the header to show the last check result
