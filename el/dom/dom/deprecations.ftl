@@ -39,6 +39,8 @@ dom-deprecated-components = Το αντικείμενο Components είναι π
 dom-deprecated-node-iterator-detach = Η κλήση detach() σε ένα NodeIterator δεν έχει πλέον επίδραση.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Παράβλεψη απόκτησης ή ορισμού ιδιότητας που έχει [LenientThis] επειδή το αντικείμενο «this» είναι εσφαλμένο.
+dom-deprecated-window-controllers = Το «window.controllers/Controllers» είναι παρωχημένο. Μην το χρησιμοποιείτε για ανίχνευση UA.
+dom-deprecated-import-xul-into-content = Η εισαγωγή κόμβων XUL σε ένα έγγραφο περιεχομένου είναι παρωχημένη. Αυτή η λειτουργικότητα ενδέχεται να αφαιρεθεί σύντομα.
 
 ## Deprecated device sensors.
 
