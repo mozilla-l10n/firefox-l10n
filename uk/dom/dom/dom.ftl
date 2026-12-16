@@ -31,3 +31,8 @@ dom-svg-reference-chain-length-exceeded = Ланцюжок посилань SVG 
 
 dom-connection-failure = Під час спроби встановити зв'язок з { $url } з'єднання було відхилене.
 dom-connection-interrupted = З'єднання з { $url } було несподівано розірвано. Деякі дані могли бути передані.
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = Запит повноекранного режиму було відхилено через відключений API в налаштуваннях користувача.
