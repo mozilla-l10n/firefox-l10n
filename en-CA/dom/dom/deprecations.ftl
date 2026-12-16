@@ -24,6 +24,12 @@ dom-deprecated-mathml-mo-explicit-accent = Setting the accent attribute on mo el
 
 ## Deprecated MathML features. Don't translate “MathML”.
 
+# Variables:
+#   $value (String) - The deprecated length value, for example “thinmathspace”.
+dom-deprecated-mathml-math-space-value = MathML length value “{ $value }” is deprecated and will be removed at a future date.
+# Variables:
+#   $value (String) - The deprecated value of the mathvariant attribute, for example “fraktur”.
+dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” on MathML elements is deprecated and will be removed at a future date.
 
 ## Messages reported when the browser alters its behavior for compatibility
 ## with web applications that detect it incorrectly. Don't translate the names
@@ -33,6 +39,9 @@ dom-deprecated-mathml-mo-explicit-accent = Setting the accent attribute on mo el
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface is a testing-only interface and this is its testing deprecation message.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.
 
 ## Deprecated web APIs.
 
@@ -43,6 +52,16 @@ dom-deprecated-lenient-this = Ignoring get or set of property that has [LenientT
 dom-deprecated-window-controllers = window.controllers/Controllers is deprecated. Do not use it for UA detection.
 dom-deprecated-import-xul-into-content = Importing XUL nodes into a content document is deprecated. This functionality may be removed soon.
 dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap is deprecated and will be removed soon. Use ImageBitmapRenderingContext.transferFromImageBitmap instead.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = Use of CanvasRenderingContext2D in createImageBitmap is deprecated.
+dom-deprecated-add-search-provider = AddSearchProvider is deprecated.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure is deprecated. Use PointerEvent.pressure instead.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource is deprecated. Use PointerEvent.pointerType instead.
+dom-deprecated-init-mouse-event = initMouseEvent() is deprecated. Use the MouseEvent() constructor instead.
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() is deprecated. Use the MouseEvent() constructor instead.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Use of the motion sensor is deprecated.
+dom-deprecated-orientation-event = Use of the orientation sensor is deprecated.
+dom-deprecated-proximity-event = Use of the proximity sensor is deprecated.
+dom-deprecated-ambient-light-event = Use of the ambient light sensor is deprecated.
