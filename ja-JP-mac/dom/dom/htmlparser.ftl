@@ -13,6 +13,31 @@
 ## Element names, attribute names, keywords and markup between quotes,
 ## like “head”, “SYSTEM”, or “</”, should not be translated.
 
+html-parser-error-garbage-after-lt-slash = "</" の後にゴミが含まれています。
+html-parser-error-lt-slash-gt = "</>" が見つかりました。"<" を "&lt;" のようにエスケープできていないか、終了タグのタイプミスの可能性があります。
+html-parser-error-char-ref-lacks-semicolon = 文字参照がセミコロンで終了していません。
+html-parser-error-no-digits-in-ncr = 数値文字参照に数字が含まれていません。
+html-parser-error-gt-in-system-id = システム識別子中に ">" が含まれています。
+html-parser-error-gt-in-public-id = 公開識別子に ">" が含まれています。
+html-parser-error-nameless-doctype = 文書型 (DOCTYPE) に名前がありません。
+html-parser-error-consecutive-hyphens = コメントの終端以外でコメント中に連続するハイフンが含まれています。"- -" などは構いませんが、コメント中で "--" の使用は禁止されています。
+html-parser-error-premature-end-of-comment = "-->" の前にコメントが終了しています。"-->" で適切にコメント終了させてください。
+html-parser-error-bogus-comment = 不正なコメントが見つかりました。
+html-parser-error-unquoted-attribute-lt = 引用符なしの属性値中に "<" が含まれています。直前の ">" が抜け落ちている可能性があります。
+html-parser-error-unquoted-attribute-grave = 引用符なしの属性値中に "`" が含まれています。引用符のつもりで違う文字を使っている可能性があります。
+html-parser-error-unquoted-attribute-quote = 引用符なしの属性値中に引用符が含まれています。複数の属性が一緒になってしまっているか、URL クエリー文字列が引用符なしの属性に含まれている可能性があります。
+html-parser-error-unquoted-attribute-equals = 引用符なしの属性値中に "=" が含まれています。複数の属性が一緒になってしまっているか、URL クエリー文字列が引用符なしの属性に含まれている可能性があります。
+html-parser-error-slash-not-followed-by-gt = スラッシュの直後に ">" が続いていません。
+html-parser-error-no-space-between-attributes = 属性の間に空白がありません。
+html-parser-error-unquoted-attribute-start-lt = 引用符なしの属性値が "<" で始まっています。直前の ">" が抜け落ちている可能性があります。
+html-parser-error-unquoted-attribute-start-grave = 引用符なしの属性値が "`" で始まっています。引用符のつもりで違う文字を使っている可能性があります。
+html-parser-error-unquoted-attribute-start-equals = 引用符なしの属性値が "=" で始まっています。誤って引用符を重複させてしまっている可能性があります。
+html-parser-error-attribute-value-missing = 属性値がありません。
+html-parser-error-bad-char-before-attribute-name-lt = 属性名であるべきところに "<" が見つかりました。直前の ">" が抜け落ちている可能性があります。
+html-parser-error-equals-sign-before-attribute-name = 属性名であるべきところに "=" が見つかりました。属性名が抜け落ちている可能性があります。
+html-parser-error-bad-char-after-lt = "<" の後に不正な文字が見つかりました。"<" を "&lt;" にエスケープし忘れている可能性があります。
+html-parser-error-lt-gt = "<>" が見つかりました。"<" を "&lt;" のようにエスケープできていないか、開始タグのタイプミスの可能性があります。
+html-parser-error-processing-instruction = "<?" が見つかりました。XML 処理命令を HTML で使用しようとしている可能性があります。HTML では XML 処理命令はサポートされません。
 
 ## Tree builder errors
 ## Element names, attribute names, keywords and markup between quotes,
