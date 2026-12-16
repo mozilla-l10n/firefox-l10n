@@ -38,6 +38,8 @@ dom-deprecated-mathml-mo-explicit-accent = El uso del atributo accent en element
 
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignorando los get o set de la propiedad que tiene [LenientThis] porque el obejto "this" no es correcto.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia ha sido remplazado por navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams son obsoletos. Usa RTCPeerConnection.getSenders/getReceivers en su lugar.
 
 ## Deprecated device sensors.
 
