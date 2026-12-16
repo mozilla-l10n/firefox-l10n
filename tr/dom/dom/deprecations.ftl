@@ -42,8 +42,22 @@ dom-deprecated-node-iterator-detach = NodeIterator üzerinde detach() çağrıs�
 dom-deprecated-lenient-this = “this” nesnesi yanlış olduğundan [LenientThis] içeren özelliğin get veya set’i yok sayılıyor.
 dom-deprecated-window-controllers = window.controllers/Controllers artık eski. UA algılamada kullanmayın.
 dom-deprecated-import-xul-into-content = XUL düğümlerini içerik belgesine aktarmak eskimiştir. Bu işlev yakında kaldırılacaktır.
+dom-deprecated-install-trigger = InstallTrigger eskimiştir ve ileride tamamen kullanımdan kaldırılacaktır.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia’nın yerini navigator.mediaDevices.getUserMedia almıştır
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams eskimiştir. Onların yerine RTCPeerConnection.getSenders/getReceivers kullanın.
+dom-deprecated-create-image-bitmap-canvas-rendering-context-2d = CreateImageBitmap içinde CanvasRenderingContext2D kullanımı kaldırılmıştır.
+dom-deprecated-moz-request-full-screen = mozRequestFullScreen() kullanımdan kaldırılmıştır.
+dom-deprecated-moz-fullscreen-change = onmozfullscreenchange kullanımdan kaldırılmıştır.
+dom-deprecated-moz-fullscreen-error = onmozfullscreenerror kullanımdan kaldırılmıştır.
+dom-deprecated-add-search-provider = AddSearchProvider kullanımdan kaldırıldı.
+dom-deprecated-mouse-event-moz-pressure = MouseEvent.mozPressure kullanımdan kaldırıldı. Onun yerine PointerEvent.pressure kullanın.
+dom-deprecated-mouse-event-moz-input-source = MouseEvent.mozInputSource kullanımdan kaldırıldı. Onun yerine PointerEvent.pointerType kullanın.
+dom-deprecated-init-mouse-event = initMouseEvent() kullanımdan kaldırıldı. Onun yerine MouseEvent() constructor’ını kullanın.
+dom-deprecated-init-ns-mouse-event = initNSMouseEvent() kullanımdan kaldırıldı. Onun yerine MouseEvent() constructor’ını kullanın.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Hareket sensörü kullanımı eskimiştir.
+dom-deprecated-orientation-event = Yönelim sensörü kullanımı eskimiştir.
+dom-deprecated-proximity-event = Yakınlık sensörü kullanımı eskimiştir.
+dom-deprecated-ambient-light-event = Ortam ışığı sensörü kullanımı eskimiştir.
