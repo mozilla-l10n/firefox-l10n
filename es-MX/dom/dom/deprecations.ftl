@@ -13,6 +13,7 @@ dom-deprecated-capture-events = El uso de captureEvents() es obsoleto. Para actu
 # Variables:
 #   $url (String) - URL of a page with more information.
 dom-deprecated-release-events = El uso de releaseEvents() es obsoleto. Para actualizar tu código, usa el método removeEventListener() de DOM 2. Para obtener más información visita { $url }
+dom-deprecated-sync-xml-http-request = XMLHttpRequest síncrono en el hilo principal está en desuso debido a sus efectos perjudiciales para la experiencia del usuario final. Para obtener más ayuda { $url }
 # Do not translate "IDBObjectStore.mozGetAll()" and "IDBObjectStore.getAll()".
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() es obsoleto. En su lugar, utiliza IDBObjectStore.getAll().
 # Do not translate "accent" and "mo" (the name of a MathML element).
