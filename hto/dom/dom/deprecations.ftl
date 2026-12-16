@@ -32,6 +32,7 @@ dom-deprecated-components = Bíe ráaniaɨ Components fɨgoñede. Ménie dotaye.
 dom-deprecated-node-iterator-detach = Jɨri detach() íe NodeIterator já taɨno fɨnode
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Óiakañede (get) íe ó yɨnoga (set) áfeme íe [LenientThis] nɨbai "this" fɨgoñede.
+dom-deprecated-navigator-get-user-media = bíe navigator.mozGetUserMedia já meidoga bie dɨgana vigator.mozGetUserMedia
 
 ## Deprecated device sensors.
 
