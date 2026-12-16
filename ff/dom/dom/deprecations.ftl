@@ -25,6 +25,9 @@ dom-deprecated-release-events = Huutoraade releaseEvents() ena nefee. Ngam hesɗ
 
 ## Testing-only messages. There's no need to translate them.
 
+dom-deprecated-testing-interface = TestingDeprecatedInterface ko gostorgal keeraniingal horooji kam e mesaas mum ustoowo horooji.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() ko peerol horirde tan tee mesaas mum horo buntii.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttributeko sifoode horo tan tee mesaas mum horo buntii.
 
 ## Deprecated web APIs.
 
@@ -32,6 +35,15 @@ dom-deprecated-components = Huulnde «Terɗe» ko firnde. Ɓooyataa nde ittee.
 dom-deprecated-node-iterator-detach = Ɓooyataa noddugol detach() nder NodeIterator battina.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Faalkiso keertine [LenientThis] sibu "this" hulnde ndee sellaani.
+dom-deprecated-window-controllers = windows.controllers/Controllers ƴeeŋii. Hoto huutoro ɗum ngam jiytugol UA.
+dom-deprecated-import-xul-into-content = Jiggaade noodde XUL e loowdi fiilannde koko woppaa. Ma ɗum itte koo leelaani.
+dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia wontii navigator.mediaDevices.getUserMedia
+dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams hiiɗtinaama. Huutoro RTCPeerConnection.getSenders/getReceivers instead.
+dom-deprecated-image-bitmap-rendering-context-transfer-image-bitmap = ImageBitmapRenderingContext.transferImageBitmap koko ruumti tee maa momte ko neeɓaani. Lomtinir ɗum ImageBitmapRenderingContext.transferFromImageBitmap.
 
 ## Deprecated device sensors.
 
+dom-deprecated-motion-event = Kuutoragol jaggowel dille ko ko bunti.
+dom-deprecated-orientation-event = Kuutoragol jaggowel tiindo ko ko bunti.
+dom-deprecated-proximity-event = Kuutoragol jaggowel ko ɓadii wasiyaaka.
+dom-deprecated-ambient-light-event = Kuutoragol jaggowel leer gonaaɗo ruumtii.
