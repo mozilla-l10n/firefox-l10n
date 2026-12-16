@@ -25,6 +25,14 @@ pipnss-fips140-slot-description = Layanan Kriptografi, Kunci dan Sertifikat FIPS
 #   $commonName (String) - The common name from the certificate (e.g. "Mozilla").
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = ID { $caName } milik { $commonName }
+pipnss-p12-default-nickname = Sertifikat yang telah Diimpor
+pipnss-cert-no-email-address = (tidak ada alamat surel)
+pipnss-cert-org-unknown = (Tidak diketahui)
+pipnss-cert-not-stored = (Tidak disimpan)
 
 ## Certificate import alerts
 
+pipnss-ca-cert-exists = Sertifikat ini telah terpasang sebagai otoritas sertifikat.
+pipnss-not-a-ca-cert = Berikut ini bukan merupakan sertifikat dari otoritas sertifikat, sehingga tidak bisa diimpor ke daftar sertifikat otoritas.
+pipnss-user-cert-ignored-no-private-key = Sertifikat pribadi tidak dapat dipasang karena Anda tidak memiliki kunci pribadi yang sama dengan yang dibuat pada saat meminta sertifikat.
+pipnss-user-cert-imported = Sertifikat pribadi Anda telah dipasang. Sebaiknya Anda menyimpan salinan sertifikat ini.
