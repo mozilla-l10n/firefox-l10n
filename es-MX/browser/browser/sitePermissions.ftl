@@ -17,14 +17,31 @@ site-permissions-unblock-redirect = Desbloquear redirecciones de terceros…
 ## permission states in the site identity popup (which does not have a lot of
 ## screen space).
 
+site-permissions-state-always-ask = Preguntar siempre
 
 ## Options to choose the state of a permission, used in the page info dialog
 ## and in the site identity popup.
 
+site-permissions-option-always-ask =
+    .label = Preguntar siempre
+site-permissions-option-allow =
+    .label = Permitir
+site-permissions-option-allow-for-session =
+    .label = Permitir para la sesión
+site-permissions-option-block =
+    .label = Bloquear
 
 ## Names of permissions, used in the page info dialog and in the site identity
 ## popup.
 
+site-permissions-name-autoplay = Reproducción automática
+site-permissions-name-cookie = Establecer cookies
+site-permissions-name-desktop-notification = Enviar notificaciones
 site-permissions-name-camera = Usar la cámara
 site-permissions-name-microphone = Usar el micrófono
+site-permissions-name-screen = Compartir la pantalla
 site-permissions-name-install = Instalar complementos
+site-permissions-name-xr = Acceso a dispositivos de realidad virtual
+site-permissions-name-shortcuts = Sobreponer atajos del teclado
+# Open as a verb. "This site may open applications".
+site-permissions-name-open-protocol-handler = Abrir aplicaciones
