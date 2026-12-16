@@ -1056,6 +1056,17 @@ containers-remove-button3 =
 containers-sites-add-button =
     .label = Embojuaju ñanduti rogue
     .accesskey = w
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = Oike avei tendatee’ive
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Mbosako’i { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = Emboguete { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.

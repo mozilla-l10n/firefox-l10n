@@ -1724,6 +1724,7 @@ trustpanel-site-information-header =
     .title = زفت وابیڌنا جلاو منپیزا سی { $host }
 trustpanel-siteinformation-morelink = دووسمندیا قلوه وبگه
 trustpanel-blocker-see-all = نیشتن پوی
+trustpanel-blocker-see-trackers-button = سیل کردن رڌجۊرا
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =

@@ -536,6 +536,10 @@ smartwindow-tasks-notification-match-title = Wotpowědnik namakany
 smartwindow-tasks-notification-snooze = Drěmać
 smartwindow-tasks-notification-dismiss = Zaćisnyć
 smartwindow-tasks-notification-resume = Pokročować
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Tutón nadawk njeda so wuwjesć. Prošu kontrolujće.
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
@@ -651,6 +655,8 @@ smartwindow-tasks-form-add-page =
 
 smartwindow-tasks-details-history = Wuslědk
 smartwindow-tasks-details-pages = Strony, kotrež so maja wobkedźbować
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Mje informować, hdyž
 
 ## Status chip shown on a task
 
