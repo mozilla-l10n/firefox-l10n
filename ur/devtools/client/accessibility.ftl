@@ -17,6 +17,11 @@ accessibility-tree-filters-label = مسائل کی پرتال کریں:
 # Tooltip of the button used to open the menu with the preferences of the
 # Accessibility panel.
 accessibility-prefs-button-tooltip = ترجیحات تشکیل دیں
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = …دستاویزات…
+    .title = مزید سیکھیں
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = تقلید:
 
