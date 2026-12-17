@@ -3,6 +3,9 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 about-studies-status-enabled = Kio estas tio ĉi? { -brand-short-name } povas de tempo al tempo instali kaj fari studojn.
+about-studies-status-disabled = Tiu ĉi estas listo de studoj, en kiuj vi partoprenis. Neniu nova studo estos farita.
+about-studies-learn-more = Pli da informo
+about-studies-list-no-studies = Vi ne partoprenis en studoj.
 # Title above a list of active studies
 about-studies-list-active-title = Aktivaj studoj
 # Title above a list of completed studies
