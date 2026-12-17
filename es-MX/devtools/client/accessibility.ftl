@@ -8,6 +8,11 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Logo de accesibilidad
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = El inspector de accesibilidad te permite examinar el árbol de accesibilidad de la página actual, que es usada por lectores de pantalla y otras tecnologías de asistencia. <a>Más información</a>
 # Displayed when accessibility features can’t be turned on because of a privacy
 # preference.
 accessibility-enable-disabled-by-pref = El servicio de accesibilidad no puede habilitarse. Se habilitará a través de las preferencias de privacidad de servicios de accesibilidad.
@@ -27,6 +32,11 @@ accessibility-prefs-button-tooltip = Preferencias de configuración
 accessibility-pref-scroll-into-view =
     .label = Desplazar a la vista
     .title = Desplazar automáticamente el nodo seleccionado a la vista
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Documentación…
+    .title = Más información
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simular:
 # Checkbox used to display focusable elements of the page with their tabbing order.
@@ -57,6 +67,8 @@ accessibility-simulation-documentation = Documentación…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Árbol de accesibilidad
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Imprimir en JSON
@@ -67,6 +79,8 @@ accessibility-badges-label = Comprobaciones de accesibilidad
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Rol
+accessibility-tree-header-name = Nombre
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -84,6 +98,7 @@ accessibility-badge-text-label = etiqueta de texto
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Verificaciones
+accessibility-sidebar-properties-header = Propiedades
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = No hay comprobaciones para este nodo.
@@ -110,6 +125,9 @@ accessibility-contrast-large-text = texto grande
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Cumple con las normas WCAG AA para texto accesible. <a>Más información</a>
+accessibility-contrast-annotation-aaa = Cumple con las normas AAA de WCAG para texto accesible. <a>Más información</a>
+accessibility-contrast-annotation-fail = No cumple con los estándares de WCAG sobre texto accesible. <a>Más información</a>
 
 ## Text labels and keyboard checks
 

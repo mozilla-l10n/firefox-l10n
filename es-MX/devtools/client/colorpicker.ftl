@@ -24,6 +24,8 @@ colorpicker-tooltip-contrast-large-text = texto grande
 # the text color is transparent.
 colorpicker-tooltip-contrast-error = No se pudo calcular
     .title = Elige un color que no sea transparente.
+# Link to the documentation about color contrast.
+colorpicker-tooltip-contrast-learn-more = Más información
 
 ## Tooltips of the contrast ratio, describing how it rates against the Web
 ## Content Accessibility Guidelines (WCAG).
