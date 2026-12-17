@@ -87,9 +87,6 @@ accessibility-tree-header-name = Անուն
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
-accessibility-badge-contrast = ցայտունութիւն
-    .aria-label = ցայտունութեան զգուշացում
-    .title = Չի համապատասխանում մատչելի գրոյթի WCAG չափաւրինակին։ %S
 accessibility-badge-keyboard = ստեղնաշար
     .title = Չի համապատասխանում ստեղնաշարի մատչելիութեան WCAG չափաւրինակին։
 accessibility-badge-text-label = գրոյթի պիտակ

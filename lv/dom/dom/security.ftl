@@ -12,7 +12,7 @@
 
 security-check-load-uri-error = Drošības kļūda: Saturs no { $source } nedrīkst ielādēt no vai norādīt uz { $target }.
 security-check-same-origin-error = Drošības kļūda: Saturs no { $source } nedrīkst ielādēt datus no { $target }.
-security-external-data-error = Drošības kļūda: Saturs no { $source } mēģināja ielādēt { $target }, taču nedrīkst ielādēt ārējos datus, ja tiek izmantots kā attēls.{ "  " }
+security-external-data-error = Drošības kļūda: Saturs no { $source } mēģināja ielādēt { $target }, taču nedrīkst ielādēt ārējos datus, ja tiek izmantots kā attēls.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.

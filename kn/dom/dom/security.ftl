@@ -12,7 +12,7 @@
 
 security-check-load-uri-error = ಸುರಕ್ಷತಾ ದೋಷ: { $source } ನಲ್ಲಿನ ವಿಷಯಗಳು { $target } ಗೆ ಲೋಡ್ ಅಥವ ಲಿಂಕ್‍ ಆಗದೆ ಇರಬಹುದು.
 security-check-same-origin-error = ಸುರಕ್ಷತಾ ದೋಷ: { $source } ನಲ್ಲಿನ ವಿಷಯಗಳು { $target } ಗೆ ಲೋಡ್ ಆಗದೆ ಇರಬಹುದು.
-security-external-data-error = ಸುರಕ್ಷತೆ ದೋಷ: { $source } ನಲ್ಲಿನ ವಿಷಯ { $target } ವನ್ನು ತುಂಬಿಸಲು ಪ್ರಯತ್ನಿಸಿತು, ಆದರೆ ಬಾಹ್ಯ ಡೇಟಾವನ್ನು ಚಿತ್ರದಂತೆ ಬಳಸುವಾಗ ತುಂಬಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.{ " " }
+security-external-data-error = ಸುರಕ್ಷತೆ ದೋಷ: { $source } ನಲ್ಲಿನ ವಿಷಯ { $target } ವನ್ನು ತುಂಬಿಸಲು ಪ್ರಯತ್ನಿಸಿತು, ಆದರೆ ಬಾಹ್ಯ ಡೇಟಾವನ್ನು ಚಿತ್ರದಂತೆ ಬಳಸುವಾಗ ತುಂಬಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.

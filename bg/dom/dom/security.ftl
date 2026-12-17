@@ -12,7 +12,7 @@
 
 security-check-load-uri-error = Грешка в сигурността: Съдържанието от { $source } не може да бъде зареждано или свързано от { $target }.
 security-check-same-origin-error = Грешка в сигурността: Съдържанието от { $source } не трябва да зарежда данни от { $target }.
-security-external-data-error = Security Error: Content at { $source } attempted to load { $target }, but may not load external data when being used as an image.{ " " }
+security-external-data-error = Security Error: Content at { $source } attempted to load { $target }, but may not load external data when being used as an image.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.

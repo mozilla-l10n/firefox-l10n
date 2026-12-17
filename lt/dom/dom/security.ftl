@@ -12,7 +12,7 @@
 
 security-check-load-uri-error = Saugumo klaida. „{ $source }“ turinys negali būti įkeltas arba susietas su „{ $target }“.
 security-check-same-origin-error = Saugumo klaida. „{ $source }“ negali įkelti duomenų iš „{ $target }“.
-security-external-data-error = Saugumo klaida: turinys, esantis { $source }, bandė įkelti { $target }, tačiau negali įkelti išorinių duomenų, kai yra naudojamas kaip paveikslas.{ " " }
+security-external-data-error = Saugumo klaida: turinys, esantis { $source }, bandė įkelti { $target }, tačiau negali įkelti išorinių duomenų, kai yra naudojamas kaip paveikslas.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
