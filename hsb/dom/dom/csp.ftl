@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Nastajenja strony su stil inline ({ $effectiveDirective }) při wužiwanju haćili, dokelž so přećiwo slědowacej direktiwje přeńdźe: “{ $directive }”. Spytajće hash ('sha256-{ $hash }', wužaduje so !unsafe-hashes' za stilowe atributy) abo jónkróćnu ličbu wužiwać.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Prawidła Report-Only) Nastajenja strony bychu stil inline ({ $effectiveDirective }) při wužiwanju haćili, dokelž so přećiwo slědowacej direktiwje přeńdźe: “{ $directive }”. Spytajće hash ('sha256-{ $hash }', wužaduje so !unsafe-hashes' za stilowe atributy) abo jónkróćnu ličbu wužiwać.
+csp-inline-script-violation = Content-Security-Policy: Nastajenja strony su skript inline ({ $effectiveDirective }) při wuwjedźenju haćili, dokelž so přećiwo slědowacej direktiwje přeńdźe: “{ $directive }”. Spytajće hash ('sha256-{ $hash }') abo jónkróćnu ličbu wužiwać.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Prawidła Report-Only) Nastajenja strony bychu skript inline ({ $effectiveDirective }) při wuwjedźenju haćili, dokelž so přećiwo slědowacej direktiwje přeńdźe: “{ $directive }”. Spytajće hash ('sha256-{ $hash }') abo jónkróćnu ličbu wužiwać.
+csp-event-handler-violation = Content-Security-Policy: Nastajenja strony su podawkowy předźěłak ({ $effectiveDirective }) při wuwjedźenju haćili, dokelž so přećiwo slědowacej direktiwje přeńdźe: “{ $directive }”. Spytajće hash ('sha256-{ $hash }') hromadźe z 'unsafe-hashes' wužiwać.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Prawidła Report-Only) Nastajenja strony bychu podawkowy předźěłak ({ $effectiveDirective }) při wuwjedźenju haćili, dokelž so přećiwo slědowacej direktiwje přeńdźe: “{ $directive }”. Spytajće hash ('sha256-{ $hash }') hromadźe z 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: URI rozprawy ({ $uri }) měł
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Tute sydło ({ $origin }) je prawidła za same rozprawjenje bjez direktiwy report-uri a tež bjez direktiwy report-to. CSP njebudźe blokować a njemóže přeńdźenje tutych prawidłow zdźělić.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Direktiwna skupina report-to ‘{ $group }’ z njepłaćiwym tokenom ‘{ $character }’ so ignoruje.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -96,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: Žórło '{ $directi
 csp-ignoring-unsafe-eval = Content-Security-Policy: ‘unsafe-eval’ abo ‘wasm-unsafe-eval’ so znutřka “{ $directive }” ignoruje.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Klučowe słowo ‘strict-dynamic’ znutřka “{ $directive }” bjez płaćiweho jónkróćneho słowa abo haša móhło wšě skripty při začitowanju haćić
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: ‘{ $directive }’ so ignoruje, dokelž přez aktualizowanje pokazowanja měšaneho wobsaha block-all-mixed-content je zestarjeny.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Direktiwa ‘{ $directive }’ so ignoruje, dokelž token njepłaćiwe znamješka ‘{ $token }’ wobsahuje
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $ignored }’ so direktiwy ‘{ $directive }’ dla ignoruje.
@@ -141,3 +154,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: Njepłaćiwy tok
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Direktiwa pěskoweho kašćika so ignoruje, hdyž so w „report-only policy“ ‘{ $policy }’ k dispoziciji staja
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: Report-only Content Security Policy “{ $policy }” su so přez element <meta> k dispoziciji stajili, kotrež su znjemóžnjene. Prawidła buchu ignorowane.
