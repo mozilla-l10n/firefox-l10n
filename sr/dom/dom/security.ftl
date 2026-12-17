@@ -10,9 +10,12 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = Безбедносна грешка: Садржај на { $source } не може да учита везу са { $target }.
+security-check-same-origin-error = Безбедносна грешка: Садржај на { $source } не може да учита податке са { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
 security-create-wrapper-denied = Дозволе забрањују стварање омота од објекта класе { $className }
+security-create-wrapper-denied-for-origin = Дозвола је одбијена за <{ $origin }> да направи омотач за објекат класе { $className }
