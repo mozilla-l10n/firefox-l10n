@@ -13,8 +13,8 @@ pictureinpicture-player-title = 화면 속 화면
 ##   $shortcut (String) - Keyboard shortcut to execute the command.
 
 pictureinpicture-pause-btn =
-    .aria-label = 일시 정지
-    .tooltip = 일시 정지 (스페이스바)
+    .aria-label = 일시 중지
+    .tooltip = 일시 중지 (스페이스바)
 pictureinpicture-play-btn =
     .aria-label = 재생
     .tooltip = 재생 (스페이스바)

@@ -62,6 +62,8 @@ onboarding-theme-primary-button-label = 완료
 ## or focused, then expands to show the label. Clicking it replaces the
 ## animations with static images.
 
+onboarding-animations-pause-button =
+    .label = 애니메이션 일시 중지
 onboarding-animations-play-button =
     .label = 애니메이션 재생
 
