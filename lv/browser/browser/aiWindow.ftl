@@ -689,11 +689,75 @@ smartwindow-tasks-page-group-paused = Apturēts
 #   $count (number) - The number of tasks in the group
 #   $limit (number) - The maximum number of tasks the group can hold
 smartwindow-tasks-page-group-count-of-limit = { $count } no { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Rādīt vēl { $count }
+        [zero] Rādīt vēl { $count }
+       *[other] Rādīt vēl { $count }
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Rādīt mazāk
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Ievadiet šī uzdevuma nosaukumu.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Ievadiet, ko vēlaties skatīties.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Ievadiet derīgu URL.
+smartwindow-tasks-form-error-duplicate-url = Šis URL jau ir pievienots.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Pievienojiet vismaz vienu lapu, ko skatīties.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Varat noskatīties līdz { $maxUrls } lappusei. Izdzēsiet to, lai pievienotu citu.
+        [zero] Varat noskatīties līdz { $maxUrls } lapām. Izdzēsiet vienu, lai pievienotu citu.
+       *[other] Varat noskatīties līdz { $maxUrls } lapām. Izdzēsiet vienu, lai pievienotu citu.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Jūs esat sasniedzis aktīvo uzdevumu ierobežojumu. Lai pievienotu vai atsāktu citu, apturiet vai izdzēsiet vienu uzdevumu.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Nevarēja uzrakstīt ieteikumu. Mēģiniet vēlreiz.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Rādīt uzdevuma informāciju
+smartwindow-tasks-form-add-page =
+    .aria-label = Pievienot lapu
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Rezultāts
+smartwindow-tasks-details-history-description = Rezultāti parāda, ko { -smart-window-brand-name } atrada katras pārbaudes laikā. Atveriet lapu, lai apstiprinātu.
+smartwindow-tasks-details-pages = Lapas, kuras vērts vērot
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Paziņot man, kad
 
 ## Schedule shown on a task's details
 ## Variables:
 ##   $time (DateTime) - The time to be formatted based on locale
 
+smartwindow-tasks-details-schedule-daily = Pārbaudiet katru dienu plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Pārbaudiet katru nedēļu svētdienā plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Pārbaudiet katru nedēļu pirmdienā plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Pārbaudiet katru nedēļu otrdienās plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Pārbaudiet katru nedēļu trešdienās plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Pārbaudiet katru nedēļu ceturtdienā plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Pārbaudiet katru nedēļu piektdienās plkst. { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-saturday = Pārbaudiet katru nedēļu sestdienā plkst. { DATETIME($time, timeStyle: "short") }
 
 ## Status chip shown on a task
@@ -714,3 +778,68 @@ smartwindow-tasks-chat-limit-reached =
         [zero] Jums ir { $count } aktīvi vērošanas uzdevumi, kas ir pašreizējais ierobežojums. Lai izveidotu jaunu uzdevumu, dodieties uz <a data-l10n-name="tasks">about:smartwindowtasks</a> un izdzēsiet to uzdevumu, kas vairs nav nepieciešams.
        *[other] Jums ir { $count } aktīvi vērošanas uzdevumi, kas ir pašreizējais ierobežojums. Lai izveidotu jaunu uzdevumu, dodieties uz <a data-l10n-name="tasks">about:smartwindowtasks</a> un izdzēsiet to uzdevumu, kas vairs nav nepieciešams.
     }
+smartwindow-tasks-chat-setup = Izveidosim uzdevumu, lai novērotu šo lapu. Jo sīkāk aprakstīsiet meklēto, jo labāk.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Es nevaru skatīties šo lapu — skatīšanās darbojas parastās tīmekļa lapās, nevis { -brand-short-name } ekrānos.<br/>
+    Atveriet lapu, kuru vēlaties pārbaudīt, un ierakstiet tur { $command }.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Lapas vērošana
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Es pārbaudīšu { $monitorName } katru dienu plkst. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Es jūs informēšu, kad atradīšu saturu, kas atbilst jūsu uzdevumam. Skatiet vai rediģējiet šo uzdevumu jebkurā laikā vietnē <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Es pārbaudīšu { $monitorName } katru nedēļu { DATETIME($time, weekday: "long") } plkst. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Es jūs informēšu, kad atradīšu jūsu uzdevumam atbilstošu saturu. Skatiet vai rediģējiet šo uzdevumu jebkurā laikā vietnē <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Esmu pārtraucis skatīties { $monitorName } un noņēmis šo uzdevumu.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Atcelts. Vai ir vēl kaut kas, ar ko varu jums palīdzēt?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Pārbaudīts, neatbilda jūsu uzdevumam. Pārbaudiet vēlreiz vēlāk.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Vai dzēst šo uzdevumu?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } vairs neskatīsies šīs lapas. Lai īslaicīgi pārtrauktu skatīšanos, tā vietā pauzējiet.
+smartwindow-tasks-delete-dialog-confirm-button = Dzēst
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Atbilstība
+    .title = Atbilstība
+smartwindow-tasks-last-result-no-match = Nav atbilstības
+    .title = Nav atbilstības
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Nevarēja pārbaudīt
+    .title = Nevarēja pārbaudīt
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Atbilstība
+smartwindow-tasks-history-no-match = Nav atbilstības
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Nevarēja pārbaudīt
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } neizdevās izveidot savienojumu ar šo lapu, tāpēc salīdzināšana nenotika. Nākamais mēģinājums tiks veikts šī uzdevuma nākamajā ieplānotajā izpildes reizē.
+smartwindow-tasks-history-error-timeout = Lapa neatbildēja laikus. Nākamais šī uzdevuma mēģinājums notiks ieplānotajā laikā.
