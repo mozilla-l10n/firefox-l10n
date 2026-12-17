@@ -20,27 +20,56 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: تنظیمات صفحه مانع از اعمال یک سبک درون‌خطی ({ $effectiveDirective }) شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }». استفاده از هش ('sha256-{ $hash }'، برای صفت‌های style نیازمند 'unsafe-hashes' است) یا یک nonce را در نظر بگیرید.
+csp-report-only-inline-style-violation = Content-Security-Policy: (خط‌مشی Report-Only) تنظیمات صفحه مانع از اعمال یک سبک درون‌خطی ({ $effectiveDirective }) می‌شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }». استفاده از هش ('sha256-{ $hash }'، برای صفت‌های style نیازمند 'unsafe-hashes' است) یا یک nonce را در نظر بگیرید.
+csp-inline-script-violation = Content-Security-Policy: تنظیمات صفحه مانع از اجرای یک اسکریپت درون‌خطی ({ $effectiveDirective }) شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }». استفاده از هش ('sha256-{ $hash }') یا یک nonce را در نظر بگیرید.
+csp-report-only-inline-script-violation = Content-Security-Policy: (خط‌مشی Report-Only) تنظیمات صفحه مانع از اجرای یک اسکریپت درون‌خطی ({ $effectiveDirective }) می‌شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }». استفاده از هش ('sha256-{ $hash }') یا یک nonce را در نظر بگیرید.
+csp-event-handler-violation = Content-Security-Policy: تنظیمات صفحه مانع از اجرای یک گردانندهٔ رویداد ({ $effectiveDirective }) شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }». استفاده از هش ('sha256-{ $hash }') همراه با 'unsafe-hashes' را در نظر بگیرید.
+csp-report-only-event-handler-violation = Content-Security-Policy: (خط‌مشی Report-Only) تنظیمات صفحه مانع از اجرای یک گردانندهٔ رویداد ({ $effectiveDirective }) می‌شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }». استفاده از هش ('sha256-{ $hash }') همراه با 'unsafe-hashes' را در نظر بگیرید.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
 
+csp-eval-violation = Content-Security-Policy: تنظیمات صفحه مانع از اجرای JavaScript eval ({ $effectiveDirective }) شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }» ('unsafe-eval' وجود ندارد)
+csp-report-only-eval-violation = Content-Security-Policy: (خط‌مشی Report-Only) تنظیمات صفحه مانع از اجرای JavaScript eval ({ $effectiveDirective }) می‌شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }» ('unsafe-eval' وجود ندارد)
+csp-wasm-eval-violation = Content-Security-Policy: تنظیمات صفحه مانع از اجرای WebAssembly ({ $effectiveDirective }) شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }» ('wasm-unsafe-eval' یا 'unsafe-eval' وجود ندارد)
+csp-report-only-wasm-eval-violation = Content-Security-Policy: (خط‌مشی Report-Only) تنظیمات صفحه مانع از اجرای WebAssembly ({ $effectiveDirective }) می‌شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }» ('wasm-unsafe-eval' یا 'unsafe-eval' وجود ندارد)
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
 
+csp-trusted-types-policy-violation = Content-Security-Policy: تنظیمات صفحه مانع از ایجاد خط‌مشی Trusted Types شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }»
+csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (خط‌مشی Report-Only) تنظیمات صفحه مانع از ایجاد خط‌مشی Trusted Types می‌شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }»
 
 ##
 
+csp-trusted-types-sink-violation = Content-Security-Policy: تنظیمات صفحه مانع از انتساب به یک injection sink شد زیرا دستورالعمل زیر را نقض می‌کند: «require-trusted-types-for 'script'»
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (خط‌مشی Report-Only) تنظیمات صفحه مانع از انتساب به یک injection sink می‌شد زیرا دستورالعمل زیر را نقض می‌کند: «require-trusted-types-for 'script'»
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: تنظیمات صفحه مانع از اعمال سبک ({ $effectiveDirective }) در { $source } شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }»
+csp-report-only-style-violation = Content-Security-Policy: (خط‌مشی Report-Only) تنظیمات صفحه مانع از اعمال سبک ({ $effectiveDirective }) در { $source } می‌شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }»
+csp-script-violation = Content-Security-Policy: تنظیمات صفحه مانع از اجرای اسکریپت ({ $effectiveDirective }) در { $source } شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }»
+csp-report-only-script-violation = Content-Security-Policy: (خط‌مشی Report-Only) تنظیمات صفحه مانع از اجرای اسکریپت ({ $effectiveDirective }) در { $source } می‌شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }»
+csp-worker-violation = Content-Security-Policy: تنظیمات صفحه مانع از اجرای اسکریپت Worker ({ $effectiveDirective }) در { $source } شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }»
+csp-report-only-worker-violation = Content-Security-Policy: (خط‌مشی Report-Only) تنظیمات صفحه مانع از اجرای اسکریپت Worker ({ $effectiveDirective }) در { $source } می‌شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }»
+csp-generic-violation = Content-Security-Policy: تنظیمات صفحه مانع از بارگذاری منبع ({ $effectiveDirective }) در { $source } شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }»
+csp-report-only-generic-violation = Content-Security-Policy: (خط‌مشی Report-Only) تنظیمات صفحه مانع از بارگذاری منبع ({ $effectiveDirective }) در { $source } می‌شد زیرا دستورالعمل زیر را نقض می‌کند: «{ $directive }»
 
 ## Violation reports.
 
+# Variables:
+#   $uri (String) - URI the report was sent to.
+csp-report-invalid-uri = Content-Security-Policy: تلاش برای ارسال گزارش به نشانی اینترنتی (URI) نامعتبر: «{ $uri }»
+csp-too-many-reports = Content-Security-Policy: از ارسال بیش از حد گزارش‌های CSP در یک بازهٔ زمانی کوتاه جلوگیری شد.
+# Variables:
+#   $uri (String) - The report URI that couldn’t be parsed.
+csp-report-uri-parse-error = Content-Security-Policy: نشانی اینترنتی (URI) گزارش تجزیه نشد: { $uri }
 # Variables:
 #   $uri (String) - The report URI that isn’t HTTP or HTTPS.
 csp-report-uri-not-http = Content-Security-Policy: نشانی اینترنتی گزارش ({ $uri }) باید یک نشانی HTTP یا HTTPS باشد.
@@ -67,6 +96,7 @@ csp-block-all-mixed-content = Content-Security-Policy: مسدود کردن در�
 ## Variables:
 ##   $directive (String) - Name of the directive (e.g. “script-src”).
 
+csp-unknown-directive = Content-Security-Policy: دستورالعمل ناشناختهٔ «{ $directive }» پردازش نشد
 csp-unsupported-directive = Content-Security-Policy: دستورالعمل «{ $directive }» پشتیبانی نمی‌شود. این دستورالعمل و مقادیر آن نادیده گرفته خواهند شد.
 csp-duplicate-directive = Content-Security-Policy: دستورالعمل‌های تکراری { $directive } شناسایی شد. همه به‌جز اولین مورد نادیده گرفته خواهند شد.
 csp-ignoring-directive-without-values = Content-Security-Policy: نادیده گرفتن «{ $directive }» به دلیل عدم وجود هرگونه پارامتر.
@@ -124,3 +154,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: توکن دری�
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: نادیده گرفتن دستورالعمل sandbox هنگامی که در یک خط‌مشی گزارش‌تنها (Report-Only) ارائه شده است: «{ $policy }»
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: سیاست امنیت محتوای فقط‌گزارشی «{ $policy }» از طریق عنصر <meta> ارسال شده که مجاز نیست. این سیاست نادیده گرفته شد.
