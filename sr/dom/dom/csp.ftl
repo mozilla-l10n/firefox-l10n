@@ -87,6 +87,8 @@ csp-ignoring-directive-without-values = Content-Security-Policy: Игнориш�
 csp-ignoring-sources-for-directive = Content-Security-Policy: Игноришем изворе за директиву '{ $directive }'
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Игноришем извор '{ $directive }' (Није подржана испорука преко meta елемента).
+csp-ignoring-unsafe-eval = Content-Security-Policy: Игноришем ‘unsafe-eval’ или ‘wasm-unsafe-eval’ унутар “{ $directive }”.
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Кључна реч ‘strict-dynamic’ унутар “{ $directive }” нема валидан nonce или hash и блокира учитавање свих скрипти
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Игноришем ‘{ $directive }’ јер надоградња приказа мешовитог садржаја чини block-all-mixed-content застарелим.
 # Variables:
 #   $token (String) - The token containing invalid characters.
@@ -101,6 +103,7 @@ csp-ignoring-invalid-token = Content-Security-Policy: Занемарујем д�
 csp-ignoring-duplicate-source = Content-Security-Policy: Игноришем дупликат извора { $source }
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Игноришем “{ $source }” унутар { $directive }: наведен је nonce-source или hash-source
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Игноришем “{ $source }” унутар { $directive }: наведен је ‘strict-dynamic’
+csp-ignoring-strict-dynamic = Content-Security-Policy: Игноришем извор “{ $source }” (Само дефинисани унутар script-src).
 csp-unrecognized-source = Content-Security-Policy: Немогуће обрађивање непознатог извора { $source }
 csp-invalid-source = Content-Security-Policy: Не могу рашчланити неиправан извор { $source }
 csp-invalid-port = Content-Security-Policy: Не могу рашчланити порт { $source }
