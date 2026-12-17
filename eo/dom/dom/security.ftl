@@ -12,8 +12,11 @@
 
 security-check-load-uri-error = Sekureca eraro: Enhavo ĉe { $source } ne povas ŝargi aŭ ligi al { $target }.
 security-check-same-origin-error = Sekureca eraro: La enhavo ĉe { $source } ne povas ŝargi datumojn el { $target }.
+security-external-data-error = Sekureca eraro: Enhavo ĉe { $source } klopodis ŝargi { $target }, sed ĝi ne rajtas ŝargi eksterajn datumojn kiam ĝi estas uzita kiel bildo.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Neado de permeso por krei ĉirkaŭvolvaĵon por objekto el klaso { $className }
+security-create-wrapper-denied-for-origin = Neado de permeso al <{ $origin }> por krei ĉirkaŭvolvaĵon por objekto el klaso { $className }

@@ -93,6 +93,7 @@ csp-ignoring-directive-without-values = Content-Security-Policy: ‘{ $directive
 csp-ignoring-sources-for-directive = Content-Security-Policy: Fontoj por celindiko '{ $directive }' ignoritaj
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Fonto '{ $directive }' ignorata (Ne subtenata se ĝi estas liverita per elemento meta).
+csp-ignoring-unsafe-eval = Content-Security-Policy: ‘unsafe-eval’ aŭ ‘wasm-unsafe-eval’ ignoritaj ene de “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: La ŝlosilvorto ‘strict-dynamic’ ene de “{ $directive }” sen valida 'nonce' aŭ 'hash' povus eviti la ŝargadon de ĉiuj skriptoj
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: ‘{ $directive }’ ignorata ĉar la ŝango en montro de miksita enhavo igis block-all-mixed-content kaduka.
 # Variables:
@@ -108,6 +109,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $ignored }’ i
 csp-ignoring-duplicate-source = Content-Security-Policy: Duobligita fonto { $source } ignorita
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: “{ $source }” ene de { $directive } estis ignorita: nonce-source aŭ hash-source estis specifitaj
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: “{ $source }” ene de { $directive } estis ignorita: ‘strict-dynamic’ estis specifitaj
+csp-ignoring-strict-dynamic = Content-Security-Policy: Ignoro de fonto “{ $source }” (nur subtenata ene de script-src).
 csp-unrecognized-source = Content-Security-Policy: Malsukcesa analizado de nerekonita fonto { $source }
 csp-invalid-source = Content-Security-Policy: Ne eblis analizi nevalidan fonton { $source }
 csp-invalid-port = Content-Security-Policy: Ne eblis analizi pordon en { $source }
