@@ -17,3 +17,5 @@ security-check-same-origin-error = Mearachd tèarainteachd: Chan eil e ceadaicht
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Chaidh cead a dhiùltadh airson paisgear a chruthachadh airson oibseact dhen t-seòrsa { $className }
+security-create-wrapper-denied-for-origin = Chaidh cead a dhiùltadh do <{ $origin }> gus paisgear a chruthachadh airson oibseact dhen t-seòrsa { $className }
