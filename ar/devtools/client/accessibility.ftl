@@ -8,12 +8,19 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = شعار الإتاحة
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = يُتيح لك فاحص الإتاحة فحص شجرة الإتاحة للصفحة الحالية، والتي تستخدمها قارئات الشاشات والتقنيات المساعدة الأخرى. <a>اطّلع على المزيد</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = لا يمكن تفعيل خدمة الإتاحة، فهي معطّلة في تفضيلات خصوصية خدمات الإتاحة.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = اختر كائن إتاحة من الصفحة
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = افحص مشاكل:
@@ -42,11 +49,14 @@ accessibility-filter-text-label = تسميات النصوص
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-contrast-loss = خسارة التباين
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = التوثيق…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = شجرة الإتاحة
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = اطبع إلى JSON
@@ -57,6 +67,8 @@ accessibility-badges-label = فحوص الإتاحة
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = الوظيفة
+accessibility-tree-header-name = الاسم
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -74,9 +86,12 @@ accessibility-badge-text-label = تسمية نص
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = الفحوص
+accessibility-sidebar-properties-header = خصائص
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = لا فحوص لهذه العقدة.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = لا معلومات عن الإتاحة
 
 ## Color and contrast check
 
