@@ -11,6 +11,7 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = Error de seguretat: és possible que el contingut de { $source } no es pugui carregar o enllaçar a { $target }.
+security-check-same-origin-error = Error de seguretat: és possible que el contingut de { $source } no pugui carregar dades des de { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
