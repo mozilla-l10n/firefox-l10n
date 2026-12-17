@@ -51,6 +51,7 @@ accessibility-simulation-protanopia = 红色盲
 accessibility-simulation-deuteranopia = 绿色盲
 accessibility-simulation-tritanopia = 蓝色盲
 accessibility-simulation-contrast-loss = 对比度损失
+accessibility-simulation-achromatopsia = 全色盲
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = 文档…
 
