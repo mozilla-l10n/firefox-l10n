@@ -26,6 +26,9 @@ accessibility-pref-scroll-into-view =
     .title = Automatski pomakni odabrani čvor u prikaz
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simuliraj:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Prikaži redoslijed kartica
+    .title = Prikaži redoslijed tabulatora elemenata i njihov indeks tabulatora.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
