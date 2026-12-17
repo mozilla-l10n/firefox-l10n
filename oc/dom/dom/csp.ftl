@@ -73,6 +73,8 @@ csp-ignoring-directive-without-values = Content-Security-Policy : La directiva 
 csp-ignoring-sources-for-directive = Content-Security-Policy : Atributs src ignorats per la directiva « { $directive } »
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy : La font «{ $directive }» es estada ignorada (non presa en carga quand òm transmet amb un element meta).
+csp-ignoring-unsafe-eval = Content-Security-Policy : Los atributs « unsafe-eval » o « wasm-unsafe-eval » son ignorats dins « { $directive } ».
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy : Es possible que, « strict-dynamic » dins « { $directive } » amb un "nonce" o "hash" non valid, bloque lo cargament de l’ensemble dels escripts
 csp-obsolete-block-all-mixed-content = Content-Security-Policy : La font « { $directive } » es ignorada, perque la mesa a nivèl de l’afichatge del contengut mixte va venir obsolèt la directiva block-all-mixed-content.
 
 ## Sources ignored or invalid in a policy.
@@ -84,6 +86,7 @@ csp-obsolete-block-all-mixed-content = Content-Security-Policy : La font « { 
 csp-ignoring-duplicate-source = Content-Security-Policy : La font duplicada « { $source } » es estada ignorada.
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy : « { $source } » ignorat a l’interior de { $directive } : l’atribut « nonce-source » o « hash-source » es especificat
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy : « { $source } » ignorat a l’interior de { $directive } : l’atribut « strict-dynamic » es especificat
+csp-ignoring-strict-dynamic = Content-Security-Policy : La font « { $source } » es estada ignorada (Unicament presa en carga dins script-src).
 csp-unrecognized-source = Content-Security-Policy : Impossible d'analisar la font pas reconeguda { $source }
 csp-invalid-source = Content-Security-Policy : Impossible d'analisar la font invalida { $source }
 csp-invalid-port = Content-Security-Policy : Impossible d'analisar lo pòrt dins { $source }
