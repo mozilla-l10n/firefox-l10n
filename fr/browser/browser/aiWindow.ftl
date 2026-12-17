@@ -857,7 +857,7 @@ smartbar-command-tasks-header = Tâches
 # no leading "/". The first keyword is shown in the command palette. The
 # English keyword "watch" always works in addition to these, and it's fine to
 # include it, for example in English locales.
-smartbar-command-watch-keywords = surveiller
+smartbar-command-watch-keywords = surveiller,vérifier,contrôler
 smartbar-command-watch-description = Recevoir une notification lorsque les pages sont modifiées
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.

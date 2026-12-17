@@ -532,6 +532,12 @@ smartwindow-tasks-notification-created-single-body = 已開始監看 { $site }�
 #   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
 #   $extraCount (Number) - How many more pages the monitor watches besides $site
 smartwindow-tasks-notification-created-body = 已開始監看 { $site } 與另 { $extraCount } 個頁面。找到符合項目時，您就會收到像這樣的通知。
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body = 此工作因連續 { $days } 天未找到符合條件的項目而自動暫停，您可以隨時恢復執行。
 smartwindow-tasks-notification-resume = 繼續
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
