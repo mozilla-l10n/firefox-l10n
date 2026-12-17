@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Кірістірілген стиль ({ $effectiveDirective }) “{ $directive }” директивасын бұзатындықтан, беттің параметрлері оны қолдануды бұғаттады. Хэшті ('sha256-{ $hash }', стиль атрибуттары үшін ‘unsafe-hashes’ талап етеді) немесе nonce қолдану ұсынылады.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Report-Only саясаты) Кірістірілген стиль ({ $effectiveDirective }) “{ $directive }” директивасын бұзатындықтан, беттің параметрлері оны қолдануды бұғаттайтын болады. Хэшті ('sha256-{ $hash }', стиль атрибуттары үшін ‘unsafe-hashes’ талап етеді) немесе nonce қолдану ұсынылады.
+csp-inline-script-violation = Content-Security-Policy: Кірістірілген скрипт ({ $effectiveDirective }) “{ $directive }” директивасын бұзатындықтан, беттің параметрлері оның орындалуын бұғаттады. Балама ретінде хэшті ('sha256-{ $hash }') немесе nonce қолдану ұсынылады.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Report-Only саясаты) Бұл беттің баптаулары кірістірілген скрипттің ({ $effectiveDirective }) орындалуын бұғаттайтын болады, өйткені ол келесі директиваны бұзады: "{ $directive }". Хэшті ('sha256-{ $hash }') немесе nonce қолдануды қарастырыңыз.
+csp-event-handler-violation = Content-Security-Policy: Оқиға өңдегіші ({ $effectiveDirective }) “{ $directive }” директивасын бұзатындықтан, беттің параметрлері оның орындалуын бұғаттады. 'unsafe-hashes' параметрімен бірге хэшті ('sha256-{ $hash }') қолдану ұсынылады.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Report-Only саясаты) Оқиға өңдегіші ({ $effectiveDirective }) “{ $directive }” директивасын бұзатындықтан, беттің параметрлері оның орындалуын бұғаттайтын болады. 'unsafe-hashes' параметрімен бірге хэшті ('sha256-{ $hash }') қолдану ұсынылады.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: Есептеме URI ({ $uri 
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Бұл сайтта ({ $origin }) report-uri және report-to директивалары жоқ Report-Only саясаты бар. CSP бұл саясаттың бұзылуын блоктамайды және ол туралы хабарлай алмайды.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Жарамсыз ‘{ $character }’ токені бар ‘{ $group }’ report-to директива тобы еленбейді.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -96,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: "{ $directive }" қ�
 csp-ignoring-unsafe-eval = Content-Security-Policy: "{ $directive }" ішіндегі "unsafe-eval" немесе "wasm-unsafe-eval" елемейміз.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: "{ $directive }" ішіндегі "strict-dynamic" кілттік сөзі жарамды nonce немесе hash болмаған кезде барлық скрипттер жүктелуін блоктауы мүмкін.
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: "{ $directive }" елемеу, өйткені аралас мазмұнды көрсетуді жаңарту block-all-mixed-content опциясын ескірген етеді.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Токенде жарамсыз таңбалар ‘{ $token }’ болғандықтан, ‘{ $directive }’ директивасы еленбейді
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: "{ $directive }" директивасы салдарынан "{ $ignored }" елемейміз.
@@ -141,3 +154,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: ‘trusted-types
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Тек-есептеме "{ $policy }" саясаты ішінде жеткізілген құмсалғыш директивасын елемеу.
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: Тек есеп беру режиміндегі Content Security Policy «{ $policy }» саясаты рұқсат етілмеген <meta> элементі арқылы жеткізілді. Бұл саясат еленбеді.
