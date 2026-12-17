@@ -1,0 +1,17 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+about-studies-status-enabled = Co to jo? { -brand-short-name } móžo wótergi studije instalěrowaś a pśewjasć.
+about-studies-status-disabled = To jo lisćina studijow, na kótarychž sćo se wobźělił. Nowe studije se njepśewjadu.
+about-studies-learn-more = Dalšne informacije
+about-studies-list-no-studies = Njejsćo se wobźělił na žednej studiji.
+# Title above a list of active studies
+about-studies-list-active-title = Aktiwne studije
+# Title above a list of completed studies
+about-studies-list-completed-title = Dokóńcone studije
+# Displayed for an active study
+about-studies-study-status-active = Aktiwny
+# Displayed for a study that is already complete
+about-studies-study-status-complete = Dokóńcone
+about-studies-study-remove-button-label = Wótwónoźeś
