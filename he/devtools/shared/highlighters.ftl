@@ -27,3 +27,17 @@ simple-highlighters-settings-button = פתיחת הגדרות
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = הועתק
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = ניגודיות:
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = לא ניתן לחשב
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
