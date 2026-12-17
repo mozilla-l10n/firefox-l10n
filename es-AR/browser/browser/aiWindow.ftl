@@ -636,6 +636,7 @@ smartwindow-tasks-page-description = { -smart-window-brand-name } puede seguir l
 smartwindow-tasks-page-unavailable-title = Las tareas de { -smart-window-brand-name } no están disponibles en su región
 smartwindow-tasks-page-unavailable-message = Conocer más <a data-l10n-name="smart-window-link">sobre { -smart-window-brand-name }</a>.
 smartwindow-tasks-page-blocked-title = Las tareas de { -smart-window-brand-name } están bloqueadas en los controles de IA
+smartwindow-tasks-page-empty-description = Crear una tarea para rastrear precios o contenido en páginas elegidas. Se recibirá una notificación cuando { -smart-window-brand-name } encuentre una coincidencia.
 smartwindow-tasks-page-empty-title = Seguir lo que importa
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Activa
@@ -722,6 +723,15 @@ smartwindow-tasks-status-paused = Pausada
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Hay { $count } tarea de seguimiento activa, que es el límite actual. Para crear una nueva tarea, vaya a <a data-l10n-name="tasks">about:smartwindowtasks</a> y borre una que ya no necesite.
+       *[other] Hay { $count } tareas de seguimiento activas, que es el límite actual. Para crear una nueva tarea, vaya a <a data-l10n-name="tasks">about:smartwindowtasks</a> y borre una que ya no necesite.
+    }
 smartwindow-tasks-chat-setup = Vamos a crear una tarea para seguir esta página. Cuantos más detalles se incluyan sobre lo que se está buscando, mejor.
 # Shown when the user runs the watch command from a page that has no address
 # to watch (for example an internal page or a blank tab). The <br/> starts a
