@@ -11,6 +11,7 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+colorpicker-tooltip-contrast-label = Kontrast:
 # Label of the contrast ratio, used when the criteria used to evaluate it is the
 # one for large text.
 # Variables:
