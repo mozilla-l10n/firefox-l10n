@@ -32,6 +32,9 @@ accessibility-prefs-documentation =
     .title = Află mai multe
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simulează:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Afișează ordinea de tabulare
+    .title = Afișează ordinea de tabulare a elementelor și indexul lor de tabulare.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
