@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = নিরাপত্তা ত্রুটি: { $source } এর কন্টেন্ট { $target } এর সাথে সংযোগ করতে অথবা তথ্য লোড করতে অনুমোদিত নয়।
 security-check-same-origin-error = নিরাপত্তা ত্রুটি: { $source } এর কন্টেন্ট { $target } থেকে তথ্য লোড করতে অনুমোদিত নয়।
+security-external-data-error = নিরাপত্তা ত্রুটি: { $source }-এ কন্টেন্ট { $target } লোড করার চেষ্টা করেছে, কিন্তু হয়তো বহিরাগত ডাটা লোড করতে পারবে না একটি ছবি ব্যবহার করার সময়।
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
