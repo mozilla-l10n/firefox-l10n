@@ -93,6 +93,8 @@ csp-ignoring-directive-without-values = Content-Security-Policy: '{ $directive }
 csp-ignoring-sources-for-directive = Content-Security-Policy: srcs für Direktive { $directive }' werden ignoriert
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Quelle '{ $directive }' wird ignoriert (Nicht unterstützt, wenn per Meta-Element geliefert).
+csp-ignoring-unsafe-eval = Content-Security-Policy: 'unsafe-eval' oder 'wasm-unsafe-eval' innerhalb "{ $directive }" wird ignoriert.
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Schlüsselwort 'strict-dynamic' innerhalb von "{ $directive }" ohne gültiger Nonce oder Hash kann das Laden aller Skripte blockieren
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: '{ $directive }' wird ignoriert, weil die Aktualisierung der Anzeige von gemischtem Inhalt block-all-mixed-content überflüssig macht.
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
@@ -107,6 +109,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: '{ $ignored }' wird 
 csp-ignoring-duplicate-source = Content-Security-Policy: Doppelte Quelle { $source } wird ignoriert
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignorieren von "{ $source }" innerhalb { $directive }: nonce-source oder hash-source angegeben
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorieren von "{ $source }" innerhalb { $directive }: 'strict-dynamic' angegeben
+csp-ignoring-strict-dynamic = Content-Security-Policy: Quelle "{ $source }" wird ignoriert (Nur innerhalb von script-src erlaubt).
 csp-unrecognized-source = Content-Security-Policy: Unbekannte Quelle { $source } konnte nicht verarbeitet werden
 csp-invalid-source = Content-Security-Policy: Ungültige Quelle { $source } kann nicht verarbeitet werden
 csp-invalid-port = Content-Security-Policy: Port in { $source } kann nicht verarbeitet werden
