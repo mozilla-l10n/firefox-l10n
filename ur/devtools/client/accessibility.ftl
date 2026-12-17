@@ -8,9 +8,13 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = اکسیسیبیلیٹی لوگو
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = اس صفحے سے قابل رسائی چیز چنیں
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = مسائل کی پرتال کریں:
@@ -46,6 +50,8 @@ accessibility-simulation-documentation = …دستاویزات…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = اکسیسیبیلیٹی شجر
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = JSON پرنٹ کریں
@@ -56,6 +62,8 @@ accessibility-badges-label = قابل رسائی پڑتال
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = کردار
+accessibility-tree-header-name = نام
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -66,9 +74,12 @@ accessibility-badges-label = قابل رسائی پڑتال
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = پڑتالیں
+accessibility-sidebar-properties-header = خصوصیات
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = اس نوڈ کی کوئی پڑتال نہیں ہے۔
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = قابل رسائی معلومات دستیاب نہیں ہے
 
 ## Color and contrast check
 
