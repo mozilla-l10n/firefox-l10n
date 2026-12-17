@@ -5,6 +5,107 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Erabilgarritasunaren ikuskatzailearekin uneko orriaren erabilgarritasun-zuhaitza azter dezakezu, pantaila-irakurgailu eta bestelako laguntza-teknologiek erabiltzen dutena. <a>Argibide gehiago</a>
+
+## Toolbar of the Accessibility panel
+
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Egiaztatu arazorik dagoen:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Konfiguratu hobespenak
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Eraman bistara
+    .title = Automatikoki eraman bistara hautatutako nodoa
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Dokumentazioa…
+    .title = Argibide gehiago
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simulatu:
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = Bat ere ez
+accessibility-filter-all = Arazo guztiak
+accessibility-filter-contrast = Kontrastea
+accessibility-filter-keyboard = Teklatua
+accessibility-filter-text-label = Testu-etiketak
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-protanopia = Protanopia (gorririk ez)
+accessibility-simulation-deuteranopia = Deuteranopia (berderik ez)
+accessibility-simulation-tritanopia = Tritanopia (urdinik ez)
+accessibility-simulation-contrast-loss = Kontraste galera
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Dokumentazioa…
+
+## Accessibility tree
+
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Inprimatu JSON gisa
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Erabilgarritasun-egiaztapenak
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+accessibility-badge-contrast = kontrastea
+    .aria-label = kontrastearen abisua
+    .title = Ez ditu testu erabilgarrirako WCAG estandarren baldintzak betetzen.
+accessibility-badge-keyboard = teklatua
+    .title = Ez ditu teklatuaren erabilgarritasunerako WCAG estandarren baldintzak betetzen.
+accessibility-badge-text-label = testu-etiketa
+    .title = Ez ditu ordezko testurako WCAG estandarren baldintzak betetzen.
+
+## Sidebar displaying the details of the selected accessible object
+
+accessibility-sidebar-checks-header = Egiaztapenak
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Egiaztapenik ez nodo honetarako.
+
+## Color and contrast check
+
+accessibility-contrast-header = Kolorea eta kontrastea
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Ezin da kalkulatu
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = testu handia
+    .title = Testua lodia da eta 14 puntu edo handiagoa da, edo 18 puntu edo handiagoa da.
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+accessibility-contrast-annotation-aa = Testu erabilgarrirako WCAG AA estandarren baldintzak betetzen ditu. <a>Argibide gehiago</a>
+accessibility-contrast-annotation-aaa = Testu erabilgarrirako WCAG AAA estandarren baldintzak betetzen ditu. <a>Argibide gehiago</a>
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Argibide gehiago
 accessibility-text-label-header = Testu-etiketak eta izenak
 accessibility-keyboard-header = Teklatua
