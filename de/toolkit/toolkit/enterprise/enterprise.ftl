@@ -102,6 +102,8 @@ enterprise-close-prompt-message-with-tabcount = Wenn Sie { -brand-short-name } s
 enterprise-close-prompt-message-reauth = Um { -brand-short-name } wieder zu verwenden, müssen Sie sich erneut über den SSO-Anbieter Ihrer Organisation authentifizieren.
 enterprise-close-prompt-checkbox-label = Warnen, wenn ich durch das Schließen von { -brand-short-name } abgemeldet werde
 enterprise-close-prompt-tabs-checkbox-label = Warnen, wenn andere Tabs geschlossen werden
+enterprise-close-prompt-primary-btn-2 =
+    .label = Schließen und abmelden
 enterprise-close-prompt-primary-btn-label = Schließen und abmelden
 # Shown instead of the sign-out variants when the session is locked (persisted)
 # on close rather than signed out.
@@ -116,6 +118,8 @@ enterprise-close-prompt-message-with-tabcount-and-lock-warning =
 enterprise-close-prompt-message-with-tabcount-lock = Beim Schließen von { -brand-short-name } wird Ihre Sitzung gesperrt.
 enterprise-close-prompt-message-lock-reauth = Sie können Ihre Sitzung nach der Authentifizierung auf diesem Gerät fortsetzen.
 enterprise-close-prompt-checkbox-label-lock = Warnen, wenn beim Schließen von { -brand-short-name } meine Sitzung gesperrt wird
+enterprise-close-prompt-primary-btn-lock-2 =
+    .label = Schließen und sperren
 enterprise-close-prompt-primary-btn-label-lock = Schließen und sperren
 enterprise-quit-shortcut-prompt-title-with-tabs = { -brand-short-name } beenden oder aktuellen Tab schließen?
 enterprise-quit-shortcut-prompt-title = Fenster schließen und { -brand-short-name } beenden?
