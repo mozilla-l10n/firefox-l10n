@@ -60,10 +60,22 @@ eyedropper-color-copied = Skopiowano
 ## Infobar displayed by the accessibility highlighter, when hovering an
 ## accessible object in the Accessibility panel.
 
+accessibility-infobar-contrast-label = Kontrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrast (duży tekst):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = nie udało się określić
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
+accessibility-infobar-text-label-issue-area = Użyj atrybutu „alt”, aby nadać etykiety elementom „area”, które mają atrybut „href”.
+accessibility-infobar-text-label-issue-dialog = Okna dialogowe powinny mieć etykiety.
+accessibility-infobar-text-label-issue-document-title = Dokumenty muszą mieć znacznik „title”.
+accessibility-infobar-text-label-issue-embed = Osadzone treści muszą mieć etykiety.
+accessibility-infobar-text-label-issue-figure = Rysunki z opcjonalnymi podpisami powinny mieć etykiety.
+accessibility-infobar-text-label-issue-fieldset = Elementy „fieldset” muszą mieć etykiety.
 accessibility-infobar-text-label-issue-fieldset-legend = Użyj elementu „legend”, aby nadać etykietę elementowi „fieldset”.
 accessibility-infobar-text-label-issue-form = Elementy formularzy muszą mieć etykiety.
 accessibility-infobar-text-label-issue-form-visible = Elementy formularzy powinny mieć widoczne etykiety tekstowe.
