@@ -2,7 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = Štúdie
 about-studies-status-enabled = Čo je toto? { -brand-short-name } môže z času na čas inštalovať a spúšťať štúdie.
+about-studies-status-disabled = Toto je zoznam štúdií, ktorých ste sa zúčastnili. Žiadne ďalšie štúdie nebudú spustené.
+about-studies-learn-more = Ďalšie informácie
+about-studies-list-no-studies = Nezúčastnili ste sa žiadnej štúdie.
 # Title above a list of active studies
 about-studies-list-active-title = Aktívne štúdie
 # Title above a list of completed studies
