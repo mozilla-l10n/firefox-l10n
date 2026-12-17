@@ -38,12 +38,22 @@ csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Allee
 
 ##
 
+csp-trusted-types-sink-violation = Content-Security-Policy: De pagina-instellingen hebben het toewijzen aan een injectisink geblokkeerd, omdat deze in strijd is met de volgende instructie: ‘require-trusted-types-for ’script’’
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Report-Only-beleid) De pagina-instellingen zouden het toewijzen aan een injectisink blokkeren, omdat deze in strijd is met de volgende instructie: ‘require-trusted-types-for ’script’’
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: De instellingen van de pagina hebben toepassing van een stijl ({ $effectiveDirective }) op { $source } geblokkeerd, omdat deze in strijd is met de volgende instructie: ‘{ $directive }’
+csp-report-only-style-violation = Content-Security-Policy: (Report-Only-beleid) De instellingen van de pagina zouden voorkomen dat een stijl ({ $effectiveDirective }) op { $source } wordt toegepast, omdat deze in strijd is met de volgende instructie: ‘{ $directive }’
+csp-script-violation = Content-Security-Policy: De instellingen van de pagina hebben de uitvoering van een script ({ $effectiveDirective }) op { $source } geblokkeerd, omdat dit in strijd is met de volgende instructie: ‘{ $directive }’
+csp-report-only-script-violation = Content-Security-Policy: (Report-Only-beleid) De instellingen van de pagina zouden de uitvoering van een script ({ $effectiveDirective }) op { $source } blokkeren, omdat het de volgende instructie schendt: ‘{ $directive }’
+csp-worker-violation = Content-Security-Policy: De instellingen van de pagina hebben de uitvoering van een worker-script ({ $effectiveDirective }) op { $source } geblokkeerd, omdat dit in strijd is met de volgende instructie: ‘{ $directive }’
+csp-report-only-worker-violation = Content-Security-Policy: (Report-Only-beleid) De instellingen van de pagina zouden de uitvoering van een worker-script ({ $effectiveDirective }) op { $source } blokkeren, omdat dit in strijd is met de volgende instructie: ‘{ $directive }’
+csp-generic-violation = Content-Security-Policy: De instellingen van de pagina hebben het laden van een bron ({ $effectiveDirective }) op { $source } geblokkeerd, omdat deze in strijd is met de volgende instructie: ‘{ $directive }’
+csp-report-only-generic-violation = Content-Security-Policy: (Report-Only-beleid) De instellingen van de pagina zouden het laden van een bron ({ $effectiveDirective }) op { $source } blokkeren, omdat deze in strijd is met de volgende instructie: ‘{ $directive }’
 
 ## Violation reports.
 
@@ -122,6 +132,9 @@ csp-invalid-require-trusted-types-for-count = Content-Security-Policy: Een ongel
 # Variables:
 #   $token (String) - The value received.
 csp-invalid-require-trusted-types-for-value = Content-Security-Policy: Een ongeldig token ontvangen voor de ‘require-trusted-types-for’-instructie: { $token }; verwacht ‘script‘
+# Variables:
+#   $token (String) - The value received.
+csp-invalid-trusted-types-expression = Content-Security-Policy: Een ongeldig token ontvangen voor de ‘trusted-types’-instructie: { $token }
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Sandbox-instructie wordt genegeerd wanneer geleverd in een report-only-beleid ‘{ $policy }’
