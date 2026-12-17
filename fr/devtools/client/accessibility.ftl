@@ -57,6 +57,8 @@ accessibility-filter-text-label = Étiquettes de texte
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Aucune
 accessibility-simulation-protanopia = Protanopie (pas de rouge)
 accessibility-simulation-deuteranopia = Deutéranopie (pas de vert)
 accessibility-simulation-tritanopia = Tritanopie (pas de bleu)
