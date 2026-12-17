@@ -10,6 +10,9 @@
 
 accessibility-logo =
     .alt = Λογότυπο Προσβασιμότητας
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Η Επιθεώρηση προσβασιμότητας σάς επιτρέπει να εξετάσετε το δένδρο προσβασιμότητας της τρέχουσας σελίδας, που χρησιμοποιείται από προγράμματα ανάγνωσης οθόνης και άλλες τεχνολογίες υποβοήθησης. <a>Μάθετε περισσότερα</a>
 
 ## Toolbar of the Accessibility panel
 
