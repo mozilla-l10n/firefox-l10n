@@ -61,6 +61,7 @@ accessibility-simulation-protanopia = Протанопія (без червон�
 accessibility-simulation-deuteranopia = Дейтеранопія (без зеленого)
 accessibility-simulation-tritanopia = Тританопія (без синього)
 accessibility-simulation-contrast-loss = Контрастні втрати
+accessibility-simulation-achromatopsia = Ахроматопсія (без кольору)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Документація…
 
@@ -103,6 +104,9 @@ accessibility-sidebar-properties-header = Властивості
 accessibility-checks-empty = Немає перевірок для цього вузла.
 # Displayed when there is no accessible object to show.
 accessibility-accessible-not-available = Інформація про підтримку доступності відсутня
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Клацніть, щоб вибрати вузол у дереві доступності
 # Tooltip of the button displayed next to DOM nodes, used to select the node
 # in the Inspector panel.
 accessibility-select-in-inspector-tooltip = Натисніть, щоб вибрати вузол в інспекторі
