@@ -49,3 +49,20 @@ remote-node-picker-notice-hide-button = Թաքցնել
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = պատճենուած
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Աւգտագործել «alt» «href» յատկանիշ ունեցող տարրերին «area» այլընտրանքային յատկութիւն վերագրելու համար։
+accessibility-infobar-text-label-issue-dialog = Երկխոսութիւնները պիտի պիտակաւորուեն։
+accessibility-infobar-text-label-issue-document-title = Փաստաթղթերը պիտի ունենան վերնագիր։
+accessibility-infobar-text-label-issue-embed = Ներկառուցուած բովանդակութիւնը պիտի պիտակաւորուի։
+accessibility-infobar-text-label-issue-figure = Ընտրովի վերնագրերով գծագրերը պէտք է պիտակաւորել։
+accessibility-infobar-text-label-issue-fieldset = “fieldset” բաղադրիչները պէտք է պիտակաւորել։
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
