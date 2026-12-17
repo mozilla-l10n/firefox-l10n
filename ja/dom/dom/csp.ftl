@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: ページの設定によりインラインスタイル ({ $effectiveDirective }) の適用がブロックされました。これは次のディレクティブに違反しています: “{ $directive }”。hash ('sha256-{ $hash }'、style 属性に 'unsafe-hashes' が必要) または nonce の使用を検討してください。
+csp-report-only-inline-style-violation = Content-Security-Policy: (Report-Only ポリシー) ページの設定によりインラインスタイル ({ $effectiveDirective }) の適用がブロックされます。これは次のディレクティブに違反しています: “{ $directive }”。hash ('sha256-{ $hash }'、style 属性に 'unsafe-hashes' が必要) または nonce の使用を検討してください。
+csp-inline-script-violation = Content-Security-Policy: ページの設定によりインラインスクリプト ({ $effectiveDirective }) の実行がブロックされました。これは次のディレクティブに違反しています: “{ $directive }”。hash ('sha256-{ $hash }') または nonce の使用を検討してください。
+csp-report-only-inline-script-violation = Content-Security-Policy: (Report-Only ポリシー) ページの設定によりインラインスクリプト ({ $effectiveDirective }) の実行がブロックされます。これは次のディレクティブに違反しています: “{ $directive }”。hash ('sha256-{ $hash }') または nonce の使用を検討してください。
+csp-event-handler-violation = Content-Security-Policy: ページの設定によりイベントハンドラー ({ $effectiveDirective }) の実行がブロックされました。これは次のディレクティブに違反しています: “{ $directive }”。hash ('sha256-{ $hash }') と 'unsafe-hashes' の使用を検討してください。
+csp-report-only-event-handler-violation = Content-Security-Policy: (Report-Only ポリシー) ページの設定によりイベントハンドラー ({ $effectiveDirective }) の実行がブロックされます。これは次のディレクティブに違反しています: “{ $directive }”。hash ('sha256-{ $hash }') と 'unsafe-hashes' の使用を検討してください。
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: レポート URI ({ $uri }) �
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: このサイト ({ $origin }) に設定された Report-Only ポリシーに report-uri ディレクティブまたは report-to ディレクティブがありません。CSP はこのポリシーに対する違反をブロックせず、違反をレポートできません。
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: 不正なトークン ‘{ $character }’ を持つ report-to ディレクティブグループ ‘{ $group }’ を無視しました。
 
 ## Requests upgraded or blocked by a policy.
 
@@ -96,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: ソースを無視�
 csp-ignoring-unsafe-eval = Content-Security-Policy: “{ $directive }” 内の ‘unsafe-eval’ または ‘wasm-unsafe-eval’ を無視しました。
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: 有効な nonce またはハッシュ値が指定されていない “{ $directive }” 内の ‘strict-dynamic’ キーワードは、すべてのスクリプトの読み込みをブロックします。
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: 混在コンテンツの表示アップグレードにより block-all-mixed-content が無効になるため “{ $directive }” を無視します。
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: トークンに不正な文字 ‘{ $token }’ が含まれているためディレクティブを無視しました: ‘{ $directive }’
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $directive }’ ディレクティブにより ‘{ $ignored }’ を無視します。
@@ -141,3 +154,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: 受け取った 
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: report-only ポリシー ‘{ $policy }’ で配信された場合の sandbox ディレクティブを無視しました。
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: report-only Content Security Policy “{ $policy }” が <meta> 要素で指定されましたが、これは許可されていません。このポリシーは無視されます。
