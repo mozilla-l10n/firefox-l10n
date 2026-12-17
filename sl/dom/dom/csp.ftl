@@ -78,6 +78,7 @@ csp-ignoring-directive-without-values = Content-Security-Policy: ‘{ $directive
 csp-ignoring-sources-for-directive = Content-Security-Policy: Src navodila '{ $directive }' prezrt
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Vir '{ $directive }' prezrt (ni podprt, ko je podan preko elementa meta).
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Ključna beseda ‘strict-dynamic’ znotraj “{ $directive }” brez veljavnega nonce ali hash lahko prepreči nalaganje vseh skript
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: '{ $directive }' je prezrt, ker je z nadgradnjo prikaza mešane vsebine navodilo block-all-mixed-content postalo zastarelo.
 # Variables:
 #   $token (String) - The token containing invalid characters.
@@ -93,6 +94,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: '{ $ignored }' prezr
 ##   $directive (String) - Name of the directive containing the source (e.g. “script-src-elem”).
 
 csp-ignoring-duplicate-source = Content-Security-Policy: Podvojen vir { $source } prezrt
+csp-ignoring-strict-dynamic = Content-Security-Policy: Prezrt vir “{ $source }” (podprt samo znotraj script-src).
 csp-unrecognized-source = Content-Security-Policy: Ni bilo mogoče razčleniti neznanega vira { $source }
 csp-invalid-source = Content-Security-Policy: Ni bilo mogoče razčleniti neveljavnega vira { $source }
 csp-invalid-port = Content-Security-Policy: Ni bilo mogoče razčleniti vrat v { $source }

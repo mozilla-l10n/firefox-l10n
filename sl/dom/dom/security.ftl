@@ -12,8 +12,11 @@
 
 security-check-load-uri-error = Varnostna napaka: Vsebina na { $source } ne sme nalagati ali se povezovati s/z { $target }.
 security-check-same-origin-error = Varnostna napaka: Vsebina na { $source } ne sme nalagati podatkov iz { $target }.
+security-external-data-error = Varnostna napaka: Vsebina na { $source } je poskušala naložiti { $target }, vendar ne more nalagati zunanjih podatkov, ko se uporabljajo v obliki slike.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Dovoljenje zavrnjeno za ustvarjanje ovoja za predmet razreda { $className }.
+security-create-wrapper-denied-for-origin = <{ $origin }> nima dovoljenja za ustvarjanje ovojnice objekta razreda { $className }
