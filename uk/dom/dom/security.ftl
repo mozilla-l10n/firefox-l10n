@@ -17,3 +17,5 @@ security-check-same-origin-error = Помилка системи безпеки:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Відхилено дозвіл на створення обгортки для об'єкта класу { $className }
+security-create-wrapper-denied-for-origin = Для <{ $origin }> відхилено дозвіл на створення обгортки для об'єкта класу { $className }
