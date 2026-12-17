@@ -12,8 +12,11 @@
 
 security-check-load-uri-error = Lỗi Bảo mật: Nội dung ở { $source } có thể không tải hoặc liên kết đến { $target }.
 security-check-same-origin-error = Lỗi Bảo mật: Nội dung ở { $source } có thể không tải dữ liệu từ { $target }.
+security-external-data-error = Lỗi bảo mật: các nội dung tại { $source } đã cố gắng để tải { $target }, nhưng có thể không nạp dữ liệu bên ngoài khi được sử dụng như một hình ảnh.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Không được phép tạo bao bọc cho đối tượng hoặc lớp { $className }
+security-create-wrapper-denied-for-origin = Từ chối quyền hạn đối với việc <{ $origin }> tạo gói bọc cho đối tượng của class { $className }
