@@ -76,6 +76,82 @@ aiwindow-website-chip-remove-button =
 ## Firstrun onboarding
 
 aiwindow-firstrun-title = Donemat war { -smart-window-brand-name }
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-fast-label-v2 = Herrek: { $shortName }
+# Recommended represents the chat brand and model we recommend for users. Only affects European users.
+aiwindow-firstrun-model-recommended = Erbedet
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-personal-label-v2 = Personel: { $shortName }
+aiwindow-firstrun-button = Bec’h dezhi
+aiwindow-firstrun-back-button = Distreiñ
+aiwindow-firstrun-next-button = War-lerc’h
+
+## These are labels describing model types in the smartbar model select.
+
+aiwindow-input-model-select-button-label-fast = Herrek
+aiwindow-input-model-select-button-label-personal = Personel
+aiwindow-input-model-select-button-label-custom = Personelaet
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Emgefreek
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Erbedet
+    .title = Ar patrom erbedet
+aiwindow-input-model-select-settings-link = Arventennoù ar patromoù
+
+## Firstrun memories onboarding
+
+aiwindow-firstrun-memories-checkbox-browsing = Merdeiñ war { -brand-product-name }
+
+## Count displayed in fxview chat search results
+
+firefoxview-search-chat-results-count =
+    { $count ->
+        [one] { $count } gaozeadenn
+        [two] { $count } gaozeadenn
+        [few] { $count } c’haozeadenn
+        [many] { $count } c’haozeadenn
+       *[other] { $count } a gaozeadennoù
+    }
+
+## Natural Language Interactions
+
+smart-window-confirm-select-all =
+    .aria-label = Diuzañ pep tra
+    .label = Diuzañ pep tra
+smart-window-confirm-deselect-all =
+    .aria-label = Diziuzañ pep tra
+    .label = Diziuzañ pep tra
+smart-window-confirm-close-tab = Serriñ
+# Variables
+#   $count (number) - Number of tabs to close
+smart-window-confirm-close-tabs =
+    { $count ->
+        [one] Serriñ { $count } ivinell
+        [two] Serriñ { $count } ivinell
+        [few] Serriñ { $count } ivinell
+        [many] Serriñ { $count } ivinell
+       *[other] Serriñ { $count } ivinell
+    }
+
+## Natural Language action callouts
+
+# Shown after the Smart Window closes the user’s current tab in response to a
+# natural language prompt action, anchored to the toolbar menu button.
+smartwindow-close-tab-callout-title = Ivinell serret
+
+## Smart Window new tab promo
+
+smart-window-default-promo-heading = Ober gant { -smart-window-brand-name } dre ziouer?
+smart-window-default-promo-primary-button = Lakaat dre ziouer
+smart-window-default-promo-additional-button = Diwezhatoc’h
+
+## Feedback modal
+
+aiwindow-feedback-modal-title = Reiñ hoc’h ali
+aiwindow-feedback-submit = Kas
+aiwindow-feedback-cancel = Nullañ
 
 ## Smart Window new-tab conversation starters
 ## These are short suggested user queries used to prompt the AI assistant when clicked on.
