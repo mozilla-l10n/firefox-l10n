@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Rusachoj jikomal: Ri rupam pa { $source } man tikirel ta nisamajïx o nixïm rik'in { $target }.
 security-check-same-origin-error = Rusachoj chajinem: Ri rupam pa { $source } man nitikïr ta yerusamajij taq rutzij { $target }.
+security-external-data-error = Rusachoj chajinïk: Ri rupam pa { $source } xutojtob'ej xusamajij { $target }, xa xe chi man nitikïr ta nusamajib'ej chi rij taq tzij toq tajin nokisäx achi'el jun wachib'äl.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
