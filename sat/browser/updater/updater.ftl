@@ -19,3 +19,7 @@
 updater-window-title = { $BrandShortName } ᱦᱟᱹᱞᱤᱭᱟᱹᱠ
 # Text shown in the window while an update is being installed.
 updater-installing-message = { $BrandShortName } ᱫᱚ ᱟᱢᱟᱜ ᱦᱟᱹᱞᱤᱭᱟᱹᱠ ᱮ ᱵᱚᱦᱟᱞᱮᱫᱟᱭ ᱟᱨ ᱞᱚᱜᱚᱱ ᱜᱮ ᱮᱛᱦᱚᱵ ᱞᱟᱹᱜᱤᱫ …
+# Description of the Windows service, shown in the Windows Services management
+# console. The service is shared by all versions of Firefox installed on the
+# computer.
+updater-maintenance-service-description = ᱢᱚᱡᱤᱞᱟ ᱨᱚᱠᱷᱨᱚᱠᱷᱟᱣ ᱠᱟᱹᱢᱤᱦᱚᱨᱟ ᱛᱮ ᱟᱢ ᱫᱚ ᱟᱢᱟᱜ ᱠᱚᱢᱯᱭᱩᱴᱚᱨ ᱨᱮ ᱡᱷᱚᱛᱚ ᱠᱷᱚᱱ ᱱᱟᱶᱟ ᱟᱨ ᱨᱩᱠᱷᱤᱭᱟᱹ Mozilla Firefox ᱦᱟᱹᱞᱤᱭᱟᱹᱠ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱟᱢᱟᱜ ᱚᱱᱞᱟᱭᱤᱱ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱞᱟᱹᱜᱤᱫ ᱛᱮ ᱟᱢᱟᱜ Firefox ᱱᱚᱶᱟ ᱫᱚᱦᱚ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ, ᱟᱨ ᱱᱚᱶᱟ ᱠᱟᱹᱤᱦᱚᱨᱟ ᱪᱟᱹᱞᱩ ᱫᱚᱦᱚ ᱞᱟᱹᱜᱤᱫ Mozilla ᱡᱩᱨ ᱮᱢᱮᱫᱟᱭ ᱾
