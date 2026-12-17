@@ -70,6 +70,8 @@ csp-unknown-directive = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ
 csp-duplicate-directive = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ: ਡੁਪਲੀਕੇਟ { $directive } ਡਾਇਰੈਕਟਿਵ ਖੋਜੇ ਗਏ। ਪਹਿਲੇ ਨੂੰ ਛੱਡ ਕੇ ਸਭ ਨੂੰ ਅਣਡਿੱਠਾ ਕੀਤਾ ਜਾਵੇਗਾ।
 csp-ignoring-directive-without-values = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ: ‘{ $directive }‘ ਨੂੰ ਅਣਡਿੱਠਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ, ਕਿਉਂਕਿ ਇਸ ਵਿੱਚ ਕੋਈ ਵੀ ਮੁੱਲ ਨਹੀਂ ਹੈ।
 csp-ignoring-sources-for-directive = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ: ਡਾਇਰੈਕਟਿਵ '{ $directive }' ਲਈ srcs ਨੂੰ ਅਣਡਿੱਠਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ
+# $directive is a directive not supported in a <meta> element, even if the text says “source”.
+csp-ignoring-directive-from-meta = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ: ਸਰੋਤ '{ $directive }' ਨੂੰ ਅਣਡਿੱਠਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ (ਸਹਾਇਕ ਨਹੀਂ ਹੈ, ਜਦੋਂ ਕਿ ਮੇਟਾ ਐਲੀਮੈਂਟ ਰਾਹੀਂ ਪਹੁੰਚਾਇਆ ਜਾਂਦਾ ਹੈ)।
 
 ## Sources ignored or invalid in a policy.
 ##
