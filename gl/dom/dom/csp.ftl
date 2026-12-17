@@ -42,6 +42,13 @@
 ## Violation reports.
 
 # Variables:
+#   $uri (String) - URI the report was sent to.
+csp-report-invalid-uri = Content-Security-Policy: Tentouse enviar un informe ao URI incorrecto: "{ $uri }"
+csp-too-many-reports = Content-Security-Policy: Evitouse que se enviaran demasiados informes CSP nun curto período de tempo.
+# Variables:
+#   $uri (String) - The report URI that couldn’t be parsed.
+csp-report-uri-parse-error = Content-Security-Policy: Non foi posíbel analizar o URI do informe: { $uri }
+# Variables:
 #   $group (String) - Name of the report group.
 #   $character (String) - The invalid character (e.g. “/” or “$”).
 csp-ignoring-invalid-report-group = Content-Security-Policy: Ignorando o grupo de directivas report-to «{ $group }» co token inválido «{ $character }».
@@ -61,6 +68,7 @@ csp-block-all-mixed-content = Content-Security-Policy: Bloqueando a solicitude i
 ## Variables:
 ##   $directive (String) - Name of the directive (e.g. “script-src”).
 
+csp-unknown-directive = Content-Security-Policy: Non foi posíbel procesar a directiva descoñecida '{ $directive }'
 csp-unsupported-directive = Content-Security-Policy: Non se admite a directiva '{ $directive }'. A directiva e os valores serán ignorados.
 csp-duplicate-directive = Content-Security-Policy: Detectouse que a directiva { $directive } está duplicada. Todas as instancias, excepto a primeira, serán ignoradas.
 csp-ignoring-directive-without-values = Content-Security-Policy: Ignorase a directiva «{ $directive }» porque non contén parámetros.
