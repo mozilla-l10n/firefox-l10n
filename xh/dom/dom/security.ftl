@@ -17,3 +17,4 @@ security-check-same-origin-error = Imposiso Yokhuseleko: Isiqulatho kwi-{ $sourc
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied-for-origin = Imvume yokuyila <{ $origin }> isiqhubeli phambili sento ekudidi lwe-{ $className } yaliwe
