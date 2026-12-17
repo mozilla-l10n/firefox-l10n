@@ -91,6 +91,7 @@ accessibility-badge-text-label = etiquetta de texto
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Verificationes
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Nulle controlos pro iste nodo.

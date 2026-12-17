@@ -87,6 +87,7 @@ accessibility-infobar-text-label-issue-iframe = Usa attributo “title” pro de
 accessibility-infobar-text-label-issue-image = Le contento con imagines debe esser etiquettate.
 accessibility-infobar-text-label-issue-interactive = Le elementos interactive debe esser etiquettate.
 accessibility-infobar-text-label-issue-optgroup-label = Usa un attributo “label” pro etiquettar un “optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Le barras de instrumentos debe esser etiquettate quando il ha plus de un.
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
