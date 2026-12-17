@@ -16,3 +16,5 @@ security-check-load-uri-error = Njumte karange: ëmb gi nekk ci { $source } mën
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Kenn joxul ndigal mu sos lu ëmb maasu { $className }
+security-create-wrapper-denied-for-origin = Permission refusée à <{ $origin }> de créer une classe enveloppante pour l'objet de la classe { $className }
