@@ -12,8 +12,11 @@
 
 security-check-load-uri-error = Security Error: Content at { $source } may not load or link to { $target }.
 security-check-same-origin-error = လုံခြုံရေး အမှား - { $source } ထဲက အကြောင်းအရာက { $target } မှ အချိတ်အဆက်ကြမ်းကို ဖွင့်မှာ မဟုတ်ဘူး။
+security-external-data-error = လုံခြုံရေးပြသာနာ - { $source } ရှိ စာကိုယ်သည် { $target } အားရယူရန်ကြိုးစားခဲ့သော်လည်း ပြင်ပအချက်အလက်အနေဖြင့် ပုံပြရာတွင် ဖော်ပြမည်မဟုတ်ပါ
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = { $className } အတန်းအစား ၀တ္ထုအတွက် အထုတ်အပိုး ဖန်တီးဖို့ ခွင့်ပြုချက် ငြင်းပယ်ခံရတယ်
+security-create-wrapper-denied-for-origin = { $className } အတန်းအစား ၀တ္ထုအတွက် အထုတ်အပိုး ဖန်တီးဖို့ <{ $origin }> ကို ခွင့်ပြုချက် ငြင်းပယ်ခံရတယ်
