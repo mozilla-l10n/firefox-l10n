@@ -85,6 +85,7 @@ csp-block-all-mixed-content = Content-Security-Policy: Bloqueando solicitud inse
 csp-unknown-directive = Content-Security-Policy: Couldn't process unknown directive '{ $directive }'
 csp-unsupported-directive = Content-Security-Policy: La directiva '{ $directive }' no está implementada. Se ignorarán la directiva y los valores.
 csp-duplicate-directive = Content-Security-Policy: Duplicate { $directive } directives detected.  All but the first instance will be ignored.
+csp-ignoring-directive-without-values = Content-Security-Policy: Ignorando ‘{ $directive }‘ ya que no contiene ningún parámetro.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Ignorando srcs para directiva '{ $directive }'
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Origen '{ $directive }' ignorado (no se permite cuando se indica a través del elemento meta).
