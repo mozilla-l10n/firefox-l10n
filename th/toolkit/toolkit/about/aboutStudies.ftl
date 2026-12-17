@@ -2,4 +2,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+# Title above a list of active studies
+about-studies-list-active-title = การศึกษาที่ใช้งานอยู่
+# Title above a list of completed studies
+about-studies-list-completed-title = การศึกษาที่เสร็จสมบูรณ์
+# Displayed for an active study
+about-studies-study-status-active = ใช้งานอยู่
+# Displayed for a study that is already complete
+about-studies-study-status-complete = เสร็จสมบูรณ์
 about-studies-study-remove-button-label = เอาออก
