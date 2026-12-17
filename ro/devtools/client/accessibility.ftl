@@ -5,6 +5,83 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+
+## Toolbar of the Accessibility panel
+
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Caută probleme:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Configurează preferințele
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Derulează înspre vizualizare
+    .title = Derulează automat nodul selectat înspre vizualizare
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simulează:
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = Niciunul
+accessibility-filter-all = Toate problemele
+accessibility-filter-contrast = Contrast
+accessibility-filter-keyboard = Tastatură
+accessibility-filter-text-label = Etichete-text
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-protanopia = Protanopie (fără roșu)
+accessibility-simulation-deuteranopia = Deuteranopie (fără verde)
+accessibility-simulation-tritanopia = Tritanopie (fără albastru)
+accessibility-simulation-contrast-loss = Pierdere de contrast
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Documentație…
+
+## Accessibility tree
+
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Verificări de accesibilitate
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+accessibility-badge-contrast = contrast
+    .aria-label = avertisment de contrast
+    .title = Nu întrunește standardele WCAG pentru accesibilitatea textelor.
+accessibility-badge-keyboard = tastatură
+    .title = Nu întrunește standardele WCAG pentru accesibilitate din tastatură.
+accessibility-badge-text-label = etichetă text
+    .title = Nu întrunește standardele WCAG pentru textul alternativ.
+
+## Sidebar displaying the details of the selected accessible object
+
+
+## Color and contrast check
+
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Află mai multe
 accessibility-text-label-header = Etichete și denumiri în format text
 accessibility-keyboard-header = Tastatură
