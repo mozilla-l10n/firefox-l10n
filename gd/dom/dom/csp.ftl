@@ -75,6 +75,10 @@ csp-ignoring-sources-for-directive = Content-Security-Policy: Ignoring srcs for 
 csp-ignoring-directive-from-meta = Content-Security-Policy: Ignoring source '{ $directive }' (Not supported when delivered via meta element).
 csp-ignoring-unsafe-eval = Content-Security-Policy: Ignoring ‘unsafe-eval’ or ‘wasm-unsafe-eval’ inside “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading
+csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignoring ‘{ $directive }’ because mixed content display upgrading makes block-all-mixed-content obsolete.
+# Variables:
+#   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
+csp-ignored-because-of-directive = Content-Security-Policy: Ignoring ‘{ $ignored }’ because of ‘{ $directive }’ directive.
 
 ## Sources ignored or invalid in a policy.
 ##
@@ -87,9 +91,14 @@ csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignoring “{ 
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignoring “{ $source }” within { $directive }: ‘strict-dynamic’ specified
 csp-ignoring-strict-dynamic = Content-Security-Policy: Ignoring source “{ $source }” (Only supported within script-src).
 csp-unrecognized-source = Content-Security-Policy: Dh'fhàillig parsadh an tùis neo-aithnichte { $source }
+csp-invalid-source = Content-Security-Policy: Cha b' urrainn dhuinn an tùs mì-dhligheach { $source } a pharsadh
+csp-invalid-port = Content-Security-Policy: Cha b' urrainn dhuinn am post ann an { $source } a pharsadh
 
 ## Other invalid values in a policy.
 
+# Variables:
+#   $host (String) - The invalid host.
+csp-invalid-host = Content-Security-Policy: Cha b' urrainn dhuinn an t-òstair mì-dhligheach { $host } a pharsadh
 # Variables:
 #   $hostname (String) - The hostname in the policy (e.g. “SELF”).
 #   $keyword (String) - The keyword it resembles (e.g. “self”).
