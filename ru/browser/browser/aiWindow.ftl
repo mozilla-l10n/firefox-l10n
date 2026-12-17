@@ -429,6 +429,14 @@ ai-smart-form-fill-autocomplete-open-tabs = Открыть страницы, с�
 ai-smart-form-fill-close-review-button =
     .label = Закрыть
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } источник
+        [few] { $count } источника
+       *[many] { $count } источников
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -440,12 +448,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Изменить источники
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Изменить источники
+ai-smart-form-fill-saved-addresses-heading = Сохранённые адреса
 ai-smart-form-fill-suggested-tabs-heading = Предлагаемые вкладки
 ai-smart-form-fill-other-tabs-heading = Другие вкладки
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Переключить выбор вкладок для «{ $tabTitle }»
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Переключить сохранённый выбор адресов для «{ $address }»
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Отмена
 ai-smart-form-fill-accept-tab-select-button =
@@ -487,3 +500,195 @@ ai-smart-form-fill-error-heading = Предложения не добавлен�
 ai-smart-form-fill-error-description = Что-то пошло не так. Чтобы попробовать снова, выберите поле формы и выберите «Заполнять из источников».
 ai-smart-form-fill-try-again-button =
     .label = Попробовать снова
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Задачи
+    .tooltiptext = Задачи
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Задачи
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Новые совпадения
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Недавние
+smartwindow-tasks-panel-empty-title = Тратьте меньше времени на проверку
+smartwindow-tasks-panel-empty-description = Опишите изменение, за которым нужно следить на выбранных вами страницах. { -smart-window-brand-name } уведомит вас, когда найдёт его.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Следить за этой страницей
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Совпадение
+smartwindow-tasks-panel-result-no-match = Нет совпадения
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Невозможно проверить
+smartwindow-tasks-panel-create = Создать задачу
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Создать задачу
+    .title = Вы достигли лимита активных задач. Приостановите или удалите одну, чтобы добавить другую.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Создать задачу
+smartwindow-tasks-panel-manage = Управление задачами
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Совпадение найдено
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } нашло совпадение на странице, за которой вы следите.
+        [one] { -smart-window-brand-name } нашло совпадение на страницах, за которыми вы следите.
+        [few] { -smart-window-brand-name } нашло совпадения на страницах, за которыми вы следите.
+       *[many] { -smart-window-brand-name } нашло совпадения на страницах, за которыми вы следите.
+    }
+smartwindow-tasks-notification-snooze = Отложить
+smartwindow-tasks-notification-dismiss = Убрать
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Сейчас отслеживаю { $site }. Вы получите похожее уведомление, когда найдётся совпадение.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Сейчас отслеживаются { $site } и { $extraCount } другая страница. Вы получите похожее уведомление, когда найдётся совпадение.
+        [few] Сейчас отслеживаю { $site } и { $extraCount } других страницы. Вы получите похожее уведомление, когда найдётся совпадение.
+       *[many] Сейчас отслеживаю { $site } и { $extraCount } других страниц. Вы получите похожее уведомление, когда найдётся совпадение.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Эта задача была автоматически приостановлена через { $days } день без совпадений. Вы можете возобновить её в любое время.
+        [few] Эта задача была автоматически приостановлена через { $days } дня без совпадений. Вы можете возобновить её в любое время.
+       *[many] Эта задача была автоматически приостановлена через { $days } дней без совпадений. Вы можете возобновить её в любое время.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Эта задача была автоматически приостановлена через { $days } день. Вы можете возобновить её в любое время.
+        [few] Эта задача была автоматически приостановлена через { $days } дня. Вы можете возобновить её в любое время.
+       *[many] Эта задача была автоматически приостановлена через { $days } дней. Вы можете возобновить её в любое время.
+    }
+smartwindow-tasks-notification-resume = Возобновить
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Эта задача не может быть запущена. Пожалуйста, проверьте.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Название задачи
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Подробно опишите изменение, за которым вы хотите следить.
+    .label = Уведомлять меня, когда
+    .placeholder = Примеры: Новые наушники JBL Tune 670NC до $50 (не восстановленные). Рецепт лазаньи появился на домашнем блоге.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Добавьте до { $maxPages } страницы.
+            [few] Добавьте до { $maxPages } страниц.
+           *[many] Добавьте до { $maxPages } страниц.
+        }
+    .label = Страницы для отслеживания
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Как часто проверять
+smartwindow-tasks-form-time-label = Время для проверки
+smartwindow-tasks-form-day-label = День
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Ежедневно
+smartwindow-tasks-form-schedule-weekly =
+    .label = Еженедельно
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Воскресенье
+smartwindow-tasks-form-weekday-monday =
+    .label = Понедельник
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Вторник
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Среда
+smartwindow-tasks-form-weekday-thursday =
+    .label = Четверг
+smartwindow-tasks-form-weekday-friday =
+    .label = Пятница
+smartwindow-tasks-form-weekday-saturday =
+    .label = Суббота
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Создать
+smartwindow-tasks-form-cancel-button = Отмена
+smartwindow-tasks-form-save-button = Сохранить изменения
+smartwindow-tasks-delete-button =
+    .aria-label = Удалить задачу
+smartwindow-tasks-edit-button = Изменить
+smartwindow-tasks-pause-button = Приостановить
+smartwindow-tasks-resume-button = Возобновить
+smartwindow-tasks-check-now-button =
+    .label = Проверить сейчас
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-weekly-saturday = Проверять еженедельно по субботам { DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Активно
+smartwindow-tasks-status-paused = Приостановлено
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] У вас есть { $count } активная задача по отслеживанию, что является текущим лимитом. Чтобы создать новую задачу, перейдите на <a data-l10n-name="tasks">about:smartwindowtasks</a> и удалите ненужную.
+        [few] У вас есть { $count } активные задачи по отслеживанию, что является текущим лимитом. Чтобы создать новую задачу, перейдите на <a data-l10n-name="tasks">about:smartwindowtasks</a> и удалите ненужную.
+       *[many] У вас есть { $count } активных задач по отслеживанию, что является текущим лимитом. Чтобы создать новую задачу, перейдите на <a data-l10n-name="tasks">about:smartwindowtasks</a> и удалите ненужную.
+    }
+smartwindow-tasks-chat-setup = Давайте создадим задачу для отслеживания этой страницы. Чем больше подробностей о том, что вы ищете, вы укажете, тем лучше.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Я не могу следить за этой страницей — слежу за работами на обычных веб-страницах, а не на собственных экранах { -brand-short-name }.<br/>
+    Откройте страницу, которую вы хотите проверить, и наберите там { $command }.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Отслеживание страницы

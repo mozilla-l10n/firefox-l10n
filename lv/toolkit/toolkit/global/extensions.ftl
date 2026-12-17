@@ -70,7 +70,7 @@ webext-perms-host-description-one-site = Pieeja jūsu datiem no { $domain }
 # Variables:
 #   $domain (String): will be replaced by the DNS host name for which a webextension is requesting access (e.g., mozilla.org),
 #     $domain should be treated as plural (because it may also include all subdomains, e.g www.mozilla.org, ftp.mozilla.org).
-webext-perms-host-description-one-domain = Piekļūstiet saviem datiem vietnēm domēnos { $domain }
+webext-perms-host-description-one-domain = Piekļūt Taviem datiem vietnēm domēnos { $domain }
 # Permission string used for webextensions requesting access to 2 or more domains (and so $domainCount is expected to always
 # be >= 2, for webextensions requesting access to only one domain the `webext-perms-host-description-one-domain` string is
 # used instead).
@@ -79,9 +79,9 @@ webext-perms-host-description-one-domain = Piekļūstiet saviem datiem vietnēm 
 #     (the list of domains will follow this string).
 webext-perms-host-description-multiple-domains =
     { $domainCount ->
-        [zero] Piekļūstiet saviem datiem vietnēs { $domainCount } domēnos
-        [one] Piekļūstiet saviem datiem vietnēs { $domainCount } domēnā
-       *[other] Piekļūstiet saviem datiem vietnēs { $domainCount } domēnos
+        [zero] Piekļūt Taviem datiem vietnēs { $domainCount } domēnos
+        [one] Piekļūt Taviem datiem vietnēs { $domainCount } domēnā
+       *[other] Piekļūt Taviem datiem vietnēs { $domainCount } domēnos
     }
 # Title of the file picker opened when an extension saves a page as PDF.
 webext-save-as-pdf-dialog-title = Saglabāt kā

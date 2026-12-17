@@ -695,3 +695,9 @@ smartwindow-tasks-history-error-rate-limit = Az { -smart-window-brand-name(case:
 smartwindow-tasks-history-error-capacity = Az { -smart-window-brand-name(case: "lower") } elérte a keretet. A feladat újrapróbálkozik a következő ütemezett alkalommal.
 smartwindow-tasks-history-error-upstream-rate-limit = Az { -smart-window-brand-name(case: "lower") } ideiglenesen túl sok kérést kezel. A feladat újrapróbálkozik a következő ütemezett alkalommal.
 smartwindow-tasks-history-error-connection-blocked = Az { -smart-window-brand-name(case: "lower") } ideiglenesen blokkolta a kapcsolatából származó kéréseket. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Feladatok
