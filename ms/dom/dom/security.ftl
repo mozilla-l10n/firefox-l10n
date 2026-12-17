@@ -17,3 +17,5 @@ security-check-same-origin-error = Ralat Selamat: kandungan pada { $source } tid
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Keizinan ditolak untuk mencipta pembalut objek kelas { $className }
+security-create-wrapper-denied-for-origin = Keizinan ditolak bagi <{ $origin }> untuk mencipta pembalut objek kelas { $className }
