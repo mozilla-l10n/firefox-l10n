@@ -8,9 +8,29 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Лого підтримки доступності
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Служба підтримки доступності не може бути увімкнена. Вона вимкнена через налаштування приватності служб підтримки доступності.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Обрати об'єкт підтримки доступності на сторінці
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Перевірка проблем:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Налаштувати параметри
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Прокрутити до елемента
+    .title = Автоматично прокручувати до обраного елемента
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Симулювати:
 # Checkbox used to display focusable elements of the page with their tabbing order.
 accessibility-display-tabbing-order = Показати порядок табулювання
     .title = Показати порядок табулювання елементів та їх табульований індекс.
@@ -23,22 +43,40 @@ accessibility-display-tabbing-order = Показати порядок табул
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = Протанопія (без червоного)
+accessibility-simulation-deuteranopia = Дейтеранопія (без зеленого)
+accessibility-simulation-tritanopia = Тританопія (без синього)
+accessibility-simulation-contrast-loss = Контрастні втрати
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Документація…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Дерево підтримки доступності
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Роль
+accessibility-tree-header-name = Назва
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-text-label = текстова мітка
+    .title = Не відповідає стандартам WCAG для альтернативного тексту.
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-properties-header = Властивості
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Інформація про підтримку доступності відсутня
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Натисніть, щоб вибрати вузол в інспекторі
 
 ## Color and contrast check
 
