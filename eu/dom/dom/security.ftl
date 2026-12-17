@@ -17,3 +17,4 @@ security-check-same-origin-error = Segurtasun Errorea: Agian { $source }-ko eduk
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied-for-origin = <{ $origin }>-ri { $className } klaseko objektuari bildukia sortzeko baimenik ez.
