@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Ta’ãnga’i jeikerãva
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Pe jeike mbohekoha omoneĩ ñema’ẽag̃ui kuatiarogue ag̃agua jeikeha reheguáre, oiporúva mba’erechaha moñe’ẽha ha ambue tembiporupyahu pytyvõrãva. <a>Kuaave</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Kuatiaita…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Yvyra jeikerãva
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Emonguatia JSON-pe
@@ -75,6 +79,8 @@ accessibility-badges-label = Ñembojuruja jehechajey
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Apoha
+accessibility-tree-header-name = Téra
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = moñe’ẽrã reramoĩ
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Jehechajey
+accessibility-sidebar-properties-header = Mba’etee
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Ndaipóri jehechajey ko mohendahápe g̃uarã.
