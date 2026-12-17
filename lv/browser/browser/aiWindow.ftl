@@ -558,9 +558,9 @@ smartwindow-tasks-notification-created-single-body = Tagad vēro { $site }. Tu s
 #   $extraCount (Number) - How many more pages the monitor watches besides $site
 smartwindow-tasks-notification-created-body =
     { $extraCount ->
-        [one] Tagad skatos { $site } un vēl { $extraCount } lapu. Jūs saņemsiet šādu paziņojumu, kad būs atbilstība.
-        [zero] Tagad skatos { $site } un { $extraCount } citas lapas. Jūs saņemsiet šādu paziņojumu, kad būs atbilstība.
-       *[other] Tagad skatos { $site } un { $extraCount } citas lapas. Jūs saņemsiet šādu paziņojumu, kad būs atbilstība.
+        [one] Tagad vēro { $site } un vēl { $extraCount } lapu. Tu saņemsi šādu paziņojumu, kad būs atbilstība.
+        [zero] Tagad vēro { $site } un vēl { $extraCount } lapas. Tu saņemsi šādu paziņojumu, kad būs atbilstība.
+       *[other] Tagad vēro { $site } un { $extraCount } citas lapas. Tu saņemsi šādu paziņojumu, kad būs atbilstība.
     }
 # Desktop notification shown when a monitor pauses itself, either because it
 # went a long time without its condition being met or because it reached its
@@ -569,23 +569,23 @@ smartwindow-tasks-notification-created-body =
 #   $days (Number) - Number of days the monitor ran without a match
 smartwindow-tasks-notification-expired-no-match-body =
     { $days ->
-        [one] Šis uzdevums tika automātiski apturēts pēc { $days } dienas bez atbilstības. To var atsākt jebkurā laikā.
-        [zero] Šis uzdevums tika automātiski apturēts pēc { $days } dienām bez atbilstības. To var atsākt jebkurā laikā.
-       *[other] Šis uzdevums tika automātiski apturēts pēc { $days } dienām bez atbilstības. To var atsākt jebkurā laikā.
+        [one] Šis uzdevums tika automātiski apstādināts pēc { $days } dienas bez atbilstības. To var atsākt jebkurā laikā.
+        [zero] Šis uzdevums tika automātiski apstādināts pēc { $days } dienām bez atbilstības. To var atsākt jebkurā laikā.
+       *[other] Šis uzdevums tika automātiski apstādināts pēc { $days } dienām bez atbilstības. To var atsākt jebkurā laikā.
     }
 # Variables:
 #   $days (Number) - Number of days the monitor has been running
 smartwindow-tasks-notification-expired-max-age-body =
     { $days ->
-        [one] Šis uzdevums tika automātiski apturēts pēc { $days } dienas. To var atsākt jebkurā laikā.
-        [zero] Šis uzdevums tika automātiski apturēts pēc { $days } dienām. To var atsākt jebkurā laikā.
-       *[other] Šis uzdevums tika automātiski apturēts pēc { $days } dienām. To var atsākt jebkurā laikā.
+        [one] Šis uzdevums tika automātiski apstādināts pēc { $days } dienas. To var atsākt jebkurā laikā.
+        [zero] Šis uzdevums tika automātiski apstādināts pēc { $days } dienām. To var atsākt jebkurā laikā.
+       *[other] Šis uzdevums tika automātiski apstādināts pēc { $days } dienām. To var atsākt jebkurā laikā.
     }
-smartwindow-tasks-notification-resume = Turpināt
+smartwindow-tasks-notification-resume = Atsākt
 # Desktop notification shown when a task's check could not run at all, for
 # example because the page could not be loaded. The task's name is the
 # notification title, so the body does not repeat it.
-smartwindow-tasks-notification-error-body = Šo uzdevumu nevarēja izpildīt. Lūdzu, pārbaudiet.
+smartwindow-tasks-notification-error-body = Šo uzdevumu nevarēja izpildīt. Lūgums pārbaudīt.
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
@@ -597,47 +597,49 @@ smartwindow-tasks-form-name =
 # local currency and price, and products or dishes that are familiar to users
 # in your locale.
 smartwindow-tasks-form-condition =
-    .description = Detalizēti aprakstiet izmaiņas, kuras vēlaties novērot.
+    .description = Izvērsti apraksti izmaiņas, kuras vēlies vērot!
     .label = Paziņot man, kad
-    .placeholder = Piemēri: Jaunas JBL Tune 670NC austiņas par mazāk nekā 50 USD (nav atjaunotas). Lazanjas recepte ir atrodama emuāra sākumlapā.
+    .placeholder =
+        Piemēri:
+        Jaunas JBL Tune 670NC austiņas par mazāk nekā €50 (neatjaunotas). Emuāra sākumlapā parādās lazanjas recepte.
 # Variables:
 #   $maxPages (number) - The maximum number of webpages that can be monitored
 smartwindow-tasks-form-pages =
     .description =
         { $maxPages ->
-            [one] Pievienojiet līdz { $maxPages } lapai.
-            [zero] Pievienojiet līdz { $maxPages } lapām.
-           *[other] Pievienojiet līdz { $maxPages } lapām.
+            [one] Pievieno līdz { $maxPages } lapai.
+            [zero] Pievieno līdz { $maxPages } lapām.
+           *[other] Pievieno līdz { $maxPages } lapām.
         }
-    .label = Lapas, kuras vērts vērot
+    .label = Vērojamās lapas
     .placeholder = https://www.example.com
 smartwindow-tasks-form-frequency-label = Cik bieži pārbaudīt
-smartwindow-tasks-form-time-label = Laiks pārbaudīt
+smartwindow-tasks-form-time-label = Pārbaudes laiks
 smartwindow-tasks-form-day-label = Diena
 
 ## Schedule Options - Strings for scheduling task alert frequency
 
 smartwindow-tasks-form-schedule-daily =
-    .label = Ik dienas
+    .label = Ik dienu
 smartwindow-tasks-form-schedule-weekly =
     .label = Reizi nedēļā
 
 ## Day labels for dropdown list for weekly scheduling
 
 smartwindow-tasks-form-weekday-sunday =
-    .label = Svētdiena
+    .label = Svētdienā
 smartwindow-tasks-form-weekday-monday =
-    .label = Pirmdiena
+    .label = Pirmdienā
 smartwindow-tasks-form-weekday-tuesday =
-    .label = Otrdiena
+    .label = Otrdienā
 smartwindow-tasks-form-weekday-wednesday =
-    .label = Trešdiena
+    .label = Trešdienā
 smartwindow-tasks-form-weekday-thursday =
-    .label = Ceturtdiena
+    .label = Ceturtdienā
 smartwindow-tasks-form-weekday-friday =
-    .label = Piektdiena
+    .label = Piektdienā
 smartwindow-tasks-form-weekday-saturday =
-    .label = Sestdiena
+    .label = Sestdienā
 
 ## Task Alert Actions - Button labels for task alert management
 
@@ -645,10 +647,10 @@ smartwindow-tasks-form-create-button = Izveidot
 smartwindow-tasks-form-cancel-button = Atcelt
 smartwindow-tasks-form-save-button = Saglabāt izmaiņas
 smartwindow-tasks-delete-button =
-    .aria-label = Dzēst uzdevumu
+    .aria-label = Izdzēst uzdevumu
 smartwindow-tasks-edit-button = Labot
-smartwindow-tasks-pause-button = Apturēt
-smartwindow-tasks-resume-button = Turpināt
+smartwindow-tasks-pause-button = Apstādināt
+smartwindow-tasks-resume-button = Atsākt
 smartwindow-tasks-check-now-button =
     .label = Pārbaudīt tagad
 
