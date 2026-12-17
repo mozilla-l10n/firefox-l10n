@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Помилка системи безпеки: зміст { $source } не має права завантажувати { $target } або посилатися на нього.
 security-check-same-origin-error = Помилка системи безпеки: зміст { $source } не має права завантажувати дані { $target }.
+security-external-data-error = Помилка безпеки: Вміст на { $source } спробував завантажити { $target }, але не має прав завантажувати зовнішні дані при використанні в якості зображення.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.

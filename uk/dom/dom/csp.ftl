@@ -93,6 +93,8 @@ csp-ignoring-directive-without-values = Content-Security-Policy: Ігнорув�
 csp-ignoring-sources-for-directive = Content-Security-Policy: Ігнорування srcs для директиви '{ $directive }'
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Ігнорування джерела '{ $directive }' (Не підтримується, коли доставлено через мета-елемент).
+csp-ignoring-unsafe-eval = Content-Security-Policy: Ігнорування ‘unsafe-eval’ або ‘wasm-unsafe-eval’ всередині “{ $directive }”.
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Ключове слово ‘strict-dynamic’ в межах “{ $directive }” з недійсним поточним часом або хешем могли заблокувати завантаження всіх скриптів
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ігнорування ‘{ $directive }’, оскільки оновлення показу змішаного вмісту робить block-all-mixed-content застарілим.
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
@@ -107,6 +109,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: Ігноруванн
 csp-ignoring-duplicate-source = Content-Security-Policy: Ігнорування дублікату джерела { $source }
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ігнорування “{ $source }” в межах { $directive }: вказано nonce-source або hash-source
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ігнорування “{ $source }” в межах { $directive }: вказано ‘strict-dynamic’
+csp-ignoring-strict-dynamic = Content-Security-Policy: Ігнорування джерела “{ $source }” (Підтримується лише в межах script-src).
 csp-unrecognized-source = Content-Security-Policy: Невдалий аналіз незнайомого ресурсу { $source }
 csp-invalid-source = Content-Security-Policy: Не вдається проаналізувати некоректне джерело { $source }
 csp-invalid-port = Content-Security-Policy: Не вдається проаналізувати порт у { $source }
