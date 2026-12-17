@@ -32,6 +32,9 @@ accessibility-simulation-achromatopsia = Acromatopsia (sin color)
 
 ## Accessibility tree
 
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Imprimir en JSON
 # Accessible name of the group of badges displayed in a row of the
 # accessibility tree when one or more accessibility checks fail.
 accessibility-badges-label = Comprobaciones de accesibilidad
@@ -48,6 +51,7 @@ accessibility-badges-label = Comprobaciones de accesibilidad
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Verificaciones
 # Displayed when there is no accessible object to show.
 accessibility-accessible-not-available = Información de accesibilidad no disponible
 # Tooltip of the button displayed next to accessible objects in the relations
