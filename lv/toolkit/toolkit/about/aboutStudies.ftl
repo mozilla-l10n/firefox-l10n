@@ -6,6 +6,11 @@ about-studies-page-title = Studijas
 about-studies-status-enabled = Kas ir šis? { -brand-short-name } laiku pa laikam var uzstādīt un palaist pētījumus.
 about-studies-status-disabled = Šis ir visu jūsu pētījumu saraksts. Jauni pētījumi netiks veikti.
 about-studies-learn-more = Uzzināt vairāk
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Atjaunināšanas iestatījumi
+       *[other] Atjaunināt izvēles
+    }
 about-studies-list-no-studies = Jūs vēl neesat piedalījušies nevienā pētījumā.
 # Title above a list of active studies
 about-studies-list-active-title = Aktīvi pētījumi

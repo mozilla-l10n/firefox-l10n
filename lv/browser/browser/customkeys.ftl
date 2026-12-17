@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Šī atslēga jau ir piešķirta { $conflict }. Va
 customkeys-reset-all-confirm = Vai tiešām atiestatīt visus īsinājumtaustiņus uz noklusējumu?
 customkeys-file-duplicate-tab = Pavairot cilni
 customkeys-file-copy-tab-url = Ievietot starpliktuvē cilnes URL
+customkeys-file-unload-tab = Izlādēt cilni
 customkeys-file-focus-search = Uzmanību meklēšanas joslai
 customkeys-history-reopen-tab = Atkārtoti atvērt pēdējo aizvērto cilni
 customkeys-history-reopen-window = Atkārtoti atvērt pēdējo aizvērto logu

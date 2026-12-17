@@ -58,6 +58,15 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = Ievietot { $method } datus starpliktuvē
     .accesskey = d
+network-request-list-copy-data-as-text =
+    .label = Kopēt kā tekstu
+    .accesskey = t
+network-request-list-copy-data-as-b64 =
+    .label = Kopēt kā Base64
+    .accesskey = B
+network-request-list-copy-data-as-hex =
+    .label = Kopēt kā HEX
+    .accesskey = H
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =

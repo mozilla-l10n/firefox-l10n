@@ -19,6 +19,7 @@ about-logging-copy-as-url = Kopēt pašreizējos iestatījumus kā URL
 about-logging-url-copied = Žurnalēšanas iestatījumi tiek kopēti starpliktuvē kā iepriekš iestatīts URL.
 about-logging-buttons-disabled = Žurnalšana tiek konfigurēta, izmantojot vides mainīgos, dinamiskā konfigurācija nav pieejama.
 about-logging-some-elements-disabled = Žunalēšana konfigurēta, izmantojot URL, dažas konfigurācijas opcijas nav pieejamas
+about-logging-log-modules-required = Lai sāktu reģistrēšanu, atlasiet reģistrēšanas iestatījumu vai ievadiet žurnāla moduļus.
 about-logging-info = Informācija:
 about-logging-log-modules-selection = Žurnāla moduļa izvēle
 about-logging-new-log-modules = Jauni žurnāla moduļi:

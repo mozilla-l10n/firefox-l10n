@@ -640,8 +640,8 @@ update-application-auto-2 =
     .label = Automatski instaliraj nove verzije (preporučeno)
     .accesskey = A
 update-application-check-choose-2 =
-    .label = Provjeri ažuriranja, ali odaberi kada ih instalirati
-    .accesskey = P
+    .label = Traži nove verzije, ali odaberi kada ih želiš instalirati
+    .accesskey = T
 update-application-background-enabled =
     .label = Kada { -brand-short-name } nije pokrenut
     .accesskey = K
@@ -674,8 +674,8 @@ about-firefox-header =
 ## Firefox updates
 
 update-application-heading =
-    .description = Ažuriranja poboljšavaju { -brand-short-name } brzinu, stabilnost i sigurnost.
-    .label = { -brand-short-name } ažuriranja
+    .description = Aktualiziranja poboljšavaju { -brand-short-name } brzinu, stabilnost i sigurnost.
+    .label = Aktualiziranja { -brand-short-name } verzija
 update-application-suppress-prompts-heading =
     .label = Obavijesti
 update-application-updates-managed-by-os =
@@ -985,7 +985,7 @@ addressbar-navigation-group =
 # "Results menu" refers to the menu available on each row of the address bar
 # results list, which offers actions such as dismissing the result.
 addressbar-skip-result-menu-on-tab =
-    .label = Preskoči izbornik rezultata kada se koristi gumb „Tab” za pomicanje fokusa
+    .label = Preskoči izbornik rezultata kada se koristi tipka tabulatora za pomicanje fokusa
 search-suggestions-header-2 =
     .label = Prijedlozi tražilice
 search-one-click-header2 = Prečaci za pretraživanje
@@ -2363,8 +2363,8 @@ security-privacy-status-custom-enabled-label = Imaš <a data-l10n-name="custom-t
 security-privacy-status-up-to-date-label = Imaš najnoviju i najsigurniju verziju { -brand-short-name(case: "gen") }
 security-privacy-status-update-needed-label = Dostupna je nova { -brand-short-name } inačica.
 security-privacy-status-update-error-label = { -brand-short-name } ima problema s ažuriranjem
-security-privacy-status-update-checking-label = { -brand-short-name } provjerava ažuriranja
-security-privacy-status-update-needed-description = Ažurirajte za najnovija ažuriranja brzine, stabilnosti i sigurnosti.
+security-privacy-status-update-checking-label = { -brand-short-name } traži nove verzije
+security-privacy-status-update-needed-description = Aktualiziraj za korištenje najnovije brzine, stabilnosti i sigurnosti.
 security-privacy-status-update-button-label =
     .label = Ažuriraj { -brand-short-name }
 security-privacy-image-warning =

@@ -843,3 +843,38 @@ smartwindow-tasks-history-could-not-check = Nevarēja pārbaudīt
 
 smartwindow-tasks-history-error-network = { -smart-window-brand-name } neizdevās izveidot savienojumu ar šo lapu, tāpēc salīdzināšana nenotika. Nākamais mēģinājums tiks veikts šī uzdevuma nākamajā ieplānotajā izpildes reizē.
 smartwindow-tasks-history-error-timeout = Lapa neatbildēja laikus. Nākamais šī uzdevuma mēģinājums notiks ieplānotajā laikā.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } ir sasniedzis nedēļas pārbaužu limitu. Šo uzdevumu mēģinās izpildīt vēlreiz nākamajā ieplānotajā laikā.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } pašlaik ir sasniedzis pieprasījumu limitu. Šo uzdevumu mēģinās izpildīt vēlreiz nākamajā ieplānotajā laikā.
+smartwindow-tasks-history-error-too-large = Lapas saturs bija pārāk apjomīgs, lai to salīdzinātu vienā pārbaudē. Nākamajā ieplānotajā laikā šis uzdevums mēģinās vēlreiz.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } pašlaik ir pilnībā noslogots. Šo uzdevumu mēģinās izpildīt vēlreiz nākamajā ieplānotajā laikā.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } īslaicīgi apstrādā pārāk daudz pieprasījumu. Šis uzdevums tiks mēģināts vēlreiz nākamajā plānotajā laikā.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } īslaicīgi bloķēja pieprasījumus no jūsu savienojuma. Šis uzdevums tiks mēģināts vēlreiz nākamajā plānotajā laikā.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } bloķēja šo pieprasījumu drošības apsvērumu dēļ. Šis uzdevums tiks mēģināts vēlreiz nākamajā plānotajā laikā.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } nevarēja apstrādāt šo pieprasījumu. Šis uzdevums tiks mēģināts vēlreiz nākamajā plānotajā laikā.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } ir sasniedzis lietošanas ierobežojumu. Šis uzdevums tiks mēģināts vēlreiz nākamajā plānotajā laikā.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } pieprasa, lai jūs pieteiktos savā { -mozilla-account-brand-name(capitalization: "sentence") } kontā, tāpēc nekas netika salīdzināts. Kad būsiet pieteicies, nākamajai pārbaudei vajadzētu darboties.
+smartwindow-tasks-history-error-content-extraction = Šo lapu nevarēja nolasīt — iespējams, tā ir pārvietota vai izdzēsta. Pārbaudiet šajā uzdevumā saglabāto adresi.
+smartwindow-tasks-history-error-canceled = Jūs apturējāt šo pārbaudi pirms tās pabeigšanas, tāpēc nekas netika salīdzināts.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } tika slēgts šīs pārbaudes laikā, tāpēc nekas netika salīdzināts. Šis uzdevums tiks mēģināts vēlreiz nākamajā plānotajā laikā.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } nevarēja izveidot savienojumu ar pakalpojumu, kas nolasa lapas. Nekas netika salīdzināts. Šis uzdevums tiks mēģināts vēlreiz nākamajā plānotajā laikā.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } neizdevās ielādēt šīs pārbaudes norādījumus, tāpēc salīdzināšana nenotika. Nākamajā ieplānotajā laikā šis uzdevums tiks mēģināts vēlreiz.
+smartwindow-tasks-history-error-unknown = Mūsu pusē kaut kas nogāja greizi, un šī pārbaude netika veikta. Nekas netika salīdzināts.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Uzdevumi
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = uzraudzīt
+smartbar-command-watch-description = Saņemt paziņojumu, kad lapas mainās
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Drīzumā būs pieejami vēl citi uzdevumu veidi

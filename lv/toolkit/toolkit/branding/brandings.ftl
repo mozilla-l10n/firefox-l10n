@@ -61,3 +61,10 @@
         [true] Viedie logi
        *[false] Viedais logs
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Mozilla konts
+       *[title] Mozilla konts
+    }
