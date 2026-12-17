@@ -431,6 +431,15 @@ ai-smart-form-fill-autocomplete-open-tabs = Wócyńśo boki, kótarež se na to�
 ai-smart-form-fill-close-review-button =
     .label = Zacyniś
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } žrědło
+        [two] { $count } žrědle
+        [few] { $count } žrědła
+       *[other] { $count } žrědłow
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -443,12 +452,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Žrědła wobźěłaś
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Žrědła wobźěłaś
+ai-smart-form-fill-saved-addresses-heading = Skłaźone adrese
 ai-smart-form-fill-suggested-tabs-heading = Naraźone rejtariki
 ai-smart-form-fill-other-tabs-heading = Druge rejtariki
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Wuběrk rejtarikow za „{ $tabTitle }“ pśešaltowaś
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Wuběranje skłaźoneje adrese za “{ $address }” pśešaltowaś
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Pśetergnuś
 ai-smart-form-fill-accept-tab-select-button =
@@ -491,3 +505,59 @@ ai-smart-form-fill-error-heading = Naraźenja njejsu se pśidali
 ai-smart-form-fill-error-description = Něco njejo se raźiło. Wopytajśo hyšći raz, wubjeŕśo formularowe pólo a pón Ze žrědłow zapisaś.
 ai-smart-form-fill-try-again-button =
     .label = Hyšći raz wopytaś
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Nadawki
+    .tooltiptext = Nadawki
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Nadawki
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nowe wótpowědniki
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Nejnowšy
+smartwindow-tasks-panel-empty-title = Mjenjej casa za kontrolěrowanje
+smartwindow-tasks-panel-empty-description = Wopišćo změnu, kótaruž cośo wobglědowaś, na bokach, kótarež wuběraśo. { -smart-window-brand-name } buźo was informěrowaś, gaž ju namakajo.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Toś ten bok wobglědowaś
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Wótpowědnik
+smartwindow-tasks-panel-result-no-match = Žeden wótpowědnik
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Njedajo se kontrolěrowaś
+smartwindow-tasks-panel-create = Nadawk napóraś
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Nadawk napóraś
+    .title = Sćo dojśpił limit aktiwnych nadawkow. Zastajśo abo wulašujśo jaden, aby drugi pśidał.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Nadawk napóraś
+smartwindow-tasks-panel-manage = Nadawki zastojaś
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Wótpowědnik namakany
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } jo namakało wótpowědnik na boku, kótaryž wobglědujośo.
+        [one] { -smart-window-brand-name } jo namakało wótpowědnik na boku, kótaryž wobglědujośo.
+        [two] { -smart-window-brand-name } jo namakało wótpowědnik na bokoma, kótarejž wobglědujośo.
+        [few] { -smart-window-brand-name } jo namakało wótpowědnik na bokach, kótarež wobglědujośo.
+       *[other] { -smart-window-brand-name } jo namakało wótpowědnik na bokach, kótarež wobglědujośo.
+    }
+smartwindow-tasks-notification-snooze = Drěmaś
+smartwindow-tasks-notification-dismiss = Zachyśiś
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Něnto se { $site } wobglědujo. Dostanjośo powěźeńku kaž toś tu, gaž dajo wótpowědnik.
+smartwindow-tasks-notification-resume = Pókšacowaś
