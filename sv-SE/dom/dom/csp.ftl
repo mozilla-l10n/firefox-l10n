@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Sidans inställningar blockerade en inline-stil ({ $effectiveDirective }) från att tillämpas eftersom den bryter mot följande direktiv: "{ $directive }". Överväg att använda en hash ('sha256-{ $hash }', kräver 'unsafe-hashes' för stilattribut) eller en nonce.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Report-Only-policy) Sidans inställningar skulle blockera en inline-stil ({ $effectiveDirective }) från att tillämpas eftersom den bryter mot följande direktiv: "{ $directive }". Överväg att använda en hash ('sha256-{ $hash }', kräver 'unsafe-hashes' för stilattribut) eller en nonce.
+csp-inline-script-violation = Content-Security-Policy: Sidans inställningar blockerade ett inline-skript ({ $effectiveDirective }) från att exekveras eftersom det bryter mot följande direktiv: “{ $directive }”. Överväg att använda en hash ('sha256-{ $hash }') eller en nonce.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Report-Only-policy) Sidans inställningar skulle blockera ett inline-skript ({ $effectiveDirective }) från att exekveras eftersom det bryter mot följande direktiv: “{ $directive }”. Överväg att använda en hash ('sha256-{ $hash }') eller en nonce.
+csp-event-handler-violation = Content-Security-Policy: Sidans inställningar blockerade en händelsehanterare ({ $effectiveDirective }) från att exekveras eftersom den bryter mot följande direktiv: "{ $directive }". Överväg att använda en hash ('sha256-{ $hash }') tillsammans med 'unsafe-hashes'.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera en händelsehanterare ({ $effectiveDirective }) från att exekveras eftersom den bryter mot följande direktiv: "{ $directive }". Överväg att använda en hash ('sha256-{ $hash }') tillsammans med 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: Rapport-URI:n ({ $uri }) ska 
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Den här webbplatsen ({ $origin }) har en Report-Only-policy utan ett report-uri-direktiv eller ett report-to-direktiv. CSP kommer inte att blockera och kan inte rapportera överträdelser av denna policy.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Ignorerar report-to-direktivgrupp ‘{ $group }’ med ogiltig token ‘{ $character }’.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -97,6 +107,9 @@ csp-ignoring-unsafe-eval = Content-Security-Policy: Ignorerar 'unsafe-eval' elle
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Sökordet ‘strict-dynamic’ inom “{ $directive }” med någon giltig nonce eller hash kan blockera alla skript från laddning
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Om du ignorerar "{ $directive }" eftersom visningsuppgradering av blandat innehåll gör blockera-allt-blandat-innehåll föråldrat.
 # Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Ignorerar direktivet ‘{ $directive }’ eftersom token innehåller ogiltiga tecken ‘{ $token }’
+# Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: Ignorerar ‘{ $ignored }’ på grund av ‘{ $directive }’ direktiv.
 
@@ -107,6 +120,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: Ignorerar ‘{ $igno
 ##   $directive (String) - Name of the directive containing the source (e.g. “script-src-elem”).
 
 csp-ignoring-duplicate-source = Content-Security-Policy: Ignorerar duplikat källa { $source }
+csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignorerar "{ $source }" inom { $directive }: nonce-source eller hash-source specificerade
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorerar "{ $source }" inom { $directive }: 'strict-dynamic' specificerad
 csp-ignoring-strict-dynamic = Content-Security-Policy: Ignorerar källa “{ $source }” (Stöds endast inom script-src).
 csp-unrecognized-source = Content-Security-Policy: Kunde inte tolka okänd källa { $source }
@@ -140,3 +154,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: Mottog en ogilti
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Ignorerar sandbox direktiv när de levereras i en report-only policy ‘{ $policy }’
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: Content-Security-Policy-Report-Only-policyn ”{ $policy }” levererades via ett <meta>-element, vilket inte är tillåtet. Policyn har ignorerats.
