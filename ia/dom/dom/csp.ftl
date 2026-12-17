@@ -61,6 +61,9 @@ csp-report-only-generic-violation = Content-Security-Policy: (Politica Report-On
 #   $uri (String) - URI the report was sent to.
 csp-report-invalid-uri = Content-Security-Policy: Tentativa de inviar un reporto al URI non valide: “{ $uri }”
 # Variables:
+#   $uri (String) - The report URI that couldn’t be parsed.
+csp-report-uri-parse-error = Content-Security-Policy: impossibile interpretar le URI del reporto: { $uri }
+# Variables:
 #   $uri (String) - The report URI that isn’t HTTP or HTTPS.
 csp-report-uri-not-http = Content-Security-Policy: Le reporto URI ({ $uri }) debe ser un URI HTTP o HTTPS.
 # Variables:
@@ -79,12 +82,17 @@ csp-upgrade-insecure-request = Content-Security-Policy: Actualisation del reques
 ## Variables:
 ##   $directive (String) - Name of the directive (e.g. “script-src”).
 
+csp-unknown-directive = Content-Security-Policy: Impossibile processar le directiva incognite ‘{ $directive }’
 csp-unsupported-directive = Content-Security-Policy: Directiva ‘{ $directive }’ non supportate. Le directiva e le valores essera ignorate.
 csp-duplicate-directive = Content-Security-Policy: Directivas duplicate { $directive } revelate.  Tote le instantias, salvo le prime, sera ignorate.
 csp-ignoring-sources-for-directive = Content-Security-Policy: srcs ignorate per le directiva ‘{ $directive }’
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: On ignora ‘{ $directive }’ (Non supportate quando transmittite per un meta-elemento).
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Le parola clave ‘strict-dynamic’ intra “{ $directive }” sin nonce o hash valide pote blocar le carga de tote le scripts
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignorante ‘{ $directive }’ perque le promotion del presentation de contentos miscite rende obsolete block-all-mixed-content.
+# Variables:
+#   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
+csp-ignored-because-of-directive = Content-Security-Policy: On ignora ‘{ $ignored }’ a causa del directiva ‘{ $directive }’.
 
 ## Sources ignored or invalid in a policy.
 ##
@@ -92,6 +100,7 @@ csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignorante ‘{ $
 ##   $source (String) - The source as written in the policy (e.g. “'unsafe-inline'” or “https://example.com:80”).
 ##   $directive (String) - Name of the directive containing the source (e.g. “script-src-elem”).
 
+csp-ignoring-duplicate-source = Content-Security-Policy: Le fonte duplicate { $source } es ignorate
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignorante “{ $source }” in { $directive }: era specificate nonce-source o hash-source
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorante “{ $source }” intra { $directive }: era specificate ‘strict-dynamic’
 csp-unrecognized-source = Content-Security-Policy: Falta a interpretar le fonte incognite { $source }
@@ -108,6 +117,9 @@ csp-invalid-host = Content-Security-Policy: Impossibile de interpretar le hoste 
 #   $keyword (String) - The keyword it resembles (e.g. “self”).
 csp-hostname-might-be-keyword = Content-Security-Policy: { $hostname } interpretate como nomine de hoste, non parola clave. Si tu intende isto sia un parola clave usa ‘{ $keyword }’ (in singule virgulettas).
 # Variables:
+#   $option (String) - The option that couldn’t be understood.
+csp-ignoring-unknown-option = Content-Security-Policy: Le option incognite { $option } es ignorate
+# Variables:
 #   $flag (String) - The sandbox flag that couldn’t be understood.
 csp-invalid-sandbox-flag = Content-Security-Policy: Impossibile de interpretar le indicator invalide del cassa de arena ‘{ $flag }’
 # Variables:
@@ -119,3 +131,6 @@ csp-invalid-require-trusted-types-for-value = Content-Security-Policy: Recipite 
 # Variables:
 #   $token (String) - The value received.
 csp-invalid-trusted-types-expression = Content-Security-Policy: Testimonio non valide recipite pro le directiva ‘trusted-types‘: { $token }
+# Variables:
+#   $policy (String) - The full policy.
+csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Ignorante le directiva in le cassa de arena quando disponibile in un politica report-only ‘{ $policy }’
