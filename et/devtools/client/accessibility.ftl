@@ -8,12 +8,19 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Accessibility Logo
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Accessibility Inspector lets you examine the current page’s accessibility tree, which is used by screen readers and other assistive technologies. <a>Learn more</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Pick accessible object from the page
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Check for issues:
@@ -60,6 +67,8 @@ accessibility-simulation-documentation = Documentation…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Accessibility Tree
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Print to JSON
@@ -70,6 +79,8 @@ accessibility-badges-label = Accessibility checks
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Role
+accessibility-tree-header-name = Name
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -87,9 +98,12 @@ accessibility-badge-text-label = text label
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Checks
+accessibility-sidebar-properties-header = Properties
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = No checks for this node.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Accessible Information Unavailable
 
 ## Color and contrast check
 
