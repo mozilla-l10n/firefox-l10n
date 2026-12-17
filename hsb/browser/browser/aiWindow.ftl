@@ -549,6 +549,22 @@ smartwindow-tasks-notification-match-body =
     }
 smartwindow-tasks-notification-snooze = Drěmać
 smartwindow-tasks-notification-dismiss = Zaćisnyć
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Nětko so { $site } wobkedźbuje. Dóstanjeće zdźělenku kaž tutu, hdyž je wotpowědnik.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Nětko so { $site } a { $extraCount } dalša strona wobkedźbuje. Dóstanjeće zdźělenku kaž tutu, hdyž je wotpowědnik.
+        [two] Nětko so { $site } a { $extraCount } dalšej stronje wobkedźbuja. Dóstanjeće zdźělenku kaž tutu, hdyž je wotpowědnik.
+        [few] Nětko so { $site } a { $extraCount } dalše strony wobkedźbuja. Dóstanjeće zdźělenku kaž tutu, hdyž je wotpowědnik.
+       *[other] Nětko so { $site } a { $extraCount } dalšich stronow wobkedźbuja. Dóstanjeće zdźělenku kaž tutu, hdyž je wotpowědnik.
+    }
 smartwindow-tasks-notification-resume = Pokročować
 # Desktop notification shown when a task's check could not run at all, for
 # example because the page could not be loaded. The task's name is the
