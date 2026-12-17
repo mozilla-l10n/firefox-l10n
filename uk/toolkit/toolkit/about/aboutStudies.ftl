@@ -2,7 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-status-enabled = Що це? { -brand-short-name } може час від часу встановлювати і виконувати дослідження.
+about-studies-status-disabled = Це перелік досліджень, в яких ви брали участь. Жодних нових досліджень проводитись не буде.
 about-studies-learn-more = Докладніше
+about-studies-list-no-studies = Ви не брали участь в жодних дослідженнях.
 # Title above a list of active studies
 about-studies-list-active-title = Активні дослідження
 # Title above a list of completed studies
