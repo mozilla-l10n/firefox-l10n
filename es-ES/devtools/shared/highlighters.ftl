@@ -77,6 +77,13 @@ accessibility-infobar-text-label-issue-fieldset-legend = Use un elemento “lege
 accessibility-infobar-text-label-issue-form = Los elementos del formulario deben etiquetarse.
 accessibility-infobar-text-label-issue-form-visible = Los elementos del formulario deben tener una etiqueta de texto visible.
 accessibility-infobar-text-label-issue-frame = Los elementos “frame” deben ser etiquetados.
+accessibility-infobar-text-label-issue-glyph = Usar el atributo “alt” para etiquetar elementos “mglyph”.
+accessibility-infobar-text-label-issue-heading = Los encabezados deben etiquetarse.
+accessibility-infobar-text-label-issue-heading-content = Los encabezados deben tener contenido de texto visible.
+accessibility-infobar-text-label-issue-iframe = Use el atributo “title” para describir contenido “iframe”.
+accessibility-infobar-text-label-issue-image = El contenido con imágenes debe etiquetarse.
+accessibility-infobar-text-label-issue-interactive = Los elementos interactivos deben etiquetarse.
+accessibility-infobar-text-label-issue-optgroup-label = Use el atributo “label” para etiquetar un “optgroup”.
 accessibility-infobar-text-label-issue-toolbar = Las barras de herramientas tienen que estar etiquetadas cuando hay más de una.
 
 ## Keyboard accessibility issues of the highlighted accessible object.

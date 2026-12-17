@@ -19,6 +19,24 @@ accessibility-enable-disabled-by-pref = No se puede activar el servicio de acces
 
 # Tooltip of the toolbox button used to pick accessible objects from the page.
 accessibility-pick-button-tooltip = Elegir un objeto accesible de la página
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Comprobar problemas:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Preferencias de configuración
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Desplazar a la vista
+    .title = Desplazar automáticamente el nodo seleccionado a la vista
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Documentación…
+    .title = Saber más
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simular:
 # Checkbox used to display focusable elements of the page with their tabbing order.
 accessibility-display-tabbing-order = Mostrar orden de tabulación
     .title = Mostrar el orden de tabulación de los elementos y su índice de tabulación.
@@ -37,7 +55,13 @@ accessibility-filter-text-label = Etiquetas de texto
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = Protanopia (sin rojo)
+accessibility-simulation-deuteranopia = Deuteranopia (sin verde)
+accessibility-simulation-tritanopia = Tritanopia (sin azul)
+accessibility-simulation-contrast-loss = Pérdida de contraste
 accessibility-simulation-achromatopsia = Acromatopsia (sin color)
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Documentación…
 
 ## Accessibility tree
 
@@ -57,9 +81,17 @@ accessibility-badges-label = Comprobación de accesibilidad
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = contraste
+    .aria-label = advertencia de contraste
+    .title = No cumple los estándares de WCAG para texto accesible.
+accessibility-badge-keyboard = teclado
+    .title = No cumple con los estándares de WCAG sobre accesibilidad del teclado.
+accessibility-badge-text-label = etiqueta de texto
+    .title = No cumple con los estándares WCAG para texto alternativo.
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Verificaciones
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = No hay verificaciones para este nodo.
