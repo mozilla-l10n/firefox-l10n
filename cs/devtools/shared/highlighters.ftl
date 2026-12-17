@@ -87,6 +87,13 @@ accessibility-infobar-text-label-issue-iframe = Na popis obsahu prvku “iframe�
 accessibility-infobar-text-label-issue-image = Obsah s obrázky musí být označený.
 accessibility-infobar-text-label-issue-interactive = Neaktivní prvky musí být označeny.
 accessibility-infobar-text-label-issue-optgroup-label = Prvek “optgroup” označte pomocí atributu “label”.
+accessibility-infobar-text-label-issue-toolbar = Nástrojové lišty musí být označeny, jestliže existuje více než jedna nástrojová lišta.
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
+accessibility-infobar-keyboard-issue-semantics = Prvky dosažitelné klávesnicí by měly mít interaktivní sémantiku.
+accessibility-infobar-keyboard-issue-tabindex = Nepoužívejte atribut “tabindex” s hodnotou větší než nula.
+accessibility-infobar-keyboard-issue-action = Interaktivní prvky musí být aktivovatelné pomocí klávesnice.
+accessibility-infobar-keyboard-issue-focusable = Interaktivní prvky musí být dosažitelné klávesnicí.
+accessibility-infobar-keyboard-issue-focus-visible = Pro prvek dosažitelný klávesnicí není zřejmě nastavený styl pro případ jeho aktivování.
+accessibility-infobar-keyboard-issue-mouse-only = Prvky, na které lze klepnout, musí být dosažitelné klávesnicí a měly by mít interaktivní sémantiku.

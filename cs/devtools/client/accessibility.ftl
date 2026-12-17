@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Logo pro přístupnost
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Průzkumník přístupnosti webových stránek vám umožní podívat se na strom, který používají čtečky obrazovky a další asistivní technologie. <a>Zjistit více</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Dokumentace…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Strom pro přístupnost
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Tisk do souboru JSON
@@ -75,6 +79,8 @@ accessibility-badges-label = Kontrola přístupnosti
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Role
+accessibility-tree-header-name = Název
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = textový popisek
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Kontroly
+accessibility-sidebar-properties-header = Vlastnosti
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Žádné kontroly tohoto uzlu.
