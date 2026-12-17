@@ -24,6 +24,9 @@ eyedropper-color-copied = afritað
 ## Infobar displayed by the accessibility highlighter, when hovering an
 ## accessible object in the Accessibility panel.
 
+accessibility-infobar-contrast-label = Birtuskil:
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Getur ekki reiknað
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.

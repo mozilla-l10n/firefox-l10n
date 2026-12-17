@@ -8,12 +8,24 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Accessibility Logo
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Pick accessible object from the page
 # Tooltip of the button used to open the menu with the preferences of the
 # Accessibility panel.
 accessibility-prefs-button-tooltip = Stilla kjörstillingar
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Hjálparskjöl…
+    .title = Kanna nánar
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Herma eftir:
 
@@ -41,6 +53,8 @@ accessibility-simulation-documentation = Hjálparskjöl…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Accessibility Tree
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Prenta í JSON
@@ -51,6 +65,8 @@ accessibility-badges-label = Prófanir á auknu aðgengi
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Hlutverk
+accessibility-tree-header-name = Name
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -61,6 +77,9 @@ accessibility-badges-label = Prófanir á auknu aðgengi
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Athuganir
+accessibility-sidebar-properties-header = Properties
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Accessible Information Unavailable
 
 ## Color and contrast check
 
