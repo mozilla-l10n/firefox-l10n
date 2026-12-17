@@ -17,3 +17,5 @@ security-check-same-origin-error = Drošības kļūda: Saturs no { $source } ned
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Nav tiesību, lai izveidotu objekta ar klasi { $className }
+security-create-wrapper-denied-for-origin = <{ $origin }> liegta pieeja veidot objekta klases { $className } apdari
