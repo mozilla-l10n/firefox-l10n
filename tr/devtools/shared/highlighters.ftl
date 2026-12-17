@@ -74,6 +74,20 @@ accessibility-infobar-text-label-issue-area = “href” özniteliğine sahip �
 accessibility-infobar-text-label-issue-dialog = İletişim kutuları etiketlenmelidir.
 accessibility-infobar-text-label-issue-document-title = Belgelerin başlığı olmalıdır.
 accessibility-infobar-text-label-issue-embed = Gömülü içerikler etiketlenmelidir.
+accessibility-infobar-text-label-issue-figure = İsteğe bağlı caption’ları olan figürler etiketlenmelidir.
+accessibility-infobar-text-label-issue-fieldset = “fieldset” elemanları etiketlenmelidir.
+accessibility-infobar-text-label-issue-fieldset-legend = Bir “fieldset”i etiketlemek için “legend” elemanını kullanın.
+accessibility-infobar-text-label-issue-form = Form elemanları etiketlenmelidir.
+accessibility-infobar-text-label-issue-form-visible = Form elemanlarının görünür metin etiketleri olmalıdır.
+accessibility-infobar-text-label-issue-frame = “frame” elemanları etiketlenmelidir.
+accessibility-infobar-text-label-issue-glyph = “mglyph” elemanlarını etiketlemek için “alt” özniteliğini kullanın.
+accessibility-infobar-text-label-issue-heading = Başlıklar etiketlenmelidir.
+accessibility-infobar-text-label-issue-heading-content = Başlıkların görünür metin içerikleri olmalıdır.
+accessibility-infobar-text-label-issue-iframe = “iframe” içeriğini tanımlamak için “title” özniteliğini kullanın.
+accessibility-infobar-text-label-issue-image = Resimli içerik etiketlenmelidir.
+accessibility-infobar-text-label-issue-interactive = İnteraktif elemanlar etiketlenmelidir.
+accessibility-infobar-text-label-issue-optgroup-label = Bir “optgroup”u etiketlemek için “label” özniteliğini kullanın.
+accessibility-infobar-text-label-issue-toolbar = Birden fazla araç çubuğu varsa araç çubukları etiketlenmelidir.
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
