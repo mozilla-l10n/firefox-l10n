@@ -91,6 +91,9 @@ accessibility-badge-text-label = nhãn văn bản
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Kiểm tra
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Không kiểm tra nút này.
 # Displayed when there is no accessible object to show.
 accessibility-accessible-not-available = Thông tin có thể truy cập hiện không có sẵn
 # Tooltip of the button displayed next to DOM nodes, used to select the node
@@ -99,11 +102,20 @@ accessibility-select-in-inspector-tooltip = Nhấn để chọn node trong trìn
 
 ## Color and contrast check
 
+accessibility-contrast-header = Màu sắc và độ tương phản
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Không thể tính toán
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = văn bản lớn
+    .title = Văn bản là 14 điểm và đậm hoặc lớn hơn, hoặc 18 điểm hoặc lớn hơn.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Đạt tiêu chuẩn WCAG AA cho văn bản có thể truy cập. <a>Tìm hiểu thêm</a>
+accessibility-contrast-annotation-aaa = Đạt tiêu chuẩn WCAG AAA cho văn bản có thể truy cập. <a>Tìm hiểu thêm</a>
 
 ## Text labels and keyboard checks
 

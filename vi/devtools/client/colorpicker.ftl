@@ -17,6 +17,13 @@ colorpicker-tooltip-contrast-label = Độ tương phản:
 # Variables:
 #   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
 colorpicker-tooltip-contrast-label-large-text = Độ tương phản { $largeText }:
+# This is lowercase because it’s displayed as a tag.
+colorpicker-tooltip-contrast-large-text = văn bản lớn
+    .title = Văn bản là 14 điểm và đậm hoặc lớn hơn, hoặc 18 điểm hoặc lớn hơn.
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = Không thể tính toán
+    .title = Chọn một màu không trong suốt.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Tìm hiểu thêm
 
@@ -25,3 +32,5 @@ colorpicker-tooltip-contrast-learn-more = Tìm hiểu thêm
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-aa = Đạt tiêu chuẩn WCAG AA cho văn bản có thể truy cập. Được tính toán dựa trên màu nền: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = Đạt tiêu chuẩn WCAG AAA cho văn bản có thể truy cập. Được tính toán dựa trên màu nền: { $backgroundColor }
