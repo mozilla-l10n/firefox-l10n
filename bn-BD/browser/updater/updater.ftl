@@ -17,6 +17,8 @@
 
 # Title of the window shown while an update is being installed.
 updater-window-title = { $BrandShortName } হালনাগাদ
+# Text shown in the window while an update is being installed.
+updater-installing-message = { $BrandShortName } হালনাগাদ ইনস্টল করছে এবং কিছুক্ষণের মধ্যেই চালু হবে…
 # Description of the Windows service, shown in the Windows Services management
 # console. The service is shared by all versions of Firefox installed on the
 # computer.
