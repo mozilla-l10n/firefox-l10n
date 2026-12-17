@@ -666,3 +666,6 @@ smartwindow-tasks-form-required-note = * Påkrevd
 
 smartwindow-tasks-page-title = Oppgaver
 smartwindow-tasks-page-create-button = Opprett oppgave
+smartwindow-tasks-page-description = { -smart-window-brand-name } kan overvåke priser og innhold på sider du velger. Du får beskjed når den finner en match.
+smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name }-oppgaver er ikke tilgjengelige i din region
+smartwindow-tasks-page-unavailable-message = Les mer <a data-l10n-name="smart-window-link">om { -smart-window-brand-name }</a>.
