@@ -17,3 +17,9 @@
 
 # Title of the window shown while an update is being installed.
 updater-window-title = { $BrandShortName } Nagi'iaj nakà
+# Text shown in the window while an update is being installed.
+updater-installing-message = { $BrandShortName } nachrūn da’ nahuin nàkaj nī akuan’ nïn gayi’ìj…
+# Description of the Windows service, shown in the Windows Services management
+# console. The service is shared by all versions of Firefox installed on the
+# computer.
+updater-maintenance-service-description = Sa dugumîn da’ gi’iaj sun hue’ê nej rasun huā riña Mozilla nī rugûñu’un da’ gā nakà nī dugumînj sa huā riña si agâ’t. Yitïnj da’uît nagi’iaj nakàt nej sa huā riña Firefox da’ si giran’ ‘ngō sa ga’ue gi’iaj yi’ì sò’ ngà aché nunt, nī Mozilla achín ni’iaj sisī nachrūnt gi’iaj sun sa dugumïn sò’.
