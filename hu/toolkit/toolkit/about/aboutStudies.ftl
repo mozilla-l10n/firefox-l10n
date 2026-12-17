@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = Tanulmányok
 about-studies-status-enabled = Mi ez? A { -brand-short-name } időről időre tanulmányokat telepíthet és futtathat.
 about-studies-status-disabled = Ez a tanulmányok listája, amelyekben részt vett. Nem lesz új tanulmány futtatva.
 about-studies-learn-more = További tudnivalók
