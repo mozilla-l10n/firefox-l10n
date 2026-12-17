@@ -98,6 +98,9 @@ accessibility-badge-text-label = текстова мітка
 
 accessibility-sidebar-checks-header = Перевірки
 accessibility-sidebar-properties-header = Властивості
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Немає перевірок для цього вузла.
 # Displayed when there is no accessible object to show.
 accessibility-accessible-not-available = Інформація про підтримку доступності відсутня
 # Tooltip of the button displayed next to DOM nodes, used to select the node
@@ -106,11 +109,20 @@ accessibility-select-in-inspector-tooltip = Натисніть, щоб вибр�
 
 ## Color and contrast check
 
+accessibility-contrast-header = Колір і контраст
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Не вдалося розрахувати
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = великий текст
+    .title = Розмір тексту 14 точок і жирний чи більше, або 18 точок чи більше.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Відповідає стандартам WCAG для доступного тексту. <a>Докладніше</a>
+accessibility-contrast-annotation-aaa = Відповідає стандартам WCAG AAA для доступного тексту. <a>Докладніше</a>
 accessibility-contrast-annotation-fail = Не відповідає стандартам WCAG для доступного тексту. <a>Докладніше</a>
 
 ## Text labels and keyboard checks
