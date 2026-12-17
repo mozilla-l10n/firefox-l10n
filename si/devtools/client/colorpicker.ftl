@@ -7,6 +7,8 @@
 ### Inspector’s color picker tooltip and by color inputs in web pages
 ### (<input type="color">).
 
+# A title text for the eyedropper in the color picker tooltip.
+colorpicker-tooltip-eyedropper-title = පිටුවේ වර්ණය තෝරන්න
 
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
