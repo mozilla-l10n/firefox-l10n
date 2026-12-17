@@ -1067,7 +1067,7 @@ containers-new-tab-check3 =
 # another application, Firefox tries to pick a matching container for it. When
 # this checkbox is checked, such links always open outside of any container.
 containers-external-links-check =
-    .label = Nemoj koristiti kontejnere za poveznice koje su otvorile vanjske aplikacije
+    .label = Nemoj koristiti kontejnere za poveznice koje su otvorile eksterne aplikacije
     .accesskey = N
 containers-new-tab-check2 =
     .description = Ovo će otvoriti izbornik kontejnera svaki put kada pritisnete tipku za otvaranje nove kartice.
@@ -1478,7 +1478,7 @@ autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 autofill-payment-methods-header =
     .aria-label = Načini plaćanja
 autofill-payment-methods-checkbox-message-2 =
-    .label = Spremi i automatski popuni informacije za plaćanje
+    .label = Spremi i automatski popuni podatke za plaćanje
     .accesskey = p
 autofill-payment-methods-manage-payments-title =
     .heading = Upravljaj načinima plaćanja
