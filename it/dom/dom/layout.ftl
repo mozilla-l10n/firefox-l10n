@@ -53,3 +53,4 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Impos
 layout-compositor-animation-warning-opacity-frame-inactive = Impossibile eseguire l’animazione di “transform” sul programma di composizione (compositor) in quanto il frame non è segnalato come attivo per animazioni di tipo “opacity”
 layout-compositor-animation-warning-has-rendering-observer = Impossibile eseguire l’animazione sul programma di composizione (compositor) in quanto l’elemento ha dei rendering observer (-moz-element o SVG clipping/masking)
 layout-compositor-animation-warning-has-current-color = Le animazioni di “background-color” con keyframe “current-color” non possono essere eseguite sul programma di composizione (compositor).
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Le animazioni di una potenziale ancora e dei relativi predecessori non possono essere eseguite sul programma di composizione (compositor)
