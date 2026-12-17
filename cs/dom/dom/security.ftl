@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Chyba zabezpečení: Dokument na { $source } nemůže načítat nebo odkazovat na { $target }.
 security-check-same-origin-error = Chyba zabezpečení: Dokument na { $source } nemůže načítat data z { $target }.
+security-external-data-error = Chyba zabezpečení: Obsah na { $source } se pokouší načíst { $target }, ale nemůže načíst externí data, pokud jsou použita jako obrázek.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
