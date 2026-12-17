@@ -56,3 +56,22 @@ simple-highlighters-settings-button = Άνοιγμα ρυθμίσεων
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = αντιγράφηκε
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Αντίθεση:
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Δεν είναι δυνατός ο υπολογισμός
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-tabindex = Αποφύγετε τη χρήση της ιδιότητας «tabindex» μεγαλύτερης από μηδέν.
+accessibility-infobar-keyboard-issue-action = Τα διαδραστικά στοιχεία πρέπει να μπορούν να ενεργοποιηθούν με πληκτρολόγιο.
+accessibility-infobar-keyboard-issue-focusable = Τα διαδραστικά στοιχεία πρέπει να έχουν δυνατότητα εστίασης.
+accessibility-infobar-keyboard-issue-focus-visible = Το στοιχείο με δυνατότητα εστίασης ενδέχεται να μην έχει το στυλ εστίασης.
+accessibility-infobar-keyboard-issue-mouse-only = Τα στοιχεία με δυνατότητα κλικ πρέπει να έχουν δυνατότητα εστίασης και διαδραστική σημασιολογία.
