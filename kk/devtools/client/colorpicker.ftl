@@ -24,6 +24,8 @@ colorpicker-tooltip-contrast-large-text = үлкен мәтін
 # the text color is transparent.
 colorpicker-tooltip-contrast-error = Есептеу мүмкін емес
     .title = Мөлдір емес түсті таңдаңыз.
+# Link to the documentation about color contrast.
+colorpicker-tooltip-contrast-learn-more = Көбірек білу
 
 ## Tooltips of the contrast ratio, describing how it rates against the Web
 ## Content Accessibility Guidelines (WCAG).

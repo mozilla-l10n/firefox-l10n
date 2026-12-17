@@ -8,6 +8,9 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Қолжетерлілік бақылаушысы экраннан оқитын қолданбалары және басқа көмекші технологиялар қолданатын ағымдағы парақтың қолжетерлілік ағашын зерттеуге көмектеседі. <a>Көбірек білу</a>
 # Displayed when accessibility features can’t be turned on because of a privacy
 # preference.
 accessibility-enable-disabled-by-pref = Қолжетерлілік қызметін іске қосу мүмкін емес. Ол қолжетерлілік қызметінің жекелік баптауы салдарынан сөндірілген.
@@ -27,6 +30,11 @@ accessibility-prefs-button-tooltip = Баптауларды өзгерту
 accessibility-pref-scroll-into-view =
     .label = Көрініске масштабтау
     .title = Таңдалған торапты көрініс аймағына автоайналдыру
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Құжаттама…
+    .title = Көбірек білу
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Симуляциялау:
 # Checkbox used to display focusable elements of the page with their tabbing order.
@@ -110,6 +118,9 @@ accessibility-contrast-large-text = үлкен мәтін
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Қолжетерлілік мәтіні үшін WCAG AA стандарттарына сай келеді. <a>Көбірек білу</a>
+accessibility-contrast-annotation-aaa = Қолжетерлілік мәтіні үшін WCAG AAA стандарттарына сай келеді. <a>Көбірек білу</a>
+accessibility-contrast-annotation-fail = Қолжетімді мәтіннің WCAG стандарттарына сай емес. <a>Көбірек білу</a>
 
 ## Text labels and keyboard checks
 
