@@ -13,9 +13,14 @@ accessibility-logo =
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = 접근성 검사기로 스크린 리더나 다른 보조 기기들이 사용하는 현재 페이지의 접근성 트리를 확인할 수 있습니다. <a>더 알아보기</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = 접근성 서비스를 켤 수 없습니다. 접근성 서비스 개인 정보 설정을 통해서 꺼졌습니다.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = 페이지에서 접근성 객체 고르기
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = 문제 확인:
@@ -34,6 +39,9 @@ accessibility-prefs-documentation =
     .title = 더 알아보기
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = 시뮬레이트:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = 탭 이동 순서 표시
+    .title = 요소의 탭 이동 순서와 탭 이동 색인을 표시합니다.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -53,6 +61,7 @@ accessibility-simulation-protanopia = 제1색각이상 (적색맹)
 accessibility-simulation-deuteranopia = 제2색각이상 (녹색맹)
 accessibility-simulation-tritanopia = 제3색각이상 (청색맹)
 accessibility-simulation-contrast-loss = 대비감도 낮음
+accessibility-simulation-achromatopsia = 단색형 색각이상(전색맹)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = 문서…
 
@@ -93,6 +102,14 @@ accessibility-sidebar-properties-header = 속성
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = 이 노드에 대한 확인이 없습니다.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = 접근성 정보 사용할 수 없음
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = 접근성 트리의 노드를 선택하려면 누르세요
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = 검사기의 노드를 선택하려면 누르세요
 
 ## Color and contrast check
 
