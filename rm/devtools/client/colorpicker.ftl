@@ -11,6 +11,7 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+colorpicker-tooltip-contrast-label = Contrast:
 # Label of the contrast ratio, used when the criteria used to evaluate it is the
 # one for large text.
 # Variables:
@@ -23,6 +24,8 @@ colorpicker-tooltip-contrast-large-text = large text
 # the text color is transparent.
 colorpicker-tooltip-contrast-error = Unable to calculate
     .title = Pick a color that is not transparent.
+# Link to the documentation about color contrast.
+colorpicker-tooltip-contrast-learn-more = Learn more
 
 ## Tooltips of the contrast ratio, describing how it rates against the Web
 ## Content Accessibility Guidelines (WCAG).
