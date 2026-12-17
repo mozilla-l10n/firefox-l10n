@@ -53,6 +53,12 @@ eyedropper-color-copied = պատճենուած
 ## Infobar displayed by the accessibility highlighter, when hovering an
 ## accessible object in the Accessibility panel.
 
+accessibility-infobar-contrast-label = Ցայտունութիւն․
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Ցայտունութիւն (լայն գրոյթ)․
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Հնարաւոր չէ հաշուարկել
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
