@@ -56,3 +56,41 @@ simple-highlighters-settings-button = Abrir ajustes
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = copiado
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Contraste:
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = No se puede calcular
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Usa el atributo “alt” para etiquetar elementos “area” que tengan el atributo “href”.
+accessibility-infobar-text-label-issue-dialog = Los diálogos deben tener una etiqueta.
+accessibility-infobar-text-label-issue-document-title = Los documentos deben tener un título.
+accessibility-infobar-text-label-issue-embed = El contenido incrustado debe tener una etiqueta.
+accessibility-infobar-text-label-issue-figure = Las figuras con subtítulos opcionales tendrían que estar etiquetadas.
+accessibility-infobar-text-label-issue-fieldset = Los elementos “fieldset” deben ser etiquetados.
+accessibility-infobar-text-label-issue-fieldset-legend = Usa el elemento “legend” para etiquetar un “fieldset”.
+accessibility-infobar-text-label-issue-form = Los elementos del formulario deben estas etiquetados.
+accessibility-infobar-text-label-issue-form-visible = Los elementos del formulario deben tener una etiqueta de texto visible.
+accessibility-infobar-text-label-issue-frame = Los elementos “frame” deben ser etiquetados.
+accessibility-infobar-text-label-issue-glyph = Usa el atributo “alt” para etiquetar elementos “mglyph”.
+accessibility-infobar-text-label-issue-heading = Los encabezados deben etiquetarse.
+accessibility-infobar-text-label-issue-heading-content = Los encabezados deben tener contenido de texto visible.
+accessibility-infobar-text-label-issue-iframe = Usa el atributo “title” para describir contenido “iframe”.
+accessibility-infobar-text-label-issue-image = El contenido con imágenes debe etiquetarse.
+accessibility-infobar-text-label-issue-interactive = Los elementos interactivos deben etiquetarse.
+accessibility-infobar-text-label-issue-optgroup-label = Usa el atributo “label” para etiquetar un “optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Las barras de herramientas tienen que estar etiquetadas cuando hay más de una.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Los elementos que pueden recibir el foco deberían tener una semántica interactiva.
+accessibility-infobar-keyboard-issue-tabindex = Evita utilizar el atributo “tabindex” mayor que cero.
+accessibility-infobar-keyboard-issue-action = Los elementos interactivos tienen que poder activarse con un teclado.
+accessibility-infobar-keyboard-issue-focusable = Los elementos interactivos tienen que ser enfocables.
+accessibility-infobar-keyboard-issue-focus-visible = Al elemento enfocable puede que le falte el estilo de enfoque.
+accessibility-infobar-keyboard-issue-mouse-only = Los elementos sobre los que se puede hacer clic tienen que poder recibir el foco y deberían tener una semántica interactiva.
