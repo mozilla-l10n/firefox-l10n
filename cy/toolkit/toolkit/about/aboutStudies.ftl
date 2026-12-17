@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = Astudiaethau
 about-studies-status-enabled = Beth yw hyn? Gall { -brand-short-name } osod a rhedeg astudiaethau o bryd i'w gilydd.
 about-studies-status-disabled = Dyma restr o astudiaethau rydych wedi cymryd rhan ynddynt. Ni fydd unrhyw astudiaethau newydd yn rhedeg.
 about-studies-learn-more = Darllen rhagor
