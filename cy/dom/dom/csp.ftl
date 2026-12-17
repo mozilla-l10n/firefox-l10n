@@ -93,6 +93,7 @@ csp-ignoring-directive-without-values = Content-Security-Policy: Anwybyddu ‘{ 
 csp-ignoring-sources-for-directive = Content-Security-Policy: Anwybyddu scs ar gyfer cyfarwyddid '{ $directive }'
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Anwybyddu ffynhonnell '{ $directive }' (Heb ei gynnal wrth ei ddarparu drwy elfen meta).
+csp-ignoring-unsafe-eval = Content-Security-Policy: Yn anwybyddu ‘unsafe-eval’ neu ‘wasm-unsafe-eval’ o fewn “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Gall allweddair ‘strict-dynamic’ o fewn “{ $directive }” gyda dim nonce dilys na hash rwystro pob sgript rhag llwytho
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Wrthi'n anwybyddu ‘{ $directive }’ oherwydd bod uwchraddio dangos cynnwys cymysg yn gwneud cynnwys block-all-mixed-content yn ddiwerth.
 # Variables:
@@ -108,6 +109,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: Anwybyddu ‘{ $igno
 csp-ignoring-duplicate-source = Content-Security-Policy: Anwybyddu ffynhonnell dyblyg { $source }
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Yn anwybyddu “{ $source }” o fewn { $directive }: y nonce-source neu'r hash-source wedi ei bennu
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Yn anwybyddu “{ $source }” o fewn { $directive }: ‘strict-dynamic’ wedi ei bennu
+csp-ignoring-strict-dynamic = Content-Security-Policy: Anwybyddu ffynhonnell “{ $source }” (Dim ond yn cael ei gynnal o fewn script-src).
 csp-unrecognized-source = Content-Security-Policy: Methwyd didoli ffynhonnell anadnabyddus { $source }
 csp-invalid-source = Content-Security-Policy: Methu didoli ffynhonnell annilys { $source }
 csp-invalid-port = Content-Security-Policy: Methu didoli porth yn { $source }
