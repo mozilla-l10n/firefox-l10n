@@ -12,8 +12,11 @@
 
 security-check-load-uri-error = Drūseibys klaida: Saturs nu { $source } nadreikst īluodeit nu voi nūruodeit iz { $target }.
 security-check-same-origin-error = Drūseibys klaida: Saturs nu { $source } nadreikst īluodeit datus nu { $target }.
+security-external-data-error = Security Error: Content at { $source } attempted to load { $target }, but may not load external data when being used as an image.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Nav tīseibu, kab izveiduotu objekts ar klasi { $className }
+security-create-wrapper-denied-for-origin = <{ $origin }> līgta pīeja veiduot objekts klases { $className } apdari
