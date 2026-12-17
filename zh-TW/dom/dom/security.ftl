@@ -17,3 +17,5 @@ security-check-same-origin-error = 安全性錯誤: { $source } 的內容無法�
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = 權限不足以建立 class { $className } 物件的 wrapper
+security-create-wrapper-denied-for-origin = <{ $origin }> 權限不足，無法建立 Class { $className } 物件的 wrapper。
