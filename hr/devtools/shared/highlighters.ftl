@@ -60,6 +60,12 @@ eyedropper-color-copied = kopirano
 ## Infobar displayed by the accessibility highlighter, when hovering an
 ## accessible object in the Accessibility panel.
 
+accessibility-infobar-contrast-label = Kontrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrast (veliki tekst):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Nije moguće izračunati
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
@@ -68,6 +74,8 @@ accessibility-infobar-text-label-issue-area = Koristite atribut "alt" za označa
 accessibility-infobar-text-label-issue-dialog = Dijalozi trebaju biti označeni.
 accessibility-infobar-text-label-issue-document-title = Dokumenti moraju imati naslov.
 accessibility-infobar-text-label-issue-embed = Ugrađeni sadržaj mora biti označen.
+accessibility-infobar-text-label-issue-figure = Slike s opcionalnim opisima bi trebale biti označene.
+accessibility-infobar-text-label-issue-fieldset = “fieldset” elementi moraju biti označeni.
 accessibility-infobar-text-label-issue-fieldset-legend = Koristi "legend" element za označavanje objekta za "fieldset".
 accessibility-infobar-text-label-issue-form = Elementi obrasca moraju biti označeni.
 accessibility-infobar-text-label-issue-form-visible = Elementi obrasca trebaju imati vidljivu tekstualnu oznaku.

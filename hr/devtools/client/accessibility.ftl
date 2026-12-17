@@ -10,9 +10,17 @@
 
 accessibility-logo =
     .alt = Logotip pristupačnosti
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Inspektor pristupačnosti omogućuje istraživanje stabla pristupačnosti trenutačne stranice koje koriste čitači ekrana i druge pomoćne tehnologije. <a>Saznaj više</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Usluga pristupačnosti se ne može uključiti. Isključuje se putem usluge pristupačnosti u postavci privatnosti.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Odaberi pristupačni objekt sa stranice
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Provjeri probleme:
@@ -24,6 +32,11 @@ accessibility-prefs-button-tooltip = Konfiguriraj postavke
 accessibility-pref-scroll-into-view =
     .label = Pomakni u prikaz
     .title = Automatski pomakni odabrani čvor u prikaz
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Dokumentacija …
+    .title = Saznaj više
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simuliraj:
 # Checkbox used to display focusable elements of the page with their tabbing order.
@@ -89,6 +102,14 @@ accessibility-sidebar-properties-header = Postavke
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Nema provjera za ovaj čvor.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Informacije o pristupačnosti nisu dostupne
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Klikni za biranje čvora u stablu pristupačnosti
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Klikni za biranje čvora u inspektoru
 
 ## Color and contrast check
 
@@ -104,6 +125,9 @@ accessibility-contrast-large-text = veliki tekst
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Ispunjava WCAG AA standarde za dostupan tekst. <a>Saznaj više</a>
+accessibility-contrast-annotation-aaa = Ispunjava WCAG AA standarde za dostupan tekst. <a>Saznaj više</a>
+accessibility-contrast-annotation-fail = Ne ispunjava WCAG standarde za dostupan tekst. <a>Saznaj više</a>
 
 ## Text labels and keyboard checks
 
