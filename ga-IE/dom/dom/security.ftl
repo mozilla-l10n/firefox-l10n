@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Earráid slándála: Ní cheadaítear ábhar ag { $source } a lódáil nó nasc a dhéanamh le { $target }.
 security-check-same-origin-error = Earráid slándála: Ní cheadaítear ábhar ag { $source } sonraí a lódáil ó { $target }.
+security-external-data-error = Earráid Slándála: Rinne an t-ábhar ag { $source } iarracht { $target } a lódáil, ach ní féidir sonraí seachtracha a lódáil má tá sé in úsáid mar íomhá.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
