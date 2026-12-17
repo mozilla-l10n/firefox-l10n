@@ -42,6 +42,12 @@
 ## Violation reports.
 
 # Variables:
+#   $uri (String) - URI the report was sent to.
+csp-report-invalid-uri = Content-Security-Policy : A ensajat de mandar un rapòrt a una URI invalida : "{ $uri }"
+# Variables:
+#   $uri (String) - The report URI that couldn’t be parsed.
+csp-report-uri-parse-error = Content-Security-Policy : a pas pogut analisar lo rapòrt URI : { $uri }
+# Variables:
 #   $uri (String) - The report URI that isn’t HTTP or HTTPS.
 csp-report-uri-not-http = Content-Security-Policy : L'URI del rapòrt ({ $uri }) deu èsser de tipe HTTP o HTTPS.
 
