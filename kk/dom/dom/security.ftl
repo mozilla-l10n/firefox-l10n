@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Қауіпсіздік қатесі: { $source } құрамасы { $target } жүктей не сілтей алмайды.
 security-check-same-origin-error = Қауіпсіздік қатесі: { $source } құрамасы { $target } мәліметтерін жүктей алмайды.
+security-external-data-error = Қауіпсіздік қатесі: { $source } жеріндегі құрама { $target } жүктеуді талап еткен, бірақ, сурет ретінде жүктелген кезде сыртқы деректерді жүктеу мүмкін емес.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.

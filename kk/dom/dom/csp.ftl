@@ -93,6 +93,7 @@ csp-ignoring-directive-without-values = Content-Security-Policy: "{ $directive }
 csp-ignoring-sources-for-directive = Content-Security-Policy: "{ $directive }" директивасы үшін srcs елемеу
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: "{ $directive }" қайнар көзін елемеу (Мета элемент арқылы жеткізілген кезде оған қолдау жоқ).
+csp-ignoring-unsafe-eval = Content-Security-Policy: "{ $directive }" ішіндегі "unsafe-eval" немесе "wasm-unsafe-eval" елемейміз.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: "{ $directive }" ішіндегі "strict-dynamic" кілттік сөзі жарамды nonce немесе hash болмаған кезде барлық скрипттер жүктелуін блоктауы мүмкін.
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: "{ $directive }" елемеу, өйткені аралас мазмұнды көрсетуді жаңарту block-all-mixed-content опциясын ескірген етеді.
 # Variables:
@@ -108,6 +109,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: "{ $directive }" д�
 csp-ignoring-duplicate-source = Content-Security-Policy: Қайталанатын { $source } қайнар көзін елемеу
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: { $directive } ішінде "{ $source }" елемейміз: nonce-source немесе hash-source көрсетілген
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: { $directive } ішінде "{ $source }" елемейміз: "strict-dynamic" көрсетілген
+csp-ignoring-strict-dynamic = Content-Security-Policy: "{ $source }" бастапқы кодын елемеу (тек script-src қолдауы бар).
 csp-unrecognized-source = Content-Security-Policy: Танылмаған { $source } қайнар көзін талдау мүмкін емес
 csp-invalid-source = Content-Security-Policy: Қате қайнар көзін талдау мүмкін емес: { $source }
 csp-invalid-port = Content-Security-Policy: { $source } ішіндегі портты талдау мүмкін емес
