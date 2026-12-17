@@ -14,21 +14,54 @@ accessibility-description-general = Inspektur aksesibilitas dapat digunakan untu
 
 ## Toolbar of the Accessibility panel
 
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Periksa masalah:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Konfigurasi preferensi
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Gulir ke tampilan
+    .title = Gulir node yang dipilih secara otomatis ke tampilan
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Dokumentasi…
+    .title = Pelajari lebih lanjut
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simulasi:
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = Tidak ada
+accessibility-filter-all = Semua Masalah
+accessibility-filter-contrast = Kontras
+accessibility-filter-keyboard = Papan Ketik
+accessibility-filter-text-label = Label Teks
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = Protanopia (tanpa merah)
+accessibility-simulation-deuteranopia = Deuteranopia (tanpa hijau)
+accessibility-simulation-tritanopia = Tritanopia (tanpa biru)
+accessibility-simulation-contrast-loss = Kehilangan kontras
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Dokumentasi…
 
 ## Accessibility tree
 
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Cetak ke JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Periksa aksesibilitas
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -39,6 +72,13 @@ accessibility-tree-print-to-json = Cetak ke JSON
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = kontras
+    .aria-label = peringatan kontras
+    .title = Tidak memenuhi standar WCAG untuk teks aksesibel.
+accessibility-badge-keyboard = papan ketik
+    .title = Tidak memenuhi standar WCAG untuk aksesibilitas papan ketik
+accessibility-badge-text-label = label teks
+    .title = Tidak memenuhi standar WCAG untuk alternatif teks.
 
 ## Sidebar displaying the details of the selected accessible object
 
