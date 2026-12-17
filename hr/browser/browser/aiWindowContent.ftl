@@ -20,6 +20,7 @@ smart-window-context-chips-tag-count =
 smartwindow-assistant-error-generic-header = Nešto nije u redu. Pokušaj kasnije ponovo.
 smartwindow-assistant-error-budget-header = Dostigao/la si današnje ograničenje razgovora.
 smartwindow-assistant-error-account-header = Za korištenje funkcije „{ -smart-window-brand-name }” se moraš prijaviti.
+smartwindow-assistant-error-capacity-header = { -smart-window-brand-name } je trenutačno popunjen. Pokušaj kasnije ponovo.
 smartwindow-assistant-error-budget-body = I dalje možeš pretraživati u ovom prozoru. Razgovor će biti ponovo dostupan nakon što se tvoje dnevno ograničenje resetira.
 smartwindow-retry-btn = Pokušaj ponovo
 smartwindow-clear-btn = Novi razgovor
