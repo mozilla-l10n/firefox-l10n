@@ -12,9 +12,11 @@
 
 security-check-load-uri-error = Güvenlik hatası: { $source } içeriği { $target } yükleyemez veya başka yere bağlanamaz.
 security-check-same-origin-error = Güvenlik hatası: { $source } içeriği { $target } üzerinden veri yükleyemez.
+security-external-data-error = Güvenlik hatası: { $source } üzerindeki içerik { $target } yüklemeye çalıştı ama içerik resim olarak kullanıldığında dışarıdan veri yükleyemez. 
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = { $className } sınıfının nesnesi için Wrapper oluşturulması isteği reddedildi.
 security-create-wrapper-denied-for-origin = { $className } sınıfının nesnesi için Wrapper oluşturulması <{ $origin }> isteği engellendi
