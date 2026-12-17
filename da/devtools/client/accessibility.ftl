@@ -5,6 +5,98 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Med tilgængeligheds-inspektøren kan du undersøge den nuværende sides tilgængeligheds-træ (accessibility tree), der bruges af skærmlæsere og andre tilgængeligheds-teknologier. <a>Læs mere</a>
+
+## Toolbar of the Accessibility panel
+
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Undersøg problemer:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Skift indstillinger
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Rul til visning
+    .title = Rul automatisk, så den valgte node vises
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Dokumentation…
+    .title = Læs mere
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simulér:
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-protanopia = Protanopi (ingen rød)
+accessibility-simulation-deuteranopia = Deuteranopi (ingen grøn)
+accessibility-simulation-tritanopia = Tritanopi (ingen blå)
+accessibility-simulation-contrast-loss = Kontrasttab
+accessibility-simulation-achromatopsia = Akromatopsi (ingen farve)
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Dokumentation…
+
+## Accessibility tree
+
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Print til JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Tilgængeligheds-checks
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+accessibility-badge-text-label = tekst-etiket
+    .title = Overholder ikke WCAG-standarder for tekst-alternativ.
+
+## Sidebar displaying the details of the selected accessible object
+
+accessibility-sidebar-checks-header = Checks
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Ingen checks for denne node.
+
+## Color and contrast check
+
+accessibility-contrast-header = Farve og kontrast
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Kunne ikke beregne
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = stor tekst
+    .title = Tekst vises med skriftstørrelse 14 og fed eller større, eller skriftstørrelse 18 eller større.
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+accessibility-contrast-annotation-aa = Overholder standarden WCAG AA for tilgængelig tekst. <a>Læs mere</a>
+accessibility-contrast-annotation-aaa = Overholder standarden WCAG AAA for tilgængelig tekst. <a>Læs mere</a>
+accessibility-contrast-annotation-fail = Overholder ikke WCAG-standarder for tilgængelig tekst. <a>Læs mere</a>
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Læs mere
 accessibility-text-label-header = Tekst-etiketter og -navne
 accessibility-keyboard-header = Tastatur
