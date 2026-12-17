@@ -103,6 +103,7 @@ accessibility-contrast-large-text = velký text
 
 accessibility-contrast-annotation-aa = Splňuje standardy WCAG AA pro přístupný text. <a>Zjistit více</a>
 accessibility-contrast-annotation-aaa = Splňuje standardy WCAG AAA pro přístupný text. <a>Zjistit více</a>
+accessibility-contrast-annotation-fail = Nesplňuje standardy WCAG pro přístupný text. <a>Zjistit více</a>
 
 ## Text labels and keyboard checks
 

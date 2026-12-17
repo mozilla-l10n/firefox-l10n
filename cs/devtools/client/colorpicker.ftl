@@ -20,6 +20,10 @@ colorpicker-tooltip-contrast-label-large-text = Kontrast { $largeText }:
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = velký text
     .title = Text je (14 bodů a tučný) nebo větší, nebo 18 bodů nebo větší.
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = Nelze vypočítat
+    .title = Vyberte barvu, která není průhledná.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Zjistit více
 
@@ -30,3 +34,4 @@ colorpicker-tooltip-contrast-learn-more = Zjistit více
 
 colorpicker-tooltip-contrast-aa = Splňuje standardy WCAG AA pro přístupný text. Vypočteno oproti pozadí: { $backgroundColor }
 colorpicker-tooltip-contrast-aaa = Splňuje standardy WCAG AAA pro přístupný text. Vypočteno oproti pozadí: { $backgroundColor }
+colorpicker-tooltip-contrast-fail = Nesplňuje standardy WCAG pro přístupný text. Vypočteno oproti pozadí: { $backgroundColor }
