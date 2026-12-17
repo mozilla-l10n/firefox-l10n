@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Erô de seguessa: O contegnuo de { $source } o no peu caregâ ò colegase a { $target }.
 security-check-same-origin-error = Erô de seguessa: O contegnuo de { $source } o no peu caregâ dæti da { $target }.
+security-external-data-error = Erô de seguessa: i contegnui in { $source } an çercou de caregâ { $target } ma no peuan caregâ dæti esterni se deuviæ comme inmagine.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
