@@ -15,3 +15,7 @@ about-studies-study-status-active = 進行中
 # Displayed for a study that is already complete
 about-studies-study-status-complete = 已完成
 about-studies-study-remove-button-label = 移除
+# { $preferenceName } is the name of a preference (such as "stream.improvesearch.topSiteSearchShortcuts"),
+# and { $preferenceValue } is the value of that preference. Both values will be formatted differently
+# than the surrounding text.
+about-studies-preference-study-description = 此研究會將 { $preferenceName } 設為 { $preferenceValue }。
