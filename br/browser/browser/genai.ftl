@@ -9,26 +9,51 @@ genai-settings-chat-chatgpt-links = O tibab ChatGPT e asantit <a data-l10n-name=
 
 ## Chatbot menu shortcuts
 
+genai-menu-open-generic =
+    .label = Digeriñ an chatbot IA
 # $provider (string) - name of the provider
 genai-menu-open-provider =
     .label = Digeriñ { $provider }
+genai-menu-remove-generic =
+    .label = Dilemel an chatbot IA
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Lemel { $provider }
 genai-menu-new-badge = Nevez
 genai-menu-summarize-page = Diverrañ ar bajenn
 genai-menu-summarize-with-ai = Diverrañ gan an IA
+genai-input-ask-generic =
+    .placeholder = Goulenn digant an chatbot IA…
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Goulenn digant { $provider }…
+genai-shortcuts-hide =
+    .label = Kuzhat berradenn an chatbot
+genai-menu-choose-chatbot =
+    .label = Dibab un chatbot IA
+genai-menu-ask-generic-2 =
+    .label = Goulenn digant un chatbot IA
+    .accesskey = Z
+genai-menu-no-provider-2 =
+    .label = Goulenn digant un chatbot IA
+    .accesskey = Z
 
 ## Chatbot header
 
+genai-chatbot-title = Chatbot IA
+genai-header-provider-menu =
+    .title = Dibab un chatbot
 genai-header-close-button =
     .title = Serriñ
+genai-provider-view-details =
+    .label = Diskouez munudoù an chatbotoù
+genai-options-reload-generic =
+    .label = Adkargañ an chatbot IA
 # $provider (string) - name of the provider
 genai-options-reload-provider =
     .label = Adkargañ { $provider }
+genai-options-about-chatbot =
+    .label = Diwar-benn an chatbotoù IA e { -brand-short-name }
 
 ## Chatbot footer
 
@@ -50,6 +75,7 @@ genai-onboarding-huggingchat-tooltip =
     .title = HuggingChat
 genai-onboarding-lechat-tooltip =
     .title = Le Chat Mistral
+genai-chatbot-contextual-button = Dibab un chatbot
 genai-chatbot-summarize-title = Nevez! Diverrit pajennoù en ur c'hlik
 genai-chatbot-summarize-button = Diverrañ ar bajenn
 

@@ -267,6 +267,7 @@ onboarding-existing-vertical-tabs-label = Esaeit an ivinelloù a-serzh
 onboarding-flair-text = Nevez!
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
 onboarding-existing-horizontal-tabs-label = Derc’hel an ivinelloù a-blaen
+onboarding-genai-sidebar-primary-button = Dibab un chatbot
 onboarding-genai-sidebar-secondary-button = Kregiñ gant ar merdeiñ
 
 ## New user onboarding checklist

@@ -1031,3 +1031,8 @@ preferences-doh-manage-exceptions =
 
 desktop-folder-name = Burev
 downloads-folder-name = Pellgargadurioù
+
+## AI controls page
+
+preferences-ai-controls-sidebar-chatbot-control =
+    .label = Chatbot er varrenn-gostez
