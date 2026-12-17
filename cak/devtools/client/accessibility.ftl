@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Rokel Pokob'
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Ri okem nik'onel nuya' q'ij chawe richin nanik'oj ri ruche'el rokem ri ruxaq k'o wakami, ri nikokisaj tz'etonela' ruwäch chuqa' juley chik runa'ob'al tob'äl. <a>Tetamäx ch'aqa' chik</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Yaköl wuj…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Rokel Che'el
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Titz'ajb'äx pa JSON
@@ -75,6 +79,8 @@ accessibility-badges-label = Runik'oxik okem
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Rusamaj
+accessibility-tree-header-name = B'i'aj
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = ketal tz'ib'anïk
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Taq nik'oj
+accessibility-sidebar-properties-header = Taq ichinil
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Majun runik'oxik re ruwiq re'.
