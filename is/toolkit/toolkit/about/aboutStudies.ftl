@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = Rannsóknir
 about-studies-status-enabled = Hvað er þetta? { -brand-short-name } má bæta inn og keyra kannanir endrum og eins.
 about-studies-status-disabled = Þetta er upptalning þeirra kannanna sem þú hefur tekið þátt í. Engin ný könnun verður keyrð.
 about-studies-learn-more = Frekari upplýsingar
