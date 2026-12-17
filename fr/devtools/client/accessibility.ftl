@@ -8,9 +8,17 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Le service d’accessibilité ne peut pas être activé. Il est désactivé via la préférence de vie privée pour les services d’accessibilité.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Sélectionner un objet accessible de la page
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Afficher l’ordre de tabulation
+    .title = Afficher l’ordre et l’index de tabulation des éléments.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -27,6 +35,9 @@ accessibility-simulation-achromatopsia = Achromatopsie (aucune couleur)
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Afficher en JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Contrôles d’accessibilité
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -40,6 +51,15 @@ accessibility-tree-print-to-json = Afficher en JSON
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Vérifications
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Informations d’accessibilité indisponibles
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Cliquer pour sélectionner le nœud dans l’arborescence d’accessibilité
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Cliquer pour sélectionner le nœud dans l’inspecteur
 
 ## Color and contrast check
 
