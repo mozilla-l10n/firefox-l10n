@@ -6,6 +6,11 @@ about-studies-page-title = Tanulmányok
 about-studies-status-enabled = Mi ez? A { -brand-short-name } időről időre tanulmányokat telepíthet és futtathat.
 about-studies-status-disabled = Ez a tanulmányok listája, amelyekben részt vett. Nem lesz új tanulmány futtatva.
 about-studies-learn-more = További tudnivalók
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Beállítások frissítése
+       *[other] Beállítások frissítése
+    }
 about-studies-list-no-studies = Ön nem vett részt egyetlen tanulmányban sem.
 # Title above a list of active studies
 about-studies-list-active-title = Aktív tanulmányok

@@ -653,6 +653,63 @@ smartwindow-tasks-pause-button = Приостановить
 smartwindow-tasks-resume-button = Возобновить
 smartwindow-tasks-check-now-button =
     .label = Проверить сейчас
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Напишите его для меня
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Генерация…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Повторить
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Создать задачу
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Обязательное поле
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Задачи
+smartwindow-tasks-page-create-button = Создать задачу
+smartwindow-tasks-page-description = { -smart-window-brand-name } может следить за ценами и контентом на выбранных вами страницах. Вы получите уведомление, когда оно найдёт совпадение.
+smartwindow-tasks-page-unavailable-title = Задачи { -smart-window-brand-name } недоступны в вашем регионе
+smartwindow-tasks-page-unavailable-message = Узнайте больше <a data-l10n-name="smart-window-link">о { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = Задачи { -smart-window-brand-name } заблокированы в элементах управления ИИ
+smartwindow-tasks-page-empty-description = Создайте задачу, чтобы отслеживать цены или содержимое на выбранных вами страницах. Вы получите уведомление, когда { -smart-window-brand-name } найдёт совпадение.
+smartwindow-tasks-page-empty-title = Смотрите то, что важно
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Активные
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Приостановлены
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } из { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Показать ещё { $count }
+        [few] Показать ещё { $count }
+       *[many] Показать ещё { $count }
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Показать меньше
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Введите имя этой задачи.
 
 ## Schedule shown on a task's details
 ## Variables:
@@ -692,3 +749,89 @@ smartwindow-tasks-chat-page-not-watchable =
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Отслеживание страницы
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Я буду проверять { $monitorName } каждый день в { DATETIME($time, hour: "numeric", minute: "2-Digit") }. Я сообщу вам, когда нахожу контент, подходящий под вашу задачу. Просмотреть или изменить эту задачу в любое время на странице <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Я буду проверять { $monitorName } каждый день в { DATETIME($time, hour: "numeric", minute: "2-Digit") }. Я сообщу вам, когда нахожу контент, подходящий под вашу задачу. Просмотреть или изменить эту задачу в любое время на странице <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Я прекратил отслеживание { $monitorName } и удалил эту задачу.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Отменено. Могу ли я помочь вам чем-нибудь ещё?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Проверено, не соответствует вашей задаче. Проверьте позже.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Удалить эту задачу?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } больше не будет следить за этими страницами. Чтобы временно приостановить наблюдение, сделайте паузу.
+smartwindow-tasks-delete-dialog-confirm-button = Удалить
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Совпадение
+    .title = Совпадение
+smartwindow-tasks-last-result-no-match = Нет совпадения
+    .title = Нет совпадения
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Невозможно проверить
+    .title = Невозможно проверить
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Совпадение
+smartwindow-tasks-history-no-match = Нет совпадения
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Невозможно проверить
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } не удалось подключиться к этой странице, поэтому ничего не сравнилось. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-timeout = Страница слишком долго не отвечает. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } достигло своего недельного лимита проверок. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-rate-limit = На данный момент { -smart-window-brand-name } достигло своего лимита запросов. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-too-large = Слишком много содержимого страницы для сравнения за одну проверку. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } перегружен. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } временно обрабатывает слишком много запросов. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } временно заблокировал запросы с вашего соединения. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } заблокировал этот запрос из соображений безопасности. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } не смог обработать этот запрос. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } достигло лимита использования. Эта задача попытается снова в следующее запланированное время.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } требует, чтобы вы вошли в свой { -mozilla-account-brand-name(capitalization: "sentence") }, поэтому ничего не сравнилось. Как только вы войдете в систему, следующая проверка должна сработать.
+smartwindow-tasks-history-error-content-extraction = Не удалось прочитать эту страницу — возможно, она была перемещена или удалена. Проверьте адрес, сохранённый в этой задаче.
+smartwindow-tasks-history-error-canceled = Вы остановили эту проверку до её завершения, поэтому ничего не сравнилось.
+smartwindow-tasks-history-error-interrupted = Пока была запущена эта проверка, { -brand-short-name } был закрыт, поэтому ничего не сравнилось. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } не удалось связаться со службой, которая читает страницы. Ничего не сравнилось. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } не смогло загрузить инструкции для этой проверки, поэтому ничего не сравнилось. Эта задача попытается снова в следующее запланированное время.
+smartwindow-tasks-history-error-unknown = Что-то пошло не так с нашей стороны, и эта проверка не была запущена. Ничего не сравнилось.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Задачи
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = отслеживать
+smartbar-command-watch-description = Получайте уведомления при изменении страниц
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Скоро добавим ещё больше типов задач

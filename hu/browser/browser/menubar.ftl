@@ -91,6 +91,8 @@ menu-file-close =
 menu-file-close-window =
     .label = Ablak bezárása
     .accesskey = A
+menu-file-close-all-windows =
+    .label = Összes ablak bezárása
 menu-file-save-page =
     .label = Oldal mentése…
     .accesskey = m
@@ -143,6 +145,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = Keresés
+menu-edit-find-next =
+    .label = Következő keresése
+menu-edit-find-previous =
+    .label = Előző keresése
 menu-edit-use-selection-for-find =
     .label = Kijelölés használata a kereséshez
 

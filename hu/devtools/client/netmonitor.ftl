@@ -57,6 +57,15 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = { $method } adatainak másolása
     .accesskey = a
+network-request-list-copy-data-as-text =
+    .label = Másolás szövegként
+    .accesskey = M
+network-request-list-copy-data-as-b64 =
+    .label = Másolás Base64-ként
+    .accesskey = M
+network-request-list-copy-data-as-hex =
+    .label = Másolás hexaként
+    .accesskey = h
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =

@@ -643,10 +643,31 @@ smartwindow-tasks-resume-button = Folytatás
 smartwindow-tasks-check-now-button =
     .label = Ellenőrzés most
 
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Feladat részleteinek megjelenítése
+smartwindow-tasks-form-add-page =
+    .aria-label = Oldal hozzáadása
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Találat
+smartwindow-tasks-details-history-description = A találatok megjelenítik, hogy az { -smart-window-brand-name(case: "lower") } mit talált az egyes ellenőrzésekkor. Nyissa meg az oldalt a megerősítéshez.
+smartwindow-tasks-details-pages = Figyelendő oldalak
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Értesítést kérése
+
 ## Schedule shown on a task's details
 ## Variables:
 ##   $time (DateTime) - The time to be formatted based on locale
 
+smartwindow-tasks-details-schedule-daily = Napi ellenőrzés { DATETIME($time, timeStyle: "short") }-kor
+smartwindow-tasks-details-schedule-weekly-sunday = Heti ellenőrzés vasárnaponként, { DATETIME($time, timeStyle: "short") }-kor
+smartwindow-tasks-details-schedule-weekly-monday = Heti ellenőrzés hétfőnként, { DATETIME($time, timeStyle: "short") }-kor
+smartwindow-tasks-details-schedule-weekly-tuesday = Heti ellenőrzés keddenként, { DATETIME($time, timeStyle: "short") }-kor
+smartwindow-tasks-details-schedule-weekly-wednesday = Heti ellenőrzés szerdánként, { DATETIME($time, timeStyle: "short") }-kor
+smartwindow-tasks-details-schedule-weekly-thursday = Heti ellenőrzés csütörtökönként, { DATETIME($time, timeStyle: "short") }-kor
 smartwindow-tasks-details-schedule-weekly-friday = Heti ellenőrzés péntekenként, { DATETIME($time, timeStyle: "short") }-kor
 smartwindow-tasks-details-schedule-weekly-saturday = Heti ellenőrzés szombatonként, { DATETIME($time, timeStyle: "short") }-kor
 
@@ -658,9 +679,36 @@ smartwindow-tasks-status-paused = Szüneteltetve
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] { $count } aktív figyelési feladata van, ami a jelenlegi korlát. Új feladat létrehozásához ugorjon az <a data-l10n-name="tasks">about:smartwindowtasks</a> oldalra, és töröljön egyet, amelyre már nincs szüksége.
+       *[other] { $count } aktív figyelési feladata van, ami a jelenlegi korlát. Új feladat létrehozásához ugorjon az <a data-l10n-name="tasks">about:smartwindowtasks</a> oldalra, és töröljön egyet, amelyre már nincs szüksége.
+    }
+smartwindow-tasks-chat-setup = Hozzon létre egy feladatot az oldal figyeléséhez. Minél részletesebben adja meg, hogy mit keres, annál jobb.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Nem tudom figyelni ezt az oldalt – a figyelés a szokásos weboldalakon működik, nem a { -brand-short-name } saját képernyőjén.<br/>
+    Nyissa meg az ellenőrizendő oldalt, és írja oda a parancsot: { $command }.
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Oldalfigyelés
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = A(z) { $monitorName } ellenőrzését naponta { DATETIME($time, hour: "numeric", minute: "2-digit") }-kor fogom végezni. Értesíteni fogom, ha a feladatának megfelelő tartalmat találok. Bármikor megtekintheti vagy szerkesztheti a feladatot az <a data-l10n-name="tasks">about:smartwindowtasks</a> oldalon.
 
 ## Alert deletion confirmation
 
@@ -701,3 +749,14 @@ smartwindow-tasks-history-error-connection-blocked = Az { -smart-window-brand-na
 
 # Group header for the agent task commands (for example, /watch).
 smartbar-command-tasks-header = Feladatok
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = figyelés,követés,ellenőrzés
+smartbar-command-watch-description = Kapjon értesítést az oldalak változásairól
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Hamarosan további feladattípusok érkeznek

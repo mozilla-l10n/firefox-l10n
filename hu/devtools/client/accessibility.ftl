@@ -57,6 +57,8 @@ accessibility-filter-text-label = Szövegcímkék
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Nincs
 accessibility-simulation-protanopia = Protanópia (nincs vörös)
 accessibility-simulation-deuteranopia = Deuteranópia (nincs zöld)
 accessibility-simulation-tritanopia = Tritanópia (nincs kék)

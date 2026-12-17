@@ -21,6 +21,7 @@ about-logging-copy-as-url = Jelenlegi beállítások másolása webcímként
 about-logging-url-copied = A naplózási beállítások a vágólapra másolva előre beállított webcímként
 about-logging-buttons-disabled = A naplózás környezeti változókkal lett beállítva, a dinamikus konfiguráció nem érhető el.
 about-logging-some-elements-disabled = A naplózás webcím alapján lett beállítva, néhány konfigurációs lehetőség nem érhető el
+about-logging-log-modules-required = Válasszon egy naplózási előbeállítást, vagy adja meg a naplómodulokat a naplózás megkezdéséhez.
 about-logging-info = Információ:
 about-logging-log-modules-selection = Naplómodulok kiválasztása
 about-logging-new-log-modules = Új naplómodulok:

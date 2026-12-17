@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Это сочетание уже назначен�
 customkeys-reset-all-confirm = Вы уверены, что хотите установить для всех сочетаний клавиш значения по умолчанию?
 customkeys-file-duplicate-tab = Дублировать вкладку
 customkeys-file-copy-tab-url = Копировать URL вкладки
+customkeys-file-unload-tab = Выгрузить вкладку
 customkeys-file-focus-search = Сфокусироваться на панели поиска
 customkeys-history-reopen-tab = Восстановление последней закрытой вкладки
 customkeys-history-reopen-window = Восстановление последнего закрытого окна
