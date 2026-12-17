@@ -5,6 +5,102 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = L'inspector d'accessibilitat permet examinar l'arbre d'accessibilitat de la pàgina actual, que utilitzen els lectors de pantalla i altres tecnologies d'assistència. <a>Més informació</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = El servei d'accessibilitat no es pot activar. S'ha desactivat mitjançant les preferències de privadesa dels serveis d'accessibilitat.
+
+## Toolbar of the Accessibility panel
+
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Trieu un objecte accessible de la pàgina
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Comprova si hi ha problemes:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Configura les preferències
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Documentació…
+    .title = Més informació
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simula:
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = Cap
+accessibility-filter-all = Tots els problemes
+accessibility-filter-contrast = Contrast
+accessibility-filter-keyboard = Teclat
+accessibility-filter-text-label = Etiquetes de text
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-protanopia = Protanopia (sense vermell)
+accessibility-simulation-deuteranopia = Deuteranopia (sense verd)
+accessibility-simulation-tritanopia = Tritanopia (sense blau)
+accessibility-simulation-contrast-loss = Pèrdua de contrast
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Documentació…
+
+## Accessibility tree
+
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Imprimeix en JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Comprovacions d'accessibilitat
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+
+## Sidebar displaying the details of the selected accessible object
+
+accessibility-sidebar-checks-header = Comprovacions
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = No hi ha cap comprovació per a aquest node.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = No hi ha informació d'accessibilitat
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Feu clic per seleccionar el node en l'Arbre d'accessibilitat
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Feu clic per seleccionar el node a l'inspector
+
+## Color and contrast check
+
+accessibility-contrast-header = Color i contrast
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = No es pot calcular
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Més informació
 accessibility-text-label-header = Etiquetes de text i noms
 accessibility-keyboard-header = Teclat
