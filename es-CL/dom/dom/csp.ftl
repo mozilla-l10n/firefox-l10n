@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: La configuración de la página bloqueó la aplicación de un estilo inline ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considera usar un hash ('sha256-{ $hash }', requiere 'unsafe-hashes' para los atributos de estilo) o un nonce.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Política Report-Only) La configuración de la página debería bloquear la aplicación de un estilo inline ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considera usar un hash ('sha256-{ $hash }', requiere 'unsafe-hashes' para los atributos de estilo) o un nonce.
+csp-inline-script-violation = Content-Security-Policy: La configuración de la página bloqueó la ejecución de un script inline ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considera usar un hash ('sha256-{ $hash }') o un nonce.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Política Report-Only) La configuración de página debería bloquear la ejecución de un script inline ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considera usar un hash ('sha256-{ $hash }') o un nonce.
+csp-event-handler-violation = Content-Security-Policy: La configuración de la página bloqueó la ejecución de un controlador de eventos ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considera usar un hash ('sha256-{ $hash }') junto con 'unsafe-hashes'.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Políticas Report-Only) La configuración de la página debería bloquear la ejecución de un controlador de eventos ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considera usar un hash ('sha256-{ $hash }') junto con 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: La URI de reporte ({ $uri }) 
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Este sitio ({ $origin }) tiene una política de solo reporte sin una directiva de report-uri ni una directiva de report-to. CSP no bloqueará ni podrá informar las violaciones de esta política.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Ignorando el grupo de directivas report-to ‘{ $group }’ con token inválido ‘{ $character }’.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -96,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: Ignorando fuente '{ 
 csp-ignoring-unsafe-eval = Content-Security-Policy: Ignorando ‘unsafe-eval’ o ‘wasm-unsafe-eval dentro de “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Palabra clave ‘strict-dynamic’ dentro de “{ $directive }” con un nonce o hash no válido puede bloquear la carga de todos los scripts
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignorando '{ $directive }' porque la actualización de visualización de contenido mixto hace obsoleto el bloqueo de todo el contenido mixto.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Ignorando la directiva ‘{ $directive }’ porque el token contiene caracteres no válidos ‘{ $token }’
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: Ignorando ‘{ $ignored }’ debido a la directiva ‘{ $directive }’.
