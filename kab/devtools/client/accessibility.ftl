@@ -11,9 +11,14 @@
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Amaswaḍ n unekcum ittak tagnit i usenqed n useklu n unekcum ɣer usebter amiran, iseqdac ameɣri n ugdil akked titiknulujiyen-nniḍen n tallelt. <a>Issin ugar</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Ameẓlu n tnekcumt ur tezmir ara ad termeḍ. Yensa deg iɣewwaṛen n tudert tusligt i yimeẓla n tnekcumt.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Fren taɣawsa yettwakcamen deg usebter
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Muqel ma llan wuguren:
@@ -32,6 +37,9 @@ accessibility-prefs-documentation =
     .title = Issin ugar
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Serwes:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Sken asmizwer n trigliwin
+    .title = Sken asmizwer n trigliwin n yiferdisen d umatar n trigla.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -51,6 +59,7 @@ accessibility-simulation-protanopia = Protanopia (ulac azeggaɣ)
 accessibility-simulation-deuteranopia = Deuteranopia (ulac azegzaw)
 accessibility-simulation-tritanopia = Tritanopia (ulac anili)
 accessibility-simulation-contrast-loss = Ṛwaḥ n ugnil
+accessibility-simulation-achromatopsia = Achromatopsia (war ini)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Tasemlit…
 
@@ -86,6 +95,14 @@ accessibility-sidebar-checks-header = Isenqad
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Ulac asenqed i tkerrist-a.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Talɣut yettwakcamen ulac-itt
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Sit i ufran n tkerrist deg useklu n unekcum
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Sit i ufran n tkerrist deg umaswaḍ
 
 ## Color and contrast check
 
