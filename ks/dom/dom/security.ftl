@@ -11,6 +11,7 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = حفاظتی غلطی:{ $source } اس پیٹھ مشمولات ما كرئنئ لوڈ یا لینك  { $target } اس سئتھ۔
+security-check-same-origin-error = حفاظتی غلطی:{ $source } اس پیٹھ مشمولات ما كرئنئ لوڈ یا لینك  { $target } پیٹھئ۔
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
