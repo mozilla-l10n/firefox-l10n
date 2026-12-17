@@ -38,6 +38,9 @@ accessibility-display-tabbing-order = Prikaži vrstni red za pomikanje s tabulat
 
 # Accessible name of the accessibility tree.
 accessibility-tree-label = Drevo dostopnosti
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Natisni v JSON
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
