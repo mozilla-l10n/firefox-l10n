@@ -45,6 +45,12 @@ accessibility-display-tabbing-order = Afficher l’ordre de tabulation
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = Aucun
+accessibility-filter-all = Tous les problèmes
+accessibility-filter-contrast = Contraste
+accessibility-filter-keyboard = Clavier
+accessibility-filter-text-label = Étiquettes de texte
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
@@ -75,6 +81,11 @@ accessibility-badges-label = Contrôles d’accessibilité
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = contraste
+    .aria-label = avertissement à propos du contraste
+    .title = Non conforme aux WCAG pour l’accessibilité des textes.
+accessibility-badge-keyboard = clavier
+    .title = Non conforme aux normes WCAG pour l’accessibilité au clavier.
 accessibility-badge-text-label = étiquette de texte
     .title = Non conforme aux standards WCAG pour le texte alternatif.
 
