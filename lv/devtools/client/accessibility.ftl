@@ -94,7 +94,7 @@ accessibility-badge-contrast = pretstats
     .title = Neatbilst WCAG piekļūstama teksta standartiem.
 accessibility-badge-keyboard = tastatūra
     .title = Neatbilst WCAG piekļūstamības ar tastatūru standartiem.
-accessibility-badge-text-label = teksta etiķete
+accessibility-badge-text-label = teksta iezīme
     .title = Neatbilst WCAG paskaidrojošā teksta standartiem.
 
 ## Sidebar displaying the details of the selected accessible object
@@ -108,14 +108,14 @@ accessibility-checks-empty = Šim mezglam nav pārbaužu.
 accessibility-accessible-not-available = Informācija par piekļūstamo objektu nav pieejama
 # Tooltip of the button displayed next to accessible objects in the relations
 # section, used to select the object in the accessibility tree.
-accessibility-select-in-tree-tooltip = Klikšķiniet, lai pieejamības kokā atlasītu mezglu
+accessibility-select-in-tree-tooltip = Klikšķināt, lai piekļūstamības kokā atlasītu mezglu
 # Tooltip of the button displayed next to DOM nodes, used to select the node
 # in the Inspector panel.
-accessibility-select-in-inspector-tooltip = Klikšķiniet, lai atlasītu aplūkojamo elementu
+accessibility-select-in-inspector-tooltip = Klikšķināt, lai izpētītājā atlasītu mezglu
 
 ## Color and contrast check
 
-accessibility-contrast-header = Krāsa un kontrasts
+accessibility-contrast-header = Krāsa un pretstats
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-contrast-error = Nevar aprēķināt
 # Displayed next to the contrast ratio, when the criteria used to evaluate it is
