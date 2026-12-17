@@ -11,9 +11,14 @@
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Az akadálymentesítési vizsgálóval megnézheti a jelenlegi lap akadálymentesítési fáját, amelyet a képernyőolvasók és más akadálymentesítési technológiák használnak. <a>További tudnivalók</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Az akadálymentesítési szolgáltatás nem kapcsolható be. Kikapcsolásra került az akadálymentesít szolgáltatások adatvédelmi beállításán keresztül.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Válasszon akadálymentes objektumot az oldalról
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Problémák keresése:
@@ -32,6 +37,9 @@ accessibility-prefs-documentation =
     .title = További tudnivalók
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Szimuláció:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Tabulátorsorrend megjelenítése
+    .title = Az elemek tabulátorsorrendjének és -indexének megjelenítése.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -87,6 +95,14 @@ accessibility-sidebar-checks-header = Ellenőrzések
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Nincs ellenőrzés ennél a pontnál.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Nem áll rendelkezésre akadálymentesítési információ
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Kattintson a csomópont kiválasztásához az Akadálymentesítés fában
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Kattintson a csomópont kiválasztásához a vizsgálóban
 
 ## Color and contrast check
 
