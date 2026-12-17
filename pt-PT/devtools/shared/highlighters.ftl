@@ -56,3 +56,26 @@ simple-highlighters-settings-button = Abrir Definições
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = copiado
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Contraste:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Contraste (texto grande):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Não é possível calcular
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Utilize o atributo “alt” para rotular elementos de “area” que tenham o atributo “href”.
+accessibility-infobar-text-label-issue-dialog = Diálogos devem ser rotulados.
+accessibility-infobar-text-label-issue-document-title = Documentos devem ter um título.
+accessibility-infobar-text-label-issue-embed = Conteúdo embutido deve ser rotulado.
+accessibility-infobar-text-label-issue-figure = Figuras com legendas opcionais devem ser rotuladas.
+accessibility-infobar-text-label-issue-fieldset = Elementos “fieldset” devem ser rotulados.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
