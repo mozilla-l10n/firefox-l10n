@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = सुरक्षा त्रुटि: { $source } पर सामग्री या { $target } से कड़ी लोड नहीं कर सकता है.
 security-check-same-origin-error = सुरक्षा त्रुटि: { $source } से { $target } पर सामग्री आंकड़ा लोड नहीं कर सकते है.
+security-external-data-error = सुरक्षा त्रुटि: { $source } पर सामग्री { $target } लोड करने का प्रयास किया गया, लेकिन बाहरी डेटा लोड नही कर सकता जब एक छवि के रूप में उपयोग किया जा रहा हैं.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
