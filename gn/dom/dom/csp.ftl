@@ -109,6 +109,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: Ehejarei ‘{ $ignor
 csp-ignoring-duplicate-source = Content-Security-Policy: Ehejarei teñoiha imokõiva { $source }
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ehejarei “{ $source }” { $directive } ryepýpe: emoha’eño teñoiha nonce térã hash-source
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ehejarei “{ $source }” { $directive } ryepýpe: ‘estricto-dinámico’ ha’etéva
+csp-ignoring-strict-dynamic = Content-Security-Policy: Ehejarei pe teñoiha “{ $source }” (script-src añópe oñemoneĩva).
 csp-unrecognized-source = Content-Security-Policy: Ndaikatúi oñeikũmby teñoiha ojeikuaa’ỹva { $source }
 csp-invalid-source = Content-Security-Policy: Ndaikatúi oñeikũmby teñoiha oiko’ỹva { $source }
 csp-invalid-port = Content-Security-Policy: Ndaikatúi oñeikũmby pe mbojuajuhaite { $source } pegua
