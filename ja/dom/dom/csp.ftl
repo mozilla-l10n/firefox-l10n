@@ -64,6 +64,12 @@ csp-too-many-reports = Content-Security-Policy: 短時間に多く送信され�
 # Variables:
 #   $uri (String) - The report URI that couldn’t be parsed.
 csp-report-uri-parse-error = Content-Security-Policy: レポート URI を解析できませんでした: { $uri }
+# Variables:
+#   $uri (String) - The report URI that isn’t HTTP or HTTPS.
+csp-report-uri-not-http = Content-Security-Policy: レポート URI ({ $uri }) が HTTP または HTTPS の URI ではありません。
+# Variables:
+#   $origin (String) - Origin of the page with the policy.
+csp-report-only-without-reporting = Content-Security-Policy: このサイト ({ $origin }) に設定された Report-Only ポリシーに report-uri ディレクティブまたは report-to ディレクティブがありません。CSP はこのポリシーに対する違反をブロックせず、違反をレポートできません。
 
 ## Requests upgraded or blocked by a policy.
 
@@ -104,6 +110,7 @@ csp-ignoring-duplicate-source = Content-Security-Policy: 重複ソースを無�
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: { $directive }: nonce-source または hash-source が指定された “{ $source }” を無視しました。
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: { $directive }: ‘strict-dynamic’ が指定された “{ $source }” を無視しました。
 csp-ignoring-strict-dynamic = Content-Security-Policy: ソース “{ $source }” を無視しました (script-src 内のみでサポートされます)。
+csp-unrecognized-source = Content-Security-Policy: 認識できないソースの解析に失敗しました: { $source }
 csp-invalid-source = Content-Security-Policy: 不正なソースを解析できませんでした: { $source }
 csp-invalid-port = Content-Security-Policy: ポートを解析できませんでした: { $source }
 
