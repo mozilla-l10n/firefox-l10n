@@ -703,6 +703,45 @@ smartwindow-tasks-page-group-show-less = Vis mindre
 smartwindow-tasks-form-error-name-required = Skriv inn et navn for denne oppgaven.
 # Shown under the "Notify me when" field when it is left empty on submit
 smartwindow-tasks-form-error-condition-required = Skriv inn hva du vil følge med på.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Skriv inn en gyldig nettadresse.
+smartwindow-tasks-form-error-duplicate-url = Denne nettadressen er allerede lagt til.
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Du har nådd grensen for antall aktive oppgaver. Sett en oppgave på pause eller slett den for å legge til eller gjenoppta en annen.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Kunne ikke skrive et forslag. Prøv på nytt.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Vis oppgavedetaljer
+smartwindow-tasks-form-add-page =
+    .aria-label = Legg til side
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Resultat
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Varsle meg når
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-weekly-sunday = Sjekk ukentlig på søndag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Sjekk ukentlig på mandag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Sjekk ukentlig på tirsdag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Sjekk ukentlig på onsdag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Sjekk ukentlig på torsdag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Sjekk ukentlig på fredag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Sjekk ukentlig på lørdag kl. { DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Aktiv
+smartwindow-tasks-status-paused = Satt på pause
 
 ## Used in the header to show the last check result
 

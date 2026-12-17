@@ -195,7 +195,7 @@ permissions-site-camera-window2 =
 permissions-site-camera-desc = Šīs tīmekļvietnes ir pieprasījušas piekļuvi kamerai. Var norādīt, kurām vietnēm ir atļauts tai piekļūt. Var arī liegt jaunus pieprasījumus, kuros tiek lūgts piekļūt kamerai.
 permissions-site-camera-disable-label =
     .label = Liegt jaunus pieprasījumus, kuros tiek lūgts piekļūt kamerai
-permissions-site-camera-disable-desc = Tas liegs jebkurām lapām, kas nav uzskaitītas zemāk, iesniedzēju lūgt piekļuvi kamerai. Paziņojumu bloķēšana var kaitēt daļai no konkrētās lapas lapas funkcionalitātes.
+permissions-site-camera-disable-desc = Tas novērsīs jebkādas tīmekļvietnes, kas nav uzskaitītas augstāk, pieprasīt atļauju piekļūt kamerai. Piekļuves liegšana kamerai var salauzt atsevišķas tīmekļvietnes iespējas.
 
 ## Site Permissions - Loopback network
 

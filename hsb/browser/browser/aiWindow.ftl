@@ -674,6 +674,13 @@ smartwindow-tasks-details-pages = Strony, kotrež so maja wobkedźbować
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = Mje informować, hdyž
 
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Kóždy dźeń w { DATETIME($time, timeStyle: "short") } kontrolować
+smartwindow-tasks-details-schedule-weekly-sunday = Kóždy tydźeń njedźelu w { DATETIME($time, timeStyle: "short") } kontrolować
+
 ## Status chip shown on a task
 
 smartwindow-tasks-status-active = Aktiwny

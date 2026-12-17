@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] ისტორიის საჩვენებლად ჩამოქაჩეთ
            *[other] ისტორიის საჩვენებლად გამოიყენეთ მარჯვენა წკაპი ან ჩამოქაჩეთ
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = მონიშნულის ასლი
+    .accesskey = ო
 
 ## Back
 

@@ -19,6 +19,7 @@ about-logging-copy-as-url = მიმდინარე პარამეტრ
 about-logging-url-copied = აღრიცხვის პარამეტრების ასლი აღებულია გასამართი URL-ბმულის სახით
 about-logging-buttons-disabled = აღრიცხვები გარემოს ცვლადების მეშვეობითაა გამართული, შეცვლის შესაძლებლობა მიუწვდომელია.
 about-logging-some-elements-disabled = აღრიცხვები ბმულის მეშვეობითაა გამართული, ზოგიერთი პარამეტრი მიუწვდომელია.
+about-logging-log-modules-required = აირჩიეთ აღრიცხვის მზა პარამეტრები ან მიუთითეთ მოდულები აღრიცხვის დასაწყებად.
 about-logging-info = შესახებ:
 about-logging-log-modules-selection = აღრიცხვის მოდულის მითითება
 about-logging-new-log-modules = აღრიცხვის ახალი მოდულები:
