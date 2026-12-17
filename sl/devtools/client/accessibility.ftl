@@ -10,9 +10,17 @@
 
 accessibility-logo =
     .alt = Logotip dostopnosti
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Pregledovalnik dostopnosti omogoča pregled drevesa dostopnosti trenutne strani, ki ga uporabljajo bralniki zaslona in druge tehnologije dostopnosti. <a>Več o tem</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Storitve za dostopnost ni mogoče vključiti. Onemogočena je v nastavitvah zasebnosti storitve za dostopnost.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Izberite predmet dostopnosti na strani
 # Checkbox used to display focusable elements of the page with their tabbing order.
 accessibility-display-tabbing-order = Prikaži vrstni red za pomikanje s tabulatorjem
     .title = Prikaži vrstni red elementov pri pomikanju s tabulatorjem in njihov tabulatorski indeks.
@@ -46,6 +54,14 @@ accessibility-tree-header-name = Ime
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-properties-header = Lastnosti
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Podatki dostopnosti niso na voljo
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Kliknite za izbiro vozlišča v drevesu dostopnosti
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Kliknite za izbiro vozlišča v pregledovalniku
 
 ## Color and contrast check
 
