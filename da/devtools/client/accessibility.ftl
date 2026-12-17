@@ -32,11 +32,20 @@ accessibility-prefs-documentation =
     .title = Læs mere
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simulér:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Vis tab-rækkefølge
+    .title = Vis elementers tab-rækkefølge og deres tab-indeks.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = Ingen
+accessibility-filter-all = Alle problemer
+accessibility-filter-contrast = Kontrast
+accessibility-filter-keyboard = Tastatur
+accessibility-filter-text-label = Tekst-mærkater
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
@@ -67,6 +76,11 @@ accessibility-badges-label = Tilgængeligheds-checks
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = kontrast
+    .aria-label = advarsel om kontrast
+    .title = Overholder ikke WCAG-standarder for tilgængelig tekst.
+accessibility-badge-keyboard = tastatur
+    .title = Overholder ikke WCAG-standarder for tilgængelighed via tastatur.
 accessibility-badge-text-label = tekst-etiket
     .title = Overholder ikke WCAG-standarder for tekst-alternativ.
 
