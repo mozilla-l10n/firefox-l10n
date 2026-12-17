@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Stemë Përdorimi Nga Persona Me Aftësi të Kufizuara
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Inspektori i Përdorimit Nga Persona Me Aftësi të Kufizuara ju lejon të ekzaminoni pemën e përdorimit të faqes ku gjendeni nga persona me aftësi të kufizuara, e cila përdoret nga lexues ekrani dhe teknologji të tjera ndihmuese. <a>Mësoni më tepër</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Dokumentim…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Pemë Përdorimi Nga Persona Me Aftësi të Kufizuara
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Shtype si JSON
@@ -75,6 +79,8 @@ accessibility-badges-label = Kontrolle përdorimi nga persona me aftësi të kuf
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Rol
+accessibility-tree-header-name = Emër
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = etiketë teksti
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Kontrolle
+accessibility-sidebar-properties-header = Veti
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = S’ka kontrolle për këtë nyje.
