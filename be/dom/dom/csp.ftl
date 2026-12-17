@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Налады старонкі заблакавалі ўжыванне ўбудаванага стылю ({ $effectiveDirective }), бо ён парушае наступную дырэктыву: «{ $directive }». Паспрабуйце выкарыстоўваць хэш ('sha256-{ $hash }', патрабуе 'unsafe-hashes' для атрыбутаў стылю) або аднаразовы нумар.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Палітыка Report-Only) Налады старонкі будуць блакаваць ужыванне ўбудаванага стылю ({ $effectiveDirective }), бо ён парушае наступную дырэктыву: «{ $directive }». Паспрабуйце выкарыстоўваць хэш ('sha256-{ $hash }', патрабуе 'unsafe-hashes' для атрыбутаў стылю) або аднаразовы нумар.
+csp-inline-script-violation = Content-Security-Policy: Налады старонкі заблакавалі выкананне ўбудаванага сцэнарыя ({ $effectiveDirective }), таму што ён парушае наступную дырэктыву: «{ $directive }». Паспрабуйце выкарыстоўваць хэш ('sha256-{ $hash }') ці аднаразовы нумар.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Палітыка Report-Only) Налады старонкі будуць блакаваць выкананне ўбудаванага сцэнарыя ({ $effectiveDirective }), таму што ён парушае наступную дырэктыву: «{ $directive }». Паспрабуйце выкарыстоўваць хэш ('sha256-{ $hash }') ці аднаразовы нумар.
+csp-event-handler-violation = Content-Security-Policy: Налады старонкі заблакавалі выкананне апрацоўшчыка падзей ({ $effectiveDirective }), бо ён парушае наступную дырэктыву: «{ $directive }». Паспрабуйце выкарыстоўваць хэш ('sha256-{ $hash }') разам з «unsafe-hashes».
+csp-report-only-event-handler-violation = Content-Security-Policy: (Палітыка Report-Only) Налады старонкі будуць блакаваць выкананне апрацоўшчыка падзей ({ $effectiveDirective }), бо ён парушае наступную дырэктыву: «{ $directive }». Паспрабуйце выкарыстоўваць хэш ('sha256-{ $hash }') разам з 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: URI справаздачы ({
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Гэты сайт ({ $origin }) мае палітыку Report-Only без дырэктыў report-uri або report-to. CSP не будзе блакаваць і не здолее паведамляць пра парушэнні гэтай палітыкі.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Ігнаруецца група дырэктыў report-to «{ $group }» з некарэктным токенам «{ $character }».
 
 ## Requests upgraded or blocked by a policy.
 
@@ -91,9 +101,14 @@ csp-unsupported-directive = Content-Security-Policy: Непадтрыманая 
 csp-duplicate-directive = Content-Security-Policy: Выяўлены падвойныя дырэктывы { $directive }. Усе асобнікі, акрамя першага, будуць ігнаравацца.
 csp-ignoring-directive-without-values = Content-Security-Policy: Ігнаруецца ‘{ $directive }’, бо не ўтрымлівае ніякіх параметраў.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Ігнаруюцца srcs для дырэктывы ‘{ $directive }’
+# $directive is a directive not supported in a <meta> element, even if the text says “source”.
+csp-ignoring-directive-from-meta = Content-Security-Policy: Ігнаруецца крыніца ‘{ $directive }’ (Не падтрымліваецца, калі прадстаўлена праз мета-элемент).
 csp-ignoring-unsafe-eval = Content-Security-Policy: Ігнаруецца ‘unsafe-eval’ або ‘wasm-unsafe-eval’ унутры “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Ключавое слова ‘strict-dynamic’ унутры “{ $directive }” з невалідным nonce або hash можа заблакаваць загрузку ўсіх скрыптаў
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ігнаруецца ‘{ $directive }’, бо абнаўленне адлюстравання змешанага змесціва робіць block-all-mixed-content састарэлым.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Ігнаруецца дырэктыва «{ $directive }», бо токен змяшчае недапушчальныя сімвалы «{ $token }»
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: Ігнараванне ‘{ $ignored }’ з-за дырэктывы ‘{ $directive }’.
@@ -136,3 +151,10 @@ csp-invalid-require-trusted-types-for-value = Content-Security-Policy: Атры�
 # Variables:
 #   $token (String) - The value received.
 csp-invalid-trusted-types-expression = Content-Security-Policy: Атрыманы недапушчальны токен для дырэктывы ‘trusted-types‘: { $token }
+# Variables:
+#   $policy (String) - The full policy.
+csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Ігнаруецца дырэктыва пясочніцы, калі прадстаўлена ў палітыцы ‘{ $policy }’ толькі для справаздачы
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: Палітыка бяспекі змесціва «{ $policy }», даступная толькі для справаздач, была дастаўлена праз элемент <meta>, што забаронена. Палітыка была праігнаравана.
