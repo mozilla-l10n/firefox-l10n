@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Az oldal beállításai letiltották egy beágyazott stílus ({ $effectiveDirective }) alkalmazását, mert az sérti a következő direktívát: „{ $directive }”. Fontolja meg egy hash („sha256-{ $hash }”, az „unsafe-hashes” szükséges a stílusattribútumokhoz) vagy egy nonce használatát.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai tiltanák egy beágyazott stílus ({ $effectiveDirective }) alkalmazását, mert az sérti a következő direktívát: „{ $directive }”. Fontolja meg egy hash („sha256-{ $hash }”, az „unsafe-hashes” szükséges a stílusattribútumokhoz) vagy egy nonce használatát.
+csp-inline-script-violation = Content-Security-Policy: Az oldal beállításai letiltották egy beágyazott parancsfájl ({ $effectiveDirective }) végrehajtását, mert az sérti a következő direktívát: „{ $directive }”. Fontolja meg egy hash („sha256-{ $hash }”) vagy egy nonce használatát.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai tiltanák egy beágyazott parancsfájl ({ $effectiveDirective }) végrehajtását, mert az sérti a következő direktívát: „{ $directive }”. Fontolja meg egy hash („sha256-{ $hash }”) vagy egy nonce használatát.
+csp-event-handler-violation = Content-Security-Policy: Az oldal beállításai letiltották egy eseménykezelő ({ $effectiveDirective }) végrehajtását, mert az sérti a következő direktívát: „{ $directive }”. Fontolja meg egy hash („sha256-{ $hash }”) és az „unsafe-hashes” használatát.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai tiltanák egy eseménykezelő ({ $effectiveDirective }) végrehajtását, mert az sérti a következő direktívát: „{ $directive }”. Fontolja meg egy hash („sha256-{ $hash }”) és az „unsafe-hashes” használatát.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -38,12 +44,18 @@ csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Csak 
 
 ##
 
+csp-trusted-types-sink-violation = Content-Security-Policy: Az oldal beállításai blokkolták az injektáló nyelőhöz való hozzárendelést, mert sérti a következő direktívát: „require-trusted-types-for 'script'”
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai blokkolnák az injektáló nyelőhöz való hozzárendelést, mert sérti a következő direktívát: „require-trusted-types-for 'script'”
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: Az oldal beállításai letiltották a stílus ({ $effectiveDirective }) alkalmazását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
+csp-report-only-style-violation = Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai letiltanák egy stílus ({ $effectiveDirective }) alkalmazását itt:  { $source }, mert az sérti a következő direktívát: „{ $directive }”
+csp-script-violation = Content-Security-Policy: Az oldal beállításai letiltották egy parancsfájl ({ $effectiveDirective }) végrehajtását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
+csp-report-only-script-violation = Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai letiltanák egy parancsfájl ({ $effectiveDirective }) végrehajtását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
 csp-worker-violation = Content-Security-Policy: Az oldal beállításai letiltották egy worker parancsfájl ({ $effectiveDirective }) végrehajtását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
 csp-report-only-worker-violation = Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai letiltanák egy worker parancsfájl ({ $effectiveDirective }) végrehajtását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
 csp-generic-violation = Content-Security-Policy: Az oldal beállításai letiltották egy erőforrás ({ $effectiveDirective }) betöltését itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
@@ -64,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: A jelentés URI-nek ({ $uri }
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Ez az oldal ({ $origin }) csak jelentési házirendet használ, de nincs report-uri direktíva, sem report-to direktíva. A CSP nem fogja blokkolni és nem tudja jelenteni ezen házirend megsértését.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: A(z) „{ $character }” érvénytelen tokennel rendelkező „{ $group }” report-to direktívacsoport figyelmen kívül hagyása.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -90,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: „{ $directive }”
 csp-ignoring-unsafe-eval = Content-Security-Policy: Az „unsafe-eval” vagy „wasm-unsafe-eval” figyelmen kívül hagyása a(z) „{ $directive }” direktívában.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: A(z) „{ $directive }” CSP-ben szereplő, érvényes nonce vagy ujjlenyomat nélküli  „strict-dynamic” kulcsszó blokkolhatja az összes parancsfájl betöltését
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: A(z) „{ $directive }” figyelmen kívül hagyása, mert a vegyes tartalom megjelenítésének frissítése elavulttá teszi a block-all-mixed-content direktívát.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: A(z) „{ $directive }” direktíva figyelmen kívül hagyása, mert a token érvénytelen „{ $token }” karaktereket tartalmaz
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: „{ $ignored }” figyelmen kívül hagyása, a(z) „{ $directive }” direktíva miatt
@@ -135,3 +154,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: Érvénytelen to
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: A sandbox direktíva figyelmen kívül hagyása, amikor a(z) „{ $policy }” csak jelentés irányelvben érkezik.
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: A(z) „{ $policy }” csak jelentési Content Security Policy házirend egy <meta> elemen keresztül lett kézbesítve, amely nem engedélyezett. A házirend figyelmen kívül lett hagyva.
