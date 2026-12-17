@@ -35,6 +35,7 @@ accessibility-simulation-protanopia = Protanopia (ekkert rautt)
 accessibility-simulation-deuteranopia = Deuteranopia (ekkert grænt)
 accessibility-simulation-tritanopia = Tritanopia (ekkert blátt)
 accessibility-simulation-contrast-loss = Tap á birtuskilum
+accessibility-simulation-achromatopsia = Achromatopsia (enginn litur)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Hjálparskjöl…
 
