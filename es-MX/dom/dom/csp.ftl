@@ -91,6 +91,9 @@ csp-ignoring-sources-for-directive = Content-Security-Policy: Ignorando srcs par
 csp-ignoring-directive-from-meta = Content-Security-Policy: Origen '{ $directive }' ignorado (no se permite cuando se indica a través del elemento meta).
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Palabra clave ‘strict-dynamic’ dentro de “{ $directive }” con un nonce o hash no válido puede bloquear la carga de todos los scripts
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignorando ‘{ $directive }’ porque la actualización de visualización de contenido mezclado hace obsoleto block-all-mixed-content.
+# Variables:
+#   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
+csp-ignored-because-of-directive = Content-Security-Policy: Ignorar ‘{ $ignored }’ por la directiva ‘{ $directive }’.
 
 ## Sources ignored or invalid in a policy.
 ##
