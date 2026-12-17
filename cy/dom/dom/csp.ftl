@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Mae gosodiadau'r dudalen wedi rhwystro arddull fewnol ({ $effectiveDirective }) rhag cael ei osod oherwydd ei fod yn torri'r gyfarwyddeb ganlynol: “{ $directive }”. Ystyriwch ddefnyddio hash ('sha256-{ $hash }', angen 'hash anniogel' ar gyfer priodoleddau arddull) neu nons.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Polisi Adrodd yn Unig) Byddai gosodiadau'r dudalen yn rhwystro arddull mewn-lein ({ $effectiveDirective }) rhag cael ei gymhwyso oherwydd ei fod yn torri'r gyfarwyddeb ganlynol: “{ $directive }”. Ystyriwch ddefnyddio hash ('sha256-{ $hash }', angen 'hash anniogel' ar gyfer priodoleddau arddull) neu nons.
+csp-inline-script-violation = Content-Security-Policy: Mae gosodiadau'r dudalen wedi rhwystro sgript fewnol ({ $effectiveDirective }) rhag cael ei gweithredu oherwydd ei bod yn torri'r gyfarwyddeb ganlynol: “{ $directive }”. Ystyriwch ddefnyddio hash ('sha256-{ $hash }') neu nons.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Polisi Adrodd yn Unig) Byddai gosodiadau'r dudalen yn rhwystro sgript fewnol ({ $effectiveDirective }) rhag cael ei gweithredu oherwydd ei bod yn torri'r gyfarwyddeb ganlynol: “{ $directive }”. Ystyriwch ddefnyddio hash ('sha256-{ $hash }') neu nons.
+csp-event-handler-violation = Content-Security-Policy: Mae gosodiadau'r dudalen wedi rhwystro triniwr digwyddiad ({ $effectiveDirective }) rhag cael ei weithredu oherwydd ei fod yn torri'r gyfarwyddeb ganlynol: “{ $directive }”. Ystyriwch ddefnyddio hash ('sha256-{ $hash }') ynghyd â 'unsafe-hashes'.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Polisi Adrodd yn Unig) Byddai gosodiadau'r dudalen yn rhwystro triniwr digwyddiad ({ $effectiveDirective }) rhag cael ei weithredu oherwydd ei fod yn torri'r gyfarwyddeb ganlynol: “{ $directive }”. Ystyriwch ddefnyddio hash ('sha256-{ $hash }') ynghyd â 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: Dylai URI adroddiad ({ $uri }
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Mae gan y wefan hon ({ $origin }) bolisi Adrodd yn Unig heb gyfarwyddeb report-uri na chyfarwyddeb adrodd. Ni fydd PDC yn rhwystro ac ni all adrodd am achosion o dorri'r polisi hwn.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Anwybyddu grŵp cyfarwyddeb adrodd-iddo ‘{ $group }’ gyda thocyn annilys ‘{ $character }’.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -96,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: Anwybyddu ffynhonnel
 csp-ignoring-unsafe-eval = Content-Security-Policy: Yn anwybyddu ‘unsafe-eval’ neu ‘wasm-unsafe-eval’ o fewn “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Gall allweddair ‘strict-dynamic’ o fewn “{ $directive }” gyda dim nonce dilys na hash rwystro pob sgript rhag llwytho
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Wrthi'n anwybyddu ‘{ $directive }’ oherwydd bod uwchraddio dangos cynnwys cymysg yn gwneud cynnwys block-all-mixed-content yn ddiwerth.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Yn anwybyddu cyfarwyddeb ‘{ $directive }’ oherwydd bod y tocyn yn cynnwys nodau annilys ‘{ $token }’
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: Anwybyddu ‘{ $ignored }’ oherwydd cyfarwyddeb ‘{ $directive }’.
@@ -141,3 +154,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: Wedi derbyn tocy
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Anwybyddu cyfarwyddeb blwch tywod pan y'i anfonwyd mewn polisi adrodd yn unig ‘{ $policy }’
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: Cafodd y Polisi Diogelwch Cynnwys Content-Security-Policy-Report-Only “{ $policy }” ei gyflwyno drwy elfen <meta>, sydd ddim yn cael ei ganiatáu. Mae’r polisi wedi cael ei anwybyddu.
