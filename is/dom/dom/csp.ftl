@@ -74,6 +74,9 @@ csp-ignoring-sources-for-directive = Content-Security-Policy: Hunsa srcs fyrir s
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Hunsa ‘{ $directive }’ (Ekki hægt að nota þegar það kemur frá meta einindi).
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Lykilorðið ‘strict-dynamic’ sem er í “{ $directive }” hefur ekki nein gild nonce eða hash sem gæti komið í veg fyrir að skriftum sé hlaðið inn
+# Variables:
+#   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
+csp-ignored-because-of-directive = Content-Security-Policy: Hunsa ‘{ $ignored }’ vegna ‘{ $directive }’ skipunar.
 
 ## Sources ignored or invalid in a policy.
 ##
@@ -84,9 +87,14 @@ csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Lykilorðið
 csp-ignoring-duplicate-source = Content-Security-Policy: Hunsa tvítekna staðsetningu { $source }
 csp-ignoring-strict-dynamic = Content-Security-Policy: Hunsa “{ $source }” (aðeins stutt innan í script-src).
 csp-unrecognized-source = Content-Security-Policy: Gat ekki þáttað óþekktan frumkóða { $source }
+csp-invalid-source = Content-Security-Policy: Gat ekki þáttað ógildan frumkóða { $source }
+csp-invalid-port = Content-Security-Policy: Get ekki lesið númer gáttar í { $source }
 
 ## Other invalid values in a policy.
 
+# Variables:
+#   $host (String) - The invalid host.
+csp-invalid-host = Content-Security-Policy: Get ekki lesið ógildan netþjón { $host }
 # Variables:
 #   $hostname (String) - The hostname in the policy (e.g. “SELF”).
 #   $keyword (String) - The keyword it resembles (e.g. “self”).
