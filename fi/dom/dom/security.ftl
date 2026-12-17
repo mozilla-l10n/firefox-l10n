@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Turvallisuusvirhe: Sisältö kohteessa { $source } ei voi ladata tai linkittää kohteeseen { $target }.
 security-check-same-origin-error = Turvallisuusvirhe: Sisältö kohteessa { $source } ei voi ladata dataa kohteesta { $target }.
+security-external-data-error = Turvallisuusvirhe: Sisältö kohteessa { $source } yritti ladata kohdetta { $target }, mutta sen ei ole sallittua ladata ulkoista dataa kun sitä käytetään kuvana
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
