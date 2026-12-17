@@ -26,3 +26,6 @@ colorpicker-tooltip-contrast-learn-more = Научете повече
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-aa = Отговаря на стандартите на WCAG AA за достъпен текст. Изчислено спрямо фон: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = Отговаря на стандартите WCAG AAA за достъпен текст. Изчислено спрямо фон: { $backgroundColor }
+colorpicker-tooltip-contrast-fail = Не отговаря на стандартите на WCAG за достъпен текст. Изчислено спрямо фон: { $backgroundColor }
