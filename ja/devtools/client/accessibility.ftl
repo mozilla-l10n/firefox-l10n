@@ -57,6 +57,11 @@ accessibility-filter-text-label = テキストラベル
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = 1 型 2 色覚 (Protanopia)
+accessibility-simulation-deuteranopia = 2 型 2 色覚 (Deuteranopia)
+accessibility-simulation-tritanopia = 3 型 2 色覚 (Tritanopia)
+accessibility-simulation-contrast-loss = 低コントラスト感度
+accessibility-simulation-achromatopsia = 1 色覚 (Achromatopsia)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = ドキュメント...
 
