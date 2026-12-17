@@ -59,6 +59,7 @@ accessibility-simulation-protanopia = Protanopia (mù màu đỏ)
 accessibility-simulation-deuteranopia = Deuteranopia (mù màu xanh lá)
 accessibility-simulation-tritanopia = Tritanopia (mù màu xanh dương)
 accessibility-simulation-contrast-loss = Mất tương phản
+accessibility-simulation-achromatopsia = Achromatopsia (mù đơn sắc)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Tài liệu…
 
