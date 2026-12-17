@@ -101,6 +101,7 @@ csp-ignoring-duplicate-source = Content-Security-Policy: Ignorer duplikatkjelde 
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignoring “{ $source }” within { $directive }: nonce-source or hash-source specified
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignoring “{ $source }” within { $directive }: ‘strict-dynamic’ specified
 csp-ignoring-strict-dynamic = Content-Security-Policy: Ignorerer kjelde “{ $source }” (Berre stødd innanfor script-src).
+csp-unrecognized-source = Content-Security-Policy: Klarte ikkje å tolke ukjend kjelde { $source }
 csp-invalid-source = Content-Security-Policy: Kunne ikkje tolka ugyldig kjelde { $source }
 csp-invalid-port = Content-Security-Policy: KLarte ikkje å tolka port i { $source }
 
