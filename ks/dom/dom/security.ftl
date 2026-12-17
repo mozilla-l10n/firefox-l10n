@@ -17,3 +17,5 @@ security-check-same-origin-error = حفاظتی غلطی:{ $source } اس پیٹ
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = { $className }کلاس  كئ آبجیکٹ خئطرئ  ریپربناونس چھُنئ  اجازتھ د۪ینئ آمُت۔
+security-create-wrapper-denied-for-origin = اجازت رَد كرمُت  <{ $origin }>ئس نئو وال پیپر بناونئ خٲطرئ كلاس كئ اوبجیكٹ خٲطرئ  { $className }
