@@ -31,6 +31,10 @@ csp-report-only-event-handler-violation = مواد سلامتی پالیسی: (R
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
 
+csp-eval-violation = مواد سلامتی پالیسی: پَنّے دیاں ترتیباں نے ہِک JavaScript eval ({ $effectiveDirective }) کوں عمل درآمد کنوں روک ݙِتّا ہِے کیوں جو اِیہ ہیٹھ ہدایت دی خلاف ورزی کرین٘دا ہِے: “{ $directive }” ('غیر محفوظ-ایوال' غائب)
+csp-report-only-eval-violation = مواد سلامتی پالیسی: (صرف-رپورٹ دی پالیسی) پَنّے دِیاں ترتیباں ہِک JavaScript ایوال ({ $effectiveDirective }) کوں عمل درآمد کنوں روک ݙیسِن کیوں جو اِین٘دے نال ہیٹھ ہدایت دی خلاف ورزی تِھین٘دی ہِے: "{ $directive }" ('غیر محفوظ-ایوال' غائب)
+csp-wasm-eval-violation = مواد سلامتی پالیسی: پَنّے دیاں ترتیباں نے WebAssembly  ({ $effectiveDirective }) کوں عمل درآمد کنوں روک ݙِتّا ہِے کیوں جو اِیہ ہیٹھ ہدایت دی خلاف ورزی کرین٘دا ہِے: “{ $directive }” ('wasm-unsafe-eval' یا 'unsafe-eval' غائب)
+csp-report-only-wasm-eval-violation = مواد سلامتی پالیسی: (صرف-رپورٹ دی پالیسی) پَنّے دِیاں ترتیباں WebAssembly ({ $effectiveDirective }) کوں عمل درآمد کنوں روک ݙیسِن کیوں جو اِین٘دے نال ہیٹھ ہدایت دی خلاف ورزی تِھین٘دی ہِے: "{ $directive }" ('wasm-unsafe-eval' یا 'unsafe-eval' غائب)
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
