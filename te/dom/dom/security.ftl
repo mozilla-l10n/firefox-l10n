@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = భద్రతా లోపం: { $source } లోని విషయం { $target }ని లోడుచేయకూడదు లేదా లంకె చేయకూడదు.
 security-check-same-origin-error = భద్రతా లోపం: { $source } లోని విషయం { $target } నుండి డేటాను లోడుచేయకూడదు.
+security-external-data-error = భద్రతా లోపం: { $source } లోని విషయం { $target }ను లోడుచెయ్యడానికి ప్రయత్నించింది, కానీ ఒక బొమ్మగా వాడుతున్నప్పుడు బయటి డేటాను లేడుచెయ్యకూడదు.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
