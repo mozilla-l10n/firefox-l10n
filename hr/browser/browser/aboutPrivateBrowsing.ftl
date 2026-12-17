@@ -55,7 +55,7 @@ about-private-browsing-pin-promo-title = Bez spremljenih kolačića ili povijest
 ## Strings used in a promotion message for Firefox Relay
 
 about-private-browsing-relay-promo-header = Spriječi primanje neželjene pošte pomoću maski e-pošte
-about-private-browsing-relay-promo-title = Sakrij svoju pravu adresu pomoću maske e-pošte pri registraciji, šopingu ili dijeljenju na webu.
+about-private-browsing-relay-promo-title = Sakrij svoju pravu adresu pomoću maske e-mail adrese pri registraciji, šopingu ili dijeljenju na webu.
 about-private-browsing-relay-promo-link-text = Isprobaj maske e-pošte
 
 ## Strings used in a promotion message for cookie banner reduction

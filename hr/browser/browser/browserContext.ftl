@@ -242,7 +242,7 @@ main-context-menu-bookmark-page-2 =
 ##
 
 main-context-menu-copy-email =
-    .label = Kopiraj adresu e-pošte
+    .label = Kopiraj e-mail adresu
     .accesskey = e
 main-context-menu-copy-phone =
     .label = Kopiraj telefonski broj

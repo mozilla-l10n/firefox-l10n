@@ -102,9 +102,9 @@ monitor-passwords-tooltip =
 # your localization, because it would result in the number showing twice.
 info-monitored-emails =
     { $count ->
-        [one] adresa e-pošte se nadgleda
-        [few] adrese e-pošte se nadgledaju
-       *[other] adresa e-pošte se nadgleda
+        [one] e-mail adresa se nadgleda
+        [few] e-mail adrese se nadgledaju
+       *[other] e-mail adresa se nadgledaju
     }
 # This string is displayed after a large numeral that indicates the total number
 # of known data breaches. Don’t add $count to
