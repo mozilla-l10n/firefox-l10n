@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Sikkerhetsfeil: Innholdet på { $source } kan ikke laste inn eller lenke til { $target }.
 security-check-same-origin-error = Sikkerhetsfeil: Innholdet på { $source } kan ikke laste inn data fra { $target }.
+security-external-data-error = Sikkerhetsfeil: Innholdet på { $source } forsøkte å laste inn { $target }, men den kan ikke laste eksterne data når den brukes som et bilde.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
