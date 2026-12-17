@@ -56,3 +56,41 @@ simple-highlighters-settings-button = Malfermi agordojn
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = kopiita
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrasto (granda teksto):
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Uzu la atributon “alt” por etikedi elementoj “area”, kiuj havas la atributon “href”
+accessibility-infobar-text-label-issue-dialog = Dialogoj devus havi etikedon.
+accessibility-infobar-text-label-issue-document-title = Dokumentoj devas havi titolon.
+accessibility-infobar-text-label-issue-embed = Enmetita enhavo devus havi etikedon.
+accessibility-infobar-text-label-issue-figure = Ilustraĵoj kun nedevigaj subtekstoj devus havi etikedon.
+accessibility-infobar-text-label-issue-fieldset = Elementoj  “fieldset” devas havi etikedon.
+accessibility-infobar-text-label-issue-fieldset-legend = Uzu elementon “legend” por etikedi “fieldset”.
+accessibility-infobar-text-label-issue-form = Formularaj elementoj devas havi etikedon.
+accessibility-infobar-text-label-issue-form-visible = Formularaj elementoj devus havi videblan tekstan etikedon.
+accessibility-infobar-text-label-issue-frame = Elementoj “frame” devu havi etikedon.
+accessibility-infobar-text-label-issue-glyph = Uzu la atributon “alt” por etikedi elementojn “mglyph”.
+accessibility-infobar-text-label-issue-heading = Titoloj devus havi etikedon.
+accessibility-infobar-text-label-issue-heading-content = Titoloj devus havi videblan tekstan enhavon.
+accessibility-infobar-text-label-issue-iframe = Uzu la atributon “title” por priskribi enhavon “iframe”.
+accessibility-infobar-text-label-issue-image = Enhavo kun bildoj devas havi etikedon.
+accessibility-infobar-text-label-issue-interactive = Interagaj elementoj devas havi etikedon.
+accessibility-infobar-text-label-issue-optgroup-label = Uzu la atributon “label” por etikedi “optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Ilaroj devas havi etikedon kiam estas pli ol unu.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Elementoj, kiuj povas ricevi la fokuson, devus havi interagan semantikon.
+accessibility-infobar-keyboard-issue-tabindex = Evitu uzon de la atributo “tabindex” kun valoro pli granda ol nulo.
+accessibility-infobar-keyboard-issue-action = Oni devas povi aktivigi interagajn elementoj per klavaro.
+accessibility-infobar-keyboard-issue-focusable = Interagaj elementoj devas povi ricevi la fokuson.
+accessibility-infobar-keyboard-issue-focus-visible = Eble mankas fokusaj stiloj al fokuseblaj elementoj.
+accessibility-infobar-keyboard-issue-mouse-only = Alklakeblaj elementoj devas povi ricevi la fokuson kaj devus havi interagan semantikon.

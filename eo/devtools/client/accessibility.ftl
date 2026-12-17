@@ -5,6 +5,107 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = La inspektilo de alirebleco permesas al vi ekzameni la nunan alireblecan arbon de la paĝo, kiu estas uzata de ekranlegiloj kaj aliaj helpaj teknologioj. <a>Pli da informo</a>
+
+## Toolbar of the Accessibility panel
+
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Serĉi problemojn:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Agordi preferojn
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Rulumi ĝis videbligo
+    .title = Aŭtomate rulumi elektitan nodon ĝis videbligo
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Dokumentaro…
+    .title = Pli da informo
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Ŝajnigi:
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = Neniu
+accessibility-filter-all = Ĉiuj problemoj
+accessibility-filter-contrast = Kontrasto
+accessibility-filter-keyboard = Klavaro
+accessibility-filter-text-label = Tekstaj etikedoj
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-protanopia = Kolorblindeco (sen ruĝo)
+accessibility-simulation-deuteranopia = Kolorblindeco (sen verdo)
+accessibility-simulation-tritanopia = Kolorblindeco (sen bluo)
+accessibility-simulation-contrast-loss = Manko da kontrasto
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Dokumentaro…
+
+## Accessibility tree
+
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Presi kiel JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Kontrolo de alirebleco
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+accessibility-badge-contrast = kontrasto
+    .aria-label = averto pri kontrasto
+    .title = Ne kongrua kun normoj WCAG pri alirebleco de teksto.
+accessibility-badge-keyboard = klavaro
+    .title = Ne kongrua kun normoj WCAG pri alirebleco de klavaro.
+accessibility-badge-text-label = teksta etikedo
+    .title = Ne kongrua kun normoj WCAG pri alternativo de teksto.
+
+## Sidebar displaying the details of the selected accessible object
+
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Neniu kontrolo por tiu ĉi nodo.
+
+## Color and contrast check
+
+accessibility-contrast-header = Koloro kaj kontrasto
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Ne kalkuleblas
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = granda teksto
+    .title = Teksto estas ĉu grasa kaj minume 14 punkta, ĉu minimume 18 punkta.
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+accessibility-contrast-annotation-aa = Kongrua kun normoj WCAG AA pri alirebleco de teksto. <a>Pli da informo</a>
+accessibility-contrast-annotation-aaa = Kongrua kun normoj WCAG AAA pri alirebleco de teksto. <a>Pli da informo</a>
+accessibility-contrast-annotation-fail = Ne kongrua kun normoj WCAG pri alirebleco de teksto. <a>Pli da informo</a>
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Pli da informo
 accessibility-text-label-header = Etikedoj kaj nomoj de teksto
 accessibility-keyboard-header = Klavaro
