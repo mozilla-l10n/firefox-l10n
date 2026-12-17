@@ -69,6 +69,7 @@ about-private-browsing-felt-privacy-v1-info-link = Piv a c’hallfe gwelet ar pe
 
 about-private-browsing-nova-info-body = Serriñ ho holl brenestroù prevez a zilamo ho toupinoù, ho roll istor hag ho roadennoù lec'hienn.
 about-private-browsing-nova-info-link = Piv a c'hallfe c'hoazh gwelet ma oberiantiz?
+about-private-browsing-private-window-basics-link = Ar pep retañ diwar-benn ar prenestroù prevez
 # "You're off the record" is an English idiom meant to communicate that you
 # are not being recorded. If there is not a comparable phrase in the locale,
 # fall back to "Your browsing will be deleted"

@@ -2,6 +2,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+menu-view-genai-chat =
+    .label = Chatbot IA
 
 ## Labels for sidebar history panel
 
@@ -70,6 +72,8 @@ sidebar-context-menu-unpin-extension =
 
 ## Labels for sidebar menu items.
 
+sidebar-menu-genai-chat-label =
+    .label = Chatbot IA
 sidebar-menu-history-label =
     .label = Roll istor
 sidebar-menu-synced-tabs-label =
@@ -78,6 +82,14 @@ sidebar-menu-bookmarks-label =
     .label = Sinedoù
 sidebar-menu-customize-label =
     .label = Personelaat ar varrenn gostez
+
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Digeriñ an chatbot IA ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Serriñ an chatbot IA ({ $shortcut })
 
 ## Headings for sidebar menu panels.
 
