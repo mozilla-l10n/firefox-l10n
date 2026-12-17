@@ -203,7 +203,7 @@ main-context-menu-translate-page =
 # Variables:
 #   $language (string) - The localized display name of the target language
 main-context-menu-translate-page-to-language =
-    .label = 將頁面翻譯為 { $language }
+    .label = 將頁面翻譯為{ $language }
     .accesskey = l
 # Text displayed in the select translations panel header.
 select-translations-panel-header = 翻譯

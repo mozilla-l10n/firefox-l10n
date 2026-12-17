@@ -24,7 +24,7 @@ menu-history-chats-recent =
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = 新分頁
 main-context-menu-open-link-new-smart-window-2 =
-    .label = 用新 { -smart-window-brand-name }開啟
+    .label = 用新{ -smart-window-brand-name }開啟
     .accesskey = S
 
 ## Smart Window Toggle Button
@@ -489,6 +489,7 @@ smartwindow-tasks-panel-new-matches = 新的符合內容
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = 近期
 smartwindow-tasks-panel-empty-title = 減少檢查時間
+smartwindow-tasks-panel-empty-description = 描述要在所選頁面上追蹤的變更。{ -smart-window-brand-name } 發現有變動時會通知您。
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = 監控此頁面
@@ -521,6 +522,16 @@ smartwindow-tasks-notification-match-body =
     }
 smartwindow-tasks-notification-snooze = 稍後再提醒
 smartwindow-tasks-notification-dismiss = 知道了！
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = 已開始監看 { $site }。找到符合項目時，您就會收到像這樣的通知。
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body = 已開始監看 { $site } 與另 { $extraCount } 個頁面。找到符合項目時，您就會收到像這樣的通知。
 smartwindow-tasks-notification-resume = 繼續
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
