@@ -75,6 +75,7 @@ accessibility-infobar-text-label-issue-dialog = Les dialogues doivent être éti
 accessibility-infobar-text-label-issue-document-title = Les documents doivent avoir un titre.
 accessibility-infobar-text-label-issue-embed = Les éléments intégrés doivent être étiquetés.
 accessibility-infobar-text-label-issue-figure = Les illustrations avec des légendes facultatives doivent être étiquetées.
+accessibility-infobar-text-label-issue-fieldset = Les éléments « fieldset » doivent être étiquetés.
 accessibility-infobar-text-label-issue-fieldset-legend = Utilisez un élément « legend » pour étiqueter un élément « fieldset ».
 accessibility-infobar-text-label-issue-form = Les éléments de formulaire doivent être étiquetés.
 accessibility-infobar-text-label-issue-form-visible = Les éléments de formulaire doivent avoir une étiquette de texte visible.
