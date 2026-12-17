@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = Mba’apoha
 about-studies-status-enabled = ¿Mba’éiko kóva? { -brand-short-name } ikatu omohenda ha omongu’e kuaarã ndahetajeýi.
 about-studies-status-disabled = Kóva ha’e kuaarã rysýi eike hague. Noñemongu’evéima kuaarã pyahu.
 about-studies-learn-more = Kuaave
