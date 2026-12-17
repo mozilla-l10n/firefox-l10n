@@ -13,9 +13,14 @@ accessibility-logo =
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = חוקר הנגישות מאפשר לך לבחון את עץ הנגישות של העמוד הנוכחי, בו משתמשים קוראי מסך ושלל טכנולוגיות מסייעות נוספות. <a>מידע נוסף</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = לא ניתן להפעיל את שירות הנגישות. השירות מושבת דרך העדפת הפרטיות עבור שירותי נגישות.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = נא לבחור רכיב נגיש מהעמוד
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = בדיקה אחר בעיות:
@@ -53,6 +58,7 @@ accessibility-simulation-protanopia = עיוורון לאדום
 accessibility-simulation-deuteranopia = עיוורון לירוק
 accessibility-simulation-tritanopia = עיוורון לכחול
 accessibility-simulation-contrast-loss = אובדן ניגודיות
+accessibility-simulation-achromatopsia = עיוורון צבעים
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = תיעוד…
 
@@ -93,6 +99,14 @@ accessibility-sidebar-properties-header = מאפיינים
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = אין בדיקות עבור הצומת הזה.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = פרטי הנגישות אינם זמינים
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = יש ללחוץ כדי לבחור את הצומת בעץ הנגישות
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = יש ללחוץ כדי לבחור את הצומת במפקח
 
 ## Color and contrast check
 
