@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Agor y Gosodiadau
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = copïwyd
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Cyferbyniad:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Cyferbyniad (testun mawr):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Methu cyfrifo
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Defnyddiwch briodoledd “alt” i labelu elfennau “ardal” sydd â'r priodoledd “href”.
+accessibility-infobar-text-label-issue-dialog = Rhaid labelu deialogau.
+accessibility-infobar-text-label-issue-document-title = Rhaid i ddogfennau feddu ar deitl.
+accessibility-infobar-text-label-issue-embed = Rhaid labelu cynnwys wedi'i fewnblannu.
+accessibility-infobar-text-label-issue-figure = Rhaid labelu ffigurau gyda chapsiynau dewisol.
+accessibility-infobar-text-label-issue-fieldset = Rhaid labelu elfennau “fieldset”.
+accessibility-infobar-text-label-issue-fieldset-legend = Defnyddiwch yr elfen “legend” i labelu elfennau “fieldset”.
+accessibility-infobar-text-label-issue-form = Rhaid labelu elfennau ffurflen.
+accessibility-infobar-text-label-issue-form-visible = Dylai fod gan elfennau ffurflenni label testun gweladwy.
+accessibility-infobar-text-label-issue-frame = Rhaid labelu elfennau “frame”.
+accessibility-infobar-text-label-issue-glyph = Defnyddiwch briodoledd “alt” i labelu elfennau “mglyph”.
+accessibility-infobar-text-label-issue-heading = Rhaid labelu'r penawdau.
+accessibility-infobar-text-label-issue-heading-content = Dylai penawdau gynnwys testun gweladwy.
+accessibility-infobar-text-label-issue-iframe = Defnyddiwch briodoledd “teitl” i ddisgrifio cynnwys “iframe”.
+accessibility-infobar-text-label-issue-image = Rhaid labelu cynnwys gyda delweddau.
+accessibility-infobar-text-label-issue-interactive = Rhaid labelu elfennau rhyngweithiol.
+accessibility-infobar-text-label-issue-optgroup-label = Defnyddiwch briodoledd “label” i labelu elfennau “optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Rhaid labelu bariau offer pan fydd mwy nag un bar offer.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Dylai elfennau ffocwsadwy fod â semanteg ryngweithiol.
+accessibility-infobar-keyboard-issue-tabindex = Ceisiwch osgoi defnyddio priodoledd “tabindex” sy'n fwy na sero.
+accessibility-infobar-keyboard-issue-action = Rhaid gallu actifadu elfennau rhyngweithiol gan ddefnyddio bysellfwrdd.
+accessibility-infobar-keyboard-issue-focusable = Rhaid labelu elfennau ffocwsadwy.
+accessibility-infobar-keyboard-issue-focus-visible = Efallai bod elfen ffocwsadwy yn brin o arddull ffocws.
+accessibility-infobar-keyboard-issue-mouse-only = Dylai elfennau clicadwy fod yn ffocwsadwy a bod â semanteg rhyngweithiol.
