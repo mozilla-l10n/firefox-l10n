@@ -10,6 +10,8 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = Անվտանգության բացառում։ { $source }-­ի պարունակությունը իրավասու չէ բեռնավորել հղում { $target }­-ում։
+security-check-same-origin-error = Անվտանգության բացառում: { $source }­ի պարունակությունն իրավասու չէ { $target }­ից տվյալներ բեռնավորել։
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
