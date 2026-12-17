@@ -116,6 +116,10 @@ csp-invalid-port = Content-Security-Policy: Couldn’t parse port in { $source }
 #   $host (String) - The invalid host.
 csp-invalid-host = Content-Security-Policy: Couldn’t parse invalid host { $host }
 # Variables:
+#   $hostname (String) - The hostname in the policy (e.g. “SELF”).
+#   $keyword (String) - The keyword it resembles (e.g. “self”).
+csp-hostname-might-be-keyword = Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).
+# Variables:
 #   $option (String) - The option that couldn’t be understood.
 csp-ignoring-unknown-option = Content-Security-Policy: Ignoring unknown option { $option }
 # Variables:
