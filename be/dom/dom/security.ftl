@@ -11,6 +11,7 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = Памылка бяспекі: Змест на { $source } не можа загрузіць ці звязацца з { $target }.
+security-check-same-origin-error = Памылка бяспекі: Змесціва на { $source } ня можа загружаць дадзеныя з { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
