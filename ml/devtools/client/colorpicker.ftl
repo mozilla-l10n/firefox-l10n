@@ -11,11 +11,14 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+colorpicker-tooltip-contrast-label = വേൎത്തിരിപ്പു് :
 # Label of the contrast ratio, used when the criteria used to evaluate it is the
 # one for large text.
 # Variables:
 #   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
 colorpicker-tooltip-contrast-label-large-text = വേൎത്തിരിപ്പു് :{ $largeText }
+# Link to the documentation about color contrast.
+colorpicker-tooltip-contrast-learn-more = കൂടുതൽ അറിയുക
 
 ## Tooltips of the contrast ratio, describing how it rates against the Web
 ## Content Accessibility Guidelines (WCAG).
