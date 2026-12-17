@@ -32,6 +32,9 @@ accessibility-prefs-documentation =
     .title = Zjistit více
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simulovat:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Zobrazit pořadí pro navigaci tabulátorem
+    .title = Zobrazí pořadí prvků pro ovládání tabulátorem a jejich index.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -51,6 +54,7 @@ accessibility-simulation-protanopia = Protanopie (bez červené)
 accessibility-simulation-deuteranopia = Deuteranopie (bez zelené)
 accessibility-simulation-tritanopia = Tritanopie (bez modré)
 accessibility-simulation-contrast-loss = Ztráta kontrastu
+accessibility-simulation-achromatopsia = Achromatopsie (bez barev)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Dokumentace…
 
