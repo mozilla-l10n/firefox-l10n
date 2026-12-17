@@ -38,3 +38,15 @@ simple-highlighters-settings-button = සැකසුම් අරින්න
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = පිටපත් විය
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-heading = ශ්‍රීර්ෂවලට නම්පත් යෙදිය යුතුය.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+

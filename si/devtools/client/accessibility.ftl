@@ -11,18 +11,35 @@
 
 ## Toolbar of the Accessibility panel
 
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = ගැටළු සඳහා පරීක්‍ෂාව:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = අභිප්‍රේත වින්‍යාසය
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = කිසිත් නැත
+accessibility-filter-all = සියළුම ගැටළු
+accessibility-filter-contrast = විලක්‍ෂණය
+accessibility-filter-keyboard = යතුරු පුවරුව
+accessibility-filter-text-label = පෙළ නම්පත්
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = ප්‍රලේඛනය…
 
 ## Accessibility tree
 
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = ප්‍රවේශ්‍යතා පරීක්‍ෂා
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -33,6 +50,10 @@
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-keyboard = යතුරු පුවරුව
+    .title = යතුරුපුවරු ප්‍රවේශ්‍යතාව සඳහා WCAG ප්‍රමිති සපුරාලන්නේ නැත.
+accessibility-badge-text-label = පෙළ නම්පත
+    .title = පෙළ විකල්පය සඳහා WCAG ප්‍රමිති සපුරාලන්නේ නැත.
 
 ## Sidebar displaying the details of the selected accessible object
 
