@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = Омӯзишҳо
 about-studies-status-enabled = Ин чист? Баъзе вақт «{ -brand-short-name }» метавонад озмоишҳоро насб ва иҷро намояд.
 about-studies-status-disabled = Ин рӯйхати таҳқиқотест, ки шумо дар он иштирок кардаед. Ягон таҳқиқи нав гузаронида намешавад.
 about-studies-learn-more = Маълумоти бештар
