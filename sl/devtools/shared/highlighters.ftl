@@ -61,6 +61,9 @@ eyedropper-color-copied = kopirano
 ## accessible object in the Accessibility panel.
 
 accessibility-infobar-contrast-label = Kontrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrast (veliko besedilo):
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-infobar-contrast-error = Izračun ni mogoč
 
