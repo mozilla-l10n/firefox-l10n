@@ -16,3 +16,4 @@
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
 security-create-wrapper-denied = 为类 { $className } 创建包裹器时权限不足
+security-create-wrapper-denied-for-origin = <{ $origin }> 无足够权限创建类 { $className } 对象的包裹器。
