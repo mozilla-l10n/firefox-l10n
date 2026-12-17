@@ -17,3 +17,5 @@ security-check-same-origin-error = Erro de segurança: o conteúdo em { $source 
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Permissão negada para criar um wrapper para objeto da classe { $className }
+security-create-wrapper-denied-for-origin = Permissão negada para <{ $origin }> para criar um wrapper para objeto da classe { $className }
