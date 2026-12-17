@@ -10,23 +10,66 @@
 
 accessibility-logo =
     .alt = アクセシビリティロゴ
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = アクセシビリティインスペクターは現在のページのアクセシビリティツリーを調査します。この機能はスクリーンリーダーと他の支援技術に利用されます。<a>詳細</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = アクセシビリティサービスを有効にできません。アクセシビリティサービスのプライバシー設定で無効にされています。
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = ページからアクセス可能なオブジェクトを選択
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = チェック項目:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = 設定を変更します
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = 見える位置にスクロール
+    .title = ノードを選択すると見える位置まで自動的にスクロールします
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = ドキュメント...
+    .title = 詳細
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = シミュレート:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = タブ移動順序を表示
+    .title = 要素と、それらの tabindex によるタブ移動順序を表示します。
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = なし
+accessibility-filter-all = すべての要件
+accessibility-filter-contrast = コントラスト
+accessibility-filter-keyboard = キーボード
+accessibility-filter-text-label = テキストラベル
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = ドキュメント...
 
 ## Accessibility tree
 
 # Accessible name of the accessibility tree.
 accessibility-tree-label = アクセシビリティツリー
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = JSON 出力
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = アクセシビリティチェック
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -39,18 +82,47 @@ accessibility-tree-header-name = 名前
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = コントラスト
+    .aria-label = コントラストの警告
+    .title = WCAG のアクセシブルテキストに準拠していません。
+accessibility-badge-keyboard = キーボード
+    .title = WCAG のキーボードアクセシビリティに準拠していません。
+accessibility-badge-text-label = テキストラベル
+    .title = WCAG の代替テキストに準拠していません。
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = チェック
 accessibility-sidebar-properties-header = プロパティ
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = このノードのチェック項目はありません。
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = アクセシビリティ情報が利用できません
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = クリックするとアクセシビリティツリーでノードを選択します
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = クリックするとインスペクターでノードを選択します
 
 ## Color and contrast check
 
+accessibility-contrast-header = 色とコントラスト
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = 計算できません
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = 大きな文字
+    .title = 文字は 14 ポイント以上で太字、または 18 ポイント以上の大きさです。
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = WCAG レベル AA のアクセシブルテキストに準拠しています。<a>詳細</a>
+accessibility-contrast-annotation-aaa = WCAG レベル AAA のアクセシブルテキストに準拠しています。<a>詳細</a>
+accessibility-contrast-annotation-fail = WCAG のアクセシブルテキストに準拠していません。<a>詳細</a>
 
 ## Text labels and keyboard checks
 

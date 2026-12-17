@@ -61,12 +61,39 @@ eyedropper-color-copied = コピーしました
 ## accessible object in the Accessibility panel.
 
 accessibility-infobar-contrast-label = コントラスト:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = コントラスト (大きな文字):
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-infobar-contrast-error = 計算できません
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
+accessibility-infobar-text-label-issue-area = “alt” 属性を使って “href” 属性を持つ “area” 要素にラベルをつけてください。
+accessibility-infobar-text-label-issue-dialog = ダイアログにはラベルをつけるべきです。
+accessibility-infobar-text-label-issue-document-title = ドキュメントには title が必要です。
+accessibility-infobar-text-label-issue-embed = 埋め込みコンテンツにはラベルをつける必要があります。
+accessibility-infobar-text-label-issue-figure = キャプションのついた figure にはラベルをつけるべきです。
+accessibility-infobar-text-label-issue-fieldset = “fieldset” 要素にはラベルをつける必要があります。
+accessibility-infobar-text-label-issue-fieldset-legend = “legend” 要素を使って “fieldset” にラベルをつけてください。
+accessibility-infobar-text-label-issue-form = フォームの各要素にはラベルをつける必要があります。
+accessibility-infobar-text-label-issue-form-visible = フォームの各要素には目視可能なテキストのラベルをつけるべきです。
+accessibility-infobar-text-label-issue-frame = “frame” 要素にはラベルをつける必要があります。
+accessibility-infobar-text-label-issue-glyph = “alt” 属性を使って “mglyph” 要素にラベルをつけてください。
+accessibility-infobar-text-label-issue-heading = 見出しにはラベルをつける必要があります。
+accessibility-infobar-text-label-issue-heading-content = 見出しには目視可能なテキストの内容があるべきです。
+accessibility-infobar-text-label-issue-iframe = “title” 属性を使って “iframe” の内容を記述してください。
+accessibility-infobar-text-label-issue-image = 画像を含むコンテンツにはラベルをつける必要があります。
+accessibility-infobar-text-label-issue-interactive = インタラクティブな要素にはラベルをつける必要があります。
+accessibility-infobar-text-label-issue-optgroup-label = “label” 属性を使って “optgroup” にラベルをつけてください。
+accessibility-infobar-text-label-issue-toolbar = 複数のツールバーがある場合は、ラベルをつける必要があります。
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
+accessibility-infobar-keyboard-issue-semantics = フォーカス可能な要素は、対話的なセマンティクスを持つべきです。
+accessibility-infobar-keyboard-issue-tabindex = “tabindex” 属性に 0 より大きい値を指定することは避けてください。
+accessibility-infobar-keyboard-issue-action = インタラクティブな要素はキーボード操作でアクティブにできるようにする必要があります。
+accessibility-infobar-keyboard-issue-focusable = インタラクティブな要素はフォーカス可能にする必要があります。
+accessibility-infobar-keyboard-issue-focus-visible = フォーカス可能な要素にフォーカス時のスタイル付けが足りない可能性があります。
+accessibility-infobar-keyboard-issue-mouse-only = クリック可能な要素は、フォーカス可能かつ対話的なセマンティクスを持つべきです。
