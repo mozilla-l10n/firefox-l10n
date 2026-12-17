@@ -8,12 +8,19 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Logo Aksesibiliti
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Pemeriksa kebolehcapaian membolehkan anda memeriksa pokok akses halaman semasa, yang digunakan oleh pembaca skrin dan teknologi bantuan lain. <a>Ketahui selanjutnya</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Perkhidmatan aksesibiliti tidak boleh diaktifkan. Dinyahaktifkan melalui keutamaan privasi perkhidmatan aksesibiliti.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Pilih objek yang boleh diakses dari halaman
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -26,10 +33,14 @@ accessibility-description-general = Pemeriksa kebolehcapaian membolehkan anda me
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Pepohon Aksesibiliti
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Peranan
+accessibility-tree-header-name = Nama
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -39,6 +50,9 @@ accessibility-description-general = Pemeriksa kebolehcapaian membolehkan anda me
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-properties-header = Sifat
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Tiada Maklumat Aksesibiliti
 
 ## Color and contrast check
 
