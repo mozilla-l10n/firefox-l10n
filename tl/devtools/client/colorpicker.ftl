@@ -22,3 +22,4 @@ colorpicker-tooltip-contrast-label-large-text = Contrast { $largeText }:
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-fail = Hindi natutugunan ang pamantayan ng WCAG para sa accessible text. Kinalkula kontra sa background: { $backgroundColor }
