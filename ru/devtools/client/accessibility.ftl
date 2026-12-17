@@ -5,6 +5,68 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Инспектор поддержки доступности позволяет вам исследовать дерево поддержки доступности страницы, которое используется программами чтения с экрана и прочими вспомогательными технологиями. <a>Подробнее</a>
+
+## Toolbar of the Accessibility panel
+
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Показать порядок табуляции
+    .title = Показать порядок табуляции элементов и их индекс табуляции.
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-achromatopsia = Ахроматопсия (нет восприятия цвета)
+
+## Accessibility tree
+
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+
+## Sidebar displaying the details of the selected accessible object
+
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Нет проверок для этого узла.
+
+## Color and contrast check
+
+accessibility-contrast-header = Цвет и контраст
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Не удалось вычислить
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = большой текст
+    .title = Размер шрифта текста 14 пунктов и жирный или больше, или 18 пунктов или больше.
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+accessibility-contrast-annotation-aa = Соответствует стандартам WCAG AA для доступного текста. <a>Подробнее</a>
+accessibility-contrast-annotation-aaa = Соответствует стандартам WCAG AAA для доступного текста. <a>Подробнее</a>
+accessibility-contrast-annotation-fail = Не соответствует стандартам WCAG для доступного текста. <a>Подробнее</a>
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Подробнее
 accessibility-text-label-header = Текстовые метки и имена
 accessibility-keyboard-header = Клавиатура
