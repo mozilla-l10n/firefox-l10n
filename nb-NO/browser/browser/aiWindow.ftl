@@ -666,6 +666,30 @@ smartwindow-tasks-form-required-note = * Påkrevd
 
 smartwindow-tasks-page-title = Oppgaver
 smartwindow-tasks-page-create-button = Opprett oppgave
-smartwindow-tasks-page-description = { -smart-window-brand-name } kan overvåke priser og innhold på sider du velger. Du får beskjed når den finner en match.
+smartwindow-tasks-page-description = { -smart-window-brand-name } kan følge med på priser og innhold på sider du velger. Du får et varsel når det finner et treff.
 smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name }-oppgaver er ikke tilgjengelige i din region
 smartwindow-tasks-page-unavailable-message = Les mer <a data-l10n-name="smart-window-link">om { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = { -smart-window-brand-name }-oppgaver er blokkert i AI-kontroller
+smartwindow-tasks-page-empty-description = Opprett en oppgave for å følge med på priser eller innhold på sider du velger. Du får et varsel når { -smart-window-brand-name } finner et treff.
+smartwindow-tasks-page-empty-title = Følg med på det som er viktig
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Aktiv
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Satt på pause
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } av { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Vis mindre
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Skriv inn et navn for denne oppgaven.
