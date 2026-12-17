@@ -31,22 +31,41 @@ csp-report-only-event-handler-violation = Content-Security-Policy: (Report-Only 
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
 
+csp-eval-violation = Content-Security-Policy: The page’s settings blocked a JavaScript eval ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'unsafe-eval')
+csp-report-only-eval-violation = Content-Security-Policy: (Report-Only policy) The page’s settings would block a JavaScript eval ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'unsafe-eval')
+csp-wasm-eval-violation = Content-Security-Policy: The page’s settings blocked WebAssembly ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'wasm-unsafe-eval' or 'unsafe-eval')
+csp-report-only-wasm-eval-violation = Content-Security-Policy: (Report-Only policy) The page’s settings would block WebAssembly ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'wasm-unsafe-eval' or 'unsafe-eval')
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
 
+csp-trusted-types-policy-violation = Content-Security-Policy: innstillingane til sida blokkerte opprettinga av ein Trusted Types-policy fordi han bryt med følgjande direktiv: «{ $directive }»
+csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Report-Only policy) Innstillingane til sida vil blokkere opprettinga av ein Trusted Types-policy fordi han bryt med følgjande direktiv: «{ $directive }»
 
 ##
 
+csp-trusted-types-sink-violation = Content-Security-Policy: The page’s settings blocked assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: The page’s settings blocked a style ({ $effectiveDirective }) at { $source } from being applied because it violates the following directive: “{ $directive }”
+csp-report-only-style-violation = Content-Security-Policy: (Report-Only policy) The page’s settings would block a style ({ $effectiveDirective }) at { $source } from being applied because it violates the following directive: “{ $directive }”
+csp-script-violation = Content-Security-Policy: The page’s settings blocked a script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”
+csp-report-only-script-violation = Content-Security-Policy: (Report-Only policy) The page’s settings would block a script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”
+csp-worker-violation = Content-Security-Policy: The page’s settings blocked a worker script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”
+csp-report-only-worker-violation = Content-Security-Policy: (Report-Only policy) The page’s settings would block a worker script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”
+csp-generic-violation = Content-Security-Policy: The page’s settings blocked the loading of a resource ({ $effectiveDirective }) at { $source } because it violates the following directive: “{ $directive }”
+csp-report-only-generic-violation = Content-Security-Policy: (Report-Only policy) The page’s settings would block the loading of a resource ({ $effectiveDirective }) at { $source } because it violates the following directive: “{ $directive }”
 
 ## Violation reports.
 
+# Variables:
+#   $uri (String) - URI the report was sent to.
+csp-report-invalid-uri = Content-Security-Policy: Prøvde å sende rapport til ugyldig URI: "{ $uri }"
 csp-too-many-reports = Content-Security-Policy: Prevented too many CSP reports from being sent within a short period of time.
 # Variables:
 #   $uri (String) - The report URI that couldn’t be parsed.
@@ -87,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: Ignorerer kjelde '{ 
 csp-ignoring-unsafe-eval = Content-Security-Policy: Ignoring ‘unsafe-eval’ or ‘wasm-unsafe-eval’ inside “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Nøkkelordet ‘strict-dynamic’ innanfor “{ $directive }” utan gyldig nonce eller hash kan blokkere alle skript frå lasting
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignoring ‘{ $directive }’ because mixed content display upgrading makes block-all-mixed-content obsolete.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Ignoring directive ‘{ $directive }’ because the token contains invalid characters ‘{ $token }’
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: Ignorerer «{ $ignored }» på grunn av «{ $directive }»-direktiv.
