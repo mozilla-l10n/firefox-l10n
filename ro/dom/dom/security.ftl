@@ -10,6 +10,8 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = Eroare de securitate: Conținutul de la { $source } nu poate încărca sau face referințe la { $target }.
+security-check-same-origin-error = Eroare de securitate: Conținutul de la { $source } nu poate încărca date de la { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
