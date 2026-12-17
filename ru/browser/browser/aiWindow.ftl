@@ -710,11 +710,54 @@ smartwindow-tasks-page-group-show-less = Показать меньше
 
 # Shown under the task name field when it is left empty on submit
 smartwindow-tasks-form-error-name-required = Введите имя этой задачи.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Укажите, за чем нужно следить.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Введите правильный URL.
+smartwindow-tasks-form-error-duplicate-url = Этот URL уже был добавлен.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Добавьте хотя бы одну страницу для отслеживания.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Вы можете отслеживать до { $maxUrls } страницы. Удалите её, чтобы добавить другую.
+        [few] Вы можете отслеживать до { $maxUrls } страниц. Удалите одну, чтобы добавить другую.
+       *[many] Вы можете отслеживать до { $maxUrls } страниц. Удалите одну, чтобы добавить другую.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Вы достигли лимита активных задач. Приостановите или удалите одну, чтобы добавить или возобновить другую.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Не удалось написать предложение. Попробуйте снова.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Показать сведения о задаче
+smartwindow-tasks-form-add-page =
+    .aria-label = Добавить страницу
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Результат
+smartwindow-tasks-details-history-description = Результаты показывают, что { -smart-window-brand-name } нашло во время каждой проверки. Откройте страницу для подтверждения.
+smartwindow-tasks-details-pages = Страницы для отслеживания
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Уведомлять меня, когда
 
 ## Schedule shown on a task's details
 ## Variables:
 ##   $time (DateTime) - The time to be formatted based on locale
 
+smartwindow-tasks-details-schedule-daily = Проверять каждый день в { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Проверять еженедельно по воскресеньям { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Проверять еженедельно в понедельник { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Проверять еженедельно по вторникам { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Проверять еженедельно в среду { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Проверять еженедельно по четвергам в { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Проверять еженедельно по пятницам { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-saturday = Проверять еженедельно по субботам { DATETIME($time, timeStyle: "short") }
 
 ## Status chip shown on a task

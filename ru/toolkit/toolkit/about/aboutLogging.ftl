@@ -19,6 +19,7 @@ about-logging-copy-as-url = Копировать текущие настройк
 about-logging-url-copied = Параметры ведения журнала скопированы в буфер обмена как предустановленный URL
 about-logging-buttons-disabled = Ведение журнала настроено через переменные среды, динамическая настройка недоступна.
 about-logging-some-elements-disabled = Ведение журнала настроено через сетевой адрес, некоторые настройки конфигурации недоступны
+about-logging-log-modules-required = Выберите предустановку ведения лога или введите модули логирования, чтобы начать ведение лога.
 about-logging-info = Информация:
 about-logging-log-modules-selection = Выбор модулей журнала
 about-logging-new-log-modules = Новые модули журнала:

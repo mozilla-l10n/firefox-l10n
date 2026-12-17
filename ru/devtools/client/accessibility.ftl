@@ -57,6 +57,8 @@ accessibility-filter-text-label = Текстовые метки
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Нет
 accessibility-simulation-protanopia = Протанопия (нет восприятия красного)
 accessibility-simulation-deuteranopia = Дейтеранопия (нет восприятия зелёного)
 accessibility-simulation-tritanopia = Тританопия (нет восприятия синего)

@@ -433,7 +433,7 @@ ai-smart-form-fill-close-review-button =
 ai-smart-form-fill-autocomplete-source-count =
     { $count ->
         [one] { $count } avots
-        [zero] { $count } avoti
+        [zero] { $count } avotu
        *[other] { $count } avoti
     }
 # Variables:
@@ -458,7 +458,7 @@ ai-smart-form-fill-tab-select-toggle =
 # Variables:
 #   $address (string) - Name and street of the saved address
 ai-smart-form-fill-address-select-toggle =
-    .aria-label = Pārslēgt saglabātās adreses atlasi adresei “{ $address }”
+    .aria-label = Pārslēgt “{ $address }” saglabātās adreses atlasi
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Atcelt
 ai-smart-form-fill-accept-tab-select-button =
@@ -510,14 +510,14 @@ smartwindow-tasks-button =
 # Title of the panel opened by the toolbar button above
 smartwindow-tasks-panel-title = Uzdevumi
 # Label above tasks that newly met their condition since the panel was last opened
-smartwindow-tasks-panel-new-matches = Jaunas sakritības
+smartwindow-tasks-panel-new-matches = Jaunas atbilstības
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Nesen
-smartwindow-tasks-panel-empty-title = Pavadiet mazāk laika pārbaudei
-smartwindow-tasks-panel-empty-description = Aprakstiet izmaiņas, kurām pievērst uzmanību izvēlētajās lapās. { -smart-window-brand-name } jūs informēs, kad tās atradīs.
+smartwindow-tasks-panel-empty-title = Pavadi mazāk laika pārbaudot
+smartwindow-tasks-panel-empty-description = Apraksti izmaiņas, kurām pievērst uzmanību izvēlētajās lapās! { -smart-window-brand-name } paziņos Tev, kad tās atradīs.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
-    .label = Skatiet šo lapu
+    .label = Vērot šo lapu
 # Shown when the task's condition was met on its last check
 smartwindow-tasks-panel-result-match = Atbilstība
 smartwindow-tasks-panel-result-no-match = Nav atbilstības
