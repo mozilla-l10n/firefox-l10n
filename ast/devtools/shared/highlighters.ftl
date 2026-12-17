@@ -16,3 +16,23 @@ grid-row-column-positions = Filera { $row } / Columna { $column }
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = copióse
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Contraste:
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Nun ye posible calcular
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-dialog = Los diálogos han tar etiquetaos.
+accessibility-infobar-text-label-issue-document-title = Los documentos han tener un títulu.
+accessibility-infobar-text-label-issue-embed = El conteníu incrustáu ha tar etiquetáu.
+accessibility-infobar-text-label-issue-image = El conteníu con imáxenes ha tar etiquetáu.
+accessibility-infobar-text-label-issue-interactive = Los elementos interactivos han tar etiquetaos.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-action = Los elementos interactivos han ser a activase col tecláu.
