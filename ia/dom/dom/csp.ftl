@@ -92,6 +92,7 @@ csp-ignoring-directive-without-values = Content-Security-Policy: On ignora ‘{ 
 csp-ignoring-sources-for-directive = Content-Security-Policy: srcs ignorate per le directiva ‘{ $directive }’
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: On ignora ‘{ $directive }’ (Non supportate quando transmittite per un meta-elemento).
+csp-ignoring-unsafe-eval = Content-Security-Policy: Ignorante ‘unsafe-eval’ o ‘wasm-unsafe-eval’ intra “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Le parola clave ‘strict-dynamic’ intra “{ $directive }” sin nonce o hash valide pote blocar le carga de tote le scripts
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignorante ‘{ $directive }’ perque le promotion del presentation de contentos miscite rende obsolete block-all-mixed-content.
 # Variables:
@@ -107,6 +108,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: On ignora ‘{ $igno
 csp-ignoring-duplicate-source = Content-Security-Policy: Le fonte duplicate { $source } es ignorate
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignorante “{ $source }” in { $directive }: era specificate nonce-source o hash-source
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorante “{ $source }” intra { $directive }: era specificate ‘strict-dynamic’
+csp-ignoring-strict-dynamic = Content-Security-Policy: Le fonte “{ $source }” es ignorate (Supportate solo intra script-src).
 csp-unrecognized-source = Content-Security-Policy: Falta a interpretar le fonte incognite { $source }
 csp-invalid-source = Content-Security-Policy: Impossibile interpretar le fonte invalide { $source }
 csp-invalid-port = Content-Security-Policy: Impossibile de interpretar le porta in { $source }
