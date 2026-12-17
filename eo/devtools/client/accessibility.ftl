@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Emblemo de alirebleco
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = La inspektilo de alirebleco permesas al vi ekzameni la nunan alireblecan arbon de la paĝo, kiu estas uzata de ekranlegiloj kaj aliaj helpaj teknologioj. <a>Pli da informo</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Dokumentaro…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Arbo de alirebleco
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Presi kiel JSON
@@ -75,6 +79,8 @@ accessibility-badges-label = Kontrolo de alirebleco
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Rolo
+accessibility-tree-header-name = Nomo
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = teksta etikedo
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Kontroloj
+accessibility-sidebar-properties-header = Atributoj
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Neniu kontrolo por tiu ĉi nodo.
