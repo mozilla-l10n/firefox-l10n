@@ -16,15 +16,45 @@ accessibility-description-general = 접근성 검사기로 스크린 리더나 �
 
 ## Toolbar of the Accessibility panel
 
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = 문제 확인:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = 설정 구성
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = 화면에 보이게 스크롤
+    .title = 선택된 노드를 화면에 보이게 자동 스크롤
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = 문서…
+    .title = 더 알아보기
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = 시뮬레이트:
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = 없음
+accessibility-filter-all = 모든 문제
+accessibility-filter-contrast = 대비
+accessibility-filter-keyboard = 키보드
+accessibility-filter-text-label = 텍스트 레이블
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = 제1색각이상 (적색맹)
+accessibility-simulation-deuteranopia = 제2색각이상 (녹색맹)
+accessibility-simulation-tritanopia = 제3색각이상 (청색맹)
+accessibility-simulation-contrast-loss = 대비감도 낮음
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = 문서…
 
 ## Accessibility tree
 
@@ -33,6 +63,9 @@ accessibility-tree-label = 접근성 트리
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = JSON으로 출력
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = 접근성 검사
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -45,18 +78,39 @@ accessibility-tree-header-name = 이름
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = 대비
+    .aria-label = 대비 경고
+    .title = 접근 가능한 텍스트에 대해 WCAG 표준을 충족하지 못합니다.
+accessibility-badge-keyboard = 키보드
+    .title = 키보드 접근성에 대한 WCAG 표준을 충족하지 않습니다.
+accessibility-badge-text-label = 텍스트 레이블
+    .title = 텍스트 대체에 대한 WCAG 표준을 충족하지 못합니다.
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = 체크
 accessibility-sidebar-properties-header = 속성
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = 이 노드에 대한 확인이 없습니다.
 
 ## Color and contrast check
 
+accessibility-contrast-header = 색상 및 대비
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = 계산할 수 없음
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = 큰 글자
+    .title = 글자는 굵은 14 포인트나 큰, 또는 18 포인트 이상입니다.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = 접근 가능한 텍스트에 대해 WCAG AA 표준을 충족합니다. <a>더 알아보기</a>
+accessibility-contrast-annotation-aaa = 접근 가능한 텍스트에 대해 WCAG AAA 표준을 충족합니다. <a>더 알아보기</a>
+accessibility-contrast-annotation-fail = 접근 가능한 텍스트에 대해 WCAG 표준을 충족하지 못합니다. <a>더 알아보기</a>
 
 ## Text labels and keyboard checks
 

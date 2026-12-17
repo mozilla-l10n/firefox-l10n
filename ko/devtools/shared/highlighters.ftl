@@ -61,12 +61,39 @@ eyedropper-color-copied = 복사함
 ## accessible object in the Accessibility panel.
 
 accessibility-infobar-contrast-label = 대비:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = 대비(큰 글자):
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-infobar-contrast-error = 계산할 수 없음
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
+accessibility-infobar-text-label-issue-area = “alt” 속성을 사용하여 “href” 속성이 있는 “area” 요소에 레이블을 지정합니다.
+accessibility-infobar-text-label-issue-dialog = 대화 상자에 레이블을 지정해야 합니다.
+accessibility-infobar-text-label-issue-document-title = 문서에 제목이 있어야 합니다.
+accessibility-infobar-text-label-issue-embed = 포함된 콘텐츠에 레이블을 지정해야 합니다.
+accessibility-infobar-text-label-issue-figure = 선택적 캡션이 있는 그림에 레이블을 지정해야 합니다.
+accessibility-infobar-text-label-issue-fieldset = “fieldset” 요소에 레이블을 지정해야 합니다.
+accessibility-infobar-text-label-issue-fieldset-legend = “legend” 요소를 사용하여 “fieldset”에 레이블을 지정합니다.
+accessibility-infobar-text-label-issue-form = 양식 요소에 레이블을 지정해야 합니다.
+accessibility-infobar-text-label-issue-form-visible = 양식 요소에 보이는 텍스트 레이블을 지정해야 합니다.
+accessibility-infobar-text-label-issue-frame = “frame” 요소에 레이블을 지정해야 합니다.
+accessibility-infobar-text-label-issue-glyph = “alt” 속성을 사용하여 “mglyph” 요소에 레이블을 지정합니다.
+accessibility-infobar-text-label-issue-heading = 제목에 레이블을 지정해야 합니다.
+accessibility-infobar-text-label-issue-heading-content = 제목에 보이는 텍스트 콘텐츠가 있어야 합니다.
+accessibility-infobar-text-label-issue-iframe = “title” 속성을 사용하여 “iframe” 콘텐츠를 설명하세요.
+accessibility-infobar-text-label-issue-image = 이미지가 있는 콘텐츠에는 레이블을 지정해야 합니다.
+accessibility-infobar-text-label-issue-interactive = 대화형 요소에 레이블을 지정해야 합니다.
+accessibility-infobar-text-label-issue-optgroup-label = “label” 속성을 사용하여 “optgroup”에 레이블을 지정합니다.
+accessibility-infobar-text-label-issue-toolbar = 도구 모음이 두 개 이상 있는 경우 도구 모음에 레이블을 지정해야 합니다.
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
+accessibility-infobar-keyboard-issue-semantics = 포커스 가능한 요소에는 대화형 의미가 있어야 합니다.
+accessibility-infobar-keyboard-issue-tabindex = 0 보다 큰 “tabindex” 속성을 사용하지 마세요.
+accessibility-infobar-keyboard-issue-action = 대화형 요소는 키보드를 사용하여 활성화 할 수 있어야 합니다.
+accessibility-infobar-keyboard-issue-focusable = 대화형 요소는 포커스 가능해야 합니다.
+accessibility-infobar-keyboard-issue-focus-visible = 포커스 가능한 요소에 포커스 스타일이 없을 수 있습니다.
+accessibility-infobar-keyboard-issue-mouse-only = 클릭 가능한 요소는 포커스 가능해야하며 대화형 의미가 있어야 합니다.
