@@ -16,3 +16,4 @@
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
 security-create-wrapper-denied = رُفض الإذن بإنشاء مغلّف لكائن من الفئة { $className }
+security-create-wrapper-denied-for-origin = لا يملك <{ $origin }> الإذن لإنشاء مغلّف لكائن من الفئة { $className }
