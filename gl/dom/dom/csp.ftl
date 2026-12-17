@@ -86,6 +86,8 @@ csp-ignoring-invalid-token = Content-Security-Policy: Ignorando a directiva «{ 
 ##   $directive (String) - Name of the directive containing the source (e.g. “script-src-elem”).
 
 csp-ignoring-duplicate-source = Content-Security-Policy: Ignorando orixe duplicada { $source }
+csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignorando «{ $source }» dentro de { $directive }: indicáronse «nonce-source» ou «hash-source»
+csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorando «{ $source }» dentro de { $directive }: indicouse «strict-dynamic»
 
 ## Other invalid values in a policy.
 
