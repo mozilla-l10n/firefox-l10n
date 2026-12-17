@@ -11,6 +11,7 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = ସୁରକ୍ଷା ତ୍ରୁଟି: { $source }ରେ ଥିବା ବିଷୟବସ୍ତୁ ଧାରଣ କରିନପାରେ କିମ୍ବା { $target }ରେ ସଂଯୋଗ କରିପାରେ।
+security-check-same-origin-error = ସୁରକ୍ଷା ତ୍ରୁଟି: { $source }ରେ ଥିବା ବିଷୟବସ୍ତୁ ଧାରଣ କରିନପାରେ କିମ୍ବା { $target }ରୁ ତଥ୍ୟ ସଂଗ୍ରହ କରନପାରେ।
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
