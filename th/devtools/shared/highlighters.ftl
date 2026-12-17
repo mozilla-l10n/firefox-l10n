@@ -64,6 +64,7 @@ eyedropper-color-copied = คัดลอกแล้ว
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
+accessibility-infobar-text-label-issue-area = ใช้แอตทริบิวต์ “alt” เพื่อกำหนดป้ายกำกับให้กับอิลิเมนต์ “area” ที่มีแอตทริบิวต์ “href”
 accessibility-infobar-text-label-issue-dialog = กล่องโต้ตอบควรมีป้ายกำกับ
 accessibility-infobar-text-label-issue-document-title = เอกสารต้องมีชื่อเรื่อง
 accessibility-infobar-text-label-issue-embed = เนื้อหาที่ฝังต้องมีป้ายกำกับ
