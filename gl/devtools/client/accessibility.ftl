@@ -8,9 +8,17 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = O Inspector de accesibilidade permítelle examinar a árbore de accesibilidade da páxina actual, que é usada polos lectores de pantalla e outras tecnoloxías de asistencia. <a>Máis información</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Non é posíbel activar o servizo de accesibilidade. Está desactivado na preferencia de privacidade dos servizos de accesibilidade.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Seleccione un obxecto accesíbel na páxina
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Comprobe se hai problemas:
@@ -22,6 +30,11 @@ accessibility-prefs-button-tooltip = Configure as preferencias
 accessibility-pref-scroll-into-view =
     .label = Desprácese ata a vista
     .title = Desprácese automaticamente ao nó seleccionado á vista
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Documentación…
+    .title = Máis información
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simular:
 # Checkbox used to display focusable elements of the page with their tabbing order.
@@ -82,6 +95,14 @@ accessibility-sidebar-checks-header = Comprobacións
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Non hai comprobacións para este nó.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Non hai información de accesibilidade dispoñíbel
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Premer para seleccionar o nodo na árbore de accesibilidade
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Premer para seleccionar o nodo no inspector
 
 ## Color and contrast check
 
@@ -97,6 +118,9 @@ accessibility-contrast-large-text = texto grande
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Atende aos estándares WCAG AA para texto accesible. <a>Máis información</a>
+accessibility-contrast-annotation-aaa = Cumpre os estándares WCAG AAA para texto accesible. <a>Máis información</a>
+accessibility-contrast-annotation-fail = Non cumpre os estándares de WCAG para texto accesible. <a>Máis información</a>
 
 ## Text labels and keyboard checks
 
