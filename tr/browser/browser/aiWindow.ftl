@@ -437,6 +437,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Kaynakları düzenle
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Kaynakları düzenle
+ai-smart-form-fill-saved-addresses-heading = Kayıtlı adresler
 ai-smart-form-fill-suggested-tabs-heading = Önerilen sekmeler
 ai-smart-form-fill-other-tabs-heading = Diğer sekmeler
 # Variables:
@@ -483,3 +484,139 @@ ai-smart-form-fill-error-heading = Öneriler eklenemedi
 ai-smart-form-fill-error-description = Bir sorun oluştu. Yeniden denemek için bir form alanı seçip “Kaynaklardan doldur”u seçin.
 ai-smart-form-fill-try-again-button =
     .label = Yeniden dene
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Görevler
+    .tooltiptext = Görevler
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Görevler
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Yeni eşleşmeler
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Bu sayfayı izle
+smartwindow-tasks-panel-result-no-match = Eşleşme bulunamadı
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Kontrol edilemedi
+smartwindow-tasks-panel-create = Görev oluştur
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Yeni görev oluştur
+smartwindow-tasks-panel-manage = Görevleri yönet
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Eşleşme bulundu
+smartwindow-tasks-notification-snooze = Ertele
+smartwindow-tasks-notification-dismiss = Kapat
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = { $site } artık izleniyor. Eşleşme olduğunda bunun gibi bir bildirim alacaksınız.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] { $site } ve { $extraCount } diğer sayfa izleniyor. Eşleşme olduğunda bunun gibi bir bildirim alacaksınız.
+       *[other] { $site } ve { $extraCount } diğer sayfa izleniyor. Eşleşme olduğunda bunun gibi bir bildirim alacaksınız.
+    }
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Bu görev çalıştırılamadı. Lütfen kontrol edin.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Görev adı
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Pazar
+smartwindow-tasks-form-weekday-monday =
+    .label = Pazartesi
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Salı
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Çarşamba
+smartwindow-tasks-form-weekday-thursday =
+    .label = Perşembe
+smartwindow-tasks-form-weekday-friday =
+    .label = Cuma
+smartwindow-tasks-form-weekday-saturday =
+    .label = Cumartesi
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Oluştur
+smartwindow-tasks-form-cancel-button = Vazgeç
+smartwindow-tasks-form-save-button = Değişiklikleri kaydet
+smartwindow-tasks-delete-button =
+    .aria-label = Görevi sil
+smartwindow-tasks-edit-button = Düzenle
+smartwindow-tasks-pause-button = Duraklat
+smartwindow-tasks-resume-button = Sürdür
+smartwindow-tasks-check-now-button =
+    .label = Şimdi kontrol et
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Benim yerime yaz
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Yeniden dene
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Görev oluştur
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Görevler
+smartwindow-tasks-page-create-button = Görev oluştur
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } / { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Daha az göster
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Bu göreve bir ad verin.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-form-add-page =
+    .aria-label = Sayfa ekle
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Sonuç
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Bu görev silinsin mi?
+smartwindow-tasks-delete-dialog-confirm-button = Sil
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Görevler
