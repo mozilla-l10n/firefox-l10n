@@ -10,6 +10,8 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = Chyba zabezpečenia: obsah na stránke { $source } nemožno načítať alebo odkazovať na { $target }.
+security-check-same-origin-error = Chyba zabezpečenia: obsah na stránke { $source } nemôže načítať údaje z { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
