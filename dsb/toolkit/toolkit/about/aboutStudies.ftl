@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = Studije
 about-studies-status-enabled = Co to jo? { -brand-short-name } móžo wótergi studije instalěrowaś a pśewjasć.
 about-studies-status-disabled = To jo lisćina studijow, na kótarychž sćo se wobźělił. Nowe studije se njepśewjadu.
 about-studies-learn-more = Dalšne informacije
