@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Pe kuatiarogue ñemboheko ojoko tembiporu’i inline ({ $effectiveDirective }) reheguáva omboykeségui he’íva: “{ $directive }”. Eñeha’ã eiporu peteĩ hash ('sha256-{ $hash }', oikotevẽ 'unsafe-hashes' estilo tekome’ẽrãva) térã peteĩ nonce.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Report-Only Porureko) Pe kuatiarogue ñemboheko ojokova’erã tembiporu’i inline ({ $effectiveDirective }) reheguáva omboykeségui he’íva: “{ $directive }”. Eñeha’ã eiporu peteĩ hash ('sha256-{ $hash }', oikotevẽ 'unsafe-hashes' estilo tekome’ẽrãva) térã peteĩ nonce.
+csp-inline-script-violation = Content-Security-Policy: Pe kuatiarogue ñemboheko ojokóma hekojerávo script ñeikundahakuévo ({ $effectiveDirective }) omboykeségui he’íva: “{ $directive }”. Eñeha’ã eiporu hash ('sha256-{ $hash }', oikotevẽ 'unsafe-hashes' estilo tekome’ẽva) térã nonce.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Report-Only Porureko) Pe kuatiarogue ñemboheko ojokóma hekojerávo script ñeikundahakuévo ({ $effectiveDirective }) omboykeségui he’íva: “{ $directive }”. Eñeha’ã eiporu hash ('sha256-{ $hash }') térã nonce.
+csp-event-handler-violation = Content-Security-Policy: Pe kuatiarogue ñemboheko ojokóma hekojerávo mba’eaporã rechaha ({ $effectiveDirective }) omboykeségui he’íva: “{ $directive }”. Eñeha’ã eiporu peteĩ hash ('sha256-{ $hash }', 'unsafe-hashes' ndive).
+csp-report-only-event-handler-violation = Content-Security-Policy: (Report-Only Porureko) Pe kuatiarogue ñemboheko ojokova’erã hekojerávo mba’eaporã rechaha ({ $effectiveDirective }) omboykeségui he’íva: “{ $directive }”. Eñeha’ã eiporu peteĩ hash ('sha256-{ $hash }', 'unsafe-hashes' ndive).
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: URI marandu’i ({ $uri }) ha
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Ko tenda ({ $origin }) oguereko peteĩ marandu’i añoite porureko report-uri ombohape’ỹva report-to. CSP ndojokomo’ãi ha ndaikatúi omombe’u ko porureko ñembyai.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Emboyke pe aty report-to ‘{ $group }’ rehegua token oiko’ỹva ndive ‘{ $character }’.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -96,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: Ema’ẽ’ỹre ma
 csp-ignoring-unsafe-eval = Content-Security-Policy: Ehejarei ‘unsafe-eval’ térã ‘wasm-unsafe-eval’ “{ $directive }” ryepýpe.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Pe ñe’ẽ ñemigua ‘strict-dynamic’ “{ $directive }” ryepy pegua oguereko’ỹva tepykue térã hash ikatu ojoko opavave scripts ñemyanyhẽha guive
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ahejarei ‘{ $directive }’ pe ñembohekopyahu retepy jehe’apyre ndogueroikói rupi block-all-mixed-content.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Ojehejarei he'íva ‘{ $directive }’ pe token oguereko rupi taikuéra ndoikóiva ‘{ $token }’ ndive.
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: Ehejarei ‘{ $ignored }’ je’epy ‘{ $directive }’ rupi.
