@@ -56,3 +56,41 @@ simple-highlighters-settings-button = Beállítások megnyitása
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = másolva
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Kontraszt:
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Nem számítható ki
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Használja az „alt” attribútumot a „href” attribútummal rendelkező „area” elemek címkézéséhez.
+accessibility-infobar-text-label-issue-dialog = A párbeszédablakokat címkézni kell.
+accessibility-infobar-text-label-issue-document-title = A dokumentumoknak címmel kell rendelkezniük.
+accessibility-infobar-text-label-issue-embed = A beágyazott tartalmat címkézni kell.
+accessibility-infobar-text-label-issue-figure = A feltételesen feliratokkal ellátott ábrákat címkézni kell.
+accessibility-infobar-text-label-issue-fieldset = A „fieldset” elemeket címkézni kell.
+accessibility-infobar-text-label-issue-fieldset-legend = Használja a „legend” elemet a „fieldset” címkézéséhez.
+accessibility-infobar-text-label-issue-form = Az űrlapelemeket címkézni kell.
+accessibility-infobar-text-label-issue-form-visible = Az űrlapelemeknek látható szövegcímkével kell rendelkezniük.
+accessibility-infobar-text-label-issue-frame = A „frame” elemeket címkézni kell.
+accessibility-infobar-text-label-issue-glyph = Használja az „alt” attribútumot az „mglyph” elemek címkézéséhez.
+accessibility-infobar-text-label-issue-heading = A címsorokat címkézni kell.
+accessibility-infobar-text-label-issue-heading-content = A címsoroknak látható szöveges tartalommal kell rendelkezniük.
+accessibility-infobar-text-label-issue-iframe = Használja a „title” attribútumot az „iframe” tartalom leírásához.
+accessibility-infobar-text-label-issue-image = A képekkel ellátott tartalmat címkézni kell.
+accessibility-infobar-text-label-issue-interactive = Az interaktív elemeket címkézni kell.
+accessibility-infobar-text-label-issue-optgroup-label = Használja a „label” attribútumot az „optgroup” címkézéséhez.
+accessibility-infobar-text-label-issue-toolbar = Az eszköztárakat címkézni kell, ha egynél több is van.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = A fókuszálható elemeknek interaktív szemantikával kell rendelkezniük.
+accessibility-infobar-keyboard-issue-tabindex = Kerülje a nullánál nagyobb „tabindex” attribútum használatát.
+accessibility-infobar-keyboard-issue-action = Az interaktív elemeknek billentyűzettel aktiválhatónak kell lenniük.
+accessibility-infobar-keyboard-issue-focusable = Az interaktív elemeknek fókuszálhatóknak kell lenniük.
+accessibility-infobar-keyboard-issue-focus-visible = Lehet, hogy a fókuszálható elemről hiányzik a fókuszstílus.
+accessibility-infobar-keyboard-issue-mouse-only = A kattintható elemeknek fókuszálhatónak kell lenniük, és interaktív szemantikával kell rendelkezniük.

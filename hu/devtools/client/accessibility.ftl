@@ -5,6 +5,108 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Az akadálymentesítési vizsgálóval megnézheti a jelenlegi lap akadálymentesítési fáját, amelyet a képernyőolvasók és más akadálymentesítési technológiák használnak. <a>További tudnivalók</a>
+
+## Toolbar of the Accessibility panel
+
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Problémák keresése:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Beállítások kezelése
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Görgetés a nézetbe
+    .title = A kiválasztott csomópont automatikus görgetése a nézetbe
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Dokumentáció…
+    .title = További tudnivalók
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Szimuláció:
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = Nincs
+accessibility-filter-all = Összes probléma
+accessibility-filter-contrast = Kontraszt
+accessibility-filter-keyboard = Billentyűzet
+accessibility-filter-text-label = Szövegcímkék
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-protanopia = Protanópia (nincs vörös)
+accessibility-simulation-deuteranopia = Deuteranópia (nincs zöld)
+accessibility-simulation-tritanopia = Tritanópia (nincs kék)
+accessibility-simulation-contrast-loss = Kontrasztveszteség
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Dokumentáció…
+
+## Accessibility tree
+
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Kiírás JSON-be
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Akadálymentesítési ellenőrzések
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+accessibility-badge-contrast = kontraszt
+    .aria-label = kontraszt figyelmeztetés
+    .title = Az akadálymentes szöveg nem felel meg a WCAG szabványnak.
+accessibility-badge-keyboard = billentyűzet
+    .title = A billentyűzetes akadálymentesítés nem felel meg a WCAG szabványnak.
+accessibility-badge-text-label = szövegcímke
+    .title = A szöveges alternatíva nem felel meg a WCAG szabványnak.
+
+## Sidebar displaying the details of the selected accessible object
+
+accessibility-sidebar-checks-header = Ellenőrzések
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Nincs ellenőrzés ennél a pontnál.
+
+## Color and contrast check
+
+accessibility-contrast-header = Szín és kontraszt
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Nem számítható ki
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = nagy szöveg
+    .title = A szöveg legalább 14 pontos és félkövér, vagy legalább 18 pont.
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+accessibility-contrast-annotation-aa = Az akadálymentes szöveg megfelel a WCAG AA szabványnak. <a>További tudnivalók</a>
+accessibility-contrast-annotation-aaa = Az akadálymentes szöveg megfelel a WCAG AAA szabványnak. <a>További tudnivalók</a>
+accessibility-contrast-annotation-fail = Az akadálymentes szöveg nem felel meg a WCAG szabványnak. <a>További tudnivalók</a>
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = További tudnivalók
 accessibility-text-label-header = Szövegcímkék és nevek
 accessibility-keyboard-header = Billentyűzet
