@@ -17,3 +17,4 @@ security-check-same-origin-error = Ikosa ry'Umutekano: Ibiri ku { $source } bish
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Ntihatanzwe icyemezo cyo kurema igifuniko cy'ikintu cy'icyiciro { $className }
