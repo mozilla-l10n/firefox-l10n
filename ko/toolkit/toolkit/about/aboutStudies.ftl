@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = 연구
 about-studies-status-enabled = 이게 뭔가요? { -brand-short-name }가 때때로 연구를 설치하고 실행합니다.
 about-studies-status-disabled = 참여했던 연구 목록입니다. 새로운 연구는 실행되지 않습니다.
 about-studies-learn-more = 더 알아보기
